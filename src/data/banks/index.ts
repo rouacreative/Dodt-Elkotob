@@ -116,26 +116,27 @@ import { bank as b112 } from './phy2s-t1';
 import { bank as b113 } from './pm2s-t1';
 import { bank as b114 } from './pm3s-t1';
 import { bank as b115 } from './psy2s-t1';
-import { bank as b116 } from './rc1-t1';
-import { bank as b117 } from './rel1-t1';
-import { bank as b118 } from './sc5-t1';
-import { bank as b119 } from './sc6-t1';
-import { bank as b120 } from './sci1p-t1';
-import { bank as b121 } from './sci1s-t1';
-import { bank as b122 } from './sci2p-t1';
-import { bank as b123 } from './sci3prep-t1-l1';
-import { bank as b124 } from './science4-t1';
-import { bank as b125 } from './so5-t1';
-import { bank as b126 } from './soc1p-t1';
-import { bank as b127 } from './soc2p-t1';
-import { bank as b128 } from './soc3p-t1';
-import { bank as b129 } from './soc4-t1';
-import { bank as b130 } from './soc6-t1';
-import { bank as b131 } from './st3s-t1';
-import { bank as b132 } from './th5-t1';
-import { bank as b133 } from './thr1p-t1';
-import { bank as b134 } from './thr3p-t1';
-import { bank as b135 } from './thr4-t1';
+import { bank as b116 } from './psy3s-t1';
+import { bank as b117 } from './rc1-t1';
+import { bank as b118 } from './rel1-t1';
+import { bank as b119 } from './sc5-t1';
+import { bank as b120 } from './sc6-t1';
+import { bank as b121 } from './sci1p-t1';
+import { bank as b122 } from './sci1s-t1';
+import { bank as b123 } from './sci2p-t1';
+import { bank as b124 } from './sci3prep-t1-l1';
+import { bank as b125 } from './science4-t1';
+import { bank as b126 } from './so5-t1';
+import { bank as b127 } from './soc1p-t1';
+import { bank as b128 } from './soc2p-t1';
+import { bank as b129 } from './soc3p-t1';
+import { bank as b130 } from './soc4-t1';
+import { bank as b131 } from './soc6-t1';
+import { bank as b132 } from './st3s-t1';
+import { bank as b133 } from './th5-t1';
+import { bank as b134 } from './thr1p-t1';
+import { bank as b135 } from './thr3p-t1';
+import { bank as b136 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -274,4 +275,5 @@ export const banks: Bank[] = [
     b133,
     b134,
     b135,
+    b136,
 ];

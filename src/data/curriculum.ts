@@ -2175,6 +2175,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "علم-النفس-والاجتماع",
                         "name": "علم النفس والاجتماع",
+                    "bankId": "psy3s-t1",
                         "resources": [
                             {
                                 "label": "علم النفس والاجتماع",
