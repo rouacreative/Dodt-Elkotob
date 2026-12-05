@@ -227,7 +227,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "التربية-الدينية-المسيحية",
                         "name": "التربية الدينية المسيحية",
-                    "bankId": "christian3-t1-u1",
+                    "bankId": "christian3-t1",
                         "resources": [
                             {
                                 "label": "التربية الدينية المسيحية",
@@ -394,7 +394,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "مهارات-الزراعة-وريادة-الأعمال",
                         "name": "مهارات الزراعة وريادة الأعمال",
-                    "bankId": "farm4-t1-u1",
+                    "bankId": "farm4-t1",
                         "resources": [
                             {
                                 "label": "مهارات الزراعة وريادة الأعمال",
