@@ -58,38 +58,39 @@ import { bank as b54 } from './islamic5-t1';
 import { bank as b55 } from './ita2p-t1';
 import { bank as b56 } from './jpn1p-t1';
 import { bank as b57 } from './lib1p-t1';
-import { bank as b58 } from './lib4-t1';
-import { bank as b59 } from './lib5-t1';
-import { bank as b60 } from './lib6-t1';
-import { bank as b61 } from './ma5-t1';
-import { bank as b62 } from './math1-t1';
-import { bank as b63 } from './math1p-t1';
-import { bank as b64 } from './math2-t1';
-import { bank as b65 } from './math2p-t1';
-import { bank as b66 } from './math3-t1';
-import { bank as b67 } from './math3p-t1';
-import { bank as b68 } from './math6-t1';
-import { bank as b69 } from './media3p-t1';
-import { bank as b70 } from './media6-t1';
-import { bank as b71 } from './mt4-t1';
-import { bank as b72 } from './rc1-t1';
-import { bank as b73 } from './rel1-t1';
-import { bank as b74 } from './sc5-t1';
-import { bank as b75 } from './sc6-t1';
-import { bank as b76 } from './sci1p-t1';
-import { bank as b77 } from './sci2p-t1';
-import { bank as b78 } from './sci3prep-t1-l1';
-import { bank as b79 } from './science4-t1';
-import { bank as b80 } from './so5-t1';
-import { bank as b81 } from './soc1p-t1';
-import { bank as b82 } from './soc2p-t1';
-import { bank as b83 } from './soc3p-t1';
-import { bank as b84 } from './soc4-t1';
-import { bank as b85 } from './soc6-t1';
-import { bank as b86 } from './th5-t1';
-import { bank as b87 } from './thr1p-t1';
-import { bank as b88 } from './thr3p-t1';
-import { bank as b89 } from './thr4-t1';
+import { bank as b58 } from './lib2p-t1';
+import { bank as b59 } from './lib4-t1';
+import { bank as b60 } from './lib5-t1';
+import { bank as b61 } from './lib6-t1';
+import { bank as b62 } from './ma5-t1';
+import { bank as b63 } from './math1-t1';
+import { bank as b64 } from './math1p-t1';
+import { bank as b65 } from './math2-t1';
+import { bank as b66 } from './math2p-t1';
+import { bank as b67 } from './math3-t1';
+import { bank as b68 } from './math3p-t1';
+import { bank as b69 } from './math6-t1';
+import { bank as b70 } from './media3p-t1';
+import { bank as b71 } from './media6-t1';
+import { bank as b72 } from './mt4-t1';
+import { bank as b73 } from './rc1-t1';
+import { bank as b74 } from './rel1-t1';
+import { bank as b75 } from './sc5-t1';
+import { bank as b76 } from './sc6-t1';
+import { bank as b77 } from './sci1p-t1';
+import { bank as b78 } from './sci2p-t1';
+import { bank as b79 } from './sci3prep-t1-l1';
+import { bank as b80 } from './science4-t1';
+import { bank as b81 } from './so5-t1';
+import { bank as b82 } from './soc1p-t1';
+import { bank as b83 } from './soc2p-t1';
+import { bank as b84 } from './soc3p-t1';
+import { bank as b85 } from './soc4-t1';
+import { bank as b86 } from './soc6-t1';
+import { bank as b87 } from './th5-t1';
+import { bank as b88 } from './thr1p-t1';
+import { bank as b89 } from './thr3p-t1';
+import { bank as b90 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -182,4 +183,5 @@ export const banks: Bank[] = [
     b87,
     b88,
     b89,
+    b90,
 ];

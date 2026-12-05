@@ -1120,6 +1120,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "المكتبات-ومهارات-البحث",
                         "name": "المكتبات ومهارات البحث",
+                    "bankId": "lib2p-t1",
                         "resources": [
                             {
                                 "label": "المكتبات ومهارات البحث",

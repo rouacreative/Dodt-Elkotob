@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الإعدادي",
     subject: "اللغة الإيطالية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unità 1: Tempo libero e interessi + Unità 2: Ti piace lo sport? + Unità 3: Gatto o cane?",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإيطالية (لغة ثانية) (الصف الثاني الإعدادي) — الترم الأول. الصفحات: ص١١-ص٤٨ (قُرئ الكتاب من طبقة النص، الوحدات ١-٣). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: [object Object] | [object Object] | [object Object] | [object Object]",
+    unit: "Unità 1: Tempo libero e interessi + Unità 2: Ti piace lo sport? + Unità 3: Gatto o cane? + Unità 4: A che ora ti svegli? + Unità 5: Italia ed Egitto + Unità 6: Andiamo a mangiare la pizza?",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإيطالية (لغة ثانية) (الصف الثاني الإعدادي) — الترم الأول. الصفحات: ص١١-ص٤٨ (قُرئ الكتاب من طبقة النص، الوحدات ١-٣) + ص٥٨-ص١٠٢ (قُرئ الكتاب من طبقة النص، الوحدات ٤-٦). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object]",
     questions: [
         {
             id: "ita2p-1001",
@@ -632,6 +632,582 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "في حوار الدرس يجب أن تذهب Sara إلى الطبيب البيطري veterinario لأن حيوانها مريض. (ص٤٦)"
+        },
+        {
+            id: "ita2p-2001",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "سهل",
+            text: "Dove compri il pane?",
+            options: [
+                "in panetteria",
+                "in cartoleria",
+                "in pasticceria",
+                "dal fruttivendolo"
+            ],
+            answer: 0,
+            explain: "panetteria هي مكان بيع الخبز pane، ومن أماكن الشراء في الدرس أيضًا pasticceria وcartoleria. (ص٥٩)"
+        },
+        {
+            id: "ita2p-2002",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Che cosa compri in pasticceria?",
+            options: [
+                "torte e dolci",
+                "quaderni e penne",
+                "verdura e frutta",
+                "pane e pizza"
+            ],
+            answer: 0,
+            explain: "في pasticceria نشتري الكعك والحلويات torte e dolci، أما quaderni وpenne فمن المكتبة. (ص٦٠)"
+        },
+        {
+            id: "ita2p-2003",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Che cosa trovi in cartoleria?",
+            options: [
+                "quaderni e penne",
+                "torte e dolci",
+                "verdura e frutta",
+                "carne e pesce"
+            ],
+            answer: 0,
+            explain: "cartoleria هي المكتبة التي نجد فيها الكراسات والأقلام. (ص٦٠)"
+        },
+        {
+            id: "ita2p-2004",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Che cosa compri dal fruttivendolo?",
+            options: [
+                "verdura e frutta",
+                "pane e pizza",
+                "quaderni e penne",
+                "torte e dolci"
+            ],
+            answer: 0,
+            explain: "fruttivendolo بائع الخضار والفاكهة، فنشتري منه verdura e frutta. (ص٦٠)"
+        },
+        {
+            id: "ita2p-2005",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "A che ora apre di mattina la maggior parte dei negozi in Italia?",
+            options: [
+                "dalle ٨:٠٠ alle ١٢:٣٠",
+                "dalle ٩:٠٠ alle ٢١:٠٠",
+                "dalle ١٥:٣٠ alle ٢٠:٠٠",
+                "dalle ١٣:٠٠ alle ١٥:٣٠"
+            ],
+            answer: 0,
+            explain: "حسب النص تفتح المتاجر عادة من الثامنة صباحًا حتى الثانية عشرة والنصف، ثم تعود بعد الظهر. (ص٦٠)"
+        },
+        {
+            id: "ita2p-2006",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Quale orario ha il supermercato secondo il testo?",
+            options: [
+                "dalle ٩:٠٠ alle ٢١:٠٠ dal lunedì al sabato",
+                "dalle ٨:٠٠ alle ١٢:٣٠ فقط",
+                "solo di domenica",
+                "dalle ١٣:٠٠ alle ١٥:٣٠"
+            ],
+            answer: 0,
+            explain: "السوبر ماركت يبقى مفتوحًا طوال اليوم من التاسعة صباحًا حتى التاسعة مساءً من الاثنين إلى السبت. (ص٦٠)"
+        },
+        {
+            id: "ita2p-2007",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Quando sono sempre chiusi le banche, le poste e gli uffici pubblici?",
+            options: [
+                "di domenica",
+                "di sabato",
+                "di lunedì mattina",
+                "di venerdì"
+            ],
+            answer: 0,
+            explain: "البنوك والبريد والمكاتب العامة مفتوحة صباحًا حتى السبت، لكنها مغلقة دائمًا يوم الأحد. (ص٦٠)"
+        },
+        {
+            id: "ita2p-2008",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Che cosa sono i verbi «alzarsi» e «svegliarsi»?",
+            options: [
+                "verbi riflessivi",
+                "verbi irregolari senza coniugazione",
+                "nomi",
+                "aggettivi"
+            ],
+            answer: 0,
+            explain: "alzarsi وsvegliarsi من الأفعال الانعكاسية (riflessivi) التي تأخذ ضميرًا مع الفعل. (ص٥٨)"
+        },
+        {
+            id: "ita2p-2009",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "I verbi «andare» e «venire» sono:",
+            options: [
+                "irregolari",
+                "regolari della prima coniugazione",
+                "verbi riflessivi",
+                "nomi"
+            ],
+            answer: 0,
+            explain: "andare وvenire من الأفعال الشاذة (irregolari) في الوحدة الرابعة. (ص٥٨)"
+        },
+        {
+            id: "ita2p-2010",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Vado ___ scuola.»",
+            options: [
+                "alla",
+                "al",
+                "della",
+                "dalle"
+            ],
+            answer: 0,
+            explain: "مع الاسم المؤنث scuola نستخدم الأداة المركبة alla من a + la. (ص٥٨)"
+        },
+        {
+            id: "ita2p-2011",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Il negozio è aperto ___ ٩ ___ ١٢.»",
+            options: [
+                "dalle / alle",
+                "dal / al",
+                "della / alla",
+                "del / allo"
+            ],
+            answer: 0,
+            explain: "للتعبير عن فترة زمنية نستخدم dalle ... alle ... أي من ... إلى .... (ص٥٨)"
+        },
+        {
+            id: "ita2p-2012",
+            unit: "Unità 4: A che ora ti svegli?",
+            lesson: "Unità 4: A che ora ti svegli?",
+            topic: "Unità 4",
+            level: "سهل",
+            text: "Che cosa significa «fine settimana»?",
+            options: [
+                "sabato e domenica",
+                "lunedì e martedì",
+                "la mattina",
+                "il pomeriggio"
+            ],
+            answer: 0,
+            explain: "fine settimana تعني نهاية الأسبوع، أي يومي السبت والأحد. (ص٦١)"
+        },
+        {
+            id: "ita2p-2013",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Che cos'è un'isola?",
+            options: [
+                "una terra che ha intorno solo mare",
+                "una terra con il mare su tre lati",
+                "un lungo corso d'acqua",
+                "un ambiente secco senza alberi"
+            ],
+            answer: 0,
+            explain: "isola هي أرض يحيط بها البحر من كل الجهات، أما الأرض التي يحيط بها البحر من ثلاثة جهات فهي penisola. (ص٧٦)"
+        },
+        {
+            id: "ita2p-2014",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Che cos'è una penisola?",
+            options: [
+                "una terra con il mare su tre lati",
+                "una terra che ha intorno solo mare",
+                "una terra senza montagne",
+                "un grande insieme di acqua salata"
+            ],
+            answer: 0,
+            explain: "penisola هي أرض يحيط بها البحر من ثلاثة جهات، وإيطاليا نفسها شبه جزيرة. (ص٧٦)"
+        },
+        {
+            id: "ita2p-2015",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Che cos'è un fiume?",
+            options: [
+                "un lungo corso d'acqua continuo",
+                "un grande insieme di acqua salata",
+                "una terra senza montagne o colline",
+                "un ambiente secco con molto vento"
+            ],
+            answer: 0,
+            explain: "fiume هو مجرى مائي طويل مستمر، وmare هو المسطح الكبير من المياه المالحة. (ص٧٦)"
+        },
+        {
+            id: "ita2p-2016",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "سهل",
+            text: "L'Italia è una penisola a forma di:",
+            options: [
+                "stivale",
+                "triangolo",
+                "isola",
+                "pianura"
+            ],
+            answer: 0,
+            explain: "إيطاليا شبه جزيرة طويلة على شكل حذاء طويل (stivale) كما في نص الدرس. (ص٧٦)"
+        },
+        {
+            id: "ita2p-2017",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Quali sono le due grandi isole italiane?",
+            options: [
+                "Sardegna e Sicilia",
+                "Capri e Isola d'Elba",
+                "Garda e Maggiore",
+                "Alpi e Appennini"
+            ],
+            answer: 0,
+            explain: "إيطاليا تشمل جزيرتين كبيرتين هما سردينيا وصقلية، وجزرًا أصغر مثل كابري وإلبا. (ص٧٦)"
+        },
+        {
+            id: "ita2p-2018",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Quali montagne si trovano a nord dell'Italia?",
+            options: [
+                "le Alpi",
+                "gli Appennini",
+                "il Po",
+                "il Tevere"
+            ],
+            answer: 0,
+            explain: "في الشمال توجد جبال الألب le Alpi التي تفصل إيطاليا عن الدول المجاورة. (ص٧٦)"
+        },
+        {
+            id: "ita2p-2019",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Qual è il fiume più lungo d'Italia secondo il testo?",
+            options: [
+                "il Po",
+                "il Tevere",
+                "l'Arno",
+                "il Nilo"
+            ],
+            answer: 0,
+            explain: "أطول نهر في إيطاليا هو بو il Po الذي يجري في سهل باديانا. (ص٧٦)"
+        },
+        {
+            id: "ita2p-2020",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "سهل",
+            text: "In Italia ci sono deserti?",
+            options: [
+                "No, non ci sono deserti",
+                "Sì, c'è un grande deserto",
+                "Sì, nel nord",
+                "Sì, in Sicilia"
+            ],
+            answer: 0,
+            explain: "ينتهي نص الدرس بعبارة «In Italia non ci sono deserti» أي لا توجد صحارى في إيطاليا. (ص٧٦)"
+        },
+        {
+            id: "ita2p-2021",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Come si forma il comparativo di maggioranza in italiano?",
+            options: [
+                "più ... di",
+                "meno ... di",
+                "così ... come",
+                "molto ... e"
+            ],
+            answer: 0,
+            explain: "صيغة المقارنة بالأكثر تكون بـ più ... di، أما المقارنة بالأقل فتكون بـ meno ... di. (ص٧٤)"
+        },
+        {
+            id: "ita2p-2022",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Quali sono i punti cardinali?",
+            options: [
+                "nord, sud, ovest, est",
+                "sopra, sotto, davanti, dietro",
+                "mare, fiume, monte, valle",
+                "qui, là, vicino, lontano"
+            ],
+            answer: 0,
+            explain: "الجهات الأصلية هي nord وsud وovest وest، وهي من مفردات الدرس. (ص٧٤)"
+        },
+        {
+            id: "ita2p-2023",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Le parole «sopra», «sotto», «davanti» e «dietro» sono:",
+            options: [
+                "avverbi di luogo",
+                "aggettivi possessivi",
+                "preposizioni articolate",
+                "verbi riflessivi"
+            ],
+            answer: 0,
+            explain: "sopra وsotto وdavanti وdietro من ظروف المكان (avverbi di luogo) في الوحدة الخامسة. (ص٧٤)"
+        },
+        {
+            id: "ita2p-2024",
+            unit: "Unità 5: Italia ed Egitto",
+            lesson: "Unità 5: Italia ed Egitto",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Quale di questi verbi appartiene al gruppo in -isc?",
+            options: [
+                "preferire",
+                "pagare",
+                "spiegare",
+                "restare"
+            ],
+            answer: 0,
+            explain: "preferire من الأفعال التي تضيف -isc في التصريف، أما pagare وspiegare فمن أفعال -gare. (ص٧٤)"
+        },
+        {
+            id: "ita2p-2025",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "سهل",
+            text: "Qual è l'alimento italiano più popolare insieme alla pizza?",
+            options: [
+                "la pasta",
+                "il riso",
+                "il pane",
+                "la carne"
+            ],
+            answer: 0,
+            explain: "حسب نص الدرس الباستا هي الطعام الإيطالي الأكثر شعبية مع البيتزا. (ص٩٢)"
+        },
+        {
+            id: "ita2p-2026",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Come si chiama la pasta lunga?",
+            options: [
+                "spaghetti",
+                "penne",
+                "lasagna",
+                "risotto"
+            ],
+            answer: 0,
+            explain: "الباستا الطويلة مثل spaghetti، أما القصيرة مثل penne. (ص٩٢)"
+        },
+        {
+            id: "ita2p-2027",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Con che cosa si prepara il risotto alla milanese?",
+            options: [
+                "con lo zafferano",
+                "con il pomodoro",
+                "con il pesto",
+                "con la mozzarella"
+            ],
+            answer: 0,
+            explain: "الريزوتو على طريقة ميلانو يُعد بالزعفران zafferano حسب نص الدرس. (ص٩٢)"
+        },
+        {
+            id: "ita2p-2028",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Di solito il secondo piatto italiano è con:",
+            options: [
+                "carne o pesce e verdure o patate",
+                "solo pasta",
+                "solo dolci",
+                "solo pane"
+            ],
+            answer: 0,
+            explain: "الطبق الثاني يكون عادة باللحم أو السمك مع الخضار أو البطاطس. (ص٩٢)"
+        },
+        {
+            id: "ita2p-2029",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Quali dolci italiani sono citati nel testo?",
+            options: [
+                "tiramisù, cannoli, strudel e cantucci",
+                "cornetto e marmellata",
+                "gelato e mozzarella",
+                "pizza e lasagna"
+            ],
+            answer: 0,
+            explain: "من الحلويات الإيطالية المذكورة في النص tiramisù وcannoli وstrudel وcantucci. (ص٩٢)"
+        },
+        {
+            id: "ita2p-2030",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Che cosa bevono gli italiani a colazione?",
+            options: [
+                "latte, caffè o tè",
+                "acqua e succo",
+                "vino",
+                "aranciata"
+            ],
+            answer: 0,
+            explain: "في الفطور يشرب الإيطاليون الحليب أو القهوة أو الشاي مع البسكويت أو الكورنيتو. (ص٩٢)"
+        },
+        {
+            id: "ita2p-2031",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Che cosa mangiano gli studenti italiani a pranzo?",
+            options: [
+                "un primo e un secondo con un contorno",
+                "solo un caffè",
+                "solo la pizza",
+                "solo la frutta"
+            ],
+            answer: 0,
+            explain: "يتناول الطلاب في الغداء طبقًا أول وثانيًا مع contorno، أي طبق جانبي من السلطة أو الخضار. (ص٩٢)"
+        },
+        {
+            id: "ita2p-2032",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "سهل",
+            text: "Che cos'è il «contorno»?",
+            options: [
+                "insalata o verdure",
+                "un dolce",
+                "un tipo di pasta",
+                "una bevanda"
+            ],
+            answer: 0,
+            explain: "حسب ملاحظة أسفل صفحة الدرس، contorno هو السلطة أو الخضار التي تُقدَّم مع الطبق الثاني. (ص٩٢)"
+        },
+        {
+            id: "ita2p-2033",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Che cosa mangia di solito la famiglia italiana a cena?",
+            options: [
+                "pasta o riso e poi carne o pesce",
+                "solo dolci",
+                "solo un panino",
+                "solo la colazione"
+            ],
+            answer: 0,
+            explain: "في المساء تتناول الأسرة الباستا أو الأرز ثم اللحم أو السمك، حسب نص الدرس. (ص٩٢)"
+        },
+        {
+            id: "ita2p-2034",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Per che cosa si usa la forma «vorrei»?",
+            options: [
+                "per ordinare con cortesia",
+                "per raccontare il passato",
+                "per dare un ordine",
+                "per fare una domanda sul tempo"
+            ],
+            answer: 0,
+            explain: "vorrei صيغة شرطية تُستخدم للتأدب عند الطلب أو الطلب في المطعم. (ص٩٠)"
+        },
+        {
+            id: "ita2p-2035",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Che cosa indica la costruzione «andare a + infinito»?",
+            options: [
+                "il fine o lo scopo",
+                "il passato",
+                "il possesso",
+                "la negazione"
+            ],
+            answer: 0,
+            explain: "التركيب andare a + مصدر يعبر عن الغاية أو الهدف، مثل andiamo a mangiare la pizza. (ص٩٠)"
+        },
+        {
+            id: "ita2p-2036",
+            unit: "Unità 6: Andiamo a mangiare la pizza?",
+            lesson: "Unità 6: Andiamo a mangiare la pizza?",
+            topic: "Unità 6",
+            level: "سهل",
+            text: "Quale piatto italiano è una pizza?",
+            options: [
+                "pizza margherita",
+                "penne al pomodoro",
+                "lasagna",
+                "risotto alla milanese"
+            ],
+            answer: 0,
+            explain: "من الأطباق المصورة في الدرس pizza margherita إلى جانب penne وlasagna وrisotto. (ص٩١)"
         }
     ]
 };

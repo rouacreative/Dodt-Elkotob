@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الأول الثانوي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Egypt's Heritage + Unit 2: Hands Help, Hearts Care + Unit 3: Truth Vs. Lies + Unit 4: Save and Shine + Unit 5: Using Technology at Schools",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الأول الثانوي) — الترم الأول. الصفحات: PDF ١١–٢٣ (الوحدة الأولى: Egypt's Heritage) + PDF ٢٤–٣٥ (الوحدة الثانية: Hands Help, Hearts Care) + PDF ٣٦–٤٧ (الوحدة الثالثة: Truth Vs. Lies) + PDF ٥٧–٦٨ (الوحدة الرابعة: Save and Shine) + PDF ٦٩–٧٩ (الوحدة الخامسة: Using Technology at Schools). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Lesson 2 (Moments That Shaped Us) قائم على تسجيل صوتي وليس له نص مطبوع في الكتاب، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in Context المطبوع (الماضي البسيط والمستمر) فقط | صفحات Review 1 لا تحتوي محتوى جديدًا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة المقال المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد وهيكل المقال المرتبطة بها | Lesson 2 (Planting Trees, Growing Myself) قائم على تسجيل صوتي وليس له نص مطبوع في الكتاب، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in Context المطبوع (أفعال must وhave to وshould) فقط | أسئلة التحدث وكتابة المقال الوصفي المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد وبنية المقال المرتبطة بها | Lesson 2 (Wise Choices in a World Full of Traps) درس استماع بالكامل وليس له نص مطبوع، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in context المطبوع (الجمل الشرطية zero وfirst وsecond) فقط | بعض تمارين Lesson 3 في الكتاب مطبوعة بشكل ناقص أو مشوّش في نسخة PDF، فاعتمدت على قواعد الدرس وأمثلتها الواضحة | أسئلة التحدث والمقالات الحرة (كتابة مقال أو منشور) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد وهيكل المقال | Lesson 2 (One Bag at a Time) درس استماع بالكامل وليس له نص مطبوع، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in Context المطبوع (الأفعال المتبوعة بـ to + مصدر أو ing) فقط | تمارين الكتابة الحرة (مقال، إيميل طويل، فقرة عن تغيير في المجتمع) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد ومكونات الإيميل الرسمي | Lesson 2 (My Journey as a Multilingual) درس استماع بالكامل وليس له نص مطبوع، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in context المطبوع (الأسماء المعدودة وغير المعدودة وأدوات الكمية) فقط | تمارين الكتابة الحرة (مقال، إيميل غير رسمي، فقرة عن فيديو) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد ونوع الإيميل",
+    unit: "Unit 1: Egypt's Heritage + Unit 2: Hands Help, Hearts Care + Unit 3: Truth Vs. Lies + Unit 4: Save and Shine + Unit 5: Using Technology at Schools + Unit 6: Job Hunting",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الأول الثانوي) — الترم الأول. الصفحات: PDF ١١–٢٣ (الوحدة الأولى: Egypt's Heritage) + PDF ٢٤–٣٥ (الوحدة الثانية: Hands Help, Hearts Care) + PDF ٣٦–٤٧ (الوحدة الثالثة: Truth Vs. Lies) + PDF ٥٧–٦٨ (الوحدة الرابعة: Save and Shine) + PDF ٦٩–٧٩ (الوحدة الخامسة: Using Technology at Schools) + PDF ٨٠–٩١ (الوحدة السادسة: Job Hunting). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Lesson 2 (Moments That Shaped Us) قائم على تسجيل صوتي وليس له نص مطبوع في الكتاب، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in Context المطبوع (الماضي البسيط والمستمر) فقط | صفحات Review 1 لا تحتوي محتوى جديدًا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة المقال المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد وهيكل المقال المرتبطة بها | Lesson 2 (Planting Trees, Growing Myself) قائم على تسجيل صوتي وليس له نص مطبوع في الكتاب، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in Context المطبوع (أفعال must وhave to وshould) فقط | أسئلة التحدث وكتابة المقال الوصفي المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد وبنية المقال المرتبطة بها | Lesson 2 (Wise Choices in a World Full of Traps) درس استماع بالكامل وليس له نص مطبوع، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in context المطبوع (الجمل الشرطية zero وfirst وsecond) فقط | بعض تمارين Lesson 3 في الكتاب مطبوعة بشكل ناقص أو مشوّش في نسخة PDF، فاعتمدت على قواعد الدرس وأمثلتها الواضحة | أسئلة التحدث والمقالات الحرة (كتابة مقال أو منشور) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد وهيكل المقال | Lesson 2 (One Bag at a Time) درس استماع بالكامل وليس له نص مطبوع، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in Context المطبوع (الأفعال المتبوعة بـ to + مصدر أو ing) فقط | تمارين الكتابة الحرة (مقال، إيميل طويل، فقرة عن تغيير في المجتمع) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد ومكونات الإيميل الرسمي | Lesson 2 (My Journey as a Multilingual) درس استماع بالكامل وليس له نص مطبوع، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in context المطبوع (الأسماء المعدودة وغير المعدودة وأدوات الكمية) فقط | تمارين الكتابة الحرة (مقال، إيميل غير رسمي، فقرة عن فيديو) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد ونوع الإيميل | Lesson 2 (Job Interview) درس استماع بالكامل وليس له نص مطبوع، فلم أضع عليه أسئلة | الجزء الأول من Lesson 3 تدريب استماع، فاعتمدت في أسئلته على قسم Language in context المطبوع (a وan وthe وحالات عدم استخدام الأداة) فقط | Review 2 في نهاية الوحدة مراجعة عامة على الوحدات ٤–٦ وليست درسًا، فلم أضع عليها أسئلة منفصلة | مهمة كتابة الـ CV الشخصي لا إجابة واحدة لها، فوضعت أسئلة في أقسام الـ CV وترتيبها ومفردات السيرة الذاتية",
     questions: [
         {
             id: "eng1s-101",
@@ -2408,6 +2408,486 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "استخدام اللقب والاسم الأخير مع Dear تحية رسمية."
+        },
+        {
+            id: "eng1s-321",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 1: The Modern Job Hunt",
+            topic: "the job market today",
+            level: "سهل",
+            text: "Traditional ways of finding a job have largely given way to ___.",
+            options: [
+                "digital platforms and networking strategies",
+                "newspapers only",
+                "family recommendations only",
+                "walking into offices with a resume"
+            ],
+            answer: 0,
+            explain: "المقال بيقول إن الطرق القديمة زي الجرايد والزيارات المباشرة اتغيرت لصالح المنصات الرقمية والتواصل المهني."
+        },
+        {
+            id: "eng1s-322",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 1: The Modern Job Hunt",
+            topic: "networking",
+            level: "متوسط",
+            text: "Why can keeping relationships with former colleagues help during a job search?",
+            options: [
+                "Because former colleagues can write your resume for you",
+                "Because companies only hire relatives",
+                "Because it replaces the need for a resume",
+                "Because many positions are filled through personal connections, not public postings"
+            ],
+            answer: 3,
+            explain: "فرص كتير بتتملى عن طريق العلاقات الشخصية مش الإعلانات العامة، فالعلاقات بتفتح أبواب."
+        },
+        {
+            id: "eng1s-323",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 1: The Modern Job Hunt",
+            topic: "getting noticed",
+            level: "متوسط",
+            text: "How do successful job hunters increase their chances of getting noticed?",
+            options: [
+                "They apply to as few jobs as possible",
+                "They avoid mentioning their experience",
+                "They change their application to fit each role and use keywords from the job description",
+                "They send the same generic resume everywhere"
+            ],
+            answer: 2,
+            explain: "التقديم المخصص لكل وظيفة واختيار الكلمات المفتاحية من الوصف الوظيفي بيزود فرص القبول."
+        },
+        {
+            id: "eng1s-324",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 1: The Modern Job Hunt",
+            topic: "modern interviews",
+            level: "سهل",
+            text: "What formats can modern interviews include?",
+            options: [
+                "Only group discussions with no questions",
+                "Phone screenings, video interviews, skills assessments and sample projects",
+                "Only face-to-face meetings in the office",
+                "Only written exams"
+            ],
+            answer: 1,
+            explain: "المقال بيذكر مقابلات تليفونية وفيديو واختبارات مهارات ومشاريع تجريبية."
+        },
+        {
+            id: "eng1s-325",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 1: The Modern Job Hunt",
+            topic: "positive attitude",
+            level: "متوسط",
+            text: "Why is a positive attitude important during a job search?",
+            options: [
+                "Because the search can take many applications and each experience teaches something",
+                "Because it replaces the need for skills",
+                "Because employers only hire cheerful people",
+                "Because it makes the search shorter"
+            ],
+            answer: 0,
+            explain: "التقديم ممكن ياخد عشرات المحاولات، فالموقف الإيجابي والتعلم من كل تجربة بيساعد على الاستمرار."
+        },
+        {
+            id: "eng1s-326",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 1: The Modern Job Hunt",
+            topic: "vocabulary: resume",
+            level: "سهل",
+            text: "A resume is ___.",
+            options: [
+                "a report about a company's profits",
+                "a list of your favourite jobs",
+                "a letter written to a friend",
+                "a document that lists your work experience, education and skills"
+            ],
+            answer: 3,
+            explain: "الـ resume مستند فيه خبرتك وتعليمك ومهاراتك وبتقدمه لما تتقدم لوظيفة."
+        },
+        {
+            id: "eng1s-327",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 1: The Modern Job Hunt",
+            topic: "vocabulary: polished",
+            level: "متوسط",
+            text: "The word polished describes something that has been ___.",
+            options: [
+                "left plain and general",
+                "written very quickly",
+                "made to look smooth, professional or refined",
+                "copied from another person"
+            ],
+            answer: 2,
+            explain: "polished يعني حاجة اشتغل عليها وطلعت نضيفة ومهنية."
+        },
+        {
+            id: "eng1s-328",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 1: The Modern Job Hunt",
+            topic: "vocabulary: digital footprint",
+            level: "متوسط",
+            text: "Your digital footprint is ___.",
+            options: [
+                "the password of your email",
+                "the mark or impact you leave behind online",
+                "the number of jobs you applied for",
+                "the size of your computer"
+            ],
+            answer: 1,
+            explain: "الـ digital footprint هي الأثر اللي بتسيبه على الإنترنت، والشركات بتشوفه قبل ما تتواصل معاك."
+        },
+        {
+            id: "eng1s-329",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 3: Career Decisions",
+            topic: "article: an",
+            level: "سهل",
+            text: "He is ___ honest man.",
+            options: [
+                "an",
+                "a",
+                "no article",
+                "the"
+            ],
+            answer: 0,
+            explain: "بنستخدم an قبل الكلمات اللي بتبدأ بصوت متحرك، وhonest الحرف h فيها صامت فتبدأ بصوت متحرك."
+        },
+        {
+            id: "eng1s-330",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 3: Career Decisions",
+            topic: "article: a",
+            level: "سهل",
+            text: "I want to buy ___ new car.",
+            options: [
+                "no article",
+                "an",
+                "the",
+                "a"
+            ],
+            answer: 3,
+            explain: "new بتبدأ بصوت ساكن، فبنستخدم a قبل الاسم المفرد المعدود اللي بيتذكر لأول مرة."
+        },
+        {
+            id: "eng1s-331",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 3: Career Decisions",
+            topic: "no article",
+            level: "متوسط",
+            text: "Which sentence is correct?",
+            options: [
+                "An birds sing in the morning.",
+                "A birds sing in the morning.",
+                "Birds sing in the morning.",
+                "The a birds sing in the morning."
+            ],
+            answer: 2,
+            explain: "الجمع العام من غير أداة تعريف، فما ينفعش a أو an قبل جمع."
+        },
+        {
+            id: "eng1s-332",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 3: Career Decisions",
+            topic: "article: a",
+            level: "سهل",
+            text: "He's ___ doctor.",
+            options: [
+                "an",
+                "a",
+                "the",
+                "no article"
+            ],
+            answer: 1,
+            explain: "المهن المفردة المعدودة بتاخد a أو an، وdoctor بتبدأ بصوت ساكن فبنستخدم a."
+        },
+        {
+            id: "eng1s-333",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 3: Career Decisions",
+            topic: "article: the",
+            level: "متوسط",
+            text: "___ moon is beautiful tonight.",
+            options: [
+                "The",
+                "A",
+                "An",
+                "No article"
+            ],
+            answer: 0,
+            explain: "لما نتكلم عن حاجة وحيدة معروفة زي القمر بنستخدم the."
+        },
+        {
+            id: "eng1s-334",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 3: Career Decisions",
+            topic: "article: the with names",
+            level: "متوسط",
+            text: "___ Nile River is ___ longest river in ___ world.",
+            options: [
+                "A / the / a",
+                "No article / the / the",
+                "The / a / the",
+                "The / the / the"
+            ],
+            answer: 3,
+            explain: "أسماء الأنهار بتاخد the، والصفة العليا longest بتاخد the، وكلمة world بتاخد the."
+        },
+        {
+            id: "eng1s-335",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 3: Career Decisions",
+            topic: "uncountable + article",
+            level: "متوسط",
+            text: "Which sentence is correct?",
+            options: [
+                "She gave me advices.",
+                "She gave me a advice.",
+                "She gave me some advice.",
+                "She gave me an advice."
+            ],
+            answer: 2,
+            explain: "advice غير معدودة فما تاخدش a أو an وما بتتجمعش، وبنستخدم معاها some."
+        },
+        {
+            id: "eng1s-336",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 3: Career Decisions",
+            topic: "first mention",
+            level: "سهل",
+            text: "When do we use a or an?",
+            options: [
+                "To refer to something both people already know",
+                "To refer to something mentioned for the first time, or to mean one of many things",
+                "Only with plural nouns",
+                "Only with uncountable nouns"
+            ],
+            answer: 1,
+            explain: "a وan بيستخدموا للاسم المفرد المعدود اللي بيتذكر لأول مرة أو بمعنى واحد من كتير."
+        },
+        {
+            id: "eng1s-337",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 4: My Resume",
+            topic: "experience",
+            level: "سهل",
+            text: "How many years of experience does Sami Adel have?",
+            options: [
+                "More than three years",
+                "Two years",
+                "Ten years",
+                "One year"
+            ],
+            answer: 0,
+            explain: "الملخص المهني في الـ resume بيقول أكثر من ٣ سنين خبرة."
+        },
+        {
+            id: "eng1s-338",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 4: My Resume",
+            topic: "achievement",
+            level: "سهل",
+            text: "What achievement is mentioned in Sami Adel's current role?",
+            options: [
+                "He hired fifty new employees",
+                "He opened three new offices",
+                "He doubled the company's profits",
+                "He increased follower engagement across all platforms"
+            ],
+            answer: 3,
+            explain: "من إنجازاته إنه زوّد تفاعل المتابعين بنسبة كبيرة على كل المنصات."
+        },
+        {
+            id: "eng1s-339",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 4: My Resume",
+            topic: "work load",
+            level: "متوسط",
+            text: "How many posts did he create and schedule weekly?",
+            options: [
+                "More than five hundred posts",
+                "About five posts",
+                "More than fifty posts",
+                "Exactly fifteen posts"
+            ],
+            answer: 2,
+            explain: "الـ resume بيقول أكثر من خمسين منشور أسبوعيًا لقنوات سوشيال ميديا متعددة."
+        },
+        {
+            id: "eng1s-340",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 4: My Resume",
+            topic: "previous job",
+            level: "متوسط",
+            text: "What was Sami Adel's previous job?",
+            options: [
+                "Designer at Adobe",
+                "Marketing Assistant at Local Business Hub",
+                "Social Media Manager at Tech Crop Solutions",
+                "Sales Manager at Cairo University"
+            ],
+            answer: 1,
+            explain: "شغله السابق كان Marketing Assistant في Local Business Hub من يناير ٢٠٢٠ لمايو ٢٠٢١."
+        },
+        {
+            id: "eng1s-341",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 4: My Resume",
+            topic: "education",
+            level: "سهل",
+            text: "What is Sami Adel's educational qualification?",
+            options: [
+                "A Bachelor of Science in Information Systems from Cairo University",
+                "A diploma in Graphic Design",
+                "A Bachelor of Arts in English",
+                "A Master's degree in Marketing"
+            ],
+            answer: 0,
+            explain: "قسم التعليم بيقول Bachelor of Science in Information Systems من جامعة القاهرة سنة ٢٠٢٠."
+        },
+        {
+            id: "eng1s-342",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 4: My Resume",
+            topic: "contact section",
+            level: "متوسط",
+            text: "What information is included in the contact section of the resume?",
+            options: [
+                "Only the email address",
+                "Only the phone number",
+                "The names of his references",
+                "Email, phone number, LinkedIn profile and address"
+            ],
+            answer: 3,
+            explain: "بيانات التواصل فيها الإيميل والتليفون ولينك لينكدإن والعنوان في عابدين، القاهرة."
+        },
+        {
+            id: "eng1s-343",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 4: My Resume",
+            topic: "vocabulary: analysis",
+            level: "متوسط",
+            text: "Analysis means ___.",
+            options: [
+                "a quick guess without evidence",
+                "a person who coordinates work",
+                "the detailed study or examination of something",
+                "a type of social media platform"
+            ],
+            answer: 2,
+            explain: "analysis هي الدراسة والفحص الدقيق لحاجة عشان تفهم طبيعتها."
+        },
+        {
+            id: "eng1s-344",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 4: My Resume",
+            topic: "vocabulary: coordinator",
+            level: "متوسط",
+            text: "A coordinator is ___.",
+            options: [
+                "a kind of online survey",
+                "a person or thing that brings separate parts together to work smoothly",
+                "a person who writes advertisements only",
+                "a machine used in factories"
+            ],
+            answer: 1,
+            explain: "الـ coordinator بيربط الأجزاء المختلفة عشان تشتغل مع بعض بسلاسة."
+        },
+        {
+            id: "eng1s-345",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 4: My Resume",
+            topic: "why the resume works",
+            level: "صعب",
+            text: "What makes Sami Adel's resume effective?",
+            options: [
+                "It lists specific achievements with numbers under clear headings, using action verbs",
+                "It is written as a long story about his life",
+                "It includes only his personal hobbies",
+                "It hides his work experience"
+            ],
+            answer: 0,
+            explain: "الـ resume قوي لأنه بيحط إنجازات بأرقام واضحة تحت عناوين منظمة وبأفعال حركة زي Increased وCreated."
+        },
+        {
+            id: "eng1s-346",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 5: Curriculum Vitae (CV)",
+            topic: "what is a CV",
+            level: "سهل",
+            text: "A CV is ___.",
+            options: [
+                "a contract signed with a company",
+                "a letter of complaint to an employer",
+                "a list of job advertisements",
+                "a document that summarizes your education, work experience, skills and achievements"
+            ],
+            answer: 3,
+            explain: "الـ CV مستند بيلخص تعليمك وخبرتك ومهاراتك وإنجازاتك، وهو أول حاجة صاحب العمل بيشوفها."
+        },
+        {
+            id: "eng1s-347",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 5: Curriculum Vitae (CV)",
+            topic: "order of education",
+            level: "متوسط",
+            text: "In a good CV, how should education be listed?",
+            options: [
+                "Alphabetically by school name",
+                "In any order the writer prefers",
+                "In reverse chronological order, most recent first",
+                "From the oldest qualification to the newest"
+            ],
+            answer: 2,
+            explain: "الترتيب الزمني العكسي، يعني أحدث مؤهل الأول."
+        },
+        {
+            id: "eng1s-348",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 5: Curriculum Vitae (CV)",
+            topic: "length",
+            level: "سهل",
+            text: "How long should a CV be?",
+            options: [
+                "At least five pages",
+                "One to two pages maximum",
+                "Exactly ten pages",
+                "As long as possible"
+            ],
+            answer: 1,
+            explain: "نصيحة الكتاب إن الـ CV يبقى قصير من صفحة لصفحتين بحد أقصى."
+        },
+        {
+            id: "eng1s-349",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 5: Curriculum Vitae (CV)",
+            topic: "skills section",
+            level: "متوسط",
+            text: "Which CV section lists technical skills, soft skills and language skills?",
+            options: [
+                "Skills",
+                "References",
+                "Personal information",
+                "Education"
+            ],
+            answer: 0,
+            explain: "قسم المهارات بيضم المهارات التقنية والشخصية واللغات مع مستوى الإتقان."
+        },
+        {
+            id: "eng1s-350",
+            unit: "Unit 6: Job Hunting",
+            lesson: "Lesson 5: Curriculum Vitae (CV)",
+            topic: "references",
+            level: "متوسط",
+            text: "In a CV, references are ___.",
+            options: [
+                "the skills you have learned",
+                "your previous salaries",
+                "the companies you refused to work for",
+                "people who can recommend you for a job"
+            ],
+            answer: 3,
+            explain: "الـ references هم الناس اللي ممكن يرشحوك للوظيفة."
         }
     ]
 };
