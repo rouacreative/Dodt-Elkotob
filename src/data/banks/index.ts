@@ -7,13 +7,14 @@ import { bank as b3 } from './ar5-t1';
 import { bank as b4 } from './ar6-t1';
 import { bank as b5 } from './en1-t1';
 import { bank as b6 } from './en5-t1';
-import { bank as b7 } from './math2-t1-concepts';
-import { bank as b8 } from './math3-t1-u1';
-import { bank as b9 } from './math3prep-t1-u1';
-import { bank as b10 } from './math6-t1-u1';
-import { bank as b11 } from './rel1-t1';
-import { bank as b12 } from './sci3prep-t1-l1';
-import { bank as b13 } from './sci4-t1-l1';
+import { bank as b7 } from './math1-t1';
+import { bank as b8 } from './math2-t1-concepts';
+import { bank as b9 } from './math3-t1-u1';
+import { bank as b10 } from './math3prep-t1-u1';
+import { bank as b11 } from './math6-t1-u1';
+import { bank as b12 } from './rel1-t1';
+import { bank as b13 } from './sci3prep-t1-l1';
+import { bank as b14 } from './science4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -30,4 +31,5 @@ export const banks: Bank[] = [
     b11,
     b12,
     b13,
+    b14,
 ];
