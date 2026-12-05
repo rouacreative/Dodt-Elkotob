@@ -1213,7 +1213,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الدراسات-الاجتماعية",
                         "name": "الدراسات الاجتماعية",
-                    "bankId": "soc3p-t1-u1",
+                    "bankId": "soc3p-t1",
                         "resources": [
                             {
                                 "label": "الدراسات الاجتماعية",

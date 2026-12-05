@@ -60,7 +60,7 @@ import { bank as b56 } from './sci3prep-t1-l1';
 import { bank as b57 } from './science4-t1';
 import { bank as b58 } from './so5-t1';
 import { bank as b59 } from './soc1p-t1';
-import { bank as b60 } from './soc3p-t1-u1';
+import { bank as b60 } from './soc3p-t1';
 import { bank as b61 } from './soc4-t1';
 import { bank as b62 } from './soc6-t1';
 import { bank as b63 } from './thr1p-t1';
