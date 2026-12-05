@@ -7,7 +7,7 @@ export const bank: Bank = {
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
     unit: "Évaluation — تقييم نهاية الترم الأول + Précis grammatical et conjugaison — ملخص قواعد الترم الأول + Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs » + Unité 5 : Consommation — « Les bonnes affaires ! » + Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: قسم التقييم (Évaluation) ص١٠٩–١٢٣ من الكتاب + الملخص النحوي ص٨٠–٨٦ وجداول التصريف ص٨٧–٩٥ من الكتاب + الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب + الوحدة السادسة: ص٦٧–٧٩ من الكتاب (وتشمل Bilan ٢). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة صواب/خطأ عن أحداث رواية « La Tulipe Noire » (ص١١٨) تحتاج قراءة الرواية كاملة، والكتاب لا يعطي أجوبتها، فلم تُحوَّل إلى أسئلة | تمارين التعبير الكتابي في صفحة ١٢٢ موضوعات إنتاج حر لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين الترجمة في صفحة ١٢٣ (من الفرنسية إلى العربية وبالعكس) إنتاج حر ولا يصح في أسئلة اختيار من متعدد | تمرين ملء الفراغات في صفحة ١١٩ نص طويل متصل، بُنيت أسئلة على القواعد التي يثبتها لا على النص حرفيًا | جداول التصريف في صفحات ٨٨–٩٥ مصورة في الكتاب، فقُرئت الصفحات كصور، ولم يُبنَ سؤال على صيغة غير واضحة | الصفحة ٩٦ لا تحتوي جدول تصريف واضحًا، ولم يُبنَ عليها سؤال | تمارين الأمثلة داخل الملخص النحوي أمثلة توضيحية لا أنشطة، فبُنيت الأسئلة على القاعدة التي تشرحها | تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (المناظرات في صفحة ٧٨، وكتابة رسالة طلب وثائق الحاسوب) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٧٠ وتمرين تصنيف المفردات في صفحة ٧٤ أنشطة إنتاج، وبُنيت الأسئلة على المعلومات التي تثبتها | الإعلان المصور في صفحة ٧٩ صغير ويصعب قراءة بعض أرقامه بدقة، ولم يُبنَ عليه سؤال",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: قسم التقييم (Évaluation) ص١٠٩–١٢٣ من الكتاب + الملخص النحوي ص٨٠–٨٦ وجداول التصريف ص٨٧–٩٥ من الكتاب + الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب + الوحدة السادسة: ص٦٧–٧٩ من الكتاب (وتشمل Bilan ٢). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة صواب/خطأ عن أحداث رواية « La Tulipe Noire » (ص١١٨) تحتاج قراءة الرواية كاملة، والكتاب لا يعطي أجوبتها، فلم تُحوَّل إلى أسئلة | تمارين التعبير الكتابي في صفحة ١٢٢ موضوعات إنتاج حر لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين الترجمة في صفحة ١٢٣ (من الفرنسية إلى العربية وبالعكس) إنتاج حر ولا يصح في أسئلة اختيار من متعدد | تمرين ملء الفراغات في صفحة ١١٩ نص طويل متصل، بُنيت أسئلة على القواعد التي يثبتها لا على النص حرفيًا | جداول التصريف في صفحات ٨٨–٩٥ مصورة في الكتاب، فقُرئت الصفحات كصور، ولم يُبنَ سؤال على صيغة غير واضحة | الصفحة ٩٦ لا تحتوي جدول تصريف واضحًا، ولم يُبنَ عليها سؤال | تمارين الأمثلة داخل الملخص النحوي أمثلة توضيحية لا أنشطة، فبُنيت الأسئلة على القاعدة التي تشرحها | تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال | تمارين التعبير الحر (المناظرات في صفحة ٧٨، وكتابة رسالة طلب وثائق الحاسوب) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٧٠ وتمرين تصنيف المفردات في صفحة ٧٤ أنشطة إنتاج، وبُنيت الأسئلة على المعلومات التي تثبتها | الإعلان المصور في صفحة ٧٩ صغير ويصعب قراءة بعض أرقامه بدقة، ولم يُبنَ عليه سؤال",
     questions: [
         {
             id: "fr2seval-901",
@@ -5944,6 +5944,438 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "« Malgré » تتبع باسم (la pollution et le bruit) للتعبير عن التنازل."
+        },
+        {
+            id: "fr2sgram-967",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            topic: "الاستفهام",
+            level: "متوسط",
+            text: "Sur quoi peut porter l'interrogation dans une phrase ?",
+            options: [
+                "sur l'ensemble de la phrase ou sur une partie de la phrase",
+                "toujours sur l'ensemble de la phrase",
+                "toujours sur le sujet du verbe",
+                "uniquement sur le complément de lieu"
+            ],
+            answer: 0,
+            explain: "الاستفهام قد يكون تامًّا يشمل الجملة كلها (interrogation totale)، وقد يكون جزئيًّا يقع على أحد عناصرها (interrogation partielle)."
+        },
+        {
+            id: "fr2sgram-968",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            topic: "الاستفهام",
+            level: "صعب",
+            text: "À l'écrit, comment se traduit l'interrogation totale marquée par l'intonation montante ?",
+            options: [
+                "par l'inversion du pronom sujet",
+                "par le point d'interrogation seulement",
+                "par la locution « est-ce que »",
+                "par un trait d'union après le verbe"
+            ],
+            answer: 1,
+            explain: "ينبغي التنبيه إلى أن الاستفهام بالنبرة الصاعدة يُترجم في الكتابة بعلامة الاستفهام وحدها، دون قلب الفاعل، كما في: « Tu travailles ? »."
+        },
+        {
+            id: "fr2sgram-969",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            topic: "الاستفهام",
+            level: "صعب",
+            text: "Quelle est la forme composée de l'adverbe interrogatif de temps ?",
+            options: [
+                "quand est-il",
+                "est-ce quand",
+                "quand est-ce que",
+                "quand que"
+            ],
+            answer: 2,
+            explain: "لكل أداة استفهام صيغة مركبة مع « est-ce que »، ومنها أداة الزمان: « Quand est-ce que… ? »، كما في جدول الأدوات في الدرس."
+        },
+        {
+            id: "fr2sgram-970",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            topic: "الاستفهام",
+            level: "صعب",
+            text: "Quel pronom interrogatif emploie-t-on pour une chose après une préposition ?",
+            options: [
+                "que",
+                "qui",
+                "lequel",
+                "quoi"
+            ],
+            answer: 3,
+            explain: "« Que » يُستعمل للشيء دون حرف جر، أما بعد حرف الجر فيُستعمل « quoi »، كما في: « À quoi avez-vous réfléchi ? »."
+        },
+        {
+            id: "fr2sgram-971",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            topic: "النفي",
+            level: "متوسط",
+            text: "Comment nie-t-on un complément de personne ?",
+            options: [
+                "avec « ne … personne »",
+                "avec « ne … rien »",
+                "avec « ne … jamais »",
+                "avec « ne … nulle part »"
+            ],
+            answer: 0,
+            explain: "نفي مفعول الشخص يكون بـ « ne … personne »، كما في: « Je ne vois personne. »، أما « rien » فلنفي مفعول الشيء."
+        },
+        {
+            id: "fr2sgram-972",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            topic: "النفي",
+            level: "متوسط",
+            text: "Quel adverbe de négation indique qu'une action n'a pas encore eu lieu ?",
+            options: [
+                "jamais",
+                "pas encore",
+                "plus",
+                "nulle part"
+            ],
+            answer: 1,
+            explain: "« ne … pas encore » تفيد أن الفعل لم يحدث إلى حد الآن، كما في: « Il ne travaille pas encore. »، و« ne … plus » تفيد انقطاع الفعل بعد حدوثه."
+        },
+        {
+            id: "fr2sgram-973",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            topic: "المبني للمجهول",
+            level: "متوسط",
+            text: "Quel rôle joue la préposition « par » dans la phrase passive ?",
+            options: [
+                "elle introduit le complément de moyen",
+                "elle introduit le complément de lieu",
+                "elle introduit le complément d'agent",
+                "elle remplace l'auxiliaire être"
+            ],
+            answer: 2,
+            explain: "الفاعل الأصلي في المبني للمجهول يُقدَّم بحرف الجر « par »، كما في: « Des bijoux ont été volés par un cambrioleur. »"
+        },
+        {
+            id: "fr2sgram-974",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            topic: "المبني للمجهول",
+            level: "صعب",
+            text: "Comment met-on au passif la phrase « Un cambrioleur a volé des bijoux » ?",
+            options: [
+                "Des bijoux a été volé par un cambrioleur.",
+                "Un cambrioleur a été volé des bijoux.",
+                "Des bijoux étaient volés par un cambrioleur.",
+                "Des bijoux ont été volés par un cambrioleur."
+            ],
+            answer: 3,
+            explain: "التحويل: « Des bijoux ont été volés par un cambrioleur »، فيأخذ الفعل الجديد صيغة المبني للمجهول ويطابق اسم المفعول الفاعل الجديد في الجمع."
+        },
+        {
+            id: "fr2sgram-975",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            topic: "الضمائر المفعولية",
+            level: "صعب",
+            text: "Avec les autres prépositions que « à », où se placent les pronoms lui, elle, eux, elles ?",
+            options: [
+                "après la préposition",
+                "avant le verbe",
+                "entre le sujet et l'auxiliaire",
+                "en fin de phrase après le participe"
+            ],
+            answer: 0,
+            explain: "مع حروف الجر غير « à » تُستعمل الضمائر المنفصلة lui, elle, eux, elles بعد حرف الجر، كما في: « Je ne me souviens pas d'eux. »"
+        },
+        {
+            id: "fr2sgram-976",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            topic: "الضمائر المفعولية",
+            level: "متوسط",
+            text: "Où se place le pronom personnel complément au passé composé ?",
+            options: [
+                "après le participe passé",
+                "entre le sujet et l'auxiliaire",
+                "avant le sujet",
+                "après l'auxiliaire et avant le participe"
+            ],
+            answer: 1,
+            explain: "في الماضي المركب يُوضع الضمير بين الفاعل والفعل المساعد، كما في: « Je l'ai vu tout à l'heure. »"
+        },
+        {
+            id: "fr2sgram-977",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            topic: "الضمائر المفعولية",
+            level: "صعب",
+            text: "À la forme négative, comment se placent le pronom complément et l'auxiliaire ?",
+            options: [
+                "le pronom se place après le participe passé",
+                "le pronom se place avant « ne »",
+                "les deux éléments de la négation les encadrent",
+                "l'auxiliaire se place avant « ne »"
+            ],
+            answer: 2,
+            explain: "في النفي يُحيط عنصرا النفي بالضمير والفعل المساعد معًا، كما في: « Je ne lui ai pas parlé. »"
+        },
+        {
+            id: "fr2sgram-978",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            topic: "التعبير عن الكمية",
+            level: "متوسط",
+            text: "Quel adjectif indéfini insiste sur la pluralité ?",
+            options: [
+                "quelques",
+                "un peu de",
+                "tout",
+                "plusieurs"
+            ],
+            answer: 3,
+            explain: "« Plusieurs » يشدد على الجمعية، كما في: « Nous prenons plusieurs jours de vacances. »، بينما « quelques » يفيد القلة."
+        },
+        {
+            id: "fr2sgram-979",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            topic: "التعبير عن الكمية",
+            level: "صعب",
+            text: "Avec quels noms emploie-t-on « un peu de » ?",
+            options: [
+                "uniquement avec les noms non comptables",
+                "uniquement avec les noms comptables",
+                "avec les noms comptables et non comptables",
+                "uniquement avec les noms propres"
+            ],
+            answer: 0,
+            explain: "« Un peu de » لا يُستعمل إلا مع الأسماء غير المعدودة، كما في: « Vous devriez faire un peu de sport. »، أما « quelques » فللأسماء المعدودة."
+        },
+        {
+            id: "fr2sgram-980",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            topic: "التعبير عن الكمية",
+            level: "متوسط",
+            text: "Comment l'adjectif « tout » marque-t-il la totalité ?",
+            options: [
+                "il s'emploie au singulier seulement",
+                "il peut s'employer au singulier ou au pluriel",
+                "il s'emploie au pluriel seulement",
+                "il ne s'emploie qu'avec les noms non comptables"
+            ],
+            answer: 1,
+            explain: "« Tout » يفيد الشمول ويصح استعماله مفردًا وجمعًا، كما في: « J'ai passé toute la journée à la campagne » و« Tous les vêtements sont vendus. »"
+        },
+        {
+            id: "fr2sgram-981",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            topic: "التعبير عن الكمية",
+            level: "صعب",
+            text: "Quelle est la place de « tous » quand il accompagne un pronom complément direct ?",
+            options: [
+                "avant le pronom complément",
+                "après le participe passé",
+                "après le pronom complément",
+                "entre l'auxiliaire et le participe"
+            ],
+            answer: 2,
+            explain: "« tous » يأتي بعد ضمير المفعول المباشر، كما في: « Nous les avons tous mangés. »، ويأتي بعد الفعل إذا كان فاعلًا: « Ils sont tous partis. »"
+        },
+        {
+            id: "fr2sgram-982",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            topic: "الضمائر الموصولة",
+            level: "متوسط",
+            text: "Quel pronom relatif remplace le complément d'objet ?",
+            options: [
+                "qui",
+                "dont",
+                "où",
+                "que"
+            ],
+            answer: 3,
+            explain: "« qui » يعود على الفاعل، و« que » على المفعول به، كما في: « Ce n'est pas le billet que je vous ai donné. »"
+        },
+        {
+            id: "fr2sgram-983",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            topic: "الضمائر الإشارية",
+            level: "متوسط",
+            text: "Quelles sont les formes neutres des pronoms démonstratifs ?",
+            options: [
+                "ceci, cela, ça",
+                "celui, celle, ceux",
+                "ce qui, ce que",
+                "celui-ci, celui-là"
+            ],
+            answer: 0,
+            explain: "إلى جانب celui-ci وcelui-là توجد صيغ محايدة هي « ceci » و« cela » و« ça » (الأكثر عامية)."
+        },
+        {
+            id: "fr2sgram-984",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            topic: "الضمائر",
+            level: "صعب",
+            text: "Que remplace « celui de » ?",
+            options: [
+                "un nom accompagné d'une proposition relative",
+                "un nom accompagné d'un complément de nom",
+                "un verbe déjà employé",
+                "un adjectif possessif"
+            ],
+            answer: 1,
+            explain: "« celui de » يعوّض اسمًا مقترنًا بمضاف إليه، كما في: « Vous aimez la robe de Marie ? / Vous aimez celle de Marie ? »، أما « celui qui/que » فيعوّض اسمًا مقترنًا بجملة موصولة."
+        },
+        {
+            id: "fr2sgram-985",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "الأزمنة",
+            level: "متوسط",
+            text: "Quelles sont les terminaisons du futur simple ?",
+            options: [
+                "-ais, -ais, -ait, -ions, -iez, -aient",
+                "-e, -es, -e, -ons, -ez, -ent",
+                "-ai, -as, -a, -ons, -ez, -ont",
+                "-rai, -ras, -ra, -rons, -rez, -ront"
+            ],
+            answer: 2,
+            explain: "المستقبل البسيط يُبنى من المصدر مع النهايات: -ai, -as, -a, -ons, -ez, -ont، كما في: « Nous nous installerons dans le Midi l'année prochaine. »"
+        },
+        {
+            id: "fr2sgram-986",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "الأزمنة",
+            level: "صعب",
+            text: "Quelle différence d'emploi le précis fait-il entre le futur proche et le futur simple ?",
+            options: [
+                "le futur proche renvoie au passé et le futur simple au présent",
+                "le futur proche s'emploie à l'écrit et le futur simple à l'oral",
+                "le futur proche exprime une hypothèse et le futur simple une certitude",
+                "le futur proche renvoie à un avenir proche et le futur simple à un futur éloigné"
+            ],
+            answer: 3,
+            explain: "المستقبل القريب « aller + مصدر » يدل على مستقبل قريب، والمستقبل البسيط يُستعمل عادة لمستقبل بعيد، كما في: « Nous allons nous installer » مقابل « Nous nous installerons … l'année prochaine »."
+        },
+        {
+            id: "fr2sgram-987",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "اتفاق اسم المفعول",
+            level: "صعب",
+            text: "Dans « Elles sont tombées », pourquoi le participe passé prend-il la marque du féminin pluriel ?",
+            options: [
+                "parce qu'il s'accorde avec le sujet",
+                "parce qu'il s'accorde avec le complément d'objet direct",
+                "parce que l'auxiliaire est « avoir »",
+                "parce que le verbe est pronominal"
+            ],
+            answer: 0,
+            explain: "مع المساعد « être » يطابق اسم المفعول الفاعل، فجاء « tombées » بالجمع المؤنث تبعًا لـ « Elles »."
+        },
+        {
+            id: "fr2sgram-988",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            topic: "الجمل التكميلية",
+            level: "متوسط",
+            text: "Quel mode emploie-t-on dans une complétive après un verbe d'opinion comme « penser » ?",
+            options: [
+                "le subjonctif",
+                "l'indicatif",
+                "le conditionnel",
+                "l'infinitif obligatoirement"
+            ],
+            answer: 1,
+            explain: "بعد أفعال الرأي والمعرفة والقول تأتي الجملة التكميلية في صيغة الإخبار، كما في: « Nous pensons qu'il vaut mieux vivre à la campagne. »"
+        },
+        {
+            id: "fr2sgram-989",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            topic: "صيغة الشرط",
+            level: "صعب",
+            text: "Comment les formes du subjonctif des verbes en -er se comparent-elles à celles du présent de l'indicatif ?",
+            options: [
+                "elles sont identiques à toutes les personnes",
+                "elles diffèrent à toutes les personnes",
+                "elles sont semblables, sauf à la première et à la deuxième personne du pluriel",
+                "elles sont semblables seulement au pluriel"
+            ],
+            answer: 2,
+            explain: "أشكال الـ subjonctif للأفعال المنتهية بـ -er تشبه أشكال المضارع إلا في ضميري المتكلم والخطاب الجمعين، كما في: « Il voudrait mieux que tu arrêtes de travailler. / que vous arrêtiez »."
+        },
+        {
+            id: "fr2sgram-990",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            topic: "الاستفهام غير المباشر",
+            level: "متوسط",
+            text: "Y a-t-il une inversion du sujet dans l'interrogation indirecte ?",
+            options: [
+                "oui, l'inversion est obligatoire",
+                "oui, mais seulement à la troisième personne",
+                "l'inversion dépend du temps du verbe",
+                "non, il n'y a pas d'inversion du sujet"
+            ],
+            answer: 3,
+            explain: "في الاستفهام غير المباشر لا يحدث قلب للفاعل، كما في: « Je me demande s'il va faire beau. »، ويبقى الفعل في صيغة الإخبار."
+        },
+        {
+            id: "fr2sgram-991",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            topic: "التعبير عن الزمن",
+            level: "متوسط",
+            text: "Quelle préposition peut précéder un complément qui exprime la durée ?",
+            options: [
+                "pendant",
+                "depuis",
+                "il y a",
+                "dans"
+            ],
+            answer: 0,
+            explain: "المدة تُعبَّر عنها باسم وحده، أو باسم مسبوق بـ « pendant »، كما في: « Nous avons travaillé pendant deux heures. »"
+        },
+        {
+            id: "fr2sgram-992",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            topic: "التعبير عن الزمن",
+            level: "صعب",
+            text: "Quel complément exprime l'antériorité par rapport à un moment du passé ?",
+            options: [
+                "hier",
+                "la veille",
+                "le lendemain",
+                "ce jour-là"
+            ],
+            answer: 1,
+            explain: "جدول التعبير عن الزمن يفرّق بين الحاضر والماضي: « hier » للماضي القريب من الحاضر، أما « la veille » فتعبّر عن الأسبقية بالنسبة إلى زمن ماضٍ، و« le lendemain » عن اللاحق."
+        },
+        {
+            id: "fr2sgram-993",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            topic: "التعبير عن الزمن",
+            level: "صعب",
+            text: "Quelle construction marque la postériorité de la principale par rapport à la subordonnée ?",
+            options: [
+                "avant que + subjonctif",
+                "il y a + durée",
+                "après + infinitif passé",
+                "depuis + présent"
+            ],
+            answer: 2,
+            explain: "اللاحق يُعبَّر عنه بـ « après que » أو « après + infinitif passé »، كما في: « Nous avons décidé de partir après avoir écouté les informations. »، والأسبق بـ « avant que » + subjonctif."
         }
     ]
 };
