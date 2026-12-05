@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed",
+    unit: "الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG)",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank",
     questions: [
         {
             id: "en2su1-901",
@@ -1192,6 +1192,550 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "الطلب المهذب يكون بصيغة مثل Could you please…? أو I would appreciate it if you could…"
+        },
+        {
+            id: "en2su3-901",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What does the Sustainable Development Strategy (SDS) mean ?",
+            options: [
+                "a plan to increase imports",
+                "a long-term plan that focuses on improving people's lives in a fair and balanced way",
+                "a short plan to build new cities",
+                "a yearly report about schools"
+            ],
+            answer: 1,
+            explain: "استراتيجية التنمية المستدامة خطة طويلة المدى لتحسين حياة الناس بعدل وتوازن."
+        },
+        {
+            id: "en2su3-902",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is the main goal of Egypt Vision ٢٠٣٠ ?",
+            options: [
+                "to depend only on international partners",
+                "to reduce education opportunities",
+                "to build prosperity through economic growth, social fairness and stronger regional leadership",
+                "to focus only on tourism"
+            ],
+            answer: 2,
+            explain: "هدف الرؤية بناء الرفاه عبر النمو الاقتصادي والعدالة الاجتماعية وقيادة إقليمية أقوى."
+        },
+        {
+            id: "en2su3-903",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Who participated in designing the SDS plan ?",
+            options: [
+                "only foreign investors",
+                "civil society, government agencies and local and international partners",
+                "only university professors",
+                "only the government"
+            ],
+            answer: 1,
+            explain: "الخطة اعتمدت على مشاركة الطبقات: المجتمع المدني والجهات الحكومية والشركاء المحليون والدوليون."
+        },
+        {
+            id: "en2su3-904",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which three main pillars does Egypt Vision ٢٠٣٠ focus on ?",
+            options: [
+                "education, transport and technology",
+                "the economy, society and the environment",
+                "health, tourism and culture",
+                "politics, security and religion"
+            ],
+            answer: 1,
+            explain: "الرؤية تقوم على ثلاث ركائز: الاقتصاد والمجتمع والبيئة."
+        },
+        {
+            id: "en2su3-905",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What does « inclusive and balanced development » mean ?",
+            options: [
+                "only big cities should develop",
+                "every person should take part in development, benefit equally and have fair opportunities",
+                "only young people should benefit",
+                "development should be limited to industry"
+            ],
+            answer: 1,
+            explain: "التنمية الشاملة المتوازنة تعني مشاركة الجميع والاستفادة المتساوية والفرص العادلة، مع تقليص الفجوات بين المناطق."
+        },
+        {
+            id: "en2su3-906",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « sustainable » mean ?",
+            options: [
+                "lasting only one year",
+                "very expensive",
+                "related to money only",
+                "able to continue over time without causing harm to the environment, economy or society"
+            ],
+            answer: 3,
+            explain: "كلمة sustainable تعني القابل للاستمرار دون إضرار بالبيئة أو الاقتصاد أو المجتمع."
+        },
+        {
+            id: "en2su3-907",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « pillars » mean ?",
+            options: [
+                "temporary plans",
+                "private companies",
+                "important parts or strong supports of a system, idea or structure",
+                "small mistakes"
+            ],
+            answer: 2,
+            explain: "الأعمدة (pillars) هي الأجزاء المهمة أو الدعامات القوية لأي نظام أو فكرة."
+        },
+        {
+            id: "en2su3-908",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « comprehensive » mean ?",
+            options: [
+                "complete and covering all or nearly all aspects of something",
+                "unclear",
+                "limited to one field",
+                "very short"
+            ],
+            answer: 0,
+            explain: "كلمة comprehensive تعني شاملًا يغطي كل الجوانب أو معظمها."
+        },
+        {
+            id: "en2su3-909",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « affordable » mean ?",
+            options: [
+                "temporary",
+                "free of charge",
+                "not too expensive",
+                "extremely expensive"
+            ],
+            answer: 2,
+            explain: "كلمة affordable تعني بسعر معقول غير مكلف."
+        },
+        {
+            id: "en2su3-910",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « screening » mean ?",
+            options: [
+                "giving medicine after treatment",
+                "checking people for diseases before they show symptoms",
+                "training doctors abroad",
+                "building new hospitals"
+            ],
+            answer: 1,
+            explain: "الفحص المبكر (screening) هو الكشف عن الأمراض قبل ظهور الأعراض."
+        },
+        {
+            id: "en2su3-911",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « chronic disease » mean ?",
+            options: [
+                "a disease that lasts one day",
+                "an injury from sport",
+                "a disease of animals only",
+                "a long-term disease, like diabetes or asthma"
+            ],
+            answer: 3,
+            explain: "المرض المزمن يدوم طويلًا مثل السكري والربو."
+        },
+        {
+            id: "en2su3-912",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « equitable access » mean ?",
+            options: [
+                "services only for rich people",
+                "fair and equal opportunities for all to get the same services",
+                "services in cities only",
+                "free services for tourists"
+            ],
+            answer: 1,
+            explain: "الوصول العادل يعني فرصًا متكافئة للجميع للحصول على الخدمات نفسها."
+        },
+        {
+            id: "en2su3-913",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « vaccination coverage » mean ?",
+            options: [
+                "the percentage of people who have received vaccines",
+                "the number of doctors per city",
+                "the price of vaccines",
+                "the number of hospitals"
+            ],
+            answer: 0,
+            explain: "تغطية التطعيم هي نسبة الأشخاص الذين تلقوا اللقاحات."
+        },
+        {
+            id: "en2su3-914",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What does Egypt Vision ٢٠٣٠ aim to provide in healthcare ?",
+            options: [
+                "healthcare in cities only",
+                "private clinics only",
+                "quality healthcare to all",
+                "free medicine to tourists"
+            ],
+            answer: 2,
+            explain: "من أهداف الرؤية توفير رعاية صحية جيدة للجميع."
+        },
+        {
+            id: "en2su3-915",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
+            topic: "Grammar",
+            level: "سهل",
+            text: "What do adjectives describe ?",
+            options: [
+                "nouns",
+                "verbs",
+                "adverbs only",
+                "sentences"
+            ],
+            answer: 0,
+            explain: "الصفة تصف الاسم وتجيب عن أسئلة مثل: أي نوع؟ أي واحد؟ كم العدد؟"
+        },
+        {
+            id: "en2su3-916",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "What do adverbs describe ?",
+            options: [
+                "nouns only",
+                "verbs, adjectives or other adverbs",
+                "prepositions",
+                "pronouns"
+            ],
+            answer: 1,
+            explain: "الظرف يصف الفعل أو الصفة أو ظرفًا آخر، ويجيب عن: كيف؟ متى؟ أين؟"
+        },
+        {
+            id: "en2su3-917",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct word: « She sings ... »",
+            options: [
+                "beautifully",
+                "beauty",
+                "beautiful",
+                "beautify"
+            ],
+            answer: 0,
+            explain: "الفعل sings يوصف بظرف، لذلك نستخدم beautifully."
+        },
+        {
+            id: "en2su3-918",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct word: « She speaks ... English. »",
+            options: [
+                "fluent",
+                "fluentness",
+                "fluency",
+                "fluently"
+            ],
+            answer: 0,
+            explain: "كلمة English اسم، فتُوصف بصفة: fluent English."
+        },
+        {
+            id: "en2su3-919",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct word: « He ran ... to catch the bus. »",
+            options: [
+                "quickness",
+                "quickly",
+                "quicken",
+                "quick"
+            ],
+            answer: 1,
+            explain: "الفعل ran يوصف بظرف: quickly."
+        },
+        {
+            id: "en2su3-920",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct word: « The soup tastes ... »",
+            options: [
+                "delicious",
+                "deliciousing",
+                "deliciousness",
+                "deliciously"
+            ],
+            answer: 0,
+            explain: "أفعال الحواس مثل taste تأخذ صفة لا ظرفًا: the soup tastes delicious."
+        },
+        {
+            id: "en2su3-921",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Find the mistake: « The flowers smell sweetly. »",
+            options: [
+                "sweetly should be sweet",
+                "flowers should be flower",
+                "smell should be smells",
+                "there is no mistake"
+            ],
+            answer: 0,
+            explain: "أفعال الحواس تُتبع بصفة، فالصواب: the flowers smell sweet."
+        },
+        {
+            id: "en2su3-922",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is the main idea of the passage about education ?",
+            options: [
+                "students prefer vocational training",
+                "technology is replacing teachers",
+                "Egypt Vision ٢٠٣٠ aims to transform education to support development",
+                "Egypt is struggling to fund its education system"
+            ],
+            answer: 2,
+            explain: "الفكرة الرئيسية أن إصلاح التعليم أساس لتمكين المواطنين ودفع التنمية المستدامة."
+        },
+        {
+            id: "en2su3-923",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What does the word « cornerstone » most likely mean ?",
+            options: [
+                "problem",
+                "result",
+                "foundation",
+                "weakness"
+            ],
+            answer: 2,
+            explain: "كلمة cornerstone تعني حجر الأساس، أي القاعدة التي يقوم عليها الأمر."
+        },
+        {
+            id: "en2su3-924",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is a synonym for « enhance » as used in the passage ?",
+            options: [
+                "ignore",
+                "replace",
+                "improve",
+                "weaken"
+            ],
+            answer: 2,
+            explain: "كلمة enhance تعني التحسين والتطوير، ومرادفها improve."
+        },
+        {
+            id: "en2su3-925",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is one specific change being made to education ?",
+            options: [
+                "exams are being eliminated",
+                "students are leaving school early",
+                "teachers are given ongoing training",
+                "schools are being closed"
+            ],
+            answer: 2,
+            explain: "من التغييرات المذكورة تدريب المعلمين المستمر لتحسين طرق التدريس."
+        },
+        {
+            id: "en2su3-926",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What are curricula being redesigned to focus on ?",
+            options: [
+                "sports and games only",
+                "memorisation only",
+                "foreign languages only",
+                "creativity, critical thinking and problem-solving rather than rote memorisation"
+            ],
+            answer: 3,
+            explain: "المناهج تُعاد صياغتها لتركز على الإبداع والتفكير النقدي وحل المشكلات بدل الحفظ الآلي."
+        },
+        {
+            id: "en2su3-927",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which areas does Egypt Vision ٢٠٣٠ focus on besides curricula ?",
+            options: [
+                "reducing the number of teachers",
+                "building stadiums and museums",
+                "reducing illiteracy, expanding early childhood education and increasing technical and vocational students",
+                "increasing imports"
+            ],
+            answer: 2,
+            explain: "الرؤية تركز أيضًا على خفض الأمية وتوسيع تعليم الطفولة المبكرة وزيادة الطلاب في التعليم الفني والمهني."
+        },
+        {
+            id: "en2su3-928",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What challenges to educational reform are mentioned ?",
+            options: [
+                "funding and infrastructure",
+                "no national plan",
+                "too many teachers",
+                "lack of students"
+            ],
+            answer: 0,
+            explain: "النص يذكر أن تحديات التمويل والبنية التحتية ما زالت قائمة."
+        },
+        {
+            id: "en2su3-929",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "What is the Grand Egyptian Museum designed to be ?",
+            options: [
+                "a new capital city",
+                "the largest library in Africa",
+                "a research hospital",
+                "the largest archaeological museum in the world"
+            ],
+            answer: 3,
+            explain: "المتحف المصري الكبير مصمم ليكون أكبر متحف أثري في العالم، ويقع قرب أهرامات الجيزة."
+        },
+        {
+            id: "en2su3-930",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "How many artifacts will the museum display ?",
+            options: [
+                "about five hundred",
+                "more than one hundred thousand",
+                "more than one thousand",
+                "more than one million"
+            ],
+            answer: 1,
+            explain: "المتحف سيعرض أكثر من ١٠٠ ألف قطعة أثرية، منها مجموعة توت عنخ آمون كاملة لأول مرة."
+        },
+        {
+            id: "en2su3-931",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which technologies will help visitors learn about ancient Egyptian history ?",
+            options: [
+                "guided buses",
+                "printed maps only",
+                "digital screens, interactive guides and three-dimensional models",
+                "audio books only"
+            ],
+            answer: 2,
+            explain: "التقنيات المذكورة: شاشات رقمية وأدلة تفاعلية ونماذج ثلاثية الأبعاد."
+        },
+        {
+            id: "en2su3-932",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Besides being a museum, what else is the GEM ?",
+            options: [
+                "a research and education centre",
+                "a railway station",
+                "a sports centre",
+                "a shopping mall"
+            ],
+            answer: 0,
+            explain: "المتحف مركز للبحث والتعليم، ويضم مساحات للترميم والتدريب والتبادل الثقافي."
+        },
+        {
+            id: "en2su3-933",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "What should a blog post start with according to the lesson ?",
+            options: [
+                "a hook that grabs the reader's attention",
+                "a long list of sources",
+                "a table of contents",
+                "a formal greeting"
+            ],
+            answer: 0,
+            explain: "المدونة تبدأ بجملة جاذبة تشد انتباه القارئ وتدفعه لقراءة المزيد، ثم تُنظَّم الأفكار بعناوين."
+        },
+        {
+            id: "en2su3-934",
+            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "How should a blog post end ?",
+            options: [
+                "with a strong conclusion that leaves the reader something to think about or a call to action",
+                "with a question about grammar",
+                "with a blank line",
+                "with a list of names"
+            ],
+            answer: 0,
+            explain: "الخاتمة القوية تترك للقارئ ما يفكر فيه أو تدعوه إلى التصرف."
         }
     ]
 };
