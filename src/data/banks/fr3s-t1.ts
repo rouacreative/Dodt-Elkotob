@@ -1,0 +1,973 @@
+import type { Bank } from '../types';
+
+export const bank: Bank = {
+    id: "fr3s-t1",
+    stage: "المرحلة الثانوية",
+    grade: "الصف الثالث الثانوي",
+    subject: "اللغة الفرنسية",
+    term: "الترم الأول",
+    unit: "Unité 1 : Leçons 1 à 6 + Unité 2 : Leçons 7 à 12",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثالث الثانوي) — الترم الأول. الصفحات: PDF 5-28 (Leçons 1 à 6) + PDF 29-52 (Leçons 7 à 12). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Les exercices de compréhension orale (cassette audio) n'ont pas de script imprimé dans le livre, donc aucune question n'a été écrite dessus. | Les activités de production libre (rédiger son CV, raconter une anecdote personnelle, écrire une interview) n'ont pas de réponse unique. | Les exercices de transformation à réponse ouverte (complétez librement, imaginez des phrases) n'ont pas été utilisés comme questions. | Les pages de bilan (p. 29-30) reprennent des exercices ouverts et n'ont pas donné de questions. | Les exercices de compréhension orale (cassette audio) n'ont pas de script imprimé dans le livre. | Les activités de production libre (rédiger une lettre, commenter un document, raconter un souvenir) n'ont pas de réponse unique. | Le tableau chiffré de la répartition des dépenses des Français (p. 45) contient des pourcentages illisibles dans le scan, donc aucune question numérique n'a été écrite. | Les exercices de transformation ouverte (combinez librement, imaginez des phrases) n'ont pas été utilisés comme questions.",
+    questions: [
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-1",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 1 : Se présenter — les pronoms compléments",
+            topic: "Pronoms compléments",
+            level: "سهل",
+            text: "Dans la phrase « Je laisse Romina se présenter », comment remplace-t-on « Romina » ?",
+            options: [
+                "Je les laisse se présenter.",
+                "Je l'ai laisse se présenter.",
+                "Je lui laisse se présenter.",
+                "Je la laisse se présenter."
+            ],
+            answer: 3,
+            explain: "الفعل laisser بينصب مفعول مباشر، وRomina مفعول مباشر مؤنث، فنستبدلها بـ la. كلمة lui للمفعول غير المباشر فقط."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-2",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 1 : Se présenter — les pronoms compléments",
+            topic: "Pronoms compléments",
+            level: "متوسط",
+            text: "Choisissez la phrase correcte.",
+            options: [
+                "Je le ai parlé hier.",
+                "J'ai lui parlé hier.",
+                "Je lui ai parlé hier.",
+                "Je ai lui parlé hier."
+            ],
+            answer: 2,
+            explain: "parler à quelqu'un فعل مفعوله غير مباشر، فنستبدل الشخص بـ lui، وlui مكانها قبل الفعل المساعد في الماضي المركب."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-3",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 1 : Se présenter — les pronoms compléments",
+            topic: "Pronoms compléments",
+            level: "سهل",
+            text: "Complétez : « Ce film ? Je ... regarde ce soir. »",
+            options: [
+                "la",
+                "le",
+                "lui",
+                "les"
+            ],
+            answer: 1,
+            explain: "الفعل regarder بينصب مفعول مباشر، وfilm مذكر مفرد، فالمفعول المناسب هو le. la للمؤنث وles للجمع."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-4",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 1 : Se présenter — les pronoms compléments",
+            topic: "Lexique du CV",
+            level: "متوسط",
+            text: "Que signifie « CDD » dans un curriculum vitae ?",
+            options: [
+                "un contrat de travail à durée déterminée",
+                "un contrat de travail à durée indéterminée",
+                "un diplôme d'études universitaires générales",
+                "un conseil de direction d'entreprise"
+            ],
+            answer: 0,
+            explain: "CDD معناها عقد شغل محدد المدة، أما العقد غير المحدد المدة فهو CDI. الفرق بينهم في مدة العقد."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-5",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 1 : Se présenter — les pronoms compléments",
+            topic: "Passé composé et imparfait",
+            level: "صعب",
+            text: "Complétez : « Romina ... à Alicante, il y a très longtemps. » (naître)",
+            options: [
+                "a née",
+                "était naître",
+                "naissait",
+                "est née"
+            ],
+            answer: 3,
+            explain: "الفعل naître يأخذ الفعل المساعد être، واسمه المؤنث Romina فيأخذ e في آخره: est née. مع تاريخ محدد نستعمل الماضي المركب."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-6",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 2 : Rapporter des paroles — le discours indirect",
+            topic: "Discours indirect",
+            level: "متوسط",
+            text: "« Je suis très heureux », dit le maire. Comment le rapporte-t-on au style indirect ?",
+            options: [
+                "Le maire dit d'être très heureux.",
+                "Le maire dit que je suis très heureux.",
+                "Le maire dit qu'il est très heureux.",
+                "Le maire dit qu'il soit très heureux."
+            ],
+            answer: 2,
+            explain: "في الكلام غير المباشر نغير الضمير من je إلى il ونستعمل que مع المؤشر. مفيش تغيير في الزمن لأن الفعل الرئيسي في المضارع."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-7",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 2 : Rapporter des paroles — le discours indirect",
+            topic: "Discours indirect",
+            level: "متوسط",
+            text: "« Est-ce que vous êtes heureux ? » Le maire nous demande ...",
+            options: [
+                "qu'est-ce que nous sommes heureux",
+                "si nous sommes heureux",
+                "de être heureux",
+                "que nous sommes heureux"
+            ],
+            answer: 1,
+            explain: "السؤال المباشر بدون أداة استفهام يتحول في الكلام غير المباشر إلى si. مع que تصبح جملة خبرية وليست سؤالا."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-8",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 2 : Rapporter des paroles — le discours indirect",
+            topic: "Discours indirect",
+            level: "صعب",
+            text: "« Venez me voir », dit-il. Au style indirect, cela devient :",
+            options: [
+                "Il nous dit de venir le voir.",
+                "Il nous dit venir me voir.",
+                "Il nous dit que nous venons le voir.",
+                "Il nous demande si nous venons le voir."
+            ],
+            answer: 0,
+            explain: "الأمر يتحول في الكلام غير المباشر إلى de + مصدر. مع si يكون سؤالا ومع que يكون خبرا، والأمر مختلف عنهم."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-9",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 2 : Rapporter des paroles — le discours indirect",
+            topic: "Lexique de la communication",
+            level: "سهل",
+            text: "Quelle est la différence entre un interprète et un traducteur ?",
+            options: [
+                "L'interprète joue un rôle au théâtre, le traducteur écrit des articles.",
+                "Les deux traduisent seulement des textes écrits.",
+                "L'interprète traduit par écrit, le traducteur traduit oralement.",
+                "L'interprète traduit oralement, le traducteur traduit par écrit."
+            ],
+            answer: 3,
+            explain: "interprète يترجم شفهيا وقت الكلام، وtraducteur يترجم كتابة. الاتنين بيتعاملوا مع لغتين مختلفتين."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-10",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 2 : Rapporter des paroles — le discours indirect",
+            topic: "Lexique de la personnalité",
+            level: "سهل",
+            text: "Que veut dire qu'une personne est « discrète » ?",
+            options: [
+                "Elle pense longuement avant de parler.",
+                "Elle aime organiser son travail avec méthode.",
+                "Elle parle peu et n'attire pas l'attention sur elle.",
+                "Elle parle beaucoup et attire l'attention."
+            ],
+            answer: 2,
+            explain: "discret يعني شخص هادي بيتكلم قليل ومش بيجذب الانتباه لنفسه. اللي بيفكر قبل ما يتكلم هو réfléchi."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-11",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 3 : Faire des suppositions — le conditionnel présent",
+            topic: "Conditionnel présent",
+            level: "سهل",
+            text: "Complétez : « Si je gagnais au Loto, j'... une voiture de sport. »",
+            options: [
+                "achèterai",
+                "achèterais",
+                "ai acheté",
+                "achète"
+            ],
+            answer: 1,
+            explain: "مع si + imparfait يكون الجواب في الشرط الحاضر (conditionnel présent): j'achèterais. ده احتمال بعيد أو غير محقق."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-12",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 3 : Faire des suppositions — le conditionnel présent",
+            topic: "Conditionnel présent",
+            level: "متوسط",
+            text: "Complétez : « Si tu lui proposais de venir, elle ... »",
+            options: [
+                "accepterait",
+                "acceptera",
+                "accepte",
+                "aurait accepté"
+            ],
+            answer: 0,
+            explain: "نفس القاعدة: si + imparfait يجيب conditionnel présent، فنقول elle accepterait. المستقبل البسيط acceptera يجي مع si + المضارع."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-13",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 3 : Faire des suppositions — le conditionnel présent",
+            topic: "Conditionnel présent",
+            level: "متوسط",
+            text: "Quelle est la première personne du singulier du conditionnel présent du verbe « venir » ?",
+            options: [
+                "je viendrai",
+                "je vienne",
+                "je venais",
+                "je viendrais"
+            ],
+            answer: 3,
+            explain: "الشرط الحاضر بيتبني من جذر المستقبل + نهايات الماضي الناقص: je viendrais. je viendrai مستقبل وje venais ماضي ناقص."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-14",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 3 : Faire des suppositions — le conditionnel présent",
+            topic: "Donner son avis",
+            level: "سهل",
+            text: "Quelle expression sert à donner son avis ?",
+            options: [
+                "À propos, tu as vu ce livre ?",
+                "Au fait, où est ce livre ?",
+                "À mon avis, ce livre est intéressant.",
+                "Figurez-vous que j'ai lu ce livre."
+            ],
+            answer: 2,
+            explain: "À mon avis معناها في رأيي، ودي صيغة إبداء الرأي. أما à propos وau fait فبيغيروا الموضوع مش بيبدوا رأي."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-15",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 3 : Faire des suppositions — le conditionnel présent",
+            topic: "Donner son avis",
+            level: "سهل",
+            text: "Pour exprimer son désaccord, on dit :",
+            options: [
+                "Je suis tout à fait d'accord.",
+                "Je ne suis pas d'accord.",
+                "Je partage ton opinion.",
+                "Je suis pour."
+            ],
+            answer: 1,
+            explain: "التعبير عن الرفض أو الاعتراض بيكون بـ je ne suis pas d'accord أو je suis contre. الباقي كله موافقة."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-16",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            topic: "Situer dans le temps",
+            level: "متوسط",
+            text: "Quelle expression sert à situer un événement dans le temps ?",
+            options: [
+                "Ça s'est passé au mois d'avril.",
+                "Figurez-vous qu'il était là.",
+                "Ça me rappelle mon enfance.",
+                "Ça me fait penser à un voyage."
+            ],
+            answer: 0,
+            explain: "لتحديد وقت الحدث بنستعمل ça s'est passé + الزمن أو ça a eu lieu. التعبيرات التانية للربط بين الأفكار مش لتحديد الوقت."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-17",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            topic: "Maintenir l'attention",
+            level: "سهل",
+            text: "Quelle expression sert à maintenir l'attention de la personne qui écoute ?",
+            options: [
+                "Ça s'est passé en automne.",
+                "À mon avis ...",
+                "Je ne suis pas d'accord.",
+                "Figurez-vous que ..."
+            ],
+            answer: 3,
+            explain: "Figurez-vous que بتشوق السامع وتخليه يتابع الحكاية. تحديد الزمن أو إبداء الرأي وظيفة تانية خالص."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-18",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            topic: "Compréhension du document",
+            level: "متوسط",
+            text: "Que propose le bar à oxygène de Bangkok à ses clients ?",
+            options: [
+                "un massage et un bain chaud",
+                "un repas complet et de la musique forte",
+                "de l'oxygène parfumé et une boisson fraîche",
+                "des cigarettes et du café"
+            ],
+            answer: 2,
+            explain: "البار بيقدم عشرين دقيقة أوكسجين بمعطرات زي الليمون والأوكالبتوس مع مشروب بارد وموسيقى هادية. مفيش أكل ولا تدليك."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-19",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            topic: "Compréhension du document",
+            level: "متوسط",
+            text: "Pourquoi Jean vient-il au gymnase de Nancy ?",
+            options: [
+                "pour perdre beaucoup de poids rapidement",
+                "pour éviter d'avoir mal au dos et se tenir en forme",
+                "pour rencontrer des gens célèbres",
+                "pour préparer une compétition de handball"
+            ],
+            answer: 1,
+            explain: "جان قال إنه بيجي عشان يتجنب مشاكل الظهر ويحافظ على لياقته طول السنة. مش هدفه البطولات ولا الشهرة."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-20",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            topic: "Lexique du sport",
+            level: "سهل",
+            text: "Qu'est-ce qu'une « remise en forme » ?",
+            options: [
+                "des exercices physiques pour retrouver force et souplesse",
+                "un régime alimentaire très strict",
+                "une opération médicale à l'hôpital",
+                "une compétition entre plusieurs clubs"
+            ],
+            answer: 0,
+            explain: "remise en forme يعني تمارين رياضية لاستعادة اللياقة والمرونة. مش عملية جراحية ولا رجيم ولا مسابقة."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-21",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            topic: "Subjonctif présent",
+            level: "متوسط",
+            text: "Complétez : « Il faut que tu ... travailler. » (aller)",
+            options: [
+                "vas",
+                "allais",
+                "iras",
+                "ailles"
+            ],
+            answer: 3,
+            explain: "بعد il faut que يأتي الفعل في صيغة subjonctif، وفعل aller مع tu يصبح ailles. vas مضارع عادي مش subjonctif."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-22",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            topic: "Subjonctif présent",
+            level: "صعب",
+            text: "Quand emploie-t-on le subjonctif après un verbe comme « vouloir » ?",
+            options: [
+                "seulement au passé",
+                "seulement avec le verbe être",
+                "quand les deux verbes ont des sujets différents",
+                "quand les deux verbes ont le même sujet"
+            ],
+            answer: 2,
+            explain: "لو الفاعل واحد بنستعمل المصدر: je veux partir. لو الفاعلين مختلفين بنستعمل que + subjonctif: je veux que tu partes."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-23",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            topic: "Subjonctif présent",
+            level: "متوسط",
+            text: "Quelle est la forme du subjonctif présent du verbe « être » à la première personne du singulier ?",
+            options: [
+                "que j'étais",
+                "que je sois",
+                "que je serai",
+                "que je suis"
+            ],
+            answer: 1,
+            explain: "فعل être شاذ في الـ subjonctif: que je sois, que nous soyons. que je suis مضارع عادي مش subjonctif."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-24",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            topic: "Compréhension du document",
+            level: "متوسط",
+            text: "Pourquoi la SNCF veut-elle supprimer la ligne des Cévennes ?",
+            options: [
+                "parce que cette ligne coûte cher et n'est pas rentable",
+                "parce que les voyageurs sont trop nombreux",
+                "parce que le train est trop rapide",
+                "parce que la ligne est trop neuve"
+            ],
+            answer: 0,
+            explain: "الخط اتبنى من زمان وبيكلف كتير ومش بيجيب فلوس، فبيقولوا إنه مش مربح. عدد الركاب قليل مش كثير."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-25",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            topic: "Lexique de la vie publique",
+            level: "سهل",
+            text: "Qu'est-ce qu'une pétition ?",
+            options: [
+                "une loi votée par le parlement",
+                "un article publié dans un journal",
+                "une réunion entre voisins",
+                "un texte que l'on fait signer pour le présenter à une autorité"
+            ],
+            answer: 3,
+            explain: "العريضة نص بيوقع عليه الناس اللي موافقين على مضمونه وبيتقدم لجهة مسئولة. مش قانون ولا مقال."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-26",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            topic: "Pronoms en et y",
+            level: "متوسط",
+            text: "Complétez : « Vous avez besoin de réparer votre toiture ? — J'... ai besoin. »",
+            options: [
+                "la",
+                "le",
+                "en",
+                "y"
+            ],
+            answer: 2,
+            explain: "الفعل avoir besoin de بياخد de، والضمير اللي يعوضه هو en. y بتعوض à أو مكان، مش de."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-27",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            topic: "Pronoms en et y",
+            level: "متوسط",
+            text: "Complétez : « Vous retournerez dans les Vosges ? — J'... retournerai. »",
+            options: [
+                "en",
+                "y",
+                "le",
+                "la"
+            ],
+            answer: 1,
+            explain: "dans les Vosges مكان، والضمير اللي يعوض المكان هو y. en بتعوض كمية أو de."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-28",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            topic: "Pronoms en et y",
+            level: "سهل",
+            text: "Complétez : « Il y a eu des morts ? — Oui, il y ... a eu. »",
+            options: [
+                "en",
+                "leur",
+                "les",
+                "y"
+            ],
+            answer: 0,
+            explain: "des morts كمية غير محددة، والضمير اللي يعوض الكمية هو en: il y en a eu. les بتعوض مفعول مباشر محدد."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-29",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            topic: "Lexique de la nature",
+            level: "سهل",
+            text: "Qu'est-ce que le braconnage ?",
+            options: [
+                "l'élevage des poulets dans une ferme",
+                "la protection des animaux sauvages",
+                "la vente des animaux domestiques",
+                "la chasse illégale des animaux"
+            ],
+            answer: 3,
+            explain: "braconnage يعني الصيد غير القانوني للحيوانات البرية. عكس الحماية اللي هي protection."
+        },
+        {
+            id: "fr3s-t1-u1-7f4334b0.json-30",
+            unit: "Unité 1 : Leçons 1 à 6",
+            lesson: "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            topic: "Compréhension du document",
+            level: "صعب",
+            text: "Dans le projet « Feu de Camp », pourquoi le gouvernement a-t-il choisi de réglementer la chasse au lieu de l'interdire ?",
+            options: [
+                "pour augmenter le nombre d'animaux sauvages très vite",
+                "pour vendre les animaux à d'autres pays",
+                "pour impliquer les populations locales et financer des écoles et des cliniques",
+                "pour interdire totalement la chasse dans le pays"
+            ],
+            answer: 2,
+            explain: "الحكومة نظمت الصيد بدل ما تمنعه، فالأهالي بيشاركوا في العد والمحافظة، والعائد بيتبني منه مدارس وعيادات. الهدف مش زيادة الصيد نفسه."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-1",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 7 : La voix passive",
+            topic: "Voix passive",
+            level: "سهل",
+            text: "Transformez à la voix passive : « Le président inaugure le nouveau musée. »",
+            options: [
+                "Le nouveau musée est inauguré par le président.",
+                "Le nouveau musée a inauguré par le président.",
+                "Le président est inauguré par le nouveau musée.",
+                "Le nouveau musée est inauguré le président."
+            ],
+            answer: 0,
+            explain: "في المبني للمجهول بنحول المفعول لمبتدأ وبنحط être في نفس زمن الفعل الأصلي + اسم المفعول + par الفاعل. الزمن هنا مضارع، فـ est inauguré."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-2",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 7 : La voix passive",
+            topic: "Voix passive au passé",
+            level: "متوسط",
+            text: "Mettez à la voix passive : « Ce musée m'a intéressé. »",
+            options: [
+                "J'ai intéressé par ce musée.",
+                "Je suis intéressé par ce musée.",
+                "Ce musée a été intéressé par moi.",
+                "J'ai été intéressé par ce musée."
+            ],
+            answer: 3,
+            explain: "الفعل الأصلي في الماضي المركب، فالمجهول بيبقى a été + اسم المفعول. لازم نحافظ على نفس الزمن."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-3",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 7 : La voix passive",
+            topic: "Voix passive au futur",
+            level: "متوسط",
+            text: "Mettez à la voix passive : « On construira des jardins autour du musée. »",
+            options: [
+                "Des jardins sont construits autour du musée.",
+                "Des jardins construira autour du musée.",
+                "Des jardins seront construits autour du musée.",
+                "Des jardins ont construit autour du musée."
+            ],
+            answer: 2,
+            explain: "المستقبل في المجهول بيبقى ser + اسم المفعول: seront construits. واسم المفعول بيتطابق مع المبتدأ الجديد jardins فيأخذ s."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-4",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 7 : La voix passive",
+            topic: "Accord du participe passé",
+            level: "متوسط",
+            text: "Avec l'auxiliaire « être », le participe passé s'accorde avec :",
+            options: [
+                "le complément d'objet indirect",
+                "le sujet du verbe",
+                "l'auxiliaire avoir",
+                "le complément d'objet direct placé avant le verbe"
+            ],
+            answer: 1,
+            explain: "مع être بيتطابق اسم المفعول مع الفاعل: Marie a été invitée. مع avoir بيتطابق مع المفعول المباشر لو جاء قبله."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-5",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 7 : La voix passive",
+            topic: "Emploi du passif",
+            level: "سهل",
+            text: "À quoi sert la voix passive ?",
+            options: [
+                "à mettre en valeur la personne ou la chose qui ne fait pas l'action",
+                "à décrire seulement des actions au futur",
+                "à supprimer le sujet de la phrase",
+                "à poser une question"
+            ],
+            answer: 0,
+            explain: "المجهول بيهمنا بالمفعول أو الحدث نفسه مش بالفاعل، فبنقدم اللي مش بيعمل الفعل. زي: le musée est inauguré."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-6",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            topic: "Forme impersonnelle",
+            level: "متوسط",
+            text: "Combinez avec une forme impersonnelle : « Il ne réussira peut-être pas. C'est possible. »",
+            options: [
+                "Il est possible de ne pas réussir il.",
+                "C'est possible qu'il réussit.",
+                "Il est possible qu'il ne réussira pas.",
+                "Il est possible qu'il ne réussisse pas."
+            ],
+            answer: 3,
+            explain: "التعبير غير الشخصي il est possible que بياخد subjonctif، فالفعل يصبح réussisse. مينفعش مستقبل بعده."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-7",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            topic: "Expression de l'apparence",
+            level: "سهل",
+            text: "Quelle phrase exprime l'apparence ?",
+            options: [
+                "C'est pourquoi c'est du chinois.",
+                "Il faut que ce soit du chinois.",
+                "On dirait que c'est du chinois.",
+                "Il est certain que c'est du chinois."
+            ],
+            answer: 2,
+            explain: "on dirait que وça semble وj'ai l'impression que كلها للتعبير عن المظهر أو الانطباع، مش عن اليقين."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-8",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            topic: "Pronoms interrogatifs",
+            level: "متوسط",
+            text: "Complétez : « ... tu préfères, celle-ci ou celle-là ? »",
+            options: [
+                "Lequel",
+                "Laquelle",
+                "Lesquelles",
+                "Celui"
+            ],
+            answer: 1,
+            explain: "السؤال عن مفرد مؤنث (chemise/tableau مؤنث هنا celle-ci) بيكوّن بـ laquelle. lequel للمذكر وlesquelles للجمع المؤنث."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-9",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            topic: "Pronoms démonstratifs",
+            level: "متوسط",
+            text: "Complétez : « Je prends celui ... représente un paysage. »",
+            options: [
+                "qui",
+                "où",
+                "que",
+                "dont"
+            ],
+            answer: 0,
+            explain: "celui qui بيتبعه فعل وبيعمل الفاعل (يمثل منظر)، فبنستعمل qui. que بتيجي قبل مفعول مباشر."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-10",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            topic: "Lexique de l'archéologie",
+            level: "سهل",
+            text: "Qu'est-ce qu'une énigme ?",
+            options: [
+                "une chose très facile à expliquer",
+                "un objet ancien vendu au marché",
+                "une fausse nouvelle inventée par un journal",
+                "une chose difficile à comprendre et dont on n'a pas encore l'explication"
+            ],
+            answer: 3,
+            explain: "énigme هي اللغز اللي لسه محدش لقى له تفسير، زي ألواح Glozel. مش حاجة سهلة ولا خبر كاذب."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-11",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 9 : Exprimer la cause",
+            topic: "Expression de la cause",
+            level: "متوسط",
+            text: "Complétez : « L'entreprise a des difficultés ... la concurrence. »",
+            options: [
+                "de sorte que",
+                "grâce à",
+                "à cause de",
+                "pour que"
+            ],
+            answer: 2,
+            explain: "à cause de بتقدم سبب سلبي، والمنافسة سبب في المشاكل. grâce à للسبب الإيجابي."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-12",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 9 : Exprimer la cause",
+            topic: "Expression de la cause",
+            level: "متوسط",
+            text: "Complétez : « ... il est malade, il n'ira pas travailler. » (la cause est annoncée avant la conséquence)",
+            options: [
+                "Pourtant",
+                "Comme",
+                "Donc",
+                "En revanche"
+            ],
+            answer: 1,
+            explain: "comme بتقدم السبب قبل النتيجة. donc للنتيجة، وpourtant وen revanche للتعارض."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-13",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 9 : Exprimer la cause",
+            topic: "Cause positive",
+            level: "متوسط",
+            text: "Quelle expression introduit une cause avec une idée positive ?",
+            options: [
+                "grâce à",
+                "en raison de",
+                "à cause de",
+                "être dû à"
+            ],
+            answer: 0,
+            explain: "grâce à بمعنى بفضل، وبتستخدم مع حاجة إيجابية زي: l'entreprise n'a pas fermé grâce à la banque."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-14",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 9 : Exprimer la cause",
+            topic: "Verbes de la cause",
+            level: "صعب",
+            text: "Complétez : « Les difficultés de l'entreprise ... à la concurrence. » (être dû)",
+            options: [
+                "sont dûs",
+                "sont dû",
+                "est dues",
+                "sont dues"
+            ],
+            answer: 3,
+            explain: "التعبير être dû à معناه ناتج عن، واسم المفعول dû بيتطابق مع الجمع المؤنث difficultés فيبقى dues."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-15",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 9 : Exprimer la cause",
+            topic: "Demander la cause",
+            level: "سهل",
+            text: "Comment demande-t-on la cause d'une situation ?",
+            options: [
+                "Quelles sont les conséquences de cette situation ?",
+                "Qu'en pensez-vous ?",
+                "À quoi est due cette situation ?",
+                "Quel est le but de cette situation ?"
+            ],
+            answer: 2,
+            explain: "السؤال عن السبب بيكون بـ pourquoi أو à quoi est dû أو comment s'explique. الباقي بيسأل عن النتيجة أو الهدف أو الرأي."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-16",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            topic: "Expression de la conséquence",
+            level: "متوسط",
+            text: "Complétez : « Je prends le TGV, ... j'irai plus vite. »",
+            options: [
+                "or",
+                "donc",
+                "pourtant",
+                "en revanche"
+            ],
+            answer: 1,
+            explain: "donc بتدخل النتيجة المباشرة. pourtant وen revanche للتعارض وor بتقدم معلومة بتغيّر الحكم."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-17",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            topic: "Enchaînement en opposition",
+            level: "متوسط",
+            text: "Quel mot introduit une opposition entre deux idées ?",
+            options: [
+                "Pourtant",
+                "Enfin",
+                "Donc",
+                "De plus"
+            ],
+            answer: 0,
+            explain: "pourtant وcependant وen revanche كلها للتعارض. de plus للإضافة وenfin للختام."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-18",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            topic: "Emploi de « or »",
+            level: "متوسط",
+            text: "Complétez : « Hugo veut conduire la voiture de son père. ..., il n'a pas le permis. »",
+            options: [
+                "Enfin",
+                "Donc",
+                "D'abord",
+                "Or"
+            ],
+            answer: 3,
+            explain: "or بتقدم معلومة بتغيّر اتجاه الكلام وتوصل لنتيجة مضادة: عايز يسوق بس معندوش رخصة."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-19",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            topic: "Verbes de conséquence",
+            level: "سهل",
+            text: "Quel verbe exprime une conséquence positive ?",
+            options: [
+                "abîmer",
+                "détruire",
+                "permettre",
+                "causer"
+            ],
+            answer: 2,
+            explain: "permettre معناها يسمح أو يتيح، ودي نتيجة إيجابية. causer وabîmer وdétruire نتايج سلبية."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-20",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            topic: "Présenter deux idées",
+            level: "سهل",
+            text: "Comment présente-t-on deux idées qui s'opposent ?",
+            options: [
+                "De plus ..., par ailleurs ...",
+                "D'une part ..., d'autre part ...",
+                "C'est pourquoi ...",
+                "D'abord ..., ensuite ..., enfin ..."
+            ],
+            answer: 1,
+            explain: "d'une part / d'autre part بتعرض فكرتين متقابلتين. d'abord / ensuite للترتيب الزمني."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-21",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 11 : Exprimer le but",
+            topic: "Expression du but",
+            level: "متوسط",
+            text: "Complétez : « Nous organisons une journée ... intéresser les étudiants. »",
+            options: [
+                "pour",
+                "de peur que",
+                "pour que",
+                "afin que"
+            ],
+            answer: 0,
+            explain: "لو الفاعل واحد بنستعمل pour + مصدر. pour que وafin que بيجوا قبل جملة بفاعل مختلف."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-22",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 11 : Exprimer le but",
+            topic: "Expression du but",
+            level: "صعب",
+            text: "Complétez : « Nous organisons une journée ... les étudiants apprennent les langues. »",
+            options: [
+                "pour",
+                "parce que",
+                "afin de",
+                "pour que"
+            ],
+            answer: 3,
+            explain: "بعد pour que بيجي subjonctif لأن الفاعل مختلف (نحن / الطلبة). pour وafin de بياخدوا مصدر بس."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-23",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 11 : Exprimer le but",
+            topic: "Mode après « pour que »",
+            level: "متوسط",
+            text: "Quel mode emploie-t-on après « pour que » ?",
+            options: [
+                "l'indicatif",
+                "l'infinitif",
+                "le subjonctif",
+                "le conditionnel"
+            ],
+            answer: 2,
+            explain: "pour que وafin que وde peur que كلهم بياخدوا subjonctif. après pour وafin de بنستخدم المصدر."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-24",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 11 : Exprimer le but",
+            topic: "Compréhension du document",
+            level: "سهل",
+            text: "Quel est le but de la « journée sans achat » ?",
+            options: [
+                "faire connaître les nouveaux produits",
+                "dénoncer une société de consommation devenue hors de contrôle",
+                "augmenter les ventes des grands magasins",
+                "obliger les gens à ne plus travailler"
+            ],
+            answer: 1,
+            explain: "اليوم ده احتجاج على الاستهلاك المفرط، اتعمل أول مرة في كندا. هدفه مش زيادة المبيعات."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-25",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 11 : Exprimer le but",
+            topic: "Lexique de la consommation",
+            level: "سهل",
+            text: "Qu'est-ce qu'une « répartition » ?",
+            options: [
+                "une division, un partage",
+                "une liste de courses",
+                "une augmentation des prix",
+                "un remboursement"
+            ],
+            answer: 0,
+            explain: "répartition معناها التوزيع أو التقسيم، زي توزيع مصروف الأسرة على بنود مختلفة."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-26",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            topic: "Opinion et subjonctif",
+            level: "صعب",
+            text: "Complétez : « Je ne pense pas qu'il ... demain. » (venir)",
+            options: [
+                "viendra",
+                "viendrait",
+                "vient",
+                "vienne"
+            ],
+            answer: 3,
+            explain: "في النفي je ne pense pas que بنستعمل subjonctif: qu'il vienne. في الإثبات je pense qu'il viendra عادي."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-27",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            topic: "Opinion et mode",
+            level: "متوسط",
+            text: "Après « je pense que » à la forme affirmative, quel mode emploie-t-on ?",
+            options: [
+                "l'impératif",
+                "l'infinitif",
+                "l'indicatif",
+                "le subjonctif"
+            ],
+            answer: 2,
+            explain: "je pense que + indicatif، لكن je ne pense pas que + subjonctif. النفي هو اللي بيغير الصيغة."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-28",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            topic: "La lettre de réclamation",
+            level: "سهل",
+            text: "À quoi sert une lettre de réclamation ?",
+            options: [
+                "à raconter un voyage",
+                "à demander quelque chose qui n'a pas été reçu ou fait",
+                "à annoncer une bonne nouvelle",
+                "à inviter quelqu'un à une réunion"
+            ],
+            answer: 1,
+            explain: "خطاب الشكوى بيطالب بحاجة مستلمة أو خدمة متعملتش، زي هدية الاشتراك اللي مجتش."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-29",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            topic: "Lexique administratif",
+            level: "سهل",
+            text: "Qu'est-ce qu'une convocation ?",
+            options: [
+                "une lettre qui demande à quelqu'un de se présenter",
+                "un article de journal",
+                "un reçu de paiement",
+                "une lettre qui annule un rendez-vous"
+            ],
+            answer: 0,
+            explain: "convocation بتدعي الشخص يحضر في مكان وزمان محددين، زي استدعاء المرشحين للامتحان."
+        },
+        {
+            id: "fr3s-t1-u2-u2-73902758.json-30",
+            unit: "Unité 2 : Leçons 7 à 12",
+            lesson: "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            topic: "Lexique administratif",
+            level: "متوسط",
+            text: "Que signifie « se munir de » ?",
+            options: [
+                "acheter quelque chose",
+                "oublier quelque chose chez soi",
+                "refuser quelque chose",
+                "prendre quelque chose avec soi"
+            ],
+            answer: 3,
+            explain: "se munir de معناها ياخد معاه حاجة ضرورية، زي: munissez-vous d'une pièce d'identité."
+        }
+    ]
+};

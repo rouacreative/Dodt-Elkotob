@@ -2246,6 +2246,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "اللغة-الفرنسية",
                         "name": "اللغة الفرنسية",
+                    "bankId": "fr3s-t1",
                         "resources": [
                             {
                                 "label": "اللغة الفرنسية-لغة أجنبية أولى",
