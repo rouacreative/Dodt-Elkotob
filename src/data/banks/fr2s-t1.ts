@@ -8008,6 +8008,214 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "المقال: « On envisage la construction de nouveaux parkings à la périphérie de la ville afin d'inciter les automobilistes à y laisser leur véhicule. »"
+        },
+        {
+            id: "fr2su6-951",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "العبارة المشاركة في الماضي",
+            level: "صعب",
+            text: "Transformez : « Tout d'abord, elle a passé son examen, puis elle a cherché un travail comme professeur de grec. »",
+            options: [
+                "Ayant passé son examen, elle a cherché un travail comme professeur de grec.",
+                "Étant passée son examen, elle a cherché un travail comme professeur de grec.",
+                "Ayant passé son examen, elle cherche un travail comme professeur de grec.",
+                "Passant son examen, elle a cherché un travail comme professeur de grec."
+            ],
+            answer: 0,
+            explain: "التمرين الخامس في ص٧٥: العبارة المشاركة الماضية « Ayant passé son examen » تحل محل « Tout d'abord… puis »، والفعل الرئيسي يبقى في الماضي المركب « a cherché »."
+        },
+        {
+            id: "fr2su6-952",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "العبارة المشاركة في الماضي",
+            level: "صعب",
+            text: "Transformez : « Ils ont bien réfléchi à ce poste à Paris et ils ont décidé de partir vivre en France. »",
+            options: [
+                "Étant bien réfléchi à ce poste à Paris, ils ont décidé de partir vivre en France.",
+                "Ayant bien réfléchi à ce poste à Paris, ils ont décidé de partir vivre en France.",
+                "Ayant bien réfléchi à ce poste à Paris, ils décident de partir vivre en France.",
+                "Réfléchissant bien à ce poste à Paris, ils ont décidé de partir vivre en France."
+            ],
+            answer: 1,
+            explain: "نفس التمرين: الفعل « réfléchir » يأخذ « avoir »، فالعبارة المشاركة الماضية « ayant bien réfléchi »، والفعل الرئيسي يبقى في الماضي المركب « ont décidé »."
+        },
+        {
+            id: "fr2su6-953",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "العبارة المشاركة في الماضي",
+            level: "صعب",
+            text: "Transformez : « Elle a comparé plusieurs méthodes, puis elle a choisi de s'inscrire à un club de conversation en italien. »",
+            options: [
+                "Étant comparé plusieurs méthodes, elle a choisi de s'inscrire à un club de conversation en italien.",
+                "Ayant comparé plusieurs méthodes, elle choisit de s'inscrire à un club de conversation en italien.",
+                "Ayant comparé plusieurs méthodes, elle a choisi de s'inscrire à un club de conversation en italien.",
+                "Comparant plusieurs méthodes, elle a choisi de s'inscrire à un club de conversation en italien."
+            ],
+            answer: 2,
+            explain: "نفس التمرين: « puis » تُحذف ويُعبَّر عن الفعل الأول بالعبارة المشاركة « ayant comparé »، فيبقى الترتيب الزمني واضحًا دون رابط."
+        },
+        {
+            id: "fr2su6-954",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "العبارة المشاركة في الماضي",
+            level: "صعب",
+            text: "Transformez : « J'ai entendu parler de cette école, alors j'y ai inscrit mon fils. »",
+            options: [
+                "Étant entendu parler de cette école, j'y ai inscrit mon fils.",
+                "Ayant entendu parler de cette école, j'y inscris mon fils.",
+                "Entendant parler de cette école, j'y ai inscrit mon fils.",
+                "Ayant entendu parler de cette école, j'y ai inscrit mon fils."
+            ],
+            answer: 3,
+            explain: "نفس التمرين: جملة النتيجة « alors j'y ai inscrit mon fils » تبقى كما هي، والسبب يتحول إلى « Ayant entendu parler de cette école »."
+        },
+        {
+            id: "fr2su6-955",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "التنازل بـ bien que",
+            level: "متوسط",
+            text: "Faites une phrase exprimant la concession avec « bien que » : Nous ne fumons plus depuis dix ans / l'envie de cigarette est présente.",
+            options: [
+                "Bien que nous ne fumions plus depuis dix ans, l'envie de cigarette est présente.",
+                "Bien que nous ne fumons plus depuis dix ans, l'envie de cigarette est présente.",
+                "Bien que nous ne fumerons plus depuis dix ans, l'envie de cigarette est présente.",
+                "Bien que nous n'ayons plus fumé depuis dix ans, l'envie de cigarette était présente."
+            ],
+            answer: 0,
+            explain: "التمرين الرابع (أ) في ص٧٤: « bien que » يطلب subjonctif، فالفعل « fumions » لا « fumons »، والجملة الرئيسية تبقى في المضارع « est présente »."
+        },
+        {
+            id: "fr2su6-956",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "التنازل بـ même si",
+            level: "متوسط",
+            text: "Faites une phrase exprimant la concession avec « même si » : Vous achetez des articles en promotion / vous dépensez toujours plus que prévu.",
+            options: [
+                "Même si vous achetiez des articles en promotion, vous dépensez toujours plus que prévu.",
+                "Même si vous achetez des articles en promotion, vous dépensez toujours plus que prévu.",
+                "Même si vous achetiez des articles en promotion, vous dépenseriez toujours plus que prévu.",
+                "Même que vous achetez des articles en promotion, vous dépensez toujours plus que prévu."
+            ],
+            answer: 1,
+            explain: "نفس التمرين: « même si » يفيد التنازل عن حقيقة قائمة، فيأتي بعده indicatif « vous achetez »، بخلاف « même si + imparfait » الذي يفيد فرضًا غير متحقق."
+        },
+        {
+            id: "fr2su6-957",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "التنازل بـ pourtant",
+            level: "متوسط",
+            text: "Faites une phrase exprimant la concession avec « pourtant » : Elle a beaucoup maigri ces derniers mois / elle est en bonne santé.",
+            options: [
+                "Elle a beaucoup maigri ces derniers mois, pourtant elle soit en bonne santé.",
+                "Elle a beaucoup maigri ces derniers mois, malgré qu'elle est en bonne santé.",
+                "Elle a beaucoup maigri ces derniers mois, pourtant elle est en bonne santé.",
+                "Elle a beaucoup maigri ces derniers mois, bien que elle est en bonne santé."
+            ],
+            answer: 2,
+            explain: "نفس التمرين: « pourtant » ظرف رابط يأتي بجملة في Indicatif « elle est en bonne santé »، ولا يُستعمل « malgré que » هنا، و« bien que » يطلب subjonctif لا indicatif."
+        },
+        {
+            id: "fr2su6-958",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "فهم وثيقة — Cinquante chanteurs contre le sida",
+            level: "متوسط",
+            text: "À l'occasion de quelle cause les chanteurs français se sont-ils mobilisés ?",
+            options: [
+                "la protection des forêts tropicales",
+                "l'aide aux enfants malades du cœur",
+                "la défense de la langue française",
+                "la lutte contre le sida"
+            ],
+            answer: 3,
+            explain: "الوثيقة في ص٨١ عنوانها « Cinquante chanteurs contre le sida »، والألبوم أُنتج « au profit de la lutte contre le sida » بطلب من جمعية « Ensemble contre le sida »."
+        },
+        {
+            id: "fr2su6-959",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "فهم وثيقة — Cinquante chanteurs contre le sida",
+            level: "متوسط",
+            text: "Quel est le titre de l'album enregistré par ces artistes ?",
+            options: [
+                "Ensemble",
+                "Sa raison d'être",
+                "Demain",
+                "L'amour existe encore"
+            ],
+            answer: 0,
+            explain: "الوثيقة: « Avec le disque « Ensemble » »، أما « Sa raison d'être » و« Demain » و« L'amour existe encore » فهي أغانٍ داخل الألبوم لا عنوانه."
+        },
+        {
+            id: "fr2su6-960",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "فهم وثيقة — Cinquante chanteurs contre le sida",
+            level: "صعب",
+            text: "Comment les cinquante artistes ont-ils enregistré leurs parties ?",
+            options: [
+                "tous ensemble dans le même studio le même jour",
+                "chacun à tour de rôle une phrase, chaque enregistrement séparé puis rassemblé",
+                "en concert devant le public du Virgin Megastore",
+                "chacun un couplet entier, sans montage ensuite"
+            ],
+            answer: 1,
+            explain: "الوثيقة: « Les cinquante artistes chantent chacun à tour de rôle une phrase et chaque enregistrement a été fait séparément puis rassemblé. »"
+        },
+        {
+            id: "fr2su6-961",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "فهم وثيقة — Cinquante chanteurs contre le sida",
+            level: "متوسط",
+            text: "Où les artistes ont-ils dédicacé l'album le jour de sa sortie ?",
+            options: [
+                "à Notre-Dame de Paris et au Louvre",
+                "au studio de la Sacem à Paris",
+                "au Virgin Megastore et à la Fnac des Champs-Élysées",
+                "dans les écoles de la région parisienne"
+            ],
+            answer: 2,
+            explain: "الوثيقة: « Nombre d'artistes ayant participé à cet album vont venir le dédicacer aujourd'hui… simultanément de 19 heures à 22 heures au Virgin Megastore et à la Fnac des Champs-Élysées. »"
+        },
+        {
+            id: "fr2su6-962",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "فهم وثيقة — Cinquante chanteurs contre le sida",
+            level: "متوسط",
+            text: "Qui a présidé l'association « Ensemble contre le sida » ?",
+            options: [
+                "Johnny Hallyday et Patricia Kaas",
+                "Pascal Obispo et Jean-Jacques Goldman",
+                "Patrick Bruel et Eddy Mitchell",
+                "Pierre Bergé et Line Renaud"
+            ],
+            answer: 3,
+            explain: "الوثيقة: « à la demande de l'association « Ensemble contre le sida », présidée par Pierre Bergé et Line Renaud ». والأسماء الأخرى أسماء فناني الألبوم لا رؤساء الجمعية."
+        },
+        {
+            id: "fr2su6-963",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "التنازل الشرطي — à supposer que",
+            level: "صعب",
+            text: "Transformez avec « à supposer que » : « Même si j'avais étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin. »",
+            options: [
+                "À supposer que j'aie étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin.",
+                "À supposer que j'ai étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin.",
+                "À supposer que j'aurais étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin.",
+                "À supposer que j'étudie l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin."
+            ],
+            answer: 0,
+            explain: "النموذج المطبوع في ص٧٥: « À supposer que j'aie étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin. » فـ« à supposer que » يطلب subjonctif passé « aie étudié »."
         }
     ]
 };
