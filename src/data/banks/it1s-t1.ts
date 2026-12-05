@@ -87,7 +87,7 @@ export const bank: Bank = {
                 "pene"
             ],
             answer: 0,
-            explain: "الأسماء المؤنثة المنتهية بـ -a تصبح -e في الجمع: penna → penne. (ص١٠)"
+            explain: "الأسماء المؤنثة المنتهية بـ -a تصبح -e في الجمع كما في matita → matite، ومنها penna → penne. (ص٩)"
         },
         {
             id: "it1s-1006",
@@ -103,7 +103,7 @@ export const bank: Bank = {
                 "nottie"
             ],
             answer: 0,
-            explain: "الأسماء المنتهية بـ -e تصبح -i في الجمع: notte → notti. (ص١٠)"
+            explain: "الأسماء المنتهية بـ -e تصبح -i في الجمع كما في studente → studenti، ومنها notte → notti. (ص٩)"
         },
         {
             id: "it1s-1007",
@@ -119,7 +119,7 @@ export const bank: Bank = {
                 "peschere"
             ],
             answer: 0,
-            explain: "pesce ينتهي بـ -e فيصبح pesci في الجمع، مع الحفاظ على صوت «ش». (ص١٠)"
+            explain: "الاسم المنتهي بـ -e يصبح -i في الجمع كما في studente → studenti، ومنها pesce → pesci. (ص٩)"
         },
         {
             id: "it1s-1008",
@@ -135,7 +135,7 @@ export const bank: Bank = {
                 "trenie"
             ],
             answer: 0,
-            explain: "الأسماء المذكرة المنتهية بـ -o تصبح -i: treno → treni. (ص١٠)"
+            explain: "الأسماء المذكرة المنتهية بـ -o تصبح -i كما في libro → libri، ومنها treno → treni. (ص٩)"
         },
         {
             id: "it1s-1009",
@@ -151,7 +151,7 @@ export const bank: Bank = {
                 "ragazzo italiani"
             ],
             answer: 0,
-            explain: "في الجمع يتغير الاسم والصفة معًا: ragazzo italiano → ragazzi italiani. (ص١٠)"
+            explain: "الاسم والصفة معًا يتغيران في الجمع، والنهاية -o تصبح -i كما في libro → libri: ragazzo italiano → ragazzi italiani. (ص٩)"
         },
         {
             id: "it1s-1010",
@@ -295,7 +295,7 @@ export const bank: Bank = {
                 "tredici"
             ],
             answer: 0,
-            explain: "الرقم ثلاثون هو trenta، وهو آخر الأرقام في هذه الوحدة. (ص١٦)"
+            explain: "الأرقام من ٣٠ إلى ١٠٠ في الدرس: trenta (٣٠)، trentuno (٣١)، quarantacinque (٤٥)، cinquanta (٥٠). (ص٤٢)"
         },
         {
             id: "it1s-1019",
@@ -311,7 +311,7 @@ export const bank: Bank = {
                 "quattordici"
             ],
             answer: 0,
-            explain: "خمسة عشر هو quindici، ويأتي بعد quattordici وقبل sedici. (ص١٦)"
+            explain: "خمسة عشر هو quindici، ويأتي بعد quattordici (١٤) في جدول الأرقام. (ص١٦)"
         },
         {
             id: "it1s-1020",
@@ -327,7 +327,7 @@ export const bank: Bank = {
                 "la scuola di una persona"
             ],
             answer: 0,
-            explain: "السؤال Quanti anni hai؟ يسأل عن العمر، ومن أسئلة التعريف في الدرس أيضًا come si chiama. (ص١٦)"
+            explain: "السؤال Quanti anni hai؟ يسأل عن العمر، والجواب مثل Ho 12 anni. (ص١٥)"
         },
         {
             id: "it1s-1021",
@@ -391,7 +391,7 @@ export const bank: Bank = {
                 "lavorano"
             ],
             answer: 0,
-            explain: "تصريف lavorare: io lavoro, tu lavori, lui/lei lavora. (ص٢٢)"
+            explain: "مع الضمير io ينتهي الفعل بـ -o كما في prendo وdormo في جدول التصريف، فيصبح io lavoro. (ص٢٢)"
         },
         {
             id: "it1s-1025",
@@ -455,7 +455,7 @@ export const bank: Bank = {
                 "dormono"
             ],
             answer: 0,
-            explain: "مع lei تكون النهاية -e: lei dorme. (ص٢٢)"
+            explain: "مع lei تكون النهاية -e: lei dorme. (ص٢٦)"
         },
         {
             id: "it1s-1029",
@@ -951,7 +951,7 @@ export const bank: Bank = {
                 "Sono le nove meno un quarto"
             ],
             answer: 0,
-            explain: "الربع بعد الساعة يُقال e un quarto: Sono le nove e un quarto. (ص٤٣)"
+            explain: "الربع بعد الساعة يُقال e un quarto كما في Sono le undici e un quarto، وعلى النمط نفسه تُقال ٩:١٥: Sono le nove e un quarto. (ص٤٣)"
         },
         {
             id: "it1s-2027",
