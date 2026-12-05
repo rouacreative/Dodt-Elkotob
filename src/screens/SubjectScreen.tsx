@@ -73,7 +73,7 @@ export function SubjectScreen({ subject, subjectPapers, bank, onHome, onBack, on
             {subjectPapers.length > 0
                 ? <section className="bwq-sec">
                     <h2 className="bwq-sec-t">أسئلة نماذج الوزارة</h2>
-                    <p className="bwq-note-line">الأسئلة دي من نماذج الوزارة الرسمية. الإجابات والشرح من دودة الكتب، مش منشورة من الوزارة.</p>
+                    <p className="bwq-note-line">النماذج الرسمية من الوزارة، والنماذج اللي مكتوب عليها «نموذج دودة الكتب» من إعدادنا على نفس الأسلوب. الإجابات والشرح دايمًا من دودة الكتب، مش منشورة من الوزارة.</p>
                     <div className="bwq-banks">
                         {subjectPapers.map((paper) => <button
                             key={paper.id}
@@ -84,7 +84,7 @@ export function SubjectScreen({ subject, subjectPapers, bank, onHome, onBack, on
                             <span className="bwq-bank-grade">{paper.title}</span>
                             <span className="bwq-bank-row">
                                 <span className="bwq-bank-count is-on">{ar(paper.questions.length)} سؤال</span>
-                                <span className="bwq-bank-sub">{ar(paperMinutes(paper))} دقيقة · {ar(paperMarks(paper))} درجة محسوبة</span>
+                                <span className="bwq-bank-sub">{paper.kind === 'ours' ? 'نموذج دودة الكتب · ' : ''}{ar(paperMinutes(paper))} دقيقة · {ar(paperMarks(paper))} درجة محسوبة</span>
                             </span>
                         </button>)}
                     </div>

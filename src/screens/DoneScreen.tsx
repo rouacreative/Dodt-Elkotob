@@ -39,7 +39,9 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                 {scoredList.length < queue.length ? <p className="bwq-done-sub">فيه {ar(queue.length - scoredList.length)} سؤال مش محسوب فى الدرجة</p> : null}
             </div>
             <main className="bwq-dmain">
-                <p className="bwq-srcband">الإجابات والشرح من دودة الكتب، مش منشورة من الوزارة</p>
+                <p className="bwq-srcband">{paper && paper.kind === 'ours'
+                    ? 'نموذج من إعداد دودة الكتب على أسلوب الوزارة · الإجابات والشرح من دودة الكتب'
+                    : 'الإجابات والشرح من دودة الكتب، مش منشورة من الوزارة'}</p>
                 <div className="bwq-review bwq-scroll">
                     {queue.map((q, i) => <div key={q.id} className="bwq-review-item">
                         {q.image ? <ZoomFig src={q.image} small /> : null}

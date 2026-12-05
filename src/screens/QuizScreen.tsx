@@ -47,7 +47,9 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
             </div>
             <main className="bwq-qmain">
                 {mode === 'paper'
-                    ? <p className="bwq-srcband">سؤال من نموذج الوزارة الرسمي · الإجابة والشرح من دودة الكتب</p>
+                    ? <p className="bwq-srcband">{q.paperKind === 'ours'
+                        ? 'سؤال من نموذج دودة الكتب على أسلوب الوزارة · الإجابة والشرح من دودة الكتب'
+                        : 'سؤال من نموذج الوزارة الرسمي · الإجابة والشرح من دودة الكتب'}</p>
                     : null}
                 {q.passage
                     ? <details className="bwq-passage">

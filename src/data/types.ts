@@ -39,6 +39,8 @@ export type ModelQuestion = {
 
 export type ModelPaper = {
     id: string;
+    // ministry: ورقة رسمية منشورة من الوزارة، ours: نموذج من إعداد دودة الكتب على نفس الشكل
+    kind?: 'ministry' | 'ours';
     title: string;
     subject: string;
     year: string;

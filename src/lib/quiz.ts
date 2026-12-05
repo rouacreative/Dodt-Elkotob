@@ -2,7 +2,7 @@ import type { Bank, Question, ModelPaper } from '../data/types';
 import { PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
 
 // سؤال جاي من نموذج وزارة: نص السؤال للوزارة، والإجابة والشرح من دودة الكتب.
-export type QuizQ = Question & { passage?: string; scored?: boolean; image?: string; marks?: number; section?: string };
+export type QuizQ = Question & { passage?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours' };
 
 export const EXAM_SIZE = 10;
 export const FULL_EXAM_SIZE = 30;
@@ -52,6 +52,7 @@ export function paperQuestions(paper: ModelPaper, images: Record<string, string>
         passage: q.passage || undefined,
         scored: q.scored,
         marks: q.scored === false ? 0 : (q.marks === undefined ? 1 : q.marks),
+        paperKind: paper.kind || 'ministry',
         section: q.section,
         image: q.image ? images[q.image] : undefined,
     }));
