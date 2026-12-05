@@ -43,7 +43,7 @@ import { bank as b39 } from './math1p-t1';
 import { bank as b40 } from './math2-t1';
 import { bank as b41 } from './math3-t1';
 import { bank as b42 } from './math3p-t1';
-import { bank as b43 } from './math6-t1-u1';
+import { bank as b43 } from './math6-t1';
 import { bank as b44 } from './media6-t1';
 import { bank as b45 } from './mt4-t1';
 import { bank as b46 } from './rc1-t1';

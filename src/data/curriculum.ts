@@ -628,7 +628,7 @@ export const STAGES: Stage[] = [
                                 "kind": "book"
                             }
                         ],
-                        "bankId": "math6-t1-u1"
+                        "bankId": "math6-t1",
                     },
                     {
                         "id": "العلوم",
