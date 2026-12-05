@@ -1,7 +1,8 @@
-import { PageShell } from '../components/PageShell';
+import { SiteLayout } from '../components/SiteLayout';
 import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
+import { ChevronEnd } from '../components/Icon';
 import { ar } from '../lib/text';
 import { banks } from '../data/banks';
 import { PAPERS } from '../data/papers';
@@ -30,73 +31,98 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
             paperSubjects.push({ name: paper.subject, count: 1, ministry: paper.kind === 'ours' ? 0 : 1, ours: paper.kind === 'ours' ? 1 : 0 });
         }
     });
-    return <PageShell>
-        <div className="bwq-home">
-            <SiteHead onHome={onHome} />
-            <Crumb title={year.name} onBack={onBack} />
-            <section className="bwq-sec">
+    const yearQuestions = year.subjects.reduce((sum, item) => sum + bankCount(item.bankId), 0);
+    return <SiteLayout
+        head={<SiteHead variant="inner" onHome={onHome} onBooks={onBooks} />}
+        trail={<Crumb onBack={onBack} items={[{ label: 'الرئيسية', onClick: onHome }, { label: year.name }]} />}
+        foot={<SiteFoot onHome={onHome} onBooks={onBooks} />}
+    >
+        <header className="bwq-pagehead">
+            <h1 className="bwq-h1">{year.name}</h1>
+            <div className="bwq-headmeta">
+                <span className="bwq-chipx is-solid">{ar(year.subjects.length)} مادة</span>
+                {yearQuestions > 0 ? <span className="bwq-chipx">{ar(yearQuestions)} سؤال على المنهج</span> : null}
+                {yearPapers.length > 0 ? <span className="bwq-chipx">{ar(yearPapers.length)} نموذج امتحان</span> : null}
+            </div>
+            <div className="bwq-actions bwq-pagehead-actions">
                 <button type="button" className="bwq-big bwq-big-alt" onClick={onBooks}>كتب {year.name}</button>
-            </section>
-            {paperSubjects.length > 0
-                ? <section className="bwq-sec">
+            </div>
+        </header>
+
+        {paperSubjects.length > 0
+            ? <section className="bwq-sec">
+                <div className="bwq-sec-head">
                     <h2 className="bwq-sec-t">نماذج الامتحانات</h2>
-                    <p className="bwq-note-line">ورق الوزارة الرسمية ونماذج دودة الكتب اللي على نفس أسلوبها، كل مادة لوحدها.</p>
-                    <div className="bwq-quick">
-                        {paperSubjects.map((item) => <button
-                            key={`papers-${item.name}`}
-                            type="button"
-                            className="bwq-quick-item"
-                            onClick={() => onExams(item.name)}
-                        >
-                            <span className="bwq-quick-name">{item.name}</span>
-                            <span className="bwq-quick-n">{ar(item.count)} نماذج</span>
-                        </button>)}
-                    </div>
-                </section>
-                : null}
-            <section className="bwq-sec">
-                <h2 className="bwq-sec-t">اختار المادة</h2>
-                <div className="bwq-banks">
-                    {year.subjects.map((item) => {
-                        const books = item.resources.filter((r) => r.kind === 'book').length;
-                        const models = item.resources.filter((r) => r.kind === 'models').length;
-                        const papers = yearPapers.filter((paper) => paper.subject === item.name).length;
-                        return <button
-                            key={item.id}
-                            type="button"
-                            className="bwq-bank"
-                            onClick={() => onSubject(item.id)}
-                        >
-                            <span className="bwq-bank-grade">{item.name}</span>
-                            <span className="bwq-bank-row">
-                                {item.bankId
-                                    ? <span className="bwq-bank-count is-on">{ar(bankCount(item.bankId))} سؤال</span>
-                                    : <span className="bwq-bank-count">{books > 0 ? 'كتاب الوزارة' : 'قريب'}</span>}
-                                <span className="bwq-bank-sub">{papers > 0 ? `${ar(papers)} نماذج امتحانات` : models > 0 ? `${ar(models)} نماذج وزارة` : books > 1 ? `${ar(books)} كتب` : 'كتاب الطالب'}</span>
-                            </span>
-                        </button>;
-                    })}
-                    {PAPERS
-                        .filter((paper) => paper.year === year.id && !year.subjects.some((sub) => sub.name === paper.subject))
-                        .filter((paper, index, list) => list.findIndex((other) => other.subject === paper.subject) === index)
-                        .map((paper) => {
-                            const count = PAPERS.filter((other) => other.year === year.id && other.subject === paper.subject).length;
-                            return <button
-                                key={`extra-${paper.subject}`}
-                                type="button"
-                                className="bwq-bank"
-                                onClick={() => onSubject(paper.subject)}
-                            >
-                                <span className="bwq-bank-grade">{paper.subject}</span>
-                                <span className="bwq-bank-row">
-                                    <span className="bwq-bank-count is-on">{ar(count)} نماذج</span>
-                                    <span className="bwq-bank-sub">بإجابات دودة الكتب</span>
-                                </span>
-                            </button>;
-                        })}
+                    <span className="bwq-sec-n">{ar(paperSubjects.length)} مادة</span>
+                </div>
+                <p className="bwq-sec-note">ورق الوزارة الرسمية ونماذج دودة الكتب اللي على نفس أسلوبها، كل مادة لوحدها.</p>
+                <div className="bwq-quick">
+                    {paperSubjects.map((item) => <button
+                        key={`papers-${item.name}`}
+                        type="button"
+                        className="bwq-quick-item"
+                        onClick={() => onExams(item.name)}
+                    >
+                        <span className="bwq-quick-name">{item.name}</span>
+                        <span className="bwq-quick-n">{ar(item.count)} نماذج</span>
+                    </button>)}
                 </div>
             </section>
-            <SiteFoot />
-        </div>
-    </PageShell>;
+            : null}
+
+        <section className="bwq-sec">
+            <h2 className="bwq-sec-t">اختار المادة</h2>
+            <div className="bwq-grid">
+                {year.subjects.map((item) => {
+                    const books = item.resources.filter((r) => r.kind === 'book').length;
+                    const models = item.resources.filter((r) => r.kind === 'models').length;
+                    const papers = yearPapers.filter((paper) => paper.subject === item.name).length;
+                    return <button
+                        key={item.id}
+                        type="button"
+                        className="bwq-card"
+                        onClick={() => onSubject(item.id)}
+                    >
+                        <span className="bwq-card-body">
+                            <span className="bwq-card-title">{item.name}</span>
+                            <span className="bwq-card-meta">
+                                {item.bankId
+                                    ? <span className="bwq-chipx is-solid">{ar(bankCount(item.bankId))} سؤال</span>
+                                    : <span className="bwq-chipx is-soft">{books > 0 ? 'كتاب الوزارة' : 'قريب'}</span>}
+                                {papers > 0
+                                    ? <span className="bwq-chipx is-gold">{ar(papers)} نماذج امتحانات</span>
+                                    : models > 0
+                                        ? <span className="bwq-chipx is-gold">{ar(models)} نماذج وزارة</span>
+                                        : books > 1
+                                            ? <span className="bwq-chipx">{ar(books)} كتب</span>
+                                            : <span className="bwq-chipx">كتاب الطالب</span>}
+                            </span>
+                        </span>
+                        <span className="bwq-chev"><ChevronEnd /></span>
+                    </button>;
+                })}
+                {PAPERS
+                    .filter((paper) => paper.year === year.id && !year.subjects.some((sub) => sub.name === paper.subject))
+                    .filter((paper, index, list) => list.findIndex((other) => other.subject === paper.subject) === index)
+                    .map((paper) => {
+                        const count = PAPERS.filter((other) => other.year === year.id && other.subject === paper.subject).length;
+                        return <button
+                            key={`extra-${paper.subject}`}
+                            type="button"
+                            className="bwq-card"
+                            onClick={() => onSubject(paper.subject)}
+                        >
+                            <span className="bwq-card-body">
+                                <span className="bwq-card-title">{paper.subject}</span>
+                                <span className="bwq-card-meta">
+                                    <span className="bwq-chipx is-solid">{ar(count)} نماذج</span>
+                                    <span className="bwq-chipx">بإجابات دودة الكتب</span>
+                                </span>
+                            </span>
+                            <span className="bwq-chev"><ChevronEnd /></span>
+                        </button>;
+                    })}
+            </div>
+        </section>
+    </SiteLayout>;
 }

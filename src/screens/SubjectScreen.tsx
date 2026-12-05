@@ -1,4 +1,4 @@
-import { PageShell } from '../components/PageShell';
+import { SiteLayout } from '../components/SiteLayout';
 import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
@@ -27,8 +27,9 @@ function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string
     </button>;
 }
 
-export function SubjectScreen({ subject, subjectPapers, bank, tab, onTab, onHome, onBack, onStudy, onExam, onFullExam, onPaper, onBooks }: {
+export function SubjectScreen({ subject, yearName, subjectPapers, bank, tab, onTab, onHome, onBack, onStudy, onExam, onFullExam, onPaper, onBooks }: {
     subject?: Subject;
+    yearName?: string;
     subjectPapers: ModelPaper[];
     bank?: Bank;
     tab: SubjectTab;
@@ -48,136 +49,177 @@ export function SubjectScreen({ subject, subjectPapers, bank, tab, onTab, onHome
     const pdfLinks = subjectPapers.filter((p) => p.sourceUrl);
     const hasExams = subjectPapers.length > 0;
     const hasBooks = books.length > 0 || models.length > 0;
-    return <PageShell>
-        <div className="bwq-home">
-            <SiteHead onHome={onHome} />
-            <Crumb title={subject ? subject.name : ''} onBack={onBack} />
+    const tabButton = (id: SubjectTab, label: string, count?: number) => <button
+        type="button"
+        className={tab === id ? 'bwq-tab is-on' : 'bwq-tab'}
+        aria-pressed={tab === id}
+        onClick={() => onTab(id)}
+    >
+        {label}
+        {count === undefined ? null : <span className="bwq-tab-n">{ar(count)}</span>}
+    </button>;
+    return <SiteLayout
+        head={<SiteHead variant="inner" onHome={onHome} onBooks={onBooks} />}
+        trail={<Crumb
+            onBack={onBack}
+            items={[
+                { label: 'الرئيسية', onClick: onHome },
+                { label: yearName || 'الصف', onClick: onBack },
+                { label: subject ? subject.name : '' },
+            ]}
+        />}
+        foot={<SiteFoot onHome={onHome} onBooks={onBooks} />}
+    >
+        <header className="bwq-pagehead">
+            <h1 className="bwq-h1">{subject ? subject.name : ''}</h1>
+            <div className="bwq-headmeta">
+                {bank ? <span className="bwq-chipx is-solid">{ar(bank.questions.length)} سؤال على المنهج</span> : null}
+                {hasExams ? <span className="bwq-chipx is-gold">{ar(subjectPapers.length)} نموذج امتحان</span> : null}
+                {hasBooks ? <span className="bwq-chipx">{ar(books.length + models.length)} ملف من الوزارة</span> : null}
+            </div>
+        </header>
+
+        <div className="bwq-tabsbar">
             <nav className="bwq-tabs" aria-label="أقسام المادة">
-                {bank
-                    ? <button type="button" className={tab === 'lessons' ? 'bwq-tab is-on' : 'bwq-tab'} onClick={() => onTab('lessons')}>
-                        الدروس <span className="bwq-tab-n">{ar(bank.questions.length)}</span>
-                    </button>
-                    : null}
-                {hasExams
-                    ? <button type="button" className={tab === 'exams' ? 'bwq-tab is-on' : 'bwq-tab'} onClick={() => onTab('exams')}>
-                        نماذج الامتحانات <span className="bwq-tab-n">{ar(subjectPapers.length)}</span>
-                    </button>
-                    : null}
-                {hasBooks
-                    ? <button type="button" className={tab === 'books' ? 'bwq-tab is-on' : 'bwq-tab'} onClick={() => onTab('books')}>
-                        الكتب
-                    </button>
-                    : null}
+                {bank ? tabButton('lessons', 'الدروس', bank.questions.length) : null}
+                {hasExams ? tabButton('exams', 'نماذج الامتحانات', subjectPapers.length) : null}
+                {hasBooks ? tabButton('books', 'الكتب') : null}
             </nav>
-            {tab === 'lessons'
-                ? <>
-                    <section className="bwq-sec">
-                        <div className="bwq-terms">
-                            <span className="bwq-term is-on">الترم الأول</span>
-                            <span className="bwq-term">الترم الثاني — قريبًا</span>
-                        </div>
-                        {bank
-                            ? <>
+        </div>
+
+        {tab === 'lessons'
+            ? <>
+                <section className="bwq-sec bwq-sec-flush">
+                    <div className="bwq-terms">
+                        <span className="bwq-term is-on">الترم الأول</span>
+                        <span className="bwq-term is-soon">الترم الثاني — قريبًا</span>
+                    </div>
+                    {bank
+                        ? <>
+                            <div className="bwq-actions">
                                 <button type="button" className="bwq-big bwq-big-main" onClick={() => onStudy(null)}>ذاكر كل الدروس</button>
                                 <button type="button" className="bwq-big bwq-big-alt" onClick={() => onExam(null)}>امتحان {ar(EXAM_SIZE)} من كل الدروس</button>
-                                <p className="bwq-note-line">{ar(bank.questions.length)} سؤال على المنهج. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
-                            </>
-                            : <p className="bwq-note-line">الأسئلة قريبًا. لحد ما نخلّصها، تقدر تفتح نماذج الامتحانات أو كتاب الوزارة من التابات فوق.</p>}
-                    </section>
-                    {bank
-                        ? groupLessons(bank).map((group) => <section className="bwq-sec" key={group.unit}>
+                            </div>
+                            <p className="bwq-sec-note">{ar(bank.questions.length)} سؤال على المنهج. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
+                        </>
+                        : <p className="bwq-note-line">الأسئلة قريبًا. لحد ما نخلّصها، تقدر تفتح نماذج الامتحانات أو كتاب الوزارة من التابات فوق.</p>}
+                </section>
+
+                {bank
+                    ? groupLessons(bank).map((group) => <section className="bwq-sec" key={group.unit}>
+                        <div className="bwq-sec-head">
                             <h2 className="bwq-sec-t">{group.unit}</h2>
-                            <div className="bwq-lessons">
-                                {group.lessons.map((item) => <div className="bwq-lesson" key={item.key}>
-                                    <div className="bwq-lesson-name">{item.lesson}</div>
-                                    <div className="bwq-lesson-row">
-                                        <span className="bwq-bank-count is-on">{ar(item.count)} سؤال</span>
-                                        <button type="button" className="bwq-mini" onClick={() => onStudy(item.key)}>ذاكر</button>
-                                        <button type="button" className="bwq-mini bwq-mini-alt" onClick={() => onExam(item.key)}>امتحان {ar(Math.min(EXAM_SIZE, item.count))}</button>
-                                    </div>
-                                </div>)}
-                            </div>
-                        </section>)
-                        : null}
-                    {bank
-                        ? <section className="bwq-sec">
+                            <span className="bwq-sec-n">{ar(group.lessons.length)} درس</span>
+                        </div>
+                        <div className="bwq-lessons">
+                            {group.lessons.map((item) => <div className="bwq-lesson" key={item.key}>
+                                <div className="bwq-lesson-name">{item.lesson}</div>
+                                <div className="bwq-lesson-row">
+                                    <span className="bwq-chipx is-solid">{ar(item.count)} سؤال</span>
+                                    <button type="button" className="bwq-mini" onClick={() => onStudy(item.key)}>ذاكر</button>
+                                    <button type="button" className="bwq-mini is-alt" onClick={() => onExam(item.key)}>امتحان {ar(Math.min(EXAM_SIZE, item.count))}</button>
+                                </div>
+                            </div>)}
+                        </div>
+                    </section>)
+                    : null}
+
+                {bank
+                    ? <section className="bwq-sec">
+                        <div className="bwq-sec-head">
                             <h2 className="bwq-sec-t">امتحان شامل على الترم</h2>
-                            <p className="bwq-note-line">{ar(FULL_EXAM_SIZE)} سؤال مختلط من كل الدروس، بمؤقت {ar(FULL_MINUTES)} دقيقة، وبعدها درجتك ومراجعة كل سؤال.</p>
-                            <div className="bwq-lessons">
-                                {Array.from({ length: examVariants(bank.questions.length) }, (_, i) => i + 1).map((v) => <div className="bwq-lesson" key={`full-${v}`}>
-                                    <div className="bwq-lesson-name">نسخة {ar(v)}</div>
-                                    <div className="bwq-lesson-row">
-                                        <span className="bwq-bank-count is-on">{ar(FULL_EXAM_SIZE)} سؤال</span>
-                                        <span className="bwq-bank-sub">{ar(FULL_MINUTES)} دقيقة</span>
-                                        <button type="button" className="bwq-mini bwq-mini-alt" onClick={onFullExam}>ابدأ</button>
-                                    </div>
-                                </div>)}
-                            </div>
-                        </section>
-                        : null}
-                </>
-                : null}
-            {tab === 'exams'
-                ? <>
-                    <section className="bwq-sec">
-                        <p className="bwq-note-line">الأسئلة هنا بترتيب الورقة الأصلية. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
+                            <span className="bwq-sec-n">{ar(FULL_EXAM_SIZE)} سؤال · {ar(FULL_MINUTES)} دقيقة</span>
+                        </div>
+                        <p className="bwq-sec-note">{ar(FULL_EXAM_SIZE)} سؤال مختلط من كل الدروس، بمؤقت {ar(FULL_MINUTES)} دقيقة، وبعدها درجتك ومراجعة كل سؤال.</p>
+                        <div className="bwq-lessons">
+                            {Array.from({ length: examVariants(bank.questions.length) }, (_, i) => i + 1).map((v) => <div className="bwq-lesson" key={`full-${v}`}>
+                                <div className="bwq-lesson-name">نسخة {ar(v)}</div>
+                                <div className="bwq-lesson-row">
+                                    <span className="bwq-chipx is-solid">{ar(FULL_EXAM_SIZE)} سؤال</span>
+                                    <span className="bwq-chipx">{ar(FULL_MINUTES)} دقيقة</span>
+                                    <button type="button" className="bwq-mini is-alt" onClick={onFullExam}>ابدأ</button>
+                                </div>
+                            </div>)}
+                        </div>
                     </section>
-                    {ministryPapers.length > 0
-                        ? <section className="bwq-sec">
+                    : null}
+            </>
+            : null}
+
+        {tab === 'exams'
+            ? <>
+                <section className="bwq-sec bwq-sec-flush">
+                    <p className="bwq-note-line">الأسئلة هنا بترتيب الورقة الأصلية. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
+                </section>
+                {ministryPapers.length > 0
+                    ? <section className="bwq-sec">
+                        <div className="bwq-sec-head">
                             <h2 className="bwq-sec-t">نماذج الوزارة الرسمية</h2>
-                            <p className="bwq-note-line">ورق الوزارة نفسه، بنفس ترتيب الأسئلة والدرجات.</p>
-                            <div className="bwq-papers">
-                                {ministryPapers.map((paper) => <PaperCard key={paper.id} paper={paper} onPaper={onPaper} />)}
-                            </div>
-                        </section>
-                        : null}
-                    {ourPapers.length > 0
-                        ? <section className="bwq-sec">
+                            <span className="bwq-sec-n">{ar(ministryPapers.length)} نموذج</span>
+                        </div>
+                        <p className="bwq-sec-note">ورق الوزارة نفسه، بنفس ترتيب الأسئلة والدرجات.</p>
+                        <div className="bwq-papers bwq-papers-grid">
+                            {ministryPapers.map((paper) => <PaperCard key={paper.id} paper={paper} onPaper={onPaper} />)}
+                        </div>
+                    </section>
+                    : null}
+                {ourPapers.length > 0
+                    ? <section className="bwq-sec">
+                        <div className="bwq-sec-head">
                             <h2 className="bwq-sec-t">نماذج دودة الكتب (بأسلوب الوزارة)</h2>
-                            <p className="bwq-note-line">أسئلة كتبناها على نفس شكل ورقة الوزارة وعدد أسئلتها، بشرح لكل سؤال.</p>
-                            <div className="bwq-papers">
-                                {ourPapers.map((paper) => <PaperCard key={paper.id} paper={paper} onPaper={onPaper} />)}
-                            </div>
-                        </section>
-                        : null}
-                    {subjectPapers.filter((p) => p.skipped).length > 0
-                        ? <section className="bwq-sec">
-                            <details className="bwq-details">
-                                <summary>تفاصيل الناقص ({ar(subjectPapers.filter((p) => p.skipped).length)})</summary>
-                                {subjectPapers.filter((p) => p.skipped).map((paper) => <p key={`${paper.id}-skip`} className="bwq-note-line bwq-note-src">{paper.title}: {paper.skipped}</p>)}
-                            </details>
-                        </section>
-                        : null}
-                    {pdfLinks.length > 0
-                        ? <section className="bwq-sec">
-                            <h2 className="bwq-sec-t">ملفات الوزارة الأصلية (PDF)</h2>
-                            <div className="bwq-links">
-                                {pdfLinks.map((paper) => <a key={`${paper.id}-src`} className="bwq-link" href={paper.sourceUrl} target="_blank" rel="noopener noreferrer">
-                                    <span>{paper.title} — ملف الوزارة</span>
-                                    <small>PDF</small>
-                                </a>)}
-                            </div>
-                        </section>
-                        : null}
-                </>
-                : null}
-            {tab === 'books'
-                ? <>
-                    <section className="bwq-sec">
-                        <h2 className="bwq-sec-t">كتب وملفات المادة</h2>
+                            <span className="bwq-sec-n">{ar(ourPapers.length)} نموذج</span>
+                        </div>
+                        <p className="bwq-sec-note">أسئلة كتبناها على نفس شكل ورقة الوزارة وعدد أسئلتها، بشرح لكل سؤال.</p>
+                        <div className="bwq-papers bwq-papers-grid">
+                            {ourPapers.map((paper) => <PaperCard key={paper.id} paper={paper} onPaper={onPaper} />)}
+                        </div>
+                    </section>
+                    : null}
+                {subjectPapers.filter((p) => p.skipped).length > 0
+                    ? <section className="bwq-sec">
+                        <details className="bwq-details">
+                            <summary>تفاصيل الناقص ({ar(subjectPapers.filter((p) => p.skipped).length)})</summary>
+                            {subjectPapers.filter((p) => p.skipped).map((paper) => <p key={`${paper.id}-skip`} className="bwq-note-line bwq-note-src">{paper.title}: {paper.skipped}</p>)}
+                        </details>
+                    </section>
+                    : null}
+                {pdfLinks.length > 0
+                    ? <section className="bwq-sec">
+                        <h2 className="bwq-sec-t">ملفات الوزارة الأصلية (PDF)</h2>
                         <div className="bwq-links">
-                            {books.concat(models).map((link) => <a key={link.url} className="bwq-link" href={link.url} target="_blank" rel="noopener noreferrer">
-                                <span>{link.label}</span>
-                                <small>{link.kind === 'book' ? 'كتاب' : 'نموذج'} · PDF</small>
+                            {pdfLinks.map((paper) => <a key={`${paper.id}-src`} className="bwq-link" href={paper.sourceUrl} target="_blank" rel="noopener noreferrer">
+                                <span className="bwq-link-tag">PDF</span>
+                                <span className="bwq-link-body">
+                                    <span className="bwq-link-t">{paper.title} — ملف الوزارة</span>
+                                </span>
                             </a>)}
                         </div>
                     </section>
-                    <section className="bwq-sec">
-                        <button type="button" className="bwq-big bwq-big-alt" onClick={onBooks}>كل كتب الصف</button>
-                    </section>
-                </>
-                : null}
-            <SiteFoot />
-        </div>
-    </PageShell>;
+                    : null}
+            </>
+            : null}
+
+        {tab === 'books'
+            ? <>
+                <section className="bwq-sec bwq-sec-flush">
+                    <div className="bwq-sec-head">
+                        <h2 className="bwq-sec-t">كتب وملفات المادة</h2>
+                        <span className="bwq-sec-n">{ar(books.length + models.length)} ملف</span>
+                    </div>
+                    <div className="bwq-links">
+                        {books.concat(models).map((link) => <a key={link.url} className="bwq-link" href={link.url} target="_blank" rel="noopener noreferrer">
+                            <span className="bwq-link-body">
+                                <span className="bwq-link-t">{link.label}</span>
+                                <small>{link.kind === 'book' ? 'كتاب' : 'نموذج'} · PDF</small>
+                            </span>
+                            <span className="bwq-link-tag">PDF</span>
+                        </a>)}
+                    </div>
+                </section>
+                <section className="bwq-sec">
+                    <button type="button" className="bwq-big bwq-big-alt" onClick={onBooks}>كل كتب الصف</button>
+                </section>
+            </>
+            : null}
+    </SiteLayout>;
 }

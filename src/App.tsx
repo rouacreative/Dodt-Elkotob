@@ -164,6 +164,7 @@ export function App() {
     if (screen === 'subject') {
         return <SubjectScreen
             subject={subject}
+            yearName={year.name}
             subjectPapers={subjectPapers}
             onHome={goHome}
             onBack={() => go('year')}

@@ -1,4 +1,4 @@
-import { PageShell } from '../components/PageShell';
+import { SiteLayout } from '../components/SiteLayout';
 import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
@@ -30,8 +30,11 @@ function BookList({ year }: { year: Year }) {
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-                    <span>{book.label}</span>
-                    <small>{sizeLabel(book.url) ? `تحميل · ${sizeLabel(book.url)}` : 'تحميل'}</small>
+                    <span className="bwq-link-body">
+                        <span className="bwq-link-t">{book.label}</span>
+                        <small>{sizeLabel(book.url) ? `تحميل · ${sizeLabel(book.url)}` : 'تحميل'}</small>
+                    </span>
+                    <span className="bwq-link-tag">PDF</span>
                 </a>)}
             </div>
         </div>)}
@@ -44,29 +47,43 @@ export function BooksScreen({ onHome, onBack, year }: {
     year?: Year;
 }) {
     const single = year;
-    return <PageShell>
-        <div className="bwq-home">
-            <SiteHead onHome={onHome} />
-            <Crumb title={single ? `كتب ${single.name}` : 'كتب المنهج'} onBack={onBack} />
-            <section className="bwq-sec">
-                <h2 className="bwq-sec-t">{single ? `كتب ${single.name} — الترم الأول` : 'كتب الوزارة — الترم الأول'}</h2>
-                <p className="bwq-note-line">الكتب دي من مكتبة الوزارة الرسمية. الكتاب بيفتح في المتصفح وبينزّل على جهازك.</p>
-                {single
-                    ? <BookList year={single} />
-                    : STAGES.map((stage) => <div key={stage.id} className="bwq-books-stage">
-                        <h3 className="bwq-sec-t">{stage.name}</h3>
-                        {stage.years.map((item) => <details key={item.id} className="bwq-books-year">
-                            <summary>
-                                <span className="bwq-bank-grade">{item.name}</span>
-                                <span className="bwq-bank-sub">
-                                    {ar(item.subjects.filter((s) => s.resources.some((r) => r.kind === 'book')).length)} مادة
-                                </span>
-                            </summary>
-                            <BookList year={item} />
-                        </details>)}
-                    </div>)}
-            </section>
-            <SiteFoot />
-        </div>
-    </PageShell>;
+    const bookCount = single
+        ? single.subjects.reduce((sum, subject) => sum + subject.resources.filter((r) => r.kind === 'book').length, 0)
+        : STAGES.reduce((sum, stage) => sum + stage.years.reduce((n, item) => n + item.subjects.reduce((m, subject) => m + subject.resources.filter((r) => r.kind === 'book').length, 0), 0), 0);
+    return <SiteLayout
+        head={<SiteHead variant="inner" onHome={onHome} />}
+        trail={<Crumb
+            onBack={onBack}
+            items={single
+                ? [{ label: 'الرئيسية', onClick: onHome }, { label: `كتب ${single.name}` }]
+                : [{ label: 'الرئيسية', onClick: onHome }, { label: 'كتب المنهج' }]}
+        />}
+        foot={<SiteFoot onHome={onHome} />}
+    >
+        <header className="bwq-pagehead">
+            <h1 className="bwq-h1">{single ? `كتب ${single.name} — الترم الأول` : 'كتب المنهج'}</h1>
+            {single ? null : <p className="bwq-lede">كتب الوزارة — الترم الأول</p>}
+            <div className="bwq-headmeta">
+                <span className="bwq-chipx is-solid">{ar(bookCount)} كتاب</span>
+            </div>
+        </header>
+
+        <section className="bwq-sec bwq-sec-flush">
+            <p className="bwq-note-line">الكتب دي من مكتبة الوزارة الرسمية. الكتاب بيفتح في المتصفح وبينزّل على جهازك.</p>
+            {single
+                ? <BookList year={single} />
+                : STAGES.map((stage) => <div key={stage.id} className="bwq-books-stage">
+                    <h2 className="bwq-sec-t">{stage.name}</h2>
+                    {stage.years.map((item) => <details key={item.id} className="bwq-books-year">
+                        <summary>
+                            <span className="bwq-stage-name">{item.name}</span>
+                            <span className="bwq-sec-n">
+                                {ar(item.subjects.filter((s) => s.resources.some((r) => r.kind === 'book')).length)} مادة
+                            </span>
+                        </summary>
+                        <BookList year={item} />
+                    </details>)}
+                </div>)}
+        </section>
+    </SiteLayout>;
 }
