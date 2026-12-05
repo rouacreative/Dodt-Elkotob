@@ -9320,6 +9320,326 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "« Si c'était à refaire » تُصوّر حياة أخرى كان يمكن أن تكون، وهو أسف على خيار ماضٍ، على غرار « Si nous avions su, nous serions arrivés un peu plus tôt ! » في قائمة ص٦٩."
+        },
+        {
+            id: "fr2su4-962",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "Que demande Mattias à Pauline avant de commander ?",
+            options: [
+                "de fumer une petite cigarette pendant le repas",
+                "de choisir une table près de la fenêtre",
+                "de payer l'addition à sa place",
+                "de changer de restaurant"
+            ],
+            answer: 0,
+            explain: "يقول Mattias في ص٤٧: « Écoute, ça te dérangerait que je fume une petite cigarette pendant le repas ? » الطلب إذن هو التدخين أثناء الأكل، لا تغيير الطاولة ولا المكان."
+        },
+        {
+            id: "fr2su4-963",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "Comment Pauline réagit-elle à la demande de Mattias ?",
+            options: [
+                "elle accepte en riant de bon cœur",
+                "elle refuse et se fâche, parce qu'il lui avait promis d'arrêter",
+                "elle ne fait pas attention à sa demande",
+                "elle décide de quitter le restaurant tout de suite"
+            ],
+            answer: 1,
+            explain: "ردّها في ص٤٧: « Mais enfin, je croyais que tu avais arrêté de fumer ! Tu m'avais promis ! » ثم « Tu sais bien que je ne supporte pas qu'on fume à table. » فهي ترفض وتغضب لخلف الوعد، ولا تترك المكان في هذه اللحظة."
+        },
+        {
+            id: "fr2su4-964",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "réagir négativement",
+            level: "متوسط",
+            text: "Que marque l'expression « Tu m'avais promis ! » dans la bouche de Pauline ?",
+            options: [
+                "l'étonnement",
+                "l'indifférence",
+                "la déception",
+                "la menace"
+            ],
+            answer: 2,
+            explain: "شرح ص٤٨ ينصّ على أن « Tu m'avais promis ! » تعبير يدلّ على خيبة أمل Pauline: « cette expression marque la déception de Pauline ». وهي لا تهدّد ولا تعلن عدم اكتراث."
+        },
+        {
+            id: "fr2su4-965",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "manières de proposer",
+            level: "متوسط",
+            text: "Quel est le rôle de « Tiens » dans « Tiens, qu'est-ce que tu dirais de cette table, là-bas ? » ?",
+            options: [
+                "il exprime la déception de Pauline",
+                "il sert à calmer l'interlocuteur",
+                "il marque l'indifférence de Mattias",
+                "il permet d'initier la communication"
+            ],
+            answer: 3,
+            explain: "ص٤٨: « Tiens permet d'initier la communication ; sans doute Mattias sait-il que Pauline refusera qu'il fume ? » فالكلمة تفتح الكلام وتمهّد للطلب."
+        },
+        {
+            id: "fr2su4-966",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "manières de demander",
+            level: "متوسط",
+            text: "Quel est le rôle de « Écoute » dans « Écoute, ça te dérangerait que je fume une petite cigarette ? » ?",
+            options: [
+                "il prépare Pauline à la demande de Mattias",
+                "il annule la demande de Mattias",
+                "il exprime la colère de Mattias",
+                "il marque la déception de Mattias"
+            ],
+            answer: 0,
+            explain: "ص٤٨: « Écoute, permet à Mattias de préparer Pauline à sa demande. » فالمتكلّم ينبّه السامع قبل الطلب المحرج، لا يلغي الطلب ولا يغضب."
+        },
+        {
+            id: "fr2su4-967",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "faire un reproche",
+            level: "متوسط",
+            text: "Que signifie « Mais enfin » dans « Mais enfin, je croyais que tu avais arrêté de fumer ! » ?",
+            options: [
+                "c'est dommage, mais ce n'est pas grave",
+                "je ne comprends pas, c'est incroyable",
+                "heureusement que tu es là",
+                "je suis tout à fait d'accord"
+            ],
+            answer: 1,
+            explain: "ص٤٨ يفسّرها صراحة: « Mais enfin signifie : je ne comprends pas ou c'est incroyable. » وهي هنا استنكار مفاجأة، لا موافقة ولا تصغير للأمر."
+        },
+        {
+            id: "fr2su4-968",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "réagir négativement",
+            level: "متوسط",
+            text: "Que veut dire « Tu plaisantes, j'espère ! » ?",
+            options: [
+                "Pauline trouve la proposition amusante et accepte",
+                "Pauline ne comprend pas la proposition de Mattias",
+                "Pauline considère que la proposition de Mattias n'en est pas une et elle se fâche",
+                "Pauline propose une autre solution à Mattias"
+            ],
+            answer: 2,
+            explain: "ص٤٨: « Tu plaisantes, j'espère ! : Pauline considère que la proposition de Mattias n'en est pas une et elle se fâche. » وبعدها تقترح الحلّ البديل (« tu dînes ici, et moi chez moi »)، فهو ردّ غاضب لا موافقة."
+        },
+        {
+            id: "fr2su4-969",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "calmer quelqu'un",
+            level: "متوسط",
+            text: "Quel est le rôle de « Allons, ne te fâche pas ! » ?",
+            options: [
+                "menacer l'interlocuteur",
+                "exprimer la déception",
+                "proposer une solution",
+                "calmer l'interlocuteur"
+            ],
+            answer: 3,
+            explain: "ص٤٨: « Dans cette expression, le ton du verbe aller à l'impératif indique l'intention de calmer l'interlocuteur. » فـ « Allons » هنا لتهدئة الطرف الآخر لا للتهديد ولا للاقتراح."
+        },
+        {
+            id: "fr2su4-970",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Dans « Mattias Schluter et sa fiancée sont entrés dans un restaurant », que veut dire le mot « fiancée » ?",
+            options: [
+                "une personne engagée par une promesse de mariage",
+                "une personne mariée depuis peu de temps",
+                "une personne qui vit seule et travaille",
+                "une personne qui aime fumer à table"
+            ],
+            answer: 0,
+            explain: "تعريف ص٤٨: « Un(e) fiancé(e) : personne engagée par une promesse de mariage. » ومقدمة الحوار تقول: « Mattias Schluter et sa fiancée sont entrés dans un restaurant », أي خطيبته لا زوجته."
+        },
+        {
+            id: "fr2su4-971",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que veut dire « promettre » ?",
+            options: [
+                "demander pardon à quelqu'un",
+                "s'engager envers quelqu'un à faire quelque chose",
+                "renoncer volontairement à quelque chose",
+                "prévenir quelqu'un d'un danger"
+            ],
+            answer: 1,
+            explain: "تعريف ص٤٨: « Promettre : s'engager envers quelqu'un à faire quelque chose. » ولهذا تُحاسبه Pauline: « Tu m'avais promis ! » أي ألزم نفسه بالامتناع عن التدخين."
+        },
+        {
+            id: "fr2su3-973",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "Que fait le premier gendarme pendant que son collègue contrôle le véhicule ?",
+            options: [
+                "il rédige l'amende de quatre-vingt-dix euros",
+                "il relève le numéro du véhicule",
+                "il examine les papiers",
+                "il appelle un autre agent"
+            ],
+            answer: 2,
+            explain: "ص٣٢: « Je vais examiner vos papiers pendant que mon collègue contrôle le véhicule. » فالمهمة الأولى فحص الأوراق، وفحص السيارة نفسها مهمة زميله الثاني."
+        },
+        {
+            id: "fr2su3-974",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "Quel exemple M. Dubois donne-t-il pour appuyer son idée ?",
+            options: [
+                "un excès de vitesse qu'il a vu la veille",
+                "un camion qui n'avait pas de papiers",
+                "un voisin qui brûle ses déchets dans son jardin",
+                "un véhicule qui roulait dans un état lamentable et que personne n'a arrêté"
+            ],
+            answer: 3,
+            explain: "ص٣٢: « Tenez, hier encore, j'ai vu un véhicule qui roulait dans un état . . . ! Et personne ne l'a arrêté. Si j'avais eu le temps, j'aurais relevé le numéro. » المثال إذن سيارة مهملة لم يوقفها أحد."
+        },
+        {
+            id: "fr2su3-975",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "Quels sont les deux problèmes que M. Dubois cite dans le dialogue ?",
+            options: [
+                "les amendes trop basses et les dépassements de vitesse",
+                "le bruit des moteurs et les fumées des usines",
+                "les papiers perdus et le contrôle technique",
+                "le prix de l'essence et les embouteillages"
+            ],
+            answer: 0,
+            explain: "في ص٣٢ يطالب M. Dubois بأمرين: « Il faudrait que l'État prévoie des amendes beaucoup plus élevées pour les véhicules mal entretenus », ثم « Et les dépassements de vitesse ! » وهما المشكلتان اللتان يذكرهما."
+        },
+        {
+            id: "fr2su3-976",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "M. Dubois a-t-il déjà eu des problèmes de ce genre avec la police ?",
+            options: [
+                "oui, il a déjà été verbalisé plusieurs fois",
+                "non, il dit n'avoir jamais eu le moindre problème",
+                "oui, une fois l'année dernière",
+                "le dialogue ne permet pas de le savoir"
+            ],
+            answer: 1,
+            explain: "ص٣٢: « La loi, c'est la loi. Il faut punir les contrevenants mais je n'ai jamais eu le moindre problème. » فهو يؤكد أنه لم يُخالف من قبل، قبل أن يكتشف هو نفسه أن سيارته تلوّث."
+        },
+        {
+            id: "fr2su3-977",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "Comment M. Dubois réagit-il quand le second gendarme lui annonce l'amende ?",
+            options: [
+                "il s'excuse et promet de réparer sa voiture",
+                "il paie sans dire un mot",
+                "il est surpris et proteste : « Je pollue, moi... »",
+                "il refuse de payer l'amende"
+            ],
+            answer: 2,
+            explain: "نهاية ص٣٢: « M. Dubois — Je pollue, moi... » ثم يشرح له الشرطي نسبة أول أكسيد الكربون ويطلب منه المرور بفحص، ويدفع الغرامة. فالتفاجؤ والاستنكار هما ردّ فعله، لا الاعتذار ولا الرفض."
+        },
+        {
+            id: "fr2su3-978",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "Que pense M. Dubois de l'action de la police contre la pollution ?",
+            options: [
+                "il la trouve trop sévère",
+                "il la trouve inutile",
+                "il la trouve parfaite",
+                "il la trouve trop indulgente"
+            ],
+            answer: 3,
+            explain: "ص٣٢: « Par ailleurs, pour ma part, je trouve que la police n'est pas assez sévère. » فهو يريد عقوبات أشدّ، لا أن يوقف عمل الشرطة، ولا يرضى بما هو عليه."
+        },
+        {
+            id: "fr2su3-979",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « être sévère » ?",
+            options: [
+                "être exigeant, strict",
+                "être aimable et indulgent",
+                "être favorable à quelque chose",
+                "être prudent sur la route"
+            ],
+            answer: 0,
+            explain: "تعريف ص٣٣: « Être sévère : être exigeant, strict. » ويقابله في الدرس « être favorable à » بمعنى أن تكون مؤيدًا، و« prudent » بمعنى الحذر، فليست إحداهما مرادفة للأخرى."
+        },
+        {
+            id: "fr2su3-980",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « punir » ?",
+            options: [
+                "avertir quelqu'un d'un danger",
+                "sanctionner quelqu'un qui ne respecte pas une règle",
+                "contrôler les papiers d'un véhicule",
+                "maintenir une voiture en bon état"
+            ],
+            answer: 1,
+            explain: "تعريف ص٣٣: « Punir : c'est sanctionner une faute par une punition. » وفي جدول المترادفات: « Punir : sanctionner quelqu'un qui ne respecte pas une règle. » و« entretenir » معناها الصيانة، و« examiner les papiers » فحص الأوراق."
+        },
+        {
+            id: "fr2su3-981",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que veut dire « effectuer un contrôle » ?",
+            options: [
+                "réparer ce qui ne va pas dans une voiture",
+                "payer une somme d'argent à l'État",
+                "vérifier si tout est conforme aux normes",
+                "informer le public sur un problème"
+            ],
+            answer: 2,
+            explain: "تعريف ص٣٣: « Effectuer un contrôle, contrôler une voiture : c'est vérifier si une voiture ou un camion sont en bon état de marche. » وفي جدول المترادفات: « Vérifier si tout est conforme aux normes. » والإصلاح والدفع شيء آخر."
+        },
+        {
+            id: "fr2su3-982",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « prudent » ?",
+            options: [
+                "qui respecte toujours la loi",
+                "qui aime le risque",
+                "qui contrôle les autres",
+                "qui fait attention au danger"
+            ],
+            answer: 3,
+            explain: "تعريف ص٣٣: « Prudent : qui fait attention au danger. » ويقول M. Dubois: « Si les amendes étaient plus élevées, je suis sûr que les gens seraient plus prudents », أي أشدّ حذرًا على الطريق."
         }
     ]
 };
