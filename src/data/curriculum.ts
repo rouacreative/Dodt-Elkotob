@@ -1387,6 +1387,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "العلوم-المتكاملة",
                         "name": "العلوم المتكاملة",
+                    "bankId": "sci1s-t1",
                         "resources": [
                             {
                                 "label": "العلوم المتكاملة باللغة العربية",
