@@ -5082,6 +5082,86 @@ export const bank: Bank = {
             explain: "لا يصح استعمال « en + participe présent » إلا إذا كان الفاعل واحدًا في الجملتين."
         },
         {
+            id: "fr2su5-971",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "التعبير عن المفاجأة (ص٦٢)",
+            topic: "je croyais que + imparfait",
+            level: "متوسط",
+            text: "Exprimez votre étonnement : « Ce magasin ne fait pas de promotions ? »",
+            options: [
+                "Je croyais qu'il en faisait.",
+                "Je croyais qu'il en fait.",
+                "Je croyais qu'il les faisait.",
+                "Je croyais qu'il en ferait."
+            ],
+            answer: 0,
+            explain: "نموذج ص٦٢ (أ): « Il n'y a pas de zone non-fumeurs ? Je croyais qu'il y en avait une ! » فالمفاجأة تُعبَّر عنها بـ « je croyais que » + imparfait، والضمير « en » يعوّض « des promotions » لأن الفعل منفيّ بـ « ne… pas de ». والمضارع والشرطي لا يطابقان النموذج."
+        },
+        {
+            id: "fr2su5-972",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "التعبير عن المفاجأة (ص٦٢)",
+            topic: "je croyais que + imparfait",
+            level: "متوسط",
+            text: "Exprimez votre étonnement : « Vous n'avez pas ces bijoux ? »",
+            options: [
+                "Je croyais que vous les avez.",
+                "Je croyais que vous les aviez.",
+                "Je croyais que vous en aviez.",
+                "Je croyais que vous les auriez."
+            ],
+            answer: 1,
+            explain: "نفس النموذج في ص٦٢: « ces bijoux » مفعول مباشر جمع، فيُعوَّض بـ « les » لا بـ « en »، والفعل بعد « je croyais que » في الـ imparfait (« vous les aviez »)."
+        },
+        {
+            id: "fr2su5-973",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "التعبير عن المفاجأة (ص٦٢)",
+            topic: "je croyais que + imparfait",
+            level: "متوسط",
+            text: "Exprimez votre étonnement : « Vous ne faites pas de réduction sur les tee-shirts ? »",
+            options: [
+                "Je croyais que vous en faites.",
+                "Je croyais que vous les faisiez.",
+                "Je croyais que vous en faisiez.",
+                "Je croyais que vous en ferez."
+            ],
+            answer: 2,
+            explain: "في ص٦٢ يطلب التمرين الانتباه إلى الضمائر: المنفيّ هو « de réduction » فيُعوَّض بـ « en » (« vous en faisiez »)، و« les » تعود على القمصان فتُغيّر المعنى. والزمن يبقى imparfait بعد « je croyais que »."
+        },
+        {
+            id: "fr2su5-974",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "التعبير عن المفاجأة (ص٦٢)",
+            topic: "je croyais que + imparfait",
+            level: "متوسط",
+            text: "Exprimez votre étonnement : « On n'interdit pas ces techniques de promotion ? »",
+            options: [
+                "Je croyais qu'on les interdit.",
+                "Je croyais qu'on en interdisait.",
+                "Je croyais qu'on les interdirait.",
+                "Je croyais qu'on les interdisait."
+            ],
+            answer: 3,
+            explain: "تمرين ص٦٢: « ces techniques » مفعول مباشر جمع يُعوَّض بـ « les »، والفعل « interdire » في الـ imparfait مع « on »: « on les interdisait ». والمضارع والشرطي يخرجان عن النموذج المطبوع."
+        },
+        {
+            id: "fr2su5-975",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "التعبير عن المفاجأة (ص٦٢)",
+            topic: "je croyais que + imparfait",
+            level: "متوسط",
+            text: "Exprimez votre étonnement : « Vous ne voulez pas de pellicules ? »",
+            options: [
+                "Je croyais que vous en vouliez.",
+                "Je croyais que vous en voulez.",
+                "Je croyais que vous les vouliez.",
+                "Je croyais que vous en voudriez."
+            ],
+            answer: 0,
+            explain: "تمرين ص٦٢: « vouloir de quelque chose » تُعوَّض بـ « en » (« vous en vouliez »)، والـ imparfait هو زمن « je croyais que ». و« les » لا تصلح لأن « de pellicules » جزء من تركيب « vouloir de »."
+        },
+        {
             id: "fr2su5-925",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
             lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
@@ -11560,6 +11640,102 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "جدول « Attention ! » في ص٥٢: الأفعال والصفات الدالّة على الشعور أو الرأي تُبنى مع الـ subjonctif (« je ne trouve pas normal que… »). وصيغة « tenir » مع « vous » في الـ subjonctif هي « teniez »، لا المضارع ولا المستقبل."
+        },
+        {
+            id: "fr2su2-975",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            topic: "place du sujet de l'infinitif",
+            level: "متوسط",
+            text: "Où se place le nom quand il est sujet de l'infinitif après « laisser » ou « faire » ?",
+            options: [
+                "après le verbe laisser ou faire",
+                "avant le verbe laisser ou faire",
+                "après l'infinitif",
+                "en fin de phrase, après un complément"
+            ],
+            answer: 0,
+            explain: "جدول « L'INFINITIF » في ص٢٤ يحدّد الموضعين: الاسم يوضع بعد الفعل (« Il faut laisser lire votre enfant. » و« Il faut faire lire votre enfant. »)، والضمير يوضع قبله (« Il faut le laisser lire. »). فالسؤال عن الاسم جوابه بعده لا قبله."
+        },
+        {
+            id: "fr2su2-976",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            topic: "place du pronom",
+            level: "متوسط",
+            text: "Transformez en remplaçant « votre enfant » par un pronom : « Il faut faire lire votre enfant. »",
+            options: [
+                "Il faut faire le lire.",
+                "Il faut le faire lire.",
+                "Il faut lui faire lire.",
+                "Il faut faire lire le."
+            ],
+            answer: 1,
+            explain: "قاعدة ص٢٤: مع « faire » + مصدر، الضمير المفعول يتقدّم على « faire » (« Il faut le faire lire. »)، بخلاف الاسم الذي يبقى بعد الفعل. و« lui » ضمير غير مباشر لا يصلح هنا لأن « votre enfant » مفعول مباشر."
+        },
+        {
+            id: "fr2su4-987",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "la nature de l'émission",
+            level: "متوسط",
+            text: "Ce dialogue est un dialogue ... ?",
+            options: [
+                "en direct à la télévision",
+                "au téléphone entre deux amis",
+                "à la radio",
+                "dans un cabinet médical"
+            ],
+            answer: 2,
+            explain: "في آخر ص٥٠ يقول المذيع: « Chers auditeurs, appelez-nous sur Radio-Santé pour nous faire partager vos expériences de non-fumeurs ». فالحوار إذاعي مع مستمعين يُدعون إلى الاتصال، وليس مقابلة تلفزيونية ولا مكالمة خاصة."
+        },
+        {
+            id: "fr2su4-988",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "les coordonnées de l'émission",
+            level: "متوسط",
+            text: "À quel numéro peut-on joindre l'animateur de l'émission ?",
+            options: [
+                "01 45 62 98 80",
+                "01 54 62 99 80",
+                "01 45 26 99 80",
+                "01 45 62 99 80"
+            ],
+            answer: 3,
+            explain: "الرقم مطبوع في آخر الحوار ص٥٠: « appelez-nous sur Radio-Santé au 01 45 62 99 80 ». والخيارات الأخرى تبدّل رقمًا واحدًا في الرقم المطبوع."
+        },
+        {
+            id: "fr2su4-989",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "la décision d'arrêter",
+            level: "متوسط",
+            text: "M. Prévôt a-t-il pris seul la décision d'arrêter de fumer ?",
+            options: [
+                "non, il l'a prise avec son copain",
+                "oui, il l'a prise seul ce soir-là",
+                "non, c'est son épouse qui l'a décidée",
+                "non, c'est son médecin qui la lui a imposée"
+            ],
+            answer: 0,
+            explain: "الحوار ص٥٠: « Alors avec mon copain, on a décidé de ne plus toucher une seule cigarette jusqu'à notre prochain dîner. Et on a réussi. » فالقرار مشترك بين الصديقين، ولا ذكر لزوجة ولا لطبيب في هذه الفقرة."
+        },
+        {
+            id: "fr2su4-990",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "le résultat chez l'ami",
+            level: "متوسط",
+            text: "L'ami de M. Prévôt a-t-il réussi à ne pas refumer ?",
+            options: [
+                "non, il a recommencé la semaine suivante",
+                "oui, lui non plus n'a pas refumé",
+                "non, il a fumé une seule cigarette à leur dîner",
+                "on ne sait pas, le texte ne le dit pas"
+            ],
+            answer: 1,
+            explain: "الحوار ص٥٠: « Et pourtant, vous n'avez pas refumé, et votre ami ? — Lui non plus. » فالصديق نجح أيضًا، والنص ينصّ على ذلك صراحةً."
         }
     ]
 };
