@@ -115,30 +115,31 @@ import { bank as b111 } from './mt4-t1';
 import { bank as b112 } from './nat3s-t1';
 import { bank as b113 } from './phil1s-t1';
 import { bank as b114 } from './phy2s-t1';
-import { bank as b115 } from './pm2s-t1';
-import { bank as b116 } from './pm3s-t1';
-import { bank as b117 } from './psy2s-t1';
-import { bank as b118 } from './psy3s-t1';
-import { bank as b119 } from './rc1-t1';
-import { bank as b120 } from './rel1-t1';
-import { bank as b121 } from './sc5-t1';
-import { bank as b122 } from './sc6-t1';
-import { bank as b123 } from './sci1p-t1';
-import { bank as b124 } from './sci1s-t1';
-import { bank as b125 } from './sci2p-t1';
-import { bank as b126 } from './sci3prep-t1-l1';
-import { bank as b127 } from './science4-t1';
-import { bank as b128 } from './so5-t1';
-import { bank as b129 } from './soc1p-t1';
-import { bank as b130 } from './soc2p-t1';
-import { bank as b131 } from './soc3p-t1';
-import { bank as b132 } from './soc4-t1';
-import { bank as b133 } from './soc6-t1';
-import { bank as b134 } from './st3s-t1';
-import { bank as b135 } from './th5-t1';
-import { bank as b136 } from './thr1p-t1';
-import { bank as b137 } from './thr3p-t1';
-import { bank as b138 } from './thr4-t1';
+import { bank as b115 } from './phy3s-t1';
+import { bank as b116 } from './pm2s-t1';
+import { bank as b117 } from './pm3s-t1';
+import { bank as b118 } from './psy2s-t1';
+import { bank as b119 } from './psy3s-t1';
+import { bank as b120 } from './rc1-t1';
+import { bank as b121 } from './rel1-t1';
+import { bank as b122 } from './sc5-t1';
+import { bank as b123 } from './sc6-t1';
+import { bank as b124 } from './sci1p-t1';
+import { bank as b125 } from './sci1s-t1';
+import { bank as b126 } from './sci2p-t1';
+import { bank as b127 } from './sci3prep-t1-l1';
+import { bank as b128 } from './science4-t1';
+import { bank as b129 } from './so5-t1';
+import { bank as b130 } from './soc1p-t1';
+import { bank as b131 } from './soc2p-t1';
+import { bank as b132 } from './soc3p-t1';
+import { bank as b133 } from './soc4-t1';
+import { bank as b134 } from './soc6-t1';
+import { bank as b135 } from './st3s-t1';
+import { bank as b136 } from './th5-t1';
+import { bank as b137 } from './thr1p-t1';
+import { bank as b138 } from './thr3p-t1';
+import { bank as b139 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -280,4 +281,5 @@ export const banks: Bank[] = [
     b136,
     b137,
     b138,
+    b139,
 ];

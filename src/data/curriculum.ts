@@ -2012,6 +2012,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الفيزياء",
                         "name": "الفيزياء",
+                    "bankId": "phy3s-t1",
                         "resources": [
                             {
                                 "label": "الفيزياء باللغة العربية",
