@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الإعدادي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Gen Alpha + Unit 2: My Digital Footprint + Unit 3: Facing Challenges + Unit 4: Art and Expression",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الإعدادي) — الترم الأول. الصفحات: PDF ١٤–٢٧ (الوحدة الأولى: Gen Alpha)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٢٨–٤١ (الوحدة الثانية: My Digital Footprint)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٤٢–٥٥ (الوحدة الثالثة: Facing Challenges)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٥٩–٧٢ (الوحدة الرابعة: Art and Expression)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: درس الاستماع (Listening: Gen Alpha's Digital Life) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص١٧ تدريب الاستماع مبني على تسجيل صوتي على رمز QR غير مطبوع في الكتاب، فاعتمدت على أهداف الدرس المطبوعة وعلى عبارات الصح والخطأ والفراغات الموجودة في الصفحة | أسئلة التحدث وكتابة المدونة مفتوحة ولا إجابة واحدة عليها، فوضعت أسئلة اختيار من متعدد في القواعد والمفردات المرتبطة بها فقط | لم أضع أسئلة على سنوات ميلاد الجيلين لأن الأرقام اللاتينية ممنوعة في الملف | ص٢٧ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Staying Safe Online) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على السوابق (prefixes) لأن الصفحات التي قرأتها لا تحتوي تدريبًا مطبوعًا عليها، والهدف مذكور في أهداف الوحدة فقط | جدول المترادفات والأضداد في ص٣٤ متروك للطالب بدون إجابات مطبوعة، فلم أبنِ عليه أسئلة | أسئلة التحدث وكتابة النصائح المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد المرتبطة بها | ص٤١ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Laila's story) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص٥٦ صفحة مراجعة Review 1 قائمة على تسجيل صوتي ومحادثة قصيرة عن جيل ألفا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة الفقرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أستخدم أرقام الخطوط والكباري (مثل خطوط المترو الجديدة) لأن الأرقام اللاتينية ممنوعة في الملف | ص٥٥ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: the interview with the artist Youssef) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على سنوات ميلاد محمود مختار ووفاته لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة الإيميل المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | ص٧٢ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا",
+    unit: "Unit 1: Gen Alpha + Unit 2: My Digital Footprint + Unit 3: Facing Challenges + Unit 4: Art and Expression + Unit 5: Around the World",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الإعدادي) — الترم الأول. الصفحات: PDF ١٤–٢٧ (الوحدة الأولى: Gen Alpha)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٢٨–٤١ (الوحدة الثانية: My Digital Footprint)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٤٢–٥٥ (الوحدة الثالثة: Facing Challenges)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٥٩–٧٢ (الوحدة الرابعة: Art and Expression)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٧٣–٨٦ (الوحدة الخامسة: Around the World)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: درس الاستماع (Listening: Gen Alpha's Digital Life) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص١٧ تدريب الاستماع مبني على تسجيل صوتي على رمز QR غير مطبوع في الكتاب، فاعتمدت على أهداف الدرس المطبوعة وعلى عبارات الصح والخطأ والفراغات الموجودة في الصفحة | أسئلة التحدث وكتابة المدونة مفتوحة ولا إجابة واحدة عليها، فوضعت أسئلة اختيار من متعدد في القواعد والمفردات المرتبطة بها فقط | لم أضع أسئلة على سنوات ميلاد الجيلين لأن الأرقام اللاتينية ممنوعة في الملف | ص٢٧ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Staying Safe Online) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على السوابق (prefixes) لأن الصفحات التي قرأتها لا تحتوي تدريبًا مطبوعًا عليها، والهدف مذكور في أهداف الوحدة فقط | جدول المترادفات والأضداد في ص٣٤ متروك للطالب بدون إجابات مطبوعة، فلم أبنِ عليه أسئلة | أسئلة التحدث وكتابة النصائح المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد المرتبطة بها | ص٤١ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Laila's story) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص٥٦ صفحة مراجعة Review 1 قائمة على تسجيل صوتي ومحادثة قصيرة عن جيل ألفا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة الفقرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أستخدم أرقام الخطوط والكباري (مثل خطوط المترو الجديدة) لأن الأرقام اللاتينية ممنوعة في الملف | ص٥٥ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: the interview with the artist Youssef) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على سنوات ميلاد محمود مختار ووفاته لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة الإيميل المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | ص٧٢ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: A Tour around Cairo) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على أعمار المدن والأماكن (زي عمر البترا وماتشو بيتشو) لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة البوست المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أضع أسئلة على صفحة التقييم الذاتي لأنها تكرار للأهداف بدون محتوى جديد",
     questions: [
         {
             id: "eng2p-101",
@@ -1880,6 +1880,486 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "من طرق إغلاق الإيميل الودي إنك تقول Write back soon."
+        },
+        {
+            id: "eng2p-501",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: A Blogger's Journey",
+            topic: "countries visited",
+            level: "سهل",
+            text: "Which two countries did Rokaya visit last year?",
+            options: [
+                "Egypt and Jordan",
+                "Iceland and Peru",
+                "Italy and Spain",
+                "Japan and Morocco"
+            ],
+            answer: 3,
+            explain: "البلوجر رقبة زارت اليابان والمغرب، وهما في قارتين مختلفتين."
+        },
+        {
+            id: "eng2p-502",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: A Blogger's Journey",
+            topic: "Tokyo",
+            level: "متوسط",
+            text: "What does Rokaya think of Tokyo?",
+            options: [
+                "It is full of empty streets",
+                "It has the smallest population in Asia",
+                "It is one of the most organized places she has ever seen",
+                "It is the quietest city in the world"
+            ],
+            answer: 2,
+            explain: "رقبة وصفت طوكيو بأنها من أكتر الأماكن المنظمة اللي شافتها."
+        },
+        {
+            id: "eng2p-503",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: A Blogger's Journey",
+            topic: "tea ceremony",
+            level: "متوسط",
+            text: "What tradition did Rokaya join in Japan?",
+            options: [
+                "A football match",
+                "A tea ceremony",
+                "A cooking class",
+                "A wedding ceremony"
+            ],
+            answer: 1,
+            explain: "النص بيقول إنها حضرت حفل شاي tea ceremony اللي بيعبر عن الهدوء واللطف."
+        },
+        {
+            id: "eng2p-504",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: A Blogger's Journey",
+            topic: "Moroccan food",
+            level: "سهل",
+            text: "What traditional food did Rokaya eat in Morocco?",
+            options: [
+                "Tagine",
+                "Pizza",
+                "Sushi",
+                "Ramen"
+            ],
+            answer: 0,
+            explain: "أكلت الطاجين tagine، وهو أكل تقليدي مغربي."
+        },
+        {
+            id: "eng2p-505",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: A Blogger's Journey",
+            topic: "landmark in Japan",
+            level: "سهل",
+            text: "Which landmark did Rokaya see in Japan?",
+            options: [
+                "The Koutoubia Mosque",
+                "The Blue Lagoon",
+                "The Treasury",
+                "Mount Fuji"
+            ],
+            answer: 3,
+            explain: "شافت جبل فوجي Mount Fuji في اليابان."
+        },
+        {
+            id: "eng2p-506",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: A Blogger's Journey",
+            topic: "vocabulary: landmark",
+            level: "متوسط",
+            text: "A landmark is ___.",
+            options: [
+                "a kind of traditional food",
+                "the main city of a country",
+                "a famous place or building that people visit",
+                "a group of countries on one land area"
+            ],
+            answer: 2,
+            explain: "landmark هو معلم مشهور الناس بتزوره."
+        },
+        {
+            id: "eng2p-507",
+            unit: "Unit 5: Around the World",
+            lesson: "Language in Use: Comparatives and Superlatives",
+            topic: "comparative",
+            level: "سهل",
+            text: "The population in Marrakech is ___ than Tokyo's.",
+            options: [
+                "smallest",
+                "smaller",
+                "more small",
+                "the smallest"
+            ],
+            answer: 1,
+            explain: "بنقارن بين مدينتين فبنستخدم المقارنة smaller + than."
+        },
+        {
+            id: "eng2p-508",
+            unit: "Unit 5: Around the World",
+            lesson: "Language in Use: Comparatives and Superlatives",
+            topic: "superlative",
+            level: "سهل",
+            text: "Tokyo is one of the ___ organized places I have ever seen.",
+            options: [
+                "most",
+                "more",
+                "many",
+                "much"
+            ],
+            answer: 0,
+            explain: "بنستخدم most مع الصفة الطويلة organized لأننا بنتكلم عن الأفضل بين مجموعة."
+        },
+        {
+            id: "eng2p-509",
+            unit: "Unit 5: Around the World",
+            lesson: "Language in Use: Comparatives and Superlatives",
+            topic: "superlative",
+            level: "سهل",
+            text: "Cairo is the ___ city in Egypt.",
+            options: [
+                "big",
+                "bigger",
+                "more big",
+                "biggest"
+            ],
+            answer: 3,
+            explain: "بنستخدم التفضيل the biggest لأن القاهرة أكبر مدينة في مصر."
+        },
+        {
+            id: "eng2p-510",
+            unit: "Unit 5: Around the World",
+            lesson: "Language in Use: Comparatives and Superlatives",
+            topic: "comparative",
+            level: "متوسط",
+            text: "Mount Fuji is ___ impressive than any mountain I have visited before.",
+            options: [
+                "most",
+                "the most",
+                "more",
+                "much more than"
+            ],
+            answer: 2,
+            explain: "الصفة impressive طويلة فبنستخدم more قبلها في المقارنة مع than."
+        },
+        {
+            id: "eng2p-511",
+            unit: "Unit 5: Around the World",
+            lesson: "Language in Use: Comparatives and Superlatives",
+            topic: "superlative",
+            level: "متوسط",
+            text: "Salma is ___ intelligent girl in the class.",
+            options: [
+                "most",
+                "the most",
+                "much",
+                "more"
+            ],
+            answer: 1,
+            explain: "بنقول the most intelligent لأنها الأذكى بين كل البنات في الفصل."
+        },
+        {
+            id: "eng2p-512",
+            unit: "Unit 5: Around the World",
+            lesson: "Language in Use: Comparatives and Superlatives",
+            topic: "superlative",
+            level: "متوسط",
+            text: "July is usually the ___ month of the year in Egypt.",
+            options: [
+                "hottest",
+                "hot",
+                "hotter",
+                "more hot"
+            ],
+            answer: 0,
+            explain: "الصفة hot قصيرة فبنضيف est وبنضاعف الحرف الأخير: the hottest."
+        },
+        {
+            id: "eng2p-513",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: Around the World in Four Amazing Places",
+            topic: "Petra",
+            level: "متوسط",
+            text: "What is Petra famous for?",
+            options: [
+                "It is a modern city with tall towers",
+                "It is a small lake near the sea",
+                "It is the capital of Morocco",
+                "It is an ancient city carved into red rocks"
+            ],
+            answer: 3,
+            explain: "البترا مدينة قديمة منحوتة في الصخور الحمراء وفيها الخزنة الشهيرة."
+        },
+        {
+            id: "eng2p-514",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: Around the World in Four Amazing Places",
+            topic: "Machu Picchu",
+            level: "متوسط",
+            text: "How can visitors reach Machu Picchu?",
+            options: [
+                "By boat across the sea",
+                "By car through the desert",
+                "By train or by hiking the Inca Trail",
+                "Only by plane"
+            ],
+            answer: 2,
+            explain: "النص بيقول إنك تقدر توصلها بالقطار أو بالمشي في طريق الإنكا."
+        },
+        {
+            id: "eng2p-515",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: Around the World in Four Amazing Places",
+            topic: "Chefchaouen",
+            level: "سهل",
+            text: "Why is the city of Chefchaouen special?",
+            options: [
+                "It is under the sea",
+                "It is famous for its blue streets and houses",
+                "It is the largest city in Africa",
+                "It has the tallest building in the world"
+            ],
+            answer: 1,
+            explain: "شفشاون مشهورة بشوارعها وبيوتها الزرقاء."
+        },
+        {
+            id: "eng2p-516",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: Around the World in Four Amazing Places",
+            topic: "Reykjavik",
+            level: "متوسط",
+            text: "What is Reykjavik famous for?",
+            options: [
+                "It is the northernmost capital in the world and the home of amazing nature",
+                "It is the capital of Peru",
+                "It is a small village in the desert",
+                "It is the oldest city in Europe"
+            ],
+            answer: 0,
+            explain: "ريكيافيك هي أقصى عاصمة في الشمال وفيها الطبيعة الجميلة زي البلوجون."
+        },
+        {
+            id: "eng2p-517",
+            unit: "Unit 5: Around the World",
+            lesson: "Reading: Around the World in Four Amazing Places",
+            topic: "vocabulary: glacier",
+            level: "متوسط",
+            text: "A glacier is ___.",
+            options: [
+                "a path for walking in the mountains",
+                "a warm pool of water",
+                "a small lake near the sea",
+                "a large mass of ice that moves slowly"
+            ],
+            answer: 3,
+            explain: "الجلاسير هو كتلة كبيرة من التلج بتتحرك ببطء."
+        },
+        {
+            id: "eng2p-518",
+            unit: "Unit 5: Around the World",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: the island",
+            level: "سهل",
+            text: "What did the friends find when they reached the Hidden Island?",
+            options: [
+                "A big city with cars",
+                "An old school and a library",
+                "Strange plants, colorful birds and mysterious caves",
+                "Tall buildings and busy streets"
+            ],
+            answer: 2,
+            explain: "لما وصلوا الجزيرة المخفية لقوا نباتات غريبة وطيور ملونة وكهوف غامضة."
+        },
+        {
+            id: "eng2p-519",
+            unit: "Unit 5: Around the World",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: Hany's suggestion",
+            level: "متوسط",
+            text: "What did Hany suggest they do on the island?",
+            options: [
+                "Stay in one place all day",
+                "Split into pairs to explore, but stay close and safe",
+                "Explore alone without any rules",
+                "Go back to the boat immediately"
+            ],
+            answer: 1,
+            explain: "هاني اقترح إنهم يتقسموا لمجموعات صغيرة يستكشفوا بس يفضلوا قريبين وآمنين."
+        },
+        {
+            id: "eng2p-520",
+            unit: "Unit 5: Around the World",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: Malik",
+            level: "سهل",
+            text: "What did Malik do on the island?",
+            options: [
+                "He used his creativity to draw maps of the island",
+                "He slept under a tree",
+                "He cooked food for everyone",
+                "He swam in the sea all day"
+            ],
+            answer: 0,
+            explain: "مالك استخدم إبداعه ورسم خرائط للجزيرة."
+        },
+        {
+            id: "eng2p-521",
+            unit: "Unit 5: Around the World",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: Sami",
+            level: "متوسط",
+            text: "What did Sami share with the group?",
+            options: [
+                "A book about islands",
+                "A new song he wrote",
+                "A map of the sea",
+                "His discovery of a hidden cave"
+            ],
+            answer: 3,
+            explain: "سامي شارك اكتشافه لكهف مخفي، وده كان أول مرة يعبر عن أفكاره بحرية."
+        },
+        {
+            id: "eng2p-522",
+            unit: "Unit 5: Around the World",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: freedom",
+            level: "صعب",
+            text: "What did the friends learn about freedom?",
+            options: [
+                "It means travelling alone without friends",
+                "It means staying at home",
+                "It is not about doing anything you want, but about respecting one another and working together",
+                "It means doing whatever you want without rules"
+            ],
+            answer: 2,
+            explain: "الأصدقاء فهموا إن الحرية مش إنك تعمل أي حاجة، لكن إنك تحترم غيرك وتسمعه وتشتغل معاه."
+        },
+        {
+            id: "eng2p-523",
+            unit: "Unit 5: Around the World",
+            lesson: "Let's Talk: Around the World",
+            topic: "dialogue: continent",
+            level: "سهل",
+            text: "Which continent has Noura visited?",
+            options: [
+                "Australia",
+                "Europe",
+                "Asia",
+                "Africa"
+            ],
+            answer: 1,
+            explain: "نورة زارت أوروبا وتحديدًا إيطاليا."
+        },
+        {
+            id: "eng2p-524",
+            unit: "Unit 5: Around the World",
+            lesson: "Let's Talk: Around the World",
+            topic: "dialogue: landmark",
+            level: "متوسط",
+            text: "What is the most impressive landmark Noura has seen?",
+            options: [
+                "The Colosseum",
+                "The Blue Lagoon",
+                "The Citadel",
+                "Big Ben"
+            ],
+            answer: 0,
+            explain: "نورة قالت إن الكولوسيوم من أقدم وأكتر المعالم اللي شافتها إعجابًا."
+        },
+        {
+            id: "eng2p-525",
+            unit: "Unit 5: Around the World",
+            lesson: "Let's Talk: Around the World",
+            topic: "dialogue: souvenir",
+            level: "سهل",
+            text: "What souvenir did Nada buy in London?",
+            options: [
+                "A postcard",
+                "A blue cup",
+                "A small statue",
+                "A necklace"
+            ],
+            answer: 3,
+            explain: "ندى اشترت عقد necklace ووصفته بأنه أجمل تذكار عندها."
+        },
+        {
+            id: "eng2p-526",
+            unit: "Unit 5: Around the World",
+            lesson: "Let's Talk: Around the World",
+            topic: "dialogue: travel value",
+            level: "متوسط",
+            text: "What does Noura think is one of the best ways to learn about the world?",
+            options: [
+                "Playing video games",
+                "Sleeping early",
+                "Travelling",
+                "Watching television"
+            ],
+            answer: 2,
+            explain: "نورة قالت إن السفر من أحسن الطرق اللي نتعلم بيها عن العالم."
+        },
+        {
+            id: "eng2p-527",
+            unit: "Unit 5: Around the World",
+            lesson: "Role-Play and Target Vocabulary",
+            topic: "target vocabulary: souvenir",
+            level: "سهل",
+            text: "I bought a small statue of Horus as a ___.",
+            options: [
+                "glacier",
+                "souvenir",
+                "ceremony",
+                "tradition"
+            ],
+            answer: 1,
+            explain: "التذكار اللي بتشتريه عشان تفتكر الرحلة اسمه souvenir."
+        },
+        {
+            id: "eng2p-528",
+            unit: "Unit 5: Around the World",
+            lesson: "Role-Play and Target Vocabulary",
+            topic: "target vocabulary: peace",
+            level: "متوسط",
+            text: "I had a sense of ___ inside the temple. It was so calm and quiet.",
+            options: [
+                "peace",
+                "trading",
+                "charm",
+                "population"
+            ],
+            answer: 0,
+            explain: "الإحساس بالهدوء والسكينة جوه المعبد هو peace."
+        },
+        {
+            id: "eng2p-529",
+            unit: "Unit 5: Around the World",
+            lesson: "Writing: A Social Media Post",
+            topic: "writing: what is a post",
+            level: "سهل",
+            text: "What is a social media post?",
+            options: [
+                "A school exam",
+                "A long book about a country",
+                "A letter sent by post",
+                "A short message people share online about their ideas, feelings or activities"
+            ],
+            answer: 3,
+            explain: "البوست على السوشيال ميديا رسالة قصيرة بتشارك بيها أفكارك ومشاعرك."
+        },
+        {
+            id: "eng2p-530",
+            unit: "Unit 5: Around the World",
+            lesson: "Writing: A Social Media Post",
+            topic: "writing: how to start",
+            level: "متوسط",
+            text: "How should you start a social media post?",
+            options: [
+                "With a long list of dates",
+                "With your school address",
+                "With a catchy intro that catches attention",
+                "With a complaint about the weather"
+            ],
+            answer: 2,
+            explain: "بنبدأ البوست بمقدمة جذابة تلفت الانتباه."
         }
     ]
 };
