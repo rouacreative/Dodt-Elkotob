@@ -4,6 +4,16 @@ import type { Bank, Question, ModelPaper } from '../data/types';
 export type QuizQ = Question & { passage?: string; scored?: boolean; image?: string };
 
 export const EXAM_SIZE = 10;
+export const FULL_EXAM_SIZE = 30;
+export const LESSON_MINUTES = 10;
+export const FULL_MINUTES = 30;
+
+// عدد نسخ الامتحان الشامل اللي بنعرضها حسب حجم البنك
+export function examVariants(total: number): number {
+    if (total >= 90) return 3;
+    if (total >= 40) return 2;
+    return 1;
+}
 
 export function shuffle<T>(list: T[]): T[] {
     const copy = list.slice();

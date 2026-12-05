@@ -21,6 +21,7 @@ export function App() {
     const [subjectId, setSubjectId] = useState('');
     const [bankId, setBankId] = useState('');
     const [lesson, setLesson] = useState<string | null>(null);
+    const [deadline, setDeadline] = useState<number | undefined>(undefined);
     const [mode, setMode] = useState<Mode>('study');
     const [paperId, setPaperId] = useState('');
     const [queue, setQueue] = useState<QuizQ[]>([]);
@@ -59,14 +60,16 @@ export function App() {
         go('home');
     };
 
-    const start = (nextMode: 'study' | 'exam', id?: string, key: string | null = null) => {
+    const start = (nextMode: 'study' | 'exam', id?: string, key: string | null = null, minutes = 10) => {
         const target = banks.filter((b) => b.id === (id || bankId))[0];
         if (!target) return;
         setBankId(target.id);
         setLesson(key);
         setMode(nextMode);
         const pool = questionsForLesson(target.questions, key);
-        setQueue(prepare(pool, nextMode === 'exam' ? 10 : undefined));
+        const size = nextMode === 'exam' ? Math.min(pool.length, minutes >= 30 ? 30 : 10) : undefined;
+        setQueue(prepare(pool, size));
+        setDeadline(nextMode === 'exam' ? Date.now() + minutes * 60 * 1000 : undefined);
         setAnswers({});
         setPos(0);
         setPicked(null);
@@ -107,7 +110,8 @@ export function App() {
             onBack={() => go('year')}
             bank={subject && subject.bankId ? banks.filter((b) => b.id === subject.bankId)[0] : undefined}
             onStudy={(key) => subject && subject.bankId ? start('study', subject.bankId, key) : undefined}
-            onExam={(key) => subject && subject.bankId ? start('exam', subject.bankId, key) : undefined}
+            onExam={(key) => subject && subject.bankId ? start('exam', subject.bankId, key, 10) : undefined}
+            onFullExam={() => subject && subject.bankId ? start('exam', subject.bankId, null, 30) : undefined}
             onPaper={startPaper}
         />;
     }
@@ -162,5 +166,7 @@ export function App() {
         onBack={() => go('subject')}
         onAnswer={answer}
         onNext={next}
+        deadline={deadline}
+        onTimeUp={() => go('done')}
     />;
 }

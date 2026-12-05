@@ -3,11 +3,11 @@ import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
 import { ar } from '../lib/text';
-import { EXAM_SIZE, groupLessons } from '../lib/quiz';
+import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, examVariants, groupLessons } from '../lib/quiz';
 import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
 
-export function SubjectScreen({ subject, subjectPapers, bank, onHome, onBack, onStudy, onExam, onPaper }: {
+export function SubjectScreen({ subject, subjectPapers, bank, onHome, onBack, onStudy, onExam, onFullExam, onPaper }: {
     subject?: Subject;
     subjectPapers: ModelPaper[];
     bank?: Bank;
@@ -15,6 +15,7 @@ export function SubjectScreen({ subject, subjectPapers, bank, onHome, onBack, on
     onBack: () => void;
     onStudy: (lesson: string | null) => void;
     onExam: (lesson: string | null) => void;
+    onFullExam: () => void;
     onPaper: (id: string) => void;
 }) {
     const books = subject ? subject.resources.filter((r) => r.kind === 'book') : [];
@@ -24,6 +25,10 @@ export function SubjectScreen({ subject, subjectPapers, bank, onHome, onBack, on
             <SiteHead onHome={onHome} />
             <Crumb title={subject ? subject.name : ''} onBack={onBack} />
             <section className="bwq-sec">
+                <div className="bwq-terms">
+                    <span className="bwq-term is-on">الترم الأول</span>
+                    <span className="bwq-term">الترم الثاني — قريبًا</span>
+                </div>
                 {bank
                     ? <>
                         <button type="button" className="bwq-big bwq-big-main" onClick={() => onStudy(null)}>ذاكر كل الدروس</button>
@@ -48,6 +53,22 @@ export function SubjectScreen({ subject, subjectPapers, bank, onHome, onBack, on
                         </div>)}
                     </div>
                 </section>)
+                : null}
+            {bank
+                ? <section className="bwq-sec">
+                    <h2 className="bwq-sec-t">امتحان شامل على الترم</h2>
+                    <p className="bwq-note-line">{ar(FULL_EXAM_SIZE)} سؤال مختلط من كل الدروس، بمؤقت {ar(FULL_MINUTES)} دقيقة، وبعدها درجتك ومراجعة كل سؤال.</p>
+                    <div className="bwq-lessons">
+                        {Array.from({ length: examVariants(bank.questions.length) }, (_, i) => i + 1).map((v) => <div className="bwq-lesson" key={`full-${v}`}>
+                            <div className="bwq-lesson-name">نسخة {ar(v)}</div>
+                            <div className="bwq-lesson-row">
+                                <span className="bwq-bank-count is-on">{ar(FULL_EXAM_SIZE)} سؤال</span>
+                                <span className="bwq-bank-sub">{ar(FULL_MINUTES)} دقيقة</span>
+                                <button type="button" className="bwq-mini bwq-mini-alt" onClick={onFullExam}>ابدأ</button>
+                            </div>
+                        </div>)}
+                    </div>
+                </section>
                 : null}
             {subjectPapers.length > 0
                 ? <section className="bwq-sec">

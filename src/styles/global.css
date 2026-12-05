@@ -594,3 +594,11 @@ html, body, #root { min-height: 100%; }
     background: var(--bwq-gold, #f2c14e); color: #3a2a00; cursor: pointer;
 }
 .bwq-mini-alt { background: #1d3f8f; color: #fff; }
+
+.bwq-terms { display: flex; gap: 8px; margin: 0 0 12px; }
+.bwq-term {
+    padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 700;
+    background: #fff; color: #7a6a4f; border: 1px solid var(--k-line, #e6dfd0);
+}
+.bwq-term.is-on { background: #1d3f8f; color: #fff; border-color: #1d3f8f; }
+.bwq-clock { font-size: 13px; font-weight: 700; color: #1d3f8f; background: #fff; border-radius: 999px; padding: 4px 10px; }

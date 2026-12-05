@@ -1,10 +1,11 @@
 import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
+import { useEffect, useState } from 'react';
 import { fmt, ar, isArabic } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
 
-export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onAnswer, onNext, footTitle }: {
+export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onAnswer, onNext, footTitle, deadline, onTimeUp }: {
     queue: QuizQ[];
     mode: 'study' | 'exam' | 'paper';
     pos: number;
@@ -15,9 +16,24 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     onAnswer: (index: number) => void;
     onNext: () => void;
     footTitle?: string;
+    deadline?: number;
+    onTimeUp?: () => void;
 }) {
     const q = queue[pos];
     const showResult = mode !== 'exam' && picked !== null;
+    const [left, setLeft] = useState(() => (deadline ? Math.max(0, Math.round((deadline - Date.now()) / 1000)) : -1));
+    useEffect(() => {
+        if (!deadline) return undefined;
+        const tick = () => {
+            const rest = Math.max(0, Math.round((deadline - Date.now()) / 1000));
+            setLeft(rest);
+            if (rest === 0 && onTimeUp) onTimeUp();
+        };
+        tick();
+        const id = window.setInterval(tick, 1000);
+        return () => window.clearInterval(id);
+    }, [deadline, onTimeUp]);
+    const clock = left >= 0 ? `${ar(Math.floor(left / 60))}:${String(left % 60).padStart(2, '0')}` : '';
     const isLast = pos + 1 >= queue.length;
     return <PageShell>
         <div className="bwq-shell">
@@ -26,6 +42,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                 <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
                 <div className="bwq-bar"><i style={{ width: `${Math.round(((pos + (chosen === undefined ? 0 : 1)) / queue.length) * 100)}%` }} /></div>
                 <span className="bwq-count-sm">{ar(pos + 1)} / {ar(queue.length)}</span>
+                {clock ? <span className="bwq-clock">{clock}</span> : null}
             </div>
             <main className="bwq-qmain">
                 {mode === 'paper'
