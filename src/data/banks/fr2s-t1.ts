@@ -9960,6 +9960,134 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "ص١٢٤ ex.3g: الفعل « a expliqué » في الماضي، والوصف المستمر في الماضي يكون في الـ imparfait: « on consommait sans compter ». أما الشرطي فيعبّر عن أمر آتٍ، ولا يناسب « depuis quelques années »."
+        },
+        {
+            id: "fr2seval-997",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات: تعريف ← كلمة",
+            level: "متوسط",
+            text: "Quel mot du récit désigne « une femme qui s'oppose à une autre femme pour gagner l'amour d'un même homme » ?",
+            options: [
+                "une rivale",
+                "une serre",
+                "une dot",
+                "une sentence"
+            ],
+            answer: 0,
+            explain: "تمرين المطابقة في ص١٢٣ يعرّف « une rivale » بأنها « une femme qui s'oppose à une autre femme pour gagner l'amour d'un même homme ». أما « la dot » فمال تجلبه المرأة عند الزواج، و« la serre » غرفة زجاجية للنباتات."
+        },
+        {
+            id: "fr2seval-998",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات: تعريف ← كلمة",
+            level: "متوسط",
+            text: "Quel mot du récit signifie « très laid » ?",
+            options: [
+                "impassible",
+                "hideux",
+                "avare",
+                "traître"
+            ],
+            answer: 1,
+            explain: "في جدول ص١٢٣: « Hideux : très laid. » و« impassible » من لا يُظهر مشاعره، و« avare » غنيّ لا ينفق، و« traître » من يخون بلده أو صديقه، وليست واحدة منها بمعنى القبح."
+        },
+        {
+            id: "fr2seval-999",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات: تعريف ← كلمة",
+            level: "متوسط",
+            text: "Quel verbe du récit signifie « avouer ses fautes » ?",
+            options: [
+                "ôter",
+                "s'opposer",
+                "s'accuser",
+                "sacrifier"
+            ],
+            answer: 2,
+            explain: "جدول ص١٢٣: « S'accuser : avouer ses fautes. » أما « ôter » فبمعنى « enlever »، و« sacrifier » بمعنى التضحية، فلا تدلّ أي منهما على الاعتراف بالذنب."
+        },
+        {
+            id: "fr2seval-1000",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات: تعريف ← كلمة",
+            level: "متوسط",
+            text: "Quel mot du récit désigne « un instrument qui permet de voir de très loin » ?",
+            options: [
+                "un gibet",
+                "une serre",
+                "un cachot",
+                "un télescope"
+            ],
+            answer: 3,
+            explain: "جدول ص١٢٣: « Un télescope : un instrument qui permet de voir de très loin. » أما « le gibet » فآلة شنق المحكوم عليهم، و« le cachot » زنزانة السجناء."
+        },
+        {
+            id: "fr2seval-1001",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات: تعريف ← كلمة",
+            level: "متوسط",
+            text: "Quel mot du récit désigne « la décision d'un juge » ?",
+            options: [
+                "une sentence",
+                "une serre",
+                "une dot",
+                "une rivale"
+            ],
+            answer: 0,
+            explain: "جدول ص١٢٣: « Une sentence : la décision d'un juge. » وهي غير « la grâce » التي هي العفو عن المحكوم عليه، وغير « la dot » التي هي مال الزوجة."
+        },
+        {
+            id: "fr2seval-1002",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات: تعريف ← كلمة",
+            level: "متوسط",
+            text: "Quel mot du récit désigne « l'argent qu'apporte la femme quand elle se marie » ?",
+            options: [
+                "la grâce",
+                "la dot",
+                "la sentence",
+                "la rivale"
+            ],
+            answer: 1,
+            explain: "جدول ص١٢٣: « La dot : l'argent qu'apporte la femme quand elle se marie. » وهي غير « la grâce » (العفو) وغير « la sentence » (حكم القاضي)، فالمعاني الثلاثة متجاورة في الجدول ومختلفة."
+        },
+        {
+            id: "fr2seval-1003",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "تفسير التعبيرات",
+            level: "متوسط",
+            text: "Que veut dire « ce van Baerle ne va pas faire de vieux os » ?",
+            options: [
+                "il ne restera pas longtemps dans cette prison",
+                "il ne mangera plus beaucoup à l'avenir",
+                "il ne vivra plus très longtemps",
+                "il ne vieillira pas dans cette maison de campagne"
+            ],
+            answer: 2,
+            explain: "تعبير « ne pas faire de vieux os » يعني أن الشخص سيموت قريبًا، وهو ما يفهمه السجّان في الحكاية من الحكم الصادر ضد van Baerle. وليس المعنى في مدة السجن ولا في الطعام ولا في مكان الإقامة."
+        },
+        {
+            id: "fr2seval-1004",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "تفسير التعبيرات",
+            level: "متوسط",
+            text: "Que signifie « il change la peine de mort contre la prison à vie » ?",
+            options: [
+                "il ajoute la prison à vie à la condamnation à mort",
+                "il annule toute peine et remet le condamné en liberté",
+                "il transforme la prison à vie en condamnation à mort",
+                "il remplace la condamnation à mort par une peine de prison à perpétuité"
+            ],
+            answer: 3,
+            explain: "صيغة « changer une chose contre une autre » تعني الاستبدال: الحكم بالإعدام يُستبدل بالسجن مدى الحياة، كما في تعبيرات الحكاية في ص١٢٣. ولا تعني الجمع بين العقوبتين ولا الإلغاء ولا العكس."
         }
     ]
 };
