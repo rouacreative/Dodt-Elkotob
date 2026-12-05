@@ -6,7 +6,7 @@ import { ar } from '../lib/text';
 import { STAGES } from '../data/curriculum';
 import logo from '../assets/photos/logo.jpg';
 
-export function HomeScreen({ onStage }: { onStage: (id: string) => void }) {
+export function HomeScreen({ onStage, onBooks }: { onStage: (id: string) => void; onBooks: () => void }) {
     return <PageShell>
         <div className="bwq-home">
             <SiteHead />
@@ -16,6 +16,7 @@ export function HomeScreen({ onStage }: { onStage: (id: string) => void }) {
                 <h1 className="bwq-hero-title">ذاكر مع دودة الكتب</h1>
                 <p className="bwq-hero-sub">اختار مرحلتك وصفك، وهتلاقي كتب الوزارة والنماذج الرسمية وأسئلة تذاكر بيها.</p>
                 <a className="bwq-cta" href="#stages" onClick={(e) => { e.preventDefault(); scrollToId('stages'); }}>اختار صفك</a>
+                <button type="button" className="bwq-cta bwq-cta-alt" onClick={onBooks}>كتب المنهج</button>
             </section>
             <section id="stages" className="bwq-sec">
                 <h2 className="bwq-sec-t">اختار مرحلتك</h2>

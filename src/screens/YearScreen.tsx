@@ -7,11 +7,12 @@ import { banks } from '../data/banks';
 import { PAPERS } from '../data/papers';
 import type { Year } from '../data/curriculum';
 
-export function YearScreen({ year, onHome, onBack, onSubject }: {
+export function YearScreen({ year, onHome, onBack, onSubject, onBooks }: {
     year: Year;
     onHome: () => void;
     onBack: () => void;
     onSubject: (id: string) => void;
+    onBooks: () => void;
 }) {
     const bankCount = (bankId?: string) => {
         const found = banks.filter((b) => b.id === bankId)[0];
@@ -38,6 +39,9 @@ export function YearScreen({ year, onHome, onBack, onSubject }: {
                     </div>
                 </section>
                 : null}
+            <section className="bwq-sec">
+                <button type="button" className="bwq-big bwq-big-alt" onClick={onBooks}>كتب {year.name}</button>
+            </section>
             <section className="bwq-sec">
                 <h2 className="bwq-sec-t">اختار المادة</h2>
                 <div className="bwq-banks">

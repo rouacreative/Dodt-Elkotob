@@ -8,10 +8,11 @@ import { HomeScreen } from './screens/HomeScreen';
 import { StageScreen } from './screens/StageScreen';
 import { YearScreen } from './screens/YearScreen';
 import { SubjectScreen } from './screens/SubjectScreen';
+import { BooksScreen } from './screens/BooksScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -49,6 +50,21 @@ export function App() {
         const t2 = window.setTimeout(top, 400);
         return () => { window.clearTimeout(t1); window.clearTimeout(t2); };
     }, [screen, paperId, pos]);
+
+    // لينكات مباشرة: #books لصفحة الكتب، و#books/sec-3 لكتب صف معيّن.
+    useEffect(() => {
+        const hash = window.location.hash.replace(/^#/, '');
+        if (!hash.startsWith('books')) return;
+        const wanted = hash.split('/')[1];
+        if (wanted && STAGES.some((st) => st.years.some((y) => y.id === wanted))) {
+            const st = STAGES.filter((x) => x.years.some((y) => y.id === wanted))[0];
+            setStageId(st.id);
+            setYearId(wanted);
+        } else {
+            setYearId('');
+        }
+        setScreen('books');
+    }, []);
 
     const openStage = (id: string) => { setStageId(id); go('stage'); };
     const openYear = (id: string) => { setYearId(id); go('year'); };
@@ -91,8 +107,12 @@ export function App() {
         go('quiz');
     };
 
+    if (screen === 'books') {
+        return <BooksScreen onHome={goHome} onBack={() => go('home')} year={yearId ? year : undefined} />;
+    }
+
     if (screen === 'home') {
-        return <HomeScreen onStage={openStage} />;
+        return <HomeScreen onStage={openStage} onBooks={() => { setYearId(''); go('books'); }} />;
     }
 
     if (screen === 'stage') {
@@ -100,7 +120,7 @@ export function App() {
     }
 
     if (screen === 'year') {
-        return <YearScreen year={year} onHome={goHome} onBack={() => go('stage')} onSubject={openSubject} />;
+        return <YearScreen year={year} onHome={goHome} onBack={() => go('stage')} onSubject={openSubject} onBooks={() => go('books')} />;
     }
 
     if (screen === 'subject') {
