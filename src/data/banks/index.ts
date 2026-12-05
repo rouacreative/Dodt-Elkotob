@@ -101,27 +101,28 @@ import { bank as b97 } from './media3p-t1';
 import { bank as b98 } from './media6-t1';
 import { bank as b99 } from './mt4-t1';
 import { bank as b100 } from './phil1s-t1';
-import { bank as b101 } from './pm2s-t1';
-import { bank as b102 } from './psy2s-t1';
-import { bank as b103 } from './rc1-t1';
-import { bank as b104 } from './rel1-t1';
-import { bank as b105 } from './sc5-t1';
-import { bank as b106 } from './sc6-t1';
-import { bank as b107 } from './sci1p-t1';
-import { bank as b108 } from './sci1s-t1';
-import { bank as b109 } from './sci2p-t1';
-import { bank as b110 } from './sci3prep-t1-l1';
-import { bank as b111 } from './science4-t1';
-import { bank as b112 } from './so5-t1';
-import { bank as b113 } from './soc1p-t1';
-import { bank as b114 } from './soc2p-t1';
-import { bank as b115 } from './soc3p-t1';
-import { bank as b116 } from './soc4-t1';
-import { bank as b117 } from './soc6-t1';
-import { bank as b118 } from './th5-t1';
-import { bank as b119 } from './thr1p-t1';
-import { bank as b120 } from './thr3p-t1';
-import { bank as b121 } from './thr4-t1';
+import { bank as b101 } from './phy2s-t1';
+import { bank as b102 } from './pm2s-t1';
+import { bank as b103 } from './psy2s-t1';
+import { bank as b104 } from './rc1-t1';
+import { bank as b105 } from './rel1-t1';
+import { bank as b106 } from './sc5-t1';
+import { bank as b107 } from './sc6-t1';
+import { bank as b108 } from './sci1p-t1';
+import { bank as b109 } from './sci1s-t1';
+import { bank as b110 } from './sci2p-t1';
+import { bank as b111 } from './sci3prep-t1-l1';
+import { bank as b112 } from './science4-t1';
+import { bank as b113 } from './so5-t1';
+import { bank as b114 } from './soc1p-t1';
+import { bank as b115 } from './soc2p-t1';
+import { bank as b116 } from './soc3p-t1';
+import { bank as b117 } from './soc4-t1';
+import { bank as b118 } from './soc6-t1';
+import { bank as b119 } from './th5-t1';
+import { bank as b120 } from './thr1p-t1';
+import { bank as b121 } from './thr3p-t1';
+import { bank as b122 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -246,4 +247,5 @@ export const banks: Bank[] = [
     b119,
     b120,
     b121,
+    b122,
 ];
