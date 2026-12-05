@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثالث الإعدادي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Personal Identity + Unit 2: Communication with Family and Friends + Unit 3: Artificial Intelligence + Unit 4: Screen Time + Unit 5: Design Thinking",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ١٣–٢٥ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٢٧–٣٧ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٤١–٥٢ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٦٠–٦٩ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٧٢–٨١ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص١٦: درس الاستماع (Lesson 2: Self-Discovery) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٢٦: صفحة تقييم ذاتي (Self-Reflection) قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٢٧–٣٣: أنشطة المراجعة العامة في نهاية الوحدة أُدرجت أسئلتها في ملفات أخرى عند الحاجة، ولم تُستخدم هنا | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٢٩: درس الاستماع (Communication, Challenges and Solutions) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٣٩: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٣٨: تدريبات مراجعة الوحدة (Vocabulary / Language / Writing) أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٤٣: درس الاستماع (AI Technology) أسئلته مبنية على مقاطع صوتية غير مكتوبة في الكتاب، فلم تُدرج أسئلته | ص٥٣: صفحة التقييم (Assessment Corner) أغلبها كتابة حرة وتصريف أفعال، واكتُفي بما أُدرج من قواعد الوحدة | ص٤٥، ٥١: تدريبات ملء الفراغ في الحوار (Role-Play) أنشطة إنتاجية، أُدرج منها سؤال واحد فقط للقاعدة نفسها | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٦٢: درس الاستماع (Smart Habits for Egypt's Smart Future) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٧١: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٧٠: تدريبات المراجعة النهائية للوحدة أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٧٤: درس الاستماع (Dream It, Build It) أسئلته مبنية على مدونة صوتية غير مكتوبة في الكتاب، فلم تُدرج أسئلته | ص٨٣: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٨٢: تدريبات مراجعة الوحدة أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج",
+    unit: "Unit 1: Personal Identity + Unit 2: Communication with Family and Friends + Unit 3: Artificial Intelligence + Unit 4: Screen Time + Unit 5: Design Thinking + Unit 6: Why Do We Like Stories?",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ١٣–٢٥ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٢٧–٣٧ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٤١–٥٢ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٦٠–٦٩ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٧٢–٨١ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٨٥–٩٦ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص١٦: درس الاستماع (Lesson 2: Self-Discovery) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٢٦: صفحة تقييم ذاتي (Self-Reflection) قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٢٧–٣٣: أنشطة المراجعة العامة في نهاية الوحدة أُدرجت أسئلتها في ملفات أخرى عند الحاجة، ولم تُستخدم هنا | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٢٩: درس الاستماع (Communication, Challenges and Solutions) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٣٩: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٣٨: تدريبات مراجعة الوحدة (Vocabulary / Language / Writing) أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٤٣: درس الاستماع (AI Technology) أسئلته مبنية على مقاطع صوتية غير مكتوبة في الكتاب، فلم تُدرج أسئلته | ص٥٣: صفحة التقييم (Assessment Corner) أغلبها كتابة حرة وتصريف أفعال، واكتُفي بما أُدرج من قواعد الوحدة | ص٤٥، ٥١: تدريبات ملء الفراغ في الحوار (Role-Play) أنشطة إنتاجية، أُدرج منها سؤال واحد فقط للقاعدة نفسها | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٦٢: درس الاستماع (Smart Habits for Egypt's Smart Future) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٧١: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٧٠: تدريبات المراجعة النهائية للوحدة أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٧٤: درس الاستماع (Dream It, Build It) أسئلته مبنية على مدونة صوتية غير مكتوبة في الكتاب، فلم تُدرج أسئلته | ص٨٣: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٨٢: تدريبات مراجعة الوحدة أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٨٧: درس الاستماع (The Story That Helped Me) أسئلته مبنية على حوار صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٩٧: صفحة مراجعة الوحدة أنشطة إنتاجية (كتابة وحوار)، لم تُدرج | ص١٠٠–١١٣: مراجعة نهاية الترم (Review 2) تدريبات مراجعة عامة لا تُنسب إلى درس واحد، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج",
     questions: [
         {
             id: "eng3pu1-1",
@@ -3304,6 +3304,662 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "قائمة مفردات الدرس تضم challenges وdefine وprototype وsolution وbrainstorm وغيرها."
+        },
+        {
+            id: "eng3pu6-1",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 1: The Power of Stories",
+            topic: "Reading",
+            level: "سهل",
+            text: "Through stories, we can explore problems without:",
+            options: [
+                "reading about them",
+                "going through them ourselves",
+                "talking about them",
+                "thinking about them"
+            ],
+            answer: 1,
+            explain: "تتيح لنا القصص دخول عقول الشخصيات ومواجهة تحدياتها، فنستكشف مشكلات عاطفية واجتماعية وأخلاقية دون أن نمر بها بأنفسنا."
+        },
+        {
+            id: "eng3pu6-2",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 1: The Power of Stories",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Reading stories helps us develop:",
+            options: [
+                "empathy",
+                "shyness",
+                "anger",
+                "forgetfulness"
+            ],
+            answer: 0,
+            explain: "تعرفنا القصص على وجهات نظر وثقافات وأساليب حياة مختلفة، فننمي التعاطف ونفهم أن للمشكلة أكثر من حل."
+        },
+        {
+            id: "eng3pu6-3",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 1: The Power of Stories",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What do stories teach us about problems?",
+            options: [
+                "that every problem has one answer",
+                "that problems cannot be solved",
+                "that problems are always easy",
+                "that a problem can have more than one solution"
+            ],
+            answer: 3,
+            explain: "يوضح النص أن القصص تعلمنا أن المشكلات قد يكون لها أكثر من حل واحد."
+        },
+        {
+            id: "eng3pu6-4",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 1: The Power of Stories",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Why do we often remember lessons better when they are part of a story?",
+            options: [
+                "because stories are shorter",
+                "because stories have no characters",
+                "because stories make learning more enjoyable",
+                "because stories are always true"
+            ],
+            answer: 2,
+            explain: "توقظ القصص خيالنا وتجعل التعلم أكثر متعة، ولذلك نتذكر الدروس التي تأتي في سياق قصة أفضل."
+        },
+        {
+            id: "eng3pu6-5",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 1: The Power of Stories",
+            topic: "Reading",
+            level: "صعب",
+            text: "How do stories help us think critically about our choices?",
+            options: [
+                "by giving us rules to memorize",
+                "by showing how characters solve conflicts and make decisions",
+                "by telling us what to choose",
+                "by hiding the results of actions"
+            ],
+            answer: 1,
+            explain: "مشاهدة الشخصيات وهي تحل صراعاتها وتتخذ قراراتها تجعلنا نفكر في حياتنا وفي اختياراتنا تفكيرًا نقديًّا."
+        },
+        {
+            id: "eng3pu6-6",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 1: The Power of Stories",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Knowing or noticing something means being:",
+            options: [
+                "aware",
+                "various",
+                "moral",
+                "calm"
+            ],
+            answer: 0,
+            explain: "كلمة aware تعني منتبهًا أو مدركًا للأمر."
+        },
+        {
+            id: "eng3pu6-7",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 1: The Power of Stories",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "To start or cause something to happen is to:",
+            options: [
+                "respond",
+                "define",
+                "reduce",
+                "spark"
+            ],
+            answer: 3,
+            explain: "كلمة spark تعني إشعال أو إحداث شيء، كما تُشعل القصة خيالنا."
+        },
+        {
+            id: "eng3pu6-8",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 1: The Power of Stories",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The ability to understand and share someone else's feelings is:",
+            options: [
+                "criticism",
+                "conflict",
+                "empathy",
+                "ambition"
+            ],
+            answer: 2,
+            explain: "كلمة empathy تعني التعاطف، أي فهم مشاعر الآخر ومشاركته فيها."
+        },
+        {
+            id: "eng3pu6-9",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 1: The Power of Stories",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What is right or wrong in behaviour is related to:",
+            options: [
+                "schedules",
+                "morals",
+                "prototypes",
+                "symbols"
+            ],
+            answer: 1,
+            explain: "كلمة moral تتصل بالخير والشر في السلوك، أي بالقيم الأخلاقية."
+        },
+        {
+            id: "eng3pu6-10",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 1: The Power of Stories",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Different kinds or types, many and not the same, means:",
+            options: [
+                "various",
+                "aware",
+                "moral",
+                "special"
+            ],
+            answer: 0,
+            explain: "كلمة various تعني متنوعًا أو متعدد الأنواع."
+        },
+        {
+            id: "eng3pu6-11",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Language: Reported Speech",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Reported speech means:",
+            options: [
+                "writing a story from imagination",
+                "asking someone a question",
+                "copying a sentence exactly",
+                "reporting what someone said without quoting their exact words"
+            ],
+            answer: 3,
+            explain: "الكلام المنقول (reported speech) هو نقل ما قاله شخص دون استخدام كلماته الحرفية."
+        },
+        {
+            id: "eng3pu6-12",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Language: Reported Speech",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "In reported speech, pronouns change depending on:",
+            options: [
+                "the time of the day",
+                "the length of the sentence",
+                "who is speaking and to whom",
+                "the place of the speaker"
+            ],
+            answer: 2,
+            explain: "تتغير الضمائر في الكلام المنقول بحسب المتحدث والمخاطب."
+        },
+        {
+            id: "eng3pu6-13",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Language: Reported Speech",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "When we report a present sentence, we change it into:",
+            options: [
+                "the future",
+                "the past",
+                "the imperative",
+                "the passive"
+            ],
+            answer: 1,
+            explain: "عند نقل جملة في المضارع تُحوَّل إلى الماضي، كما في: I play tennis، فيصير He said that he played tennis."
+        },
+        {
+            id: "eng3pu6-14",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Language: Reported Speech",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Sara said, I will visit my grandmother tomorrow. The reported sentence is:",
+            options: [
+                "Sara said that she would visit her grandmother the next day",
+                "Sara said that she will visit her grandmother tomorrow",
+                "Sara said that I would visit my grandmother the next day",
+                "Sara says that she visits her grandmother tomorrow"
+            ],
+            answer: 0,
+            explain: "will تتحول إلى would، والضمير I يصبح she، وtomorrow تصبح the next day."
+        },
+        {
+            id: "eng3pu6-15",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Language: Reported Speech",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Omar said, I played football yesterday. The reported sentence is:",
+            options: [
+                "Omar said that he played football yesterday",
+                "Omar said that he plays football the day before",
+                "Omar said that he was playing football tomorrow",
+                "Omar said that he had played football the day before"
+            ],
+            answer: 3,
+            explain: "الماضي البسيط في الكلام المنقول يصبح ماضيًا تامًّا، وyesterday تصبح the day before."
+        },
+        {
+            id: "eng3pu6-16",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Language: Reported Speech",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Malak said, I can help you with your project. The reported sentence is:",
+            options: [
+                "Malak said that she can help me with my project",
+                "Malak said that I could help her with her project",
+                "Malak said that she could help me with my project",
+                "Malak said that she could helped me with my project"
+            ],
+            answer: 2,
+            explain: "can تتحول إلى could، والضمير I يصبح she، وyou يصبح me بحسب المخاطب."
+        },
+        {
+            id: "eng3pu6-17",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Language: Reported Speech",
+            topic: "Grammar",
+            level: "صعب",
+            text: "My friend said, We are going to the park today. The reported sentence is:",
+            options: [
+                "My friend said that we are going to the park today",
+                "My friend said that they were going to the park that day",
+                "My friend said that they are going to the park today",
+                "My friend said that he is going to the park that day"
+            ],
+            answer: 1,
+            explain: "المضارع المستمر يصبح ماضيًا مستمرًّا، وwe تصبح they، وtoday تصبح that day."
+        },
+        {
+            id: "eng3pu6-18",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 3: Elements of a Story - The Clever Fox",
+            topic: "Reading",
+            level: "سهل",
+            text: "Fiction means:",
+            options: [
+                "stories made up with imaginary characters",
+                "true stories based on real events",
+                "traditional stories with lessons",
+                "stories about real historical events"
+            ],
+            answer: 0,
+            explain: "القصص الخيالية (Fiction) مُختلقة وشخصياتها متخيلة."
+        },
+        {
+            id: "eng3pu6-19",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 3: Elements of a Story - The Clever Fox",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Folk stories are:",
+            options: [
+                "funny stories only",
+                "true stories from newspapers",
+                "stories without characters",
+                "traditional stories with lessons"
+            ],
+            answer: 3,
+            explain: "القصص الشعبية (Folk stories) قصص تقليدية تحمل دروسًا وعبرًا."
+        },
+        {
+            id: "eng3pu6-20",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 3: Elements of a Story - The Clever Fox",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Fables are:",
+            options: [
+                "long adventure journeys",
+                "true stories from the past",
+                "short tales that teach a moral, often with talking animals",
+                "funny stories without a message"
+            ],
+            answer: 2,
+            explain: "الخرافات (Fables) حكايات قصيرة تعليمية يكون أبطالها غالبًا حيوانات تتكلم، مثل قصة الثعلب المكار."
+        },
+        {
+            id: "eng3pu6-21",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 3: Elements of a Story - The Clever Fox",
+            topic: "Reading",
+            level: "متوسط",
+            text: "In (The Clever Fox), what did the fox want?",
+            options: [
+                "the crow's nest",
+                "the piece of cheese in the crow's beak",
+                "the tree's fruit",
+                "the water in the stream"
+            ],
+            answer: 1,
+            explain: "رأى الثعلب غرابًا يحمل قطعة جبن في منقاره فأرادها بشدة."
+        },
+        {
+            id: "eng3pu6-22",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 3: Elements of a Story - The Clever Fox",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How did the fox get the cheese?",
+            options: [
+                "he praised the crow's voice until she opened her beak to sing",
+                "he climbed the tree and took it",
+                "he asked the crow politely",
+                "he waited until she slept"
+            ],
+            answer: 0,
+            explain: "أثنى الثعلب على جمال صوت الغراب، فلما فتحت منقارها لتغني سقط الجبن والتقطه وهرب."
+        },
+        {
+            id: "eng3pu6-23",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 3: Elements of a Story - The Clever Fox",
+            topic: "Reading",
+            level: "صعب",
+            text: "What is the conflict in the story?",
+            options: [
+                "the crow wants the fox's food",
+                "the forest is burning",
+                "the crow cannot fly",
+                "the fox wants the cheese that the crow is holding"
+            ],
+            answer: 3,
+            explain: "الصراع في القصة هو رغبة الثعلب في الحصول على الجبن الذي يحمله الغراب."
+        },
+        {
+            id: "eng3pu6-24",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 3: Elements of a Story - The Clever Fox",
+            topic: "Reading",
+            level: "متوسط",
+            text: "The setting of a story is:",
+            options: [
+                "the problem in the story",
+                "how the problem ends",
+                "where and when the story happens",
+                "the lesson of the story"
+            ],
+            answer: 2,
+            explain: "المكان والزمان (setting) هما حيث ومتى تحدث القصة، وفي هذه القصة غابة بعيدة في يوم من الأيام."
+        },
+        {
+            id: "eng3pu6-25",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 3: Elements of a Story - The Clever Fox",
+            topic: "Reading",
+            level: "متوسط",
+            text: "The solution in a story is:",
+            options: [
+                "the people or animals in it",
+                "how the problem ends",
+                "the place of the events",
+                "the moral of the story"
+            ],
+            answer: 1,
+            explain: "الحل (solution) هو نهاية المشكلة في القصة."
+        },
+        {
+            id: "eng3pu6-26",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Story Time: The School Garden Project - Chapter Six",
+            topic: "Reading",
+            level: "سهل",
+            text: "What new role did Zeina take on at school?",
+            options: [
+                "president of the student council",
+                "garden guard",
+                "class monitor",
+                "sports teacher"
+            ],
+            answer: 0,
+            explain: "في العام التالي اختيرت زينة رئيسة لمجلس الطلاب."
+        },
+        {
+            id: "eng3pu6-27",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Story Time: The School Garden Project - Chapter Six",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How did Zeina describe real leadership?",
+            options: [
+                "doing everything alone",
+                "giving orders to everyone",
+                "never admitting difficulty",
+                "helping others and being honest when things were hard"
+            ],
+            answer: 3,
+            explain: "تعلمت زينة أن القيادة الحقيقية لا تعني فعل كل شيء وحدك، بل مساعدة الآخرين والصدق حين تصعب الأمور."
+        },
+        {
+            id: "eng3pu6-28",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Story Time: The School Garden Project - Chapter Six",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What was Zeina's new goal for the school?",
+            options: [
+                "to build a new school building",
+                "to make the garden bigger only",
+                "to help students believe they could change their school and maybe the world",
+                "to win a sports competition"
+            ],
+            answer: 2,
+            explain: "أصبح طموحها أكبر من حديقة: أن تساعد الطلاب على الإيمان بأنهم قادرون على تغيير مدرستهم وربما العالم."
+        },
+        {
+            id: "eng3pu6-29",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Story Time: The School Garden Project - Chapter Six",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How did the garden continue to grow?",
+            options: [
+                "students sold the vegetables",
+                "students added more plants, painted benches and created quiet reading spaces",
+                "students built a new classroom",
+                "students stopped visiting it"
+            ],
+            answer: 1,
+            explain: "أضاف الطلاب نباتات أكثر، ودهنوا المقاعد، وأنشأوا أماكن هادئة للقراءة، فصار الحديقة رمزًا لما يمكن أن يصنعه الطلاب معًا."
+        },
+        {
+            id: "eng3pu6-30",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Story Time: The School Garden Project - Chapter Six",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A strong desire to achieve something big is:",
+            options: [
+                "ambition",
+                "symbol",
+                "courage",
+                "conflict"
+            ],
+            answer: 0,
+            explain: "كلمة ambition تعني الطموح، أي الرغبة القوية في تحقيق أمر كبير."
+        },
+        {
+            id: "eng3pu6-31",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Story Time: The School Garden Project - Chapter Six",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Bravery to do something new or scary is:",
+            options: [
+                "ambition",
+                "empathy",
+                "symbol",
+                "courage"
+            ],
+            answer: 3,
+            explain: "كلمة courage تعني الشجاعة، أي الإقدام على أمر جديد أو مخيف."
+        },
+        {
+            id: "eng3pu6-32",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Story Time: The School Garden Project - Chapter Six",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A sign of something is a:",
+            options: [
+                "conflict",
+                "schedule",
+                "symbol",
+                "prototype"
+            ],
+            answer: 2,
+            explain: "كلمة symbol تعني رمزًا يدل على معنى أكبر، والحديقة صارت رمزًا لتعاون الطلاب."
+        },
+        {
+            id: "eng3pu6-33",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 5: Let's Talk - The Power of Stories",
+            topic: "Speaking",
+            level: "سهل",
+            text: "According to Sarah's teacher, stories help us:",
+            options: [
+                "forget our problems",
+                "see the world from various points of view",
+                "win arguments",
+                "learn grammar only"
+            ],
+            answer: 1,
+            explain: "قالت المعلمة إن القصص تساعدنا على رؤية العالم من وجهات نظر متعددة."
+        },
+        {
+            id: "eng3pu6-34",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 5: Let's Talk - The Power of Stories",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "What do stories often teach?",
+            options: [
+                "a moral or a life lesson",
+                "a list of facts",
+                "a new language",
+                "a set of rules for school"
+            ],
+            answer: 0,
+            explain: "تذكر أمل أنها قرأت أن القصص كثيرًا ما تعلم عبرة أو درسًا في الحياة."
+        },
+        {
+            id: "eng3pu6-35",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 5: Let's Talk - The Power of Stories",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "What does every good story have according to Sarah's brother?",
+            options: [
+                "a funny ending only",
+                "many characters only",
+                "a long description",
+                "conflicts and a clear solution"
+            ],
+            answer: 3,
+            explain: "أخبر شقيق سارة أنها قرأت أن كل قصة جيدة فيها صراعات وحل واضح."
+        },
+        {
+            id: "eng3pu6-36",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 5: Let's Talk - The Power of Stories",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "Reading stories helps people think more critically about:",
+            options: [
+                "the weather",
+                "their friends' names",
+                "their choices and actions",
+                "their homework marks"
+            ],
+            answer: 2,
+            explain: "تساعد القصص الناس على التفكير النقدي في اختياراتهم وأفعالهم."
+        },
+        {
+            id: "eng3pu6-37",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 5: Let's Talk - The Power of Stories",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "The conversation tip advises you to:",
+            options: [
+                "avoid giving examples",
+                "share personal experiences and examples",
+                "change the subject",
+                "speak only in short answers"
+            ],
+            answer: 1,
+            explain: "ينصح الدرس بمشاركة الخبرات والأمثلة الشخصية لجعل الحوار أكثر متعة."
+        },
+        {
+            id: "eng3pu6-38",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 6: My Own Story - Writing a Narrative",
+            topic: "Writing",
+            level: "سهل",
+            text: "The target language for writing this story is:",
+            options: [
+                "reported speech",
+                "the future passive",
+                "the imperative",
+                "comparatives"
+            ],
+            answer: 0,
+            explain: "أمثلة الدرس تستخدم الكلام المنقول، مثل: Omar said it was an interesting story."
+        },
+        {
+            id: "eng3pu6-39",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 6: My Own Story - Writing a Narrative",
+            topic: "Writing",
+            level: "متوسط",
+            text: "When writing a story, the middle part should:",
+            options: [
+                "introduce the setting only",
+                "give the lesson of the story",
+                "repeat the title",
+                "show the problem or exciting events"
+            ],
+            answer: 3,
+            explain: "من إرشادات الدرس أن البداية تقدّم المكان والشخصيات، والوسط يعرض المشكلة أو الأحداث المثيرة، والنهاية تحل المشكلة."
+        },
+        {
+            id: "eng3pu6-40",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 6: My Own Story - Writing a Narrative",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which sequence words are suggested for telling a story?",
+            options: [
+                "although, while, even though",
+                "must, can, should",
+                "first, then, after that, finally",
+                "because, so, since"
+            ],
+            answer: 2,
+            explain: "ينصح الدرس باستخدام كلمات الترتيب First وthen وafter that وfinally لإظهار تتابع الأحداث."
+        },
+        {
+            id: "eng3pu6-41",
+            unit: "Unit 6: Why Do We Like Stories?",
+            lesson: "Lesson 6: My Own Story - Writing a Narrative",
+            topic: "Writing",
+            level: "متوسط",
+            text: "In (The Dog and his Shadow), what did the dog see in the water?",
+            options: [
+                "a fish swimming",
+                "another dog carrying a bone in its mouth",
+                "a bridge",
+                "a piece of cheese"
+            ],
+            answer: 1,
+            explain: "رأى الكلب في الماء كلبًا آخر يحمل عظمة، فطمع فيها وأفلتت منه عظمته، والعبرة ذم الطمع."
         }
     ]
 };
