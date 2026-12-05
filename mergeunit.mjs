@@ -1,6 +1,6 @@
 import fs from 'fs';
 const j = v => JSON.stringify(v);
-const BANK = 'pm2s-t1';
+const BANK = process.env.BANK || 'pm2s-t1';
 const SRC = process.argv[2];
 const PREFIX = process.argv[3] || 'pm2s-1';
 function load(f) { let s = fs.readFileSync('src/data/banks/' + f + '.ts', 'utf8');
