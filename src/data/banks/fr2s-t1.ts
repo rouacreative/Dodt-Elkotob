@@ -8216,6 +8216,134 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "النموذج المطبوع في ص٧٥: « À supposer que j'aie étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin. » فـ« à supposer que » يطلب subjonctif passé « aie étudié »."
+        },
+        {
+            id: "fr2su1-950",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السادس: الشرطية الحاضرة (ص١٣)",
+            topic: "تطابق الأزمنة — المستقبل إلى الشرطية",
+            level: "متوسط",
+            text: "Mettez le verbe introducteur au passé : « Elle dit qu'elle arrêtera bientôt de travailler. »",
+            options: [
+                "Elle a dit qu'elle arrêterait bientôt de travailler.",
+                "Elle a dit qu'elle arrêtera bientôt de travailler.",
+                "Elle a dit qu'elle arrêtait bientôt de travailler.",
+                "Elle disait qu'elle arrêtera bientôt de travailler."
+            ],
+            answer: 0,
+            explain: "التمرين السابع (ب) في ص١٣: عندما يصير فعل القول ماضيًا، يتحول المستقبل في الجملة المكملة إلى conditionnel présent: « Elle a dit qu'elle arrêterait… »."
+        },
+        {
+            id: "fr2su1-951",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السادس: الشرطية الحاضرة (ص١٣)",
+            topic: "تطابق الأزمنة — المستقبل إلى الشرطية",
+            level: "متوسط",
+            text: "Mettez le verbe introducteur au passé : « Elle dit qu'elle prendra le temps de lire. »",
+            options: [
+                "Elle a dit qu'elle prendra le temps de lire.",
+                "Elle a dit qu'elle prendrait le temps de lire.",
+                "Elle a dit qu'elle prenait le temps de lire.",
+                "Elle a dit qu'elle aurait pris le temps de lire."
+            ],
+            answer: 1,
+            explain: "نفس التمرين: « prendra » تصير « prendrait »، وهي الصيغة المثبتة في جدول « Le conditionnel (2) » في الصفحة نفسها: « je prendrais, tu prendrais… »."
+        },
+        {
+            id: "fr2su2-950",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            topic: "ترتيب الضمائر",
+            level: "صعب",
+            text: "Répondez en remplaçant les compléments par des pronoms : « Tu conseilles ce livre à tes élèves ? / Oui, … »",
+            options: [
+                "Oui, je lui le conseille.",
+                "Oui, je les leur conseille.",
+                "Oui, je le leur conseille.",
+                "Oui, je leur le conseille."
+            ],
+            answer: 2,
+            explain: "التمرين السابع (ب) في ص٢٥ وجدوله: « ce livre » مفعول مباشر مفرد يصير « le »، و« à tes élèves » جمع يصير « leur »، و« le » يتقدم على « leur »: « je le leur conseille »."
+        },
+        {
+            id: "fr2su2-951",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            topic: "ترتيب الضمائر والمطابقة",
+            level: "صعب",
+            text: "Répondez en remplaçant les compléments par des pronoms : « Ils ont donné mon adresse au médecin ? / Oui, … »",
+            options: [
+                "Oui, ils lui l'ont donnée.",
+                "Oui, ils la lui ont donné.",
+                "Oui, ils le lui ont donnée.",
+                "Oui, ils la lui ont donnée."
+            ],
+            answer: 3,
+            explain: "نفس التمرين: « mon adresse » مؤنث مفرد يصير « la »، و« au médecin » يصير « lui »، والترتيب « la lui »، مع مطابقة اسم المفعول: « donnée »."
+        },
+        {
+            id: "fr2su2-952",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            topic: "ترتيب الضمائر",
+            level: "صعب",
+            text: "Répondez en remplaçant les compléments par des pronoms : « Tu demanderas le numéro de téléphone à ton professeur ? / Oui, … »",
+            options: [
+                "Oui, je le lui demanderai.",
+                "Oui, je lui le demanderai.",
+                "Oui, je la lui demanderai.",
+                "Oui, je le leur demanderai."
+            ],
+            answer: 0,
+            explain: "نفس التمرين: « le numéro » مذكر مفرد يصير « le »، و« à ton professeur » مفرد يصير « lui »، والترتيب « le lui »، والفعل في المستقبل « demanderai »."
+        },
+        {
+            id: "fr2su2-953",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            topic: "ترتيب الضمائر والمطابقة",
+            level: "صعب",
+            text: "Répondez en remplaçant les compléments par des pronoms : « Vous avez indiqué la route à vos parents ? / Oui, … »",
+            options: [
+                "Oui, nous lui la avons indiquée.",
+                "Oui, nous la leur avons indiquée.",
+                "Oui, nous la leur avons indiqué.",
+                "Oui, nous les leur avons indiquée."
+            ],
+            answer: 1,
+            explain: "نفس التمرين: « la route » مؤنث مفرد يصير « la »، و« à vos parents » جمع يصير « leur »، والترتيب « la leur »، مع مطابقة « indiquée »."
+        },
+        {
+            id: "fr2su1-952",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السابع: التعبير عن المدة (ص١٧)",
+            topic: "ne pas arrêter de",
+            level: "متوسط",
+            text: "Transformez en utilisant un verbe et en respectant le temps : « Elle a parlé sans arrêt. »",
+            options: [
+                "Elle n'arrêtait pas de parler.",
+                "Elle n'a pas arrêté de parlait.",
+                "Elle n'a pas arrêté de parler.",
+                "Elle n'a pas arrêté parler."
+            ],
+            answer: 2,
+            explain: "التمرين الثامن (ب) في ص١٣: « sans arrêt » تفيد المداومة، فتتحول إلى « ne pas arrêter de » + مصدر مع الحفاظ على الزمن: الماضي المركب « Elle n'a pas arrêté de parler »."
+        },
+        {
+            id: "fr2su1-953",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السابع: التعبير عن المدة (ص١٧)",
+            topic: "ne pas arrêter de",
+            level: "متوسط",
+            text: "Transformez en utilisant un verbe et en respectant le temps : « Elle travaillait tout le temps. »",
+            options: [
+                "Elle n'a pas arrêté de travailler.",
+                "Elle n'arrêtait pas travailler.",
+                "Elle n'arrêtait pas de travaillait.",
+                "Elle n'arrêtait pas de travailler."
+            ],
+            answer: 3,
+            explain: "نفس التمرين: « tout le temps » مع الماضي الناقص « travaillait » تصير « n'arrêtait pas de travailler »، أي imparfait في الفعلين معًا."
         }
     ]
 };
