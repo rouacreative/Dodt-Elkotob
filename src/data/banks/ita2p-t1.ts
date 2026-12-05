@@ -103,7 +103,7 @@ export const bank: Bank = {
                 "mio, tuo, suo, nostro"
             ],
             answer: 0,
-            explain: "الضمائر الشخصية الفاعلة في الإيطالية هي io, tu, lui, lei, noi, voi, loro. (ص١٤)"
+            explain: "الضمائر الشخصية الفاعلة في الإيطالية هي io, tu, lui, lei, noi, voi, loro. (ص١٥)"
         },
         {
             id: "ita2p-1007",
@@ -151,7 +151,7 @@ export const bank: Bank = {
                 "perché sono nomi stranieri"
             ],
             answer: 0,
-            explain: "أداة التعريف تفقد حرفها وتأخذ علامة الأبوستروفو عندما يبدأ الاسم بحرف متحرك مثل amico وamica. (ص٢١)"
+            explain: "أداة التعريف تفقد حرفها وتأخذ علامة الأبوستروفو عندما يبدأ الاسم بحرف متحرك مثل amico وamica. (ص٢٢)"
         },
         {
             id: "ita2p-1010",
@@ -215,7 +215,7 @@ export const bank: Bank = {
                 "a chiedere il luogo"
             ],
             answer: 0,
-            explain: "السؤال A che ora؟ يُستخدم لمعرفة موعد اللقاء، وفي الحوار جاء الجواب Alle ٤. (ص١٨)"
+            explain: "السؤال A che ora؟ يُستخدم لمعرفة موعد اللقاء، وفي الحوار جاء الجواب Alle 4. (ص١٧)"
         },
         {
             id: "ita2p-1014",
@@ -231,7 +231,7 @@ export const bank: Bank = {
                 "ordinare al ristorante"
             ],
             answer: 0,
-            explain: "العبارة تُستخدم لطلب رأي الآخرين في أمر ما، مثل اختيار موعد الذهاب إلى السينما. (ص١٨)"
+            explain: "العبارة تُستخدم لطلب رأي الآخرين في أمر ما، مثل اختيار موعد الذهاب إلى السينما. (ص١٧)"
         },
         {
             id: "ita2p-1015",
@@ -247,7 +247,7 @@ export const bank: Bank = {
                 "ho"
             ],
             answer: 0,
-            explain: "مع الضمير noi يصبح الفعل avere صيغة abbiamo، كما في نص الدرس. (ص٤٠)"
+            explain: "مع الضمير noi يصبح الفعل avere صيغة abbiamo، كما في نص الدرس. (ص٣٩)"
         },
         {
             id: "ita2p-1016",
@@ -263,7 +263,7 @@ export const bank: Bank = {
                 "avete"
             ],
             answer: 0,
-            explain: "مع الفاعل الجمع gli studenti نستخدم hanno. (ص٤٠)"
+            explain: "مع الفاعل الجمع gli studenti نستخدم hanno. (ص٣٩)"
         },
         {
             id: "ita2p-1017",
@@ -279,7 +279,7 @@ export const bank: Bank = {
                 "abbiamo"
             ],
             answer: 0,
-            explain: "الفاعل مفرد (Ogni scuola) فيأخذ الفعل الصيغة ha. (ص٤٠)"
+            explain: "الفاعل مفرد (Ogni scuola) فيأخذ الفعل الصيغة ha. (ص٣٩)"
         },
         {
             id: "ita2p-1018",
@@ -295,7 +295,7 @@ export const bank: Bank = {
                 "fare"
             ],
             answer: 0,
-            explain: "siamo من تصريف الفعل essere مع الضمير noi. (ص٤٠)"
+            explain: "siamo من تصريف الفعل essere مع الضمير noi. (ص٣٩)"
         },
         {
             id: "ita2p-1019",
@@ -1175,7 +1175,7 @@ export const bank: Bank = {
                 "per fare una domanda sul tempo"
             ],
             answer: 0,
-            explain: "vorrei صيغة شرطية تُستخدم للتأدب عند الطلب أو الطلب في المطعم. (ص٩٠)"
+            explain: "vorrei صيغة شرطية تُستخدم للتأدب عند الطلب أو الطلب في المطعم. (ص٩٥)"
         },
         {
             id: "ita2p-2035",
@@ -1223,7 +1223,7 @@ export const bank: Bank = {
                 "gelato"
             ],
             answer: 0,
-            explain: "maglione من الملابس، ومن الأسماء في الدرس camicia وpantaloni وgonna وfelpa وtuta. (ص١٠٥)"
+            explain: "maglione من الملابس، وهو من أسماء الملابس في أهداف الوحدة مع pantaloni وmaglietta. (ص١٠٤)"
         },
         {
             id: "ita2p-3002",
@@ -1367,7 +1367,7 @@ export const bank: Bank = {
                 "per chiedere l'ora"
             ],
             answer: 0,
-            explain: "Quanto costa؟ سؤال عن السعر، والوحدة تهدف إلى قول وفهم الأسعار. (ص١٠٤)"
+            explain: "Quanto costa؟ سؤال عن السعر، كما ورد في الدرس. (ص١١٢)"
         },
         {
             id: "ita2p-3011",

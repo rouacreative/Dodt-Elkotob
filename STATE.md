@@ -815,3 +815,5 @@ Every boundary below was read off the paper's own page, not assumed:
 - Build green. Lessons 8–10 (~30 refs) still to verify; 1073 (Google account requirement on ص٦٦) needs a page check.
 
 - ict1p-t1 folio audit closed (lessons 8-10 ref fixes; refs now on the page that prints the fact). Push only, no deploy.
+
+- ita2p-t1 folio audit closed: 11 refs corrected, offset 0. Push only, no deploy.
