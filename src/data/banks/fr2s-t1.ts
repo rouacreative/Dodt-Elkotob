@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
-    unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs » + Unité 5 : Consommation — « Les bonnes affaires ! »",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال",
+    unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs » + Unité 5 : Consommation — « Les bonnes affaires ! » + Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب + الوحدة السادسة: ص٦٧–٧٩ من الكتاب (وتشمل Bilan ٢). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (المناظرات في صفحة ٧٨، وكتابة رسالة طلب وثائق الحاسوب) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٧٠ وتمرين تصنيف المفردات في صفحة ٧٤ أنشطة إنتاج، وبُنيت الأسئلة على المعلومات التي تثبتها | الإعلان المصور في صفحة ٧٩ صغير ويصعب قراءة بعض أرقامه بدقة، ولم يُبنَ عليه سؤال",
     questions: [
         {
             id: "fr2su1-901",
@@ -3272,6 +3272,678 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "الـ gérondif يعوّض جملة الشرط مع بقاء النتيجة في المستقبل."
+        },
+        {
+            id: "fr2su6-901",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Pourquoi Alice Dubois téléphone-t-elle à Nicolas Vasseur ?",
+            options: [
+                "pour lui annoncer qu'il a été sélectionné et lui offrir des cours gratuits",
+                "pour lui vendre un ordinateur",
+                "pour l'inviter à une conférence",
+                "pour lui demander un renseignement"
+            ],
+            answer: 0,
+            explain: "السكرتيرة تتصل لتخبره بأنه وقع عليه الاختيار، وأن المدرسة تقدم له هدية."
+        },
+        {
+            id: "fr2su6-902",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quel est le cadeau offert à Nicolas ?",
+            options: [
+                "un abonnement à une revue",
+                "dix heures de cours gratuits dans la langue de son choix",
+                "un livre de grammaire",
+                "un voyage en Grèce"
+            ],
+            answer: 1,
+            explain: "الهدية عشر ساعات دراسية مجانية في اللغة التي يختارها: الإنجليزية أو الألمانية أو الإيطالية."
+        },
+        {
+            id: "fr2su6-903",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Pourquoi Nicolas n'a-t-il pas envie d'apprendre une langue étrangère au début ?",
+            options: [
+                "parce qu'il en connaît déjà deux",
+                "parce qu'il n'aime pas les voyages",
+                "parce que les cours sont trop chers",
+                "parce qu'il n'a pas le temps"
+            ],
+            answer: 0,
+            explain: "نيكولا يقول إنه لا يرغب في تعلم لغة جديدة لأنه يعرف اثنتين بالفعل."
+        },
+        {
+            id: "fr2su6-904",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quel argument avance la secrétaire pour le convaincre ?",
+            options: [
+                "dans le monde d'aujourd'hui, on ne connaît jamais assez de langues",
+                "les cours sont gratuits pour tous",
+                "les professeurs sont ses amis",
+                "la langue aide à trouver du travail en Grèce"
+            ],
+            answer: 0,
+            explain: "حجتها أن الإنسان في عالم اليوم لا يعرف أبدًا ما يكفي من اللغات."
+        },
+        {
+            id: "fr2su6-905",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Comment la secrétaire présente-t-elle les cours de l'école ?",
+            options: [
+                "les cours se font seulement le soir",
+                "les élèves sont très libres et autonomes, et les cours sont rigoureux et motivants",
+                "les cours sont faciles et courts",
+                "les élèves travaillent seuls sans professeur"
+            ],
+            answer: 1,
+            explain: "تصف الدروس بأنها صارمة ومحفزة، مع ترك حرية كبيرة للطلاب واستقلالية في التعلم."
+        },
+        {
+            id: "fr2su6-906",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quelle langue Nicolas finit-il par demander ?",
+            options: [
+                "le grec",
+                "l'italien",
+                "l'allemand",
+                "l'anglais"
+            ],
+            answer: 0,
+            explain: "بعد تفكير يطلب نيكولا دروسًا في اللغة اليونانية."
+        },
+        {
+            id: "fr2su6-907",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Que propose Nicolas à la secrétaire à la fin du dialogue ?",
+            options: [
+                "payer les cours de sa poche",
+                "engager sa femme, qui est grecque, et lui offrir les dix heures de cours",
+                "ouvrir une école concurrente",
+                "renoncer définitivement aux cours"
+            ],
+            answer: 1,
+            explain: "بما أن زوجته يونانية، يقترح أن توظفها المدرسة مقابل أن يحصل هو على الساعات المجانية."
+        },
+        {
+            id: "fr2su6-908",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « se perfectionner » ?",
+            options: [
+                "améliorer ses connaissances, faire des progrès",
+                "abandonner un cours",
+                "enseigner une langue",
+                "commencer à apprendre"
+            ],
+            answer: 0,
+            explain: "« Se perfectionner » تعني تحسين المعرفة وإحراز تقدم، لا البدء من الصفر."
+        },
+        {
+            id: "fr2su6-909",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « être autonome » ?",
+            options: [
+                "être fatigué",
+                "être encadré",
+                "être indépendant",
+                "être timide"
+            ],
+            answer: 2,
+            explain: "« Être autonome » تعني أن يكون المتعلم مستقلًا في عمله."
+        },
+        {
+            id: "fr2su6-910",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « s'initier à quelque chose » ?",
+            options: [
+                "traduire un texte",
+                "enseigner à un groupe",
+                "approfondir ses connaissances",
+                "acquérir les premiers éléments d'une science ou d'une langue"
+            ],
+            answer: 3,
+            explain: "« S'initier » تعني تعلم المبادئ الأولى، أما التعمق فيُعبَّر عنه بـ « aller plus loin »."
+        },
+        {
+            id: "fr2su6-911",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « décevoir » ?",
+            options: [
+                "causer une déception",
+                "encourager",
+                "surprendre agréablement",
+                "faire plaisir"
+            ],
+            answer: 0,
+            explain: "« Décevoir » تعني إحداث خيبة أمل لأن الأمر لم يكن كما يتوقع الشخص."
+        },
+        {
+            id: "fr2su6-912",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "الأسف",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime le regret ?",
+            options: [
+                "J'aurais tellement voulu venir !",
+                "Je n'en peux plus !",
+                "Tu répètes tout le temps la même chose !",
+                "Je sais, je sais, tu me l'as déjà dit !"
+            ],
+            answer: 0,
+            explain: "« J'aurais tellement voulu venir » تعبير عن الأسف على أمر لم يحدث."
+        },
+        {
+            id: "fr2su6-913",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "الضيق",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime l'exaspération ?",
+            options: [
+                "Vraiment, tu m'ennuies, change de disque !",
+                "Si nous avions su, nous serions arrivés plus tôt !",
+                "Quel dommage, je n'ai pas pu voir la fin du film !",
+                "Ça devait être tellement beau…"
+            ],
+            answer: 0,
+            explain: "« Change de disque » تعبير عن الضيق من تكرار الكلام نفسه."
+        },
+        {
+            id: "fr2su6-914",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "الأسف",
+            level: "متوسط",
+            text: "Quelle phrase exprime le regret d'une décision passée ?",
+            options: [
+                "Arrête de te plaindre !",
+                "On connaît la chanson !",
+                "Si j'avais su, j'aurais pris le métro !",
+                "Je sais, le tabac c'est mauvais pour la santé."
+            ],
+            answer: 2,
+            explain: "الأسف على قرار ماضٍ يُصاغ بـ si + plus-que-parfait والشرطية الماضية."
+        },
+        {
+            id: "fr2su6-915",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "الإعلانات",
+            level: "متوسط",
+            text: "Quelles sont les destinations proposées par Langado ?",
+            options: [
+                "l'Angleterre, l'Espagne et l'Allemagne",
+                "la France et la Belgique",
+                "la Grèce, l'Italie et le Portugal",
+                "les États-Unis et le Canada"
+            ],
+            answer: 0,
+            explain: "إعلان Langado يقترح رحلات لغوية إلى إنجلترا وإسبانيا وألمانيا في العطل المدرسية."
+        },
+        {
+            id: "fr2su6-916",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "الإعلانات",
+            level: "متوسط",
+            text: "À quel public s'adresse Langado ?",
+            options: [
+                "aux étudiants universitaires",
+                "aux adolescents de treize à quinze ans",
+                "aux enfants de six à dix ans",
+                "aux professionnels"
+            ],
+            answer: 1,
+            explain: "البرامج مصممة للمراهقين من ١٣ إلى ١٥ سنة."
+        },
+        {
+            id: "fr2su6-917",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "الإعلانات",
+            level: "متوسط",
+            text: "Comment les participants sont-ils logés chez Langado ?",
+            options: [
+                "dans des familles",
+                "chez des amis",
+                "dans un hôtel",
+                "dans une école"
+            ],
+            answer: 0,
+            explain: "يقيم المشاركون في عائلات، ويتلقون دروسًا صباحية مع أساتذة مؤهلين، ويمارسون الرياضة بعد الظهر."
+        },
+        {
+            id: "fr2su6-918",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "الإعلانات",
+            level: "متوسط",
+            text: "Quelle réduction Langado offre-t-il ?",
+            options: [
+                "dix pour cent",
+                "quinze pour cent",
+                "cinq pour cent pour une inscription le jour même",
+                "vingt pour cent"
+            ],
+            answer: 2,
+            explain: "الإعلان يمنح تخفيضًا خاصًا بـ٥٪ لمن يسجل في اليوم نفسه."
+        },
+        {
+            id: "fr2su6-919",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "الإعلانات",
+            level: "متوسط",
+            text: "Dans quelles langues peut-on lire la revue Polyglotte ?",
+            options: [
+                "en anglais, en espagnol, en allemand et, depuis peu, en italien",
+                "en français et en arabe",
+                "en anglais seulement",
+                "en grec et en italien"
+            ],
+            answer: 0,
+            explain: "المجلة تُنشر بالإنجليزية والإسبانية والألمانية، وأضافت نسخة إيطالية جديدة."
+        },
+        {
+            id: "fr2su6-920",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "الإعلانات",
+            level: "متوسط",
+            text: "Quel cadeau Polyglotte offre-t-il aux visiteurs ?",
+            options: [
+                "un abonnement d'un an",
+                "un numéro gratuit dans la langue de leur choix",
+                "un billet de train",
+                "un livre de grammaire"
+            ],
+            answer: 1,
+            explain: "المجلة تقدم عددًا مجانيًا بلغة الزائر المختارة، مع مسابقة قد يفوز فيها برحلة نهاية أسبوع إلى فلورنسا."
+        },
+        {
+            id: "fr2su6-921",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "الإعلانات",
+            level: "متوسط",
+            text: "À qui s'adresse l'école Langues Plus ?",
+            options: [
+                "aux universitaires qui veulent apprendre rapidement le français",
+                "aux touristes étrangers seulement",
+                "aux enfants de l'école primaire",
+                "aux professeurs de grec"
+            ],
+            answer: 0,
+            explain: "إعلان Langues Plus موجّه لطلاب الجامعة الراغبين في تعلم الفرنسية بسرعة، ومقرها في قلب باريس."
+        },
+        {
+            id: "fr2su6-922",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "الإعلانات",
+            level: "متوسط",
+            text: "Quel cadeau attend les visiteurs du stand de Langues Plus ?",
+            options: [
+                "un mini-guide de Paris",
+                "un cours gratuit",
+                "un café",
+                "un dictionnaire"
+            ],
+            answer: 0,
+            explain: "المدرسة تقدم دليلًا صغيرًا عن باريس لمن يزور جناحها في الممر G رقم ٧."
+        },
+        {
+            id: "fr2su6-923",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            topic: "التنازل",
+            level: "متوسط",
+            text: "Quelles expressions marquent la concession en reliant deux phrases ?",
+            options: [
+                "afin que, pour que",
+                "donc, alors, aussi",
+                "puisque, comme, parce que",
+                "pourtant, cependant, malgré tout"
+            ],
+            answer: 3,
+            explain: "التنازل (١) يُعبَّر عنه بـ pourtant وcependant وmalgré tout بين جملتين."
+        },
+        {
+            id: "fr2su6-924",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            topic: "التنازل",
+            level: "متوسط",
+            text: "Après « bien que », quel mode emploie-t-on ?",
+            options: [
+                "le subjonctif",
+                "l'indicatif",
+                "le conditionnel",
+                "l'infinitif"
+            ],
+            answer: 0,
+            explain: "« Bien que » يتبعها دائمًا subjonctif: « bien que je ne sache parler aucune langue étrangère »."
+        },
+        {
+            id: "fr2su6-925",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            topic: "التنازل",
+            level: "متوسط",
+            text: "Quelle expression marque la concession suivie d'un nom ?",
+            options: [
+                "pourtant",
+                "malgré",
+                "bien que",
+                "à supposer que"
+            ],
+            answer: 1,
+            explain: "« Malgré » تتبع باسم: « Malgré mon manque d'expérience en langues étrangères »."
+        },
+        {
+            id: "fr2su6-926",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            topic: "التنازل",
+            level: "متوسط",
+            text: "Transformez avec « bien que » : « On m'offre un cours ; pourtant je n'ai pas envie d'apprendre une langue. »",
+            options: [
+                "Bien qu'on m'offre un cours, je n'ai pas envie d'apprendre une langue.",
+                "Bien que je n'ai pas envie d'apprendre une langue, on m'offre un cours.",
+                "Malgré qu'on m'offre un cours, je n'ai pas envie d'apprendre une langue.",
+                "Bien qu'on m'offre un cours, je n'avais pas envie d'apprendre une langue."
+            ],
+            answer: 0,
+            explain: "« Bien que » تُحوّل الجملة الأولى إلى subjonctif وتُقدَّم على الجملة الثانية."
+        },
+        {
+            id: "fr2su6-927",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "التنازل الشرطي",
+            level: "متوسط",
+            text: "Quel mode suit « même si » ?",
+            options: [
+                "l'infinitif",
+                "l'indicatif",
+                "le conditionnel seulement",
+                "le subjonctif"
+            ],
+            answer: 1,
+            explain: "« Même si » تتبع صيغة indicative وتخضع لقواعد جملة الشرط نفسها."
+        },
+        {
+            id: "fr2su6-928",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "التنازل الشرطي",
+            level: "متوسط",
+            text: "Quel mode suit « à supposer que » ?",
+            options: [
+                "l'infinitif",
+                "le subjonctif",
+                "le futur",
+                "l'indicatif"
+            ],
+            answer: 1,
+            explain: "« À supposer que » تتبع subjonctif: « À supposer que j'aie le temps »."
+        },
+        {
+            id: "fr2su6-929",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "التنازل الشرطي",
+            level: "متوسط",
+            text: "Quelle expression de concession est suivie du conditionnel ?",
+            options: [
+                "bien que",
+                "à supposer que",
+                "même si",
+                "quand bien même"
+            ],
+            answer: 3,
+            explain: "« Quand bien même » يتبعها الشرطية: « Quand bien même j'aurais étudié l'allemand… »."
+        },
+        {
+            id: "fr2su6-930",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "التنازل الشرطي",
+            level: "متوسط",
+            text: "« Même si j'avais du temps, je n'y arriverais pas. » Que exprime cette phrase ?",
+            options: [
+                "une concession dont la réalité n'est pas certaine",
+                "une cause certaine",
+                "une conséquence directe",
+                "un but à atteindre"
+            ],
+            answer: 0,
+            explain: "التنازل الشرطي يفترض أمرًا غير مؤكد (لو كان لدي وقت) ثم ينفي نتيجته المتوقعة."
+        },
+        {
+            id: "fr2su6-931",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "الشك",
+            level: "متوسط",
+            text: "Quelle structure exprime le doute ?",
+            options: [
+                "je pense que + indicatif",
+                "je suis sûr que + indicatif",
+                "ça m'étonnerait que + subjonctif",
+                "il est certain que + indicatif"
+            ],
+            answer: 2,
+            explain: "« Ça m'étonnerait que » تعبّر عن الشك وتتبع subjonctif: « ça m'étonnerait que ça lui aille »."
+        },
+        {
+            id: "fr2su6-932",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "الشك",
+            level: "متوسط",
+            text: "« Tu crois qu'une maison à la campagne conviendrait à tes enfants ? » Exprimez le doute.",
+            options: [
+                "Ça m'étonnerait qu'une maison à la campagne leur convienne.",
+                "Ça m'étonnerait qu'une maison à la campagne leur convient.",
+                "Je suis sûr qu'une maison à la campagne leur conviendrait.",
+                "Il est certain qu'une maison à la campagne leur conviendra."
+            ],
+            answer: 0,
+            explain: "الشك يُصاغ بـ « ça m'étonnerait que » ثم الفعل في صيغة subjonctif مع ضمير الغائب leur."
+        },
+        {
+            id: "fr2su6-933",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Comment fonctionne la méthode d'apprentissage par téléphone ?",
+            options: [
+                "on écrit des lettres à un correspondant",
+                "on suit des cours en classe",
+                "un correspondant vous invite à parler avec lui pendant une demi-heure",
+                "on reçoit des cassettes à écouter"
+            ],
+            answer: 2,
+            explain: "الطريقة الهاتفية تقوم على محادثة مع متحدث لمدة نصف ساعة، في المنزل أو المكتب، وفي أوقات تناسب المتعلم."
+        },
+        {
+            id: "fr2su6-934",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Combien coûte une séance de la méthode par téléphone ?",
+            options: [
+                "environ trente euros",
+                "vingt-trois euros",
+                "huit euros",
+                "cinquante euros"
+            ],
+            answer: 0,
+            explain: "النص يذكر أن ثمن الحصة نحو ثلاثين يورو، ويرى أن الثمن مقبول لمن له علاقات مهنية مع أجانب."
+        },
+        {
+            id: "fr2su6-935",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Qu'est-ce qu'un club de conversation comme Konversando ?",
+            options: [
+                "un lieu où de petits groupes discutent dans une atmosphère détendue",
+                "un cours par correspondance",
+                "une bibliothèque de langues",
+                "une école avec des examens obligatoires"
+            ],
+            answer: 0,
+            explain: "النادي يشبه قاعة رياضة للغات: مجموعات صغيرة (اثنان إلى أربعة أشخاص) تتحادث في جو هادئ."
+        },
+        {
+            id: "fr2su6-936",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Combien de personnes compte au maximum un groupe dans ce club ?",
+            options: [
+                "quatre",
+                "dix",
+                "six",
+                "deux"
+            ],
+            answer: 0,
+            explain: "النص يوضح أن المجموعات لا تضم أكثر من أربعة أشخاص."
+        },
+        {
+            id: "fr2su6-937",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Quels sont les frais d'entrée au club de conversation selon le texte ?",
+            options: [
+                "l'entrée est gratuite",
+                "cinquante euros par mois",
+                "un test de langue à huit euros et une inscription de vingt-trois euros pour un mois",
+                "trente euros par séance"
+            ],
+            answer: 2,
+            explain: "يشير النص إلى اختبار لغة بثمانية يورو ثم اشتراك شهري بثلاثة وعشرين يورو."
+        },
+        {
+            id: "fr2su6-938",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Quel est l'inconvénient du club selon le texte ?",
+            options: [
+                "son caractère improvisé",
+                "ses professeurs trop sévères",
+                "son prix trop élevé",
+                "ses locaux trop petits"
+            ],
+            answer: 0,
+            explain: "الميزة والعيب في النادي معًا هو طابعه العفوي: ليس دائمًا يوجد متحدث إيطالي أو ألماني لتنظيم المجموعات."
+        },
+        {
+            id: "fr2su6-939",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "العبارة المشاركة",
+            level: "متوسط",
+            text: "Que remplace une proposition participiale au passé dans « Ayant appris l'anglais aux États-Unis, je ne comprends pas bien les gens à Londres » ?",
+            options: [
+                "une proposition de conséquence",
+                "une proposition de but",
+                "une proposition d'opposition",
+                "une proposition de cause introduite par « comme »"
+            ],
+            answer: 3,
+            explain: "العبارة المشاركة الماضية « ayant appris » تعوّض جملة سبب: « Comme j'ai appris l'anglais aux États-Unis »."
+        },
+        {
+            id: "fr2su6-940",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "المراجعة",
+            level: "متوسط",
+            text: "Dans Bilan ٢, quelle expression exprime la conséquence ?",
+            options: [
+                "si bien que",
+                "malgré",
+                "bien que",
+                "à supposer que"
+            ],
+            answer: 0,
+            explain: "النتيجة في Bilan ٢ تُعبَّر عنها بـ si bien que وdonc وalors وc'est pourquoi."
+        },
+        {
+            id: "fr2su6-941",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "المراجعة",
+            level: "متوسط",
+            text: "Complétez avec une expression de but : « Ils ont choisi cette formule de cours par téléphone afin que ... »",
+            options: [
+                "les élèves travaillent à leur rythme",
+                "les élèves puissent travailler à leur rythme",
+                "les élèves peuvent travailler à leur rythme",
+                "les élèves pourront travailler à leur rythme"
+            ],
+            answer: 1,
+            explain: "بعد « afin que » يأتي الفعل في صيغة subjonctif: puissent."
+        },
+        {
+            id: "fr2su6-942",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "المراجعة",
+            level: "متوسط",
+            text: "Quelle phrase exprime la concession avec « malgré » ?",
+            options: [
+                "Ils gardent leur appartement donc ils supportent la pollution.",
+                "Bien qu'ils supportent mal la pollution, ils gardent leur appartement.",
+                "Ils gardent leur appartement parce qu'ils aiment le bruit.",
+                "Malgré la pollution et le bruit, ils préfèrent garder leur appartement dans le centre."
+            ],
+            answer: 3,
+            explain: "« Malgré » تتبع باسم (la pollution et le bruit) للتعبير عن التنازل."
         }
     ]
 };
