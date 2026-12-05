@@ -321,7 +321,215 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "المادة الحافظة المانعة للفطريات = بنزوات الصوديوم، ومفيش اختيار بيوصف طريقها الصح من قطران الفحم، فالسؤال غير محسوب.",
             scored: false
-        }
+        },
+        {
+            n: 5,
+            text: "Which of the following describes the change that occurs to siderite ore when heated in air?",
+            options: [
+                "Its mass increases and the percentage of iron in it increases.",
+                "Its mass decreases and the percentage of iron in it increases.",
+                "Its mass decreases and the percentage of iron in it decreases.",
+                "Its mass increases and the percentage of iron in it decreases."
+            ],
+            answer: 1,
+            why: "السيدريت FeCO3 لما يتسخن فى الهوا بيتحول لأكسيد حديد Fe2O3 ويتصاعد CO2، فوزن المول الواحد من الحديد يقل من ١١٦ جم (FeCO3) لـ ٨٠ جم (نصيب الحديد من Fe2O3)، ونسبة الحديد تزيد من ٤٨٪ لـ ٧٠٪.",
+            scored: true
+        },
+        {
+            n: 8,
+            text: "When hot concentrated sulphuric acid reacts with salt (X), a gas that is difficult to be oxidized by the acid is released, and when the same acid reacts with salt (Y), a gas that is partially oxidized is released. Salts (X) and (Y) are:",
+            options: [
+                "Sodium chloride and sodium iodide",
+                "Sodium bromide and sodium iodide",
+                "Sodium nitrate and sodium carbonate",
+                "Sodium chloride and sodium sulphate"
+            ],
+            answer: 0,
+            why: "غاز يصعب أكسدته = HCl من كلوريد الصوديوم، والغاز اللى بيتأكسد جزئيًا هو HBr من بروميد الصوديوم. الاختيار اللى فيه NaCl + NaBr مش موجود فى الاختيارات، فالإجابة مش مؤكدة والسؤال غير محسوب.",
+            scored: false
+        },
+        {
+            n: 9,
+            text: "When barium chloride solution is added to salt solution (X), a white precipitate forms that dissolves in dilute acids, and when lead (II) acetate solution is added to salt solution (Y), a white precipitate forms. Which of the following expresses the anions of salts (X) and (Y)?",
+            options: [
+                "Phosphate and sulphate",
+                "Phosphate and sulphide",
+                "Sulphate and phosphate",
+                "Chloride and sulphate"
+            ],
+            answer: 0,
+            why: "راسب BaCl2 الأبيض اللى يذوب فى الأحماض المخففة = فوسفات (فوسفات الباريوم يذوب، أما كبريتات الباريوم مش بتذوب)، وراسب أسيتات الرصاص الأبيض = كبريتات رصاص PbSO4، فالأيونين فوسفات وكبريتات.",
+            scored: true
+        },
+        {
+            n: 10,
+            text: "From the following diagram: a cation X2+ is added to sodium carbonate solution and a white precipitate forms; dilute sulphuric acid is added to the precipitate and a white precipitate remains. Which of the following represents cation X2+?",
+            options: [
+                "Ca2+",
+                "Cu2+",
+                "Mg2+",
+                "Fe2+"
+            ],
+            answer: 0,
+            why: "الراسب الأول أبيض (كربونات)، والراسب التانى بعد حمض الكبريتيك المخفف أبيض برضه = كبريتات كالسيوم قليلة الذوبان. كربونات النحاس خضراء/زرقاء وكربونات الحديد مخضرّة، وكبريتات الماغنسيوم بتذوب فمافيش راسب، فالأيون هو Ca2+.",
+            scored: true
+        },
+        {
+            n: 13,
+            text: "50 mL of a 0.2 M ammonium hydroxide (NH4OH) solution was diluted by adding 450 mL of distilled water. What is the degree of dissociation (a) of the solution after dilution? (Ammonia ionization constant Kb = 1.8 x 10^-5)",
+            options: [
+                "0.03",
+                "0.0095",
+                "0.2",
+                "0.0009"
+            ],
+            answer: 0,
+            why: "التركيز بعد التخفيف = (٥٠ × ٠٫٢) ÷ ٥٠٠ = ٠٫٠٢ مولر، ودرجة التفكك = جذر (Kb ÷ C) = جذر (١٫٨×١٠⁻⁵ ÷ ٠٫٠٢) = جذر (٩×١٠⁻⁴) = ٠٫٠٣.",
+            scored: true
+        },
+        {
+            n: 16,
+            text: "In the following balanced reaction: C(s) + CO2(g) <-> 2CO(g). If the total pressure of this system at equilibrium is 40 atm and the partial pressure of carbon monoxide is 31.6 atm, then the value of Kp for this system is equal to:",
+            options: [
+                "8.487",
+                "3.760",
+                "118.87",
+                "131.98"
+            ],
+            answer: 2,
+            why: "ضغط CO2 = ٤٠ − ٣١٫٦ = ٨٫٤ ضغط جوى، وKp = (pCO)² ÷ pCO2 = (٣١٫٦)² ÷ ٨٫٤ ≈ ١١٨٫٨٧ (الكربون الصلب مش بيدخل فى Kp).",
+            scored: true
+        },
+        {
+            n: 19,
+            text: "The following table shows the components of two galvanic cells and the standard potential value for each: cell (1) anode X and cathode Ag with emf 0.80 V; cell (2) anode Y and cathode Ag with emf 1.56 V. If a galvanic cell with electrodes (X, Y) is formed, the emf of the cell is equal to:",
+            options: [
+                "+2.36 V",
+                "-2.36 V",
+                "+0.76 V",
+                "-0.76 V"
+            ],
+            answer: 2,
+            why: "من الخلية (١): E° للفضة ٠٫٨٠ فـ E°X = ٠٫٨٠ − ٠٫٨٠ = صفر. ومن الخلية (٢): E°Y = ٠٫٨٠ − ١٫٥٦ = −٠٫٧٦. الخلية (X, Y) فيها X أنود وY كاثود، فالقوة الدافعة = صفر − (−٠٫٧٦) = +٠٫٧٦ فولت.",
+            scored: true
+        },
+        {
+            n: 21,
+            text: "When bauxite ore is analyzed electrically, which of the following statements describes the result of the reaction?",
+            options: [
+                "Hydrogen gas evolves at the cathode and oxygen gas evolves at the anode.",
+                "Aluminium metal is deposited at the cathode and oxygen gas is formed at the anode.",
+                "Aluminium metal is deposited at the cathode and hydrogen gas is formed at the anode.",
+                "Oxygen gas evolves at the cathode and hydrogen gas rises at the anode."
+            ],
+            answer: 1,
+            why: "استخلاص الألومنيوم من البوكسيت بالتحليل الكهربى فى الكريوليت المنصهر: الألومنيوم بيتكوّن عند الكاثود والأكسجين عند الأنود (٢Al2O3 ← ٤Al + ٣O2)، مافيش هيدروجين لأن المصهور مافيهوش ماء.",
+            scored: true
+        },
+        {
+            n: 23,
+            text: "(A), (B), (C) are three hydrocarbons: (A) is a gas and one of the components of oven gas with the smaller ratio in hot countries. (B) contains the same number of carbon atoms as (A) but its molecular formula has two atoms less. (C) is unsaturated and its molecular formula has two hydrogen atoms less than (B). Which of the following represents the products of complete hydrogenation in the presence of a catalyst for each of the above compounds?",
+            options: [
+                "Propane, propane, propane",
+                "Butane, propane, propene",
+                "Butane, cyclopropane, propyne",
+                "Propane, propene, propyne"
+            ],
+            answer: 0,
+            why: "(A) بروبان C3H8، (B) بروبين C3H6، (C) بروباين C3H4. الهدرجة الكاملة بتحوّل الروابط المزدوجة والثلاثية لروابط فردية، فالثلاثة كلهم بيتحولوا لبروبان C3H8.",
+            scored: true
+        },
+        {
+            n: 25,
+            text: "A monobasic carboxylic acid (containing a number of carboxyl groups equal to the number of carbon atoms) is added to an alcohol and gives a compound with a freezing point of -110.5 C. Which of the following expresses the number of isomers of the resulting compound that have the same functional group?",
+            options: [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            answer: 0,
+            why: "نص السؤال فى الورقة الأصلى مش مكتمل (وصف الحمض والكحول مش واضح)، فمش ممكن نحدد الإستر المقصود. السؤال غير محسوب.",
+            scored: false
+        },
+        {
+            n: 28,
+            text: "Three organic acids that do not contain a carboxyl group: (A) a weak solid acid with a characteristic odour at room temperature, (B) can be prepared by reacting benzene with a mineral acid by substitution, (C) is used as an antiseptic in the treatment of burns. Which of the following describes the above acids?",
+            options: [
+                "Acid (A) can be prepared from acid (B) by complete oxidation in the presence of a dehydrating agent.",
+                "Acid (B) can be prepared from acid (A) by adding concentrated nitric acid in the presence of sulphuric acid.",
+                "Acid (C) can be prepared from acid (B) by adding concentrated nitric acid and sulphuric acid.",
+                "Acid (B) can be prepared from acid (A) by adding zinc and heating, then adding concentrated sulphuric acid."
+            ],
+            answer: 2,
+            why: "(A) فينول (حمض كربوليك)، (B) حمض بنزين سلفونيك من تفاعل البنزين مع حمض الكبريتيك المركز، (C) حمض البيكريك. حمض البيكريك بيتحضر من حمض البنزين سلفونيك بالنترة بحمض نيتريك مركز فى وجود كبريتيك مركز، فالإجابة (C).",
+            scored: true
+        },
+        {
+            n: 29,
+            text: "Which of the following compounds burns in an abundance of oxygen to produce 3 mol of water vapour and 3 mol of carbon dioxide?",
+            options: [
+                "Propane",
+                "Cyclopropane",
+                "Propanol",
+                "Propanal"
+            ],
+            answer: 1,
+            why: "٣ مول CO2 معناها ٣ ذرات كربون، و٣ مول ماء معناها ٦ ذرات هيدروجين، يعنى C3H6 = سيكلوبروبان. البروبان C3H8 بيدى ٤ مول ماء والبروبانول بيدى ٤ كمان.",
+            scored: true
+        },
+        {
+            n: 30,
+            text: "Which of the following correctly describes the role of sodium hydroxide in the preparation of paraffins and the role of concentrated sulphuric acid in the preparation of olefins, respectively?",
+            options: [
+                "Removing water from alcohols in the preparation of olefins and acting as a flux in the preparation of paraffins.",
+                "Removing the carboxylate group in the preparation of olefins and removing water in the preparation of paraffins.",
+                "Removing the carboxylate group in the preparation of paraffins and removing water in the preparation of olefins.",
+                "Absorbing water vapour in the preparation of paraffins and neutralizing acid vapours in the preparation of olefins."
+            ],
+            answer: 2,
+            why: "البارافينات بتتحضر بالتقطير الجاف لملح الصوديوم مع الجيرى (الصودا) اللى بيشيل مجموعة الكربوكسيلات، والأوليفينات بتتحضر بنزع الماء من الكحولات بحمض الكبريتيك المركز.",
+            scored: true
+        },
+        {
+            n: 40,
+            text: "Three organic compounds (A), (B) and (C) have the molecular formula C4H8O2. (A) reacts with sodium hydroxide on cold. (B) does not react with sodium hydroxide on cold. (C) undergoes esterification and produces the simplest alcohol. Which of the following is correct?",
+            options: [
+                "A: butyric acid, B: ethyl ethanoate",
+                "C: methyl propanoate, B: methyl propanoate",
+                "A: 2-methyl propanoic acid, C: ethyl ethanoate",
+                "C: methyl propanoate, B: butanoic acid"
+            ],
+            answer: 0,
+            why: "(A) بتتفاعل مع الصودا الكاوية على البارد فهى حمض كربوكسيلى (بيوتريك أو ٢-ميثيل بروبانويك)، (B) مش بتتفاعل فهى إستر (أسيتات الإيثيل)، (C) إستر بيتحلل لميثانول أبسط كحول فتبقى ميثيل بروبيونات. الاختيار الوحيد اللى مافيهوش غلط هو (a).",
+            scored: true
+        },
+        {
+            n: 43,
+            text: "The general formula C4H10O represents three alcoholic isomers (A), (B) and (C). (A) contains two methyl groups, (B) contains three methyl groups, (C) contains one methyl group. Which of the following expresses the correct IUPAC name for the product of adding acidified potassium permanganate to each of (A), (B) and (C)?",
+            options: [
+                "(A) 2-butanone, (B) 2-methyl-2-propanoic, (C) no reaction",
+                "(A) 2-methyl-2-propanoic, (B) no reaction, (C) 2-butanone",
+                "(A) no reaction, (B) 2-methyl-2-propanoic, (C) 2-butanone",
+                "(A) 2-methyl propanoic acid, (B) no reaction, (C) butanoic acid"
+            ],
+            answer: 3,
+            why: "(A) فيها مجموعتى ميثيل = ٢-ميثيل-١-بروبانول (كحول أولى) فبتتأكسد لحمض ٢-ميثيل بروبانويك، (B) فيها ٣ مجموعات ميثيل = ٢-ميثيل-٢-بروبانول (كحول ثالثى) فمافيش أكسدة، (C) فيها مجموعة ميثيل واحدة = ١-بيوتانول فبتتأكسد لحمض البيوتانويك.",
+            scored: true
+        },
+        {
+            n: 44,
+            text: "Which of the following alcohols oxidizes with acidified potassium dichromate, and when dehydrated with concentrated sulphuric acid at 180 C does not give 2-methyl-1-butene?",
+            options: [
+                "2,2-dimethyl-2-butanol",
+                "2,2-dimethyl-1-propanol",
+                "2-methyl-2-propanol",
+                "2-methyl-1-butanol"
+            ],
+            answer: 1,
+            why: "٢٫٢-ثنائى ميثيل-١-بروبانول كحول أولى فبيتأكسد بثنائى كرومات البوتاسيوم المحمضة، ونزع الماء منه بيدى ٢-ميثيل-٢-بيوتين مش ٢-ميثيل-١-بيوتين. الكحولين الثالثيين مش بيتأكسدوا، و٢-ميثيل-١-بيوتانول بيدى ٢-ميثيل-١-بيوتين.",
+            scored: true
+        },
     ],
-    skipped: "الأسئلة اللي فيها رسومات أو جداول أو نص مش سليم (١٠، ١١، ١٩، ٢١، ٢٣، ٢٥، ٢٦، ٢٨، ٢٩، ٣٠، ٤٠، ٤٤) مش منشورة لحد ما تراجع على صفحة الـPDF. والأسئلة ٤، ١٨، ٢٤، ٤١، ٤٢ منشورة ومعلّمة «غير محسوب»."
+    skipped: "الأسئلة ١١ و٢٦ و٣١ و٣٩ فيها رسومات وبيانات لسه محتاجة مراجعة على صورة صفحة الـPDF، والسؤالين ٤٥ و٤٦ مقالى. والأسئلة ٨ و٢٥ نصها فى الورقة الأصلى مش مكتمل. والأسئلة ٤ و١٨ و٢٤ و٤١ و٤٢ منشورة ومعلّمة «غير محسوب»."
 };
