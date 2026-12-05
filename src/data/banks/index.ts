@@ -67,8 +67,9 @@ import { bank as b63 } from './soc1p-t1';
 import { bank as b64 } from './soc3p-t1';
 import { bank as b65 } from './soc4-t1';
 import { bank as b66 } from './soc6-t1';
-import { bank as b67 } from './thr1p-t1';
-import { bank as b68 } from './thr4-t1';
+import { bank as b67 } from './th5-t1';
+import { bank as b68 } from './thr1p-t1';
+import { bank as b69 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -140,4 +141,5 @@ export const banks: Bank[] = [
     b66,
     b67,
     b68,
+    b69,
 ];

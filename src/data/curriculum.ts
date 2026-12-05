@@ -533,6 +533,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "التربية-المسرحية",
                         "name": "التربية المسرحية",
+                    "bankId": "th5-t1",
                         "resources": [
                             {
                                 "label": "التربية المسرحية",
