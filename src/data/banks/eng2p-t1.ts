@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الإعدادي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Gen Alpha + Unit 2: My Digital Footprint + Unit 3: Facing Challenges + Unit 4: Art and Expression + Unit 5: Around the World",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الإعدادي) — الترم الأول. الصفحات: PDF ١٤–٢٧ (الوحدة الأولى: Gen Alpha)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٢٨–٤١ (الوحدة الثانية: My Digital Footprint)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٤٢–٥٥ (الوحدة الثالثة: Facing Challenges)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٥٩–٧٢ (الوحدة الرابعة: Art and Expression)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٧٣–٨٦ (الوحدة الخامسة: Around the World)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: درس الاستماع (Listening: Gen Alpha's Digital Life) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص١٧ تدريب الاستماع مبني على تسجيل صوتي على رمز QR غير مطبوع في الكتاب، فاعتمدت على أهداف الدرس المطبوعة وعلى عبارات الصح والخطأ والفراغات الموجودة في الصفحة | أسئلة التحدث وكتابة المدونة مفتوحة ولا إجابة واحدة عليها، فوضعت أسئلة اختيار من متعدد في القواعد والمفردات المرتبطة بها فقط | لم أضع أسئلة على سنوات ميلاد الجيلين لأن الأرقام اللاتينية ممنوعة في الملف | ص٢٧ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Staying Safe Online) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على السوابق (prefixes) لأن الصفحات التي قرأتها لا تحتوي تدريبًا مطبوعًا عليها، والهدف مذكور في أهداف الوحدة فقط | جدول المترادفات والأضداد في ص٣٤ متروك للطالب بدون إجابات مطبوعة، فلم أبنِ عليه أسئلة | أسئلة التحدث وكتابة النصائح المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد المرتبطة بها | ص٤١ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Laila's story) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص٥٦ صفحة مراجعة Review 1 قائمة على تسجيل صوتي ومحادثة قصيرة عن جيل ألفا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة الفقرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أستخدم أرقام الخطوط والكباري (مثل خطوط المترو الجديدة) لأن الأرقام اللاتينية ممنوعة في الملف | ص٥٥ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: the interview with the artist Youssef) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على سنوات ميلاد محمود مختار ووفاته لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة الإيميل المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | ص٧٢ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: A Tour around Cairo) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على أعمار المدن والأماكن (زي عمر البترا وماتشو بيتشو) لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة البوست المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أضع أسئلة على صفحة التقييم الذاتي لأنها تكرار للأهداف بدون محتوى جديد",
+    unit: "Unit 1: Gen Alpha + Unit 2: My Digital Footprint + Unit 3: Facing Challenges + Unit 4: Art and Expression + Unit 5: Around the World + Unit 6: Young Innovators",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الإعدادي) — الترم الأول. الصفحات: PDF ١٤–٢٧ (الوحدة الأولى: Gen Alpha)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٢٨–٤١ (الوحدة الثانية: My Digital Footprint)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٤٢–٥٥ (الوحدة الثالثة: Facing Challenges)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٥٩–٧٢ (الوحدة الرابعة: Art and Expression)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٧٣–٨٦ (الوحدة الخامسة: Around the World)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٨٨–١٠٠ (الوحدة السادسة: Young Innovators)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: درس الاستماع (Listening: Gen Alpha's Digital Life) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص١٧ تدريب الاستماع مبني على تسجيل صوتي على رمز QR غير مطبوع في الكتاب، فاعتمدت على أهداف الدرس المطبوعة وعلى عبارات الصح والخطأ والفراغات الموجودة في الصفحة | أسئلة التحدث وكتابة المدونة مفتوحة ولا إجابة واحدة عليها، فوضعت أسئلة اختيار من متعدد في القواعد والمفردات المرتبطة بها فقط | لم أضع أسئلة على سنوات ميلاد الجيلين لأن الأرقام اللاتينية ممنوعة في الملف | ص٢٧ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Staying Safe Online) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على السوابق (prefixes) لأن الصفحات التي قرأتها لا تحتوي تدريبًا مطبوعًا عليها، والهدف مذكور في أهداف الوحدة فقط | جدول المترادفات والأضداد في ص٣٤ متروك للطالب بدون إجابات مطبوعة، فلم أبنِ عليه أسئلة | أسئلة التحدث وكتابة النصائح المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد المرتبطة بها | ص٤١ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Laila's story) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص٥٦ صفحة مراجعة Review 1 قائمة على تسجيل صوتي ومحادثة قصيرة عن جيل ألفا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة الفقرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أستخدم أرقام الخطوط والكباري (مثل خطوط المترو الجديدة) لأن الأرقام اللاتينية ممنوعة في الملف | ص٥٥ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: the interview with the artist Youssef) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على سنوات ميلاد محمود مختار ووفاته لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة الإيميل المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | ص٧٢ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: A Tour around Cairo) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على أعمار المدن والأماكن (زي عمر البترا وماتشو بيتشو) لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة البوست المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أضع أسئلة على صفحة التقييم الذاتي لأنها تكرار للأهداف بدون محتوى جديد | درس الاستماع (Listening: Ahmed Zewail's biography) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه، وكذلك تدريب المفردات المبني على نفس التسجيل في ص٩٢ | لم أضع أسئلة على سنوات ميلاد الشخصيات وتواريخ الأوسمة لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة السيرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أضع أسئلة على صفحة التقييم الذاتي لأنها تكرار للأهداف بدون محتوى جديد",
     questions: [
         {
             id: "eng2p-101",
@@ -2360,6 +2360,486 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "بنبدأ البوست بمقدمة جذابة تلفت الانتباه."
+        },
+        {
+            id: "eng2p-601",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: Making Your Ideas Happen",
+            topic: "first step",
+            level: "سهل",
+            text: "What is the first step in turning an idea into an invention?",
+            options: [
+                "Showing it to other people",
+                "Making a plan",
+                "Finding a problem",
+                "Building a model"
+            ],
+            answer: 2,
+            explain: "أول خطوة إنك تلاقي مشكلة محتاجة حل، وبعدها تبدأ تفكر في طرق لحلها."
+        },
+        {
+            id: "eng2p-602",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: Making Your Ideas Happen",
+            topic: "the model",
+            level: "متوسط",
+            text: "What is a model of an idea used for?",
+            options: [
+                "Drawing a picture of the invention",
+                "Testing if the idea works",
+                "Selling the invention quickly",
+                "Finding a problem to solve"
+            ],
+            answer: 1,
+            explain: "بنعمل نموذج بسيط من الفكرة عشان نختبره ونشوف بيشتغل ولا لأ."
+        },
+        {
+            id: "eng2p-603",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: Making Your Ideas Happen",
+            topic: "final step",
+            level: "متوسط",
+            text: "What is the final step mentioned in the text?",
+            options: [
+                "Showing or selling the invention",
+                "Thinking of ways to solve the problem",
+                "Making a plan",
+                "Testing the model again"
+            ],
+            answer: 0,
+            explain: "آخر خطوة إنك تعرض الاختراع على الناس أو تحاول تبيعه."
+        },
+        {
+            id: "eng2p-604",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: Making Your Ideas Happen",
+            topic: "the impact",
+            level: "متوسط",
+            text: "According to the text, what is the most important thing about an invention?",
+            options: [
+                "Who made it",
+                "How big it is",
+                "How difficult it is",
+                "The impact it has on people"
+            ],
+            answer: 3,
+            explain: "النص قال إن المهم مش حجم الاختراع، لكن تأثيره في حياة الناس."
+        },
+        {
+            id: "eng2p-605",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: Making Your Ideas Happen",
+            topic: "vocabulary: complex",
+            level: "متوسط",
+            text: "The word complex means ___.",
+            options: [
+                "something very easy and simple",
+                "something that is very cheap",
+                "something that has many parts and may be difficult to understand",
+                "something that is very old"
+            ],
+            answer: 2,
+            explain: "complex معناها حاجة فيها أجزاء كتير وصعب تفهمها بسهولة."
+        },
+        {
+            id: "eng2p-606",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: Making Your Ideas Happen",
+            topic: "vocabulary: impact",
+            level: "سهل",
+            text: "The word impact means ___.",
+            options: [
+                "a short story about an inventor",
+                "a strong effect that something has on someone or something",
+                "a kind of machine",
+                "a small mistake in a plan"
+            ],
+            answer: 1,
+            explain: "impact معناها التأثير القوي اللي بيعمله حاجة في الناس أو في حاجة تانية."
+        },
+        {
+            id: "eng2p-607",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Language in Use: First and Second Conditionals",
+            topic: "second conditional",
+            level: "متوسط",
+            text: "If it rained tomorrow, we ___ at home.",
+            options: [
+                "would stay",
+                "stay",
+                "will stay",
+                "would stayed"
+            ],
+            answer: 0,
+            explain: "الحالة التانية (second conditional) بتستخدم would مع الفعل الأساسي: would stay."
+        },
+        {
+            id: "eng2p-608",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Language in Use: First and Second Conditionals",
+            topic: "second conditional",
+            level: "متوسط",
+            text: "If I ___ a plane, I would fly around the world.",
+            options: [
+                "will have",
+                "have",
+                "would have",
+                "had"
+            ],
+            answer: 3,
+            explain: "في الحالة التانية بنستخدم الماضي البسيط بعد if، فبنقول If I had a plane."
+        },
+        {
+            id: "eng2p-609",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Language in Use: First and Second Conditionals",
+            topic: "first conditional",
+            level: "سهل",
+            text: "If you study, you ___ the test.",
+            options: [
+                "passed",
+                "would pass",
+                "will pass",
+                "will passed"
+            ],
+            answer: 2,
+            explain: "الحالة الأولى بتستخدم will مع الفعل في النتيجة: will pass."
+        },
+        {
+            id: "eng2p-610",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Language in Use: First and Second Conditionals",
+            topic: "first conditional",
+            level: "سهل",
+            text: "If you help me, I ___ faster.",
+            options: [
+                "finished",
+                "will finish",
+                "would finish",
+                "will finishing"
+            ],
+            answer: 1,
+            explain: "الحالة الأولى بتتكلم عن موقف حقيقي محتمل، فالنتيجة بتبقى will finish."
+        },
+        {
+            id: "eng2p-611",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Language in Use: First and Second Conditionals",
+            topic: "second conditional",
+            level: "صعب",
+            text: "If I ___ a bird, I would fly to school.",
+            options: [
+                "were",
+                "am",
+                "would be",
+                "will be"
+            ],
+            answer: 0,
+            explain: "مع I في الحالة التانية الخيالية بنستخدم were: If I were a bird."
+        },
+        {
+            id: "eng2p-612",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Language in Use: First and Second Conditionals",
+            topic: "correcting mistakes",
+            level: "صعب",
+            text: "Which sentence is correct?",
+            options: [
+                "If it rained tomorrow, we will cancel the picnic.",
+                "If it will rain tomorrow, we will cancel the picnic.",
+                "If it rain tomorrow, we would cancel the picnic.",
+                "If it rains tomorrow, we will cancel the picnic."
+            ],
+            answer: 3,
+            explain: "بعد if في الحالة الأولى بنستخدم المضارع البسيط rains، والنتيجة بـ will cancel."
+        },
+        {
+            id: "eng2p-613",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: A Man of Impact",
+            topic: "reading: who",
+            level: "سهل",
+            text: "Who is the text about?",
+            options: [
+                "Ahmed Idris, a soldier",
+                "Ahmed Zewail, a scientist",
+                "Hany Azer, a famous Egyptian engineer",
+                "Mahmoud Mokhtar, a sculptor"
+            ],
+            answer: 2,
+            explain: "النص عن هاني عازر المهندس المصري الشهير."
+        },
+        {
+            id: "eng2p-614",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: A Man of Impact",
+            topic: "reading: project",
+            level: "متوسط",
+            text: "What big project did Hany Azer work on in Germany?",
+            options: [
+                "A hospital in Berlin",
+                "The Berlin Main Station",
+                "The Cairo Metro",
+                "A bridge in Tanta"
+            ],
+            answer: 1,
+            explain: "هو اشتغل المهندس الرئيسي لمحطة برلين المركزية، وهي من أكبر محطات القطر في أوروبا."
+        },
+        {
+            id: "eng2p-615",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: A Man of Impact",
+            topic: "reading: belief",
+            level: "متوسط",
+            text: "What do Hany Azer and his relative believe in?",
+            options: [
+                "Using science and technology to help people live better lives",
+                "Working only outside Egypt",
+                "Building the tallest buildings in the world",
+                "Travelling to every country"
+            ],
+            answer: 0,
+            explain: "هو وقريبه بيؤمنوا إن العلم والتكنولوجيا لازم يساعدوا الناس يعيشوا حياة أحسن."
+        },
+        {
+            id: "eng2p-616",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: A Man of Impact",
+            topic: "reading: sensors",
+            level: "متوسط",
+            text: "What do biomedical engineers use to help patients?",
+            options: [
+                "Trains",
+                "Paintings",
+                "Bridges",
+                "Sensors"
+            ],
+            answer: 3,
+            explain: "مهندسي الطب الحيوي بيستخدموا حساسات sensors تساعد الناس اللي عندهم مشاكل في السمع أو الحركة."
+        },
+        {
+            id: "eng2p-617",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Reading: A Man of Impact",
+            topic: "reading: role model",
+            level: "متوسط",
+            text: "Why is Hany Azer considered a role model?",
+            options: [
+                "Because he only builds train stations",
+                "Because he stopped working in Egypt",
+                "Because he supports science and young inventors",
+                "Because he won a football match"
+            ],
+            answer: 2,
+            explain: "هو قدوة لأنه بيدعم العلم والمخترعين الصغيرين، مش بس بسبب مبانيه."
+        },
+        {
+            id: "eng2p-618",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: friendship",
+            level: "سهل",
+            text: "What did the children agree on as they prepared to leave the island?",
+            options: [
+                "They would never come back to the sea",
+                "Their friendship grew stronger",
+                "They wanted to stay on the island for ever",
+                "They had lost their map"
+            ],
+            answer: 1,
+            explain: "الأطفال اتفقوا إن صداقتهم بقت أقوى بعد الرحلة."
+        },
+        {
+            id: "eng2p-619",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: leadership",
+            level: "متوسط",
+            text: "According to Hany, what is leadership about?",
+            options: [
+                "Caring for others and helping them shine",
+                "Being the loudest person in the group",
+                "Giving orders to everyone",
+                "Doing everything alone"
+            ],
+            answer: 0,
+            explain: "هاني قال إن القيادة مش إنك تكون أعلى صوت، لكن إنك تهتم بالناس وتساعدهم ينجحوا."
+        },
+        {
+            id: "eng2p-620",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: the sky",
+            level: "سهل",
+            text: "They sailed back home under the ___ sky.",
+            options: [
+                "dark",
+                "gray",
+                "cloudy",
+                "pink"
+            ],
+            answer: 3,
+            explain: "النص بيقول إنهم رجعوا بالمركب تحت سما وردية pink."
+        },
+        {
+            id: "eng2p-621",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: the name",
+            level: "سهل",
+            text: "What did the four friends become known as?",
+            options: [
+                "The Island Builders",
+                "The Island Teachers",
+                "The Island Explorers",
+                "The Island Chiefs"
+            ],
+            answer: 2,
+            explain: "من يومها الأصدقاء الأربعة اتعرفوا باسم Island Explorers."
+        },
+        {
+            id: "eng2p-622",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Let's Talk: Young Innovators",
+            topic: "dialogue: brainstorming",
+            level: "متوسط",
+            text: "What did Lina say they might do if they brainstormed together?",
+            options: [
+                "Travel to another country",
+                "Come up with a great idea",
+                "Win a football match",
+                "Finish school early"
+            ],
+            answer: 1,
+            explain: "لينا قالت إنهم لو فكروا مع بعض (brainstorm) ممكن يطلعوا بفكرة عظيمة."
+        },
+        {
+            id: "eng2p-623",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Let's Talk: Young Innovators",
+            topic: "dialogue: past innovation",
+            level: "متوسط",
+            text: "What innovation helped a town last year?",
+            options: [
+                "A water-saving device",
+                "A talking robot",
+                "A new kind of bread",
+                "A solar-powered car"
+            ],
+            answer: 0,
+            explain: "طالبة عملت جهاز لتوفير المياه، وده كان له تأثير كبير على مدينتها."
+        },
+        {
+            id: "eng2p-624",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Let's Talk: Young Innovators",
+            topic: "dialogue: Lina's idea",
+            level: "متوسط",
+            text: "What would Lina design if she had more time?",
+            options: [
+                "A water-saving pump",
+                "A new school bus",
+                "A talking robot",
+                "A solar-powered backpack"
+            ],
+            answer: 3,
+            explain: "لينا قالت إنها لو كان عندها وقت أكتر كانت هتعمل شنطة تشتغل بالطاقة الشمسية."
+        },
+        {
+            id: "eng2p-625",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Let's Talk: Young Innovators",
+            topic: "dialogue: feedback",
+            level: "متوسط",
+            text: "Why is feedback important when testing a model?",
+            options: [
+                "It changes the problem you are solving",
+                "It makes the model bigger",
+                "It helps you know how to improve the model",
+                "It stops people from testing"
+            ],
+            answer: 2,
+            explain: "التقييم والملاحظات (feedback) بيوريك إزاي تحسن النموذج بتاعك."
+        },
+        {
+            id: "eng2p-626",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Role-Play and Target Vocabulary",
+            topic: "target vocabulary: water saving",
+            level: "سهل",
+            text: "Asmaa is designing a ___ water pump for farms in dry areas.",
+            options: [
+                "deadline",
+                "water saving",
+                "solar-powered",
+                "feedback"
+            ],
+            answer: 1,
+            explain: "المضخة اللي بتوفر الميه اسمها water saving، وده اللي أسماء بتصممه للمزارع في المناطق الجافة."
+        },
+        {
+            id: "eng2p-627",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Role-Play and Target Vocabulary",
+            topic: "target vocabulary: feedback",
+            level: "متوسط",
+            text: "Asmaa needs to get some ___ from her science teacher before the final model.",
+            options: [
+                "feedback",
+                "deadline",
+                "enemy",
+                "victory"
+            ],
+            answer: 0,
+            explain: "محتاجة تاخد ملاحظات feedback من مدرس العلوم قبل النموذج النهائي."
+        },
+        {
+            id: "eng2p-628",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Role-Play and Target Vocabulary",
+            topic: "target vocabulary: deadline",
+            level: "متوسط",
+            text: "If you do not manage your time carefully, you may miss the ___.",
+            options: [
+                "impact",
+                "sensor",
+                "feedback",
+                "deadline"
+            ],
+            answer: 3,
+            explain: "deadline هو آخر ميعاد لتسليم الشغل، ولو مظبطتش وقتك ممكن يعدي عليك."
+        },
+        {
+            id: "eng2p-629",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Writing: A Biography",
+            topic: "writing: Ahmed Idris",
+            level: "متوسط",
+            text: "In the biography of Ahmed Idris, what did he suggest before the October War?",
+            options: [
+                "Building a new bridge",
+                "Teaching soldiers English",
+                "Using the Nubian language as a secret code for the army",
+                "Writing a book about Nubia"
+            ],
+            answer: 2,
+            explain: "أحمد إدريس اقترح استخدام اللغة النوبية كشفرة سرية للجيش لأنها لغة مش مكتوبة ويعرفها النوبيين بس."
+        },
+        {
+            id: "eng2p-630",
+            unit: "Unit 6: Young Innovators",
+            lesson: "Writing: A Biography",
+            topic: "writing: the honour",
+            level: "متوسط",
+            text: "What did President Abdel Fattah El-Sisi give Ahmed Idris?",
+            options: [
+                "A gold medal for sport",
+                "The Order of the Sinai Star",
+                "A new house in Cairo",
+                "A university degree"
+            ],
+            answer: 1,
+            explain: "الرئيس منحه وسام نجمة سيناء تقديرًا لدوره الكبير في الحرب."
         }
     ]
 };
