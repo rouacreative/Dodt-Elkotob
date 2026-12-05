@@ -824,3 +824,4 @@ Every boundary below was read off the paper's own page, not assumed:
 - ar1-t1 folio audit closed: printed = file-1; 4 letter refs moved, 3 unit refs moved, 6 refs dropped (word only pictured), 7 options swapped to printed words. Push only.
 - rel1-t1 folio audit closed: offset 0; ~45 refs moved or narrowed (unit 3 refs were on activity pages), explanations/stems fixed to printed text. Push only.
 - es2s-t1 folio audit: offset 2, 8 refs moved (2001/2002 to 49, 2015/2017-2019 to 79, 3020/3024 to 98), no text changes. No deploy.
+- es1s-t1 folio audit: offset 0, 16 refs moved, 7 explanations reworded to printed text. No deploy.

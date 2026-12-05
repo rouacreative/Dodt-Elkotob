@@ -247,7 +247,7 @@ export const bank: Bank = {
                 "el libro"
             ],
             answer: 0,
-            explain: "borrador هو أداة المسح، وtiza هي الطباشير، وكلاهما من كلمات الفصل في الدرس. (ص٢٩)"
+            explain: "borrador هو أداة المسح، وtiza هي الطباشير، وكلاهما من كلمات الفصل في الدرس. (ص٢٨)"
         },
         {
             id: "es1s-1016",
@@ -279,7 +279,7 @@ export const bank: Bank = {
                 "unas"
             ],
             answer: 0,
-            explain: "libro اسم مذكر مفرد فيأخذ un، ومن الأسماء المؤنثة una. (ص٣٣)"
+            explain: "libro اسم مذكر مفرد فيأخذ un، ومن الأسماء المؤنثة una. (ص٣٤)"
         },
         {
             id: "es1s-1018",
@@ -295,7 +295,7 @@ export const bank: Bank = {
                 "un"
             ],
             answer: 0,
-            explain: "sillas جمع مؤنث فيأخذ unas، والجمع المذكر يأخذ unos. (ص٣٣)"
+            explain: "sillas جمع مؤنث فيأخذ unas، والجمع المذكر يأخذ unos. (ص٣٤)"
         },
         {
             id: "es1s-1019",
@@ -311,7 +311,7 @@ export const bank: Bank = {
                 "unas"
             ],
             answer: 0,
-            explain: "mesa اسم مؤنث مفرد فيأخذ una. (ص٣٣)"
+            explain: "mesa اسم مؤنث مفرد فيأخذ una. (ص٣٤)"
         },
         {
             id: "es1s-1020",
@@ -327,7 +327,7 @@ export const bank: Bank = {
                 "el libros"
             ],
             answer: 0,
-            explain: "الأسماء المذكرة المفردة تأخذ los في الجمع وتضيف -s: el libro → los libros. (ص٢٥)"
+            explain: "الاسم المنتهي بحرف علة يضيف -s في الجمع كما في جدول «el plural de los nombres»: el libro → los libros. (ص٣٤)"
         },
         {
             id: "es1s-1021",
@@ -343,7 +343,7 @@ export const bank: Bank = {
                 "hablan"
             ],
             answer: 0,
-            explain: "الفعل المنتظم المنتهي بـ -ar يأخذ مع yo النهاية -o: yo hablo. (ص٢٦)"
+            explain: "الفعل المنتظم المنتهي بـ -ar يأخذ مع yo النهاية -o: yo hablo. (ص٣٤)"
         },
         {
             id: "es1s-1022",
@@ -359,7 +359,7 @@ export const bank: Bank = {
                 "comemos"
             ],
             answer: 0,
-            explain: "الفعل المنتهي بـ -er يأخذ مع tú النهاية -es: tú comes. (ص٢٦)"
+            explain: "الفعل المنتهي بـ -er يأخذ مع tú النهاية -es: tú comes. (ص٣٤)"
         },
         {
             id: "es1s-1023",
@@ -375,7 +375,7 @@ export const bank: Bank = {
                 "viven"
             ],
             answer: 0,
-            explain: "الفعل المنتهي بـ -ir يأخذ مع él النهاية -e: él vive. (ص٢٦)"
+            explain: "الفعل المنتهي بـ -ir يأخذ مع él النهاية -e: él vive. (ص٣٤)"
         },
         {
             id: "es1s-1024",
@@ -423,7 +423,7 @@ export const bank: Bank = {
                 "السؤال عن المكان"
             ],
             answer: 0,
-            explain: "¿Qué es esto؟ سؤال عن ماهية شيء ما، ويُجاب عنه باسم الشيء مع un أو una. (ص٣٤)"
+            explain: "¿Qué es esto؟ سؤال عن ماهية شيء ما، وهو من عبارات الفصل في الدرس. (ص٣٤)"
         },
         {
             id: "es1s-2001",
@@ -567,7 +567,7 @@ export const bank: Bank = {
                 "camisa"
             ],
             answer: 0,
-            explain: "este من أدوات الإشارة (los demostrativos) في الوحدة الثالثة. (ص٣٥)"
+            explain: "este من أدوات الإشارة (los demostrativos) في الوحدة الثالثة. (ص٤٤)"
         },
         {
             id: "es1s-2010",
@@ -583,7 +583,7 @@ export const bank: Bank = {
                 "borrador"
             ],
             answer: 0,
-            explain: "camisa من ملابس الوحدة الثالثة مع pantalón وfalda وzapatos. (ص٣٥)"
+            explain: "camisa من الملابس في تمرين «Busca el intruso» مع falda وzapato وblusa. (ص٤٣)"
         },
         {
             id: "es1s-2011",
@@ -775,7 +775,7 @@ export const bank: Bank = {
                 "patio"
             ],
             answer: 0,
-            explain: "Historia من المواد الدراسية (asignaturas) في الوحدة الرابعة. (ص٥١)"
+            explain: "Historia من المواد الدراسية (asignaturas) في الوحدة الرابعة. (ص٥٨)"
         },
         {
             id: "es1s-2023",
@@ -807,7 +807,7 @@ export const bank: Bank = {
                 "primera vez"
             ],
             answer: 0,
-            explain: "الأعداد الترتيبية في الوحدة تبدأ بـ primero ثم segundo وtercero. (ص٤٥)"
+            explain: "الأعداد الترتيبية في الوحدة تبدأ بـ primero ثم segundo وtercero. (ص٥٨)"
         },
         {
             id: "es1s-3001",
@@ -935,7 +935,7 @@ export const bank: Bank = {
                 "vamos"
             ],
             answer: 0,
-            explain: "الفعل ir فعل شاذ، ومع yo يصبح voy كما في جدول ¡Fíjate! (ص٦١)"
+            explain: "الفعل ir فعل شاذ (¡Fíjate!: Ir es un verbo muy irregular)، ومع yo يصبح voy كما في تمرين ٢.ب. (ص٦١)"
         },
         {
             id: "es1s-3009",
@@ -967,7 +967,7 @@ export const bank: Bank = {
                 "bocata"
             ],
             answer: 0,
-            explain: "fútbol من الألعاب والرياضات في الوحدة الخامسة مع baloncesto وtenis. (ص٥٩)"
+            explain: "fútbol رياضة من الوحدة الخامسة، ويظهر في الحوار: ¿Juegas al fútbol؟ (ص٦١)"
         },
         {
             id: "es1s-3011",
@@ -1159,7 +1159,7 @@ export const bank: Bank = {
                 "primo"
             ],
             answer: 0,
-            explain: "الحالة الاجتماعية من مفردات الدرس: casado وsoltero وviudo وdivorciado. (ص٧٢)"
+            explain: "الحالة الاجتماعية من مفردات الدرس: casado وsoltero وviudo وdivorciado. (ص٨٠)"
         },
         {
             id: "es1s-3023",
@@ -1175,7 +1175,7 @@ export const bank: Bank = {
                 "suegra"
             ],
             answer: 0,
-            explain: "médico من المهن (profesiones) في الوحدة السادسة مع profesor ومهندس. (ص٧٢)"
+            explain: "médico من المهن، ويظهر في الدرس: (Mi hermano) es médico. (ص٧٧)"
         },
         {
             id: "es1s-3024",
@@ -1191,7 +1191,7 @@ export const bank: Bank = {
                 "vivir"
             ],
             answer: 0,
-            explain: "levantarse من الأفعال الانعكاسية (verbos reflexivos) في الوحدة السادسة. (ص٧٢)"
+            explain: "levantarse من الأفعال الانعكاسية، والدرس يذكره مثالًا على verbos reflexivos. (ص٧٥)"
         }
     ]
 };
