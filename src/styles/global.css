@@ -602,3 +602,43 @@ html, body, #root { min-height: 100%; }
 }
 .bwq-term.is-on { background: #1d3f8f; color: #fff; border-color: #1d3f8f; }
 .bwq-clock { font-size: 13px; font-weight: 700; color: #1d3f8f; background: #fff; border-radius: 999px; padding: 4px 10px; }
+
+/* تابات المادة: الدروس / نماذج الامتحانات / الكتب */
+.bwq-tabs {
+    display: flex; gap: 8px; margin: 0 0 14px; padding: 4px;
+    background: #fff; border: 1px solid var(--k-line, #e6dfd0); border-radius: 14px;
+    overflow-x: auto; -webkit-overflow-scrolling: touch;
+}
+.bwq-tab {
+    flex: 0 0 auto; border: 0; border-radius: 10px; padding: 11px 14px;
+    background: transparent; color: #7a6a4f; font: inherit; font-size: 15px; font-weight: 700;
+    cursor: pointer; display: flex; align-items: center; gap: 6px; white-space: nowrap;
+}
+.bwq-tab.is-on { background: #1d3f8f; color: #fff; }
+.bwq-tab-n {
+    font-size: 12px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+    background: #f1ece0; color: #6b5c42;
+}
+.bwq-tab.is-on .bwq-tab-n { background: rgba(255, 255, 255, 0.22); color: #fff; }
+
+/* كروت نماذج الامتحانات */
+.bwq-papers { display: flex; flex-direction: column; gap: 10px; }
+.bwq-paper {
+    display: flex; flex-direction: column; gap: 10px; width: 100%; text-align: right;
+    background: #fff; border: 1px solid var(--k-line, #e6dfd0); border-radius: 14px;
+    padding: 14px; font: inherit; cursor: pointer;
+}
+.bwq-paper:active { transform: scale(0.995); }
+.bwq-paper-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.bwq-paper-title { font-weight: 700; font-size: 16px; color: var(--k-ink); line-height: 1.45; }
+.bwq-chip {
+    flex: 0 0 auto; font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 999px;
+    background: #f1ece0; color: #6b5c42; white-space: nowrap;
+}
+.bwq-chip.is-gov { background: #e6f0e6; color: #1f6b34; }
+.bwq-chip.is-ours { background: #fdf1d4; color: #7a5a00; }
+.bwq-paper-meta {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
+    font-size: 13px; font-weight: 700; color: #7a6a4f;
+}
+.bwq-paper-n { color: #1d3f8f; }

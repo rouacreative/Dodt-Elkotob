@@ -8,6 +8,7 @@ import { HomeScreen } from './screens/HomeScreen';
 import { StageScreen } from './screens/StageScreen';
 import { YearScreen } from './screens/YearScreen';
 import { SubjectScreen } from './screens/SubjectScreen';
+import type { SubjectTab } from './screens/SubjectScreen';
 import { BooksScreen } from './screens/BooksScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
@@ -20,6 +21,7 @@ export function App() {
     const [stageId, setStageId] = useState(STAGES[0].id);
     const [yearId, setYearId] = useState(STAGES[0].years[0].id);
     const [subjectId, setSubjectId] = useState('');
+    const [subjectTab, setSubjectTab] = useState<SubjectTab>('lessons');
     const [bankId, setBankId] = useState('');
     const [lesson, setLesson] = useState<string | null>(null);
     const [deadline, setDeadline] = useState<number | undefined>(undefined);
@@ -73,7 +75,15 @@ export function App() {
 
     const openStage = (id: string) => { setStageId(id); go('stage'); };
     const openYear = (id: string) => { setYearId(id); go('year'); };
-    const openSubject = (id: string) => { setSubjectId(id); go('subject'); };
+    // التاب الافتراضى: الدروس لو فيه بنك أسئلة، وإلا نماذج الامتحانات لو المادة ليها نماذج بس.
+    const openSubject = (id: string, wanted?: SubjectTab) => {
+        const target = year.subjects.filter((s) => s.id === id)[0];
+        const hasBank = !!(target && target.bankId);
+        const hasPapers = PAPERS.some((p) => p.year === year.id && p.subject === (target ? target.name : id));
+        setSubjectId(id);
+        setSubjectTab(wanted || (hasBank ? 'lessons' : hasPapers ? 'exams' : 'lessons'));
+        go('subject');
+    };
 
     const goHome = () => {
         setAnswers({});
@@ -125,7 +135,7 @@ export function App() {
     }
 
     if (screen === 'year') {
-        return <YearScreen year={year} onHome={goHome} onBack={() => go('stage')} onSubject={openSubject} onBooks={() => go('books')} />;
+        return <YearScreen year={year} onHome={goHome} onBack={() => go('stage')} onSubject={openSubject} onBooks={() => go('books')} onExams={(id) => openSubject(id, 'exams')} />;
     }
 
     if (screen === 'subject') {
@@ -139,6 +149,9 @@ export function App() {
             onExam={(key) => subject && subject.bankId ? start('exam', subject.bankId, key, 10) : undefined}
             onFullExam={() => subject && subject.bankId ? start('exam', subject.bankId, null, 30) : undefined}
             onPaper={startPaper}
+            tab={subjectTab}
+            onTab={setSubjectTab}
+            onBooks={() => go('books')}
         />;
     }
 
