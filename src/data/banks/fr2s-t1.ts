@@ -5831,7 +5831,7 @@ export const bank: Bank = {
                 "il est certain que + indicatif"
             ],
             answer: 2,
-            explain: "« Ça m'étonnerait que » تعبّر عن الشك وتتبع subjonctif: « ça m'étonnerait que ça lui aille »."
+            explain: "ص٧٢: « Ça m'étonnerait que » تعبّر عن الشك وتتبع subjonctif: « ça m'étonnerait que ça lui aille »."
         },
         {
             id: "fr2su6-932",
@@ -5847,7 +5847,7 @@ export const bank: Bank = {
                 "Il est certain qu'une maison à la campagne leur conviendra."
             ],
             answer: 0,
-            explain: "الشك يُصاغ بـ « ça m'étonnerait que » ثم الفعل في صيغة subjonctif مع ضمير الغائب leur."
+            explain: "ص٧٢: الشك يُصاغ بـ « ça m'étonnerait que » ثم الفعل في صيغة subjonctif مع ضمير الغائب leur."
         },
         {
             id: "fr2su6-933",
@@ -6935,7 +6935,7 @@ export const bank: Bank = {
                 "Il paraît que + indicatif"
             ],
             answer: 1,
-            explain: "نموذج الدرس: « Tu penses que cette veste irait à ma femme ? — Non, ça m'étonnerait que ça lui aille. » فالفعل بعد « ça m'étonnerait que » يأتي في صيغة subjonctif."
+            explain: "ص٧٢: نموذج الدرس: « Tu penses que cette veste irait à ma femme ? — Non, ça m'étonnerait que ça lui aille. » فالفعل بعد « ça m'étonnerait que » يأتي في صيغة subjonctif."
         },
         {
             id: "fr2su6-950",
@@ -6951,7 +6951,7 @@ export const bank: Bank = {
                 "Non, ça m'étonnerait de ça lui aille."
             ],
             answer: 2,
-            explain: "الجواب الصحيح يجمع بين صيغة subjonctif (aille) والضمير غير المباشر « lui »، كما في النموذج المطبوع."
+            explain: "ص٧٢: الجواب الصحيح يجمع بين صيغة subjonctif (aille) والضمير غير المباشر « lui »، كما في النموذج المطبوع."
         },
         {
             id: "fr2su2-944",
@@ -8743,7 +8743,7 @@ export const bank: Bank = {
                 "Ça m'étonnerait que les magasins soient encore ouverts à cette heure."
             ],
             answer: 3,
-            explain: "نفس التمرين: صيغة « être » مع « les magasins » في subjonctif هي « soient »، مع بقاء « encore ouverts » كما هي في الجملة الأصلية."
+            explain: "ص٧٢: نفس التمرين: صيغة « être » مع « les magasins » في subjonctif هي « soient »، مع بقاء « encore ouverts » كما هي في الجملة الأصلية."
         },
         {
             id: "fr2su2-957",
@@ -12024,6 +12024,54 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "تمرين ص٢١: « Je veux absolument » مع « c'est tout ! » و« que tu me téléphones » في الـ subjonctif تعبير حادّ عن الضيق وقطع للنقاش، فالجملة من قائمة « L'impatience » لا من قائمة « La concession » التي تلزمها عبارة اعتراف."
+        },
+        {
+            id: "fr2su6-991",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "ça m'étonnerait que + subjonctif",
+            level: "متوسط",
+            text: "Exprimez votre doute : « Vous croyez qu'on sera nombreux dans le cours ? »",
+            options: [
+                "Ça m'étonnerait qu'on soit nombreux dans le cours.",
+                "Ça m'étonnerait qu'on sera nombreux dans le cours.",
+                "Ça m'étonnerait qu'on serait nombreux dans le cours.",
+                "Ça m'étonnerait si on soit nombreux dans le cours."
+            ],
+            answer: 0,
+            explain: "تمرين ص٧٢ (ب): الشكّ يُعبَّر عنه بـ « ça m'étonnerait que » + subjonctif، على نموذج « Ça m'étonnerait que ça lui aille ». وصيغة « être » مع « on » في الـ subjonctif هي « soit »، والمستقبل والشرطي لا يصلحان بعد هذا التركيب."
+        },
+        {
+            id: "fr2su6-992",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "ça m'étonnerait que + subjonctif",
+            level: "متوسط",
+            text: "Exprimez votre doute : « Vous êtes sûr qu'il fait des progrès ? »",
+            options: [
+                "Ça m'étonnerait qu'il fait des progrès.",
+                "Ça m'étonnerait qu'il fasse des progrès.",
+                "Ça m'étonnerait qu'il ferait des progrès.",
+                "Ça m'étonnerait qu'il a fait des progrès."
+            ],
+            answer: 1,
+            explain: "تمرين ص٧٢ (ب): بعد « ça m'étonnerait que » يلزم الـ subjonctif، وصيغة « faire » مع « il » هي « fasse ». والمضارع والشرطي والمركّب تخرج كلّها عن النموذج المطبوع."
+        },
+        {
+            id: "fr2su6-993",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "ça m'étonnerait que + subjonctif",
+            level: "متوسط",
+            text: "Exprimez votre doute : « Vous croyez qu'elle comprend bien la radio anglaise ? »",
+            options: [
+                "Ça m'étonnerait qu'elle comprend bien la radio anglaise.",
+                "Ça m'étonnerait qu'elle comprendrait bien la radio anglaise.",
+                "Ça m'étonnerait qu'elle comprenne bien la radio anglaise.",
+                "Ça m'étonnerait qu'elle a compris bien la radio anglaise."
+            ],
+            answer: 2,
+            explain: "تمرين ص٧٢ (ب): الـ subjonctif واجب بعد « ça m'étonnerait que »، وصيغة « comprendre » مع « elle » هي « comprenne ». والجملة تبقى في الحاضر لأن الشكّ يخصّ الوضع الحالي."
         }
     ]
 };
