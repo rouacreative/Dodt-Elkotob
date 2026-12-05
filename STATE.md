@@ -638,3 +638,15 @@ Every boundary below was read off the paper's own page, not assumed:
 - Also fixed a leftover defect at Q35: option (د) had the section header «Choose the correct Arabic Translation from a, b, c, or d:» glued onto its text.
 - The `skipped` note now says only the three essay items (Q40-42) are outside the paper, and records that the translation items were read off the page after the ministry file's Arabic text proved unreadable.
 - Checked in the built site: the card reads ١٨ من ٥١ with ٣٩ سؤال, and the Arabic options render RTL with the right option marked.
+
+## 2026-12-05 — قاعدة الإملاء: الاختيارات زي الورقة، أصل السؤال بشَرحه بيتصحّح
+
+- **الاختيار (option) بيتنقل حرفيًا من الورقة**، حتى لو فيه غلطة إملائية أو همزة ناقصة، لأن تغيير صياغته ممكن يغيّر إذا كان صح ولا غلط. مثال محقَّق: eng-sec3-m1 س٣٦ — الورقة نفسها بتطبع «الصناعي» و«انه يمكن ان يحل» و«اشكال» في (ج)، و«انه من الخطا» و«الابداع» في (د)، و«الاصطناعي» في (أ) و(ب) و(د). الموقع بيطبع نفس الحروف بالظبط؛ مفيش تصحيح ولا تغيير.
+- **جذع السؤال (stem) نصّ الموقع، وبيتصحّح**: «لايزال» ← «لا يزال»، «الاسرار» ← «الأسرار»، «اماكن اخري» ← «أماكن أخرى» (eng-sec3-m1 س٣٨). نفس القاعدة لأي اقتباس جوّه شرح: الاقتباس بيتصحّح إملائيًا، لكن الاختيار اللي الطالب بيختاره مابيتغيّرش.
+- السبب: الطالب مايتعلّمش غلطة إملائية من عندنا، لكن مايخدعش في اختيار شكله مختلف عن الورقة.
+
+## 2026-12-05 — history2s unit 3 lesson 1: page refs rebuilt from printed footers
+
+- Lesson «مصر من الفتح الإسلامي...» (49 أسئلة): كل سؤال بقى عليه (ص N) من رقم الصفحة المطبوع في تذييل الصفحة اللي فيها جملته، مقروء من صور الصفحات ٧٤–٨٠ (ملف ٧٥–٨١). ص٧٤ ×7، ص٧٥ ×7، ص٧٦ ×8، ص٧٧ ×10، ص٧٨ ×5، ص٧٩ ×6، ص٨٠ ×6.
+- الدروس الثلاثة الباقية من الوحدة ٣ والوحدة ٤ لسه من غير إحالات.
+- لقيت إن إحالات الوحدتين ١ و٢ مبنية على «ملف − ٤» والتذييل المطبوع فعليًا «ملف − ١» (مثال: ملف ٤٤ مطبوع ٤٣ وسؤال مؤتة عليه ص٤٠؛ ملف ٧٢ مطبوع ٧١ وسؤال ضم قبرص عليه ص٦٨).
