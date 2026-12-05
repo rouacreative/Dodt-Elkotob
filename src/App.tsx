@@ -54,6 +54,11 @@ export function App() {
     // لينكات مباشرة: #books لصفحة الكتب، و#books/sec-3 لكتب صف معيّن.
     useEffect(() => {
         const hash = window.location.hash.replace(/^#/, '');
+        if (hash.startsWith('paper/')) {
+            const pid = hash.split('/')[1];
+            if (PAPERS.some((pp) => pp.id === pid)) startPaper(pid);
+            return;
+        }
         if (!hash.startsWith('books')) return;
         const wanted = hash.split('/')[1];
         if (wanted && STAGES.some((st) => st.years.some((y) => y.id === wanted))) {
