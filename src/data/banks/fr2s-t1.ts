@@ -6,9 +6,1065 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
-    unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs » + Unité 5 : Consommation — « Les bonnes affaires ! » + Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب + الوحدة السادسة: ص٦٧–٧٩ من الكتاب (وتشمل Bilan ٢). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (المناظرات في صفحة ٧٨، وكتابة رسالة طلب وثائق الحاسوب) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٧٠ وتمرين تصنيف المفردات في صفحة ٧٤ أنشطة إنتاج، وبُنيت الأسئلة على المعلومات التي تثبتها | الإعلان المصور في صفحة ٧٩ صغير ويصعب قراءة بعض أرقامه بدقة، ولم يُبنَ عليه سؤال",
+    unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول + Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs » + Unité 5 : Consommation — « Les bonnes affaires ! » + Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الملخص النحوي ص٨٠–٨٦ وجداول التصريف ص٨٧–٩٥ من الكتاب + الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب + الوحدة السادسة: ص٦٧–٧٩ من الكتاب (وتشمل Bilan ٢). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: جداول التصريف في صفحات ٨٨–٩٥ مصورة في الكتاب، فقُرئت الصفحات كصور، ولم يُبنَ سؤال على صيغة غير واضحة | الصفحة ٩٦ لا تحتوي جدول تصريف واضحًا، ولم يُبنَ عليها سؤال | تمارين الأمثلة داخل الملخص النحوي أمثلة توضيحية لا أنشطة، فبُنيت الأسئلة على القاعدة التي تشرحها | تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (المناظرات في صفحة ٧٨، وكتابة رسالة طلب وثائق الحاسوب) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٧٠ وتمرين تصنيف المفردات في صفحة ٧٤ أنشطة إنتاج، وبُنيت الأسئلة على المعلومات التي تثبتها | الإعلان المصور في صفحة ٧٩ صغير ويصعب قراءة بعض أرقامه بدقة، ولم يُبنَ عليه سؤال",
     questions: [
+        {
+            id: "fr2sgram-901",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            topic: "الاستفهام",
+            level: "متوسط",
+            text: "Comment marque-t-on l'interrogation totale avec « est-ce que » ?",
+            options: [
+                "le sujet est toujours inversé",
+                "on ajoute un -t- euphonique",
+                "on emploie le subjonctif",
+                "il n'y a pas d'inversion du sujet"
+            ],
+            answer: 3,
+            explain: "مع « est-ce que » لا يحدث قلب للفاعل: « Est-ce que vous travaillez ? »."
+        },
+        {
+            id: "fr2sgram-902",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            topic: "الاستفهام",
+            level: "متوسط",
+            text: "Comment marque-t-on l'interrogation totale par inversion quand le sujet est un nom ?",
+            options: [
+                "on ajoute « est-ce que »",
+                "le nom passe en fin de phrase",
+                "le nom est repris par un pronom",
+                "le nom est supprimé"
+            ],
+            answer: 2,
+            explain: "عندما يكون الفاعل اسمًا يُعاد ذكره بضمير: « Votre femme travaille-t-elle ? »."
+        },
+        {
+            id: "fr2sgram-903",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            topic: "الاستفهام",
+            level: "متوسط",
+            text: "Quand ajoute-t-on un « -t- » dit euphonique ?",
+            options: [
+                "lorsque la phrase est négative",
+                "lorsque le verbe se termine par une voyelle",
+                "lorsque le sujet est un nom",
+                "lorsque le verbe est au passé"
+            ],
+            answer: 1,
+            explain: "حرف الـ -t- يضاف لأسباب صوتية عندما ينتهي الفعل بحرف علة: « travaille-t-il »."
+        },
+        {
+            id: "fr2sgram-904",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            topic: "الاستفهام",
+            level: "متوسط",
+            text: "Quelles sont les formes de l'adjectif interrogatif au féminin pluriel ?",
+            options: [
+                "quel",
+                "quelles",
+                "quels",
+                "quelle"
+            ],
+            answer: 1,
+            explain: "صفات الاستفهام: quel, quelle, quels, quelles."
+        },
+        {
+            id: "fr2sgram-905",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            topic: "الاستفهام",
+            level: "متوسط",
+            text: "Quel adverbe interrogatif emploie-t-on pour interroger sur la cause ?",
+            options: [
+                "pourquoi",
+                "combien",
+                "comment",
+                "quand"
+            ],
+            answer: 0,
+            explain: "أدوات الاستفهام: quand للزمن، comment للطريقة، combien للعدد، pourquoi للسبب."
+        },
+        {
+            id: "fr2sgram-906",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            topic: "الاستفهام",
+            level: "متوسط",
+            text: "Quel pronom interrogatif emploie-t-on pour une personne sujet ?",
+            options: [
+                "que",
+                "quoi",
+                "qu'est-ce que",
+                "qui est-ce qui"
+            ],
+            answer: 3,
+            explain: "للأشخاص في محل الفاعل: « qui est-ce qui a téléphoné ? »."
+        },
+        {
+            id: "fr2sgram-907",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            topic: "النفي",
+            level: "متوسط",
+            text: "Comment nie-t-on le sujet quand il s'agit d'une chose ?",
+            options: [
+                "rien ne",
+                "ne … jamais",
+                "personne ne",
+                "ne … rien"
+            ],
+            answer: 0,
+            explain: "لنفي الفاعل غير العاقل: « Rien ne s'est passé »، ولنفي الفاعل العاقل: « Personne n'est venu »."
+        },
+        {
+            id: "fr2sgram-908",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            topic: "النفي",
+            level: "متوسط",
+            text: "Quelle est la place de l'auxiliaire dans une phrase négative au passé composé ?",
+            options: [
+                "en fin de phrase",
+                "avant le sujet",
+                "après les deux éléments",
+                "entre les deux éléments de la négation"
+            ],
+            answer: 3,
+            explain: "في الماضي المركب يوضع المساعد بين عنصري النفي: « Je n'ai rien vu »."
+        },
+        {
+            id: "fr2sgram-909",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            topic: "النفي",
+            level: "متوسط",
+            text: "Quelle forme de négation exprime l'absence totale de lieu ?",
+            options: [
+                "aucun",
+                "jamais",
+                "personne",
+                "nulle part"
+            ],
+            answer: 3,
+            explain: "« Nulle part » تنفي المكان: « Nous n'allons nulle part »."
+        },
+        {
+            id: "fr2sgram-910",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            topic: "النفي",
+            level: "متوسط",
+            text: "Comment emploie-t-on « aucun » ?",
+            options: [
+                "comme adverbe de temps",
+                "comme conjonction",
+                "comme pronom relatif",
+                "comme adjectif indéfini à valeur négative"
+            ],
+            answer: 3,
+            explain: "« Aucun(e) » صفة نكرة ذات قيمة نافية: « Je n'ai aucune idée »."
+        },
+        {
+            id: "fr2sgram-911",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            topic: "المجهول",
+            level: "متوسط",
+            text: "Dans la phrase passive, que devient le complément du verbe de la phrase active ?",
+            options: [
+                "il devient un adverbe",
+                "il disparaît",
+                "il devient le sujet",
+                "il devient le complément d'agent"
+            ],
+            answer: 2,
+            explain: "في المبني للمجهول يصبح مفعول الجملة المبنية للمعلوم فاعلًا، ويصبح فاعلها الأصلي مفعولًا بـ par."
+        },
+        {
+            id: "fr2sgram-912",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            topic: "المجهول",
+            level: "متوسط",
+            text: "Le complément d'agent peut-il ne pas être exprimé ?",
+            options: [
+                "non, il est obligatoire",
+                "oui, il peut être omis",
+                "oui, mais seulement au futur",
+                "non, sauf à l'oral"
+            ],
+            answer: 1,
+            explain: "يمكن حذف المفعول الفاعل: « Des bijoux ont été volés dans la nuit »."
+        },
+        {
+            id: "fr2sgram-913",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "Quels sont les pronoms compléments directs ?",
+            options: [
+                "y, en",
+                "lui, leur",
+                "le, la, l', les",
+                "moi, toi, soi"
+            ],
+            answer: 2,
+            explain: "المفعول المباشر يُعبَّر عنه بـ le, la, l', les."
+        },
+        {
+            id: "fr2sgram-914",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "Où se placent les pronoms lui et leur ?",
+            options: [
+                "avant le verbe",
+                "après le participe passé",
+                "en fin de phrase",
+                "après le verbe"
+            ],
+            answer: 0,
+            explain: "المفعول غير المباشر للشخص (lui, leur) يُوضع قبل الفعل."
+        },
+        {
+            id: "fr2sgram-915",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "Que remplace le pronom « y » ?",
+            options: [
+                "un nom de personne introduit par de",
+                "un adjectif",
+                "un complément de lieu ou un complément de chose introduit par à",
+                "un adverbe de temps"
+            ],
+            answer: 2,
+            explain: "« Y » يعوّض مكانًا أو شيئًا مسبوقًا بـ à."
+        },
+        {
+            id: "fr2sgram-916",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "Que remplace le pronom « en » ?",
+            options: [
+                "un nom de personne après à",
+                "un nom de chose introduit par un partitif ou par « de »",
+                "un complément de manière",
+                "un lieu où l'on va"
+            ],
+            answer: 1,
+            explain: "« En » يعوّض اسم شيء مسبوقًا بأداة تجزئة أو بحرف الجر de."
+        },
+        {
+            id: "fr2sgram-917",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "Quel est l'ordre des deux pronoms à la troisième personne ?",
+            options: [
+                "le pronom direct avant le pronom indirect",
+                "le pronom direct après le verbe",
+                "le pronom indirect avant le pronom direct",
+                "les deux pronoms après l'auxiliaire"
+            ],
+            answer: 0,
+            explain: "في الغائب يُقدَّم المفعول المباشر: « Je le lui ai donné »."
+        },
+        {
+            id: "fr2sgram-918",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "« Il a donné le billet à moi. » Comment dit-on avec des pronoms ?",
+            options: [
+                "Il lui l'a donné.",
+                "Il le m'a donné.",
+                "Il me l'a donné.",
+                "Il m'a le donné."
+            ],
+            answer: 2,
+            explain: "عندما يكون المفعول غير المباشر للشخص الأول أو الثاني ينقلب الترتيب: « Il me l'a donné »."
+        },
+        {
+            id: "fr2sgram-919",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            topic: "الكمية",
+            level: "متوسط",
+            text: "Avec quels noms emploie-t-on le partitif du, de la, de l' ?",
+            options: [
+                "uniquement avec les mots non comptables",
+                "avec tous les noms",
+                "uniquement au pluriel",
+                "uniquement avec les noms de personnes"
+            ],
+            answer: 0,
+            explain: "أداة التجزئة تُستعمل مع الأسماء غير المعدودة: « Nous faisons du sport »."
+        },
+        {
+            id: "fr2sgram-920",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            topic: "الكمية",
+            level: "متوسط",
+            text: "Quel adjectif indéfini s'emploie avec des noms comptables ?",
+            options: [
+                "un peu de",
+                "beaucoup de",
+                "quelques",
+                "du"
+            ],
+            answer: 2,
+            explain: "« Quelques » تُستعمل مع الأسماء المعدودة، أما « un peu de » فمع غير المعدودة."
+        },
+        {
+            id: "fr2sgram-921",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            topic: "الكمية",
+            level: "متوسط",
+            text: "Quels adjectifs de quantité sont invariables ?",
+            options: [
+                "tout, toute, tous",
+                "quelques, certains",
+                "du, de la",
+                "beaucoup, peu, plusieurs"
+            ],
+            answer: 3,
+            explain: "« Beaucoup » و« peu » و« plusieurs » لا تتغير صيغتها."
+        },
+        {
+            id: "fr2sgram-922",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            topic: "الكمية",
+            level: "متوسط",
+            text: "Comment remplace-t-on « Nous avons mangé beaucoup de fruits » par un pronom ?",
+            options: [
+                "Nous en avons beaucoup mangés.",
+                "Nous avons mangé beaucoup d'eux.",
+                "Nous les avons mangé beaucoup.",
+                "Nous en avons mangé beaucoup."
+            ],
+            answer: 3,
+            explain: "ضمائر الكمية تتكون من en مع الكلمة الدالة على الكمية: « Nous en avons mangé beaucoup »."
+        },
+        {
+            id: "fr2sgram-923",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "De quoi se composent les pronoms possessifs ?",
+            options: [
+                "du pronom en et d'un adverbe",
+                "d'un adjectif et d'un nom",
+                "de l'article défini et d'une forme marquant la possession",
+                "de la préposition de et d'un verbe"
+            ],
+            answer: 2,
+            explain: "الضمائر الملكية تتكون من أداة التعريف وصيغة الملكية: le mien, la tienne, les leurs."
+        },
+        {
+            id: "fr2sgram-924",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "Quelle est la forme du pronom possessif de la première personne du pluriel ?",
+            options: [
+                "le leur / la leur",
+                "le vôtre / la vôtre",
+                "le mien / la mienne",
+                "le nôtre / la nôtre / les nôtres"
+            ],
+            answer: 3,
+            explain: "ضمير الملكية للشخص الأول الجمع: le nôtre, la nôtre, les nôtres."
+        },
+        {
+            id: "fr2sgram-925",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "Que désignent les pronoms démonstratifs celui-ci et celui-là ?",
+            options: [
+                "une personne qui parle",
+                "un objet proche avec -ci et lointain avec -là",
+                "un objet possédé",
+                "un objet futur"
+            ],
+            answer: 1,
+            explain: "الإشارية: celui-ci للقريب وcelui-là للبعيد، ولها صيغة محايدة ceci, cela, ça."
+        },
+        {
+            id: "fr2sgram-926",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "Quel pronom relatif remplace un complément de lieu ?",
+            options: [
+                "dont",
+                "que",
+                "qui",
+                "où"
+            ],
+            answer: 3,
+            explain: "« Où » يعوّض مفعولًا مكانيًا: « la maison où Balzac est né »."
+        },
+        {
+            id: "fr2sgram-927",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "Quel pronom relatif remplace un complément introduit par « de » ?",
+            options: [
+                "que",
+                "où",
+                "dont",
+                "qui"
+            ],
+            answer: 2,
+            explain: "« Dont » يعوّض مفعولًا مسبوقًا بـ de: « un film dont je ne me souviens pas »."
+        },
+        {
+            id: "fr2sgram-928",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "الأزمنة",
+            level: "متوسط",
+            text: "Quel temps marque une action ponctuelle ou délimitée dans le passé ?",
+            options: [
+                "le conditionnel",
+                "le passé composé",
+                "le plus-que-parfait",
+                "l'imparfait"
+            ],
+            answer: 1,
+            explain: "الماضي المركب يعبّر عن حدث منجز ومحدد، أما imparfait فيعبّر عن حالة أو حدث مستمر."
+        },
+        {
+            id: "fr2sgram-929",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "الأزمنة",
+            level: "متوسط",
+            text: "Avec quels verbes emploie-t-on l'auxiliaire être au passé composé ?",
+            options: [
+                "tous les verbes en -er",
+                "aller, arriver, devenir, entrer, mourir, naître, partir, rester, revenir, tomber, venir et les verbes pronominaux",
+                "seulement avoir et être",
+                "les verbes exprimant une opinion"
+            ],
+            answer: 1,
+            explain: "هذه قائمة أفعال الحركة والتغير التي تأخذ المساعد être، ومنها أيضًا الأفعال الضميرية."
+        },
+        {
+            id: "fr2sgram-930",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "الأزمنة",
+            level: "متوسط",
+            text: "Avec l'auxiliaire avoir, quand le participe passé s'accorde-t-il ?",
+            options: [
+                "jamais",
+                "quand le complément d'objet direct est placé devant",
+                "quand le verbe est négatif",
+                "toujours avec le sujet"
+            ],
+            answer: 1,
+            explain: "مع avoir يتفق اسم المفعول مع المفعول المباشر إذا تقدم عليه: « Cette voiture, nous l'avons contrôlée »."
+        },
+        {
+            id: "fr2sgram-931",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "الأزمنة",
+            level: "متوسط",
+            text: "Sur quelle forme se construit généralement l'imparfait ?",
+            options: [
+                "l'infinitif",
+                "la deuxième personne du singulier",
+                "la première personne du pluriel du présent",
+                "le participe passé"
+            ],
+            answer: 2,
+            explain: "يُبنى imparfait على صيغة الشخص الأول الجمع في المضارع مع النهايات ais, ais, ait, ions, iez, aient."
+        },
+        {
+            id: "fr2sgram-932",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "الأزمنة",
+            level: "متوسط",
+            text: "Comment forme-t-on le plus-que-parfait ?",
+            options: [
+                "l'auxiliaire à l'imparfait et le participe passé",
+                "le futur et le participe présent",
+                "l'auxiliaire au présent et l'infinitif",
+                "aller et l'infinitif"
+            ],
+            answer: 0,
+            explain: "الماضي التام يُبنى بالمساعد في صيغة imparfait مع اسم المفعول: « que tu m'avais conseillé »."
+        },
+        {
+            id: "fr2sgram-933",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "الأزمنة",
+            level: "متوسط",
+            text: "Comment forme-t-on le futur proche ?",
+            options: [
+                "aller au présent suivi de l'infinitif",
+                "l'infinitif et les terminaisons de l'imparfait",
+                "le participe présent",
+                "avoir et le participe passé"
+            ],
+            answer: 0,
+            explain: "المستقبل القريب: « Nous allons nous installer », أما المستقبل البسيط فمن المصدر مع النهايات ai, as, a, ons, ez, ont."
+        },
+        {
+            id: "fr2sgram-934",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "الأزمنة",
+            level: "متوسط",
+            text: "Sur quelle base forme-t-on le conditionnel présent ?",
+            options: [
+                "le présent du subjonctif",
+                "l'imparfait auquel on ajoute -r",
+                "l'infinitif seul",
+                "le futur auquel on ajoute les terminaisons de l'imparfait"
+            ],
+            answer: 3,
+            explain: "الشرطية الحاضرة تُبنى من جذع المستقبل مع نهايات imparfait: je serai ثم je serais."
+        },
+        {
+            id: "fr2sgram-935",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            topic: "الأزمنة",
+            level: "متوسط",
+            text: "Quels sont les trois emplois du conditionnel cités dans le précis ?",
+            options: [
+                "l'ordre, la défense et la description",
+                "le récit, le dialogue et la description",
+                "la cause, le but et la conséquence",
+                "la demande polie, le conseil et la condition"
+            ],
+            answer: 3,
+            explain: "يُستعمل الشرط للتعبير عن طلب مهذب ونصيحة وشرط: « je voudrais », « tu devrais », « si elle travaillait moins »."
+        },
+        {
+            id: "fr2sgram-936",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            topic: "التكميلية",
+            level: "متوسط",
+            text: "Après quels types de verbes trouve-t-on une complétive au subjonctif ?",
+            options: [
+                "les verbes impersonnels seulement",
+                "les verbes exprimant la volonté, la nécessité, le conseil et le sentiment",
+                "les verbes d'opinion et de déclaration",
+                "les verbes de mouvement"
+            ],
+            answer: 1,
+            explain: "الجمل التكميلية تأخذ subjonctif بعد أفعال الإرادة والضرورة والنصيحة والشعور."
+        },
+        {
+            id: "fr2sgram-937",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            topic: "التكميلية",
+            level: "متوسط",
+            text: "Quand emploie-t-on obligatoirement l'infinitif au lieu de la complétive ?",
+            options: [
+                "quand le verbe de la principale et celui de la complétive ont le même sujet",
+                "quand la phrase est négative",
+                "quand le verbe est impersonnel seulement",
+                "quand les deux sujets sont différents"
+            ],
+            answer: 0,
+            explain: "إذا كان الفاعل واحدًا يُستعمل المصدر: « J'aimerais arrêter de fumer »."
+        },
+        {
+            id: "fr2sgram-938",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            topic: "الاستفهام غير المباشر",
+            level: "متوسط",
+            text: "Quel mode emploie-t-on dans l'interrogation indirecte ?",
+            options: [
+                "l'indicatif",
+                "le conditionnel",
+                "l'impératif",
+                "le subjonctif"
+            ],
+            answer: 0,
+            explain: "الاستفهام غير المباشر يأتي في صيغة indicative، وبلا قلب للفاعل: « Je me demande s'il va faire beau »."
+        },
+        {
+            id: "fr2sgram-939",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            topic: "الاستفهام غير المباشر",
+            level: "متوسط",
+            text: "Comment passe-t-on de « Est-ce qu'il va faire beau ? » à l'interrogation indirecte ?",
+            options: [
+                "Je me demande s'il aille faire beau.",
+                "Je me demande est-ce qu'il va faire beau.",
+                "Je me demande s'il va faire beau.",
+                "Je me demande qu'il va faire beau."
+            ],
+            answer: 2,
+            explain: "في غير المباشر تُستبدل « est-ce que » بـ « si » مع الاحتفاظ بالمضارع."
+        },
+        {
+            id: "fr2sgram-940",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            topic: "الزمن",
+            level: "متوسط",
+            text: "Quel complément exprime l'antériorité par rapport au présent ?",
+            options: [
+                "hier",
+                "aujourd'hui",
+                "demain",
+                "dans trois jours"
+            ],
+            answer: 0,
+            explain: "المفردات الزمنية: hier (سابق)، aujourd'hui (متزامن)، demain (لاحق)."
+        },
+        {
+            id: "fr2sgram-941",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            topic: "الزمن",
+            level: "متوسط",
+            text: "Quelle préposition accompagne généralement « depuis » ?",
+            options: [
+                "un verbe au subjonctif",
+                "un verbe au présent ou à l'imparfait",
+                "un verbe au futur",
+                "un verbe au passé composé seulement"
+            ],
+            answer: 1,
+            explain: "« Depuis » تأتي عادة مع المضارع أو الماضي الناقص: « Il dort depuis deux heures »."
+        },
+        {
+            id: "fr2sgram-942",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            topic: "الزمن",
+            level: "متوسط",
+            text: "Quelle expression marque la durée écoulée depuis qu'un événement s'est produit ?",
+            options: [
+                "il y a, généralement avec le passé composé",
+                "pendant, avec le présent",
+                "depuis, avec le futur",
+                "dans, avec l'imparfait"
+            ],
+            answer: 0,
+            explain: "« Il a téléphoné il y a cinq minutes » تحدّد المدة المنقضية منذ الحدث."
+        },
+        {
+            id: "fr2sgram-943",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            topic: "الزمن",
+            level: "متوسط",
+            text: "Quel mode suit « avant que » ?",
+            options: [
+                "l'infinitif seulement",
+                "le subjonctif",
+                "le conditionnel",
+                "l'indicatif"
+            ],
+            answer: 1,
+            explain: "« Avant que » يتبعها subjonctif: « avant qu'il pleuve »."
+        },
+        {
+            id: "fr2sgram-944",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            topic: "السبب",
+            level: "متوسط",
+            text: "Quelles conjonctions introduisent une cause évidente et se placent avant la principale ?",
+            options: [
+                "donc et alors",
+                "car et en effet",
+                "puisque et comme",
+                "si bien que et aussi"
+            ],
+            answer: 2,
+            explain: "« Puisque » و« comme » تُقدّمان سببًا واضحًا وتُوضعان قبل الجملة الرئيسية."
+        },
+        {
+            id: "fr2sgram-945",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            topic: "السبب",
+            level: "متوسط",
+            text: "Quelles expressions expriment une cause que celui qui parle ne reprend pas à son compte ?",
+            options: [
+                "grâce à et pour",
+                "sous prétexte que et ce n'est pas parce que… que",
+                "parce que et car",
+                "donc et alors"
+            ],
+            answer: 1,
+            explain: "هاتان الصيغتان تعرضان حجة المتكلم الآخر دون تبنّيها."
+        },
+        {
+            id: "fr2sgram-946",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            topic: "النتيجة",
+            level: "متوسط",
+            text: "Quelle conjonction introduit la conséquence ?",
+            options: [
+                "pour que",
+                "bien que",
+                "si bien que",
+                "parce que"
+            ],
+            answer: 2,
+            explain: "النتيجة تُقدَّم بـ « si bien que » أو بـ donc وalors."
+        },
+        {
+            id: "fr2sgram-947",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            topic: "الغرض",
+            level: "متوسط",
+            text: "Quel mode suit « pour que » et « afin que » ?",
+            options: [
+                "le conditionnel",
+                "le subjonctif",
+                "l'indicatif",
+                "l'infinitif"
+            ],
+            answer: 1,
+            explain: "« Pour que » و« afin que » يتبعهما subjonctif، أما « pour » فتتبع بالمصدر عند اتحاد الفاعل."
+        },
+        {
+            id: "fr2sgram-948",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            topic: "الشرط",
+            level: "متوسط",
+            text: "Que marque « si + imparfait » ?",
+            options: [
+                "une éventualité réalisable ou une condition non réalisée dans le présent",
+                "une condition non réalisée dans le passé",
+                "une certitude",
+                "une cause évidente"
+            ],
+            answer: 0,
+            explain: "si + imparfait تعبّر عن احتمال قابل للتحقق أو شرط غير محقق في الحاضر: « Si j'étais jeune, je voyagerais »."
+        },
+        {
+            id: "fr2sgram-949",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            topic: "الشرط",
+            level: "متوسط",
+            text: "Que marque « si + plus-que-parfait » ?",
+            options: [
+                "une hypothèse certaine",
+                "un ordre atténué",
+                "une condition non réalisée dans le passé",
+                "une condition réalisable dans le futur"
+            ],
+            answer: 2,
+            explain: "si + plus-que-parfait مع الشرطية الماضية تعبّر عن شرط لم يتحقق في الماضي."
+        },
+        {
+            id: "fr2sgram-950",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            topic: "التنازل",
+            level: "متوسط",
+            text: "Quel mode suit « bien que » ?",
+            options: [
+                "l'indicatif",
+                "le conditionnel",
+                "le subjonctif",
+                "l'infinitif"
+            ],
+            answer: 2,
+            explain: "« Bien qu'il fasse beau, je ne sortirai pas » — الفعل بعد bien que في صيغة subjonctif."
+        },
+        {
+            id: "fr2sgram-951",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            topic: "gérondif",
+            level: "متوسط",
+            text: "Quelles valeurs peut exprimer le gérondif selon le précis ?",
+            options: [
+                "la cause, la condition et le temps",
+                "seulement le but",
+                "seulement la conséquence",
+                "l'opposition uniquement"
+            ],
+            answer: 0,
+            explain: "الـ gérondif (en + participe présent) يعبّر عن السبب والشرط والزمن."
+        },
+        {
+            id: "fr2sgram-952",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            topic: "العبارة المشاركة",
+            level: "متوسط",
+            text: "Quand emploie-t-on une proposition participiale ?",
+            options: [
+                "quand les deux sujets sont identiques",
+                "quand la phrase est négative",
+                "quand le verbe est au futur",
+                "quand les deux sujets sont différents"
+            ],
+            answer: 3,
+            explain: "إذا اختلف الفاعلان تُستعمل العبارة المشاركة: « Le médecin n'étant pas ici, j'ai attendu »."
+        },
+        {
+            id: "fr2sgram-953",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du futur simple du verbe « aller » à la première personne ?",
+            options: [
+                "j'aille",
+                "j'allais",
+                "j'irai",
+                "j'irais"
+            ],
+            answer: 2,
+            explain: "من جدول تصريف aller: je vais، j'irai (مستقبل)، j'irais (شرطية)، que j'aille (subjonctif)."
+        },
+        {
+            id: "fr2sgram-954",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du subjonctif présent du verbe « être » à la première personne ?",
+            options: [
+                "que je serais",
+                "que j'aille",
+                "que je sois",
+                "que j'aie"
+            ],
+            answer: 2,
+            explain: "من جدول تصريف être: que je sois, que tu sois, qu'il soit."
+        },
+        {
+            id: "fr2sgram-955",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du futur simple du verbe « avoir » à la première personne ?",
+            options: [
+                "que j'aie",
+                "j'aurai",
+                "j'aurais",
+                "j'avais"
+            ],
+            answer: 1,
+            explain: "من جدول avoir: j'aurai (مستقبل)، j'aurais (شرطية)، j'avais (ماضٍ ناقص)."
+        },
+        {
+            id: "fr2sgram-956",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du passé composé du verbe « venir » à la troisième personne du singulier ?",
+            options: [
+                "il venait",
+                "il est venu",
+                "il a venu",
+                "il vient"
+            ],
+            answer: 1,
+            explain: "يأخذ الفعل venir المساعد être: il est venu(e)."
+        },
+        {
+            id: "fr2sgram-957",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du présent du verbe « faire » à la deuxième personne du pluriel ?",
+            options: [
+                "vous faisez",
+                "vous faites",
+                "vous ferez",
+                "vous faitiez"
+            ],
+            answer: 1,
+            explain: "من جدول faire: vous faites في المضارع، وvous ferez في المستقبل."
+        },
+        {
+            id: "fr2sgram-958",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du présent du verbe « dire » à la deuxième personne du pluriel ?",
+            options: [
+                "vous direz",
+                "vous disiez",
+                "vous dites",
+                "vous disez"
+            ],
+            answer: 2,
+            explain: "من جدول dire: vous dites في المضارع، أما vous direz فهي المستقبل."
+        },
+        {
+            id: "fr2sgram-959",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du futur simple du verbe « prendre » à la première personne ?",
+            options: [
+                "je prenais",
+                "je prendrai",
+                "je prenne",
+                "je prendrais"
+            ],
+            answer: 1,
+            explain: "من جدول prendre: je prends، je prendrai، je prendrais، que je prenne."
+        },
+        {
+            id: "fr2sgram-960",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du passé composé du verbe « mettre » à la première personne ?",
+            options: [
+                "j'ai metté",
+                "j'ai mettu",
+                "je suis mis",
+                "j'ai mis"
+            ],
+            answer: 3,
+            explain: "من جدول mettre: j'ai mis (ماضٍ مركب)، je mettrai (مستقبل)."
+        },
+        {
+            id: "fr2sgram-961",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du futur simple du verbe « boire » à la première personne ?",
+            options: [
+                "je boirais",
+                "je buvais",
+                "je bois",
+                "je boirai"
+            ],
+            answer: 3,
+            explain: "من جدول boire: je bois، je buvais، je boirai، je boirais."
+        },
+        {
+            id: "fr2sgram-962",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du futur simple du verbe « conduire » à la première personne ?",
+            options: [
+                "je conduisais",
+                "je conduirai",
+                "je conduirais",
+                "je conduise"
+            ],
+            answer: 1,
+            explain: "من جدول conduire: je conduis، je conduirai، que je conduise."
+        },
+        {
+            id: "fr2sgram-963",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du futur simple du verbe « tenir » à la première personne ?",
+            options: [
+                "je tenais",
+                "je tiendrais",
+                "je tienne",
+                "je tiendrai"
+            ],
+            answer: 3,
+            explain: "من جدول tenir: je tiens، je tenais، je tiendrai، je tiendrais."
+        },
+        {
+            id: "fr2sgram-964",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du passé composé du verbe « partir » à la troisième personne du féminin singulier ?",
+            options: [
+                "elle est parti",
+                "elle est partie",
+                "elle a parti",
+                "elle partait"
+            ],
+            answer: 1,
+            explain: "يأخذ partir المساعد être، واسم المفعول يتفق مع الفاعل: elle est partie."
+        },
+        {
+            id: "fr2sgram-965",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la forme du futur simple du verbe « écrire » à la première personne ?",
+            options: [
+                "j'écrirais",
+                "j'écrirai",
+                "j'écrivais",
+                "j'écrive"
+            ],
+            answer: 1,
+            explain: "من جدول écrire: j'écris، j'écrivais، j'écrirai، j'écrirais."
+        },
+        {
+            id: "fr2sgram-966",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            topic: "التصريف",
+            level: "متوسط",
+            text: "Quelle est la terminaison de l'imparfait à la première personne du pluriel pour un verbe en -er ?",
+            options: [
+                "-ions",
+                "-ez",
+                "-ons",
+                "-aient"
+            ],
+            answer: 0,
+            explain: "نهايات imparfait هي ais, ais, ait, ions, iez, aient: nous travaillions."
+        },
         {
             id: "fr2su1-901",
             unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
