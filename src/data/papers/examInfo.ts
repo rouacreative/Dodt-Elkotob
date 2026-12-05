@@ -32,6 +32,7 @@ const ENGLISH_M2 = [
 const ESSAY_ONLY = [{ title: 'قسم مقالي (الدرجات غير مذكورة)' }];
 
 export const PAPER_HEADERS: Record<string, PaperHeader> = {
+    'bio-sec3-m1': { sections: [{ title: 'أولاً: أسئلة موضوعية', marks: 1 }, { title: 'ثانياً: أسئلة موضوعية', marks: 2 }], note: 'الزمن مش مكتوب في الورقة' },
     'applied-sec3-m2': { minutes: 120, sections: OBJECTIVE_2 },
     'puremath-sec3-m1': { minutes: 120, sections: OBJECTIVE_2 },
     'puremath-sec3-m2': { minutes: 120, sections: OBJECTIVE_2 },
