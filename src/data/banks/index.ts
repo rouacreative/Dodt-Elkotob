@@ -121,10 +121,11 @@ import { bank as b117 } from './soc2p-t1';
 import { bank as b118 } from './soc3p-t1';
 import { bank as b119 } from './soc4-t1';
 import { bank as b120 } from './soc6-t1';
-import { bank as b121 } from './th5-t1';
-import { bank as b122 } from './thr1p-t1';
-import { bank as b123 } from './thr3p-t1';
-import { bank as b124 } from './thr4-t1';
+import { bank as b121 } from './st3s-t1';
+import { bank as b122 } from './th5-t1';
+import { bank as b123 } from './thr1p-t1';
+import { bank as b124 } from './thr3p-t1';
+import { bank as b125 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -252,4 +253,5 @@ export const banks: Bank[] = [
     b122,
     b123,
     b124,
+    b125,
 ];
