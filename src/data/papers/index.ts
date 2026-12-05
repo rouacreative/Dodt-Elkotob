@@ -69,6 +69,7 @@ import { paper as p65 } from './es-sec3-m2';
 import { paper as p66 } from './it-sec3-m1';
 import { paper as p67 } from './it-sec3-m2';
 import { paper as p63 } from './chem-sec3-ar1';
+import { paper as p68 } from './his-sec3-model-4';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -138,6 +139,7 @@ const RAW: ModelPaper[] = [
     p64,
     p65,
     p66,
+    p68,
     p67,
 ];
 

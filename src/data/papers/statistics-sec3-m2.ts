@@ -89,6 +89,7 @@ export const paper: ModelPaper = {
             ],
             answer: 3,
             why: "لو كل النقط على خط واحد يبقى الارتباط تام، والميل سالب يبقى الاتجاه عكسي، فمعامل الارتباط = −١.",
+            marks: 1,
             scored: true
         },
         {
@@ -103,6 +104,7 @@ export const paper: ModelPaper = {
             ],
             answer: 3,
             why: "الارتباط الضعيف = نقط مبعترة حول نفسها من غير اتجاه واضح، وده الشكل (د). الشكل (أ) طردي تام و(ب) عكسي تام و(ح) طردي.",
+            marks: 1,
             scored: true
         },
         {
@@ -117,6 +119,7 @@ export const paper: ModelPaper = {
             ],
             answer: 2,
             why: "نرتب: ٣، ٨، ١١، ١٢، ١٣، ٢٠، ٢٢. الوسيط ١٢، والربيع الأول ٨ والربيع الأعلى ٢٠، فالمدى الربيعي = ١٢ ونصفه = ٦.",
+            marks: 1,
             scored: true
         },
         {
@@ -131,6 +134,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "من الشكل: الربيع الأول ١٥ والربيع الأعلى ٢٤، فالمدى الربيعي = ٩ ونصفه = ٤٫٥.",
+            marks: 1,
             scored: true
         },
         {
@@ -145,6 +149,7 @@ export const paper: ModelPaper = {
             ],
             answer: 2,
             why: "من الجدول مساحة ما بين الصفر و٠٫٨٤ = ٠٫٢٩٩٥، والمطلوب أكبر من −٠٫٨٤ = ٠٫٥ + ٠٫٢٩٩٥ = ٠٫٧٩٩٥.",
+            marks: 1,
             scored: true
         },
         {
@@ -159,6 +164,7 @@ export const paper: ModelPaper = {
             ],
             answer: null,
             why: "إجابة السؤال ده مش مؤكدة من صفحة الملف، فمش محسوبة في الدرجة.",
+            marks: 1,
             scored: false
         },
         {
@@ -173,6 +179,7 @@ export const paper: ModelPaper = {
             ],
             answer: null,
             why: "إجابة السؤال ده مش مؤكدة من صفحة الملف، فمش محسوبة في الدرجة.",
+            marks: 1,
             scored: false
         },
         {
@@ -187,6 +194,7 @@ export const paper: ModelPaper = {
             ],
             answer: 2,
             why: "صه = (٥٠ − ٤٤) ÷ ٨ = ٠٫٧٥، ومساحة ما بين الصفر و٠٫٧٥ = ٠٫٢٧٣٤، فالنسبة = ٠٫٥ − ٠٫٢٧٣٤ = ٠٫٢٢٦٦ = ٢٢٫٦٦٪.",
+            marks: 1,
             scored: true
         },
         {
@@ -201,6 +209,7 @@ export const paper: ModelPaper = {
             ],
             answer: null,
             why: "الحساب من الملف بيطلع حوالي ٦٢٥ طالب (صه = −٠٫٥ و١٫٥)، ومفيش اختيار مطبوع مطابق، فمش هنخمّن.",
+            marks: 1,
             scored: false
         },
         {
@@ -215,6 +224,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "نصف طول الفترة = (٨٠ − ٧٣) ÷ ٢ = ٣٫٥، و١٫٩٦ × (١٢٫٥ ÷ جذر ن) = ٣٫٥ يعني جذر ن = ٧ فـ ن = ٤٩.",
+            marks: 1,
             scored: true
         },
         {
@@ -229,6 +239,7 @@ export const paper: ModelPaper = {
             ],
             answer: 3,
             why: "ر = ١ − [٦ × ٨٫٥ ÷ (٦ × (٣٦ − ١))] = ١ − (٥١ ÷ ٢١٠) = ٠٫٧٥٧. قيمة موجبة قوية، فالاتجاه طردي لكنه مش تام.",
+            marks: 2,
             scored: true
         },
         {
@@ -243,6 +254,7 @@ export const paper: ModelPaper = {
             ],
             answer: 3,
             why: "القيمة المتوقعة = ٣٫٢ + ٠٫٥ × ٧ = ٦٫٧، والخطأ = ٨ − ٦٫٧ = ١٫٣.",
+            marks: 2,
             scored: true
         },
         {
@@ -257,6 +269,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "قبل المحاولة الثالثة يعني في الأولى أو الثانية: ٠٫٤ + (٠٫٦ × ٠٫٤) = ٠٫٤ + ٠٫٢٤ = ٠٫٦٤.",
+            marks: 2,
             scored: true
         },
         {
@@ -271,6 +284,7 @@ export const paper: ModelPaper = {
             ],
             answer: 1,
             why: "البيانات من الشكل: ١٢، ١٣، ٢٠، ٢٢، ٢٢، ٢٤، ٢٥، ٢٨، ٣١، ٣٣. الربيع الأعلى عند الترتيب ٣(١١) ÷ ٤ = ٨٫٢٥ يعني ٢٨ + ٠٫٢٥ × (٣١ − ٢٨) = ٢٨٫٧٥.",
+            marks: 2,
             scored: true
         },
         {
@@ -285,6 +299,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "النتائج: صورتين (الفرق ٢)، صورة وكتابة (٠)، كتابتين (٢). فالقيم الممكنة ٠ و٢.",
+            marks: 2,
             scored: true
         },
         {
@@ -299,6 +314,7 @@ export const paper: ModelPaper = {
             ],
             answer: 1,
             why: "ل(أ | ب) = ل(أ ∩ ب) ÷ ل(ب) = (١/٦) ÷ (١/٢) = ١/٣.",
+            marks: 2,
             scored: true
         },
         {
@@ -313,6 +329,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "الانحراف المعياري = ١٠، والخطأ المعياري = ١٠ ÷ جذر ١٩٦ = ٠٫٧١٤، و١٫٩٦ × ٠٫٧١٤ = ١٫٤، فالفترة ٢٠ ± ١٫٤.",
+            marks: 2,
             scored: true
         },
         {
@@ -327,6 +344,7 @@ export const paper: ModelPaper = {
             ],
             answer: 1,
             why: "ب = (٦ × ٨٠٤ − ٧٣ × ٥٧) ÷ (٦ × ١٠٤١ − ٧٣²) = ٦٦٣ ÷ ٩١٧ = ٠٫٧٢٣، وأ = (٥٧ ÷ ٦) − ٠٫٧٢٣ × (٧٣ ÷ ٦) = ٠٫٧٠٣. فالمعادلة ص^ = ٠٫٧٠٣ + ٠٫٧٢٣ س.",
+            marks: 2,
             scored: true
         },
         {
@@ -341,6 +359,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "البيانات من الساق والأوراق: ١، ٢، ٣، ٤، ٥، ٧، ٩، ١٠، ١١، ١٤، ١٥، ١٦، ٢١، ٢٢، ٢٣. الوسيط ١٠، والربيع الأول ٤، والربيع الأعلى ١٦، وأصغر قيمة ١ وأكبر قيمة ٢٣، وده الشكل (أ).",
+            marks: 2,
             scored: true
         },
         {
@@ -355,6 +374,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "ل(أ ∪ ب) = ل(أ) + ل(ب) − ل(أ) × ل(ب) يعني ٠٫٦٨ = ل(أ) + ٠٫٦ − ٠٫٦ ل(أ)، فـ ٠٫٤ ل(أ) = ٠٫٠٨ يعني ل(أ) = ٠٫٢.",
+            marks: 2,
             scored: true
         },
         {
@@ -369,6 +389,7 @@ export const paper: ModelPaper = {
             ],
             answer: 1,
             why: "ل(أ ∩ ب) = ل(أ) + ل(ب) − ل(أ ∪ ب) = ٠٫٨٥ + ٠٫٩ − ٠٫٩٥ = ٠٫٨.",
+            marks: 2,
             scored: true
         },
         {
@@ -383,6 +404,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "الجوافة زجاجتان من ٦، والاختيار بدون إحلال: (٢ ÷ ٦) × (١ ÷ ٥) = ٢/٣٠ = ١/١٥.",
+            marks: 2,
             scored: true
         },
         {
@@ -397,6 +419,7 @@ export const paper: ModelPaper = {
             ],
             answer: 3,
             why: "٦٥ هي الربيع الأعلى في الشكل، فالنسبة اللي فوقها = الربع الأعلى = ٢٥٪.",
+            marks: 2,
             scored: true
         },
         {
@@ -411,6 +434,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "معامل الاختلاف = (٣٫٧٥ ÷ μ) × ١٠٠ = ٢٫٥ يعني μ = ٣٫٧٥ ÷ ٠٫٠٢٥ = ١٥٠.",
+            marks: 2,
             scored: true
         },
         {
@@ -425,6 +449,7 @@ export const paper: ModelPaper = {
             ],
             answer: null,
             why: "إجابة السؤال ده مش مؤكدة من صفحة الملف، فمش محسوبة في الدرجة.",
+            marks: 2,
             scored: false
         },
         {
@@ -439,6 +464,7 @@ export const paper: ModelPaper = {
             ],
             answer: 1,
             why: "الانحراف المعياري = ٨، والخطأ المعياري = ٨ ÷ ٧ = ١٫١٤٣، والخطأ في التقدير = ١٫٩٦ × ١٫١٤٣ = ٢٫٢٤.",
+            marks: 2,
             scored: true
         },
         {
@@ -453,6 +479,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "ص^ = ٧ − ٠٫٣ × ١٠ = ٧ − ٣ = ٤.",
+            marks: 2,
             scored: true
         },
         {
@@ -467,6 +494,7 @@ export const paper: ModelPaper = {
             ],
             answer: null,
             why: "إجابة السؤال ده مش مؤكدة من صفحة الملف، فمش محسوبة في الدرجة.",
+            marks: 2,
             scored: false
         },
         {
@@ -481,6 +509,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "لو الرمية الأولى ٢ يبقى لازم الثانية ٥، واحتمالها ١/٦.",
+            marks: 2,
             scored: true
         },
         {
@@ -495,6 +524,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "الحجر غير منتظم، فنقدّر الاحتمال بالتكرار النسبي: ٢٠ ÷ ٢٠٠ = ٠٫١، والعدد المتوقع = ٣٠ × ٠٫١ = ٣.",
+            marks: 2,
             scored: true
         },
         {
@@ -509,6 +539,7 @@ export const paper: ModelPaper = {
             ],
             answer: 1,
             why: "ر = (١٠ × ٣٧٤ − ٦٠ × ٧٠) ÷ جذر[(١٠ × ٤٠٦ − ٣٦٠٠)(١٠ × ٥٣٦ − ٤٩٠٠)] = −٤٦٠ ÷ جذر(٤٦٠ × ٤٦٠) = −١. ارتباط عكسي تام.",
+            marks: 2,
             scored: true
         },
         {
@@ -523,6 +554,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "مساحة دالة الكثافة لازم تساوي ١: تكامل (س + ٣) من −٣ لـ٣ = ١٨، فـ (١/ن) × ١٨ = ١ يعني ن = ١٨.",
+            marks: 2,
             scored: true
         },
         {
@@ -537,6 +569,7 @@ export const paper: ModelPaper = {
             ],
             answer: 0,
             why: "المساحة من الصفر لحد ل = ٠٫٥ − ٠٫٢٨٧٧ = ٠٫٢١٢٣، واللي في الجدول يقابلها ل = ٠٫٥٦.",
+            marks: 2,
             scored: true
         }
     ],

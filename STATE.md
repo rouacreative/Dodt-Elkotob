@@ -606,3 +606,8 @@
 
 - es-sec3-m2 (وحدات ١٧–٢٢) وit-sec3-m1 (وحدات ١–٣) وit-sec3-m2 (وحدات ٤–٦) دخلوا كلهم kind: "ours"، ٤٤ سؤال لكل ورقة، نفس الشكل المستعار ونفس الملاحظة اللي بتقول إن مفيش نموذج وزاري للمادة.
 - الأوراق بقت ٦٨.
+
+## 2026-12-05 — history model 4 merged; statistics (EN) model 1 marks set
+
+- **his-sec3-model-4** (`sec-3--his--model-4-633be287.json`): 44 MCQs, `kind: 'ours'`, one section «الأسئلة الموضوعية», marks 1 uniform, no minutes and no total because the borrowed official history paper prints neither. Worker's design note kept verbatim: chapter 8 as the centre (26 items), tail of chapter 7 for the rest, because chapter 8 is three pages. Validated: 44 items, 4 options each, answer in range, no duplicate options, no duplicate stems, no Latin digits or letters in Arabic text, zero stem overlap with his-sec3-model-1/2/3 and hist-sec3-m2. Papers: 68 → 69.
+- **statistics-sec3-m1** (English-medium statistics model 1): header read on `Statistics_EN__3_Secondary_1.pdf` p2 — «Second: Multiple choice questions two marks for each item» starts at Q11. Marks set: Q1-10 = 1, Q11 onward = 2. Paper runs 27 questions on the sheet; our file carries 34, the extra ones follow the same scheme.
