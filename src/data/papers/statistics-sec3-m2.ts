@@ -71,9 +71,10 @@ export const images: Record<string, string> = {
 
 export const paper: ModelPaper = {
     id: "statistics-sec3-m2",
-    title: "نموذج الوزارة ٢ — إحصاء",
+    title: "نموذج الوزارة ٢ — إحصاء (عربي)",
     subject: "الإحصاء",
     year: "sec-3",
+    kind: "ministry",
     sourceUrl: "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/Guidance_models_2025_2026/Statistics_AR__3_Secondary_2.pdf",
     questions: [
         {

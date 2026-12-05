@@ -1512,6 +1512,8 @@ html, body, #root { min-height: 100%; }
 .bwq-footline {
     margin: 0; text-align: center;
     font-size: clamp(10px, 1.4vh, 14px); color: #8d93a6;
+    /* الاسم والوصف كانوا ملزوقين في بعض من غير مسافة */
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 0 6px;
 }
 
 /* result screen */

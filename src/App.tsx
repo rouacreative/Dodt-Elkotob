@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { STAGES } from './data/curriculum';
 import { banks } from './data/banks';
 import { PAPERS, MODEL_IMAGES } from './data/papers';
-import { prepare, paperQuestions, questionsForLesson, paperMinutes } from './lib/quiz';
+import { prepare, paperQuestions, questionsForLesson, paperMinutes, EXAM_SIZE, FULL_EXAM_SIZE, LESSON_EXAM_SIZE } from './lib/quiz';
 import type { QuizQ } from './lib/quiz';
 import { HomeScreen } from './screens/HomeScreen';
 import { StageScreen } from './screens/StageScreen';
@@ -14,7 +14,7 @@ import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
 import {
     examAllPath, homePath, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
-    studyPath, subjectOf, subjectPapersOf, subjectPath, yearPath, booksPath,
+    studyPath, subjectOf, subjectPath, yearPath, booksPath,
 } from './lib/routes';
 import type { Route } from './lib/routes';
 
@@ -84,9 +84,14 @@ export function App() {
         setLesson(key);
         setMode(nextMode);
         const pool = questionsForLesson(target.questions, key);
-        const size = nextMode === 'exam' ? Math.min(pool.length, minutes >= 30 ? 30 : 10) : undefined;
+        // امتحان الدرس بياخد كل أسئلة الدرس لحد ٢٠، وبمؤقت دقيقة لكل سؤال زي الشامل.
+        const lessonExam = nextMode === 'exam' && key !== null;
+        const size = nextMode === 'exam'
+            ? Math.min(pool.length, lessonExam ? LESSON_EXAM_SIZE : minutes >= 30 ? FULL_EXAM_SIZE : EXAM_SIZE)
+            : undefined;
+        const span = lessonExam ? (size || 0) : minutes;
         setQueue(prepare(pool, size));
-        setDeadline(nextMode === 'exam' ? Date.now() + minutes * 60 * 1000 : undefined);
+        setDeadline(nextMode === 'exam' ? Date.now() + span * 60 * 1000 : undefined);
         setAnswers({});
         setPos(0);
         setPicked(null);
@@ -144,13 +149,8 @@ export function App() {
         setSubjectId(route.subjectId);
         const target = subjectOf(route.yearId, route.subjectId);
         if (route.kind === 'subject') {
-            let tab = route.tab;
-            // تاب الامتحانات بيتقفل لو المادة ملهاش نماذج، بدل صفحة فاضية.
-            if (tab === 'exams' && subjectPapersOf(route.yearId, route.subjectId).length === 0) {
-                tab = 'lessons';
-                window.history.replaceState(null, '', subjectPath(route.yearId, route.subjectId, tab));
-            }
-            setSubjectTab(tab);
+            // تاب الامتحانات بيفضل مفتوح حتى لو المادة ملهاش نماذج، والصفحة بتقول إنها لسه فاضية.
+            setSubjectTab(route.tab);
             go('subject');
             return;
         }

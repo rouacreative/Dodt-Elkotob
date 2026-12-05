@@ -4,7 +4,7 @@ import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
 import { ar } from '../lib/text';
-import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, examVariants, groupLessons, paperMarks } from '../lib/quiz';
+import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, LESSON_EXAM_SIZE, examVariants, groupLessons, paperMarks } from '../lib/quiz';
 import { PAPER_HEADERS } from '../data/papers/examInfo';
 import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
@@ -95,7 +95,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
         <div className="bwq-tabsbar">
             <nav className="bwq-tabs" aria-label="أقسام المادة">
                 {bank ? tabButton('lessons', 'الدروس', bank.questions.length) : null}
-                {hasExams ? tabButton('exams', 'نماذج الامتحانات', subjectPapers.length) : null}
+                {tabButton('exams', 'نماذج الامتحانات', hasExams ? subjectPapers.length : undefined)}
                 {hasBooks ? tabButton('books', 'الكتب') : null}
             </nav>
         </div>
@@ -130,7 +130,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                                 <div className="bwq-lesson-row">
                                     <span className="bwq-chipx is-solid">{ar(item.count)} سؤال</span>
                                     <button type="button" className="bwq-mini" onClick={() => onStudy(item.key)}>ذاكر</button>
-                                    <button type="button" className="bwq-mini is-alt" onClick={() => onExam(item.key)}>امتحان {ar(Math.min(EXAM_SIZE, item.count))}</button>
+                                    <button type="button" className="bwq-mini is-alt" onClick={() => onExam(item.key)}>امتحان {ar(Math.min(LESSON_EXAM_SIZE, item.count))}</button>
                                     <button type="button" className="bwq-mini is-link" aria-label={`انسخ رابط ${item.lesson}`} onClick={() => copyLesson(item.key)}>رابط</button>
                                 </div>
                             </div>)}
@@ -162,7 +162,19 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
 
         {tab === 'exams'
             ? <div className="ex-exams">
-                <p className="ex-intro">الأسئلة هنا بترتيب الورقة الأصلية. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
+                {subjectPapers.length === 0
+                    ? <section className="bwq-sec">
+                        <div className="bwq-sec-head">
+                            <h2 className="bwq-sec-t">نماذج الامتحانات</h2>
+                            <span className="bwq-sec-n">لسه فاضية</span>
+                        </div>
+                        <p className="bwq-sec-note">لسه مفيش نماذج امتحانات لمادة {subject ? subject.name : 'دي'}. بننشر كل ورقة وزارة لوحدها، بترتيب أسئلتها وبإجابة وشرح لكل سؤال، ودي لسه بتتجمّع.</p>
+                        <p className="bwq-note-line">تقدر تذاكر من تاب الدروس، أو تفتح كتاب الوزارة من تاب الكتب.</p>
+                    </section>
+                    : null}
+                {subjectPapers.length > 0
+                    ? <p className="ex-intro">الأسئلة هنا بترتيب الورقة الأصلية. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
+                    : null}
                 {ministryPapers.length > 0
                     ? <section className="ex-group">
                         <h2 className="bwq-sec-t">نماذج الوزارة الرسمية <span className="ex-badge">{ar(ministryPapers.length)}</span></h2>

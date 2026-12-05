@@ -5,6 +5,8 @@ import { PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
 export type QuizQ = Question & { passage?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours' };
 
 export const EXAM_SIZE = 10;
+// امتحان الدرس بياخد أسئلة الدرس كلها لحد ٢٠ سؤال، والوقت دقيقة لكل سؤال.
+export const LESSON_EXAM_SIZE = 20;
 export const FULL_EXAM_SIZE = 30;
 export const LESSON_MINUTES = 10;
 export const FULL_MINUTES = 30;

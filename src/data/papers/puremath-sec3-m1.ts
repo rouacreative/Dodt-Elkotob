@@ -44,6 +44,7 @@ export const paper: ModelPaper = {
     title: "نموذج الوزارة ١ — رياضيات بحتة",
     subject: "الرياضيات البحتة",
     year: "sec-3",
+    kind: "ministry",
     sourceUrl: "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/Guidance_models_2025_2026/Pure_Math_AR_3_Secondary_1.pdf",
     questions: [
         {
