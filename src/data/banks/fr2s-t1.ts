@@ -6936,6 +6936,230 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "« Pour la dernière fois… » إنذار أخير يعبّر عن نفاد الصبر، وهو آخر عبارات قائمة « L'impatience » في الدرس."
+        },
+        {
+            id: "fr2su3-943",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "التأييد",
+            level: "متوسط",
+            text: "Quelle phrase exprime le soutien en reprenant exactement l'idée de l'autre ?",
+            options: [
+                "Je pense exactement la même chose que vous.",
+                "Ce que tu as fait ne me plaît pas du tout.",
+                "Pourquoi as-tu répondu de cette façon ?",
+                "Je ne te comprends pas !"
+            ],
+            answer: 0,
+            explain: "من عبارات « Le soutien »: « Je pense exactement la même chose que vous. » و« Je suis tout à fait de votre avis. » و« C'est vrai, ce que vous dites. »"
+        },
+        {
+            id: "fr2su3-944",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "التوبيخ",
+            level: "متوسط",
+            text: "Quelle phrase exprime le reproche en jugeant directement ce que l'autre a fait ?",
+            options: [
+                "Je vous donne raison.",
+                "Ce que tu as fait ne me plaît pas du tout.",
+                "Je partage votre opinion.",
+                "C'est vrai, ce que vous dites."
+            ],
+            answer: 1,
+            explain: "« Ce que tu as fait ne me plaît pas du tout. » من قائمة « Le reproche »، أما البواقي فمن قائمة « Le soutien »."
+        },
+        {
+            id: "fr2su3-945",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "التوبيخ",
+            level: "صعب",
+            text: "Quelle phrase reproche à l'autre en lui demandant des explications ?",
+            options: [
+                "À votre place, je n'aurais pas invité Paul.",
+                "Vous auriez dû nous donner des nouvelles !",
+                "Pourquoi as-tu répondu de cette façon ?",
+                "Si j'étais vous, j'aurais choisi une voiture moins chère."
+            ],
+            answer: 2,
+            explain: "السؤال « Pourquoi as-tu répondu de cette façon ? » توبيخ ضمني، أما العبارات الثلاث الأخرى فتوبيخ بالشرطية الماضية أو بـ « à votre place »، وهي موجودة أصلًا في البنك."
+        },
+        {
+            id: "fr2su3-946",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            topic: "النصيحة والالتزام المخفف",
+            level: "متوسط",
+            text: "Que peuvent exprimer le verbe « devoir » et le verbe « falloir » au conditionnel, selon le tableau du livre ?",
+            options: [
+                "une interdiction absolue et une menace",
+                "un regret et une hypothèse",
+                "une permission et une certitude",
+                "un conseil et une obligation atténuée"
+            ],
+            answer: 3,
+            explain: "جدول « DEVOIR / IL FAUT QUE… »: الفعلان في صيغة الشرطية يعبّران عن نصيحة (Vous devriez vous reposer) أو التزام مخفف (L'État devrait prévoir des amendes)."
+        },
+        {
+            id: "fr2su3-947",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            topic: "النصيحة والالتزام المخفف",
+            level: "صعب",
+            text: "Transformez avec « il faudrait que » : « Il faudrait prévoir des amendes. »",
+            options: [
+                "Il faudrait que l'on prévoie des amendes.",
+                "Il faudrait que l'on prévoit des amendes.",
+                "Il faudrait que prévoir des amendes.",
+                "Il faudrait qu'on prévoirait des amendes."
+            ],
+            answer: 0,
+            explain: "« Il faudrait que » تتبعها صيغة subjonctif: que l'on prévoie، على نمط « Il faudrait que l'État prévoie des amendes. »"
+        },
+        {
+            id: "fr2su3-948",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            topic: "النصيحة والالتزام المخفف",
+            level: "متوسط",
+            text: "Complétez avec « il faudrait que » : « ... tu sortes le chien ! »",
+            options: [
+                "Il faut que",
+                "Il faudrait que",
+                "Il faudrait",
+                "Il ne faut pas que"
+            ],
+            answer: 1,
+            explain: "في التوبيخ المخفف نستعمل الشرطية: « Il faudrait que tu sortes le chien ! »، أما « il faut que » فتفيد التزامًا قاطعًا."
+        },
+        {
+            id: "fr2su3-949",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "الالتزام والمنع",
+            level: "متوسط",
+            text: "D'après le règlement de l'île de Bréhat, laquelle de ces activités est interdite ?",
+            options: [
+                "rouler lentement en VTT",
+                "jeter les papiers dans les poubelles",
+                "camper",
+                "respecter les fleurs"
+            ],
+            answer: 2,
+            explain: "لوحة « RÈGLEMENT DE L'ÎLE DE BRÉHAT » تضع « camper » و« faire du feu » و« pêcher » في خانة « Interdictions »، والبواقي في خانة « Obligations »."
+        },
+        {
+            id: "fr2su3-950",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "الالتزام والمنع",
+            level: "متوسط",
+            text: "D'après le règlement de l'île, que doit-on faire en quittant un lieu de pique-nique ?",
+            options: [
+                "éteindre correctement ses cigarettes",
+                "rester loin des oiseaux",
+                "sortir des chemins de randonnée",
+                "laisser les lieux propres"
+            ],
+            answer: 3,
+            explain: "من واجبات اللوحة: « laisser les lieux de pique-nique propres »، أما إطفاء السجائر والبقاء بعيدًا عن الطيور فهي واجبات أخرى، و« sortir des chemins de randonnée » من الممنوعات."
+        },
+        {
+            id: "fr2su3-951",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "الالتزام والمنع",
+            level: "متوسط",
+            text: "Quelle formule impersonnelle exprime l'obligation suivie d'un infinitif ?",
+            options: [
+                "Il est important de…",
+                "Il est important que…",
+                "Il ne faut pas que…",
+                "Il est interdit de…"
+            ],
+            answer: 0,
+            explain: "جدول « L'OBLIGATION »: « il faut… / il est important de… / il est essentiel de… + infinitif »، أما « il est important que » فتتبعها صيغة subjonctif، و« il est interdit de » تفيد المنع لا الالتزام."
+        },
+        {
+            id: "fr2su3-952",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "الالتزام والمنع",
+            level: "صعب",
+            text: "D'après le règlement de l'île, où ne doit-on pas entrer ?",
+            options: [
+                "dans les chemins de randonnée",
+                "dans les réserves",
+                "dans les lieux de pique-nique",
+                "dans les poubelles"
+            ],
+            answer: 1,
+            explain: "لوحة الممنوعات تضم « entrer dans les réserves »، أي دخول المحميات ممنوع، إلى جانب منع التخييم وإشعال النار والصيد."
+        },
+        {
+            id: "fr2su3-953",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            topic: "الشرط الماضي",
+            level: "صعب",
+            text: "Transformez : « Pierre est arrivé trop tard pour aller au cinéma. » (Pierre / arriver plus tôt / nous / aller au cinéma)",
+            options: [
+                "Si Pierre arrivait plus tôt, nous irions au cinéma.",
+                "Si Pierre était arrivé plus tôt, nous allions au cinéma.",
+                "Si Pierre était arrivé plus tôt, nous serions allés au cinéma.",
+                "Si Pierre arrivait plus tôt, nous serions allés au cinéma."
+            ],
+            answer: 2,
+            explain: "الشرط غير المحقق في الماضي: « si » + plus-que-parfait، والجواب بالشرطية الماضية (serions allés)."
+        },
+        {
+            id: "fr2su3-954",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            topic: "الشرط الماضي",
+            level: "صعب",
+            text: "Transformez : « Mon père a eu une amende, son pot d'échappement n'était pas en bon état. » (mon père / vérifier / nous ne pas payer d'amende)",
+            options: [
+                "Si mon père vérifiait son pot d'échappement, nous ne payerions pas d'amende.",
+                "Si mon père avait vérifié son pot d'échappement, nous ne payions pas d'amende.",
+                "Si mon père a vérifié son pot d'échappement, nous n'aurions pas payé d'amende.",
+                "Si mon père avait vérifié son pot d'échappement, nous n'aurions pas payé d'amende."
+            ],
+            answer: 3,
+            explain: "نفس القاعدة: « si » + plus-que-parfait (avait vérifié) والجواب بالشرطية الماضية المنفية (n'aurions pas payé)."
+        },
+        {
+            id: "fr2seval-960",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            topic: "participe présent",
+            level: "صعب",
+            text: "Transformez en remplaçant « car elle a suivi » par un participe présent : « Ma sœur a appris l'anglais car elle a suivi un cours intensif pendant six mois. »",
+            options: [
+                "Ma sœur a appris l'anglais ayant suivi un cours intensif pendant six mois.",
+                "Ma sœur a appris l'anglais en suivant un cours intensif pendant six mois.",
+                "Ma sœur a appris l'anglais suivie d'un cours intensif pendant six mois.",
+                "Ma sœur a appris l'anglais en ayant suivie un cours intensif pendant six mois."
+            ],
+            answer: 0,
+            explain: "هنا يُستبدل التعبير عن السبب بـ participe présent مركب: « ayant suivi »، لأن الفعل ماضٍ، ولأن « en suivant » (gérondif) تعني « بالمتابعة » وتغيّر المعنى."
+        },
+        {
+            id: "fr2seval-961",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            topic: "participe présent",
+            level: "متوسط",
+            text: "Transformez avec un participe présent : « Puisque vous partez en France, pourriez-vous me rapporter un livre d'art ? »",
+            options: [
+                "En partant en France, pourriez-vous me rapporter un livre d'art ?",
+                "Partant en France, pourriez-vous me rapporter un livre d'art ?",
+                "Parti en France, pourriez-vous me rapporter un livre d'art ?",
+                "Partir en France, pourriez-vous me rapporter un livre d'art ?"
+            ],
+            answer: 1,
+            explain: "اسم الفاعل هنا « Partant » معطوف على فاعل الجملة (vous) لأنه يعبّر عن السبب، أما « En partant » (gérondif) فتفيد الزمن أو الوسيلة."
         }
     ]
 };
