@@ -808,3 +808,8 @@ Every boundary below was read off the paper's own page, not assumed:
 - Lesson 4: CD-install steps on ص٢٨ (1038, 1039), Plug and Play on ص٣٠ (1045), test page on ص٣٥ (1048).
 - Lesson 5: advantages/disadvantages/Spam on ص٤٣ (1054–1056), Google account on ص٤٤ (1057, 1058), alternate email on ص٤٧ (1059), Gmail language on ص٥١ (1060), sign-out on ص٥٢ (1061), cloud definitions on ص٥٧ (1062–1064).
 - Build green. Lessons 6–10 still to verify (~75 refs).
+
+## 2026-12-05 — ict1p-t1 refs corrected lessons 6–7 (6 more refs, 45 total)
+- Lesson 6: requirements on ص٦٠ (1070), providers on ص٦١ (1071). Cost benefit confirmed on ص٥٧, left as cited.
+- Lesson 7: New meeting → instant start on ص٦٧ (1075), meeting etiquette / raise hand / share screen on ص٧٠ (1078–1080). Stop sharing on ص٧١ was already right.
+- Build green. Lessons 8–10 (~30 refs) still to verify; 1073 (Google account requirement on ص٦٦) needs a page check.
