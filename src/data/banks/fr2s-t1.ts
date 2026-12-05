@@ -6,9 +6,953 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
-    unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول + Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs » + Unité 5 : Consommation — « Les bonnes affaires ! » + Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الملخص النحوي ص٨٠–٨٦ وجداول التصريف ص٨٧–٩٥ من الكتاب + الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب + الوحدة السادسة: ص٦٧–٧٩ من الكتاب (وتشمل Bilan ٢). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: جداول التصريف في صفحات ٨٨–٩٥ مصورة في الكتاب، فقُرئت الصفحات كصور، ولم يُبنَ سؤال على صيغة غير واضحة | الصفحة ٩٦ لا تحتوي جدول تصريف واضحًا، ولم يُبنَ عليها سؤال | تمارين الأمثلة داخل الملخص النحوي أمثلة توضيحية لا أنشطة، فبُنيت الأسئلة على القاعدة التي تشرحها | تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (المناظرات في صفحة ٧٨، وكتابة رسالة طلب وثائق الحاسوب) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٧٠ وتمرين تصنيف المفردات في صفحة ٧٤ أنشطة إنتاج، وبُنيت الأسئلة على المعلومات التي تثبتها | الإعلان المصور في صفحة ٧٩ صغير ويصعب قراءة بعض أرقامه بدقة، ولم يُبنَ عليه سؤال",
+    unit: "Évaluation — تقييم نهاية الترم الأول + Précis grammatical et conjugaison — ملخص قواعد الترم الأول + Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs » + Unité 5 : Consommation — « Les bonnes affaires ! » + Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: قسم التقييم (Évaluation) ص١٠٩–١٢٣ من الكتاب + الملخص النحوي ص٨٠–٨٦ وجداول التصريف ص٨٧–٩٥ من الكتاب + الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب + الوحدة السادسة: ص٦٧–٧٩ من الكتاب (وتشمل Bilan ٢). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة صواب/خطأ عن أحداث رواية « La Tulipe Noire » (ص١١٨) تحتاج قراءة الرواية كاملة، والكتاب لا يعطي أجوبتها، فلم تُحوَّل إلى أسئلة | تمارين التعبير الكتابي في صفحة ١٢٢ موضوعات إنتاج حر لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين الترجمة في صفحة ١٢٣ (من الفرنسية إلى العربية وبالعكس) إنتاج حر ولا يصح في أسئلة اختيار من متعدد | تمرين ملء الفراغات في صفحة ١١٩ نص طويل متصل، بُنيت أسئلة على القواعد التي يثبتها لا على النص حرفيًا | جداول التصريف في صفحات ٨٨–٩٥ مصورة في الكتاب، فقُرئت الصفحات كصور، ولم يُبنَ سؤال على صيغة غير واضحة | الصفحة ٩٦ لا تحتوي جدول تصريف واضحًا، ولم يُبنَ عليها سؤال | تمارين الأمثلة داخل الملخص النحوي أمثلة توضيحية لا أنشطة، فبُنيت الأسئلة على القاعدة التي تشرحها | تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (المناظرات في صفحة ٧٨، وكتابة رسالة طلب وثائق الحاسوب) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٧٠ وتمرين تصنيف المفردات في صفحة ٧٤ أنشطة إنتاج، وبُنيت الأسئلة على المعلومات التي تثبتها | الإعلان المصور في صفحة ٧٩ صغير ويصعب قراءة بعض أرقامه بدقة، ولم يُبنَ عليه سؤال",
     questions: [
+        {
+            id: "fr2seval-901",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "À partir de quelles générations la proportion de bachelières a-t-elle dépassé celle des bacheliers ?",
+            options: [
+                "les générations nées en mille neuf cent soixante-dix",
+                "les générations nées en mille neuf cent quarante",
+                "les générations nées après deux mille",
+                "les générations nées au début des années mille neuf cent cinquante"
+            ],
+            answer: 3,
+            explain: "النص يحدد أن التفوق بدأ مع الأجيال المولودة في بداية الخمسينيات."
+        },
+        {
+            id: "fr2seval-902",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quel est le taux de réussite des filles au baccalauréat en mille neuf cent quatre-vingt-dix-huit ?",
+            options: [
+                "cent pour cent",
+                "quatre-vingt-un virgule deux pour cent",
+                "cinquante pour cent",
+                "soixante-seize virgule cinq pour cent"
+            ],
+            answer: 1,
+            explain: "النص يذكر ٨١٫٢٪ للفتيات مقابل ٧٦٫٥٪ للفتيان."
+        },
+        {
+            id: "fr2seval-903",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Combien y a-t-il de filles pour cent garçons dans l'enseignement supérieur ?",
+            options: [
+                "cent vingt",
+                "quatre-vingts",
+                "cent",
+                "deux cents"
+            ],
+            answer: 0,
+            explain: "النص يقول إن هناك ١٢٠ فتاة مقابل ١٠٠ فتى في التعليم العالي."
+        },
+        {
+            id: "fr2seval-904",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Que font les filles par rapport aux garçons selon le texte ?",
+            options: [
+                "elles redoublent plus souvent",
+                "elles arrêtent après le baccalauréat",
+                "elles font des études plus courtes",
+                "elles font des études plus longues et redoublent plus rarement"
+            ],
+            answer: 3,
+            explain: "الفتيات يدرسن مدة أطول ويُعيدن السنة أقل من الفتيان."
+        },
+        {
+            id: "fr2seval-905",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Que dit le texte des écarts entre hommes et femmes dans le monde du travail ?",
+            options: [
+                "ils sont très importants",
+                "ils augmentent chaque année",
+                "ils persistent mais ils sont faibles",
+                "ils ont totalement disparu"
+            ],
+            answer: 2,
+            explain: "النص يذكر أن الفوارق ما زالت موجودة لكنها ضعيفة، وأن الرجال والنساء يدخلون المجالات نفسها."
+        },
+        {
+            id: "fr2seval-906",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Combien de nouveaux cas de cancer ont été recensés en deux mille ?",
+            options: [
+                "huit cent mille",
+                "deux cent soixante-dix mille",
+                "quinze mille",
+                "six cent quarante mille"
+            ],
+            answer: 1,
+            explain: "النص يذكر ٢٧٠ ألف حالة جديدة سنة ٢٠٠٠، و٨٠٠ ألف شخص يعيشون مع المرض."
+        },
+        {
+            id: "fr2seval-907",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quelle est la première cause de mortalité avant soixante-cinq ans selon le texte ?",
+            options: [
+                "les accidents de la route",
+                "les maladies du cœur",
+                "la pollution",
+                "le cancer"
+            ],
+            answer: 3,
+            explain: "السرطان هو السبب الأول للوفاة قبل سن ٦٥ سنة، بحسب النص."
+        },
+        {
+            id: "fr2seval-908",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Combien de cancers guérit-on chez les enfants selon le texte ?",
+            options: [
+                "tous",
+                "un sur quatre",
+                "un sur deux",
+                "environ trois sur quatre"
+            ],
+            answer: 3,
+            explain: "النص يذكر أن أكثر من سرطان واحد من كل اثنين يُشفى عند النساء، وثلاثة من كل أربعة تقريبًا عند الأطفال."
+        },
+        {
+            id: "fr2seval-909",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quel est l'objectif du plan de lutte contre le cancer ?",
+            options: [
+                "construire cent hôpitaux",
+                "réduire la mortalité de vingt pour cent en cinq ans",
+                "réduire la mortalité de cinquante pour cent",
+                "guérir tous les cancers en dix ans"
+            ],
+            answer: 1,
+            explain: "الهدف المعلن هو تقليص الوفيات بسبب السرطان بنسبة ٢٠٪ خلال خمس سنوات."
+        },
+        {
+            id: "fr2seval-910",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Sur combien de mesures repose ce plan et en combien de parties se compose-t-il ?",
+            options: [
+                "cent mesures et dix parties",
+                "cinquante mesures et quatre parties",
+                "soixante-dix mesures et six parties",
+                "vingt mesures et deux parties"
+            ],
+            answer: 2,
+            explain: "الخطة تقوم على ٧٠ إجراءً موزعة على ستة أجزاء رئيسية."
+        },
+        {
+            id: "fr2seval-911",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quel budget est prévu pour les cinq ans du plan ?",
+            options: [
+                "six cent quarante millions d'euros",
+                "un milliard d'euros",
+                "quinze mille euros",
+                "deux cent soixante-dix millions d'euros"
+            ],
+            answer: 0,
+            explain: "النص يذكر ٦٤٠ مليون يورو للسنوات الخمس، مع تعليق بأن المبلغ قد يكون ضيقًا أمام حجم التحديات."
+        },
+        {
+            id: "fr2seval-912",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « le dépistage » ?",
+            options: [
+                "le traitement d'une maladie",
+                "la recherche d'une maladie",
+                "la prévention par le sport",
+                "l'annonce d'un résultat"
+            ],
+            answer: 1,
+            explain: "« Le dépistage » هو الكشف عن المرض مبكرًا، وكلما كان مبكرًا زادت فرص الشفاء."
+        },
+        {
+            id: "fr2seval-913",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « un enjeu » ?",
+            options: [
+                "ce que l'on peut gagner ou perdre",
+                "une somme d'argent gagnée",
+                "un document médical",
+                "une maladie héréditaire"
+            ],
+            answer: 0,
+            explain: "« Un enjeu » تعني ما يمكن كسبه أو خسارته في مسألة ما."
+        },
+        {
+            id: "fr2seval-914",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quand faut-il déposer son dossier de candidature pour étudier à l'étranger ?",
+            options: [
+                "en décembre",
+                "autour du mois de mars",
+                "en septembre",
+                "en juillet"
+            ],
+            answer: 1,
+            explain: "النص ينصح بتقديم الترشح في حدود شهر مارس، لأن عدد الأماكن محدود."
+        },
+        {
+            id: "fr2seval-915",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quel est l'avantage d'un programme d'échanges selon le texte ?",
+            options: [
+                "il donne un travail à la sortie",
+                "il offre un logement gratuit",
+                "il permet de faire une année d'études à l'étranger sans se ruiner",
+                "il garantit une équivalence au retour"
+            ],
+            answer: 2,
+            explain: "البرنامج يتيح سنة دراسية بالخارج دون إفلاس، لكنه لا يضمن دائمًا معادلة الشهادة عند العودة."
+        },
+        {
+            id: "fr2seval-916",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quelle stratégie le texte conseille-t-il pour augmenter ses chances ?",
+            options: [
+                "choisir un pays peu couru",
+                "attendre la dernière minute",
+                "choisir le Royaume-Uni",
+                "partir sans dossier"
+            ],
+            answer: 0,
+            explain: "اختيار بلد أقل طلبًا استراتيجية جيدة، لأن بعض المنح لا تُمنح لعدم وجود مرشحين لبعض الوجهات."
+        },
+        {
+            id: "fr2seval-917",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quel pays les étudiants préfèrent-ils et quels pays boudent-ils selon le texte ?",
+            options: [
+                "ils préfèrent la France et boudent l'Espagne",
+                "ils préfèrent le Royaume-Uni et boudent la Grèce et la Roumanie",
+                "ils préfèrent la Grèce et boudent le Royaume-Uni",
+                "ils préfèrent la Roumanie et boudent la France"
+            ],
+            answer: 1,
+            explain: "النص يذكر أن الطلاب يفضّلون المملكة المتحدة ويُعرضون عن اليونان ورومانيا."
+        },
+        {
+            id: "fr2seval-918",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « se ruiner » ?",
+            options: [
+                "dépenser beaucoup d'argent",
+                "partir à l'étranger",
+                "réussir un examen",
+                "gagner beaucoup d'argent"
+            ],
+            answer: 0,
+            explain: "« Se ruiner » تعني إنفاق مال كثير حتى الإفلاس."
+        },
+        {
+            id: "fr2seval-919",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « plébisciter » ?",
+            options: [
+                "critiquer",
+                "oublier",
+                "refuser",
+                "préférer"
+            ],
+            answer: 3,
+            explain: "« Plébisciter » تعني التفضيل والاختيار بكثرة."
+        },
+        {
+            id: "fr2seval-920",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « bouder » dans ce texte ?",
+            options: [
+                "visiter",
+                "recommander",
+                "adorer",
+                "ne pas rechercher"
+            ],
+            answer: 3,
+            explain: "« Bouder » هنا تعني الإعراض عن الوجهة وعدم طلبها."
+        },
+        {
+            id: "fr2seval-921",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « un partiel » ?",
+            options: [
+                "un stage",
+                "un examen universitaire",
+                "un cours du soir",
+                "un diplôme"
+            ],
+            answer: 1,
+            explain: "« Un partiel » هو امتحان جامعي جزئي في نظام التعليم الفرنسي."
+        },
+        {
+            id: "fr2seval-922",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « un gibet » ?",
+            options: [
+                "un instrument utilisé pour pendre les condamnés",
+                "une pièce où vivent les prisonniers",
+                "l'argent qu'apporte la femme quand elle se marie",
+                "la décision d'un juge"
+            ],
+            answer: 0,
+            explain: "من تمرين المفردات في قسم « La Tulipe Noire »: le gibet أداة شنق المحكوم عليهم."
+        },
+        {
+            id: "fr2seval-923",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « une serre » ?",
+            options: [
+                "une décision d'un juge",
+                "une pièce chauffée en verre dans laquelle on cultive des plantes",
+                "un instrument qui permet de voir de très loin",
+                "une pièce où vivent les prisonniers"
+            ],
+            answer: 1,
+            explain: "« Une serre » هي البيت الزجاجي المخصص لزراعة النباتات."
+        },
+        {
+            id: "fr2seval-924",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « un traître » ?",
+            options: [
+                "une personne riche qui ne veut pas dépenser",
+                "la personne chargée de donner la mort aux condamnés",
+                "une femme qui s'oppose à une autre femme",
+                "une personne qui n'est pas fidèle à son pays ou à un ami"
+            ],
+            answer: 3,
+            explain: "« Un traître » هو من يخون بلده أو صديقه."
+        },
+        {
+            id: "fr2seval-925",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « impassible » ?",
+            options: [
+                "qui ne laisse pas voir ses sentiments",
+                "très laid",
+                "avare",
+                "pardonné"
+            ],
+            answer: 0,
+            explain: "« Impassible » تعني من لا يُظهر مشاعره، وهي من مفردات قسم القراءة المستمرة."
+        },
+        {
+            id: "fr2seval-926",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « faire grâce » ?",
+            options: [
+                "pardonner un condamné",
+                "avouer ses fautes",
+                "pendre un condamné",
+                "enlever quelque chose"
+            ],
+            answer: 0,
+            explain: "« Faire grâce » تعني العفو عن المحكوم عليه."
+        },
+        {
+            id: "fr2seval-927",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "تطابق الأزمنة",
+            level: "متوسط",
+            text: "« Je leur ai dit que nous ... qu'ils viennent. » Quelle forme convient ?",
+            options: [
+                "aimerons",
+                "aimions",
+                "aimerions",
+                "aimons"
+            ],
+            answer: 2,
+            explain: "بعد فعل قول في الماضي يتحول المضارع في الجملة التابعة إلى imparfait أو شرطية حسب المعنى: nous aimerions."
+        },
+        {
+            id: "fr2seval-928",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "تطابق الأزمنة",
+            level: "متوسط",
+            text: "« Ils m'ont répondu qu'ils ... très heureux de nous voir. » Quelle forme convient ?",
+            options: [
+                "soient",
+                "sont",
+                "seraient",
+                "seront"
+            ],
+            answer: 2,
+            explain: "بعد « ont répondu » يُنقل المستقبل إلى الشرطية الحاضرة: ils seraient."
+        },
+        {
+            id: "fr2seval-929",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "تطابق الأزمنة",
+            level: "متوسط",
+            text: "« Ils m'ont promis qu'ils nous ... si leurs travaux avançaient. » Quelle forme convient ?",
+            options: [
+                "appellent",
+                "appelaient",
+                "appelleraient",
+                "appelleront"
+            ],
+            answer: 2,
+            explain: "الوعد في الماضي يقتضي الشرطية الحاضرة في الجملة التابعة: ils appelleraient."
+        },
+        {
+            id: "fr2seval-930",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "تطابق الأزمنة",
+            level: "متوسط",
+            text: "Quel mode emploie-t-on après « ils sont contents que » dans « ils sont contents que tout ... bien pour nous » ?",
+            options: [
+                "l'infinitif",
+                "le conditionnel",
+                "le subjonctif",
+                "l'indicatif"
+            ],
+            answer: 2,
+            explain: "التعبير عن الشعور (être content que) يقتضي subjonctif: que tout aille bien."
+        },
+        {
+            id: "fr2seval-931",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            topic: "الزمن",
+            level: "متوسط",
+            text: "Complétez : « Nous habitons à Paris ... trois mois. »",
+            options: [
+                "depuis",
+                "pendant",
+                "il y a",
+                "dans"
+            ],
+            answer: 0,
+            explain: "« Depuis » مع المضارع تعبّر عن مدة مستمرة حتى الآن: nous habitons depuis trois mois."
+        },
+        {
+            id: "fr2seval-932",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            topic: "الزمن",
+            level: "متوسط",
+            text: "Complétez : « ... deux ans que nous avions cette idée en tête. »",
+            options: [
+                "Dans",
+                "Pour",
+                "Pendant",
+                "Il y a"
+            ],
+            answer: 3,
+            explain: "« Il y a … que » تحدّد بداية حدث في الماضي: il y a deux ans que nous avions cette idée."
+        },
+        {
+            id: "fr2seval-933",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            topic: "الزمن",
+            level: "متوسط",
+            text: "Complétez : « ... un an et demi, il obtiendra son diplôme. »",
+            options: [
+                "Depuis",
+                "Il y a",
+                "Pendant",
+                "Dans"
+            ],
+            answer: 3,
+            explain: "« Dans » مع المستقبل تحدّد مدة متبقية قبل حدوث الأمر."
+        },
+        {
+            id: "fr2seval-934",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            topic: "الزمن",
+            level: "متوسط",
+            text: "Complétez : « Nous y resterons ... deux semaines. »",
+            options: [
+                "dans",
+                "il y a",
+                "pendant",
+                "depuis"
+            ],
+            answer: 2,
+            explain: "« Pendant » تحدّد مدة كاملة محدودة في الماضي أو المستقبل."
+        },
+        {
+            id: "fr2seval-935",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            topic: "الزمن",
+            level: "متوسط",
+            text: "Complétez : « Je travaille le soir ... un mois comme serveur. »",
+            options: [
+                "dans",
+                "il y a",
+                "pour",
+                "depuis"
+            ],
+            answer: 3,
+            explain: "العمل مستمر حتى الآن، لذلك تُستعمل « depuis » مع المضارع."
+        },
+        {
+            id: "fr2seval-936",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "الأفعال",
+            level: "متوسط",
+            text: "« Si nous avions eu un ordinateur, nous ... de meilleurs résultats. » Quelle forme convient ?",
+            options: [
+                "aurions obtenu",
+                "obtiendrons",
+                "avons obtenu",
+                "aurons obtenu"
+            ],
+            answer: 0,
+            explain: "si + plus-que-parfait يقتضي الشرطية الماضية في الجواب: nous aurions obtenu."
+        },
+        {
+            id: "fr2seval-937",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "الأفعال",
+            level: "متوسط",
+            text: "« S'il ... meilleur, nous pourrions aller faire une promenade. » Quelle forme convient ?",
+            options: [
+                "ferait",
+                "fasse",
+                "faisait",
+                "fait"
+            ],
+            answer: 2,
+            explain: "مع « nous pourrions » يكون الشرط في imparfait: s'il faisait meilleur."
+        },
+        {
+            id: "fr2seval-938",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "الأفعال",
+            level: "متوسط",
+            text: "« Il est important que les jeunes ... attention à l'environnement. » Quelle forme convient ?",
+            options: [
+                "feront",
+                "fassent",
+                "feraient",
+                "font"
+            ],
+            answer: 1,
+            explain: "بعد « il est important que » يأتي subjonctif: qu'ils fassent attention."
+        },
+        {
+            id: "fr2seval-939",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "الأفعال",
+            level: "متوسط",
+            text: "« Il est essentiel qu'ils ... que s'ils vivent de la même façon, les réserves d'énergie s'épuiseront. » Quelle forme convient ?",
+            options: [
+                "comprenne",
+                "comprennent pas",
+                "comprendront",
+                "comprennent"
+            ],
+            answer: 3,
+            explain: "هنا نطلب صيغة subjonctif للفعل comprendre: qu'ils comprennent."
+        },
+        {
+            id: "fr2seval-940",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "الأفعال",
+            level: "متوسط",
+            text: "« Mes parents achèteront cette voiture à condition qu'ils ... une réduction. » Quelle forme convient ?",
+            options: [
+                "obtiennent",
+                "obtiendront",
+                "obtenaient",
+                "obtiennent pas"
+            ],
+            answer: 0,
+            explain: "« À condition que » يتبعها subjonctif: qu'ils obtiennent."
+        },
+        {
+            id: "fr2seval-941",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "الأفعال",
+            level: "متوسط",
+            text: "« Au cas où vous ... parler d'une promotion, n'hésitez pas. » Quelle forme convient ?",
+            options: [
+                "entendez",
+                "entendrez",
+                "entendriez",
+                "entendiez"
+            ],
+            answer: 2,
+            explain: "« Au cas où » يتبعها الشرطية: si vous entendiez parler."
+        },
+        {
+            id: "fr2seval-942",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            topic: "gérondif",
+            level: "متوسط",
+            text: "Transformez avec un gérondif : « Quand je faisais les soldes, je me suis acheté un manteau. »",
+            options: [
+                "Faisant les soldes, je me suis acheté un manteau.",
+                "Pour faire les soldes, je me suis acheté un manteau.",
+                "En faisant les soldes, je m'achetais un manteau.",
+                "En faisant les soldes, je me suis acheté un manteau."
+            ],
+            answer: 3,
+            explain: "الـ gérondif (en + participe présent) يعوّض جملة الزمن « quand je faisais »."
+        },
+        {
+            id: "fr2seval-943",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            topic: "gérondif",
+            level: "متوسط",
+            text: "Transformez : « Si vous payez en trois fois, nous acceptons de vous faire un crédit gratuit. »",
+            options: [
+                "En payant en trois fois, nous acceptons de vous faire un crédit gratuit.",
+                "Payant en trois fois, nous acceptons de vous faire un crédit gratuit.",
+                "En payant en trois fois, nous accepterions de vous faire un crédit.",
+                "Pour payer en trois fois, nous acceptons de vous faire un crédit."
+            ],
+            answer: 0,
+            explain: "الـ gérondif يعبّر هنا عن الشرط، مع بقاء الجواب في زمنه الأصلي."
+        },
+        {
+            id: "fr2seval-944",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            topic: "participe",
+            level: "متوسط",
+            text: "Transformez : « Comme nous étions très découragés par cette nouvelle, nous avons décidé d'annuler la soirée. »",
+            options: [
+                "Pour être découragés, nous avons annulé la soirée.",
+                "Étant découragés, nous annulerions la soirée.",
+                "En étant très découragés, nous annulons la soirée.",
+                "Étant très découragés par cette nouvelle, nous avons décidé d'annuler la soirée."
+            ],
+            answer: 3,
+            explain: "اسم الفاعل « étant » يعوّض جملة السبب عندما يكون الفاعل واحدًا."
+        },
+        {
+            id: "fr2seval-945",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "« As-tu offert une place de cinéma à ton jeune cousin ? » Répondez avec des pronoms.",
+            options: [
+                "Oui, je lui l'ai offerte.",
+                "Oui, je l'ai lui offerte.",
+                "Oui, je la lui ai offerte.",
+                "Oui, je la lui ai offert."
+            ],
+            answer: 2,
+            explain: "المفعول المباشر (la) يُقدَّم على غير المباشر (lui)، واسم المفعول يتفق مع المفعول المقدم: offerte."
+        },
+        {
+            id: "fr2seval-946",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "« Allez-vous aller au stade avec vos amis ? » Répondez avec des pronoms.",
+            options: [
+                "Oui, nous allons y aller avec les.",
+                "Oui, nous y allons leur.",
+                "Oui, nous allons leur aller.",
+                "Oui, nous allons y aller avec eux."
+            ],
+            answer: 3,
+            explain: "« Y » تعوّض المكان (au stade)، و« eux » تأتي بعد حرف الجر avec."
+        },
+        {
+            id: "fr2seval-947",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "« Jean a-t-il prêté ses CD à son jeune frère ? » Répondez avec des pronoms.",
+            options: [
+                "Oui, il lui a les prêtés.",
+                "Oui, il les lui a prêté.",
+                "Oui, il lui les a prêtés.",
+                "Oui, il les lui a prêtés."
+            ],
+            answer: 3,
+            explain: "المفعول المباشر les يتقدم على lui، واسم المفعول يتفق مع المفعول المقدم: prêtés."
+        },
+        {
+            id: "fr2seval-948",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            topic: "الضمائر",
+            level: "متوسط",
+            text: "« Les professeurs ont-ils donné des indications précises à leurs élèves ? » Répondez avec des pronoms.",
+            options: [
+                "Oui, ils les leur ont données.",
+                "Oui, ils en leur ont donné.",
+                "Oui, ils leur en ont donné.",
+                "Oui, ils leur les ont données."
+            ],
+            answer: 2,
+            explain: "مع « des indications » تُستعمل en، وتُقدَّم leur على en: ils leur en ont donné."
+        },
+        {
+            id: "fr2seval-949",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            topic: "أدوات الربط",
+            level: "متوسط",
+            text: "« ... je connaissais bien l'allemand, j'ai refusé cet emploi à Berlin le mois dernier. » Quelle expression convient ?",
+            options: [
+                "Puisque",
+                "Même si",
+                "Afin que",
+                "De façon à"
+            ],
+            answer: 1,
+            explain: "« Même si » + indicatif تعبّر عن تنازل: même si je connaissais bien l'allemand."
+        },
+        {
+            id: "fr2seval-950",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            topic: "أدوات الربط",
+            level: "متوسط",
+            text: "« ... la police a décidé de contrôler la vitesse afin que les automobilistes soient plus raisonnables. » Quelle expression introduit le but avec subjonctif ?",
+            options: [
+                "puisque",
+                "même si",
+                "au cas où",
+                "afin que"
+            ],
+            answer: 3,
+            explain: "« Afin que » يتبعها subjonctif للتعبير عن الغرض: afin que les automobilistes soient plus raisonnables."
+        },
+        {
+            id: "fr2seval-951",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            topic: "أدوات الربط",
+            level: "متوسط",
+            text: "« ... nous ayons quitté le bureau plus tôt hier, nous serions arrivés trop tard pour prendre un café. » Quelle expression convient ?",
+            options: [
+                "De façon à",
+                "Quand bien même",
+                "Puisque",
+                "Comme"
+            ],
+            answer: 1,
+            explain: "« Quand bien même » + conditionnel تعبّر عن تنازل في الماضي: quand bien même nous aurions quitté le bureau plus tôt."
+        },
+        {
+            id: "fr2seval-952",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            topic: "أدوات الربط",
+            level: "متوسط",
+            text: "« ... le dîner n'est pas prêt, je vous invite au restaurant ce soir. » Quelle expression convient ?",
+            options: [
+                "Afin que",
+                "Puisque",
+                "À supposer que",
+                "Au cas où"
+            ],
+            answer: 1,
+            explain: "« Puisque » تُقدّم سببًا واضحًا معروفًا للطرفين."
+        },
+        {
+            id: "fr2seval-953",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            topic: "أدوات الربط",
+            level: "متوسط",
+            text: "« ... tu réussisses ton baccalauréat, que feras-tu l'an prochain ? » Quelle expression convient ?",
+            options: [
+                "Comme",
+                "À supposer que",
+                "De façon à",
+                "Puisque"
+            ],
+            answer: 1,
+            explain: "« À supposer que » + subjonctif تعبّر عن افتراض: à supposer que tu réussisses."
+        },
+        {
+            id: "fr2seval-954",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            topic: "أدوات الربط",
+            level: "متوسط",
+            text: "« ... plusieurs crèches ouvriront d'ici deux ans pour permettre aux femmes de travailler plus facilement. » Quelle expression convient ?",
+            options: [
+                "Puisque",
+                "De façon à",
+                "Bien que",
+                "Même si"
+            ],
+            answer: 1,
+            explain: "« De façon à » + infinitif تعبّر عن الغرض: de façon à permettre aux femmes de travailler."
+        },
+        {
+            id: "fr2seval-955",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « un proche » ?",
+            options: [
+                "un voisin lointain",
+                "une personne de l'entourage",
+                "un médecin spécialiste",
+                "un collègue de travail"
+            ],
+            answer: 1,
+            explain: "من تمرين المترادفات في قسم التقييم: un proche = une personne de l'entourage."
+        },
+        {
+            id: "fr2seval-956",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « quinquennal » ?",
+            options: [
+                "qui revient chaque mois",
+                "sur dix ans",
+                "sur cinq ans",
+                "qui dure un an"
+            ],
+            answer: 2,
+            explain: "« Quinquennal » تعني الممتد على خمس سنوات، وهو وصف خطة مكافحة السرطان."
+        },
+        {
+            id: "fr2seval-957",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifient « les voies aérodigestives » ?",
+            options: [
+                "les os du squelette",
+                "les muscles des jambes",
+                "les vaisseaux du cœur",
+                "les organes respiratoires et intestinaux"
+            ],
+            answer: 3,
+            explain: "من تمرين المترادفات: voies aérodigestives = الجهاز التنفسي والهضمي."
+        },
+        {
+            id: "fr2seval-958",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « octroyer » ?",
+            options: [
+                "emprunter",
+                "accorder",
+                "vendre",
+                "refuser"
+            ],
+            answer: 1,
+            explain: "« Octroyer » تعني منح وإعطاء، وهي من مفردات نص الدراسة في الخارج."
+        },
+        {
+            id: "fr2seval-959",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « se corser » ?",
+            options: [
+                "devenir facile",
+                "réussir",
+                "devenir difficile",
+                "changer de pays"
+            ],
+            answer: 2,
+            explain: "« Se corser » تعني أن الأمر يزداد صعوبة، كما في مرحلة الانتقاء."
+        },
         {
             id: "fr2sgram-901",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
