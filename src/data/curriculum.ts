@@ -1273,6 +1273,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الإعلام-التربوي",
                         "name": "الإعلام التربوي",
+                    "bankId": "media3p-t1",
                         "resources": [
                             {
                                 "label": "الإعلام التربوى",
