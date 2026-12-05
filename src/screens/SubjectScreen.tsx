@@ -137,9 +137,14 @@ export function SubjectScreen({ subject, subjectPapers, bank, tab, onTab, onHome
                             </div>
                         </section>
                         : null}
-                    {subjectPapers.filter((p) => p.skipped).map((paper) => <section className="bwq-sec" key={`${paper.id}-skip`}>
-                        <p className="bwq-note-line bwq-note-src">{paper.title}: {paper.skipped}</p>
-                    </section>)}
+                    {subjectPapers.filter((p) => p.skipped).length > 0
+                        ? <section className="bwq-sec">
+                            <details className="bwq-details">
+                                <summary>تفاصيل الناقص ({ar(subjectPapers.filter((p) => p.skipped).length)})</summary>
+                                {subjectPapers.filter((p) => p.skipped).map((paper) => <p key={`${paper.id}-skip`} className="bwq-note-line bwq-note-src">{paper.title}: {paper.skipped}</p>)}
+                            </details>
+                        </section>
+                        : null}
                     {pdfLinks.length > 0
                         ? <section className="bwq-sec">
                             <h2 className="bwq-sec-t">ملفات الوزارة الأصلية (PDF)</h2>
@@ -155,28 +160,15 @@ export function SubjectScreen({ subject, subjectPapers, bank, tab, onTab, onHome
                 : null}
             {tab === 'books'
                 ? <>
-                    {books.length > 0
-                        ? <section className="bwq-sec">
-                            <h2 className="bwq-sec-t">كتاب الوزارة</h2>
-                            <div className="bwq-links">
-                                {books.map((link) => <a key={link.url} className="bwq-link" href={link.url} target="_blank" rel="noopener noreferrer">
-                                    <span>{link.label}</span>
-                                    <small>PDF</small>
-                                </a>)}
-                            </div>
-                        </section>
-                        : null}
-                    {models.length > 0
-                        ? <section className="bwq-sec">
-                            <h2 className="bwq-sec-t">نماذج الوزارة (ملفات)</h2>
-                            <div className="bwq-links">
-                                {models.map((link) => <a key={link.url} className="bwq-link" href={link.url} target="_blank" rel="noopener noreferrer">
-                                    <span>{link.label}</span>
-                                    <small>PDF</small>
-                                </a>)}
-                            </div>
-                        </section>
-                        : null}
+                    <section className="bwq-sec">
+                        <h2 className="bwq-sec-t">كتب وملفات المادة</h2>
+                        <div className="bwq-links">
+                            {books.concat(models).map((link) => <a key={link.url} className="bwq-link" href={link.url} target="_blank" rel="noopener noreferrer">
+                                <span>{link.label}</span>
+                                <small>{link.kind === 'book' ? 'كتاب' : 'نموذج'} · PDF</small>
+                            </a>)}
+                        </div>
+                    </section>
                     <section className="bwq-sec">
                         <button type="button" className="bwq-big bwq-big-alt" onClick={onBooks}>كل كتب الصف</button>
                     </section>

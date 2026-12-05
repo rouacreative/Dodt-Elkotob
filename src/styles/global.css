@@ -655,3 +655,14 @@ html, body, #root { min-height: 100%; }
 }
 .bwq-quick-name { font-weight: 700; font-size: 15px; color: var(--k-ink); white-space: nowrap; }
 .bwq-quick-n { font-size: 12px; font-weight: 700; color: #1d3f8f; background: #eef2fb; border-radius: 999px; padding: 3px 9px; }
+
+/* تفاصيل الناقص: مقفولة لحد ما الطالب يفتحها */
+.bwq-details { background: #fff; border: 1px solid var(--k-line, #e6dfd0); border-radius: 14px; padding: 4px 14px; }
+.bwq-details > summary {
+    cursor: pointer; font-weight: 700; font-size: 14px; color: #7a6a4f;
+    padding: 10px 0; list-style: none;
+}
+.bwq-details > summary::-webkit-details-marker { display: none; }
+.bwq-details > summary::after { content: ' ▾'; color: #b3a488; }
+.bwq-details[open] > summary::after { content: ' ▴'; }
+.bwq-details .bwq-note-line { margin: 0 0 10px; }

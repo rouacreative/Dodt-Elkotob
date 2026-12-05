@@ -96,23 +96,6 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
                         })}
                 </div>
             </section>
-            {year.officialLinks && year.officialLinks.length > 0
-                ? <section className="bwq-sec">
-                    <h2 className="bwq-sec-t">روابط الوزارة الرسمية</h2>
-                    <div className="bwq-links">
-                        {year.officialLinks.map((link) => <a
-                            key={link.url}
-                            className="bwq-link"
-                            href={link.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <span>{link.label}</span>
-                            <small>موقع الوزارة</small>
-                        </a>)}
-                    </div>
-                </section>
-                : null}
             <SiteFoot />
         </div>
     </PageShell>;
