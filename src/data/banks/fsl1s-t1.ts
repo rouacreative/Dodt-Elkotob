@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الأول الثانوي",
     subject: "اللغة الفرنسية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unité 1 : Le Club de ma classe",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الأول الثانوي) — الترم الأول. الصفحات: PDF ٧–٢٠ (Unité 1 : Le Club de ma classe). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: التمارين القائمة على الاستماع (Écoute et lis، Piste 1، Le son [r]، les intonations) لا نص مطبوع لها فلم أضع عليها أسئلة | التمارين الشفهية (jeu de mots mêlés، montre un copain) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الكتابية الحرة (préparer une fiche de présentation) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد",
+    unit: "Unité 1 : Le Club de ma classe + Unité 2 : Le Club des artistes",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الأول الثانوي) — الترم الأول. الصفحات: PDF ٧–٢٠ (Unité 1 : Le Club de ma classe) + PDF ٢١–٣٥ (Unité 2 : Le Club des artistes). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: التمارين القائمة على الاستماع (Écoute et lis، Piste 1، Le son [r]، les intonations) لا نص مطبوع لها فلم أضع عليها أسئلة | التمارين الشفهية (jeu de mots mêlés، montre un copain) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الكتابية الحرة (préparer une fiche de présentation) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد | التمارين القائمة على الاستماع (Avant l'écoute، Piste 10، la liaison) لا نص مطبوع لها فلم أضع عليها أسئلة | الأنشطة الشفهية والألعاب (puzzle، jeu de mots mêlés) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الحرة (exprimer nos goûts، préparer une affiche) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد",
     questions: [
         {
             id: "fr2nd1s-791",
@@ -488,6 +488,486 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "sympathique صفة ما بتتغيرش بين المذكر والمؤنث، فبتفضل sympathique."
+        },
+        {
+            id: "fr2nd1s-821",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "les fournitures",
+            level: "سهل",
+            text: "Quel objet utilise-t-on pour écrire ?",
+            options: [
+                "une règle",
+                "un stylo",
+                "des ciseaux",
+                "une gomme"
+            ],
+            answer: 1,
+            explain: "بنكتب بالقلم الجاف (un stylo)، وده من الأدوات المدرسية في الدرس."
+        },
+        {
+            id: "fr2nd1s-822",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "les fournitures",
+            level: "سهل",
+            text: "Quel objet utilise-t-on pour effacer ?",
+            options: [
+                "une gomme",
+                "un cahier",
+                "un feutre",
+                "une trousse"
+            ],
+            answer: 0,
+            explain: "الأستيكة (une gomme) بنمسح بيها الكتابة."
+        },
+        {
+            id: "fr2nd1s-823",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "les fournitures",
+            level: "سهل",
+            text: "Quel objet utilise-t-on pour mesurer ?",
+            options: [
+                "une feuille",
+                "un taille-crayon",
+                "un surligneur",
+                "une règle"
+            ],
+            answer: 3,
+            explain: "المسطرة (une règle) بنقيس بيها الأطوال ونرسم خطوط مستقيمة."
+        },
+        {
+            id: "fr2nd1s-824",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "les fournitures",
+            level: "متوسط",
+            text: "Quel objet utilise-t-on pour couper du papier ?",
+            options: [
+                "un crayon de couleur",
+                "une règle",
+                "des ciseaux",
+                "un tube de colle"
+            ],
+            answer: 2,
+            explain: "المقص (des ciseaux) بنقطع بيه الورق، وهو جمع دايمًا."
+        },
+        {
+            id: "fr2nd1s-825",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "les fournitures",
+            level: "سهل",
+            text: "Où range-t-on les stylos et les crayons ?",
+            options: [
+                "dans un cahier",
+                "dans une trousse",
+                "dans une feuille",
+                "dans un bureau"
+            ],
+            answer: 1,
+            explain: "بنحط الأقلام في المقلمة (une trousse)."
+        },
+        {
+            id: "fr2nd1s-826",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "identifier un objet",
+            level: "سهل",
+            text: "Quelle question utilise-t-on pour identifier un objet ?",
+            options: [
+                "Qu'est-ce que c'est ?",
+                "Tu es né quand ?",
+                "Quel âge tu as ?",
+                "Comment tu t'appelles ?"
+            ],
+            answer: 0,
+            explain: "Qu'est-ce que c'est ? سؤال بنسأل بيه عن نوع الحاجة اللي قدامنا."
+        },
+        {
+            id: "fr2nd1s-827",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "les articles définis",
+            level: "سهل",
+            text: "Quel est l'article défini masculin singulier ?",
+            options: [
+                "la",
+                "l'",
+                "les",
+                "le"
+            ],
+            answer: 3,
+            explain: "أداة التعريف للمذكر المفرد هي le، وللمؤنث la، وقبل حرف متحرك l'."
+        },
+        {
+            id: "fr2nd1s-828",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "les articles définis",
+            level: "سهل",
+            text: "Quel est l'article défini féminin singulier ?",
+            options: [
+                "le",
+                "les",
+                "la",
+                "un"
+            ],
+            answer: 2,
+            explain: "أداة التعريف للمؤنث المفرد هي la، زي la gomme."
+        },
+        {
+            id: "fr2nd1s-829",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "les articles définis",
+            level: "متوسط",
+            text: "Devant un nom qui commence par une voyelle, on utilise :",
+            options: [
+                "la",
+                "l'",
+                "les",
+                "le"
+            ],
+            answer: 1,
+            explain: "قبل الكلمات اللي بتبدأ بحرف متحرك أو h صامت بنستخدم l'، زي l'ordinateur وl'école."
+        },
+        {
+            id: "fr2nd1s-830",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "les articles définis",
+            level: "متوسط",
+            text: "Transforme avec un article défini : une gomme devient :",
+            options: [
+                "la gomme",
+                "les gomme",
+                "le gomme",
+                "l'gomme"
+            ],
+            answer: 0,
+            explain: "gomme مؤنث، فأداة التعريف بتاعتها la، فتبقى la gomme."
+        },
+        {
+            id: "fr2nd1s-831",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "les articles définis",
+            level: "متوسط",
+            text: "Transforme avec un article défini : un portable devient :",
+            options: [
+                "la portable",
+                "l'portable",
+                "les portable",
+                "le portable"
+            ],
+            answer: 3,
+            explain: "portable مذكر، فأداة التعريف le، فتبقى le portable."
+        },
+        {
+            id: "fr2nd1s-832",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "le pluriel des adjectifs",
+            level: "سهل",
+            text: "Le pluriel de l'adjectif « vert » est :",
+            options: [
+                "verte",
+                "vertes",
+                "verts",
+                "vert"
+            ],
+            answer: 2,
+            explain: "الصفة vert بتاخد s في الجمع للمذكر فتبقى verts."
+        },
+        {
+            id: "fr2nd1s-833",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "le pluriel des adjectifs",
+            level: "متوسط",
+            text: "Le pluriel de l'adjectif « rouge » est :",
+            options: [
+                "rougee",
+                "rouges",
+                "rouge",
+                "rougeses"
+            ],
+            answer: 1,
+            explain: "rouge صفة بتنتهي بـ e، فبتاخد s في الجمع فتبقى rouges."
+        },
+        {
+            id: "fr2nd1s-834",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 1 : Identifier et décrire des objets",
+            topic: "le pluriel des adjectifs",
+            level: "سهل",
+            text: "Le pluriel de l'adjectif « petit » est :",
+            options: [
+                "petits",
+                "petit",
+                "petites",
+                "petite"
+            ],
+            answer: 0,
+            explain: "الصفة petit بتاخد s في الجمع للمذكر فتبقى petits."
+        },
+        {
+            id: "fr2nd1s-835",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            topic: "les mois",
+            level: "سهل",
+            text: "Quel est le premier mois de l'année ?",
+            options: [
+                "mars",
+                "décembre",
+                "février",
+                "janvier"
+            ],
+            answer: 3,
+            explain: "أول شهر في السنة هو janvier، وبعده février وmars."
+        },
+        {
+            id: "fr2nd1s-836",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            topic: "les mois",
+            level: "سهل",
+            text: "Quel est le dernier mois de l'année ?",
+            options: [
+                "octobre",
+                "novembre",
+                "décembre",
+                "janvier"
+            ],
+            answer: 2,
+            explain: "آخر شهر في السنة هو décembre، وفيه عيد الميلاد."
+        },
+        {
+            id: "fr2nd1s-837",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            topic: "les mois",
+            level: "متوسط",
+            text: "Combien y a-t-il de mois dans une année ?",
+            options: [
+                "treize",
+                "douze",
+                "dix",
+                "onze"
+            ],
+            answer: 1,
+            explain: "السنة فيها ١٢ شهر، يعني douze mois."
+        },
+        {
+            id: "fr2nd1s-838",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            topic: "le verbe avoir",
+            level: "سهل",
+            text: "Complète : Je ___ quinze ans.",
+            options: [
+                "ai",
+                "ont",
+                "a",
+                "as"
+            ],
+            answer: 0,
+            explain: "تصريف فعل avoir مع je هو j'ai، يعني عندي خمسة عشر سنة."
+        },
+        {
+            id: "fr2nd1s-839",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            topic: "le verbe avoir",
+            level: "متوسط",
+            text: "Complète : Ils ___ seize ans.",
+            options: [
+                "avez",
+                "avons",
+                "as",
+                "ont"
+            ],
+            answer: 3,
+            explain: "مع ils بنقول ils ont، زي Ils ont seize ans."
+        },
+        {
+            id: "fr2nd1s-840",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            topic: "le verbe avoir",
+            level: "متوسط",
+            text: "Complète : Nous ___ une console de jeux.",
+            options: [
+                "avez",
+                "ont",
+                "avons",
+                "as"
+            ],
+            answer: 2,
+            explain: "مع nous بنقول nous avons."
+        },
+        {
+            id: "fr2nd1s-841",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            topic: "l'âge",
+            level: "سهل",
+            text: "Quelle question utilise-t-on pour demander l'âge ?",
+            options: [
+                "Qui c'est ?",
+                "Quel âge tu as ?",
+                "Qu'est-ce que c'est ?",
+                "Tu es né quand ?"
+            ],
+            answer: 1,
+            explain: "Quel âge tu as ? معناها عندك كام سنة، وبنرد بـ J'ai ... ans."
+        },
+        {
+            id: "fr2nd1s-842",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            topic: "la date de naissance",
+            level: "متوسط",
+            text: "Que signifie « Tu es né quand ? »",
+            options: [
+                "Quelle est la date de ta naissance",
+                "Quel est ton âge",
+                "Où habites-tu",
+                "Quel est ton nom"
+            ],
+            answer: 0,
+            explain: "Tu es né quand ? سؤال عن تاريخ الميلاد، والرد بيكون Je suis né le + التاريخ."
+        },
+        {
+            id: "fr2nd1s-843",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 3 : Exprimer ses goûts",
+            topic: "les verbes en -er",
+            level: "متوسط",
+            text: "Conjugue : Vous (parler) anglais.",
+            options: [
+                "parle",
+                "parlent",
+                "parlons",
+                "parlez"
+            ],
+            answer: 3,
+            explain: "مع vous بنقول parlez في الأفعال اللي بتنتهي بـ er."
+        },
+        {
+            id: "fr2nd1s-844",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 3 : Exprimer ses goûts",
+            topic: "les verbes en -er",
+            level: "متوسط",
+            text: "Conjugue : Elle (détester) les maths.",
+            options: [
+                "détestent",
+                "détestes",
+                "déteste",
+                "détestons"
+            ],
+            answer: 2,
+            explain: "مع elle بنقول déteste، فالفعل بياخد e في آخر مع الغائب المفرد."
+        },
+        {
+            id: "fr2nd1s-845",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 3 : Exprimer ses goûts",
+            topic: "les verbes en -er",
+            level: "متوسط",
+            text: "Conjugue : Nous (aimer) le lycée.",
+            options: [
+                "aime",
+                "aimons",
+                "aimez",
+                "aiment"
+            ],
+            answer: 1,
+            explain: "مع nous بنقول aimons في الأفعال اللي بتنتهي بـ er."
+        },
+        {
+            id: "fr2nd1s-846",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 3 : Exprimer ses goûts",
+            topic: "les verbes en -er",
+            level: "متوسط",
+            text: "Conjugue : Ils (adorer) dessiner.",
+            options: [
+                "adorent",
+                "adorons",
+                "adorez",
+                "adore"
+            ],
+            answer: 0,
+            explain: "مع ils بنقول adorent."
+        },
+        {
+            id: "fr2nd1s-847",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 3 : Exprimer ses goûts",
+            topic: "la forme négative",
+            level: "متوسط",
+            text: "Mets à la forme négative : Tu es timide.",
+            options: [
+                "Tu n'es timide pas.",
+                "Tu es ne pas timide.",
+                "Tu pas es timide.",
+                "Tu n'es pas timide."
+            ],
+            answer: 3,
+            explain: "النفي في الفرنسية بيكون ne ... pas حوالين الفعل، وقبل حرف متحرك ne بتتحول لـ n'."
+        },
+        {
+            id: "fr2nd1s-848",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 3 : Exprimer ses goûts",
+            topic: "la forme négative",
+            level: "متوسط",
+            text: "Mets à la forme négative : Je suis français.",
+            options: [
+                "Je n'suis pas français.",
+                "Je ne pas suis français.",
+                "Je ne suis pas français.",
+                "Je suis pas ne français."
+            ],
+            answer: 2,
+            explain: "النفي: Je + ne + suis + pas + الصفة، فبنقول Je ne suis pas français."
+        },
+        {
+            id: "fr2nd1s-849",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 3 : Exprimer ses goûts",
+            topic: "exprimer ses goûts",
+            level: "سهل",
+            text: "« J'adore » exprime :",
+            options: [
+                "une salutation",
+                "un goût très fort",
+                "un goût négatif",
+                "une question sur l'âge"
+            ],
+            answer: 1,
+            explain: "J'adore معناها بحب جدًا، فهي بتعبر عن حب قوي للحاجة."
+        },
+        {
+            id: "fr2nd1s-850",
+            unit: "Unité 2 : Le Club des artistes",
+            lesson: "Leçon 3 : Exprimer ses goûts",
+            topic: "exprimer ses goûts",
+            level: "سهل",
+            text: "« Je déteste » exprime :",
+            options: [
+                "un goût négatif",
+                "une date",
+                "un goût positif",
+                "une présentation"
+            ],
+            answer: 0,
+            explain: "Je déteste معناها بكره، فهي بتعبر عن رأي سلبي."
         }
     ]
 };
