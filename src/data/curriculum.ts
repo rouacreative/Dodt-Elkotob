@@ -300,7 +300,6 @@ export const STAGES: Stage[] = [
                                 "kind": "book"
                             }
                         ],
-                        "bankId": "sci4-t1-l1"
                     },
                     {
                         "id": "الدراسات-الاجتماعية",
@@ -573,6 +572,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "اللغة-الإنجليزية",
                         "name": "اللغة الإنجليزية",
+                    "bankId": "en6-t1",
                         "resources": [
                             {
                                 "label": "اللغة الإنجليزية-لغة أجنبية أولى",
