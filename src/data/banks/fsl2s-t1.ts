@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الفرنسية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unité 1 : Le Club des citadins",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الثاني الثانوي) — الترم الأول. الصفحات: PDF ١١–٢٤ (Unité 1 : Le Club des citadins). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: التمارين القائمة على الاستماع (Avant l'écoute، Pistes 03-08) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق (le son [u] et [y]) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Fais une liste de ton quartier، parle des professions، le projet final) لا إجابة واحدة لها | الوحدة صفر (Révisions) صفحة ٦-٩ مراجعة لما سبق فلم أبْنِ عليها ملفًا منفصلًا، واكتفيت بالوحدة الأولى",
+    unit: "Unité 1 : Le Club des citadins + Unité 2 : Le Club des photographes + Unité 3 : Le Club des lookés",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الثاني الثانوي) — الترم الأول. الصفحات: PDF ١١–٢٤ (Unité 1 : Le Club des citadins) + PDF ٢٥–٤٠ (Unité 2 : Le Club des photographes) + PDF ٤٣–٥٦ (Unité 3 : Le Club des lookés). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: التمارين القائمة على الاستماع (Avant l'écoute، Pistes 03-08) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق (le son [u] et [y]) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Fais une liste de ton quartier، parle des professions، le projet final) لا إجابة واحدة لها | الوحدة صفر (Révisions) صفحة ٦-٩ مراجعة لما سبق فلم أبْنِ عليها ملفًا منفصلًا، واكتفيت بالوحدة الأولى | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 09-10) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد | أنشطة النطق (les sons) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Créer un dépliant touristique، décrire tes photos) لا إجابة واحدة لها | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 14-21) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (jouer une scène dans un magasin de vêtements، décris ta garde-robe idéale) لا إجابة واحدة لها",
     questions: [
         {
             id: "fr2nd2s-1",
@@ -488,6 +488,950 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "تصريف prendre مع ils هو prennent، بضاعف حرف n."
+        },
+        {
+            id: "fr2nd2s-41",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "la nature",
+            level: "سهل",
+            text: "Quel élément de la nature est une grande étendue d'eau salée ?",
+            options: [
+                "le lac",
+                "la mer",
+                "la forêt",
+                "la rivière"
+            ],
+            answer: 1,
+            explain: "البحر (la mer) هو المسطح المائي المالح الكبير، أما النهر والبحيرة فمياههم عذبة."
+        },
+        {
+            id: "fr2nd2s-42",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "la nature",
+            level: "سهل",
+            text: "Où est-ce qu'il y a beaucoup d'arbres ?",
+            options: [
+                "dans la forêt",
+                "sur la plage",
+                "dans la ville",
+                "dans le ciel"
+            ],
+            answer: 0,
+            explain: "الغابة (la forêt) هي المكان اللي فيه شجر كتير."
+        },
+        {
+            id: "fr2nd2s-43",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "la nature",
+            level: "سهل",
+            text: "Quel élément de la nature est vert et pousse par terre ?",
+            options: [
+                "la mer",
+                "les volcans",
+                "le ciel",
+                "l'herbe"
+            ],
+            answer: 3,
+            explain: "العشب (l'herbe) لونه أخضر وبيطلع في الأرض."
+        },
+        {
+            id: "fr2nd2s-44",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "la nature",
+            level: "متوسط",
+            text: "Quel élément de la nature trouve-t-on à la campagne ?",
+            options: [
+                "les gares",
+                "les magasins",
+                "les champs et les arbres",
+                "les gratte-ciel"
+            ],
+            answer: 2,
+            explain: "الريف (la campagne) فيه الحقول والشجر، عكس المدينة اللي فيها العمارات والمحطات."
+        },
+        {
+            id: "fr2nd2s-45",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "les saisons",
+            level: "سهل",
+            text: "Quelle saison vient après l'été ?",
+            options: [
+                "l'hiver",
+                "l'automne",
+                "la rentrée",
+                "le printemps"
+            ],
+            answer: 1,
+            explain: "ترتيب الفصول: le printemps، l'été، l'automne، l'hiver، فبعد الصيف بييجي الخريف."
+        },
+        {
+            id: "fr2nd2s-46",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "les saisons",
+            level: "سهل",
+            text: "Pendant quelle saison est-ce qu'il neige et il fait froid ?",
+            options: [
+                "en hiver",
+                "en automne",
+                "en été",
+                "au printemps"
+            ],
+            answer: 0,
+            explain: "الشتا (l'hiver) هو اللي بيتلج فيه والجو بيبقى بارد."
+        },
+        {
+            id: "fr2nd2s-47",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "le temps qu'il fait",
+            level: "سهل",
+            text: "Complète : Il … chaud en été.",
+            options: [
+                "y a",
+                "a",
+                "est",
+                "fait"
+            ],
+            answer: 3,
+            explain: "مع وصف الجو بنقول il fait chaud أو il fait froid، مش il est chaud."
+        },
+        {
+            id: "fr2nd2s-48",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "le temps qu'il fait",
+            level: "متوسط",
+            text: "Complète : Il … du soleil aujourd'hui.",
+            options: [
+                "est",
+                "a",
+                "y a",
+                "fait"
+            ],
+            answer: 2,
+            explain: "لما نتكلم عن وجود الشمس أو الريح أو السحاب بنقول il y a: il y a du soleil."
+        },
+        {
+            id: "fr2nd2s-49",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "le temps qu'il fait",
+            level: "متوسط",
+            text: "Quand le ciel est couvert, comment est le ciel ?",
+            options: [
+                "le ciel est blanc et clair",
+                "le ciel est gris",
+                "le ciel est bleu",
+                "le ciel est vert"
+            ],
+            answer: 1,
+            explain: "لما السما تكون مليانة سحاب بنقول le ciel est gris، يعني رمادية."
+        },
+        {
+            id: "fr2nd2s-50",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "le temps qu'il fait",
+            level: "متوسط",
+            text: "Complète : En automne, les feuilles … des arbres.",
+            options: [
+                "tombent",
+                "nagent",
+                "chantent",
+                "brillent"
+            ],
+            answer: 0,
+            explain: "في الخريف ورق الشجر بيقع (les feuilles tombent)، وده اللي بيوصفه الدرس."
+        },
+        {
+            id: "fr2nd2s-51",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 1 : Parler du climat et des saisons",
+            topic: "les saisons",
+            level: "صعب",
+            text: "Complète : … printemps, le ciel est bleu et les oiseaux chantent.",
+            options: [
+                "À la",
+                "Du",
+                "En",
+                "Au"
+            ],
+            answer: 3,
+            explain: "مع الفصول بنستخدم au في au printemps، و en مع en été و en automne و en hiver."
+        },
+        {
+            id: "fr2nd2s-52",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 2 : Identifier des lieux (pays, continents et habitants)",
+            topic: "les pays et les continents",
+            level: "سهل",
+            text: "Sur quel continent se trouve l'Egypte ?",
+            options: [
+                "en Océanie",
+                "en Europe",
+                "en Afrique",
+                "en Asie"
+            ],
+            answer: 2,
+            explain: "مصر في قارة أفريقيا (l'Afrique)، وده اللي بيوضحه جدول الدول في الدرس."
+        },
+        {
+            id: "fr2nd2s-53",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 2 : Identifier des lieux (pays, continents et habitants)",
+            topic: "les pays et les continents",
+            level: "سهل",
+            text: "Sur quel continent se trouve la France ?",
+            options: [
+                "en Afrique",
+                "en Europe",
+                "en Asie",
+                "en Amérique"
+            ],
+            answer: 1,
+            explain: "فرنسا في قارة أوروبا (l'Europe)."
+        },
+        {
+            id: "fr2nd2s-54",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 2 : Identifier des lieux (pays, continents et habitants)",
+            topic: "les pays et les continents",
+            level: "متوسط",
+            text: "Sur quel continent se trouve l'Australie ?",
+            options: [
+                "en Océanie",
+                "en Europe",
+                "en Asie",
+                "en Afrique"
+            ],
+            answer: 0,
+            explain: "أستراليا في قارة أوقيانوسيا (l'Océanie) زي ما ورد في الدرس."
+        },
+        {
+            id: "fr2nd2s-55",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 2 : Identifier des lieux (pays, continents et habitants)",
+            topic: "les habitants",
+            level: "سهل",
+            text: "Comment appelle-t-on les habitants de la Chine ?",
+            options: [
+                "les Chinoises",
+                "les Chines",
+                "les Chinoisants",
+                "les Chinois"
+            ],
+            answer: 3,
+            explain: "سكان الصين هم les Chinois، وده في جدول الشعوب في الدرس."
+        },
+        {
+            id: "fr2nd2s-56",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 2 : Identifier des lieux (pays, continents et habitants)",
+            topic: "les habitants",
+            level: "متوسط",
+            text: "Comment appelle-t-on les habitants de l'Angleterre ?",
+            options: [
+                "les Anglaises",
+                "les Anglettes",
+                "les Anglais",
+                "les Angliques"
+            ],
+            answer: 2,
+            explain: "سكان إنجلترا هم les Anglais، ومفردها un Anglais."
+        },
+        {
+            id: "fr2nd2s-57",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 2 : Identifier des lieux (pays, continents et habitants)",
+            topic: "dire où on habite",
+            level: "متوسط",
+            text: "Complète : J'habite … Egypte.",
+            options: [
+                "à",
+                "en",
+                "aux",
+                "au"
+            ],
+            answer: 1,
+            explain: "مع الدول المؤنثة اللي بتخلص بحرف e بنستخدم en: j'habite en Egypte."
+        },
+        {
+            id: "fr2nd2s-58",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 2 : Identifier des lieux (pays, continents et habitants)",
+            topic: "dire où on habite",
+            level: "متوسط",
+            text: "Complète : Tu habites … Maroc ?",
+            options: [
+                "au",
+                "à",
+                "aux",
+                "en"
+            ],
+            answer: 0,
+            explain: "المغرب دولة مذكرة، فبنستخدم au: tu habites au Maroc."
+        },
+        {
+            id: "fr2nd2s-59",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 2 : Identifier des lieux (pays, continents et habitants)",
+            topic: "dire où on habite",
+            level: "متوسط",
+            text: "Complète : John habite … États-Unis.",
+            options: [
+                "au",
+                "en",
+                "à",
+                "aux"
+            ],
+            answer: 3,
+            explain: "الولايات المتحدة جمع (les États-Unis)، فبنستخدم aux: aux États-Unis."
+        },
+        {
+            id: "fr2nd2s-60",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 2 : Identifier des lieux (pays, continents et habitants)",
+            topic: "dire où on habite",
+            level: "سهل",
+            text: "Complète : Noémie habite … Paris.",
+            options: [
+                "aux",
+                "au",
+                "à",
+                "en"
+            ],
+            answer: 2,
+            explain: "مع المدن بنستخدم à: Noémie habite à Paris."
+        },
+        {
+            id: "fr2nd2s-61",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 2 : Identifier des lieux (pays, continents et habitants)",
+            topic: "les pays et les continents",
+            level: "صعب",
+            text: "Quelle est la capitale de la France selon les fiches du cours ?",
+            options: [
+                "Marseille",
+                "Paris",
+                "Nice",
+                "Lyon"
+            ],
+            answer: 1,
+            explain: "في بطاقة فاليري في الدرس مكتوب أن capitale هي Paris، واللغة française والجنسية française."
+        },
+        {
+            id: "fr2nd2s-62",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 3 : Dire d'où on vient et annoncer des projets",
+            topic: "le verbe venir",
+            level: "متوسط",
+            text: "Complète : Je … du parc.",
+            options: [
+                "viens",
+                "vient",
+                "venons",
+                "venez"
+            ],
+            answer: 0,
+            explain: "تصريف venir مع je هو viens: je viens du parc."
+        },
+        {
+            id: "fr2nd2s-63",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 3 : Dire d'où on vient et annoncer des projets",
+            topic: "le verbe venir",
+            level: "متوسط",
+            text: "Complète : Ils … de l'hôpital.",
+            options: [
+                "venez",
+                "vient",
+                "venons",
+                "viennent"
+            ],
+            answer: 3,
+            explain: "تصريف venir مع ils هو viennent، وبضاعف حرف n."
+        },
+        {
+            id: "fr2nd2s-64",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 3 : Dire d'où on vient et annoncer des projets",
+            topic: "le verbe venir",
+            level: "صعب",
+            text: "Complète : Je viens … Egypte.",
+            options: [
+                "du",
+                "des",
+                "d'",
+                "de"
+            ],
+            answer: 2,
+            explain: "مع أسماء الدول بنستخدم de من غير أداة، ولو الاسم بيبدأ بحرف متحرك بنكتب d': je viens d'Egypte."
+        },
+        {
+            id: "fr2nd2s-65",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 3 : Dire d'où on vient et annoncer des projets",
+            topic: "le verbe venir",
+            level: "متوسط",
+            text: "Complète : Nous venons … cinéma.",
+            options: [
+                "de le",
+                "du",
+                "de la",
+                "des"
+            ],
+            answer: 1,
+            explain: "de + le بتدغم وتبقى du: nous venons du cinéma."
+        },
+        {
+            id: "fr2nd2s-66",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 3 : Dire d'où on vient et annoncer des projets",
+            topic: "le futur proche",
+            level: "سهل",
+            text: "Comment forme-t-on le futur proche ?",
+            options: [
+                "aller au présent + infinitif",
+                "aller à l'imparfait + infinitif",
+                "être au présent + infinitif",
+                "avoir au présent + participe passé"
+            ],
+            answer: 0,
+            explain: "المستقبل القريب بيتكوّن من تصريف aller في الحاضر + المصدر: je vais jouer."
+        },
+        {
+            id: "fr2nd2s-67",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 3 : Dire d'où on vient et annoncer des projets",
+            topic: "le futur proche",
+            level: "متوسط",
+            text: "Complète : Demain, ils … au parc.",
+            options: [
+                "vont se promeneront",
+                "va se promener",
+                "vont se promènent",
+                "vont se promener"
+            ],
+            answer: 3,
+            explain: "مع ils بنستخدم vont + المصدر من غير تصريف تاني: ils vont se promener."
+        },
+        {
+            id: "fr2nd2s-68",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 3 : Dire d'où on vient et annoncer des projets",
+            topic: "le futur proche",
+            level: "متوسط",
+            text: "Complète : Qu'est-ce que tu … faire pendant les vacances ?",
+            options: [
+                "vais",
+                "allez",
+                "vas",
+                "va"
+            ],
+            answer: 2,
+            explain: "مع tu بنقول tu vas + المصدر في المستقبل القريب."
+        },
+        {
+            id: "fr2nd2s-69",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 3 : Dire d'où on vient et annoncer des projets",
+            topic: "le futur proche",
+            level: "متوسط",
+            text: "Complète : Nous … voyager au Maroc.",
+            options: [
+                "vont",
+                "allons",
+                "va",
+                "allez"
+            ],
+            answer: 1,
+            explain: "تصريف aller مع nous هو allons: nous allons voyager."
+        },
+        {
+            id: "fr2nd2s-70",
+            unit: "Unité 2 : Le Club des photographes",
+            lesson: "Leçon 3 : Dire d'où on vient et annoncer des projets",
+            topic: "les expressions temporelles",
+            level: "متوسط",
+            text: "Quelle expression indique le futur ?",
+            options: [
+                "la semaine prochaine",
+                "hier",
+                "l'année dernière",
+                "avant-hier"
+            ],
+            answer: 0,
+            explain: "la semaine prochaine معناها الأسبوع الجاي، وبتستخدم مع المستقبل القريب."
+        },
+        {
+            id: "fr2nd2s-71",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "les vêtements",
+            level: "سهل",
+            text: "Quel vêtement est porté par les femmes et couvre le corps entier ?",
+            options: [
+                "un pantalon",
+                "un blouson",
+                "un pull",
+                "une robe"
+            ],
+            answer: 3,
+            explain: "الروب (une robe) لبس نسائي بيغطي الجسم، أما البنطلون والجاكيت فحاجات تانية."
+        },
+        {
+            id: "fr2nd2s-72",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "les vêtements",
+            level: "سهل",
+            text: "Quel vêtement met-on sur les jambes ?",
+            options: [
+                "un bonnet",
+                "une chemise",
+                "un pantalon",
+                "une écharpe"
+            ],
+            answer: 2,
+            explain: "البنطلون (un pantalon) بيتلبس على الرجلين، والقميص والطاقية والقفعة حاجات تانية."
+        },
+        {
+            id: "fr2nd2s-73",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "les vêtements",
+            level: "سهل",
+            text: "Quel vêtement porte-t-on quand il fait très froid au cou ?",
+            options: [
+                "des sandales",
+                "une écharpe",
+                "un short",
+                "une casquette"
+            ],
+            answer: 1,
+            explain: "الكوفية (une écharpe) بتتلف على الرقبة في البرد."
+        },
+        {
+            id: "fr2nd2s-74",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "les vêtements",
+            level: "متوسط",
+            text: "Quel vêtement est fait pour dormir ?",
+            options: [
+                "un pyjama",
+                "une veste",
+                "un survêtement",
+                "un maillot de bain"
+            ],
+            answer: 0,
+            explain: "البيجاما (un pyjama) هي لبس النوم."
+        },
+        {
+            id: "fr2nd2s-75",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "les vêtements",
+            level: "متوسط",
+            text: "Quel vêtement porte-t-on pour nager ?",
+            options: [
+                "un anorak",
+                "un jean",
+                "un gilet",
+                "un maillot de bain"
+            ],
+            answer: 3,
+            explain: "مايوه السباحة (un maillot de bain) هو اللي بنلبسه في المية."
+        },
+        {
+            id: "fr2nd2s-76",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "les couleurs",
+            level: "متوسط",
+            text: "Mets au féminin : un pantalon violet.",
+            options: [
+                "une robe violete",
+                "une robe violet",
+                "une robe violette",
+                "une robe violets"
+            ],
+            answer: 2,
+            explain: "ألوان زي violet بتاخد e في المؤنث وتضاعف حرف t: violette."
+        },
+        {
+            id: "fr2nd2s-77",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "les couleurs",
+            level: "متوسط",
+            text: "Mets au pluriel : un œil vert.",
+            options: [
+                "des œils verts",
+                "des yeux verts",
+                "des yeux vert",
+                "des yeux vertes"
+            ],
+            answer: 1,
+            explain: "الجمع من œil هو yeux، والصفة بتاخد s للجمع المذكر: des yeux verts."
+        },
+        {
+            id: "fr2nd2s-78",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "les couleurs",
+            level: "صعب",
+            text: "Comment reste un adjectif de couleur composé comme « bleu marine » au pluriel ?",
+            options: [
+                "il ne change pas",
+                "il prend un s",
+                "il devient bleu marine.s",
+                "il prend un e"
+            ],
+            answer: 0,
+            explain: "الألوان المركبة زي bleu marine و rouge foncé بتفضل زي ما هي من غير تغيير في الجمع."
+        },
+        {
+            id: "fr2nd2s-79",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "très et beaucoup",
+            level: "متوسط",
+            text: "Complète : Cette robe est … jolie.",
+            options: [
+                "bien",
+                "beaucoup",
+                "trop peu",
+                "très"
+            ],
+            answer: 3,
+            explain: "très بييجي قبل الصفة (très jolie)، أما beaucoup فبييجي بعد الفعل (j'aime beaucoup)."
+        },
+        {
+            id: "fr2nd2s-80",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "très et beaucoup",
+            level: "متوسط",
+            text: "Complète : J'aime … ta casquette.",
+            options: [
+                "très",
+                "très bien",
+                "beaucoup",
+                "beaucoup très"
+            ],
+            answer: 2,
+            explain: "مع الفعل بنستخدم beaucoup: j'aime beaucoup، زي المثال في الدرس."
+        },
+        {
+            id: "fr2nd2s-81",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 1 : Demander et donner son opinion sur des vêtements",
+            topic: "les adjectifs démonstratifs",
+            level: "متوسط",
+            text: "Complète : Comment tu trouves … chaussettes ?",
+            options: [
+                "cet",
+                "ces",
+                "ce",
+                "cette"
+            ],
+            answer: 1,
+            explain: "chaussettes جمع، فبنستخدم ces مع الجمع."
+        },
+        {
+            id: "fr2nd2s-82",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 2 : Parler de quelqu'un ou de quelque chose sans dire son nom",
+            topic: "les accessoires",
+            level: "سهل",
+            text: "Quel accessoire met-on sur la tête ?",
+            options: [
+                "un bonnet",
+                "une ceinture",
+                "des gants",
+                "une bague"
+            ],
+            answer: 0,
+            explain: "الطاقية (un bonnet) بتتلبس على الرأس، والخاتم والحزام والقفازين حاجات تانية."
+        },
+        {
+            id: "fr2nd2s-83",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 2 : Parler de quelqu'un ou de quelque chose sans dire son nom",
+            topic: "les accessoires",
+            level: "سهل",
+            text: "Quel accessoire porte-t-on au doigt ?",
+            options: [
+                "des boucles d'oreille",
+                "un collier",
+                "un bracelet",
+                "une bague"
+            ],
+            answer: 3,
+            explain: "الخاتم (une bague) بيتلبس في الصباع."
+        },
+        {
+            id: "fr2nd2s-84",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 2 : Parler de quelqu'un ou de quelque chose sans dire son nom",
+            topic: "les accessoires",
+            level: "متوسط",
+            text: "Quel accessoire sert à attacher le pantalon ?",
+            options: [
+                "un foulard",
+                "une écharpe",
+                "une ceinture",
+                "un collier"
+            ],
+            answer: 2,
+            explain: "الحزام (une ceinture) هو اللي بيربط البنطلون."
+        },
+        {
+            id: "fr2nd2s-85",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 2 : Parler de quelqu'un ou de quelque chose sans dire son nom",
+            topic: "les chaussures",
+            level: "سهل",
+            text: "Quelles chaussures porte-t-on à la plage ?",
+            options: [
+                "des chaussures à talons",
+                "des sandales",
+                "des bottines",
+                "des bottes"
+            ],
+            answer: 1,
+            explain: "الصنادل (des sandales) هي اللي بنلبسها على البحر، مش البوت."
+        },
+        {
+            id: "fr2nd2s-86",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 2 : Parler de quelqu'un ou de quelque chose sans dire son nom",
+            topic: "les pronoms COD",
+            level: "متوسط",
+            text: "Remplace par un pronom : Tu essaies la casquette.",
+            options: [
+                "Tu l'essaies",
+                "Tu lui essaies",
+                "Tu la essaies",
+                "Tu les essaies"
+            ],
+            answer: 0,
+            explain: "casquette مفرد مؤنث، فالضمير le/la بيبقى l' قبل حرف متحرك: tu l'essaies."
+        },
+        {
+            id: "fr2nd2s-87",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 2 : Parler de quelqu'un ou de quelque chose sans dire son nom",
+            topic: "les pronoms COD",
+            level: "متوسط",
+            text: "Remplace par un pronom : Elles essaient les chaussures.",
+            options: [
+                "Elles la essaient",
+                "Elles leur essaient",
+                "Elles l'essaient",
+                "Elles les essaient"
+            ],
+            answer: 3,
+            explain: "chaussures جمع، فالضمير المناسب هو les: elles les essaient."
+        },
+        {
+            id: "fr2nd2s-88",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 2 : Parler de quelqu'un ou de quelque chose sans dire son nom",
+            topic: "les pronoms COD",
+            level: "متوسط",
+            text: "Remplace par un pronom : J'achète une écharpe bleue.",
+            options: [
+                "Je lui achète",
+                "Je les achète",
+                "Je l'achète",
+                "Je la achète"
+            ],
+            answer: 2,
+            explain: "écharpe مؤنث مفرد بيبدأ بحرف متحرك، فبنقول je l'achète."
+        },
+        {
+            id: "fr2nd2s-89",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 2 : Parler de quelqu'un ou de quelque chose sans dire son nom",
+            topic: "les verbes essayer et acheter",
+            level: "صعب",
+            text: "Complète : Nous … les vêtements.",
+            options: [
+                "essaions",
+                "essayons",
+                "essayent",
+                "essayions"
+            ],
+            answer: 1,
+            explain: "مع nous الفعل essayer بيبقى essayons، وده تصريفه في الدرس."
+        },
+        {
+            id: "fr2nd2s-90",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 2 : Parler de quelqu'un ou de quelque chose sans dire son nom",
+            topic: "le verbe mettre",
+            level: "متوسط",
+            text: "Complète : Elle … un pull rouge.",
+            options: [
+                "met",
+                "mettent",
+                "mettons",
+                "mets"
+            ],
+            answer: 0,
+            explain: "تصريف mettre مع elle هو met من غير حرف s."
+        },
+        {
+            id: "fr2nd2s-91",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 2 : Parler de quelqu'un ou de quelque chose sans dire son nom",
+            topic: "les accessoires",
+            level: "متوسط",
+            text: "Quel accessoire protège les yeux du soleil ?",
+            options: [
+                "un collier",
+                "un bracelet",
+                "des lunettes de vue",
+                "des lunettes de soleil"
+            ],
+            answer: 3,
+            explain: "لونيت الشمس (des lunettes de soleil) بتحمي العين من الشمس، أما لونيت النظر فحاجة تانية."
+        },
+        {
+            id: "fr2nd2s-92",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 3 : Annoncer ce qu'on va faire, exprimer des souhaits et demander la permission",
+            topic: "le futur proche",
+            level: "متوسط",
+            text: "Complète : Je … pas sortir aujourd'hui.",
+            options: [
+                "ne vont",
+                "n'allez",
+                "ne vais",
+                "ne va"
+            ],
+            answer: 2,
+            explain: "النفي في المستقبل القريب بيتحط على الفعل aller: je ne vais pas sortir."
+        },
+        {
+            id: "fr2nd2s-93",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 3 : Annoncer ce qu'on va faire, exprimer des souhaits et demander la permission",
+            topic: "le futur proche",
+            level: "متوسط",
+            text: "Complète : On … acheter un déguisement.",
+            options: [
+                "vais",
+                "va",
+                "allez",
+                "vont"
+            ],
+            answer: 1,
+            explain: "مع on بنستخدم va زي الغائب المفرد: on va acheter."
+        },
+        {
+            id: "fr2nd2s-94",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 3 : Annoncer ce qu'on va faire, exprimer des souhaits et demander la permission",
+            topic: "le futur proche",
+            level: "متوسط",
+            text: "Complète : Elles … essayer des vêtements.",
+            options: [
+                "vont",
+                "vais",
+                "vont essaient",
+                "allez"
+            ],
+            answer: 0,
+            explain: "مع elles بنقول vont + المصدر: elles vont essayer."
+        },
+        {
+            id: "fr2nd2s-95",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 3 : Annoncer ce qu'on va faire, exprimer des souhaits et demander la permission",
+            topic: "le verbe vouloir",
+            level: "سهل",
+            text: "Complète : Je … un bonnet pour l'hiver.",
+            options: [
+                "vouloir",
+                "voulez",
+                "veut",
+                "veux"
+            ],
+            answer: 3,
+            explain: "تصريف vouloir مع je هو veux: je veux."
+        },
+        {
+            id: "fr2nd2s-96",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 3 : Annoncer ce qu'on va faire, exprimer des souhaits et demander la permission",
+            topic: "le verbe vouloir",
+            level: "متوسط",
+            text: "Complète : Ils … organiser une fête déguisée.",
+            options: [
+                "voulez",
+                "veut",
+                "veulent",
+                "voulent"
+            ],
+            answer: 2,
+            explain: "تصريف vouloir مع ils هو veulent."
+        },
+        {
+            id: "fr2nd2s-97",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 3 : Annoncer ce qu'on va faire, exprimer des souhaits et demander la permission",
+            topic: "le verbe pouvoir",
+            level: "سهل",
+            text: "Complète : Maman, je … sortir ce soir ?",
+            options: [
+                "pouvoir",
+                "peux",
+                "peut",
+                "pouvez"
+            ],
+            answer: 1,
+            explain: "طلب الإذن بنستخدم فيه pouvoir: je peux sortir ?"
+        },
+        {
+            id: "fr2nd2s-98",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 3 : Annoncer ce qu'on va faire, exprimer des souhaits et demander la permission",
+            topic: "le verbe pouvoir",
+            level: "متوسط",
+            text: "Complète : Vous … fermer la porte, s'il vous plaît ?",
+            options: [
+                "pouvez",
+                "pouvoir",
+                "pouvez-vous",
+                "peuvent"
+            ],
+            answer: 0,
+            explain: "تصريف pouvoir مع vous هو pouvez، وده أسلوب مؤدب لطلب حاجة."
+        },
+        {
+            id: "fr2nd2s-99",
+            unit: "Unité 3 : Le Club des lookés",
+            lesson: "Leçon 3 : Annoncer ce qu'on va faire, exprimer des souhaits et demander la permission",
+            topic: "demander la permission",
+            level: "متوسط",
+            text: "Quelle phrase sert à demander la permission ?",
+            options: [
+                "Cette veste est très jolie.",
+                "Je ne peux pas essayer cette veste.",
+                "Je vais acheter cette veste.",
+                "Est-ce que je peux essayer cette veste ?"
+            ],
+            answer: 3,
+            explain: "طلب الإذن بيتعمل بسؤال زي est-ce que je peux…، والباقي جملة نفي أو وصف أو إخبار."
         }
     ]
 };
