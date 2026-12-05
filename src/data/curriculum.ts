@@ -2088,6 +2088,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الأحياء",
                         "name": "الأحياء",
+                    "bankId": "bio3s-t1",
                         "resources": [
                             {
                                 "label": "الأحياء باللغة العربية",
@@ -2207,6 +2208,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "التربية-الدينية-المسيحية",
                         "name": "التربية الدينية المسيحية",
+                    "bankId": "christ3s-t1",
                         "resources": [
                             {
                                 "label": "التربية الدينية المسيحية",
@@ -2309,6 +2311,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "اللغة-الفرنسية-لغة-ثانية",
                         "name": "اللغة الفرنسية (لغة ثانية)",
+                        "bankId": "fr3s2-t1",
                         "resources": [
                             {
                                 "label": "اللغة الفرنسية-لغة أجنبية ثانية",
