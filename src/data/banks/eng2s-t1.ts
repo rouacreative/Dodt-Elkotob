@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "مراجعة ١: الوحدات ١–٣ + الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG) + الوحدة الرابعة: Natural Disasters + الوحدة الخامسة: Media Manipulation + الوحدة السادسة: Soft Skills Vs. Hard Skills",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: مراجعة ١ على الوحدات ١–٣: ص٤١–٤٧ من الكتاب + الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب + الوحدة الرابعة: ص٤٨–٥٨ من الكتاب + الوحدة الخامسة: ص٥٩–٧٠ من الكتاب + الوحدة السادسة: ص٧١–٨٢ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: The two-answer vocabulary items (choose two correct answers out of five) were turned into single-answer items so that every question has exactly one correct option | The rewrite exercises in section B and the free written tasks were skipped because they need open production, not a single correct choice | The full reading passages in section D are printed on the pages; only the questions with a clear single answer were used | Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank | Listening exercises (emergency awareness audio and the disasters audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play and the report writing task were skipped because they are free production activities | The word-table exercises (suffixes, synonyms and antonyms) were skipped because their answers are not printed in the book | Listening exercises (the radio debate and the media contexts audio) were not turned into questions because they depend on audio that is not printed on the page | The simulated radio debate, the source evaluation task and the opinion essay writing task were skipped because they are free production activities | The paragraph-matching exercise in Lesson 1 was skipped because its answer key is not printed in the book | Listening exercises (the radio debate and the skills audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play, the class discussion and the descriptive essay writing task were skipped because they are free production activities | Review 2 (from page ٨٣) is a separate review section for Units ٤–٦ and was not included in this unit bank",
+    unit: "مراجعة ١: الوحدات ١–٣ + مراجعة ٢: الوحدات ٤–٦ + الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG) + الوحدة الرابعة: Natural Disasters + الوحدة الخامسة: Media Manipulation + الوحدة السادسة: Soft Skills Vs. Hard Skills",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: مراجعة ١ على الوحدات ١–٣: ص٤١–٤٧ من الكتاب + مراجعة ٢ على الوحدات ٤–٦: ص٨٣–٩٠ من الكتاب + الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب + الوحدة الرابعة: ص٤٨–٥٨ من الكتاب + الوحدة الخامسة: ص٥٩–٧٠ من الكتاب + الوحدة السادسة: ص٧١–٨٢ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: The two-answer vocabulary items (choose two correct answers out of five) were turned into single-answer items so that every question has exactly one correct option | The rewrite exercises in section B and the free written tasks were skipped because they need open production, not a single correct choice | The full reading passages in section D are printed on the pages; only the questions with a clear single answer were used | The two-answer vocabulary items in section A were turned into single-answer items so every question has exactly one correct option | The rewrite exercises in section B and the free writing tasks in section E were skipped because they need open production | The remaining writing questions on page ٩٠ continue the same section; only the item whose answer is printed clearly was used | Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank | Listening exercises (emergency awareness audio and the disasters audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play and the report writing task were skipped because they are free production activities | The word-table exercises (suffixes, synonyms and antonyms) were skipped because their answers are not printed in the book | Listening exercises (the radio debate and the media contexts audio) were not turned into questions because they depend on audio that is not printed on the page | The simulated radio debate, the source evaluation task and the opinion essay writing task were skipped because they are free production activities | The paragraph-matching exercise in Lesson 1 was skipped because its answer key is not printed in the book | Listening exercises (the radio debate and the skills audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play, the class discussion and the descriptive essay writing task were skipped because they are free production activities | Review 2 (from page ٨٣) is a separate review section for Units ٤–٦ and was not included in this unit bank",
     questions: [
         {
             id: "en2sreview1-901",
@@ -488,6 +488,662 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "رواد الأعمال يخلقون وظائف ويحفزون المنافسة، فينتفع المستهلك بمنتجات أفضل."
+        },
+        {
+            id: "en2sreview2-901",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Choose the synonym of « accuracy » : « The computer will calculate your position with pinpoint accuracy. »",
+            options: [
+                "politeness",
+                "fragment",
+                "intensity",
+                "precision"
+            ],
+            answer: 3,
+            explain: "accuracy تعني الدقة، ومن مرادفاتها precision وexactness."
+        },
+        {
+            id: "en2sreview2-902",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Choose the synonym of « blocked » : « The road is often blocked by much traffic. »",
+            options: [
+                "flapped",
+                "tracked",
+                "cracked",
+                "congested"
+            ],
+            answer: 3,
+            explain: "الطريق المزدحم بالسيارات يكون congested أو jammed."
+        },
+        {
+            id: "en2sreview2-903",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Complete: « Some people find that certain foods ... their headaches. »",
+            options: [
+                "cite",
+                "cause harm",
+                "trigger",
+                "match"
+            ],
+            answer: 2,
+            explain: "trigger تعني تُثير أو تُحفّز، وهي الأنسب لبدء الصداع."
+        },
+        {
+            id: "en2sreview2-904",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Choose the antonym of « cooperative » : « they're not being very cooperative »",
+            options: [
+                "stubborn",
+                "uncooperative",
+                "reliable",
+                "helpful"
+            ],
+            answer: 1,
+            explain: "عكس cooperative هو uncooperative، أي غير متعاون."
+        },
+        {
+            id: "en2sreview2-905",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « algorithm » mean ?",
+            options: [
+                "a device that prints documents",
+                "a system that shows you similar content based on your past activity",
+                "a kind of battery",
+                "a type of camera"
+            ],
+            answer: 1,
+            explain: "الخوارزمية نظام يقترح محتوى مشابهًا بناءً على نشاطك السابق."
+        },
+        {
+            id: "en2sreview2-906",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « verification » mean ?",
+            options: [
+                "sharing a post",
+                "checking if information is true or accurate",
+                "printing a page",
+                "guessing an answer"
+            ],
+            answer: 1,
+            explain: "التحقق verification هو التأكد من صحة المعلومة ودقتها."
+        },
+        {
+            id: "en2sreview2-907",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What are « misprints » ?",
+            options: [
+                "mistakes in written text",
+                "photos and videos",
+                "headlines only",
+                "digital filters"
+            ],
+            answer: 0,
+            explain: "misprints هي أخطاء مطبعية في النص المكتوب."
+        },
+        {
+            id: "en2sreview2-908",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Media uses ... tactics to influence how people think.",
+            options: [
+                "harmful",
+                "slow",
+                "subtle",
+                "old"
+            ],
+            answer: 2,
+            explain: "الوسائل الإعلامية تستخدم أساليب خفية subtle للتأثير في الرأي."
+        },
+        {
+            id: "en2sreview2-909",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "« Going viral » is an example of ... content.",
+            options: [
+                "hidden",
+                "trending",
+                "forgotten",
+                "boring"
+            ],
+            answer: 1,
+            explain: "المحتوى المنتشر بسرعة يكون trending."
+        },
+        {
+            id: "en2sreview2-910",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "... skills are personal qualities that affect how you work with others.",
+            options: [
+                "Measurable",
+                "Technical",
+                "Hard",
+                "Soft"
+            ],
+            answer: 3,
+            explain: "المهارات الناعمة صفات شخصية تؤثر في التعامل مع الآخرين."
+        },
+        {
+            id: "en2sreview2-911",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The ability to fix a machine is an example of a ... skill.",
+            options: [
+                "hard",
+                "social",
+                "emotional",
+                "soft"
+            ],
+            answer: 0,
+            explain: "إصلاح الآلة مهارة تقنية صلبة لأنها قابلة للقياس."
+        },
+        {
+            id: "en2sreview2-912",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Being able to work well in a team is a key ... skill.",
+            options: [
+                "programming",
+                "mechanical",
+                "leadership",
+                "teamwork"
+            ],
+            answer: 3,
+            explain: "العمل الجماعي هو teamwork."
+        },
+        {
+            id: "en2sreview2-913",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A person who can solve problems quickly is said to ... on their feet.",
+            options: [
+                "walk",
+                "run",
+                "jump",
+                "think"
+            ],
+            answer: 3,
+            explain: "التعبير think on your feet يعني اتخاذ قرارات سريعة في الموقف."
+        },
+        {
+            id: "en2sreview2-914",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "... is the ability to plan and use your time effectively.",
+            options: [
+                "Debate",
+                "Time management",
+                "Leadership",
+                "Programming"
+            ],
+            answer: 1,
+            explain: "إدارة الوقت time management هي تخطيط الوقت واستغلاله بفاعلية."
+        },
+        {
+            id: "en2sreview2-915",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A ... helps you stay organized and « on top of things ».",
+            options: [
+                "friend",
+                "phone",
+                "game",
+                "planner"
+            ],
+            answer: 3,
+            explain: "المفكرة planner تساعد على التنظيم والبقاء مسيطرًا على المهام."
+        },
+        {
+            id: "en2sreview2-916",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A brilliant programmer needs ... to explain ideas to others.",
+            options: [
+                "isolation",
+                "silence",
+                "communication",
+                "coding"
+            ],
+            answer: 2,
+            explain: "المبرمج البارع يحتاج إلى مهارة التواصل لشرح أفكاره."
+        },
+        {
+            id: "en2sreview2-917",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Complete: « This box is ... than the other one. »",
+            options: [
+                "heavier",
+                "more heavy",
+                "heavy",
+                "heaviest"
+            ],
+            answer: 0,
+            explain: "الصفة القصيرة تأخذ er في المقارنة: heavier."
+        },
+        {
+            id: "en2sreview2-918",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Complete: « She is the ... student in the class. »",
+            options: [
+                "intelligent",
+                "more intelligent",
+                "most intelligent",
+                "less intelligent"
+            ],
+            answer: 2,
+            explain: "التفضيل بين مجموعة يأخذ the most مع الصفة الطويلة."
+        },
+        {
+            id: "en2sreview2-919",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Complete: « This is ... movie I've ever seen! »",
+            options: [
+                "the best",
+                "good",
+                "better",
+                "the better"
+            ],
+            answer: 0,
+            explain: "أفضل فيلم على الإطلاق: the best."
+        },
+        {
+            id: "en2sreview2-920",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « My brother is ... taller than me. »",
+            options: [
+                "more",
+                "such",
+                "many",
+                "much"
+            ],
+            answer: 3,
+            explain: "much تقوّي المقارنة: much taller."
+        },
+        {
+            id: "en2sreview2-921",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « Mount Everest is ... mountain in the world. »",
+            options: [
+                "higher",
+                "high",
+                "the highest",
+                "most high"
+            ],
+            answer: 2,
+            explain: "التفضيل: the highest mountain."
+        },
+        {
+            id: "en2sreview2-922",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « She speaks French fluently, ... she? »",
+            options: [
+                "does",
+                "is",
+                "doesn't",
+                "isn't"
+            ],
+            answer: 2,
+            explain: "الفعل المضارع البسيط speaks يأخذ doesn't في السؤال المذيل."
+        },
+        {
+            id: "en2sreview2-923",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « They didn't finish the project, ... they? »",
+            options: [
+                "do",
+                "didn't",
+                "have",
+                "did"
+            ],
+            answer: 3,
+            explain: "بعد النفي في الماضي نستخدم did في السؤال المذيل."
+        },
+        {
+            id: "en2sreview2-924",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « He's been to Paris before, ... he? »",
+            options: [
+                "is",
+                "haven't",
+                "hasn't",
+                "isn't"
+            ],
+            answer: 2,
+            explain: "الفعل has been يأخذ hasn't في السؤال المذيل."
+        },
+        {
+            id: "en2sreview2-925",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « They are sad as they have lost the match, ... they? »",
+            options: [
+                "haven't",
+                "isn't",
+                "don't",
+                "aren't"
+            ],
+            answer: 3,
+            explain: "الفعل are يأخذ aren't في السؤال المذيل."
+        },
+        {
+            id: "en2sreview2-926",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which sentence is structurally correct ?",
+            options: [
+                "One of the more beautiful places is Hawaii.",
+                "One of the most beautiful places is Hawaii.",
+                "One of the beautiful places Hawaii.",
+                "One of the beautiful places is Hawaii."
+            ],
+            answer: 1,
+            explain: "بعد one of نستخدم التفضيل: one of the most beautiful places."
+        },
+        {
+            id: "en2sreview2-927",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which sentence is structurally correct ?",
+            options: [
+                "The movie which was directed by Spielberg, won an Oscar.",
+                "The movie, which was directed by Spielberg, won an Oscar.",
+                "The movie, who was directed by Spielberg, won an Oscar.",
+                "The movie, that was directed by Spielberg, won an Oscar."
+            ],
+            answer: 1,
+            explain: "المعلومة الإضافية غير المحددة تُفصل بفاصلتين وتأخذ which لا that."
+        },
+        {
+            id: "en2sreview2-928",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which sentence is structurally correct ?",
+            options: [
+                "I'm the most high in my family.",
+                "I'm taller than anyone in my family.",
+                "I'm more taller than my brother.",
+                "I'm the most tallest in my family."
+            ],
+            answer: 1,
+            explain: "المقارنة الصحيحة taller than، ولا نجمع most مع er."
+        },
+        {
+            id: "en2sreview2-929",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            topic: "Translation",
+            level: "متوسط",
+            text: "Choose the correct Arabic translation: « Soft skills, like communication and teamwork, are personal qualities that help individuals work effectively with others. »",
+            options: [
+                "المهارات المكتسبة، مثل التواصل والعمل الجماعي، هي صفات تساعد الأفراد",
+                "المهارات الشخصية، مثل التواصل والعمل الفردي، هي صفات تساعد الأفراد",
+                "المهارات الشخصية، مثل التواصل والعمل الجماعي، هي صفات شخصية تساعد الأفراد على العمل بفعالية مع الآخرين",
+                "المهارات المكتسبة، مثل التواصل والعمل الفردي، هي صفات عامة"
+            ],
+            answer: 2,
+            explain: "الترجمة الدقيقة تستخدم المهارات الشخصية والعمل الجماعي وبفعالية."
+        },
+        {
+            id: "en2sreview2-930",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            topic: "Translation",
+            level: "متوسط",
+            text: "Choose the correct Arabic translation: « Sensational headlines and biased reporting can mislead audiences, undermining trust in truthful journalism. »",
+            options: [
+                "يمكن للعناوين المثيرة أن تعزز الثقة في الصحافة",
+                "يمكن للعناوين العادية أن تضلل الجمهور وتقوض الصحافة",
+                "يمكن للتقارير الصادقة أن تضلل الجمهور",
+                "يمكن للعناوين الرئيسية المثيرة والتقارير المتحيزة أن تضلل الجمهور، مما يقوض الثقة في الصحافة الصادقة"
+            ],
+            answer: 3,
+            explain: "undermining تعني يُقوّض، وbiased تعني متحيزًا."
+        },
+        {
+            id: "en2sreview2-931",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            topic: "Translation",
+            level: "متوسط",
+            text: "Choose the correct Arabic translation: « Earthquakes can cause widespread destruction by shaking the ground violently, often collapsing buildings and triggering tsunamis. »",
+            options: [
+                "يمكن أن تسبب الزلازل دمارًا واسع النطاق من خلال هز الأرض برفق",
+                "يمكن أن تسبب الزلازل دمارًا محدود النطاق من خلال هز الأرض برفق",
+                "يمكن أن تسبب الزلازل دمارًا واسع النطاق من خلال هز الأرض بعنف، وغالبًا ما تؤدي إلى انهيار المباني وتسبب موجات تسونامي",
+                "يمكن أن تسبب الزلازل ترميم المباني"
+            ],
+            answer: 2,
+            explain: "widespread destruction دمار واسع النطاق، وviolently بعنف."
+        },
+        {
+            id: "en2sreview2-932",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            topic: "Translation",
+            level: "متوسط",
+            text: "Choose the correct English translation: « تُسبب الأعاصير رياحًا قوية وأمطارًا غزيرة، مما يؤدي إلى فيضانات وأضرار جسيمة في المناطق الساحلية »",
+            options: [
+                "Hurricanes bring powerful winds and heavy rainfall, leading to flooding and significant damage in coastal areas.",
+                "Hurricanes bring powerless winds and heavy rainfall in desert areas.",
+                "Hurricanes bring powerful winds in desert areas only.",
+                "Hurricanes prevent powerful winds and cause bleeding."
+            ],
+            answer: 0,
+            explain: "الترجمة الصحيحة تستخدم powerful winds وcoastal areas."
+        },
+        {
+            id: "en2sreview2-933",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is the main idea of the mass media passage ?",
+            options: [
+                "mass media has both positive and negative impacts, and the negative ones are a real concern",
+                "mass media is not a powerful force",
+                "mass media is entirely beneficial",
+                "mass media is only a problem for young people"
+            ],
+            answer: 0,
+            explain: "الفقرة تعرض دور الإعلام في نشر المعلومات مع تحذير من آثاره السلبية."
+        },
+        {
+            id: "en2sreview2-934",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            topic: "Reading",
+            level: "متوسط",
+            text: "The pressure to conform can be a result of ...",
+            options: [
+                "a focus on individuality",
+                "the promotion of diverse opinions",
+                "media-driven trends",
+                "traditional values"
+            ],
+            answer: 2,
+            explain: "الضغط للتماشي مع الموضة والاتجاهات الإعلامية media-driven trends."
+        },
+        {
+            id: "en2sreview2-935",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            topic: "Reading",
+            level: "متوسط",
+            text: "The feeling of « fear of missing out » (FOMO) is linked to which negative effect ?",
+            options: [
+                "reduced need for media",
+                "a desire to disconnect from devices",
+                "improved productivity",
+                "disrupted sleep and strained relationships"
+            ],
+            answer: 3,
+            explain: "الخوف من فوات الشيء يرتبط باضطراب النوم وإجهاد العلاقات."
+        },
+        {
+            id: "en2sreview2-936",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Mass media can distort reality by ...",
+            options: [
+                "encouraging people to be themselves",
+                "presenting a curated and unrealistic view of life",
+                "only showing the negative aspects of life",
+                "limiting access to information"
+            ],
+            answer: 1,
+            explain: "الإعلام يشوّه الواقع بعرض صور منسقة وغير واقعية للحياة."
+        },
+        {
+            id: "en2sreview2-937",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            topic: "Reading",
+            level: "متوسط",
+            text: "The spread of « fake news » is a concern because it can ...",
+            options: [
+                "increase trust in traditional news",
+                "affect only a few people",
+                "be easily verified by anyone",
+                "influence public opinion and polarize society"
+            ],
+            answer: 3,
+            explain: "الأخبار الزائفة تؤثر في الرأي العام وتُحدث استقطابًا في المجتمع."
+        },
+        {
+            id: "en2sreview2-938",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            topic: "Reading",
+            level: "متوسط",
+            text: "« Information overload » refers to ...",
+            options: [
+                "an interest in various topics",
+                "having too much information to process",
+                "the process of fact-checking",
+                "the lack of available information"
+            ],
+            answer: 1,
+            explain: "التحميل المعلوماتي الزائد هو كثرة المعلومات عن قدرة المعالجة."
+        },
+        {
+            id: "en2sreview2-939",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            topic: "Reading",
+            level: "متوسط",
+            text: "A potential solution to the negative effects of media suggested by the author is ...",
+            options: [
+                "relying solely on social media",
+                "increasing the amount of media consumed",
+                "completely avoiding all media",
+                "promoting media literacy education"
+            ],
+            answer: 3,
+            explain: "الكاتب يقترح التربية الإعلامية media literacy."
+        },
+        {
+            id: "en2sreview2-940",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which of the following is NOT listed as a form of mass media in the passage ?",
+            options: [
+                "television",
+                "newspapers",
+                "social gatherings",
+                "radio"
+            ],
+            answer: 2,
+            explain: "الفقرة تذكر التلفزيون والراديو والصحف والإنترنت، لا التجمعات الاجتماعية."
+        },
+        {
+            id: "en2sreview2-941",
+            unit: "مراجعة ٢: الوحدات ٤–٦",
+            lesson: "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "A formal report should begin with a clear ... that tells the reader the topic.",
+            options: [
+                "joke",
+                "title",
+                "signature",
+                "story"
+            ],
+            answer: 1,
+            explain: "التقرير الرسمي يبدأ بعنوان واضح يحدد الموضوع."
         },
         {
             id: "en2su1-901",
