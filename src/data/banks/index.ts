@@ -41,9 +41,10 @@ import { bank as b37 } from './sci1p-t1';
 import { bank as b38 } from './sci3prep-t1-l1';
 import { bank as b39 } from './science4-t1';
 import { bank as b40 } from './so5-t1';
-import { bank as b41 } from './soc4-t1';
-import { bank as b42 } from './soc6-t1';
-import { bank as b43 } from './thr4-t1';
+import { bank as b41 } from './soc1p-t1';
+import { bank as b42 } from './soc4-t1';
+import { bank as b43 } from './soc6-t1';
+import { bank as b44 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -90,4 +91,5 @@ export const banks: Bank[] = [
     b41,
     b42,
     b43,
+    b44,
 ];
