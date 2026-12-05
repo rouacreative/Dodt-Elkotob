@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الإعدادي",
     subject: "اللغة الإنجليزية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unit 1: My Family + Unit 2: My Home",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (لغة ثانية) (الصف الثاني الإعدادي) — الترم الأول. الصفحات: ٤–١٩ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF) + ٢٠–٣٥ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة «Listen and Repeat» و«Listen and Say» و«Listen and Circle» سماعية تعتمد على الصوت، فلم تُبنَ عليها أسئلة لأنها بلا نص مطبوع | ص١٠: تمرين «Look at the picture and complete» يعتمد على صورة غير واضحة في طبقة النص، فتُرك | أسئلة «Reorder» و«Match» المفتوحة في الكتاب حُوِّلت إلى أسئلة اختيار من متعدد مغلقة داخل الدرس | Project: My Family Tree (ص١٨) و✅ Self-Assessment (ص١٨) ليستا محتوى معرفيًّا، فبُنيت أسئلة المشروع من تعليماته المطبوعة فقط | أسئلة «Listen and Repeat» و«Look, Listen and Say» و«Listen and Circle» سماعية تعتمد على الصوت، فلم تُبنَ عليها أسئلة لأنها بلا نص مطبوع | ص٢٥: تمرين «Look at the picture and complete» يعتمد على صورة غير واضحة في طبقة النص، فتُرك | ص٢٩ و٣٥: تمارين «Look at the picture and say» و«Speaking» المفتوحة تُركت لأنها إنتاج حر لا سؤال مغلق | جدول «Phonics Match» في ص٣٢ أرقامه غير مرتبة في طبقة النص، فبُنيت أسئلة المطابقة بين /ar/ و/or/ من قائمة الكلمات نفسها | Project: My House Plan (ص٣٣) و✅ Self-Assessment (ص٣٣) ليستا محتوى معرفيًّا، فبُنيت أسئلة المشروع من تعليماته المطبوعة فقط",
+    unit: "Unit 1: My Family + Unit 2: My Home + Unit 3: School Life",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (لغة ثانية) (الصف الثاني الإعدادي) — الترم الأول. الصفحات: ٤–١٩ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF) + ٢٠–٣٥ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF) + ٣٦–٥٤ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة «Listen and Repeat» و«Listen and Say» و«Listen and Circle» سماعية تعتمد على الصوت، فلم تُبنَ عليها أسئلة لأنها بلا نص مطبوع | ص١٠: تمرين «Look at the picture and complete» يعتمد على صورة غير واضحة في طبقة النص، فتُرك | أسئلة «Reorder» و«Match» المفتوحة في الكتاب حُوِّلت إلى أسئلة اختيار من متعدد مغلقة داخل الدرس | Project: My Family Tree (ص١٨) و✅ Self-Assessment (ص١٨) ليستا محتوى معرفيًّا، فبُنيت أسئلة المشروع من تعليماته المطبوعة فقط | أسئلة «Listen and Repeat» و«Look, Listen and Say» و«Listen and Circle» سماعية تعتمد على الصوت، فلم تُبنَ عليها أسئلة لأنها بلا نص مطبوع | ص٢٥: تمرين «Look at the picture and complete» يعتمد على صورة غير واضحة في طبقة النص، فتُرك | ص٢٩ و٣٥: تمارين «Look at the picture and say» و«Speaking» المفتوحة تُركت لأنها إنتاج حر لا سؤال مغلق | جدول «Phonics Match» في ص٣٢ أرقامه غير مرتبة في طبقة النص، فبُنيت أسئلة المطابقة بين /ar/ و/or/ من قائمة الكلمات نفسها | Project: My House Plan (ص٣٣) و✅ Self-Assessment (ص٣٣) ليستا محتوى معرفيًّا، فبُنيت أسئلة المشروع من تعليماته المطبوعة فقط | أسئلة «Listen and Repeat» و«Listen and Say» و«Listen and circle» سماعية تعتمد على الصوت، فلم تُبنَ عليها أسئلة لأنها بلا نص مطبوع | ص٤١ و٥٤: تمارين «Look at the picture and complete» تعتمد على صور غير واضحة في طبقة النص، فتُركت | ص٣٩ و٤٥ و٤٩: تمارين Speaking و«Write 2–3 sentences» المفتوحة تُركت لأنها إنتاج حر لا سؤال مغلق | ص٥٠: Project «My School Day Poster» و✅ Self-Assessment (ص٥١) بُنيت أسئلتهما من عناصر المشروع المطبوعة فقط | جدول «Match 'ai' / 'ee'» في ص٤٨ بلا إجابات مطبوعة في طبقة النص، فبُنيت أسئلة المطابقة من قوائم الكلمات نفسها",
     questions: [
         {
             id: "esl2pu1-1",
@@ -3096,6 +3096,1702 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "العرض الشفهي للمشروع يبدأ بـ This is my house، أي هذا بيتي."
+        },
+        {
+            id: "esl2pu3-1",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Which of these is a school subject?",
+            options: [
+                "kitchen",
+                "Science",
+                "sofa",
+                "gate"
+            ],
+            answer: 1,
+            explain: "كلمة Science مادة دراسية، أما kitchen وsofa فمن مفردات البيت."
+        },
+        {
+            id: "esl2pu3-2",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Which school subject is about numbers?",
+            options: [
+                "Math",
+                "chair",
+                "rain",
+                "park"
+            ],
+            answer: 0,
+            explain: "كلمة Math مادة دراسية، وهي الرياضيات."
+        },
+        {
+            id: "esl2pu3-3",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does PE mean at school?",
+            options: [
+                "Personal English",
+                "Paper Exam",
+                "Primary Education",
+                "Physical Education"
+            ],
+            answer: 3,
+            explain: "مادة PE هي التربية الرياضية Physical Education، ومَن يحبها يحب الرياضة."
+        },
+        {
+            id: "esl2pu3-4",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What does the teacher ask the class?",
+            options: [
+                "Where is your bag?",
+                "How old are you?",
+                "What is your favorite subject?",
+                "What is your name?"
+            ],
+            answer: 2,
+            explain: "النص يقول إن المعلم يسأل: What is your favorite subject? أي ما مادتك المفضلة."
+        },
+        {
+            id: "esl2pu3-5",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "Which subject does Mona like?",
+            options: [
+                "Art",
+                "Science",
+                "PE",
+                "Math"
+            ],
+            answer: 1,
+            explain: "النص يقول إن منى تحب العلوم science لأنها ممتعة."
+        },
+        {
+            id: "esl2pu3-6",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Why does Mona like science?",
+            options: [
+                "Because it is interesting",
+                "Because it is easy",
+                "Because her friend likes it",
+                "Because she loves sports"
+            ],
+            answer: 0,
+            explain: "النص يقول إن منى تحب العلوم لأنها مثيرة للاهتمام interesting."
+        },
+        {
+            id: "esl2pu3-7",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What is Amir's favorite subject?",
+            options: [
+                "Science",
+                "Math",
+                "PE",
+                "Art"
+            ],
+            answer: 3,
+            explain: "النص يقول إن مادة أمير المفضلة هي الفن art."
+        },
+        {
+            id: "esl2pu3-8",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Why does Amir like art?",
+            options: [
+                "Because he enjoys sports",
+                "Because he enjoys reading",
+                "Because he enjoys drawing",
+                "Because he enjoys singing"
+            ],
+            answer: 2,
+            explain: "النص يقول إن أمير يحب الفن لأنه يستمتع بالرسم drawing."
+        },
+        {
+            id: "esl2pu3-9",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Why does Adel like PE?",
+            options: [
+                "Because he loves drawing",
+                "Because he loves sports",
+                "Because he loves math",
+                "Because he loves reading"
+            ],
+            answer: 1,
+            explain: "النص يقول إن عادل يحب التربية الرياضية لأنه يحب الرياضة."
+        },
+        {
+            id: "esl2pu3-10",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Why does Noura like math?",
+            options: [
+                "Because she enjoys solving problems",
+                "Because she enjoys drawing",
+                "Because she loves sports",
+                "Because it is easy"
+            ],
+            answer: 0,
+            explain: "النص يقول إن نورا تحب الرياضيات لأنها تستمتع بحل المسائل."
+        },
+        {
+            id: "esl2pu3-11",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Which statement about the text is false?",
+            options: [
+                "Mona likes science.",
+                "Adel likes PE.",
+                "Noura likes math.",
+                "Amir's favorite subject is Math."
+            ],
+            answer: 3,
+            explain: "مادة أمير المفضلة هي الفن لا الرياضيات، فالقول بأنها الرياضيات خطأ."
+        },
+        {
+            id: "esl2pu3-12",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "سهل",
+            text: "We use the present simple to express ______.",
+            options: [
+                "the past only",
+                "the future only",
+                "facts, habits and daily routines",
+                "orders only"
+            ],
+            answer: 2,
+            explain: "قاعدة الدرس تقول إن المضارع البسيط يُستخدم للتعبير عن الحقائق والعادات والروتين اليومي."
+        },
+        {
+            id: "esl2pu3-13",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "سهل",
+            text: "With he / she / it we ______ the verb.",
+            options: [
+                "add -ed",
+                "add -s",
+                "add -ing",
+                "add nothing"
+            ],
+            answer: 1,
+            explain: "قاعدة الدرس تقول إننا نضيف s للفعل مع he وshe وit."
+        },
+        {
+            id: "esl2pu3-14",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Complete: He ______ his teeth every morning.",
+            options: [
+                "brushes",
+                "brush",
+                "brushing",
+                "brushed"
+            ],
+            answer: 0,
+            explain: "مع he نضيف es للفعل brush فيصبح brushes، كما في مثال الدرس."
+        },
+        {
+            id: "esl2pu3-15",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: She ______ to school on foot.",
+            options: [
+                "go",
+                "going",
+                "went",
+                "goes"
+            ],
+            answer: 3,
+            explain: "مع she نضيف es للفعل go فيصبح goes، كما في مثال الدرس."
+        },
+        {
+            id: "esl2pu3-16",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: We ______ Arabic every day.",
+            options: [
+                "learns",
+                "learning",
+                "learn",
+                "learned"
+            ],
+            answer: 2,
+            explain: "مع we نستخدم الفعل في صورته الأساسية دون إضافة s: We learn Arabic."
+        },
+        {
+            id: "esl2pu3-17",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct answer: I ______ to school.",
+            options: [
+                "goes",
+                "go",
+                "going",
+                "gone"
+            ],
+            answer: 1,
+            explain: "مع I نستخدم الفعل الأساسي go دون إضافة s."
+        },
+        {
+            id: "esl2pu3-18",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct answer: You ______ English.",
+            options: [
+                "study",
+                "studies",
+                "studying",
+                "studied"
+            ],
+            answer: 0,
+            explain: "مع you نستخدم الفعل الأساسي study."
+        },
+        {
+            id: "esl2pu3-19",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct answer: We ______ in our notebooks.",
+            options: [
+                "writes",
+                "writing",
+                "wrote",
+                "write"
+            ],
+            answer: 3,
+            explain: "مع we نستخدم write دون إضافة s."
+        },
+        {
+            id: "esl2pu3-20",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Which is the correct form of study with he?",
+            options: [
+                "studys",
+                "study",
+                "studies",
+                "studyes"
+            ],
+            answer: 2,
+            explain: "إذا انتهى الفعل بحرف y قبله حرف ساكن نحوّل y إلى ies، فتصبح study ← studies."
+        },
+        {
+            id: "esl2pu3-21",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Which is the correct form of play with he?",
+            options: [
+                "plaies",
+                "plays",
+                "play",
+                "playes"
+            ],
+            answer: 1,
+            explain: "إذا انتهى الفعل بحرف y قبله حرف متحرك نضيف s فقط، فتصبح play ← plays."
+        },
+        {
+            id: "esl2pu3-22",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Reorder to make a correct sentence: go / I / school / to",
+            options: [
+                "I go to school.",
+                "I to school go.",
+                "Go I to school.",
+                "School I go to."
+            ],
+            answer: 0,
+            explain: "الترتيب الصحيح: I go to school."
+        },
+        {
+            id: "esl2pu3-23",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Reorder to make a correct sentence: English / study / you",
+            options: [
+                "You English study.",
+                "Study you English.",
+                "English you study.",
+                "You study English."
+            ],
+            answer: 3,
+            explain: "الترتيب الصحيح: You study English."
+        },
+        {
+            id: "esl2pu3-24",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 1: At School",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Reorder to make a correct sentence: in / write / we / notebooks / our",
+            options: [
+                "We in our notebooks write.",
+                "Write we in our notebooks.",
+                "We write in our notebooks.",
+                "Our notebooks we write in."
+            ],
+            answer: 2,
+            explain: "الترتيب الصحيح: We write in our notebooks."
+        },
+        {
+            id: "esl2pu3-25",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "Where does the student put his green bag?",
+            options: [
+                "On the floor",
+                "On the chair",
+                "Under the desk",
+                "In the bag"
+            ],
+            answer: 1,
+            explain: "النص يقول I put my green bag on the chair، أي على الكرسي."
+        },
+        {
+            id: "esl2pu3-26",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "Where does the student sit?",
+            options: [
+                "At his desk",
+                "On the floor",
+                "On the chair",
+                "Near the door"
+            ],
+            answer: 0,
+            explain: "النص يقول I put my green bag on the chair and sit at my desk."
+        },
+        {
+            id: "esl2pu3-27",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What does the student draw?",
+            options: [
+                "A car",
+                "A house",
+                "A star",
+                "A tree"
+            ],
+            answer: 3,
+            explain: "النص يقول I draw a tree، أي أنه يرسم شجرة."
+        },
+        {
+            id: "esl2pu3-28",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What does he do after drawing?",
+            options: [
+                "He closes his bag",
+                "He cleans the desk",
+                "He sharpens his pencil",
+                "He goes home"
+            ],
+            answer: 2,
+            explain: "النص يقول I draw a tree, and then I sharpen my pencil."
+        },
+        {
+            id: "esl2pu3-29",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What does he use when he makes a mistake?",
+            options: [
+                "A ruler",
+                "An eraser",
+                "A pen",
+                "A bag"
+            ],
+            answer: 1,
+            explain: "النص يقول When I make a mistake, I use my eraser، أي أنه يستخدم الأستيكة."
+        },
+        {
+            id: "esl2pu3-30",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "How is the classroom described?",
+            options: [
+                "Clean and nice",
+                "Dirty and dark",
+                "Small and noisy",
+                "Empty and cold"
+            ],
+            answer: 0,
+            explain: "النص يقول My classroom is clean and nice، أي نظيف وجميل."
+        },
+        {
+            id: "esl2pu3-31",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Which statement about the classroom text is false?",
+            options: [
+                "He has a pen and a pencil.",
+                "He sits at his desk.",
+                "The classroom is clean.",
+                "The student is in the kitchen."
+            ],
+            answer: 3,
+            explain: "النص يتحدث عن الفصل لا عن المطبخ، فالقول بأن الطالب في المطبخ خطأ."
+        },
+        {
+            id: "esl2pu3-32",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Which statement is false about the bag?",
+            options: [
+                "The bag is green.",
+                "He puts the bag on the chair.",
+                "He puts his bag on the floor.",
+                "He has a pen and a pencil."
+            ],
+            answer: 2,
+            explain: "النص يقول إنه يضع الحقيبة على الكرسي لا على الأرض."
+        },
+        {
+            id: "esl2pu3-33",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Phonics",
+            level: "سهل",
+            text: "Which letters make the long vowel in tree?",
+            options: [
+                "ai",
+                "ee",
+                "ar",
+                "st"
+            ],
+            answer: 1,
+            explain: "الصوت الطويل في tree يُكتب بالحرفين ee، كما في قاعدة الدرس."
+        },
+        {
+            id: "esl2pu3-34",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Phonics",
+            level: "سهل",
+            text: "Which color word has the long 'ee' sound?",
+            options: [
+                "green",
+                "cat",
+                "hot",
+                "sun"
+            ],
+            answer: 0,
+            explain: "كلمة green فيها الصوت الطويل ee، وهي من أمثلة الدرس."
+        },
+        {
+            id: "esl2pu3-35",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Phonics",
+            level: "سهل",
+            text: "Which word with the long 'ee' sound means to look at something?",
+            options: [
+                "sit",
+                "set",
+                "sat",
+                "see"
+            ],
+            answer: 3,
+            explain: "كلمة see فيها الصوت الطويل ee، أما sit ففيها صوت قصير مختلف."
+        },
+        {
+            id: "esl2pu3-36",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which animal word has the long 'ee' sound?",
+            options: [
+                "ship",
+                "shop",
+                "sheep",
+                "shut"
+            ],
+            answer: 2,
+            explain: "كلمة sheep فيها الصوت الطويل ee، أما ship ففيها صوت قصير."
+        },
+        {
+            id: "esl2pu3-37",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which insect word has the long 'ee' sound?",
+            options: [
+                "bag",
+                "bee",
+                "bed",
+                "bus"
+            ],
+            answer: 1,
+            explain: "كلمة bee فيها الصوت الطويل ee، كما في مثال الدرس The bee is near the sheep."
+        },
+        {
+            id: "esl2pu3-38",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Where can we see the long vowel 'ee' in words?",
+            options: [
+                "In the middle or at the end of words",
+                "Only at the start of words",
+                "Only in the past tense",
+                "Only in plurals"
+            ],
+            answer: 0,
+            explain: "قاعدة الدرس تقول إن الصوت الطويل ee يظهر في وسط الكلمة أو في نهايتها."
+        },
+        {
+            id: "esl2pu3-39",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which short-vowel word does NOT have the long 'ee' sound?",
+            options: [
+                "green",
+                "tree",
+                "see",
+                "fed"
+            ],
+            answer: 3,
+            explain: "كلمة fed فيها صوت قصير، أما green وtree وsee ففيها الصوت الطويل ee."
+        },
+        {
+            id: "esl2pu3-40",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which 'ai' word does NOT have the long 'ee' sound?",
+            options: [
+                "sheep",
+                "bee",
+                "train",
+                "green"
+            ],
+            answer: 2,
+            explain: "كلمة train فيها الصوت ai لا ee، أما sheep وbee وgreen ففيها ee."
+        },
+        {
+            id: "esl2pu3-41",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 2: In the Classroom",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which pair of words both have the long 'ee' sound?",
+            options: [
+                "tree and train",
+                "tree and green",
+                "see and sit",
+                "sheep and ship"
+            ],
+            answer: 1,
+            explain: "كلمتا tree وgreen فيهما الصوت الطويل ee، أما train ففيها ai وsit وship فيهما صوت قصير."
+        },
+        {
+            id: "esl2pu3-42",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What does Morad need at school?",
+            options: [
+                "His glasses",
+                "His bag",
+                "His pen",
+                "His book"
+            ],
+            answer: 0,
+            explain: "النص يقول Morad has glasses and needs them at school."
+        },
+        {
+            id: "esl2pu3-43",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What does Morad say?",
+            options: [
+                "Where is my bag?",
+                "Where is my desk?",
+                "Where is my teacher?",
+                "Where are my glasses?"
+            ],
+            answer: 3,
+            explain: "النص يقول إن مراد يسأل: Where are my glasses? أي أين نظارتي."
+        },
+        {
+            id: "esl2pu3-44",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Where does Morad look for his glasses?",
+            options: [
+                "In the kitchen and the bedroom",
+                "In the park and the garden",
+                "In his bag, on his desk and under his chair",
+                "On his head and in his pocket"
+            ],
+            answer: 2,
+            explain: "النص يقول إنه بحث في حقيبته وعلى مكتبه وتحت كرسيه."
+        },
+        {
+            id: "esl2pu3-45",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Who tells Morad to look at his head?",
+            options: [
+                "His friend",
+                "The teacher",
+                "His mother",
+                "His classmate"
+            ],
+            answer: 1,
+            explain: "النص يقول The teacher says, 'Look at your head!'، أي أن المعلم هو من نصحه."
+        },
+        {
+            id: "esl2pu3-46",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What does everyone do at the end?",
+            options: [
+                "They laugh",
+                "They cry",
+                "They shout",
+                "They leave"
+            ],
+            answer: 0,
+            explain: "النص يقول Morad laughs. Everyone laughs too، أي أن الجميع ضحكوا."
+        },
+        {
+            id: "esl2pu3-47",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Where were Morad's glasses?",
+            options: [
+                "In his bag",
+                "Under his chair",
+                "On his desk",
+                "On his head"
+            ],
+            answer: 3,
+            explain: "المعلم قال له Look at your head، أي أن النظارة كانت على رأسه."
+        },
+        {
+            id: "esl2pu3-48",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What are glasses?",
+            options: [
+                "The students in the same class",
+                "Kind and nice people",
+                "Things you wear on your eyes to help you see",
+                "Things you write with"
+            ],
+            answer: 2,
+            explain: "كلمة glasses تعني النظارة التي نلبسها على العينين للمساعدة على الرؤية."
+        },
+        {
+            id: "esl2pu3-49",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Who are classmates?",
+            options: [
+                "The teachers in the school",
+                "The students in the same class",
+                "The people at home",
+                "The friends in the park"
+            ],
+            answer: 1,
+            explain: "كلمة classmates تعني زملاء الفصل نفسه."
+        },
+        {
+            id: "esl2pu3-50",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'friendly' mean?",
+            options: [
+                "Kind and nice to other people",
+                "Must have",
+                "Things you wear on your eyes",
+                "The students in the same class"
+            ],
+            answer: 0,
+            explain: "كلمة friendly تعني لطيفًا وطيبًا مع الآخرين."
+        },
+        {
+            id: "esl2pu3-51",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'need' mean?",
+            options: [
+                "Kind and nice",
+                "The students in the same class",
+                "A place in school",
+                "Must have; something important for a person"
+            ],
+            answer: 3,
+            explain: "كلمة need تعني الشيء المهم الذي يجب أن يكون معك."
+        },
+        {
+            id: "esl2pu3-52",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Which word do we use with I / you / we / they in questions?",
+            options: [
+                "Does",
+                "Is",
+                "Do",
+                "Are"
+            ],
+            answer: 2,
+            explain: "قاعدة الدرس تقول إننا نستخدم do مع I وyou وwe وthey."
+        },
+        {
+            id: "esl2pu3-53",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Which word do we use with he / she / it in questions?",
+            options: [
+                "Do",
+                "Does",
+                "Am",
+                "Are"
+            ],
+            answer: 1,
+            explain: "قاعدة الدرس تقول إننا نستخدم does مع he وshe وit."
+        },
+        {
+            id: "esl2pu3-54",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "سهل",
+            text: "After do / does / don't / doesn't we use ______.",
+            options: [
+                "the base verb",
+                "the verb with -s",
+                "the verb with -ing",
+                "the past form"
+            ],
+            answer: 0,
+            explain: "قاعدة الدرس تقول إن الفعل بعد do وdoes وdon't وdoesn't يكون في صورته الأساسية."
+        },
+        {
+            id: "esl2pu3-55",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Complete: ______ you go to school every day?",
+            options: [
+                "Does",
+                "Are",
+                "Is",
+                "Do"
+            ],
+            answer: 3,
+            explain: "مع you نستخدم Do في السؤال: Do you go to school every day?"
+        },
+        {
+            id: "esl2pu3-56",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "In the review exercise, complete: He ______ like art.",
+            options: [
+                "don't",
+                "not",
+                "doesn't",
+                "isn't"
+            ],
+            answer: 2,
+            explain: "مع he نستخدم doesn't في النفي: He doesn't like art."
+        },
+        {
+            id: "esl2pu3-57",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: ______ she bring her ruler?",
+            options: [
+                "Do",
+                "Does",
+                "Are",
+                "Don't"
+            ],
+            answer: 1,
+            explain: "مع she نستخدم Does في السؤال: Does she bring her ruler?"
+        },
+        {
+            id: "esl2pu3-58",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: ______ you like English? - Yes, I do.",
+            options: [
+                "Do",
+                "Does",
+                "Is",
+                "Are"
+            ],
+            answer: 0,
+            explain: "الإجابة القصيرة Yes, I do تدل على أن السؤال بدأ بـ Do مع you."
+        },
+        {
+            id: "esl2pu3-59",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: He ______ bring his school bag every day.",
+            options: [
+                "don't",
+                "does",
+                "do",
+                "doesn't"
+            ],
+            answer: 3,
+            explain: "مع he نستخدم doesn't ثم الفعل الأساسي bring."
+        },
+        {
+            id: "esl2pu3-60",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "In the review exercise, complete: ______ she do her homework after school?",
+            options: [
+                "Do",
+                "Is",
+                "Does",
+                "Don't"
+            ],
+            answer: 2,
+            explain: "مع she نستخدم Does في بداية السؤال."
+        },
+        {
+            id: "esl2pu3-61",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Which sentence is correct in the negative?",
+            options: [
+                "We doesn't eat in class.",
+                "We don't eat in class.",
+                "We not eat in class.",
+                "We don't eats in class."
+            ],
+            answer: 1,
+            explain: "مع we نستخدم don't ثم الفعل الأساسي eat، فالصواب We don't eat in class."
+        },
+        {
+            id: "esl2pu3-62",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Which sentence is correct?",
+            options: [
+                "He doesn't like math.",
+                "He don't like math.",
+                "He doesn't likes math.",
+                "He not likes math."
+            ],
+            answer: 0,
+            explain: "مع he نستخدم doesn't ثم الفعل الأساسي like دون s."
+        },
+        {
+            id: "esl2pu3-63",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "صعب",
+            text: "How do you answer: Does she do her homework?",
+            options: [
+                "Yes, she do.",
+                "Yes, she is.",
+                "Yes, she doing.",
+                "Yes, she does."
+            ],
+            answer: 3,
+            explain: "الإجابة القصيرة عن سؤال يبدأ بـ Does تكون Yes, she does. أو No, she doesn't."
+        },
+        {
+            id: "esl2pu3-64",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Reorder to make a correct question: you / Do / like / English / ?",
+            options: [
+                "You do like English?",
+                "Do like you English?",
+                "Do you like English?",
+                "English do you like?"
+            ],
+            answer: 2,
+            explain: "الترتيب الصحيح للسؤال: Do you like English?"
+        },
+        {
+            id: "esl2pu3-65",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Reorder to make a correct sentence: don't / in class / We / eat",
+            options: [
+                "We in class don't eat.",
+                "We don't eat in class.",
+                "Don't we eat in class.",
+                "Eat we don't in class."
+            ],
+            answer: 1,
+            explain: "الترتيب الصحيح: We don't eat in class."
+        },
+        {
+            id: "esl2pu3-66",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Values",
+            level: "متوسط",
+            text: "According to the values tip, what should we do with our things?",
+            options: [
+                "Keep them in the right place",
+                "Leave them anywhere",
+                "Give them to friends",
+                "Hide them in class"
+            ],
+            answer: 0,
+            explain: "نصيحة القيم تقول إننا يجب أن نكون حريصين ونحفظ أشياءنا في مكانها الصحيح."
+        },
+        {
+            id: "esl2pu3-67",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 3: Where Are My Glasses?",
+            topic: "Values",
+            level: "صعب",
+            text: "According to the values tip, what can we do with small mistakes?",
+            options: [
+                "Ignore them always",
+                "Blame our classmates",
+                "Stop trying",
+                "Laugh and learn from them"
+            ],
+            answer: 3,
+            explain: "نصيحة القيم تقول إننا نضحك ونتعلم من الأخطاء الصغيرة."
+        },
+        {
+            id: "esl2pu3-68",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "When does the writer go to school?",
+            options: [
+                "Only on Sunday",
+                "Late every day",
+                "Every day, on time",
+                "Every two days"
+            ],
+            answer: 2,
+            explain: "النص يقول Every day, I go to school on time."
+        },
+        {
+            id: "esl2pu3-69",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What time does school start?",
+            options: [
+                "Seven o'clock",
+                "Eight o'clock",
+                "Nine o'clock",
+                "Ten o'clock"
+            ],
+            answer: 1,
+            explain: "النص يقول We start school eight o'clock، أي في الثامنة."
+        },
+        {
+            id: "esl2pu3-70",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Where does the writer wait for his friends?",
+            options: [
+                "Near the gate",
+                "In the classroom",
+                "At the desk",
+                "Near the park"
+            ],
+            answer: 0,
+            explain: "النص يقول I wait for my friends near the gate، أي قرب البوابة."
+        },
+        {
+            id: "esl2pu3-71",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What do they do in class?",
+            options: [
+                "They run and play",
+                "They cook and eat",
+                "They sleep and rest",
+                "They paint and write"
+            ],
+            answer: 3,
+            explain: "النص يقول In class, we paint and write، أي أنهم يرسمون ويكتبون."
+        },
+        {
+            id: "esl2pu3-72",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What does the teacher tell the students?",
+            options: [
+                "Run in the classroom",
+                "Go home early",
+                "Listen and stay in your place",
+                "Open your bags"
+            ],
+            answer: 2,
+            explain: "النص يقول The teacher says, 'Listen and stay in your place.'"
+        },
+        {
+            id: "esl2pu3-73",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "How do the students feel about school life?",
+            options: [
+                "They hate it",
+                "They like it",
+                "They are afraid of it",
+                "They are bored with it"
+            ],
+            answer: 1,
+            explain: "النص يقول We like school life، أي أنهم يحبون حياة المدرسة."
+        },
+        {
+            id: "esl2pu3-74",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What is a gate?",
+            options: [
+                "The door or entrance to a school or building",
+                "Water that falls from the sky",
+                "A place for one person to sit",
+                "A picture you paint"
+            ],
+            answer: 0,
+            explain: "من كلمات الدرس: gate تعني البوابة أو المدخل."
+        },
+        {
+            id: "esl2pu3-75",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What is rain?",
+            options: [
+                "A school entrance",
+                "A place in class",
+                "A kind of picture",
+                "Water that falls from the sky"
+            ],
+            answer: 3,
+            explain: "من كلمات الدرس: rain تعني ماء المطر الذي يسقط من السماء."
+        },
+        {
+            id: "esl2pu3-76",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'paint' mean?",
+            options: [
+                "To make words with a pen",
+                "To wait near the gate",
+                "To make pictures or color something",
+                "To stay in your place"
+            ],
+            answer: 2,
+            explain: "من كلمات الدرس: paint تعني أن تصنع صورًا أو تلون شيئًا."
+        },
+        {
+            id: "esl2pu3-77",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'write' mean?",
+            options: [
+                "To color a picture",
+                "To make words or sentences with a pen or pencil",
+                "To walk in the rain",
+                "To sit at a desk"
+            ],
+            answer: 1,
+            explain: "من كلمات الدرس: write تعني كتابة كلمات أو جمل بالقلم."
+        },
+        {
+            id: "esl2pu3-78",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'place' mean?",
+            options: [
+                "The position or spot where someone or something is",
+                "The door of the school",
+                "Water from the sky",
+                "A kind of painting"
+            ],
+            answer: 0,
+            explain: "من كلمات الدرس: place تعني المكان أو الموضع."
+        },
+        {
+            id: "esl2pu3-79",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Phonics",
+            level: "سهل",
+            text: "Which letters make the 'ai' sound in rain?",
+            options: [
+                "ee",
+                "ar",
+                "or",
+                "ai"
+            ],
+            answer: 3,
+            explain: "قاعدة الدرس تقول إن الصوت ai يظهر في وسط الكلمات مثل rain."
+        },
+        {
+            id: "esl2pu3-80",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Phonics",
+            level: "سهل",
+            text: "Which 'ai' word means a long vehicle on rails?",
+            options: [
+                "tree",
+                "bee",
+                "train",
+                "green"
+            ],
+            answer: 2,
+            explain: "كلمة train فيها الصوت ai، كما في مثال الدرس rain – train – wait."
+        },
+        {
+            id: "esl2pu3-81",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which 'ai' word means to color a picture?",
+            options: [
+                "sheep",
+                "paint",
+                "see",
+                "green"
+            ],
+            answer: 1,
+            explain: "كلمة paint فيها الصوت ai، وهي من أمثلة الدرس."
+        },
+        {
+            id: "esl2pu3-82",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which 'ai' word means the end part of an animal?",
+            options: [
+                "tail",
+                "bee",
+                "tree",
+                "sleep"
+            ],
+            answer: 0,
+            explain: "كلمة tail فيها الصوت ai، وهي من أمثلة تمرين الدرس."
+        },
+        {
+            id: "esl2pu3-83",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word does NOT have the 'ai' sound?",
+            options: [
+                "rain",
+                "paint",
+                "train",
+                "sheep"
+            ],
+            answer: 3,
+            explain: "كلمة sheep فيها الصوت ee، أما rain وpaint وtrain ففيها ai."
+        },
+        {
+            id: "esl2pu3-84",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which group has only 'ee' words?",
+            options: [
+                "rain, paint, tail",
+                "train, sheep, bee",
+                "sheep, bee, see",
+                "paint, see, rain"
+            ],
+            answer: 2,
+            explain: "مجموعة sheep وbee وsee كلها بالصوت ee، أما rain وpaint وtail فبالـ ai."
+        },
+        {
+            id: "esl2pu3-85",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which group has only 'ai' words?",
+            options: [
+                "sheep, bee, tail",
+                "rain, paint, train",
+                "rain, see, train",
+                "paint, bee, rain"
+            ],
+            answer: 1,
+            explain: "مجموعة rain وpaint وtrain كلها بالصوت ai."
+        },
+        {
+            id: "esl2pu3-86",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Writing",
+            level: "سهل",
+            text: "Complete with the correct verb: Ali ______ to school every morning.",
+            options: [
+                "goes",
+                "go",
+                "going",
+                "went"
+            ],
+            answer: 0,
+            explain: "مع Ali (he) نضيف es للفعل go فيصبح goes."
+        },
+        {
+            id: "esl2pu3-87",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Writing",
+            level: "سهل",
+            text: "Complete with the correct verb: We ______ football after school.",
+            options: [
+                "plays",
+                "playing",
+                "played",
+                "play"
+            ],
+            answer: 3,
+            explain: "مع we نستخدم الفعل الأساسي play دون إضافة s."
+        },
+        {
+            id: "esl2pu3-88",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Complete with the correct verb: Mona ______ English every day.",
+            options: [
+                "study",
+                "studying",
+                "studies",
+                "studied"
+            ],
+            answer: 2,
+            explain: "مع Mona (she) نحوّل y إلى ies فتصبح study ← studies."
+        },
+        {
+            id: "esl2pu3-89",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which sentence is written correctly in the present simple?",
+            options: [
+                "She go to school on foot.",
+                "She goes to school on foot.",
+                "She going to school on foot.",
+                "She goes to school on foots."
+            ],
+            answer: 1,
+            explain: "مع she نضيف es للفعل go، فالصواب She goes to school on foot."
+        },
+        {
+            id: "esl2pu3-90",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Project",
+            level: "سهل",
+            text: "Which item belongs in the school day poster?",
+            options: [
+                "Play at break time",
+                "Cook dinner",
+                "Clean the kitchen",
+                "Visit the park with the family"
+            ],
+            answer: 0,
+            explain: "من عناصر مشروع بوستر اليوم الدراسي: Play at break time، أي اللعب في وقت الفسحة."
+        },
+        {
+            id: "esl2pu3-91",
+            unit: "Unit 3: School Life",
+            lesson: "Lesson 4: My School Routine: Reading, Phonics & Project",
+            topic: "Project",
+            level: "متوسط",
+            text: "Which second item belongs in the school day poster?",
+            options: [
+                "Watch TV at home",
+                "Sleep in the bedroom",
+                "Eat with the family",
+                "Study my favorite subject"
+            ],
+            answer: 3,
+            explain: "من عناصر المشروع: Study my favorite subject، أي دراسة المادة المفضلة."
+        },
+        {
+            id: "esl2pu3-92",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "In the review reading, how often does Khaled go to school?",
+            options: [
+                "Once a week",
+                "Twice a month",
+                "Every day",
+                "Never"
+            ],
+            answer: 2,
+            explain: "نص المراجعة يقول I go to school every day، أي أنه يذهب كل يوم."
+        },
+        {
+            id: "esl2pu3-93",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What time does Khaled start school?",
+            options: [
+                "At 9 o'clock",
+                "At 8 o'clock",
+                "At 7 o'clock",
+                "At 10 o'clock"
+            ],
+            answer: 1,
+            explain: "نص المراجعة يقول I start school at 8 o'clock."
+        },
+        {
+            id: "esl2pu3-94",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Which subjects does Khaled study?",
+            options: [
+                "English, Arabic and Science",
+                "Math, Art and Music",
+                "English, PE and Art",
+                "Science, Math and Arabic"
+            ],
+            answer: 0,
+            explain: "نص المراجعة يقول I study English, Arabic, and Science."
+        },
+        {
+            id: "esl2pu3-95",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What does Khaled do after school?",
+            options: [
+                "He goes to the market",
+                "He studies math again",
+                "He sleeps",
+                "He plays with his friends"
+            ],
+            answer: 3,
+            explain: "نص المراجعة يقول After school, I play with my friends."
+        },
+        {
+            id: "esl2pu3-96",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Which statement about Khaled is false?",
+            options: [
+                "Khaled goes to school every day.",
+                "Khaled listens to his teacher.",
+                "Khaled starts school at 9 o'clock.",
+                "Khaled plays with his friends after school."
+            ],
+            answer: 2,
+            explain: "نص المراجعة يقول إنه يبدأ المدرسة في الثامنة لا في التاسعة."
+        },
+        {
+            id: "esl2pu3-97",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Complete: ______ you like English?",
+            options: [
+                "Does",
+                "Do",
+                "Is",
+                "Are"
+            ],
+            answer: 1,
+            explain: "مع you نستخدم Do في السؤال: Do you like English?"
+        },
+        {
+            id: "esl2pu3-98",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Complete: She ______ her homework every day.",
+            options: [
+                "does",
+                "do",
+                "doing",
+                "done"
+            ],
+            answer: 0,
+            explain: "مع she نستخدم does في المضارع البسيط: She does her homework."
+        },
+        {
+            id: "esl2pu3-99",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: ______ she do her homework after school?",
+            options: [
+                "Do",
+                "Are",
+                "Is",
+                "Does"
+            ],
+            answer: 3,
+            explain: "مع she نستخدم Does في بداية السؤال."
+        },
+        {
+            id: "esl2pu3-100",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: He ______ like art.",
+            options: [
+                "don't",
+                "not",
+                "doesn't",
+                "isn't"
+            ],
+            answer: 2,
+            explain: "مع he نستخدم doesn't في النفي: He doesn't like art."
+        },
+        {
+            id: "esl2pu3-101",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Phonics",
+            level: "سهل",
+            text: "Which of these words has the 'ee' sound?",
+            options: [
+                "paint",
+                "cheese",
+                "rain",
+                "sail"
+            ],
+            answer: 1,
+            explain: "كلمة cheese فيها الصوت ee، أما paint وrain وsail ففيها الصوت ai."
+        },
+        {
+            id: "esl2pu3-102",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Phonics",
+            level: "سهل",
+            text: "Which of these words has the 'ai' sound?",
+            options: [
+                "rain",
+                "bee",
+                "tree",
+                "feet"
+            ],
+            answer: 0,
+            explain: "كلمة rain فيها الصوت ai، أما bee وtree وfeet ففيها ee."
+        },
+        {
+            id: "esl2pu3-103",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Sort the word 'feet': which sound does it have?",
+            options: [
+                "ai",
+                "ar",
+                "or",
+                "ee"
+            ],
+            answer: 3,
+            explain: "كلمة feet فيها الصوت ee، فهي من مجموعة ee في تمرين الفرز."
+        },
+        {
+            id: "esl2pu3-104",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Sort the word 'sail': which sound does it have?",
+            options: [
+                "ee",
+                "ar",
+                "ai",
+                "st"
+            ],
+            answer: 2,
+            explain: "كلمة sail فيها الصوت ai، فهي من مجموعة ai في تمرين الفرز."
+        },
+        {
+            id: "esl2pu3-105",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Phonics",
+            level: "صعب",
+            text: "In the review sort, which group has only 'ee' words?",
+            options: [
+                "rain, train, sail",
+                "tree, feet, green",
+                "see, rain, bee",
+                "paint, feet, wait"
+            ],
+            answer: 1,
+            explain: "مجموعة tree وfeet وgreen كلها بالصوت ee حسب تمرين الفرز في المراجعة."
+        },
+        {
+            id: "esl2pu3-106",
+            unit: "Unit 3: School Life",
+            lesson: "Unit Review: My School Life",
+            topic: "Phonics",
+            level: "صعب",
+            text: "In the review sort, which group has only 'ai' words?",
+            options: [
+                "train, sail, wait",
+                "see, bee, tree",
+                "rain, feet, green",
+                "paint, green, sail"
+            ],
+            answer: 0,
+            explain: "مجموعة train وsail وwait كلها بالصوت ai حسب تمرين الفرز في المراجعة."
         }
     ]
 };
