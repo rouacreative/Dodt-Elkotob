@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثالث الإعدادي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Personal Identity + Unit 2: Communication with Family and Friends",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ١٣–٢٥ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٢٧–٣٧ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص١٦: درس الاستماع (Lesson 2: Self-Discovery) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٢٦: صفحة تقييم ذاتي (Self-Reflection) قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٢٧–٣٣: أنشطة المراجعة العامة في نهاية الوحدة أُدرجت أسئلتها في ملفات أخرى عند الحاجة، ولم تُستخدم هنا | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٢٩: درس الاستماع (Communication, Challenges and Solutions) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٣٩: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٣٨: تدريبات مراجعة الوحدة (Vocabulary / Language / Writing) أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج",
+    unit: "Unit 1: Personal Identity + Unit 2: Communication with Family and Friends + Unit 3: Artificial Intelligence",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ١٣–٢٥ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٢٧–٣٧ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٤١–٥٢ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص١٦: درس الاستماع (Lesson 2: Self-Discovery) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٢٦: صفحة تقييم ذاتي (Self-Reflection) قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٢٧–٣٣: أنشطة المراجعة العامة في نهاية الوحدة أُدرجت أسئلتها في ملفات أخرى عند الحاجة، ولم تُستخدم هنا | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٢٩: درس الاستماع (Communication, Challenges and Solutions) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٣٩: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٣٨: تدريبات مراجعة الوحدة (Vocabulary / Language / Writing) أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٤٣: درس الاستماع (AI Technology) أسئلته مبنية على مقاطع صوتية غير مكتوبة في الكتاب، فلم تُدرج أسئلته | ص٥٣: صفحة التقييم (Assessment Corner) أغلبها كتابة حرة وتصريف أفعال، واكتُفي بما أُدرج من قواعد الوحدة | ص٤٥، ٥١: تدريبات ملء الفراغ في الحوار (Role-Play) أنشطة إنتاجية، أُدرج منها سؤال واحد فقط للقاعدة نفسها | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج",
     questions: [
         {
             id: "eng3pu1-1",
@@ -1256,6 +1256,726 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "يطلب الدرس استخدام المضارع الشرطي الثالث في الفقرة، مثل If she had eaten her breakfast, she wouldn't have been hungry."
+        },
+        {
+            id: "eng3pu3-1",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 1: Artificial Intelligence",
+            topic: "Reading",
+            level: "سهل",
+            text: "A robot is:",
+            options: [
+                "a program on a computer only",
+                "a machine that can move and do tasks",
+                "a kind of smart phone",
+                "a person who repairs machines"
+            ],
+            answer: 1,
+            explain: "يعرّف النص الروبوت بأنه آلة تستطيع الحركة وتنفيذ مهام، وقد تكون بسيطة كآلة في مصنع."
+        },
+        {
+            id: "eng3pu3-2",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 1: Artificial Intelligence",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is Artificial Intelligence (AI)?",
+            options: [
+                "the brain that can go inside a robot and help it make decisions",
+                "a robot that looks like a human",
+                "a machine that only follows basic orders",
+                "a kind of computer screen"
+            ],
+            answer: 0,
+            explain: "يوضح النص أن الذكاء الاصطناعي هو العقل الذي يدخل الروبوت فيمكنه من اتخاذ القرارات والتعلم وتغيير سلوكه."
+        },
+        {
+            id: "eng3pu3-3",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 1: Artificial Intelligence",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What can a robot vacuum cleaner with AI do?",
+            options: [
+                "cook food for the family",
+                "answer the phone",
+                "open the door by itself",
+                "learn the shape of the room and clean it better each time"
+            ],
+            answer: 3,
+            explain: "المكنسة الروبوتية المزودة بالذكاء الاصطناعي تتعلم شكل الغرفة وتنظفها بصورة أفضل كل مرة."
+        },
+        {
+            id: "eng3pu3-4",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 1: Artificial Intelligence",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How are robots with AI used in hospitals?",
+            options: [
+                "they teach students languages",
+                "they clean the streets",
+                "they bring medicine to patients and help during surgery",
+                "they sell tickets"
+            ],
+            answer: 2,
+            explain: "يذكر النص استخدام روبوتات الذكاء الاصطناعي في المستشفيات لحمل الدواء إلى المرضى والمساعدة في الجراحات."
+        },
+        {
+            id: "eng3pu3-5",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 1: Artificial Intelligence",
+            topic: "Reading",
+            level: "صعب",
+            text: "Which of the following is a limit of robots and AI mentioned in the text?",
+            options: [
+                "they never need programming",
+                "they cannot truly understand emotions",
+                "they are always cheap",
+                "they can move faster than people"
+            ],
+            answer: 1,
+            explain: "من حدود الروبوتات والذكاء الاصطناعي أنها لا تفهم المشاعر فهمًا حقيقيًّا، وتحتاج إلى البشر لبرمجتها، وقد تكون مكلفة."
+        },
+        {
+            id: "eng3pu3-6",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 1: Artificial Intelligence",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Feelings like happiness, sadness, anger or fear are:",
+            options: [
+                "emotions",
+                "tasks",
+                "limits",
+                "programs"
+            ],
+            answer: 0,
+            explain: "كلمة emotions تعني المشاعر كالسعادة والحزن والغضب والخوف."
+        },
+        {
+            id: "eng3pu3-7",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 1: Artificial Intelligence",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The way someone or something acts or responds is its:",
+            options: [
+                "emotion",
+                "limit",
+                "connection",
+                "behavior"
+            ],
+            answer: 3,
+            explain: "كلمة behavior تعني السلوك، أي طريقة التصرف والاستجابة."
+        },
+        {
+            id: "eng3pu3-8",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 1: Artificial Intelligence",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Something very modern, developed or complex is:",
+            options: [
+                "basic",
+                "simple",
+                "advanced",
+                "ordinary"
+            ],
+            answer: 2,
+            explain: "كلمة advanced تعني متقدمًا أو حديثًا ومعقدًا، عكس البسيط."
+        },
+        {
+            id: "eng3pu3-9",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 1: Artificial Intelligence",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The point where something stops or cannot go further is a:",
+            options: [
+                "task",
+                "limit",
+                "program",
+                "behavior"
+            ],
+            answer: 1,
+            explain: "كلمة limit تعني الحد الذي يتوقف عنده الشيء ولا يستطيع تجاوزه."
+        },
+        {
+            id: "eng3pu3-10",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 1: Artificial Intelligence",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Jobs or actions that need to be done are:",
+            options: [
+                "tasks",
+                "emotions",
+                "limits",
+                "humans"
+            ],
+            answer: 0,
+            explain: "كلمة tasks تعني المهام أو الأعمال المطلوب تنفيذها."
+        },
+        {
+            id: "eng3pu3-11",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Language: Future Simple Passive",
+            topic: "Grammar",
+            level: "سهل",
+            text: "The future simple passive is used to describe:",
+            options: [
+                "habits in the past",
+                "actions happening now",
+                "impossible wishes",
+                "actions that will be done in the future"
+            ],
+            answer: 3,
+            explain: "يُستخدم المستقبل البسيط المبني للمجهول لوصف أفعال ستُنجز في المستقبل."
+        },
+        {
+            id: "eng3pu3-12",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Language: Future Simple Passive",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "The form of the future simple passive is:",
+            options: [
+                "will + base form",
+                "is + past participle",
+                "will be + past participle",
+                "has been + past participle"
+            ],
+            answer: 2,
+            explain: "صيغة المستقبل البسيط المبني للمجهول هي will be ثم اسم المفعول."
+        },
+        {
+            id: "eng3pu3-13",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Language: Future Simple Passive",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: The exam papers will ______ by the teacher.",
+            options: [
+                "check",
+                "be checked",
+                "checking",
+                "checked"
+            ],
+            answer: 1,
+            explain: "بعد will في المبني للمجهول يأتي be ثم اسم المفعول، فيكون be checked."
+        },
+        {
+            id: "eng3pu3-14",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Language: Future Simple Passive",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: Our essays will ______ next week.",
+            options: [
+                "be returned",
+                "return",
+                "returned",
+                "returning"
+            ],
+            answer: 0,
+            explain: "المقالات هي التي ستُعاد، فالجملة مبنية للمجهول: will be returned."
+        },
+        {
+            id: "eng3pu3-15",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Language: Future Simple Passive",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: The letter will be ______ next week.",
+            options: [
+                "send",
+                "sending",
+                "sends",
+                "sent"
+            ],
+            answer: 3,
+            explain: "بعد be يأتي اسم المفعول، وتصريف send الثالث هو sent."
+        },
+        {
+            id: "eng3pu3-16",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Language: Future Simple Passive",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Choose the correct passive form of: Father will fix his car tomorrow.",
+            options: [
+                "His car will fix tomorrow.",
+                "His car will be fixing tomorrow.",
+                "His car will be fixed tomorrow.",
+                "His car is fixed tomorrow."
+            ],
+            answer: 2,
+            explain: "عند تحويل الجملة إلى المبني للمجهول يصبح المفعول فاعلًا، ويُستخدم will be fixed."
+        },
+        {
+            id: "eng3pu3-17",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Language: Future Simple Passive",
+            topic: "Grammar",
+            level: "صعب",
+            text: "What is wrong in the sentence: The test will corrected by the teacher?",
+            options: [
+                "the word will must be deleted",
+                "the verb be is missing before corrected",
+                "corrected must be correct",
+                "the word by is wrong"
+            ],
+            answer: 1,
+            explain: "صيغة المبني للمجهول تحتاج will be ثم اسم المفعول، فالصواب will be corrected."
+        },
+        {
+            id: "eng3pu3-18",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 3: A Robot Teacher",
+            topic: "Reading",
+            level: "سهل",
+            text: "What did Sara see in the classroom on the rainy morning?",
+            options: [
+                "a shiny robot standing instead of her teacher",
+                "a new student",
+                "a broken computer",
+                "a pile of books"
+            ],
+            answer: 0,
+            explain: "دخلت سارة الفصل فوجدت روبوتًا لامعًا واقفًا في مكان المعلمة."
+        },
+        {
+            id: "eng3pu3-19",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 3: A Robot Teacher",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What did the robot teacher promise the students?",
+            options: [
+                "they would have no homework",
+                "they would finish school early",
+                "they would all get full marks",
+                "their lessons would be customized just for them"
+            ],
+            answer: 3,
+            explain: "وعد الروبوت بأن تُخصَّص دروس كل طالب وفق احتياجاته."
+        },
+        {
+            id: "eng3pu3-20",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 3: A Robot Teacher",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What did the robot give Sara and Nader?",
+            options: [
+                "extra homework for both",
+                "a test every day",
+                "extra grammar practice for Sara and fun math games for Nader",
+                "new tablets"
+            ],
+            answer: 2,
+            explain: "منح الروبوت سارة تدريبًا إضافيًّا في القواعد، ونادر ألعاب رياضيات ممتعة."
+        },
+        {
+            id: "eng3pu3-21",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 3: A Robot Teacher",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Why was homework checked instantly useful for the students?",
+            options: [
+                "the homework became shorter",
+                "no one had to wait long for feedback",
+                "the teacher stopped marking",
+                "the marks were higher"
+            ],
+            answer: 1,
+            explain: "كانت الواجبات تُصحح فورًا، فلم ينتظر أحد طويلًا للحصول على الملاحظات."
+        },
+        {
+            id: "eng3pu3-22",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 3: A Robot Teacher",
+            topic: "Reading",
+            level: "صعب",
+            text: "Why did Sara miss her real teacher?",
+            options: [
+                "the robot did not smile or notice when students felt tired or sad",
+                "the robot gave too much homework",
+                "the robot spoke too fast",
+                "the robot was often absent"
+            ],
+            answer: 0,
+            explain: "افتقدت سارة معلمتها الحقيقية لأن الروبوت لم يكن يبتسم ولم يلاحظ تعب الطلاب أو حزنهم."
+        },
+        {
+            id: "eng3pu3-23",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 3: A Robot Teacher",
+            topic: "Reading",
+            level: "صعب",
+            text: "What important lesson did the students learn?",
+            options: [
+                "robots are better than teachers",
+                "technology is useless in schools",
+                "homework should be cancelled",
+                "technology can help but it cannot replace the care and connection of a real teacher"
+            ],
+            answer: 3,
+            explain: "تعلّم الطلاب أن التقنية تساعد لكنها لا تحل محل رعاية المعلم الحقيقي وتواصله."
+        },
+        {
+            id: "eng3pu3-24",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 3: A Robot Teacher",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "To customize something means to:",
+            options: [
+                "copy it exactly",
+                "buy it cheaply",
+                "change it to make it the way you want",
+                "hide it away"
+            ],
+            answer: 2,
+            explain: "كلمة customize تعني تعديل الشيء ليلائم ما تريده."
+        },
+        {
+            id: "eng3pu3-25",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 3: A Robot Teacher",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The word (instantly) means:",
+            options: [
+                "after a long time",
+                "without any delay",
+                "with difficulty",
+                "by accident"
+            ],
+            answer: 1,
+            explain: "كلمة instantly تعني في الحال ودون تأخير."
+        },
+        {
+            id: "eng3pu3-26",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 3: A Robot Teacher",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "To notice something means to:",
+            options: [
+                "see or become aware of it",
+                "forget it completely",
+                "change it",
+                "repeat it"
+            ],
+            answer: 0,
+            explain: "كلمة notice تعني ملاحظة الشيء أو الانتباه إليه."
+        },
+        {
+            id: "eng3pu3-27",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 3: A Robot Teacher",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Feeling unsure or puzzled means being:",
+            options: [
+                "advanced",
+                "instant",
+                "connected",
+                "confused"
+            ],
+            answer: 3,
+            explain: "كلمة confused تعني الشعور بالحيرة أو عدم اليقين."
+        },
+        {
+            id: "eng3pu3-28",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Story Time: The School Garden Project - Chapter Three",
+            topic: "Reading",
+            level: "سهل",
+            text: "What problem did the team face first?",
+            options: [
+                "they had no students to help",
+                "the school refused the garden",
+                "they needed money to buy seeds, tools and soil",
+                "they lost their tools"
+            ],
+            answer: 2,
+            explain: "كانت أول مشكلة تواجه الفريق هي جمع المال اللازم لشراء البذور والأدوات والتربة."
+        },
+        {
+            id: "eng3pu3-29",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Story Time: The School Garden Project - Chapter Three",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How did Zeina try to get money for the project?",
+            options: [
+                "by selling vegetables",
+                "by asking the local community for donations",
+                "by writing to the ministry",
+                "by borrowing from students"
+            ],
+            answer: 1,
+            explain: "أظهرت زينة مبادرتها بطلب تبرعات من المجتمع المحلي، وكانت صادقة في بيان وجهة استخدام المال."
+        },
+        {
+            id: "eng3pu3-30",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Story Time: The School Garden Project - Chapter Three",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What happened after it rained for two weeks?",
+            options: [
+                "some of their first plants died",
+                "the garden flooded completely",
+                "the seeds grew faster",
+                "the team finished the project"
+            ],
+            answer: 0,
+            explain: "بعد أسبوعين من المطر ماتت بعض النباتات الأولى، فحزن أعضاء الفريق."
+        },
+        {
+            id: "eng3pu3-31",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Story Time: The School Garden Project - Chapter Three",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What was Amal's reaction when the plants died?",
+            options: [
+                "she laughed at the idea",
+                "she asked for more money",
+                "she left the school",
+                "she was upset and wanted to quit"
+            ],
+            answer: 3,
+            explain: "شعرت أمل بالضيق وقالت إن الأمر صعب للغاية وربما يجب أن يتوقفوا."
+        },
+        {
+            id: "eng3pu3-32",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Story Time: The School Garden Project - Chapter Three",
+            topic: "Reading",
+            level: "صعب",
+            text: "How did the team solve the plant problem?",
+            options: [
+                "they planted the same plants again",
+                "they moved the garden inside",
+                "they researched plants that suit their climate and built a better watering system",
+                "they asked another school for plants"
+            ],
+            answer: 2,
+            explain: "بحث الفريق في أنواع النباتات الملائمة للمناخ وكيفية حمايتها من المطر الزائد، وبنوا نظام ري أفضل."
+        },
+        {
+            id: "eng3pu3-33",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Story Time: The School Garden Project - Chapter Three",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Taking action without waiting for others is called:",
+            options: [
+                "climate",
+                "initiative",
+                "donation",
+                "disappointment"
+            ],
+            answer: 1,
+            explain: "كلمة initiative تعني المبادرة، أي التحرك دون انتظار الآخرين."
+        },
+        {
+            id: "eng3pu3-34",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Story Time: The School Garden Project - Chapter Three",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Money or gifts given to help a project are:",
+            options: [
+                "donations",
+                "tasks",
+                "limits",
+                "programs"
+            ],
+            answer: 0,
+            explain: "كلمة donations تعني التبرعات، وهي أموال أو هدايا تُقدَّم لمساعدة مشروع."
+        },
+        {
+            id: "eng3pu3-35",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Story Time: The School Garden Project - Chapter Three",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "To quit means to:",
+            options: [
+                "start something new",
+                "repeat something",
+                "ask for help",
+                "stop doing something because it is too hard"
+            ],
+            answer: 3,
+            explain: "كلمة quit تعني التوقف عن فعل شيء لأنه صعب."
+        },
+        {
+            id: "eng3pu3-36",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Story Time: The School Garden Project - Chapter Three",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The usual weather in a place is its:",
+            options: [
+                "behavior",
+                "emotion",
+                "climate",
+                "connection"
+            ],
+            answer: 2,
+            explain: "كلمة climate تعني المناخ، أي حالة الطقس المعتادة في مكان ما."
+        },
+        {
+            id: "eng3pu3-37",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Story Time: The School Garden Project - Chapter Three",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Feeling sad when something does not work out means being:",
+            options: [
+                "confused",
+                "disappointed",
+                "advanced",
+                "instant"
+            ],
+            answer: 1,
+            explain: "كلمة disappointed تعني الشعور بخيبة الأمل عندما لا ينجح الأمر."
+        },
+        {
+            id: "eng3pu3-38",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 5: Let's Talk - Talking About AI",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "What do Eman and Ali agree about?",
+            options: [
+                "AI will do many new things and will be used in schools, hospitals and homes",
+                "AI will replace all teachers",
+                "AI will never change",
+                "AI is useless at home"
+            ],
+            answer: 0,
+            explain: "يتفق الاثنان على أن الذكاء الاصطناعي سيتطور وسيُستخدم في المدارس والمستشفيات والبيوت لتسهيل الحياة."
+        },
+        {
+            id: "eng3pu3-39",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 5: Let's Talk - Talking About AI",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "What does Ali think about AI understanding emotions?",
+            options: [
+                "AI understands emotions perfectly now",
+                "AI has no limits at all",
+                "AI will never be used again",
+                "AI has limits and understanding feelings is one of them, but it may improve"
+            ],
+            answer: 3,
+            explain: "يرى علي أن فهم المشاعر من حدود الذكاء الاصطناعي الحالية، لكنه قد يتحسن في المستقبل."
+        },
+        {
+            id: "eng3pu3-40",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 5: Let's Talk - Talking About AI",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "According to Ali, who will control AI to keep everyone safe?",
+            options: [
+                "robots",
+                "governments only",
+                "humans",
+                "the internet"
+            ],
+            answer: 2,
+            explain: "يؤكد علي أن الذكاء الاصطناعي، رغم قوته، سيبقى تحت سيطرة البشر للحفاظ على الأمان."
+        },
+        {
+            id: "eng3pu3-41",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 5: Let's Talk - Talking About AI",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "The conversation tip advises you to:",
+            options: [
+                "answer only with yes or no",
+                "ask open-ended questions to keep the conversation going",
+                "speak as fast as possible",
+                "avoid asking questions"
+            ],
+            answer: 1,
+            explain: "ينصح الدرس بطرح أسئلة مفتوحة تبدأ بـ how أو why لمواصلة الحديث وإشراك الآخر."
+        },
+        {
+            id: "eng3pu3-42",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 5: Let's Talk - Talking About AI",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: AI ______ by people to keep us safe.",
+            options: [
+                "will be controlled",
+                "will control",
+                "will be controlling",
+                "controls"
+            ],
+            answer: 0,
+            explain: "الذكاء الاصطناعي هو الذي يُسيطر عليه، فالجملة مبنية للمجهول في المستقبل: will be controlled."
+        },
+        {
+            id: "eng3pu3-43",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 6: Smart Robots - Writing an Email",
+            topic: "Writing",
+            level: "سهل",
+            text: "The target language for the email in this lesson is:",
+            options: [
+                "the past perfect",
+                "the present continuous",
+                "the imperative",
+                "the future simple passive"
+            ],
+            answer: 3,
+            explain: "يطلب الدرس استخدام المستقبل البسيط المبني للمجهول، مثل: In the future robots will be used in many fields of life."
+        },
+        {
+            id: "eng3pu3-44",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 6: Smart Robots - Writing an Email",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which of the following is a helpful hint for writing the email?",
+            options: [
+                "write one very long sentence",
+                "avoid any greeting",
+                "start with Hi and the friend's name, then say why you are writing",
+                "use only questions"
+            ],
+            answer: 2,
+            explain: "من إرشادات الدرس بدء الرسالة بالتحية واسم الصديق، وبيان سبب الكتابة، واستخدام جمل قصيرة، والختام بجملة وداع."
+        },
+        {
+            id: "eng3pu3-45",
+            unit: "Unit 3: Artificial Intelligence",
+            lesson: "Lesson 6: Smart Robots - Writing an Email",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Complete: In the future, many things ______ by AI.",
+            options: [
+                "will do",
+                "will be done",
+                "are doing",
+                "have done"
+            ],
+            answer: 1,
+            explain: "الأشياء هي التي ستُنجز، فيُستخدم will be done في المبني للمجهول."
         }
     ]
 };
