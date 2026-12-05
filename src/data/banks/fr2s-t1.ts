@@ -1,0 +1,733 @@
+import type { Bank } from '../types';
+
+export const bank: Bank = {
+    id: "fr2s-t1",
+    stage: "المرحلة الثانوية",
+    grade: "الصف الثاني الثانوي",
+    subject: "اللغة الفرنسية",
+    term: "الترم الأول",
+    unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–١٨ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين",
+    questions: [
+        {
+            id: "fr2su1-901",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "المفردات",
+            level: "سهل",
+            text: "Que signifie « une entreprise » selon la leçon ?",
+            options: [
+                "un lieu de vacances",
+                "un lieu de travail",
+                "un lieu de repos",
+                "un lieu d'études"
+            ],
+            answer: 1,
+            explain: "« Une entreprise » هي مكان العمل، كما ورد في مفردات الدرس الأول."
+        },
+        {
+            id: "fr2su1-902",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « être au courant de » ?",
+            options: [
+                "être informé",
+                "être en retard",
+                "être d'accord",
+                "être fatigué"
+            ],
+            answer: 0,
+            explain: "« Être au courant de » تعني أن يكون المرء على علم بالأمر، أي مُخبَرًا به."
+        },
+        {
+            id: "fr2su1-903",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "المفردات",
+            level: "سهل",
+            text: "Que signifie l'expression « ça marche » dans la conversation ?",
+            options: [
+                "c'est d'accord",
+                "ça ne va pas",
+                "c'est trop cher",
+                "c'est difficile"
+            ],
+            answer: 0,
+            explain: "« Ça marche » تُستعمل في الحوار بمعنى «موافق»، أي أن الاتفاق تم."
+        },
+        {
+            id: "fr2su1-904",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Qui est « une caissière » ?",
+            options: [
+                "une personne qui conduit un taxi",
+                "une personne qui garde les enfants",
+                "une personne qui fait payer les clients dans un magasin",
+                "une personne qui prépare les repas"
+            ],
+            answer: 2,
+            explain: "« Une caissière » هي من تُحصّل ثمن المشتريات من الزبائن في المتجر."
+        },
+        {
+            id: "fr2su1-905",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « être exténué » ?",
+            options: [
+                "être très occupé",
+                "être très malade",
+                "être très fatigué, épuisé",
+                "être très heureux"
+            ],
+            answer: 2,
+            explain: "« Être exténué » تعني الإرهاق الشديد، وهي مرادفة لـ « épuisé »."
+        },
+        {
+            id: "fr2su1-906",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « être épanoui » ?",
+            options: [
+                "être en colère",
+                "être heureux de pouvoir développer ses capacités",
+                "être inquiet pour son avenir",
+                "être seul à la maison"
+            ],
+            answer: 1,
+            explain: "« Être épanoui » تعني الشعور بالسعادة والقدرة على تنمية المواهب والقدرات."
+        },
+        {
+            id: "fr2su1-907",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Où se déroule la conversation du début de l'unité ?",
+            options: [
+                "dans un magasin",
+                "dans une école",
+                "dans un café",
+                "à la maison"
+            ],
+            answer: 2,
+            explain: "الحوار الأول يدور بين السيد دوبوا والسيد بوتي في المقهى."
+        },
+        {
+            id: "fr2su1-908",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Pour qui Nicolas Vasseur cherche-t-il du travail ?",
+            options: [
+                "pour lui-même",
+                "pour son fils",
+                "pour sa sœur",
+                "pour sa femme"
+            ],
+            answer: 3,
+            explain: "السيد دوبوا يخبر أن نيكولا فاسور كان يبحث عن عمل لزوجته."
+        },
+        {
+            id: "fr2su1-909",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Pourquoi la femme de M. Petit ne voulait-elle pas rester au foyer ?",
+            options: [
+                "parce qu'elle voulait voyager",
+                "parce qu'elle s'ennuyait à la maison",
+                "parce qu'elle gagnait bien sa vie",
+                "parce qu'elle n'aimait pas les enfants"
+            ],
+            answer: 1,
+            explain: "زوجة السيد بوتي قالت إنها لن تكون امرأة في البيت أبدًا، لأنها كانت تشعر بالملل في المنزل."
+        },
+        {
+            id: "fr2su1-910",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quel emploi Mme Leroy propose-t-elle pour la femme de M. Dubois ?",
+            options: [
+                "un emploi de secrétaire",
+                "un emploi de médecin",
+                "un emploi de professeur",
+                "un emploi de caissière"
+            ],
+            answer: 3,
+            explain: "السيدة لوروا تخبر السيد دوبوا بأن وظيفة أمين الصندوق متاحة لزوجته، وأنها ستكون حرة من نهاية الأسبوع القادم."
+        },
+        {
+            id: "fr2su1-911",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "الاستنكار",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime la réprobation ?",
+            options: [
+                "Qu'est-ce que je peux te dire ?",
+                "Laisse-moi un peu de temps.",
+                "Euh, je ne comprends pas.",
+                "Quand même, tu ne devrais pas faire le ménage comme ça !"
+            ],
+            answer: 3,
+            explain: "« Quand même, tu ne devrais pas… » تعبير عن الاستنكار وعدم الموافقة على ما يفعله الآخر."
+        },
+        {
+            id: "fr2su1-912",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "الإحراج",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime l'embarras ?",
+            options: [
+                "Alors là, vraiment, je n'ai pas d'idée !",
+                "Franchement, je ne suis pas d'accord avec toi.",
+                "Je pense que tu as complètement tort !",
+                "À ta place, je trouverais une autre solution."
+            ],
+            answer: 0,
+            explain: "عبارات الإحراج تُظهر الحيرة وعدم وجود جواب، مثل « je n'ai pas d'idée »."
+        },
+        {
+            id: "fr2su1-913",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "الاستنكار",
+            level: "متوسط",
+            text: "Quelle expression sert à donner un conseil en marquant la réprobation ?",
+            options: [
+                "Attendez, on va sûrement trouver une solution.",
+                "À ta place, je trouverais une autre solution.",
+                "Vraiment, je n'ai pas de réponse.",
+                "Je ne te comprends pas."
+            ],
+            answer: 1,
+            explain: "« À ta place, je… » أسلوب نصائح يظهر عدم موافقة على تصرف الطرف الآخر."
+        },
+        {
+            id: "fr2su1-914",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "الإحراج",
+            level: "متوسط",
+            text: "Que dit-on pour demander un peu de temps avant de répondre ?",
+            options: [
+                "On ne peut pas dire que ce soit bien !",
+                "Pourquoi as-tu fait ça ?",
+                "Je ne suis vraiment pas d'accord avec toi.",
+                "Laisse-moi réfléchir."
+            ],
+            answer: 3,
+            explain: "طلب مهلة للتفكير من عبارات الإحراج التي تسبق الجواب."
+        },
+        {
+            id: "fr2su1-915",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "الأعمال المنزلية",
+            level: "متوسط",
+            text: "Dans le dialogue de la page ١١, qui fait les courses et promène le chien ?",
+            options: [
+                "le mari",
+                "la femme",
+                "la mère de la femme",
+                "les enfants"
+            ],
+            answer: 0,
+            explain: "الزوجة تذكر أن زوجها يقوم بأعمال خارج البيت مثل التسوق وتمشية الكلب."
+        },
+        {
+            id: "fr2su1-916",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "الأعمال المنزلية",
+            level: "متوسط",
+            text: "Qui fait la lessive dans ce couple ?",
+            options: [
+                "la femme",
+                "la mère",
+                "la jeune femme de ménage",
+                "le mari"
+            ],
+            answer: 0,
+            explain: "الزوجة تعترف بأن غسيل الملابس من نصيبها هي."
+        },
+        {
+            id: "fr2su1-917",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "الأعمال المنزلية",
+            level: "متوسط",
+            text: "Quelle tâche le mari fait-il le week-end quand ils invitent des amis ?",
+            options: [
+                "il range toute la maison",
+                "il fait le repassage",
+                "il prépare le repas",
+                "il fait la lessive"
+            ],
+            answer: 2,
+            explain: "الزوج يحب إعداد الطعام في نهاية الأسبوع عندما يستضيفون أصدقاءه، حين يتوفر له الوقت."
+        },
+        {
+            id: "fr2su1-918",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "الأعمال المنزلية",
+            level: "متوسط",
+            text: "Comment appelle-t-on l'action de laver les vêtements puis de les repasser ?",
+            options: [
+                "faire les courses puis faire la cuisine",
+                "passer l'aspirateur puis promener le chien",
+                "faire la lessive puis faire le repassage",
+                "faire le ménage puis ranger"
+            ],
+            answer: 2,
+            explain: "ترتيب الأعمال في الدرس: بعد غسل الملابس يأتي الكي ثم ترتيب الملابس."
+        },
+        {
+            id: "fr2su1-919",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "الأعمال المنزلية",
+            level: "متوسط",
+            text: "Que signifie « faire un grand ménage » ?",
+            options: [
+                "acheter les provisions de la semaine",
+                "préparer un grand repas",
+                "laver les vêtements de la famille",
+                "nettoyer la cuisine et la salle de bains et ranger toute la maison"
+            ],
+            answer: 3,
+            explain: "« Faire un grand ménage » تعني تنظيف البيت كله وترتيبه، وليس مجرد إزالة الغبار."
+        },
+        {
+            id: "fr2su1-920",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            topic: "المهنة",
+            level: "متوسط",
+            text: "Quelle est la profession de Véronique ?",
+            options: [
+                "caissière",
+                "professeur",
+                "médecin",
+                "journaliste"
+            ],
+            answer: 2,
+            explain: "فيرونيك طبيبة، وهي أم لثلاثة أطفال، وتشرح كيف تنظّم وقتها بين العمل والبيت."
+        },
+        {
+            id: "fr2su1-921",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            topic: "المهنة",
+            level: "متوسط",
+            text: "Quelle est la profession du mari de Véronique ?",
+            options: [
+                "comptable",
+                "professeur",
+                "médecin",
+                "ingénieur"
+            ],
+            answer: 1,
+            explain: "زوج فيرونيك أستاذ، ولهذا يعود مبكرًا غالبًا ويساعد الأطفال في واجباتهم."
+        },
+        {
+            id: "fr2su1-922",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            topic: "المهنة",
+            level: "متوسط",
+            text: "Quand le mari de Véronique fait-il les courses ?",
+            options: [
+                "le dimanche matin",
+                "le vendredi soir",
+                "le samedi matin, pour toute la semaine",
+                "tous les jours après le travail"
+            ],
+            answer: 2,
+            explain: "الزوج يشتري حاجات الأسبوع كلها صباح السبت، وهذا ما يسهّل تنظيم البيت."
+        },
+        {
+            id: "fr2su1-923",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            topic: "المهنة",
+            level: "متوسط",
+            text: "Combien de fois par semaine la jeune femme vient-elle chez Véronique ?",
+            options: [
+                "trois fois",
+                "une fois",
+                "cinq fois",
+                "deux fois"
+            ],
+            answer: 0,
+            explain: "السيدة التي تعمل في البيت تأتي ثلاث مرات في الأسبوع للتنظيف والكي."
+        },
+        {
+            id: "fr2su1-924",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            topic: "المهنة",
+            level: "متوسط",
+            text: "Quelle responsabilité les enfants ont-ils dans la maison ?",
+            options: [
+                "ils font les courses",
+                "ils rangent eux-mêmes leur chambre",
+                "ils font la lessive",
+                "ils font la cuisine"
+            ],
+            answer: 1,
+            explain: "فيرونيك تصرّ على أن يرتب الأطفال غرفهم بأنفسهم، فهذا مبدأ تمسك به."
+        },
+        {
+            id: "fr2su1-925",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            topic: "المهنة",
+            level: "متوسط",
+            text: "Que fait la famille le dimanche ?",
+            options: [
+                "elle fait le grand ménage",
+                "elle part tous ensemble visiter un musée, un château ou faire une promenade",
+                "elle reste à la maison pour travailler",
+                "elle rend visite aux grands-parents"
+            ],
+            answer: 1,
+            explain: "يوم الأحد مخصص للخروج الجماعي، سواء لزيارة متحف أو قلعة أو للتنزه في الريف."
+        },
+        {
+            id: "fr2su1-926",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            topic: "المهنة",
+            level: "متوسط",
+            text: "Qui déjeune à la maison en semaine ?",
+            options: [
+                "personne",
+                "le mari",
+                "les enfants",
+                "Véronique seule"
+            ],
+            answer: 0,
+            explain: "لا أحد يتناول الغداء في البيت في أيام الأسبوع، وهذا ما يجعل التنظيم أسهل."
+        },
+        {
+            id: "fr2su1-927",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            topic: "تطابق الأزمنة",
+            level: "متوسط",
+            text: "« Nicolas dit qu'il cherche du travail. » Mettez le verbe introducteur au passé.",
+            options: [
+                "Nicolas a dit qu'il avait cherché du travail.",
+                "Nicolas a dit qu'il cherche du travail.",
+                "Nicolas a dit qu'il cherchera du travail.",
+                "Nicolas a dit qu'il cherchait du travail."
+            ],
+            answer: 3,
+            explain: "عند تحويل فعل القول إلى الماضي، يتحول المضارع في الجملة التابعة إلى imparfait."
+        },
+        {
+            id: "fr2su1-928",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            topic: "تطابق الأزمنة",
+            level: "متوسط",
+            text: "« Elle dit qu'elle sera libre. » Mettez le verbe introducteur au passé.",
+            options: [
+                "Elle a dit qu'elle sera libre.",
+                "Elle a dit qu'elle avait été libre.",
+                "Elle a dit qu'elle était libre.",
+                "Elle a dit qu'elle serait libre."
+            ],
+            answer: 3,
+            explain: "المستقبل في الجملة التابعة يتحول إلى شرطية حاضرة conditionnel présent بعد فعل قول في الماضي."
+        },
+        {
+            id: "fr2su1-929",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            topic: "تطابق الأزمنة",
+            level: "متوسط",
+            text: "« Elle dit qu'elle a travaillé à dix-huit ans. » Mettez le verbe introducteur au passé.",
+            options: [
+                "Elle a dit qu'elle a travaillé à dix-huit ans.",
+                "Elle a dit qu'elle travaillait à dix-huit ans.",
+                "Elle a dit qu'elle travaillerait à dix-huit ans.",
+                "Elle a dit qu'elle avait travaillé à dix-huit ans."
+            ],
+            answer: 3,
+            explain: "المركّب الماضي passé composé يتحول إلى plus-que-parfait بعد فعل قول في الماضي."
+        },
+        {
+            id: "fr2su1-930",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            topic: "تطابق الأزمنة",
+            level: "متوسط",
+            text: "Quel temps emploie-t-on dans la complétive quand le verbe principal est à l'imparfait et exprime une action future ?",
+            options: [
+                "le conditionnel présent",
+                "le futur simple",
+                "le présent",
+                "le passé composé"
+            ],
+            answer: 0,
+            explain: "مع فعل رئيسي في الماضي (a dit أو disait) يصبح المستقبل شرطية حاضرة: « Elle disait qu'elle serait libre »."
+        },
+        {
+            id: "fr2su1-931",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            topic: "تطابق الأزمنة",
+            level: "متوسط",
+            text: "Avec quel auxiliaire forme-t-on le plus-que-parfait ?",
+            options: [
+                "être au passé simple et le participe passé",
+                "être ou avoir à l'imparfait et le participe passé",
+                "être ou avoir au présent et le participe passé",
+                "avoir au futur et l'infinitif"
+            ],
+            answer: 1,
+            explain: "الـ plus-que-parfait يُبنى من المساعد être أو avoir في صيغة imparfait مع اسم المفعول."
+        },
+        {
+            id: "fr2su1-932",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السادس: الشرطية الحاضرة (ص١٣)",
+            topic: "الشرطية",
+            level: "متوسط",
+            text: "Quelle est la forme correcte du conditionnel présent du verbe « aller » à la première personne ?",
+            options: [
+                "j'irais",
+                "j'aille",
+                "j'irai",
+                "j'allais"
+            ],
+            answer: 0,
+            explain: "الشرطية الحاضرة للفعل aller هي: j'irais, tu irais, il irait."
+        },
+        {
+            id: "fr2su1-933",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السادس: الشرطية الحاضرة (ص١٣)",
+            topic: "الشرطية",
+            level: "متوسط",
+            text: "Quelle est la forme correcte du conditionnel présent du verbe « faire » à la première personne ?",
+            options: [
+                "je ferai",
+                "je faisais",
+                "je fasse",
+                "je ferais"
+            ],
+            answer: 3,
+            explain: "الشرطية الحاضرة للفعل faire هي je ferais، وتُكتب بلا حرف e في النهاية."
+        },
+        {
+            id: "fr2su1-934",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السادس: الشرطية الحاضرة (ص١٣)",
+            topic: "الشرطية",
+            level: "متوسط",
+            text: "Quelle série donne le conditionnel présent des verbes voir, prendre, être et avoir à la première personne ?",
+            options: [
+                "je verrai, je prendrai, je serai, j'aurai",
+                "je voie, je prenne, je sois, j'aie",
+                "je verrais, je prendrais, je serais, j'aurais",
+                "je voyais, je prenais, j'étais, j'avais"
+            ],
+            answer: 2,
+            explain: "الشرطية الحاضرة لهذه الأفعال: je verrais, je prendrais, je serais, j'aurais."
+        },
+        {
+            id: "fr2su1-935",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السابع: التعبير عن المدة (ص١٧)",
+            topic: "التعبير عن المدة",
+            level: "متوسط",
+            text: "Quelle phrase exprime une action qui continue au moment où l'on parle ?",
+            options: [
+                "Il y a trois ans, elle a commencé à travailler.",
+                "Elle a travaillé pendant trois ans.",
+                "Il y a quatre ans, elle ne travaillait pas.",
+                "Elle travaille depuis trois ans."
+            ],
+            answer: 3,
+            explain: "« Depuis » مع المضارع تعبّر عن استمرار الفعل حتى لحظة الكلام."
+        },
+        {
+            id: "fr2su1-936",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السابع: التعبير عن المدة (ص١٧)",
+            topic: "التعبير عن المدة",
+            level: "متوسط",
+            text: "Quelle est la phrase équivalente à « Elle travaille depuis trois ans » ?",
+            options: [
+                "Elle a travaillé il y a trois ans.",
+                "Dans trois ans, elle travaillera.",
+                "Il y a trois ans, elle travaillait.",
+                "Il y a trois ans qu'elle travaille."
+            ],
+            answer: 3,
+            explain: "« Il y a … que » مع المضارع تعبّر أيضًا عن الاستمرار حتى الآن."
+        },
+        {
+            id: "fr2su1-937",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السابع: التعبير عن المدة (ص١٧)",
+            topic: "التعبير عن المدة",
+            level: "متوسط",
+            text: "Quelle expression indique qu'une action a eu lieu un certain temps auparavant ?",
+            options: [
+                "elle travaille pendant quatre ans",
+                "elle travaille depuis quatre ans",
+                "ça fait quatre ans qu'elle travaille",
+                "il y a quatre ans, elle ne travaillait pas"
+            ],
+            answer: 3,
+            explain: "« Il y a » مع الماضي تحدد زمنًا ماضيًا مضى قبل لحظة الكلام."
+        },
+        {
+            id: "fr2su1-938",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السابع: التعبير عن المدة (ص١٧)",
+            topic: "التعبير عن المدة",
+            level: "متوسط",
+            text: "Dans une phrase négative avec « depuis », quel temps emploie-t-on généralement ?",
+            options: [
+                "le futur",
+                "le passé",
+                "le conditionnel",
+                "le présent"
+            ],
+            answer: 1,
+            explain: "مع النفي و« depuis » يُستعمل الماضي عادة: « Elle n'a pas changé de travail depuis trois ans »."
+        },
+        {
+            id: "fr2su1-939",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السابع: التعبير عن المدة (ص١٧)",
+            topic: "التعبير عن المدة",
+            level: "متوسط",
+            text: "Avec « ne … plus » et « depuis », quel temps emploie-t-on généralement ?",
+            options: [
+                "le passé composé",
+                "le futur",
+                "le présent",
+                "le subjonctif"
+            ],
+            answer: 2,
+            explain: "مع « ne … plus » يُستعمل المضارع عادة: « Elle n'est plus femme au foyer depuis trois ans »."
+        },
+        {
+            id: "fr2su1-940",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            topic: "النص",
+            level: "متوسط",
+            text: "De quel type est le premier document de la page ١٤ ?",
+            options: [
+                "un mode d'emploi",
+                "une lettre personnelle",
+                "un dialogue de théâtre",
+                "un article de presse"
+            ],
+            answer: 3,
+            explain: "الوثيقة الأولى نص صحفي عن المرأة في البيت وتطور عدد النساء غير العاملات."
+        },
+        {
+            id: "fr2su1-941",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Quel poste occupe Nathalie aujourd'hui ?",
+            options: [
+                "secrétaire de direction",
+                "professeur de mathématiques",
+                "caissière dans un magasin",
+                "chargée de la communication dans une entreprise"
+            ],
+            answer: 3,
+            explain: "نتالي تشغل منصب مسؤولة الاتصال في مؤسسة، ولها مسؤوليات كبيرة وجدول عمل مزدحم."
+        },
+        {
+            id: "fr2su1-942",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Qu'a fait Nathalie pour obtenir un diplôme en communication ?",
+            options: [
+                "elle est allée à l'université le soir",
+                "elle a suivi une formation dans son entreprise",
+                "elle a appris le métier avec son mari",
+                "elle s'est inscrite à des cours par correspondance"
+            ],
+            answer: 3,
+            explain: "بعد سنوات في البيت، سجّلت في دروس بالمراسلة لدراسة مهن الاتصال ونالت الشهادة بعد عامين."
+        },
+        {
+            id: "fr2su1-943",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Combien de temps Nathalie occupe-t-elle ce poste au moment du texte ?",
+            options: [
+                "deux ans",
+                "trois ans",
+                "cinq ans",
+                "trois mois"
+            ],
+            answer: 0,
+            explain: "النص يقول إنها تشغل المنصب منذ عامين الآن، بعد عقد مدته ثلاثة أشهر في البداية."
+        },
+        {
+            id: "fr2su1-944",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Selon le document sur les femmes au foyer, comment leur nombre a-t-il évolué ?",
+            options: [
+                "il a diminué",
+                "il est resté stable",
+                "il a augmenté",
+                "il a doublé"
+            ],
+            answer: 0,
+            explain: "العدد تراجع من خمسة ملايين ونصف عام ١٩٦٨ إلى ثلاثة ملايين وثلاثمئة ألف، أي أن النموذج آخذ في الاختفاء."
+        },
+        {
+            id: "fr2su1-945",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « disparaître » dans le texte ?",
+            options: [
+                "devenir célèbre",
+                "changer de travail",
+                "ne plus être là",
+                "revenir"
+            ],
+            answer: 2,
+            explain: "« Disparaître » في النص تعني الزوال وعدم البقاء، إشارة إلى تراجع نموذج المرأة في البيت."
+        }
+    ]
+};
