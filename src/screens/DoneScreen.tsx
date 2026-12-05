@@ -4,7 +4,7 @@ import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
 import { fmt, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
-import { paperMarks, paperMinutes } from '../lib/quiz';
+import { paperMarks, paperMinutes, markingLoaded } from '../lib/quiz';
 import type { ModelPaper } from '../data/types';
 
 type Status = 'right' | 'wrong' | 'empty' | 'none';
@@ -139,6 +139,7 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
     const declaredMinutes = paper && paper.minutes ? `${ar(paper.minutes)} دقيقة` : `${ar(minutes)} دقيقة`;
     const minutesNote = paper && paper.minutes ? 'من ترويسة الورقة' : 'مؤقت الموقع، الورقة مش مذكورة فيها مدة';
     const unscoredCount = queue.length - scoredList.length;
+    const marking = paper ? markingLoaded(paper) : true;
     return <PageShell>
         <div className="bwq-shell bwq-exam">
             <SiteHead onHome={onHome} />
@@ -147,14 +148,21 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                     <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
                     <span className="ex-top-t">{paper ? paper.title : ''}</span>
                 </div>
-                <section className="ex-score">
-                    <ScoreRing pct={pct} />
-                    <div className="ex-score-txt">
-                        <p className="ex-score-label">درجتك</p>
-                        <p className="ex-score-big">{ar(earned)} <span>من {ar(total)}</span></p>
-                        <p className="ex-score-sub">جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال</p>
-                    </div>
-                </section>
+                {marking
+                    ? <section className="ex-score">
+                        <ScoreRing pct={pct} />
+                        <div className="ex-score-txt">
+                            <p className="ex-score-label">درجتك</p>
+                            <p className="ex-score-big">{ar(earned)} <span>من {ar(total)}</span></p>
+                            <p className="ex-score-sub">جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال</p>
+                        </div>
+                    </section>
+                    : <section className="ex-score is-unloaded">
+                        <div className="ex-score-txt">
+                            <p className="ex-score-label">درجات الورقة مش محمّلة</p>
+                            <p className="ex-score-sub">الورقة فيها قسم بدرجتين للسؤال، ودرجات الأسئلة لسه مش متسجّلة، فمش بنحسب درجة عشان ماتطلعش ناقصة. جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال.</p>
+                        </div>
+                    </section>}
                 <p className="ex-disclaimer">
                     <span aria-hidden="true">i</span>
                     الدرجة دي محسوبة على الأسئلة المنشورة عندنا، مش الدرجة الرسمية للورقة.

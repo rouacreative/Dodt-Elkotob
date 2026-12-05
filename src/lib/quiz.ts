@@ -68,6 +68,14 @@ export function paperMarks(paper: ModelPaper): number {
     return paper.questions.reduce((sum, q) => sum + (q.scored === false ? 0 : (q.marks === undefined ? 1 : q.marks)), 0);
 }
 
+// ورقة ترويستها فيها قسم بدرجتين وأسئلتها مش متسجّلة عليها الدرجة: الحساب هيطلع ناقص،
+// فبنوقف عرض الدرجة بدل ما نطلع رقم غلط شكله نتيجة.
+export function markingLoaded(paper: ModelPaper): boolean {
+    const hasTwoMarkSection = (paper.sections || []).some((sec) => (sec.marks || 0) > 1);
+    if (!hasTwoMarkSection) return true;
+    return paper.questions.every((q) => q.scored === false || typeof q.marks === 'number');
+}
+
 export function paperMinutes(paper: ModelPaper): number {
     return paper.minutes || PAPER_MINUTES_FALLBACK;
 }
