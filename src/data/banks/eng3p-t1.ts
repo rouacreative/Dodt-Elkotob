@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثالث الإعدادي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Personal Identity + Unit 2: Communication with Family and Friends + Unit 3: Artificial Intelligence",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ١٣–٢٥ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٢٧–٣٧ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٤١–٥٢ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص١٦: درس الاستماع (Lesson 2: Self-Discovery) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٢٦: صفحة تقييم ذاتي (Self-Reflection) قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٢٧–٣٣: أنشطة المراجعة العامة في نهاية الوحدة أُدرجت أسئلتها في ملفات أخرى عند الحاجة، ولم تُستخدم هنا | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٢٩: درس الاستماع (Communication, Challenges and Solutions) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٣٩: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٣٨: تدريبات مراجعة الوحدة (Vocabulary / Language / Writing) أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٤٣: درس الاستماع (AI Technology) أسئلته مبنية على مقاطع صوتية غير مكتوبة في الكتاب، فلم تُدرج أسئلته | ص٥٣: صفحة التقييم (Assessment Corner) أغلبها كتابة حرة وتصريف أفعال، واكتُفي بما أُدرج من قواعد الوحدة | ص٤٥، ٥١: تدريبات ملء الفراغ في الحوار (Role-Play) أنشطة إنتاجية، أُدرج منها سؤال واحد فقط للقاعدة نفسها | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج",
+    unit: "Unit 1: Personal Identity + Unit 2: Communication with Family and Friends + Unit 3: Artificial Intelligence + Unit 4: Screen Time",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ١٣–٢٥ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٢٧–٣٧ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٤١–٥٢ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٦٠–٦٩ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص١٦: درس الاستماع (Lesson 2: Self-Discovery) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٢٦: صفحة تقييم ذاتي (Self-Reflection) قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٢٧–٣٣: أنشطة المراجعة العامة في نهاية الوحدة أُدرجت أسئلتها في ملفات أخرى عند الحاجة، ولم تُستخدم هنا | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٢٩: درس الاستماع (Communication, Challenges and Solutions) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٣٩: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٣٨: تدريبات مراجعة الوحدة (Vocabulary / Language / Writing) أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٤٣: درس الاستماع (AI Technology) أسئلته مبنية على مقاطع صوتية غير مكتوبة في الكتاب، فلم تُدرج أسئلته | ص٥٣: صفحة التقييم (Assessment Corner) أغلبها كتابة حرة وتصريف أفعال، واكتُفي بما أُدرج من قواعد الوحدة | ص٤٥، ٥١: تدريبات ملء الفراغ في الحوار (Role-Play) أنشطة إنتاجية، أُدرج منها سؤال واحد فقط للقاعدة نفسها | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٦٢: درس الاستماع (Smart Habits for Egypt's Smart Future) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٧١: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٧٠: تدريبات المراجعة النهائية للوحدة أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج",
     questions: [
         {
             id: "eng3pu1-1",
@@ -1976,6 +1976,694 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "الأشياء هي التي ستُنجز، فيُستخدم will be done في المبني للمجهول."
+        },
+        {
+            id: "eng3pu4-1",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 1: Screen Time",
+            topic: "Reading",
+            level: "سهل",
+            text: "Screen time means:",
+            options: [
+                "the time spent doing homework",
+                "the total time a person spends looking at screens",
+                "the number of screens in a house",
+                "the time spent sleeping"
+            ],
+            answer: 1,
+            explain: "يعرّف النص وقت الشاشة بأنه مجموع الوقت الذي يقضيه الشخص في النظر إلى الشاشات كالهواتف والحواسيب والأجهزة اللوحية والتلفاز."
+        },
+        {
+            id: "eng3pu4-2",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 1: Screen Time",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which type of screen time does the text describe as useful?",
+            options: [
+                "doing schoolwork or learning a new skill online",
+                "watching videos for hours",
+                "playing games for hours",
+                "scrolling through social media all day"
+            ],
+            answer: 0,
+            explain: "يفرّق النص بين وقت الشاشة المفيد كأداء الواجبات وتعلم مهارة جديدة، وغير المفيد كقضاء ساعات في الفيديو والألعاب."
+        },
+        {
+            id: "eng3pu4-3",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 1: Screen Time",
+            topic: "Reading",
+            level: "متوسط",
+            text: "According to experts, young people should not spend more than ______ a day on entertainment screen time.",
+            options: [
+                "one hour",
+                "three hours",
+                "six hours",
+                "two hours"
+            ],
+            answer: 3,
+            explain: "ينصح الخبراء ألا يزيد وقت الترفيه على الشاشات عن ساعتين يوميًّا."
+        },
+        {
+            id: "eng3pu4-4",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 1: Screen Time",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Screen use should be balanced with:",
+            options: [
+                "more homework",
+                "extra lessons",
+                "physical activity, face-to-face time with friends and rest",
+                "sleeping late"
+            ],
+            answer: 2,
+            explain: "يدعو النص إلى الموازنة بين الشاشات والنشاط البدني واللقاء المباشر بالأصدقاء والراحة."
+        },
+        {
+            id: "eng3pu4-5",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 1: Screen Time",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which health problems does too much screen time cause?",
+            options: [
+                "strong muscles",
+                "tired eyes, headaches and trouble sleeping",
+                "better eyesight",
+                "deeper sleep"
+            ],
+            answer: 1,
+            explain: "يذكر النص أن الإفراط في وقت الشاشة يؤذي الصحة جسديًّا ونفسيًّا فيسبب إجهاد العين والصداع وصعوبة النوم."
+        },
+        {
+            id: "eng3pu4-6",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 1: Screen Time",
+            topic: "Reading",
+            level: "صعب",
+            text: "What does the text advise you to do to avoid the side effects of screens?",
+            options: [
+                "take short breaks during meals, before bedtime and while doing homework",
+                "stop using screens for a whole year",
+                "use screens only at school",
+                "increase entertainment screen time"
+            ],
+            answer: 0,
+            explain: "ينصح النص بأخذ فترات راحة قصيرة في أثناء الطعام وقبل النوم وأثناء الواجب، وممارسة أنشطة بعيدة عن الشاشات."
+        },
+        {
+            id: "eng3pu4-7",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 1: Screen Time",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Related to the body means:",
+            options: [
+                "mental",
+                "useful",
+                "expert",
+                "physical"
+            ],
+            answer: 3,
+            explain: "كلمة physical تعني ما يتصل بالجسم."
+        },
+        {
+            id: "eng3pu4-8",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 1: Screen Time",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Fun activities like games or watching TV are called:",
+            options: [
+                "balance",
+                "expert",
+                "entertainment",
+                "screen time"
+            ],
+            answer: 2,
+            explain: "كلمة entertainment تعني الترفيه، وهو الأنشطة الممتعة كالألعاب ومشاهدة التلفاز."
+        },
+        {
+            id: "eng3pu4-9",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 1: Screen Time",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A person who knows a lot about something is an:",
+            options: [
+                "entertainment",
+                "expert",
+                "balance",
+                "activity"
+            ],
+            answer: 1,
+            explain: "كلمة expert تعني الخبير، أي من يعرف الكثير عن مجال معين."
+        },
+        {
+            id: "eng3pu4-10",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 1: Screen Time",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "To keep things equal or in the right amount is to:",
+            options: [
+                "balance",
+                "waste",
+                "reduce",
+                "scroll"
+            ],
+            answer: 0,
+            explain: "كلمة balance تعني الموازنة، أي إبقاء الأمور في المقدار المناسب."
+        },
+        {
+            id: "eng3pu4-11",
+            unit: "Unit 4: Screen Time",
+            lesson: "Language: Modal Verbs and Connectors",
+            topic: "Grammar",
+            level: "سهل",
+            text: "We use (must) to express:",
+            options: [
+                "permission",
+                "prohibition",
+                "advice",
+                "obligation"
+            ],
+            answer: 3,
+            explain: "يُستخدم must للتعبير عن الإلزام، مثل: You must follow safety rules."
+        },
+        {
+            id: "eng3pu4-12",
+            unit: "Unit 4: Screen Time",
+            lesson: "Language: Modal Verbs and Connectors",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "We use (mustn't) to express:",
+            options: [
+                "obligation",
+                "advice",
+                "prohibition",
+                "ability"
+            ],
+            answer: 2,
+            explain: "يُستخدم mustn't للتعبير عن المنع، مثل: You mustn't lie about your identity online."
+        },
+        {
+            id: "eng3pu4-13",
+            unit: "Unit 4: Screen Time",
+            lesson: "Language: Modal Verbs and Connectors",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "We use (should / shouldn't) to express:",
+            options: [
+                "prohibition",
+                "advice",
+                "permission",
+                "obligation"
+            ],
+            answer: 1,
+            explain: "يُستخدم should وshouldn't لتقديم النصيحة، مثل: You should limit your screen time."
+        },
+        {
+            id: "eng3pu4-14",
+            unit: "Unit 4: Screen Time",
+            lesson: "Language: Modal Verbs and Connectors",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: You ______ make noise in the library.",
+            options: [
+                "mustn't",
+                "must",
+                "should",
+                "can"
+            ],
+            answer: 0,
+            explain: "المكتبة مكان يمنع فيه إحداث الضوضاء، فيُستخدم mustn't للمنع."
+        },
+        {
+            id: "eng3pu4-15",
+            unit: "Unit 4: Screen Time",
+            lesson: "Language: Modal Verbs and Connectors",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: You ______ cross the road when the light is red.",
+            options: [
+                "can",
+                "should",
+                "must",
+                "mustn't"
+            ],
+            answer: 3,
+            explain: "عبور الطريق في الضوء الأحمر ممنوع، فيُستخدم mustn't."
+        },
+        {
+            id: "eng3pu4-16",
+            unit: "Unit 4: Screen Time",
+            lesson: "Language: Modal Verbs and Connectors",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which words are used to show contrast?",
+            options: [
+                "and, also, too",
+                "first, next, finally",
+                "while, although, even though",
+                "so, because, since"
+            ],
+            answer: 2,
+            explain: "يذكر الدرس أن while وalthough وeven though تُستخدم لإظهار التعارض أو التناقض."
+        },
+        {
+            id: "eng3pu4-17",
+            unit: "Unit 4: Screen Time",
+            lesson: "Language: Modal Verbs and Connectors",
+            topic: "Grammar",
+            level: "صعب",
+            text: "(On one hand ... on the other hand) is used to:",
+            options: [
+                "show a sequence of events",
+                "show balance between two sides of an idea",
+                "give a reason",
+                "ask a question"
+            ],
+            answer: 1,
+            explain: "يُستخدم هذا التركيب لعرض وجهي الفكرة والتوازن بينهما."
+        },
+        {
+            id: "eng3pu4-18",
+            unit: "Unit 4: Screen Time",
+            lesson: "Language: Modal Verbs and Connectors",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: ______ it was raining, we went outside.",
+            options: [
+                "Although",
+                "Because",
+                "So",
+                "And"
+            ],
+            answer: 0,
+            explain: "الجملة تعبّر عن تعارض بين المطر والخروج، فيناسبها Although."
+        },
+        {
+            id: "eng3pu4-19",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 3: Balancing Screen Time",
+            topic: "Reading",
+            level: "سهل",
+            text: "Why was the writer shocked when checking the screen time report?",
+            options: [
+                "because the phone was lost",
+                "because the report was empty",
+                "because a movie lasted six hours",
+                "because the phone was used for almost six hours each day"
+            ],
+            answer: 3,
+            explain: "تفاجأ الكاتب من تقرير وقت الشاشة إذ استخدم هاتفه نحو ست ساعات يوميًّا."
+        },
+        {
+            id: "eng3pu4-20",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 3: Balancing Screen Time",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What was the writer's new plan for using the phone?",
+            options: [
+                "to stop using it completely",
+                "to use it only at weekends",
+                "to use it for only one hour after school",
+                "to buy a new phone"
+            ],
+            answer: 2,
+            explain: "قرر الكاتب استخدام الهاتف ساعة واحدة فقط بعد المدرسة."
+        },
+        {
+            id: "eng3pu4-21",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 3: Balancing Screen Time",
+            topic: "Reading",
+            level: "متوسط",
+            text: "To focus better while studying, the writer decided to:",
+            options: [
+                "listen to music",
+                "turn off social media notifications and keep the phone away",
+                "study with friends online",
+                "keep the phone nearby"
+            ],
+            answer: 1,
+            explain: "من خطته إيقاف إشعارات وسائل التواصل وإبعاد الهاتف أثناء الدراسة."
+        },
+        {
+            id: "eng3pu4-22",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 3: Balancing Screen Time",
+            topic: "Reading",
+            level: "متوسط",
+            text: "In the evening, the writer plans to:",
+            options: [
+                "read a book or write in a journal",
+                "play games online",
+                "watch TV",
+                "call friends"
+            ],
+            answer: 0,
+            explain: "قبل النوم يخطط الكاتب لقراءة كتاب أو الكتابة في مذكراته."
+        },
+        {
+            id: "eng3pu4-23",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 3: Balancing Screen Time",
+            topic: "Reading",
+            level: "صعب",
+            text: "What does the writer hope to gain from the plan?",
+            options: [
+                "more followers online",
+                "higher marks only",
+                "a new phone",
+                "better sleep, less stress and more time for fun activities"
+            ],
+            answer: 3,
+            explain: "يأمل الكاتب أن ينام أفضل ويشعر بتوتر أقل ويجد وقتًا أكبر لأنشطة ممتعة."
+        },
+        {
+            id: "eng3pu4-24",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 3: Balancing Screen Time",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The word (stressed) is the opposite of:",
+            options: [
+                "worried",
+                "angry",
+                "relaxed",
+                "nervous"
+            ],
+            answer: 2,
+            explain: "كلمة stressed تعني متوترًا، وعكسها relaxed أي هادئًا مرتاحًا."
+        },
+        {
+            id: "eng3pu4-25",
+            unit: "Unit 4: Screen Time",
+            lesson: "Story Time: The School Garden Project - Chapter Four",
+            topic: "Reading",
+            level: "سهل",
+            text: "How did the garden look after three months of hard work?",
+            options: [
+                "empty and dry",
+                "amazing, and students started eating lunch outside",
+                "closed to students",
+                "the same as before"
+            ],
+            answer: 1,
+            explain: "بعد ثلاثة أشهر من العمل الجاد أصبحت الحديقة رائعة، وبدأ الطلاب يتناولون غداءهم في الخارج بين الطماطم والخس والزهور."
+        },
+        {
+            id: "eng3pu4-26",
+            unit: "Unit 4: Screen Time",
+            lesson: "Story Time: The School Garden Project - Chapter Four",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Why did everyone feel proud?",
+            options: [
+                "because the cafeteria began using some of the garden vegetables",
+                "because the school won a prize",
+                "because the garden was sold",
+                "because new classrooms were built"
+            ],
+            answer: 0,
+            explain: "بدأت المقصف يستخدم بعض خضر الحديقة، فشعر الجميع بالفخر."
+        },
+        {
+            id: "eng3pu4-27",
+            unit: "Unit 4: Screen Time",
+            lesson: "Story Time: The School Garden Project - Chapter Four",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What did Zeina learn about being a leader?",
+            options: [
+                "it means always having the answers",
+                "it means giving orders only",
+                "it means working alone",
+                "it means being responsible for both the successes and the mistakes"
+            ],
+            answer: 3,
+            explain: "تعلمت زينة أن القيادة ليست امتلاك الإجابات دائمًا، بل تحمّل المسؤولية عن النجاحات والأخطاء معًا."
+        },
+        {
+            id: "eng3pu4-28",
+            unit: "Unit 4: Screen Time",
+            lesson: "Story Time: The School Garden Project - Chapter Four",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What did Zeina do when some plants did not grow well?",
+            options: [
+                "she blamed the other students",
+                "she stopped the project",
+                "she did not blame anyone and worked with the team to find solutions",
+                "she left the team"
+            ],
+            answer: 2,
+            explain: "لم تُلقِ زينة اللوم على أحد، بل عملت مع الفريق لإيجاد حلول."
+        },
+        {
+            id: "eng3pu4-29",
+            unit: "Unit 4: Screen Time",
+            lesson: "Story Time: The School Garden Project - Chapter Four",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How did the students help the environment?",
+            options: [
+                "they used more water",
+                "they used eco-friendly methods with no harmful chemicals",
+                "they bought new tools",
+                "they planted plastic flowers"
+            ],
+            answer: 1,
+            explain: "استخدم الطلاب أساليب صديقة للبيئة، بلا مواد كيميائية ضارة وبأسمدة طبيعية فقط."
+        },
+        {
+            id: "eng3pu4-30",
+            unit: "Unit 4: Screen Time",
+            lesson: "Story Time: The School Garden Project - Chapter Four",
+            topic: "Reading",
+            level: "صعب",
+            text: "How did the garden affect students who were not on the team?",
+            options: [
+                "students from other classes started visiting and asking how to help",
+                "they refused to enter the garden",
+                "they complained to the head teacher",
+                "they ignored the garden"
+            ],
+            answer: 0,
+            explain: "بدأ طلاب من فصول أخرى يزورون الحديقة، بعضهم سأل كيف يمكن أن يساعد."
+        },
+        {
+            id: "eng3pu4-31",
+            unit: "Unit 4: Screen Time",
+            lesson: "Story Time: The School Garden Project - Chapter Four",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A person who guides or is in charge of a group is a:",
+            options: [
+                "visitor",
+                "gardener",
+                "tourist",
+                "leader"
+            ],
+            answer: 3,
+            explain: "كلمة leader تعني القائد، أي من يوجّه المجموعة أو يديرها."
+        },
+        {
+            id: "eng3pu4-32",
+            unit: "Unit 4: Screen Time",
+            lesson: "Story Time: The School Garden Project - Chapter Four",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Something that is not harmful to nature is:",
+            options: [
+                "chemical",
+                "harmful",
+                "eco-friendly",
+                "natural"
+            ],
+            answer: 2,
+            explain: "كلمة eco-friendly تعني صديقًا للبيئة وغير ضار بها."
+        },
+        {
+            id: "eng3pu4-33",
+            unit: "Unit 4: Screen Time",
+            lesson: "Story Time: The School Garden Project - Chapter Four",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Caring for the Earth and future generations is called:",
+            options: [
+                "natural fertilizer",
+                "global responsibility",
+                "balance",
+                "screen time"
+            ],
+            answer: 1,
+            explain: "كلمة global responsibility تعني المسؤولية العالمية، أي رعاية الأرض والأجيال القادمة."
+        },
+        {
+            id: "eng3pu4-34",
+            unit: "Unit 4: Screen Time",
+            lesson: "Story Time: The School Garden Project - Chapter Four",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "To say that someone is responsible for a mistake is to:",
+            options: [
+                "blame them",
+                "praise them",
+                "thank them",
+                "help them"
+            ],
+            answer: 0,
+            explain: "كلمة blame تعني إلقاء اللوم على شخص في خطأ ما."
+        },
+        {
+            id: "eng3pu4-35",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 5: Let's Talk - Talking About Screen Time",
+            topic: "Speaking",
+            level: "سهل",
+            text: "What is the mother's advice in the conversation?",
+            options: [
+                "to stop using screens at all",
+                "to buy a new tablet",
+                "to study all night",
+                "to find a good balance between entertainment screen time and other activities"
+            ],
+            answer: 3,
+            explain: "تنصح الأم ابنها بأن يوازن بين وقت الشاشة للترفيه والأنشطة الأخرى."
+        },
+        {
+            id: "eng3pu4-36",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 5: Let's Talk - Talking About Screen Time",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "What does the son say in defence of screens?",
+            options: [
+                "that screens are always harmful",
+                "that he never uses screens",
+                "that screens help him stay focused when he studies",
+                "that screens are cheap"
+            ],
+            answer: 2,
+            explain: "يقول الابن إن الشاشات تساعده على التركيز في الدراسة، فترد الأم بأنها قد تكون إلهاءً كبيرًا إن لم يُحسن استخدامها."
+        },
+        {
+            id: "eng3pu4-37",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 5: Let's Talk - Talking About Screen Time",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "What does Nader advise Gamal to do?",
+            options: [
+                "play games all evening",
+                "set a timer for game and study time and avoid screens before bedtime",
+                "study without any breaks",
+                "buy a bigger screen"
+            ],
+            answer: 1,
+            explain: "ينصح نادر بأن يضع مؤقتًا لوقت اللعب والدراسة، ويتجنب الشاشات قبل النوم لينام جيدًا."
+        },
+        {
+            id: "eng3pu4-38",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 5: Let's Talk - Talking About Screen Time",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "Why does the lesson advise using modal verbs when giving advice?",
+            options: [
+                "because they make the advice sound friendly and polite",
+                "because they make sentences longer",
+                "because they show the past",
+                "because they ask questions"
+            ],
+            answer: 0,
+            explain: "يذكر الدرس أن كلمات مثل should وcould وmust تجعل النصيحة ودودة ومهذبة."
+        },
+        {
+            id: "eng3pu4-39",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 5: Let's Talk - Talking About Screen Time",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: Turn ______ the lights when you don't need them.",
+            options: [
+                "on",
+                "up",
+                "away",
+                "off"
+            ],
+            answer: 3,
+            explain: "الفعل المركب turn off يعني إطفاء الأنوار."
+        },
+        {
+            id: "eng3pu4-40",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 5: Let's Talk - Talking About Screen Time",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: Joury keeps her phone ______ when she is studying.",
+            options: [
+                "up",
+                "off",
+                "away",
+                "on"
+            ],
+            answer: 2,
+            explain: "التعبير keep away يعني إبعاد الشيء عن المتناول."
+        },
+        {
+            id: "eng3pu4-41",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 6: Small Change - Writing a Blog Post",
+            topic: "Writing",
+            level: "سهل",
+            text: "A good blog post should start with:",
+            options: [
+                "a list of new words",
+                "a title that gets people interested",
+                "a long apology",
+                "the writer's address"
+            ],
+            answer: 1,
+            explain: "من إرشادات الدرس أن يبدأ المقال بعنوان يجذب اهتمام القارئ، ثم تفاصيل الموضوع وصور مناسبة."
+        },
+        {
+            id: "eng3pu4-42",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 6: Small Change - Writing a Blog Post",
+            topic: "Writing",
+            level: "متوسط",
+            text: "How should a blog post end according to the hints?",
+            options: [
+                "with a call to action",
+                "with a new title",
+                "with a question about grammar",
+                "with the date"
+            ],
+            answer: 0,
+            explain: "ينصح الدرس بإنهاء المقال بدعوة القارئ إلى فعل شيء (call to action)."
+        },
+        {
+            id: "eng3pu4-43",
+            unit: "Unit 4: Screen Time",
+            lesson: "Lesson 6: Small Change - Writing a Blog Post",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which modal verbs does the lesson use in its target language?",
+            options: [
+                "may, might and shall",
+                "would, could and ought",
+                "do, does and did",
+                "should, must and can"
+            ],
+            answer: 3,
+            explain: "أمثلة الدرس تستخدم should في (You should try harder)، وmust في (You must focus on your dream)، وcan في (You can use technological tools wisely)."
         }
     ]
 };
