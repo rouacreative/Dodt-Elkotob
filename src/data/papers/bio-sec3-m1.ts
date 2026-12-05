@@ -9,7 +9,7 @@ export const paper: ModelPaper = {
     year: "sec-3",
     sourceUrl: "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/Guidance_models_2025_2026/Biology_EN_3_Secondary_1.pdf",
     note: "الورقة الرسمية كما هي بالترتيب الإنجليزي: أولاً ٣٢ سؤال اختيار من متعدد بدرجة لكل سؤال، ثانياً ١٢ سؤال اختيار من متعدد بدرجتين لكل سؤال، ثم سؤالان مقاليان (٤٥ و٤٦) لم يُضمنا لأنهما ليسا اختيارًا من متعدد. الورقة مش مكتوب فيها الزمن، فمفيش مؤقت. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة.",
-    skipped: "السؤالان ٤٥ و٤٦ مقاليان (تكوين حبة اللقاح وتأثير استبدال القواعد) فمش اختيار من متعدد. والأسئلة ١ و٦ و٨ و١٣ و٢١ و٣٠ منشورة ومعلّمة «غير محسوب»: ١ و٨ و٣٠ فيهم أكتر من قراءة محتملة للإجابة، و٦ و١٣ و٢١ معتمدين على أشكال وتسميات مش مقروءة بدقة من الملف. باقي ٣٨ سؤال إجابتهم محسوبة.",
+    skipped: "السؤالان ٤٥ و٤٦ مقاليان فمش اختيار من متعدد. والأسئلة ١ و٢ و٥ و٦ و٨ و١٣ و١٦ و٢١ و٣٠ و٣٨ و٤٣ منشورة ومعلّمة «غير محسوب»: ٢ و٥ و١٦ و٣٨ و٤٣ معتمدين على أشكال مش منشورة مع الأسئلة، و٦ و١٣ و٢١ كمان أشكال وتسميات مش مقروءة بدقة من الملف، و١ و٨ و٣٠ فيهم أكتر من قراءة محتملة للإجابة. باقي ٣٣ سؤال إجابتهم محسوبة.",
     questions: [
         {
             n: 1,
@@ -18,7 +18,7 @@ export const paper: ModelPaper = {
                 "Ulna",
                 "Radius",
                 "Scapula",
-                "Pelvis",
+                "Pelvis"
             ],
             answer: null,
             why: "السؤال بيسأل عن عظمة من غير تجويف يستقر فيه رأس عظمة تانية، والاختيارات كلها (الزند والكعبرة واللوح والحوض) ليها اختلاف في وصف التجويف بين ثلمة وحفرة، ومش عارفين نحدد القراءة المقصودة من غير مراجعة الكتاب، فالسؤال غير محسوب.",
@@ -28,14 +28,14 @@ export const paper: ModelPaper = {
             n: 2,
             text: "The opposite figure represents the elbow joint. Which structures shown in the figure are characterized by a degree of elasticity and ability to increase in length?",
             options: [
-                "2",
-                "4",
-                "5",
-                "3",
+                "Structure 2",
+                "Structure 4",
+                "Structure 5",
+                "Structure 3"
             ],
-            answer: 1,
-            why: "التركيب رقم (٤) في الشكل هو العضلة، والعضلة هي اللي بتتميز بدرجة من المرونة والقدرة على الاستطالة (الانقباض والاستطالة)، أما (١) و(٢) فمحفظة المفصل والأربطة و(٣) عظمة الساعد.",
-            scored: true
+            answer: -1,
+            why: "السؤال معتمد على قراءة شكل مش منشور مع الأسئلة، فمش ممكن الطالب يجيب عليه من النص وحده، وده سبب إنه مش محسوب في الدرجة. التركيب رقم (٤) في الشكل هو العضلة، والعضلة هي اللي بتتميز بدرجة من المرونة والقدرة على الاستطالة (الانقباض والاستطالة)، أما (١) و(٢) فمحفظة المفصل والأربطة و(٣) عظمة الساعد.",
+            scored: false
         },
         {
             n: 3,
@@ -44,7 +44,7 @@ export const paper: ModelPaper = {
                 "Helps living organism to look for its food",
                 "Performed by all living organisms",
                 "Helps living organism to escape from dangers",
-                "Performed by some unicellular organisms",
+                "Performed by some unicellular organisms"
             ],
             answer: 1,
             why: "الحركة الكلية مش بتيقوم بيها كل الكائنات الحية؛ فيه كائنات ثابتة زي النباتات مش بتتحرك من مكانها، فالعبارة (ب) هي الغلط.",
@@ -57,7 +57,7 @@ export const paper: ModelPaper = {
                 "In the center of the muscle fiber",
                 "In the middle of the sarcomere",
                 "Close to sarcolemma",
-                "Adjacent to myosin filaments",
+                "Adjacent to myosin filaments"
             ],
             answer: 2,
             why: "الليفة العضلية الهيكلية متعددة الأنوية وأنويتها بتقع ملاصقة للغلاف العضلي (السركوليما) تحت سطح الليفة، مش في النص زي العضلة الملساء.",
@@ -70,11 +70,11 @@ export const paper: ModelPaper = {
                 "Both X and Y are activators",
                 "Both X and Y are inhibitors",
                 "X is an inhibitor, Y is an activator",
-                "X is an activator, Y is an inhibitor",
+                "X is an activator, Y is an inhibitor"
             ],
-            answer: 2,
-            why: "في الرسم نشاط الهرمون X بيقل كلما زاد معدل العملية الحيوية (علاقة عكسية = مثبط)، والهرمون Y بيزيد مع زيادة النشاط (علاقة طردية = منشط). الاختيار (ج).",
-            scored: true
+            answer: -1,
+            why: "السؤال معتمد على قراءة شكل مش منشور مع الأسئلة، فمش ممكن الطالب يجيب عليه من النص وحده، وده سبب إنه مش محسوب في الدرجة. في الرسم نشاط الهرمون X بيقل كلما زاد معدل العملية الحيوية (علاقة عكسية = مثبط)، والهرمون Y بيزيد مع زيادة النشاط (علاقة طردية = منشط). الاختيار (ج).",
+            scored: false
         },
         {
             n: 6,
@@ -83,7 +83,7 @@ export const paper: ModelPaper = {
                 "X hormones affect the liver, and Y hormones affect the exocrine part of gland X.",
                 "X hormones affect the liver, and Y hormones affect the endocrine part of gland X.",
                 "X and Y hormones affect endocrine glands.",
-                "X and Y hormones affect exocrine glands.",
+                "X and Y hormones affect exocrine glands."
             ],
             answer: null,
             why: "تسميات الغدتين (X) و(Y) في الشكل صغيرة ومش واضحة بما يكفي لتحديد الغدة المقصودة بدقة، فالسؤال غير محسوب لحد ما يراجع على الصفحة الأصلية.",
@@ -96,7 +96,7 @@ export const paper: ModelPaper = {
                 "ADH secretion increases",
                 "ADH secretion decreases",
                 "Aldosterone secretion increases",
-                "Aldosterone secretion decreases",
+                "Aldosterone secretion decreases"
             ],
             answer: 1,
             why: "الهرمون المضاد للإدرار (ADH) هو اللي بيزود إعادة امتصاص الماء في القنوات الجامعة؛ لما إدراره يقل، الماء بيتطرد والبول بيخف تركيزه، فانخفاض تركيز البول غير الطبيعي سببه نقص إفراز ADH.",
@@ -109,7 +109,7 @@ export const paper: ModelPaper = {
                 "Each of their cells are 2N",
                 "Each of their cells are surrounded by a thick coat",
                 "The number of divisions before liberation of the produced cells",
-                "The type of division used in reproduction",
+                "The type of division used in reproduction"
             ],
             answer: null,
             why: "الاختيارين (ج) و(د) بيوصفوا نفس الفكرة تقريبًا (تجرثم الأميبا وانشطار البلازموديوم: انقسامات متعددة قبل تحرر الخلايا)، ومش قادرين نحدد الاختيار المقصود في الورقة، فالسؤال غير محسوب.",
@@ -122,7 +122,7 @@ export const paper: ModelPaper = {
                 "The Presence of male and female gametes",
                 "Doesn't pass through mitotic division",
                 "Occurs in higher plants and animals only",
-                "Must pass through meiotic division",
+                "Must pass through meiotic division"
             ],
             answer: 3,
             why: "أهم ما يميز التكاثر الجنسي هو مروره بانقسام اختزالي (ميوزي) لتكوين الأمشاج أحادية الكروموسومات؛ وجود الأمشاج لوحده مش كفاية لأن فيه كائنات بتنتج أمشاج بتكوين لا ميوزي.",
@@ -135,7 +135,7 @@ export const paper: ModelPaper = {
                 "Pollination - Fertilization - Seed Formation",
                 "Seed Formation - Pollination - Fertilization",
                 "Fertilization - Pollination - Fruit Formation",
-                "Embryo Formation - Fertilization - Pollination",
+                "Embryo Formation - Fertilization - Pollination"
             ],
             answer: 0,
             why: "في نبات الفول: أولاً التلقيح (انتقال حبوب اللقاح للميسم)، ثم الإخصاب (اتحاد الأمشاج)، ثم تكوين البذور داخل الثمرة. الاختيار (أ).",
@@ -148,7 +148,7 @@ export const paper: ModelPaper = {
                 "Protection of seeds and helping their dispersal.",
                 "Attraction of insects for pollination.",
                 "Formation of ovules and fertilization.",
-                "Production of food for the plant seed embryos.",
+                "Production of food for the plant seed embryos."
             ],
             answer: 0,
             why: "الثمرة وظيفتها حماية البذور والمساعدة في نشرها؛ جذب الحشرات وظيفة الزهرة، وتكوين البويضات وظيفة المبيض قبل الإخصاب.",
@@ -161,7 +161,7 @@ export const paper: ModelPaper = {
                 "Increasing the activity of the seminiferous tubules",
                 "Increasing the activity of the epididymis",
                 "Increasing the secretion of interstitial cells",
-                "Facilitating the sperm exiting from the body",
+                "Facilitating the sperm exiting from the body"
             ],
             answer: 0,
             why: "تكوين الحيوانات المنوية في الأنابيب المنوية محتاج درجة حرارة أقل من حرارة الجسم، ووجود كيس الصفن خارج تجويف الجسم بيوفر الجو الأبرد ده، فيزود نشاط الأنابيب المنوية.",
@@ -174,7 +174,7 @@ export const paper: ModelPaper = {
                 "K",
                 "L",
                 "Both K & M",
-                "Both K & L",
+                "Both K & L"
             ],
             answer: null,
             why: "السؤال معتمد على ترتيب الطبقات (K, L, M) في الشكل، والشكل مش مقروء بدقة كفاية عندنا، فالسؤال غير محسوب.",
@@ -187,7 +187,7 @@ export const paper: ModelPaper = {
                 "Cellulose and detoxifying enzymes",
                 "Subrin and receptors",
                 "Receptors and cellulose",
-                "Cutin and phenols",
+                "Cutin and phenols"
             ],
             answer: 3,
             why: "المناعة التركيبية في النبات بتمثلها طبقة الكيوتين (والسوبرين) اللي بتمنع دخول البكتيريا، والمناعة الكيميائية بيمثلها الفينولات والإنزيمات المحللة، فالترتيب الصحيح: كيوتين ثم فينولات. الاختيار (د).",
@@ -200,7 +200,7 @@ export const paper: ModelPaper = {
                 "Red blood cells",
                 "Spleen",
                 "White blood cells.",
-                "Tonsils.",
+                "Tonsils."
             ],
             answer: 0,
             why: "كرات الدم الحمراء وظيفتها نقل الأكسجين ومش من مكونات الجهاز المناعي، أما الطحال واللوزتين وكرات الدم البيضاء فكلها مكونات مناعية.",
@@ -213,11 +213,11 @@ export const paper: ModelPaper = {
                 "K",
                 "M",
                 "L",
-                "N",
+                "N"
             ],
-            answer: 3,
-            why: "في تركيب الجسم المضاد، المنطقة الثابتة (الساق) هي اللي ثابتة الشكل والتركيب في كل الأجسام المضادة، والمناطق المتغيرة عند الأطراف هي اللي بتختلف حسب المولد الضد. الساق مشار إليها بـ N.",
-            scored: true
+            answer: -1,
+            why: "السؤال معتمد على قراءة شكل مش منشور مع الأسئلة، فمش ممكن الطالب يجيب عليه من النص وحده، وده سبب إنه مش محسوب في الدرجة. في تركيب الجسم المضاد، المنطقة الثابتة (الساق) هي اللي ثابتة الشكل والتركيب في كل الأجسام المضادة، والمناطق المتغيرة عند الأطراف هي اللي بتختلف حسب المولد الضد. الساق مشار إليها بـ N.",
+            scored: false
         },
         {
             n: 17,
@@ -226,7 +226,7 @@ export const paper: ModelPaper = {
                 "The adaptive immune system is more rapid in its response than the innate immune system.",
                 "The adaptive immune system produces a longer-lasting defense than the innate immune system.",
                 "The innate immune system produces a more specific defense than the adaptive immune system.",
-                "The innate immune system produces memory cells that are not produced by the adaptive immune system.",
+                "The innate immune system produces memory cells that are not produced by the adaptive immune system."
             ],
             answer: 1,
             why: "المناعة المكتسبة أبطأ في الاستجابة الأولى لكنها أطول أثرًا وأكثر تخصصًا، وبتكوّن خلايا ذاكرة. فالصح أن المناعة المكتسبة بتنتج دفاعًا أطول أمدًا (ب).",
@@ -239,7 +239,7 @@ export const paper: ModelPaper = {
                 "It allows the two ends of the molecule to join to each other.",
                 "It allows each strand to act as a template for the construction of a new strand.",
                 "It gives the sugar-phosphate backbones their antiparallel orientation.",
-                "It increase the genetics diversity.",
+                "It increase the genetics diversity."
             ],
             answer: 1,
             why: "التكامل بين القواعد في الشريطين هو اللي بيسمح لكل شريط إنه يشتغل قالب (template) لبناء شريط جديد مطابق، وده أساس التضاعف ونقل المعلومات.",
@@ -252,7 +252,7 @@ export const paper: ModelPaper = {
                 "Because the polymerase enzyme only acts in the 3' → 5' direction on the new strand.",
                 "Because the polymerase enzyme cannot start synthesizing a new strand without a primer.",
                 "Because the two template strands are antiparallel.",
-                "Because helicase enzyme separates the two strands of DNA in one direction only.",
+                "Because helicase enzyme separates the two strands of DNA in one direction only."
             ],
             answer: 2,
             why: "لأن شريطي الـDNA متضادان في الاتجاه (antiparallel) والبوليميراز بيبني في اتجاه واحد فقط، فالشريط المتأخر بيتبني في قطع صغيرة متقطعة (قطعات أوكازاكي).",
@@ -265,7 +265,7 @@ export const paper: ModelPaper = {
                 "Protecting genetic material and making transcription processes precisely.",
                 "Facilitating gene transfer to neighboring cells.",
                 "Allowing the random increase in the number of chromosomes.",
-                "Enhancing the complexity of DNA by binding it to histone proteins.",
+                "Enhancing the complexity of DNA by binding it to histone proteins."
             ],
             answer: 0,
             why: "الغشاء النووي بيعزل المادة الوراثية ويحميها، وبيسمح بتنظيم النسخ (فصل النسخ عن الترجمة) فبيبقى أدق.",
@@ -278,7 +278,7 @@ export const paper: ModelPaper = {
                 "Both are regulatory proteins involved in specific reactions.",
                 "Both are structural proteins involved in building of the living organism.",
                 "Protein (A) is structural and (B) is regulatory.",
-                "Protein (A) is regulatory and (B) is structural.",
+                "Protein (A) is regulatory and (B) is structural."
             ],
             answer: null,
             why: "الرسم في الورقة غير واضح عندنا بالقدر اللي يحدد نوع البروتين (A) بدقة، فالسؤال غير محسوب لحد المراجعة على الصفحة الأصلية.",
@@ -291,7 +291,7 @@ export const paper: ModelPaper = {
                 "DNA replication.",
                 "Transcription.",
                 "Translation.",
-                "Genetic mutation repair.",
+                "Genetic mutation repair."
             ],
             answer: 1,
             why: "اليوراسيل قاعدة تخص الـRNA فقط (بديل الثايمين في DNA)، فلو الخلية فقدت القدرة على إنتاجه، النسخ (تكوين RNA) هو اللي هيتأثر مباشرة.",
@@ -304,7 +304,7 @@ export const paper: ModelPaper = {
                 "Plasmid length.",
                 "Restriction enzyme activity.",
                 "Complementarity of the sticky ends.",
-                "Type of bacteria used.",
+                "Type of bacteria used."
             ],
             answer: 2,
             why: "نجاح اللحام بيعتمد أساسًا على تكامل النهايات اللاصقة (sticky ends) الناتجة من نفس إنزيم القطع، فبتترابط بالتكامل بين القواعد.",
@@ -317,7 +317,7 @@ export const paper: ModelPaper = {
                 "Search for coal in the Eastern Desert",
                 "Exploring for platinum near to the south borders",
                 "Constructing an industrial facility near the Qattara Depression",
-                "Drilling groundwater wells near the New Valley",
+                "Drilling groundwater wells near the New Valley"
             ],
             answer: 1,
             why: "البحث عن البلاتين (فلز نادر) بيعتمد على الجيوكيمياء (تحليل العناصر في العينات) والمعدنية وعلم البلورات، فهو أنسب عمل للثلاثة مع بعض.",
@@ -330,7 +330,7 @@ export const paper: ModelPaper = {
                 "Inner core",
                 "Outer core",
                 "Asthenosphere",
-                "Oceanic crust",
+                "Oceanic crust"
             ],
             answer: 2,
             why: "الغلاف الموري (الأثينوسفير) صلب لكنه لدن بسبب الحرارة والضغط العاليين، فبيتحرك ببطء وهو اللي عليه بتتحرك الألواح.",
@@ -343,7 +343,7 @@ export const paper: ModelPaper = {
                 "Angular unconformity",
                 "Disconformity",
                 "Nonconformity",
-                "Sedimentary Conformable",
+                "Sedimentary Conformable"
             ],
             answer: 1,
             why: "الطبقين متوازيين (لا يوجد ميل) لكن بينهم سطح تعرية واضح ممثل في طبقة البازلت الرقيقة، وده عدم توافق متقطع (Disconformity).",
@@ -356,7 +356,7 @@ export const paper: ModelPaper = {
                 "Constant color",
                 "Belonging to the oxides",
                 "Metal luster",
-                "Has no weak bonding levels",
+                "Has no weak bonding levels"
             ],
             answer: 1,
             why: "ثاني أكسيد السيليكون هو الكوارتز، وبنيته الكيميائية أكسيد (SiO₂) فبينتمي لطائفة الأكاسيد. لونه متغير وليسته غير فلزية، وله مستويات ضعف في الترابط.",
@@ -369,7 +369,7 @@ export const paper: ModelPaper = {
                 "The temperature during crystallization",
                 "The type of chemical elements that make up the mineral only",
                 "The internal atomic structure and the arrangement of the structural units",
-                "The pressure exerted on the magma during crystallization",
+                "The pressure exerted on the magma during crystallization"
             ],
             answer: 2,
             why: "النظام البلوري بيتحدد بالتركيب الذكي الداخلي وترتيب الوحدات البنائية في الشبكة البلورية، مش بنوع العناصر لوحده ولا بظروف التبلور.",
@@ -382,7 +382,7 @@ export const paper: ModelPaper = {
                 "Graphite",
                 "Magnetite",
                 "Galena",
-                "Calcite",
+                "Calcite"
             ],
             answer: 2,
             why: "الجالينا (كبريتيد الرصاص) ليستها فلزية، وبتنفصم في ثلاث مستويات متعامدة (انفصام مكعبي تام)، وكثافتها النوعية عالية جدًا بسبب الرصاص.",
@@ -395,7 +395,7 @@ export const paper: ModelPaper = {
                 "Magma cooling → Sedimentation → Metamorphism",
                 "Sedimentation → Metamorphism → rock Melting",
                 "Metamorphism → Magma cooling → Sedimentation",
-                "Metamorphism → Sedimentation → rock Melting",
+                "Metamorphism → Sedimentation → rock Melting"
             ],
             answer: null,
             why: "التسلسل المنطقي (تبريد الصهير ← تحول ← ترسيب) مش موجود في الاختيارات بترتيبه الصحيح، فالسؤال غير محسوب لحد مراجعة الصفحة الأصلية.",
@@ -408,7 +408,7 @@ export const paper: ModelPaper = {
                 "Acidic intrusive and massive metamorphic",
                 "Acidic volcanic and foliated metamorphic",
                 "Lithified sedimentary and basic igneous",
-                "Fine-grained sedimentary and ultrabasic igneous",
+                "Fine-grained sedimentary and ultrabasic igneous"
             ],
             answer: 0,
             why: "الصهير الغني بالبوتاسيوم حمضي، ولما بيتداخل بين طبقات الرسوبيات ويتبلور جوه الأرض بيكوّن صخرًا ناريًا جوفيًا حمضيًا (جرانيت)، والصخر المتحول المتكون بفعل الحرارة حوله كتلي غير مورق. الاختيار (أ).",
@@ -421,7 +421,7 @@ export const paper: ModelPaper = {
                 "Limestone",
                 "Sandstone",
                 "Flint",
-                "Gypsum",
+                "Gypsum"
             ],
             answer: 0,
             why: "الحجر الجيري بيتكوّن أساسًا من معدن واحد هو الكالسيت، والكالسيت بينفصم انفصامًا معينيًا (rhombohedral).",
@@ -434,7 +434,7 @@ export const paper: ModelPaper = {
                 "A nervous muscular reflex action.",
                 "A muscular skeletal reflex action.",
                 "A skeletal muscular reflex action.",
-                "Reflex action and expansion of ligaments",
+                "Reflex action and expansion of ligaments"
             ],
             answer: 2,
             why: "حفظ التوازن وتعديل وضع الجسم بيتم بفعل منعكس عضلي هيكلي: مستقبلات في الأذن الداخلية → مراكز عصبية → عضلات هيكلية تنقبض لتصحيح الوضع.",
@@ -447,7 +447,7 @@ export const paper: ModelPaper = {
                 "Decrease of TSH in childhood",
                 "Decrease of thyroxin in adults",
                 "Excess of TSH in childhood",
-                "Excess of thyroxin in adults",
+                "Excess of thyroxin in adults"
             ],
             answer: 0,
             why: "نقص TSH في الطفولة بيقلل إفراز الثيروكسين، ونقص الثيروكسين في سن النمو بيسبب تأخر النمو العقلي والجنسي (القماءة). أما نقصه في البالغين فبيسبب الوذمة المخاطية بدون تأخر نمو.",
@@ -460,7 +460,7 @@ export const paper: ModelPaper = {
                 "One nucleus",
                 "Two nuclei.",
                 "Three nuclei.",
-                "Four nuclei.",
+                "Four nuclei."
             ],
             answer: 1,
             why: "حبة اللقاح الناضجة في كاسيات البذور بتحتوي نواتين: نواة أنبوبية ونواة مولدة (تنقسم بعدين لتكوين مشيجين ذكريين).",
@@ -473,7 +473,7 @@ export const paper: ModelPaper = {
                 "Ovules wall harden to form testa",
                 "Has one cotyledon that stores most endosperm",
                 "The ovary wall swells and forms the fruit",
-                "The integuments of the ovule are fused with the ovary wall",
+                "The integuments of the ovule are fused with the ovary wall"
             ],
             answer: 1,
             why: "بذور ذوات الفلقة الواحدة بتحتوي فلقة واحدة بتخزن معظم السويداء، أما ذوات الفلقتين فبتحتوي فلقتين.",
@@ -486,7 +486,7 @@ export const paper: ModelPaper = {
                 "Fertilization occurs by the sperm.",
                 "The sperm succeed in penetrating the ovule.",
                 "The egg is released from the ovary.",
-                "The ovulation phase of the menstrual cycle begins.",
+                "The ovulation phase of the menstrual cycle begins."
             ],
             answer: 1,
             why: "الانقسام الاختزالي الثاني في تكوين البويضة بيتم فقط بعد نجاح اختراق الحيوان المنوي للبويضة، وبعدها تتحد النواتان في الإخصاب.",
@@ -499,11 +499,11 @@ export const paper: ModelPaper = {
                 "Mature B- cell",
                 "Helper T- cell",
                 "Plasma B lymphocytes.",
-                "Macrophage",
+                "Macrophage"
             ],
-            answer: 3,
-            why: "الشكل بيوضح خلية بتبتلع المولد الضد وتهضمه وتعرضه للخلية التائية المساعدة — دي الخلية البلعمية الكبيرة (Macrophage).",
-            scored: true
+            answer: -1,
+            why: "السؤال معتمد على قراءة شكل مش منشور مع الأسئلة، فمش ممكن الطالب يجيب عليه من النص وحده، وده سبب إنه مش محسوب في الدرجة. الشكل بيوضح خلية بتبتلع المولد الضد وتهضمه وتعرضه للخلية التائية المساعدة — دي الخلية البلعمية الكبيرة (Macrophage).",
+            scored: false
         },
         {
             n: 39,
@@ -512,7 +512,7 @@ export const paper: ModelPaper = {
                 "Tonsils.",
                 "Payer's patches.",
                 "Thymus gland.",
-                "Spleen",
+                "Spleen"
             ],
             answer: 2,
             why: "الغدة التيموسية هي اللي بتنضج فيها الخلايا التائية الليمفاوية، وهي أساس المناعة المكتسبة الخلوية.",
@@ -525,7 +525,7 @@ export const paper: ModelPaper = {
                 "It contains telomeres (satellite DNA).",
                 "Its two ends are joined to each other.",
                 "It is complexed with histone proteins.",
-                "It contains promoters at the beginning of each gene.",
+                "It contains promoters at the beginning of each gene."
             ],
             answer: 1,
             why: "الـDNA في البدائيات حلقي (circular) وطرفاه متصلان ببعضهما، فمفيش أطراف حرة تحتاج حماية بالتيلوميرات زي حقيقيات النواة.",
@@ -538,7 +538,7 @@ export const paper: ModelPaper = {
                 "Activates cell division.",
                 "Affects proteins of the nucleic acid duplication",
                 "Causes gene mutations.",
-                "Causes duplication of genetic material within the cell.",
+                "Causes duplication of genetic material within the cell."
             ],
             answer: 2,
             why: "أشعة X من المطفرات اللي بتسبب طفرات جينية (تغير في تتابع القواعد) وبتؤدي لانقسام غير منتظم للخلايا، مش بتنشط الانقسام بشكل طبيعي.",
@@ -551,7 +551,7 @@ export const paper: ModelPaper = {
                 "Carries anticodons for several types of amino acids.",
                 "Degrades immediately after transferring the amino acid to the ribosome",
                 "Transfers the same amino acid to the ribosome several times.",
-                "Complicated with proteins after transcription to maintain a specific structure.",
+                "Complicated with proteins after transcription to maintain a specific structure."
             ],
             answer: 2,
             why: "كل tRNA بيحمل نوعًا واحدًا محددًا من الأحماض الأمينية، وبيقدر ينقل نفس الحمض للرايبوسوم عدة مرات، وده اللي بيسمح بتكرار الحمض في البروتين.",
@@ -564,11 +564,11 @@ export const paper: ModelPaper = {
                 "(1) Normal fault, (2) nonconformity",
                 "(1) Reverse fault, (2) Angular unconformity",
                 "(1) disconformity, (2) Syncline fold",
-                "(1) Angular unconformity, (2) Anticline fold",
+                "(1) Angular unconformity, (2) Anticline fold"
             ],
-            answer: 3,
-            why: "الشكل بيوضح طبقات أفقية فوق طبقات مائلة/مطوية (عدم توافق زاوي)، والتركيب (2) طية محدبة (Anticline) لبروزها لأعلى. الاختيار (د).",
-            scored: true
+            answer: -1,
+            why: "السؤال معتمد على قراءة شكل مش منشور مع الأسئلة، فمش ممكن الطالب يجيب عليه من النص وحده، وده سبب إنه مش محسوب في الدرجة. الشكل بيوضح طبقات أفقية فوق طبقات مائلة/مطوية (عدم توافق زاوي)، والتركيب (2) طية محدبة (Anticline) لبروزها لأعلى. الاختيار (د).",
+            scored: false
         },
         {
             n: 44,
@@ -577,11 +577,11 @@ export const paper: ModelPaper = {
                 "Volcanic breccia",
                 "Volcanic bombs",
                 "Batholith",
-                "Laccolith",
+                "Laccolith"
             ],
             answer: 0,
             why: "البرشيا البركانية بتتكوّن من شظايا صخور بركانية قديمة تلتحم في ثوران جديد، أما القنابل البركانية فمن اللافا الجديدة، والباتوليث واللاكوليث أجسام نارية جوفية.",
             scored: true
-        },
-    ],
+        }
+    ]
 };

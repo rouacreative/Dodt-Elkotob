@@ -18,7 +18,7 @@ export const paper: ModelPaper = {
                 "The superior articulating process",
                 "The neural spine",
                 "The transverse process",
-                "The inferior articulating process",
+                "The inferior articulating process"
             ],
             answer: 1,
             why: "الناتج الشوكي مش بيتفصل مع عظمة تانية، أما النواتج المفصلية العلوية والسفلية فبتتفصل مع الفقرات اللي فوق وتحتها، والناتج المستعرض في الفقرة الصدرية الـ١٢ بيتفصل مع الضلع الـ١٢.",
@@ -28,10 +28,10 @@ export const paper: ModelPaper = {
             n: 2,
             text: "The opposite figure represents a vertebra. Through which one of these structures a part of the central nervous system passes?",
             options: [
-                "2",
-                "3",
-                "4",
-                "5",
+                "Structure 2",
+                "Structure 3",
+                "Structure 4",
+                "Structure 5"
             ],
             answer: null,
             why: "السؤال معتمد على أرقام الشكل (الثقب الفقري)، والأرقام مش مقروءة بدقة من الملف، فالسؤال غير محسوب.",
@@ -44,7 +44,7 @@ export const paper: ModelPaper = {
                 "It has a role in digestion process",
                 "The movement of plastids indicates to its occurrence.",
                 "Phototropism and pull movement in plants are examples for it",
-                "Performed by most living organisms.",
+                "Performed by most living organisms."
             ],
             answer: 3,
             why: "الحركة الموضعية بتقوم بيها كل الكائنات الحية (مش معظمها)، أما الحركة الكلية فهي اللي بتقوم بيها معظم الكائنات. فالعبارة (د) هي الغلط.",
@@ -57,7 +57,7 @@ export const paper: ModelPaper = {
                 "Presence of alternating dark and light bands",
                 "Presence of vertical protein filaments",
                 "Presence of horizontal protein filaments",
-                "Presence of spaces between muscle fibers",
+                "Presence of spaces between muscle fibers"
             ],
             answer: 0,
             why: "المظهر المخطط للعضلة الهيكلية سببه تعاقب الأشرطة الداكنة (الميوسين) والفاتحة (الأكتين) على طول الليفة.",
@@ -70,7 +70,7 @@ export const paper: ModelPaper = {
                 "Aldosterone",
                 "Calcitonin",
                 "Parathormone",
-                "ADH",
+                "ADH"
             ],
             answer: null,
             why: "السؤال معتمد على قراءة منحنى الهرمون X من الرسم، والرسم مش واضح بالقدر الكافي عندنا، فالسؤال غير محسوب.",
@@ -83,7 +83,7 @@ export const paper: ModelPaper = {
                 "Thyroid only",
                 "Pancreas only",
                 "Thyroid and pancreas",
-                "Stomach and small intestine",
+                "Stomach and small intestine"
             ],
             answer: 2,
             why: "هرمون الثيروكسين بيزود امتصاص الجلوكوز من الأمعاء فيرتفع في الوريد البابي الكبدي، والجلوكاجون من البنكرياس بيزود تحلل الجليكوجين فيرفع جلوكوز الكبد، فالاتنين مسؤولين.",
@@ -96,7 +96,7 @@ export const paper: ModelPaper = {
                 "Obesity",
                 "Activation of the adenohypophysis of the pituitary",
                 "Inhibition of TSH secretion",
-                "Muscle spasms",
+                "Muscle spasms"
             ],
             answer: 2,
             why: "زيادة الثيروكسين بتثبط إفراز TSH من الغدة النخامية بالتغذية الراجعة السالبة.",
@@ -109,7 +109,7 @@ export const paper: ModelPaper = {
                 "Yeast — Regeneration / Meiosis / Budding",
                 "Hydra — Regeneration / Meiosis / Budding",
                 "Carrot plant — Tissue cultures / Fertilization / Artificial parthenogenesis",
-                "Plasmodium — Fragmentation / Fertilization / Sporogony",
+                "Plasmodium — Fragmentation / Fertilization / Sporogony"
             ],
             answer: null,
             why: "السؤال جدول معتمد على رسم دورة تكاثر كائن معين، والرسم مش مقروء بدقة من الملف، فالسؤال غير محسوب.",
@@ -122,7 +122,7 @@ export const paper: ModelPaper = {
                 "Mitosis - asexual reproduction - meiosis - sexual reproduction",
                 "Sexual reproduction - asexual reproduction - zygote formation - mitosis",
                 "Asexual reproduction - sexual reproduction - meiosis - meiosis then mitosis",
-                "Sexual reproduction - zygote formation - meiosis then mitosis - mitosis",
+                "Sexual reproduction - zygote formation - meiosis then mitosis - mitosis"
             ],
             answer: null,
             why: "السؤال معتمد على ترقيم مراحل دورة حياة فطر الخبز في الرسم، والرسم غير واضح عندنا، فالسؤال غير محسوب.",
@@ -135,7 +135,7 @@ export const paper: ModelPaper = {
                 "Internal fertilization",
                 "Cross- pollination",
                 "Self-pollination",
-                "Vegetative propagation",
+                "Vegetative propagation"
             ],
             answer: 1,
             why: "انتقال حبوب اللقاح من متك زهرة إلى ميسم زهرة تانية من نفس النوع اسمه تلقيح خلطي.",
@@ -148,7 +148,7 @@ export const paper: ModelPaper = {
                 "One or more free or fused carpels",
                 "Fertilized ovum containing an embryo",
                 "The swollen base of the carpel",
-                "Mature ovary containing seeds",
+                "Mature ovary containing seeds"
             ],
             answer: 3,
             why: "الثمرة هي المبيض الناضج اللي بيحتوي على البذور بعد الإخصاب.",
@@ -161,7 +161,7 @@ export const paper: ModelPaper = {
                 "Sperms will not reach the epididymis",
                 "Increased sperm production",
                 "Sperm will not reach the urethra",
-                "Decreased production of the seminal fluid",
+                "Decreased production of the seminal fluid"
             ],
             answer: 2,
             why: "القناة المنوية بتنقل الحيوانات المنوية من البربخ إلى الإحليل، فانسدادها بيمنع وصول الحيوانات المنوية للإحليل.",
@@ -174,7 +174,7 @@ export const paper: ModelPaper = {
                 "L",
                 "M",
                 "Both K & M",
-                "Both L & M",
+                "Both L & M"
             ],
             answer: null,
             why: "السؤال معتمد على ترتيب الطبقات في الشكل، والشكل مش مقروء بدقة عندنا، فالسؤال غير محسوب.",
@@ -187,7 +187,7 @@ export const paper: ModelPaper = {
                 "Cork and suberin",
                 "Tyloses and hypersensitivity",
                 "Gums and insulating cover",
-                "Suberin and swollen cell walls",
+                "Suberin and swollen cell walls"
             ],
             answer: null,
             why: "جدول الاختيارات في الورقة مطبوع مختلط (كل اختيار فيه عمودين)، والقراءة المؤكدة مش متاحة، فالسؤال غير محسوب.",
@@ -200,7 +200,7 @@ export const paper: ModelPaper = {
                 "Mast cells",
                 "Eosinophils.",
                 "Natural killer cells",
-                "T-helper",
+                "T-helper"
             ],
             answer: 3,
             why: "الخلايا التائية المساعدة بتتكون في نخاع العظم الأحمر وبتنضج بعد خروجها في الغدة التيموسية.",
@@ -213,7 +213,7 @@ export const paper: ModelPaper = {
                 "K",
                 "L",
                 "M",
-                "N",
+                "N"
             ],
             answer: null,
             why: "السؤال معتمد على تسميات الشكل ثلاثي الأبعاد، والتسميات مش مقروءة بدقة من الملف، فالسؤال غير محسوب.",
@@ -226,7 +226,7 @@ export const paper: ModelPaper = {
                 "Macrophages only",
                 "B-lymphocytes only",
                 "Macrophages and B-lymphocytes",
-                "Macrophages and helper T- cells",
+                "Macrophages and helper T- cells"
             ],
             answer: 0,
             why: "الخلايا البلعمية الكبيرة هي أول من يهاجم الميكروب بالبلعمة ويعرض مولد الضد بعدين للخلايا التائية المساعدة.",
@@ -239,7 +239,7 @@ export const paper: ModelPaper = {
                 "They prevent gene mutations.",
                 "They ensure the accuracy of genetic information and facilitate the correction of any errors.",
                 "They facilitate separation of the two strands during transcription and replication.",
-                "They allow for the carrying of a large amount of genetic information.",
+                "They allow for the carrying of a large amount of genetic information."
             ],
             answer: 2,
             why: "الروابط الهيدروجينية الضعيفة بين القواعد بتسهل فك الشريطين أثناء النسخ والتضاعف من غير كسر الروابط القوية في العمود السكري الفوسفاتي.",
@@ -252,7 +252,7 @@ export const paper: ModelPaper = {
                 "Accumulation of disconnected Okazaki fragments on the lagging strand.",
                 "Formation of shorter and more frequent Okazaki fragments than usual.",
                 "Increased mutation rate in the cell.",
-                "Elongation of the lagging strand is lower compared to the leading strand.",
+                "Elongation of the lagging strand is lower compared to the leading strand."
             ],
             answer: 0,
             why: "إنزيم الليجاز هو اللي بيلحم قطع أوكازاكي ببعضها، فتثبيطه بيؤدي لتراكم قطع أوكازاكي غير متصلة على الشريط المتأخر.",
@@ -265,7 +265,7 @@ export const paper: ModelPaper = {
                 "Bacteria.",
                 "Poliovirus.",
                 "Yeast",
-                "Bacteriophages.",
+                "Bacteriophages."
             ],
             answer: 2,
             why: "وجود الهستونات وتتابعات مشفرة وغير مشفرة من صفات حقيقيات النواة، والخميرة هي الكائن حقيقي النواة الوحيد في الاختيارات.",
@@ -278,7 +278,7 @@ export const paper: ModelPaper = {
                 "Produced from the transcription and translation of m-RNA.",
                 "Regulates the body's internal environment.",
                 "Contains peptide bonds.",
-                "Supports and protects cells",
+                "Supports and protects cells"
             ],
             answer: 1,
             why: "الأنسولين هرمون منظم لبيئة الجسم الداخلية، أما الهستونات فبروتينات تركيبية بترتبط بالـDNA.",
@@ -291,7 +291,7 @@ export const paper: ModelPaper = {
                 "Copied from different genes on DNA",
                 "Arrangement of nitrogen bases is different in each of them",
                 "One of them carries the genetic code permanently.",
-                "Each of them play a different role in protein synthesis",
+                "Each of them play a different role in protein synthesis"
             ],
             answer: 3,
             why: "تعدد أنواع الـRNA سببه اختلاف وظيفة كل نوع في تصنيع البروتين: mRNA ناقل الشفرة، وtRNA ناقل الأحماض الأمينية، وrRNA مكون الريبوسوم.",
@@ -304,7 +304,7 @@ export const paper: ModelPaper = {
                 "Cut the gene and plasmid with the same type of restriction enzyme.",
                 "Heat the gene to separate the two strands of nucleic acids",
                 "Cut the gene and plasmid with two different types of restriction enzymes.",
-                "Use ligase enzyme to join the gene to the plasmid.",
+                "Use ligase enzyme to join the gene to the plasmid."
             ],
             answer: 0,
             why: "أول خطوة هي قطع الجين والبلازميد بنفس إنزيم القطع عشان النهايات اللاصقة تتكامل، وبعدها يتم اللحم بإنزيم الليجاز.",
@@ -317,7 +317,7 @@ export const paper: ModelPaper = {
                 "Physical Geology",
                 "Paleontology",
                 "Structural Geology",
-                "Mineralogy and Crystallography",
+                "Mineralogy and Crystallography"
             ],
             answer: 3,
             why: "حماية الحفريات بتحتاج جيولوجيا طبيعية وعلم حفريات وجيولوجيا تركيبية، أما علم المعادن والبلورات فمالوش علاقة مباشرة بحماية الهياكل العظمية.",
@@ -330,7 +330,7 @@ export const paper: ModelPaper = {
                 "The oceanic crust is thinner but denser than the continental crust.",
                 "The continental crust is thicker and denser than the oceanic crust.",
                 "The continental crust is thinner and less dense than the oceanic crust.",
-                "The continental and oceanic crusts have equal thickness and density",
+                "The continental and oceanic crusts have equal thickness and density"
             ],
             answer: 0,
             why: "القشرة المحيطية أرق (٥–١٠ كم) وأعلى كثافة (بازلتية) من القارية اللي بتوصل ٣٠–٧٠ كم وأقل كثافة (جرانيتية).",
@@ -343,7 +343,7 @@ export const paper: ModelPaper = {
                 "(A-A) Disconformity – (X-X) Normal fault",
                 "(A-A) Angular unconformity – (X-X) Reverse fault",
                 "(A-A) Angular unconformity – (X-X) Normal fault",
-                "(A-A) Disconformity – (X-X) Reverse fault",
+                "(A-A) Disconformity – (X-X) Reverse fault"
             ],
             answer: null,
             why: "السؤال معتمد على قراءة قطاع جيولوجي مرسوم، والقطاع مش مقروء بدقة عندنا، فالسؤال غير محسوب.",
@@ -356,7 +356,7 @@ export const paper: ModelPaper = {
                 "Galena",
                 "Dolomite",
                 "Barite",
-                "Magnetite",
+                "Magnetite"
             ],
             answer: 0,
             why: "الجالينا كبريتيد الرصاص (PbS)، أما الدولوميت فكربونات كالسيوم ومغنسيوم، والباريت كبريتات باريوم، والماجنتيت أكسيد حديد.",
@@ -369,7 +369,7 @@ export const paper: ModelPaper = {
                 "The orthorhombic system (A) and the triclinic system (B).",
                 "The cubic system (A) and the orthorhombic system (B).",
                 "The hexagonal system (A) and the triclinic system (B).",
-                "The cubic system (A) and the tetragonal system (B).",
+                "The cubic system (A) and the tetragonal system (B)."
             ],
             answer: 1,
             why: "ثلاث محاور متساوية ومتعامدة = النظام المكعبي، وثلاث محاور مختلفة الطول ومتعامدة = النظام المعيني القائم.",
@@ -382,7 +382,7 @@ export const paper: ModelPaper = {
                 "Potassium feldspar",
                 "Pyrite",
                 "Calcite",
-                "Gypsum",
+                "Gypsum"
             ],
             answer: 2,
             why: "الكالسيت لمعانه زجاجي غير فلزي، وبينفصم في ثلاث مستويات غير متعامدة مكوّنًا أشكالًا معينية.",
@@ -395,7 +395,7 @@ export const paper: ModelPaper = {
                 "It will melt directly to form granitic magma",
                 "It will become an igneous rock due to the high temperature",
                 "It will melt to form basaltic magma, then cool to form a basic igneous rock",
-                "It will transform into a metamorphic quartzite, and partial melting may produce magma",
+                "It will transform into a metamorphic quartzite, and partial melting may produce magma"
             ],
             answer: 3,
             why: "الحجر الرملي الغني بالكوارتز بيتحول بالحرارة والضغط لصخر الكوارتزيت المتحول، ومع استمرار الحرارة ممكن يحصل انصهار جزئي ينتج صهيرًا.",
@@ -408,7 +408,7 @@ export const paper: ModelPaper = {
                 "Dolerite",
                 "Basalt",
                 "Peridotite",
-                "Microgranite",
+                "Microgranite"
             ],
             answer: 2,
             why: "الأوليفين والأمفيبول معادن قاعدية فائقة النقص في السيليكا، والصخر الجوفي المكافئ ليها هو البيريدوتيت.",
@@ -421,7 +421,7 @@ export const paper: ModelPaper = {
                 "Clastic – Chemical",
                 "Chemical – Biochemical",
                 "Clastic – Clastic",
-                "Chemical – Chemical",
+                "Chemical – Chemical"
             ],
             answer: 0,
             why: "الصخر المصدر لتوليد الهيدروكربونات هو الطفلة (clastic)، وصخر التخزين المستخدم في صناعة الأسمنت هو الحجر الجيري (chemical).",
@@ -434,7 +434,7 @@ export const paper: ModelPaper = {
                 "Opposite muscles",
                 "Ligaments",
                 "Joint",
-                "Nervous system",
+                "Nervous system"
             ],
             answer: 3,
             why: "التنسيق بين العضلات المتضادة بيتم عن طريق الجهاز العصبي اللي بينظم انقباض كل عضلة في التوقيت المناسب.",
@@ -447,7 +447,7 @@ export const paper: ModelPaper = {
                 "Adrenal cortex",
                 "The glandular part of the pituitary gland",
                 "Adrenal cortex and the glandular part of the pituitary gland",
-                "Cortex and medulla of the adrenal gland",
+                "Cortex and medulla of the adrenal gland"
             ],
             answer: 0,
             why: "نقص الكورتيزون مع ارتفاع ACTH معناه إن الغدة النخامية شغالة وبتحفز، لكن قشرة الكظرية مش قادرة تفرز، فالخلل في قشرة الغدة الكظرية.",
@@ -460,7 +460,7 @@ export const paper: ModelPaper = {
                 "Formation of the pollen tube",
                 "Production of the two male nuclei",
                 "Fusion with the egg cell",
-                "Fusion with the two embryo sac nuclei",
+                "Fusion with the two embryo sac nuclei"
             ],
             answer: 1,
             why: "النواة المولدة بتنقسم ميتوزيًا لتكوين مشيجين ذكريين هما اللي بيحصل بيهم الإخصاب المزدوج.",
@@ -473,7 +473,7 @@ export const paper: ModelPaper = {
                 "Store food needed for the embryo during germination.",
                 "Transport food from the ovary wall to the embryo.",
                 "Store food needed for the development of the zygote.",
-                "Store food needed for embryonic development and seed germination.",
+                "Store food needed for embryonic development and seed germination."
             ],
             answer: 3,
             why: "الفلقتان بتخزنان الغذاء اللازم لنمو الجنين وللإنبات لحد ما النبات الصغير يكوّن أوراقه ويبدأ يصنع غذاءه بنفسه.",
@@ -486,7 +486,7 @@ export const paper: ModelPaper = {
                 "At puberty",
                 "During childhood",
                 "After birth",
-                "At fertilization",
+                "At fertilization"
             ],
             answer: null,
             why: "الانقسام الاختزالي الأول في أنثى الإنسان بيبدأ قبل الولادة في الجنين ويتوقف في الطور التمهيدي الأول، والاختيارات في الورقة مش فيها التوقيت الصحيح، فالسؤال غير محسوب.",
@@ -499,7 +499,7 @@ export const paper: ModelPaper = {
                 "T cells are preparing to release antibodies.",
                 "B cells produce large amounts of antibodies.",
                 "T cells are converted into activated T cells.",
-                "T cells release interleukins.",
+                "T cells release interleukins."
             ],
             answer: null,
             why: "السؤال معتمد على ترقيم خطوات الشكل، وترتيب الخطوة (٤) مش مقروء بدقة من الملف، فالسؤال غير محسوب.",
@@ -512,7 +512,7 @@ export const paper: ModelPaper = {
                 "Only the innate immune system is activated.",
                 "Only the acquired immune system is activated.",
                 "The acquired immune system is activated when the innate immune system fails.",
-                "Both immune systems are activated at approximately the same time.",
+                "Both immune systems are activated at approximately the same time."
             ],
             answer: 3,
             why: "المناعة الطبيعية والمكتسبة بتشتغل مع بعض في نفس الوقت تقريبًا: البلعمة تبدأ فورًا، وفي نفس الوقت بتتعرف مولدات الضد وبيتبدأ تنشيط الخلايا الليمفاوية.",
@@ -525,7 +525,7 @@ export const paper: ModelPaper = {
                 "Due to absence of telomeres (satellite DNA).",
                 "To facilitate the binding of RNA transcription enzymes.",
                 "To facilitate the replication process before cell division.",
-                "To protect the DNA terminals from degradation in the cytoplasm.",
+                "To protect the DNA terminals from degradation in the cytoplasm."
             ],
             answer: 3,
             why: "الشكل الحلقي بيخلي مفيش أطراف حرة، فبيحمي المادة الوراثية من التحلل بإنزيمات السيتوبلازم.",
@@ -538,7 +538,7 @@ export const paper: ModelPaper = {
                 "A segment of the chromosome separated and then rejoins after rotating 180°.",
                 "An exchange of segments between non-homologous chromosomes.",
                 "An addition of a segment to the chromosome.",
-                "A loss of a segment from the chromosome.",
+                "A loss of a segment from the chromosome."
             ],
             answer: 1,
             why: "كروموسوم فيلادلفيا ناتج عن تبادل قطعة بين كروموسومين غير متماثلين (٩ و٢٢)، وهو نوع من الطفرات الكروموسومية التركيبية.",
@@ -551,7 +551,7 @@ export const paper: ModelPaper = {
                 "It carries the codons for amino acids.",
                 "It joins with the small ribosomal subunit.",
                 "It degrades during translation.",
-                "Is reused during the synthesis of the same polypeptide.",
+                "Is reused during the synthesis of the same polypeptide."
             ],
             answer: 3,
             why: "الـtRNA بيستخدم أكتر من مرة في تصنيع نفس عديد الببتيد، بينما mRNA بيستخدم كقالب مرة واحدة بعدين بيتحلل. وكمان tRNA بيحمل anticodons مش codons.",
@@ -564,7 +564,7 @@ export const paper: ModelPaper = {
                 "(1) Anticline fold, (2) Nonconformity",
                 "(1) Syncline fold, (2) Angular unconformity",
                 "(1) Angular unconformity, (2) Syncline fold",
-                "(1) Disconformity, (2) Anticline fold",
+                "(1) Disconformity, (2) Anticline fold"
             ],
             answer: null,
             why: "السؤال معتمد على قراءة قطاع رسوبي مرسوم وتحديد التركيبين، والرسم مش مقروء بدقة عندنا، فالسؤال غير محسوب.",
@@ -577,11 +577,11 @@ export const paper: ModelPaper = {
                 "Granite batholith",
                 "Microgranite batholith",
                 "Granite dike",
-                "Microgranite dike",
+                "Microgranite dike"
             ],
             answer: 0,
             why: "الصهير الغني بالصوديوم حمضي، وتبريده البطيء على عمق كبير وبامتداد ٢٥٠ كم بيكوّن باتوليث جرانيتي ضخم.",
             scored: true
-        },
-    ],
+        }
+    ]
 };
