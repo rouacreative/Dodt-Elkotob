@@ -23,6 +23,9 @@ set('fr2seval-977', 'options', q => {
   q.options = q.options.map(o => o === 'Puisque' ? 'Parce que' : o);
   q.explain = '« comme » تقدّم سببًا واضحًا وتُوضع في بداية الجملة قبل الجملة الرئيسية، أما « parce que » فلا تبدأ الجملة عادة، و« de façon à » تفيد الغرض، و« même si » تفيد التنازل.';
 });
+set('fr2su2-962', 'options', q => {
+  q.options = q.options.map(o => o === 'il a dû recevoir' ? 'il devait la recevoir' : o);
+});
 set('fr2su2-949', 'text', q => { q.text = 'Que demande Mme Lemercier à ses enfants ?'; });
 // retired by the user's decision: a rule question belongs in the précis grammatical
 const before = w.questions.length;

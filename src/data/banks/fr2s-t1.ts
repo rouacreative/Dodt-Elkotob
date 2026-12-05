@@ -9000,6 +9000,326 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "« un rendez-vous » مفعول مباشر محدّد فيصير « le »، و« au professeur » يصير « lui »؛ والترتيب المطلوب: المباشر قبل غير المباشر: « Je vous conseille de le lui demander » (تمرين ص٣٠)."
+        },
+        {
+            id: "fr2su3-969",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "classer soutien et reproche",
+            level: "متوسط",
+            text: "Classez cette phrase : « Vous me décevez beaucoup ; je ne vous aurais jamais cru capable d'envoyer cette lettre. » Elle exprime ...",
+            options: [
+                "le reproche",
+                "le soutien",
+                "le regret",
+                "la menace"
+            ],
+            answer: 0,
+            explain: "شبكة التصنيف في ص٣٤ تعتمد على المعنى لا على الصيغة: المتكلّم يعبّر عن خيبة أمله في فعل الآخر ويحاسبه عليه، فهو توبيخ. لاحظ « Vous me décevez » و« je ne vous aurais jamais cru capable de »، وهما من أساليب التوبيخ المطبوعة في ص٣٤."
+        },
+        {
+            id: "fr2su3-970",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "classer soutien et reproche",
+            level: "متوسط",
+            text: "Classez cette phrase : « Je pense que vous avez eu raison d'acheter cet appartement, j'aurais fait la même chose ! » Elle exprime ...",
+            options: [
+                "le reproche",
+                "le soutien",
+                "l'indifférence",
+                "l'exaspération"
+            ],
+            answer: 1,
+            explain: "في ص٣٤ تُعدّ الموافقة على قرار الآخر ودعمه تأييدًا: « vous avez eu raison » ثم « j'aurais fait la même chose » يضع المتكلّم نفسه في الموقف نفسه، وهو أسلوب تأييد مطبوع في القائمة الأولى."
+        },
+        {
+            id: "fr2su3-971",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "classer soutien et reproche",
+            level: "متوسط",
+            text: "Classez cette phrase : « Mon mari est complètement d'accord avec vous, et moi aussi d'ailleurs. » Elle exprime ...",
+            options: [
+                "le reproche",
+                "le regret",
+                "le soutien",
+                "la menace"
+            ],
+            answer: 2,
+            explain: "التأييد في ص٣٤ لا يقتصر على المتكلّم: « complètement d'accord avec vous » ثم « et moi aussi » يجمع رأي شخص ثالث إلى رأيه، فالجملة تأييد خالص بلا أي توبيخ."
+        },
+        {
+            id: "fr2su3-972",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "classer soutien et reproche",
+            level: "متوسط",
+            text: "Classez cette phrase : « Vous avez bien fait de partir. Moi aussi, j'ai trouvé ce film très ennuyeux. » Elle exprime ...",
+            options: [
+                "le reproche",
+                "l'indifférence",
+                "l'exaspération",
+                "le soutien"
+            ],
+            answer: 3,
+            explain: "« Vous avez bien fait de partir » إقرار بأن ما فعله الآخر صواب، ثم يشاركه المتكلّم حكمه على الفيلم. هذا تأييد للقرار لا توبيخ له، كما في شبكة ص٣٤."
+        },
+        {
+            id: "fr2su4-957",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "classer colère et indifférence",
+            level: "متوسط",
+            text: "Classez cette phrase : « Prendre le bus ou le métro, ça nous est complètement égal. On fait comme vous voulez ! » Elle exprime ...",
+            options: [
+                "l'indifférence",
+                "la colère",
+                "l'incompréhension",
+                "la menace"
+            ],
+            answer: 0,
+            explain: "شبكة ص٤٩: « ça nous est complètement égal » و« on fait comme vous voulez » من تعبيرات اللامبالاة المطبوعة (« Ça m'est complètement égal », « On va faire comme vous voulez ! »)، فالمتكلّم لا يفضّل شيئًا ولا يغضب."
+        },
+        {
+            id: "fr2su4-958",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "classer colère et indifférence",
+            level: "متوسط",
+            text: "Classez cette phrase : « Tu es complètement folle de vouloir prendre la voiture un samedi soir ! » Elle exprime ...",
+            options: [
+                "l'indifférence",
+                "la colère",
+                "la satisfaction",
+                "le soulagement"
+            ],
+            answer: 1,
+            explain: "« Tu es complètement folle ! » من قائمة الغضب في ص٤٩، والتعجّب من قرار الآخر واستنكاره هنا غضب لا مبالاة: المتكلّم يهاجم الاختيار ولا يقول إنه سواء عنده."
+        },
+        {
+            id: "fr2su4-959",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "classer colère et indifférence",
+            level: "متوسط",
+            text: "Classez cette phrase : « Partir la première ou la deuxième semaine de février ? Écoutez, vraiment, je n'ai pas de préférence. Je vous laisse choisir. » Elle exprime ...",
+            options: [
+                "la colère",
+                "la menace",
+                "l'indifférence",
+                "l'incompréhension"
+            ],
+            answer: 2,
+            explain: "« Je n'ai pas de préférence » و« Je vous laisse choisir » من تعبيرات اللامبالاة في ص٤٩ (« Je n'ai pas d'idée sur la question », « Je vous laisse décider »): السؤال المطروح لا يهمّ المتكلّم ويترك القرار لغيره."
+        },
+        {
+            id: "fr2su4-960",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "classer colère et indifférence",
+            level: "متوسط",
+            text: "Classez cette phrase : « Tu sors encore ce soir ! Non, mais qu'est-ce que ça veut dire ? Ce n'est pas un hôtel ici ! » Elle exprime ...",
+            options: [
+                "l'indifférence",
+                "la satisfaction",
+                "le soulagement",
+                "la colère"
+            ],
+            answer: 3,
+            explain: "« Non, mais ! Qu'est-ce que ça veut dire ? » تعبير غضب مطبوع في ص٤٩، وتكرار الاستنكار (« Tu sors encore ce soir ! ») ثم الحكم (« Ce n'est pas un hôtel ici ! ») يجعله استنكارًا غاضبًا لا سؤال فهم."
+        },
+        {
+            id: "fr2su4-961",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "classer colère et indifférence",
+            level: "متوسط",
+            text: "Classez cette phrase : « Et vous voudriez que j'oublie tout ? » Elle exprime ...",
+            options: [
+                "la colère",
+                "l'indifférence",
+                "la satisfaction",
+                "le soulagement"
+            ],
+            answer: 0,
+            explain: "السؤال الاستنكاري « Et vous voudriez que j'oublie tout ? » من قائمة الغضب في ص٤٩: المتكلّم يرفض الطلب ويراه غير مقبول، وهو موقف غاضب لا مبالٍ."
+        },
+        {
+            id: "fr2su5-963",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "classer menace et incompréhension",
+            level: "متوسط",
+            text: "Classez cette phrase : « Oh ! mais je ne vais pas me laisser faire... Appelez-moi le directeur ! » Elle exprime ...",
+            options: [
+                "l'incompréhension",
+                "la menace",
+                "l'indifférence",
+                "le regret"
+            ],
+            answer: 1,
+            explain: "« Et vous croyez que je vais laisser faire ! » من قائمة التهديد في ص٦٠، وهذه الجملة تصرّح بالرفض والتصعيد (« Appelez-moi le directeur ! »)، فالمتكلّم يهدّد بالرد لا يسأل عن معنى."
+        },
+        {
+            id: "fr2su5-964",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "classer menace et incompréhension",
+            level: "متوسط",
+            text: "Classez cette phrase : « Alors toi, mon petit gars, tu vas entendre parler de moi ! Quel est ton nom ? » Elle exprime ...",
+            options: [
+                "l'incompréhension",
+                "le soutien",
+                "la menace",
+                "le regret"
+            ],
+            answer: 2,
+            explain: "« Vous allez entendre parler de moi. » تهديد مطبوع في ص٦٠. وسؤال الاسم في آخره لا يحوّله إلى استفهام عن معنى: إنه تهديد مباشر موجّه إلى شخص بعينه."
+        },
+        {
+            id: "fr2su5-965",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "classer menace et incompréhension",
+            level: "متوسط",
+            text: "Classez cette phrase : « Vraiment, je n'y comprends plus rien, cette pellicule coûte 9 euros, pourquoi me demandez-vous 11 euros ? » Elle exprime ...",
+            options: [
+                "la menace",
+                "l'indifférence",
+                "le soutien",
+                "l'incompréhension"
+            ],
+            answer: 3,
+            explain: "« Sincèrement, je n'y comprends rien. » من قائمة عدم الفهم في ص٦٠، والسؤال عن سبب فرق السعر يطلب تفسيرًا لا يهدّد به أحدًا."
+        },
+        {
+            id: "fr2su5-966",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "classer menace et incompréhension",
+            level: "متوسط",
+            text: "Classez cette phrase : « Écoute, il m'a indiqué où était le restaurant de son frère mais vraiment, je ne vois pas du tout comment y aller ! » Elle exprime ...",
+            options: [
+                "l'incompréhension",
+                "la menace",
+                "le regret",
+                "l'indifférence"
+            ],
+            answer: 0,
+            explain: "« Je ne vois pas du tout. » تعبير عدم فهم مطبوع في ص٦٠، والجملة تشرح أن الإشارة لم تكن كافية، فالمشكلة في الفهم لا في الرغبة ولا في التهديد."
+        },
+        {
+            id: "fr2su5-967",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "classer menace et incompréhension",
+            level: "متوسط",
+            text: "Classez cette phrase : « Faites très attention ! Vous devriez changer de ton, sinon j'appelle la police ! » Elle exprime ...",
+            options: [
+                "le soutien",
+                "la menace",
+                "l'indifférence",
+                "le regret"
+            ],
+            answer: 1,
+            explain: "في ص٦٠ يظهر التهديد بصيغة تحذير متبوع بعاقبة: « Vous devriez faire attention à ce que vous dites ! » وهنا يُضاف الشرط « sinon j'appelle la police », وهو تصعيد واضح."
+        },
+        {
+            id: "fr2su5-968",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "classer menace et incompréhension",
+            level: "متوسط",
+            text: "Classez cette phrase : « À votre place, je parlerais autrement ! » Elle exprime ...",
+            options: [
+                "le soutien",
+                "le regret",
+                "la menace",
+                "l'indifférence"
+            ],
+            answer: 2,
+            explain: "هذه العبارة مطبوعة في قائمة التهديد في ص٦٠، لا في قائمة التوبيخ: صيغة « À votre place » وحدها لا تحدّد الوظيفة، والسياق هو الذي يجعله تحذيرًا بما سيقوله المتكلّم عن الآخر."
+        },
+        {
+            id: "fr2su6-972",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "classer regret et exaspération",
+            level: "متوسط",
+            text: "Classez cette phrase : « Arrête de te plaindre ; je n'en peux plus ! Il y a des gens bien plus malheureux que toi. » Elle exprime ...",
+            options: [
+                "le regret",
+                "le soutien",
+                "la menace",
+                "l'exaspération"
+            ],
+            answer: 3,
+            explain: "« Je n'en peux plus ! » من قائمة الضيق في ص٦٩، والأمر « Arrête de te plaindre » يعلن أن المتكلّم فقد صبره، لا أنه يأسف على شيء فات."
+        },
+        {
+            id: "fr2su6-973",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "classer regret et exaspération",
+            level: "متوسط",
+            text: "Classez cette phrase : « Je sais, je sais, le tabac, c'est mauvais pour la santé, j'ai déjà entendu ça quelque part ! » Elle exprime ...",
+            options: [
+                "l'exaspération",
+                "le regret",
+                "l'incompréhension",
+                "la menace"
+            ],
+            answer: 0,
+            explain: "« Je sais, je sais... Tu me l'as déjà dit ! » و« j'ai déjà entendu ça » من قائمة الضيق في ص٦٩: المتكلّم يضيق بتكرار النصيحة نفسها، لا يسأل ولا يأسف."
+        },
+        {
+            id: "fr2su6-974",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "classer regret et exaspération",
+            level: "متوسط",
+            text: "Classez cette phrase : « Ah, si j'avais quinze ans de moins, j'irais vivre à Tahiti ! » Elle exprime ...",
+            options: [
+                "l'exaspération",
+                "le regret",
+                "l'indifférence",
+                "la menace"
+            ],
+            answer: 1,
+            explain: "« Ah, si j'étais plus jeune... ! » مطبوعة في قائمة الأسف في ص٦٩: صيغة « si » مع الماضي الناقص تُصوّر ما لا يمكن تحقيقه الآن، ومنه الأسف على ما فات."
+        },
+        {
+            id: "fr2su6-975",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "classer regret et exaspération",
+            level: "متوسط",
+            text: "Classez cette phrase : « Écoute, on ne peut pas passer son temps à regarder la télé, allez, va te promener ! » Elle exprime ...",
+            options: [
+                "le regret",
+                "l'indifférence",
+                "l'exaspération",
+                "la menace"
+            ],
+            answer: 2,
+            explain: "الأمر المتكرّر (« allez, va te promener ! ») والرفض (« on ne peut pas passer son temps à ») يعلنان ضيقًا من سلوك متكرّر، وهو باب الضيق في ص٦٩ لا باب الأسف."
+        },
+        {
+            id: "fr2su6-976",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "classer regret et exaspération",
+            level: "متوسط",
+            text: "Classez cette phrase : « Si c'était à refaire, j'irais vivre à la campagne ! » Elle exprime ...",
+            options: [
+                "l'indifférence",
+                "la menace",
+                "l'exaspération",
+                "le regret"
+            ],
+            answer: 3,
+            explain: "« Si c'était à refaire » تُصوّر حياة أخرى كان يمكن أن تكون، وهو أسف على خيار ماضٍ، على غرار « Si nous avions su, nous serions arrivés un peu plus tôt ! » في قائمة ص٦٩."
         }
     ]
 };
