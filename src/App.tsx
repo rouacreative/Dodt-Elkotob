@@ -1,0 +1,162 @@
+import { useEffect, useState } from 'react';
+import { STAGES } from './data/curriculum';
+import { banks } from './data/banks';
+import { PAPERS, MODEL_IMAGES } from './data/papers';
+import { prepare, paperQuestions } from './lib/quiz';
+import type { QuizQ } from './lib/quiz';
+import { HomeScreen } from './screens/HomeScreen';
+import { StageScreen } from './screens/StageScreen';
+import { YearScreen } from './screens/YearScreen';
+import { SubjectScreen } from './screens/SubjectScreen';
+import { QuizScreen } from './screens/QuizScreen';
+import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
+
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done';
+type Mode = 'study' | 'exam' | 'paper';
+
+export function App() {
+    const [screen, setScreen] = useState<Screen>('home');
+    const [stageId, setStageId] = useState(STAGES[0].id);
+    const [yearId, setYearId] = useState(STAGES[0].years[0].id);
+    const [subjectId, setSubjectId] = useState('');
+    const [bankId, setBankId] = useState('');
+    const [mode, setMode] = useState<Mode>('study');
+    const [paperId, setPaperId] = useState('');
+    const [queue, setQueue] = useState<QuizQ[]>([]);
+    const [answers, setAnswers] = useState<Record<string, number>>({});
+    const [pos, setPos] = useState(0);
+    const [picked, setPicked] = useState<number | null>(null);
+
+    const stage = STAGES.filter((s) => s.id === stageId)[0] || STAGES[0];
+    const year = stage.years.filter((y) => y.id === yearId)[0] || stage.years[0];
+    // مادة ليها نماذج وزارة بس (من غير كارت منهج) بيفضل ليها صفحة.
+    const subject = year.subjects.filter((s) => s.id === subjectId)[0]
+        || (subjectId ? ({ id: subjectId, name: subjectId, resources: [] } as typeof year.subjects[number]) : undefined);
+
+    const go = (next: Screen) => {
+        setScreen(next);
+        window.scrollTo(0, 0);
+    };
+
+    // كل شاشة جديدة لازم تبدأ من فوق، وإلا الشاشة اللي قبلها بتسيب الصفحة متزحلقة
+    // والهيدر بيلزق في المحتوى على الموبايل.
+    useEffect(() => {
+        const top = () => window.scrollTo(0, 0);
+        top();
+        const t1 = window.setTimeout(top, 120);
+        const t2 = window.setTimeout(top, 400);
+        return () => { window.clearTimeout(t1); window.clearTimeout(t2); };
+    }, [screen, paperId, pos]);
+
+    const openStage = (id: string) => { setStageId(id); go('stage'); };
+    const openYear = (id: string) => { setYearId(id); go('year'); };
+    const openSubject = (id: string) => { setSubjectId(id); go('subject'); };
+
+    const goHome = () => {
+        setAnswers({});
+        setPicked(null);
+        go('home');
+    };
+
+    const start = (nextMode: 'study' | 'exam', id?: string) => {
+        const target = banks.filter((b) => b.id === (id || bankId))[0];
+        if (!target) return;
+        setBankId(target.id);
+        setMode(nextMode);
+        setQueue(prepare(target.questions, nextMode === 'exam' ? 10 : undefined));
+        setAnswers({});
+        setPos(0);
+        setPicked(null);
+        go('quiz');
+    };
+
+    const subjectPapers = year ? PAPERS.filter((p) => p.subject === (subject ? subject.name : '') && p.year === year.id) : [];
+
+    const startPaper = (id: string) => {
+        const paper = PAPERS.filter((p) => p.id === id)[0];
+        if (!paper) return;
+        setPaperId(paper.id);
+        setMode('paper');
+        setQueue(paperQuestions(paper, MODEL_IMAGES));
+        setAnswers({});
+        setPos(0);
+        setPicked(null);
+        go('quiz');
+    };
+
+    if (screen === 'home') {
+        return <HomeScreen onStage={openStage} />;
+    }
+
+    if (screen === 'stage') {
+        return <StageScreen stage={stage} onHome={goHome} onYear={openYear} />;
+    }
+
+    if (screen === 'year') {
+        return <YearScreen year={year} onHome={goHome} onBack={() => go('stage')} onSubject={openSubject} />;
+    }
+
+    if (screen === 'subject') {
+        return <SubjectScreen
+            subject={subject}
+            subjectPapers={subjectPapers}
+            onHome={goHome}
+            onBack={() => go('year')}
+            onStudy={() => subject && subject.bankId ? start('study', subject.bankId) : undefined}
+            onExam={() => subject && subject.bankId ? start('exam', subject.bankId) : undefined}
+            onPaper={startPaper}
+        />;
+    }
+
+    if (screen === 'done' && mode === 'paper') {
+        const paper = PAPERS.filter((p) => p.id === paperId)[0];
+        return <PaperDoneScreen
+            queue={queue}
+            answers={answers}
+            paperTitle={paper ? paper.title : ''}
+            onHome={goHome}
+            onBack={() => go('subject')}
+            onRetry={() => startPaper(paperId)}
+        />;
+    }
+
+    if (screen === 'done') {
+        return <DoneScreen
+            queue={queue}
+            answers={answers}
+            onHome={goHome}
+            onBack={() => go('subject')}
+            onRetry={() => start(mode === 'exam' ? 'exam' : 'study', bankId)}
+        />;
+    }
+
+    const q = queue[pos];
+    const chosen = answers[q.id];
+
+    const answer = (index: number) => {
+        if (mode !== 'exam' && picked !== null) return;
+        setAnswers({ ...answers, [q.id]: index });
+        if (mode !== 'exam') setPicked(index);
+    };
+
+    const next = () => {
+        if (pos + 1 >= queue.length) {
+            go('done');
+            return;
+        }
+        setPos(pos + 1);
+        setPicked(null);
+    };
+
+    return <QuizScreen
+        queue={queue}
+        mode={mode}
+        pos={pos}
+        chosen={chosen}
+        picked={picked}
+        onHome={goHome}
+        onBack={() => go('subject')}
+        onAnswer={answer}
+        onNext={next}
+    />;
+}

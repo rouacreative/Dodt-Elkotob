@@ -1,0 +1,89 @@
+import { PageShell } from '../components/PageShell';
+import { SiteHead } from '../components/SiteHead';
+import { ZoomFig } from '../components/ZoomFig';
+import { fmt, ar } from '../lib/text';
+import type { QuizQ } from '../lib/quiz';
+
+// نتيجة امتحان نموذج وزارة: الدرجة على الأسئلة المحسوبة، ومراجعة كل سؤال بإجابته.
+export function PaperDoneScreen({ queue, answers, paperTitle, onHome, onBack, onRetry }: {
+    queue: QuizQ[];
+    answers: Record<string, number>;
+    paperTitle: string;
+    onHome: () => void;
+    onBack: () => void;
+    onRetry: () => void;
+}) {
+    const scoredList = queue.filter((q) => q.scored !== false);
+    const right = scoredList.filter((q) => answers[q.id] === q.answer).length;
+    return <PageShell>
+        <div className="bwq-shell">
+            <SiteHead onHome={onHome} />
+            <div className="bwq-quizrow">
+                <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
+                <span className="bwq-count-sm">{paperTitle}</span>
+            </div>
+            <div className="bwq-done">
+                <p className="bwq-done-label">خلّصت النموذج</p>
+                <p className="bwq-done-score">جاوبت {ar(right)} صح من {ar(scoredList.length)}</p>
+                {scoredList.length < queue.length ? <p className="bwq-done-sub">فيه {ar(queue.length - scoredList.length)} سؤال مش محسوب فى الدرجة</p> : null}
+            </div>
+            <main className="bwq-dmain">
+                <p className="bwq-srcband">الإجابات والشرح من دودة الكتب، مش منشورة من الوزارة</p>
+                <div className="bwq-review bwq-scroll">
+                    {queue.map((q, i) => <div key={q.id} className="bwq-review-item">
+                        {q.image ? <ZoomFig src={q.image} small /> : null}
+                        <p className="bwq-review-q"><span className="bwq-review-n">{ar(i + 1)}</span>{fmt(q.text)}</p>
+                        <p className="bwq-review-right">الصح: <span dir="ltr">{q.options[q.answer]}</span></p>
+                        {q.explain ? <p className="bwq-fb-e">{fmt(q.explain)}</p> : null}
+                        <p className="bwq-fb-by">{q.scored === false ? 'إجابة دودة الكتب · السؤال ده مش محسوب فى الدرجة' : 'إجابة دودة الكتب'}</p>
+                    </div>)}
+                </div>
+            </main>
+            <footer className="bwq-qfoot">
+                <button type="button" className="bwq-big bwq-big-main" onClick={onRetry}>حل تاني</button>
+                <button type="button" className="bwq-big bwq-big-alt" onClick={onBack}>رجوع للمادة</button>
+                <p className="bwq-footline"><b>دودة الكتب</b><span>أسئلة على المنهج</span></p>
+            </footer>
+        </div>
+    </PageShell>;
+}
+
+// نتيجة المذاكرة أو الامتحان على بنك أسئلة المنهج.
+export function DoneScreen({ queue, answers, onHome, onBack, onRetry }: {
+    queue: QuizQ[];
+    answers: Record<string, number>;
+    onHome: () => void;
+    onBack: () => void;
+    onRetry: () => void;
+}) {
+    const right = queue.filter((q) => answers[q.id] === q.answer).length;
+    const missed = queue.filter((q) => answers[q.id] !== q.answer);
+    return <PageShell>
+        <div className="bwq-shell">
+            <SiteHead onHome={onHome} />
+            <div className="bwq-quizrow">
+                <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
+                <span className="bwq-count-sm">{ar(queue.length)} أسئلة</span>
+            </div>
+            <div className="bwq-done">
+                <p className="bwq-done-label">خلّصت</p>
+                <p className="bwq-done-score">جاوبت {ar(right)} صح من {ar(queue.length)}</p>
+            </div>
+            <main className="bwq-dmain">
+                {missed.length > 0 ? <div className="bwq-review bwq-scroll">
+                    <p className="bwq-dmain-t">الأسئلة اللي محتاجة مراجعة</p>
+                    {missed.map((q, i) => <div key={q.id} className="bwq-review-item">
+                        {q.image ? <ZoomFig src={q.image} small /> : null}
+                        <p className="bwq-review-q"><span className="bwq-review-n">{ar(i + 1)}</span>{fmt(q.text)}</p>
+                        <p className="bwq-review-right">الصح: <span dir="ltr">{q.options[q.answer]}</span></p>
+                    </div>)}
+                </div> : <p className="bwq-sub">كله صح، برافو 👏</p>}
+            </main>
+            <footer className="bwq-qfoot">
+                <button type="button" className="bwq-big bwq-big-main" onClick={onRetry}>من الأول تاني</button>
+                <button type="button" className="bwq-big bwq-big-alt" onClick={onBack}>رجوع للمادة</button>
+                <p className="bwq-footline"><b>دودة الكتب</b><span>أسئلة على المنهج</span></p>
+            </footer>
+        </div>
+    </PageShell>;
+}

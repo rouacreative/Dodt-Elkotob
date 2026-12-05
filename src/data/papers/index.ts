@@ -1,0 +1,71 @@
+import type { ModelPaper } from '../types';
+
+import { paper as p0, images as i0 } from './eng-sec3-m1';
+import { paper as p1, images as i1 } from './eng-sec3-m2';
+import { paper as p2, images as i2 } from './chem-sec3-m1';
+import { paper as p3, images as i3 } from './chem-sec3-m2';
+import { paper as p4, images as i4 } from './chem-sec3-m3';
+import { paper as p5, images as i5 } from './ar-sec3-m1';
+import { paper as p6, images as i6 } from './ar-sec3-m2';
+import { paper as p7, images as i7 } from './geo-sec3-m1';
+import { paper as p8, images as i8 } from './geo-sec3-m2';
+import { paper as p9, images as i9 } from './hist-sec3-m2';
+import { paper as p10, images as i10 } from './fr-sec3-m1';
+import { paper as p11, images as i11 } from './puremath-sec3-m1';
+import { paper as p12, images as i12 } from './puremath-sec3-m2';
+import { paper as p13, images as i13 } from './applied-sec3-m2';
+import { paper as p14, images as i14 } from './statistics-sec3-m2';
+import { paper as p15, images as i15 } from './statistics-sec3-m1';
+import { paper as p16, images as i16 } from './statistics-sec3-en2';
+import { paper as p17, images as i17 } from './physics-sec3-m1';
+import { paper as p18, images as i18 } from './physics-sec3-m2';
+import { paper as p19, images as i19 } from './physics-sec3-m3';
+import { paper as p20, images as i20 } from './physics-sec3-m4';
+
+export const PAPERS: ModelPaper[] = [
+    p0,
+    p1,
+    p2,
+    p3,
+    p4,
+    p5,
+    p6,
+    p7,
+    p8,
+    p9,
+    p10,
+    p11,
+    p12,
+    p13,
+    p14,
+    p15,
+    p16,
+    p17,
+    p18,
+    p19,
+    p20,
+];
+
+export const MODEL_IMAGES: Record<string, string> = {
+    ...i0,
+    ...i1,
+    ...i2,
+    ...i3,
+    ...i4,
+    ...i5,
+    ...i6,
+    ...i7,
+    ...i8,
+    ...i9,
+    ...i10,
+    ...i11,
+    ...i12,
+    ...i13,
+    ...i14,
+    ...i15,
+    ...i16,
+    ...i17,
+    ...i18,
+    ...i19,
+    ...i20,
+};
