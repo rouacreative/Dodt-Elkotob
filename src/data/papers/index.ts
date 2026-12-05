@@ -65,6 +65,8 @@ import { paper as p60 } from './fr2-sec3-m2';
 import { paper as p61 } from './de-sec3-m1';
 import { paper as p62 } from './de-sec3-m2';
 import { paper as p63 } from './chem-sec3-ar1';
+import { paper as p64 } from './chem-sec3-ar2';
+import { paper as p65 } from './statistics-sec3-ar2';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -131,6 +133,8 @@ const RAW: ModelPaper[] = [
     p61,
     p62,
     p63,
+    p64,
+    p65,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
