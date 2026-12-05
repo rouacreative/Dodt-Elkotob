@@ -3,7 +3,7 @@ import type { Bank } from '../types';
 import { bank as b0 } from './ar1-t1';
 import { bank as b1 } from './ar2-t1';
 import { bank as b2 } from './ar3-t1';
-import { bank as b3 } from './ar3p-t1-u1';
+import { bank as b3 } from './ar3p-t1';
 import { bank as b4 } from './ar4-t1-u1';
 import { bank as b5 } from './ar5-t1';
 import { bank as b6 } from './ar6-t1';
