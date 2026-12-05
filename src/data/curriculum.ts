@@ -118,6 +118,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الرياضيات",
                         "name": "الرياضيات",
+                    "bankId": "math2-t1-concepts",
                         "resources": [
                             {
                                 "label": "الرياضيات باللغة العربية",
