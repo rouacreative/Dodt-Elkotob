@@ -15,27 +15,28 @@ import { bank as b11 } from './en3-t1';
 import { bank as b12 } from './en4-t1';
 import { bank as b13 } from './en5-t1';
 import { bank as b14 } from './en6-t1';
-import { bank as b15 } from './ict4-t1';
-import { bank as b16 } from './is6-t1';
-import { bank as b17 } from './islamic2-t1';
-import { bank as b18 } from './islamic3-t1';
-import { bank as b19 } from './islamic5-t1';
-import { bank as b20 } from './lib4-t1';
-import { bank as b21 } from './ma5-t1';
-import { bank as b22 } from './math1-t1';
-import { bank as b23 } from './math2-t1';
-import { bank as b24 } from './math3-t1';
-import { bank as b25 } from './math3prep-t1-u1';
-import { bank as b26 } from './math6-t1-u1';
-import { bank as b27 } from './mt4-t1';
-import { bank as b28 } from './rc1-t1';
-import { bank as b29 } from './rel1-t1';
-import { bank as b30 } from './sc5-t1';
-import { bank as b31 } from './sci3prep-t1-l1';
-import { bank as b32 } from './science4-t1';
-import { bank as b33 } from './so5-t1';
-import { bank as b34 } from './soc4-t1';
-import { bank as b35 } from './soc6-t1';
+import { bank as b15 } from './farm4-t1-u1';
+import { bank as b16 } from './ict4-t1';
+import { bank as b17 } from './is6-t1';
+import { bank as b18 } from './islamic2-t1';
+import { bank as b19 } from './islamic3-t1';
+import { bank as b20 } from './islamic5-t1';
+import { bank as b21 } from './lib4-t1';
+import { bank as b22 } from './ma5-t1';
+import { bank as b23 } from './math1-t1';
+import { bank as b24 } from './math2-t1';
+import { bank as b25 } from './math3-t1';
+import { bank as b26 } from './math3prep-t1-u1';
+import { bank as b27 } from './math6-t1-u1';
+import { bank as b28 } from './mt4-t1';
+import { bank as b29 } from './rc1-t1';
+import { bank as b30 } from './rel1-t1';
+import { bank as b31 } from './sc5-t1';
+import { bank as b32 } from './sci3prep-t1-l1';
+import { bank as b33 } from './science4-t1';
+import { bank as b34 } from './so5-t1';
+import { bank as b35 } from './soc4-t1';
+import { bank as b36 } from './soc6-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -74,4 +75,5 @@ export const banks: Bank[] = [
     b33,
     b34,
     b35,
+    b36,
 ];
