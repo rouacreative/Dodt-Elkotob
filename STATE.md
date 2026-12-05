@@ -821,3 +821,4 @@ Every boundary below was read off the paper's own page, not assumed:
 - arp1-t1 folio audit closed (offset -1; ~30 refs fixed, 2 refs dropped, 7 questions/explanations aligned to the printed text). Push only, no deploy.
 
 - es3s-t1 folio audit closed: OCR-checked, 0 refs moved, 1 explanation wording fixed. Push only, no deploy.
+- ar1-t1 folio audit closed: printed = file-1; 4 letter refs moved, 3 unit refs moved, 6 refs dropped (word only pictured), 7 options swapped to printed words. Push only.
