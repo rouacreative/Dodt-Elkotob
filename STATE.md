@@ -795,3 +795,9 @@ Every boundary below was read off the paper's own page, not assumed:
 - Content matches: ص٨ = درس ١-٢ الأعداد من ١ إلى ٥ (سؤال ٩٠١: ثلاثة = ٣); ص٥٦ = درس ٥-٢ كيف يمكننا القياس (١٠٠٣: شريط القياس); ص٩٢ = درس ٩-٣ الحساب بثلاثة أعداد (١٠٦٧: ٧−٤+٣=٦).
 - Bank is 130 questions / 130 refs, all printed-page numbers. No edits needed.
 - folio-audit.md updated (row + books list + queue). Next: ict1p-t1 (book fetched, 109 pp).
+
+## 2026-12-05 — ict1p-t1 folio audit (lesson 1 fixed, lessons 2-10 pending)
+- ict1p.pdf (109 pp, text layer readable). Folios print as Latin digits at the end of each page's text: file 5 prints 5, file 46 prints 46, so offset 0.
+- Lesson 1 refs (ص٤–ص٧) were all one page early: ص٤ is a blank page with only «4», the concept sits on ص٥, the green-tech uses on ص٦, waste/water/sensors on ص٧, sensor uses on ص٨.
+- Corrected 14 refs (1001–1014) to the page that prints each fact. Bank is 114 questions / 114 refs, min ص٥ max ص١٠٧. Build green.
+- Lessons 2–10 still to verify (100 refs); the automated phrase matcher is not reliable for this book (explanations are our own paraphrases), so each lesson gets read page by page.
