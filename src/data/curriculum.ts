@@ -1627,6 +1627,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الرياضيات-العامة",
                         "name": "الرياضيات العامة",
+                    "bankId": "gm2s-t1",
                         "resources": [
                             {
                                 "label": "الرياضيات العامة باللغة العربية",
