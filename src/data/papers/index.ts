@@ -56,6 +56,7 @@ import { paper as p51 } from './statistics-sec3-ar1';
 import { paper as p52 } from './his-sec3-model-3';
 import { paper as p53 } from './bio-sec3-ar1';
 import { paper as p54 } from './nat-sec3-model-1';
+import { paper as p55 } from './nat-sec3-model-2';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -113,6 +114,7 @@ const RAW: ModelPaper[] = [
     p52,
     p53,
     p54,
+    p55,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
