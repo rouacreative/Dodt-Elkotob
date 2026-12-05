@@ -10,20 +10,22 @@ import type { Subject } from '../data/curriculum';
 
 export type SubjectTab = 'lessons' | 'exams' | 'books';
 
+// كارت النموذج: المصدر، العنوان، وتلات أرقام الطالب بيدور عليها (أسئلة / وقت / درجة).
 function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string) => void }) {
     const ours = paper.kind === 'ours';
     const header = PAPER_HEADERS[paper.id];
     const minutes = paper.minutes || (header ? header.minutes : undefined);
-    return <button type="button" className="bwq-paper" onClick={() => onPaper(paper.id)}>
-        <span className="bwq-paper-head">
-            <span className="bwq-paper-title">{paper.title}</span>
-            <span className={ours ? 'bwq-chip is-ours' : 'bwq-chip is-gov'}>{ours ? 'إعداد دودة الكتب' : 'ورقة وزارة'}</span>
+    return <button type="button" className={ours ? 'ex-pcard is-ours' : 'ex-pcard is-gov'} onClick={() => onPaper(paper.id)}>
+        <span className="ex-pcard-top">
+            <span className="ex-pcard-title">{paper.title}</span>
+            <span className={ours ? 'ex-chip is-ours' : 'ex-chip is-gov'}>{ours ? 'إعداد دودة الكتب' : 'ورقة وزارة'}</span>
         </span>
-        <span className="bwq-paper-meta">
-            <span className="bwq-paper-n">{ar(paper.questions.length)} سؤال</span>
-            {minutes ? <span>{ar(minutes)} دقيقة</span> : <span>الزمن مش محدد فى الورقة</span>}
-            <span>{ar(paperMarks(paper))} درجة محسوبة</span>
+        <span className="ex-pcard-stats">
+            <span className="ex-stat"><b>{ar(paper.questions.length)}</b> سؤال</span>
+            {minutes ? <span className="ex-stat"><b>{ar(minutes)}</b> دقيقة</span> : <span className="ex-stat is-none">الزمن مش مذكور</span>}
+            <span className="ex-stat"><b>{ar(paperMarks(paper))}</b> درجة محسوبة</span>
         </span>
+        <span className="ex-pcard-cta">ابدأ النموذج<span aria-hidden="true">‹</span></span>
     </button>;
 }
 
@@ -47,6 +49,7 @@ export function SubjectScreen({ subject, yearName, subjectPapers, bank, tab, onT
     const ministryPapers = subjectPapers.filter((p) => p.kind !== 'ours');
     const ourPapers = subjectPapers.filter((p) => p.kind === 'ours');
     const pdfLinks = subjectPapers.filter((p) => p.sourceUrl);
+    const skippedPapers = subjectPapers.filter((p) => p.skipped);
     const hasExams = subjectPapers.length > 0;
     const hasBooks = books.length > 0 || models.length > 0;
     const tabButton = (id: SubjectTab, label: string, count?: number) => <button
@@ -147,41 +150,39 @@ export function SubjectScreen({ subject, yearName, subjectPapers, bank, tab, onT
             : null}
 
         {tab === 'exams'
-            ? <>
-                <section className="bwq-sec bwq-sec-flush">
-                    <p className="bwq-note-line">الأسئلة هنا بترتيب الورقة الأصلية. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
-                </section>
+            ? <div className="ex-exams">
+                <p className="ex-intro">الأسئلة هنا بترتيب الورقة الأصلية. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
                 {ministryPapers.length > 0
-                    ? <section className="bwq-sec">
-                        <div className="bwq-sec-head">
-                            <h2 className="bwq-sec-t">نماذج الوزارة الرسمية</h2>
-                            <span className="bwq-sec-n">{ar(ministryPapers.length)} نموذج</span>
-                        </div>
-                        <p className="bwq-sec-note">ورق الوزارة نفسه، بنفس ترتيب الأسئلة والدرجات.</p>
-                        <div className="bwq-papers bwq-papers-grid">
+                    ? <section className="ex-group">
+                        <h2 className="bwq-sec-t">نماذج الوزارة الرسمية <span className="ex-badge">{ar(ministryPapers.length)}</span></h2>
+                        <p className="ex-group-sub">ورق الوزارة نفسه، بنفس ترتيب الأسئلة والدرجات.</p>
+                        <div className="ex-pcards">
                             {ministryPapers.map((paper) => <PaperCard key={paper.id} paper={paper} onPaper={onPaper} />)}
                         </div>
                     </section>
                     : null}
                 {ourPapers.length > 0
-                    ? <section className="bwq-sec">
-                        <div className="bwq-sec-head">
-                            <h2 className="bwq-sec-t">نماذج دودة الكتب (بأسلوب الوزارة)</h2>
-                            <span className="bwq-sec-n">{ar(ourPapers.length)} نموذج</span>
-                        </div>
-                        <p className="bwq-sec-note">أسئلة كتبناها على نفس شكل ورقة الوزارة وعدد أسئلتها، بشرح لكل سؤال.</p>
-                        <div className="bwq-papers bwq-papers-grid">
+                    ? <section className="ex-group">
+                        <h2 className="bwq-sec-t">نماذج دودة الكتب (بأسلوب الوزارة) <span className="ex-badge">{ar(ourPapers.length)}</span></h2>
+                        <p className="ex-group-sub">أسئلة كتبناها على نفس شكل ورقة الوزارة وعدد أسئلتها، بشرح لكل سؤال.</p>
+                        <div className="ex-pcards">
                             {ourPapers.map((paper) => <PaperCard key={paper.id} paper={paper} onPaper={onPaper} />)}
                         </div>
                     </section>
                     : null}
-                {subjectPapers.filter((p) => p.skipped).length > 0
-                    ? <section className="bwq-sec">
-                        <details className="bwq-details">
-                            <summary>تفاصيل الناقص ({ar(subjectPapers.filter((p) => p.skipped).length)})</summary>
-                            {subjectPapers.filter((p) => p.skipped).map((paper) => <p key={`${paper.id}-skip`} className="bwq-note-line bwq-note-src">{paper.title}: {paper.skipped}</p>)}
-                        </details>
-                    </section>
+                {skippedPapers.length > 0
+                    ? <details className="ex-missing">
+                        <summary>
+                            <span className="ex-missing-h">تفاصيل الناقص <span className="ex-badge">{ar(skippedPapers.length)}</span></span>
+                            <span className="ex-missing-x" aria-hidden="true">▾</span>
+                        </summary>
+                        <ul className="ex-missing-list">
+                            {skippedPapers.map((paper) => <li key={`${paper.id}-skip`}>
+                                <b>{paper.title}</b>
+                                <p>{paper.skipped}</p>
+                            </li>)}
+                        </ul>
+                    </details>
                     : null}
                 {pdfLinks.length > 0
                     ? <section className="bwq-sec">
@@ -196,7 +197,7 @@ export function SubjectScreen({ subject, yearName, subjectPapers, bank, tab, onT
                         </div>
                     </section>
                     : null}
-            </>
+            </div>
             : null}
 
         {tab === 'books'

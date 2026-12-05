@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
@@ -5,6 +6,120 @@ import { fmt, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
 import { paperMarks, paperMinutes } from '../lib/quiz';
 import type { ModelPaper } from '../data/types';
+
+type Status = 'right' | 'wrong' | 'empty' | 'none';
+
+const STATUS_LABEL: Record<Status, string> = {
+    right: 'صح',
+    wrong: 'غلط',
+    empty: 'مش جاوبت',
+    none: 'مش محسوب',
+};
+
+function statusOf(q: QuizQ, chosen: number | undefined): Status {
+    if (q.answer < 0) return 'none';
+    if (chosen === undefined) return 'empty';
+    return chosen === q.answer ? 'right' : 'wrong';
+}
+
+// دايرة الدرجة: النسبة في دايرة واحدة تبان من أول نظرة، بدل سطر أرقام.
+function ScoreRing({ pct }: { pct: number }) {
+    const radius = 42;
+    const circumference = 2 * Math.PI * radius;
+    return <div className="ex-ring-wrap">
+        <svg className="ex-ring" viewBox="0 0 100 100" aria-hidden="true">
+            <circle className="ex-ring-track" cx="50" cy="50" r={radius} />
+            <circle
+                className="ex-ring-bar"
+                cx="50" cy="50" r={radius}
+                style={{ strokeDasharray: circumference, strokeDashoffset: circumference * (1 - pct / 100) }}
+            />
+        </svg>
+        <span className="ex-ring-t">{ar(pct)}٪</span>
+    </div>;
+}
+
+function AnswerLine({ kind, label, text }: { kind: 'right' | 'wrong' | 'none'; label: string; text: string }) {
+    return <p className={`ex-ans is-${kind}`}>
+        <span className="ex-ans-k" aria-hidden="true">{kind === 'right' ? '✓' : kind === 'wrong' ? '✕' : '·'}</span>
+        <span className="ex-ans-l">{label}</span>
+        <span className="ex-ans-t" dir={dirOf(text)}>{fmt(text)}</span>
+    </p>;
+}
+
+function ReviewItem({ q, chosen, n }: { q: QuizQ; chosen: number | undefined; n: number }) {
+    const status = statusOf(q, chosen);
+    const chosenText = chosen === undefined ? '' : q.options[chosen];
+    const rightText = q.answer >= 0 ? q.options[q.answer] : '';
+    return <article className={`ex-ritem is-${status}`}>
+        <header className="ex-ritem-h">
+            <span className="ex-ritem-n">{ar(n)}</span>
+            <span className={`ex-pill is-${status}`}>{STATUS_LABEL[status]}</span>
+        </header>
+        {q.image ? <ZoomFig src={q.image} small /> : null}
+        {q.text ? <p className="ex-ritem-q" dir={dirOf(q.text)}>{fmt(q.text)}</p> : null}
+        {status === 'right' ? <AnswerLine kind="right" label="إجابتك" text={chosenText} /> : null}
+        {status === 'wrong' ? <>
+            <AnswerLine kind="wrong" label="إجابتك" text={chosenText} />
+            <AnswerLine kind="right" label="الصح" text={rightText} />
+        </> : null}
+        {status === 'empty' ? <AnswerLine kind="right" label="الصح" text={rightText} /> : null}
+        {status === 'none' ? <p className="ex-ans is-none"><span className="ex-ans-l">الإجابة مش منشورة عندنا</span></p> : null}
+        {q.explain ? <p className="ex-why"><span className="ex-why-l">الشرح</span>{fmt(q.explain)}</p> : null}
+        {q.paperKind
+            ? <p className="ex-by">إجابة دودة الكتب{q.scored === false ? ' · السؤال ده مش محسوب في الدرجة' : ''}</p>
+            : null}
+    </article>;
+}
+
+// قايمة المراجعة: الكل أو الغلط بس، وكل سؤال بإجابته الصح والشرح.
+function ReviewList({ queue, answers }: { queue: QuizQ[]; answers: Record<string, number> }) {
+    const [filter, setFilter] = useState<'all' | 'wrong'>('all');
+    const wrongCount = queue.filter((q) => {
+        const status = statusOf(q, answers[q.id]);
+        return status === 'wrong' || status === 'empty';
+    }).length;
+    const shown = filter === 'wrong'
+        ? queue.filter((q) => {
+            const status = statusOf(q, answers[q.id]);
+            return status === 'wrong' || status === 'empty';
+        })
+        : queue;
+    return <section className="ex-review">
+        <div className="ex-filter" role="group" aria-label="تصفية المراجعة">
+            <button
+                type="button"
+                className={filter === 'all' ? 'ex-filter-b is-on' : 'ex-filter-b'}
+                aria-pressed={filter === 'all'}
+                onClick={() => setFilter('all')}
+            >كل الأسئلة <span>{ar(queue.length)}</span></button>
+            <button
+                type="button"
+                className={filter === 'wrong' ? 'ex-filter-b is-on' : 'ex-filter-b'}
+                aria-pressed={filter === 'wrong'}
+                disabled={wrongCount === 0}
+                onClick={() => setFilter('wrong')}
+            >اللي غلطت فيه <span>{ar(wrongCount)}</span></button>
+        </div>
+        {shown.length === 0
+            ? <p className="ex-empty">كله صح، برافو 👏</p>
+            : <div className="ex-review-list">
+                {shown.map((q) => <ReviewItem
+                    key={q.id}
+                    q={q}
+                    chosen={answers[q.id]}
+                    n={queue.indexOf(q) + 1}
+                />)}
+            </div>}
+    </section>;
+}
+
+// نص فيه حروف عربية بيتقرأ من اليمين؛ نص أرقام ورموز بس (زي ١/٢) لازم يتقرأ من الشمال،
+// وإلا الكسر بيتقلب على الشاشة (٥/١ يظهر ١/٥).
+const AR_LETTERS = /[\u0621-\u0652]/;
+function dirOf(text: string): 'rtl' | 'ltr' {
+    return AR_LETTERS.test(text) ? 'rtl' : 'ltr';
+}
 
 // نتيجة امتحان نموذج وزارة: الدرجة على الأسئلة المحسوبة، ومراجعة كل سؤال بإجابته.
 export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry }: {
@@ -20,43 +135,62 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
     const earned = scoredList.filter((q) => answers[q.id] === q.answer).reduce((sum, q) => sum + (q.marks === undefined ? 1 : q.marks), 0);
     const total = paper ? paperMarks(paper) : scoredList.length;
     const minutes = paper ? paperMinutes(paper) : 30;
-    const declaredTime = paper && paper.minutes ? `${ar(paper.minutes)} دقيقة (من ترويسة الورقة)` : `${ar(minutes)} دقيقة (الزمن مش مذكور في الورقة، فده مؤقت الموقع)`;
+    const pct = total > 0 ? Math.round((earned / total) * 100) : 0;
+    const declaredMinutes = paper && paper.minutes ? `${ar(paper.minutes)} دقيقة` : `${ar(minutes)} دقيقة`;
+    const minutesNote = paper && paper.minutes ? 'من ترويسة الورقة' : 'مؤقت الموقع، الورقة مش مذكورة فيها مدة';
+    const unscoredCount = queue.length - scoredList.length;
     return <PageShell>
-        <div className="bwq-shell">
+        <div className="bwq-shell bwq-exam">
             <SiteHead onHome={onHome} />
-            <div className="bwq-quizrow">
-                <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
-                <span className="bwq-count-sm">{paper ? paper.title : ''}</span>
-            </div>
-            <div className="bwq-done">
-                <p className="bwq-done-label">خلّصت النموذج</p>
-                <p className="bwq-done-score">درجتك {ar(earned)} من {ar(total)}</p>
-                <p className="bwq-done-sub">جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال</p>
-                <p className="bwq-done-sub">الدرجة دي محسوبة على الأسئلة المنشورة عندنا، مش الدرجة الرسمية للورقة</p>
-                <p className="bwq-done-sub">الزمن: {declaredTime}</p>
-                {paper && paper.sections && paper.sections.length ? <p className="bwq-done-sub">توزيع الدرجات في الورقة: {paper.sections.map((sec) => sec.marks ? `${sec.title} (${ar(sec.marks)} لكل سؤال)` : sec.title).join(' · ')}</p> : null}
-                {paper && paper.note ? <p className="bwq-done-sub">{paper.note}</p> : null}
-                {scoredList.length < queue.length ? <p className="bwq-done-sub">فيه {ar(queue.length - scoredList.length)} سؤال مش محسوب فى الدرجة</p> : null}
-            </div>
-            <main className="bwq-dmain">
-                <p className="bwq-srcband">{paper && paper.kind === 'ours'
-                    ? 'نموذج من إعداد دودة الكتب على أسلوب الوزارة · الإجابات والشرح من دودة الكتب'
-                    : 'الإجابات والشرح من دودة الكتب، مش منشورة من الوزارة'}</p>
-                <div className="bwq-review bwq-scroll">
-                    {queue.map((q, i) => <div key={q.id} className="bwq-review-item">
-                        {q.image ? <ZoomFig src={q.image} small /> : null}
-                        <p className="bwq-review-q"><span className="bwq-review-n">{ar(i + 1)}</span>{fmt(q.text)}</p>
-                        <p className="bwq-review-right">الصح: <span dir="ltr">{q.options[q.answer]}</span></p>
-                        {q.explain ? <p className="bwq-fb-e">{fmt(q.explain)}</p> : null}
-                        <p className="bwq-fb-by">{q.scored === false ? 'إجابة دودة الكتب · السؤال ده مش محسوب فى الدرجة' : 'إجابة دودة الكتب'}</p>
-                    </div>)}
+            <div className="ex-wrap">
+                <div className="ex-top">
+                    <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
+                    <span className="ex-top-t">{paper ? paper.title : ''}</span>
                 </div>
-            </main>
-            <footer className="bwq-qfoot">
-                <button type="button" className="bwq-big bwq-big-main" onClick={onRetry}>حل تاني</button>
-                <button type="button" className="bwq-big bwq-big-alt" onClick={onBack}>رجوع للمادة</button>
-                <p className="bwq-footline"><b>دودة الكتب</b><span>أسئلة على المنهج</span></p>
-            </footer>
+                <section className="ex-score">
+                    <ScoreRing pct={pct} />
+                    <div className="ex-score-txt">
+                        <p className="ex-score-label">درجتك</p>
+                        <p className="ex-score-big">{ar(earned)} <span>من {ar(total)}</span></p>
+                        <p className="ex-score-sub">جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال</p>
+                    </div>
+                </section>
+                <p className="ex-disclaimer">
+                    <span aria-hidden="true">i</span>
+                    الدرجة دي محسوبة على الأسئلة المنشورة عندنا، مش الدرجة الرسمية للورقة.
+                </p>
+                <div className="ex-facts">
+                    <p><span>الزمن</span><b>{declaredMinutes}</b><em>{minutesNote}</em></p>
+                    {paper && paper.sections && paper.sections.length
+                        ? <p><span>توزيع الدرجات</span><b>{paper.sections.map((sec) => sec.marks ? `${sec.title} (${ar(sec.marks)} لكل سؤال)` : sec.title).join(' · ')}</b></p>
+                        : null}
+                    {unscoredCount > 0
+                        ? <p><span>مش محسوب</span><b>{ar(unscoredCount)} سؤال</b><em>إجابته مش منشورة، فمش داخل في الدرجة</em></p>
+                        : null}
+                </div>
+                {paper && paper.note
+                    ? <details className="ex-note">
+                        <summary>ملاحظات النموذج</summary>
+                        <p>{paper.note}</p>
+                    </details>
+                    : null}
+                <p className="ex-src">
+                    <span className={paper && paper.kind === 'ours' ? 'ex-chip is-ours' : 'ex-chip is-gov'}>
+                        {paper && paper.kind === 'ours' ? 'نموذج دودة الكتب' : 'نموذج الوزارة'}
+                    </span>
+                    <span>{paper && paper.kind === 'ours'
+                        ? 'نموذج من إعداد دودة الكتب على أسلوب الوزارة · الإجابات والشرح من دودة الكتب'
+                        : 'الإجابات والشرح من دودة الكتب، مش منشورة من الوزارة'}</span>
+                </p>
+                <ReviewList queue={queue} answers={answers} />
+                <footer className="ex-foot">
+                    <div className="ex-foot-btns">
+                        <button type="button" className="ex-prev" onClick={onBack}>رجوع للمادة</button>
+                        <button type="button" className="ex-next" onClick={onRetry}>حل تاني</button>
+                    </div>
+                    <p className="bwq-footline"><b>دودة الكتب</b><span>أسئلة على المنهج</span></p>
+                </footer>
+            </div>
         </div>
     </PageShell>;
 }
@@ -70,33 +204,32 @@ export function DoneScreen({ queue, answers, onHome, onBack, onRetry }: {
     onRetry: () => void;
 }) {
     const right = queue.filter((q) => answers[q.id] === q.answer).length;
-    const missed = queue.filter((q) => answers[q.id] !== q.answer);
+    const pct = queue.length > 0 ? Math.round((right / queue.length) * 100) : 0;
     return <PageShell>
-        <div className="bwq-shell">
+        <div className="bwq-shell bwq-exam">
             <SiteHead onHome={onHome} />
-            <div className="bwq-quizrow">
-                <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
-                <span className="bwq-count-sm">{ar(queue.length)} أسئلة</span>
+            <div className="ex-wrap">
+                <div className="ex-top">
+                    <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
+                    <span className="ex-top-t">{ar(queue.length)} أسئلة</span>
+                </div>
+                <section className="ex-score">
+                    <ScoreRing pct={pct} />
+                    <div className="ex-score-txt">
+                        <p className="ex-score-label">خلّصت</p>
+                        <p className="ex-score-big">{ar(right)} <span>صح من {ar(queue.length)}</span></p>
+                        <p className="ex-score-sub">راجع اللي غلطت فيه تحت، وارجع للمادة عشان تذاكر الدرس تاني.</p>
+                    </div>
+                </section>
+                <ReviewList queue={queue} answers={answers} />
+                <footer className="ex-foot">
+                    <div className="ex-foot-btns">
+                        <button type="button" className="ex-prev" onClick={onBack}>رجوع للمادة</button>
+                        <button type="button" className="ex-next" onClick={onRetry}>من الأول تاني</button>
+                    </div>
+                    <p className="bwq-footline"><b>دودة الكتب</b><span>أسئلة على المنهج</span></p>
+                </footer>
             </div>
-            <div className="bwq-done">
-                <p className="bwq-done-label">خلّصت</p>
-                <p className="bwq-done-score">جاوبت {ar(right)} صح من {ar(queue.length)}</p>
-            </div>
-            <main className="bwq-dmain">
-                {missed.length > 0 ? <div className="bwq-review bwq-scroll">
-                    <p className="bwq-dmain-t">الأسئلة اللي محتاجة مراجعة</p>
-                    {missed.map((q, i) => <div key={q.id} className="bwq-review-item">
-                        {q.image ? <ZoomFig src={q.image} small /> : null}
-                        <p className="bwq-review-q"><span className="bwq-review-n">{ar(i + 1)}</span>{fmt(q.text)}</p>
-                        <p className="bwq-review-right">الصح: <span dir="ltr">{q.options[q.answer]}</span></p>
-                    </div>)}
-                </div> : <p className="bwq-sub">كله صح، برافو 👏</p>}
-            </main>
-            <footer className="bwq-qfoot">
-                <button type="button" className="bwq-big bwq-big-main" onClick={onRetry}>من الأول تاني</button>
-                <button type="button" className="bwq-big bwq-big-alt" onClick={onBack}>رجوع للمادة</button>
-                <p className="bwq-footline"><b>دودة الكتب</b><span>أسئلة على المنهج</span></p>
-            </footer>
         </div>
     </PageShell>;
 }

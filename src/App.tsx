@@ -210,13 +210,25 @@ export function App() {
         if (mode !== 'exam') setPicked(index);
     };
 
+    // لما الطالب يرجع لسؤال جاوب عليه قبل كده، بنعرض إجابته اللي اختارها ونتيجتها زي ما هي.
+    const pickedAt = (index: number) => {
+        const value = answers[queue[index].id];
+        return value === undefined ? null : value;
+    };
+
     const next = () => {
         if (pos + 1 >= queue.length) {
             go('done');
             return;
         }
         setPos(pos + 1);
-        setPicked(null);
+        setPicked(pickedAt(pos + 1));
+    };
+
+    const prev = () => {
+        if (pos === 0) return;
+        setPos(pos - 1);
+        setPicked(pickedAt(pos - 1));
     };
 
     return <QuizScreen
@@ -228,6 +240,7 @@ export function App() {
         onHome={goHome}
         onBack={() => go('subject')}
         onAnswer={answer}
+        onPrev={prev}
         onNext={next}
         deadline={deadline}
         onTimeUp={() => go('done')}

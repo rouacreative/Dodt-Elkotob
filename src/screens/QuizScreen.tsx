@@ -1,11 +1,34 @@
 import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
-import { useEffect, useState } from 'react';
-import { fmt, ar, isArabic } from '../lib/text';
+import { useEffect, useRef, useState } from 'react';
+import { fmt, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
 
-export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onAnswer, onNext, footTitle, deadline, onTimeUp }: {
+// ساعة صغيرة في شريط الوقت، عشان الطالب يفرّق بين المؤقت والعداد.
+function ClockIcon() {
+    return <svg className="ex-clock-i" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" strokeWidth="2" />
+        <path d="M12 7.4V12l3.1 2" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+    </svg>;
+}
+
+// الوقت بأرقام عربية كلها (الساعات والدقايق والثواني)، ومعزول LTR عشان مايتقلبش في صفحة RTL.
+function clockText(seconds: number): string {
+    const minutes = Math.floor(seconds / 60);
+    const rest = seconds % 60;
+    return `${ar(minutes)}:${ar(rest).padStart(2, '٠')}`;
+}
+
+// شاشة السؤال: ورقة الامتحان نفسها — السؤال، أربع اختيارات كبيرة، تقدم واضح، ومؤقت.
+// نص فيه حروف عربية بيتقرأ من اليمين؛ نص أرقام ورموز بس (زي ١/٢) لازم يتقرأ من الشمال،
+// وإلا الكسر بيتقلب على الشاشة (٥/١ يظهر ١/٥).
+const AR_LETTERS = /[\u0621-\u0652]/;
+function dirOf(text: string): 'rtl' | 'ltr' {
+    return AR_LETTERS.test(text) ? 'rtl' : 'ltr';
+}
+
+export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, onNext, footTitle, deadline, onTimeUp }: {
     queue: QuizQ[];
     mode: 'study' | 'exam' | 'paper';
     pos: number;
@@ -13,6 +36,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     picked: number | null;
     onHome: () => void;
     onBack: () => void;
+    onPrev?: () => void;
     onAnswer: (index: number) => void;
     onNext: () => void;
     footTitle?: string;
@@ -21,6 +45,8 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
 }) {
     const q = queue[pos];
     const showResult = mode !== 'exam' && picked !== null;
+    // سؤال إجابته مش منشورة (مش محسوب في الدرجة): مفيش «صح» نعرضه.
+    const unscored = q.answer < 0;
     const [left, setLeft] = useState(() => (deadline ? Math.max(0, Math.round((deadline - Date.now()) / 1000)) : -1));
     useEffect(() => {
         if (!deadline) return undefined;
@@ -33,72 +59,117 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
         const id = window.setInterval(tick, 1000);
         return () => window.clearInterval(id);
     }, [deadline, onTimeUp]);
-    // المؤقت بأرقام عربية كلها ومعزول LTR عشان الساعات والدقايق مايتقلبوش في صفحة RTL.
-    const clock = left >= 0 ? `${ar(Math.floor(left / 60))}:${ar(left % 60).padStart(2, '0')}` : '';
+    // بعد ما الطالب يجاوب، بنزحلق الشرح لفوق شوية عشان مايستخبىش تحت زراير الأسفل.
+    const fbRef = useRef<HTMLDivElement | null>(null);
+    useEffect(() => {
+        if (picked === null || !fbRef.current) return;
+        const box = fbRef.current.getBoundingClientRect();
+        const foot = document.querySelector('.ex-foot');
+        const limit = (foot ? foot.getBoundingClientRect().top : window.innerHeight) - 10;
+        if (box.bottom > limit) window.scrollBy({ top: box.bottom - limit, behavior: 'smooth' });
+    }, [picked, pos]);
+    const clock = left >= 0 ? clockText(left) : '';
+    const clockState = left < 0 ? '' : left <= 60 ? ' is-low' : left <= 300 ? ' is-warn' : '';
     const isLast = pos + 1 >= queue.length;
+    const progress = Math.round(((pos + 1) / queue.length) * 100);
+    const nextLabel = isLast ? (mode === 'exam' ? 'خلّص واعرف درجتك' : 'شوف درجتك') : 'التالي';
     return <PageShell>
-        <div className="bwq-shell">
+        <div className="bwq-shell bwq-exam">
             <SiteHead onHome={onHome} />
-            <div className="bwq-quizrow">
-                <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
-                <div className="bwq-bar"><i style={{ width: `${Math.round(((pos + (chosen === undefined ? 0 : 1)) / queue.length) * 100)}%` }} /></div>
-                <span className="bwq-count-sm">{ar(pos + 1)} / {ar(queue.length)}</span>
-                {clock ? <span className="bwq-clock" dir="ltr">{clock}</span> : null}
-            </div>
-            <main className="bwq-qmain">
-                {mode === 'paper'
-                    ? <p className="bwq-srcband">{q.paperKind === 'ours'
-                        ? 'سؤال من نموذج دودة الكتب على أسلوب الوزارة · الإجابة والشرح من دودة الكتب'
-                        : 'سؤال من نموذج الوزارة الرسمي · الإجابة والشرح من دودة الكتب'}</p>
-                    : null}
-                {q.passage
-                    ? <details className="bwq-passage">
-                        <summary>اقرأ القطعة</summary>
-                        <p>{q.passage}</p>
-                    </details>
-                    : null}
-                {q.image
-                    ? <>
-                        <ZoomFig src={q.image} />
-                        <p className="bwq-fig-hint">اضغط على الصورة تكبّرها</p>
-                    </>
-                    : null}
-                {q.text
-                    ? <p className="bwq-q" dir={isArabic(q.text) ? 'rtl' : 'ltr'}>{fmt(q.text)}</p>
-                    : null}
-                <div className="bwq-opts">
-                    {q.options.map((option, index) => {
-                        const classes = ['bwq-opt'];
-                        if (chosen === index) classes.push('is-chosen');
-                        if (showResult && index === q.answer) classes.push('is-right');
-                        if (showResult && chosen === index && index !== q.answer) classes.push('is-wrong');
-                        return <button
-                            key={`${q.id}-${index}`}
-                            type="button"
-                            className={classes.join(' ')}
-                            disabled={showResult}
-                            onClick={() => onAnswer(index)}
-                        >
-                            <span className="bwq-opt-n">{ar(index + 1)}</span>
-                            <span className="bwq-opt-t" dir={isArabic(option) ? 'rtl' : 'ltr'}>{fmt(option)}</span>
-                        </button>;
-                    })}
+            <div className="ex-wrap">
+                <div className="ex-bar">
+                    <button type="button" className="ex-exit" onClick={onBack}>رجوع</button>
+                    <div className="ex-bar-mid">
+                        <p className="ex-count">سؤال <b>{ar(pos + 1)}</b> من {ar(queue.length)}</p>
+                        <div className="ex-progress" role="progressbar" aria-valuemin={1} aria-valuemax={queue.length} aria-valuenow={pos + 1}>
+                            <i style={{ width: `${progress}%` }} />
+                        </div>
+                    </div>
+                    {clock
+                        ? <span className={`ex-clock${clockState}`} dir="ltr"><ClockIcon />{clock}</span>
+                        : null}
                 </div>
-                {showResult ? <div className={`bwq-fb${picked === q.answer ? ' is-right' : ' is-wrong'}`}>
-                    <p className="bwq-fb-t">{picked === q.answer ? 'صح ✓' : <>غلط ✗ الصح: <span dir="ltr">{q.options[q.answer]}</span></>}</p>
-                    {q.explain ? <p className="bwq-fb-e">{fmt(q.explain)}</p> : null}
-                    {mode === 'paper' ? <p className="bwq-fb-by">{q.scored === false ? 'إجابة دودة الكتب · السؤال ده مش محسوب فى الدرجة' : 'إجابة دودة الكتب'}</p> : null}
-                </div> : null}
-            </main>
-            <footer className="bwq-qfoot">
-                <button
-                    type="button"
-                    className="bwq-big bwq-big-main"
-                    disabled={mode !== 'exam' && picked === null}
-                    onClick={onNext}
-                >{isLast ? (mode === 'exam' ? 'خلّص واعرف درجتك' : 'شوف درجتك') : 'التالي'}</button>
-                <p className="bwq-footline"><b>دودة الكتب</b><span>{footTitle || 'أسئلة على المنهج'}</span></p>
-            </footer>
+                <main className="ex-main">
+                    {mode === 'paper'
+                        ? <p className="ex-src">
+                            <span className={q.paperKind === 'ours' ? 'ex-chip is-ours' : 'ex-chip is-gov'}>
+                                {q.paperKind === 'ours' ? 'نموذج دودة الكتب' : 'نموذج الوزارة'}
+                            </span>
+                            <span>الإجابة والشرح من دودة الكتب</span>
+                        </p>
+                        : null}
+                    <section className="ex-paper">
+                        {q.passage
+                            ? <details className="bwq-passage">
+                                <summary>اقرأ القطعة</summary>
+                                <p>{q.passage}</p>
+                            </details>
+                            : null}
+                        {q.image
+                            ? <>
+                                <ZoomFig src={q.image} />
+                                <p className="bwq-fig-hint">اضغط على الصورة تكبّرها</p>
+                            </>
+                            : null}
+                        {q.text
+                            ? <p className="ex-q" dir={dirOf(q.text)}>{fmt(q.text)}</p>
+                            : null}
+                    </section>
+                    <div className="ex-opts">
+                        {q.options.map((option, index) => {
+                            const classes = ['ex-opt'];
+                            const isChosen = chosen === index;
+                            const isRight = showResult && !unscored && index === q.answer;
+                            const isWrong = showResult && !unscored && isChosen && index !== q.answer;
+                            if (isChosen) classes.push('is-chosen');
+                            if (isRight) classes.push('is-right');
+                            if (isWrong) classes.push('is-wrong');
+                            if (showResult && !isChosen && !isRight) classes.push('is-dim');
+                            return <button
+                                key={`${q.id}-${index}`}
+                                type="button"
+                                className={classes.join(' ')}
+                                aria-pressed={isChosen}
+                                disabled={showResult}
+                                onClick={() => onAnswer(index)}
+                            >
+                                <span className="ex-opt-n">{ar(index + 1)}</span>
+                                <span className="ex-opt-t" dir={dirOf(option)}>{fmt(option)}</span>
+                                {isRight ? <span className="ex-opt-mark" aria-hidden="true">✓</span> : null}
+                                {isWrong ? <span className="ex-opt-mark" aria-hidden="true">✕</span> : null}
+                            </button>;
+                        })}
+                    </div>
+                    {showResult
+                        ? <div ref={fbRef} className={`ex-fb${unscored ? ' is-none' : picked === q.answer ? ' is-right' : ' is-wrong'}`}>
+                            <p className="ex-fb-h">
+                                <span className="ex-fb-i" aria-hidden="true">{unscored ? '!' : picked === q.answer ? '✓' : '✕'}</span>
+                                {unscored
+                                    ? 'السؤال ده مش محسوب في الدرجة'
+                                    : picked === q.answer
+                                        ? 'إجابة صح'
+                                        : <>غلط · الصح: <span className="ex-fb-ok" dir={dirOf(q.options[q.answer] || '')}>{q.options[q.answer]}</span></>}
+                            </p>
+                            {q.explain ? <p className="ex-fb-e">{fmt(q.explain)}</p> : null}
+                            {mode === 'paper' ? <p className="ex-fb-by">إجابة دودة الكتب{q.scored === false ? ' · السؤال ده مش محسوب في الدرجة' : ''}</p> : null}
+                        </div>
+                        : null}
+                </main>
+                <footer className="ex-foot is-sticky">
+                    <div className="ex-foot-btns">
+                        {pos > 0 && onPrev
+                            ? <button type="button" className="ex-prev" onClick={onPrev}>السابق</button>
+                            : null}
+                        <button
+                            type="button"
+                            className="ex-next"
+                            disabled={mode !== 'exam' && picked === null}
+                            onClick={onNext}
+                        >{nextLabel}</button>
+                    </div>
+                    <p className="bwq-footline"><b>دودة الكتب</b><span>{footTitle || 'أسئلة على المنهج'}</span></p>
+                </footer>
+            </div>
         </div>
     </PageShell>;
 }
