@@ -61,6 +61,29 @@ export function App() {
             if (PAPERS.some((pp) => pp.id === pid)) startPaper(pid);
             return;
         }
+        // #year/<yearId> لصفحة الصف
+        if (hash.startsWith('year/')) {
+            const y = hash.split('/')[1];
+            const st = STAGES.filter((x) => x.years.some((yy) => yy.id === y))[0];
+            if (st) { setStageId(st.id); setYearId(y); setScreen('year'); }
+            return;
+        }
+        // #subject/<yearId>/<subjectId> و#subject/<yearId>/<subjectId>/exams
+        if (hash.startsWith('subject/')) {
+            const parts = hash.split('/');
+            const y = parts[1];
+            const sub = parts[2] ? decodeURIComponent(parts[2]) : '';
+            const wantedTab = parts[3];
+            const st = STAGES.filter((x) => x.years.some((yy) => yy.id === y))[0];
+            if (st && sub) {
+                setStageId(st.id);
+                setYearId(y);
+                setSubjectId(sub);
+                if (wantedTab === 'exams' || wantedTab === 'books' || wantedTab === 'lessons') setSubjectTab(wantedTab);
+                setScreen('subject');
+            }
+            return;
+        }
         if (!hash.startsWith('books')) return;
         const wanted = hash.split('/')[1];
         if (wanted && STAGES.some((st) => st.years.some((y) => y.id === wanted))) {

@@ -28,6 +28,9 @@ import { paper as p23 } from './chem-sec3-model-1';
 import { paper as p24 } from './chem-sec3-model-2';
 import { paper as p25 } from './bio-sec3-model-1';
 import { paper as p26 } from './bio-sec3-model-2';
+import { paper as p27 } from './puremath-sec3-model-1';
+import { paper as p28 } from './puremath-sec3-model-2';
+import { paper as p29 } from './applied-sec3-model-1';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -57,6 +60,9 @@ const RAW: ModelPaper[] = [
     p24,
     p25,
     p26,
+    p27,
+    p28,
+    p29,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {

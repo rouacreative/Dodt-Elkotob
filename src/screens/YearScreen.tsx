@@ -37,6 +37,23 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
             <section className="bwq-sec">
                 <button type="button" className="bwq-big bwq-big-alt" onClick={onBooks}>كتب {year.name}</button>
             </section>
+            {paperSubjects.length > 0
+                ? <section className="bwq-sec">
+                    <h2 className="bwq-sec-t">نماذج الامتحانات</h2>
+                    <p className="bwq-note-line">ورق الوزارة الرسمية ونماذج دودة الكتب اللي على نفس أسلوبها، كل مادة لوحدها.</p>
+                    <div className="bwq-quick">
+                        {paperSubjects.map((item) => <button
+                            key={`papers-${item.name}`}
+                            type="button"
+                            className="bwq-quick-item"
+                            onClick={() => onExams(item.name)}
+                        >
+                            <span className="bwq-quick-name">{item.name}</span>
+                            <span className="bwq-quick-n">{ar(item.count)} نماذج</span>
+                        </button>)}
+                    </div>
+                </section>
+                : null}
             <section className="bwq-sec">
                 <h2 className="bwq-sec-t">اختار المادة</h2>
                 <div className="bwq-banks">
@@ -79,26 +96,6 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
                         })}
                 </div>
             </section>
-            {paperSubjects.length > 0
-                ? <section className="bwq-sec">
-                    <h2 className="bwq-sec-t">نماذج الامتحانات</h2>
-                    <p className="bwq-note-line">ورق الوزارة الرسمية ونماذج دودة الكتب اللي على نفس أسلوبها، كل مادة لوحدها.</p>
-                    <div className="bwq-banks">
-                        {paperSubjects.map((item) => <button
-                            key={`papers-${item.name}`}
-                            type="button"
-                            className="bwq-bank"
-                            onClick={() => onExams(item.name)}
-                        >
-                            <span className="bwq-bank-grade">{item.name}</span>
-                            <span className="bwq-bank-row">
-                                <span className="bwq-bank-count is-on">{ar(item.count)} نماذج</span>
-                                <span className="bwq-bank-sub">{item.ministry > 0 ? `${ar(item.ministry)} ورقة وزارة` : ''}{item.ministry > 0 && item.ours > 0 ? ' · ' : ''}{item.ours > 0 ? `${ar(item.ours)} إعدادنا` : ''}</span>
-                            </span>
-                        </button>)}
-                    </div>
-                </section>
-                : null}
             {year.officialLinks && year.officialLinks.length > 0
                 ? <section className="bwq-sec">
                     <h2 className="bwq-sec-t">روابط الوزارة الرسمية</h2>
