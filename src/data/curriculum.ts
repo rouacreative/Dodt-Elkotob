@@ -2318,3 +2318,4 @@ export const STAGES: Stage[] = [
         ]
     }
 ];
+                        "bankId": "es3s-t1",
