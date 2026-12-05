@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثالث الإعدادي",
     subject: "اللغة الإنجليزية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unit 1: School Life",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (لغة ثانية) (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ٣–٢٤ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص٨: نص القراءة «Learning Outside the Classroom» لم يظهر في طبقة النص (صورة)، فبُنيت أسئلة الدرس على المفردات والصوتيات والتعبير المطبوع في ص٩–١٠ لا على أحداث النص | أسئلة «Listen and repeat» والتكرار السماعي غير قابلة للتحويل إلى اختيار من متعدد | تمارين الترتيب والملء المفتوحة (اكتب ثلاث جمل، اكتب بريدًا) تُركت لأنها إنتاج حر لا سؤال مغلق | Project: My School Interview (ص٢٠) وSelf-Assessment (ص٢١) ليستا درسًا بمحتوى معرفي، فلم تُبنَ عليهما أسئلة",
+    unit: "Unit 1: School Life + Unit 2: My Town",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (لغة ثانية) (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ٣–٢٤ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF) + ٢٥–٤٧ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص٨: نص القراءة «Learning Outside the Classroom» لم يظهر في طبقة النص (صورة)، فبُنيت أسئلة الدرس على المفردات والصوتيات والتعبير المطبوع في ص٩–١٠ لا على أحداث النص | أسئلة «Listen and repeat» والتكرار السماعي غير قابلة للتحويل إلى اختيار من متعدد | تمارين الترتيب والملء المفتوحة (اكتب ثلاث جمل، اكتب بريدًا) تُركت لأنها إنتاج حر لا سؤال مغلق | Project: My School Interview (ص٢٠) وSelf-Assessment (ص٢١) ليستا درسًا بمحتوى معرفي، فلم تُبنَ عليهما أسئلة | أسئلة «Look at the picture and answer» (ص٢٩) و«Look at the map» (ص٤٦) تحتاج صورة، فتُركت | تمارين الترتيب والملء المفتوحة والكتابة الحرة (اكتب ثلاث جمل/بطاقة بريدية) لم تُحوَّل إلى أسئلة مغلقة | Project: My Town Map (ص٤٣) وSelf-Assessment (ص٤٤) ليستا درسًا بمحتوى معرفي، فلم تُبنَ عليهما أسئلة",
     questions: [
         {
             id: "english23pu1-1",
@@ -1096,6 +1096,1078 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "البريد غير الرسمي يستخدم لغة بسيطة وودية."
+        },
+        {
+            id: "english23pu2-1",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Which place do people go to borrow or read books?",
+            options: [
+                "Market",
+                "Library",
+                "Cinema",
+                "Park"
+            ],
+            answer: 1,
+            explain: "المكتبة library هي المكان الذي نستعير منه الكتب أو نقرأ فيه."
+        },
+        {
+            id: "english23pu2-2",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Which place do people go to buy and sell things?",
+            options: [
+                "Market",
+                "Library",
+                "School",
+                "Park"
+            ],
+            answer: 0,
+            explain: "السوق market مكان البيع والشراء."
+        },
+        {
+            id: "english23pu2-3",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Which place do people go to watch films?",
+            options: [
+                "Shop",
+                "Library",
+                "School",
+                "Cinema"
+            ],
+            answer: 3,
+            explain: "السينما cinema مكان مشاهدة الأفلام."
+        },
+        {
+            id: "english23pu2-4",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "In the text, what is near the writer's house?",
+            options: [
+                "A cinema",
+                "A school",
+                "A big park",
+                "A market"
+            ],
+            answer: 2,
+            explain: "النص يقول إن هناك حديقة كبيرة قرب المنزل: there is a big park near my house."
+        },
+        {
+            id: "english23pu2-5",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "How many cinemas are there in the town?",
+            options: [
+                "One",
+                "Two",
+                "Three",
+                "None"
+            ],
+            answer: 1,
+            explain: "النص يذكر أن في المدينة سينمائين: two cinemas، أي اثنتين."
+        },
+        {
+            id: "english23pu2-6",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Why does the writer like the town?",
+            options: [
+                "Because it is clean and busy",
+                "Because it is quiet",
+                "Because it is near the sea",
+                "Because it is new"
+            ],
+            answer: 0,
+            explain: "النص يقول إن الكاتب يحب مدينته لأنها نظيفة ومزدحمة بالحياة."
+        },
+        {
+            id: "english23pu2-7",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Where do people go every day?",
+            options: [
+                "To the cinema only",
+                "To the library only",
+                "To the hospital",
+                "To the park and the shops"
+            ],
+            answer: 3,
+            explain: "النص يذكر أن الناس يذهبون إلى الحديقة والمحلات كل يوم."
+        },
+        {
+            id: "english23pu2-8",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Grammar",
+            level: "سهل",
+            text: "There ______ a park in my town.",
+            options: [
+                "are",
+                "am",
+                "is",
+                "be"
+            ],
+            answer: 2,
+            explain: "مع الاسم المفرد park نستخدم there is."
+        },
+        {
+            id: "english23pu2-9",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Grammar",
+            level: "سهل",
+            text: "There ______ many shops near the school.",
+            options: [
+                "is",
+                "are",
+                "am",
+                "was"
+            ],
+            answer: 1,
+            explain: "مع الجمع shops نستخدم there are."
+        },
+        {
+            id: "english23pu2-10",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which sentence is correct?",
+            options: [
+                "There are two cinemas in my town.",
+                "There is two cinemas in my town.",
+                "There are a park in my town.",
+                "There be many shops."
+            ],
+            answer: 0,
+            explain: "العدد أكثر من واحد، فنستخدم there are مع الجمع cinemas."
+        },
+        {
+            id: "english23pu2-11",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "What is the short form of 'There is not a park'?",
+            options: [
+                "There aren't a park.",
+                "There not a park.",
+                "There is no a park.",
+                "There isn't a park."
+            ],
+            answer: 3,
+            explain: "النفي القصير لـ there is هو isn't، ولـ there are هو aren't."
+        },
+        {
+            id: "english23pu2-12",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Grammar",
+            level: "صعب",
+            text: "What is the short form of 'There are not any shops'?",
+            options: [
+                "There isn't any shops.",
+                "There not any shops.",
+                "There aren't any shops.",
+                "There are no any shops."
+            ],
+            answer: 2,
+            explain: "مع الجمع نستخدم aren't، ونضيف any بعد النفي."
+        },
+        {
+            id: "english23pu2-13",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Answer the question: Is there a park in the town?",
+            options: [
+                "Yes, there are.",
+                "Yes, there is.",
+                "Yes, it is.",
+                "Yes, there do."
+            ],
+            answer: 1,
+            explain: "الإجابة القصيرة عن سؤال Is there تكون Yes, there is. أو No, there isn't."
+        },
+        {
+            id: "english23pu2-14",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Answer the question: Are there cinemas in the town?",
+            options: [
+                "Yes, there are.",
+                "Yes, there is.",
+                "Yes, they do.",
+                "Yes, there have."
+            ],
+            answer: 0,
+            explain: "الإجابة القصيرة عن سؤال Are there تكون Yes, there are. أو No, there aren't."
+        },
+        {
+            id: "english23pu2-15",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Reorder: are / shops. / There / many",
+            options: [
+                "Many there are shops.",
+                "There many are shops.",
+                "Are there many shops.",
+                "There are many shops."
+            ],
+            answer: 3,
+            explain: "الجملة الإخبارية تبدأ بـ There ثم are ثم الاسم الجمع ثم بقية الجملة."
+        },
+        {
+            id: "english23pu2-16",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 1: Town Places",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Which question is correct about the existence of a library?",
+            options: [
+                "Are there a library in your town?",
+                "There is a library in your town?",
+                "Is there a library in your town?",
+                "Is a library there in your town?"
+            ],
+            answer: 2,
+            explain: "مع الاسم المفرد نبدأ السؤال بـ Is there ثم الاسم."
+        },
+        {
+            id: "english23pu2-17",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What does the teacher show the students?",
+            options: [
+                "A picture of a shark",
+                "A picture of a ship and a shop",
+                "A book about the town",
+                "A map of the school"
+            ],
+            answer: 1,
+            explain: "النص يقول إن المعلمة تعرض صورة سفينة ومحل: a picture of a ship and a shop."
+        },
+        {
+            id: "english23pu2-18",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "How do the students sit in the classroom?",
+            options: [
+                "Quietly",
+                "Noisily",
+                "Quickly",
+                "Sadly"
+            ],
+            answer: 0,
+            explain: "النص يذكر أن الطلاب يجلسون بهدوء quietly ويتبادلون الأفكار."
+        },
+        {
+            id: "english23pu2-19",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What do the students draw in art class?",
+            options: [
+                "A ship and a shop",
+                "A park and a school",
+                "A tree and a bee",
+                "A shell and a shark"
+            ],
+            answer: 3,
+            explain: "في حصة الفن يرسم الطلاب صدفة وسمكة قرش: a shell and a shark."
+        },
+        {
+            id: "english23pu2-20",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What do the students do after class?",
+            options: [
+                "They go to the market",
+                "They draw a picture",
+                "They wash their hands",
+                "They play football"
+            ],
+            answer: 2,
+            explain: "بعد الحصة يغسل الطلاب أيديهم: they wash their hands."
+        },
+        {
+            id: "english23pu2-21",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Why do the students feel happy?",
+            options: [
+                "Because they leave school early",
+                "Because they finish their work and enjoy the lesson",
+                "Because they get presents",
+                "Because the teacher is absent"
+            ],
+            answer: 1,
+            explain: "النص يقول إنهم سعداء لأنهم أنهوا عملهم واستمتعوا بالدرس."
+        },
+        {
+            id: "english23pu2-22",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Phonics",
+            level: "سهل",
+            text: "Which sound is in the words ship, shop and wash?",
+            options: [
+                "The /sh/ sound",
+                "The /th/ sound",
+                "The /ee/ sound",
+                "The /ch/ sound"
+            ],
+            answer: 0,
+            explain: "كلمات ship وshop وwash تشترك في الصوت sh."
+        },
+        {
+            id: "english23pu2-23",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Phonics",
+            level: "سهل",
+            text: "How do you make the /sh/ sound?",
+            options: [
+                "Close your mouth and hum",
+                "Touch your teeth with your tongue",
+                "Open your mouth wide and shout",
+                "Put your lips forward and push air slowly"
+            ],
+            answer: 3,
+            explain: "قاعدة الدرس: قدّم شفتيك للأمام وادفع الهواء ببطء لإخراج صوت sh."
+        },
+        {
+            id: "english23pu2-24",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the /sh/ sound?",
+            options: [
+                "Cinema",
+                "Chair",
+                "Sheep",
+                "School"
+            ],
+            answer: 2,
+            explain: "كلمة sheep تبدأ بصوت sh، أما cinema وchair وschool ففيها أصوات مختلفة."
+        },
+        {
+            id: "english23pu2-25",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Complete: ______op (a place where we buy things).",
+            options: [
+                "th",
+                "sh",
+                "ch",
+                "wh"
+            ],
+            answer: 1,
+            explain: "الكلمة shop، والحرفان الناقصان sh."
+        },
+        {
+            id: "english23pu2-26",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Complete: ______ell (a hard cover of a sea animal).",
+            options: [
+                "sh",
+                "th",
+                "ch",
+                "ph"
+            ],
+            answer: 0,
+            explain: "الكلمة shell، والحرفان الناقصان sh."
+        },
+        {
+            id: "english23pu2-27",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Complete: wa______ (to clean your hands).",
+            options: [
+                "th",
+                "ch",
+                "st",
+                "sh"
+            ],
+            answer: 3,
+            explain: "الكلمة wash، والحرفان الناقصان sh."
+        },
+        {
+            id: "english23pu2-28",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which word has a different sound from the others: ship, shop, chair, sheep?",
+            options: [
+                "Ship",
+                "Shop",
+                "Chair",
+                "Sheep"
+            ],
+            answer: 2,
+            explain: "chair تبدأ بصوت ch لا sh، ولذلك تختلف عن بقية الكلمات."
+        },
+        {
+            id: "english23pu2-29",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which word has a different sound: shell, shark, child, shop?",
+            options: [
+                "Shell",
+                "Child",
+                "Shark",
+                "Shop"
+            ],
+            answer: 1,
+            explain: "child تبدأ بصوت ch، أما الباقي فيبدأ بصوت sh."
+        },
+        {
+            id: "english23pu2-30",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which word has a different sound: fish, dish, chips, wash?",
+            options: [
+                "Chips",
+                "Fish",
+                "Dish",
+                "Wash"
+            ],
+            answer: 0,
+            explain: "chips فيها صوت ch، بينما fish وdish وwash تنتهي بصوت sh."
+        },
+        {
+            id: "english23pu2-31",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Reading",
+            level: "متوسط",
+            text: "In the group saying, what does she sell in the shop?",
+            options: [
+                "Fresh fish",
+                "Green tea",
+                "Small ships",
+                "Shiny shells"
+            ],
+            answer: 3,
+            explain: "جملة التدريب تقول She sells shiny shells in the shop، أي أصدافًا لامعة."
+        },
+        {
+            id: "english23pu2-32",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 2: A Creative Day at School",
+            topic: "Reading",
+            level: "صعب",
+            text: "Which sentence from the group saying is about sharing?",
+            options: [
+                "She sells shiny shells.",
+                "She washes her shoes.",
+                "She shares fish with her friends.",
+                "She sits in the shop."
+            ],
+            answer: 2,
+            explain: "الجملة التي تتحدث عن المشاركة هي She shares fish with her friends، أي تشارك أصدقاءها السمك."
+        },
+        {
+            id: "english23pu2-33",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "Who walks in the town?",
+            options: [
+                "A teacher and a student",
+                "Two friends",
+                "Two doctors",
+                "A family"
+            ],
+            answer: 1,
+            explain: "النص يبدأ بـ Two friends walk in the town، أي صديقان."
+        },
+        {
+            id: "english23pu2-34",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "Where is the park?",
+            options: [
+                "Next to the school",
+                "Behind the school",
+                "In front of the market",
+                "Between the shops"
+            ],
+            answer: 0,
+            explain: "النص يقول إن الحديقة بجوار المدرسة: a park next to the school."
+        },
+        {
+            id: "english23pu2-35",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Where is the library?",
+            options: [
+                "Next to the school",
+                "In front of the shop",
+                "Between the school and the market",
+                "Behind the park"
+            ],
+            answer: 3,
+            explain: "النص يذكر أن المكتبة خلف الحديقة: a library behind the park."
+        },
+        {
+            id: "english23pu2-36",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Where is the shop?",
+            options: [
+                "Behind the market",
+                "Next to the park",
+                "In front of the library",
+                "Between the school and the library"
+            ],
+            answer: 2,
+            explain: "النص يقول إن هناك محلًا أمام المكتبة: a shop in front of the library."
+        },
+        {
+            id: "english23pu2-37",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Where is the market?",
+            options: [
+                "Next to the park",
+                "Between the school and the library",
+                "Behind the shop",
+                "In front of the cinema"
+            ],
+            answer: 1,
+            explain: "النص يذكر أن السوق بين المدرسة والمكتبة: between the school and the library."
+        },
+        {
+            id: "english23pu2-38",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Who do the friends meet in the town?",
+            options: [
+                "An old man",
+                "A young teacher",
+                "A shop keeper's son",
+                "A doctor"
+            ],
+            answer: 0,
+            explain: "الصديقان يلتقيان برجل مسن: they meet an old man."
+        },
+        {
+            id: "english23pu2-39",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "How do the friends help the old man?",
+            options: [
+                "They give him money",
+                "They carry his boxes",
+                "They walk him home",
+                "They help him find the shop"
+            ],
+            answer: 3,
+            explain: "النص يقول إنهم يساعدونه في العثور على المحل: help him find the shop."
+        },
+        {
+            id: "english23pu2-40",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Why do the friends feel happy and proud?",
+            options: [
+                "Because they bought new clothes",
+                "Because they met their teacher",
+                "Because they helped the old man",
+                "Because they found money"
+            ],
+            answer: 2,
+            explain: "شعورهم بالفخر والسعادة سببه أنهم ساعدوا الرجل المسن."
+        },
+        {
+            id: "english23pu2-41",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Which preposition means 'بجوار'?",
+            options: [
+                "Behind",
+                "Next to",
+                "Between",
+                "In front of"
+            ],
+            answer: 1,
+            explain: "next to تعني بجوار أو إلى جانب."
+        },
+        {
+            id: "english23pu2-42",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Which preposition means 'خلف'?",
+            options: [
+                "Behind",
+                "Between",
+                "Next to",
+                "In front of"
+            ],
+            answer: 0,
+            explain: "behind تعني خلف."
+        },
+        {
+            id: "english23pu2-43",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which preposition means 'أمام'?",
+            options: [
+                "Behind",
+                "Between",
+                "Next to",
+                "In front of"
+            ],
+            answer: 3,
+            explain: "in front of تعني أمام."
+        },
+        {
+            id: "english23pu2-44",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which preposition means 'بين'?",
+            options: [
+                "Behind",
+                "Next to",
+                "Between",
+                "Under"
+            ],
+            answer: 2,
+            explain: "between تعني بين شيئين."
+        },
+        {
+            id: "english23pu2-45",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "The market is ______ the school and the library.",
+            options: [
+                "behind",
+                "between",
+                "next to",
+                "under"
+            ],
+            answer: 1,
+            explain: "وجود شيئين على الجانبين يقتضي between."
+        },
+        {
+            id: "english23pu2-46",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "The park is ______ the school.",
+            options: [
+                "next to",
+                "between",
+                "under",
+                "on"
+            ],
+            answer: 0,
+            explain: "الحديقة بجوار المدرسة، فالصواب next to."
+        },
+        {
+            id: "english23pu2-47",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Which question asks about a place?",
+            options: [
+                "When is the library?",
+                "Who is the library?",
+                "How is the library?",
+                "Where is the library?"
+            ],
+            answer: 3,
+            explain: "السؤال عن المكان يبدأ بـ Where، والإجابة تكون بحرف جر مناسب."
+        },
+        {
+            id: "english23pu2-48",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Reorder: park / The / is / next to / school. / the",
+            options: [
+                "The park next to is the school.",
+                "Next to the park is the school.",
+                "The park is next to the school.",
+                "The school is next to park the."
+            ],
+            answer: 2,
+            explain: "الترتيب الصحيح: الفاعل ثم is ثم حرف الجر ثم الاسم: The park is next to the school."
+        },
+        {
+            id: "english23pu2-49",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 3: A Walk Around Town",
+            topic: "Values",
+            level: "سهل",
+            text: "According to the values tip, what should you do when people need you?",
+            options: [
+                "Wait until they ask twice",
+                "Help them and be kind to everyone",
+                "Ignore them",
+                "Tell the teacher only"
+            ],
+            answer: 1,
+            explain: "نصيحة القيم تقول: ساعد الناس عندما يحتاجونك وكن لطيفًا مع الجميع."
+        },
+        {
+            id: "english23pu2-50",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What does 'thin' mean?",
+            options: [
+                "Not fat",
+                "Very tall",
+                "Very happy",
+                "Not clean"
+            ],
+            answer: 0,
+            explain: "كلمة thin تعني نحيفًا، أي ليس سمينًا."
+        },
+        {
+            id: "english23pu2-51",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'thank' express?",
+            options: [
+                "Feeling tired after work",
+                "Feeling angry",
+                "Feeling hungry",
+                "Feeling happy when someone helps you or gives you something"
+            ],
+            answer: 3,
+            explain: "كلمة thank تعبر عن الشعور بالسعادة عندما يساعدك أحد أو يعطيك شيئًا."
+        },
+        {
+            id: "english23pu2-52",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "Where does the writer see the thin man?",
+            options: [
+                "At the school",
+                "At the library",
+                "At the town market",
+                "At the cinema"
+            ],
+            answer: 2,
+            explain: "النص يبدأ بـ At the town market، أي في سوق المدينة."
+        },
+        {
+            id: "english23pu2-53",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What is the thin man doing?",
+            options: [
+                "Buying a car",
+                "Selling things",
+                "Reading a book",
+                "Cleaning the street"
+            ],
+            answer: 1,
+            explain: "النص يقول إن الرجل النحيف يبيع أشياء: selling things."
+        },
+        {
+            id: "english23pu2-54",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "How many boxes of fruits does the man have?",
+            options: [
+                "Three",
+                "Two",
+                "Four",
+                "One"
+            ],
+            answer: 0,
+            explain: "النص يذكر أن لديه ثلاث صناديق فواكه: three boxes of fruits."
+        },
+        {
+            id: "english23pu2-55",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Who says 'thank you' to the man?",
+            options: [
+                "The writer",
+                "The teacher",
+                "The old man",
+                "The writer's brother"
+            ],
+            answer: 3,
+            explain: "النص يقول إن أخا الكاتب يقول thank you للرجل."
+        },
+        {
+            id: "english23pu2-56",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "When do they go to the market again?",
+            options: [
+                "On Friday",
+                "On Sunday",
+                "On Thursday",
+                "On Monday"
+            ],
+            answer: 2,
+            explain: "النص يذكر أنهم يذهبون إلى السوق مرة أخرى يوم الخميس: On Thursday."
+        },
+        {
+            id: "english23pu2-57",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "What does the writer think about the market?",
+            options: [
+                "It is dirty and noisy",
+                "It is nice, clean and fun for families",
+                "It is expensive",
+                "It is far from home"
+            ],
+            answer: 1,
+            explain: "رأي الكاتب أن السوق جميل ونظيف وممتع للعائلات."
+        },
+        {
+            id: "english23pu2-58",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Phonics",
+            level: "سهل",
+            text: "Which sound is in the words thin, three, thank and Thursday?",
+            options: [
+                "The /th/ sound",
+                "The /sh/ sound",
+                "The /ee/ sound",
+                "The /ch/ sound"
+            ],
+            answer: 0,
+            explain: "هذه الكلمات الأربع تشترك في الصوت th."
+        },
+        {
+            id: "english23pu2-59",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Complete: ______ree",
+            options: [
+                "sh",
+                "ch",
+                "wh",
+                "th"
+            ],
+            answer: 3,
+            explain: "الكلمة three، والحرفان الناقصان th."
+        },
+        {
+            id: "english23pu2-60",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Complete: ______ank",
+            options: [
+                "sh",
+                "ch",
+                "th",
+                "ph"
+            ],
+            answer: 2,
+            explain: "الكلمة thank، والحرفان الناقصان th."
+        },
+        {
+            id: "english23pu2-61",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Complete: ______ings",
+            options: [
+                "sh",
+                "th",
+                "ch",
+                "st"
+            ],
+            answer: 1,
+            explain: "الكلمة things، والحرفان الناقصان th."
+        },
+        {
+            id: "english23pu2-62",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which word has a different sound: thin, thank, tree, three?",
+            options: [
+                "Tree",
+                "Thin",
+                "Thank",
+                "Three"
+            ],
+            answer: 0,
+            explain: "tree تبدأ بصوت tr لا th، لذلك تختلف عن الباقي."
+        },
+        {
+            id: "english23pu2-63",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which word has a different sound: thing, sing, thank, Thursday?",
+            options: [
+                "Thing",
+                "Thank",
+                "Thursday",
+                "Sing"
+            ],
+            answer: 3,
+            explain: "sing تبدأ بصوت s، أما الباقي فيبدأ بصوت th."
+        },
+        {
+            id: "english23pu2-64",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Writing",
+            level: "سهل",
+            text: "How does the description card model start?",
+            options: [
+                "Dear sir or madam",
+                "Subject: my town",
+                "Hi + the person's name",
+                "To the manager"
+            ],
+            answer: 2,
+            explain: "نموذج بطاقة الوصف يبدأ بـ Hi ثم اسم الصديق."
+        },
+        {
+            id: "english23pu2-65",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which structures are used to describe the town in the model?",
+            options: [
+                "Do / Does",
+                "There is / There are",
+                "Is / Are + verb-ing",
+                "Was / Were"
+            ],
+            answer: 1,
+            explain: "الوصف يعتمد على there is وthere are لذكر ما يوجد في المدينة."
+        },
+        {
+            id: "english23pu2-66",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which phrase is a good way to finish a postcard?",
+            options: [
+                "I wish you were here.",
+                "Yours faithfully, sir.",
+                "Please reply to the school.",
+                "End of the message."
+            ],
+            answer: 0,
+            explain: "قاعدة الكتابة تقول إن I wish you were here أو See you soon من الطرق المناسبة لإنهاء بطاقة بريدية."
+        },
+        {
+            id: "english23pu2-67",
+            unit: "Unit 2: My Town",
+            lesson: "Lesson 4: Stories from My Town",
+            topic: "Writing",
+            level: "صعب",
+            text: "Which sentence describes the town correctly?",
+            options: [
+                "There is people walking every day.",
+                "There are a park near my house.",
+                "There is many shops in my town.",
+                "There are people walking and shopping every day."
+            ],
+            answer: 3,
+            explain: "مع الجمع people نستخدم there are، وهذه هي الجملة الصحيحة في النموذج."
         }
     ]
 };
