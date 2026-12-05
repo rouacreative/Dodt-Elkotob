@@ -7800,6 +7800,214 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "« sous prétexte que » تُلحق الحجة التي يرفضها المتكلم بالنتيجة: الأكل طوال اليوم (النتيجة) بحجة التوقف عن التدخين (الحجة المرفوضة)."
+        },
+        {
+            id: "fr2su3-955",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            topic: "فهم الشهادة",
+            level: "متوسط",
+            text: "Pourquoi Marie a-t-elle besoin de sa voiture plusieurs fois par jour ?",
+            options: [
+                "parce qu'elle habite à la campagne et doit faire les courses et conduire les enfants à l'école",
+                "parce qu'elle travaille à l'étranger et rentre chaque soir",
+                "parce qu'elle n'aime pas marcher et refuse les transports en commun",
+                "parce qu'elle habite à Lyon et part à la campagne le week-end"
+            ],
+            answer: 0,
+            explain: "تقول Marie في شهادتها: « J'habite à la campagne… je prends ma voiture plusieurs fois par jour : pour aller faire des courses, pour amener les enfants à l'école. » لذلك تعتبر السيارة عندها « aussi important que le téléphone »."
+        },
+        {
+            id: "fr2su3-956",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "تطابق الأزمنة",
+            level: "صعب",
+            text: "Rapportez au passé : « Elle s'occupera beaucoup mieux des enfants et elle aura du temps à leur consacrer. » (Elle a dit…)",
+            options: [
+                "Elle a dit qu'elle s'occupera beaucoup mieux des enfants et qu'elle aura du temps à leur consacrer.",
+                "Elle a dit qu'elle s'occuperait beaucoup mieux des enfants et qu'elle aurait du temps à leur consacrer.",
+                "Elle a dit qu'elle se serait occupée beaucoup mieux des enfants et qu'elle aurait eu du temps à leur consacrer.",
+                "Elle a dit qu'elle s'occupait beaucoup mieux des enfants et qu'elle avait du temps à leur consacrer."
+            ],
+            answer: 1,
+            explain: "التمرين الأول في Bilan ١: المستقبل البسيط يصير conditionnel présent عند النقل إلى الماضي، أي « s'occuperait » و« aurait »، لا futur simple ولا conditionnel passé."
+        },
+        {
+            id: "fr2su3-957",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "الشرط غير المتحقق في الحاضر",
+            level: "متوسط",
+            text: "Exprimez une condition non réalisée dans le présent : ne pas travailler / être plus détendue / elle",
+            options: [
+                "Si elle ne travaille pas, elle sera plus détendue.",
+                "Si elle n'avait pas travaillé, elle aurait été plus détendue.",
+                "Si elle ne travaillait pas, elle serait plus détendue.",
+                "Si elle ne travaillait pas, elle avait été plus détendue."
+            ],
+            answer: 2,
+            explain: "التمرين الثاني (ب) في Bilan ١: الشرط غير المتحقق في الحاضر = si + imparfait ثم conditionnel présent: « Si elle ne travaillait pas, elle serait plus détendue. »"
+        },
+        {
+            id: "fr2su3-958",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "الشرط غير المتحقق في الماضي",
+            level: "صعب",
+            text: "Exprimez une condition non réalisée dans le passé : être sévère avec son chien / obéir mieux / nous - il",
+            options: [
+                "Si nous étions sévères avec notre chien, il obéirait mieux.",
+                "Si nous avions été sévères avec notre chien, il obéissait mieux.",
+                "Si nous serions sévères avec notre chien, il aurait mieux obéi.",
+                "Si nous avions été sévères avec notre chien, il aurait mieux obéi."
+            ],
+            answer: 3,
+            explain: "التمرين الثاني (ج): الشرط غير المتحقق في الماضي = si + plus-que-parfait ثم conditionnel passé: « Si nous avions été sévères… il aurait mieux obéi. » و« si » لا تُتبع أبدًا بـ conditionnel."
+        },
+        {
+            id: "fr2su3-959",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "مكان الضمائر",
+            level: "صعب",
+            text: "Répondez en remplaçant les compléments par des pronoms : « Faut-il donner du sucre à votre chien ? / Non »",
+            options: [
+                "Non, il ne faut pas lui en donner.",
+                "Non, il ne faut pas le lui donner.",
+                "Non, il ne faut pas en lui donner.",
+                "Non, il ne faut pas lui le donner."
+            ],
+            answer: 0,
+            explain: "التمرين الرابع (أ) في Bilan ١: « à votre chien » تصير « lui » و« du sucre » تصير « en »، وترتيبهما « lui en » قبل الفعل: « il ne faut pas lui en donner »."
+        },
+        {
+            id: "fr2su3-960",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "مكان الضمائر",
+            level: "صعب",
+            text: "Répondez en remplaçant les compléments par des pronoms : « Avez-vous offert ce roman à vos parents ? / Oui »",
+            options: [
+                "Oui, je leur l'ai offert.",
+                "Oui, je le leur ai offert.",
+                "Oui, je les leur ai offert.",
+                "Oui, je lui l'ai offert."
+            ],
+            answer: 1,
+            explain: "نفس التمرين: « ce roman » مفعول مباشر مذكر مفرد يصير « le »، و« à vos parents » جمع يصير « leur »، والترتيب « le leur »: « je le leur ai offert »."
+        },
+        {
+            id: "fr2su3-961",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "مكان الضمائر",
+            level: "صعب",
+            text: "Répondez en remplaçant les compléments par des pronoms : « Avez-vous demandé les références de ce livre à votre professeur ? / Oui »",
+            options: [
+                "Oui, je lui les ai demandé.",
+                "Oui, je les lui ai demandé.",
+                "Oui, je les lui ai demandées.",
+                "Oui, je leur les ai demandées."
+            ],
+            answer: 2,
+            explain: "نفس التمرين: « les références » جمع مؤنث يصير « les »، و« à votre professeur » مفرد يصير « lui »، والترتيب « les lui »، مع مطابقة اسم المفعول: « demandées »."
+        },
+        {
+            id: "fr2su3-962",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "subjonctif",
+            level: "متوسط",
+            text: "Il vaudrait mieux que tu … habiter au bord de la mer. (aller)",
+            options: [
+                "vas",
+                "iras",
+                "aille",
+                "ailles"
+            ],
+            answer: 3,
+            explain: "التمرين الخامس في Bilan ١: بعد « il vaudrait mieux que » يأتي subjonctif، وفعل aller مع tu هو « ailles » لا « vas » ولا « iras »."
+        },
+        {
+            id: "fr2su3-963",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "subjonctif",
+            level: "متوسط",
+            text: "Je préférerais que vous … me chercher en voiture. (venir)",
+            options: [
+                "veniez",
+                "venez",
+                "viendriez",
+                "venais"
+            ],
+            answer: 0,
+            explain: "نفس التمرين: « je préférerais que » يطلب subjonctif، وفعل venir مع vous في subjonctif هو « veniez »."
+        },
+        {
+            id: "fr2su3-964",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "subjonctif",
+            level: "متوسط",
+            text: "Il ne faut pas que nous … notre appartement maintenant. (vendre)",
+            options: [
+                "vendons",
+                "vendions",
+                "vendrons",
+                "vendiez"
+            ],
+            answer: 1,
+            explain: "نفس التمرين: « il ne faut pas que » يطلب subjonctif، وفعل vendre مع nous هو « vendions »."
+        },
+        {
+            id: "fr2su3-965",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "نقل الكلام إلى الماضي",
+            level: "صعب",
+            text: "Rapportez au passé : « Votre voiture n'est pas en bon état. Il faut la faire vérifier plus souvent. » (Le garagiste a dit que…)",
+            options: [
+                "Le garagiste a dit que notre voiture n'est pas en bon état et qu'il faut la faire vérifier plus souvent.",
+                "Le garagiste a dit que notre voiture n'était pas en bon état et qu'il faudra la faire vérifier plus souvent.",
+                "Le garagiste a dit que notre voiture n'était pas en bon état et qu'il fallait la faire vérifier plus souvent.",
+                "Le garagiste a dit que notre voiture n'avait pas été en bon état et qu'il fallait la faire vérifier plus souvent."
+            ],
+            answer: 2,
+            explain: "التمرين الأول في « Vous savez… » من Bilan ١: المضارع « n'est pas » و« il faut » يصيران imparfait « n'était pas » و« il fallait »، وتُربط الجملة الثانية بـ « qu'il »."
+        },
+        {
+            id: "fr2su3-966",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "فهم نص — Le Caire sans voitures",
+            level: "متوسط",
+            text: "Combien de lignes le métro du Caire comprend-il aujourd'hui, selon l'article ?",
+            options: [
+                "une seule ligne",
+                "trois lignes",
+                "quatre lignes",
+                "deux lignes"
+            ],
+            answer: 3,
+            explain: "المقال: « Le métro du Caire, qui comprend aujourd'hui deux lignes, se développera encore dans les prochaines années. »"
+        },
+        {
+            id: "fr2su3-967",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "فهم نص — Le Caire sans voitures",
+            level: "متوسط",
+            text: "Où envisage-t-on de construire de nouveaux parkings, selon l'article ?",
+            options: [
+                "à la périphérie de la ville",
+                "au centre-ville, tout près des Pyramides",
+                "le long du Nil uniquement",
+                "dans les quartiers d'Héliopolis"
+            ],
+            answer: 0,
+            explain: "المقال: « On envisage la construction de nouveaux parkings à la périphérie de la ville afin d'inciter les automobilistes à y laisser leur véhicule. »"
         }
     ]
 };
