@@ -7,7 +7,7 @@ import { bank as b3 } from './ar4-t1-u1';
 import { bank as b4 } from './ar5-t1';
 import { bank as b5 } from './ar6-t1';
 import { bank as b6 } from './arp1-t1';
-import { bank as b7 } from './ch5-t1-u1';
+import { bank as b7 } from './ch5-t1';
 import { bank as b8 } from './christian2-t1';
 import { bank as b9 } from './christian3-t1';
 import { bank as b10 } from './en1-t1';
