@@ -1,0 +1,1149 @@
+import type { Bank } from '../types';
+
+export const bank: Bank = {
+    id: "it2s-t1",
+    stage: "المرحلة الثانوية",
+    grade: "الصف الثاني الثانوي",
+    subject: "اللغة الإيطالية (لغة ثانية)",
+    term: "الترم الأول",
+    unit: "Unità 1: In contatto + Unità 2: Dov'è? + Unità 3: Una festa + Unità 4: Quanti regali! + Unità 5: A tavola + Unità 6: Cosa cuciniamo?",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإيطالية (لغة ثانية) (الصف الثاني الثانوي) — الترم الأول. الصفحات: ص٧-ص٢٧ (الكتاب بطبقة نص مقروءة، وتم التحقق من الصفحات في الملف الأصلي) + ص٢٨-ص٤٨ (الكتاب بطبقة نص مقروءة، وتم التحقق من الصفحات في الملف الأصلي). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object]",
+    questions: [
+        {
+            id: "it2s-1001",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa: «Andiamo ___ cinema stasera.» (a + il)",
+            options: [
+                "al",
+                "allo",
+                "alla",
+                "ai"
+            ],
+            answer: 0,
+            explain: "حرف الجر a مع الأداة il يندمجان في al: andiamo al cinema. (ص١٠)"
+        },
+        {
+            id: "it2s-1002",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa: «I libri sono ___ zaino.» (in + lo)",
+            options: [
+                "nello",
+                "nel",
+                "nella",
+                "negli"
+            ],
+            answer: 0,
+            explain: "in مع lo تعطيان nello: nello zaino، ومع il nel ومع la nella. (ص١٠)"
+        },
+        {
+            id: "it2s-1003",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa: «Le chiavi sono ___ borsa.» (in + la)",
+            options: [
+                "nella",
+                "nel",
+                "nello",
+                "nelle"
+            ],
+            answer: 0,
+            explain: "in + la = nella: nella borsa، كما في in + il = nel. (ص١٠)"
+        },
+        {
+            id: "it2s-1004",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa: «Il regalo è ___ amico.» (di + l')",
+            options: [
+                "dell'",
+                "del",
+                "dello",
+                "dei"
+            ],
+            answer: 0,
+            explain: "di مع l' تصبح dell': dell'amico، ومع il del ومع lo dello. (ص١٠)"
+        },
+        {
+            id: "it2s-1005",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa: «Vengo ___ Olanda.» (da + l')",
+            options: [
+                "dall'",
+                "dal",
+                "dalla",
+                "dalle"
+            ],
+            answer: 0,
+            explain: "da + l' = dall': dall'Olanda، ومع la dalla ومع il dal. (ص١٠)"
+        },
+        {
+            id: "it2s-1006",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa: «Il gatto è ___ tavolo.» (su + il)",
+            options: [
+                "sul",
+                "sullo",
+                "sulla",
+                "sui"
+            ],
+            answer: 0,
+            explain: "su + il = sul: sul tavolo، ومع la sulla ومع lo sullo. (ص١٠)"
+        },
+        {
+            id: "it2s-1007",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "سهل",
+            text: "Come si chiede l'orario di apertura di un negozio?",
+            options: [
+                "A che ora apre?",
+                "Quanto costa?",
+                "Dove abita?",
+                "Come stai?"
+            ],
+            answer: 0,
+            explain: "للسؤال عن مواعيد العمل نستخدم A che ora apre؟ أو A che ora chiude؟ (ص١١)"
+        },
+        {
+            id: "it2s-1008",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "سهل",
+            text: "Come si dice «الساعة الثامنة والنصف»?",
+            options: [
+                "Sono le otto e mezza",
+                "Sono le otto e un quarto",
+                "Sono le sette e mezza",
+                "Sono le nove e mezza"
+            ],
+            answer: 0,
+            explain: "للساعة نستخدم Sono le + العدد: Sono le otto e mezza أي الثامنة والنصف. (ص١١)"
+        },
+        {
+            id: "it2s-1009",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Quale espressione esprime incertezza?",
+            options: [
+                "Non sono sicuro, ma penso...",
+                "Sono certo che...",
+                "Certamente!",
+                "Senza dubbio!"
+            ],
+            answer: 0,
+            explain: "للتعبير عن الشك نقول Non sono sicuro, ma penso... أو Credo... (ص١١)"
+        },
+        {
+            id: "it2s-1010",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa: «I negozi sono aperti ___ quattro alle sette.»",
+            options: [
+                "dalle",
+                "delle",
+                "alle",
+                "nelle"
+            ],
+            answer: 0,
+            explain: "لتحديد فترة زمنية نستخدم dalle ... alle: من الرابعة إلى السابعة. (ص١١)"
+        },
+        {
+            id: "it2s-1011",
+            unit: "Unità 1: In contatto",
+            lesson: "Unità 1: In contatto",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa: «Dino è all'Internet point ___ dieci e mezza.»",
+            options: [
+                "alle",
+                "all'",
+                "dalle",
+                "in"
+            ],
+            answer: 0,
+            explain: "مع الساعات نستخدم alle: alle dieci e mezza، ومع اليوم il أو nel. (ص٨)"
+        },
+        {
+            id: "it2s-1012",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «Dov'è il televisore?» — «___ alla libreria.»",
+            options: [
+                "Accanto",
+                "Sotto",
+                "Sopra",
+                "Dentro"
+            ],
+            answer: 0,
+            explain: "من ظروف المكان: accanto a أي بجانب، وsotto أي تحت، وsopra أي فوق. (ص١٤)"
+        },
+        {
+            id: "it2s-1013",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «La sedia è ___ alla libreria.»",
+            options: [
+                "davanti",
+                "dietro",
+                "dentro",
+                "sopra"
+            ],
+            answer: 0,
+            explain: "davanti a تعني أمام، وdietro تعني خلف: davanti alla libreria. (ص١٤)"
+        },
+        {
+            id: "it2s-1014",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «Il cestino è ___ la scrivania.»",
+            options: [
+                "sotto",
+                "sopra",
+                "davanti",
+                "accanto"
+            ],
+            answer: 0,
+            explain: "sotto تعني تحت: il cestino è sotto la scrivania. (ص١٤)"
+        },
+        {
+            id: "it2s-1015",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «In frigo ___ della torta.»",
+            options: [
+                "c'è",
+                "ci sono",
+                "sono",
+                "è"
+            ],
+            answer: 0,
+            explain: "مع الاسم المفرد نستخدم c'è: in frigo c'è della torta. (ص١٣)"
+        },
+        {
+            id: "it2s-1016",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Quando usiamo «ci sono»?",
+            options: [
+                "con i nomi al plurale",
+                "con i nomi al singolare",
+                "solo con le persone",
+                "solo al passato"
+            ],
+            answer: 0,
+            explain: "c'è مع المفرد وci sono مع الجمع: dentro l'armadio ci sono i vestiti. (ص١٤)"
+        },
+        {
+            id: "it2s-1017",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «Dentro l'armadio ___ i vestiti.»",
+            options: [
+                "ci sono",
+                "c'è",
+                "è",
+                "sono"
+            ],
+            answer: 0,
+            explain: "الاسم vestiti جمع، لذا نستخدم ci sono. (ص١٤)"
+        },
+        {
+            id: "it2s-1018",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «È il ___ libro, Carlo?» — «Sì, è mio.»",
+            options: [
+                "tuo",
+                "tua",
+                "tuoi",
+                "tue"
+            ],
+            answer: 0,
+            explain: "libro اسم مذكر مفرد، فيأخذ tuo: è il tuo libro؟ (ص١٦)"
+        },
+        {
+            id: "it2s-1019",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «Quanto è bella la ___ casa, Luca!»",
+            options: [
+                "tua",
+                "tuo",
+                "tue",
+                "tuoi"
+            ],
+            answer: 0,
+            explain: "casa مؤنثة مفردة، فتأخذ tua: la tua casa. (ص١٦)"
+        },
+        {
+            id: "it2s-1020",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Come si risponde a un ringraziamento?",
+            options: [
+                "Prego!",
+                "Per favore!",
+                "Scusa!",
+                "Figurati tu!"
+            ],
+            answer: 0,
+            explain: "الرد على الشكر يكون Prego! أو Non c'è di che! (ص٢٠)"
+        },
+        {
+            id: "it2s-1021",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "سهل",
+            text: "Che cosa significa «grz» negli sms italiani?",
+            options: [
+                "grazie",
+                "per favore",
+                "comunque",
+                "ci sei?"
+            ],
+            answer: 0,
+            explain: "من اختصارات الرسائل: grz = grazie، وpfv = per favore، وcmq = comunque. (ص١٩)"
+        },
+        {
+            id: "it2s-1022",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "سهل",
+            text: "Che cosa significa «pfv»?",
+            options: [
+                "per favore",
+                "perfetto",
+                "perché",
+                "più veloce"
+            ],
+            answer: 0,
+            explain: "pfv اختصار per favore أي من فضلك، ومنها أيضًا xke = perché. (ص١٩)"
+        },
+        {
+            id: "it2s-1023",
+            unit: "Unità 2: Dov'è?",
+            lesson: "Unità 2: Dov'è?",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «C'è ___ gelato in frigo?» (partitivo)",
+            options: [
+                "del",
+                "il",
+                "un",
+                "di"
+            ],
+            answer: 0,
+            explain: "الجزئي del يعني «بعض»: c'è del gelato أي هناك بعض المثلجات. (ص١٣)"
+        },
+        {
+            id: "it2s-1024",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Come si forma il passato prossimo?",
+            options: [
+                "avere o essere + participio passato",
+                "essere + gerundio",
+                "avere + infinito",
+                "stare + participio"
+            ],
+            answer: 0,
+            explain: "الماضي القريب = مضارع avere أو essere + participio passato: ho mangiato, sono andato. (ص٢٤)"
+        },
+        {
+            id: "it2s-1025",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Ieri ___ mangiato la pizza.»",
+            options: [
+                "ho",
+                "sono",
+                "ha",
+                "sei"
+            ],
+            answer: 0,
+            explain: "mangiare يأخذ avere: ieri ho mangiato la pizza. (ص٢٤)"
+        },
+        {
+            id: "it2s-1026",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Carla, hai ___ la tua camera?» (pulire)",
+            options: [
+                "pulito",
+                "pulendo",
+                "pulire",
+                "pulita"
+            ],
+            answer: 0,
+            explain: "ماضي pulire هو pulito: hai pulito la camera؟ (ص٢٤)"
+        },
+        {
+            id: "it2s-1027",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Marta e Pina ___ studiato per tre ore.»",
+            options: [
+                "hanno",
+                "ha",
+                "sono",
+                "avete"
+            ],
+            answer: 0,
+            explain: "مع هم نستخدم hanno: hanno studiato per tre ore. (ص٢٤)"
+        },
+        {
+            id: "it2s-1028",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Sabato ___ andato a teatro.»",
+            options: [
+                "sono",
+                "ho",
+                "è",
+                "sei"
+            ],
+            answer: 0,
+            explain: "أفعال الحركة مثل andare تأخذ essere: sono andato a teatro. (ص٢٤)"
+        },
+        {
+            id: "it2s-1029",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Siamo ___ due giorni fa.» (partire)",
+            options: [
+                "partiti",
+                "partito",
+                "partire",
+                "partendo"
+            ],
+            answer: 0,
+            explain: "مع essere يتغير اسم المفعول حسب الفاعل: siamo partiti. (ص٢٤)"
+        },
+        {
+            id: "it2s-1030",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Ieri Patrizia non è ___ di casa.» (uscire)",
+            options: [
+                "uscita",
+                "uscito",
+                "uscire",
+                "uscendo"
+            ],
+            answer: 0,
+            explain: "الفاعل Patrizia مؤنث، لذا نقول è uscita di casa. (ص٢٤)"
+        },
+        {
+            id: "it2s-1031",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Che cosa hai ___ a Giulia?» (regalare)",
+            options: [
+                "regalato",
+                "regalando",
+                "regalare",
+                "regalata"
+            ],
+            answer: 0,
+            explain: "مع avere يبقى اسم المفعول ثابتًا: hai regalato، كما في «Cosa hai regalato a Giulia؟». (ص٢٣)"
+        },
+        {
+            id: "it2s-1032",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Quale ausiliare usano i verbi di movimento come andare e partire?",
+            options: [
+                "essere",
+                "avere",
+                "stare",
+                "fare"
+            ],
+            answer: 0,
+            explain: "أفعال الحركة والتغير تأخذ essere، مثل sono andato وsiamo partiti. (ص٢٤)"
+        },
+        {
+            id: "it2s-1033",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «___ venuti tutti, tranne Paolo.»",
+            options: [
+                "Sono",
+                "Hanno",
+                "È",
+                "Avete"
+            ],
+            answer: 0,
+            explain: "venire يأخذ essere مع الجمع: sono venuti tutti. (ص٢٣)"
+        },
+        {
+            id: "it2s-1034",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "سهل",
+            text: "Quale espressione usiamo per iniziare un racconto?",
+            options: [
+                "per prima cosa",
+                "alla fine",
+                "più tardi",
+                "dopo le due"
+            ],
+            answer: 0,
+            explain: "لتسلسل السرد: prima, per prima cosa, poi, dopo, alla fine. (ص٢٦)"
+        },
+        {
+            id: "it2s-1035",
+            unit: "Unità 3: Una festa",
+            lesson: "Unità 3: Una festa",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «___ fine siamo tornati a casa.»",
+            options: [
+                "Alla",
+                "Al",
+                "In",
+                "Dalla"
+            ],
+            answer: 0,
+            explain: "نقول alla fine أي في النهاية، وهي من تعبيرات السرد في الدرس. (ص٢٦)"
+        },
+        {
+            id: "it2s-2001",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Rita, hai ___ finito di studiare?»",
+            options: [
+                "già",
+                "appena",
+                "ancora",
+                "mai"
+            ],
+            answer: 0,
+            explain: "من ظروف الزمن مع الماضي القريب: già أي بالفعل، وappena أي للتو، وancora أي بعد. (ص٢٩)"
+        },
+        {
+            id: "it2s-2002",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Gianluca è ___ uscito di casa.»",
+            options: [
+                "appena",
+                "già",
+                "mai",
+                "ancora"
+            ],
+            answer: 0,
+            explain: "appena تعني «للتو»: è appena uscito أي خرج الآن. (ص٢٩)"
+        },
+        {
+            id: "it2s-2003",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Dora non è ___ arrivata alla festa.»",
+            options: [
+                "ancora",
+                "già",
+                "appena",
+                "mai"
+            ],
+            answer: 0,
+            explain: "ancora مع النفي تعني «بعد»: non è ancora arrivata. (ص٢٩)"
+        },
+        {
+            id: "it2s-2004",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Paolo non è ___ venire alla festa.» (potere)",
+            options: [
+                "potuto",
+                "potendo",
+                "potere",
+                "potuta"
+            ],
+            answer: 0,
+            explain: "الأفعال الناقصة في الماضي القريب تبقى اسم المفعول: non è potuto venire. (ص٣١)"
+        },
+        {
+            id: "it2s-2005",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Sono ___ tornare a piedi.» (dovere)",
+            options: [
+                "dovuto",
+                "dovendo",
+                "dovere",
+                "dovuta"
+            ],
+            answer: 0,
+            explain: "dovere في الماضي القريب: sono dovuto tornare أي اضطررت للعودة. (ص٣١)"
+        },
+        {
+            id: "it2s-2006",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Sono nato ___ novembre del millenovecentosettantanove.»",
+            options: [
+                "nel",
+                "il",
+                "al",
+                "in"
+            ],
+            answer: 0,
+            explain: "مع الشهر والسنة نستخدم nel: nel novembre del millenovecentosettantanove، ومع اليوم il. (ص٣٠)"
+        },
+        {
+            id: "it2s-2007",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Sono nata ___ ventotto aprile.»",
+            options: [
+                "il",
+                "nel",
+                "al",
+                "di"
+            ],
+            answer: 0,
+            explain: "مع التاريخ (اليوم والشهر) نستخدم il: il ventotto aprile. (ص٣٠)"
+        },
+        {
+            id: "it2s-2008",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "سهل",
+            text: "Qual è il mese che viene dopo marzo?",
+            options: [
+                "aprile",
+                "maggio",
+                "febbraio",
+                "giugno"
+            ],
+            answer: 0,
+            explain: "ترتيب الأشهر: gennaio, febbraio, marzo, aprile, maggio, giugno. (ص٣٠)"
+        },
+        {
+            id: "it2s-2009",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "سهل",
+            text: "Qual è la stagione che viene dopo l'inverno?",
+            options: [
+                "la primavera",
+                "l'estate",
+                "l'autunno",
+                "il dicembre"
+            ],
+            answer: 0,
+            explain: "الفصول: inverno, primavera, estate, autunno. (ص٣٠)"
+        },
+        {
+            id: "it2s-2010",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Sono ___ nel millenovecentosettantanove.» (nascere)",
+            options: [
+                "nato",
+                "nascendo",
+                "nascere",
+                "nascita"
+            ],
+            answer: 0,
+            explain: "nascere يأخذ essere: sono nato nel millenovecentosettantanove، وللمؤنث sono nata. (ص٢٩)"
+        },
+        {
+            id: "it2s-2011",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Hai ___ parlato di questa cosa?»",
+            options: [
+                "mai",
+                "già",
+                "ancora",
+                "appena"
+            ],
+            answer: 0,
+            explain: "mai تعني «أبدًا» في السؤال: hai mai parlato؟ أي هل تحدثت يومًا. (ص٢٩)"
+        },
+        {
+            id: "it2s-2012",
+            unit: "Unità 4: Quanti regali!",
+            lesson: "Unità 4: Quanti regali!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Ho ___ dormito un po'.»",
+            options: [
+                "anche",
+                "ancora",
+                "mai",
+                "appena"
+            ],
+            answer: 0,
+            explain: "anche تعني «أيضًا»: ho anche dormito، ومنها viene anche Alice. (ص٢٩)"
+        },
+        {
+            id: "it2s-2013",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «___ nostra famiglia è molto unita.»",
+            options: [
+                "La",
+                "Il",
+                "Le",
+                "I"
+            ],
+            answer: 0,
+            explain: "famiglia مؤنثة مفردة، فنستخدم la nostra family: la nostra famiglia. (ص٣٨)"
+        },
+        {
+            id: "it2s-2014",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Oggi vengono a pranzo ___ cugine.» (noi)",
+            options: [
+                "le nostre",
+                "i nostri",
+                "la nostra",
+                "il nostro"
+            ],
+            answer: 0,
+            explain: "cugine مؤنث جمع، فيأخذ le nostre: le nostre cugine. (ص٣٨)"
+        },
+        {
+            id: "it2s-2015",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Hai visto la ___ casa al mare?» (loro)",
+            options: [
+                "loro",
+                "lora",
+                "loro di",
+                "suo"
+            ],
+            answer: 0,
+            explain: "ضمير الملكية للغائبين loro لا يتغير: la loro casa. (ص٣٨)"
+        },
+        {
+            id: "it2s-2016",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Professore, ha trovato il ___ cane?» (forma di cortesia)",
+            options: [
+                "Suo",
+                "suo",
+                "tuo",
+                "vostro"
+            ],
+            answer: 0,
+            explain: "في صيغة الاحترام نكتب Suo بحرف كبير: il Suo cane. (ص٣٨)"
+        },
+        {
+            id: "it2s-2017",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «___ nonni sono ancora molto giovani!» (Sergio)",
+            options: [
+                "I suoi",
+                "I tuo",
+                "Le sue",
+                "Il suo"
+            ],
+            answer: 0,
+            explain: "nonni مذكر جمع يخص Sergio، فنقول i suoi nonni. (ص٣٨)"
+        },
+        {
+            id: "it2s-2018",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Come passate ___ giornate in estate?» (voi)",
+            options: [
+                "le vostre",
+                "le nostre",
+                "i vostri",
+                "la vostra"
+            ],
+            answer: 0,
+            explain: "giornate مؤنث جمع مع voi: le vostre giornate. (ص٣٨)"
+        },
+        {
+            id: "it2s-2019",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Il ___ migliore amico è Gianni.» (Sergio)",
+            options: [
+                "suo",
+                "sua",
+                "suoi",
+                "loro"
+            ],
+            answer: 0,
+            explain: "amico مذكر مفرد يعود على Sergio: il suo migliore amico. (ص٣٨)"
+        },
+        {
+            id: "it2s-2020",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "سهل",
+            text: "Chi sono i genitori dei tuoi genitori?",
+            options: [
+                "i nonni",
+                "gli zii",
+                "i cugini",
+                "i fratelli"
+            ],
+            answer: 0,
+            explain: "من أفراد العائلة: i nonni أي الأجداد، وgli zii أي الأعمام والأخوال. (ص٣٨)"
+        },
+        {
+            id: "it2s-2021",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Hai dimenticato ___ libri a scuola!» (tu)",
+            options: [
+                "i tuoi",
+                "i suoi",
+                "le tue",
+                "il tuo"
+            ],
+            answer: 0,
+            explain: "libri مذكر جمع مع tu: i tuoi libri. (ص٣٨)"
+        },
+        {
+            id: "it2s-2022",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «___ nuova bicicletta è rossa.» (io)",
+            options: [
+                "La mia",
+                "Il mio",
+                "Le mie",
+                "I miei"
+            ],
+            answer: 0,
+            explain: "bicicletta مؤنثة مفردة: la mia nuova bicicletta. (ص٣٨)"
+        },
+        {
+            id: "it2s-2023",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Bello il ___ orologio!» (tu)",
+            options: [
+                "tuo",
+                "tua",
+                "tuoi",
+                "tue"
+            ],
+            answer: 0,
+            explain: "orologio مذكر مفرد: il tuo orologio. (ص٣٨)"
+        },
+        {
+            id: "it2s-2024",
+            unit: "Unità 5: A tavola",
+            lesson: "Unità 5: A tavola",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Ale, devi collaborare con i ___ genitori.» (voi)",
+            options: [
+                "vostri",
+                "nostri",
+                "loro",
+                "tuoi"
+            ],
+            answer: 0,
+            explain: "من المحادثة: con i vostri genitori أي مع أولياء أموركم. (ص٣٧)"
+        },
+        {
+            id: "it2s-2025",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «___ molto il pesce.»",
+            options: [
+                "Mi piace",
+                "Mi piacciono",
+                "Mi piace di",
+                "Mi piaci"
+            ],
+            answer: 0,
+            explain: "مع الاسم المفرد نستخدم mi piace: mi piace molto il pesce. (ص٤٢)"
+        },
+        {
+            id: "it2s-2026",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «___ le farfalle.»",
+            options: [
+                "Mi piacciono",
+                "Mi piace",
+                "Mi piaci",
+                "Mi piace le"
+            ],
+            answer: 0,
+            explain: "مع الجمع نستخدم mi piacciono: mi piacciono le farfalle. (ص٤٢)"
+        },
+        {
+            id: "it2s-2027",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Ti ___ la carne?»",
+            options: [
+                "piace",
+                "piacciono",
+                "piaci",
+                "piacere"
+            ],
+            answer: 0,
+            explain: "carne مفردة، لذا نقول ti piace la carne؟ (ص٤٢)"
+        },
+        {
+            id: "it2s-2028",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Vorrei ___ gelato.»",
+            options: [
+                "un",
+                "una",
+                "uno",
+                "dei"
+            ],
+            answer: 0,
+            explain: "gelato مذكر يبدأ بحرف عادي، فيأخذ un: vorrei un gelato. (ص٤٢)"
+        },
+        {
+            id: "it2s-2029",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Quanto tempo ci ___ per cuocere gli spaghetti?»",
+            options: [
+                "vuole",
+                "vogliono",
+                "mette",
+                "mettono"
+            ],
+            answer: 0,
+            explain: "volerci مع المفرد: ci vuole، ومع الجمع ci vogliono. (ص٤٣)"
+        },
+        {
+            id: "it2s-2030",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Ci ___ circa otto minuti.»",
+            options: [
+                "vogliono",
+                "vuole",
+                "metto",
+                "mette"
+            ],
+            answer: 0,
+            explain: "minuti جمع، لذا نستخدم ci vogliono circa otto minuti. (ص٤٣)"
+        },
+        {
+            id: "it2s-2031",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Serena, quanto ci ___ per fare i compiti?»",
+            options: [
+                "metti",
+                "mette",
+                "vuole",
+                "vogliono"
+            ],
+            answer: 0,
+            explain: "metterci مع الضمير: quanto ci metti؟ أي كم تستغرق. (ص٤٣)"
+        },
+        {
+            id: "it2s-2032",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Ci ___ un paio d'ore.»",
+            options: [
+                "metto",
+                "mette",
+                "vuole",
+                "vogliono"
+            ],
+            answer: 0,
+            explain: "الإجابة عن metterci: ci metto un paio d'ore أي أستغرق ساعتين تقريبًا. (ص٤٣)"
+        },
+        {
+            id: "it2s-2033",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "سهل",
+            text: "Quale di questi è un primo piatto?",
+            options: [
+                "gli spaghetti alla carbonara",
+                "la bistecca alla fiorentina",
+                "il filetto",
+                "il gelato"
+            ],
+            answer: 0,
+            explain: "الأطباق الأولى هي المعكرونة والشوربة، والثانية هي اللحوم: spaghetti alla carbonara. (ص٤١)"
+        },
+        {
+            id: "it2s-2034",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "سهل",
+            text: "Quale di questi è un secondo piatto?",
+            options: [
+                "la bistecca alla fiorentina",
+                "le penne all'arrabbiata",
+                "gli spaghetti",
+                "la pizza"
+            ],
+            answer: 0,
+            explain: "bistecca أي الستيك من الأطباق الثانية، أما المعكرونة والبيتزا فمن الأولى. (ص٤١)"
+        },
+        {
+            id: "it2s-2035",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "سهل",
+            text: "Con quale posata si mangia la pasta?",
+            options: [
+                "con la forchetta",
+                "con il coltello",
+                "con il cucchiaio",
+                "con il bicchiere"
+            ],
+            answer: 0,
+            explain: "من أدوات المائدة: la forchetta أي الشوكة، وil coltello السكين، وil cucchiaio الملعقة. (ص٤٤)"
+        },
+        {
+            id: "it2s-2036",
+            unit: "Unità 6: Cosa cuciniamo?",
+            lesson: "Unità 6: Cosa cuciniamo?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Ci mettiamo cinque ___.»",
+            options: [
+                "minuti",
+                "ore",
+                "giorni",
+                "mesi"
+            ],
+            answer: 0,
+            explain: "من الحوار: «Spizzico è dietro l'angolo, ci mettiamo cinque minuti». (ص٤١)"
+        }
+    ]
+};
