@@ -1,0 +1,509 @@
+import type { Bank } from '../types';
+
+export const bank: Bank = {
+    id: "en2-t1",
+    stage: "المرحلة الابتدائية",
+    grade: "الصف الثاني الابتدائي",
+    subject: "اللغة الإنجليزية",
+    term: "الترم الأول",
+    unit: "Unit 1: Let's Get Started! + Unit 2: Colors, Shapes, and Numbers + Unit 3: Classroom Actions and Routines + Unit 4: Everyday Life + Unit 5: My Home + Unit 6: Rooms at Home",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الابتدائي) — الترم الأول. الصفحات: ٤–٩٦ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات والـ Scope and Sequence وصفحات الدروس؛ رقم الصفحة المطبوع = رقم صفحة PDF). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: صفحات المراجعة ص٤٤–٤٨ وص٩٣–١٠١: لم تُقرأ بعد | أسئلة الاستماع: ملفات الصوت غير متاحة، لم تُدرج | أسئلة الصور (ربط الكلمة بالصورة): تحتاج صورة، لم تُدرج",
+    questions: [
+        {
+            id: "en2-901",
+            unit: "Unit 1: Let's Get Started!",
+            lesson: "Unit 1: Let's Get Started!",
+            topic: "Greetings",
+            level: "سهل",
+            text: "What's your name?",
+            options: [
+                "This is a desk.",
+                "My name is Ali.",
+                "Goodbye.",
+                "I draw."
+            ],
+            answer: 1,
+            explain: "سؤال «What's your name?» جوابه «My name is ...» كما في درس التحية في الوحدة الأولى."
+        },
+        {
+            id: "en2-902",
+            unit: "Unit 1: Let's Get Started!",
+            lesson: "Unit 1: Let's Get Started!",
+            topic: "Greetings",
+            level: "سهل",
+            text: "At the end of the day, I say ______.",
+            options: [
+                "Goodbye",
+                "Hello",
+                "desk",
+                "teacher"
+            ],
+            answer: 0,
+            explain: "في نهاية اليوم نقول «Goodbye» عند الانصراف، و«Hello» للتحية."
+        },
+        {
+            id: "en2-903",
+            unit: "Unit 1: Let's Get Started!",
+            lesson: "Unit 1: Let's Get Started!",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "My ______ is kind. She helps me learn.",
+            options: [
+                "desk",
+                "goodbye",
+                "ruler",
+                "teacher"
+            ],
+            answer: 3,
+            explain: "المعلمة هي التي تساعدنا على التعلم، والكلمة هي «teacher»."
+        },
+        {
+            id: "en2-904",
+            unit: "Unit 1: Let's Get Started!",
+            lesson: "Unit 1: Let's Get Started!",
+            topic: "Greetings",
+            level: "متوسط",
+            text: "In class you say: \"Good morning, Ms. Amira. May I sit down?\" What are you asking for?",
+            options: [
+                "To say goodbye",
+                "To open the door",
+                "Permission to sit down",
+                "To borrow a ruler"
+            ],
+            answer: 2,
+            explain: "عبارة «May I sit down?» نستأذن بها قبل الجلوس، وهذا احترام للمعلم."
+        },
+        {
+            id: "en2-905",
+            unit: "Unit 1: Let's Get Started!",
+            lesson: "Unit 1: Let's Get Started!",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the short \"a\" sound, like in cat?",
+            options: [
+                "pen",
+                "cap",
+                "zip",
+                "red"
+            ],
+            answer: 1,
+            explain: "الكتاب يعرض كلمات الصوت القصير a مثل cat وhat وcap."
+        },
+        {
+            id: "en2-906",
+            unit: "Unit 1: Let's Get Started!",
+            lesson: "Unit 1: Let's Get Started!",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the short \"e\" sound, like in pen?",
+            options: [
+                "ten",
+                "cat",
+                "zip",
+                "big"
+            ],
+            answer: 0,
+            explain: "كلمات الصوت القصير e في الكتاب: pen وten وred وhen."
+        },
+        {
+            id: "en2-907",
+            unit: "Unit 1: Let's Get Started!",
+            lesson: "Unit 1: Let's Get Started!",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the short \"i\" sound, like in zip?",
+            options: [
+                "cat",
+                "pen",
+                "red",
+                "pin"
+            ],
+            answer: 3,
+            explain: "كلمات الصوت القصير i في الكتاب: zip وbig وpin وfig."
+        },
+        {
+            id: "en2-908",
+            unit: "Unit 1: Let's Get Started!",
+            lesson: "Unit 1: Let's Get Started!",
+            topic: "Sentences",
+            level: "سهل",
+            text: "Put the words in order: is / This / a / desk.",
+            options: [
+                "Desk a is this.",
+                "Is this desk a.",
+                "This is a desk.",
+                "A is desk this."
+            ],
+            answer: 2,
+            explain: "الجملة تبدأ بـ This ثم is ثم a ثم الاسم: This is a desk."
+        },
+        {
+            id: "en2-909",
+            unit: "Unit 1: Let's Get Started!",
+            lesson: "Unit 1: Let's Get Started!",
+            topic: "Sentences",
+            level: "سهل",
+            text: "You point to a chair that is near you. Which sentence is correct?",
+            options: [
+                "This is a desk.",
+                "This is a chair.",
+                "This is a ruler.",
+                "This is a door."
+            ],
+            answer: 1,
+            explain: "نقول «This is a chair» عندما نشير إلى كرسي أمامنا."
+        },
+        {
+            id: "en2-910",
+            unit: "Unit 2: Colors, Shapes, and Numbers",
+            lesson: "Unit 2: Colors, Shapes, and Numbers",
+            topic: "Colors and shapes",
+            level: "سهل",
+            text: "What color is this? (a red circle)",
+            options: [
+                "This is a red circle.",
+                "This is a blue square.",
+                "This is a green triangle.",
+                "This is a yellow square."
+            ],
+            answer: 0,
+            explain: "السؤال عن اللون وجوابه الصحيح هنا «This is a red circle» لأن الشكل دائرة حمراء."
+        },
+        {
+            id: "en2-911",
+            unit: "Unit 2: Colors, Shapes, and Numbers",
+            lesson: "Unit 2: Colors, Shapes, and Numbers",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the short \"o\" sound, like in dog?",
+            options: [
+                "sun",
+                "cake",
+                "cup",
+                "fox"
+            ],
+            answer: 3,
+            explain: "كلمات الصوت القصير o في الكتاب: dog وbox وfox."
+        },
+        {
+            id: "en2-912",
+            unit: "Unit 2: Colors, Shapes, and Numbers",
+            lesson: "Unit 2: Colors, Shapes, and Numbers",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the short \"u\" sound, like in sun?",
+            options: [
+                "dog",
+                "box",
+                "bun",
+                "fox"
+            ],
+            answer: 2,
+            explain: "كلمات الصوت القصير u في الكتاب: sun وcup وbun."
+        },
+        {
+            id: "en2-913",
+            unit: "Unit 2: Colors, Shapes, and Numbers",
+            lesson: "Unit 2: Colors, Shapes, and Numbers",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the long \"a\" sound, like in cake?",
+            options: [
+                "dog",
+                "lake",
+                "sun",
+                "box"
+            ],
+            answer: 1,
+            explain: "كلمات الصوت الطويل a في الكتاب: cake وlake وsnake."
+        },
+        {
+            id: "en2-914",
+            unit: "Unit 2: Colors, Shapes, and Numbers",
+            lesson: "Unit 2: Colors, Shapes, and Numbers",
+            topic: "Singular and plural",
+            level: "سهل",
+            text: "\"I have one book.\" \"I have three ______.\"",
+            options: [
+                "chairs",
+                "chair",
+                "a chair",
+                "one chair"
+            ],
+            answer: 0,
+            explain: "عندما يكون العدد أكثر من واحد نضيف s إلى الاسم: three chairs."
+        },
+        {
+            id: "en2-915",
+            unit: "Unit 3: Classroom Actions and Routines",
+            lesson: "Unit 3: Classroom Actions and Routines",
+            topic: "Actions",
+            level: "سهل",
+            text: "What do you do? (You are making a picture.)",
+            options: [
+                "This is a chair.",
+                "Hello, Ali.",
+                "Goodbye.",
+                "I draw."
+            ],
+            answer: 3,
+            explain: "السؤال «What do you do?» جوابه فعل مثل «I draw»."
+        },
+        {
+            id: "en2-916",
+            unit: "Unit 3: Classroom Actions and Routines",
+            lesson: "Unit 3: Classroom Actions and Routines",
+            topic: "Instructions",
+            level: "سهل",
+            text: "The teacher says, \"Open your book.\" What do you do?",
+            options: [
+                "I close my book.",
+                "I sing a song.",
+                "I open my book.",
+                "I sit on the desk."
+            ],
+            answer: 2,
+            explain: "كلمة open معناها يفتح، فنفتح الكتاب."
+        },
+        {
+            id: "en2-917",
+            unit: "Unit 3: Classroom Actions and Routines",
+            lesson: "Unit 3: Classroom Actions and Routines",
+            topic: "Sentences",
+            level: "متوسط",
+            text: "Put the words in order: sit / on / I / the / chair.",
+            options: [
+                "Chair the on sit I.",
+                "I sit on the chair.",
+                "Sit I the chair on.",
+                "On sit chair I the."
+            ],
+            answer: 1,
+            explain: "الجملة تبدأ بـ I ثم الفعل sit ثم on the chair."
+        },
+        {
+            id: "en2-918",
+            unit: "Unit 3: Classroom Actions and Routines",
+            lesson: "Unit 3: Classroom Actions and Routines",
+            topic: "Sentences",
+            level: "متوسط",
+            text: "Put the words in order: play / I / with / friends. / my",
+            options: [
+                "I play with my friends.",
+                "Play I my friends with.",
+                "With I friends play my.",
+                "My play I friends with."
+            ],
+            answer: 0,
+            explain: "ترتيب الجملة: الفاعل I ثم الفعل play ثم with my friends."
+        },
+        {
+            id: "en2-919",
+            unit: "Unit 4: Everyday Life",
+            lesson: "Unit 4: Everyday Life",
+            topic: "Family",
+            level: "سهل",
+            text: "Which word is a family member?",
+            options: [
+                "desk",
+                "circle",
+                "window",
+                "grandfather"
+            ],
+            answer: 3,
+            explain: "الوحدة الرابعة تعلّمنا: mother وfather وsister وbrother وgrandmother وgrandfather."
+        },
+        {
+            id: "en2-920",
+            unit: "Unit 4: Everyday Life",
+            lesson: "Unit 4: Everyday Life",
+            topic: "Family",
+            level: "سهل",
+            text: "\"Who's this?\" Which answer is correct?",
+            options: [
+                "This is a desk.",
+                "I draw.",
+                "This is my sister.",
+                "It is red."
+            ],
+            answer: 2,
+            explain: "السؤال «Who's this?» عن شخص، وجوابه مثل «This is my sister»."
+        },
+        {
+            id: "en2-921",
+            unit: "Unit 4: Everyday Life",
+            lesson: "Unit 4: Everyday Life",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word starts with the \"th\" sound, like in thumb?",
+            options: [
+                "cat",
+                "thin",
+                "sun",
+                "pen"
+            ],
+            answer: 1,
+            explain: "كلمات th في الكتاب: thin وthumb وteeth وthick وthunder وmath."
+        },
+        {
+            id: "en2-922",
+            unit: "Unit 4: Everyday Life",
+            lesson: "Unit 4: Everyday Life",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the long \"o\" sound, like in nose?",
+            options: [
+                "rose",
+                "cube",
+                "glue",
+                "thin"
+            ],
+            answer: 0,
+            explain: "كلمات الصوت الطويل o في الكتاب: nose وrose."
+        },
+        {
+            id: "en2-923",
+            unit: "Unit 4: Everyday Life",
+            lesson: "Unit 4: Everyday Life",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the long \"u\" sound, like in glue?",
+            options: [
+                "rose",
+                "nose",
+                "thin",
+                "cube"
+            ],
+            answer: 3,
+            explain: "كلمات الصوت الطويل u في الكتاب: glue وcube."
+        },
+        {
+            id: "en2-924",
+            unit: "Unit 5: My Home",
+            lesson: "Unit 5: My Home",
+            topic: "Prepositions",
+            level: "متوسط",
+            text: "The lamp is on the table. Where is the lamp?",
+            options: [
+                "Under the table",
+                "In the bedroom",
+                "On the table",
+                "Next to the plate"
+            ],
+            answer: 2,
+            explain: "كلمة on معناها فوق، فاللمبة فوق الطاولة."
+        },
+        {
+            id: "en2-925",
+            unit: "Unit 5: My Home",
+            lesson: "Unit 5: My Home",
+            topic: "Prepositions",
+            level: "متوسط",
+            text: "The cup is next to the plate. Where is the cup?",
+            options: [
+                "On the table",
+                "Next to the plate",
+                "Under the table",
+                "In the bedroom"
+            ],
+            answer: 1,
+            explain: "عبارة next to معناها بجوار، فالكوب بجوار الطبق."
+        },
+        {
+            id: "en2-926",
+            unit: "Unit 5: My Home",
+            lesson: "Unit 5: My Home",
+            topic: "Prepositions",
+            level: "متوسط",
+            text: "The ball is under the table. Where is the ball?",
+            options: [
+                "Under the table",
+                "On the table",
+                "Next to the cup",
+                "In the bedroom"
+            ],
+            answer: 0,
+            explain: "كلمة under معناها تحت، فالكرة تحت الطاولة."
+        },
+        {
+            id: "en2-927",
+            unit: "Unit 5: My Home",
+            lesson: "Unit 5: My Home",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the \"sh\" sound, like in ship?",
+            options: [
+                "chair",
+                "thin",
+                "mother",
+                "fish"
+            ],
+            answer: 3,
+            explain: "كلمات sh في الكتاب: ship وshop وfish."
+        },
+        {
+            id: "en2-928",
+            unit: "Unit 6: Rooms at Home",
+            lesson: "Unit 6: Rooms at Home",
+            topic: "Rooms",
+            level: "سهل",
+            text: "We cook dinner in the ______.",
+            options: [
+                "bathroom",
+                "bedroom",
+                "kitchen",
+                "garden"
+            ],
+            answer: 2,
+            explain: "الكتاب يقول: «We cook dinner in the kitchen»."
+        },
+        {
+            id: "en2-929",
+            unit: "Unit 6: Rooms at Home",
+            lesson: "Unit 6: Rooms at Home",
+            topic: "Rooms",
+            level: "سهل",
+            text: "I brush my teeth in the ______.",
+            options: [
+                "kitchen",
+                "bathroom",
+                "dining room",
+                "balcony"
+            ],
+            answer: 1,
+            explain: "الكتاب يقول: «I brush my teeth in the bathroom»."
+        },
+        {
+            id: "en2-930",
+            unit: "Unit 6: Rooms at Home",
+            lesson: "Unit 6: Rooms at Home",
+            topic: "Rooms",
+            level: "سهل",
+            text: "I sleep in my ______ at night.",
+            options: [
+                "bedroom",
+                "kitchen",
+                "bathroom",
+                "garden"
+            ],
+            answer: 0,
+            explain: "الكتاب يقول: «I sleep in my bedroom at night»."
+        },
+        {
+            id: "en2-931",
+            unit: "Unit 6: Rooms at Home",
+            lesson: "Unit 6: Rooms at Home",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the \"ch\" sound, like in chair?",
+            options: [
+                "ship",
+                "fish",
+                "thin",
+                "lunch"
+            ],
+            answer: 3,
+            explain: "كلمات ch في الكتاب: chair وchin وlunch."
+        }
+    ]
+};

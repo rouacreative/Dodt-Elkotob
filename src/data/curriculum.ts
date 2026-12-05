@@ -109,6 +109,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "اللغة-الإنجليزية",
                         "name": "اللغة الإنجليزية",
+                    "bankId": "en2-t1",
                         "resources": [
                             {
                                 "label": "اللغة الإنجليزية-لغة أجنبية أولى",
@@ -447,6 +448,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "العلوم",
                         "name": "العلوم",
+                    "bankId": "sc5-t1",
                         "resources": [
                             {
                                 "label": "العلوم باللغة العربية",

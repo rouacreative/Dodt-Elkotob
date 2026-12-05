@@ -19,6 +19,8 @@ import { bank as b15 } from './science4-t1';
 import { bank as b16 } from './ma5-t1';
 import { bank as b17 } from './soc4-t1';
 import { bank as b18 } from './rc1-t1';
+import { bank as b19 } from './en2-t1';
+import { bank as b20 } from './sc5-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -40,4 +42,6 @@ export const banks: Bank[] = [
     b16,
     b17,
     b18,
+    b19,
+    b20,
 ];
