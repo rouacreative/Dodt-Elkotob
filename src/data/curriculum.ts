@@ -1409,6 +1409,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "التاريخ",
                         "name": "التاريخ",
+                    "bankId": "history1s-t1",
                         "resources": [
                             {
                                 "label": "التاريخ",
@@ -1472,6 +1473,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "اللغة-الفرنسية",
                         "name": "اللغة الفرنسية",
+                    "bankId": "fr1s-t1",
                         "resources": [
                             {
                                 "label": "اللغة الفرنسية-لغة أجنبية أولى",
