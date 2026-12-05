@@ -528,14 +528,74 @@ export const paper: ModelPaper = {
                 "The manager checked the report personally.",
                 "Someone else checked the report for the manager.",
                 "The manager forgot to check the report.",
-                "The report was not checked at all. Choose the correct Arabic Translation from a, b, c, or d:"
+                "The report was not checked at all."
             ],
             answer: 1,
             why: "causative have + object + past participle",
             passage: "",
             marks: 2,
             scored: true
+        },
+        {
+            n: 36,
+            text: "Although artificial intelligence can write, paint, and compose music, many people believe it can never replace human creativity. Will the future prove them right or wrong?",
+            options: [
+                "على الرغم من أن الذكاء الاصطناعي يمكنه أن يكتب ويرسم ويؤلف الموسيقى، إلا أن كثيرًا من الناس يعتقدون أنه لن يستطيع أبدًا أن يحل محل الإبداع البشري. فهل سيُثبت المستقبل أنهم على حق أم على خطأ؟",
+                "رغم أن الذكاء الاصطناعي لا يستطيع الكتابة أو الرسم أو تلحين الموسيقى، إلا أن بعض الناس يظنون أنه أفضل من الإبداع البشري. فهل سيُثبت المستقبل أنهم محقون؟",
+                "بالرغم من قدرة الذكاء الصناعي على الكتابة والرسم وتلحين الموسيقى، يرى البعض انه يمكن ان يحل محل بعض اشكال الذكاء البشرى فى المستقبل.",
+                "رغم أن الذكاء الاصطناعي يمكنه الكتابة والرسم والتأليف الموسيقى، يرى بعض الناس انه من الخطا انه سيحل محل الابداع البشرى فى المستقبل.",
+            ],
+            answer: 0,
+            why: "(a) keeps both halves of the sentence: AI can write, paint and compose, and the question about the future. (b) reverses the first claim, and (c) and (d) drop the closing question.",
+            passage: "",
+            marks: 2,
+            scored: true
+        },
+        {
+            n: 37,
+            text: "Online learning provides students with great flexibility, but it also requires strong self-discipline and time management skills. Can technology ever replace real classrooms?",
+            options: [
+                "يوفر التعلم عبر الإنترنت للطلاب مرونة كبيرة، لكنه أيضًا يتطلب انضباطًا ذاتيًا قويًا ومهارات في إدارة الوقت. فهل يمكن للتكنولوجيا أن تحل محل الفصول الدراسية الحقيقية؟",
+                "التعلم عبر الإنترنت لا يمنح الطلاب أي حرية، بل يجعلهم أقل انضباطًا وأكثر فوضى في استخدام وقتهم.",
+                "الدراسة عبر الإنترنت سهلة جدًا، ولا تحتاج إلى أي جهد أو تنظيم من جانب الطلاب.",
+                "يوفر التعليم عبر الإنترنت مرونة تامة للطلاب، ولا يحتاجون بعد الآن إلى حضور أي فصول دراسية في حياتهم.",
+            ],
+            answer: 0,
+            why: "(a) carries the flexibility, the self-discipline condition and the closing question. (b), (c) and (d) each drop or reverse one of them.",
+            passage: "",
+            marks: 2,
+            scored: true
+        },
+        {
+            n: 38,
+            text: "على الرغم من التقدم العلمي الهائل، إلا أن الكون لا يزال يحتفظ بالكثير من الأسرار التي يعجز العلماء عن تفسيرها مثل مثلث برمودا والثقوب السوداء. فهل سيأتي اليوم الذي نكتشف فيه أن هناك أماكن أخرى يوجد فيها حياة مثل التي نعيش فيها؟",
+            options: [
+                "Despite the tremendous scientific progress, the universe still holds many secrets that scientists cannot explain, such as the Bermuda Triangle and black holes. Will the day come when we discover that there are other places where life exists, similar to the one we live in?",
+                "Although the huge scientific progress, the universe still holds many secrets that scientists cannot explain, such as the Bermuda Triangle and black holes. Will the day come when we discover that there are other places where life exists, similar to the one we live in?",
+                "Although the tremendous science progress, the universe still hold many secrets that scientists cannot explain, such as the Bermuda Triangle and black holes. Will the day come when we discover that there are other places where life exists, similar to the one we live in?",
+                "Despite the huge science progress, the universe still hold many secrets that scientists cannot explain, such as the Bermuda Triangle and black holes. Will the day come when we discover that there are other places where life exists, similar to the one we live in?",
+            ],
+            answer: 0,
+            why: "(a) is grammatical throughout. «Although» needs a clause, not a noun phrase; the collocation is «scientific progress»; and «the universe» takes «holds».",
+            passage: "",
+            marks: 2,
+            scored: true
+        },
+        {
+            n: 39,
+            text: "على الرغم من أن التكنولوجيا جعلت حياتنا أسهل وأسرع، إلا أن الناس في العصر الحديث يشعرون أن وقتهم أصبح أقل من أي وقت مضى. فهل السبب هو كثرة المهام أم أننا لا نحسن تنظيم وقتنا؟",
+            options: [
+                "Although technology has made our lives easier and faster, people in the modern age feel that they have less time than ever before. Is the reason too many tasks, or is it our poor time management?",
+                "Despite that technology made our life more easy and quick, people in modern times feel their time became less than before. Is the reason many works or our bad organizing of time?",
+                "Although the technology has made our lives easy and fast, but people nowadays feel that their time is shorter than any time before. Is it because of too many jobs or because we don't manage our time well?",
+                "Despite the fast technology, people in this age feel they don't have enough time. Is the reason having a lot of things to do or they can't organize their time?",
+            ],
+            answer: 0,
+            why: "(a) is the only option without a grammar fault: «despite that» is not used this way, «although ... but» doubles the conjunction, and «more easy» is wrong.",
+            passage: "",
+            marks: 2,
+            scored: true
         }
     ],
-    skipped: "الأسئلة ٣٦–٣٩ (ترجمة عربي/إنجليزي) مش منشورة: نص الخيارات العربي في ملف الوزارة مش سليم، ومحتاج مراجعة على الصفحة نفسها. والأسئلة المقالية ٤٠–٤٢ مش اختيار من متعدد."
+    skipped: "الأسئلة المقالية ٤٠–٤٢ مش اختيار من متعدد، فمش داخلة الورقة. والأسئلة ٣٦–٣٩ (ترجمة عربي/إنجليزي) اتقرأت من صفحات الورقة نفسها واتضافت بعد ما كان نص الخيارات العربي مش واضح في ملف الوزارة."
 };

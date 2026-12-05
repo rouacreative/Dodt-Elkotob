@@ -630,3 +630,11 @@ Every boundary below was read off the paper's own page, not assumed:
 - examInfo: ENGLISH_M2 gained its fourth section (essay, 5 marks) that the paper prints at Q42. Physics m1-m4 and English m1/m2 now carry the note «الزمن مش مكتوب في الورقة» — none of those sheets prints a time.
 - Verified in the built site, one full paper run each: all thirteen now show a score, none shows «درجات الورقة مش محمّلة». Totals: puremath m1 11, m2 24, applied-m2 18, puremath-en1 22, statistics m1 56, m2 49, en2 55, eng m1 43, m2 51, physics m1 53, m2 51, m3 53, m4 51.
 - Known gap, not a marks issue: `eng-sec3-m1` holds the sheet's MCQs through printed Q35 (35 items); printed Q36-39 are not in the file.
+
+## 2026-12-05 — eng-sec3-m1 completed: printed Q36-39 added
+
+- Read pages 8-9 of `English_language1_3_Secondary_1.pdf` and added the four translation items the paper prints there: Q36 and Q37 Arabic translation (English stem, Arabic options), Q38 and Q39 English translation (Arabic stem, English options). Two marks each, matching the second section they sit in; the paper now carries 39 items and a total of 51.
+- Answers: (أ) in all four. Each distractor carries a real fault worth explaining — Q38's b/c/d break «although» + clause, «scientific progress», and subject-verb agreement; Q39's b/c/d carry «despite that», doubled «although … but», and «more easy».
+- Also fixed a leftover defect at Q35: option (د) had the section header «Choose the correct Arabic Translation from a, b, c, or d:» glued onto its text.
+- The `skipped` note now says only the three essay items (Q40-42) are outside the paper, and records that the translation items were read off the page after the ministry file's Arabic text proved unreadable.
+- Checked in the built site: the card reads ١٨ من ٥١ with ٣٩ سؤال, and the Arabic options render RTL with the right option marked.
