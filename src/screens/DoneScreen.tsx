@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
@@ -6,6 +6,8 @@ import { fmt, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
 import { paperMarks, paperMinutes, markingLoaded } from '../lib/quiz';
 import type { ModelPaper } from '../data/types';
+import type { Attempt } from '../lib/attempts';
+import { fingerprint, loadAttempts, recordAttempt } from '../lib/attempts';
 
 type Status = 'right' | 'wrong' | 'empty' | 'none';
 
@@ -37,6 +39,49 @@ function ScoreRing({ pct }: { pct: number }) {
         </svg>
         <span className="ex-ring-t">{ar(pct)}٪</span>
     </div>;
+}
+
+// المقارنة باللي قبلها: بنقرا المحاولات القديمة الأول، وبعدين نسجّل المحاولة دي مرة واحدة.
+function useAttempt(examKey: string | undefined, pct: number, right: number, total: number, queue: QuizQ[]) {
+    const [prev, setPrev] = useState<Attempt[]>([]);
+    const [cur, setCur] = useState<Attempt | null>(null);
+    const saved = useRef(false);
+    useEffect(() => {
+        if (!examKey || saved.current) return;
+        saved.current = true;
+        const fp = fingerprint(queue.map((q) => q.id));
+        const before = loadAttempts(examKey);
+        const attempt: Attempt = { pct, right, total, at: Date.now(), fp };
+        recordAttempt(examKey, attempt);
+        setPrev(before);
+        setCur(attempt);
+    }, [examKey, pct, right, total, queue]);
+    return { prev, cur };
+}
+
+// الشريط ده بيظهر من المحاولة التانية بس: النسبة الماية هي العنوان، والفرق جنبها.
+function AttemptStrip({ prev, cur }: { prev: Attempt[]; cur: Attempt | null }) {
+    if (!cur || prev.length === 0) return null;
+    const last = prev[prev.length - 1];
+    const diff = cur.pct - last.pct;
+    const diffText = diff === 0 ? 'زي اللي فاتت' : `${diff > 0 ? '+' : '−'}${ar(Math.abs(diff))}`;
+    const history = prev.concat([cur]).slice(-5).reverse();
+    return <section className="ex-att">
+        <p className="ex-att-row">
+            <span className="ex-att-k">اللي فاتت</span><b>{ar(last.pct)}٪</b>
+            <span className="ex-att-k">دلوقتي</span><b className="ex-att-now">{ar(cur.pct)}٪</b>
+            <span className={diff > 0 ? 'ex-att-d is-up' : diff < 0 ? 'ex-att-d is-down' : 'ex-att-d'}>{diffText}</span>
+        </p>
+        {last.fp !== cur.fp
+            ? <p className="ex-att-note">أسئلة المرة دي مش نفس أسئلة المرة اللي فاتت، فالفرق بين النسبتين مش مقارنة عادلة.</p>
+            : null}
+        <ol className="ex-att-list">
+            {history.map((a) => <li key={`${a.at}-${a.pct}`}>
+                <span>{new Date(a.at).toLocaleDateString('ar-EG', { day: 'numeric', month: 'numeric' })}</span>
+                <b>{ar(a.pct)}٪</b>
+            </li>)}
+        </ol>
+    </section>;
 }
 
 function AnswerLine({ kind, label, text }: { kind: 'right' | 'wrong' | 'none'; label: string; text: string }) {
@@ -136,6 +181,7 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
     const total = paper ? paperMarks(paper) : scoredList.length;
     const minutes = paper ? paperMinutes(paper) : 30;
     const pct = total > 0 ? Math.round((earned / total) * 100) : 0;
+    const attempt = useAttempt(paper ? `paper:${paper.id}` : undefined, pct, earned, total, queue);
     const declaredMinutes = paper && paper.minutes ? `${ar(paper.minutes)} دقيقة` : `${ar(minutes)} دقيقة`;
     const minutesNote = paper && paper.minutes ? 'من ترويسة الورقة' : 'مؤقت الموقع، الورقة مش مذكورة فيها مدة';
     const unscoredCount = queue.length - scoredList.length;
@@ -163,6 +209,7 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                             <p className="ex-score-sub">الورقة فيها قسم بدرجتين للسؤال، ودرجات الأسئلة لسه مش متسجّلة، فمش بنحسب درجة عشان ماتطلعش ناقصة. جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال.</p>
                         </div>
                     </section>}
+                <AttemptStrip prev={attempt.prev} cur={attempt.cur} />
                 <p className="ex-disclaimer">
                     <span aria-hidden="true">i</span>
                     الدرجة دي محسوبة على الأسئلة المنشورة عندنا، مش الدرجة الرسمية للورقة.
@@ -204,15 +251,17 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
 }
 
 // نتيجة المذاكرة أو الامتحان على بنك أسئلة المنهج.
-export function DoneScreen({ queue, answers, onHome, onBack, onRetry }: {
+export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry }: {
     queue: QuizQ[];
     answers: Record<string, number>;
+    examKey?: string;
     onHome: () => void;
     onBack: () => void;
     onRetry: () => void;
 }) {
     const right = queue.filter((q) => answers[q.id] === q.answer).length;
     const pct = queue.length > 0 ? Math.round((right / queue.length) * 100) : 0;
+    const attempt = useAttempt(examKey, pct, right, queue.length, queue);
     return <PageShell>
         <div className="bwq-shell bwq-exam">
             <SiteHead onHome={onHome} />
@@ -229,6 +278,7 @@ export function DoneScreen({ queue, answers, onHome, onBack, onRetry }: {
                         <p className="ex-score-sub">راجع اللي غلطت فيه تحت، وارجع للمادة عشان تذاكر الدرس تاني.</p>
                     </div>
                 </section>
+                <AttemptStrip prev={attempt.prev} cur={attempt.cur} />
                 <ReviewList queue={queue} answers={answers} />
                 <footer className="ex-foot">
                     <div className="ex-foot-btns">

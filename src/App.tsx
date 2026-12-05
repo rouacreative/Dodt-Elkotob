@@ -258,6 +258,7 @@ export function App() {
         return <DoneScreen
             queue={queue}
             answers={answers}
+            examKey={mode === 'exam' ? `${bankId}|${lesson ?? 'all'}` : undefined}
             onHome={goHome}
             onBack={() => go('subject')}
             onRetry={() => start(mode === 'exam' ? 'exam' : 'study', bankId, lesson)}
