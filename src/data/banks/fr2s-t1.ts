@@ -8424,6 +8424,118 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "المثال المطبوع في ص٨٢: « Des bijoux ont été volés dans la nuit de lundi à mardi. (On a volé des bijoux dans la nuit de lundi à mardi.) » فالفاعل « on » يُحذف ولا يُذكر بعد « par »."
+        },
+        {
+            id: "fr2su1-954",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "تمييز السجل",
+            level: "متوسط",
+            text: "Classez cette phrase : « Quand même, cette maison est beaucoup trop chère pour toi ! »",
+            options: [
+                "la réprobation",
+                "l'embarras",
+                "l'approbation",
+                "la menace"
+            ],
+            answer: 0,
+            explain: "التمرين الثالث في ص١٠ يطلب تصنيف الجمل بين « Réprobation » و« Embarras ». هنا اعتراض صريح على السعر بعبارة « Quand même… trop chère »، فهو استنكار لا إحراج."
+        },
+        {
+            id: "fr2su1-955",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "تمييز السجل",
+            level: "متوسط",
+            text: "Classez cette phrase : « Je pense que vous êtes complètement fou d'acheter une voiture aussi grosse ! »",
+            options: [
+                "l'embarras",
+                "la réprobation",
+                "l'approbation",
+                "la menace"
+            ],
+            answer: 1,
+            explain: "نفس التمرين: الحكم على الشخص نفسه بعبارة « complètement fou » تصريح بالاستنكار، بخلاف عبارات التردد التي تميّز الإحراج مثل « euh… je ne sais pas »."
+        },
+        {
+            id: "fr2su1-956",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "تمييز السجل",
+            level: "متوسط",
+            text: "Classez cette phrase : « Qu'est-ce que tu veux que je te dise ? Je ne peux pas répondre à ta place. »",
+            options: [
+                "la réprobation",
+                "l'approbation",
+                "l'embarras",
+                "l'indifférence"
+            ],
+            answer: 2,
+            explain: "نفس التمرين: السؤال « Qu'est-ce que tu veux que je te dise ? » ورفض الحسم « je ne peux pas répondre à ta place » يعبّران عن الإحراج وعدم القدرة على الرد."
+        },
+        {
+            id: "fr2su1-957",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "تمييز السجل",
+            level: "متوسط",
+            text: "Classez cette phrase : « Alors là, vraiment, je ne vois pas. Non, je n'ai pas de solution ! »",
+            options: [
+                "la réprobation",
+                "l'approbation",
+                "l'indifférence",
+                "l'embarras"
+            ],
+            answer: 3,
+            explain: "نفس التمرين: « Alors là, vraiment, je ne vois pas » من عبارات الإحراج المطبوعة في القائمة الثانية، إذ يُعلن المتكلم عجزه عن إيجاد حل."
+        },
+        {
+            id: "fr2su5-951",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            topic: "en + participe présent",
+            level: "متوسط",
+            text: "Transformez sur le modèle « En achetant deux CD, vous payez moins » : aller dans un supermarché / faire des économies (vous)",
+            options: [
+                "En allant dans un supermarché, vous faites des économies.",
+                "En allé dans un supermarché, vous faites des économies.",
+                "En aller dans un supermarché, vous faites des économies.",
+                "En allant dans un supermarché, faisant des économies."
+            ],
+            answer: 0,
+            explain: "التمرين السادس (ب) في ص٦٢: « en » يأتي بعده اسم الفاعل الحاضر « allant »، والجملة الرئيسية تبقى مستقلة بفاعلها: « En allant…, vous faites des économies. »"
+        },
+        {
+            id: "fr2su5-952",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            topic: "en + participe présent",
+            level: "متوسط",
+            text: "Transformez sur le même modèle : offrir un CD / faire plaisir (vous)",
+            options: [
+                "En offert un CD, vous faites plaisir.",
+                "En offrant un CD, vous faites plaisir.",
+                "En offrir un CD, vous faites plaisir.",
+                "En offrant un CD, vous faites plaisir à soi."
+            ],
+            answer: 1,
+            explain: "نفس التمرين: اسم الفاعل الحاضر من offrir هو « offrant »، و« en offrant » تفيد الوسيلة، ثم الجملة الرئيسية « vous faites plaisir »."
+        },
+        {
+            id: "fr2su5-953",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            topic: "en + participe présent",
+            level: "صعب",
+            text: "Transformez sur le même modèle : choisir mieux ce qu'on achète / réduire ses dépenses (on)",
+            options: [
+                "En choisi mieux ce qu'on achète, on réduit ses dépenses.",
+                "En choisissant mieux ce qu'on achète, vous réduisez vos dépenses.",
+                "En choisissant mieux ce qu'on achète, on réduit ses dépenses.",
+                "En choisir mieux ce qu'on achète, on réduit ses dépenses."
+            ],
+            answer: 2,
+            explain: "نفس التمرين، مع قاعدة الصفحة نفسها: فاعل اسم الفاعل يجب أن يكون هو فاعل الجملة الرئيسية، فإذا كان الضمير « on » بقي « on » في الجملتين: « En choisissant…, on réduit… »."
         }
     ]
 };
