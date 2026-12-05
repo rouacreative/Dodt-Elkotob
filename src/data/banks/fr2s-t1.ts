@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
-    unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs »",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط",
+    unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs » + Unité 5 : Consommation — « Les bonnes affaires ! »",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال",
     questions: [
         {
             id: "fr2su1-901",
@@ -2696,6 +2696,582 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "« Aussi » في التعبير عن النتيجة يتبعها قلب الفاعل والمساعد: « aussi a-t-il pris cinq kilos »."
+        },
+        {
+            id: "fr2su5-901",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quelles promotions sont annoncées dans le grand magasin ?",
+            options: [
+                "dix pour cent sur les ordinateurs, quinze pour cent sur les produits de beauté et dix pour cent sur les bijoux",
+                "vingt pour cent sur tous les articles",
+                "trente pour cent sur les vêtements",
+                "cinq pour cent sur les ordinateurs"
+            ],
+            answer: 0,
+            explain: "الحوار يذكر تخفيضات على الحواسيب (١٠٪) ومستحضرات التجميل (١٥٪) والمجوهرات (١٠٪)."
+        },
+        {
+            id: "fr2su5-902",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quel produit intéresse Pierre ?",
+            options: [
+                "les ordinateurs",
+                "les produits de beauté",
+                "les bijoux",
+                "les pellicules photo"
+            ],
+            answer: 3,
+            explain: "بيير يهتم بأفلام التصوير الفوتوغرافي، ويسأل عن ثمنها."
+        },
+        {
+            id: "fr2su5-903",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Combien coûte une seule pellicule photo ?",
+            options: [
+                "six euros",
+                "quatorze euros",
+                "huit euros",
+                "sept euros"
+            ],
+            answer: 2,
+            explain: "ثمن الفيلم الواحد هو ثمانية يورو، وهو الثمن المعتاد لا ثمن التخفيض."
+        },
+        {
+            id: "fr2su5-904",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Combien coûtent deux pellicules en promotion ?",
+            options: [
+                "quatorze euros",
+                "vingt euros",
+                "huit euros",
+                "seize euros"
+            ],
+            answer: 0,
+            explain: "فيلمين بـ١٤ يورو، أي بسبعة يورو للفيلم، والفارق اثنان فقط مقارنة بالثمن العادي."
+        },
+        {
+            id: "fr2su5-905",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Pourquoi Pierre trouve-t-il la promotion peu intéressante ?",
+            options: [
+                "parce que la réduction est de vingt pour cent",
+                "parce que le magasin est fermé",
+                "parce que les pellicules sont de mauvaise qualité",
+                "parce qu'il n'a besoin que d'une pellicule et qu'en achetant deux il dépense six euros de plus que prévu"
+            ],
+            answer: 3,
+            explain: "بيير يحتاج فيلمًا واحدًا فقط، فشراء اثنين يعني دفع ٦ يورو إضافية لم تكن في حسابه."
+        },
+        {
+            id: "fr2su5-906",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Comment Pierre qualifie-t-il cette technique de promotion ?",
+            options: [
+                "une technique tout à fait normale",
+                "une erreur de la vendeuse",
+                "de la publicité mensongère et une technique frauduleuse",
+                "une bonne affaire"
+            ],
+            answer: 2,
+            explain: "بيير يعتبرها إعلانًا مضللًا وتقنية احتيالية، ويقول إنها تُعرّض صاحبها للمتابعة."
+        },
+        {
+            id: "fr2su5-907",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « faire de bonnes affaires » ?",
+            options: [
+                "offrir un produit à un ami",
+                "vendre un produit rapidement",
+                "acheter un produit très cher",
+                "acheter un produit à un prix plus bas que le prix habituel"
+            ],
+            answer: 3,
+            explain: "« Faire de bonnes affaires » تعني الشراء بثمن مناسب أقل من المعتاد."
+        },
+        {
+            id: "fr2su5-908",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « un rabais » ?",
+            options: [
+                "un délai de paiement",
+                "une diminution faite sur le prix d'une marchandise",
+                "une augmentation du prix",
+                "une erreur de calcul"
+            ],
+            answer: 1,
+            explain: "« Le rabais » تخفيض على ثمن السلعة، وهو مرادف للـ réduction."
+        },
+        {
+            id: "fr2su5-909",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « l'incitation à la dépense » ?",
+            options: [
+                "l'encouragement à acheter plus que ce qu'on désirait",
+                "l'interdiction d'acheter",
+                "la réduction des prix",
+                "le remboursement des achats"
+            ],
+            answer: 0,
+            explain: "« L'incitation à la dépense » تعني دفع المستهلك إلى شراء أكثر مما كان ينوي، وهي ما انتقده بيير."
+        },
+        {
+            id: "fr2su5-910",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « la publicité mensongère » ?",
+            options: [
+                "la publicité gratuite",
+                "la publicité trompeuse",
+                "la publicité télévisée",
+                "la publicité comparative"
+            ],
+            answer: 1,
+            explain: "الإعلان المضلل هو الذي يوحي بأسعار أو عروض غير حقيقية."
+        },
+        {
+            id: "fr2su5-911",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "التهديد",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime la menace ?",
+            options: [
+                "Vous pouvez répéter ?",
+                "Je ne vois pas du tout.",
+                "Oh, mais vous risquez des poursuites.",
+                "Sincèrement, je n'y comprends rien."
+            ],
+            answer: 2,
+            explain: "عبارات التهديد تُلوّح بعواقب، مثل المتابعة القضائية."
+        },
+        {
+            id: "fr2su5-912",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "عدم الفهم",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime l'incompréhension ?",
+            options: [
+                "Qu'est-ce que vous entendez par là ?",
+                "Vous devriez faire attention à ce que vous dites !",
+                "Vous allez entendre parler de moi.",
+                "À votre place, je parlerais autrement !"
+            ],
+            answer: 0,
+            explain: "طلب التوضيح « Qu'est-ce que vous entendez par là ? » من أساليب التعبير عن عدم الفهم."
+        },
+        {
+            id: "fr2su5-913",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "التهديد",
+            level: "متوسط",
+            text: "Quelle phrase menace l'interlocuteur en évoquant une affaire qui n'est pas terminée ?",
+            options: [
+                "Je vous assure que cette affaire n'est pas finie !",
+                "Ça ne me paraît pas très clair !",
+                "Excusez-moi mais je n'ai pas bien compris.",
+                "Vous pouvez m'expliquer ?"
+            ],
+            answer: 0,
+            explain: "التلويح بأن الأمر لم ينتهِ أسلوب تهديد واضح في نهاية الحوار."
+        },
+        {
+            id: "fr2su5-914",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "الحوارات",
+            level: "متوسط",
+            text: "Où la première personne interrogée achète-t-elle ses vêtements ?",
+            options: [
+                "dans les petites boutiques",
+                "dans les magasins d'usine de Troyes",
+                "dans les grands magasins",
+                "sur Internet"
+            ],
+            answer: 1,
+            explain: "السيدة الأولى تذهب مرتين أو ثلاثًا في السنة بالسيارة إلى متاجر المصنع في تروا."
+        },
+        {
+            id: "fr2su5-915",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "الحوارات",
+            level: "متوسط",
+            text: "Pourquoi les articles des magasins d'usine sont-ils moins chers ?",
+            options: [
+                "parce que ce sont des articles de l'année précédente",
+                "parce qu'ils sont fabriqués à l'étranger",
+                "parce qu'ils sont déjà utilisés",
+                "parce qu'ils sont de mauvaise qualité"
+            ],
+            answer: 0,
+            explain: "البائعون يوضحون أن القطع نفسها الموجودة في المتاجر التقليدية، لكنها من العام الماضي."
+        },
+        {
+            id: "fr2su5-916",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "الحوارات",
+            level: "متوسط",
+            text: "Qui achète les vêtements de l'homme interrogé ?",
+            options: [
+                "son frère",
+                "sa femme",
+                "sa mère",
+                "lui-même"
+            ],
+            answer: 1,
+            explain: "الرجل يقول إنه لا يشتري ملابسه بنفسه، بل زوجته، لأنه يشعر بالضيق داخل المتاجر."
+        },
+        {
+            id: "fr2su5-917",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "الحوارات",
+            level: "متوسط",
+            text: "Pourquoi la femme de cet homme préfère-t-elle les grands magasins ?",
+            options: [
+                "parce que c'est le moins cher",
+                "parce qu'il n'y a personne",
+                "parce qu'elle trouve tout sans courir à droite et à gauche",
+                "parce qu'elle y travaille"
+            ],
+            answer: 2,
+            explain: "هي ترى أن الثمن أعلى قليلًا، لكنها تجد كل ما تحتاجه في مكان واحد."
+        },
+        {
+            id: "fr2su5-918",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "الحوارات",
+            level: "متوسط",
+            text: "Où la jeune fille achète-t-elle ses vêtements ?",
+            options: [
+                "dans les magasins d'usine",
+                "dans de petites boutiques près de son bureau et dans les magasins de dépôt-vente",
+                "dans les grands magasins seulement",
+                "dans les marchés de plein air"
+            ],
+            answer: 1,
+            explain: "الشابة تشتري من متاجر صغيرة قرب عملها، وتستفيد من التخفيضات الموسمية ومن متاجر بيع الملابس المستعملة."
+        },
+        {
+            id: "fr2su5-919",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
+            topic: "الغرض",
+            level: "متوسط",
+            text: "Quelle structure exprime le but avec deux sujets différents ?",
+            options: [
+                "en + participe présent",
+                "pour + infinitif",
+                "pour que + subjonctif",
+                "parce que + indicatif"
+            ],
+            answer: 2,
+            explain: "عندما يختلف فاعل الجملتين يُستعمل « pour que » ويتبعه subjonctif."
+        },
+        {
+            id: "fr2su5-920",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
+            topic: "الغرض",
+            level: "متوسط",
+            text: "Quand emploie-t-on « pour + infinitif » ?",
+            options: [
+                "seulement au passé",
+                "toujours après un verbe de sentiment",
+                "quand les deux sujets sont différents",
+                "quand le sujet de la principale et celui de la complétive sont les mêmes"
+            ],
+            answer: 3,
+            explain: "« Pour » مع المصدر تُستعمل عندما يكون الفاعل واحدًا: « Achetez deux CD pour avoir la réduction »."
+        },
+        {
+            id: "fr2su5-921",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
+            topic: "الغرض",
+            level: "متوسط",
+            text: "Complétez : « Je vous vends deux CD pour que vous ... la réduction. »",
+            options: [
+                "ayez",
+                "avez",
+                "aurez",
+                "auriez"
+            ],
+            answer: 0,
+            explain: "بعد « pour que » يأتي الفعل في صيغة subjonctif: que vous ayez."
+        },
+        {
+            id: "fr2su5-922",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            topic: "اسم الفاعل",
+            level: "متوسط",
+            text: "« En achetant deux pellicules, je dépense six euros de plus. » Que exprime « en achetant » ?",
+            options: [
+                "la comparaison",
+                "la condition",
+                "la conséquence",
+                "le but"
+            ],
+            answer: 1,
+            explain: "« En + participe présent » هنا تعبّر عن الشرط، أي « si j'achète deux pellicules »."
+        },
+        {
+            id: "fr2su5-923",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            topic: "اسم الفاعل",
+            level: "متوسط",
+            text: "Quelles valeurs peut exprimer « en + participe présent » ?",
+            options: [
+                "seulement le but",
+                "seulement la conséquence",
+                "uniquement le passé",
+                "le temps, la cause, le moyen et la condition"
+            ],
+            answer: 3,
+            explain: "الـ gérondif يعبّر عن الزمن والسبب والوسيلة والشرط، كما يوضح الدرس."
+        },
+        {
+            id: "fr2su5-924",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            topic: "اسم الفاعل",
+            level: "متوسط",
+            text: "Quelle condition faut-il respecter pour employer « en + participe présent » ?",
+            options: [
+                "le sujet du participe doit être le même que celui de la principale",
+                "les deux sujets doivent être différents",
+                "le verbe doit être au passé",
+                "la phrase doit être négative"
+            ],
+            answer: 0,
+            explain: "لا يصح استعمال « en + participe présent » إلا إذا كان الفاعل واحدًا في الجملتين."
+        },
+        {
+            id: "fr2su5-925",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Que s'est-il passé avec le bureau acheté dans une foire commerciale ?",
+            options: [
+                "le vendeur a refusé le paiement",
+                "le bureau était cassé",
+                "le lecteur a versé un acompte puis a voulu annuler sa commande",
+                "le bureau n'a jamais été livré"
+            ],
+            answer: 2,
+            explain: "أحد القراء اشترى مكتبًا في معرض تجاري ودفع تسبيقًا، ثم ندم وأراد إلغاء الطلب."
+        },
+        {
+            id: "fr2su5-926",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Peut-on annuler une vente effectuée dans une foire commerciale ?",
+            options: [
+                "oui, dans les trente jours",
+                "oui, dans les sept jours toujours",
+                "non, la vente est définitive car il n'y a pas de délai d'annulation",
+                "oui, jusqu'à la livraison"
+            ],
+            answer: 2,
+            explain: "الجواب المنشور يوضح أنه لا يوجد أجل قانوني للإلغاء في المعارض التجارية، فالبيع نهائي."
+        },
+        {
+            id: "fr2su5-927",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Dans quel cas le client peut-il bénéficier d'un délai de huit jours ?",
+            options: [
+                "s'il a moins de trente ans",
+                "s'il a acheté plusieurs articles",
+                "s'il a payé comptant",
+                "s'il peut prouver qu'il est venu sur le stand après une invitation du vendeur"
+            ],
+            answer: 3,
+            explain: "الاستثناء: إذا أثبت المشتري أنه ذهب إلى جناح البائع بعد دعوة أو اتصال هاتفي منه، فله ثمانية أيام للإلغاء."
+        },
+        {
+            id: "fr2su5-928",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Que reproche la deuxième lectrice au supermarché ?",
+            options: [
+                "les prix étaient trop bas",
+                "elle n'a pas trouvé les articles annoncés en promotion",
+                "les vendeurs étaient impolis",
+                "le magasin était fermé"
+            ],
+            answer: 1,
+            explain: "القارئة الثانية ذهبت للاستفادة من العروض المعلن عنها فلم تجد القهوة ولا الصابون المذكورين في الإعلان."
+        },
+        {
+            id: "fr2su5-929",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Que dit la réponse au sujet d'un commerçant qui annonce des réductions sur des articles indisponibles ?",
+            options: [
+                "il ne risque rien",
+                "il peut être poursuivi car la loi l'interdit",
+                "il doit seulement s'excuser",
+                "il doit fermer le magasin"
+            ],
+            answer: 1,
+            explain: "الجواب يذكر أن القانون يمنع الإعلان عن تخفيضات على سلع لم تعد متاحة، ويمكن تقديم شكوى ضد المتجر."
+        },
+        {
+            id: "fr2su5-930",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "الغرض",
+            level: "متوسط",
+            text: "Quelles expressions expriment le but suivies d'un infinitif ?",
+            options: [
+                "afin que, pour que",
+                "si bien que, donc",
+                "afin de, de façon à, de manière à",
+                "parce que, puisque"
+            ],
+            answer: 2,
+            explain: "الغرض (٢) يُعبَّر عنه بـ afin de وde façon à وde manière à متبوعة بمصدر."
+        },
+        {
+            id: "fr2su5-931",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "الغرض",
+            level: "متوسط",
+            text: "Quelle expression exprime le but suivie du subjonctif ?",
+            options: [
+                "afin que",
+                "de façon à",
+                "afin de",
+                "pour"
+            ],
+            answer: 0,
+            explain: "« Afin que » يتبعها subjonctif لأن فاعل الجملتين مختلف."
+        },
+        {
+            id: "fr2su5-932",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "العبارة المشاركة",
+            level: "متوسط",
+            text: "Quand emploie-t-on une proposition participiale ?",
+            options: [
+                "quand les deux sujets sont identiques",
+                "uniquement à l'oral",
+                "quand les deux sujets sont différents",
+                "seulement au futur"
+            ],
+            answer: 2,
+            explain: "في العبارة المشاركة يكون لكل فعل فاعل مستقل: « Le vendeur ne pouvant me renseigner, j'ai appelé un responsable »."
+        },
+        {
+            id: "fr2su5-933",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "العبارة المشاركة",
+            level: "متوسط",
+            text: "Qu'exprime le plus souvent le participe présent ou la proposition participiale ?",
+            options: [
+                "l'ordre",
+                "la cause",
+                "le but",
+                "la comparaison"
+            ],
+            answer: 1,
+            explain: "الدرس يوضح أن اسم الفاعل أو العبارة المشاركة يعبّران في الغالب عن السبب."
+        },
+        {
+            id: "fr2su5-934",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            topic: "gérondif",
+            level: "متوسط",
+            text: "« En arrêtant de fumer, tu serais en meilleure santé. » Que exprime le gérondif ?",
+            options: [
+                "la conséquence",
+                "la condition",
+                "le but",
+                "l'opposition"
+            ],
+            answer: 1,
+            explain: "في الدرس أن الـ gérondif يمكن أن يعبّر عن الشرط: en arrêtant de fumer = si tu arrêtes de fumer."
+        },
+        {
+            id: "fr2su5-935",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            topic: "gérondif",
+            level: "متوسط",
+            text: "Reformulez avec un gérondif : « S'ils achètent cette voiture en promotion, ils feront une bonne affaire. »",
+            options: [
+                "En achetant cette voiture en promotion, ils feraient une bonne affaire.",
+                "Acheter cette voiture en promotion, ils feront une bonne affaire.",
+                "Pour acheter cette voiture en promotion, ils feront une bonne affaire.",
+                "En achetant cette voiture en promotion, ils feront une bonne affaire."
+            ],
+            answer: 3,
+            explain: "الشرط يُصاغ بـ en + اسم الفاعل مع الحفاظ على زمن الجواب كما في الجملة الأصلية."
+        },
+        {
+            id: "fr2su5-936",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            topic: "gérondif",
+            level: "متوسط",
+            text: "Reformulez : « Si vous versez un acompte, vous ne pourrez plus annuler votre commande ! »",
+            options: [
+                "En versant un acompte, vous ne pouviez plus annuler.",
+                "En versant un acompte, vous ne pourrez plus annuler votre commande !",
+                "Pour verser un acompte, vous ne pourrez plus annuler.",
+                "Versez un acompte, vous ne pourrez plus annuler."
+            ],
+            answer: 1,
+            explain: "الـ gérondif يعوّض جملة الشرط مع بقاء النتيجة في المستقبل."
         }
     ]
 };
