@@ -119,7 +119,7 @@ import { bank as b115 } from './phil1s-t1';
 import { bank as b116 } from './phy2s-t1';
 import { bank as b117 } from './phy3s-t1';
 import { bank as b118 } from './pm2s-t1';
-import { bank as b119 } from './pm3s-t1';
+import { bank as b119 } from './pms3-t1';
 import { bank as b120 } from './psy2s-t1';
 import { bank as b121 } from './psy3s-t1';
 import { bank as b122 } from './rc1-t1';

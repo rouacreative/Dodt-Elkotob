@@ -1954,7 +1954,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الرياضيات-البحتة",
                         "name": "الرياضيات البحتة",
-                    "bankId": "pm3s-t1",
+                    "bankId": "pms3-t1",
                         "resources": [
                             {
                                 "label": "الرياضيات البحتة باللغة العربية",
