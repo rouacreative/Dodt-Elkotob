@@ -7,12 +7,12 @@ export const bank: Bank = {
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
     unit: "Évaluation — تقييم نهاية الترم الأول + Précis grammatical et conjugaison — ملخص قواعد الترم الأول + Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs » + Unité 5 : Consommation — « Les bonnes affaires ! » + Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: قسم التقييم (Évaluation) ص١٠٩–١٢٣ من الكتاب + الملخص النحوي ص٨٠–٨٦ وجداول التصريف ص٨٧–٩٥ من الكتاب + الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب + الوحدة السادسة: ص٦٧–٧٩ من الكتاب (وتشمل Bilan ٢). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة صواب/خطأ عن أحداث رواية « La Tulipe Noire » (ص١١٨) تحتاج قراءة الرواية كاملة، والكتاب لا يعطي أجوبتها، فلم تُحوَّل إلى أسئلة | تمارين التعبير الكتابي في صفحة ١٢٢ موضوعات إنتاج حر لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين الترجمة في صفحة ١٢٣ (من الفرنسية إلى العربية وبالعكس) إنتاج حر ولا يصح في أسئلة اختيار من متعدد | تمرين ملء الفراغات في صفحة ١١٩ نص طويل متصل، بُنيت أسئلة على القواعد التي يثبتها لا على النص حرفيًا | جداول التصريف في صفحات ٨٨–٩٥ مصورة في الكتاب، فقُرئت الصفحات كصور، ولم يُبنَ سؤال على صيغة غير واضحة | الصفحة ٩٦ لا تحتوي جدول تصريف واضحًا، ولم يُبنَ عليها سؤال | تمارين الأمثلة داخل الملخص النحوي أمثلة توضيحية لا أنشطة، فبُنيت الأسئلة على القاعدة التي تشرحها | تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال | تمارين التعبير الحر (المناظرات في صفحة ٧٨، وكتابة رسالة طلب وثائق الحاسوب) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٧٠ وتمرين تصنيف المفردات في صفحة ٧٤ أنشطة إنتاج، وبُنيت الأسئلة على المعلومات التي تثبتها | الإعلان المصور في صفحة ٧٩ صغير ويصعب قراءة بعض أرقامه بدقة، ولم يُبنَ عليه سؤال | أرقام الصفحات في الشروح هي أرقام صفحات ملف الكتاب (PDF) نفسه: تطابق الصفحة المطبوعة في الوحدات الأولى (ص١٩ = ١٩، ص٤٧ = ٤٧)، وتزيد عليها ٤ صفحات في قسم التقييم (ص١١٠ من الملف = ١١٤ مطبوعة، وص١١٧ = ١٢١).",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: قسم التقييم (Évaluation) ص١٠٩–١٢٣ من الكتاب + الملخص النحوي ص٨٠–٨٦ وجداول التصريف ص٨٧–٩٥ من الكتاب + الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب + الوحدة الخامسة: ص٥٨–٦٦ من الكتاب + الوحدة السادسة: ص٦٧–٧٩ من الكتاب (وتشمل Bilan ٢). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة صواب/خطأ عن أحداث رواية « La Tulipe Noire » (ص١١٨) تحتاج قراءة الرواية كاملة، والكتاب لا يعطي أجوبتها، فلم تُحوَّل إلى أسئلة | تمارين التعبير الكتابي في صفحة ١٢٢ موضوعات إنتاج حر لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين الترجمة في صفحة ١٢٣ (من الفرنسية إلى العربية وبالعكس) إنتاج حر ولا يصح في أسئلة اختيار من متعدد | تمرين ملء الفراغات في صفحة ١١٩ نص طويل متصل، بُنيت أسئلة على القواعد التي يثبتها لا على النص حرفيًا | جداول التصريف في صفحات ٨٨–٩٥ مصورة في الكتاب، فقُرئت الصفحات كصور، ولم يُبنَ سؤال على صيغة غير واضحة | الصفحة ٩٦ لا تحتوي جدول تصريف واضحًا، ولم يُبنَ عليها سؤال | تمارين الأمثلة داخل الملخص النحوي أمثلة توضيحية لا أنشطة، فبُنيت الأسئلة على القاعدة التي تشرحها | تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط | تمارين التعبير الحر (كتابة رسالة شكوى، تخيل حوار مع البائع) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٦١ وتمرين تصنيف العبارات في صفحة ٦٠ نشاط إنتاج، وبُنيت الأسئلة على المعلومات والمعاني التي تثبتها | الإعلان المصور في صفحة ٦٦ صغير ويصعب قراءة تفاصيله بدقة، ولم يُبنَ عليه سؤال | تمارين التعبير الحر (المناظرات في صفحة ٧٨، وكتابة رسالة طلب وثائق الحاسوب) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٧٠ وتمرين تصنيف المفردات في صفحة ٧٤ أنشطة إنتاج، وبُنيت الأسئلة على المعلومات التي تثبتها | الإعلان المصور في صفحة ٧٩ صغير ويصعب قراءة بعض أرقامه بدقة، ولم يُبنَ عليه سؤال",
     questions: [
         {
             id: "fr2seval-901",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "الفهم",
             level: "متوسط",
             text: "À partir de quelles générations la proportion de bachelières a-t-elle dépassé celle des bacheliers ?",
@@ -28,7 +28,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-902",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quel est le taux de réussite des filles au baccalauréat en mille neuf cent quatre-vingt-dix-huit ?",
@@ -44,7 +44,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-903",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "الفهم",
             level: "متوسط",
             text: "Combien y a-t-il de filles pour cent garçons dans l'enseignement supérieur ?",
@@ -60,7 +60,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-904",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "الفهم",
             level: "متوسط",
             text: "Que font les filles par rapport aux garçons selon le texte ?",
@@ -76,7 +76,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-905",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "الفهم",
             level: "متوسط",
             text: "Que dit le texte des écarts entre hommes et femmes dans le monde du travail ?",
@@ -92,7 +92,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-906",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "الفهم",
             level: "متوسط",
             text: "Combien de nouveaux cas de cancer ont été recensés en deux mille ?",
@@ -108,7 +108,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-907",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quelle est la première cause de mortalité avant soixante-cinq ans selon le texte ?",
@@ -124,7 +124,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-908",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "الفهم",
             level: "متوسط",
             text: "Combien de cancers guérit-on chez les enfants selon le texte ?",
@@ -140,7 +140,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-909",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quel est l'objectif du plan de lutte contre le cancer ?",
@@ -156,7 +156,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-910",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "الفهم",
             level: "متوسط",
             text: "Sur combien de mesures repose ce plan et en combien de parties se compose-t-il ?",
@@ -172,7 +172,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-911",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quel budget est prévu pour les cinq ans du plan ?",
@@ -188,7 +188,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-912",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « le dépistage » ?",
@@ -204,7 +204,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-913",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « un enjeu » ?",
@@ -220,7 +220,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-914",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quand faut-il déposer son dossier de candidature pour étudier à l'étranger ?",
@@ -236,7 +236,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-915",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quel est l'avantage d'un programme d'échanges selon le texte ?",
@@ -252,7 +252,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-916",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quelle stratégie le texte conseille-t-il pour augmenter ses chances ?",
@@ -268,7 +268,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-917",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quel pays les étudiants préfèrent-ils et quels pays boudent-ils selon le texte ?",
@@ -284,7 +284,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-918",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « se ruiner » ?",
@@ -300,7 +300,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-919",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « plébisciter » ?",
@@ -316,7 +316,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-920",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « bouder » dans ce texte ?",
@@ -332,7 +332,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-921",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « un partiel » ?",
@@ -348,7 +348,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-922",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « un gibet » ?",
@@ -364,7 +364,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-923",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « une serre » ?",
@@ -380,7 +380,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-924",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « un traître » ?",
@@ -396,7 +396,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-925",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « impassible » ?",
@@ -412,7 +412,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-926",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « faire grâce » ?",
@@ -428,7 +428,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-927",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "تطابق الأزمنة",
             level: "متوسط",
             text: "« Je leur ai dit que nous ... qu'ils viennent. » Quelle forme convient ?",
@@ -444,7 +444,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-928",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "تطابق الأزمنة",
             level: "متوسط",
             text: "« Ils m'ont répondu qu'ils ... très heureux de nous voir. » Quelle forme convient ?",
@@ -460,7 +460,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-929",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "تطابق الأزمنة",
             level: "متوسط",
             text: "« Ils m'ont promis qu'ils nous ... si leurs travaux avançaient. » Quelle forme convient ?",
@@ -476,7 +476,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-930",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "تطابق الأزمنة",
             level: "متوسط",
             text: "Quel mode emploie-t-on après « ils sont contents que » dans « ils sont contents que tout ... bien pour nous » ?",
@@ -492,7 +492,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-931",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             topic: "الزمن",
             level: "متوسط",
             text: "Complétez : « Nous habitons à Paris ... trois mois. »",
@@ -508,7 +508,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-932",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             topic: "الزمن",
             level: "متوسط",
             text: "Complétez : « ... deux ans que nous avions cette idée en tête. »",
@@ -524,7 +524,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-933",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             topic: "الزمن",
             level: "متوسط",
             text: "Complétez : « ... un an et demi, il obtiendra son diplôme. »",
@@ -540,7 +540,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-934",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             topic: "الزمن",
             level: "متوسط",
             text: "Complétez : « Nous y resterons ... deux semaines. »",
@@ -556,7 +556,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-935",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             topic: "الزمن",
             level: "متوسط",
             text: "Complétez : « Je travaille le soir ... un mois comme serveur. »",
@@ -572,7 +572,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-936",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "الأفعال",
             level: "متوسط",
             text: "« Si nous avions eu un ordinateur, nous ... de meilleurs résultats. » Quelle forme convient ?",
@@ -588,7 +588,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-937",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "الأفعال",
             level: "متوسط",
             text: "« S'il ... meilleur, nous pourrions aller faire une promenade. » Quelle forme convient ?",
@@ -604,7 +604,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-938",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "الأفعال",
             level: "متوسط",
             text: "« Il est important que les jeunes ... attention à l'environnement. » Quelle forme convient ?",
@@ -620,7 +620,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-939",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "الأفعال",
             level: "متوسط",
             text: "« Il est essentiel qu'ils ... que s'ils vivent de la même façon, les réserves d'énergie s'épuiseront. » Quelle forme convient ?",
@@ -636,7 +636,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-940",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "الأفعال",
             level: "متوسط",
             text: "« Mes parents achèteront cette voiture à condition qu'ils ... une réduction. » Quelle forme convient ?",
@@ -652,7 +652,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-941",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "الأفعال",
             level: "متوسط",
             text: "« Au cas où vous ... parler d'une promotion, n'hésitez pas. » Quelle forme convient ?",
@@ -668,7 +668,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-942",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             topic: "gérondif",
             level: "متوسط",
             text: "Transformez avec un gérondif : « Quand je faisais les soldes, je me suis acheté un manteau. »",
@@ -684,7 +684,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-943",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             topic: "gérondif",
             level: "متوسط",
             text: "Transformez : « Si vous payez en trois fois, nous acceptons de vous faire un crédit gratuit. »",
@@ -700,7 +700,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-944",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             topic: "participe",
             level: "متوسط",
             text: "Transformez : « Comme nous étions très découragés par cette nouvelle, nous avons décidé d'annuler la soirée. »",
@@ -716,7 +716,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-945",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             topic: "الضمائر",
             level: "متوسط",
             text: "« As-tu offert une place de cinéma à ton jeune cousin ? » Répondez avec des pronoms.",
@@ -732,7 +732,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-946",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             topic: "الضمائر",
             level: "متوسط",
             text: "« Allez-vous aller au stade avec vos amis ? » Répondez avec des pronoms.",
@@ -748,7 +748,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-947",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             topic: "الضمائر",
             level: "متوسط",
             text: "« Jean a-t-il prêté ses CD à son jeune frère ? » Répondez avec des pronoms.",
@@ -764,7 +764,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-948",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             topic: "الضمائر",
             level: "متوسط",
             text: "« Les professeurs ont-ils donné des indications précises à leurs élèves ? » Répondez avec des pronoms.",
@@ -780,7 +780,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-949",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             topic: "أدوات الربط",
             level: "متوسط",
             text: "« ... je connaissais bien l'allemand, j'ai refusé cet emploi à Berlin le mois dernier. » Quelle expression convient ?",
@@ -796,7 +796,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-950",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             topic: "أدوات الربط",
             level: "متوسط",
             text: "« ... la police a décidé de contrôler la vitesse afin que les automobilistes soient plus raisonnables. » Quelle expression introduit le but avec subjonctif ?",
@@ -812,7 +812,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-951",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             topic: "أدوات الربط",
             level: "متوسط",
             text: "« ... nous ayons quitté le bureau plus tôt hier, nous serions arrivés trop tard pour prendre un café. » Quelle expression convient ?",
@@ -828,7 +828,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-952",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             topic: "أدوات الربط",
             level: "متوسط",
             text: "« ... le dîner n'est pas prêt, je vous invite au restaurant ce soir. » Quelle expression convient ?",
@@ -844,7 +844,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-953",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             topic: "أدوات الربط",
             level: "متوسط",
             text: "« ... tu réussisses ton baccalauréat, que feras-tu l'an prochain ? » Quelle expression convient ?",
@@ -860,7 +860,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-954",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             topic: "أدوات الربط",
             level: "متوسط",
             text: "« ... plusieurs crèches ouvriront d'ici deux ans pour permettre aux femmes de travailler plus facilement. » Quelle expression convient ?",
@@ -876,7 +876,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-955",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « un proche » ?",
@@ -892,7 +892,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-956",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « quinquennal » ?",
@@ -908,7 +908,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-957",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifient « les voies aérodigestives » ?",
@@ -924,7 +924,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-958",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « octroyer » ?",
@@ -940,7 +940,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-959",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « se corser » ?",
@@ -956,7 +956,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-901",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             topic: "الاستفهام",
             level: "متوسط",
             text: "Comment marque-t-on l'interrogation totale avec « est-ce que » ?",
@@ -972,7 +972,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-902",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             topic: "الاستفهام",
             level: "متوسط",
             text: "Comment marque-t-on l'interrogation totale par inversion quand le sujet est un nom ?",
@@ -988,7 +988,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-903",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             topic: "الاستفهام",
             level: "متوسط",
             text: "Quand ajoute-t-on un « -t- » dit euphonique ?",
@@ -1004,7 +1004,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-904",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             topic: "الاستفهام",
             level: "متوسط",
             text: "Quelles sont les formes de l'adjectif interrogatif au féminin pluriel ?",
@@ -1020,7 +1020,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-905",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             topic: "الاستفهام",
             level: "متوسط",
             text: "Quel adverbe interrogatif emploie-t-on pour interroger sur la cause ?",
@@ -1036,7 +1036,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-906",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             topic: "الاستفهام",
             level: "متوسط",
             text: "Quel pronom interrogatif emploie-t-on pour une personne sujet ?",
@@ -1052,7 +1052,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-907",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨٥)",
             topic: "النفي",
             level: "متوسط",
             text: "Comment nie-t-on le sujet quand il s'agit d'une chose ?",
@@ -1068,7 +1068,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-908",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨٥)",
             topic: "النفي",
             level: "متوسط",
             text: "Quelle est la place de l'auxiliaire dans une phrase négative au passé composé ?",
@@ -1084,7 +1084,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-909",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨٥)",
             topic: "النفي",
             level: "متوسط",
             text: "Quelle forme de négation exprime l'absence totale de lieu ?",
@@ -1100,7 +1100,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-910",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨٥)",
             topic: "النفي",
             level: "متوسط",
             text: "Comment emploie-t-on « aucun » ?",
@@ -1116,7 +1116,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-911",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٦)",
             topic: "المجهول",
             level: "متوسط",
             text: "Dans la phrase passive, que devient le complément du verbe de la phrase active ?",
@@ -1132,7 +1132,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-912",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٦)",
             topic: "المجهول",
             level: "متوسط",
             text: "Le complément d'agent peut-il ne pas être exprimé ?",
@@ -1148,7 +1148,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-913",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             topic: "الضمائر",
             level: "متوسط",
             text: "Quels sont les pronoms compléments directs ?",
@@ -1164,7 +1164,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-914",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             topic: "الضمائر",
             level: "متوسط",
             text: "Où se placent les pronoms lui et leur ?",
@@ -1180,7 +1180,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-915",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             topic: "الضمائر",
             level: "متوسط",
             text: "Que remplace le pronom « y » ?",
@@ -1196,7 +1196,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-916",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             topic: "الضمائر",
             level: "متوسط",
             text: "Que remplace le pronom « en » ?",
@@ -1212,7 +1212,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-917",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             topic: "الضمائر",
             level: "متوسط",
             text: "Quel est l'ordre des deux pronoms à la troisième personne ?",
@@ -1228,7 +1228,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-918",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             topic: "الضمائر",
             level: "متوسط",
             text: "« Il a donné le billet à moi. » Comment dit-on avec des pronoms ?",
@@ -1244,7 +1244,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-919",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             topic: "الكمية",
             level: "متوسط",
             text: "Avec quels noms emploie-t-on le partitif du, de la, de l' ?",
@@ -1260,7 +1260,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-920",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             topic: "الكمية",
             level: "متوسط",
             text: "Quel adjectif indéfini s'emploie avec des noms comptables ?",
@@ -1276,7 +1276,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-921",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             topic: "الكمية",
             level: "متوسط",
             text: "Quels adjectifs de quantité sont invariables ?",
@@ -1292,7 +1292,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-922",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             topic: "الكمية",
             level: "متوسط",
             text: "Comment remplace-t-on « Nous avons mangé beaucoup de fruits » par un pronom ?",
@@ -1308,7 +1308,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-923",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             topic: "الضمائر",
             level: "متوسط",
             text: "De quoi se composent les pronoms possessifs ?",
@@ -1324,7 +1324,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-924",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             topic: "الضمائر",
             level: "متوسط",
             text: "Quelle est la forme du pronom possessif de la première personne du pluriel ?",
@@ -1340,7 +1340,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-925",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             topic: "الضمائر",
             level: "متوسط",
             text: "Que désignent les pronoms démonstratifs celui-ci et celui-là ?",
@@ -1356,7 +1356,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-926",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             topic: "الضمائر",
             level: "متوسط",
             text: "Quel pronom relatif remplace un complément de lieu ?",
@@ -1372,7 +1372,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-927",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             topic: "الضمائر",
             level: "متوسط",
             text: "Quel pronom relatif remplace un complément introduit par « de » ?",
@@ -1388,7 +1388,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-928",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "الأزمنة",
             level: "متوسط",
             text: "Quel temps marque une action ponctuelle ou délimitée dans le passé ?",
@@ -1404,7 +1404,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-929",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "الأزمنة",
             level: "متوسط",
             text: "Avec quels verbes emploie-t-on l'auxiliaire être au passé composé ?",
@@ -1420,7 +1420,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-930",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "الأزمنة",
             level: "متوسط",
             text: "Avec l'auxiliaire avoir, quand le participe passé s'accorde-t-il ?",
@@ -1436,7 +1436,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-931",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "الأزمنة",
             level: "متوسط",
             text: "Sur quelle forme se construit généralement l'imparfait ?",
@@ -1452,7 +1452,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-932",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "الأزمنة",
             level: "متوسط",
             text: "Comment forme-t-on le plus-que-parfait ?",
@@ -1468,7 +1468,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-933",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "الأزمنة",
             level: "متوسط",
             text: "Comment forme-t-on le futur proche ?",
@@ -1484,7 +1484,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-934",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "الأزمنة",
             level: "متوسط",
             text: "Sur quelle base forme-t-on le conditionnel présent ?",
@@ -1500,7 +1500,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-935",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "الأزمنة",
             level: "متوسط",
             text: "Quels sont les trois emplois du conditionnel cités dans le précis ?",
@@ -1516,7 +1516,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-936",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             topic: "التكميلية",
             level: "متوسط",
             text: "Après quels types de verbes trouve-t-on une complétive au subjonctif ?",
@@ -1532,7 +1532,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-937",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             topic: "التكميلية",
             level: "متوسط",
             text: "Quand emploie-t-on obligatoirement l'infinitif au lieu de la complétive ?",
@@ -1548,7 +1548,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-938",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             topic: "الاستفهام غير المباشر",
             level: "متوسط",
             text: "Quel mode emploie-t-on dans l'interrogation indirecte ?",
@@ -1564,7 +1564,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-939",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             topic: "الاستفهام غير المباشر",
             level: "متوسط",
             text: "Comment passe-t-on de « Est-ce qu'il va faire beau ? » à l'interrogation indirecte ?",
@@ -1580,7 +1580,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-940",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             topic: "الزمن",
             level: "متوسط",
             text: "Quel complément exprime l'antériorité par rapport au présent ?",
@@ -1596,7 +1596,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-941",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             topic: "الزمن",
             level: "متوسط",
             text: "Quelle préposition accompagne généralement « depuis » ?",
@@ -1612,7 +1612,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-942",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             topic: "الزمن",
             level: "متوسط",
             text: "Quelle expression marque la durée écoulée depuis qu'un événement s'est produit ?",
@@ -1628,7 +1628,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-943",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             topic: "الزمن",
             level: "متوسط",
             text: "Quel mode suit « avant que » ?",
@@ -1644,7 +1644,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-944",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             topic: "السبب",
             level: "متوسط",
             text: "Quelles conjonctions introduisent une cause évidente et se placent avant la principale ?",
@@ -1660,7 +1660,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-945",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             topic: "السبب",
             level: "متوسط",
             text: "Quelles expressions expriment une cause que celui qui parle ne reprend pas à son compte ?",
@@ -1676,7 +1676,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-946",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             topic: "النتيجة",
             level: "متوسط",
             text: "Quelle conjonction introduit la conséquence ?",
@@ -1692,7 +1692,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-947",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             topic: "الغرض",
             level: "متوسط",
             text: "Quel mode suit « pour que » et « afin que » ?",
@@ -1708,7 +1708,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-948",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             topic: "الشرط",
             level: "متوسط",
             text: "Que marque « si + imparfait » ?",
@@ -1724,7 +1724,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-949",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             topic: "الشرط",
             level: "متوسط",
             text: "Que marque « si + plus-que-parfait » ?",
@@ -1740,7 +1740,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-950",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             topic: "التنازل",
             level: "متوسط",
             text: "Quel mode suit « bien que » ?",
@@ -1756,7 +1756,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-951",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             topic: "gérondif",
             level: "متوسط",
             text: "Quelles valeurs peut exprimer le gérondif selon le précis ?",
@@ -1772,7 +1772,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-952",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٥–٨٦)",
+            lesson: "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             topic: "العبارة المشاركة",
             level: "متوسط",
             text: "Quand emploie-t-on une proposition participiale ?",
@@ -1788,7 +1788,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-953",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du futur simple du verbe « aller » à la première personne ?",
@@ -1804,7 +1804,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-954",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du subjonctif présent du verbe « être » à la première personne ?",
@@ -1820,7 +1820,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-955",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du futur simple du verbe « avoir » à la première personne ?",
@@ -1836,7 +1836,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-956",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du passé composé du verbe « venir » à la troisième personne du singulier ?",
@@ -1852,7 +1852,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-957",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du présent du verbe « faire » à la deuxième personne du pluriel ?",
@@ -1868,7 +1868,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-958",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du présent du verbe « dire » à la deuxième personne du pluriel ?",
@@ -1884,7 +1884,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-959",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du futur simple du verbe « prendre » à la première personne ?",
@@ -1900,7 +1900,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-960",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du passé composé du verbe « mettre » à la première personne ?",
@@ -1916,7 +1916,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-961",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du futur simple du verbe « boire » à la première personne ?",
@@ -1932,7 +1932,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-962",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du futur simple du verbe « conduire » à la première personne ?",
@@ -1948,7 +1948,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-963",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du futur simple du verbe « tenir » à la première personne ?",
@@ -1964,7 +1964,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-964",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du passé composé du verbe « partir » à la troisième personne du féminin singulier ?",
@@ -1980,7 +1980,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-965",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la forme du futur simple du verbe « écrire » à la première personne ?",
@@ -1996,7 +1996,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-966",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٨٨–٩٥)",
+            lesson: "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             topic: "التصريف",
             level: "متوسط",
             text: "Quelle est la terminaison de l'imparfait à la première personne du pluriel pour un verbe en -er ?",
@@ -2428,7 +2428,7 @@ export const bank: Bank = {
         {
             id: "fr2su1-927",
             unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
-            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             topic: "تطابق الأزمنة",
             level: "متوسط",
             text: "« Nicolas dit qu'il cherche du travail. » Mettez le verbe introducteur au passé.",
@@ -2444,7 +2444,7 @@ export const bank: Bank = {
         {
             id: "fr2su1-928",
             unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
-            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             topic: "تطابق الأزمنة",
             level: "متوسط",
             text: "« Elle dit qu'elle sera libre. » Mettez le verbe introducteur au passé.",
@@ -2460,7 +2460,7 @@ export const bank: Bank = {
         {
             id: "fr2su1-929",
             unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
-            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             topic: "تطابق الأزمنة",
             level: "متوسط",
             text: "« Elle dit qu'elle a travaillé à dix-huit ans. » Mettez le verbe introducteur au passé.",
@@ -2476,7 +2476,7 @@ export const bank: Bank = {
         {
             id: "fr2su1-930",
             unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
-            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             topic: "تطابق الأزمنة",
             level: "متوسط",
             text: "Quel temps emploie-t-on dans la complétive quand le verbe principal est à l'imparfait et exprime une action future ?",
@@ -2492,7 +2492,7 @@ export const bank: Bank = {
         {
             id: "fr2su1-931",
             unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
-            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             topic: "تطابق الأزمنة",
             level: "متوسط",
             text: "Avec quel auxiliaire forme-t-on le plus-que-parfait ?",
@@ -3708,7 +3708,7 @@ export const bank: Bank = {
         {
             id: "fr2su3-919",
             unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
-            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             topic: "الشرط الماضي",
             level: "متوسط",
             text: "« Si j'avais eu le temps, j'aurais relevé le numéro. » Que exprime cette phrase ?",
@@ -3724,7 +3724,7 @@ export const bank: Bank = {
         {
             id: "fr2su3-920",
             unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
-            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             topic: "الشرط الماضي",
             level: "متوسط",
             text: "Quel temps suit « si » pour exprimer une condition non réalisée dans le passé ?",
@@ -3740,7 +3740,7 @@ export const bank: Bank = {
         {
             id: "fr2su3-921",
             unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
-            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             topic: "الشرط الماضي",
             level: "متوسط",
             text: "Comment forme-t-on le conditionnel passé ?",
@@ -3756,7 +3756,7 @@ export const bank: Bank = {
         {
             id: "fr2su3-922",
             unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
-            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             topic: "الشرط الماضي",
             level: "متوسط",
             text: "« M. Combes n'a pas entretenu sa voiture ; il a eu une amende. » Exprimez le regret.",
@@ -4247,7 +4247,7 @@ export const bank: Bank = {
                 "Faites pour le mieux !"
             ],
             answer: 0,
-            explain: "« Tu me prends pour qui ? » تعبير غاضب عن الاستنكار وعدم القبول."
+            explain: "ص٤٩: « Tu me prends pour qui ? » تعبير غاضب عن الاستنكار وعدم القبول."
         },
         {
             id: "fr2su4-911",
@@ -4263,7 +4263,7 @@ export const bank: Bank = {
                 "J'en ai assez de vos histoires !"
             ],
             answer: 0,
-            explain: "« Je m'en moque » و« ça m'est égal » تعبّران عن اللامبالاة وعدم الاهتمام."
+            explain: "ص٤٩: « Je m'en moque » و« ça m'est égal » تعبّران عن اللامبالاة وعدم الاهتمام."
         },
         {
             id: "fr2su4-912",
@@ -4279,7 +4279,7 @@ export const bank: Bank = {
                 "J'en ai assez de vos cris !"
             ],
             answer: 1,
-            explain: "ترك القرار للطرف الآخر من صور اللامبالاة: « je vous laisse décider » أو « faites pour le mieux »."
+            explain: "ص٤٩: ترك القرار للطرف الآخر من صور اللامبالاة: « je vous laisse décider » أو « faites pour le mieux »."
         },
         {
             id: "fr2su4-913",
@@ -4295,7 +4295,7 @@ export const bank: Bank = {
                 "deux mois"
             ],
             answer: 1,
-            explain: "في حوار راديو-صحة يقول السيد بريفوست إنه أقلع عن التدخين منذ عشر سنوات."
+            explain: "ص٥٠: في حوار راديو-صحة يقول السيد بريفوست إنه أقلع عن التدخين منذ عشر سنوات."
         },
         {
             id: "fr2su4-914",
@@ -4311,7 +4311,7 @@ export const bank: Bank = {
                 "après une visite chez le médecin"
             ],
             answer: 0,
-            explain: "في عشاء عند أصدقاء، اكتشفوا بعد القهوة أنهم استهلكوا كل السجائر وأن الوقت متأخر لإيجاد محل تبغ مفتوح."
+            explain: "ص٥٠: في عشاء عند أصدقاء، اكتشفوا بعد القهوة أنهم استهلكوا كل السجائر وأن الوقت متأخر لإيجاد محل تبغ مفتوح."
         },
         {
             id: "fr2su4-915",
@@ -4327,7 +4327,7 @@ export const bank: Bank = {
                 "fumer seulement le dimanche"
             ],
             answer: 0,
-            explain: "قررا معًا الامتناع عن أي سيجارة حتى عشائهما القادم، وقد نجحا في ذلك."
+            explain: "ص٥٠: قررا معًا الامتناع عن أي سيجارة حتى عشائهما القادم، وقد نجحا في ذلك."
         },
         {
             id: "fr2su4-916",
@@ -4343,7 +4343,7 @@ export const bank: Bank = {
                 "le soir seulement"
             ],
             answer: 0,
-            explain: "بريفوست يؤكد أن أصعب مرحلة هي البداية، وبعدها يكتسب المرء عادات أخرى."
+            explain: "ص٥٠: بريفوست يؤكد أن أصعب مرحلة هي البداية، وبعدها يكتسب المرء عادات أخرى."
         },
         {
             id: "fr2su4-917",
@@ -4359,7 +4359,7 @@ export const bank: Bank = {
                 "en faisant du sport toute la journée"
             ],
             answer: 0,
-            explain: "كان يشرب كوب ماء كبيرًا عند الرغبة، ويأكل العلكة أو الحلوى على مدار اليوم."
+            explain: "ص٥٠: كان يشرب كوب ماء كبيرًا عند الرغبة، ويأكل العلكة أو الحلوى على مدار اليوم."
         },
         {
             id: "fr2su4-918",
@@ -4375,7 +4375,7 @@ export const bank: Bank = {
                 "il a grossi et il dort mieux"
             ],
             answer: 1,
-            explain: "بعد الإقلاع عادت حاسة الشم لديه (رائحة المخابز والزهور)، وبدأ يجري كل صباح فأصبح أقل تعبًا."
+            explain: "ص٥٠: بعد الإقلاع عادت حاسة الشم لديه (رائحة المخابز والزهور)، وبدأ يجري كل صباح فأصبح أقل تعبًا."
         },
         {
             id: "fr2su4-919",
@@ -4391,7 +4391,7 @@ export const bank: Bank = {
                 "donc et alors"
             ],
             answer: 2,
-            explain: "« Puisque » و« comme » تُقدّمان حجة واضحة يعرفها الطرفان، أما « parce que » فهي الأكثر استعمالًا عمومًا."
+            explain: "ص٥١: « Puisque » و« comme » تُقدّمان حجة واضحة يعرفها الطرفان، أما « parce que » فهي الأكثر استعمالًا عمومًا."
         },
         {
             id: "fr2su4-920",
@@ -4407,7 +4407,7 @@ export const bank: Bank = {
                 "Donc"
             ],
             answer: 0,
-            explain: "« Puisque » تناسب هنا لأن السبب واضح ومعروف بين المتكلمين."
+            explain: "ص٥١: « Puisque » تناسب هنا لأن السبب واضح ومعروف بين المتكلمين."
         },
         {
             id: "fr2su4-921",
@@ -4423,7 +4423,7 @@ export const bank: Bank = {
                 "ce n'est pas grave pour appeler les pompiers"
             ],
             answer: 2,
-            explain: "صياغة السبب تكون بربط الجملة الأولى بالثانية بـ puisque أو parce que."
+            explain: "ص٥١: صياغة السبب تكون بربط الجملة الأولى بالثانية بـ puisque أو parce que."
         },
         {
             id: "fr2su4-922",
@@ -4439,7 +4439,7 @@ export const bank: Bank = {
                 "des ordres"
             ],
             answer: 0,
-            explain: "هاتان الصيغتان تُستخدمان لعرض حجة المتكلم الآخر ثم رفضها، كما في « ce n'est pas parce que tu fumes que je dois respirer la fumée »."
+            explain: "ص٥١: هاتان الصيغتان تُستخدمان لعرض حجة المتكلم الآخر ثم رفضها، كما في « ce n'est pas parce que tu fumes que je dois respirer la fumée »."
         },
         {
             id: "fr2su4-923",
@@ -4455,7 +4455,7 @@ export const bank: Bank = {
                 "Comme tu fumes, je respire de la fumée."
             ],
             answer: 0,
-            explain: "صيغة الرفض: « Ce n'est pas parce que … que … » تنفي العلاقة السببية التي يفرضها الطرف الآخر."
+            explain: "ص٥١: صيغة الرفض: « Ce n'est pas parce que … que … » تنفي العلاقة السببية التي يفرضها الطرف الآخر."
         },
         {
             id: "fr2su4-924",
@@ -4471,7 +4471,7 @@ export const bank: Bank = {
                 "Ce n'est pas parce que tu fumes."
             ],
             answer: 0,
-            explain: "« Ça te dérangerait que » + subjonctif أسلوب مهذب لطلب الإذن."
+            explain: "ص٥٢: « Ça te dérangerait que » + subjonctif أسلوب مهذب لطلب الإذن."
         },
         {
             id: "fr2su4-925",
@@ -4487,7 +4487,7 @@ export const bank: Bank = {
                 "le subjonctif"
             ],
             answer: 3,
-            explain: "« Ça te dérangerait que nous mettions de la musique » — الفعل بعدها في صيغة subjonctif."
+            explain: "ص٥٢: « Ça te dérangerait que nous mettions de la musique » — الفعل بعدها في صيغة subjonctif."
         },
         {
             id: "fr2su4-926",
@@ -4503,7 +4503,7 @@ export const bank: Bank = {
                 "l'infinitif"
             ],
             answer: 2,
-            explain: "الأفعال والأسماء الدالة على الشعور أو الحكم تُتبع بـ subjonctif: « je ne supporte pas qu'on fume à table »."
+            explain: "ص٥٢: الأفعال والأسماء الدالة على الشعور أو الحكم تُتبع بـ subjonctif: « je ne supporte pas qu'on fume à table »."
         },
         {
             id: "fr2su4-927",
@@ -4519,7 +4519,7 @@ export const bank: Bank = {
                 "Puisque vous fumez à table, je m'en vais."
             ],
             answer: 1,
-            explain: "التعبير عن الشعور يكون بـ « je trouve + adjectif + que » ثم subjonctif."
+            explain: "ص٥٢: التعبير عن الشعور يكون بـ « je trouve + adjectif + que » ثم subjonctif."
         },
         {
             id: "fr2su4-928",
@@ -4615,7 +4615,7 @@ export const bank: Bank = {
                 "à cause de, en raison de, grâce à"
             ],
             answer: 3,
-            explain: "السبب (٤) يُعبَّر عنه بعبارات تتبعها اسم: à cause de، en raison de، grâce à."
+            explain: "ص٥٤: السبب (٤) يُعبَّر عنه بعبارات تتبعها اسم: à cause de، en raison de، grâce à."
         },
         {
             id: "fr2su4-934",
@@ -4631,7 +4631,7 @@ export const bank: Bank = {
                 "à cause de"
             ],
             answer: 1,
-            explain: "« Grâce à » تفيد السبب الإيجابي: « Grâce à ce médecin, il va bien aujourd'hui »."
+            explain: "ص٥٤: « Grâce à » تفيد السبب الإيجابي: « Grâce à ce médecin, il va bien aujourd'hui »."
         },
         {
             id: "fr2su4-935",
@@ -4647,7 +4647,7 @@ export const bank: Bank = {
                 "cesser, arrêter, abandonner"
             ],
             answer: 1,
-            explain: "هذه الأفعال تعبّر عن السببية وتُتبع باسم: « La pluie a provoqué des accidents »."
+            explain: "ص٥٤: هذه الأفعال تعبّر عن السببية وتُتبع باسم: « La pluie a provoqué des accidents »."
         },
         {
             id: "fr2su4-936",
@@ -4663,7 +4663,7 @@ export const bank: Bank = {
                 "si bien que, alors, aussi, c'est pourquoi, donc"
             ],
             answer: 3,
-            explain: "النتيجة تُعبَّر عنها بـ si bien que، alors، aussi، c'est pourquoi، donc."
+            explain: "ص٥٤: النتيجة تُعبَّر عنها بـ si bien que، alors، aussi، c'est pourquoi، donc."
         },
         {
             id: "fr2su4-937",
@@ -4679,7 +4679,7 @@ export const bank: Bank = {
                 "souvent après le verbe"
             ],
             answer: 3,
-            explain: "« Donc » تُوضع عادة بعد الفعل: « J'ai lu tard, je n'ai donc pas beaucoup dormi »."
+            explain: "ص٥٤: « Donc » تُوضع عادة بعد الفعل: « J'ai lu tard, je n'ai donc pas beaucoup dormi »."
         },
         {
             id: "fr2su4-938",
@@ -4695,7 +4695,7 @@ export const bank: Bank = {
                 "il se place après le verbe"
             ],
             answer: 1,
-            explain: "« Aussi » في التعبير عن النتيجة يتبعها قلب الفاعل والمساعد: « aussi a-t-il pris cinq kilos »."
+            explain: "ص٥٤: « Aussi » في التعبير عن النتيجة يتبعها قلب الفاعل والمساعد: « aussi a-t-il pris cinq kilos »."
         },
         {
             id: "fr2su5-901",
@@ -4711,7 +4711,7 @@ export const bank: Bank = {
                 "cinq pour cent sur les ordinateurs"
             ],
             answer: 0,
-            explain: "الحوار يذكر تخفيضات على الحواسيب (١٠٪) ومستحضرات التجميل (١٥٪) والمجوهرات (١٠٪)."
+            explain: "ص٥٨: الحوار يذكر تخفيضات على الحواسيب (١٠٪) ومستحضرات التجميل (١٥٪) والمجوهرات (١٠٪)."
         },
         {
             id: "fr2su5-902",
@@ -4727,7 +4727,7 @@ export const bank: Bank = {
                 "les pellicules photo"
             ],
             answer: 3,
-            explain: "بيير يهتم بأفلام التصوير الفوتوغرافي، ويسأل عن ثمنها."
+            explain: "ص٥٨: بيير يهتم بأفلام التصوير الفوتوغرافي، ويسأل عن ثمنها."
         },
         {
             id: "fr2su5-903",
@@ -4743,7 +4743,7 @@ export const bank: Bank = {
                 "sept euros"
             ],
             answer: 2,
-            explain: "ثمن الفيلم الواحد هو ثمانية يورو، وهو الثمن المعتاد لا ثمن التخفيض."
+            explain: "ص٥٨: ثمن الفيلم الواحد هو ثمانية يورو، وهو الثمن المعتاد لا ثمن التخفيض."
         },
         {
             id: "fr2su5-904",
@@ -4759,7 +4759,7 @@ export const bank: Bank = {
                 "seize euros"
             ],
             answer: 0,
-            explain: "فيلمين بـ١٤ يورو، أي بسبعة يورو للفيلم، والفارق اثنان فقط مقارنة بالثمن العادي."
+            explain: "ص٥٨: فيلمين بـ١٤ يورو، أي بسبعة يورو للفيلم، والفارق اثنان فقط مقارنة بالثمن العادي."
         },
         {
             id: "fr2su5-905",
@@ -4775,7 +4775,7 @@ export const bank: Bank = {
                 "parce qu'il n'a besoin que d'une pellicule et qu'en achetant deux il dépense six euros de plus que prévu"
             ],
             answer: 3,
-            explain: "بيير يحتاج فيلمًا واحدًا فقط، فشراء اثنين يعني دفع ٦ يورو إضافية لم تكن في حسابه."
+            explain: "ص٥٨: بيير يحتاج فيلمًا واحدًا فقط، فشراء اثنين يعني دفع ٦ يورو إضافية لم تكن في حسابه."
         },
         {
             id: "fr2su5-906",
@@ -4791,7 +4791,7 @@ export const bank: Bank = {
                 "une bonne affaire"
             ],
             answer: 2,
-            explain: "بيير يعتبرها إعلانًا مضللًا وتقنية احتيالية، ويقول إنها تُعرّض صاحبها للمتابعة."
+            explain: "ص٥٨: بيير يعتبرها إعلانًا مضللًا وتقنية احتيالية، ويقول إنها تُعرّض صاحبها للمتابعة."
         },
         {
             id: "fr2su5-907",
@@ -4807,7 +4807,7 @@ export const bank: Bank = {
                 "acheter un produit à un prix plus bas que le prix habituel"
             ],
             answer: 3,
-            explain: "« Faire de bonnes affaires » تعني الشراء بثمن مناسب أقل من المعتاد."
+            explain: "ص٥٩: « Faire de bonnes affaires » تعني الشراء بثمن مناسب أقل من المعتاد."
         },
         {
             id: "fr2su5-908",
@@ -4823,7 +4823,7 @@ export const bank: Bank = {
                 "une erreur de calcul"
             ],
             answer: 1,
-            explain: "« Le rabais » تخفيض على ثمن السلعة، وهو مرادف للـ réduction."
+            explain: "ص٥٩: « Le rabais » تخفيض على ثمن السلعة، وهو مرادف للـ réduction."
         },
         {
             id: "fr2su5-909",
@@ -4839,7 +4839,7 @@ export const bank: Bank = {
                 "le remboursement des achats"
             ],
             answer: 0,
-            explain: "« L'incitation à la dépense » تعني دفع المستهلك إلى شراء أكثر مما كان ينوي، وهي ما انتقده بيير."
+            explain: "ص٥٩: « L'incitation à la dépense » تعني دفع المستهلك إلى شراء أكثر مما كان ينوي، وهي ما انتقده بيير."
         },
         {
             id: "fr2su5-910",
@@ -4855,7 +4855,7 @@ export const bank: Bank = {
                 "la publicité comparative"
             ],
             answer: 1,
-            explain: "الإعلان المضلل هو الذي يوحي بأسعار أو عروض غير حقيقية."
+            explain: "ص٥٩: الإعلان المضلل هو الذي يوحي بأسعار أو عروض غير حقيقية."
         },
         {
             id: "fr2su5-911",
@@ -4871,7 +4871,7 @@ export const bank: Bank = {
                 "Sincèrement, je n'y comprends rien."
             ],
             answer: 2,
-            explain: "عبارات التهديد تُلوّح بعواقب، مثل المتابعة القضائية."
+            explain: "ص٦٠: عبارات التهديد تُلوّح بعواقب، مثل المتابعة القضائية."
         },
         {
             id: "fr2su5-912",
@@ -4887,7 +4887,7 @@ export const bank: Bank = {
                 "À votre place, je parlerais autrement !"
             ],
             answer: 0,
-            explain: "طلب التوضيح « Qu'est-ce que vous entendez par là ? » من أساليب التعبير عن عدم الفهم."
+            explain: "ص٦٠: طلب التوضيح « Qu'est-ce que vous entendez par là ? » من أساليب التعبير عن عدم الفهم."
         },
         {
             id: "fr2su5-913",
@@ -4903,7 +4903,7 @@ export const bank: Bank = {
                 "Vous pouvez m'expliquer ?"
             ],
             answer: 0,
-            explain: "التلويح بأن الأمر لم ينتهِ أسلوب تهديد واضح في نهاية الحوار."
+            explain: "ص٦٠: التلويح بأن الأمر لم ينتهِ أسلوب تهديد واضح في نهاية الحوار."
         },
         {
             id: "fr2su5-914",
@@ -4999,7 +4999,7 @@ export const bank: Bank = {
                 "parce que + indicatif"
             ],
             answer: 2,
-            explain: "عندما يختلف فاعل الجملتين يُستعمل « pour que » ويتبعه subjonctif."
+            explain: "ص٦٢: عندما يختلف فاعل الجملتين يُستعمل « pour que » ويتبعه subjonctif."
         },
         {
             id: "fr2su5-920",
@@ -5015,7 +5015,7 @@ export const bank: Bank = {
                 "quand le sujet de la principale et celui de la complétive sont les mêmes"
             ],
             answer: 3,
-            explain: "« Pour » مع المصدر تُستعمل عندما يكون الفاعل واحدًا: « Achetez deux CD pour avoir la réduction »."
+            explain: "ص٦٢: « Pour » مع المصدر تُستعمل عندما يكون الفاعل واحدًا: « Achetez deux CD pour avoir la réduction »."
         },
         {
             id: "fr2su5-921",
@@ -5031,7 +5031,7 @@ export const bank: Bank = {
                 "auriez"
             ],
             answer: 0,
-            explain: "بعد « pour que » يأتي الفعل في صيغة subjonctif: que vous ayez."
+            explain: "ص٦٢: بعد « pour que » يأتي الفعل في صيغة subjonctif: que vous ayez."
         },
         {
             id: "fr2su5-922",
@@ -5047,7 +5047,7 @@ export const bank: Bank = {
                 "le but"
             ],
             answer: 1,
-            explain: "« En + participe présent » هنا تعبّر عن الشرط، أي « si j'achète deux pellicules »."
+            explain: "ص٦٢: « En + participe présent » هنا تعبّر عن الشرط، أي « si j'achète deux pellicules »."
         },
         {
             id: "fr2su5-923",
@@ -5063,7 +5063,7 @@ export const bank: Bank = {
                 "le temps, la cause, le moyen et la condition"
             ],
             answer: 3,
-            explain: "الـ gérondif يعبّر عن الزمن والسبب والوسيلة والشرط، كما يوضح الدرس."
+            explain: "ص٦٢: الـ gérondif يعبّر عن الزمن والسبب والوسيلة والشرط، كما يوضح الدرس."
         },
         {
             id: "fr2su5-924",
@@ -5079,7 +5079,7 @@ export const bank: Bank = {
                 "la phrase doit être négative"
             ],
             answer: 0,
-            explain: "لا يصح استعمال « en + participe présent » إلا إذا كان الفاعل واحدًا في الجملتين."
+            explain: "ص٦٢: لا يصح استعمال « en + participe présent » إلا إذا كان الفاعل واحدًا في الجملتين."
         },
         {
             id: "fr2su5-971",
@@ -5175,7 +5175,7 @@ export const bank: Bank = {
                 "le bureau n'a jamais été livré"
             ],
             answer: 2,
-            explain: "أحد القراء اشترى مكتبًا في معرض تجاري ودفع تسبيقًا، ثم ندم وأراد إلغاء الطلب."
+            explain: "ص٦٣: أحد القراء اشترى مكتبًا في معرض تجاري ودفع تسبيقًا، ثم ندم وأراد إلغاء الطلب."
         },
         {
             id: "fr2su5-926",
@@ -5191,7 +5191,7 @@ export const bank: Bank = {
                 "oui, jusqu'à la livraison"
             ],
             answer: 2,
-            explain: "الجواب المنشور يوضح أنه لا يوجد أجل قانوني للإلغاء في المعارض التجارية، فالبيع نهائي."
+            explain: "ص٦٣: الجواب المنشور يوضح أنه لا يوجد أجل قانوني للإلغاء في المعارض التجارية، فالبيع نهائي."
         },
         {
             id: "fr2su5-927",
@@ -5207,7 +5207,7 @@ export const bank: Bank = {
                 "s'il peut prouver qu'il est venu sur le stand après une invitation du vendeur"
             ],
             answer: 3,
-            explain: "الاستثناء: إذا أثبت المشتري أنه ذهب إلى جناح البائع بعد دعوة أو اتصال هاتفي منه، فله ثمانية أيام للإلغاء."
+            explain: "ص٦٣: الاستثناء: إذا أثبت المشتري أنه ذهب إلى جناح البائع بعد دعوة أو اتصال هاتفي منه، فله ثمانية أيام للإلغاء."
         },
         {
             id: "fr2su5-928",
@@ -5223,7 +5223,7 @@ export const bank: Bank = {
                 "le magasin était fermé"
             ],
             answer: 1,
-            explain: "القارئة الثانية ذهبت للاستفادة من العروض المعلن عنها فلم تجد القهوة ولا الصابون المذكورين في الإعلان."
+            explain: "ص٦٣: القارئة الثانية ذهبت للاستفادة من العروض المعلن عنها فلم تجد القهوة ولا الصابون المذكورين في الإعلان."
         },
         {
             id: "fr2su5-929",
@@ -5239,12 +5239,12 @@ export const bank: Bank = {
                 "il doit fermer le magasin"
             ],
             answer: 1,
-            explain: "الجواب يذكر أن القانون يمنع الإعلان عن تخفيضات على سلع لم تعد متاحة، ويمكن تقديم شكوى ضد المتجر."
+            explain: "ص٦٣: الجواب يذكر أن القانون يمنع الإعلان عن تخفيضات على سلع لم تعد متاحة، ويمكن تقديم شكوى ضد المتجر."
         },
         {
             id: "fr2su5-930",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "الغرض",
             level: "متوسط",
             text: "Quelles expressions expriment le but suivies d'un infinitif ?",
@@ -5260,7 +5260,7 @@ export const bank: Bank = {
         {
             id: "fr2su5-931",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "الغرض",
             level: "متوسط",
             text: "Quelle expression exprime le but suivie du subjonctif ?",
@@ -5276,7 +5276,7 @@ export const bank: Bank = {
         {
             id: "fr2su5-933",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "العبارة المشاركة",
             level: "متوسط",
             text: "Qu'exprime le plus souvent le participe présent ou la proposition participiale ?",
@@ -5292,7 +5292,7 @@ export const bank: Bank = {
         {
             id: "fr2su5-934",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             topic: "gérondif",
             level: "متوسط",
             text: "« En arrêtant de fumer, tu serais en meilleure santé. » Que exprime le gérondif ?",
@@ -5308,7 +5308,7 @@ export const bank: Bank = {
         {
             id: "fr2su5-935",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             topic: "gérondif",
             level: "متوسط",
             text: "Reformulez avec un gérondif : « S'ils achètent cette voiture en promotion, ils feront une bonne affaire. »",
@@ -5324,7 +5324,7 @@ export const bank: Bank = {
         {
             id: "fr2su5-936",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             topic: "gérondif",
             level: "متوسط",
             text: "Reformulez : « Si vous versez un acompte, vous ne pourrez plus annuler votre commande ! »",
@@ -5340,7 +5340,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-901",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "الفهم",
             level: "متوسط",
             text: "Pourquoi Alice Dubois téléphone-t-elle à Nicolas Vasseur ?",
@@ -5356,7 +5356,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-902",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quel est le cadeau offert à Nicolas ?",
@@ -5372,7 +5372,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-903",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "الفهم",
             level: "متوسط",
             text: "Pourquoi Nicolas n'a-t-il pas envie d'apprendre une langue étrangère au début ?",
@@ -5388,7 +5388,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-904",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quel argument avance la secrétaire pour le convaincre ?",
@@ -5404,7 +5404,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-905",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "الفهم",
             level: "متوسط",
             text: "Comment la secrétaire présente-t-elle les cours de l'école ?",
@@ -5420,7 +5420,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-906",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "الفهم",
             level: "متوسط",
             text: "Quelle langue Nicolas finit-il par demander ?",
@@ -5436,7 +5436,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-907",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "الفهم",
             level: "متوسط",
             text: "Que propose Nicolas à la secrétaire à la fin du dialogue ?",
@@ -5452,7 +5452,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-908",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « se perfectionner » ?",
@@ -5468,7 +5468,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-909",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « être autonome » ?",
@@ -5484,7 +5484,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-910",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « s'initier à quelque chose » ?",
@@ -5500,7 +5500,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-911",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٧–٦٨)",
+            lesson: "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « décevoir » ?",
@@ -5516,7 +5516,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-912",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "الأسف",
             level: "متوسط",
             text: "Laquelle de ces phrases exprime le regret ?",
@@ -5532,7 +5532,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-913",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "الضيق",
             level: "متوسط",
             text: "Laquelle de ces phrases exprime l'exaspération ?",
@@ -5548,7 +5548,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-914",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "الأسف",
             level: "متوسط",
             text: "Quelle phrase exprime le regret d'une décision passée ?",
@@ -5564,7 +5564,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-915",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "الإعلانات",
             level: "متوسط",
             text: "Quelles sont les destinations proposées par Langado ?",
@@ -5580,7 +5580,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-916",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "الإعلانات",
             level: "متوسط",
             text: "À quel public s'adresse Langado ?",
@@ -5596,7 +5596,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-917",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "الإعلانات",
             level: "متوسط",
             text: "Comment les participants sont-ils logés chez Langado ?",
@@ -5612,7 +5612,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-918",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "الإعلانات",
             level: "متوسط",
             text: "Quelle réduction Langado offre-t-il ?",
@@ -5628,7 +5628,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-919",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "الإعلانات",
             level: "متوسط",
             text: "Dans quelles langues peut-on lire la revue Polyglotte ?",
@@ -5644,7 +5644,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-920",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "الإعلانات",
             level: "متوسط",
             text: "Quel cadeau Polyglotte offre-t-il aux visiteurs ?",
@@ -5660,7 +5660,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-921",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "الإعلانات",
             level: "متوسط",
             text: "À qui s'adresse l'école Langues Plus ?",
@@ -5676,7 +5676,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-922",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "الإعلانات",
             level: "متوسط",
             text: "Quel cadeau attend les visiteurs du stand de Langues Plus ?",
@@ -5692,7 +5692,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-923",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             topic: "التنازل",
             level: "متوسط",
             text: "Quelles expressions marquent la concession en reliant deux phrases ?",
@@ -5708,7 +5708,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-924",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             topic: "التنازل",
             level: "متوسط",
             text: "Après « bien que », quel mode emploie-t-on ?",
@@ -5724,7 +5724,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-925",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             topic: "التنازل",
             level: "متوسط",
             text: "Quelle expression marque la concession suivie d'un nom ?",
@@ -5740,7 +5740,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-926",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             topic: "التنازل",
             level: "متوسط",
             text: "Transformez avec « bien que » : « On m'offre un cours ; pourtant je n'ai pas envie d'apprendre une langue. »",
@@ -5756,7 +5756,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-927",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "التنازل الشرطي",
             level: "متوسط",
             text: "Quel mode suit « même si » ?",
@@ -5772,7 +5772,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-928",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "التنازل الشرطي",
             level: "متوسط",
             text: "Quel mode suit « à supposer que » ?",
@@ -5788,7 +5788,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-929",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "التنازل الشرطي",
             level: "متوسط",
             text: "Quelle expression de concession est suivie du conditionnel ?",
@@ -5804,7 +5804,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-930",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "التنازل الشرطي",
             level: "متوسط",
             text: "« Même si j'avais du temps, je n'y arriverais pas. » Que exprime cette phrase ?",
@@ -5820,7 +5820,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-931",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "الشك",
             level: "متوسط",
             text: "Quelle structure exprime le doute ?",
@@ -5831,12 +5831,12 @@ export const bank: Bank = {
                 "il est certain que + indicatif"
             ],
             answer: 2,
-            explain: "ص٧٢: « Ça m'étonnerait que » تعبّر عن الشك وتتبع subjonctif: « ça m'étonnerait que ça lui aille »."
+            explain: "ص٧٤: « Ça m'étonnerait que » تعبّر عن الشك وتتبع subjonctif: « ça m'étonnerait que ça lui aille »."
         },
         {
             id: "fr2su6-932",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "الشك",
             level: "متوسط",
             text: "« Tu crois qu'une maison à la campagne conviendrait à tes enfants ? » Exprimez le doute.",
@@ -5847,12 +5847,12 @@ export const bank: Bank = {
                 "Il est certain qu'une maison à la campagne leur conviendra."
             ],
             answer: 0,
-            explain: "ص٧٢: الشك يُصاغ بـ « ça m'étonnerait que » ثم الفعل في صيغة subjonctif مع ضمير الغائب leur."
+            explain: "ص٧٤: الشك يُصاغ بـ « ça m'étonnerait que » ثم الفعل في صيغة subjonctif مع ضمير الغائب leur."
         },
         {
             id: "fr2su6-933",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "النص",
             level: "متوسط",
             text: "Comment fonctionne la méthode d'apprentissage par téléphone ?",
@@ -5863,12 +5863,12 @@ export const bank: Bank = {
                 "on reçoit des cassettes à écouter"
             ],
             answer: 2,
-            explain: "ص٧٣: الطريقة الهاتفية تقوم على محادثة مع متحدث لمدة نصف ساعة، في المنزل أو المكتب، وفي أوقات تناسب المتعلم."
+            explain: "ص٧٥: الطريقة الهاتفية تقوم على محادثة مع متحدث لمدة نصف ساعة، في المنزل أو المكتب، وفي أوقات تناسب المتعلم."
         },
         {
             id: "fr2su6-934",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "النص",
             level: "متوسط",
             text: "Combien coûte une séance de la méthode par téléphone ?",
@@ -5879,12 +5879,12 @@ export const bank: Bank = {
                 "cinquante euros"
             ],
             answer: 0,
-            explain: "ص٧٣: النص يذكر أن ثمن الحصة نحو ثلاثين يورو، ويرى أن الثمن مقبول لمن له علاقات مهنية مع أجانب."
+            explain: "ص٧٥: النص يذكر أن ثمن الحصة نحو ثلاثين يورو، ويرى أن الثمن مقبول لمن له علاقات مهنية مع أجانب."
         },
         {
             id: "fr2su6-935",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "النص",
             level: "متوسط",
             text: "Qu'est-ce qu'un club de conversation comme Konversando ?",
@@ -5895,12 +5895,12 @@ export const bank: Bank = {
                 "une école avec des examens obligatoires"
             ],
             answer: 0,
-            explain: "ص٧٣: النادي يشبه قاعة رياضة للغات: مجموعات صغيرة (اثنان إلى أربعة أشخاص) تتحادث في جو هادئ."
+            explain: "ص٧٥: النادي يشبه قاعة رياضة للغات: مجموعات صغيرة (اثنان إلى أربعة أشخاص) تتحادث في جو هادئ."
         },
         {
             id: "fr2su6-936",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "النص",
             level: "متوسط",
             text: "Combien de personnes compte au maximum un groupe dans ce club ?",
@@ -5911,12 +5911,12 @@ export const bank: Bank = {
                 "deux"
             ],
             answer: 0,
-            explain: "ص٧٣: النص يوضح أن المجموعات لا تضم أكثر من أربعة أشخاص."
+            explain: "ص٧٥: النص يوضح أن المجموعات لا تضم أكثر من أربعة أشخاص."
         },
         {
             id: "fr2su6-937",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "النص",
             level: "متوسط",
             text: "Quels sont les frais d'entrée au club de conversation selon le texte ?",
@@ -5927,12 +5927,12 @@ export const bank: Bank = {
                 "trente euros par séance"
             ],
             answer: 2,
-            explain: "ص٧٣: يشير النص إلى اختبار لغة بثمانية يورو ثم اشتراك شهري بثلاثة وعشرين يورو."
+            explain: "ص٧٥: يشير النص إلى اختبار لغة بثمانية يورو ثم اشتراك شهري بثلاثة وعشرين يورو."
         },
         {
             id: "fr2su6-938",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "النص",
             level: "متوسط",
             text: "Quel est l'inconvénient du club selon le texte ?",
@@ -5943,12 +5943,12 @@ export const bank: Bank = {
                 "ses locaux trop petits"
             ],
             answer: 0,
-            explain: "ص٧٣: الميزة والعيب في النادي معًا هو طابعه العفوي: ليس دائمًا يوجد متحدث إيطالي أو ألماني لتنظيم المجموعات."
+            explain: "ص٧٥: الميزة والعيب في النادي معًا هو طابعه العفوي: ليس دائمًا يوجد متحدث إيطالي أو ألماني لتنظيم المجموعات."
         },
         {
             id: "fr2su6-939",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "العبارة المشاركة",
             level: "متوسط",
             text: "Que remplace une proposition participiale au passé dans « Ayant appris l'anglais aux États-Unis, je ne comprends pas bien les gens à Londres » ?",
@@ -5964,7 +5964,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-940",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "المراجعة",
             level: "متوسط",
             text: "Dans Bilan 2, quelle expression exprime la conséquence ?",
@@ -5980,7 +5980,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-941",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "المراجعة",
             level: "متوسط",
             text: "Complétez avec une expression de but : « Ils ont choisi cette formule de cours par téléphone afin que ... »",
@@ -5996,7 +5996,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-942",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "المراجعة",
             level: "متوسط",
             text: "Quelle phrase exprime la concession avec « malgré » ?",
@@ -6012,7 +6012,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-967",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             topic: "الاستفهام",
             level: "متوسط",
             text: "Sur quoi peut porter l'interrogation dans une phrase ?",
@@ -6028,7 +6028,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-968",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             topic: "الاستفهام",
             level: "صعب",
             text: "À l'écrit, comment se traduit l'interrogation totale marquée par l'intonation montante ?",
@@ -6044,7 +6044,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-969",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             topic: "الاستفهام",
             level: "صعب",
             text: "Quelle est la forme composée de l'adverbe interrogatif de temps ?",
@@ -6060,7 +6060,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-970",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨١)",
+            lesson: "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             topic: "الاستفهام",
             level: "صعب",
             text: "Quel pronom interrogatif emploie-t-on pour une chose après une préposition ?",
@@ -6076,7 +6076,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-971",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨٥)",
             topic: "النفي",
             level: "متوسط",
             text: "Comment nie-t-on un complément de personne ?",
@@ -6092,7 +6092,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-972",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثاني: الجملة المنفية (ص٨١)",
+            lesson: "الدرس الثاني: الجملة المنفية (ص٨٥)",
             topic: "النفي",
             level: "متوسط",
             text: "Quel adverbe de négation indique qu'une action n'a pas encore eu lieu ?",
@@ -6108,7 +6108,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-973",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٦)",
             topic: "المبني للمجهول",
             level: "متوسط",
             text: "Quel rôle joue la préposition « par » dans la phrase passive ?",
@@ -6124,7 +6124,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-974",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٦)",
             topic: "المبني للمجهول",
             level: "صعب",
             text: "Comment met-on au passif la phrase « Un cambrioleur a volé des bijoux » ?",
@@ -6140,7 +6140,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-975",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             topic: "الضمائر المفعولية",
             level: "صعب",
             text: "Avec les autres prépositions que « à », où se placent les pronoms lui, elle, eux, elles ?",
@@ -6156,7 +6156,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-976",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             topic: "الضمائر المفعولية",
             level: "متوسط",
             text: "Où se place le pronom personnel complément au passé composé ?",
@@ -6172,7 +6172,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-977",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٢)",
+            lesson: "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             topic: "الضمائر المفعولية",
             level: "صعب",
             text: "À la forme négative, comment se placent le pronom complément et l'auxiliaire ?",
@@ -6188,7 +6188,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-978",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             topic: "التعبير عن الكمية",
             level: "متوسط",
             text: "Quel adjectif indéfini insiste sur la pluralité ?",
@@ -6204,7 +6204,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-979",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             topic: "التعبير عن الكمية",
             level: "صعب",
             text: "Avec quels noms emploie-t-on « un peu de » ?",
@@ -6220,7 +6220,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-980",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             topic: "التعبير عن الكمية",
             level: "متوسط",
             text: "Comment l'adjectif « tout » marque-t-il la totalité ?",
@@ -6236,7 +6236,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-981",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٢)",
+            lesson: "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             topic: "التعبير عن الكمية",
             level: "صعب",
             text: "Quelle est la place de « tous » quand il accompagne un pronom complément direct ?",
@@ -6252,7 +6252,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-982",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             topic: "الضمائر الموصولة",
             level: "متوسط",
             text: "Quel pronom relatif remplace le complément d'objet ?",
@@ -6268,7 +6268,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-983",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             topic: "الضمائر الإشارية",
             level: "متوسط",
             text: "Quelles sont les formes neutres des pronoms démonstratifs ?",
@@ -6284,7 +6284,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-984",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٣)",
+            lesson: "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             topic: "الضمائر",
             level: "صعب",
             text: "Que remplace « celui de » ?",
@@ -6300,7 +6300,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-985",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "الأزمنة",
             level: "متوسط",
             text: "Quelles sont les terminaisons du futur simple ?",
@@ -6316,7 +6316,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-986",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "الأزمنة",
             level: "صعب",
             text: "Quelle différence d'emploi le précis fait-il entre le futur proche et le futur simple ?",
@@ -6332,7 +6332,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-987",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٣–٨٤)",
+            lesson: "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             topic: "اتفاق اسم المفعول",
             level: "صعب",
             text: "Dans « Elles sont tombées », pourquoi le participe passé prend-il la marque du féminin pluriel ?",
@@ -6348,7 +6348,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-988",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             topic: "الجمل التكميلية",
             level: "متوسط",
             text: "Quel mode emploie-t-on dans une complétive après un verbe d'opinion comme « penser » ?",
@@ -6364,7 +6364,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-989",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             topic: "صيغة الشرط",
             level: "صعب",
             text: "Comment les formes du subjonctif des verbes en -er se comparent-elles à celles du présent de l'indicatif ?",
@@ -6380,7 +6380,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-990",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٤–٨٥)",
+            lesson: "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             topic: "الاستفهام غير المباشر",
             level: "متوسط",
             text: "Y a-t-il une inversion du sujet dans l'interrogation indirecte ?",
@@ -6396,7 +6396,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-991",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             topic: "التعبير عن الزمن",
             level: "متوسط",
             text: "Quelle préposition peut précéder un complément qui exprime la durée ?",
@@ -6412,7 +6412,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-992",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             topic: "التعبير عن الزمن",
             level: "صعب",
             text: "Quel complément exprime l'antériorité par rapport à un moment du passé ?",
@@ -6428,7 +6428,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-993",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٥)",
+            lesson: "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             topic: "التعبير عن الزمن",
             level: "صعب",
             text: "Quelle construction marque la postériorité de la principale par rapport à la subordonnée ?",
@@ -6455,7 +6455,7 @@ export const bank: Bank = {
                 "Faites pour le mieux !"
             ],
             answer: 0,
-            explain: "من عبارات الغضب في الدرس: « Pour qui vous prenez-vous ? » و« Non, mais, tu me prends pour qui ? »، وكلتاهما تعبير عن الاستنكار والغضب."
+            explain: "ص٤٩: من عبارات الغضب في الدرس: « Pour qui vous prenez-vous ? » و« Non, mais, tu me prends pour qui ? »، وكلتاهما تعبير عن الاستنكار والغضب."
         },
         {
             id: "fr2su4-940",
@@ -6471,7 +6471,7 @@ export const bank: Bank = {
                 "Vous êtes complètement folle !"
             ],
             answer: 1,
-            explain: "عبارات اللامبالاة في الدرس تشمل: « Je n'ai pas d'idée sur la question. » و« Je m'en moque ! » و« Ça ne m'intéresse pas. »"
+            explain: "ص٤٩: عبارات اللامبالاة في الدرس تشمل: « Je n'ai pas d'idée sur la question. » و« Je m'en moque ! » و« Ça ne m'intéresse pas. »"
         },
         {
             id: "fr2su4-941",
@@ -6487,7 +6487,7 @@ export const bank: Bank = {
                 "pour exprimer l'incompréhension"
             ],
             answer: 2,
-            explain: "العبارة من مجموعة « La colère »، وهي تفيد الضيق من كثرة ما يرويه الآخر، لا اللامبالاة."
+            explain: "ص٤٩: العبارة من مجموعة « La colère »، وهي تفيد الضيق من كثرة ما يرويه الآخر، لا اللامبالاة."
         },
         {
             id: "fr2su4-942",
@@ -6503,7 +6503,7 @@ export const bank: Bank = {
                 "une proposition qui commence par « parce que »"
             ],
             answer: 3,
-            explain: "جدول « LA CAUSE (2) » ينص على أن السبب يُعبَّر عنه في أغلب الأحيان بجملة تبدأ بـ « parce que »، أما « puisque » و« comme » فيقدمان حججًا واضحة بشكل خاص."
+            explain: "ص٥١: جدول « LA CAUSE (2) » ينص على أن السبب يُعبَّر عنه في أغلب الأحيان بجملة تبدأ بـ « parce que »، أما « puisque » و« comme » فيقدمان حججًا واضحة بشكل خاص."
         },
         {
             id: "fr2su4-943",
@@ -6519,7 +6519,7 @@ export const bank: Bank = {
                 "entre le sujet et le verbe"
             ],
             answer: 0,
-            explain: "تنبيه الدرس: الجمل التي تبدأ بـ « puisque » أو « comme » تُوضع عادة قبل الجملة الرئيسية، كما في: « Puisque tu ne veux pas arrêter de fumer, je m'en vais. »"
+            explain: "ص٥١: تنبيه الدرس: الجمل التي تبدأ بـ « puisque » أو « comme » تُوضع عادة قبل الجملة الرئيسية، كما في: « Puisque tu ne veux pas arrêter de fumer, je m'en vais. »"
         },
         {
             id: "fr2su4-944",
@@ -6535,7 +6535,7 @@ export const bank: Bank = {
                 "grâce à ce que"
             ],
             answer: 1,
-            explain: "« sous prétexte que » يقدّم حجة يرفضها المتكلم، كما في: « Je ne dois pas respirer la fumée sous prétexte que tu fumes. »"
+            explain: "ص٥١: « sous prétexte que » يقدّم حجة يرفضها المتكلم، كما في: « Je ne dois pas respirer la fumée sous prétexte que tu fumes. »"
         },
         {
             id: "fr2su4-945",
@@ -6551,7 +6551,7 @@ export const bank: Bank = {
                 "Sous prétexte que vous êtes en retard, vous ne pouvez pas dépasser la vitesse autorisée."
             ],
             answer: 2,
-            explain: "صيغة الرفض هي « Ce n'est pas parce que… que… »، فتأتي الحجة المرفوضة بعد « parce que » والنتيجة بعد « que »."
+            explain: "ص٥٢ (ب): صيغة الرفض هي « Ce n'est pas parce que… que… »، فتأتي الحجة المرفوضة بعد « parce que » والنتيجة بعد « que »."
         },
         {
             id: "fr2su4-946",
@@ -6567,7 +6567,7 @@ export const bank: Bank = {
                 "Ça te dérangerait que je sorte ce soir ?"
             ],
             answer: 3,
-            explain: "الطلب المؤدب يكون بـ « Ça te dérangerait que + subjonctif »، كما في: « Ça te dérangerait qu'on mette un peu de musique ? »"
+            explain: "ص٥٢: الطلب المؤدب يكون بـ « Ça te dérangerait que + subjonctif »، كما في: « Ça te dérangerait qu'on mette un peu de musique ? »"
         },
         {
             id: "fr2su4-947",
@@ -6583,7 +6583,7 @@ export const bank: Bank = {
                 "Je trouve normal que…"
             ],
             answer: 0,
-            explain: "من عبارات الشعور والرأي في الدرس: « Je ne trouve pas normal que… » و« Je trouve désagréable que… »، وكلتاهما تتبعها صيغة subjonctif."
+            explain: "ص٥٢: من عبارات الشعور والرأي في الدرس: « Je ne trouve pas normal que… » و« Je trouve désagréable que… »، وكلتاهما تتبعها صيغة subjonctif."
         },
         {
             id: "fr2su4-948",
@@ -6599,7 +6599,7 @@ export const bank: Bank = {
                 "tous les jours"
             ],
             answer: 1,
-            explain: "يقول السيد بريفو في الحوار إنهما يلتقيان « on se voit à peu près tous les quinze jours »."
+            explain: "ص٥٠: يقول السيد بريفو في الحوار إنهما يلتقيان « on se voit à peu près tous les quinze jours »."
         },
         {
             id: "fr2su5-937",
@@ -6615,7 +6615,7 @@ export const bank: Bank = {
                 "Ça ne me paraît pas très clair !"
             ],
             answer: 2,
-            explain: "من عبارات التهديد في الدرس: « Vous devriez faire attention à ce que vous dites ! » و« À votre place, je parlerais autrement ! »"
+            explain: "ص٦٠: من عبارات التهديد في الدرس: « Vous devriez faire attention à ce que vous dites ! » و« À votre place, je parlerais autrement ! »"
         },
         {
             id: "fr2su5-938",
@@ -6631,7 +6631,7 @@ export const bank: Bank = {
                 "Vous pouvez répéter ?"
             ],
             answer: 3,
-            explain: "عبارات عدم الفهم تشمل طلب الإعادة: « Vous pouvez répéter ? »، وطلب الشرح: « Vous pouvez m'expliquer ? »"
+            explain: "ص٦٠: عبارات عدم الفهم تشمل طلب الإعادة: « Vous pouvez répéter ? »، وطلب الشرح: « Vous pouvez m'expliquer ? »"
         },
         {
             id: "fr2su5-939",
@@ -6647,7 +6647,7 @@ export const bank: Bank = {
                 "Je vous assure que cette affaire n'est pas finie !"
             ],
             answer: 0,
-            explain: "العبارة الأخيرة في قائمة « L'incompréhension » هي: « C'est bien simple ; je n'ai absolument rien compris. »، وفيها توكيد تام بعدم الفهم."
+            explain: "ص٦٠: العبارة الأخيرة في قائمة « L'incompréhension » هي: « C'est bien simple ; je n'ai absolument rien compris. »، وفيها توكيد تام بعدم الفهم."
         },
         {
             id: "fr2su5-940",
@@ -6711,7 +6711,7 @@ export const bank: Bank = {
                 "ils expriment une hypothèse impossible"
             ],
             answer: 0,
-            explain: "ملاحظة الدرس: « pour que…, il faut que… » يعبّران عن شرط لازم لتحقيق هدف، كما في: « Pour que vous ayez la réduction, il faut que… »"
+            explain: "ص٦٢: ملاحظة الدرس: « pour que…, il faut que… » يعبّران عن شرط لازم لتحقيق هدف، كما في: « Pour que vous ayez la réduction, il faut que… »"
         },
         {
             id: "fr2su5-944",
@@ -6727,7 +6727,7 @@ export const bank: Bank = {
                 "Pour acheter"
             ],
             answer: 1,
-            explain: "النموذج في الدرس: « En achetant deux CD, vous payez moins. »، أي « si vous achetez deux CD », فـ« en + participe présent » تفيد الشرط هنا."
+            explain: "ص٦٢: النموذج في الدرس: « En achetant deux CD, vous payez moins. »، أي « si vous achetez deux CD », فـ« en + participe présent » تفيد الشرط هنا."
         },
         {
             id: "fr2su5-945",
@@ -6743,7 +6743,7 @@ export const bank: Bank = {
                 "obliger le commerçant à vendre tout ce qui est affiché"
             ],
             answer: 2,
-            explain: "ترد الإجابة: « Une publicité a pour objectif d'informer les clients. »، ثم تبيّن أن الإعلان عن تخفيضات على سلع غير متاحة يخالف القانون."
+            explain: "ص٦٣: ترد الإجابة: « Une publicité a pour objectif d'informer les clients. »، ثم تبيّن أن الإعلان عن تخفيضات على سلع غير متاحة يخالف القانون."
         },
         {
             id: "fr2su5-946",
@@ -6759,12 +6759,12 @@ export const bank: Bank = {
                 "il est coupable de publicité mensongère"
             ],
             answer: 3,
-            explain: "تقول الإجابة: « un commerçant qui vend des produits à des prix supérieurs à ceux affichés est coupable de publicité mensongère »، ويمكن تقديم شكوى ضده."
+            explain: "ص٦٣: تقول الإجابة: « un commerçant qui vend des produits à des prix supérieurs à ceux affichés est coupable de publicité mensongère »، ويمكن تقديم شكوى ضده."
         },
         {
             id: "fr2su5-947",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "العبارة المشاركة",
             level: "صعب",
             text: "Dans « Le vendeur ne pouvant me renseigner, j'ai appelé un responsable », quelle construction est employée ?",
@@ -6780,7 +6780,7 @@ export const bank: Bank = {
         {
             id: "fr2su5-948",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             topic: "gérondif والشرط",
             level: "متوسط",
             text: "Réécrivez avec un gérondif : « On peut obtenir un rabais quand on est un bon client. »",
@@ -6796,7 +6796,7 @@ export const bank: Bank = {
         {
             id: "fr2su5-949",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             topic: "gérondif والشرط",
             level: "متوسط",
             text: "Dans « Tu arriveras plus vite en prenant les transports en commun », que exprime le gérondif ?",
@@ -6812,7 +6812,7 @@ export const bank: Bank = {
         {
             id: "fr2su5-950",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             topic: "gérondif والشرط",
             level: "صعب",
             text: "Réécrivez avec un gérondif : « La vendeuse ne respecte pas la loi si elle t'oblige à signer ce contrat. »",
@@ -6828,7 +6828,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-943",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "التعبير عن الأسف",
             level: "متوسط",
             text: "Quelle phrase exprime le regret de n'avoir pas pu vivre un événement ?",
@@ -6844,7 +6844,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-944",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "التعبير عن الضيق",
             level: "متوسط",
             text: "Quelle phrase exprime l'exaspération devant une chose déjà entendue ?",
@@ -6860,7 +6860,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-945",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "التمييز بين الأسف والضيق",
             level: "صعب",
             text: "« Si nous avions su, nous serions arrivés un peu plus tôt ! » Cette phrase exprime…",
@@ -6876,7 +6876,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-946",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "التنازل الشرطي",
             level: "متوسط",
             text: "Quelles structures marquent une concession sans être sûr de la réalité du fait ?",
@@ -6892,7 +6892,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-947",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "التنازل الشرطي",
             level: "متوسط",
             text: "Complétez : « ... que j'aie le temps, je n'y arriverai pas. »",
@@ -6908,7 +6908,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-948",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "التنازل الشرطي",
             level: "صعب",
             text: "Que remarque le livre à propos de « même si » ?",
@@ -6924,7 +6924,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-949",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "التعبير عن الشك",
             level: "متوسط",
             text: "Sur le modèle du livre, comment exprime-t-on le doute à propos de l'avis de l'autre ?",
@@ -6935,12 +6935,12 @@ export const bank: Bank = {
                 "Il paraît que + indicatif"
             ],
             answer: 1,
-            explain: "ص٧٢: نموذج الدرس: « Tu penses que cette veste irait à ma femme ? — Non, ça m'étonnerait que ça lui aille. » فالفعل بعد « ça m'étonnerait que » يأتي في صيغة subjonctif."
+            explain: "ص٧٤: نموذج الدرس: « Tu penses que cette veste irait à ma femme ? — Non, ça m'étonnerait que ça lui aille. » فالفعل بعد « ça m'étonnerait que » يأتي في صيغة subjonctif."
         },
         {
             id: "fr2su6-950",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "التعبير عن الشك",
             level: "صعب",
             text: "Exprimez le doute : « Tu penses que cette veste irait à ma femme ? »",
@@ -6951,7 +6951,7 @@ export const bank: Bank = {
                 "Non, ça m'étonnerait de ça lui aille."
             ],
             answer: 2,
-            explain: "ص٧٢: الجواب الصحيح يجمع بين صيغة subjonctif (aille) والضمير غير المباشر « lui »، كما في النموذج المطبوع."
+            explain: "ص٧٤: الجواب الصحيح يجمع بين صيغة subjonctif (aille) والضمير غير المباشر « lui »، كما في النموذج المطبوع."
         },
         {
             id: "fr2su2-944",
@@ -7164,7 +7164,7 @@ export const bank: Bank = {
         {
             id: "fr2su3-953",
             unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
-            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             topic: "الشرط الماضي",
             level: "صعب",
             text: "Transformez : « Pierre est arrivé trop tard pour aller au cinéma. » (Pierre / arriver plus tôt / nous / aller au cinéma)",
@@ -7180,7 +7180,7 @@ export const bank: Bank = {
         {
             id: "fr2su3-954",
             unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
-            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             topic: "الشرط الماضي",
             level: "صعب",
             text: "Transformez : « Mon père a eu une amende, son pot d'échappement n'était pas en bon état. » (mon père / vérifier / nous ne pas payer d'amende)",
@@ -7196,7 +7196,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-960",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             topic: "participe présent",
             level: "صعب",
             text: "Transformez en remplaçant « car elle a suivi » par un participe présent : « Ma sœur a appris l'anglais car elle a suivi un cours intensif pendant six mois. »",
@@ -7212,7 +7212,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-961",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             topic: "participe présent",
             level: "متوسط",
             text: "Transformez avec un participe présent : « Puisque vous partez en France, pourriez-vous me rapporter un livre d'art ? »",
@@ -7228,7 +7228,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-962",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "نقل الكلام إلى الماضي",
             level: "متوسط",
             text: "Complétez : « Je leur ai expliqué que nous ... (habiter) maintenant dans une jolie maison au bord de la mer. »",
@@ -7244,7 +7244,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-963",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "نقل الكلام إلى الماضي",
             level: "صعب",
             text: "Complétez : « Ils m'ont répondu qu'ils ... (devoir) passer leurs vacances chez eux. »",
@@ -7260,7 +7260,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-964",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "نقل الكلام إلى الماضي",
             level: "متوسط",
             text: "Complétez : « Je leur ai téléphoné et je leur ... (dire) que nous aimerions qu'ils viennent. »",
@@ -7276,7 +7276,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-965",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             topic: "الضمائر المفعولية",
             level: "صعب",
             text: "Répondez avec des pronoms : « Ta sœur a-t-elle demandé les photocopies à son professeur de maths ? »",
@@ -7292,7 +7292,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-966",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             topic: "الضمائر المفعولية",
             level: "صعب",
             text: "Répondez avec des pronoms : « Retrouverez-vous vos amis au restaurant ce soir ? »",
@@ -7308,7 +7308,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-967",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             topic: "الضمائر المفعولية",
             level: "صعب",
             text: "Répondez avec des pronoms : « As-tu envoyé ta nouvelle adresse à tous tes copains ? »",
@@ -7324,7 +7324,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-968",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             topic: "الضمائر المفعولية",
             level: "صعب",
             text: "Répondez avec des pronoms : « Tes parents vont-ils nous demander notre avis sur ce voyage ? »",
@@ -7340,7 +7340,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-969",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             topic: "أدوات الزمن",
             level: "متوسط",
             text: "Complétez : « et ... toute la journée, je prends des cours de français. »",
@@ -7356,7 +7356,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-970",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             topic: "أدوات الزمن",
             level: "صعب",
             text: "Complétez : « Nous ne voyons pas le temps passer ... notre installation à Paris. »",
@@ -7372,7 +7372,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-971",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "صيغ الأفعال",
             level: "صعب",
             text: "Complétez : « C'est dommage ! Vous ... (pouvoir) venir au cinéma avec nous si vous étiez sortis plus tôt. »",
@@ -7388,7 +7388,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-972",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "صيغ الأفعال",
             level: "متوسط",
             text: "Complétez : « J'aimerais que mes parents ... (prendre) quelques jours de vacances. »",
@@ -7404,7 +7404,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-973",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "صيغ الأفعال",
             level: "صعب",
             text: "Complétez : « Vous auriez dû m'avertir que Sophie ... (arrêter) de fumer depuis un mois. »",
@@ -7420,7 +7420,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-974",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             topic: "participe présent",
             level: "صعب",
             text: "Transformez avec un participe présent : « Alors que nous organisions une collecte pour lutter contre le cancer, nous avons reçu une forte somme d'argent du ministère de la santé. »",
@@ -7436,7 +7436,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-975",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             topic: "participe présent",
             level: "صعب",
             text: "Transformez avec un participe présent : « Ma mère a décidé de prendre un rendez-vous à l'hôpital parce qu'elle avait mal au dos depuis plusieurs jours. »",
@@ -7452,7 +7452,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-976",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             topic: "أدوات الربط",
             level: "صعب",
             text: "Complétez : « ... vous décideriez de venir avec nous, il faudrait que vous nous préveniez un jour avant. »",
@@ -7468,7 +7468,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-977",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             topic: "أدوات الربط",
             level: "متوسط",
             text: "Complétez : « ... l'an dernier la ville est devenue très sale, le maire a lancé une campagne pour la propreté. »",
@@ -7484,7 +7484,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-978",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "فهم النص",
             level: "متوسط",
             text: "D'après le texte « Les femmes de plus en plus diplômées », laquelle de ces phrases est vraie ?",
@@ -7500,7 +7500,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-979",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "مفردات النص",
             level: "متوسط",
             text: "Que signifie « un atout » dans ce texte ?",
@@ -7516,7 +7516,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-980",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "مفردات النص",
             level: "متوسط",
             text: "Que signifie « persister » dans ce texte ?",
@@ -7532,7 +7532,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-981",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "مفردات القصة",
             level: "متوسط",
             text: "Que signifie « un cachot » dans le récit ?",
@@ -7548,7 +7548,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-982",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "مفردات القصة",
             level: "متوسط",
             text: "Que signifie « un bourreau » ?",
@@ -7564,7 +7564,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-983",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "مفردات القصة",
             level: "متوسط",
             text: "Que signifie le verbe « ôter » ?",
@@ -7580,7 +7580,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-984",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "مفردات القصة",
             level: "صعب",
             text: "Que signifie « avare » ?",
@@ -7596,7 +7596,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-985",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             topic: "مفردات",
             level: "متوسط",
             text: "Que signifie « un bachelier » ?",
@@ -7612,7 +7612,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-986",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             topic: "مفردات",
             level: "متوسط",
             text: "Que signifie « l'obtention » ?",
@@ -7628,7 +7628,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-987",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             topic: "مفردات",
             level: "صعب",
             text: "Que signifie « accéder à » dans « accèdent aux mêmes types de profession » ?",
@@ -7815,7 +7815,7 @@ export const bank: Bank = {
                 "Grâce aux conseils que lui a donnés le médecin, elle a retrouvé la forme."
             ],
             answer: 3,
-            explain: "المثال المطبوع في التمرين: « Grâce aux conseils que lui a donnés le médecin, elle a retrouvé la forme. » و« grâce à » تفيد سببًا إيجابيًا، بخلاف « à cause de »."
+            explain: "ص٥٥: المثال المطبوع في التمرين: « Grâce aux conseils que lui a donnés le médecin, elle a retrouvé la forme. » و« grâce à » تفيد سببًا إيجابيًا، بخلاف « à cause de »."
         },
         {
             id: "fr2su4-953",
@@ -7831,7 +7831,7 @@ export const bank: Bank = {
                 "Un grave accident a provoqué à la fermeture de l'autoroute A13."
             ],
             answer: 0,
-            explain: "المثال المطبوع: « Un grave accident a provoqué la fermeture de l'autoroute A13. » والسبب هو الحادث، والنتيجة هي الإغلاق، فلا يُعكس الترتيب."
+            explain: "ص٥٥: المثال المطبوع: « Un grave accident a provoqué la fermeture de l'autoroute A13. » والسبب هو الحادث، والنتيجة هي الإغلاق، فلا يُعكس الترتيب."
         },
         {
             id: "fr2su4-954",
@@ -7847,7 +7847,7 @@ export const bank: Bank = {
                 "sera due à ce que"
             ],
             answer: 1,
-            explain: "النموذج المطبوع: « Cette maladie est due à la pollution. »، واسم المفعول « due » يُطابق المؤنث « cette maladie »."
+            explain: "ص٥٤: النموذج المطبوع: « Cette maladie est due à la pollution. »، واسم المفعول « due » يُطابق المؤنث « cette maladie »."
         },
         {
             id: "fr2su4-955",
@@ -7863,7 +7863,7 @@ export const bank: Bank = {
                 "Ce n'est pas parce que tu as l'intention de maigrir, donc tu ne dois plus préparer les repas."
             ],
             answer: 2,
-            explain: "الحجة المرفوضة تأتي بعد « parce que » والنتيجة بعد « que »، والفعلان يبقيان في صيغتهما الأصلية (as l'intention / tu ne dois plus)."
+            explain: "ص٥٥ (أ) رقم ٢: الحجة المرفوضة تأتي بعد « parce que » والنتيجة بعد « que »، والفعلان يبقيان في صيغتهما الأصلية (as l'intention / tu ne dois plus)."
         },
         {
             id: "fr2su4-956",
@@ -7879,7 +7879,7 @@ export const bank: Bank = {
                 "Tu manges toute la journée sous prétexte que tu as arrêté de fumer."
             ],
             answer: 3,
-            explain: "« sous prétexte que » تُلحق الحجة التي يرفضها المتكلم بالنتيجة: الأكل طوال اليوم (النتيجة) بحجة التوقف عن التدخين (الحجة المرفوضة)."
+            explain: "ص٥٥ (أ) رقم ٧: « sous prétexte que » تُلحق الحجة التي يرفضها المتكلم بالنتيجة: الأكل طوال اليوم (النتيجة) بحجة التوقف عن التدخين (الحجة المرفوضة)."
         },
         {
             id: "fr2su3-955",
@@ -8092,7 +8092,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-951",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "العبارة المشاركة في الماضي",
             level: "صعب",
             text: "Transformez : « Tout d'abord, elle a passé son examen, puis elle a cherché un travail comme professeur de grec. »",
@@ -8103,12 +8103,12 @@ export const bank: Bank = {
                 "Passant son examen, elle a cherché un travail comme professeur de grec."
             ],
             answer: 0,
-            explain: "التمرين الخامس في ص٧٥: العبارة المشاركة الماضية « Ayant passé son examen » تحل محل « Tout d'abord… puis »، والفعل الرئيسي يبقى في الماضي المركب « a cherché »."
+            explain: "التمرين الخامس في ص٧٧: العبارة المشاركة الماضية « Ayant passé son examen » تحل محل « Tout d'abord… puis »، والفعل الرئيسي يبقى في الماضي المركب « a cherché »."
         },
         {
             id: "fr2su6-952",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "العبارة المشاركة في الماضي",
             level: "صعب",
             text: "Transformez : « Ils ont bien réfléchi à ce poste à Paris et ils ont décidé de partir vivre en France. »",
@@ -8124,7 +8124,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-953",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "العبارة المشاركة في الماضي",
             level: "صعب",
             text: "Transformez : « Elle a comparé plusieurs méthodes, puis elle a choisi de s'inscrire à un club de conversation en italien. »",
@@ -8140,7 +8140,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-954",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "العبارة المشاركة في الماضي",
             level: "صعب",
             text: "Transformez : « J'ai entendu parler de cette école, alors j'y ai inscrit mon fils. »",
@@ -8156,7 +8156,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-955",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "التنازل بـ bien que",
             level: "متوسط",
             text: "Faites une phrase exprimant la concession avec « bien que » : Nous ne fumons plus depuis dix ans / l'envie de cigarette est présente.",
@@ -8167,12 +8167,12 @@ export const bank: Bank = {
                 "Bien que nous n'ayons plus fumé depuis dix ans, l'envie de cigarette était présente."
             ],
             answer: 0,
-            explain: "التمرين الرابع (أ) في ص٧٤: « bien que » يطلب subjonctif، فالفعل « fumions » لا « fumons »، والجملة الرئيسية تبقى في المضارع « est présente »."
+            explain: "التمرين الرابع (أ) في ص٧٦: « bien que » يطلب subjonctif، فالفعل « fumions » لا « fumons »، والجملة الرئيسية تبقى في المضارع « est présente »."
         },
         {
             id: "fr2su6-956",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "التنازل بـ même si",
             level: "متوسط",
             text: "Faites une phrase exprimant la concession avec « même si » : Vous achetez des articles en promotion / vous dépensez toujours plus que prévu.",
@@ -8188,7 +8188,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-957",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "التنازل بـ pourtant",
             level: "متوسط",
             text: "Faites une phrase exprimant la concession avec « pourtant » : Elle a beaucoup maigri ces derniers mois / elle est en bonne santé.",
@@ -8204,7 +8204,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-958",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "فهم وثيقة — Cinquante chanteurs contre le sida",
             level: "متوسط",
             text: "À l'occasion de quelle cause les chanteurs français se sont-ils mobilisés ?",
@@ -8215,12 +8215,12 @@ export const bank: Bank = {
                 "la lutte contre le sida"
             ],
             answer: 3,
-            explain: "الوثيقة في ص٨١ عنوانها « Cinquante chanteurs contre le sida »، والألبوم أُنتج « au profit de la lutte contre le sida » بطلب من جمعية « Ensemble contre le sida »."
+            explain: "الوثيقة في ص٨٥ عنوانها « Cinquante chanteurs contre le sida »، والألبوم أُنتج « au profit de la lutte contre le sida » بطلب من جمعية « Ensemble contre le sida »."
         },
         {
             id: "fr2su6-959",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "فهم وثيقة — Cinquante chanteurs contre le sida",
             level: "متوسط",
             text: "Quel est le titre de l'album enregistré par ces artistes ?",
@@ -8236,7 +8236,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-960",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "فهم وثيقة — Cinquante chanteurs contre le sida",
             level: "صعب",
             text: "Comment les cinquante artistes ont-ils enregistré leurs parties ?",
@@ -8252,7 +8252,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-961",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "فهم وثيقة — Cinquante chanteurs contre le sida",
             level: "متوسط",
             text: "Où les artistes ont-ils dédicacé l'album le jour de sa sortie ?",
@@ -8268,7 +8268,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-962",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "فهم وثيقة — Cinquante chanteurs contre le sida",
             level: "متوسط",
             text: "Qui a présidé l'association « Ensemble contre le sida » ?",
@@ -8284,7 +8284,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-963",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "التنازل الشرطي — à supposer que",
             level: "صعب",
             text: "Transformez avec « à supposer que » : « Même si j'avais étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin. »",
@@ -8295,7 +8295,7 @@ export const bank: Bank = {
                 "À supposer que j'étudie l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin."
             ],
             answer: 0,
-            explain: "النموذج المطبوع في ص٧٥: « À supposer que j'aie étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin. » فـ« à supposer que » يطلب subjonctif passé « aie étudié »."
+            explain: "النموذج المطبوع في ص٧٧: « À supposer que j'aie étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin. » فـ« à supposer que » يطلب subjonctif passé « aie étudié »."
         },
         {
             id: "fr2su1-950",
@@ -8476,7 +8476,7 @@ export const bank: Bank = {
         {
             id: "fr2sgram-994",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٦)",
             topic: "أداة المبني للمجهول",
             level: "متوسط",
             text: "Quel auxiliaire emploie-t-on pour former la phrase passive ?",
@@ -8487,12 +8487,12 @@ export const bank: Bank = {
                 "l'auxiliaire être"
             ],
             answer: 3,
-            explain: "قسم « La phrase passive » في ص٨٢: « Des bijoux ont été volés par un cambrioleur. » الفعل في المبني للمجهول يُصرَّف دائمًا مع المساعد être، ويأتي اسم المفعول مطابقًا للفاعل."
+            explain: "قسم « La phrase passive » في ص٨٦: « Des bijoux ont été volés par un cambrioleur. » الفعل في المبني للمجهول يُصرَّف دائمًا مع المساعد être، ويأتي اسم المفعول مطابقًا للفاعل."
         },
         {
             id: "fr2sgram-995",
             unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
-            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٦)",
             topic: "حذف الفاعل في المبني للمجهول",
             level: "صعب",
             text: "Transformez à la voix passive en supprimant le complément d'agent : « On a volé des bijoux dans la nuit de lundi à mardi. »",
@@ -8503,7 +8503,7 @@ export const bank: Bank = {
                 "Des bijoux ont été volés par on dans la nuit de lundi à mardi."
             ],
             answer: 0,
-            explain: "المثال المطبوع في ص٨٢: « Des bijoux ont été volés dans la nuit de lundi à mardi. (On a volé des bijoux dans la nuit de lundi à mardi.) » فالفاعل « on » يُحذف ولا يُذكر بعد « par »."
+            explain: "المثال المطبوع في ص٨٦: « Des bijoux ont été volés dans la nuit de lundi à mardi. (On a volé des bijoux dans la nuit de lundi à mardi.) » فالفاعل « on » يُحذف ولا يُذكر بعد « par »."
         },
         {
             id: "fr2su1-954",
@@ -8599,7 +8599,7 @@ export const bank: Bank = {
                 "En offrant un CD, vous faites plaisir à soi."
             ],
             answer: 1,
-            explain: "نفس التمرين: اسم الفاعل الحاضر من offrir هو « offrant »، و« en offrant » تفيد الوسيلة، ثم الجملة الرئيسية « vous faites plaisir »."
+            explain: "ص٦٢: نفس التمرين: اسم الفاعل الحاضر من offrir هو « offrant »، و« en offrant » تفيد الوسيلة، ثم الجملة الرئيسية « vous faites plaisir »."
         },
         {
             id: "fr2su5-953",
@@ -8615,12 +8615,12 @@ export const bank: Bank = {
                 "En choisir mieux ce qu'on achète, on réduit ses dépenses."
             ],
             answer: 2,
-            explain: "نفس التمرين، مع قاعدة الصفحة نفسها: فاعل اسم الفاعل يجب أن يكون هو فاعل الجملة الرئيسية، فإذا كان الضمير « on » بقي « on » في الجملتين: « En choisissant…, on réduit… »."
+            explain: "ص٦٢: نفس التمرين، مع قاعدة الصفحة نفسها: فاعل اسم الفاعل يجب أن يكون هو فاعل الجملة الرئيسية، فإذا كان الضمير « on » بقي « on » في الجملتين: « En choisissant…, on réduit… »."
         },
         {
             id: "fr2su6-964",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             topic: "bien que + subjonctif",
             level: "صعب",
             text: "Transformez en utilisant « bien que » : « Il y a un professeur ; cependant les élèves sont très libres. »",
@@ -8631,12 +8631,12 @@ export const bank: Bank = {
                 "Bien que il y a un professeur, les élèves sont très libres."
             ],
             answer: 0,
-            explain: "التمرين الخامس (ب) في ص٧١: « bien que » يطلب subjonctif، وصيغة « il y a » في subjonctif هي « qu'il y ait »، مع حذف « cependant » من الجملة الثانية."
+            explain: "التمرين الخامس (ب) في ص٧٣: « bien que » يطلب subjonctif، وصيغة « il y a » في subjonctif هي « qu'il y ait »، مع حذف « cependant » من الجملة الثانية."
         },
         {
             id: "fr2su6-965",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             topic: "bien que + subjonctif",
             level: "صعب",
             text: "Transformez en utilisant « bien que » : « La séance finit très tard ; mais je resterai jusqu'à la fin. »",
@@ -8652,7 +8652,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-966",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             topic: "bien que + subjonctif",
             level: "صعب",
             text: "Transformez en utilisant « bien que » : « Nous avons d'excellentes méthodes, et pourtant cet élève ne s'intéresse à rien. »",
@@ -8668,7 +8668,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-967",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "فهم إعلان Langues Plus",
             level: "متوسط",
             text: "Où se trouve l'école Langues Plus, d'après l'annonce de la page 71 ?",
@@ -8684,7 +8684,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-968",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "فهم إعلان Langues Plus",
             level: "متوسط",
             text: "Où se trouve le stand de l'école Langues Plus ?",
@@ -8700,7 +8700,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-969",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             topic: "فهم إعلان Langues Plus",
             level: "متوسط",
             text: "Qu'est-ce qui attend les visiteurs du stand de Langues Plus ?",
@@ -8716,7 +8716,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-970",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "ça m'étonnerait que + subjonctif",
             level: "صعب",
             text: "Exprimez votre doute : « Tu es sûr qu'il ira étudier à Boston ? »",
@@ -8727,12 +8727,12 @@ export const bank: Bank = {
                 "Ça m'étonnerait qu'il va étudier à Boston."
             ],
             answer: 2,
-            explain: "التمرين السابع (ب) في ص٧٢: بعد « ça m'étonnerait que » يأتي subjonctif، فالمستقبل « ira » يصير « aille »، كما في نموذج الصفحة: « ça m'étonnerait que ça lui aille »."
+            explain: "التمرين السابع (ب) في ص٧٤: بعد « ça m'étonnerait que » يأتي subjonctif، فالمستقبل « ira » يصير « aille »، كما في نموذج الصفحة: « ça m'étonnerait que ça lui aille »."
         },
         {
             id: "fr2su6-971",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "ça m'étonnerait que + subjonctif",
             level: "صعب",
             text: "Exprimez votre doute : « Tu penses que les magasins sont encore ouverts à cette heure ? »",
@@ -8743,7 +8743,7 @@ export const bank: Bank = {
                 "Ça m'étonnerait que les magasins soient encore ouverts à cette heure."
             ],
             answer: 3,
-            explain: "ص٧٢: نفس التمرين: صيغة « être » مع « les magasins » في subjonctif هي « soient »، مع بقاء « encore ouverts » كما هي في الجملة الأصلية."
+            explain: "ص٧٤: نفس التمرين: صيغة « être » مع « les magasins » في subjonctif هي « soient »، مع بقاء « encore ouverts » كما هي في الجملة الأصلية."
         },
         {
             id: "fr2su2-957",
@@ -8892,7 +8892,7 @@ export const bank: Bank = {
         {
             id: "fr2su5-954",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "afin de + infinitif",
             level: "متوسط",
             text: "Complétez : « Nous avons choisi ce supermarché afin ... » (nous / bénéficier de certaines promotions)",
@@ -8903,12 +8903,12 @@ export const bank: Bank = {
                 "à bénéficier de certaines promotions"
             ],
             answer: 2,
-            explain: "تمرين الغرض في ص٦٤: الفاعل واحد (« nous » في الجملتين)، فتُستعمل « afin de » مع المصدر مباشرة: « afin de bénéficier de certaines promotions ». أما « afin que » فتُستعمل عند اختلاف الفاعل."
+            explain: "تمرين الغرض في ص٦٦: الفاعل واحد (« nous » في الجملتين)، فتُستعمل « afin de » مع المصدر مباشرة: « afin de bénéficier de certaines promotions ». أما « afin que » فتُستعمل عند اختلاف الفاعل."
         },
         {
             id: "fr2su5-955",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "pour que + subjonctif",
             level: "متوسط",
             text: "Complétez : « Vous faites de la publicité pour ... » (les clients / venir plus nombreux)",
@@ -8919,12 +8919,12 @@ export const bank: Bank = {
                 "que les clients viennent plus nombreux"
             ],
             answer: 3,
-            explain: "في ص٦٤ الفاعل مختلف: « vous » يقوم بالإعلان و« les clients » هم الذين يأتون، فتُستعمل « pour que » مع الـ subjonctif: « pour que les clients viennent plus nombreux ». و« pour » وحدها لا تُتبع بـ « que »."
+            explain: "في ص٦٦ الفاعل مختلف: « vous » يقوم بالإعلان و« les clients » هم الذين يأتون، فتُستعمل « pour que » مع الـ subjonctif: « pour que les clients viennent plus nombreux ». و« pour » وحدها لا تُتبع بـ « que »."
         },
         {
             id: "fr2su5-956",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "afin que + subjonctif",
             level: "متوسط",
             text: "Complétez : « J'ai porté plainte contre ce commerçant afin ... » (il / faire plus attention à ses prix)",
@@ -8935,12 +8935,12 @@ export const bank: Bank = {
                 "qu'il ferait plus attention à ses prix"
             ],
             answer: 0,
-            explain: "اختلاف الفاعل (« j' » / « il ») يفرض « afin que » + subjonctif، وصيغة « faire » هي « fasse »: « afin qu'il fasse plus attention à ses prix » (تمرين ص٦٤)."
+            explain: "اختلاف الفاعل (« j' » / « il ») يفرض « afin que » + subjonctif، وصيغة « faire » هي « fasse »: « afin qu'il fasse plus attention à ses prix » (تمرين ص٦٦)."
         },
         {
             id: "fr2su5-957",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "de manière que + subjonctif",
             level: "متوسط",
             text: "Complétez : « N'attendez pas plus d'une semaine de manière ... » (vous / pouvoir annuler votre commande)",
@@ -8951,12 +8951,12 @@ export const bank: Bank = {
                 "que vous pourrez annuler votre commande"
             ],
             answer: 1,
-            explain: "« de manière que » تسلك مسلك « de façon que »: تُتبع بالـ subjonctif، وصيغة « pouvoir » مع « vous » هي « puissiez »: « de manière que vous puissiez annuler votre commande » (ص٦٤)."
+            explain: "« de manière que » تسلك مسلك « de façon que »: تُتبع بالـ subjonctif، وصيغة « pouvoir » مع « vous » هي « puissiez »: « de manière que vous puissiez annuler votre commande » (ص٦٦)."
         },
         {
             id: "fr2su5-958",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "de façon que + subjonctif",
             level: "متوسط",
             text: "Complétez : « Elle passe sa commande maintenant de façon ... » (sa table / arriver samedi prochain)",
@@ -8967,12 +8967,12 @@ export const bank: Bank = {
                 "de façon sa table arrive samedi prochain"
             ],
             answer: 2,
-            explain: "الفاعل مختلف (« elle » / « sa table ») فيلزم « de façon que » + subjonctif، وصيغة « arriver » هي « arrive »: « de façon que sa table arrive samedi prochain » (تمرين ص٦٤)."
+            explain: "الفاعل مختلف (« elle » / « sa table ») فيلزم « de façon que » + subjonctif، وصيغة « arriver » هي « arrive »: « de façon que sa table arrive samedi prochain » (تمرين ص٦٦)."
         },
         {
             id: "fr2su5-959",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "pour que + subjonctif",
             level: "متوسط",
             text: "Complétez : « Versez un acompte pour ... » (votre commande / être définitive)",
@@ -8983,12 +8983,12 @@ export const bank: Bank = {
                 "que votre commande soit définitive"
             ],
             answer: 3,
-            explain: "« pour » + فاعل مختلف تستلزم « que » والـ subjonctif، وصيغة « être » هي « soit »: « pour que votre commande soit définitive » (ص٦٤)."
+            explain: "« pour » + فاعل مختلف تستلزم « que » والـ subjonctif، وصيغة « être » هي « soit »: « pour que votre commande soit définitive » (ص٦٦)."
         },
         {
             id: "fr2su5-960",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "participe présent et proposition participiale",
             level: "متوسط",
             text: "Transformez avec un participe présent : « Mes parents ont du temps libre ; ils visitent souvent des expositions de peinture. »",
@@ -8999,12 +8999,12 @@ export const bank: Bank = {
                 "En ayant du temps libre, mes parents visiteraient souvent des expositions de peinture."
             ],
             answer: 0,
-            explain: "قاعدة ص٦٤: النعت الحالي يُعلَّق على فاعل الجملة الرئيسية إذا كان الفاعل واحدًا، بلا ضمير وبلا « en »: « Ne pouvant me renseigner, le vendeur a appelé un responsable. » وهنا الفاعل واحد (mes parents) فالحل: « Ayant du temps libre, mes parents visitent souvent des expositions de peinture. »"
+            explain: "قاعدة ص٦٦: النعت الحالي يُعلَّق على فاعل الجملة الرئيسية إذا كان الفاعل واحدًا، بلا ضمير وبلا « en »: « Ne pouvant me renseigner, le vendeur a appelé un responsable. » وهنا الفاعل واحد (mes parents) فالحل: « Ayant du temps libre, mes parents visitent souvent des expositions de peinture. »"
         },
         {
             id: "fr2su5-961",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "proposition participiale",
             level: "متوسط",
             text: "Transformez avec une proposition participiale : « Les promotions sont terminées ; je n'achète plus rien dans les grands magasins. »",
@@ -9015,12 +9015,12 @@ export const bank: Bank = {
                 "Les promotions étant terminées, je n'achèterai plus rien dans les grands magasins."
             ],
             answer: 1,
-            explain: "الفاعلان مختلفان (« les promotions » / « je »)، فتُستعمل الجملة المشاركة بفاعلها المستقل كما في مثال ص٦٤: « Le vendeur ne pouvant me renseigner, j'ai appelé un responsable. » ولا يصحّ حذف الفاعل ولا استعمال « en »."
+            explain: "الفاعلان مختلفان (« les promotions » / « je »)، فتُستعمل الجملة المشاركة بفاعلها المستقل كما في مثال ص٦٦: « Le vendeur ne pouvant me renseigner, j'ai appelé un responsable. » ولا يصحّ حذف الفاعل ولا استعمال « en »."
         },
         {
             id: "fr2su5-962",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             topic: "proposition participiale au passé",
             level: "متوسط",
             text: "Transformez avec une proposition participiale : « Les clients ont porté plainte contre le directeur ; le supermarché a fermé le mois dernier. »",
@@ -9031,7 +9031,7 @@ export const bank: Bank = {
                 "Les clients portant plainte contre le directeur, le supermarché ferme le mois dernier."
             ],
             answer: 2,
-            explain: "الفاعلان مختلفان، والحدث سابق، فتُصاغ الجملة المشاركة بـ « ayant » + اسم المفعول: « Les clients ayant porté plainte contre le directeur, le supermarché a fermé le mois dernier » (تمرين ص٦٤)."
+            explain: "الفاعلان مختلفان، والحدث سابق، فتُصاغ الجملة المشاركة بـ « ayant » + اسم المفعول: « Les clients ayant porté plainte contre le directeur, le supermarché a fermé le mois dernier » (تمرين ص٦٦)."
         },
         {
             id: "fr2su2-965",
@@ -9063,7 +9063,7 @@ export const bank: Bank = {
                 "Il faut lui les offrir."
             ],
             answer: 0,
-            explain: "« à votre fille » تصير « lui »، و« des livres » كمية غير محدّدة تصير « en »؛ والترتيب المطبوع في تمارين ص٢٥ و٣٠: المفعول غير المباشر ثم « en »: « Il faut lui en offrir. »"
+            explain: "« à votre fille » تصير « lui »، و« des livres » كمية غير محدّدة تصير « en »؛ والترتيب المطبوع في تمارين ص٢٥ و ٣٠: المفعول غير المباشر ثم « en »: « Il faut lui en offrir. »"
         },
         {
             id: "fr2su2-967",
@@ -9324,7 +9324,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-972",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "classer regret et exaspération",
             level: "متوسط",
             text: "Classez cette phrase : « Arrête de te plaindre ; je n'en peux plus ! Il y a des gens bien plus malheureux que toi. » Elle exprime ...",
@@ -9335,12 +9335,12 @@ export const bank: Bank = {
                 "l'exaspération"
             ],
             answer: 3,
-            explain: "« Je n'en peux plus ! » من قائمة الضيق في ص٦٩، والأمر « Arrête de te plaindre » يعلن أن المتكلّم فقد صبره، لا أنه يأسف على شيء فات."
+            explain: "« Je n'en peux plus ! » من قائمة الضيق في ص٧١، والأمر « Arrête de te plaindre » يعلن أن المتكلّم فقد صبره، لا أنه يأسف على شيء فات."
         },
         {
             id: "fr2su6-973",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "classer regret et exaspération",
             level: "متوسط",
             text: "Classez cette phrase : « Je sais, je sais, le tabac, c'est mauvais pour la santé, j'ai déjà entendu ça quelque part ! » Elle exprime ...",
@@ -9351,12 +9351,12 @@ export const bank: Bank = {
                 "la menace"
             ],
             answer: 0,
-            explain: "« Je sais, je sais... Tu me l'as déjà dit ! » و« j'ai déjà entendu ça » من قائمة الضيق في ص٦٩: المتكلّم يضيق بتكرار النصيحة نفسها، لا يسأل ولا يأسف."
+            explain: "« Je sais, je sais... Tu me l'as déjà dit ! » و« j'ai déjà entendu ça » من قائمة الضيق في ص٧١: المتكلّم يضيق بتكرار النصيحة نفسها، لا يسأل ولا يأسف."
         },
         {
             id: "fr2su6-974",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "classer regret et exaspération",
             level: "متوسط",
             text: "Classez cette phrase : « Ah, si j'avais quinze ans de moins, j'irais vivre à Tahiti ! » Elle exprime ...",
@@ -9367,12 +9367,12 @@ export const bank: Bank = {
                 "la menace"
             ],
             answer: 1,
-            explain: "« Ah, si j'étais plus jeune... ! » مطبوعة في قائمة الأسف في ص٦٩: صيغة « si » مع الماضي الناقص تُصوّر ما لا يمكن تحقيقه الآن، ومنه الأسف على ما فات."
+            explain: "« Ah, si j'étais plus jeune... ! » مطبوعة في قائمة الأسف في ص٧١: صيغة « si » مع الماضي الناقص تُصوّر ما لا يمكن تحقيقه الآن، ومنه الأسف على ما فات."
         },
         {
             id: "fr2su6-975",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "classer regret et exaspération",
             level: "متوسط",
             text: "Classez cette phrase : « Écoute, on ne peut pas passer son temps à regarder la télé, allez, va te promener ! » Elle exprime ...",
@@ -9383,12 +9383,12 @@ export const bank: Bank = {
                 "la menace"
             ],
             answer: 2,
-            explain: "الأمر المتكرّر (« allez, va te promener ! ») والرفض (« on ne peut pas passer son temps à ») يعلنان ضيقًا من سلوك متكرّر، وهو باب الضيق في ص٦٩ لا باب الأسف."
+            explain: "الأمر المتكرّر (« allez, va te promener ! ») والرفض (« on ne peut pas passer son temps à ») يعلنان ضيقًا من سلوك متكرّر، وهو باب الضيق في ص٧١ لا باب الأسف."
         },
         {
             id: "fr2su6-976",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             topic: "classer regret et exaspération",
             level: "متوسط",
             text: "Classez cette phrase : « Si c'était à refaire, j'irais vivre à la campagne ! » Elle exprime ...",
@@ -9399,7 +9399,7 @@ export const bank: Bank = {
                 "le regret"
             ],
             answer: 3,
-            explain: "« Si c'était à refaire » تُصوّر حياة أخرى كان يمكن أن تكون، وهو أسف على خيار ماضٍ، على غرار « Si nous avions su, nous serions arrivés un peu plus tôt ! » في قائمة ص٦٩."
+            explain: "« Si c'était à refaire » تُصوّر حياة أخرى كان يمكن أن تكون، وهو أسف على خيار ماضٍ، على غرار « Si nous avions su, nous serions arrivés un peu plus tôt ! » في قائمة ص٧١."
         },
         {
             id: "fr2su4-962",
@@ -9724,7 +9724,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-977",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             topic: "bien que + subjonctif",
             level: "متوسط",
             text: "Transformez en utilisant « bien que » : « Les cours sont rigoureux, et pourtant motivants. »",
@@ -9735,12 +9735,12 @@ export const bank: Bank = {
                 "Bien que les cours soient rigoureux, pourtant ils sont motivants."
             ],
             answer: 0,
-            explain: "جدول « LA CONCESSION » في ص٧١ ينصّ على أن « bien que » يُتبع بالـ subjonctif: « Bien que je ne sache parler aucune langue étrangère, j'aime voyager. » فالفعل « être » يصير « soient »، ويُحذف الرابط « et pourtant » لأن أداة التنازل تحمل معناه."
+            explain: "جدول « LA CONCESSION » في ص٧٣ ينصّ على أن « bien que » يُتبع بالـ subjonctif: « Bien que je ne sache parler aucune langue étrangère, j'aime voyager. » فالفعل « être » يصير « soient »، ويُحذف الرابط « et pourtant » لأن أداة التنازل تحمل معناه."
         },
         {
             id: "fr2su6-978",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             topic: "bien que + subjonctif",
             level: "متوسط",
             text: "Transformez en utilisant « bien que » : « Ma femme apprend très vite, mais elle a abandonné son cours de langue. »",
@@ -9751,12 +9751,12 @@ export const bank: Bank = {
                 "Bien que ma femme apprenne très vite, elle abandonnera son cours de langue."
             ],
             answer: 1,
-            explain: "من تمرين التحويل في ص٧١: صيغة « apprendre » في الـ subjonctif هي « apprenne »، ولا تُجمع « bien que » مع « mais » في الجملة نفسها، والزمن يبقى كما هو في الأصل (passé composé)."
+            explain: "من تمرين التحويل في ص٧٣: صيغة « apprendre » في الـ subjonctif هي « apprenne »، ولا تُجمع « bien que » مع « mais » في الجملة نفسها، والزمن يبقى كما هو في الأصل (passé composé)."
         },
         {
             id: "fr2su6-979",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             topic: "malgré + nom",
             level: "متوسط",
             text: "Transformez avec « malgré » : « Bien que je ne sache parler aucune langue étrangère, j'aime voyager. »",
@@ -9767,12 +9767,12 @@ export const bank: Bank = {
                 "Malgré mon manque d'expérience en langues étrangères, j'aimerais voyager."
             ],
             answer: 2,
-            explain: "ص٧١ يعرض الصيغتين متقابلتين: « Bien que je ne sache parler aucune langue étrangère, j'aime voyager. » و« Malgré mon manque d'expérience en langues étrangères, j'aime voyager. » فـ « malgré » تُتبع باسم لا بجملة، والجملة الرئيسية تبقى على حالها."
+            explain: "ص٧٣ يعرض الصيغتين متقابلتين: « Bien que je ne sache parler aucune langue étrangère, j'aime voyager. » و« Malgré mon manque d'expérience en langues étrangères, j'aime voyager. » فـ « malgré » تُتبع باسم لا بجملة، والجملة الرئيسية تبقى على حالها."
         },
         {
             id: "fr2su6-980",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "quand bien même + conditionnel",
             level: "متوسط",
             text: "Complétez : « Quand bien même Pierre ... étudier aux États-Unis, il ne vivrait pas là-bas. »",
@@ -9783,12 +9783,12 @@ export const bank: Bank = {
                 "partirait"
             ],
             answer: 3,
-            explain: "جدول « LA CONDITION CONCESSIVE » في ص٧٥: « quand bien même » + conditionnel، ومثاله « Quand bien même j'aurais étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin. » فالصيغة هنا « partirait » لا الـ subjonctif ولا المستقبل."
+            explain: "جدول « LA CONDITION CONCESSIVE » في ص٧٧: « quand bien même » + conditionnel، ومثاله « Quand bien même j'aurais étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin. » فالصيغة هنا « partirait » لا الـ subjonctif ولا المستقبل."
         },
         {
             id: "fr2su6-981",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "à supposer que + subjonctif",
             level: "متوسط",
             text: "Complétez : « À supposer que Sophie ... son bac, elle ne pourra pas suivre ces cours. »",
@@ -9799,12 +9799,12 @@ export const bank: Bank = {
                 "obtiendrait"
             ],
             answer: 0,
-            explain: "« à supposer que » يطلب الـ subjonctif (ص٧٢ و٧٥)، وصيغة « obtenir » مع « Sophie » هي « obtienne ». والجملة الرئيسية تبقى على مستقبلها « elle ne pourra pas »."
+            explain: "« à supposer que » يطلب الـ subjonctif (ص٧٤ و ٧٧)، وصيغة « obtenir » مع « Sophie » هي « obtienne ». والجملة الرئيسية تبقى على مستقبلها « elle ne pourra pas »."
         },
         {
             id: "fr2su6-982",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             topic: "même si + indicatif",
             level: "متوسط",
             text: "Complétez : « Même si mes parents ... parler de cette école, ils ne pourront pas payer les frais de scolarité. »",
@@ -9815,12 +9815,12 @@ export const bank: Bank = {
                 "entendissent"
             ],
             answer: 1,
-            explain: "« même si » يتبع بالـ indicatif ويخضع لقواعد « si » نفسها (ص٧٢): لا مستقبل بعده، فالمضارع « entendent » هو الصحيح، كما في « Même si j'ai du temps, je n'y arriverai pas »."
+            explain: "« même si » يتبع بالـ indicatif ويخضع لقواعد « si » نفسها (ص٧٤): لا مستقبل بعده، فالمضارع « entendent » هو الصحيح، كما في « Même si j'ai du temps, je n'y arriverai pas »."
         },
         {
             id: "fr2su6-983",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "ça m'étonnerait que + subjonctif",
             level: "متوسط",
             text: "Exprimez votre doute : « Tu es sûr que ton fils obtiendra ce prêt ? »",
@@ -9831,12 +9831,12 @@ export const bank: Bank = {
                 "Ça m'étonnerait que ton fils obtiendrait ce prêt."
             ],
             answer: 2,
-            explain: "من تمرين ص٧٢: للتعبير عن الشك في كلام الآخر نستعمل « ça m'étonnerait que » + subjonctif، كما في المثال المطبوع « Non, ça m'étonnerait que ça lui aille. » وصيغة « obtenir » هي « obtienne »."
+            explain: "من تمرين ص٧٤: للتعبير عن الشك في كلام الآخر نستعمل « ça m'étonnerait que » + subjonctif، كما في المثال المطبوع « Non, ça m'étonnerait que ça lui aille. » وصيغة « obtenir » هي « obtienne »."
         },
         {
             id: "fr2su6-984",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "ça m'étonnerait que + subjonctif",
             level: "متوسط",
             text: "Exprimez votre doute : « Vous pensez qu'on peut stationner ici ? »",
@@ -9847,7 +9847,7 @@ export const bank: Bank = {
                 "Ça m'étonnerait qu'on puisse stationner ici."
             ],
             answer: 3,
-            explain: "« ça m'étonnerait que » + subjonctif (ص٧٢)، وصيغة « pouvoir » مع « on » هي « puisse ». والـ indicatif والمستقبل والشرطي لا تصلح بعد هذه العبارة."
+            explain: "« ça m'étonnerait que » + subjonctif (ص٧٤)، وصيغة « pouvoir » مع « on » هي « puisse ». والـ indicatif والمستقبل والشرطي لا تصلح بعد هذه العبارة."
         },
         {
             id: "fr2su5-969",
@@ -9884,7 +9884,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-985",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             topic: "proposition participiale au passé",
             level: "متوسط",
             text: "Transformez : « Pierre s'est perfectionné en allemand, puis il a accepté un poste de professeur de français à Berlin. »",
@@ -9895,12 +9895,12 @@ export const bank: Bank = {
                 "Étant perfectionné en allemand, Pierre a accepté un poste de professeur de français à Berlin."
             ],
             answer: 2,
-            explain: "تمرين ص٧٥: الفعل الانعكاسي « se perfectionner » يبقى انعكاسيًّا في العبارة المشاركة الماضية فيصير « s'étant perfectionné »، والزمن يبقى ماضيًا مركّبًا في الجملة الرئيسية. و« ayant perfectionné » تحتاج مفعولًا به، و« étant perfectionné » اسم مفعول لا عبارة مشاركة."
+            explain: "تمرين ص٧٧: الفعل الانعكاسي « se perfectionner » يبقى انعكاسيًّا في العبارة المشاركة الماضية فيصير « s'étant perfectionné »، والزمن يبقى ماضيًا مركّبًا في الجملة الرئيسية. و« ayant perfectionné » تحتاج مفعولًا به، و« étant perfectionné » اسم مفعول لا عبارة مشاركة."
         },
         {
             id: "fr2seval-988",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "discours rapporté au passé",
             level: "متوسط",
             text: "Complétez : « ... et je leur ai dit que nous aimerions qu'ils ... passer une semaine de vacances chez nous. » (venir)",
@@ -9911,12 +9911,12 @@ export const bank: Bank = {
                 "viendront"
             ],
             answer: 0,
-            explain: "التمرين الأول في ص١٢٤: بعد فعل قول في الماضي، فعل التمني « aimerions » يبقى في الـ conditionnel، والفعل التابع له يبقى في الـ subjonctif الحاضر « viennent » لأن الرغبة ما زالت قائمة، لا في الشرطي ولا في المستقبل."
+            explain: "التمرين الأول في ص١٢٨: بعد فعل قول في الماضي، فعل التمني « aimerions » يبقى في الـ conditionnel، والفعل التابع له يبقى في الـ subjonctif الحاضر « viennent » لأن الرغبة ما زالت قائمة، لا في الشرطي ولا في المستقبل."
         },
         {
             id: "fr2seval-989",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "discours rapporté au passé",
             level: "متوسط",
             text: "Complétez : « ... et ils souhaitent que nous ... bientôt nous voir. » (pouvoir)",
@@ -9927,12 +9927,12 @@ export const bank: Bank = {
                 "pourrions"
             ],
             answer: 1,
-            explain: "التمرين الأول في ص١٢٤: « ... et ils souhaitent que nous puissions bientôt nous voir. » تعبير الرغبة « souhaitent que » يطلب الـ subjonctif، وصيغة « pouvoir » مع « nous » هي « puissions »، لا المضارع ولا المستقبل."
+            explain: "التمرين الأول في ص١٢٨: « ... et ils souhaitent que nous puissions bientôt nous voir. » تعبير الرغبة « souhaitent que » يطلب الـ subjonctif، وصيغة « pouvoir » مع « nous » هي « puissions »، لا المضارع ولا المستقبل."
         },
         {
             id: "fr2seval-990",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "discours rapporté au passé",
             level: "متوسط",
             text: "Complétez : « ... et qu'ils ... de passer quelques jours avec nous à la fin du mois. » (essayer)",
@@ -9943,12 +9943,12 @@ export const bank: Bank = {
                 "avaient essayé"
             ],
             answer: 2,
-            explain: "في نقل الكلام إلى الماضي يتحوّل المستقبل إلى شرطي: « Ils m'ont promis qu'ils nous appelleraient » (ص١٢٤). فـ « essaieront » تصير « essaieraient » لأن الوعد ماضٍ والحدث مستقبل بالنسبة إليه."
+            explain: "في نقل الكلام إلى الماضي يتحوّل المستقبل إلى شرطي: « Ils m'ont promis qu'ils nous appelleraient » (ص١٢٨). فـ « essaieront » تصير « essaieraient » لأن الوعد ماضٍ والحدث مستقبل بالنسبة إليه."
         },
         {
             id: "fr2seval-991",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             topic: "subjonctif après un sentiment",
             level: "متوسط",
             text: "Complétez : « Ils sont contents que tout ... bien pour nous. » (aller)",
@@ -9959,12 +9959,12 @@ export const bank: Bank = {
                 "aille"
             ],
             answer: 3,
-            explain: "التمرين الأول في ص١٢٤: بعد تعبير الشعور « ils sont contents que » يلزم الـ subjonctif، وصيغة « aller » هي « aille ». والـ indicatif « va » والمستقبل « ira » لا يصلحان بعد هذا التعبير."
+            explain: "التمرين الأول في ص١٢٨: بعد تعبير الشعور « ils sont contents que » يلزم الـ subjonctif، وصيغة « aller » هي « aille ». والـ indicatif « va » والمستقبل « ira » لا يصلحان بعد هذا التعبير."
         },
         {
             id: "fr2seval-992",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             topic: "pour + durée prévue",
             level: "متوسط",
             text: "Complétez : « Nous allons rentrer au Caire ... les vacances de printemps. »",
@@ -9975,12 +9975,12 @@ export const bank: Bank = {
                 "dans"
             ],
             answer: 0,
-            explain: "رسالة Amin في ص١٢٤ تستعمل « pour » للحديث عن مدة مقصودة مستقبلًا: « Nous allons rentrer au Caire pour les vacances de printemps. » أما « pendant » فللمدة التي يستغرقها الفعل، و« depuis » لما بدأ في الماضي، و« dans » للحظة المستقبل."
+            explain: "رسالة Amin في ص١٢٨ تستعمل « pour » للحديث عن مدة مقصودة مستقبلًا: « Nous allons rentrer au Caire pour les vacances de printemps. » أما « pendant » فللمدة التي يستغرقها الفعل، و« depuis » لما بدأ في الماضي، و« dans » للحظة المستقبل."
         },
         {
             id: "fr2seval-993",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "subjonctif après le regret",
             level: "متوسط",
             text: "Complétez : « Je regrette qu'ils ... si âgés et qu'ils ne ... plus voyager. » (être / pouvoir)",
@@ -9991,12 +9991,12 @@ export const bank: Bank = {
                 "soient / peuvent"
             ],
             answer: 1,
-            explain: "التمرين الثالث (ج) في ص١٢٤: « Je regrette que » تعبير شعور يطلب الـ subjonctif في الفعلين معًا: « soient » و« puissent ». ولا يجوز الخلط بين الـ subjonctif والـ indicatif في الجملتين المنسوقتين."
+            explain: "التمرين الثالث (ج) في ص١٢٨: « Je regrette que » تعبير شعور يطلب الـ subjonctif في الفعلين معًا: « soient » و« puissent ». ولا يجوز الخلط بين الـ subjonctif والـ indicatif في الجملتين المنسوقتين."
         },
         {
             id: "fr2seval-994",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "conditionnel après « faire mieux de »",
             level: "متوسط",
             text: "Complétez : « Tu ... mieux de prendre le métro : tu es arrivé en retard et le spectacle a déjà commencé ! » (faire)",
@@ -10007,12 +10007,12 @@ export const bank: Bank = {
                 "fasses"
             ],
             answer: 2,
-            explain: "التمرين الثالث (هـ) في ص١٢٤: التعبير « faire mieux de » يُستعمل في الـ conditionnel للنصيحة أو اللوم: « Tu ferais mieux de prendre le métro. » و« feras » مستقبل و« fasses » subjonctif، ولا يصلحان هنا."
+            explain: "التمرين الثالث (هـ) في ص١٢٨: التعبير « faire mieux de » يُستعمل في الـ conditionnel للنصيحة أو اللوم: « Tu ferais mieux de prendre le métro. » و« feras » مستقبل و« fasses » subjonctif، ولا يصلحان هنا."
         },
         {
             id: "fr2seval-995",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "futur dans le passé",
             level: "متوسط",
             text: "Complétez : « Un chercheur a annoncé à la télévision qu'on ... davantage les énergies renouvelables comme le vent et l'eau. » (utiliser)",
@@ -10023,12 +10023,12 @@ export const bank: Bank = {
                 "utiliserait"
             ],
             answer: 3,
-            explain: "التمرين الثالث (ز) في ص١٢٤: بعد فعل قول في الماضي، المستقبل يتحوّل إلى شرطي: « a annoncé ... qu'on utiliserait ». والـ imparfait « utilisait » يصلح للوصف لا للإعلان عن أمر مستقبلي."
+            explain: "التمرين الثالث (ز) في ص١٢٨: بعد فعل قول في الماضي، المستقبل يتحوّل إلى شرطي: « a annoncé ... qu'on utiliserait ». والـ imparfait « utilisait » يصلح للوصف لا للإعلان عن أمر مستقبلي."
         },
         {
             id: "fr2seval-996",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "imparfait après un verbe déclaratif",
             level: "متوسط",
             text: "Complétez : « Il a expliqué que depuis quelques années, on ... sans compter l'énergie nucléaire. » (consommer)",
@@ -10039,12 +10039,12 @@ export const bank: Bank = {
                 "consommera"
             ],
             answer: 0,
-            explain: "التمرين الثالث (ز) في ص١٢٤: الفعل « a expliqué » في الماضي، والوصف المستمر في الماضي يكون في الـ imparfait: « on consommait sans compter ». أما الشرطي فيعبّر عن أمر آتٍ، ولا يناسب « depuis quelques années »."
+            explain: "التمرين الثالث (ز) في ص١٢٨: الفعل « a expliqué » في الماضي، والوصف المستمر في الماضي يكون في الـ imparfait: « on consommait sans compter ». أما الشرطي فيعبّر عن أمر آتٍ، ولا يناسب « depuis quelques années »."
         },
         {
             id: "fr2seval-997",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات: تعريف ← كلمة",
             level: "متوسط",
             text: "Quel mot du récit désigne « une femme qui s'oppose à une autre femme pour gagner l'amour d'un même homme » ?",
@@ -10055,12 +10055,12 @@ export const bank: Bank = {
                 "une sentence"
             ],
             answer: 0,
-            explain: "تمرين المطابقة في ص١٢٣ يعرّف « une rivale » بأنها « une femme qui s'oppose à une autre femme pour gagner l'amour d'un même homme ». أما « la dot » فمال تجلبه المرأة عند الزواج، و« la serre » غرفة زجاجية للنباتات."
+            explain: "تمرين المطابقة في ص١٢٧ يعرّف « une rivale » بأنها « une femme qui s'oppose à une autre femme pour gagner l'amour d'un même homme ». أما « la dot » فمال تجلبه المرأة عند الزواج، و« la serre » غرفة زجاجية للنباتات."
         },
         {
             id: "fr2seval-998",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات: تعريف ← كلمة",
             level: "متوسط",
             text: "Quel mot du récit signifie « très laid » ?",
@@ -10071,12 +10071,12 @@ export const bank: Bank = {
                 "traître"
             ],
             answer: 1,
-            explain: "في جدول ص١٢٣: « Hideux : très laid. » و« impassible » من لا يُظهر مشاعره، و« avare » غنيّ لا ينفق، و« traître » من يخون بلده أو صديقه، وليست واحدة منها بمعنى القبح."
+            explain: "في جدول ص١٢٧: « Hideux : très laid. » و« impassible » من لا يُظهر مشاعره، و« avare » غنيّ لا ينفق، و« traître » من يخون بلده أو صديقه، وليست واحدة منها بمعنى القبح."
         },
         {
             id: "fr2seval-999",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات: تعريف ← كلمة",
             level: "متوسط",
             text: "Quel verbe du récit signifie « avouer ses fautes » ?",
@@ -10087,12 +10087,12 @@ export const bank: Bank = {
                 "sacrifier"
             ],
             answer: 2,
-            explain: "جدول ص١٢٣: « S'accuser : avouer ses fautes. » أما « ôter » فبمعنى « enlever »، و« sacrifier » بمعنى التضحية، فلا تدلّ أي منهما على الاعتراف بالذنب."
+            explain: "جدول ص١٢٧: « S'accuser : avouer ses fautes. » أما « ôter » فبمعنى « enlever »، و« sacrifier » بمعنى التضحية، فلا تدلّ أي منهما على الاعتراف بالذنب."
         },
         {
             id: "fr2seval-1000",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات: تعريف ← كلمة",
             level: "متوسط",
             text: "Quel mot du récit désigne « un instrument qui permet de voir de très loin » ?",
@@ -10103,12 +10103,12 @@ export const bank: Bank = {
                 "un télescope"
             ],
             answer: 3,
-            explain: "جدول ص١٢٣: « Un télescope : un instrument qui permet de voir de très loin. » أما « le gibet » فآلة شنق المحكوم عليهم، و« le cachot » زنزانة السجناء."
+            explain: "جدول ص١٢٧: « Un télescope : un instrument qui permet de voir de très loin. » أما « le gibet » فآلة شنق المحكوم عليهم، و« le cachot » زنزانة السجناء."
         },
         {
             id: "fr2seval-1001",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات: تعريف ← كلمة",
             level: "متوسط",
             text: "Quel mot du récit désigne « la décision d'un juge » ?",
@@ -10119,12 +10119,12 @@ export const bank: Bank = {
                 "une rivale"
             ],
             answer: 0,
-            explain: "جدول ص١٢٣: « Une sentence : la décision d'un juge. » وهي غير « la grâce » التي هي العفو عن المحكوم عليه، وغير « la dot » التي هي مال الزوجة."
+            explain: "جدول ص١٢٧: « Une sentence : la décision d'un juge. » وهي غير « la grâce » التي هي العفو عن المحكوم عليه، وغير « la dot » التي هي مال الزوجة."
         },
         {
             id: "fr2seval-1002",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "المفردات: تعريف ← كلمة",
             level: "متوسط",
             text: "Quel mot du récit désigne « l'argent qu'apporte la femme quand elle se marie » ?",
@@ -10135,12 +10135,12 @@ export const bank: Bank = {
                 "la rivale"
             ],
             answer: 1,
-            explain: "جدول ص١٢٣: « La dot : l'argent qu'apporte la femme quand elle se marie. » وهي غير « la grâce » (العفو) وغير « la sentence » (حكم القاضي)، فالمعاني الثلاثة متجاورة في الجدول ومختلفة."
+            explain: "جدول ص١٢٧: « La dot : l'argent qu'apporte la femme quand elle se marie. » وهي غير « la grâce » (العفو) وغير « la sentence » (حكم القاضي)، فالمعاني الثلاثة متجاورة في الجدول ومختلفة."
         },
         {
             id: "fr2seval-1003",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "تفسير التعبيرات",
             level: "متوسط",
             text: "Que veut dire « ce van Baerle ne va pas faire de vieux os » ?",
@@ -10156,7 +10156,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1004",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             topic: "تفسير التعبيرات",
             level: "متوسط",
             text: "Que signifie « il change la peine de mort contre la prison à vie » ?",
@@ -10167,12 +10167,12 @@ export const bank: Bank = {
                 "il remplace la condamnation à mort par une peine de prison à perpétuité"
             ],
             answer: 3,
-            explain: "صيغة « changer une chose contre une autre » تعني الاستبدال: الحكم بالإعدام يُستبدل بالسجن مدى الحياة، كما في تعبيرات الحكاية في ص١٢٣. ولا تعني الجمع بين العقوبتين ولا الإلغاء ولا العكس."
+            explain: "صيغة « changer une chose contre une autre » تعني الاستبدال: الحكم بالإعدام يُستبدل بالسجن مدى الحياة، كما في تعبيرات الحكاية في ص١٢٧. ولا تعني الجمع بين العقوبتين ولا الإلغاء ولا العكس."
         },
         {
             id: "fr2seval-1005",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "فهم النص",
             level: "متوسط",
             text: "À partir de quelles générations les jeunes filles ont-elles commencé à sortir plus fréquemment diplômées de l'enseignement supérieur ?",
@@ -10183,12 +10183,12 @@ export const bank: Bank = {
                 "les générations nées en mille neuf cent quatre-vingt-dix-huit"
             ],
             answer: 0,
-            explain: "النص في ص١١٠ يفرّق بين تاريخين: نسبة الحاصلات على البكالوريا تجاوزت نسبة الحاصلين « à partir des générations nées au début des années 1950 »، أما خروج الفتيات أكثر تخرّجًا من التعليم العالي فبدأ « à partir des générations nées en 1955 »."
+            explain: "النص في ص١١٤ يفرّق بين تاريخين: نسبة الحاصلات على البكالوريا تجاوزت نسبة الحاصلين « à partir des générations nées au début des années 1950 »، أما خروج الفتيات أكثر تخرّجًا من التعليم العالي فبدأ « à partir des générations nées en 1955 »."
         },
         {
             id: "fr2seval-1006",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "فهم النص",
             level: "متوسط",
             text: "Que s'est-il passé pour les générations nées en mille neuf cent soixante-dix ?",
@@ -10204,7 +10204,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1007",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "فهم النص",
             level: "متوسط",
             text: "Que dit le texte des domaines du marché du travail ?",
@@ -10215,12 +10215,12 @@ export const bank: Bank = {
                 "les femmes n'accèdent plus aux professions du secteur public"
             ],
             answer: 2,
-            explain: "ص١١٠: « À la fin de l'enseignement supérieur, femmes et hommes entrent dans les mêmes domaines du marché du travail et accèdent aux mêmes types de profession. » وما يبقى هو « des écarts entre sexes », لكنها « faibles »."
+            explain: "ص١١٤: « À la fin de l'enseignement supérieur, femmes et hommes entrent dans les mêmes domaines du marché du travail et accèdent aux mêmes types de profession. » وما يبقى هو « des écarts entre sexes », لكنها « faibles »."
         },
         {
             id: "fr2seval-1008",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "فهم النص",
             level: "متوسط",
             text: "Selon la dernière phrase du texte, pourquoi les atouts des femmes sont-ils supérieurs à ceux des hommes ?",
@@ -10236,7 +10236,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1009",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "المفردات",
             level: "متوسط",
             text: "Dans ce texte, on parle des « bachelières ». Une bachelière est ...",
@@ -10252,7 +10252,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1010",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             topic: "vrai ou faux",
             level: "متوسط",
             text: "« La proportion de filles effectuant des études universitaires est aussi importante que pour les garçons. » Cette phrase est ...",
@@ -10263,12 +10263,12 @@ export const bank: Bank = {
                 "fausse : les garçons sont plus nombreux que les filles dans l'enseignement supérieur"
             ],
             answer: 1,
-            explain: "من أسئلة « Cochez les phrases vraies » في ص١١١: النص يقول « Il y a aujourd'hui 120 filles pour 100 garçons dans l'enseignement supérieur »، فنسبة الفتيات أكبر لا مساوية، والبنون ليسوا أكثر عددًا."
+            explain: "من أسئلة « Cochez les phrases vraies » في ص١١٥: النص يقول « Il y a aujourd'hui 120 filles pour 100 garçons dans l'enseignement supérieur »، فنسبة الفتيات أكبر لا مساوية، والبنون ليسوا أكثر عددًا."
         },
         {
             id: "fr2seval-1011",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "تحديد الوثيقة",
             level: "متوسط",
             text: "De quel document ce texte est-il tiré ?",
@@ -10279,12 +10279,12 @@ export const bank: Bank = {
                 "d'un rapport de l'Institut national du cancer"
             ],
             answer: 0,
-            explain: "أسفل النص في ص١١٢: « D'après Valeurs mutualistes, n°225, mai 2003 ». أما L'Étudiant فهو مصدر نصّ « Étudier à l'étranger » في الصفحة التالية، وتاريخ التخطيط (mars dernier) يخصّ إعلان الخطة لا مصدر الوثيقة."
+            explain: "أسفل النص في ص١١٦: « D'après Valeurs mutualistes, n°225, mai 2003 ». أما L'Étudiant فهو مصدر نصّ « Étudier à l'étranger » في الصفحة التالية، وتاريخ التخطيط (mars dernier) يخصّ إعلان الخطة لا مصدر الوثيقة."
         },
         {
             id: "fr2seval-1012",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "تحديد الوثيقة",
             level: "متوسط",
             text: "Quelle est la nature de ce document ?",
@@ -10295,12 +10295,12 @@ export const bank: Bank = {
                 "un dialogue entre deux malades"
             ],
             answer: 1,
-            explain: "النص يعرض معطيات وأرقامًا عن المرض ثم يشرح خطة وطنية بأجزائها وميزانيتها، فهو نصّ إخباري (informatif) لا حكاية ولا مراسلة ولا حوار. وهذا هو أحد بنود سؤال « Identifiez ce document » في ص١١٣."
+            explain: "النص يعرض معطيات وأرقامًا عن المرض ثم يشرح خطة وطنية بأجزائها وميزانيتها، فهو نصّ إخباري (informatif) لا حكاية ولا مراسلة ولا حوار. وهذا هو أحد بنود سؤال « Identifiez ce document » في ص١١٧."
         },
         {
             id: "fr2seval-1013",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "فهم النص",
             level: "متوسط",
             text: "Qui a décidé ce plan de lutte contre le cancer ?",
@@ -10311,12 +10311,12 @@ export const bank: Bank = {
                 "les médecins des hôpitaux universitaires"
             ],
             answer: 2,
-            explain: "ص١١٢: « le président de la République et le gouvernement ont présenté, en mars dernier, un plan quinquennal de lutte contre le cancer ». أما المعهد الوطني للسرطان فقد أُنشئ بهذه المناسبة ليتولّى التنسيق والقيادة، لا القرار."
+            explain: "ص١١٦: « le président de la République et le gouvernement ont présenté, en mars dernier, un plan quinquennal de lutte contre le cancer ». أما المعهد الوطني للسرطان فقد أُنشئ بهذه المناسبة ليتولّى التنسيق والقيادة، لا القرار."
         },
         {
             id: "fr2seval-1014",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "فهم النص",
             level: "متوسط",
             text: "Sur combien d'années s'étend ce plan ?",
@@ -10327,12 +10327,12 @@ export const bank: Bank = {
                 "cinq ans"
             ],
             answer: 3,
-            explain: "النص يسمّي الخطة « un plan quinquennal » ويحدّد هدفها « d'ici à cinq ans ». وكلمة « quinquennal » نفسها تعني الممتدّ على خمس سنوات، كما في جدول المترادفات في ص١١٤."
+            explain: "النص يسمّي الخطة « un plan quinquennal » ويحدّد هدفها « d'ici à cinq ans ». وكلمة « quinquennal » نفسها تعني الممتدّ على خمس سنوات، كما في جدول المترادفات في ص١١٨."
         },
         {
             id: "fr2seval-1015",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "فهم النص",
             level: "متوسط",
             text: "À quoi est consacrée la première partie du plan ?",
@@ -10343,12 +10343,12 @@ export const bank: Bank = {
                 "au renforcement de la recherche médicale"
             ],
             answer: 0,
-            explain: "ص١١٢: « La première partie se donne pour ambition de rattraper le retard de la France en matière de prévention. » أما التكوين فهو الجزء الخامس، وجودة العلاج ومرافقة المرضى هما الجزآن الثالث والرابع، والبحث هو الجزء السادس."
+            explain: "ص١١٦: « La première partie se donne pour ambition de rattraper le retard de la France en matière de prévention. » أما التكوين فهو الجزء الخامس، وجودة العلاج ومرافقة المرضى هما الجزآن الثالث والرابع، والبحث هو الجزء السادس."
         },
         {
             id: "fr2seval-1016",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « la prévention » ?",
@@ -10359,12 +10359,12 @@ export const bank: Bank = {
                 "l'argent versé pour soigner les malades"
             ],
             answer: 1,
-            explain: "شرح المفردات في ص١١٣: « la prévention : la précaution que l'on prend contre certains risques ». والنص يربطها بتغيير السلوك تجاه التبغ والكحول وتعرّض الأطفال للشمس، أي الوقاية قبل المرض."
+            explain: "شرح المفردات في ص١١٧: « la prévention : la précaution que l'on prend contre certains risques ». والنص يربطها بتغيير السلوك تجاه التبغ والكحول وتعرّض الأطفال للشمس، أي الوقاية قبل المرض."
         },
         {
             id: "fr2seval-1017",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « précoce » ?",
@@ -10375,12 +10375,12 @@ export const bank: Bank = {
                 "qui touche seulement les enfants"
             ],
             answer: 2,
-            explain: "شرح المفردات في ص١١٣: « précoce : dont le développement est très rapide ». ومنه « un diagnostic précoce » أي تشخيص مبكّر قبل استفحال المرض."
+            explain: "شرح المفردات في ص١١٧: « précoce : dont le développement est très rapide ». ومنه « un diagnostic précoce » أي تشخيص مبكّر قبل استفحال المرض."
         },
         {
             id: "fr2seval-1018",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "vrai ou faux",
             level: "متوسط",
             text: "« Un dépistage précoce entraîne des soins plus pénibles mais plus efficaces. » Cette affirmation est ...",
@@ -10391,12 +10391,12 @@ export const bank: Bank = {
                 "fausse : le texte parle de traitements moins pénibles et moins invalidants"
             ],
             answer: 3,
-            explain: "ص١١٢: « plus le diagnostic est précoce, plus la chance de guérison est grande, avec des traitements moins pénibles et moins invalidants ». فالكشف المبكر يخفّف العلاج لا يزيده إيلامًا."
+            explain: "ص١١٦: « plus le diagnostic est précoce, plus la chance de guérison est grande, avec des traitements moins pénibles et moins invalidants ». فالكشف المبكر يخفّف العلاج لا يزيده إيلامًا."
         },
         {
             id: "fr2seval-1019",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "vrai ou faux",
             level: "متوسط",
             text: "« On va créer de grands centres de malades du cancer pour qu'ils restent entre eux. » Cette affirmation est ...",
@@ -10407,12 +10407,12 @@ export const bank: Bank = {
                 "on ne sait pas : le texte reste vague sur ce point"
             ],
             answer: 0,
-            explain: "ص١١٢: « Elle annonce aussi la constitution de grands ensembles de recherche, des « cancéropôles ». » فهي مراكز بحث لا مراكز إقامة للمرضى، والجملة تحريف لما يقوله النص."
+            explain: "ص١١٦: « Elle annonce aussi la constitution de grands ensembles de recherche, des « cancéropôles ». » فهي مراكز بحث لا مراكز إقامة للمرضى، والجملة تحريف لما يقوله النص."
         },
         {
             id: "fr2seval-1020",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "تفسير الجمل",
             level: "متوسط",
             text: "Que signifie : « Plus le dépistage est précoce, plus la chance de guérison est grande » ?",
@@ -10423,12 +10423,12 @@ export const bank: Bank = {
                 "la guérison dépend surtout de l'âge du malade"
             ],
             answer: 1,
-            explain: "ص١١٢ يشرح الفكرة: « plus le diagnostic est précoce, plus la chance de guérison est grande ». فالتشخيص المبكر يرفع فرص الشفاء، والنص لا يربط الشفاء بالعمر بل بوقت الكشف."
+            explain: "ص١١٦ يشرح الفكرة: « plus le diagnostic est précoce, plus la chance de guérison est grande ». فالتشخيص المبكر يرفع فرص الشفاء، والنص لا يربط الشفاء بالعمر بل بوقت الكشف."
         },
         {
             id: "fr2seval-1021",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "تحديد الوثيقة",
             level: "متوسط",
             text: "Ce texte est ...",
@@ -10444,7 +10444,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1022",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "فهم النص",
             level: "متوسط",
             text: "Cette formule d'études à l'étranger concerne-t-elle uniquement l'apprentissage d'une langue étrangère ?",
@@ -10455,12 +10455,12 @@ export const bank: Bank = {
                 "non : elle apporte aussi une connaissance d'une culture et une expérience de la communication interculturelle"
             ],
             answer: 3,
-            explain: "مطلع النص في ص١١٥: « Maîtrise d'une langue étrangère (ou de plusieurs), mais aussi connaissance d'une culture et expérience de la communication interculturelle... nombreux sont les atouts à retirer d'une expérience d'études à l'étranger. » فالفائدة أوسع من اللغة وحدها."
+            explain: "مطلع النص في ص١١٩: « Maîtrise d'une langue étrangère (ou de plusieurs), mais aussi connaissance d'une culture et expérience de la communication interculturelle... nombreux sont les atouts à retirer d'une expérience d'études à l'étranger. » فالفائدة أوسع من اللغة وحدها."
         },
         {
             id: "fr2seval-1023",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "فهم النص",
             level: "متوسط",
             text: "Faut-il déjà bien connaître la langue étrangère avant le départ ?",
@@ -10471,12 +10471,12 @@ export const bank: Bank = {
                 "oui, mais seulement pour les pays anglophones"
             ],
             answer: 0,
-            explain: "ص١١٥: « Mais avant de partir, peaufiner son niveau en langues reste indispensable. » أي أن تحسين المستوى اللغوي شرط مسبق، وليس الأمر خاصًّا ببلد دون آخر."
+            explain: "ص١١٩: « Mais avant de partir, peaufiner son niveau en langues reste indispensable. » أي أن تحسين المستوى اللغوي شرط مسبق، وليس الأمر خاصًّا ببلد دون آخر."
         },
         {
             id: "fr2seval-1024",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "فهم النص",
             level: "متوسط",
             text: "Quel conseil le directeur de l'EPF donne-t-il à la fin du texte ?",
@@ -10492,7 +10492,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1025",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "تفسير التعبيرات",
             level: "متوسط",
             text: "Que signifie « Peaufiner son niveau en langues reste indispensable » ?",
@@ -10503,12 +10503,12 @@ export const bank: Bank = {
                 "il faut choisir une langue rare et difficile"
             ],
             answer: 2,
-            explain: "من سؤال « Que signifient les expressions suivantes » في ص١١٦: « Peaufiner son niveau en langues » تعني تحسين المعرفة القائمة وإتقانها أكثر، لا البدء من الصفر ولا بلوغ الكمال."
+            explain: "من سؤال « Que signifient les expressions suivantes » في ص١٢٠: « Peaufiner son niveau en langues » تعني تحسين المعرفة القائمة وإتقانها أكثر، لا البدء من الصفر ولا بلوغ الكمال."
         },
         {
             id: "fr2seval-1026",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "تفسير التعبيرات",
             level: "متوسط",
             text: "Que signifie « Choisir une aventure sans filet » ?",
@@ -10519,12 +10519,12 @@ export const bank: Bank = {
                 "prendre des risques"
             ],
             answer: 3,
-            explain: "من سؤال ص١١٦: « Choisir une aventure sans filet » تعني الإقدام على تجربة بلا شبكة أمان، أي قبول المخاطرة، وهي نقيض « faire un choix raisonnable »."
+            explain: "من سؤال ص١٢٠: « Choisir une aventure sans filet » تعني الإقدام على تجربة بلا شبكة أمان، أي قبول المخاطرة، وهي نقيض « faire un choix raisonnable »."
         },
         {
             id: "fr2seval-1027",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "تفسير التعبيرات",
             level: "متوسط",
             text: "Que signifie « Bénéficier d'une équivalence » ?",
@@ -10535,12 +10535,12 @@ export const bank: Bank = {
                 "obtenir une bourse d'études"
             ],
             answer: 0,
-            explain: "من سؤال ص١١٦: « Bénéficier d'une équivalence » تعني أن تُعترف بالدراسة التي أُنجزت في الخارج، وقد نبّه النص إلى أنها غير مضمونة دائمًا: « mais pas toujours de bénéficier d'une équivalence au retour »."
+            explain: "من سؤال ص١٢٠: « Bénéficier d'une équivalence » تعني أن تُعترف بالدراسة التي أُنجزت في الخارج، وقد نبّه النص إلى أنها غير مضمونة دائمًا: « mais pas toujours de bénéficier d'une équivalence au retour »."
         },
         {
             id: "fr2seval-1028",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "تفسير التعبيرات",
             level: "متوسط",
             text: "Que signifie « Être relégué sur une file d'attente » ?",
@@ -10551,12 +10551,12 @@ export const bank: Bank = {
                 "être obligé de changer d'université"
             ],
             answer: 1,
-            explain: "من سؤال ص١١٧: « Être relégué sur une file d'attente » تعني أن الطالب يُؤجَّل إلى قائمة الانتظار، كما في النص: « les mieux classés obtiennent leur premier vœu, les moins bien notés sont relégués sur une liste d'attente »."
+            explain: "من سؤال ص١٢١: « Être relégué sur une file d'attente » تعني أن الطالب يُؤجَّل إلى قائمة الانتظار، كما في النص: « les mieux classés obtiennent leur premier vœu, les moins bien notés sont relégués sur une liste d'attente »."
         },
         {
             id: "fr2seval-1029",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « une exonération » ?",
@@ -10567,12 +10567,12 @@ export const bank: Bank = {
                 "un aspect positif"
             ],
             answer: 2,
-            explain: "من جدول المترادفات في ص١١٦: « Exonération : une dispense, une annulation. » وهي غير « un impératif » الذي يعني « une obligation »، وغير « un atout » الذي يعني « un aspect positif »."
+            explain: "من جدول المترادفات في ص١٢٠: « Exonération : une dispense, une annulation. » وهي غير « un impératif » الذي يعني « une obligation »، وغير « un atout » الذي يعني « un aspect positif »."
         },
         {
             id: "fr2seval-1030",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "المفردات",
             level: "متوسط",
             text: "Que signifie « un impératif » ?",
@@ -10583,7 +10583,7 @@ export const bank: Bank = {
                 "une obligation"
             ],
             answer: 3,
-            explain: "من جدول المترادفات في ص١١٦: « Un impératif : une obligation ». والنص يستعمله بهذا المعنى: « Déposer un dossier. Premier impératif », أي أول واجب على الطالب."
+            explain: "من جدول المترادفات في ص١٢٠: « Un impératif : une obligation ». والنص يستعمله بهذا المعنى: « Déposer un dossier. Premier impératif », أي أول واجب على الطالب."
         },
         {
             id: "fr2su3-983",
@@ -10668,7 +10668,7 @@ export const bank: Bank = {
         {
             id: "fr2su3-988",
             unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
-            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             topic: "condition passée",
             level: "متوسط",
             text: "Transformez en employant les éléments donnés : « Hier, il a plu toute la journée, les enfants sont restés à la maison. » (il / faire beau / les enfants / sortir)",
@@ -10684,7 +10684,7 @@ export const bank: Bank = {
         {
             id: "fr2su3-989",
             unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
-            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             topic: "condition passée",
             level: "متوسط",
             text: "Transformez en employant les éléments donnés : « Je n'ai pas gagné d'argent alors je ne suis pas parti en vacances. » (je / gagner / je / partir)",
@@ -10700,7 +10700,7 @@ export const bank: Bank = {
         {
             id: "fr2su3-990",
             unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
-            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             topic: "condition passée",
             level: "متوسط",
             text: "Transformez en employant les éléments donnés : « Vous étiez invités chez vos parents et vous n'avez pas pu aller au théâtre. » (vous / ne pas être invités / vous / aller au théâtre)",
@@ -10759,7 +10759,7 @@ export const bank: Bank = {
                 "À cause du gros dîner d'hier soir, nous sautions le déjeuner aujourd'hui."
             ],
             answer: 2,
-            explain: "قاعدة ص٥٤: « à cause de » تُتبع باسم لا بجملة، وتدلّ على سبب سلبي. وهنا « grâce à » خطأ لأن نتيجتها سلبية (تخطّي الغداء)، والزمن يبقى حاضرًا كما في الجملة الأصلية."
+            explain: "ص٥٥ (أ) ٣: قاعدة ص٥٤: « à cause de » تُتبع باسم لا بجملة، وتدلّ على سبب سلبي. وهنا « grâce à » خطأ لأن نتيجتها سلبية (تخطّي الغداء)، والزمن يبقى حاضرًا كما في الجملة الأصلية."
         },
         {
             id: "fr2su4-975",
@@ -10860,7 +10860,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1031",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "les chiffres du texte",
             level: "متوسط",
             text: "Combien de fois les cancers du poumon et des voies aérodigestives tuent-ils plus que les accidents de la route ?",
@@ -10871,12 +10871,12 @@ export const bank: Bank = {
                 "dix fois"
             ],
             answer: 0,
-            explain: "الفقرة الأولى من النص (ص١١٢) تقول إنّ « les cancers du poumon et des voies aérodigestives tuent quatre fois plus que les accidents de la route ». فالنسبة المطبوعة هي الأربعة أضعاف لا غيرها."
+            explain: "الفقرة الأولى من النص (ص١١٦) تقول إنّ « les cancers du poumon et des voies aérodigestives tuent quatre fois plus que les accidents de la route ». فالنسبة المطبوعة هي الأربعة أضعاف لا غيرها."
         },
         {
             id: "fr2seval-1032",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "les chiffres du texte",
             level: "متوسط",
             text: "Combien de cancers guérit-on aujourd'hui chez les femmes, d'après le texte ?",
@@ -10892,7 +10892,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1033",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "les chiffres du texte",
             level: "متوسط",
             text: "Combien de personnes vivent actuellement avec cette maladie, selon le texte ?",
@@ -10908,7 +10908,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1034",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "les chiffres du texte",
             level: "متوسط",
             text: "Combien de décès le cancer provoque-t-il chaque année ?",
@@ -10919,12 +10919,12 @@ export const bank: Bank = {
                 "quinze mille"
             ],
             answer: 3,
-            explain: "النص (ص١١٢): « Avec 15 000 décès par an, le cancer est la première cause de mortalité avant 65 ans ». والـ ٢٧٠ ألف عدد الحالات الجديدة لا الوفيات، والـ ٨٠٠ ألف عدد المصابين، والـ ٦٤٠ مليون ميزانية الخطة."
+            explain: "النص (ص١١٦): « Avec 15 000 décès par an, le cancer est la première cause de mortalité avant 65 ans ». والـ ٢٧٠ ألف عدد الحالات الجديدة لا الوفيات، والـ ٨٠٠ ألف عدد المصابين، والـ ٦٤٠ مليون ميزانية الخطة."
         },
         {
             id: "fr2seval-1035",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "les six parties du plan",
             level: "متوسط",
             text: "À quoi est consacrée la cinquième partie du plan de lutte contre le cancer ?",
@@ -10940,15 +10940,15 @@ export const bank: Bank = {
         {
             id: "fr2seval-1036",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "les six parties du plan",
             level: "متوسط",
             text: "La dernière partie du plan développe la nécessité de ... ?",
             options: [
-                "la prévention du tabagisme chez les jeunes",
-                "renforcer la recherche médicale",
-                "la formation des professionnels de santé",
-                "le dépistage organisé"
+                "à la prévention du tabagisme chez les jeunes",
+                "à renforcer la recherche médicale",
+                "à la formation des professionnels de santé",
+                "au dépistage organisé"
             ],
             answer: 1,
             explain: "النص: « Enfin, la dernière partie développe la nécessité de renforcer la recherche médicale. Elle annonce aussi la constitution de grands ensembles de recherche, des « cancéropôles ». » فالوقاية والكشف والتدريب تخصّ أجزاء أخرى."
@@ -10956,7 +10956,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1037",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "les notions présentes dans le texte",
             level: "متوسط",
             text: "Laquelle de ces notions n'apparaît pas dans le texte ?",
@@ -10967,12 +10967,12 @@ export const bank: Bank = {
                 "la recherche"
             ],
             answer: 2,
-            explain: "تمرين ص١١٣ (ب) يطلب شطب ما لا يرد في النص. و« la prévention » و« le dépistage » و« la recherche » كلها مذكورة صريحًا في النص وفي عناوين أجزاء الخطة، أما « le don d'organes » فلا يرد لا في النص ولا في قائمة المفردات."
+            explain: "تمرين ص١١٧ (ب) يطلب شطب ما لا يرد في النص. و« la prévention » و« le dépistage » و« la recherche » كلها مذكورة صريحًا في النص وفي عناوين أجزاء الخطة، أما « le don d'organes » فلا يرد لا في النص ولا في قائمة المفردات."
         },
         {
             id: "fr2seval-1038",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "indicatif ou subjonctif",
             level: "متوسط",
             text: "Complétez : « Il est essentiel qu'ils comprennent que, s'ils vivent de la même façon que leurs parents, les réserves d'énergie ... bientôt. » (s'épuiser)",
@@ -10983,12 +10983,12 @@ export const bank: Bank = {
                 "s'épuiseront"
             ],
             answer: 3,
-            explain: "التمرين الثالث (و) في ص١٢٠: الـ subjonctif يخصّ « comprennent » بعد « il est essentiel que »، أما الجملة التابعة بـ « que » فتُخبر عن نتيجة مؤكّدة في المستقبل، فتبقى في الـ indicatif: « les réserves d'énergie s'épuiseront bientôt »."
+            explain: "التمرين الثالث (و) في ص١٢٤: الـ subjonctif يخصّ « comprennent » بعد « il est essentiel que »، أما الجملة التابعة بـ « que » فتُخبر عن نتيجة مؤكّدة في المستقبل، فتبقى في الـ indicatif: « les réserves d'énergie s'épuiseront bientôt »."
         },
         {
             id: "fr2seval-1039",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             topic: "l'imparfait dans le récit",
             level: "متوسط",
             text: "Complétez : « Hier soir, je ... de fumer devant elle et je ... la fin de la soirée. » (se retenir / attendre)",
@@ -10999,12 +10999,12 @@ export const bank: Bank = {
                 "me suis retenu / ai attendu"
             ],
             answer: 0,
-            explain: "التمرين الثالث (ي) في ص١٢٠: الوصف في الماضي (« hier soir ») يقتضي الـ imparfait في الفعلين، مع عود الضمير في الفعل الانعكاسي « se retenir »: « je me retenais de fumer devant elle et j'attendais la fin de la soirée ». والـ passé composé يحكي حدثًا منتهيًا لا حالة مستمرة."
+            explain: "التمرين الثالث (ي) في ص١٢٤: الوصف في الماضي (« hier soir ») يقتضي الـ imparfait في الفعلين، مع عود الضمير في الفعل الانعكاسي « se retenir »: « je me retenais de fumer devant elle et j'attendais la fin de la soirée ». والـ passé composé يحكي حدثًا منتهيًا لا حالة مستمرة."
         },
         {
             id: "fr2seval-1040",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "le sujet et le destinataire",
             level: "متوسط",
             text: "Quel est le sujet de ce texte ?",
@@ -11020,7 +11020,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1041",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "le sujet et le destinataire",
             level: "متوسط",
             text: "À qui ce texte s'adresse-t-il ?",
@@ -11036,7 +11036,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1042",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "le coût de la formule",
             level: "متوسط",
             text: "Cette formule d'études coûte-t-elle très cher, d'après le texte ?",
@@ -11052,7 +11052,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1043",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "les expressions du texte",
             level: "متوسط",
             text: "Que signifie « étudier à la loupe » ?",
@@ -11063,12 +11063,12 @@ export const bank: Bank = {
                 "examiner avec attention"
             ],
             answer: 3,
-            explain: "جدول التمرين الثاني في ص١٢٠ يقابل « étudier à la loupe » بـ « examiner, étudier avec attention ». والتعبير مأخوذ من العدسة المكبّرة: النظر في الشيء عن قرب وبتمعّن، لا بسرعة ولا حفظًا."
+            explain: "جدول التمرين الثاني في ص١٢٤ يقابل « étudier à la loupe » بـ « examiner, étudier avec attention ». والتعبير مأخوذ من العدسة المكبّرة: النظر في الشيء عن قرب وبتمعّن، لا بسرعة ولا حفظًا."
         },
         {
             id: "fr2seval-1044",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "les expressions du texte",
             level: "متوسط",
             text: "Que signifie « un vœu » dans ce texte ?",
@@ -11079,12 +11079,12 @@ export const bank: Bank = {
                 "un ordre"
             ],
             answer: 0,
-            explain: "جدول ص١٢٠ يقابل « un vœu » بـ « un choix ». وفي النص: « Les mieux classés obtiennent leur premier vœu », أي اختيارهم الأول في قائمة الرغبات، لا دعاء ولا ندمًا."
+            explain: "جدول ص١٢٤ يقابل « un vœu » بـ « un choix ». وفي النص: « Les mieux classés obtiennent leur premier vœu », أي اختيارهم الأول في قائمة الرغبات، لا دعاء ولا ندمًا."
         },
         {
             id: "fr2seval-1045",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "les expressions du texte",
             level: "متوسط",
             text: "Que signifie « faute de candidats » ?",
@@ -11095,12 +11095,12 @@ export const bank: Bank = {
                 "auprès des candidats"
             ],
             answer: 1,
-            explain: "جدول ص١٢٠ يقابل « faute de » بـ « par manque de ». والنص: « les bourses ne sont pas distribuées faute de candidats pour certaines destinations »، أي لعدم وجود مترشّحين لا بفضلهم ولا على الرغم منهم."
+            explain: "جدول ص١٢٤ يقابل « faute de » بـ « par manque de ». والنص: « les bourses ne sont pas distribuées faute de candidats pour certaines destinations »، أي لعدم وجود مترشّحين لا بفضلهم ولا على الرغم منهم."
         },
         {
             id: "fr2seval-1046",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "les expressions du texte",
             level: "متوسط",
             text: "Que signifie « être au fait des critères de sélection » ?",
@@ -11111,12 +11111,12 @@ export const bank: Bank = {
                 "avoir déjà déposé son dossier de candidature"
             ],
             answer: 2,
-            explain: "التمرين الثالث (د) في ص١٢٠ يعطي الجواب: « Bien connaître l'organisation de la sélection des étudiants ». و« être au fait de » تعني الإلمام بالأمر ومعرفته، لا التفوّق في المادة ولا الفوز بالانتقاء."
+            explain: "التمرين الثالث (د) في ص١٢٤ يعطي الجواب: « Bien connaître l'organisation de la sélection des étudiants ». و« être au fait de » تعني الإلمام بالأمر ومعرفته، لا التفوّق في المادة ولا الفوز بالانتقاء."
         },
         {
             id: "fr2seval-1047",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "les expressions du texte",
             level: "متوسط",
             text: "Que signifie « choisir en conséquence » ?",
@@ -11127,12 +11127,12 @@ export const bank: Bank = {
                 "faire un choix en fonction des données"
             ],
             answer: 3,
-            explain: "التمرين الثالث (ز) في ص١٢١: « choisir en conséquence » = « faire un choix en fonction de données ». والسياق يوضّح ذلك: « mieux vaut regarder de près la liste des postes octroyés par pays et choisir en conséquence »، أي بناءً على أرقام المقاعد لا عشوائيًا ولا بحسب المزاج."
+            explain: "التمرين الثالث (ز) في ص١٢٥: « choisir en conséquence » = « faire un choix en fonction de données ». والسياق يوضّح ذلك: « mieux vaut regarder de près la liste des postes octroyés par pays et choisir en conséquence »، أي بناءً على أرقام المقاعد لا عشوائيًا ولا بحسب المزاج."
         },
         {
             id: "fr2seval-1048",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             topic: "les expressions du texte",
             level: "متوسط",
             text: "Que signifie « choisir un pays peu couru » ?",
@@ -11143,12 +11143,12 @@ export const bank: Bank = {
                 "choisir le pays le plus demandé"
             ],
             answer: 0,
-            explain: "التمرين الثالث (و) في ص١٢١: « choisir un pays peu couru » = « faire le choix d'un pays peu recherché ». و« couru » هنا بمعنى مطلوب ومقصود بكثرة، وضدّه « le plus demandé »، لا علاقة له بالرياضة ولا بالسرعة."
+            explain: "التمرين الثالث (و) في ص١٢٥: « choisir un pays peu couru » = « faire le choix d'un pays peu recherché ». و« couru » هنا بمعنى مطلوب ومقصود بكثرة، وضدّه « le plus demandé »، لا علاقة له بالرياضة ولا بالسرعة."
         },
         {
             id: "fr2seval-1049",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "l'organisation du plan",
             level: "متوسط",
             text: "Quel organisme a été créé pour coordonner et piloter ce plan ?",
@@ -11164,7 +11164,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1050",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "l'organisation du plan",
             level: "متوسط",
             text: "Le plan comporte-t-il uniquement des mesures d'organisation ?",
@@ -11180,7 +11180,7 @@ export const bank: Bank = {
         {
             id: "fr2seval-1051",
             unit: "Évaluation — تقييم نهاية الترم الأول",
-            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             topic: "le budget du plan",
             level: "متوسط",
             text: "Que signifie « un effort financier qui risque d'être bien juste au regard des enjeux » ?",
@@ -11191,7 +11191,7 @@ export const bank: Bank = {
                 "un budget qui pourrait ne pas suffire aux besoins"
             ],
             answer: 3,
-            explain: "التمرين الرابع (ب) في ص١١٤ يطلب شرح العبارة، ومعناها أنّ المبلغ المخصّص (٦٤٠ مليون يورو) قد يكون أقلّ من المطلوب بالنظر إلى حجم المشكلة والبرنامج: « bien juste » أي بالكاد يكفي، و« risque » تفيد الاحتمال لا اليقين."
+            explain: "التمرين الرابع (ب) في ص١١٨ يطلب شرح العبارة، ومعناها أنّ المبلغ المخصّص (٦٤٠ مليون يورو) قد يكون أقلّ من المطلوب بالنظر إلى حجم المشكلة والبرنامج: « bien juste » أي بالكاد يكفي، و« risque » تفيد الاحتمال لا اليقين."
         },
         {
             id: "fr2su1-958",
@@ -11244,7 +11244,7 @@ export const bank: Bank = {
         {
             id: "fr2su1-961",
             unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
-            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             topic: "concordance présent / imparfait",
             level: "متوسط",
             text: "« Elle dit : ce n'est pas facile. » Mettez le verbe introducteur au passé.",
@@ -11260,7 +11260,7 @@ export const bank: Bank = {
         {
             id: "fr2su1-962",
             unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
-            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             topic: "concordance présent / futur",
             level: "متوسط",
             text: "« Elle dit qu'elle ira au cinéma. » Mettez le verbe introducteur au passé.",
@@ -11276,7 +11276,7 @@ export const bank: Bank = {
         {
             id: "fr2su1-963",
             unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
-            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             topic: "concordance présent / imparfait",
             level: "متوسط",
             text: "« Elle dit qu'elle a envie d'en trouver. » Mettez le verbe introducteur au passé.",
@@ -11511,7 +11511,7 @@ export const bank: Bank = {
                 "il amène les enfants à l'école"
             ],
             answer: 3,
-            explain: "في نهاية الحوار: « il s'occupe des enfants ? — Enfin si, il les amène à l'école tous les matins. » فالاصطحاب إلى المدرسة كل صباح من عمل الزوج، أما الطبخ اليومي والغسيل فمن عمل الزوجة، والتنظيف العام (« le ménage ») عليها أيضًا، لكن المكنسة الكهربائية على الزوج (« c'est Michel qui passe l'aspirateur »)."
+            explain: "في نهاية الحوار: « il s'occupe des enfants ? — Enfin si, il les amène à l'école tous les matins. » فالاصطحاب إلى المدرسة كل صباح من عمل الزوج، أما الطبخ اليومي والغسيل والتنظيف فعلى الزوجة."
         },
         {
             id: "fr2su1-971",
@@ -11820,7 +11820,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-986",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "la méthode par téléphone",
             level: "متوسط",
             text: "À quels besoins la méthode par téléphone est-elle particulièrement adaptée ?",
@@ -11831,12 +11831,12 @@ export const bank: Bank = {
                 "à la préparation des examens officiels"
             ],
             answer: 0,
-            explain: "الإعلان الأول في ص٧٣ يبدأ بـ « Bien adaptée aux besoins professionnels, cette méthode permet d'apprendre à la maison ou au bureau au rythme qui vous convient. » فالتوجيه مهني صريح، ولا ذكر للمدرسة ولا للسياحة ولا للامتحانات."
+            explain: "الإعلان الأول في ص٧٥ يبدأ بـ « Bien adaptée aux besoins professionnels, cette méthode permet d'apprendre à la maison ou au bureau au rythme qui vous convient. » فالتوجيه مهني صريح، ولا ذكر للمدرسة ولا للسياحة ولا للامتحانات."
         },
         {
             id: "fr2su6-987",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "la méthode par téléphone",
             level: "متوسط",
             text: "Combien de temps dure une conversation au téléphone avec le correspondant ?",
@@ -11847,12 +11847,12 @@ export const bank: Bank = {
                 "deux heures"
             ],
             answer: 1,
-            explain: "نص الإعلان في ص٧٣: « Un aimable correspondant vous invite à parler avec lui en anglais … pendant une demi-heure ». فالمدة المطبوعة نصف ساعة لا أكثر ولا أقلّ."
+            explain: "نص الإعلان في ص٧٥: « Un aimable correspondant vous invite à parler avec lui en anglais … pendant une demi-heure ». فالمدة المطبوعة نصف ساعة لا أكثر ولا أقلّ."
         },
         {
             id: "fr2su6-988",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "la méthode par téléphone",
             level: "متوسط",
             text: "À quels moments de la journée peut-on parler avec le correspondant ?",
@@ -11863,12 +11863,12 @@ export const bank: Bank = {
                 "à toute heure du jour et de la nuit"
             ],
             answer: 2,
-            explain: "الإعلان الأول في ص٧٣: « pendant une demi-heure, à 7 heures et demie du matin comme à 8 heures du soir ». فالميعادان المذكوران هما السابعة والنصف صباحًا والثامنة مساءً، وليس مدى متصلًا ولا خدمة على مدار الساعة."
+            explain: "الإعلان الأول في ص٧٥: « pendant une demi-heure, à 7 heures et demie du matin comme à 8 heures du soir ». فالميعادان المذكوران هما السابعة والنصف صباحًا والثامنة مساءً، وليس مدى متصلًا ولا خدمة على مدار الساعة."
         },
         {
             id: "fr2su6-989",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "le club de conversation",
             level: "متوسط",
             text: "Quel inconvénient de la vie parisienne l'étudiante égyptienne mentionne-t-elle ?",
@@ -11879,12 +11879,12 @@ export const bank: Bank = {
                 "rencontrer des Parisiens n'est pas toujours facile"
             ],
             answer: 3,
-            explain: "الإعلان الثاني في ص٧٣: « Rencontrer des Parisiens, ce n'est pas toujours facile », remarque une étudiante égyptienne. وهذه هي الصعوبة الوحيدة التي تنسبها إلى العيش في باريس، لا الأسعار ولا المواصلات."
+            explain: "الإعلان الثاني في ص٧٥: « Rencontrer des Parisiens, ce n'est pas toujours facile », remarque une étudiante égyptienne. وهذه هي الصعوبة الوحيدة التي تنسبها إلى العيش في باريس، لا الأسعار ولا المواصلات."
         },
         {
             id: "fr2su6-990",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             topic: "le club de conversation",
             level: "متوسط",
             text: "Quelles langues ne trouve-t-on pas toujours au club de conversation ?",
@@ -11895,7 +11895,7 @@ export const bank: Bank = {
                 "le français et l'anglais"
             ],
             answer: 0,
-            explain: "الإعلان الثاني في ص٧٣: « Cependant, pour organiser les groupes, il n'y a pas toujours l'italien ou l'Allemand attendu. » أما الإنجليزية والإسبانية والعربية فمذكورة ضمن اللغات التي يتحدّث بها أعضاء النادي."
+            explain: "الإعلان الثاني في ص٧٥: « Cependant, pour organiser les groupes, il n'y a pas toujours l'italien ou l'Allemand attendu. » أما الإنجليزية والإسبانية والعربية فمذكورة ضمن اللغات التي يتحدّث بها أعضاء النادي."
         },
         {
             id: "fr2su1-973",
@@ -12028,7 +12028,7 @@ export const bank: Bank = {
         {
             id: "fr2su6-991",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "ça m'étonnerait que + subjonctif",
             level: "متوسط",
             text: "Exprimez votre doute : « Vous croyez qu'on sera nombreux dans le cours ? »",
@@ -12039,12 +12039,12 @@ export const bank: Bank = {
                 "Ça m'étonnerait si on soit nombreux dans le cours."
             ],
             answer: 0,
-            explain: "تمرين ص٧٢ (ب): الشكّ يُعبَّر عنه بـ « ça m'étonnerait que » + subjonctif، على نموذج « Ça m'étonnerait que ça lui aille ». وصيغة « être » مع « on » في الـ subjonctif هي « soit »، والمستقبل والشرطي لا يصلحان بعد هذا التركيب."
+            explain: "تمرين ص٧٤ (ب): الشكّ يُعبَّر عنه بـ « ça m'étonnerait que » + subjonctif، على نموذج « Ça m'étonnerait que ça lui aille ». وصيغة « être » مع « on » في الـ subjonctif هي « soit »، والمستقبل والشرطي لا يصلحان بعد هذا التركيب."
         },
         {
             id: "fr2su6-992",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "ça m'étonnerait que + subjonctif",
             level: "متوسط",
             text: "Exprimez votre doute : « Vous êtes sûr qu'il fait des progrès ? »",
@@ -12055,12 +12055,12 @@ export const bank: Bank = {
                 "Ça m'étonnerait qu'il a fait des progrès."
             ],
             answer: 1,
-            explain: "تمرين ص٧٢ (ب): بعد « ça m'étonnerait que » يلزم الـ subjonctif، وصيغة « faire » مع « il » هي « fasse ». والمضارع والشرطي والمركّب تخرج كلّها عن النموذج المطبوع."
+            explain: "تمرين ص٧٤ (ب): بعد « ça m'étonnerait que » يلزم الـ subjonctif، وصيغة « faire » مع « il » هي « fasse ». والمضارع والشرطي والمركّب تخرج كلّها عن النموذج المطبوع."
         },
         {
             id: "fr2su6-993",
             unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
-            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٤)",
             topic: "ça m'étonnerait que + subjonctif",
             level: "متوسط",
             text: "Exprimez votre doute : « Vous croyez qu'elle comprend bien la radio anglaise ? »",
@@ -12071,7 +12071,7 @@ export const bank: Bank = {
                 "Ça m'étonnerait qu'elle a compris bien la radio anglaise."
             ],
             answer: 2,
-            explain: "تمرين ص٧٢ (ب): الـ subjonctif واجب بعد « ça m'étonnerait que »، وصيغة « comprendre » مع « elle » هي « comprenne ». والجملة تبقى في الحاضر لأن الشكّ يخصّ الوضع الحالي."
+            explain: "تمرين ص٧٤ (ب): الـ subjonctif واجب بعد « ça m'étonnerait que »، وصيغة « comprendre » مع « elle » هي « comprenne ». والجملة تبقى في الحاضر لأن الشكّ يخصّ الوضع الحالي."
         },
         {
             id: "fr2su3-993",
@@ -12120,6 +12120,886 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "تمرين ص٣٤: « C'est vrai, je suis d'accord avec toi » من قائمة « Le soutien » في التمرين الأول (« C'est vrai, ce que vous dites », « Je suis tout à fait d'accord avec vous »)، ويتبعها تأكيد رأي الطرف الآخر، فلا لوم فيها."
+        },
+        {
+            id: "fr2su4-991",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "classer colère et indifférence",
+            level: "متوسط",
+            text: "Classez cette phrase : « Je ne ferai sûrement pas les courses, non, mais, tu me prends pour qui ? »",
+            options: [
+                "la colère",
+                "l'indifférence",
+                "l'embarras",
+                "la concession"
+            ],
+            answer: 0,
+            explain: "التمرين الثالث في ص٤٩ يصنّف ثماني جمل بين « COLÈRE » و« INDIFFÉRENCE ». هنا رفض حاسم (« Je ne ferai sûrement pas ») يتبعه استنكار « tu me prends pour qui ? »، وهي عبارة من قائمة « La colère » في التمرين الأول."
+        },
+        {
+            id: "fr2su4-992",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "classer colère et indifférence",
+            level: "متوسط",
+            text: "Classez cette phrase : « Invite les Martin ce samedi ou le suivant, je m'en moque complètement. »",
+            options: [
+                "la colère",
+                "l'indifférence",
+                "le reproche",
+                "l'impatience"
+            ],
+            answer: 1,
+            explain: "تمرين ص٤٩: « je m'en moque complètement » من قائمة « L'indifférence » في التمرين الثاني (« Je m'en moque ! »)، مع ترك الاختيار للطرف الآخر، فلا غضب ولا لوم في الجملة."
+        },
+        {
+            id: "fr2su4-993",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "classer colère et indifférence",
+            level: "متوسط",
+            text: "Classez cette phrase : « Allez discuter plus loin, j'en ai assez de vos cris. »",
+            options: [
+                "l'indifférence",
+                "la politesse",
+                "la colère",
+                "le doute"
+            ],
+            answer: 2,
+            explain: "تمرين ص٤٩: « j'en ai assez de vos cris » تعبير عن الضيق والغضب، ويطابق « J'en ai assez de vos histoires ! » في قائمة « La colère »، ويصحبه أمر بطرد المخاطَب (« Allez discuter plus loin »)."
+        },
+        {
+            id: "fr2su4-994",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "classer colère et indifférence",
+            level: "متوسط",
+            text: "Classez cette phrase : « Tu me proposes d'aller au cinéma ou au théâtre. Écoute, je préfère que tu choisisses, on fera comme tu voudras ! »",
+            options: [
+                "la colère",
+                "l'ordre",
+                "l'étonnement",
+                "l'indifférence"
+            ],
+            answer: 3,
+            explain: "تمرين ص٤٩: المتكلّم يرفض الاختيار ويتركه للطرف الآخر (« je préfère que tu choisisses », « comme tu voudras »)، وهذا هو « On va faire comme vous voulez ! » في قائمة « L'indifférence »."
+        },
+        {
+            id: "fr2su4-995",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "compréhension du dialogue",
+            level: "متوسط",
+            text: "Pourquoi M. Prévôt et son copain n'ont-ils pas pu racheter des cigarettes ce soir-là ?",
+            options: [
+                "parce qu'il était trop tard pour trouver un bureau de tabac ouvert",
+                "parce qu'ils avaient décidé d'arrêter avant de sortir",
+                "parce qu'ils n'avaient plus assez d'argent",
+                "parce que le dîner était déjà terminé"
+            ],
+            answer: 0,
+            explain: "ص٥٠: « On n'avait plus rien à fumer et il était trop tard pour trouver un bureau de tabac ouvert. » القرار جاء بعد هذا الاكتشاف، لا قبله."
+        },
+        {
+            id: "fr2su4-996",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            topic: "rejet de l'argument",
+            level: "متوسط",
+            text: "Rejetez l'argument sur le modèle du livre : « La femme de votre meilleur ami déteste rester chez elle : votre femme doit travailler. »",
+            options: [
+                "Ce n'est pas parce que la femme de votre meilleur ami déteste rester chez elle que votre femme doit travailler.",
+                "Ce n'est pas parce que votre femme doit travailler que la femme de votre meilleur ami déteste rester chez elle.",
+                "Sous prétexte que la femme de votre meilleur ami déteste rester chez elle, votre femme doit travailler.",
+                "Puisque la femme de votre meilleur ami déteste rester chez elle, votre femme doit travailler."
+            ],
+            answer: 0,
+            explain: "تمرين ص٥٢ (ب): المطلوب رفض الحجّة بالنمط نفسه « Ce n'est pas parce que… que… »، فتبقى الحجّة المرفوضة بعد « parce que » والنتيجة بعد « que » كما في نموذج ص٥١."
+        },
+        {
+            id: "fr2su4-997",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "demander la permission",
+            level: "متوسط",
+            text: "Demandez poliment la permission de ne pas aller voir ce film, sur le modèle du livre.",
+            options: [
+                "Ça te dérangerait que je ne vais pas voir ce film ?",
+                "Ça te dérangerait que je n'aille pas voir ce film ?",
+                "Ça te dérangerait que je n'allais pas voir ce film ?",
+                "Ça te dérangerait que je ne sois pas allé voir ce film ?"
+            ],
+            answer: 1,
+            explain: "تمرين ص٥٢ (٧ ب): بعد « Ça te dérangerait que » يأتي subjonctif، ومضارع subjonctif للفعل aller مع je هو « aille »، والنفي « ne… pas » يحيط به: que je n'aille pas voir ce film."
+        },
+        {
+            id: "fr2su4-998",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "sentiment et subjonctif",
+            level: "متوسط",
+            text: "Complétez en exprimant le sentiment : « Je trouve scandaleux que Patrick ... du 150 km/h sur l'autoroute. » (faire)",
+            options: [
+                "fait",
+                "fera",
+                "fasse",
+                "ferait"
+            ],
+            answer: 2,
+            explain: "تمرين ص٥٢ (٨ ب): « Je trouve scandaleux que » من عبارات الشعور التي تُتبع بـ subjonctif (تنبيه الصفحة نفسها)، وsubjonctif للفعل faire مع il هو « fasse »."
+        },
+        {
+            id: "fr2su4-999",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "sentiment et subjonctif",
+            level: "متوسط",
+            text: "Complétez : « Je ne trouve pas normal que les appartements parisiens ... très chers. » (être)",
+            options: [
+                "sont",
+                "seront",
+                "seraient",
+                "soient"
+            ],
+            answer: 3,
+            explain: "ص٥٢ (٨ ب) مع تنبيه الصفحة: « Je ne trouve pas normal que » يقتضي subjonctif، وsubjonctif للفعل être مع ils هو « soient »."
+        },
+        {
+            id: "fr2su4-1000",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "sentiment et subjonctif",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime correctement le sentiment sur le fait qu'un salarié de 55 ans peut perdre son travail ?",
+            options: [
+                "C'est scandaleux qu'un salarié de 55 ans puisse perdre son travail.",
+                "C'est scandaleux qu'un salarié de 55 ans peut perdre son travail.",
+                "C'est scandaleux qu'un salarié de 55 ans pourra perdre son travail.",
+                "C'est scandaleux qu'un salarié de 55 ans perdre son travail."
+            ],
+            answer: 0,
+            explain: "تمرين ص٥٢ (٨ ب): « C'est scandaleux que » من عبارات الشعور وتُتبع بـ subjonctif، وsubjonctif للفعل pouvoir مع il هو « puisse »."
+        },
+        {
+            id: "fr2su4-1001",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "la conséquence : place et registre",
+            level: "متوسط",
+            text: "Dans une phrase qui exprime la cause et la conséquence, qu'est-ce qui vient en premier ?",
+            options: [
+                "la cause",
+                "la conséquence",
+                "le verbe conjugué",
+                "l'expression « donc »"
+            ],
+            answer: 0,
+            explain: "ص٥٦: « Dans ce cas, la cause précède la conséquence dans la phrase », ومثاله المطبوع: « J'ai trop mangé hier soir, alors j'ai passé une mauvaise nuit. »"
+        },
+        {
+            id: "fr2su4-1002",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "la conséquence : place et registre",
+            level: "متوسط",
+            text: "Où se placent « alors », « aussi » et « c'est pourquoi » ?",
+            options: [
+                "après le verbe de la phrase qui exprime la conséquence",
+                "au début de la phrase qui exprime la conséquence",
+                "à la fin de la phrase qui exprime la cause",
+                "au milieu de la phrase qui exprime la cause"
+            ],
+            answer: 1,
+            explain: "ص٥٦: « Alors, aussi et c'est pourquoi se placent au début de la phrase qui exprime la conséquence. » أما « donc » فتوضع غالبًا بعد الفعل، كما في « Je n'ai donc pas beaucoup dormi »."
+        },
+        {
+            id: "fr2su4-1003",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "la conséquence : place et registre",
+            level: "متوسط",
+            text: "Quelle expression de la conséquence est employée plus souvent à l'oral ?",
+            options: [
+                "si bien que",
+                "c'est pourquoi",
+                "alors",
+                "aussi"
+            ],
+            answer: 2,
+            explain: "ص٥٦: « Alors est employé plus souvent à l'oral. » وباقي الأدوات (« si bien que »، « c'est pourquoi ») من مستوى أعلى وأكثر كتابةً."
+        },
+        {
+            id: "fr2su4-1004",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "repérer la conséquence",
+            level: "متوسط",
+            text: "Dans « Il a arrêté de fumer, aussi a-t-il pris cinq kilos en un an », quel élément exprime la conséquence ?",
+            options: [
+                "il a arrêté de fumer",
+                "cinq kilos",
+                "en un an",
+                "aussi a-t-il pris cinq kilos en un an"
+            ],
+            answer: 3,
+            explain: "تمرين ص٥٦ (أ): « il a arrêté de fumer » هو السبب، والنتيجة تبدأ بـ « aussi »، ومعها قلب الفاعل والضمير: « a-t-il »."
+        },
+        {
+            id: "fr2su4-1005",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "repérer la conséquence",
+            level: "متوسط",
+            text: "Dans « Elle ne mange plus, si bien qu'elle maigrit », quelle locution introduit la conséquence ?",
+            options: [
+                "si bien que",
+                "parce que",
+                "puisque",
+                "sous prétexte que"
+            ],
+            answer: 0,
+            explain: "تمرين ص٥٦ (أ): « si bien que » من أدوات النتيجة المطبوعة في صندوق LA CONSÉQUENCE، أما « parce que » و« puisque » و« sous prétexte que » فتعبّر عن السبب لا عن النتيجة."
+        },
+        {
+            id: "fr2su5-979",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "compréhension du dialogue",
+            level: "متوسط",
+            text: "Pour bénéficier de la promotion sur les pellicules photo, que faut-il faire ?",
+            options: [
+                "en acheter deux",
+                "en acheter une seule",
+                "présenter une carte de fidélité",
+                "en acheter trois"
+            ],
+            answer: 0,
+            explain: "ص٥٨: « Pour bénéficier de la promotion, il faut en acheter deux. » ولهذا رفض بيير: « En fait je n'ai besoin que d'une pellicule. »"
+        },
+        {
+            id: "fr2su5-980",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "compréhension du dialogue",
+            level: "متوسط",
+            text: "Combien Pierre gagne-t-il en achetant deux pellicules au lieu d'une seule au prix habituel ?",
+            options: [
+                "un euro",
+                "deux euros",
+                "six euros",
+                "huit euros"
+            ],
+            answer: 1,
+            explain: "ص٥٨: « Les deux font 14 euros. Elles étaient à 8 euros pièce. En achetant deux pellicules, vous gagnez 2 euros. »"
+        },
+        {
+            id: "fr2su5-981",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "compréhension du dialogue",
+            level: "متوسط",
+            text: "Comment se termine le dialogue entre Pierre et la vendeuse ?",
+            options: [
+                "la vendeuse reconnaît que la promotion est frauduleuse",
+                "Pierre quitte le magasin sans rien acheter",
+                "Litza intervient et dit que Pierre a fait des études dans une école de publicité",
+                "la vendeuse appelle le responsable du magasin"
+            ],
+            answer: 2,
+            explain: "ص٥٨ وتمرين الفهم ص٥٩ (٨): في آخر الحوار تقول Litza: « Là, madame, vous n'y êtes pas ; il a fait des études dans une école de publicité. »"
+        },
+        {
+            id: "fr2su5-982",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "synonymes du dialogue",
+            level: "متوسط",
+            text: "Quelle expression du dialogue signifie « ça arrive au bon moment » ?",
+            options: [
+                "Ça tombe mal !",
+                "Ça vaut 8 euros.",
+                "Ça peut aller très loin !",
+                "Ça tombe bien !"
+            ],
+            answer: 3,
+            explain: "تمرين ص٥٩ (٩): المطلوب إيجاد مرادف « Ça arrive au bon moment ! » في الحوار، وهو « Ça tombe bien ! » على لسان Pierre في ص٥٨."
+        },
+        {
+            id: "fr2su5-983",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "synonymes du dialogue",
+            level: "متوسط",
+            text: "Quelle expression du dialogue signifie « c'est extraordinaire » ?",
+            options: [
+                "C'est fantastique !",
+                "C'est inimaginable !",
+                "C'est grave !",
+                "C'est tout à fait normal."
+            ],
+            answer: 0,
+            explain: "تمرين ص٥٩ (٩) وقائمة المفردات: « C'est fantastique » تعني « c'est extraordinaire »، وهي كلمة Litza في ص٥٨ عن التخفيضات."
+        },
+        {
+            id: "fr2su5-984",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "synonymes du dialogue",
+            level: "متوسط",
+            text: "Quelle expression du dialogue signifie « pour profiter de la promotion » ?",
+            options: [
+                "Pour payer le prix habituel.",
+                "Pour bénéficier de la promotion.",
+                "Pour compter vous-même.",
+                "Pour faire une réduction sur une seule pellicule."
+            ],
+            answer: 1,
+            explain: "تمرين ص٥٩ (٩): « profiter de » = « bénéficier de »، والجملة المطبوعة في ص٥٨: « Pour bénéficier de la promotion, il faut en acheter deux. »"
+        },
+        {
+            id: "fr2su5-985",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "synonymes du dialogue",
+            level: "متوسط",
+            text: "Quelle expression du dialogue signifie « j'ai besoin d'une pellicule seulement » ?",
+            options: [
+                "j'ai besoin de deux pellicules",
+                "je n'ai pas besoin de pellicule",
+                "je n'ai besoin que d'une pellicule",
+                "j'ai besoin d'une pellicule en promotion"
+            ],
+            answer: 2,
+            explain: "تمرين ص٥٩ (٩): التركيب « ne… que » يفيد الحصر، و« je n'ai besoin que d'une pellicule » في ص٥٨ تعني أن حاجته مقصورة على واحدة."
+        },
+        {
+            id: "fr2su5-986",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "synonymes du dialogue",
+            level: "متوسط",
+            text: "Dans le dialogue, la vendeuse s'exclame : « Mais enfin, ... ! » Complétez par l'expression qui veut dire « c'est impossible ».",
+            options: [
+                "c'est fantastique",
+                "c'est tout à fait normal",
+                "c'est une technique frauduleuse",
+                "c'est inimaginable"
+            ],
+            answer: 3,
+            explain: "تمرين ص٥٩ (٩): « inimaginable » تعني ما لا يمكن تصوّره، وهي جواب البائعة في ص٥٨: « Mais enfin, c'est inimaginable ! »"
+        },
+        {
+            id: "fr2su5-987",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
+            topic: "synonymes du dialogue",
+            level: "متوسط",
+            text: "Quelle expression du dialogue signifie « vous travaillez pour empêcher des fraudes » ?",
+            options: [
+                "vous travaillez pour la répression des fraudes",
+                "vous travaillez pour la publicité mensongère",
+                "vous travaillez pour l'incitation à la dépense",
+                "vous travaillez pour le grand magasin"
+            ],
+            answer: 0,
+            explain: "قائمة المفردات ص٥٩: « la répression des fraudes » = العمل على منع الغش، وهي عبارة البائعة الساخرة في ص٥٨: « Mais vous travaillez pour la répression des fraudes, ou quoi ? »"
+        },
+        {
+            id: "fr2su4-1006",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            topic: "compréhension de la lettre",
+            level: "سهل",
+            text: "Pourquoi Cécile ne peut-elle plus faire partie de l'association ?",
+            options: [
+                "parce qu'elle s'est remise à fumer",
+                "parce qu'elle a déménagé dans une autre ville",
+                "parce qu'elle n'a plus le temps de s'en occuper",
+                "parce que l'association a fermé ses portes"
+            ],
+            answer: 0,
+            explain: "ص٥٧: « J'écris pour dire que je ne peux plus faire partie de votre association car je me suis remise à fumer. »"
+        },
+        {
+            id: "fr2su4-1007",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            topic: "compréhension de la lettre",
+            level: "سهل",
+            text: "Pourquoi Cécile dit-elle que c'est très difficile pour elle ?",
+            options: [
+                "parce qu'elle travaille beaucoup",
+                "parce que sa vie de famille n'est pas simple et qu'elle n'est pas très heureuse",
+                "parce qu'elle est malade",
+                "parce que ses parents fument"
+            ],
+            answer: 1,
+            explain: "ص٥٧: « C'est très difficile pour moi, ma vie de famille n'est pas simple et je ne suis pas très heureuse… »"
+        },
+        {
+            id: "fr2su4-1008",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            topic: "compréhension de la lettre",
+            level: "سهل",
+            text: "Qui a réussi à s'arrêter de fumer, selon Cécile ?",
+            options: [
+                "sa sœur aînée",
+                "son amie du lycée",
+                "sa cousine, qui fait aussi partie de l'association",
+                "sa mère"
+            ],
+            answer: 2,
+            explain: "ص٥٧: « Ma cousine qui fait aussi partie de votre association a réussi à s'arrêter. »"
+        },
+        {
+            id: "fr2su4-1009",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            topic: "compréhension de la lettre",
+            level: "سهل",
+            text: "Les tentatives de Cécile pour arrêter de fumer aboutissent-elles ?",
+            options: [
+                "oui, elle a réussi depuis un mois",
+                "oui, mais elle fume encore une cigarette par jour",
+                "on ne sait pas, elle ne le dit pas",
+                "non, ça ne marche pas"
+            ],
+            answer: 3,
+            explain: "ص٥٧: « Moi j'essaie, mais malheureusement, ça ne marche pas. »"
+        },
+        {
+            id: "fr2su4-1010",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            topic: "compréhension de la lettre",
+            level: "سهل",
+            text: "Quel âge a Cécile et où habite-t-elle ?",
+            options: [
+                "seize ans, à Nice",
+                "quatorze ans, à Paris",
+                "seize ans, à Lyon",
+                "dix-huit ans, à Nice"
+            ],
+            answer: 0,
+            explain: "ص٥٧: توقيع الرسالة المطبوع « Cécile, 16 ans, Nice. »"
+        },
+        {
+            id: "fr2su4-1011",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            topic: "compréhension de la lettre",
+            level: "سهل",
+            text: "Que demande Cécile à la fin de sa lettre ?",
+            options: [
+                "de lui envoyer de l'argent",
+                "ce qu'elle peut faire",
+                "de la retirer de la liste des membres",
+                "de lui indiquer l'adresse d'un médecin"
+            ],
+            answer: 1,
+            explain: "ص٥٧: آخر سؤال في الرسالة « Qu'est-ce que je peux faire ? »"
+        },
+        {
+            id: "fr2su4-1012",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            topic: "compréhension de la lettre",
+            level: "سهل",
+            text: "Dans quel journal cette lettre a-t-elle paru ?",
+            options: [
+                "un journal médical",
+                "le journal de l'association",
+                "Anticlip, un journal pour adolescents",
+                "un magazine de mode"
+            ],
+            answer: 2,
+            explain: "ص٥٧: « Voici une lettre parue dans un journal pour adolescents, Anticlip, contre le tabac. »"
+        },
+        {
+            id: "fr2su4-1013",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            topic: "compréhension de la lettre",
+            level: "سهل",
+            text: "Que demande la consigne de la page au lecteur ?",
+            options: [
+                "résumer la lettre de Cécile en trois lignes",
+                "traduire la lettre en arabe",
+                "recopier la lettre de Cécile dans son cahier",
+                "répondre à Cécile, lui donner des conseils et l'encourager"
+            ],
+            answer: 3,
+            explain: "ص٥٧: التعليمة المطبوعة « Répondez à cette jeune fille. Donnez-lui des conseils et encouragez-la. »"
+        },
+        {
+            id: "fr2su5-988",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "classer menace et incompréhension",
+            level: "متوسط",
+            text: "Classez cette phrase : « Il m'a expliqué que c'était un menu spécial mais, je n'ai vraiment pas compris pourquoi. » Elle exprime ...",
+            options: [
+                "l'incompréhension",
+                "la menace",
+                "la politesse",
+                "l'accord"
+            ],
+            answer: 0,
+            explain: "تمرين ص٦٠ (٣): « je n'ai vraiment pas compris pourquoi » تصريح صريح بعدم الفهم، وهو من عبارات « L'incompréhension » في التمرين الثاني (« je n'y comprends rien »)."
+        },
+        {
+            id: "fr2su5-989",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "classer menace et incompréhension",
+            level: "متوسط",
+            text: "Classez cette phrase : « Excusez-moi mais vos explications ne me paraissent pas très claires… Pouvez-vous me dire pourquoi vous avez été absente ? » Elle exprime ...",
+            options: [
+                "la menace",
+                "l'incompréhension",
+                "le reproche",
+                "l'encouragement"
+            ],
+            answer: 1,
+            explain: "تمرين ص٦٠ (٣): « vos explications ne me paraissent pas très claires » تكرار حرفي لعبارة « Ça ne me paraît pas très clair ! » من قائمة « L'incompréhension » في التمرين الثاني، ويتبعها طلب توضيح."
+        },
+        {
+            id: "fr2su5-990",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "classer menace et incompréhension",
+            level: "متوسط",
+            text: "Classez cette phrase : « Elle a dû prendre quelques jours de vacances… Mais qu'est-ce que vous entendez par quelques jours ? » Elle exprime ...",
+            options: [
+                "la menace",
+                "la surprise admirative",
+                "l'incompréhension",
+                "la concession"
+            ],
+            answer: 2,
+            explain: "تمرين ص٦٠ (٣): السؤال « qu'est-ce que vous entendez par… ? » هو نفسه « Qu'est-ce que vous entendez par là ? » في قائمة « L'incompréhension » (التمرين الثاني)، فالمتكلّم يطلب تفسير عبارة لم يفهمها."
+        },
+        {
+            id: "fr2su5-991",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "compréhension du premier dialogue",
+            level: "متوسط",
+            text: "Combien de personnes y a-t-il dans la famille de la première personne interrogée ?",
+            options: [
+                "quatre",
+                "deux",
+                "trois",
+                "cinq"
+            ],
+            answer: 0,
+            explain: "ص٦١ (الحوار الأول): « nous sommes quatre à la maison, alors deux ou trois fois par an, nous prenons la voiture pour aller à Troyes »."
+        },
+        {
+            id: "fr2su5-992",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "compréhension du premier dialogue",
+            level: "متوسط",
+            text: "Comment la première personne interrogée décrit-elle les prix des magasins d'usine ?",
+            options: [
+                "des prix habituels",
+                "des prix défiant toute concurrence",
+                "des prix plus élevés qu'ailleurs",
+                "des prix fixes toute l'année"
+            ],
+            answer: 1,
+            explain: "ص٦١ (الحوار الأول): « On y trouve tout, à des prix défiant toute concurrence ! » أي أسعار لا ينافسها غيرها."
+        },
+        {
+            id: "fr2su5-993",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "compréhension du premier dialogue",
+            level: "متوسط",
+            text: "D'après la première personne interrogée, les articles des magasins d'usine sont ...",
+            options: [
+                "de meilleure qualité que dans les magasins traditionnels",
+                "fabriqués sur place",
+                "les mêmes que dans les magasins traditionnels",
+                "importés de l'étranger"
+            ],
+            answer: 2,
+            explain: "ص٦١ (الحوار الأول): « ce sont les mêmes que dans les magasins traditionnels. La seule différence, c'est que ce sont des articles de l'année précédente. »"
+        },
+        {
+            id: "fr2su5-994",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "compréhension du premier dialogue",
+            level: "متوسط",
+            text: "Que pense la première personne interrogée de la mode ?",
+            options: [
+                "elle la suit de très près",
+                "elle la trouve trop chère",
+                "elle préfère la mode des grands magasins",
+                "elle s'en moque complètement"
+            ],
+            answer: 3,
+            explain: "ص٦١ (الحوار الأول): « Mais nous, la mode, on s'en moque complètement. » ولهذا تقبل ملابس السنة الماضية."
+        },
+        {
+            id: "fr2su5-995",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            topic: "en + participe présent",
+            level: "متوسط",
+            text: "Transformez sur le modèle « En achetant deux CD, vous payez moins » : faire ses courses aujourd'hui / bénéficier des promotions (on)",
+            options: [
+                "En faisant ses courses aujourd'hui, on bénéficie des promotions.",
+                "En fait ses courses aujourd'hui, on bénéficie des promotions.",
+                "Faisant ses courses aujourd'hui, on bénéficie des promotions.",
+                "En faire ses courses aujourd'hui, on bénéficie des promotions."
+            ],
+            answer: 0,
+            explain: "تمرين ص٦٢ (٦ ب) البند الأول: اسم الفاعل الحاضر للفعل faire هو « faisant » ويُسبق بـ« en »، والفاعل واحد في الجملتين (« on ») كما يشترط تنبيه الصفحة."
+        },
+        {
+            id: "fr2su5-996",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "التعبير عن المفاجأة (ص٦٢)",
+            topic: "exprimer l'étonnement",
+            level: "متوسط",
+            text: "Que répond-on, sur le modèle du livre, pour exprimer son étonnement : « Il n'y a pas de zone non-fumeurs ? »",
+            options: [
+                "Je croyais qu'il n'y en avait pas !",
+                "Je croyais qu'il y en avait une !",
+                "Je croyais qu'il y en a une !",
+                "Je croyais qu'il y en avait !"
+            ],
+            answer: 1,
+            explain: "نموذج ص٦٢ (٧ أ): « Il n'y a pas de zone non-fumeurs ? Je croyais qu'il y en avait une ! » الضمير « en » يعوّض « de zone non-fumeurs »، والفعل في الماضي الناقص (imparfait) لأن الاعتقاد سابق للمفاجأة."
+        },
+        {
+            id: "fr2su5-997",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "compréhension des deux lettres",
+            level: "متوسط",
+            text: "Quelle promotion du rayon beauté la lectrice cite-t-elle ?",
+            options: [
+                "quatre savons plus un gratuit pour deux euros",
+                "cinq savons pour deux euros",
+                "quatre savons pour cinq euros",
+                "un savon gratuit pour quatre achetés"
+            ],
+            answer: 0,
+            explain: "ص٦٣: « Au rayon beauté, une grande affiche annonçait : « 4 savons + 1 gratuit pour 2 euros. » »"
+        },
+        {
+            id: "fr2su5-998",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "compréhension des deux lettres",
+            level: "متوسط",
+            text: "Dans quel délai le premier lecteur a-t-il voulu annuler sa commande ?",
+            options: [
+                "le jour même de l'achat",
+                "dans les sept jours qui ont suivi",
+                "dans les huit jours qui ont suivi",
+                "dans le mois qui a suivi"
+            ],
+            answer: 1,
+            explain: "ص٦٣: « J'ai voulu annuler ma commande dans les sept jours qui ont suivi mais le vendeur m'a répondu que ce délai ne pouvait pas être respecté dans le cas présent. »"
+        },
+        {
+            id: "fr2su5-999",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "compréhension des deux lettres",
+            level: "متوسط",
+            text: "Que se passe-t-il si le client laisse passer le délai de huit jours accordé dans ce cas précis ?",
+            options: [
+                "il peut encore annuler en payant une amende",
+                "il récupère seulement son acompte",
+                "il ne peut plus annuler sa commande",
+                "il doit attendre une nouvelle foire pour annuler"
+            ],
+            answer: 2,
+            explain: "ص٦٣: « vous pouvez bénéficier d'un délai de huit jours pour annuler votre achat. En revanche, passé ce délai, vous ne pouvez plus annuler votre commande. »"
+        },
+        {
+            id: "fr2su5-1000",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
+            topic: "afin de / de façon à + infinitif",
+            level: "متوسط",
+            text: "Complétez : « Cette affiche a pour objectif ... » (elle / faire respecter la nature)",
+            options: [
+                "de faire respecter la nature",
+                "à faire respecter la nature",
+                "qu'elle fasse respecter la nature",
+                "faire respecter la nature"
+            ],
+            answer: 0,
+            explain: "تمرين ص٦٦ (٤): « avoir pour objectif » تُتبع بـ« de + مصدر »، والفاعل واحد (الأفيش/elle) فلا حاجة إلى « pour que » مع subjonctif."
+        },
+        {
+            id: "fr2su5-1001",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
+            topic: "afin de / de façon à + infinitif",
+            level: "متوسط",
+            text: "Complétez : « Nous affichons nos articles en promotion pour ... » (nous / les vendre plus rapidement)",
+            options: [
+                "que nous les vendions plus rapidement",
+                "les vendre plus rapidement",
+                "nous les vendre plus rapidement",
+                "de les vendre plus rapidement"
+            ],
+            answer: 1,
+            explain: "تمرين ص٦٦ (٤): الفاعل واحد (« nous ») فيُستعمل « pour + مصدر » مباشرة، دون « que » ودون ضمير منفصل بعد « pour »."
+        },
+        {
+            id: "fr2su5-1002",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
+            topic: "afin de / de façon à + infinitif",
+            level: "متوسط",
+            text: "Complétez : « Téléphone au magasin pour ... » (tu / savoir si l'article est disponible)",
+            options: [
+                "que tu saches si l'article est disponible",
+                "tu savoir si l'article est disponible",
+                "savoir si l'article est disponible",
+                "de savoir si l'article est disponible"
+            ],
+            answer: 2,
+            explain: "تمرين ص٦٦ (٤): « pour » يتبعها المصدر مباشرة عند اتحاد الفاعل، و« de » لا تُضاف بعد « pour »."
+        },
+        {
+            id: "fr2su5-1003",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
+            topic: "participe présent et proposition participiale",
+            level: "صعب",
+            text: "Transformez avec un participe présent : « Ma sœur travaille dans cette agence de voyages ; on lui propose des réductions intéressantes. »",
+            options: [
+                "Ma sœur travaille dans cette agence de voyages, on lui proposant des réductions intéressantes.",
+                "Travaillant ma sœur dans cette agence de voyages, on lui propose des réductions intéressantes.",
+                "Ma sœur travaillé dans cette agence de voyages, on lui propose des réductions intéressantes.",
+                "Ma sœur travaillant dans cette agence de voyages, on lui propose des réductions intéressantes."
+            ],
+            answer: 3,
+            explain: "تمرين ص٦٦ (٥) وقاعدة الصفحة: الفاعلان مختلفان (ma sœur / on)، فتُستعمل العبارة المشاركة: الاسم + اسم الفاعل الحاضر (« travaillant »)."
+        },
+        {
+            id: "fr2su5-1004",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
+            topic: "participe présent et proposition participiale",
+            level: "صعب",
+            text: "Transformez avec un participe présent : « Ils ont une grande famille ; ils font leurs achats dans un supermarché intéressant. »",
+            options: [
+                "Ayant une grande famille, ils font leurs achats dans un supermarché intéressant.",
+                "Avoir une grande famille, ils font leurs achats dans un supermarché intéressant.",
+                "Ils ayant une grande famille, ils font leurs achats dans un supermarché intéressant.",
+                "Eu une grande famille, ils font leurs achats dans un supermarché intéressant."
+            ],
+            answer: 0,
+            explain: "تمرين ص٦٦ (٥): الفاعل واحد (« ils »)، فاسم الفاعل الحاضر يُوضع مُلحقًا بالفاعل (« Ayant une grande famille, ils… ») كما في النموذج المطبوع « Ne pouvant me renseigner, le vendeur a appelé un responsable »."
+        },
+        {
+            id: "fr2su5-1005",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
+            topic: "participe présent et proposition participiale",
+            level: "صعب",
+            text: "Transformez avec un participe présent : « Je ne lis pas les publicités ; je ne connais pas les articles en promotion. »",
+            options: [
+                "Ne lire pas les publicités, je ne connais pas les articles en promotion.",
+                "Ne lisant pas les publicités, je ne connais pas les articles en promotion.",
+                "Je ne lisant pas les publicités, je ne connais pas les articles en promotion.",
+                "Ne lu pas les publicités, je ne connais pas les articles en promotion."
+            ],
+            answer: 1,
+            explain: "تمرين ص٦٦ (٥): الفاعل واحد (« je »)، والنفي يُوضع على اسم الفاعل الحاضر: « Ne lisant pas les publicités, je… » كما في النموذج المطبوع."
+        },
+        {
+            id: "fr2su5-1006",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
+            topic: "gérondif de condition",
+            level: "متوسط",
+            text: "Réécrivez avec un gérondif : « Je dépenserai tout mon salaire et j'offrirai ce bijou à ma femme. »",
+            options: [
+                "En dépensant tout mon salaire, j'offrirai ce bijou à ma femme.",
+                "En dépensant tout mon salaire, j'offrirais ce bijou à ma femme.",
+                "Dépensant tout mon salaire, j'offrirai ce bijou à ma femme.",
+                "En dépense tout mon salaire, j'offrirai ce bijou à ma femme."
+            ],
+            answer: 0,
+            explain: "تمرين ص٦٧ (٦): الـ gérondif يُصاغ بـ« en + اسم الفاعل الحاضر » (« dépensant »)، ويحافظ على زمن الجملة الرئيسية (المستقبل: offrirai)."
+        },
+        {
+            id: "fr2su5-1007",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
+            topic: "gérondif de condition",
+            level: "متوسط",
+            text: "Réécrivez avec un gérondif : « Si ces commerçants annonçaient des prix plus intéressants, ils augmenteraient le nombre de leurs clients. »",
+            options: [
+                "En annoncer des prix plus intéressants, ces commerçants augmenteraient le nombre de leurs clients.",
+                "En annonçant des prix plus intéressants, ces commerçants augmenteraient le nombre de leurs clients.",
+                "Annonçant des prix plus intéressants, ces commerçants augmenteraient le nombre de leurs clients.",
+                "En annonçant des prix plus intéressants, ces commerçants augmentent le nombre de leurs clients."
+            ],
+            answer: 1,
+            explain: "تمرين ص٦٧ (٦) وقاعدة LE GÉRONDIF (2): الـ gérondif يعبّر عن الشرط، ويبقى الشرط في الجملة الرئيسية (conditionnel: augmenteraient)."
+        },
+        {
+            id: "fr2su5-1008",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
+            topic: "gérondif de condition",
+            level: "متوسط",
+            text: "Réécrivez avec un gérondif : « Vous faites de la publicité mensongère si vous annoncez des prix que vous ne respectez pas ! »",
+            options: [
+                "En annoncez des prix que vous ne respectez pas, vous faites de la publicité mensongère !",
+                "Annonçant des prix que vous ne respectez pas, vous faites de la publicité mensongère !",
+                "En annonçant des prix que vous ne respectez pas, vous faites de la publicité mensongère !",
+                "En annonçant des prix que vous ne respectez pas, vous feriez de la publicité mensongère !"
+            ],
+            answer: 2,
+            explain: "تمرين ص٦٧ (٦): « en + annonçant » يحمل الشرط، والجملة الرئيسية تبقى في المضارع (vous faites) لأن الشرط حاضر."
+        },
+        {
+            id: "fr2su5-1009",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
+            topic: "gérondif de condition",
+            level: "متوسط",
+            text: "Réécrivez avec un gérondif : « Si on fait un achat dans une foire commerciale, on ne peut pas annuler sa commande. »",
+            options: [
+                "En fait un achat dans une foire commerciale, on ne peut pas annuler sa commande.",
+                "Faisant un achat dans une foire commerciale, on ne peut pas annuler sa commande.",
+                "En faisant un achat dans une foire commerciale, on ne pouvait pas annuler sa commande.",
+                "En faisant un achat dans une foire commerciale, on ne peut pas annuler sa commande."
+            ],
+            answer: 3,
+            explain: "تمرين ص٦٧ (٦): اسم الفاعل الحاضر للفعل faire هو « faisant » مسبوقًا بـ« en »، والمقصود ما ورد في نص ص٦٣ عن البيع في المعارض."
+        },
+        {
+            id: "fr2su5-1010",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
+            topic: "gérondif de condition",
+            level: "متوسط",
+            text: "Réécrivez avec un gérondif : « Ils bénéficient d'une réduction intéressante s'ils montrent leur carte d'étudiant. »",
+            options: [
+                "Ils bénéficient d'une réduction intéressante en montrant leur carte d'étudiant.",
+                "Ils bénéficient d'une réduction intéressante en montrent leur carte d'étudiant.",
+                "Ils bénéficient d'une réduction intéressante montrant leur carte d'étudiant.",
+                "Ils bénéficieraient d'une réduction intéressante en montrant leur carte d'étudiant."
+            ],
+            answer: 0,
+            explain: "تمرين ص٦٧ (٦): « en montrant » يحمل الشرط، والفاعل واحد (« ils ») كما يشترط تنبيه ص٦٢، والجملة الرئيسية تبقى في المضارع."
         }
     ]
 };
