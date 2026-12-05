@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثالث الإعدادي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Personal Identity + Unit 2: Communication with Family and Friends + Unit 3: Artificial Intelligence + Unit 4: Screen Time",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ١٣–٢٥ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٢٧–٣٧ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٤١–٥٢ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٦٠–٦٩ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص١٦: درس الاستماع (Lesson 2: Self-Discovery) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٢٦: صفحة تقييم ذاتي (Self-Reflection) قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٢٧–٣٣: أنشطة المراجعة العامة في نهاية الوحدة أُدرجت أسئلتها في ملفات أخرى عند الحاجة، ولم تُستخدم هنا | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٢٩: درس الاستماع (Communication, Challenges and Solutions) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٣٩: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٣٨: تدريبات مراجعة الوحدة (Vocabulary / Language / Writing) أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٤٣: درس الاستماع (AI Technology) أسئلته مبنية على مقاطع صوتية غير مكتوبة في الكتاب، فلم تُدرج أسئلته | ص٥٣: صفحة التقييم (Assessment Corner) أغلبها كتابة حرة وتصريف أفعال، واكتُفي بما أُدرج من قواعد الوحدة | ص٤٥، ٥١: تدريبات ملء الفراغ في الحوار (Role-Play) أنشطة إنتاجية، أُدرج منها سؤال واحد فقط للقاعدة نفسها | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٦٢: درس الاستماع (Smart Habits for Egypt's Smart Future) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٧١: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٧٠: تدريبات المراجعة النهائية للوحدة أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج",
+    unit: "Unit 1: Personal Identity + Unit 2: Communication with Family and Friends + Unit 3: Artificial Intelligence + Unit 4: Screen Time + Unit 5: Design Thinking",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ١٣–٢٥ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٢٧–٣٧ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٤١–٥٢ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٦٠–٦٩ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١) + ٧٢–٨١ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF − ١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص١٦: درس الاستماع (Lesson 2: Self-Discovery) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٢٦: صفحة تقييم ذاتي (Self-Reflection) قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٢٧–٣٣: أنشطة المراجعة العامة في نهاية الوحدة أُدرجت أسئلتها في ملفات أخرى عند الحاجة، ولم تُستخدم هنا | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٢٩: درس الاستماع (Communication, Challenges and Solutions) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٣٩: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٣٨: تدريبات مراجعة الوحدة (Vocabulary / Language / Writing) أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٤٣: درس الاستماع (AI Technology) أسئلته مبنية على مقاطع صوتية غير مكتوبة في الكتاب، فلم تُدرج أسئلته | ص٥٣: صفحة التقييم (Assessment Corner) أغلبها كتابة حرة وتصريف أفعال، واكتُفي بما أُدرج من قواعد الوحدة | ص٤٥، ٥١: تدريبات ملء الفراغ في الحوار (Role-Play) أنشطة إنتاجية، أُدرج منها سؤال واحد فقط للقاعدة نفسها | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٦٢: درس الاستماع (Smart Habits for Egypt's Smart Future) أسئلته مبنية على مقطع صوتي غير مكتوب في الكتاب، فلم تُدرج أسئلته | ص٧١: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٧٠: تدريبات المراجعة النهائية للوحدة أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج | ص٧٤: درس الاستماع (Dream It, Build It) أسئلته مبنية على مدونة صوتية غير مكتوبة في الكتاب، فلم تُدرج أسئلته | ص٨٣: صفحة التقييم الذاتي قوائم (أستطيع أن) تقييمية لا أسئلة لها | ص٨٢: تدريبات مراجعة الوحدة أنشطة إنتاجية مفتوحة، لم تُدرج | ص١٠–١٢: صفحات تمهيدية للكتاب وإرشادات للمعلم، لم تُدرج",
     questions: [
         {
             id: "eng3pu1-1",
@@ -2664,6 +2664,646 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "أمثلة الدرس تستخدم should في (You should try harder)، وmust في (You must focus on your dream)، وcan في (You can use technological tools wisely)."
+        },
+        {
+            id: "eng3pu5-1",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 1: Think Like a Designer",
+            topic: "Reading",
+            level: "سهل",
+            text: "According to the text, designers are:",
+            options: [
+                "people who only draw pictures",
+                "everyday problem-solvers",
+                "workers in factories",
+                "salespeople in shops"
+            ],
+            answer: 1,
+            explain: "يصف النص المصممين بأنهم حلّالو مشكلات في حياتهم اليومية، يصنعون أشياء مفيدة وسهلة الاستخدام وممتعة."
+        },
+        {
+            id: "eng3pu5-2",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 1: Think Like a Designer",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which questions does a designer ask?",
+            options: [
+                "Who will use it? What do they need? How can I make it better?",
+                "How much does it cost? Who will buy it? When will it end?",
+                "Where is it made? Who made it? Why is it famous?",
+                "Is it old? Is it new? Is it cheap?"
+            ],
+            answer: 0,
+            explain: "يذكر النص أن المصمم يسأل: من سيستخدمه؟ وماذا يحتاج؟ وكيف أجعله أفضل؟"
+        },
+        {
+            id: "eng3pu5-3",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 1: Think Like a Designer",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is a prototype?",
+            options: [
+                "a finished product for sale",
+                "a drawing of a building only",
+                "a list of planned activities",
+                "a simple model of a design that is tested"
+            ],
+            answer: 3,
+            explain: "النموذج الأولي (prototype) نموذج بسيط يختبره المصمم ليطوّر فكرته."
+        },
+        {
+            id: "eng3pu5-4",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 1: Think Like a Designer",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which skills are important in design?",
+            options: [
+                "speed, silence and strength",
+                "memory, spelling and copying",
+                "creativity, listening and curiosity",
+                "money, fame and luck"
+            ],
+            answer: 2,
+            explain: "يذكر النص أن الإبداع والاستماع والفضول مهارات مهمة في التصميم."
+        },
+        {
+            id: "eng3pu5-5",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 1: Think Like a Designer",
+            topic: "Reading",
+            level: "صعب",
+            text: "When designing a school backpack, what matters besides style?",
+            options: [
+                "colour only",
+                "comfort, weight, space and safety",
+                "price only",
+                "the brand name"
+            ],
+            answer: 1,
+            explain: "يوضح النص أن تصميم حقيبة المدرسة ليس مسألة شكل فقط، بل راحة ووزن ومساحة وأمان."
+        },
+        {
+            id: "eng3pu5-6",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 1: Think Like a Designer",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Attractive in a fashionable way means:",
+            options: [
+                "stylish",
+                "practical",
+                "confused",
+                "dedicated"
+            ],
+            answer: 0,
+            explain: "كلمة stylish تعني أنيقًا أو جذابًا وفق الموضة."
+        },
+        {
+            id: "eng3pu5-7",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 1: Think Like a Designer",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The ability to make new ideas is:",
+            options: [
+                "comfort",
+                "schedule",
+                "solution",
+                "creativity"
+            ],
+            answer: 3,
+            explain: "كلمة creativity تعني القدرة على إنتاج أفكار جديدة."
+        },
+        {
+            id: "eng3pu5-8",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 1: Think Like a Designer",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A way of looking at something is a:",
+            options: [
+                "prototype",
+                "schedule",
+                "point of view",
+                "solution"
+            ],
+            answer: 2,
+            explain: "كلمة point of view تعني وجهة النظر، أي طريقة النظر إلى الأمر."
+        },
+        {
+            id: "eng3pu5-9",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 1: Think Like a Designer",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A list of planned activities is a:",
+            options: [
+                "prototype",
+                "schedule",
+                "buddy",
+                "sprint"
+            ],
+            answer: 1,
+            explain: "كلمة schedule تعني جدولًا ببرنامج الأنشطة المخططة."
+        },
+        {
+            id: "eng3pu5-10",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 1: Think Like a Designer",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A way to solve a problem is a:",
+            options: [
+                "solution",
+                "schedule",
+                "comfort",
+                "view"
+            ],
+            answer: 0,
+            explain: "كلمة solution تعني حلًّا للمشكلة."
+        },
+        {
+            id: "eng3pu5-11",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Language: Sequence Adverbs and Imperatives",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Sequence adverbs (first, then, next, finally) are used to:",
+            options: [
+                "show contrast",
+                "give reasons",
+                "ask questions",
+                "show order"
+            ],
+            answer: 3,
+            explain: "تستخدم ظروف الترتيب لإظهار تتابع الخطوات وترتيبها."
+        },
+        {
+            id: "eng3pu5-12",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Language: Sequence Adverbs and Imperatives",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Imperatives are:",
+            options: [
+                "questions we ask",
+                "nouns that name things",
+                "commands we give to others",
+                "words that show time"
+            ],
+            answer: 2,
+            explain: "الأوامر (Imperatives) صيغ نطلب بها من الآخرين فعل شيء أو عدم فعله."
+        },
+        {
+            id: "eng3pu5-13",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Language: Sequence Adverbs and Imperatives",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which sentence is a positive imperative?",
+            options: [
+                "Don't judge ideas during brainstorming.",
+                "Brainstorm as many ideas as possible.",
+                "Did you brainstorm ideas?",
+                "Ideas were brainstormed."
+            ],
+            answer: 1,
+            explain: "المثال الأول أمر إيجابي يطلب فعل شيء، أما الثاني فأمر منفي."
+        },
+        {
+            id: "eng3pu5-14",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Language: Sequence Adverbs and Imperatives",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which sentence is a negative imperative?",
+            options: [
+                "Don't judge ideas during brainstorming.",
+                "Brainstorm as many ideas as possible.",
+                "We judged the ideas.",
+                "Judging ideas is easy."
+            ],
+            answer: 0,
+            explain: "الأمر المنفي يبدأ بـ Don't ويطلب الامتناع عن فعل شيء."
+        },
+        {
+            id: "eng3pu5-15",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Language: Sequence Adverbs and Imperatives",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose: ______ open the window. It's very cold outside.",
+            options: [
+                "Do",
+                "Isn't",
+                "Haven't",
+                "Don't"
+            ],
+            answer: 3,
+            explain: "الجملة تنهى عن فتح النافذة لأن الجو بارد، فتأخذ الأمر المنفي Don't."
+        },
+        {
+            id: "eng3pu5-16",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Language: Sequence Adverbs and Imperatives",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose: Never ______ smoking. It's harmful.",
+            options: [
+                "tries",
+                "trying",
+                "try",
+                "tried"
+            ],
+            answer: 2,
+            explain: "الأمر بعد Never يأتي في الصيغة الأساسية للفعل دون إضافات، فيكون try."
+        },
+        {
+            id: "eng3pu5-17",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Language: Sequence Adverbs and Imperatives",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Choose: Don't ______ afraid of cats. They're cute.",
+            options: [
+                "being",
+                "be",
+                "been",
+                "is"
+            ],
+            answer: 1,
+            explain: "الفعل be بعد Don't يبقى في صورته الأساسية، فتكون الإجابة be."
+        },
+        {
+            id: "eng3pu5-18",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Language: Sequence Adverbs and Imperatives",
+            topic: "Grammar",
+            level: "صعب",
+            text: "In the design thinking steps, which step comes first?",
+            options: [
+                "identify the problem by talking to users",
+                "build a simple prototype",
+                "test the prototype with real users",
+                "define the problem clearly"
+            ],
+            answer: 0,
+            explain: "ترتيب الخطوات يبدأ بتحديد المشكلة بالحديث إلى المستخدمين، ثم العصف الذهني، ثم تحديد المشكلة بوضوح، ثم بناء النموذج واختباره."
+        },
+        {
+            id: "eng3pu5-19",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 3: See through Their Eyes",
+            topic: "Reading",
+            level: "سهل",
+            text: "What was Omar's challenge?",
+            options: [
+                "to make break time longer",
+                "to draw a school map",
+                "to design a new classroom",
+                "to make life easier for new students at school"
+            ],
+            answer: 3,
+            explain: "كلّفت المعلمة الفصل بتحدٍ هو كيف نجعل حياة الطلاب الجدد أسهل في المدرسة."
+        },
+        {
+            id: "eng3pu5-20",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 3: See through Their Eyes",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What did Omar do first?",
+            options: [
+                "he started designing solutions",
+                "he drew a school map",
+                "he spent a day with a new student named Karim",
+                "he asked his friends"
+            ],
+            answer: 2,
+            explain: "بدأ عمر بمشاهدة طالب جديد اسمه كريم ليوم كامل، ليفهم ما يشعر به."
+        },
+        {
+            id: "eng3pu5-21",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 3: See through Their Eyes",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How did Karim feel at school?",
+            options: [
+                "excited and confident",
+                "nervous and confused",
+                "angry and curious",
+                "happy and relaxed"
+            ],
+            answer: 1,
+            explain: "كان كريم قليل الكلام ويبدو حائرًا وقلقًا، لا يعرف أين يجلس ولا ماذا يفعل في الفسحة."
+        },
+        {
+            id: "eng3pu5-22",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 3: See through Their Eyes",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which solutions did Omar and his group create?",
+            options: [
+                "a Welcome Buddy plan, a school map and a break-time corner",
+                "a new timetable and a club",
+                "a garden and a library",
+                "a school bus and a playground"
+            ],
+            answer: 0,
+            explain: "أنشأ الفريق خطة (الرفيق المرحّب) وخريطة للمدرسة وركنًا للفسحة خاصًّا بالطلاب الجدد."
+        },
+        {
+            id: "eng3pu5-23",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 3: See through Their Eyes",
+            topic: "Reading",
+            level: "صعب",
+            text: "What important lesson did Omar learn?",
+            options: [
+                "design is only about drawing well",
+                "design must be expensive",
+                "design is a fast process",
+                "good design starts with real people and real feelings"
+            ],
+            answer: 3,
+            explain: "تعلّم عمر أن التصميم الجيد يبدأ من الناس الحقيقيين ومشاعرهم الحقيقية."
+        },
+        {
+            id: "eng3pu5-24",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Story Time: The School Garden Project - Chapter Five",
+            topic: "Reading",
+            level: "سهل",
+            text: "Where was the biggest change at the end of the school year?",
+            options: [
+                "in the garden only",
+                "in the cafeteria",
+                "in the students",
+                "in the classrooms"
+            ],
+            answer: 2,
+            explain: "يقرر النص أن أكبر تغيير لم يكن في الحديقة، بل في الطلاب أنفسهم."
+        },
+        {
+            id: "eng3pu5-25",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Story Time: The School Garden Project - Chapter Five",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How did students change their behaviour towards the school?",
+            options: [
+                "they stopped eating lunch outside",
+                "they threw less trash and showed more respect for the environment",
+                "they left the school garden",
+                "they sold the vegetables"
+            ],
+            answer: 1,
+            explain: "أصبح الطلاب أكثر حرصًا على مدرستهم، فألقوا نفايات أقل واحترموا البيئة أكثر."
+        },
+        {
+            id: "eng3pu5-26",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Story Time: The School Garden Project - Chapter Five",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How did the project affect Nancy?",
+            options: [
+                "she discovered a love for growing food and wanted to study agriculture",
+                "she stopped painting",
+                "she left the team",
+                "she became a teacher"
+            ],
+            answer: 0,
+            explain: "اكتشفت نانسي شغفها بزراعة الطعام وأرادت دراسة الزراعة."
+        },
+        {
+            id: "eng3pu5-27",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Story Time: The School Garden Project - Chapter Five",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How did the project affect Amal?",
+            options: [
+                "she quit the project",
+                "she stopped talking to Zeina",
+                "she refused to help",
+                "she became one of the most dedicated gardeners and came early to water the plants"
+            ],
+            answer: 3,
+            explain: "أمل التي كادت تتوقف أصبحت من أكثر الحرّاس تفانيًا، وكانت تأتي مبكرًا لتسقي النباتات."
+        },
+        {
+            id: "eng3pu5-28",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Story Time: The School Garden Project - Chapter Five",
+            topic: "Reading",
+            level: "صعب",
+            text: "What did Zeina realize about honesty and leadership?",
+            options: [
+                "hiding your limits makes you a better leader",
+                "leaders must never admit mistakes",
+                "being honest with others and with yourself helps people trust you",
+                "honesty makes people leave you"
+            ],
+            answer: 2,
+            explain: "أدركت زينة أن الصدق مع الآخرين ومع النفس يجعل الناس يثقون بك، وأن حديثها عن حدودها دون تظاهر بالكمال جعلها قائدة أفضل."
+        },
+        {
+            id: "eng3pu5-29",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Story Time: The School Garden Project - Chapter Five",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Farming and growing food belong to the field of:",
+            options: [
+                "industry",
+                "agriculture",
+                "trade",
+                "design"
+            ],
+            answer: 1,
+            explain: "كلمة agriculture تعني الزراعة، وهي مجال العمل في الأرض لزراعة الغذاء."
+        },
+        {
+            id: "eng3pu5-30",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Story Time: The School Garden Project - Chapter Five",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A student who does her homework on time is:",
+            options: [
+                "dedicated",
+                "lazy",
+                "late",
+                "angry"
+            ],
+            answer: 0,
+            explain: "كلمة dedicated تعني متفانيًا أو مخلصًا في عمله."
+        },
+        {
+            id: "eng3pu5-31",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Story Time: The School Garden Project - Chapter Five",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "To believe that someone is honest and reliable is to:",
+            options: [
+                "blame them",
+                "copy them",
+                "teach them",
+                "trust them"
+            ],
+            answer: 3,
+            explain: "كلمة trust تعني الثقة بالشخص والاعتماد عليه."
+        },
+        {
+            id: "eng3pu5-32",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 5: Let's Talk - Learning About Design Thinking",
+            topic: "Speaking",
+            level: "سهل",
+            text: "What is the first step of design thinking according to Amir?",
+            options: [
+                "make a prototype",
+                "test the idea",
+                "understand the users and what they need",
+                "brainstorm ideas"
+            ],
+            answer: 2,
+            explain: "يشرح أمير أن الخطوة الأولى هي فهم المستخدمين واحتياجاتهم، وقد تستغرق وقتًا لكنها مهمة."
+        },
+        {
+            id: "eng3pu5-33",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 5: Let's Talk - Learning About Design Thinking",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "What comes after understanding the users?",
+            options: [
+                "sell the product",
+                "think of many ideas and be creative",
+                "write a report",
+                "test the prototype"
+            ],
+            answer: 1,
+            explain: "الخطوة التالية هي توليد أفكار كثيرة دون القلق من كونها مثالية."
+        },
+        {
+            id: "eng3pu5-34",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 5: Let's Talk - Learning About Design Thinking",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "What is a prototype in design thinking?",
+            options: [
+                "a simple model or drawing that you improve many times",
+                "a final product ready to sell",
+                "a long written exam",
+                "a list of users' names"
+            ],
+            answer: 0,
+            explain: "النموذج الأولي نموذج أو رسم بسيط، وتحسّنه مرارًا في أثناء عملية التصميم."
+        },
+        {
+            id: "eng3pu5-35",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 5: Let's Talk - Learning About Design Thinking",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "What is the final step?",
+            options: [
+                "publish the idea on the internet",
+                "throw the prototype away",
+                "start again from the beginning",
+                "test the prototype and ask people what they think, then fix it"
+            ],
+            answer: 3,
+            explain: "الخطوة الأخيرة هي اختبار النموذج وسؤال الناس عن رأيهم ثم تحسينه."
+        },
+        {
+            id: "eng3pu5-36",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 5: Let's Talk - Learning About Design Thinking",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "Why does the Real Talk Tip advise repeating key words?",
+            options: [
+                "it makes the conversation shorter",
+                "it hides that you are confused",
+                "it shows you are listening and helps you remember",
+                "it ends the discussion"
+            ],
+            answer: 2,
+            explain: "تكرار الكلمات المهمة يُظهر الاهتمام والاستماع ويساعد على الفهم والتذكر ويُبقي الحوار مستمرًّا."
+        },
+        {
+            id: "eng3pu5-37",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 6: Try, Learn, and Improve - Writing a Review",
+            topic: "Writing",
+            level: "سهل",
+            text: "The target language for writing about a problem-solving process is:",
+            options: [
+                "the past perfect",
+                "sequence adverbs such as first, next and finally",
+                "the comparative form",
+                "direct speech"
+            ],
+            answer: 1,
+            explain: "أمثلة الدرس تستخدم First ثم Next ثم Finally لترتيب خطوات الحل."
+        },
+        {
+            id: "eng3pu5-38",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 6: Try, Learn, and Improve - Writing a Review",
+            topic: "Writing",
+            level: "متوسط",
+            text: "A review about a problem-solving process should begin by:",
+            options: [
+                "explaining the problem the group wants to solve",
+                "describing the final result only",
+                "listing the group members",
+                "giving the price of the solution"
+            ],
+            answer: 0,
+            explain: "الإرشادات تبدأ بشرح المشكلة التي تريد المجموعة حلها، ثم عرض الفكرة أو الحل."
+        },
+        {
+            id: "eng3pu5-39",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 6: Try, Learn, and Improve - Writing a Review",
+            topic: "Writing",
+            level: "متوسط",
+            text: "How should the writer explain the testing of the idea?",
+            options: [
+                "by guessing the result",
+                "by skipping the test",
+                "by asking the teacher to test it",
+                "by saying how the idea will be tested"
+            ],
+            answer: 3,
+            explain: "من الإرشادات توضيح طريقة اختبار الفكرة، مثل: We will test by ..."
+        },
+        {
+            id: "eng3pu5-40",
+            unit: "Unit 5: Design Thinking",
+            lesson: "Lesson 6: Try, Learn, and Improve - Writing a Review",
+            topic: "Writing",
+            level: "متوسط",
+            text: "The lesson's target vocabulary includes:",
+            options: [
+                "weather, seasons, crops",
+                "poems, rhymes, songs",
+                "challenges, define, prototype, solution, brainstorm",
+                "adjectives, adverbs, pronouns"
+            ],
+            answer: 2,
+            explain: "قائمة مفردات الدرس تضم challenges وdefine وprototype وsolution وbrainstorm وغيرها."
         }
     ]
 };
