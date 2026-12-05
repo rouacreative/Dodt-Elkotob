@@ -8344,6 +8344,86 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "نفس التمرين: « tout le temps » مع الماضي الناقص « travaillait » تصير « n'arrêtait pas de travailler »، أي imparfait في الفعلين معًا."
+        },
+        {
+            id: "fr2su2-954",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            topic: "بنية الشرط",
+            level: "متوسط",
+            text: "Quelle structure exprime une possibilité ?",
+            options: [
+                "si + présent, puis futur",
+                "si + imparfait, puis conditionnel présent",
+                "si + plus-que-parfait, puis conditionnel passé",
+                "si + présent, puis conditionnel présent"
+            ],
+            answer: 0,
+            explain: "جدول « La condition (1) » في ص٢٣: « Si j'ai un jour un ordinateur, je m'entraînerai chez moi. » تعبّر عن احتمال (si + présent ← futur)، أما « Si j'avais un ordinateur, je m'entraînerais chez moi. » فتعبّر عن شرط غير متحقق."
+        },
+        {
+            id: "fr2su2-955",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            topic: "الشرط غير المتحقق",
+            level: "صعب",
+            text: "Sur le modèle « Si j'avais un ordinateur, je m'entraînerais chez moi », faites une phrase : ne pas avoir de voisins / faire de la musique (nous)",
+            options: [
+                "Si nous n'avons pas de voisins, nous ferons de la musique.",
+                "Si nous n'avions pas de voisins, nous ferions de la musique.",
+                "Si nous n'avions pas de voisins, nous faisions de la musique.",
+                "Si nous n'aurions pas de voisins, nous ferions de la musique."
+            ],
+            answer: 1,
+            explain: "التمرين الخامس (ج) في ص٢٣: على النموذج غير المتحقق، si + imparfait ثم conditionnel présent: « Si nous n'avions pas de voisins, nous ferions de la musique. » ولا يأتي بعد « si » صيغة conditionnel."
+        },
+        {
+            id: "fr2su2-956",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            topic: "الشرط غير المتحقق",
+            level: "صعب",
+            text: "Sur le modèle « Si j'avais un ordinateur, je m'entraînerais chez moi », faites une phrase : être plus libre / pouvoir se reposer (ils)",
+            options: [
+                "S'ils sont plus libres, ils pourront se reposer.",
+                "S'ils étaient plus libres, ils pouvaient se reposer.",
+                "S'ils étaient plus libres, ils pourraient se reposer.",
+                "S'ils seraient plus libres, ils pourraient se reposer."
+            ],
+            answer: 2,
+            explain: "نفس التمرين: الفعل « être » في imparfait مع ils هو « étaient »، و« pouvoir » في conditionnel présent هو « pourraient »، فنحصل على « S'ils étaient plus libres, ils pourraient se reposer. »"
+        },
+        {
+            id: "fr2sgram-994",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            topic: "أداة المبني للمجهول",
+            level: "متوسط",
+            text: "Quel auxiliaire emploie-t-on pour former la phrase passive ?",
+            options: [
+                "l'auxiliaire avoir",
+                "l'auxiliaire aller",
+                "aucun auxiliaire",
+                "l'auxiliaire être"
+            ],
+            answer: 3,
+            explain: "قسم « La phrase passive » في ص٨٢: « Des bijoux ont été volés par un cambrioleur. » الفعل في المبني للمجهول يُصرَّف دائمًا مع المساعد être، ويأتي اسم المفعول مطابقًا للفاعل."
+        },
+        {
+            id: "fr2sgram-995",
+            unit: "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            lesson: "الدرس الثالث: المبني للمجهول (ص٨٢)",
+            topic: "حذف الفاعل في المبني للمجهول",
+            level: "صعب",
+            text: "Transformez à la voix passive en supprimant le complément d'agent : « On a volé des bijoux dans la nuit de lundi à mardi. »",
+            options: [
+                "Des bijoux ont été volés dans la nuit de lundi à mardi.",
+                "Des bijoux ont volé dans la nuit de lundi à mardi.",
+                "Des bijoux sont volés dans la nuit de lundi à mardi.",
+                "Des bijoux ont été volés par on dans la nuit de lundi à mardi."
+            ],
+            answer: 0,
+            explain: "المثال المطبوع في ص٨٢: « Des bijoux ont été volés dans la nuit de lundi à mardi. (On a volé des bijoux dans la nuit de lundi à mardi.) » فالفاعل « on » يُحذف ولا يُذكر بعد « par »."
         }
     ]
 };
