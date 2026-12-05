@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الإنجليزية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unit 1: People & Friends + Unit 2: Places & Directions in My Town",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (لغة ثانية) (الصف الثاني الثانوي) — الترم الأول. الصفحات: PDF ٧–١٩ (Unit 1: People & Friends) + PDF ٢٠–٣٢ (Unit 2: Places & Directions in My Town). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the grammar and vocabulary parts of the lesson are covered instead | Pronunciation tasks (word stress and vowel sounds) depend on hearing the words and are not suitable for written multiple-choice items | Free writing tasks (paragraphs about your friend or about people around me) have no single correct answer, so the writing tips are tested instead | The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the direction vocabulary and the comparative and superlative grammar of that lesson are covered instead | Pronunciation tasks on consonant clusters depend on hearing the words, so only the definition and one word-spotting item were used | Free writing tasks (a paragraph about my home and an email telling a friend the way to my house) have no single correct answer, so the grammar behind them is tested instead",
+    unit: "Unit 1: People & Friends + Unit 2: Places & Directions in My Town + Unit 3: Daily Routine & Technology Use",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (لغة ثانية) (الصف الثاني الثانوي) — الترم الأول. الصفحات: PDF ٧–١٩ (Unit 1: People & Friends) + PDF ٢٠–٣٢ (Unit 2: Places & Directions in My Town) + PDF ٣٣–٤٧ (Unit 3: Daily Routine & Technology Use). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the grammar and vocabulary parts of the lesson are covered instead | Pronunciation tasks (word stress and vowel sounds) depend on hearing the words and are not suitable for written multiple-choice items | Free writing tasks (paragraphs about your friend or about people around me) have no single correct answer, so the writing tips are tested instead | The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the direction vocabulary and the comparative and superlative grammar of that lesson are covered instead | Pronunciation tasks on consonant clusters depend on hearing the words, so only the definition and one word-spotting item were used | Free writing tasks (a paragraph about my home and an email telling a friend the way to my house) have no single correct answer, so the grammar behind them is tested instead | The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the adverbs of frequency, present simple and conjunction work of that lesson is covered instead | Pronunciation tasks (sentence stress and the sounds of word endings) depend on hearing the words, so no questions were built on them | Free writing tasks (a paragraph about how you use your phone) have no single correct answer, so the grammar and vocabulary behind them are tested instead",
     questions: [
         {
             id: "eng2nd2s-1",
@@ -968,6 +968,470 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "الكلمة المناسبة هي center، يعني مركز تعليمي بيروحه الطلاب بعد المدرسة."
+        },
+        {
+            id: "eng2nd2s-61",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 1: A Day in the Life of a Teenager",
+            topic: "reading",
+            level: "سهل",
+            text: "How old is Omar?",
+            options: [
+                "He is nineteen years old",
+                "He is seventeen years old",
+                "He is twenty years old",
+                "He is thirteen years old"
+            ],
+            answer: 1,
+            explain: "النص بيقول إن عمر عنده سبعتاشر سنة (seventeen years old)."
+        },
+        {
+            id: "eng2nd2s-62",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 1: A Day in the Life of a Teenager",
+            topic: "reading",
+            level: "سهل",
+            text: "What does Omar do first in the morning?",
+            options: [
+                "He wakes up and checks his phone",
+                "He has breakfast and goes to school",
+                "He chats with his friends",
+                "He searches for information"
+            ],
+            answer: 0,
+            explain: "أول حاجة بيعملها عمر إنه يصحى ويشوف تليفونه (wakes up and checks his phone)."
+        },
+        {
+            id: "eng2nd2s-63",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 1: A Day in the Life of a Teenager",
+            topic: "reading",
+            level: "متوسط",
+            text: "What does Omar download before breakfast?",
+            options: [
+                "A book",
+                "A song",
+                "A long film",
+                "A short video"
+            ],
+            answer: 3,
+            explain: "النص بيقول إنه بينزل فيديو قصير قبل الفطار (downloads a short video before breakfast)."
+        },
+        {
+            id: "eng2nd2s-64",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 1: A Day in the Life of a Teenager",
+            topic: "reading",
+            level: "متوسط",
+            text: "What does Omar sometimes use at school?",
+            options: [
+                "A tablet in the library",
+                "A laptop in the park",
+                "A computer in class",
+                "A phone in the street"
+            ],
+            answer: 2,
+            explain: "النص بيقول إنه أحيانًا بيستخدم كمبيوتر في الفصل (sometimes uses a computer in class)."
+        },
+        {
+            id: "eng2nd2s-65",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 1: A Day in the Life of a Teenager",
+            topic: "reading",
+            level: "سهل",
+            text: "When does Omar have lunch?",
+            options: [
+                "In the evening",
+                "After school",
+                "At school",
+                "Before breakfast"
+            ],
+            answer: 1,
+            explain: "النص بيقول إنه بعد المدرسة بيروح البيت ويتغدى (has lunch)."
+        },
+        {
+            id: "eng2nd2s-66",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 1: A Day in the Life of a Teenager",
+            topic: "reading",
+            level: "متوسط",
+            text: "What does Omar do in the evening?",
+            options: [
+                "He chats with his friends on social media",
+                "He plays football in the park",
+                "He goes to the library",
+                "He downloads a video before breakfast"
+            ],
+            answer: 0,
+            explain: "في المسا بيكلم أصحابه على السوشيال ميديا (chats with his friends on social media)."
+        },
+        {
+            id: "eng2nd2s-67",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 1: A Day in the Life of a Teenager",
+            topic: "reading",
+            level: "متوسط",
+            text: "What time does Omar go to bed?",
+            options: [
+                "At half past seven",
+                "At eleven o'clock",
+                "At nine o'clock",
+                "At half past ten"
+            ],
+            answer: 3,
+            explain: "النص بيقول إنه بينام الساعة عشرة وتلت (half past ten)."
+        },
+        {
+            id: "eng2nd2s-68",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 1: A Day in the Life of a Teenager",
+            topic: "vocabulary",
+            level: "سهل",
+            text: "What is a teenager?",
+            options: [
+                "A person who is over forty",
+                "A person who is a baby",
+                "A person who is thirteen to nineteen years old",
+                "A person who is a teacher"
+            ],
+            answer: 2,
+            explain: "الـ teenager هو الشخص اللي عمره من تلتاشر لتسعتاشر سنة، وده تعريفه في تمرين المفردات."
+        },
+        {
+            id: "eng2nd2s-69",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            topic: "adverbs of frequency",
+            level: "سهل",
+            text: "What do adverbs of frequency tell us?",
+            options: [
+                "Where we do something",
+                "How often we do something",
+                "Why we do something",
+                "Who does something"
+            ],
+            answer: 1,
+            explain: "ظروف التكرار (adverbs of frequency) بتقول لنا بنعمل الحاجة كام مرة، يعني how often."
+        },
+        {
+            id: "eng2nd2s-70",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            topic: "adverbs of frequency",
+            level: "سهل",
+            text: "Which adverb of frequency means not at all?",
+            options: [
+                "never",
+                "usually",
+                "sometimes",
+                "always"
+            ],
+            answer: 0,
+            explain: "never معناها أبدًا، يعني مش بنعمل الحاجة خالص."
+        },
+        {
+            id: "eng2nd2s-71",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            topic: "adverbs of frequency",
+            level: "متوسط",
+            text: "Choose the correct order: always / I / school / go / to",
+            options: [
+                "Always I go to school.",
+                "I go always to school.",
+                "I go to always school.",
+                "I always go to school."
+            ],
+            answer: 3,
+            explain: "ظرف التكرار بييجي قبل الفعل الرئيسي، فبنقول I always go to school."
+        },
+        {
+            id: "eng2nd2s-72",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            topic: "present simple",
+            level: "متوسط",
+            text: "Complete: Sara sometimes ……… videos.",
+            options: [
+                "download",
+                "downloaded",
+                "downloads",
+                "downloading"
+            ],
+            answer: 2,
+            explain: "مع الفاعل المفرد الغائب (Sara) بنضيف s للفعل في المضارع البسيط: downloads."
+        },
+        {
+            id: "eng2nd2s-73",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            topic: "conjunctions",
+            level: "متوسط",
+            text: "Complete: I was tired, ……… I went to bed.",
+            options: [
+                "because",
+                "so",
+                "but",
+                "and"
+            ],
+            answer: 1,
+            explain: "so بتربط النتيجة بالسبب، فالنتيجة إنه راح ينام بعد ما تعب."
+        },
+        {
+            id: "eng2nd2s-74",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            topic: "conjunctions",
+            level: "متوسط",
+            text: "Complete: She is happy ……… she got a gift.",
+            options: [
+                "because",
+                "then",
+                "so",
+                "but"
+            ],
+            answer: 0,
+            explain: "because بتوضح السبب، فهي مبسوطة بسبب الهدية."
+        },
+        {
+            id: "eng2nd2s-75",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            topic: "conjunctions",
+            level: "متوسط",
+            text: "Complete: I wanted to go out, ……… it was raining.",
+            options: [
+                "and",
+                "because",
+                "so",
+                "but"
+            ],
+            answer: 3,
+            explain: "but بتستخدم للتناقض: كان عايز يخرج لكن الدنيا كانت بتمطر."
+        },
+        {
+            id: "eng2nd2s-76",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            topic: "present simple",
+            level: "صعب",
+            text: "Complete: I ……… early every day.",
+            options: [
+                "am always wake up",
+                "wake up always",
+                "always wake up",
+                "always wakes up"
+            ],
+            answer: 2,
+            explain: "مع I الفعل بيبقى wake up من غير s، وظرف التكرار بييجي قبله: I always wake up early."
+        },
+        {
+            id: "eng2nd2s-77",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 3: Healthy Technology Use",
+            topic: "reading",
+            level: "سهل",
+            text: "What does Hassan use every day?",
+            options: [
+                "His television and radio",
+                "His phone and computer",
+                "His bike and phone",
+                "His books and computer"
+            ],
+            answer: 1,
+            explain: "النص بيقول إن حسن بيستخدم تليفونه والكمبيوتر كل يوم."
+        },
+        {
+            id: "eng2nd2s-78",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 3: Healthy Technology Use",
+            topic: "reading",
+            level: "متوسط",
+            text: "What does Hassan always do first?",
+            options: [
+                "He studies",
+                "He sleeps",
+                "He plays games",
+                "He watches videos"
+            ],
+            answer: 0,
+            explain: "النص بيقول إنه دايمًا بيدرس الأول (always studies first) وبعدين يستخدم تليفونه."
+        },
+        {
+            id: "eng2nd2s-79",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 3: Healthy Technology Use",
+            topic: "reading",
+            level: "سهل",
+            text: "What does Hassan use his phone for?",
+            options: [
+                "Cooking and cleaning",
+                "Reading only",
+                "Sport and travel",
+                "Games or videos"
+            ],
+            answer: 3,
+            explain: "بيستخدم تليفونه للألعاب أو الفيديوهات (games or videos)."
+        },
+        {
+            id: "eng2nd2s-80",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 3: Healthy Technology Use",
+            topic: "reading",
+            level: "متوسط",
+            text: "Too much screen time is bad for his ………",
+            options: [
+                "books and school",
+                "hands and feet",
+                "eyes and sleep",
+                "friends and family"
+            ],
+            answer: 2,
+            explain: "النص بيقول إن كثرة الوقت على الشاشة بتضر العينين والنوم (eyes and sleep)."
+        },
+        {
+            id: "eng2nd2s-81",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 3: Healthy Technology Use",
+            topic: "reading",
+            level: "متوسط",
+            text: "What does Hassan try to do with his time?",
+            options: [
+                "Forget it",
+                "Balance it well",
+                "Lose it",
+                "Waste it"
+            ],
+            answer: 1,
+            explain: "النص بيقول إنه بيحاول يوازن وقته (tries to balance his time well)."
+        },
+        {
+            id: "eng2nd2s-82",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 3: Healthy Technology Use",
+            topic: "reading",
+            level: "متوسط",
+            text: "Why does Hassan not use his phone all day?",
+            options: [
+                "Because too much screen time is not healthy",
+                "Because his phone is broken",
+                "Because he has no internet",
+                "Because he studies at night only"
+            ],
+            answer: 0,
+            explain: "النص بيقول إنه ما بيستخدمش تليفونه طول اليوم لأن ده مش صحي."
+        },
+        {
+            id: "eng2nd2s-83",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 3: Healthy Technology Use",
+            topic: "vocabulary",
+            level: "سهل",
+            text: "What does screen time mean?",
+            options: [
+                "Time spent sleeping",
+                "Time spent at school",
+                "Time spent with family",
+                "Time spent using devices"
+            ],
+            answer: 3,
+            explain: "الـ screen time هو الوقت اللي بنقضيه على الأجهزة زي التليفون والكمبيوتر."
+        },
+        {
+            id: "eng2nd2s-84",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 4: Online Safety & Responsibility",
+            topic: "reading",
+            level: "سهل",
+            text: "What should students not share online?",
+            options: [
+                "Their favourite food",
+                "Books they read",
+                "Personal information",
+                "School subjects"
+            ],
+            answer: 2,
+            explain: "النص بيقول إن الطلاب ما لازمش يشاركوا معلوماتهم الشخصية على الإنترنت."
+        },
+        {
+            id: "eng2nd2s-85",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 4: Online Safety & Responsibility",
+            topic: "reading",
+            level: "متوسط",
+            text: "Why should students not share personal information online?",
+            options: [
+                "Because it takes a long time",
+                "Because it is dangerous",
+                "Because it is boring",
+                "Because it is expensive"
+            ],
+            answer: 1,
+            explain: "النص بيقول إن مشاركة المعلومات الشخصية خطر (because it is dangerous)."
+        },
+        {
+            id: "eng2nd2s-86",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 4: Online Safety & Responsibility",
+            topic: "reading",
+            level: "متوسط",
+            text: "What should we do about our screen time?",
+            options: [
+                "Limit it and take breaks",
+                "Never use devices",
+                "Increase it every day",
+                "Use devices all the time"
+            ],
+            answer: 0,
+            explain: "النص بينصح إننا نقلل وقت الشاشة وناخد فترات راحة (limit our screen time and take breaks)."
+        },
+        {
+            id: "eng2nd2s-87",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 4: Online Safety & Responsibility",
+            topic: "reading",
+            level: "متوسط",
+            text: "How should we behave on social media?",
+            options: [
+                "Share other people's secrets",
+                "Ignore everyone",
+                "Argue with everyone",
+                "Respect others and be kind"
+            ],
+            answer: 3,
+            explain: "النص بيقول إن المهم نحترم الآخرين ونكون طيبين على السوشيال ميديا."
+        },
+        {
+            id: "eng2nd2s-88",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 4: Online Safety & Responsibility",
+            topic: "reading",
+            level: "متوسط",
+            text: "What does good online behavior help us do?",
+            options: [
+                "Meet strangers every day",
+                "Use devices without any limits",
+                "Stay safe and enjoy technology in a positive way",
+                "Forget our studies"
+            ],
+            answer: 2,
+            explain: "السلوك الجيد على الإنترنت بيساعدنا نفضل آمنين ونستمتع بالتكنولوجيا بشكل إيجابي."
+        },
+        {
+            id: "eng2nd2s-89",
+            unit: "Unit 3: Daily Routine & Technology Use",
+            lesson: "Lesson 4: Online Safety & Responsibility",
+            topic: "reading",
+            level: "سهل",
+            text: "What do students use phones and computers for according to the text?",
+            options: [
+                "To build and fix houses",
+                "To learn, play and talk to friends",
+                "To drive and travel",
+                "To cook and clean"
+            ],
+            answer: 1,
+            explain: "النص بيقول إن الطلاب بيستخدموا الأجهزة للتعلم واللعب والكلام مع الأصحاب."
         }
     ]
 };
