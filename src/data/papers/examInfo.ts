@@ -35,6 +35,7 @@ export const PAPER_HEADERS: Record<string, PaperHeader> = {
     'bio-sec3-m2': { sections: [{ title: 'أولاً: أسئلة موضوعية', marks: 1 }, { title: 'ثانياً: أسئلة موضوعية', marks: 2 }], note: 'الزمن مش مكتوب في الورقة' },
     'bio-sec3-m1': { sections: [{ title: 'أولاً: أسئلة موضوعية', marks: 1 }, { title: 'ثانياً: أسئلة موضوعية', marks: 2 }], note: 'الزمن مش مكتوب في الورقة' },
     'applied-sec3-m2': { minutes: 120, sections: OBJECTIVE_2 },
+    'puremath-sec3-en1': { minutes: 120, sections: OBJECTIVE_2 },
     'puremath-sec3-m1': { minutes: 120, sections: OBJECTIVE_2 },
     'puremath-sec3-m2': { minutes: 120, sections: OBJECTIVE_2 },
     'statistics-sec3-m1': { minutes: 180, sections: OBJECTIVE_2 },
