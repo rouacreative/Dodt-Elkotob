@@ -26,20 +26,21 @@ import { bank as b22 } from './islamic5-t1';
 import { bank as b23 } from './lib4-t1';
 import { bank as b24 } from './ma5-t1';
 import { bank as b25 } from './math1-t1';
-import { bank as b26 } from './math2-t1';
-import { bank as b27 } from './math3-t1';
-import { bank as b28 } from './math3prep-t1-u1';
-import { bank as b29 } from './math6-t1-u1';
-import { bank as b30 } from './mt4-t1';
-import { bank as b31 } from './rc1-t1';
-import { bank as b32 } from './rel1-t1';
-import { bank as b33 } from './sc5-t1';
-import { bank as b34 } from './sci3prep-t1-l1';
-import { bank as b35 } from './science4-t1';
-import { bank as b36 } from './so5-t1';
-import { bank as b37 } from './soc4-t1';
-import { bank as b38 } from './soc6-t1';
-import { bank as b39 } from './thr4-t1';
+import { bank as b26 } from './math1p-t1';
+import { bank as b27 } from './math2-t1';
+import { bank as b28 } from './math3-t1';
+import { bank as b29 } from './math3prep-t1-u1';
+import { bank as b30 } from './math6-t1-u1';
+import { bank as b31 } from './mt4-t1';
+import { bank as b32 } from './rc1-t1';
+import { bank as b33 } from './rel1-t1';
+import { bank as b34 } from './sc5-t1';
+import { bank as b35 } from './sci3prep-t1-l1';
+import { bank as b36 } from './science4-t1';
+import { bank as b37 } from './so5-t1';
+import { bank as b38 } from './soc4-t1';
+import { bank as b39 } from './soc6-t1';
+import { bank as b40 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -82,4 +83,5 @@ export const banks: Bank[] = [
     b37,
     b38,
     b39,
+    b40,
 ];
