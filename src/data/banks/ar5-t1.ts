@@ -1,7 +1,7 @@
 import type { Bank } from '../types';
 
 export const bank: Bank = {
-    id: "arab5-t1-mix",
+    id: "ar5-t1",
     stage: "المرحلة الابتدائية",
     grade: "الصف الخامس الابتدائي",
     subject: "اللغة العربية",
