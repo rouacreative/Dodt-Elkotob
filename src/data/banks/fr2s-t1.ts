@@ -2871,7 +2871,7 @@ export const bank: Bank = {
                 "On peut voir les choses autrement !"
             ],
             answer: 0,
-            explain: "التكرار مع « ça fait dix fois que… » من أبرز أساليب التعبير عن نفاد الصبر."
+            explain: "ص٢١: التكرار مع « ça fait dix fois que… » من أبرز أساليب التعبير عن نفاد الصبر."
         },
         {
             id: "fr2su2-910",
@@ -2887,7 +2887,7 @@ export const bank: Bank = {
                 "Je ne le répéterai plus : va te coucher !"
             ],
             answer: 1,
-            explain: "التنازل يعني الاعتراف بصحة جزء من كلام الطرف الآخر مع إبداء تحفظ: « Tu n'as pas tort mais… »."
+            explain: "ص٢١: التنازل يعني الاعتراف بصحة جزء من كلام الطرف الآخر مع إبداء تحفظ: « Tu n'as pas tort mais… »."
         },
         {
             id: "fr2su2-911",
@@ -2903,7 +2903,7 @@ export const bank: Bank = {
                 "Pour la dernière fois…"
             ],
             answer: 3,
-            explain: "« Pour la dernière fois » تُستعمل للتحذير الأخير، وهي من أساليب نفاد الصبر."
+            explain: "ص٢١: « Pour la dernière fois » تُستعمل للتحذير الأخير، وهي من أساليب نفاد الصبر."
         },
         {
             id: "fr2su2-912",
@@ -6967,7 +6967,7 @@ export const bank: Bank = {
                 "Ça fait dix fois que je te demande de fermer la porte."
             ],
             answer: 3,
-            explain: "من عبارات « L'impatience »: « Ça fait dix fois que je te demande de fermer la porte. » و« J'en ai assez de répéter la même chose. »"
+            explain: "ص٢١: من عبارات « L'impatience »: « Ça fait dix fois que je te demande de fermer la porte. » و« J'en ai assez de répéter la même chose. »"
         },
         {
             id: "fr2su2-945",
@@ -6983,7 +6983,7 @@ export const bank: Bank = {
                 "Pour la dernière fois… finis ton exercice !"
             ],
             answer: 0,
-            explain: "عبارات « La concession » تبدأ عادة بالإقرار بحق الطرف الآخر ثم تُثبت الرأي: « Tu as raison mais… », « Je suis d'accord avec toi mais… »"
+            explain: "ص٢١: عبارات « La concession » تبدأ عادة بالإقرار بحق الطرف الآخر ثم تُثبت الرأي: « Tu as raison mais… », « Je suis d'accord avec toi mais… »"
         },
         {
             id: "fr2su2-946",
@@ -6999,7 +6999,7 @@ export const bank: Bank = {
                 "Oui, c'est vrai mais enfin, il y a autre chose…"
             ],
             answer: 1,
-            explain: "« Pour la dernière fois… » إنذار أخير يعبّر عن نفاد الصبر، وهو آخر عبارات قائمة « L'impatience » في الدرس."
+            explain: "ص٢١: « Pour la dernière fois… » إنذار أخير يعبّر عن نفاد الصبر، وهو آخر عبارات قائمة « L'impatience » في الدرس."
         },
         {
             id: "fr2su3-943",
@@ -11960,6 +11960,70 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "تمرين ص١٠: « Je ne suis vraiment pas d'accord avec vous » صيغة اعتراض صريح وردت في قائمة « La réprobation » في التمرين الأول، ويتبعها تبرير الموقف. ولا شيء من التردّد أو التلعثم الذي يميّز « l'embarras »."
+        },
+        {
+            id: "fr2su2-977",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            topic: "classer impatience et concession",
+            level: "متوسط",
+            text: "Classez cette phrase : « C'est vrai, il pleut, mais il ne fait vraiment pas froid ! »",
+            options: [
+                "la concession",
+                "l'impatience",
+                "l'ordre",
+                "l'embarras"
+            ],
+            answer: 0,
+            explain: "التمرين الثالث في ص٢١ يصنّف ثماني جمل بين « Impatience » و« Concession ». هنا اعتراف بصحّة كلام الطرف الآخر (« C'est vrai ») ثم تحفّظ بـ « mais »، وهي بنية قائمة « La concession » في التمرين الثاني (« Tu as raison mais… »، « Oui, c'est vrai mais enfin… »)."
+        },
+        {
+            id: "fr2su2-978",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            topic: "classer impatience et concession",
+            level: "متوسط",
+            text: "Classez cette phrase : « Je t'ai déjà dit de laisser le chien dans le jardin ! »",
+            options: [
+                "la concession",
+                "l'impatience",
+                "la politesse",
+                "l'étonnement"
+            ],
+            answer: 1,
+            explain: "تمرين ص٢١: تكرار الطلب مع « déjà dit » وعلامة التعجّب يعبّر عن الضيق من إعادة الكلام، وهي بنية قائمة « L'impatience » (« Ça fait dix fois que je te demande… »). ولا اعتراف فيها برأي مخالف كما في « La concession »."
+        },
+        {
+            id: "fr2su2-979",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            topic: "classer impatience et concession",
+            level: "متوسط",
+            text: "Classez cette phrase : « Vous n'avez pas complètement tort mais je comprends qu'il veuille un chat ! »",
+            options: [
+                "l'impatience",
+                "la menace",
+                "la concession",
+                "l'indifférence"
+            ],
+            answer: 2,
+            explain: "تمرين ص٢١: « Vous n'avez pas complètement tort » اعتراف جزئي، و« mais » تُدخل التحفّظ، وهذا هو التنازل. و« qu'il veuille » في الـ subjonctif بعد فعل الفهم لا يغيّر التصنيف."
+        },
+        {
+            id: "fr2su2-980",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            topic: "classer impatience et concession",
+            level: "متوسط",
+            text: "Classez cette phrase : « Je veux absolument que tu me téléphones quand tu es en retard, c'est tout ! »",
+            options: [
+                "la concession",
+                "la demande polie",
+                "le regret",
+                "l'impatience"
+            ],
+            answer: 3,
+            explain: "تمرين ص٢١: « Je veux absolument » مع « c'est tout ! » و« que tu me téléphones » في الـ subjonctif تعبير حادّ عن الضيق وقطع للنقاش، فالجملة من قائمة « L'impatience » لا من قائمة « La concession » التي تلزمها عبارة اعتراف."
         }
     ]
 };
