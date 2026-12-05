@@ -6,9 +6,489 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG) + الوحدة الرابعة: Natural Disasters + الوحدة الخامسة: Media Manipulation",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب + الوحدة الرابعة: ص٤٨–٥٨ من الكتاب + الوحدة الخامسة: ص٥٩–٧٠ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank | Listening exercises (emergency awareness audio and the disasters audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play and the report writing task were skipped because they are free production activities | The word-table exercises (suffixes, synonyms and antonyms) were skipped because their answers are not printed in the book | Listening exercises (the radio debate and the media contexts audio) were not turned into questions because they depend on audio that is not printed on the page | The simulated radio debate, the source evaluation task and the opinion essay writing task were skipped because they are free production activities | The paragraph-matching exercise in Lesson 1 was skipped because its answer key is not printed in the book",
+    unit: "مراجعة ١: الوحدات ١–٣ + الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG) + الوحدة الرابعة: Natural Disasters + الوحدة الخامسة: Media Manipulation + الوحدة السادسة: Soft Skills Vs. Hard Skills",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: مراجعة ١ على الوحدات ١–٣: ص٤١–٤٧ من الكتاب + الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب + الوحدة الرابعة: ص٤٨–٥٨ من الكتاب + الوحدة الخامسة: ص٥٩–٧٠ من الكتاب + الوحدة السادسة: ص٧١–٨٢ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: The two-answer vocabulary items (choose two correct answers out of five) were turned into single-answer items so that every question has exactly one correct option | The rewrite exercises in section B and the free written tasks were skipped because they need open production, not a single correct choice | The full reading passages in section D are printed on the pages; only the questions with a clear single answer were used | Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank | Listening exercises (emergency awareness audio and the disasters audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play and the report writing task were skipped because they are free production activities | The word-table exercises (suffixes, synonyms and antonyms) were skipped because their answers are not printed in the book | Listening exercises (the radio debate and the media contexts audio) were not turned into questions because they depend on audio that is not printed on the page | The simulated radio debate, the source evaluation task and the opinion essay writing task were skipped because they are free production activities | The paragraph-matching exercise in Lesson 1 was skipped because its answer key is not printed in the book | Listening exercises (the radio debate and the skills audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play, the class discussion and the descriptive essay writing task were skipped because they are free production activities | Review 2 (from page ٨٣) is a separate review section for Units ٤–٦ and was not included in this unit bank",
     questions: [
+        {
+            id: "en2sreview1-901",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Choose the synonym of « manufactures » : « He works for a company that manufactures car parts. »",
+            options: [
+                "produces",
+                "joins",
+                "cracks",
+                "cleans"
+            ],
+            answer: 0,
+            explain: "manufacture تعني يُنتج أو يصنع، ومن مرادفاتها produce وmake."
+        },
+        {
+            id: "en2sreview1-902",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Choose the synonym of « founder » : « She is the founder and managing director of the company. »",
+            options: [
+                "client",
+                "originator",
+                "employee",
+                "agent"
+            ],
+            answer: 1,
+            explain: "founder هو المؤسس، ومن مرادفاته originator وestablisher."
+        },
+        {
+            id: "en2sreview1-903",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Choose the antonym of « mutual » : « a partnership based on mutual respect »",
+            options: [
+                "shared",
+                "common",
+                "one-sided",
+                "joint"
+            ],
+            answer: 2,
+            explain: "mutual يعني متبادلًا ومشتركًا، وعكسه one-sided أو unilateral."
+        },
+        {
+            id: "en2sreview1-904",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Choose the antonym of « affordable » : « This small apartment is cozy but also affordable. »",
+            options: [
+                "reasonable",
+                "inexpensive",
+                "cheap",
+                "expensive"
+            ],
+            answer: 3,
+            explain: "affordable يعني في متناول اليد، وعكسه expensive أو costly."
+        },
+        {
+            id: "en2sreview1-905",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Choose the synonym of « boosted » : « branding has boosted sales »",
+            options: [
+                "increased",
+                "decreased",
+                "worsen",
+                "reduced"
+            ],
+            answer: 0,
+            explain: "boost تعني يزيد أو يرفع، ومن مرادفاتها increase وimprove."
+        },
+        {
+            id: "en2sreview1-906",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Complete: « Egypt serves as a strategic ... between Africa, the Middle East and Europe. »",
+            options: [
+                "gateway",
+                "border",
+                "economy",
+                "barrier"
+            ],
+            answer: 0,
+            explain: "مصر بوابة استراتيجية بين القارات، فالأنسب gateway."
+        },
+        {
+            id: "en2sreview1-907",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Complete: « Egyptian companies are offering ... to African students. »",
+            options: [
+                "funding",
+                "procedures",
+                "integration",
+                "scholarships"
+            ],
+            answer: 3,
+            explain: "المنح الدراسية للطلاب تُسمى scholarships."
+        },
+        {
+            id: "en2sreview1-908",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Complete: « The solar project is a ... in Egypt's renewable energy cooperation. »",
+            options: [
+                "limitation",
+                "procedure",
+                "milestone",
+                "yield"
+            ],
+            answer: 2,
+            explain: "milestone تعني إنجازًا أو محطة فارقة في مسار ما."
+        },
+        {
+            id: "en2sreview1-909",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Complete: « Farmers in dry regions benefit from ... crops developed by scientists. »",
+            options: [
+                "annual",
+                "stable",
+                "hybrid",
+                "rural"
+            ],
+            answer: 2,
+            explain: "المحاصيل المهجّنة hybrid crops تتحمل الظروف القاسية."
+        },
+        {
+            id: "en2sreview1-910",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Complete: « Talaat Harb founded Bank Misr with completely Egyptian ... »",
+            options: [
+                "institutions",
+                "setbacks",
+                "independence",
+                "capital"
+            ],
+            answer: 3,
+            explain: "رأس المال هو capital، وقد أُسس بنك مصر برأس مال مصري بالكامل."
+        },
+        {
+            id: "en2sreview1-911",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Complete: « Language games are usually intended to encourage student ... »",
+            options: [
+                "interact",
+                "interaction",
+                "interactively",
+                "interactive"
+            ],
+            answer: 1,
+            explain: "بعد possessives أو الأفعال نحتاج اسمًا: student interaction."
+        },
+        {
+            id: "en2sreview1-912",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « Think outside the box » mean ?",
+            options: [
+                "to work slowly",
+                "to avoid problems",
+                "to think differently and creatively",
+                "to follow rules strictly"
+            ],
+            answer: 2,
+            explain: "التعبير يدعو إلى التفكير بطريقة مختلفة ومبتكرة."
+        },
+        {
+            id: "en2sreview1-913",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Complete: « Organic farming avoids the use of harmful ... »",
+            options: [
+                "risks",
+                "pesticides",
+                "profits",
+                "capital"
+            ],
+            answer: 1,
+            explain: "المبيدات الحشرية pesticides هي المواد الضارة التي يتجنبها الزرع العضوي."
+        },
+        {
+            id: "en2sreview1-914",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Complete: « Many villages are being turned from consumers into ... »",
+            options: [
+                "tourists",
+                "producers",
+                "exporters",
+                "investors"
+            ],
+            answer: 1,
+            explain: "تحويل القرى من مستهلكة إلى منتجة، أي producers."
+        },
+        {
+            id: "en2sreview1-915",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Complete: « Egypt Vision ٢٠٣٠ is a long-term plan for ... development. »",
+            options: [
+                "temporary",
+                "random",
+                "limited",
+                "sustainable"
+            ],
+            answer: 3,
+            explain: "التنمية المستدامة sustainable development هي هدف رؤية مصر ٢٠٣٠."
+        },
+        {
+            id: "en2sreview1-916",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « Every year, Egypt ... the African Development Forum. »",
+            options: [
+                "is hosting",
+                "hosted",
+                "hosts",
+                "host"
+            ],
+            answer: 2,
+            explain: "كل عام مع مضارع بسيط للحدث المتكرر: Egypt hosts."
+        },
+        {
+            id: "en2sreview1-917",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « When she called me, I ... already ... to bed. »",
+            options: [
+                "have / been",
+                "had / gone",
+                "had / been",
+                "have / gone"
+            ],
+            answer: 1,
+            explain: "حدث سابق لحدث ماضٍ آخر يأخذ الماضي التام: had gone to bed."
+        },
+        {
+            id: "en2sreview1-918",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « She speaks English ... »",
+            options: [
+                "clarity",
+                "clearly",
+                "clears",
+                "clear"
+            ],
+            answer: 1,
+            explain: "الحال يصف الفعل: speaks clearly."
+        },
+        {
+            id: "en2sreview1-919",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « He is a ... student. He always gets high grades. »",
+            options: [
+                "succeed",
+                "successful",
+                "successfully",
+                "success"
+            ],
+            answer: 1,
+            explain: "الصفة تصف الاسم: a successful student."
+        },
+        {
+            id: "en2sreview1-920",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « The team worked ... to finish the project on time. »",
+            options: [
+                "hard",
+                "hardly",
+                "hardness",
+                "harder"
+            ],
+            answer: 0,
+            explain: "hard تعني بجد، وhardly تعني بالكاد."
+        },
+        {
+            id: "en2sreview1-921",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which sentence is structurally correct ?",
+            options: [
+                "The tickets were sold out before we had reached the box office.",
+                "The tickets had been sold out before we reached the box office.",
+                "The tickets have been sold out before we reached the box office.",
+                "The tickets was sold out before we had reached the box office."
+            ],
+            answer: 1,
+            explain: "الأسبق زمنيًا يأخذ الماضي التام في المبني للمجهول: had been sold out."
+        },
+        {
+            id: "en2sreview1-922",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which sentence is structurally correct ?",
+            options: [
+                "She sings beautifully at the school concert.",
+                "She sings more beautiful at the school concert.",
+                "She sings beautiful at the school concert.",
+                "She sings beauty at the school concert."
+            ],
+            answer: 0,
+            explain: "الحال beautifully يصف الفعل sings."
+        },
+        {
+            id: "en2sreview1-923",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « It is ... cold outside. »",
+            options: [
+                "too",
+                "few",
+                "many",
+                "a lot"
+            ],
+            answer: 0,
+            explain: "too cold تعني أشد البرودة مما نحتمل."
+        },
+        {
+            id: "en2sreview1-924",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « She answered the question in a ... way. »",
+            options: [
+                "logically",
+                "logic",
+                "logics",
+                "logical"
+            ],
+            answer: 3,
+            explain: "الصفة تصف الاسم way: a logical way."
+        },
+        {
+            id: "en2sreview1-925",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            topic: "Translation",
+            level: "متوسط",
+            text: "Choose the correct Arabic translation: « Egypt maintains strong political and economic ties with African nations through its active participation in the African Union. »",
+            options: [
+                "تحافظ مصر على علاقات تجارية فقط مع الدول الأفريقية",
+                "تحافظ مصر على علاقات سياسية واجتماعية قوية مع الدول الأفريقية",
+                "تحافظ مصر على علاقات سياسية واقتصادية قوية مع الدول الأفريقية من خلال مشاركتها الفعالة في الاتحاد الأفريقي",
+                "تحافظ مصر على علاقات سياسية واقتصادية قوية مع الدول الأفريقية من خلال الاتحاد الأوروبي"
+            ],
+            answer: 2,
+            explain: "النص يتحدث عن علاقات سياسية واقتصادية مع أفريقيا عبر الاتحاد الأفريقي."
+        },
+        {
+            id: "en2sreview1-926",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            topic: "Translation",
+            level: "متوسط",
+            text: "Choose the correct English translation: « بصفتها جسرًا استراتيجيًا بين أفريقيا والشرق الأوسط، تُعزز مصر التبادل الثقافي والتعاون مع الدول الأفريقية »",
+            options: [
+                "Egypt fosters cultural exchange among European countries only",
+                "As a strategic bridge between Africa and the Far East, Egypt fosters cultural change",
+                "As a strategic bridge between Africa and the Middle East, Egypt fosters cultural exchange and cooperation with African countries",
+                "As a strategic bridge among Africa and the Middle East, Egypt foresters cultural exchange"
+            ],
+            answer: 2,
+            explain: "الترجمة الصحيحة تستخدم cultural exchange وbetween."
+        },
+        {
+            id: "en2sreview1-927",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is the main idea of the entrepreneurship passage ?",
+            options: [
+                "it is a simple way to get rich quickly",
+                "it is a complex process of risk-taking and innovation",
+                "it is not important for economic development",
+                "it is only for people with technical skills"
+            ],
+            answer: 1,
+            explain: "الفقرة تصف ريادة الأعمال بعملية ديناميكية من المخاطرة والابتكار."
+        },
+        {
+            id: "en2sreview1-928",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Entrepreneurship is described as a process of ...",
+            options: [
+                "working for a tech company",
+                "identifying opportunities and creating new ventures",
+                "starting a large corporation",
+                "securing bank loans"
+            ],
+            answer: 1,
+            explain: "ريادة الأعمال هي تحديد الفرص وإنشاء مشروعات جديدة."
+        },
+        {
+            id: "en2sreview1-929",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is a key characteristic of an entrepreneurial mindset ?",
+            options: [
+                "working alone always",
+                "copying other businesses",
+                "innovation and adaptability",
+                "avoiding all risks"
+            ],
+            answer: 2,
+            explain: "عقلية رائد الأعمال تتسم بالابتكار والقدرة على التكيف."
+        },
+        {
+            id: "en2sreview1-930",
+            unit: "مراجعة ١: الوحدات ١–٣",
+            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Why are entrepreneurs described as catalysts for economic growth ?",
+            options: [
+                "they reduce competition",
+                "they create jobs and stimulate competition",
+                "they avoid technology",
+                "they raise prices"
+            ],
+            answer: 1,
+            explain: "رواد الأعمال يخلقون وظائف ويحفزون المنافسة، فينتفع المستهلك بمنتجات أفضل."
+        },
         {
             id: "en2su1-901",
             unit: "الوحدة الأولى: Egypt-Africa Cooperation",
@@ -2856,6 +3336,630 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "الخاتمة تبدأ بـ In conclusion أو To summarize ثم تلخيص الفكرة الأساسية."
+        },
+        {
+            id: "en2su6-901",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Reading",
+            level: "سهل",
+            text: "What are hard skills ?",
+            options: [
+                "personal qualities that affect how you work with others",
+                "habits you are born with",
+                "feelings and emotions",
+                "technical abilities or knowledge you learn through education or training"
+            ],
+            answer: 3,
+            explain: "المهارات الصلبة قدرات تقنية أو معرفة تُكتسب بالتعليم والتدريب، مثل البرمجة أو اللغة."
+        },
+        {
+            id: "en2su6-902",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What are soft skills ?",
+            options: [
+                "measurable technical abilities",
+                "computer programs",
+                "personal qualities that affect how you work and interact with others",
+                "certificates and degrees"
+            ],
+            answer: 2,
+            explain: "المهارات الناعمة صفات شخصية تؤثر في طريقة العمل والتفاعل مع الآخرين."
+        },
+        {
+            id: "en2su6-903",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which of these are examples of soft skills ?",
+            options: [
+                "communication, teamwork, time management, problem-solving and leadership",
+                "coding, fixing a machine and speaking a language",
+                "certificates and diplomas",
+                "typing speed only"
+            ],
+            answer: 0,
+            explain: "من أمثلة المهارات الناعمة: التواصل والعمل الجماعي وإدارة الوقت وحل المشكلات والقيادة."
+        },
+        {
+            id: "en2su6-904",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Why can a brilliant programmer suffer in performance according to the text ?",
+            options: [
+                "because they have no certificate",
+                "because they work alone at night",
+                "because they write perfect code",
+                "because they cannot explain their ideas or work well in a team"
+            ],
+            answer: 3,
+            explain: "المبرمج البارع قد يتأثر أداؤه إذا لم يستطع شرح أفكاره أو العمل ضمن فريق."
+        },
+        {
+            id: "en2su6-905",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which skills are easier to teach according to employers ?",
+            options: [
+                "hard skills",
+                "neither can be taught",
+                "soft skills",
+                "both are equally easy"
+            ],
+            answer: 0,
+            explain: "أصحاب العمل يقولون إن المهارات الصلبة يمكن تعليمها، أما الناعمة فأصعب لأنها تتعلق بالشخصية والسلوك والذكاء العاطفي."
+        },
+        {
+            id: "en2su6-906",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Why are soft skills harder to develop ?",
+            options: [
+                "because they involve personality, attitude and emotional intelligence",
+                "because they need expensive courses",
+                "because they are only for artists",
+                "because they are not important"
+            ],
+            answer: 0,
+            explain: "صعوبة تطوير المهارات الناعمة تعود إلى ارتباطها بالشخصية والموقف والذكاء العاطفي."
+        },
+        {
+            id: "en2su6-907",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What do companies look for today besides technical expertise ?",
+            options: [
+                "employees with no qualifications",
+                "employees who can collaborate, solve problems and adapt to change",
+                "employees who work alone",
+                "employees who never change"
+            ],
+            answer: 1,
+            explain: "الشركات تبحث اليوم عن التعاون وحل المشكلات والتكيّف مع التغيير، إضافة إلى الخبرة التقنية."
+        },
+        {
+            id: "en2su6-908",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is the difference between hard skills and soft skills in terms of career ?",
+            options: [
+                "both have no effect",
+                "soft skills help you get hired only",
+                "hard skills help you keep the job only",
+                "hard skills help you get hired, soft skills help you grow and advance"
+            ],
+            answer: 3,
+            explain: "المهارات الصلبة تساعدك على الحصول على الوظيفة، والناعمة على البقاء والتقدم فيها."
+        },
+        {
+            id: "en2su6-909",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « leadership » mean ?",
+            options: [
+                "the ability to avoid work",
+                "the ability to guide, inspire and influence others toward a common goal",
+                "the ability to copy others",
+                "the ability to work alone"
+            ],
+            answer: 1,
+            explain: "القيادة هي القدرة على توجيه الآخرين وإلهامهم نحو هدف مشترك."
+        },
+        {
+            id: "en2su6-910",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « reliable » mean ?",
+            options: [
+                "relating to technology",
+                "trustworthy and consistently good in quality or performance",
+                "exceptionally intelligent",
+                "able to be measured"
+            ],
+            answer: 1,
+            explain: "كلمة reliable تعني موثوقًا وثابت الجودة في الأداء."
+        },
+        {
+            id: "en2su6-911",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « measurable » mean ?",
+            options: [
+                "very polite",
+                "very intelligent",
+                "able to be measured or quantified",
+                "very creative"
+            ],
+            answer: 2,
+            explain: "كلمة measurable تعني قابلًا للقياس والكم، وهي صفة المهارات الصلبة غالبًا."
+        },
+        {
+            id: "en2su6-912",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « resilient » mean ?",
+            options: [
+                "very ambitious",
+                "able to recover quickly from difficulties or challenges",
+                "always late",
+                "unwilling to work with others"
+            ],
+            answer: 1,
+            explain: "كلمة resilient تعني القادر على التعافي سريعًا من الصعوبات."
+        },
+        {
+            id: "en2su6-913",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « cooperative » mean ?",
+            options: [
+                "willing to work with others and help as part of a team",
+                "unable to change",
+                "not trusted",
+                "wanting to succeed at any cost"
+            ],
+            answer: 0,
+            explain: "كلمة cooperative تعني المستعد للعمل مع الآخرين ومساعدتهم ضمن فريق."
+        },
+        {
+            id: "en2su6-914",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « ambitious » mean ?",
+            options: [
+                "willing to help",
+                "having a strong desire to succeed or achieve something important",
+                "able to be measured",
+                "able to recover quickly"
+            ],
+            answer: 1,
+            explain: "كلمة ambitious تعني الطموح صاحب الرغبة القوية في النجاح."
+        },
+        {
+            id: "en2su6-915",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « vital » mean ?",
+            options: [
+                "not important",
+                "creative",
+                "extremely important; absolutely needed",
+                "temporary"
+            ],
+            answer: 2,
+            explain: "كلمة vital تعني بالغ الأهمية والضرورة."
+        },
+        {
+            id: "en2su6-916",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
+            topic: "Listening",
+            level: "متوسط",
+            text: "Which statement about personal qualities is true ?",
+            options: [
+                "teamwork is not important in jobs",
+                "being reliable means being late",
+                "only artists and writers need to be creative",
+                "being flexible helps you adapt to new situations"
+            ],
+            answer: 3,
+            explain: "المرونة تساعد على التكيف مع المواقف الجديدة، والإبداع مطلوب في وظائف غير فنية أيضًا."
+        },
+        {
+            id: "en2su6-917",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
+            topic: "Listening",
+            level: "متوسط",
+            text: "What does being reliable mean in the workplace ?",
+            options: [
+                "being the most ambitious person",
+                "being the loudest person",
+                "being the most creative person",
+                "being someone others can trust to do something well or on time"
+            ],
+            answer: 3,
+            explain: "الشخص الموثوق هو من يمكن الاعتماد عليه لإنجاز العمل جيدًا وفي وقته."
+        },
+        {
+            id: "en2su6-918",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "What is the function of a defining relative clause ?",
+            options: [
+                "it asks a question",
+                "it gives necessary information about a person or an object",
+                "it gives an order",
+                "it gives extra information only"
+            ],
+            answer: 1,
+            explain: "الجملة الموصولة المحددة تعطي معلومة ضرورية لتحديد الشخص أو الشيء."
+        },
+        {
+            id: "en2su6-919",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Can we omit the relative pronoun in a defining relative clause ?",
+            options: [
+                "yes, if it defines the object",
+                "only in questions",
+                "no, never",
+                "yes, always"
+            ],
+            answer: 0,
+            explain: "يمكن حذف ضمير الوصل إذا كان مفعولًا: the glory (that) we inherited."
+        },
+        {
+            id: "en2su6-920",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which relative pronoun can replace who, whom and which in defining clauses ?",
+            options: [
+                "where",
+                "when",
+                "that",
+                "whose"
+            ],
+            answer: 2,
+            explain: "في الجمل المحددة يمكن استخدام that بدلًا من who وwhom وwhich."
+        },
+        {
+            id: "en2su6-921",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "What is the function of a non-defining relative clause ?",
+            options: [
+                "it asks for details",
+                "it gives extra information that is not important",
+                "it replaces the subject",
+                "it gives necessary information"
+            ],
+            answer: 1,
+            explain: "الجملة غير المحددة تعطي معلومة إضافية غير ضرورية، وتُفصل بفواصل."
+        },
+        {
+            id: "en2su6-922",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which word cannot replace who or which in a non-defining relative clause ?",
+            options: [
+                "whose",
+                "that",
+                "which",
+                "who"
+            ],
+            answer: 1,
+            explain: "لا يمكن استخدام that في الجمل غير المحددة، ويجب ذكر ضمير الوصل."
+        },
+        {
+            id: "en2su6-923",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « Hard skills are abilities ... can be measured. »",
+            options: [
+                "which",
+                "who",
+                "where",
+                "when"
+            ],
+            answer: 0,
+            explain: "الاسم abilities غير عاقل، فنستخدم which أو that."
+        },
+        {
+            id: "en2su6-924",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Find the mistake: « The teacher which explained the lesson is from Alexandria. »",
+            options: [
+                "the lesson should be lessons",
+                "which should be who",
+                "there is no mistake",
+                "explained should be explains"
+            ],
+            answer: 1,
+            explain: "العاقل يأخذ who، فالصواب the teacher who explained the lesson."
+        },
+        {
+            id: "en2su6-925",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Find the mistake: « She is the student whose her project won first prize. »",
+            options: [
+                "« her » must be removed after whose",
+                "whose should be who",
+                "there is no mistake",
+                "won should be wins"
+            ],
+            answer: 0,
+            explain: "بعد whose لا نضع ضمير الملكية مرة أخرى: whose project won first prize."
+        },
+        {
+            id: "en2su6-926",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What do soft skills show ?",
+            options: [
+                "what you know",
+                "where you studied",
+                "how much you studied",
+                "how you use the knowledge you have"
+            ],
+            answer: 3,
+            explain: "المهارات الصلبة تُظهر ما تعرفه، والناعمة تُظهر كيف تستخدم هذا العلم."
+        },
+        {
+            id: "en2su6-927",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How are soft skills learned according to the text ?",
+            options: [
+                "from books only",
+                "through practice and real-life experience",
+                "from exams",
+                "by watching television"
+            ],
+            answer: 1,
+            explain: "المهارات الناعمة لا تُتعلَّم من الكتب، بل تنمو بالممارسة والخبرة الحقيقية."
+        },
+        {
+            id: "en2su6-928",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How can you improve your communication skills ?",
+            options: [
+                "by joining a school debate or practising speaking in front of others",
+                "by staying silent",
+                "by copying answers",
+                "by studying alone"
+            ],
+            answer: 0,
+            explain: "من طرق تحسين التواصل الانضمام إلى مناظرة مدرسية أو التدرب على الكلام أمام الآخرين."
+        },
+        {
+            id: "en2su6-929",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How can you stay on top of things ?",
+            options: [
+                "by taking long naps",
+                "by throwing away your planner",
+                "by always being late",
+                "by using a planner or making a to-do list"
+            ],
+            answer: 3,
+            explain: "إدارة الوقت تتم بمفكرة أو قائمة مهام، وهذا يساعد على البقاء مسيطرًا على العمل."
+        },
+        {
+            id: "en2su6-930",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What does « think on your feet » mean ?",
+            options: [
+                "to work while standing",
+                "to run quickly",
+                "to make quick, smart decisions, especially in unexpected situations",
+                "to avoid decisions"
+            ],
+            answer: 2,
+            explain: "التعبير يعني اتخاذ قرارات سريعة وذكية في المواقف غير المتوقعة."
+        },
+        {
+            id: "en2su6-931",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What does « step out of your comfort zone » mean ?",
+            options: [
+                "to get your first job",
+                "to leave your safe habits and try something new",
+                "to stay at home",
+                "to compromise with others"
+            ],
+            answer: 1,
+            explain: "الخروج من منطقة الراحة يعني تجربة أشياء جديدة وترك العادات الآمنة."
+        },
+        {
+            id: "en2su6-932",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What does emotional intelligence mean ?",
+            options: [
+                "knowing technical skills",
+                "understanding your own feelings and the feelings of others",
+                "solving maths problems quickly",
+                "avoiding all problems"
+            ],
+            answer: 1,
+            explain: "الذكاء العاطفي هو فهم مشاعرك ومشاعر الآخرين، مما يساعد على حل المشكلات بهدوء وبناء علاقات قوية."
+        },
+        {
+            id: "en2su6-933",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What does « get your foot in the door » mean ?",
+            options: [
+                "to close the door quickly",
+                "to achieve your first opportunity to enter a business or profession",
+                "to compromise with someone",
+                "to be well organised"
+            ],
+            answer: 1,
+            explain: "التعبير يعني الحصول على أول فرصة لدخول مجال أو مهنة."
+        },
+        {
+            id: "en2su6-934",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            topic: "Writing",
+            level: "متوسط",
+            text: "What is a descriptive essay ?",
+            options: [
+                "an essay that describes a person, place, object, event or experience in vivid detail",
+                "a report with findings",
+                "an essay that argues a viewpoint",
+                "a formal letter"
+            ],
+            answer: 0,
+            explain: "المقال الوصفي يصف شخصًا أو مكانًا أو تجربة بتفاصيل حية تخلق صورة قوية في ذهن القارئ."
+        },
+        {
+            id: "en2su6-935",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            topic: "Writing",
+            level: "متوسط",
+            text: "What is sensory language ?",
+            options: [
+                "words that give orders",
+                "words that give statistics",
+                "words that make you see, hear, smell, taste or feel something",
+                "words that ask questions"
+            ],
+            answer: 2,
+            explain: "اللغة الحسية تستدعي الحواس الخمس لدى القارئ."
+        },
+        {
+            id: "en2su6-936",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            topic: "Writing",
+            level: "متوسط",
+            text: "How many body paragraphs does a descriptive essay usually have ?",
+            options: [
+                "none",
+                "exactly one",
+                "two to four",
+                "at least eight"
+            ],
+            answer: 2,
+            explain: "المقال الوصفي يحتوي عادة على فقرتين إلى أربع فقرات في الصلب."
+        },
+        {
+            id: "en2su6-937",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            topic: "Writing",
+            level: "متوسط",
+            text: "What should the introduction of a descriptive essay include ?",
+            options: [
+                "a list of sources",
+                "a hook, a brief overview and a thesis statement",
+                "findings and recommendations",
+                "a signature only"
+            ],
+            answer: 1,
+            explain: "المقدمة تضم جملة جاذبة ونظرة عامة سريعة وجملة أطروحة تشير إلى الإحساس العام."
+        },
+        {
+            id: "en2su6-938",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which champion is described in the model descriptive essay ?",
+            options: [
+                "Omar Khalil",
+                "Mohamed Salah",
+                "Ahmed Elgendy",
+                "Talaat Harb"
+            ],
+            answer: 2,
+            explain: "المقال النموذجي يصف أحمد الجندي على منصة التتويج بعد الخماسي الحديث."
+        },
+        {
+            id: "en2su6-939",
+            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            topic: "Writing",
+            level: "متوسط",
+            text: "What figurative language does a descriptive essay use ?",
+            options: [
+                "tag questions",
+                "similes, metaphors and hyperbole",
+                "formal greetings",
+                "statistics and dates"
+            ],
+            answer: 1,
+            explain: "المقال الوصفي يستخدم التشبيهات والاستعارات والمبالغة لإثراء الوصف."
         }
     ]
 };
