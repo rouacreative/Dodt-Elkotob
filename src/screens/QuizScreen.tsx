@@ -4,6 +4,7 @@ import { ZoomFig } from '../components/ZoomFig';
 import { useEffect, useRef, useState } from 'react';
 import { fmt, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
+import { copyText } from '../lib/routes';
 
 // ساعة صغيرة في شريط الوقت، عشان الطالب يفرّق بين المؤقت والعداد.
 function ClockIcon() {
@@ -71,6 +72,13 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     const clock = left >= 0 ? clockText(left) : '';
     const clockState = left < 0 ? '' : left <= 60 ? ' is-low' : left <= 300 ? ' is-warn' : '';
     const isLast = pos + 1 >= queue.length;
+    // زرار نسخ رابط النموذج من جوّه شاشة الامتحان.
+    const [copied, setCopied] = useState(false);
+    const copyPaper = async () => {
+        const ok = await copyText(window.location.href);
+        setCopied(ok);
+        window.setTimeout(() => setCopied(false), 1800);
+    };
     const progress = Math.round(((pos + 1) / queue.length) * 100);
     const nextLabel = isLast ? (mode === 'exam' ? 'خلّص واعرف درجتك' : 'شوف درجتك') : 'التالي';
     return <PageShell>
@@ -79,6 +87,9 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
             <div className="ex-wrap">
                 <div className="ex-bar">
                     <button type="button" className="ex-exit" onClick={onBack}>رجوع</button>
+                    {mode === 'paper'
+                        ? <button type="button" className="ex-copy" aria-label="انسخ رابط النموذج" onClick={copyPaper}>⧉</button>
+                        : null}
                     <div className="ex-bar-mid">
                         <p className="ex-count">سؤال <b>{ar(pos + 1)}</b> من {ar(queue.length)}</p>
                         <div className="ex-progress" role="progressbar" aria-valuemin={1} aria-valuemax={queue.length} aria-valuenow={pos + 1}>
@@ -169,6 +180,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                     </div>
                     <p className="bwq-footline"><b>دودة الكتب</b><span>{footTitle || 'أسئلة على المنهج'}</span></p>
                 </footer>
+                {copied ? <p className="bwq-copied" role="status">اتنسخ رابط النموذج ✓</p> : null}
             </div>
         </div>
     </PageShell>;

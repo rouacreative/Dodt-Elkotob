@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { STAGES } from './data/curriculum';
 import { banks } from './data/banks';
 import { PAPERS, MODEL_IMAGES } from './data/papers';
@@ -12,6 +12,11 @@ import type { SubjectTab } from './screens/SubjectScreen';
 import { BooksScreen } from './screens/BooksScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
+import {
+    examAllPath, homePath, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
+    studyPath, subjectOf, subjectPapersOf, subjectPath, yearPath, booksPath,
+} from './lib/routes';
+import type { Route } from './lib/routes';
 
 type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books';
 type Mode = 'study' | 'exam' | 'paper';
@@ -53,48 +58,6 @@ export function App() {
         return () => { window.clearTimeout(t1); window.clearTimeout(t2); };
     }, [screen, paperId, pos]);
 
-    // لينكات مباشرة: #books لصفحة الكتب، و#books/sec-3 لكتب صف معيّن.
-    useEffect(() => {
-        const hash = window.location.hash.replace(/^#/, '');
-        if (hash.startsWith('paper/')) {
-            const pid = hash.split('/')[1];
-            if (PAPERS.some((pp) => pp.id === pid)) startPaper(pid);
-            return;
-        }
-        // #year/<yearId> لصفحة الصف
-        if (hash.startsWith('year/')) {
-            const y = hash.split('/')[1];
-            const st = STAGES.filter((x) => x.years.some((yy) => yy.id === y))[0];
-            if (st) { setStageId(st.id); setYearId(y); setScreen('year'); }
-            return;
-        }
-        // #subject/<yearId>/<subjectId> و#subject/<yearId>/<subjectId>/exams
-        if (hash.startsWith('subject/')) {
-            const parts = hash.split('/');
-            const y = parts[1];
-            const sub = parts[2] ? decodeURIComponent(parts[2]) : '';
-            const wantedTab = parts[3];
-            const st = STAGES.filter((x) => x.years.some((yy) => yy.id === y))[0];
-            if (st && sub) {
-                setStageId(st.id);
-                setYearId(y);
-                setSubjectId(sub);
-                if (wantedTab === 'exams' || wantedTab === 'books' || wantedTab === 'lessons') setSubjectTab(wantedTab);
-                setScreen('subject');
-            }
-            return;
-        }
-        if (!hash.startsWith('books')) return;
-        const wanted = hash.split('/')[1];
-        if (wanted && STAGES.some((st) => st.years.some((y) => y.id === wanted))) {
-            const st = STAGES.filter((x) => x.years.some((y) => y.id === wanted))[0];
-            setStageId(st.id);
-            setYearId(wanted);
-        } else {
-            setYearId('');
-        }
-        setScreen('books');
-    }, []);
 
     const openStage = (id: string) => { setStageId(id); go('stage'); };
     const openYear = (id: string) => { setYearId(id); go('year'); };
@@ -145,6 +108,104 @@ export function App() {
         go('quiz');
     };
 
+    // ---------- الراوتنج ----------
+    // الشاشة مصدر الحقيقة، والـURL بيتبعها؛ والروابط القديمة بالـhash بتتحوّل لمسار حقيقي.
+    const applyRoute = (route: Route) => {
+        if (route.kind === 'home') {
+            setAnswers({});
+            setPicked(null);
+            go('home');
+            return;
+        }
+        if (route.kind === 'stage') {
+            setStageId(route.stageId);
+            go('stage');
+            return;
+        }
+        if (route.kind === 'year') {
+            const st = stageOfYear(route.yearId);
+            if (st) setStageId(st.id);
+            setYearId(route.yearId);
+            go('year');
+            return;
+        }
+        if (route.kind === 'books') {
+            setYearId(route.yearId || '');
+            go('books');
+            return;
+        }
+        if (route.kind === 'paper') {
+            startPaper(route.paperId);
+            return;
+        }
+        const st = stageOfYear(route.yearId);
+        if (st) setStageId(st.id);
+        setYearId(route.yearId);
+        setSubjectId(route.subjectId);
+        const target = subjectOf(route.yearId, route.subjectId);
+        if (route.kind === 'subject') {
+            let tab = route.tab;
+            // تاب الامتحانات بيتقفل لو المادة ملهاش نماذج، بدل صفحة فاضية.
+            if (tab === 'exams' && subjectPapersOf(route.yearId, route.subjectId).length === 0) {
+                tab = 'lessons';
+                window.history.replaceState(null, '', subjectPath(route.yearId, route.subjectId, tab));
+            }
+            setSubjectTab(tab);
+            go('subject');
+            return;
+        }
+        const bankIdForRoute = target && target.bankId ? target.bankId : '';
+        if (!bankIdForRoute) {
+            setSubjectTab('exams');
+            go('subject');
+            return;
+        }
+        const isExam = route.kind === 'exam';
+        const minutes = isExam ? (route.lessonKey ? 10 : 30) : 10;
+        start(isExam ? 'exam' : 'study', bankIdForRoute, route.lessonKey, minutes);
+    };
+
+    const applyRef = useRef(applyRoute);
+    applyRef.current = applyRoute;
+
+    const currentPath = () => {
+        if (screen === 'home') return homePath();
+        if (screen === 'stage') return stagePath(stageId);
+        if (screen === 'year') return yearPath(yearId);
+        if (screen === 'books') return booksPath(yearId || undefined);
+        if (screen === 'subject') return subjectPath(yearId, subjectId, subjectTab);
+        if (mode === 'paper') return paperPath(paperId);
+        if (lesson) return lessonPath(yearId, subjectId, lesson, mode === 'exam');
+        return mode === 'exam' ? examAllPath(yearId, subjectId) : studyPath(yearId, subjectId);
+    };
+
+    // أول تحميل: لو الرابط قديم بالـhash بنستبدله بمسار حقيقي، وبعدين بنفتح الشاشة.
+    useEffect(() => {
+        const legacy = legacyPath(window.location.hash);
+        const route = parsePath(legacy || window.location.pathname);
+        const path = routePath(route);
+        if (path !== window.location.pathname) window.history.replaceState(null, '', path);
+        applyRef.current(route);
+    }, []);
+
+    // زرار رجوع المتصفح.
+    useEffect(() => {
+        const onPop = () => applyRef.current(parsePath(window.location.pathname));
+        window.addEventListener('popstate', onPop);
+        return () => window.removeEventListener('popstate', onPop);
+    }, []);
+
+    // أي تغيير في الشاشة بيكتب مساره في العنوان.
+    const firstSync = useRef(true);
+    useEffect(() => {
+        if (firstSync.current) {
+            firstSync.current = false;
+            return;
+        }
+        const path = currentPath();
+        if (path !== window.location.pathname) window.history.pushState(null, '', path);
+    }, [screen, stageId, yearId, subjectId, subjectTab, mode, paperId, lesson]);
+
     if (screen === 'books') {
         return <BooksScreen onHome={goHome} onBack={() => go('home')} year={yearId ? year : undefined} />;
     }
@@ -164,6 +225,7 @@ export function App() {
     if (screen === 'subject') {
         return <SubjectScreen
             subject={subject}
+            yearId={year.id}
             yearName={year.name}
             subjectPapers={subjectPapers}
             onHome={goHome}

@@ -1,0 +1,192 @@
+import { STAGES } from '../data/curriculum';
+import { PAPERS } from '../data/papers';
+import { banks } from '../data/banks';
+import { groupLessons } from './quiz';
+
+// مسارات الموقع الحقيقية: /years/sec-3/اللغة-العربية/exams بدل الـhash القديم.
+// الراوت بيتقرأ من location.pathname، والشاشة بتتحوّل لمسار كل ما تتغيّر.
+
+export type Tab = 'lessons' | 'exams' | 'books';
+
+export type Route =
+    | { kind: 'home' }
+    | { kind: 'stage'; stageId: string }
+    | { kind: 'year'; yearId: string }
+    | { kind: 'books'; yearId?: string }
+    | { kind: 'subject'; yearId: string; subjectId: string; tab: Tab }
+    | { kind: 'paper'; paperId: string }
+    | { kind: 'study'; yearId: string; subjectId: string; lessonKey: string | null }
+    | { kind: 'exam'; yearId: string; subjectId: string; lessonKey: string | null };
+
+export const enc = (part: string) => encodeURIComponent(part);
+
+const decode = (part: string) => {
+    try {
+        return decodeURIComponent(part);
+    } catch {
+        return part;
+    }
+};
+
+export function stageOfYear(yearId: string) {
+    return STAGES.filter((stage) => stage.years.some((year) => year.id === yearId))[0];
+}
+
+export function yearOf(yearId: string) {
+    const stage = stageOfYear(yearId);
+    if (!stage) return undefined;
+    return stage.years.filter((year) => year.id === yearId)[0];
+}
+
+export function subjectOf(yearId: string, subjectId: string) {
+    const year = yearOf(yearId);
+    if (!year) return undefined;
+    return year.subjects.filter((subject) => subject.id === subjectId)[0];
+}
+
+export function subjectPapersOf(yearId: string, subjectId: string) {
+    const target = subjectOf(yearId, subjectId);
+    const name = target ? target.name : subjectId;
+    return PAPERS.filter((paper) => paper.year === yearId && paper.subject === name);
+}
+
+export function bankOf(yearId: string, subjectId: string) {
+    const target = subjectOf(yearId, subjectId);
+    if (!target || !target.bankId) return undefined;
+    return banks.filter((bank) => bank.id === target.bankId)[0];
+}
+
+// الدرس بيتعرّف بمفتاحه (الوحدة||الدرس)، والرابط بياخد بصمة قصيرة منه
+// عشان المسار يفضل قصير وثابت مهما اتغيّر ترتيب الأسئلة.
+export function lessonSlug(key: string) {
+    let hash = 5381;
+    for (let i = 0; i < key.length; i += 1) hash = ((hash * 33) ^ key.charCodeAt(i)) >>> 0;
+    return `k${hash.toString(36)}`;
+}
+
+export function lessonKeyFromSlug(yearId: string, subjectId: string, slug: string) {
+    const bank = bankOf(yearId, subjectId);
+    if (!bank) return null;
+    const groups = groupLessons(bank);
+    for (let g = 0; g < groups.length; g += 1) {
+        const lessons = groups[g].lessons;
+        for (let i = 0; i < lessons.length; i += 1) {
+            if (lessonSlug(lessons[i].key) === slug) return lessons[i].key;
+        }
+    }
+    return null;
+}
+
+export const homePath = () => '/';
+export const stagePath = (stageId: string) => `/stages/${enc(stageId)}`;
+export const yearPath = (yearId: string) => `/years/${enc(yearId)}`;
+export const booksPath = (yearId?: string) => (yearId ? `/books/${enc(yearId)}` : '/books');
+export const subjectPath = (yearId: string, subjectId: string, tab: Tab = 'lessons') =>
+    `/years/${enc(yearId)}/${enc(subjectId)}${tab === 'lessons' ? '' : `/${tab}`}`;
+export const paperPath = (paperId: string) => `/papers/${enc(paperId)}`;
+export const lessonPath = (yearId: string, subjectId: string, key: string, exam = false) =>
+    `${exam ? '/exam' : '/lessons'}/${enc(yearId)}/${enc(subjectId)}/${lessonSlug(key)}`;
+export const studyPath = (yearId: string, subjectId: string) => `/study/${enc(yearId)}/${enc(subjectId)}`;
+export const examAllPath = (yearId: string, subjectId: string) => `/exam/${enc(yearId)}/${enc(subjectId)}`;
+
+export function parsePath(pathname: string): Route {
+    const clean = pathname.replace(/\/+$/, '');
+    if (!clean) return { kind: 'home' };
+    const seg = clean.split('/').filter(Boolean).map(decode);
+    const head = seg[0];
+    const a = seg[1];
+    const b = seg[2];
+    const c = seg[3];
+
+    if (head === 'stages' && a) {
+        return STAGES.some((stage) => stage.id === a) ? { kind: 'stage', stageId: a } : { kind: 'home' };
+    }
+    if (head === 'years' && a && stageOfYear(a)) {
+        if (!b) return { kind: 'year', yearId: a };
+        const tab: Tab = c === 'exams' || c === 'books' || c === 'lessons' ? c : 'lessons';
+        return { kind: 'subject', yearId: a, subjectId: b, tab };
+    }
+    if (head === 'books') {
+        return { kind: 'books', yearId: a && stageOfYear(a) ? a : undefined };
+    }
+    if (head === 'papers' && a) {
+        return PAPERS.some((paper) => paper.id === a) ? { kind: 'paper', paperId: a } : { kind: 'home' };
+    }
+    if (head === 'lessons' && a && b && c && stageOfYear(a)) {
+        const key = lessonKeyFromSlug(a, b, c);
+        return key ? { kind: 'study', yearId: a, subjectId: b, lessonKey: key } : { kind: 'subject', yearId: a, subjectId: b, tab: 'lessons' };
+    }
+    if (head === 'exam' && a && b && stageOfYear(a)) {
+        const key = c ? lessonKeyFromSlug(a, b, c) : null;
+        return { kind: 'exam', yearId: a, subjectId: b, lessonKey: key };
+    }
+    if (head === 'study' && a && b && stageOfYear(a)) {
+        return { kind: 'study', yearId: a, subjectId: b, lessonKey: null };
+    }
+    return { kind: 'home' };
+}
+
+// روابط الموقع القديمة (#year/…، #subject/…، #paper/…، #books) بتتحوّل لمسار حقيقي.
+export function legacyPath(hash: string): string | null {
+    const raw = hash.replace(/^#/, '');
+    if (!raw) return null;
+    const parts = raw.split('/').map(decode);
+    const head = parts[0];
+    if (head === 'paper' && parts[1]) {
+        return PAPERS.some((paper) => paper.id === parts[1]) ? paperPath(parts[1]) : null;
+    }
+    if (head === 'year' && parts[1] && stageOfYear(parts[1])) return yearPath(parts[1]);
+    if (head === 'subject' && parts[1] && parts[2] && stageOfYear(parts[1])) {
+        const tab: Tab = parts[3] === 'exams' || parts[3] === 'books' ? parts[3] : 'lessons';
+        return subjectPath(parts[1], parts[2], tab);
+    }
+    if (head === 'books') return booksPath(parts[1] && stageOfYear(parts[1]) ? parts[1] : undefined);
+    return null;
+}
+
+// نسخ الرابط: clipboard في HTTPS، وبديل textarea لو المتصفح رافض.
+export async function copyText(text: string): Promise<boolean> {
+    try {
+        if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+            return true;
+        }
+    } catch {
+        // بنكمّل على البديل تحت
+    }
+    try {
+        const area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.top = '-1000px';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(area);
+        return ok;
+    } catch {
+        return false;
+    }
+}
+
+export const absoluteUrl = (path: string) => `${window.location.origin}${path}`;
+
+// مسار الراوت نفسه، بيستخدم عشان نصلّح عنوان المتصفح لو الرابط مش مطابق.
+export function routePath(route: Route): string {
+    switch (route.kind) {
+        case 'stage': return stagePath(route.stageId);
+        case 'year': return yearPath(route.yearId);
+        case 'books': return booksPath(route.yearId);
+        case 'subject': return subjectPath(route.yearId, route.subjectId, route.tab);
+        case 'paper': return paperPath(route.paperId);
+        case 'study': return route.lessonKey
+            ? lessonPath(route.yearId, route.subjectId, route.lessonKey, false)
+            : studyPath(route.yearId, route.subjectId);
+        case 'exam': return route.lessonKey
+            ? lessonPath(route.yearId, route.subjectId, route.lessonKey, true)
+            : examAllPath(route.yearId, route.subjectId);
+        default: return homePath();
+    }
+}

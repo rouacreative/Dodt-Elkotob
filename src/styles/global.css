@@ -2067,3 +2067,17 @@ html, body, #root { min-height: 100%; }
    ========================================================================== */
 .bwq-exam .bwq-head { position: static; }
 html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
+
+/* ---------- نسخ روابط الدروس والنماذج ---------- */
+.bwq-mini.is-link { background: #f4efe2; color: #6b5c42; }
+.ex-copy {
+    flex: 0 0 auto; width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center;
+    font: inherit; font-size: 16px; line-height: 1; cursor: pointer;
+    color: var(--bwq-navy); background: #f4efe2; border: 0; border-radius: 999px;
+}
+.ex-copy:active { background: #eae2cd; }
+.bwq-copied {
+    position: fixed; inset-inline: 0; bottom: 20px; margin-inline: auto; width: max-content; max-width: 90vw;
+    background: var(--bwq-navy); color: #fff; padding: 9px 18px; border-radius: 999px;
+    font-size: 13px; font-weight: 700; z-index: 95; box-shadow: 0 8px 22px rgba(4, 36, 92, .28);
+}

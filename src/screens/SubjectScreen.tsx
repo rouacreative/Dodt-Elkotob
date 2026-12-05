@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { SiteLayout } from '../components/SiteLayout';
 import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
@@ -7,6 +8,7 @@ import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, examVariants, groupLessons, pa
 import { PAPER_HEADERS } from '../data/papers/examInfo';
 import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
+import { absoluteUrl, copyText, lessonPath } from '../lib/routes';
 
 export type SubjectTab = 'lessons' | 'exams' | 'books';
 
@@ -29,8 +31,9 @@ function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string
     </button>;
 }
 
-export function SubjectScreen({ subject, yearName, subjectPapers, bank, tab, onTab, onHome, onBack, onStudy, onExam, onFullExam, onPaper, onBooks }: {
+export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, tab, onTab, onHome, onBack, onStudy, onExam, onFullExam, onPaper, onBooks }: {
     subject?: Subject;
+    yearId: string;
     yearName?: string;
     subjectPapers: ModelPaper[];
     bank?: Bank;
@@ -50,6 +53,13 @@ export function SubjectScreen({ subject, yearName, subjectPapers, bank, tab, onT
     const ourPapers = subjectPapers.filter((p) => p.kind === 'ours');
     const pdfLinks = subjectPapers.filter((p) => p.sourceUrl);
     const skippedPapers = subjectPapers.filter((p) => p.skipped);
+    // زرار نسخ رابط الدرس: الرابط بيفتح الدرس نفسه على طول.
+    const [copied, setCopied] = useState('');
+    const copyLesson = async (key: string) => {
+        const ok = await copyText(absoluteUrl(lessonPath(yearId, subject ? subject.id : '', key)));
+        setCopied(ok ? 'اتنسخ رابط الدرس ✓' : 'مش قادر أنسخ الرابط');
+        window.setTimeout(() => setCopied(''), 1800);
+    };
     const hasExams = subjectPapers.length > 0;
     const hasBooks = books.length > 0 || models.length > 0;
     const tabButton = (id: SubjectTab, label: string, count?: number) => <button
@@ -121,6 +131,7 @@ export function SubjectScreen({ subject, yearName, subjectPapers, bank, tab, onT
                                     <span className="bwq-chipx is-solid">{ar(item.count)} سؤال</span>
                                     <button type="button" className="bwq-mini" onClick={() => onStudy(item.key)}>ذاكر</button>
                                     <button type="button" className="bwq-mini is-alt" onClick={() => onExam(item.key)}>امتحان {ar(Math.min(EXAM_SIZE, item.count))}</button>
+                                    <button type="button" className="bwq-mini is-link" aria-label={`انسخ رابط ${item.lesson}`} onClick={() => copyLesson(item.key)}>رابط</button>
                                 </div>
                             </div>)}
                         </div>
@@ -222,5 +233,7 @@ export function SubjectScreen({ subject, yearName, subjectPapers, bank, tab, onT
                 </section>
             </>
             : null}
+
+        {copied ? <p className="bwq-copied" role="status">{copied}</p> : null}
     </SiteLayout>;
 }
