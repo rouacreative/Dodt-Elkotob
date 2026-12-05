@@ -35,12 +35,13 @@ import { bank as b31 } from './mt4-t1';
 import { bank as b32 } from './rc1-t1';
 import { bank as b33 } from './rel1-t1';
 import { bank as b34 } from './sc5-t1';
-import { bank as b35 } from './sci3prep-t1-l1';
-import { bank as b36 } from './science4-t1';
-import { bank as b37 } from './so5-t1';
-import { bank as b38 } from './soc4-t1';
-import { bank as b39 } from './soc6-t1';
-import { bank as b40 } from './thr4-t1';
+import { bank as b35 } from './sc6-t1';
+import { bank as b36 } from './sci3prep-t1-l1';
+import { bank as b37 } from './science4-t1';
+import { bank as b38 } from './so5-t1';
+import { bank as b39 } from './soc4-t1';
+import { bank as b40 } from './soc6-t1';
+import { bank as b41 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -84,4 +85,5 @@ export const banks: Bank[] = [
     b38,
     b39,
     b40,
+    b41,
 ];
