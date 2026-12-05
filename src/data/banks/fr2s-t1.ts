@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
-    unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين",
+    unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution »",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح",
     questions: [
         {
             id: "fr2su1-901",
@@ -1416,6 +1416,678 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "« Peut-être » تُستعمل للتعبير عن الاحتمال: « Il a peut-être un travail urgent »."
+        },
+        {
+            id: "fr2su3-901",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Que font les deux gendarmes au début du dialogue ?",
+            options: [
+                "ils règlent la circulation",
+                "ils distribuent des amendes aux piétons",
+                "ils effectuent des contrôles sur les véhicules dans le cadre de la lutte antipollution",
+                "ils cherchent un voleur"
+            ],
+            answer: 2,
+            explain: "الدركي الأول يوضح أنهما يقومان بمراقبة السيارات في إطار مكافحة التلوث."
+        },
+        {
+            id: "fr2su3-902",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quelle est l'attitude de M. Dubois envers la campagne antipollution ?",
+            options: [
+                "il refuse de répondre",
+                "il est indifférent",
+                "il est opposé",
+                "il est tout à fait favorable"
+            ],
+            answer: 3,
+            explain: "السيد دوبوا يعلن تأييده الكامل للحملة وأنه في خدمة رجال الشرطة."
+        },
+        {
+            id: "fr2su3-903",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Pourquoi M. Dubois reçoit-il une amende ?",
+            options: [
+                "parce qu'il n'a pas ses papiers",
+                "parce que son pot d'échappement pollue",
+                "parce qu'il a dépassé la vitesse",
+                "parce qu'il a refusé le contrôle"
+            ],
+            answer: 1,
+            explain: "الدركي الثاني يجد مشكلة في عادم السيارة: نسبة أحادي أكسيد الكربون مرتفعة، فالسيارة تلوّث."
+        },
+        {
+            id: "fr2su3-904",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quel est le montant de l'amende payée par M. Dubois ?",
+            options: [
+                "mille cinq cent vingt euros",
+                "quarante euros",
+                "cent quatre-vingts euros",
+                "quatre-vingt-dix euros"
+            ],
+            answer: 3,
+            explain: "مبلغ المخالفة في نهاية الحوار تسعون يورو، وهو ما يدفعه السيد دوبوا."
+        },
+        {
+            id: "fr2su3-905",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Jusqu'à quel montant peut-on payer pour un excès de vitesse selon le gendarme ?",
+            options: [
+                "quatre-vingt-dix euros",
+                "trois cents euros",
+                "cent quatre-vingts euros",
+                "mille cinq cent vingt euros"
+            ],
+            answer: 3,
+            explain: "الدركي يذكر أن مخالفة السرعة الزائدة قد تصل إلى ألف وخمسمئة وعشرين يورو."
+        },
+        {
+            id: "fr2su3-906",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Qu'est-ce qu'un « contrevenant » ?",
+            options: [
+                "une personne qui contrôle les voitures",
+                "une personne qui répare les moteurs",
+                "une personne qui écrit les lois",
+                "une personne qui ne respecte pas un règlement"
+            ],
+            answer: 3,
+            explain: "« Le contrevenant » هو من يخالف القانون أو النظام."
+        },
+        {
+            id: "fr2su3-907",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « une amende » ?",
+            options: [
+                "une taxe sur les carburants",
+                "une somme d'argent qu'on doit payer quand on n'a pas suivi les règlements",
+                "un document officiel de la voiture",
+                "une récompense pour les bons conducteurs"
+            ],
+            answer: 1,
+            explain: "الغرامة مبلغ مالي يُدفع عند مخالفة القانون."
+        },
+        {
+            id: "fr2su3-908",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « dissuader » ?",
+            options: [
+                "obliger quelqu'un à payer",
+                "amener quelqu'un à renoncer à faire quelque chose",
+                "encourager quelqu'un à continuer",
+                "aider quelqu'un à réussir"
+            ],
+            answer: 1,
+            explain: "« Dissuader » تعني ثني الشخص عن فعل شيء، وهو ما يهدف إليه السيد دوبوا برفع الغرامات."
+        },
+        {
+            id: "fr2su3-909",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « entretenir une voiture » ?",
+            options: [
+                "la garer",
+                "la laver seulement",
+                "la vendre",
+                "la maintenir en bon état"
+            ],
+            answer: 3,
+            explain: "« Entretenir » السيارة يعني الحفاظ عليها في حالة جيدة، لا غسلها فقط."
+        },
+        {
+            id: "fr2su3-910",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "التأييد",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime le soutien ?",
+            options: [
+                "Je partage votre opinion.",
+                "Vous auriez dû nous donner des nouvelles !",
+                "Ce que tu as fait ne me plaît pas du tout.",
+                "Pourquoi as-tu répondu de cette façon ?"
+            ],
+            answer: 0,
+            explain: "عبارات التأييد تُظهر الموافقة، ومنها « Je partage votre opinion »."
+        },
+        {
+            id: "fr2su3-911",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "التوبيخ",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime le reproche ?",
+            options: [
+                "Je pense exactement la même chose que vous.",
+                "C'est vrai, ce que vous dites.",
+                "Je vous donne raison.",
+                "Vous auriez dû nous donner des nouvelles !"
+            ],
+            answer: 3,
+            explain: "صيغة « vous auriez dû + infinitif » من أبرز أساليب التوبيخ على ما كان يجب فعله."
+        },
+        {
+            id: "fr2su3-912",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "التوبيخ",
+            level: "متوسط",
+            text: "Quelle expression sert à reprocher en se mettant à la place de l'autre ?",
+            options: [
+                "Je suis tout à fait de votre avis.",
+                "C'est vrai, ce que vous dites.",
+                "Je pense comme vous.",
+                "À votre place, je n'aurais pas invité Paul."
+            ],
+            answer: 3,
+            explain: "« À votre place, je n'aurais pas… » أسلوب لطيف للتوبيخ، إذ يضع المتكلم نفسه مكان الطرف الآخر."
+        },
+        {
+            id: "fr2su3-913",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            topic: "الشهادات",
+            level: "متوسط",
+            text: "Pourquoi Yann a-t-il arrêté de conduire ?",
+            options: [
+                "parce qu'il n'aime pas les voitures",
+                "parce qu'il a eu un accident quelques mois après avoir eu son permis et qu'il a eu trop peur",
+                "parce qu'il habite en ville",
+                "parce qu'il n'a pas eu son permis"
+            ],
+            answer: 1,
+            explain: "يان نجح في الاختبار في الثامنة عشرة، لكنه تعرض لحادث بعد أشهر قليلة فلم يقُد بعدها خوفًا."
+        },
+        {
+            id: "fr2su3-914",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            topic: "الشهادات",
+            level: "متوسط",
+            text: "Comment Yann se déplace-t-il pour partir en week-end ?",
+            options: [
+                "il ne voyage plus",
+                "il emprunte la voiture de son père",
+                "il loue une voiture avec un chauffeur",
+                "il prend l'avion"
+            ],
+            answer: 2,
+            explain: "يان يستعمل التاكسي والقطار، ولرحلات نهاية الأسبوع يستأجر سيارة مع سائق."
+        },
+        {
+            id: "fr2su3-915",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            topic: "الشهادات",
+            level: "متوسط",
+            text: "Pourquoi Jean se sent-il plus libre sans permis ?",
+            options: [
+                "parce qu'il travaille chez lui",
+                "parce qu'il marche et utilise les transports en commun",
+                "parce qu'il a vendu sa voiture",
+                "parce qu'il habite à la campagne"
+            ],
+            answer: 1,
+            explain: "جان يرى أن السير على القدمين واستخدام القطار والمترو والأتوبيس والتاكسي يمنحه حرية أكبر."
+        },
+        {
+            id: "fr2su3-916",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            topic: "الشهادات",
+            level: "متوسط",
+            text: "Pourquoi Jean a-t-il vendu sa mobylette ?",
+            options: [
+                "parce qu'il n'avait plus d'argent",
+                "parce qu'elle était trop vieille",
+                "parce qu'il ne voulait pas que son fils en veuille une à seize ans",
+                "parce qu'il est tombé malade"
+            ],
+            answer: 2,
+            explain: "جان باع الدراجة النارية عندما بلغ ابنه السابعة، حتى لا يرغب فيها في السادسة عشرة لأنها خطيرة."
+        },
+        {
+            id: "fr2su3-917",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            topic: "الشهادات",
+            level: "متوسط",
+            text: "Qu'est-ce que les parents de Marie lui ont offert quand elle a eu son bac ?",
+            options: [
+                "une voiture neuve",
+                "un voyage",
+                "le permis de conduire",
+                "un téléphone"
+            ],
+            answer: 2,
+            explain: "ماري تقول إن رخصة القيادة كانت هدية والديها عندما نجحت في الباكالوريا."
+        },
+        {
+            id: "fr2su3-918",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            topic: "الشهادات",
+            level: "متوسط",
+            text: "Comment la famille de Michèle fait-elle pendant les vacances ?",
+            options: [
+                "elle prend le train",
+                "elle loue une voiture pour un mois",
+                "elle emprunte une voiture à des amis",
+                "elle achète une voiture"
+            ],
+            answer: 1,
+            explain: "ميشيل تعيش في ليون بلا سيارة، لكنها تستأجر سيارة شهرًا كاملًا في العطلة لأن لديها ثلاثة أطفال."
+        },
+        {
+            id: "fr2su3-919",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            topic: "الشرط الماضي",
+            level: "متوسط",
+            text: "« Si j'avais eu le temps, j'aurais relevé le numéro. » Que exprime cette phrase ?",
+            options: [
+                "une habitude au passé",
+                "une condition réalisable dans le futur",
+                "un ordre donné au passé",
+                "une condition passée qui ne s'est pas réalisée"
+            ],
+            answer: 3,
+            explain: "si مع plus-que-parfait والشرطية الماضية تعبّر عن شرط لم يتحقق في الماضي."
+        },
+        {
+            id: "fr2su3-920",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            topic: "الشرط الماضي",
+            level: "متوسط",
+            text: "Quel temps suit « si » pour exprimer une condition non réalisée dans le passé ?",
+            options: [
+                "le présent",
+                "l'imparfait",
+                "le futur simple",
+                "le plus-que-parfait"
+            ],
+            answer: 3,
+            explain: "الشرط غير المحقق في الماضي يُصاغ بـ si + plus-que-parfait، وجوابه في الشرطية الماضية."
+        },
+        {
+            id: "fr2su3-921",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            topic: "الشرط الماضي",
+            level: "متوسط",
+            text: "Comment forme-t-on le conditionnel passé ?",
+            options: [
+                "le présent de être et le participe passé",
+                "le futur de avoir et le participe passé",
+                "l'imparfait de avoir et l'infinitif",
+                "le conditionnel présent de avoir ou être et le participe passé"
+            ],
+            answer: 3,
+            explain: "الشرطية الماضية تتكون من الشرطية الحاضرة للمساعد avoir أو être مع اسم المفعول: j'aurais pris."
+        },
+        {
+            id: "fr2su3-922",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            topic: "الشرط الماضي",
+            level: "متوسط",
+            text: "« M. Combes n'a pas entretenu sa voiture ; il a eu une amende. » Exprimez le regret.",
+            options: [
+                "S'il entretenait sa voiture, il n'aurait pas d'amende.",
+                "S'il avait entretenu sa voiture, il n'aura pas d'amende.",
+                "S'il entretient sa voiture, il n'aura pas d'amende.",
+                "S'il avait entretenu sa voiture, il n'aurait pas eu d'amende."
+            ],
+            answer: 3,
+            explain: "للتعبير عن الأسف على ماضٍ لم يحدث: si + plus-que-parfait ثم الشرطية الماضية في الجواب."
+        },
+        {
+            id: "fr2su3-923",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            topic: "النصيحة",
+            level: "متوسط",
+            text: "Quelle structure exprime un conseil avec « il faut » au conditionnel ?",
+            options: [
+                "Il faudra vous reposer.",
+                "Il faut vous reposer.",
+                "Il faudrait que vous vous reposiez.",
+                "Il faut que vous vous reposez."
+            ],
+            answer: 2,
+            explain: "« Il faudrait que » يتبعه subjonctif ويعبّر عن نصيحة أو التزام مخفف."
+        },
+        {
+            id: "fr2su3-924",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            topic: "النصيحة",
+            level: "متوسط",
+            text: "« Il faudrait que l'État prévoie des amendes. » Par quelle phrase peut-on la remplacer ?",
+            options: [
+                "L'État devrait prévoir des amendes.",
+                "L'État a prévu des amendes.",
+                "L'État prévoira des amendes.",
+                "L'État doit prévoir des amendes."
+            ],
+            answer: 0,
+            explain: "« Devoir » في الشرطية الحاضرة (devrait) يعبّر أيضًا عن نصيحة أو التزام مخفف."
+        },
+        {
+            id: "fr2su3-925",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            topic: "النصيحة",
+            level: "متوسط",
+            text: "Après « il faudrait que », quel mode emploie-t-on ?",
+            options: [
+                "le conditionnel",
+                "l'infinitif",
+                "l'indicatif",
+                "le subjonctif"
+            ],
+            answer: 3,
+            explain: "« Il faudrait que » من التراكيب التي تتطلب صيغة subjonctif: que l'État prévoie."
+        },
+        {
+            id: "fr2su3-926",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Quel métier exerce Marie sur l'île de Bréhat ?",
+            options: [
+                "bibliothécaire",
+                "garde de l'île et animatrice pour la protection de la nature",
+                "institutrice",
+                "gendarme"
+            ],
+            answer: 1,
+            explain: "ماري تعمل حارسة للجزيرة ومنشطة في حماية الطبيعة، وتقول إن البحر حياتها."
+        },
+        {
+            id: "fr2su3-927",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Pourquoi les débuts de Marie ont-ils été difficiles ?",
+            options: [
+                "parce qu'elle est une femme et qu'elle n'est pas née dans l'île",
+                "parce qu'elle ne connaissait pas la mer",
+                "parce qu'elle ne parlait pas français",
+                "parce qu'elle était trop jeune"
+            ],
+            answer: 0,
+            explain: "ماري توضح أن السكان لم يتقبلوها بسهولة لأنها امرأة ولأنها ليست من أبناء الجزيرة."
+        },
+        {
+            id: "fr2su3-928",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Combien d'années Marie occupe-t-elle ce poste ?",
+            options: [
+                "vingt ans",
+                "neuf ans",
+                "deux ans",
+                "cinq ans"
+            ],
+            answer: 3,
+            explain: "النص يقول إنها في هذا المنصب منذ خمس سنوات، وقد تقبّلها السكان في النهاية."
+        },
+        {
+            id: "fr2su3-929",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Pourquoi un cueilleur a-t-il été condamné à payer cent quatre-vingts euros ?",
+            options: [
+                "parce qu'il roulait en VTT",
+                "parce qu'il avait jeté des papiers",
+                "parce qu'il avait cueilli un bouquet de fleurs protégées",
+                "parce qu'il avait fait du feu"
+            ],
+            answer: 2,
+            explain: "أحد قاطفي الأزهار حُكم عليه بدفع مئة وثمانين يورو لأنه أراد أخذ باقة لوالدته من زهور محمية."
+        },
+        {
+            id: "fr2su3-930",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Comment Véronique est-elle arrivée à travailler dans l'environnement ?",
+            options: [
+                "elle a hérité du poste de sa mère",
+                "elle a fait des études d'environnement à l'université",
+                "elle a été nommée par la mairie",
+                "elle était institutrice et travaillait comme animatrice à la Maison de la Nature pendant les vacances"
+            ],
+            answer: 3,
+            explain: "فيرونيك عملت مدرّسة، وكانت تستغل العطل الطويلة للعمل منشطة في « بيت الطبيعة »، ثم تحرر منصب منذ تسع سنوات."
+        },
+        {
+            id: "fr2su3-931",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « transmettre » ?",
+            options: [
+                "faire passer quelque chose d'une personne à l'autre",
+                "vendre quelque chose",
+                "garder quelque chose pour soi",
+                "perdre quelque chose"
+            ],
+            answer: 0,
+            explain: "« Transmettre » تعني نقل شيء من شخص إلى آخر، مثل نقل حب الطبيعة إلى الأطفال."
+        },
+        {
+            id: "fr2su3-932",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « un animateur » ?",
+            options: [
+                "une personne qui écrit des articles",
+                "une personne qui garde les voitures",
+                "une personne qui vend des billets",
+                "une personne qui organise des activités pour un groupe"
+            ],
+            answer: 3,
+            explain: "المنشط هو من ينظم أنشطة لمجموعة، كما في عمل ماري وفيرونيك مع الأطفال."
+        },
+        {
+            id: "fr2su3-933",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "الالتزام",
+            level: "متوسط",
+            text: "Comment exprime-t-on une obligation avec un verbe impersonnel suivi du subjonctif ?",
+            options: [
+                "Il faut suivre les flèches.",
+                "Il ne faut pas que vous suiviez les flèches.",
+                "Il faut que vous suiviez les flèches.",
+                "Il est défendu de suivre les flèches."
+            ],
+            answer: 2,
+            explain: "« Il faut que » يتبعه الفعل في صيغة subjonctif للتعبير عن الالتزام."
+        },
+        {
+            id: "fr2su3-934",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "الالتزام",
+            level: "متوسط",
+            text: "Comment exprime-t-on l'interdiction avec un infinitif ?",
+            options: [
+                "Il est important de faire du feu.",
+                "Il est interdit de faire du feu.",
+                "Il faut faire du feu.",
+                "Il faudrait faire du feu."
+            ],
+            answer: 1,
+            explain: "« Il est interdit de » و« il est défendu de » يليهما مصدر للتعبير عن المنع."
+        },
+        {
+            id: "fr2su3-935",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "المنع",
+            level: "متوسط",
+            text: "Quelle phrase exprime une interdiction au subjonctif ?",
+            options: [
+                "Il faut que vous fassiez du feu.",
+                "Il ne faut pas faire du feu.",
+                "Il ne faut pas que vous fassiez du feu.",
+                "Il est important de faire du feu."
+            ],
+            answer: 2,
+            explain: "المنع بصيغة subjonctif يكون بـ « il ne faut pas que » + subjonctif."
+        },
+        {
+            id: "fr2su3-936",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "الالتزام",
+            level: "متوسط",
+            text: "Sur les panneaux de l'île, que doit-on faire des papiers selon le livre ?",
+            options: [
+                "les jeter dans les poubelles",
+                "les enterrer",
+                "les brûler",
+                "les emporter chez soi"
+            ],
+            answer: 0,
+            explain: "لوحات الجزيرة تطلب رمي الأوراق في سلة المهملات والحفاظ على نظافة أماكن التنزه."
+        },
+        {
+            id: "fr2su3-937",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "المراجعة",
+            level: "متوسط",
+            text: "Dans le texte « Le Caire sans voitures », quel pourcentage de Cairotes monte chaque jour dans sa voiture ?",
+            options: [
+                "quarante pour cent",
+                "soixante-dix pour cent",
+                "trente pour cent",
+                "cinquante pour cent"
+            ],
+            answer: 0,
+            explain: "المقال يذكر أن أربعين بالمئة من سكان القاهرة يستخدمون سياراتهم يوميًا، وثلاثين بالمئة يستخدمون التاكسي."
+        },
+        {
+            id: "fr2su3-938",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "المراجعة",
+            level: "متوسط",
+            text: "Quelles solutions les autorités envisagent-elles selon l'article ?",
+            options: [
+                "interdire totalement les voitures dès demain",
+                "supprimer les minibus",
+                "augmenter le prix de l'essence",
+                "développer le métro et construire des parkings à la périphérie"
+            ],
+            answer: 3,
+            explain: "المقال يتحدث عن توسيع شبكة المترو (خطان حاليًا) وبناء مواقف جديدة في ضواحي المدينة."
+        },
+        {
+            id: "fr2su3-939",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "المراجعة",
+            level: "متوسط",
+            text: "Selon l'article, combien de temps faut-il parfois pour aller d'Héliopolis aux Pyramides ?",
+            options: [
+                "une heure",
+                "plus de deux heures",
+                "une demi-heure",
+                "cinq heures"
+            ],
+            answer: 1,
+            explain: "المقال يذكر أن الرحلة قد تستغرق أكثر من ساعتين في بعض الأوقات، وهو إهدار كبير للوقت."
+        },
+        {
+            id: "fr2su3-940",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "المراجعة",
+            level: "متوسط",
+            text: "Quel service propose l'association « Allé-Mamie » ?",
+            options: [
+                "garder les enfants quand les parents ne trouvent pas de solution",
+                "donner des cours de français",
+                "vendre des ordinateurs",
+                "réparer les voitures"
+            ],
+            answer: 0,
+            explain: "الإعلان يقدم جمعية نساء مستعدات لمساعدة الأمهات العاملات في رعاية الأطفال عند المرض أو انشغال الوالدين."
+        },
+        {
+            id: "fr2su3-941",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "المراجعة",
+            level: "متوسط",
+            text: "Dans le Bilan ١, quel mode exige « il vaudrait mieux que » ?",
+            options: [
+                "le subjonctif",
+                "le futur",
+                "le conditionnel",
+                "l'indicatif présent"
+            ],
+            answer: 0,
+            explain: "« Il vaudrait mieux que » من التراكيب التي تتبعها صيغة subjonctif."
+        },
+        {
+            id: "fr2su3-942",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
+            topic: "المراجعة",
+            level: "متوسط",
+            text: "Quelle transformation est correcte pour rapporter au passé « Il dit qu'il n'aime pas faire les courses » ?",
+            options: [
+                "Il a dit qu'il n'aimait pas faire les courses.",
+                "Il a dit qu'il n'avait pas aimé faire les courses.",
+                "Il a dit qu'il n'aime pas faire les courses.",
+                "Il a dit qu'il n'aimera pas faire les courses."
+            ],
+            answer: 0,
+            explain: "في Bilan ١: عند نقل الكلام إلى الماضي يتحول المضارع إلى imparfait في الجملة التابعة."
         }
     ]
 };
