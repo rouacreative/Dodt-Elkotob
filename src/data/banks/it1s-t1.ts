@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الأول الثانوي",
     subject: "اللغة الإيطالية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unità 1: Parole e lettere + Unità 2: Il ragazzo o la ragazza? + Unità 3: Sei nuova, no?",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإيطالية (لغة ثانية) (الصف الأول الثانوي) — الترم الأول. الصفحات: ص٧-ص٢٤ (قُرئ الكتاب من طبقة النص، Progetto italiano Junior 1، الوحدات ١-٣). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: [object Object] | [object Object] | [object Object] | [object Object]",
+    unit: "Unità 1: Parole e lettere + Unità 2: Il ragazzo o la ragazza? + Unità 3: Sei nuova, no? + Unità 4: Di dove sei? + Unità 5: Dove andate di solito? + Unità 6: Perché non venite a casa mia?",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإيطالية (لغة ثانية) (الصف الأول الثانوي) — الترم الأول. الصفحات: ص٧-ص٢٤ (قُرئ الكتاب من طبقة النص، Progetto italiano Junior 1، الوحدات ١-٣) + ص٢٥-ص٤٦ (قُرئ الكتاب من طبقة النص، Progetto italiano Junior 1، الوحدات ٤-٦). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object]",
     questions: [
         {
             id: "it1s-1001",
@@ -536,6 +536,502 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "في التصريف الأول يأخذ loro النهاية -ano كما في lavorano، أما -ono فللتصريف الثاني. (ص٢٢)"
+        },
+        {
+            id: "it1s-2001",
+            unit: "Unità 4: Di dove sei?",
+            lesson: "Unità 4: Di dove sei?",
+            topic: "Unità 4",
+            level: "سهل",
+            text: "Come si chiede a una persona di dove è?",
+            options: [
+                "Di dove sei?",
+                "Che lavoro fa?",
+                "Quanti anni hai?",
+                "Come si scrive?"
+            ],
+            answer: 0,
+            explain: "السؤال Di dove sei؟ يسأل عن مكان الأصل، ويُجاب عنه مثل Sono di Bari. (ص٢٦)"
+        },
+        {
+            id: "it1s-2002",
+            unit: "Unità 4: Di dove sei?",
+            lesson: "Unità 4: Di dove sei?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Come si chiede il lavoro a una persona adulta, con la forma di cortesia?",
+            options: [
+                "Che lavoro fa?",
+                "Che lavoro fai?",
+                "Dove abiti?",
+                "Di dove sei?"
+            ],
+            answer: 0,
+            explain: "بصيغة الاحترام نسأل Che lavoro fa؟، ويُجاب عنه مثل È architetto. (ص٢٦)"
+        },
+        {
+            id: "it1s-2003",
+            unit: "Unità 4: Di dove sei?",
+            lesson: "Unità 4: Di dove sei?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Come si chiede da quanto tempo qualcuno è in un posto?",
+            options: [
+                "Da quanto tempo siete qui?",
+                "Dove abitate?",
+                "Che ore sono?",
+                "Quanti anni ha?"
+            ],
+            answer: 0,
+            explain: "السؤال Da quanto tempo...؟ يسأل عن المدة، ويُجاب عنه مثل Siamo qui da due mesi. (ص٢٦)"
+        },
+        {
+            id: "it1s-2004",
+            unit: "Unità 4: Di dove sei?",
+            lesson: "Unità 4: Di dove sei?",
+            topic: "Unità 4",
+            level: "سهل",
+            text: "Qual è una risposta possibile alla domanda «Di dove sei?»",
+            options: [
+                "Sono di Bari.",
+                "È architetto.",
+                "Fuori città.",
+                "Siamo qui da due mesi."
+            ],
+            answer: 0,
+            explain: "الإجابة عن الأصل تكون بـ Sono di + المدينة، كما في جدول الدرس. (ص٢٦)"
+        },
+        {
+            id: "it1s-2005",
+            unit: "Unità 4: Di dove sei?",
+            lesson: "Unità 4: Di dove sei?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa la risposta: «Che lavoro fa?» – «___ architetto.»",
+            options: [
+                "È",
+                "Sono",
+                "Sei",
+                "Siamo"
+            ],
+            answer: 0,
+            explain: "الإجابة عن المهنة تكون بفعل essere مع صيغة الاحترام: È architetto. (ص٢٦)"
+        },
+        {
+            id: "it1s-2006",
+            unit: "Unità 4: Di dove sei?",
+            lesson: "Unità 4: Di dove sei?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Quale forma si usa con una persona adulta che non conosci?",
+            options: [
+                "Lei",
+                "tu",
+                "voi",
+                "noi"
+            ],
+            answer: 0,
+            explain: "في الإيطالية نستخدم صيغة الاحترام Lei مع الكبار والغرباء، أما tu فللأصدقاء. (ص٢٧)"
+        },
+        {
+            id: "it1s-2007",
+            unit: "Unità 4: Di dove sei?",
+            lesson: "Unità 4: Di dove sei?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Noi ___ qui da due mesi.» (verbo essere)",
+            options: [
+                "siamo",
+                "siete",
+                "sono",
+                "sei"
+            ],
+            answer: 0,
+            explain: "مع noi يأخذ essere الصيغة siamo، كما في الإجابة Siamo qui da due mesi. (ص٢٦)"
+        },
+        {
+            id: "it1s-2008",
+            unit: "Unità 4: Di dove sei?",
+            lesson: "Unità 4: Di dove sei?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Che cosa significa la domanda «Dove abitate?»",
+            options: [
+                "السؤال عن مكان السكن",
+                "السؤال عن العمل",
+                "السؤال عن العمر",
+                "السؤال عن الأصل"
+            ],
+            answer: 0,
+            explain: "الفعل abitare يعني يسكن، والسؤال عن مكان السكن، ويُجاب عنه مثل Fuori città. (ص٢٦)"
+        },
+        {
+            id: "it1s-2009",
+            unit: "Unità 4: Di dove sei?",
+            lesson: "Unità 4: Di dove sei?",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Voi ___ Chiara, vero?» (verbo essere)",
+            options: [
+                "siete",
+                "siamo",
+                "sono",
+                "sei"
+            ],
+            answer: 0,
+            explain: "مع voi يأخذ essere الصيغة siete، كما في Tu sei Chiara, vero؟ في صيغة الجمع. (ص٢٦)"
+        },
+        {
+            id: "it1s-2010",
+            unit: "Unità 4: Di dove sei?",
+            lesson: "Unità 4: Di dove sei?",
+            topic: "Unità 4",
+            level: "سهل",
+            text: "Come si chiede il nome a un coetaneo?",
+            options: [
+                "Come ti chiami?",
+                "Che lavoro fa?",
+                "Di dove sei?",
+                "Dove abitate?"
+            ],
+            answer: 0,
+            explain: "السؤال Come ti chiami؟ يسأل عن الاسم، ويُجاب عنه مثل Io mi chiamo Paolo. (ص٢٦)"
+        },
+        {
+            id: "it1s-2011",
+            unit: "Unità 5: Dove andate di solito?",
+            lesson: "Unità 5: Dove andate di solito?",
+            topic: "Unità 5",
+            level: "سهل",
+            text: "Completa il presente: «io ___» (andare)",
+            options: [
+                "vado",
+                "vai",
+                "va",
+                "andiamo"
+            ],
+            answer: 0,
+            explain: "الفعل andare فعل شاذ: io vado, tu vai, lui/lei va. (ص٣٦)"
+        },
+        {
+            id: "it1s-2012",
+            unit: "Unità 5: Dove andate di solito?",
+            lesson: "Unità 5: Dove andate di solito?",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa il presente: «noi ___» (andare)",
+            options: [
+                "andiamo",
+                "andate",
+                "vanno",
+                "vado"
+            ],
+            answer: 0,
+            explain: "مع noi يصبح الفعل andare: andiamo، كما في andiamo al cinema. (ص٣٦)"
+        },
+        {
+            id: "it1s-2013",
+            unit: "Unità 5: Dove andate di solito?",
+            lesson: "Unità 5: Dove andate di solito?",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa il presente: «loro ___» (andare)",
+            options: [
+                "vanno",
+                "andate",
+                "andiamo",
+                "va"
+            ],
+            answer: 0,
+            explain: "مع loro تكون الصيغة vanno، وهي من الصيغ الشاذة في andare. (ص٣٦)"
+        },
+        {
+            id: "it1s-2014",
+            unit: "Unità 5: Dove andate di solito?",
+            lesson: "Unità 5: Dove andate di solito?",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa il presente: «io ___» (venire)",
+            options: [
+                "vengo",
+                "vieni",
+                "viene",
+                "veniamo"
+            ],
+            answer: 0,
+            explain: "الفعل venire فعل شاذ: io vengo, tu vieni, lui/lei viene. (ص٣٦)"
+        },
+        {
+            id: "it1s-2015",
+            unit: "Unità 5: Dove andate di solito?",
+            lesson: "Unità 5: Dove andate di solito?",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa il presente: «loro ___» (venire)",
+            options: [
+                "vengono",
+                "venite",
+                "veniamo",
+                "viene"
+            ],
+            answer: 0,
+            explain: "مع loro تكون الصيغة vengono. (ص٣٦)"
+        },
+        {
+            id: "it1s-2016",
+            unit: "Unità 5: Dove andate di solito?",
+            lesson: "Unità 5: Dove andate di solito?",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa il presente: «tu ___» (venire)",
+            options: [
+                "vieni",
+                "vengo",
+                "viene",
+                "venite"
+            ],
+            answer: 0,
+            explain: "مع tu تكون الصيغة vieni، كما في Vieni con noi؟ (ص٣٦)"
+        },
+        {
+            id: "it1s-2017",
+            unit: "Unità 5: Dove andate di solito?",
+            lesson: "Unità 5: Dove andate di solito?",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Quale di questi verbi è irregolare al presente?",
+            options: [
+                "andare",
+                "lavorare",
+                "abitare",
+                "studiare"
+            ],
+            answer: 0,
+            explain: "andare وvenire وfare وuscire من الأفعال الشاذة في الوحدة الخامسة. (ص٣٦)"
+        },
+        {
+            id: "it1s-2018",
+            unit: "Unità 5: Dove andate di solito?",
+            lesson: "Unità 5: Dove andate di solito?",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Come si accetta un invito?",
+            options: [
+                "Con piacere!",
+                "Mi dispiace, ma non posso.",
+                "Purtroppo non posso.",
+                "No, grazie, devo..."
+            ],
+            answer: 0,
+            explain: "من عبارات قبول الدعوة: Con piacere وVolentieri وD'accordo، أما Mi dispiace فمن عبارات الرفض. (ص٣٨)"
+        },
+        {
+            id: "it1s-2019",
+            unit: "Unità 5: Dove andate di solito?",
+            lesson: "Unità 5: Dove andate di solito?",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Come si rifiuta un invito in modo gentile?",
+            options: [
+                "Mi dispiace, ma non posso.",
+                "Con piacere!",
+                "Volentieri!",
+                "Perché no?"
+            ],
+            answer: 0,
+            explain: "الرفض المهذب يكون بـ Mi dispiace, ma non posso أو Purtroppo non posso. (ص٣٨)"
+        },
+        {
+            id: "it1s-2020",
+            unit: "Unità 5: Dove andate di solito?",
+            lesson: "Unità 5: Dove andate di solito?",
+            topic: "Unità 5",
+            level: "سهل",
+            text: "Quale espressione si usa per invitare qualcuno?",
+            options: [
+                "Perché non vieni con noi?",
+                "Mi dispiace, ma non posso.",
+                "Purtroppo non posso.",
+                "No, grazie."
+            ],
+            answer: 0,
+            explain: "من عبارات الدعوة في الدرس: Vieni...؟ وVuoi venire...؟ وPerché non...؟ (ص٣٨)"
+        },
+        {
+            id: "it1s-2021",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "سهل",
+            text: "Qual è il numero ordinale di ١?",
+            options: [
+                "primo",
+                "uno",
+                "secondo",
+                "terzo"
+            ],
+            answer: 0,
+            explain: "الأعداد الترتيبية تبدأ بـ primo ثم secondo وterzo، والأعداد الأصلية uno وdue. (ص٤١)"
+        },
+        {
+            id: "it1s-2022",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Qual è il numero ordinale di ٣?",
+            options: [
+                "terzo",
+                "tresimo",
+                "triplo",
+                "tre"
+            ],
+            answer: 0,
+            explain: "الترتيبي الثالث هو terzo، ويأتي بعد secondo وقبل quarto. (ص٤١)"
+        },
+        {
+            id: "it1s-2023",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Qual è il numero ordinale di ٥?",
+            options: [
+                "quinto",
+                "cinquantesimo",
+                "cinque",
+                "quarantesimo"
+            ],
+            answer: 0,
+            explain: "الترتيبي الخامس هو quinto، والسادس sesto. (ص٤١)"
+        },
+        {
+            id: "it1s-2024",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Qual è il numero ordinale di ١٠?",
+            options: [
+                "decimo",
+                "diecimo",
+                "diesimo",
+                "decimoprimo"
+            ],
+            answer: 0,
+            explain: "الترتيبي العاشر هو decimo، وبعده undicesimo وdodicesimo. (ص٤١)"
+        },
+        {
+            id: "it1s-2025",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Qual è il numero ordinale di ١١?",
+            options: [
+                "undicesimo",
+                "undici",
+                "decimo primo",
+                "undicisimo"
+            ],
+            answer: 0,
+            explain: "من الرقم ١١ فصاعدًا تنتهي الأعداد الترتيبية بـ -esimo: undicesimo. (ص٤١)"
+        },
+        {
+            id: "it1s-2026",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Come si dice l'ora ٩:١٥?",
+            options: [
+                "Sono le nove e un quarto",
+                "Sono le nove e mezzo",
+                "Sono le otto e un quarto",
+                "Sono le nove meno un quarto"
+            ],
+            answer: 0,
+            explain: "الربع بعد الساعة يُقال e un quarto: Sono le nove e un quarto. (ص٤٣)"
+        },
+        {
+            id: "it1s-2027",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Che ora è «mezzogiorno»?",
+            options: [
+                "le dodici",
+                "le nove",
+                "le sei",
+                "l'una"
+            ],
+            answer: 0,
+            explain: "mezzogiorno تعني منتصف النهار أي الثانية عشرة، أما mezzanotte فمنتصف الليل. (ص٤٣)"
+        },
+        {
+            id: "it1s-2028",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Come si dice l'ora ٧:٤٥?",
+            options: [
+                "Sono le otto meno un quarto",
+                "Sono le sette e un quarto",
+                "Sono le otto e mezzo",
+                "Sono le sette meno un quarto"
+            ],
+            answer: 0,
+            explain: "عند الاقتراب من الساعة نستخدم meno: Sono le otto meno un quarto أي الثامنة إلا ربعًا. (ص٤٣)"
+        },
+        {
+            id: "it1s-2029",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Vado ___ cinema.»",
+            options: [
+                "al",
+                "in",
+                "a",
+                "da"
+            ],
+            answer: 0,
+            explain: "قبل cinema نستخدم الأداة المركبة al: al cinema، ومثلها al mare وal bar. (ص٤٢)"
+        },
+        {
+            id: "it1s-2030",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Vado ___ Italia.»",
+            options: [
+                "in",
+                "a",
+                "al",
+                "da"
+            ],
+            answer: 0,
+            explain: "قبل أسماء الدول نستخدم in: in Italia وin Spagna. (ص٤٢)"
+        },
+        {
+            id: "it1s-2031",
+            unit: "Unità 6: Perché non venite a casa mia?",
+            lesson: "Unità 6: Perché non venite a casa mia?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Vado ___ Roma.»",
+            options: [
+                "a",
+                "in",
+                "al",
+                "per"
+            ],
+            answer: 0,
+            explain: "قبل أسماء المدن نستخدم a: a Roma وa Parigi. (ص٤٢)"
         }
     ]
 };
