@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثالث الابتدائي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Let's Learn Together! + Unit 2: My Family and I + Unit 3: New Adventures + Unit 4: Let's Tell Stories! + Unit 6: Dare to Dream",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الابتدائي) — الترم الأول. الصفحات: ٥–١١٧ (PDF 5–117: الوحدات ١ و٢ و٣ و٤ و٦). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: الوحدة الخامسة: صفحة فاصل الوحدة تصميم بلا طبقة نص واضحة، فتعذر قراءة عنوانها كما هو مطبوع؛ أُجّل بنكها لحين التحقق من العنوان بدل تخمينه. | ص١١٦: أسئلة درجات المشاعر (تعب/خجل/خوف) لها أكثر من إجابة محتملة حسب السياق، فاستُبعدت. | ص٤: جدول Scope and Sequence غير مقروء في نسخة PDF، فاعتمدت عناوين الوحدات من صفحات الفواصل بالصورة.",
+    unit: "Unit 1: Let's Learn Together! + Unit 2: My Family and I + Unit 3: New Adventures + Unit 4: Let's Tell Stories! + Unit 6: Dare to Dream + Unit 5: Together Is Better",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الابتدائي) — الترم الأول. الصفحات: ٥–١١٧ (PDF 5–117: الوحدات ١ و٢ و٣ و٤ و٦) + ٨٢–٩٨ (PDF 82–98: الوحدة الخامسة). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: الوحدة الخامسة: صفحة فاصل الوحدة تصميم بلا طبقة نص واضحة، فتعذر قراءة عنوانها كما هو مطبوع؛ أُجّل بنكها لحين التحقق من العنوان بدل تخمينه. | ص١١٦: أسئلة درجات المشاعر (تعب/خجل/خوف) لها أكثر من إجابة محتملة حسب السياق، فاستُبعدت. | ص٤: جدول Scope and Sequence غير مقروء في نسخة PDF، فاعتمدت عناوين الوحدات من صفحات الفواصل بالصورة. | ص٨٦: أسئلة قصة المهام المنزلية (ماذا يرتبان أولًا؟) خياراتها في الكتاب بلا مفتاح إجابة واضح في نسخة PDF، فاستُبعدت. | ص٨٤: تمرين ترقيم الجمل يعتمد على الصور فقط، فاستُبعد.",
     questions: [
         {
             id: "en3-101",
@@ -472,6 +472,134 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "النص يقول إن يارا علمت صديقتها كيف تجري وتتدرب. ثم جريا معًا كل يوم حتى يوم السباق."
+        },
+        {
+            id: "en3-201",
+            unit: "Unit 5: Together Is Better",
+            lesson: "Teamwork in Sports",
+            topic: "Reading comprehension",
+            level: "سهل",
+            text: "In the story \"We win together!\", what did the coach tell the boys?",
+            options: [
+                "Work as a team!",
+                "Run faster!",
+                "Play alone!",
+                "Stop the game!"
+            ],
+            answer: 0,
+            explain: "المدرب نصحهم بالعمل كفريق «Work as a team». وبعدها بدأوا يتبادلون الكرة ويساعدون بعضهم."
+        },
+        {
+            id: "en3-202",
+            unit: "Unit 5: Together Is Better",
+            lesson: "Teamwork in Sports",
+            topic: "Reading comprehension",
+            level: "سهل",
+            text: "Who scored the goal in the story?",
+            options: [
+                "Karim",
+                "Omar",
+                "the coach",
+                "Salma"
+            ],
+            answer: 0,
+            explain: "النص يقول إن عمر مرر الكرة إلى كريم وكريم هو من أحرز الهدف. فالفوز كان نتيجة التعاون."
+        },
+        {
+            id: "en3-203",
+            unit: "Unit 5: Together Is Better",
+            lesson: "Teamwork in Sports",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Which word means \"to shout happily to support your team\"?",
+            options: [
+                "cheer",
+                "donate",
+                "tidy up",
+                "plant"
+            ],
+            answer: 0,
+            explain: "كلمة cheer تعني الهتاف تشجيعًا للفريق. وقد وردت في الدرس مع صور الفوز والهتاف."
+        },
+        {
+            id: "en3-204",
+            unit: "Unit 5: Together Is Better",
+            lesson: "I Help My Community!",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Which word means \"to give things to people who need them\"?",
+            options: [
+                "donate",
+                "win",
+                "cheer",
+                "share"
+            ],
+            answer: 0,
+            explain: "donate تعني التبرع بما تحتاجه. وقد وردت في الدرس: «Ahmed donates clothes»."
+        },
+        {
+            id: "en3-205",
+            unit: "Unit 5: Together Is Better",
+            lesson: "I Help My Community!",
+            topic: "Reading comprehension",
+            level: "سهل",
+            text: "What do Hady and Salma clean first?",
+            options: [
+                "the street",
+                "the school",
+                "the park",
+                "the library"
+            ],
+            answer: 0,
+            explain: "النص يذكر أنهما بدآ بتنظيف الشارع «First, they clean the street». ثم جاء بعد ذلك زرع الأشجار."
+        },
+        {
+            id: "en3-206",
+            unit: "Unit 5: Together Is Better",
+            lesson: "I Help My Community!",
+            topic: "Reading comprehension",
+            level: "سهل",
+            text: "What do Hady and Salma plant near the school?",
+            options: [
+                "trees",
+                "flowers",
+                "grass",
+                "vegetables"
+            ],
+            answer: 0,
+            explain: "النص يقول إنهما زرعا أشجارًا بالقرب من المدرسة «they plant trees near the school»."
+        },
+        {
+            id: "en3-207",
+            unit: "Unit 5: Together Is Better",
+            lesson: "I Help My Community!",
+            topic: "Reading comprehension",
+            level: "سهل",
+            text: "What do Hady and Salma donate to children?",
+            options: [
+                "clothes and toys",
+                "books and pens",
+                "food and water",
+                "balls and bikes"
+            ],
+            answer: 0,
+            explain: "النص يذكر أنهما تبرعا بالملابس والألعاب للأطفال «they donate clothes and toys to children»."
+        },
+        {
+            id: "en3-208",
+            unit: "Unit 5: Together Is Better",
+            lesson: "Phonics: soft g",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has the soft \"g\" sound?",
+            options: [
+                "giraffe",
+                "game",
+                "goat",
+                "garden"
+            ],
+            answer: 0,
+            explain: "حرف g يُنطق ناعمًا /dʒ/ إذا جاء بعده e أو i أو y، كما في giraffe. أما game وgoat وgarden ففيها g قوية."
         }
     ]
 };

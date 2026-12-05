@@ -18,7 +18,7 @@ import { bank as b14 } from './islamic2-t1';
 import { bank as b15 } from './islamic5-t1';
 import { bank as b16 } from './ma5-t1';
 import { bank as b17 } from './math1-t1';
-import { bank as b18 } from './math2-t1-concepts';
+import { bank as b18 } from './math2-t1';
 import { bank as b19 } from './math3-t1-u1';
 import { bank as b20 } from './math3prep-t1-u1';
 import { bank as b21 } from './math6-t1-u1';
