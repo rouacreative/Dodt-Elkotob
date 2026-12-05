@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { STAGES } from './data/curriculum';
 import { banks } from './data/banks';
 import { PAPERS, MODEL_IMAGES } from './data/papers';
-import { prepare, paperQuestions, questionsForLesson, paperMinutes, EXAM_SIZE, FULL_EXAM_SIZE, LESSON_EXAM_SIZE } from './lib/quiz';
+import { prepare, paperQuestions, questionsForLesson, paperMinutes, EXAM_SIZE, FULL_EXAM_SIZE, LESSON_EXAM_SIZE, LESSON_EXAM_MINUTES } from './lib/quiz';
 import type { QuizQ } from './lib/quiz';
 import { HomeScreen } from './screens/HomeScreen';
 import { StageScreen } from './screens/StageScreen';
@@ -89,7 +89,8 @@ export function App() {
         const size = nextMode === 'exam'
             ? Math.min(pool.length, lessonExam ? LESSON_EXAM_SIZE : minutes >= 30 ? FULL_EXAM_SIZE : EXAM_SIZE)
             : undefined;
-        const span = lessonExam ? (size || 0) : minutes;
+        // امتحان الدرس مش أقل من ٥ دقايق، عشان درس بسؤال واحد ميبقاش دقيقة واحدة.
+        const span = lessonExam ? Math.max(size || 0, LESSON_EXAM_MINUTES) : minutes;
         setQueue(prepare(pool, size));
         setDeadline(nextMode === 'exam' ? Date.now() + span * 60 * 1000 : undefined);
         setAnswers({});

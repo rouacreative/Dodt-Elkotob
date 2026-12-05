@@ -7,6 +7,8 @@ export type QuizQ = Question & { passage?: string; scored?: boolean; image?: str
 export const EXAM_SIZE = 10;
 // امتحان الدرس بياخد أسئلة الدرس كلها لحد ٢٠ سؤال، والوقت دقيقة لكل سؤال.
 export const LESSON_EXAM_SIZE = 20;
+// أقل وقت لامتحان الدرس، حتى لو الدرس فيه سؤال أو سؤالين.
+export const LESSON_EXAM_MINUTES = 5;
 export const FULL_EXAM_SIZE = 30;
 export const LESSON_MINUTES = 10;
 export const FULL_MINUTES = 30;
