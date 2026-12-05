@@ -11256,6 +11256,118 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "الجدول الأزرق في ص١٣ يذكر وسيلتين للتعبير عن فعل يستمرّ أو يتكرّر: ظرف مثل « tout le temps, en permanence, sans arrêt »، وأفعال مثل « ne pas arrêter de…, ne cesser de… ». أما « commencer à » و« finir de » فيحدّدان البداية والنهاية لا الاستمرار."
+        },
+        {
+            id: "fr2su2-968",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
+            topic: "les avis des témoins",
+            level: "متوسط",
+            text: "Combien de personnes sont favorables à l'informatique et combien y sont opposées ?",
+            options: [
+                "quatre favorables et deux opposées",
+                "trois favorables et trois opposées",
+                "cinq favorables et une opposée",
+                "deux favorables et quatre opposées"
+            ],
+            answer: 0,
+            explain: "الجدول في ص٢٣ يطلب تصنيف الشهادات الستّ. المؤيّدون أربعة: Cécile وMme Joly وLouis وMme Leclerc، والرافضان اثنان: M. Lefort (« je déteste ça ») وMme Vallet (« ne m'en parlez pas ! »). فالمجموع ستّ شهادات لا غير."
+        },
+        {
+            id: "fr2su2-969",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
+            topic: "les avis des témoins",
+            level: "متوسط",
+            text: "Qui, parmi les personnes interrogées, est opposé à l'informatique ?",
+            options: [
+                "Mme Joly et Louis",
+                "M. Lefort et Mme Vallet",
+                "Cécile et Mme Leclerc",
+                "Louis et Mme Vallet"
+            ],
+            answer: 1,
+            explain: "الشهادتان الرافضتان واضحتان في ص٢٢: M. Lefort الكاتب (« L'informatique, je déteste ça ») وMme Vallet السكرتيرة (« L'informatique, ne m'en parlez pas ! »). أما Cécile وMme Joly وLouis وMme Leclerc فكلّهم يذكرون فائدة جلبها لهم الحاسوب."
+        },
+        {
+            id: "fr2su2-970",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
+            topic: "l'usage de l'ordinateur",
+            level: "متوسط",
+            text: "Quel usage Louis fait-il de son ordinateur ?",
+            options: [
+                "il l'utilise pour faire ses devoirs",
+                "il écrit des histoires sur l'ordinateur",
+                "il joue avec lui comme avec un petit frère",
+                "il enregistre les livres qui arrivent"
+            ],
+            answer: 2,
+            explain: "Louis في الحادية عشرة، ويقول في ص٢٢: « je n'ai pas de frère et pas de sœur. Alors, mon ordinateur, c'est comme un petit frère : je passe des heures à jouer avec lui ! ». وتسجيل الكتب هو عمل Mme Joly أمينة المكتبة لا عمله."
+        },
+        {
+            id: "fr2su2-971",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
+            topic: "les avis des témoins",
+            level: "متوسط",
+            text: "Pourquoi Mme Vallet est-elle opposée à l'informatique ?",
+            options: [
+                "elle craint de perdre son emploi à cause de l'ordinateur",
+                "elle n'a jamais suivi de stage de formation",
+                "elle trouve que les ordinateurs coûtent trop cher",
+                "elle essaie depuis deux ans de comprendre sans y arriver"
+            ],
+            answer: 3,
+            explain: "Mme Vallet في ص٢٢: « Ça fait deux ans que j'essaie de comprendre comment ça marche et pourtant j'ai suivi deux stages ! ». فهي لم تفهم رغم أنها تابعها تدريبين، ولا تقول إنها تخشى فقدان عملها ولا إن السعر هو السبب."
+        },
+        {
+            id: "fr2su2-972",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
+            topic: "l'usage de l'ordinateur",
+            level: "متوسط",
+            text: "Quel changement l'informatique a-t-elle apporté aux cours de Cécile ?",
+            options: [
+                "les mathématiques sont devenues un plaisir et les élèves travaillent deux par deux",
+                "les élèves travaillent seuls et beaucoup plus vite",
+                "les notes des élèves se sont nettement améliorées",
+                "les cours de mathématiques sont devenus plus difficiles"
+            ],
+            answer: 0,
+            explain: "Cécile أستاذة الرياضيات في ص٢٢: « Depuis que l'informatique est entrée à l'école, les mathématiques sont devenues un plaisir pour les enfants. Ils travaillent deux par deux et ils ont l'impression de jouer. » فالتغيير في طريقة العمل والمتعة، ولا تذكر الشهادة النتائج ولا الصعوبة."
+        },
+        {
+            id: "fr2su2-973",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            topic: "condition non réalisée",
+            level: "متوسط",
+            text: "Sur le modèle « Si j'avais un ordinateur, je m'entraînerais chez moi », faites une phrase : faire du sport / être en meilleure forme.",
+            options: [
+                "Si je fais du sport, je serais en meilleure forme.",
+                "Si je faisais du sport, je serais en meilleure forme.",
+                "Si je ferais du sport, je serais en meilleure forme.",
+                "Si je faisais du sport, j'étais en meilleure forme."
+            ],
+            answer: 1,
+            explain: "تمرين ص٢٣ (ج) على نموذج « Si j'avais … je m'entraînerais »: شرط غير متحقق في الحاضر = si + imparfait ثم conditionnel présent، أي « Si je faisais du sport, je serais en meilleure forme ». ولا يصحّ futur ولا conditionnel بعد « si »."
+        },
+        {
+            id: "fr2su2-974",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            topic: "condition non réalisée",
+            level: "متوسط",
+            text: "Sur le même modèle, faites une phrase : pouvoir acheter une voiture / choisir une Twingo.",
+            options: [
+                "Si je peux acheter une voiture, je choisirais une Twingo.",
+                "Si je pourrais acheter une voiture, je choisirais une Twingo.",
+                "Si je pouvais acheter une voiture, je choisirais une Twingo.",
+                "Si je pouvais acheter une voiture, je choisissais une Twingo."
+            ],
+            answer: 2,
+            explain: "نفس تمرين ص٢٣ (ج): « pouvoir » في الـ imparfait تصير « je pouvais » بعد « si »، والجواب في conditionnel présent « je choisirais ». والـ imparfait « je choisissais » يحكي عادة في الماضي لا نتيجة افتراضية."
         }
     ]
 };
