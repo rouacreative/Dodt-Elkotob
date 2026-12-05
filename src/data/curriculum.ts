@@ -1706,6 +1706,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "التاريخ",
                         "name": "التاريخ",
+                    "bankId": "history2s-t1",
                         "resources": [
                             {
                                 "label": "التاريخ",
