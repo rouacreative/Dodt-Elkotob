@@ -10065,13 +10065,13 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Que veut dire « ce van Baerle ne va pas faire de vieux os » ?",
             options: [
-                "il ne restera pas longtemps dans cette prison",
+                "il ne recevra plus aucune visite dans sa cellule",
                 "il ne mangera plus beaucoup à l'avenir",
                 "il ne vivra plus très longtemps",
                 "il ne vieillira pas dans cette maison de campagne"
             ],
             answer: 2,
-            explain: "تعبير « ne pas faire de vieux os » يعني أن الشخص سيموت قريبًا، وهو ما يفهمه السجّان في الحكاية من الحكم الصادر ضد van Baerle. وليس المعنى في مدة السجن ولا في الطعام ولا في مكان الإقامة."
+            explain: "تعبير « ne pas faire de vieux os » يعني أن الشخص سيموت قريبًا، وهو ما يفهمه السجّان في الحكاية من الحكم الصادر ضد van Baerle. والمعنى في قرب الموت لا في الزيارات ولا في الطعام ولا في مكان الإقامة."
         },
         {
             id: "fr2seval-1004",
@@ -10088,6 +10088,102 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "صيغة « changer une chose contre une autre » تعني الاستبدال: الحكم بالإعدام يُستبدل بالسجن مدى الحياة، كما في تعبيرات الحكاية في ص١٢٣. ولا تعني الجمع بين العقوبتين ولا الإلغاء ولا العكس."
+        },
+        {
+            id: "fr2seval-1005",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "À partir de quelles générations les jeunes filles ont-elles commencé à sortir plus fréquemment diplômées de l'enseignement supérieur ?",
+            options: [
+                "les générations nées en mille neuf cent cinquante-cinq",
+                "les générations nées au début des années mille neuf cent cinquante",
+                "les générations nées en mille neuf cent soixante-dix",
+                "les générations nées en mille neuf cent quatre-vingt-dix-huit"
+            ],
+            answer: 0,
+            explain: "النص في ص١١٠ يفرّق بين تاريخين: نسبة الحاصلات على البكالوريا تجاوزت نسبة الحاصلين « à partir des générations nées au début des années 1950 »، أما خروج الفتيات أكثر تخرّجًا من التعليم العالي فبدأ « à partir des générations nées en 1955 »."
+        },
+        {
+            id: "fr2seval-1006",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Que s'est-il passé pour les générations nées en mille neuf cent soixante-dix ?",
+            options: [
+                "la proportion de bachelières a dépassé celle des bacheliers",
+                "le taux d'obtention d'un diplôme supérieur s'est égalisé entre hommes et femmes",
+                "les filles ont commencé à redoubler plus souvent que les garçons",
+                "les femmes ont cessé d'entrer dans les mêmes domaines que les hommes"
+            ],
+            answer: 1,
+            explain: "النص: « Pour les générations nées en 1970, le taux d'obtention d'un diplôme supérieur s'est égalisé entre hommes et femmes. » أما تجاوز البكالوريا فسبق ذلك التاريخ، والنص يقول إن الفتيات يعدن السنة أقل من البنين."
+        },
+        {
+            id: "fr2seval-1007",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Que dit le texte des domaines du marché du travail ?",
+            options: [
+                "les femmes restent limitées à quelques domaines réservés",
+                "les hommes occupent seuls les professions les mieux payées",
+                "femmes et hommes entrent dans les mêmes domaines et accèdent aux mêmes types de profession",
+                "les femmes n'accèdent plus aux professions du secteur public"
+            ],
+            answer: 2,
+            explain: "ص١١٠: « À la fin de l'enseignement supérieur, femmes et hommes entrent dans les mêmes domaines du marché du travail et accèdent aux mêmes types de profession. » وما يبقى هو « des écarts entre sexes », لكنها « faibles »."
+        },
+        {
+            id: "fr2seval-1008",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Selon la dernière phrase du texte, pourquoi les atouts des femmes sont-ils supérieurs à ceux des hommes ?",
+            options: [
+                "parce qu'elles sont plus nombreuses dans l'enseignement supérieur",
+                "parce qu'elles choisissent les métiers les mieux rémunérés",
+                "parce qu'elles obtiennent leur diplôme plus jeunes que les hommes",
+                "parce que leur stock de connaissances et de compétences est supérieur"
+            ],
+            answer: 3,
+            explain: "النص يربط « les atouts des femmes » بـ « leur stock de capital humain, et donc de connaissances et de compétences », فيجعل التفوق في المعرفة والمهارة سببًا لتفوق الفرص في « société de la connaissance »."
+        },
+        {
+            id: "fr2seval-1009",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Dans ce texte, on parle des « bachelières ». Une bachelière est ...",
+            options: [
+                "une personne qui a obtenu le baccalauréat",
+                "une personne qui prépare le baccalauréat",
+                "une personne qui enseigne au lycée",
+                "une personne qui a fait des études supérieures"
+            ],
+            answer: 0,
+            explain: "شرح المفردات أسفل النص: « un bachelier : une personne qui a obtenu le baccalauréat ». فهو الحاصل على الشهادة، لا من يحضّرها ولا من يدرّسها."
+        },
+        {
+            id: "fr2seval-1010",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "vrai ou faux",
+            level: "متوسط",
+            text: "« La proportion de filles effectuant des études universitaires est aussi importante que pour les garçons. » Cette phrase est ...",
+            options: [
+                "vraie : les proportions sont exactement les mêmes",
+                "fausse : il y a cent vingt filles pour cent garçons dans l'enseignement supérieur",
+                "vraie : les filles sont aussi nombreuses que les garçons en 1998",
+                "fausse : les garçons sont plus nombreux que les filles dans l'enseignement supérieur"
+            ],
+            answer: 1,
+            explain: "من أسئلة « Cochez les phrases vraies » في ص١١١: النص يقول « Il y a aujourd'hui 120 filles pour 100 garçons dans l'enseignement supérieur »، فنسبة الفتيات أكبر لا مساوية، والبنون ليسوا أكثر عددًا."
         }
     ]
 };

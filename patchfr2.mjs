@@ -26,6 +26,10 @@ set('fr2seval-977', 'options', q => {
 set('fr2seval-989', 'explain', q => {
   q.explain = q.explain.replace('ص٤٢٤', 'ص١٢٤');
 });
+set('fr2seval-1003', 'options', q => {
+  q.options = q.options.map(o => o === 'il ne restera pas longtemps dans cette prison' ? 'il ne recevra plus aucune visite dans sa cellule' : o);
+  q.explain = 'تعبير « ne pas faire de vieux os » يعني أن الشخص سيموت قريبًا، وهو ما يفهمه السجّان في الحكاية من الحكم الصادر ضد van Baerle. والمعنى في قرب الموت لا في الزيارات ولا في الطعام ولا في مكان الإقامة.';
+});
 set('fr2su2-962', 'options', q => {
   q.options = q.options.map(o => o === 'il a dû recevoir' ? 'il devait la recevoir' : o);
 });
