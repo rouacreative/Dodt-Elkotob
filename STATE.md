@@ -783,3 +783,8 @@ Every boundary below was read off the paper's own page, not assumed:
 - ملاحظة `math1s-t1` اتصححت على التذييل: الإزاحة ٢ في الوحدتين ١–٢ (كانت بتقول «ناقص ٣»)، ومدى ملفات PDF بقى ٦–٣١ و٣٢–٦٠.
 - ملاحظة `sci1s-t1` اتصححت: ملف الـ PDF ناقص الصفحة المطبوعة ٥، فص٣ على ملف ٩ وص٤ على ملف ١٠، والإزاحة ٥ من ص٦ وطالع.
 - الباقي: ٣٢ بنك صغير، بالترتيب في `folio-audit.md`. مدفوع، مش منشور.
+
+## 2026-12-05 — chr1p-t1 lesson-1 refs corrected (folio audit follow-up)
+- Book prints no numeral for the 66/39/27 books anywhere: the abbreviation tables (files 4–5, front matter) list all 39 OT + 27 NT books but carry no printed folio. Dropped «(ص٧)» from chrp1-1001, 1002, 1003 rather than leave a plausible ref.
+- Printed ص٩ (file 10) does print «بقلم أربعين كاتبًا مختلفًا», «كُتب على مدار أكثر من ألف وخمسمائة عام», «لكن الروح القدس كان الرسام الحقيقي» → moved 1004/1005/1006 refs ص٧→ص٩; 1004 explanation now «أكثر من ألف وخمسمائة عام (نحو ١٦٠٠ سنة)», 1006 aligned to the book's wording.
+- 1007 keeps ص٧ (lesson title + objectives). folio-audit.md chr1p row/bullet updated. Build green.
