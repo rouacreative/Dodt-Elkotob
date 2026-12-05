@@ -23,6 +23,9 @@ set('fr2seval-977', 'options', q => {
   q.options = q.options.map(o => o === 'Puisque' ? 'Parce que' : o);
   q.explain = '« comme » تقدّم سببًا واضحًا وتُوضع في بداية الجملة قبل الجملة الرئيسية، أما « parce que » فلا تبدأ الجملة عادة، و« de façon à » تفيد الغرض، و« même si » تفيد التنازل.';
 });
+set('fr2seval-989', 'explain', q => {
+  q.explain = q.explain.replace('ص٤٢٤', 'ص١٢٤');
+});
 set('fr2su2-962', 'options', q => {
   q.options = q.options.map(o => o === 'il a dû recevoir' ? 'il devait la recevoir' : o);
 });

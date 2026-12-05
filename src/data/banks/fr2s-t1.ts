@@ -9775,15 +9775,15 @@ export const bank: Bank = {
             lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             topic: "فهم نص",
             level: "متوسط",
-            text: "Que peut faire la lectrice après la réponse du courrier des lecteurs ?",
+            text: "Que peut faire la deuxième lectrice après la réponse du courrier des lecteurs ?",
             options: [
                 "porter plainte contre le magasin, qui est en infraction",
-                "annuler son achat dans les huit jours",
+                "faire jouer la garantie du fabricant sur les articles manquants",
                 "exiger le remboursement immédiat de son achat",
                 "saisir le médiateur de la foire commerciale"
             ],
             answer: 0,
-            explain: "نهاية الرد في ص٦٣: « Vous pouvez donc porter plainte contre ce magasin qui est en infraction. » ومهلة الثمانية أيام تخصّ حالة الشراء بعد دعوة من البائع، لا حالة هذه القارئة."
+            explain: "نهاية الرد في ص٦٣: « Vous pouvez donc porter plainte contre ce magasin qui est en infraction. » وهو الإجراء الوحيد الذي يذكره الردّ لهذه القارئة؛ فالردّ لا يذكر ضمانًا ولا تعويضًا ولا وسيلة أخرى."
         },
         {
             id: "fr2su5-970",
@@ -9816,6 +9816,150 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "تمرين ص٧٥: الفعل الانعكاسي « se perfectionner » يبقى انعكاسيًّا في العبارة المشاركة الماضية فيصير « s'étant perfectionné »، والزمن يبقى ماضيًا مركّبًا في الجملة الرئيسية. و« ayant perfectionné » تحتاج مفعولًا به، و« étant perfectionné » اسم مفعول لا عبارة مشاركة."
+        },
+        {
+            id: "fr2seval-988",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "discours rapporté au passé",
+            level: "متوسط",
+            text: "Complétez : « ... et je leur ai dit que nous aimerions qu'ils ... passer une semaine de vacances chez nous. » (venir)",
+            options: [
+                "viennent",
+                "viendraient",
+                "vinssent",
+                "viendront"
+            ],
+            answer: 0,
+            explain: "تمرين ص١٢٤ ex.1: بعد فعل قول في الماضي، فعل التمني « aimerions » يبقى في الـ conditionnel، والفعل التابع له يبقى في الـ subjonctif الحاضر « viennent » لأن الرغبة ما زالت قائمة، لا في الشرطي ولا في المستقبل."
+        },
+        {
+            id: "fr2seval-989",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "discours rapporté au passé",
+            level: "متوسط",
+            text: "Complétez : « ... et ils souhaitent que nous ... bientôt nous voir. » (pouvoir)",
+            options: [
+                "pourrons",
+                "puissions",
+                "pouvons",
+                "pourrions"
+            ],
+            answer: 1,
+            explain: "ص١٢٤ ex.1: « ... et ils souhaitent que nous puissions bientôt nous voir. » تعبير الرغبة « souhaitent que » يطلب الـ subjonctif، وصيغة « pouvoir » مع « nous » هي « puissions »، لا المضارع ولا المستقبل."
+        },
+        {
+            id: "fr2seval-990",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "discours rapporté au passé",
+            level: "متوسط",
+            text: "Complétez : « ... et qu'ils ... de passer quelques jours avec nous à la fin du mois. » (essayer)",
+            options: [
+                "essaient",
+                "essaieront",
+                "essaieraient",
+                "avaient essayé"
+            ],
+            answer: 2,
+            explain: "في نقل الكلام إلى الماضي يتحوّل المستقبل إلى شرطي: « Ils m'ont promis qu'ils nous appelleraient » (ص١٢٤). فـ « essaieront » تصير « essaieraient » لأن الوعد ماضٍ والحدث مستقبل بالنسبة إليه."
+        },
+        {
+            id: "fr2seval-991",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "subjonctif après un sentiment",
+            level: "متوسط",
+            text: "Complétez : « Ils sont contents que tout ... bien pour nous. » (aller)",
+            options: [
+                "va",
+                "ira",
+                "allait",
+                "aille"
+            ],
+            answer: 3,
+            explain: "ص١٢٤ ex.1: بعد تعبير الشعور « ils sont contents que » يلزم الـ subjonctif، وصيغة « aller » هي « aille ». والـ indicatif « va » والمستقبل « ira » لا يصلحان بعد هذا التعبير."
+        },
+        {
+            id: "fr2seval-992",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            topic: "pour + durée prévue",
+            level: "متوسط",
+            text: "Complétez : « Nous allons rentrer au Caire ... les vacances de printemps. »",
+            options: [
+                "pour",
+                "pendant",
+                "depuis",
+                "dans"
+            ],
+            answer: 0,
+            explain: "رسالة Amin في ص١٢٤ تستعمل « pour » للحديث عن مدة مقصودة مستقبلًا: « Nous allons rentrer au Caire pour les vacances de printemps. » أما « pendant » فللمدة التي يستغرقها الفعل، و« depuis » لما بدأ في الماضي، و« dans » للحظة المستقبل."
+        },
+        {
+            id: "fr2seval-993",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "subjonctif après le regret",
+            level: "متوسط",
+            text: "Complétez : « Je regrette qu'ils ... si âgés et qu'ils ne ... plus voyager. » (être / pouvoir)",
+            options: [
+                "sont / peuvent",
+                "soient / puissent",
+                "seraient / pourraient",
+                "soient / peuvent"
+            ],
+            answer: 1,
+            explain: "ص١٢٤ ex.3c: « Je regrette que » تعبير شعور يطلب الـ subjonctif في الفعلين معًا: « soient » و« puissent ». ولا يجوز الخلط بين الـ subjonctif والـ indicatif في الجملتين المنسوقتين."
+        },
+        {
+            id: "fr2seval-994",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "conditionnel après « faire mieux de »",
+            level: "متوسط",
+            text: "Complétez : « Tu ... mieux de prendre le métro : tu es arrivé en retard et le spectacle a déjà commencé ! » (faire)",
+            options: [
+                "fais",
+                "feras",
+                "ferais",
+                "fasses"
+            ],
+            answer: 2,
+            explain: "ص١٢٤ ex.3e: التعبير « faire mieux de » يُستعمل في الـ conditionnel للنصيحة أو اللوم: « Tu ferais mieux de prendre le métro. » و« feras » مستقبل و« fasses » subjonctif، ولا يصلحان هنا."
+        },
+        {
+            id: "fr2seval-995",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "futur dans le passé",
+            level: "متوسط",
+            text: "Complétez : « Un chercheur a annoncé à la télévision qu'on ... davantage les énergies renouvelables comme le vent et l'eau. » (utiliser)",
+            options: [
+                "utilisera",
+                "utilise",
+                "utilisait",
+                "utiliserait"
+            ],
+            answer: 3,
+            explain: "ص١٢٤ ex.3g: بعد فعل قول في الماضي، المستقبل يتحوّل إلى شرطي: « a annoncé ... qu'on utiliserait ». والـ imparfait « utilisait » يصلح للوصف لا للإعلان عن أمر مستقبلي."
+        },
+        {
+            id: "fr2seval-996",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "imparfait après un verbe déclaratif",
+            level: "متوسط",
+            text: "Complétez : « Il a expliqué que depuis quelques années, on ... sans compter l'énergie nucléaire. » (consommer)",
+            options: [
+                "consommait",
+                "consommerait",
+                "consomme",
+                "consommera"
+            ],
+            answer: 0,
+            explain: "ص١٢٤ ex.3g: الفعل « a expliqué » في الماضي، والوصف المستمر في الماضي يكون في الـ imparfait: « on consommait sans compter ». أما الشرطي فيعبّر عن أمر آتٍ، ولا يناسب « depuis quelques années »."
         }
     ]
 };
