@@ -36,7 +36,7 @@ import { bank as b32 } from './math1-t1';
 import { bank as b33 } from './math1p-t1';
 import { bank as b34 } from './math2-t1';
 import { bank as b35 } from './math3-t1';
-import { bank as b36 } from './math3prep-t1-u1';
+import { bank as b36 } from './math3p-t1-u1';
 import { bank as b37 } from './math6-t1-u1';
 import { bank as b38 } from './mt4-t1';
 import { bank as b39 } from './rc1-t1';
