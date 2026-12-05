@@ -719,3 +719,40 @@ Every boundary below was read off the paper's own page, not assumed:
 - his3s-t1.ts (113 سؤال) و pm3s-t1.ts (246 سؤال) مكانوا مش مستوردين في index.ts أصلًا. الإثبات قبل الحذف: كل id في الملف الميت موجود في بديله، ولكل id من دول نص السؤال والاختيارات الأربعة ورقم الإجابة والشرح متطابقين حرفيًا.
 - his3s-t1: 113 id، صفر ناقص من history3s-t1 (1026 سؤال)، صفر فرق. pm3s-t1: 246 id، صفر ناقص من pms3-t1 (566 سؤال)، صفر فرق. مفيش أي id يتيم.
 - build نجح بعد الحذف، وعدد البنوك المستوردة زي ما هو 145.
+
+## 2026-12-05 — نموذجا التربية الدينية الإسلامية (ثالثة ثانوي) — ٨٨ سؤال
+
+- نموذج ١: ٤٤ سؤال على الوحدات ١–٣ بتوزيع ١٥/١٥/١٤ (دروس وعبر، الإسلام والتنوع، التسامح في الإسلام). نموذج ٢: ٤٤ سؤال على الوحدات ٤–٦ بنفس التوزيع (منزلة العقل، التكافل، العفة). صفر تكرار بين النموذجين بفحص نصوص الأسئلة.
+- الملفان src/data/papers/isl-sec3-m1.ts و isl-sec3-m2.ts، مسجلين في papers/index.ts كـ p69 و p70. النوع ours لأن مفيش ورقة وزارة رسمية للمادة والشكل مستعار من ورقة التاريخ والجغرافيا، وده مكتوب في ملاحظة الورقة نفسها.
+- الفحوص: ٤٤ سؤال لكل ورقة، أرقام ١–٤٤ بلا تكرار، أربع اختيارات مختلفة في كل سؤال، الإجابة بين ٠ و٣، كل الأسئلة محسوبة، درجة واحدة لكل سؤال، ومفيش وقت مسجل في الورقة.
+- الكارت في تاب الامتحانات بيقول «الزمن مش مذكور» و«٤٤ درجة محسوبة» وشارة «إعداد دودة الكتب»، والسايت بيمشي بمؤقته ٣٠ دقيقة لأن الورقة مش مذكورة فيها مدة.
+- ملاحظة النموذج بتظهر كاملة في «ملاحظات النموذج» على صفحة النتيجة، اتأكدت بصورة على نسخة محلية مبنية.
+- tsc و build نجحوا. مدفوع، مش منشور.
+
+## 2026-12-05 — نشر أول (deploy) — commit 0354a85
+
+- النشر من نسخة main نفسها (مش من مجلد الشغل): /tmp/repo على 0354a85، ثم vercel deploy --prod. الناتج https://dodt-elkotob-lbu8g071d-rouacreative-9424.vercel.app واتربط بـ https://dodt-elkotob.vercel.app، Ready in 29s.
+- فحص مباشر ١ (نجح): ورقة isl-sec3-m1 بتفتح على سؤال ١ من ٤٤، المؤقت شغال، شارة «نموذج دودة الكتب».
+- فحص مباشر ٢ و٣ (نجحا في التشغيل اللي بعده): وضع الامتحان مش بيعرض شرح، لكن وضع الدراسة بيعرضه بعد الإجابة. أحياء k1wjjijp: الشرح فيه «(ص ٧)» على الشاشة. تاريخ 2ث kj9xp25: الشرح بلا إحالة زي المتوقع.
+- إضافة سطر تحت أرقام الكارت لأي ورقة بلا زمن مطبوع: «السايت بيمشي بمؤقت ٣٠ دقيقة، والورقة نفسها مش مذكورة فيها مدة» (كوميت 8dc1bde، نشر ch218z97d، واتأكد على الموقع الحي).
+
+## history2s unit 1 lesson 1 refs (2026-12-05)
+- Bank `history2s-t1.ts`: appended page refs to all 52 explanations of درس ١ (حضارات شبه الجزيرة) from printed folios read off the page images (files 13-19 = printed ١٢-١٨, offset +1 confirmed at 600 dpi).
+- Refs: ص١٢ → 1-6, ص١٣ → 7-13, ص١٤ → 14-21, ص١٥ → 22-30 + 51, ص١٦ → 31-35, ص١٧ → 36-44, ص١٨ → 45-50 + 52.
+- Bank note updated: unit 1 now has refs starting from lesson 1.
+- Counts after: lesson 1 52/52, lesson 2 0/55, lesson 3 0/33, lesson 4 0/68, unit 1 52/208, unit 2 0/179, whole bank 473/808.
+
+## history2s unit 1 lessons 2 and 3 refs (2026-12-05)
+- Lesson 2 (ظهور الإسلام, ids 53-107, 55 q): refs from printed ٢٠-٢٨. Page map added to /downloads/hist2s-folio-map.md.
+- Lesson 3 (دعائم بناء الدولة, ids 108-140, 33 q): refs from printed ٣٠-٣٤.
+- Bank note updated: unit 1 has refs on its first three lessons (140 questions).
+- Counts after: unit 1 140/208 (52+55+33), unit 2 0/179, whole bank 561/808.
+- Remaining in unit 1: lesson 4 (68 q).
+
+## history2s name fix (2026-12-05, c9619e5)
+- «عبيد الله بن أبي بكر» → «عبد الله بن أبي بكر» in hist2su1-82, -99, -100, -101 (options and explanations, 5 occurrences), and a correction line added to the bank note naming the book's printed form.
+
+## history2s unit 1 complete (2026-12-05)
+- Lesson 4 (الأخطار التي واجهت الدولة الإسلامية, ids 141-208, 68 q): refs from printed ٣٦-٤٣. Page map added to /downloads/hist2s-folio-map.md.
+- Unit 1 now 208/208 (52+55+33+68). Unit 2 0/179. Whole bank 629/808.
+- Bank note updated: unit 1 has refs on all four lessons; unit 2 still pending.
