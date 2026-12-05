@@ -11,7 +11,7 @@ import { bank as b7 } from './arp1-t1';
 import { bank as b8 } from './ch5-t1';
 import { bank as b9 } from './chr1p-t1';
 import { bank as b10 } from './chr4-t1';
-import { bank as b11 } from './christ2p-t1-u1';
+import { bank as b11 } from './christ2p-t1';
 import { bank as b12 } from './christ6-t1';
 import { bank as b13 } from './christian2-t1';
 import { bank as b14 } from './christian3-t1';

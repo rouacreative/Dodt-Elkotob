@@ -1060,7 +1060,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "التربية-الدينية-المسيحية",
                         "name": "التربية الدينية المسيحية",
-                    "bankId": "christ2p-t1-u1",
+                    "bankId": "christ2p-t1",
                         "resources": [
                             {
                                 "label": "التربية الدينية المسيحية",
