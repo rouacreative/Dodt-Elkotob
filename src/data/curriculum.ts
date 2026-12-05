@@ -1747,6 +1747,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "المواطنة-وحقوق-الإنسان",
                         "name": "المواطنة وحقوق الإنسان",
+                    "bankId": "citizenship2s-t1",
                         "resources": [
                             {
                                 "label": "المواطنة وحقوق الإنسان",
