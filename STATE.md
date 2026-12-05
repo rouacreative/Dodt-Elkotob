@@ -767,3 +767,12 @@ Every boundary below was read off the paper's own page, not assumed:
 - hist2su2-154..179 (الفتوحات في عصر الدولة العباسية): refs from ص ٦٨–٧١.
 - Unit 2 now 179/179. Whole bank 808/808. Build green. Pushed and deployed (dpl_Eo896trR3uT9iWz1xGdYTnGw9tSu).
 - Note: the workspace was reset mid-run; the app was rebuilt from the pushed repo (2014f12), the book re-downloaded from the ministry e-learning bucket, and the folio map rebuilt for unit 2.
+
+## 2026-12-05 (تمريرة تانية) — تدقيق الإحالات: البنوك الصغيرة و sci3prep و fr2s
+
+- pm2s-t1: الإزاحة ٤ ثابتة من أول الكتاب لآخره (ص٤ على ملف ٨، ص٧٣ على ٧٧، ص١٣٧ على ١٤١)، مطابق ٣/٣. القراءة القديمة «٢ في الأول وبعدين ٤» كانت على نسخة قديمة من الملف.
+- chem2s-t1: إزاحة ٠، مطابق ٣/٣. gm2s-t1: إزاحة ٤، مطابق ٣/٣.
+- sci3prep-t1-l1: ٧٨٠ سؤال، ١٢٨ إحالة، إزاحة ٧، مطابق ٣/٣ (ص٣ على ملف ١٠، ص٢١ على ٢٨، ص٤٣ على ٥٠). الكتاب اتجاب من curriculum.ts (Science_AR_Prp3_Tr1).
+- بنوك إحالاتها في ملاحظة البنك بس: am2s (إزاحة ٢)، pms3 (٦)، phy3s (٦) كلها مطابقة للتذييل؛ math1s الملاحظة غلط بواحد (الفعلي ٢ مش ٣، ملف ٦ بيطبع ٤)؛ sci1s الإزاحة ٥ صح بس الملف ناقص الصفحة المطبوعة ٥ (ص٣ على ملف ٩)؛ sci2p مفيش إحالات خالص.
+- fr2s-t1: الإحالات بعد دمج موجة ٥١ صح ٣/٣ (ص٢٩، ص٧٤، ص١١٦) والمشكلة في الـ PDF مش في الإحالات: ناقص صفحات مطبوعة فالإزاحة بتكبر ٠ ← ٢ ← ٤. البنك ٨ إحالات بس من ٨١٢ سؤال.
+- `folio-audit.md` اتعمل كوميت في جذر الريبو مع التمريرة دي. مدفوع، مش منشور.
