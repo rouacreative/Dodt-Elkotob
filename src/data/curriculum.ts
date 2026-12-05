@@ -2188,6 +2188,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "التربية-الوطنية",
                         "name": "التربية الوطنية",
+                    "bankId": "nat3s-t1",
                         "resources": [
                             {
                                 "label": "التربية الوطنية",
