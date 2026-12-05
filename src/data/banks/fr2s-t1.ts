@@ -7416,6 +7416,278 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "« comme » تقدّم سببًا واضحًا وتُوضع في بداية الجملة قبل الجملة الرئيسية، أما « parce que » فلا تبدأ الجملة عادة، و« de façon à » تفيد الغرض، و« même si » تفيد التنازل."
+        },
+        {
+            id: "fr2seval-978",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "D'après le texte « Les femmes de plus en plus diplômées », laquelle de ces phrases est vraie ?",
+            options: [
+                "Les filles réussissent mieux dans leurs études que les garçons.",
+                "Les garçons redoublent moins souvent que les filles.",
+                "Les femmes entrant dans le monde professionnel ne s'orientent pas de la même façon que les hommes.",
+                "Il n'y a plus d'écarts dans le monde professionnel entre hommes et femmes."
+            ],
+            answer: 0,
+            explain: "النص يقول: « les jeunes filles font aujourd'hui des études plus longues et réussissent mieux leurs examens », وأن الفتيات « redoublant plus rarement »، وأن الفروق « persistent mais ils sont faibles »."
+        },
+        {
+            id: "fr2seval-979",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "مفردات النص",
+            level: "متوسط",
+            text: "Que signifie « un atout » dans ce texte ?",
+            options: [
+                "une difficulté à surmonter",
+                "le moyen de réussir",
+                "un diplôme obtenu",
+                "une personne diplômée"
+            ],
+            answer: 1,
+            explain: "المعجم المطبوع أسفل النص: « un atout : le moyen de réussir »، وقد استُعمل في النص عن مؤهلات النساء."
+        },
+        {
+            id: "fr2seval-980",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٠–١١١)",
+            topic: "مفردات النص",
+            level: "متوسط",
+            text: "Que signifie « persister » dans ce texte ?",
+            options: [
+                "disparaître peu à peu",
+                "augmenter rapidement",
+                "continuer malgré tout, durer",
+                "changer de nature"
+            ],
+            answer: 2,
+            explain: "المعجم المطبوع: « persister : continuer malgré tout, durer »، كما في: « Des écarts entre sexes persistent, mais ils sont faibles. »"
+        },
+        {
+            id: "fr2seval-981",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "مفردات القصة",
+            level: "متوسط",
+            text: "Que signifie « un cachot » dans le récit ?",
+            options: [
+                "un instrument utilisé pour pendre les condamnés",
+                "la décision d'un juge",
+                "une pièce chauffée en verre où l'on cultive des plantes",
+                "une pièce où vivent les prisonniers"
+            ],
+            answer: 3,
+            explain: "من جدول المفردات في الدرس: « un cachot : une pièce où vivent les prisonniers »، و« le gibet » هو أداة الشنق، و« la sentence » قرار القاضي، و« la serre » بيت زجاجي للنباتات."
+        },
+        {
+            id: "fr2seval-982",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "مفردات القصة",
+            level: "متوسط",
+            text: "Que signifie « un bourreau » ?",
+            options: [
+                "la personne chargée de donner la mort aux condamnés",
+                "la personne qui défend les condamnés devant le juge",
+                "une personne qui n'est pas fidèle à son pays",
+                "une femme qui s'oppose à une autre femme"
+            ],
+            answer: 0,
+            explain: "جدول المفردات: « un bourreau : la personne chargée de donner la mort aux condamnés »، أما الخائن فهو « un traître »."
+        },
+        {
+            id: "fr2seval-983",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "مفردات القصة",
+            level: "متوسط",
+            text: "Que signifie le verbe « ôter » ?",
+            options: [
+                "ajouter",
+                "enlever",
+                "cacher",
+                "pardonner"
+            ],
+            answer: 1,
+            explain: "جدول المفردات: « ôter : enlever »، و« faire grâce » تعني pardonner، و« s'accuser » تعني avouer ses fautes."
+        },
+        {
+            id: "fr2seval-984",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١١٨–١١٩)",
+            topic: "مفردات القصة",
+            level: "صعب",
+            text: "Que signifie « avare » ?",
+            options: [
+                "personne qui laisse voir ses sentiments",
+                "personne qui a obtenu le baccalauréat",
+                "personne riche qui ne veut pas dépenser son argent",
+                "personne qui aime les fleurs rares"
+            ],
+            answer: 2,
+            explain: "جدول المفردات: « avare : personne riche qui ne veut pas dépenser son argent »، و« impassible » تعني qui ne laisse pas voir ses sentiments."
+        },
+        {
+            id: "fr2seval-985",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            topic: "مفردات",
+            level: "متوسط",
+            text: "Que signifie « un bachelier » ?",
+            options: [
+                "une personne qui prépare le baccalauréat",
+                "une personne qui corrige le baccalauréat",
+                "une personne qui a échoué au baccalauréat",
+                "une personne qui a obtenu le baccalauréat"
+            ],
+            answer: 3,
+            explain: "المعجم المطبوع أسفل نص « Les femmes de plus en plus diplômées »: « un bachelier : une personne qui a obtenu le baccalauréat »."
+        },
+        {
+            id: "fr2seval-986",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            topic: "مفردات",
+            level: "متوسط",
+            text: "Que signifie « l'obtention » ?",
+            options: [
+                "le fait d'obtenir quelque chose",
+                "le fait de refuser quelque chose",
+                "le fait de perdre quelque chose",
+                "le fait de demander quelque chose"
+            ],
+            answer: 0,
+            explain: "المعجم المطبوع: « l'obtention : le fait d'obtenir quelque chose »، ومنه « le taux d'obtention d'un diplôme supérieur »."
+        },
+        {
+            id: "fr2seval-987",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٣–١١٩)",
+            topic: "مفردات",
+            level: "صعب",
+            text: "Que signifie « accéder à » dans « accèdent aux mêmes types de profession » ?",
+            options: [
+                "renoncer à une situation",
+                "pouvoir obtenir une situation",
+                "hésiter devant une situation",
+                "garder une situation"
+            ],
+            answer: 1,
+            explain: "المعجم المطبوع: « accéder : pouvoir obtenir une situation »، كما في: « femmes et hommes accèdent aux mêmes types de profession »."
+        },
+        {
+            id: "fr2su2-947",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
+            topic: "مفردات الحوار",
+            level: "متوسط",
+            text: "Que signifie « réfléchir » selon la leçon ?",
+            options: [
+                "penser",
+                "hésiter longtemps",
+                "répéter une demande",
+                "renoncer à un projet"
+            ],
+            answer: 0,
+            explain: "معجم الدرس: « Réfléchir : penser »، وفي الحوار: « on a bien réfléchi : on voudrait avoir un ordinateur à la maison »."
+        },
+        {
+            id: "fr2su2-948",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
+            topic: "مفردات الحوار",
+            level: "صعب",
+            text: "Que signifie le verbe « déranger » dans « Excusez-moi de vous déranger » ?",
+            options: [
+                "informer quelqu'un d'une bonne nouvelle",
+                "importuner quelqu'un, lui faire de la peine ou le gêner",
+                "aider quelqu'un dans son travail",
+                "contredire quelqu'un devant les autres"
+            ],
+            answer: 1,
+            explain: "معجم الدرس: « Déranger : يزعج »، أي إزعاج الآخر أو إقلاقه، ومنه اعتذار السيدة مارتان عند دخولها."
+        },
+        {
+            id: "fr2su2-949",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "Que demande Mme Lemercier à ses enfants ?",
+            options: [
+                "d'aller chercher leur père",
+                "de ranger le salon",
+                "d'aller finir leurs devoirs",
+                "de téléphoner à leur père"
+            ],
+            answer: 2,
+            explain: "تقول الأم في نهاية الحوار: « Maintenant, allez finir vos devoirs ! »، بعد أن وعدتهم بأن أباهم سينظر في الأمر عند عودته."
+        },
+        {
+            id: "fr2su1-946",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "Quel est le thème de la conversation entre M. Dubois et M. Petit au café ?",
+            options: [
+                "les vacances en famille",
+                "le prix des ordinateurs",
+                "les études des enfants",
+                "le travail des femmes et le retour au foyer"
+            ],
+            answer: 3,
+            explain: "الحوار يبدأ بخبر نيقولا فاسور الذي يبحث عن عمل لزوجته، ثم يتناول عمل المرأة وبقاءها في البيت، وهو موضوع الوحدة كلها."
+        },
+        {
+            id: "fr2su1-947",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "مفردات الحوار",
+            level: "متوسط",
+            text: "Comment appelle-t-on une femme qui ne travaille pas à l'extérieur de la maison ?",
+            options: [
+                "une femme au foyer",
+                "une femme d'affaires",
+                "une caissière",
+                "une employée"
+            ],
+            answer: 0,
+            explain: "السؤال الثامن من أسئلة الفهم في الدرس، والجواب في عبارة السيد بوتي: « elle ne serait jamais une femme au foyer »."
+        },
+        {
+            id: "fr2su1-948",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "مفردات الحوار",
+            level: "متوسط",
+            text: "Que signifie « profiter de … pour + infinitif » ?",
+            options: [
+                "renoncer à faire quelque chose",
+                "saisir l'occasion pour faire quelque chose",
+                "attendre le bon moment sans agir",
+                "demander la permission de faire quelque chose"
+            ],
+            answer: 1,
+            explain: "معجم الدرس: « Profiter de … pour + infinitif : saisir l'occasion pour faire quelque chose »، كما في: « elle n'a qu'à en profiter pour faire autre chose »."
+        },
+        {
+            id: "fr2su1-949",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            topic: "مفردات الحوار",
+            level: "متوسط",
+            text: "Que signifie « se consacrer à sa famille » ?",
+            options: [
+                "travailler à l'extérieur pour nourrir sa famille",
+                "rendre visite à sa famille chaque semaine",
+                "s'occuper de ses enfants et des tâches de la maison",
+                "confier ses enfants à une autre personne"
+            ],
+            answer: 2,
+            explain: "معجم الدرس: « Se consacrer à sa famille : s'occuper de ses enfants et des tâches de la maison »، وهي عبارة السيد دوبوا عن زوجته."
         }
     ]
 };
