@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الفرنسية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unité 1 : Le Club des citadins + Unité 2 : Le Club des photographes + Unité 3 : Le Club des lookés",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الثاني الثانوي) — الترم الأول. الصفحات: PDF ١١–٢٤ (Unité 1 : Le Club des citadins) + PDF ٢٥–٤٠ (Unité 2 : Le Club des photographes) + PDF ٤٣–٥٦ (Unité 3 : Le Club des lookés). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: التمارين القائمة على الاستماع (Avant l'écoute، Pistes 03-08) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق (le son [u] et [y]) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Fais une liste de ton quartier، parle des professions، le projet final) لا إجابة واحدة لها | الوحدة صفر (Révisions) صفحة ٦-٩ مراجعة لما سبق فلم أبْنِ عليها ملفًا منفصلًا، واكتفيت بالوحدة الأولى | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 09-10) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد | أنشطة النطق (les sons) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Créer un dépliant touristique، décrire tes photos) لا إجابة واحدة لها | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 14-21) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (jouer une scène dans un magasin de vêtements، décris ta garde-robe idéale) لا إجابة واحدة لها",
+    unit: "Unité 1 : Le Club des citadins + Unité 2 : Le Club des photographes + Unité 3 : Le Club des lookés + Unité 4 : Le Club des décorateurs",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الثاني الثانوي) — الترم الأول. الصفحات: PDF ١١–٢٤ (Unité 1 : Le Club des citadins) + PDF ٢٥–٤٠ (Unité 2 : Le Club des photographes) + PDF ٤٣–٥٦ (Unité 3 : Le Club des lookés) + PDF ٥٧–٧٢ (Unité 4 : Le Club des décorateurs). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: التمارين القائمة على الاستماع (Avant l'écoute، Pistes 03-08) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق (le son [u] et [y]) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Fais une liste de ton quartier، parle des professions، le projet final) لا إجابة واحدة لها | الوحدة صفر (Révisions) صفحة ٦-٩ مراجعة لما سبق فلم أبْنِ عليها ملفًا منفصلًا، واكتفيت بالوحدة الأولى | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 09-10) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد | أنشطة النطق (les sons) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Créer un dépliant touristique، décrire tes photos) لا إجابة واحدة لها | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 14-21) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (jouer une scène dans un magasin de vêtements، décris ta garde-robe idéale) لا إجابة واحدة لها | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 22-27) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد | أنشطة النطق (le son [ɛ]) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (décris ta chambre، prépare une liste des règles de classe) لا إجابة واحدة لها | صفحة المجلة عن العمارة في فرنسا ومصر أنشطة بحثية حرة، فلم أضع عليها أسئلة",
     questions: [
         {
             id: "fr2nd2s-1",
@@ -1432,6 +1432,470 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "طلب الإذن بيتعمل بسؤال زي est-ce que je peux…، والباقي جملة نفي أو وصف أو إخبار."
+        },
+        {
+            id: "fr2nd2s-101",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les pièces de la maison",
+            level: "سهل",
+            text: "Dans quelle pièce est-ce qu'on prépare les repas ?",
+            options: [
+                "dans le salon",
+                "dans la cuisine",
+                "dans la salle de bains",
+                "dans le couloir"
+            ],
+            answer: 1,
+            explain: "المطبخ (la cuisine) هو المكان اللي بنحضر فيه الأكل."
+        },
+        {
+            id: "fr2nd2s-102",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les pièces de la maison",
+            level: "سهل",
+            text: "Dans quelle pièce est-ce qu'on prend une douche ?",
+            options: [
+                "dans la salle de bains",
+                "dans la cuisine",
+                "dans les toilettes",
+                "dans la salle à manger"
+            ],
+            answer: 0,
+            explain: "الحمام (la salle de bains) هو اللي بنستحمى فيه."
+        },
+        {
+            id: "fr2nd2s-103",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les pièces de la maison",
+            level: "سهل",
+            text: "Dans quelle pièce est-ce qu'on mange tous ensemble ?",
+            options: [
+                "dans le couloir",
+                "dans la chambre",
+                "dans la cuisine",
+                "dans la salle à manger"
+            ],
+            answer: 3,
+            explain: "غرفة الطعام (la salle à manger) هي اللي بناكل فيها كلنا مع بعض."
+        },
+        {
+            id: "fr2nd2s-104",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les pièces de la maison",
+            level: "متوسط",
+            text: "Où est-ce qu'on regarde la télévision en famille ?",
+            options: [
+                "dans la salle de bains",
+                "dans les toilettes",
+                "dans le salon",
+                "dans le couloir"
+            ],
+            answer: 2,
+            explain: "الصالة (le salon) هي مكان الجلوس ومشاهدة التليفزيون مع الأسرة."
+        },
+        {
+            id: "fr2nd2s-105",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les tâches ménagères",
+            level: "سهل",
+            text: "Que fait-on quand on met les assiettes dans l'évier ?",
+            options: [
+                "on repasse",
+                "on fait la vaisselle",
+                "on fait son lit",
+                "on met la table"
+            ],
+            answer: 1,
+            explain: "غسل الأطباق (faire la vaisselle) هو اللي بنعمله لما نحط الأطباق في الحوض."
+        },
+        {
+            id: "fr2nd2s-106",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les tâches ménagères",
+            level: "سهل",
+            text: "Que fait-on avant de manger pour préparer la table ?",
+            options: [
+                "on met la table",
+                "on range les livres",
+                "on repasse les vêtements",
+                "on passe l'aspirateur"
+            ],
+            answer: 0,
+            explain: "تجهيز السفرة (mettre la table) هو اللي بنعمله قبل الأكل."
+        },
+        {
+            id: "fr2nd2s-107",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les tâches ménagères",
+            level: "متوسط",
+            text: "Avec quel appareil est-ce qu'on nettoie le tapis ?",
+            options: [
+                "le balai",
+                "l'éponge",
+                "le fer à repasser",
+                "l'aspirateur"
+            ],
+            answer: 3,
+            explain: "المكنسة الكهربائية (l'aspirateur) هي اللي بننضف بيها السجادة، ومنها فعل passer l'aspirateur."
+        },
+        {
+            id: "fr2nd2s-108",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les tâches ménagères",
+            level: "متوسط",
+            text: "Que fait-on avec un fer à repasser ?",
+            options: [
+                "on range la chambre",
+                "on lave les couverts",
+                "on repasse les vêtements",
+                "on fait le lit"
+            ],
+            answer: 2,
+            explain: "المكواة (le fer à repasser) بنكوي بيها الهدوم، يعني on repasse."
+        },
+        {
+            id: "fr2nd2s-109",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les verbes pronominaux",
+            level: "متوسط",
+            text: "Complète : Je … à sept heures le matin.",
+            options: [
+                "me lever",
+                "me lève",
+                "lève",
+                "se lève"
+            ],
+            answer: 1,
+            explain: "الفعل se lever فعل انعكاسي، ومع je بنقول je me lève."
+        },
+        {
+            id: "fr2nd2s-110",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les verbes pronominaux",
+            level: "متوسط",
+            text: "Mets à la forme négative : Je m'habille.",
+            options: [
+                "Je ne m'habille pas",
+                "Je me n'habille pas",
+                "Je ne habille pas",
+                "Je m'habille ne pas"
+            ],
+            answer: 0,
+            explain: "النفي في الأفعال الانعكاسية بنحط ne بعد الضمير و pas بعد الفعل: je ne m'habille pas."
+        },
+        {
+            id: "fr2nd2s-111",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 1 : Parler des activités quotidiennes",
+            topic: "les verbes pronominaux",
+            level: "متوسط",
+            text: "Complète : Ils … à neuf heures le soir.",
+            options: [
+                "se couche",
+                "couchent",
+                "se coucher",
+                "se couchent"
+            ],
+            answer: 3,
+            explain: "مع ils الضمير الانعكاسي بيبقى se والفعل بياخد ent: ils se couchent."
+        },
+        {
+            id: "fr2nd2s-112",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 2 : Comparer et dire ce qu'on préfère",
+            topic: "les meubles",
+            level: "سهل",
+            text: "Où est-ce qu'on range les vêtements dans une chambre ?",
+            options: [
+                "sur un bureau",
+                "sur une chaise",
+                "dans une armoire",
+                "dans une corbeille à papier"
+            ],
+            answer: 2,
+            explain: "الدولاب (une armoire) هو اللي بنحط فيه الهدوم."
+        },
+        {
+            id: "fr2nd2s-113",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 2 : Comparer et dire ce qu'on préfère",
+            topic: "les meubles",
+            level: "سهل",
+            text: "Quel meuble sert à écrire et à travailler ?",
+            options: [
+                "un lit",
+                "un bureau",
+                "un rideau",
+                "une lampe"
+            ],
+            answer: 1,
+            explain: "المكتب (un bureau) هو اللي بنكتب ونشتغل عليه."
+        },
+        {
+            id: "fr2nd2s-114",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 2 : Comparer et dire ce qu'on préfère",
+            topic: "les meubles",
+            level: "متوسط",
+            text: "Quel objet éclaire la chambre ?",
+            options: [
+                "une lampe",
+                "une affiche",
+                "un réveil",
+                "un tiroir"
+            ],
+            answer: 0,
+            explain: "اللمبة (une lampe) هي اللي بتنور الأوضة."
+        },
+        {
+            id: "fr2nd2s-115",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 2 : Comparer et dire ce qu'on préfère",
+            topic: "les meubles",
+            level: "متوسط",
+            text: "Quel objet sert à savoir l'heure dans une chambre ?",
+            options: [
+                "une étagère",
+                "un tableau",
+                "une corbeille",
+                "un réveil"
+            ],
+            answer: 3,
+            explain: "المنبه (un réveil) هو اللي بيقولنا الوقت ويصحينا."
+        },
+        {
+            id: "fr2nd2s-116",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 2 : Comparer et dire ce qu'on préfère",
+            topic: "le comparatif",
+            level: "متوسط",
+            text: "Complète : Alex est … grand … Antoine.",
+            options: [
+                "plus … comme",
+                "aussi … de",
+                "plus … que",
+                "moins … de"
+            ],
+            answer: 2,
+            explain: "المقارنة بين صفتين بنستخدم plus / aussi / moins + الصفة + que."
+        },
+        {
+            id: "fr2nd2s-117",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 2 : Comparer et dire ce qu'on préfère",
+            topic: "le comparatif",
+            level: "متوسط",
+            text: "Complète : La moto est … chère … l'avion.",
+            options: [
+                "moins … de",
+                "moins … que",
+                "aussi … de",
+                "plus … de"
+            ],
+            answer: 1,
+            explain: "لما حاجة تكون أرخص بنقول moins chère que، والمقارنة بتتم بـ que."
+        },
+        {
+            id: "fr2nd2s-118",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 2 : Comparer et dire ce qu'on préfère",
+            topic: "le comparatif",
+            level: "صعب",
+            text: "Complète : La veste est aussi jolie … le blouson.",
+            options: [
+                "que",
+                "de",
+                "qu'",
+                "comme"
+            ],
+            answer: 0,
+            explain: "الأداة que بتفضل que قبل الحرف الساكن، وبتتحول لـ qu' قبل حرف متحرك أو h صامتة."
+        },
+        {
+            id: "fr2nd2s-119",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 2 : Comparer et dire ce qu'on préfère",
+            topic: "le verbe préférer",
+            level: "متوسط",
+            text: "Complète : Je … l'armoire, mais elle est plus chère.",
+            options: [
+                "préfèrent",
+                "préfères",
+                "préfére",
+                "préfère"
+            ],
+            answer: 3,
+            explain: "تصريف préférer مع je هو préfère، وبنغير الـ é لـ è في الضمائر القوية."
+        },
+        {
+            id: "fr2nd2s-120",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 2 : Comparer et dire ce qu'on préfère",
+            topic: "les meubles",
+            level: "متوسط",
+            text: "Quel objet met-on aux fenêtres pour cacher la lumière ?",
+            options: [
+                "des tiroirs",
+                "des affiches",
+                "des rideaux",
+                "des étagères"
+            ],
+            answer: 2,
+            explain: "الستائر (des rideaux) بتتحط على الشبابيك."
+        },
+        {
+            id: "fr2nd2s-121",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 2 : Comparer et dire ce qu'on préfère",
+            topic: "le comparatif",
+            level: "صعب",
+            text: "Complète : Les chats sont … gentils … les chiens. (comparaison d'égalité)",
+            options: [
+                "moins … de",
+                "aussi … que",
+                "aussi … de",
+                "plus … de"
+            ],
+            answer: 1,
+            explain: "المقارنة بالمماثلة بنستخدم aussi + الصفة + que."
+        },
+        {
+            id: "fr2nd2s-122",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 3 : Demander de faire ou de ne pas faire, exprimer une action récente",
+            topic: "l'impératif",
+            level: "سهل",
+            text: "Quelles personnes ont une forme à l'impératif ?",
+            options: [
+                "tu, nous et vous",
+                "il, elle et on",
+                "je, tu et il",
+                "nous, vous et ils"
+            ],
+            answer: 0,
+            explain: "الـ impératif فيه تلات أشخاص بس: tu و nous و vous، من غير ضمير فاعل."
+        },
+        {
+            id: "fr2nd2s-123",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 3 : Demander de faire ou de ne pas faire, exprimer une action récente",
+            topic: "l'impératif",
+            level: "متوسط",
+            text: "Complète : …, ne m'appelle pas, je dois faire mes devoirs.",
+            options: [
+                "Il",
+                "Je",
+                "Ils",
+                "Tu"
+            ],
+            answer: 3,
+            explain: "الأمر بالنفي بيوجه لشخص، وهنا الكلام لشخص واحد فالفعل n'appelle pas بيوافق tu."
+        },
+        {
+            id: "fr2nd2s-124",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 3 : Demander de faire ou de ne pas faire, exprimer une action récente",
+            topic: "l'impératif",
+            level: "صعب",
+            text: "Quelle est la forme correcte de l'impératif de manger avec tu ?",
+            options: [
+                "mangez",
+                "manges",
+                "mange",
+                "mangeons"
+            ],
+            answer: 2,
+            explain: "مع الأفعال اللي بتخلص بـ er بنشيل حرف s في الأمر مع tu: tu manges ← mange."
+        },
+        {
+            id: "fr2nd2s-125",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 3 : Demander de faire ou de ne pas faire, exprimer une action récente",
+            topic: "l'impératif",
+            level: "متوسط",
+            text: "Mets à l'impératif (vous) : Faire l'exercice.",
+            options: [
+                "Faisez l'exercice",
+                "Faites l'exercice",
+                "Fais l'exercice",
+                "Faisons l'exercice"
+            ],
+            answer: 1,
+            explain: "فعل faire في الأمر مع vous شاذ: faites."
+        },
+        {
+            id: "fr2nd2s-126",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 3 : Demander de faire ou de ne pas faire, exprimer une action récente",
+            topic: "l'impératif",
+            level: "متوسط",
+            text: "Mets à l'impératif négatif (tu) : Prendre le métro.",
+            options: [
+                "Ne prends pas le métro",
+                "Prends ne pas le métro",
+                "Ne prenez pas le métro",
+                "Ne prend pas le métro"
+            ],
+            answer: 0,
+            explain: "النفي في الأمر بنحط ne قبل الفعل و pas بعده: ne prends pas."
+        },
+        {
+            id: "fr2nd2s-127",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 3 : Demander de faire ou de ne pas faire, exprimer une action récente",
+            topic: "le passé récent",
+            level: "متوسط",
+            text: "Comment exprime-t-on une action récente ?",
+            options: [
+                "être + participe passé",
+                "aller + infinitif",
+                "avoir + infinitif",
+                "venir de + infinitif"
+            ],
+            answer: 3,
+            explain: "الحدث القريب بنعبّر عنه بـ venir de + المصدر، زي je viens d'arriver."
+        },
+        {
+            id: "fr2nd2s-128",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 3 : Demander de faire ou de ne pas faire, exprimer une action récente",
+            topic: "le passé récent",
+            level: "متوسط",
+            text: "Complète : Je … d'arriver.",
+            options: [
+                "vient",
+                "venez",
+                "viens",
+                "venons"
+            ],
+            answer: 2,
+            explain: "مع je بنقول je viens de + المصدر للتعبير عن حدث لسه حصل."
+        },
+        {
+            id: "fr2nd2s-129",
+            unit: "Unité 4 : Le Club des décorateurs",
+            lesson: "Leçon 3 : Demander de faire ou de ne pas faire, exprimer une action récente",
+            topic: "le passé récent",
+            level: "صعب",
+            text: "Transforme au passé récent : Tu arrives au parc.",
+            options: [
+                "Tu vas arriver au parc",
+                "Tu viens d'arriver au parc",
+                "Tu viens de arriver au parc",
+                "Tu viens d'arrives au parc"
+            ],
+            answer: 1,
+            explain: "de بتتحول لـ d' قبل حرف متحرك، والفعل بعدها بيبقى في المصدر من غير تصريف."
         }
     ]
 };
