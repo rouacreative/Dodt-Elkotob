@@ -8536,6 +8536,134 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "نفس التمرين، مع قاعدة الصفحة نفسها: فاعل اسم الفاعل يجب أن يكون هو فاعل الجملة الرئيسية، فإذا كان الضمير « on » بقي « on » في الجملتين: « En choisissant…, on réduit… »."
+        },
+        {
+            id: "fr2su6-964",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            topic: "bien que + subjonctif",
+            level: "صعب",
+            text: "Transformez en utilisant « bien que » : « Il y a un professeur ; cependant les élèves sont très libres. »",
+            options: [
+                "Bien qu'il y ait un professeur, les élèves sont très libres.",
+                "Bien qu'il y a un professeur, les élèves sont très libres.",
+                "Bien qu'il y aurait un professeur, les élèves sont très libres.",
+                "Bien que il y a un professeur, les élèves sont très libres."
+            ],
+            answer: 0,
+            explain: "التمرين الخامس (ب) في ص٧١: « bien que » يطلب subjonctif، وصيغة « il y a » في subjonctif هي « qu'il y ait »، مع حذف « cependant » من الجملة الثانية."
+        },
+        {
+            id: "fr2su6-965",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            topic: "bien que + subjonctif",
+            level: "صعب",
+            text: "Transformez en utilisant « bien que » : « La séance finit très tard ; mais je resterai jusqu'à la fin. »",
+            options: [
+                "Bien que la séance finit très tard, je resterai jusqu'à la fin.",
+                "Bien que la séance finisse très tard, je resterai jusqu'à la fin.",
+                "Bien que la séance finira très tard, je resterai jusqu'à la fin.",
+                "Bien que la séance finissait très tard, je resterai jusqu'à la fin."
+            ],
+            answer: 1,
+            explain: "نفس التمرين: الفعل « finir » مع « la séance » في subjonctif هو « finisse »، والجملة الرئيسية تبقى في المستقبل « je resterai »."
+        },
+        {
+            id: "fr2su6-966",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            topic: "bien que + subjonctif",
+            level: "صعب",
+            text: "Transformez en utilisant « bien que » : « Nous avons d'excellentes méthodes, et pourtant cet élève ne s'intéresse à rien. »",
+            options: [
+                "Bien que nous avons d'excellentes méthodes, cet élève ne s'intéresse à rien.",
+                "Bien que nous aurons d'excellentes méthodes, cet élève ne s'intéresse à rien.",
+                "Bien que nous ayons d'excellentes méthodes, cet élève ne s'intéresse à rien.",
+                "Bien que nous avions d'excellentes méthodes, cet élève ne s'intéresse à rien."
+            ],
+            answer: 2,
+            explain: "نفس التمرين: صيغة « avoir » مع nous في subjonctif هي « ayons »، فتصير « Bien que nous ayons d'excellentes méthodes… »."
+        },
+        {
+            id: "fr2su6-967",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "فهم إعلان Langues Plus",
+            level: "متوسط",
+            text: "Où se trouve l'école Langues Plus, d'après l'annonce de la page 71 ?",
+            options: [
+                "à la périphérie de Paris, près du périphérique",
+                "dans une petite ville de province",
+                "à l'étranger, dans plusieurs capitales",
+                "en plein cœur de Paris"
+            ],
+            answer: 3,
+            explain: "الإعلان المطبوع يقول: « Langues Plus, école située en plein cœur de Paris, vous propose des cours animés… »، ثم يذكر أن الكشك في الأروقة الداخلية للمعرض لا موقع المدرسة."
+        },
+        {
+            id: "fr2su6-968",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "فهم إعلان Langues Plus",
+            level: "متوسط",
+            text: "Où se trouve le stand de l'école Langues Plus ?",
+            options: [
+                "dans l'allée G au numéro 7",
+                "à l'entrée principale du salon",
+                "dans l'allée C au numéro 3",
+                "au dernier étage du bâtiment"
+            ],
+            answer: 0,
+            explain: "الإعلان: « Venez vous renseigner auprès de notre stand situé dans l'allée G au numéro 7. » وهذه معلومة دقيقة يسهل اختبارها."
+        },
+        {
+            id: "fr2su6-969",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٠–٧١)",
+            topic: "فهم إعلان Langues Plus",
+            level: "متوسط",
+            text: "Qu'est-ce qui attend les visiteurs du stand de Langues Plus ?",
+            options: [
+                "un dictionnaire de français",
+                "un mini-guide de Paris",
+                "une réduction sur les cours d'été",
+                "un cours d'essai gratuit"
+            ],
+            answer: 1,
+            explain: "الإعلان ينتهي بعبارة: « Un cadeau vous y attend : un mini-guide de Paris. » فلا حديث عن قاموس ولا عن تخفيض ولا عن درس تجريبي."
+        },
+        {
+            id: "fr2su6-970",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "ça m'étonnerait que + subjonctif",
+            level: "صعب",
+            text: "Exprimez votre doute : « Tu es sûr qu'il ira étudier à Boston ? »",
+            options: [
+                "Ça m'étonnerait qu'il ira étudier à Boston.",
+                "Ça m'étonnerait qu'il irait étudier à Boston.",
+                "Ça m'étonnerait qu'il aille étudier à Boston.",
+                "Ça m'étonnerait qu'il va étudier à Boston."
+            ],
+            answer: 2,
+            explain: "التمرين السابع (ب) في ص٧٢: بعد « ça m'étonnerait que » يأتي subjonctif، فالمستقبل « ira » يصير « aille »، كما في نموذج الصفحة: « ça m'étonnerait que ça lui aille »."
+        },
+        {
+            id: "fr2su6-971",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "ça m'étonnerait que + subjonctif",
+            level: "صعب",
+            text: "Exprimez votre doute : « Tu penses que les magasins sont encore ouverts à cette heure ? »",
+            options: [
+                "Ça m'étonnerait que les magasins sont encore ouverts à cette heure.",
+                "Ça m'étonnerait que les magasins seront encore ouverts à cette heure.",
+                "Ça m'étonnerait que les magasins étaient encore ouverts à cette heure.",
+                "Ça m'étonnerait que les magasins soient encore ouverts à cette heure."
+            ],
+            answer: 3,
+            explain: "نفس التمرين: صيغة « être » مع « les magasins » في subjonctif هي « soient »، مع بقاء « encore ouverts » كما هي في الجملة الأصلية."
         }
     ]
 };
