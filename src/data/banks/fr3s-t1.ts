@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثالث الثانوي",
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
-    unit: "Unité 1 : Leçons 1 à 6 + Unité 2 : Leçons 7 à 12",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثالث الثانوي) — الترم الأول. الصفحات: PDF 5-28 (Leçons 1 à 6) + PDF 29-52 (Leçons 7 à 12). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Les exercices de compréhension orale (cassette audio) n'ont pas de script imprimé dans le livre, donc aucune question n'a été écrite dessus. | Les activités de production libre (rédiger son CV, raconter une anecdote personnelle, écrire une interview) n'ont pas de réponse unique. | Les exercices de transformation à réponse ouverte (complétez librement, imaginez des phrases) n'ont pas été utilisés comme questions. | Les pages de bilan (p. 29-30) reprennent des exercices ouverts et n'ont pas donné de questions. | Les exercices de compréhension orale (cassette audio) n'ont pas de script imprimé dans le livre. | Les activités de production libre (rédiger une lettre, commenter un document, raconter un souvenir) n'ont pas de réponse unique. | Le tableau chiffré de la répartition des dépenses des Français (p. 45) contient des pourcentages illisibles dans le scan, donc aucune question numérique n'a été écrite. | Les exercices de transformation ouverte (combinez librement, imaginez des phrases) n'ont pas été utilisés comme questions.",
+    unit: "Unité 1 : Leçons 1 à 6 + Unité 2 : Leçons 7 à 12 + Unité 3 : Leçons 13 à 18",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثالث الثانوي) — الترم الأول. الصفحات: PDF 5-28 (Leçons 1 à 6) + PDF 29-52 (Leçons 7 à 12) + PDF 53-82 (Leçons 13 à 18). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Les exercices de compréhension orale (cassette audio) n'ont pas de script imprimé dans le livre, donc aucune question n'a été écrite dessus. | Les activités de production libre (rédiger son CV, raconter une anecdote personnelle, écrire une interview) n'ont pas de réponse unique. | Les exercices de transformation à réponse ouverte (complétez librement, imaginez des phrases) n'ont pas été utilisés comme questions. | Les pages de bilan (p. 29-30) reprennent des exercices ouverts et n'ont pas donné de questions. | Les exercices de compréhension orale (cassette audio) n'ont pas de script imprimé dans le livre. | Les activités de production libre (rédiger une lettre, commenter un document, raconter un souvenir) n'ont pas de réponse unique. | Le tableau chiffré de la répartition des dépenses des Français (p. 45) contient des pourcentages illisibles dans le scan, donc aucune question numérique n'a été écrite. | Les exercices de transformation ouverte (combinez librement, imaginez des phrases) n'ont pas été utilisés comme questions. | Les exercices de compréhension orale (cassette audio) n'ont pas de script imprimé dans le livre. | Les activités de production libre (décrire un objet, raconter une promenade, écrire un dialogue) n'ont pas de réponse unique. | Les pages de bilan et les exercices ouverts de fin de leçon (p. 81-82) n'ont pas donné de questions. | Les tableaux chiffrés et les cartes (réchauffement, qualité de vie) contiennent des données peu lisibles dans le scan.",
     questions: [
         {
             id: "fr3s-t1-u1-7f4334b0.json-1",
@@ -968,6 +968,486 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "se munir de معناها ياخد معاه حاجة ضرورية، زي: munissez-vous d'une pièce d'identité."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-1",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 13 : Un objet témoin — les constructions relatives",
+            topic: "Pronoms relatifs",
+            level: "متوسط",
+            text: "Complétez : « Rue Descartes, il y a un café ... organise des débats. »",
+            options: [
+                "que",
+                "qui",
+                "dont",
+                "où"
+            ],
+            answer: 1,
+            explain: "qui بيعوّض الفاعل اللي بيعمل الفعل (ينظّم المناقشات). que بتيجي قبل مفعول مباشر."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-2",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 13 : Un objet témoin — les constructions relatives",
+            topic: "Pronoms relatifs",
+            level: "متوسط",
+            text: "Complétez : « Je connais un restaurant espagnol ... tu aimeras beaucoup. »",
+            options: [
+                "que",
+                "où",
+                "dont",
+                "qui"
+            ],
+            answer: 0,
+            explain: "que بتيجي لأن المطعم مفعول مباشر للفعل aimer (أنت بتحبه). qui مكانها فاعل."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-3",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 13 : Un objet témoin — les constructions relatives",
+            topic: "Pronoms relatifs",
+            level: "متوسط",
+            text: "Complétez : « La Fontaine de Jouvence est un restaurant ... on peut voir des expositions. »",
+            options: [
+                "auquel",
+                "que",
+                "dont",
+                "où"
+            ],
+            answer: 3,
+            explain: "où بتعوّض المكان أو الزمان: مطعم بنشوف فيه المعارض. que وdont مالهمش علاقة بالمكان."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-4",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 13 : Un objet témoin — les constructions relatives",
+            topic: "Pronoms relatifs",
+            level: "صعب",
+            text: "Complétez : « Voici un objet ... je tiens beaucoup. »",
+            options: [
+                "où",
+                "que",
+                "auquel",
+                "dont"
+            ],
+            answer: 2,
+            explain: "الفعل tenir à معناه يهتم بحاجة، وبعد à بنستعمل auquel للعاقل وغير العاقل المفرد المذكر: l'objet auquel je tiens."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-5",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 13 : Un objet témoin — les constructions relatives",
+            topic: "Lexique",
+            level: "سهل",
+            text: "Qu'appelle-t-on un « objet témoin de votre époque » ?",
+            options: [
+                "un objet vendu aux enchères",
+                "un objet qui représente la vie et les habitudes de notre époque",
+                "un objet cassé que l'on jette",
+                "un objet très ancien conservé dans un musée"
+            ],
+            answer: 1,
+            explain: "الشيء الشاهد على عصرنا هو حاجة بتمثل حياتنا الحالية، زي الموبايل، وبيفضل محفوظ للأجيال الجاية."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-6",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            topic: "Participe présent",
+            level: "متوسط",
+            text: "Quelle est la forme du participe présent du verbe « faire » ?",
+            options: [
+                "faisant",
+                "fait",
+                "faisent",
+                "fera"
+            ],
+            answer: 0,
+            explain: "اسم الفاعل الحالي بيتبني من nous في المضارع (nous faisons) ونحذف -ons ونضيف -ant: faisant. faire من الحالات الشاذة."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-7",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            topic: "Gérondif",
+            level: "متوسط",
+            text: "Complétez avec le gérondif : « ... bien dans le frigo, tu dois trouver un reste de poulet. » (chercher)",
+            options: [
+                "Cherchant en",
+                "En cherche",
+                "En cherché",
+                "En cherchant"
+            ],
+            answer: 3,
+            explain: "الجيرونديف = en + اسم الفاعل الحالي: en cherchant. بيتستخدم للتعبير عن طريقة أو تزامن الحدث."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-8",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            topic: "Plus-que-parfait",
+            level: "صعب",
+            text: "Complétez : « Quand Pierre Curie a rencontré Marie, elle ... encore sa thèse. » (ne pas faire)",
+            options: [
+                "n'a pas encore fait",
+                "ne fera pas encore",
+                "n'avait pas encore fait",
+                "ne fait pas encore"
+            ],
+            answer: 2,
+            explain: "حدث سابق لحدث ماضي تاني بنستخدم plus-que-parfait: n'avait pas encore fait. ده الماضي قبل الماضي."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-9",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            topic: "Gérondif",
+            level: "متوسط",
+            text: "Comment forme-t-on le gérondif ?",
+            options: [
+                "avec « en » + le futur",
+                "avec « en » + le participe présent",
+                "avec « en » + l'infinitif",
+                "avec « ayant » + le participe passé"
+            ],
+            answer: 1,
+            explain: "الجيرونديف دايمًا en + participe présent، زي en parlant وen cherchant. مش مع المصدر ولا المستقبل."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-10",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            topic: "Participe composé",
+            level: "صعب",
+            text: "Que signifie le participe présent composé, comme dans « Les promeneurs ayant déjeuné vont repartir » ?",
+            options: [
+                "il indique que l'action s'est passée avant l'autre action",
+                "il indique une obligation",
+                "il indique une action au futur",
+                "il indique une action simultanée"
+            ],
+            answer: 0,
+            explain: "الصيغة المركبة (ayant + اسم المفعول) بتدل على إن الحدث خلص قبل الحدث التاني. الصيغة البسيطة بتدل على التزامن."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-11",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 15 : L'école — les préfixes et les suffixes",
+            topic: "Suffixes",
+            level: "متوسط",
+            text: "Quel nom d'action obtient-on à partir du verbe « continuer » ?",
+            options: [
+                "la continue",
+                "le continueur",
+                "le continuage",
+                "la continuation"
+            ],
+            answer: 3,
+            explain: "اللاحقة -ation بتكوّن أسماء مؤنثة من الأفعال: continuer ← la continuation. ودي من عائلة -tion."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-12",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 15 : L'école — les préfixes et les suffixes",
+            topic: "Suffixes",
+            level: "متوسط",
+            text: "Quel nom désigne la personne qui vend, à partir du verbe « vendre » ?",
+            options: [
+                "une vendeuse",
+                "un vendage",
+                "un vendeur",
+                "une vente"
+            ],
+            answer: 2,
+            explain: "اللاحقة -eur بتكوّن اسم الشخص اللي بيعمل الفعل (مذكر)، ومؤنثها -euse: un vendeur / une vendeuse. une vente هي عملية البيع نفسها."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-13",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 15 : L'école — les préfixes et les suffixes",
+            topic: "Lexique de l'école",
+            level: "سهل",
+            text: "Quels enfants accueille l'école maternelle ?",
+            options: [
+                "les bébés seulement",
+                "les enfants de deux à six ans",
+                "les adolescents",
+                "les enfants de six à onze ans"
+            ],
+            answer: 1,
+            explain: "الحضانة (école maternelle) للأطفال من سنتين لست سنين، وبعدها تبدأ المدرسة الابتدائية."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-14",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 15 : L'école — les préfixes et les suffixes",
+            topic: "Lexique de l'école",
+            level: "سهل",
+            text: "Qu'est-ce qu'un fonctionnaire ?",
+            options: [
+                "une personne employée par l'État dans l'administration publique",
+                "une personne qui travaille dans une usine privée",
+                "un élève qui redouble une classe",
+                "un commerçant qui vend des livres"
+            ],
+            answer: 0,
+            explain: "الموظف العمومي بيشتغل عند الدولة في الإدارة، مش في شركة خاصة."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-15",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 15 : L'école — les préfixes et les suffixes",
+            topic: "Lexique de l'école",
+            level: "متوسط",
+            text: "Que veut dire une école « gratuite » ?",
+            options: [
+                "une école seulement pour les adultes",
+                "une école où tout le monde est reçu sur concours",
+                "une école privée très chère",
+                "une école où l'on ne paie pas"
+            ],
+            answer: 3,
+            explain: "gratuit معناها مجاني، عكس payant. والمدرسة الابتدائية في فرنسا مجانية وإلزامية."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-16",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 16 : Les villes du futur — le futur antérieur",
+            topic: "Futur antérieur",
+            level: "متوسط",
+            text: "Complétez : « Quand tu rentreras ce soir, j'... mon travail. » (finir)",
+            options: [
+                "avais fini",
+                "ai fini",
+                "aurai fini",
+                "finirai"
+            ],
+            answer: 2,
+            explain: "لما نتكلم عن حاجة هتكون خلصت قبل وقت في المستقبل بنستخدم futur antérieur: j'aurai fini."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-17",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 16 : Les villes du futur — le futur antérieur",
+            topic: "Futur antérieur",
+            level: "متوسط",
+            text: "Comment forme-t-on le futur antérieur ?",
+            options: [
+                "avec le futur simple du verbe seulement",
+                "avec avoir ou être au futur + le participe passé",
+                "avec « en » + le participe présent",
+                "avec avoir ou être au présent + le participe passé"
+            ],
+            answer: 1,
+            explain: "futur antérieur = avoir/être في المستقبل + اسم المفعول: j'aurai fini، je serai parti."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-18",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 16 : Les villes du futur — le futur antérieur",
+            topic: "Futur antérieur",
+            level: "سهل",
+            text: "Complétez : « Dans dix jours, j'... avec le propriétaire. » (signer)",
+            options: [
+                "aurai signé",
+                "signerai",
+                "avais signé",
+                "ai signé"
+            ],
+            answer: 0,
+            explain: "الحدث هيكون خلص قبل موعد في المستقبل (بعد عشرة أيام)، فالصيغة الصحيحة j'aurai signé."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-19",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 16 : Les villes du futur — le futur antérieur",
+            topic: "Futur antérieur",
+            level: "متوسط",
+            text: "Dans « nous aurons construit notre village », que montre le futur antérieur ?",
+            options: [
+                "une action habituelle au présent",
+                "un ordre donné à quelqu'un",
+                "une action qui est finie dans le passé",
+                "une action qui sera terminée avant un moment du futur"
+            ],
+            answer: 3,
+            explain: "المستقبل المركب بيوضح إن الحدث هيكون اكتمل قبل لحظة في المستقبل، زي: في خلال ثلاث سنين نكون خلصنا."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-20",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 16 : Les villes du futur — le futur antérieur",
+            topic: "Lexique de l'immobilier",
+            level: "سهل",
+            text: "Qu'est-ce qu'un promoteur immobilier ?",
+            options: [
+                "un journaliste qui écrit sur la ville",
+                "une personne qui vend des voitures",
+                "une personne qui achète des terrains et construit des immeubles pour les vendre",
+                "un fonctionnaire qui contrôle les écoles"
+            ],
+            answer: 2,
+            explain: "المطوّر العقاري بيشتري الأرض وبيبني عليها ويبيع، زي بياتريس في نص القرية-مطار."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-21",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 17 : Le climat — la mise en relief",
+            topic: "Mise en relief",
+            level: "متوسط",
+            text: "Complétez : « ... je préfère, c'est la mer. »",
+            options: [
+                "Ce dont",
+                "Ce que",
+                "Ce à quoi",
+                "Ce qui"
+            ],
+            answer: 1,
+            explain: "ce que بتيجي قبل مفعول مباشر (أنا بفضّل إيه؟). ce qui بتيجي فاعل: ce qui m'amuse."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-22",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 17 : Le climat — la mise en relief",
+            topic: "Mise en relief",
+            level: "متوسط",
+            text: "Complétez : « ... m'amuse, c'est votre chapeau. »",
+            options: [
+                "Ce qui",
+                "Ce que",
+                "Ce dont",
+                "Ceux qui"
+            ],
+            answer: 0,
+            explain: "ce qui بتيجي فاعل للفعل اللي بعدها (اللي بيضحكني هو القبعة). ce que مفعول مباشر."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-23",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 17 : Le climat — la mise en relief",
+            topic: "Compréhension du document",
+            level: "سهل",
+            text: "Qu'appelle-t-on l'« effet de serre » ?",
+            options: [
+                "le vent qui souffle sur la mer",
+                "la pluie qui tombe en été",
+                "l'effet du froid sur les plantes",
+                "l'effet des couches de gaz qui retiennent la chaleur autour de la Terre"
+            ],
+            answer: 3,
+            explain: "الصوبة (effet de serre) هي احتباس الحرارة بسبب طبقات الغازات حوالين الأرض، وده سبب ارتفاع الحرارة."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-24",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 17 : Le climat — la mise en relief",
+            topic: "Compréhension du document",
+            level: "متوسط",
+            text: "Quel est le problème de la Terre dont parle le document ?",
+            options: [
+                "elle n'a plus d'océans",
+                "elle devient plus froide",
+                "elle se réchauffe de plus en plus",
+                "elle tourne plus vite"
+            ],
+            answer: 2,
+            explain: "النص بيتكلم عن ارتفاع حرارة الأرض في قرن، والخلاف بين العلماء إذا كان سبب طبيعي ولا بسبب نشاط الإنسان."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-25",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 17 : Le climat — la mise en relief",
+            topic: "Lexique",
+            level: "سهل",
+            text: "Que signifie « une évolution » ?",
+            options: [
+                "une disparition totale",
+                "un changement progressif",
+                "une erreur de calcul",
+                "une répétition régulière"
+            ],
+            answer: 1,
+            explain: "évolution معناها تطور تدريجي، زي تغير المناخ على مدى سنين طويلة."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-26",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            topic: "Expression de la condition",
+            level: "متوسط",
+            text: "Complétez : « Tu réussiras à ton examen ... tu travailles régulièrement. »",
+            options: [
+                "si",
+                "à moins que",
+                "sauf si",
+                "à condition que"
+            ],
+            answer: 0,
+            explain: "si + مضارع بيعبر عن شرط محتمل. à condition que بياخد subjonctif، وà moins que معناها إلا لو."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-27",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            topic: "Expression de la condition",
+            level: "صعب",
+            text: "Complétez : « Tu réussiras ... nous t'aidions. »",
+            options: [
+                "à condition de",
+                "si",
+                "parce que",
+                "à condition que"
+            ],
+            answer: 3,
+            explain: "بعد à condition que الفعل في subjonctif (aidions). si مابياخدش subjonctif، وà condition de بياخد مصدر."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-28",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            topic: "Expression de la restriction",
+            level: "صعب",
+            text: "Complétez : « Je viendrai ... il n'arrive quelque chose. » (restriction)",
+            options: [
+                "à condition que",
+                "pour que",
+                "à moins que",
+                "de sorte que"
+            ],
+            answer: 2,
+            explain: "à moins que معناها إلا إذا، وبعدها subjonctif. بتحط استثناء أو تحفظ على الكلام."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-29",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            topic: "Excuser et accuser",
+            level: "سهل",
+            text: "Quelle phrase sert à s'excuser ?",
+            options: [
+                "C'est de votre faute.",
+                "Je vous présente mes excuses.",
+                "Vous l'avez fait exprès.",
+                "Je vous reproche de partir."
+            ],
+            answer: 1,
+            explain: "الاعتذار بيكون بـ excusez-moi أو je vous prie de m'excuser أو je vous présente mes excuses. الباقي اتهام."
+        },
+        {
+            id: "fr3s-t1-u3-u3-4f8ed8eb.json-30",
+            unit: "Unité 3 : Leçons 13 à 18",
+            lesson: "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            topic: "Accuser",
+            level: "متوسط",
+            text: "Après « je vous reproche de ... », quel mode emploie-t-on ?",
+            options: [
+                "l'infinitif",
+                "l'indicatif",
+                "le subjonctif",
+                "le participe passé"
+            ],
+            answer: 0,
+            explain: "je vous reproche de + مصدر: je vous reproche d'être en retard. التعبير عن اللوم بياخد المصدر بعد de."
         }
     ]
 };
