@@ -1723,6 +1723,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "جغرافيا-التنمية",
                         "name": "جغرافيا التنمية",
+                    "bankId": "geodev2s-t1",
                         "resources": [
                             {
                                 "label": "جغرافيا التنمية",
