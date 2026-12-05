@@ -119,7 +119,7 @@ export const bank: Bank = {
                 "Come stai?"
             ],
             answer: 0,
-            explain: "للسؤال عن مواعيد العمل نستخدم A che ora apre؟ أو A che ora chiude؟ (ص١١)"
+            explain: "للسؤال عن مواعيد العمل نستخدم a che ora + الفعل، كما في «a che ora aprono e chiudono…؟» (ص١١)"
         },
         {
             id: "it2s-1008",
@@ -135,7 +135,7 @@ export const bank: Bank = {
                 "Sono le nove e mezza"
             ],
             answer: 0,
-            explain: "للساعة نستخدم Sono le + العدد: Sono le otto e mezza أي الثامنة والنصف. (ص١١)"
+            explain: "للساعة نستخدم Sono le + العدد (Sono le 8)، ونضيف e mezza للنصف كما في «all'una e mezza». (ص١١)"
         },
         {
             id: "it2s-1009",
@@ -183,7 +183,7 @@ export const bank: Bank = {
                 "in"
             ],
             answer: 0,
-            explain: "مع الساعات نستخدم alle: alle dieci e mezza، ومع اليوم il أو nel. (ص٨)"
+            explain: "مع الساعات نستخدم alle: «alle 18.00» و«dalle quattro alle sette e mezzo». (ص١١)"
         },
         {
             id: "it2s-1012",
@@ -423,7 +423,7 @@ export const bank: Bank = {
                 "pulita"
             ],
             answer: 0,
-            explain: "ماضي pulire هو pulito: hai pulito la camera؟ (ص٢٤)"
+            explain: "فعل pulire ينتهي بـ -ire، فاسم المفعول pulito على نمط finire = finito. (ص٢٤)"
         },
         {
             id: "it2s-1027",
@@ -887,7 +887,7 @@ export const bank: Bank = {
                 "i fratelli"
             ],
             answer: 0,
-            explain: "من أفراد العائلة: i nonni أي الأجداد، وgli zii أي الأعمام والأخوال. (ص٣٨)"
+            explain: "i nonni هم والدا الأب والأم، أي الأجداد. (ص٣٨)"
         },
         {
             id: "it2s-2021",
@@ -951,7 +951,7 @@ export const bank: Bank = {
                 "tuoi"
             ],
             answer: 0,
-            explain: "من المحادثة: con i vostri genitori أي مع أولياء أموركم. (ص٣٧)"
+            explain: "من النص: con i vostri genitori أي مع أولياء أموركم. (ص٣٦)"
         },
         {
             id: "it2s-2025",
@@ -1127,7 +1127,7 @@ export const bank: Bank = {
                 "con il bicchiere"
             ],
             answer: 0,
-            explain: "من أدوات المائدة: la forchetta أي الشوكة، وil coltello السكين، وil cucchiaio الملعقة. (ص٤٤)"
+            explain: "la forchetta أي الشوكة، وهي أداة المائدة المطبوعة في الصفحة. (ص٤٤)"
         },
         {
             id: "it2s-2036",
