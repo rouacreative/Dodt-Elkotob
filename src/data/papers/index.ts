@@ -42,6 +42,7 @@ import { paper as p37 } from './french-sec3-m1';
 import { paper as p38 } from './french-sec3-m2';
 import { paper as p39 } from './geo-sec3-model-1';
 import { paper as p40 } from './bio-sec3-m1';
+import { paper as p41 } from './bio-sec3-m2';
 import { paper as p42 } from './geo-sec3-model-2';
 
 const RAW: ModelPaper[] = [
@@ -86,6 +87,7 @@ const RAW: ModelPaper[] = [
     p38,
     p39,
     p40,
+    p41,
     p42,
 ];
 
