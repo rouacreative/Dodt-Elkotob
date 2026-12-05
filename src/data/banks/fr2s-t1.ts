@@ -5194,22 +5194,6 @@ export const bank: Bank = {
             explain: "« Afin que » يتبعها subjonctif لأن فاعل الجملتين مختلف."
         },
         {
-            id: "fr2su5-932",
-            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
-            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
-            topic: "العبارة المشاركة",
-            level: "متوسط",
-            text: "Quand emploie-t-on une proposition participiale ?",
-            options: [
-                "quand les deux sujets sont identiques",
-                "uniquement à l'oral",
-                "quand les deux sujets sont différents",
-                "seulement au futur"
-            ],
-            answer: 2,
-            explain: "في العبارة المشاركة يكون لكل فعل فاعل مستقل: « Le vendeur ne pouvant me renseigner, j'ai appelé un responsable »."
-        },
-        {
             id: "fr2su5-933",
             unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
             lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
@@ -7688,6 +7672,134 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "معجم الدرس: « Se consacrer à sa famille : s'occuper de ses enfants et des tâches de la maison »، وهي عبارة السيد دوبوا عن زوجته."
+        },
+        {
+            id: "fr2su4-949",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Pourquoi Lucien écrit-il au journal ?",
+            options: [
+                "pour demander de l'aide",
+                "pour raconter ses vacances dans le Cantal",
+                "pour critiquer les médecins du centre antitabac",
+                "pour proposer ses conseils aux autres fumeurs"
+            ],
+            answer: 0,
+            explain: "الرسالة تنتهي بعبارة « Aidez-moi ! »، وهو الطلب الذي بُنيت عليه إجابة « SOS Fumeur » في الصفحة نفسها."
+        },
+        {
+            id: "fr2su4-950",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Que lui dit-on pour l'encourager dans la réponse du journal ?",
+            options: [
+                "qu'il guérira du cancer de la gorge en un mois",
+                "que sa femme reviendra vivre avec lui dès qu'il arrêtera de fumer",
+                "qu'il n'a plus besoin d'aller chez le médecin",
+                "que sa femme lui téléphonera chaque semaine"
+            ],
+            answer: 1,
+            explain: "تقول الإجابة: « Dès que vous arrêterez de fumer, je suis sûr que votre femme reviendra vivre avec vous. »"
+        },
+        {
+            id: "fr2su4-951",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            topic: "فهم النص",
+            level: "صعب",
+            text: "Selon la réponse du journal, qu'est-ce qu'abandonner la cigarette représente pour cet homme ?",
+            options: [
+                "une perte de liberté",
+                "une mode passagère",
+                "une belle preuve d'amour",
+                "une obligation imposée par la loi"
+            ],
+            answer: 2,
+            explain: "العبارة الأخيرة في الإجابة: « abandonner la cigarette représente une belle preuve d'amour »، وهي حجة تحفيزية لا طبية."
+        },
+        {
+            id: "fr2su4-952",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "السبب باسم",
+            level: "صعب",
+            text: "Transformez avec « grâce à » : « Le médecin lui a donné des conseils et elle a retrouvé la forme. »",
+            options: [
+                "À cause des conseils que lui a donnés le médecin, elle a retrouvé la forme.",
+                "Grâce à le médecin lui a donné des conseils, elle a retrouvé la forme.",
+                "Grâce aux conseils qu'elle a donnés au médecin, elle a retrouvé la forme.",
+                "Grâce aux conseils que lui a donnés le médecin, elle a retrouvé la forme."
+            ],
+            answer: 3,
+            explain: "المثال المطبوع في التمرين: « Grâce aux conseils que lui a donnés le médecin, elle a retrouvé la forme. » و« grâce à » تفيد سببًا إيجابيًا، بخلاف « à cause de »."
+        },
+        {
+            id: "fr2su4-953",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "أفعال السبب",
+            level: "صعب",
+            text: "Réécrivez avec un verbe exprimant la cause : « L'autoroute A13 est fermée : il y a eu un grave accident. »",
+            options: [
+                "Un grave accident a provoqué la fermeture de l'autoroute A13.",
+                "Un grave accident a été provoqué par la fermeture de l'autoroute A13.",
+                "La fermeture de l'autoroute A13 a provoqué un grave accident.",
+                "Un grave accident a provoqué à la fermeture de l'autoroute A13."
+            ],
+            answer: 0,
+            explain: "المثال المطبوع: « Un grave accident a provoqué la fermeture de l'autoroute A13. » والسبب هو الحادث، والنتيجة هي الإغلاق، فلا يُعكس الترتيب."
+        },
+        {
+            id: "fr2su4-954",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "السبب بالفعل المساعد",
+            level: "متوسط",
+            text: "Complétez avec « devoir » à la forme passive : « Cette maladie ... à la pollution. »",
+            options: [
+                "est dû",
+                "est due",
+                "a dû",
+                "sera due à ce que"
+            ],
+            answer: 1,
+            explain: "النموذج المطبوع: « Cette maladie est due à la pollution. »، واسم المفعول « due » يُطابق المؤنث « cette maladie »."
+        },
+        {
+            id: "fr2su4-955",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            topic: "السبب (٣)",
+            level: "صعب",
+            text: "Transformez avec « ce n'est pas parce que… que » : « Tu as l'intention de maigrir : tu ne dois plus préparer les repas. »",
+            options: [
+                "Ce n'est pas parce que tu ne dois plus préparer les repas que tu as l'intention de maigrir.",
+                "Ce n'est pas parce que tu avais l'intention de maigrir que tu ne dois plus préparer les repas.",
+                "Ce n'est pas parce que tu as l'intention de maigrir que tu ne dois plus préparer les repas.",
+                "Ce n'est pas parce que tu as l'intention de maigrir, donc tu ne dois plus préparer les repas."
+            ],
+            answer: 2,
+            explain: "الحجة المرفوضة تأتي بعد « parce que » والنتيجة بعد « que »، والفعلان يبقيان في صيغتهما الأصلية (as l'intention / tu ne dois plus)."
+        },
+        {
+            id: "fr2su4-956",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            topic: "السبب (٣)",
+            level: "متوسط",
+            text: "Transformez avec « sous prétexte que » : « Tu as arrêté de fumer. Tu manges toute la journée. »",
+            options: [
+                "Tu as arrêté de fumer sous prétexte que tu manges toute la journée.",
+                "Tu manges toute la journée à cause de ce que tu as arrêté de fumer.",
+                "Tu manges toute la journée grâce à ce que tu as arrêté de fumer.",
+                "Tu manges toute la journée sous prétexte que tu as arrêté de fumer."
+            ],
+            answer: 3,
+            explain: "« sous prétexte que » تُلحق الحجة التي يرفضها المتكلم بالنتيجة: الأكل طوال اليوم (النتيجة) بحجة التوقف عن التدخين (الحجة المرفوضة)."
         }
     ]
 };

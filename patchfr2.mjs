@@ -1,0 +1,33 @@
+import fs from 'fs';
+// Idempotent re-application of every edit I have made to fr2s-t1.
+// Worker files are built on older copies of the bank, so each wave can undo them.
+const SRC = process.argv[2], OUT = process.argv[3];
+const w = JSON.parse(fs.readFileSync(SRC, 'utf8'));
+const by = new Map(w.questions.map(q => [q.id, q]));
+const log = [];
+const set = (id, field, fn) => {
+  const q = by.get(id);
+  if (!q) { log.push('MISSING ' + id); return; }
+  const before = q[field];
+  fn(q);
+  log.push(id + '.' + field + (JSON.stringify(before) === JSON.stringify(q[field]) ? ' already' : ' patched'));
+};
+
+set('fr2seval-969', 'text', q => { q.text = q.text.replace('et ... la journée', 'et ... toute la journée'); });
+set('fr2seval-976', 'text', q => { q.text = q.text.replace('vous décidez de venir', 'vous décideriez de venir'); });
+set('fr2seval-976', 'options', q => {
+  q.options = q.options.map(o => o === 'Quand bien même' ? 'Bien que' : o);
+  q.explain = '« au cas où » تفيد الاحتياط لاحتمال قائم وتُتبع بالشرطية (vous décideriez)، أما « à supposer que » و« bien que » فتتبعهما صيغة subjonctif، و« même si » تُتبع بالمضارع لا بالشرطية.';
+});
+set('fr2seval-977', 'options', q => {
+  q.options = q.options.map(o => o === 'Puisque' ? 'Parce que' : o);
+  q.explain = '« comme » تقدّم سببًا واضحًا وتُوضع في بداية الجملة قبل الجملة الرئيسية، أما « parce que » فلا تبدأ الجملة عادة، و« de façon à » تفيد الغرض، و« même si » تفيد التنازل.';
+});
+set('fr2su2-949', 'text', q => { q.text = 'Que demande Mme Lemercier à ses enfants ?'; });
+// retired by the user's decision: a rule question belongs in the précis grammatical
+const before = w.questions.length;
+w.questions = w.questions.filter(q => q.id !== 'fr2su5-932');
+log.push('fr2su5-932 removed: ' + (before !== w.questions.length));
+console.log(log.join('\n'));
+fs.writeFileSync(OUT, JSON.stringify(w, null, 1));
+console.log('wrote', OUT, w.questions.length);
