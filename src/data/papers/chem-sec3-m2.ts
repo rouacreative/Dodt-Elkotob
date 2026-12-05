@@ -401,19 +401,6 @@ export const paper: ModelPaper = {
             scored: false
         },
         {
-            n: 22,
-            text: "Which of the following is correct during the discharge of a lithium ion cell?",
-            options: [
-                "Lithium ions move from the positive electrode to the negative electrode.",
-                "Electrons move from the positive electrode to the negative electrode.",
-                "Lithium ions move to the negative electrode.",
-                "Lithium ions move to the positive electrode."
-            ],
-            answer: 3,
-            why: "أثناء التفريغ الإلكترونات بتتحرك من الأنود (السالب) للكاثود (الموجب) فى الدايرة الخارجية، وأيونات الليثيوم بتتحرك جوه الخلية ناحية القطب الموجب.",
-            scored: true
-        },
-        {
             n: 27,
             text: "Two compounds (X, Y) have the following formulas: X is C2H5C(CH3)=CH2 and Y is CH3CH=C(CH3)2. Which of the following is the IUPAC name for the compounds formed by the addition of hydrogen bromide to compounds X and Y?",
             options: [
@@ -437,19 +424,6 @@ export const paper: ModelPaper = {
             ],
             answer: 3,
             why: "السمنتيت والبراس والدورالومين مركبات بين فلزية (سبائك)، أما الرصاص والذهب فمابيتسبكوش مع بعض ومابيكوّنوش مركب بين فلزى.",
-            scored: true
-        },
-        {
-            n: 34,
-            text: "Coke plays the role of a reducing agent in extracting zinc from its ores: 2ZnO + C = 2Zn + CO. Which of the following materials plays the same role as coke in extracting iron?",
-            options: [
-                "A mixture of (CO + H2)",
-                "Methane gas",
-                "Coke",
-                "A mixture of (CO2 + H2O)"
-            ],
-            answer: 0,
-            why: "فى الفرن العالى اختزال أكسيد الحديد بيتم بغازى أول أكسيد الكربون والهيدروجين الناتجين من احتراق الكوك وتفاعل بخار الماء، فهما العاملان المختزلان الفعليان.",
             scored: true
         },
         {
@@ -478,6 +452,136 @@ export const paper: ModelPaper = {
             why: "كتلة مول BaSO4 = ٢٣٣٫٣ جم، فعدد المولات = ١٫١٦٥ ÷ ٢٣٣٫٣ = ٠٫٠٠٥ مول = عدد مولات الملح المتهدرت. كتلة المول = ١٫٤٣٧ ÷ ٠٫٠٠٥ = ٢٨٧٫٤ جم، وZnSO4 = ١٦١٫٤، فالماء = ١٢٦ جم = ٧ مولات، أى ZnSO4.7H2O.",
             scored: true
         },
+        {
+            n: 23,
+            text: "The following are general formulas for halogenated derivatives of some hydrocarbons and the uses of one of their isomers. All of the following are true regarding the type of halogenated derivative and the use of one of its isomers except: a) CnHnCl2n+1 - Saturated: was used as an anesthetic. b) CnHn+1Cln+1 - Saturated: used in dry cleaning. c) CnHn+1Cln-1 - Unsaturated: used in carpet manufacturing. d) CnHn-1Cl - Unsaturated: used in the preparation of phenol.",
+            options: [
+                "a",
+                "b",
+                "c",
+                "d"
+            ],
+            answer: 1,
+            why: "كلوروفورم CHCl3 (n=1) مشبع وكان يستخدم مخدرًا ✓، وكلوريد الفينيل C2H3Cl غير مشبع ويدخل في صناعة السجاد (PVC) ✓، وكلوروبنزين C6H5Cl غير مشبع ويستخدم في تحضير الفينول ✓. أما مذيب التنظيف الجاف فهو رباعي كلورو الإيثيلين C2Cl4 وهو غير مشبع، فالاختيار (b) هو الخاطئ.",
+            scored: true
+        },
+        {
+            n: 24,
+            text: "All of the following are true regarding the chemical formula and name according to the IUPAC system except: a) (CH3)3CC(CH3)3 - 2,2,3,3-tetramethyl butane. b) (CH3)2C=C(CH3)2 - 3,2-dimethyl-2-butene. c) (CH3)3CC(C2H5)3 - 3,3-diethyl-2,2-dimethyl pentane. d) (CH3)3CCH2C2H - 4,4-dimethyl-2-butene.",
+            options: [
+                "a",
+                "b",
+                "c",
+                "d"
+            ],
+            answer: 1,
+            why: "المركب (CH3)2C=C(CH3)2 اسمه الصحيح 2,3-dimethyl-2-butene وليس 3,2- (قاعدة أقل مجموع ترقيم)، لكن الاختيار (d) كما طُبع في الورقة صيغته ناقصة واسمه أيضًا غير صحيح، فالسؤال به أكثر من خلل مطبعي ولذلك غير محسوب.",
+            scored: false
+        },
+        {
+            n: 25,
+            text: "Which of the following represents the number of alkene isomers containing an ethyl group and with the molecular formula C5H10?",
+            options: [
+                "6",
+                "5",
+                "4",
+                "3"
+            ],
+            answer: 3,
+            why: "ألكينات C5H10 التي تحتوي مجموعة إيثيل: 1-بنتين CH2=CHCH2CH2CH3 و2-بنتين CH3CH=CHCH2CH3 و2-ميثيل-1-بيوتين CH2=C(CH3)CH2CH3، أي ٣ متماكبات.",
+            scored: true
+        },
+        {
+            n: 29,
+            text: "Which of the following processes is correct for obtaining a compound with the formula CnHnO from the compound C7H6O2?",
+            options: [
+                "Basic hydrolysis",
+                "Dehydration",
+                "Acid hydrolysis",
+                "Neutralization"
+            ],
+            answer: 2,
+            why: "C7H6O2 هو فورمات الفينيل (إستر الفينول مع حمض الفورميك)، والتحلل المائي الحمضي يعطي الفينول C6H6O (الصيغة CnHnO حيث n=6) وحمض الفورميك، بينما التحلل القلوي يعطي ملح الفينوكسيد وليس الفينول نفسه.",
+            scored: true
+        },
+        {
+            n: 37,
+            text: "From the opposite figure, every 50 mL of solution contains 2 x 10-4 mol of solute. Which of the following represents the value of Ksp for Mg(OH)2 salt?",
+            options: [
+                "4 x 10-6",
+                "2.5 x 10-7",
+                "1.6 x 10-8",
+                "8 x 10-5"
+            ],
+            answer: 1,
+            why: "الذوبانية s = ٢×١٠⁻⁴ ÷ ٠٫٠٥ = ٤×١٠⁻³ مول/لتر. Mg(OH)2 يعطي Mg2+ + 2OH- فـ Ksp = 4s³ = ٤×(٤×١٠⁻³)³ = ٢٫٥٦×١٠⁻⁷ ≈ ٢٫٥×١٠⁻⁷.",
+            scored: true
+        },
+        {
+            n: 38,
+            text: "From the electrolytic cells shown (cell 1: electrodes A and C, emf = 1.2 V; cell 2: electrodes C and B, emf = 0.8 V): Which of the following represents a cell consisting of two electrodes: (B) as anode and (A) as cathode?",
+            options: [
+                "A spontaneous reaction occurs, emf = +2 V",
+                "A non-spontaneous reaction occurs, emf = -1.2 V",
+                "A non-spontaneous reaction occurs, emf = -2 V",
+                "A spontaneous reaction occurs, emf = +1.2 V"
+            ],
+            answer: 0,
+            why: "من اتجاه الأسهم وهجرة أيونات الجسر الملحي: C أنود أمام A (١٫٢ فولت) وB أنود أمام C (٠٫٨ فولت)، فالنشاط B > C > A. خلية B أنود وA كاثود تلقائية وجهدها ١٫٢ + ٠٫٨ = +٢ فولت.",
+            scored: true
+        },
+        {
+            n: 40,
+            text: "All of the following can be used to distinguish between ethyl alcohol and phenol except:",
+            options: [
+                "Bromine water",
+                "Sodium",
+                "FeCl3 solution",
+                "Acidified potassium permanganate"
+            ],
+            answer: 1,
+            why: "الصوديوم يتفاعل مع الاثنين (إيثوكسيد صوديوم وفينوكسيد صوديوم مع تصاعد H2) فلا يميز بينهما. أما ماء البروم فيعطي راسبًا أبيض مع الفينول، وFeCl3 يعطي لونًا بنفسجيًا مع الفينول، وKMnO4 المحمض يتأكسد به الإيثانول ويختفي لونه.",
+            scored: true
+        },
+        {
+            n: 41,
+            text: "Three hydrocarbon derivatives: Compound (1) reacts with dilute hydrochloric acid and does not react with sodium hydroxide solution. Compound (2) reacts with both compound (1) and sodium hydroxide solution under suitable conditions. Compound (3) reacts with sodium hydroxide solution and does not react with hydrochloric acid. All of the following are true except:",
+            options: [
+                "The general formula of compound (1) is CnH2n+2O",
+                "The general formula of compound (2) is CnH2nO2",
+                "Iron (III) chloride is used for detect the third compound",
+                "The third compound is prepared by oxidizing the first compound"
+            ],
+            answer: 3,
+            why: "(1) كحول CnH2n+2O يتفاعل مع الأحماض الهلجنة ولا يتفاعل مع NaOH ✓، (2) حمض كربوكسيلي CnH2nO2 يتفاعل مع الكحول (أسترة) ومع NaOH ✓، (3) فينول يتفاعل مع NaOH ولا يتفاعل مع HCl ويُكشف بـ FeCl3 ✓. والفينول يُحضَّر بأكسدة الكيومين (أيزوبروبيل بنزين) وليس بأكسدة الكحول، فالعبارة (d) هي الخاطئة.",
+            scored: true
+        },
+        {
+            n: 43,
+            text: "From the following diagram: a hydrocarbon (X) that contains two hydrogen atoms undergoes catalytic hydration to give (Y) with formula CnH2nO, then H2 over a catalyst gives (Z) with formula CnH2n+2O, then dehydration gives (W). Which of the following is true for compounds (W, Z, Y, X)?",
+            options: [
+                "Compound (X) reacts by addition in one step.",
+                "Compound (Y) is propanal.",
+                "Compound (Z) is a primary alcohol.",
+                "Compound (W) reacts with sodium metal."
+            ],
+            answer: 2,
+            why: "X أسيتيلين (هيدروكربون به ذرتا هيدروجين فقط)، إماهته الحفزية تعطي أسيتالدهيد Y (C2H4O)، وهدرجته تعطي الإيثانول Z وهو كحول أولي ✓، وتجفيفه يعطي الإيثيلين W الذي لا يتفاعل مع الصوديوم. والأسيتيلين يتفاعل بالإضافة على خطوتين وليس خطوة واحدة.",
+            scored: true
+        },
+        {
+            n: 44,
+            text: "A carboxylic acid with the formula C3H6O3 undergoes the following reactions: Reaction (1) reacts as an acid with methanol. Reaction (2) reacts as an alcohol with acetic acid. Which of the following represents the products of reactions (1) and (2) respectively?",
+            options: [
+                "CH3CH(OCOCH3)COOH and CH3CH(OH)COOCH3",
+                "CH3CH(OH)COOCH3 and CH3CH(OCOCH3)COOH",
+                "CH3COOCH3 and CH3CH(OH)COOH",
+                "CH3CH(OH)COOCH3 and CH3COOCH3"
+            ],
+            answer: 1,
+            why: "C3H6O3 هو حمض اللاكتيك CH3CH(OH)COOH. كحمض مع الميثانول يتأستر مجموعته الكربوكسيلية فيعطي CH3CH(OH)COOCH3، وككحول مع حمض الأسيتيك تتأستر مجموعته الهيدروكسيلية فيعطي CH3CH(OCOCH3)COOH.",
+            scored: true
+        },
     ],
-    skipped: "الأسئلة اللي فيها رسومات أو جداول أو نص ناقص (١٠، ١١، ١٩، ٢٥، ٣٧، ٣٨، ٤١، ٤٣ وغيرها) مش منشورة لحد ما تراجع على صفحة الـPDF. والسؤال ٣٢ منشور ومعلّم «غير محسوب»."
+    skipped: "السؤالان ٤٥ و٤٦ في الورقة مقاليان (تفاعلات ومعادلات وأسماء مركبات) وليسا اختيارًا من متعدد فلم يُنشرا. والأسئلة ٢١ و٢٤ و٣٢ منشورة ومعلّمة «غير محسوب» لوجود أكثر من قراءة أو خلل مطبعي في الورقة."
 };
