@@ -7160,6 +7160,262 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "اسم الفاعل هنا « Partant » معطوف على فاعل الجملة (vous) لأنه يعبّر عن السبب، أما « En partant » (gérondif) فتفيد الزمن أو الوسيلة."
+        },
+        {
+            id: "fr2seval-962",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "نقل الكلام إلى الماضي",
+            level: "متوسط",
+            text: "Complétez : « Je leur ai expliqué que nous ... (habiter) maintenant dans une jolie maison au bord de la mer. »",
+            options: [
+                "habitions",
+                "habitons",
+                "habiterions",
+                "avions habité"
+            ],
+            answer: 0,
+            explain: "الفعل المُبلَّغ عنه في الحاضر يُنقل إلى الماضي الناقص بعد فعل قول في الماضي: « nous habitons » تصبح « nous habitions »."
+        },
+        {
+            id: "fr2seval-963",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "نقل الكلام إلى الماضي",
+            level: "صعب",
+            text: "Complétez : « Ils m'ont répondu qu'ils ... (devoir) passer leurs vacances chez eux. »",
+            options: [
+                "doivent",
+                "devaient",
+                "devraient",
+                "avaient dû"
+            ],
+            answer: 1,
+            explain: "هنا نقلٌ إلى الماضي لفعل في الحاضر (ils doivent)، فيصير « ils devaient »، لا الشرطية « devraient » التي تُستعمل مع المستقبل."
+        },
+        {
+            id: "fr2seval-964",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١١٩)",
+            topic: "نقل الكلام إلى الماضي",
+            level: "متوسط",
+            text: "Complétez : « Je leur ai téléphoné et je leur ... (dire) que nous aimerions qu'ils viennent. »",
+            options: [
+                "dis",
+                "dirais",
+                "ai dit",
+                "avais dit"
+            ],
+            answer: 2,
+            explain: "فعل القول نفسه يُوضع في الماضي المركب « ai dit » لأن الحدث انتهى، والجملة المبلَّغ عنها أُبقيت بالشرطية « aimerions »."
+        },
+        {
+            id: "fr2seval-965",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            topic: "الضمائر المفعولية",
+            level: "صعب",
+            text: "Répondez avec des pronoms : « Ta sœur a-t-elle demandé les photocopies à son professeur de maths ? »",
+            options: [
+                "Oui, elle lui les a demandées.",
+                "Oui, elle les lui a demandé.",
+                "Oui, elle les a demandées lui.",
+                "Oui, elle les lui a demandées."
+            ],
+            answer: 3,
+            explain: "الترتيب المطبوع: المفعول المباشر قبل غير المباشر (les lui)، ومطابقة اسم المفعول مع المفعول المباشر المتقدم (demandées)."
+        },
+        {
+            id: "fr2seval-966",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            topic: "الضمائر المفعولية",
+            level: "صعب",
+            text: "Répondez avec des pronoms : « Retrouverez-vous vos amis au restaurant ce soir ? »",
+            options: [
+                "Oui, nous les y retrouverons.",
+                "Oui, nous y les retrouverons.",
+                "Oui, nous les retrouverons y.",
+                "Oui, nous leur y retrouverons."
+            ],
+            answer: 0,
+            explain: "« les » تعود على « vos amis » و« y » على « au restaurant »، والترتيب: المفعول المباشر ثم الظرف « y »."
+        },
+        {
+            id: "fr2seval-967",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            topic: "الضمائر المفعولية",
+            level: "صعب",
+            text: "Répondez avec des pronoms : « As-tu envoyé ta nouvelle adresse à tous tes copains ? »",
+            options: [
+                "Oui, je leur la ai envoyée.",
+                "Oui, je la leur ai envoyée.",
+                "Oui, je la leur ai envoyé.",
+                "Oui, je la ai envoyée leur."
+            ],
+            answer: 1,
+            explain: "« la » للمفعول المباشر (ta nouvelle adresse) و« leur » لغير المباشر (à tous tes copains)، ومطابقة اسم المفعول: envoyée."
+        },
+        {
+            id: "fr2seval-968",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢١)",
+            topic: "الضمائر المفعولية",
+            level: "صعب",
+            text: "Répondez avec des pronoms : « Tes parents vont-ils nous demander notre avis sur ce voyage ? »",
+            options: [
+                "Oui, ils vont le nous demander.",
+                "Oui, ils vont nous la demander.",
+                "Oui, ils vont nous le demander.",
+                "Oui, ils vont nous demander le."
+            ],
+            answer: 2,
+            explain: "« nous » لغير المباشر و« le » للمفعول المباشر (notre avis)، والترتيب عند الفعل المركب يبقى بين الفعل المساعد والمصدر."
+        },
+        {
+            id: "fr2seval-969",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            topic: "أدوات الزمن",
+            level: "متوسط",
+            text: "Complétez : « et ... toute la journée, je prends des cours de français. »",
+            options: [
+                "depuis",
+                "dans",
+                "il y a",
+                "pendant"
+            ],
+            answer: 3,
+            explain: "« pendant » تفيد مدة ممتدة، و« depuis » تفيد مدة بدأت في الماضي واستمرت إلى الحاضر، و« dans » للمستقبل."
+        },
+        {
+            id: "fr2seval-970",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٠)",
+            topic: "أدوات الزمن",
+            level: "صعب",
+            text: "Complétez : « Nous ne voyons pas le temps passer ... notre installation à Paris. »",
+            options: [
+                "depuis",
+                "pendant",
+                "dans",
+                "pour"
+            ],
+            answer: 0,
+            explain: "« depuis » مع المضارع تفيد أن المدة بدأت عند نقطة في الماضي وتستمر: منذ تركيبنا في باريس."
+        },
+        {
+            id: "fr2seval-971",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "صيغ الأفعال",
+            level: "صعب",
+            text: "Complétez : « C'est dommage ! Vous ... (pouvoir) venir au cinéma avec nous si vous étiez sortis plus tôt. »",
+            options: [
+                "pouviez",
+                "auriez pu",
+                "pourriez",
+                "aviez pu"
+            ],
+            answer: 1,
+            explain: "جواب شرط غير محقق في الماضي يأخذ الشرطية الماضية: « vous auriez pu venir »، لأن فعل الشرط في plus-que-parfait (étiez sortis)."
+        },
+        {
+            id: "fr2seval-972",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "صيغ الأفعال",
+            level: "متوسط",
+            text: "Complétez : « J'aimerais que mes parents ... (prendre) quelques jours de vacances. »",
+            options: [
+                "prenaient",
+                "prendraient",
+                "prennent",
+                "prendront"
+            ],
+            answer: 2,
+            explain: "« J'aimerais que » تعبّر عن رغبة فتُتبع بصيغة subjonctif: que mes parents prennent."
+        },
+        {
+            id: "fr2seval-973",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "صيغ الأفعال",
+            level: "صعب",
+            text: "Complétez : « Vous auriez dû m'avertir que Sophie ... (arrêter) de fumer depuis un mois. »",
+            options: [
+                "a arrêté",
+                "aurait arrêté",
+                "arrêtait",
+                "avait arrêté"
+            ],
+            answer: 3,
+            explain: "فعل القول « auriez dû m'avertir » في الماضي، فالفعل المبلَّغ عنه السابق له زمنيًا يأخذ plus-que-parfait: avait arrêté."
+        },
+        {
+            id: "fr2seval-974",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            topic: "participe présent",
+            level: "صعب",
+            text: "Transformez avec un participe présent : « Alors que nous organisions une collecte pour lutter contre le cancer, nous avons reçu une forte somme d'argent du ministère de la santé. »",
+            options: [
+                "Organisant une collecte pour lutter contre le cancer, nous avons reçu une forte somme d'argent du ministère de la santé.",
+                "En organisant une collecte pour lutter contre le cancer, nous avons reçu une forte somme d'argent du ministère de la santé.",
+                "Organisé une collecte pour lutter contre le cancer, nous avons reçu une forte somme d'argent du ministère de la santé.",
+                "Organiser une collecte pour lutter contre le cancer, nous avons reçu une forte somme d'argent du ministère de la santé."
+            ],
+            answer: 0,
+            explain: "اسم الفاعل « Organisant » يعوّض جملة بـ « alors que » ويُعطف على فاعل الجملة الرئيسية (nous)، و« En organisant » (gérondif) تغيّر المعنى إلى الوسيلة."
+        },
+        {
+            id: "fr2seval-975",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٠–١٢١)",
+            topic: "participe présent",
+            level: "صعب",
+            text: "Transformez avec un participe présent : « Ma mère a décidé de prendre un rendez-vous à l'hôpital parce qu'elle avait mal au dos depuis plusieurs jours. »",
+            options: [
+                "Ma mère a décidé de prendre un rendez-vous à l'hôpital en ayant mal au dos depuis plusieurs jours.",
+                "Ma mère a décidé de prendre un rendez-vous à l'hôpital ayant mal au dos depuis plusieurs jours.",
+                "Ma mère a décidé de prendre un rendez-vous à l'hôpital eu mal au dos depuis plusieurs jours.",
+                "Ma mère a décidé de prendre un rendez-vous à l'hôpital ayant eu mal au dos depuis plusieurs jours."
+            ],
+            answer: 1,
+            explain: "جملة السبب تُختصر باسم الفاعل « ayant mal au dos » (حاضر)، لأن الألم مستمر منذ عدة أيام، ولا حاجة إلى « ayant eu »."
+        },
+        {
+            id: "fr2seval-976",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            topic: "أدوات الربط",
+            level: "صعب",
+            text: "Complétez : « ... vous décideriez de venir avec nous, il faudrait que vous nous préveniez un jour avant. »",
+            options: [
+                "À supposer que",
+                "Même si",
+                "Au cas où",
+                "Bien que"
+            ],
+            answer: 2,
+            explain: "« au cas où » تفيد الاحتياط لاحتمال قائم وتُتبع بالشرطية (vous décideriez)، أما « à supposer que » و« bien que » فتتبعهما صيغة subjonctif، و« même si » تُتبع بالمضارع لا بالشرطية."
+        },
+        {
+            id: "fr2seval-977",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس العاشر: اللغة — أدوات الربط (ص١٢١)",
+            topic: "أدوات الربط",
+            level: "متوسط",
+            text: "Complétez : « ... l'an dernier la ville est devenue très sale, le maire a lancé une campagne pour la propreté. »",
+            options: [
+                "Parce que",
+                "Même si",
+                "De façon à",
+                "Comme"
+            ],
+            answer: 3,
+            explain: "« comme » تقدّم سببًا واضحًا وتُوضع في بداية الجملة قبل الجملة الرئيسية، أما « parce que » فلا تبدأ الجملة عادة، و« de façon à » تفيد الغرض، و« même si » تفيد التنازل."
         }
     ]
 };
