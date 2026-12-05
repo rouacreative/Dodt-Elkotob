@@ -26,6 +26,9 @@ set('fr2seval-977', 'options', q => {
 set('fr2seval-989', 'explain', q => {
   q.explain = q.explain.replace('ص٤٢٤', 'ص١٢٤');
 });
+set('fr2seval-1036', 'options', q => {
+  q.options = q.options.map(o => o.replace(/^à la /, 'la ').replace(/^à /, '').replace(/^au /, 'le ').replace(/^aux /, 'les '));
+});
 set('fr2su3-986', 'text', q => { q.text = q.text.replace(' (ص٤٠)', ''); });
 set('fr2su3-987', 'text', q => { q.text = q.text.replace(' (ص٤٠)', ''); });
 set('fr2seval-1028', 'explain', q => {

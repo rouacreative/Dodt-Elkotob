@@ -10776,6 +10776,150 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "تمرين ص٥٤: souhaiter وdésirer وvouloir تعبّر عن الرغبة في شيء، أما « refuser » فتعبّر عن رفضه، فهي المخالفة لمعنى السلسلة."
+        },
+        {
+            id: "fr2seval-1031",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "les chiffres du texte",
+            level: "متوسط",
+            text: "Combien de fois les cancers du poumon et des voies aérodigestives tuent-ils plus que les accidents de la route ?",
+            options: [
+                "quatre fois",
+                "deux fois",
+                "trois fois",
+                "dix fois"
+            ],
+            answer: 0,
+            explain: "الفقرة الأولى من النص (ص١١٢) تقول إنّ « les cancers du poumon et des voies aérodigestives tuent quatre fois plus que les accidents de la route ». فالنسبة المطبوعة هي الأربعة أضعاف لا غيرها."
+        },
+        {
+            id: "fr2seval-1032",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "les chiffres du texte",
+            level: "متوسط",
+            text: "Combien de cancers guérit-on aujourd'hui chez les femmes, d'après le texte ?",
+            options: [
+                "un sur trois",
+                "plus d'un sur deux",
+                "trois sur quatre",
+                "un sur quatre"
+            ],
+            answer: 1,
+            explain: "النص يفرّق بين الحالتين: « plus d'un cancer sur deux est guéri chez les femmes » و« environ trois sur quatre chez les enfants ». فالجواب في حالة النساء هو أكثر من واحد من كل اثنين، و« trois sur quatre » يخصّ الأطفال."
+        },
+        {
+            id: "fr2seval-1033",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "les chiffres du texte",
+            level: "متوسط",
+            text: "Combien de personnes vivent actuellement avec cette maladie, selon le texte ?",
+            options: [
+                "près de deux cent soixante-dix mille",
+                "près de quinze mille",
+                "près de huit cent mille",
+                "près de six cent quarante mille"
+            ],
+            answer: 2,
+            explain: "أرقام النص متمايزة: « près de 800 000 personnes vivent actuellement avec cette maladie »، و« 270 000 nouveaux cas » في سنة ٢٠٠٠، و« 15 000 décès par an »، و« 640 millions d'euros » للميزانية. فالسؤال عن المصابين الحاليين جوابه الثمانمائة ألف."
+        },
+        {
+            id: "fr2seval-1034",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "les chiffres du texte",
+            level: "متوسط",
+            text: "Combien de décès le cancer provoque-t-il chaque année ?",
+            options: [
+                "deux cent soixante-dix mille",
+                "huit cent mille",
+                "six cent quarante mille",
+                "quinze mille"
+            ],
+            answer: 3,
+            explain: "النص (ص١١٢): « Avec 15 000 décès par an, le cancer est la première cause de mortalité avant 65 ans ». والـ ٢٧٠ ألف عدد الحالات الجديدة لا الوفيات، والـ ٨٠٠ ألف عدد المصابين، والـ ٦٤٠ مليون ميزانية الخطة."
+        },
+        {
+            id: "fr2seval-1035",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "les six parties du plan",
+            level: "متوسط",
+            text: "À quoi est consacrée la cinquième partie du plan de lutte contre le cancer ?",
+            options: [
+                "à une formation des professionnels de santé plus adaptée",
+                "à la qualité des soins et à l'accompagnement des patients",
+                "au renforcement de la recherche médicale",
+                "à la création de grands cancéropôles"
+            ],
+            answer: 0,
+            explain: "النص يعدّ الأجزاء بالترتيب: الأولى الوقاية، والثانية الكشف المبكر، والثالثة والرابعة « la qualité des soins et l'accompagnement du patient et de ses proches »، والخامسة « une formation des professionnels de santé plus adaptée ». فالجودة والمرافقة للجزأين الثالث والرابع لا الخامس."
+        },
+        {
+            id: "fr2seval-1036",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "les six parties du plan",
+            level: "متوسط",
+            text: "La dernière partie du plan développe la nécessité de ... ?",
+            options: [
+                "la prévention du tabagisme chez les jeunes",
+                "renforcer la recherche médicale",
+                "la formation des professionnels de santé",
+                "le dépistage organisé"
+            ],
+            answer: 1,
+            explain: "النص: « Enfin, la dernière partie développe la nécessité de renforcer la recherche médicale. Elle annonce aussi la constitution de grands ensembles de recherche, des « cancéropôles ». » فالوقاية والكشف والتدريب تخصّ أجزاء أخرى."
+        },
+        {
+            id: "fr2seval-1037",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "les notions présentes dans le texte",
+            level: "متوسط",
+            text: "Laquelle de ces notions n'apparaît pas dans le texte ?",
+            options: [
+                "la prévention",
+                "le dépistage",
+                "le don d'organes",
+                "la recherche"
+            ],
+            answer: 2,
+            explain: "تمرين ص١١٣ (ب) يطلب شطب ما لا يرد في النص. و« la prévention » و« le dépistage » و« la recherche » كلها مذكورة صريحًا في النص وفي عناوين أجزاء الخطة، أما « le don d'organes » فلا يرد لا في النص ولا في قائمة المفردات."
+        },
+        {
+            id: "fr2seval-1038",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "indicatif ou subjonctif",
+            level: "متوسط",
+            text: "Complétez : « Il est essentiel qu'ils comprennent que, s'ils vivent de la même façon que leurs parents, les réserves d'énergie ... bientôt. » (s'épuiser)",
+            options: [
+                "s'épuisent",
+                "s'épuiseraient",
+                "s'épuisassent",
+                "s'épuiseront"
+            ],
+            answer: 3,
+            explain: "التمرين الثالث (و) في ص١٢٠: الـ subjonctif يخصّ « comprennent » بعد « il est essentiel que »، أما الجملة التابعة بـ « que » فتُخبر عن نتيجة مؤكّدة في المستقبل، فتبقى في الـ indicatif: « les réserves d'énergie s'épuiseront bientôt »."
+        },
+        {
+            id: "fr2seval-1039",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٠)",
+            topic: "l'imparfait dans le récit",
+            level: "متوسط",
+            text: "Complétez : « Hier soir, je ... de fumer devant elle et je ... la fin de la soirée. » (se retenir / attendre)",
+            options: [
+                "me retenais / attendais",
+                "me retiens / attends",
+                "me retiendrais / attendrais",
+                "me suis retenu / ai attendu"
+            ],
+            answer: 0,
+            explain: "التمرين الثالث (ي) في ص١٢٠: الوصف في الماضي (« hier soir ») يقتضي الـ imparfait في الفعلين، مع عود الضمير في الفعل الانعكاسي « se retenir »: « je me retenais de fumer devant elle et j'attendais la fin de la soirée ». والـ passé composé يحكي حدثًا منتهيًا لا حالة مستمرة."
         }
     ]
 };
