@@ -10504,6 +10504,278 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "من جدول المترادفات في ص١١٦: « Un impératif : une obligation ». والنص يستعمله بهذا المعنى: « Déposer un dossier. Premier impératif », أي أول واجب على الطالب."
+        },
+        {
+            id: "fr2su3-983",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "l'obligation au règlement",
+            level: "متوسط",
+            text: "Dans le règlement de l'île de Bréhat, quelle obligation est imposée aux cyclistes ?",
+            options: [
+                "rouler lentement en VTT",
+                "mettre un casque",
+                "descendre de vélo devant la mairie",
+                "attacher son VTT au port"
+            ],
+            answer: 0,
+            explain: "من عمود « Obligations » في ص٤١: « rouler lentement en VTT ». واللوحة لا تذكر خوذة ولا النزول أمام البلدية ولا ربط الدراجة، فالجواب هو التحديد بالسرعة."
+        },
+        {
+            id: "fr2su3-984",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "l'obligation au règlement",
+            level: "متوسط",
+            text: "D'après le règlement de l'île, que doit-on faire à l'égard des oiseaux ?",
+            options: [
+                "leur donner à manger",
+                "rester loin d'eux",
+                "les photographier de près",
+                "les compter chaque matin"
+            ],
+            answer: 1,
+            explain: "من عمود « Obligations » في ص٤١: « rester loin des oiseaux ». ولا يذكر اللوحة إطعامها ولا تصويرها ولا إحصاءها، فالجواب هو الابتعاد عنها."
+        },
+        {
+            id: "fr2su3-985",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "l'obligation au règlement",
+            level: "متوسط",
+            text: "Le règlement de l'île demande aux fumeurs de ... ?",
+            options: [
+                "jeter leurs cigarettes par terre",
+                "éteindre leurs cigarettes dans la mer",
+                "éteindre correctement leurs cigarettes",
+                "garder leurs cigarettes dans leur poche"
+            ],
+            answer: 2,
+            explain: "من عمود « Obligations » في ص٤١: « éteindre correctement ses cigarettes ». واللوحة تعاقب على ترك النار (faire du feu) وعلى رمي الأوساخ، فإطفاء السيجارة إلزام لا اختيار."
+        },
+        {
+            id: "fr2su3-986",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "les formes de l'obligation",
+            level: "متوسط",
+            text: "Selon le tableau de l'obligation, quelle autre façon d'exprimer l'obligation est indiquée en plus des formules impersonnelles ?",
+            options: [
+                "le verbe pouvoir",
+                "le verbe vouloir",
+                "le verbe savoir",
+                "le verbe devoir"
+            ],
+            answer: 3,
+            explain: "جدول « L'OBLIGATION » في ص٤٠ يذكر ثلاث طرق: صيغ غير شخصية + subjonctif (« Il faut que… / Il est important que… »)، وصيغ غير شخصية + مصدر (« Il faut… / Il est important de… »)، ثم « le verbe devoir… ». فـ « pouvoir » و« vouloir » و« savoir » لا تعبّر عن الإلزام."
+        },
+        {
+            id: "fr2su3-987",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            topic: "il est défendu de + infinitif",
+            level: "متوسط",
+            text: "Complétez d'après le tableau de l'interdiction : « Il est défendu ... pêcher dans les réserves de l'île. »",
+            options: [
+                "de",
+                "que",
+                "à",
+                "pour"
+            ],
+            answer: 0,
+            explain: "جدول « L'INTERDICTION » في ص٤٠ يعطي الصيغتين: « Il ne faut pas que… » + subjonctif، و« Il est défendu de… / Il est interdit de… » + infinitif. فبعد « il est défendu » يأتي « de » + مصدر، لا « que » ولا حرف جرّ آخر."
+        },
+        {
+            id: "fr2su3-988",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            topic: "condition passée",
+            level: "متوسط",
+            text: "Transformez en employant les éléments donnés : « Hier, il a plu toute la journée, les enfants sont restés à la maison. » (il / faire beau / les enfants / sortir)",
+            options: [
+                "S'il faisait beau, les enfants sortiraient.",
+                "S'il avait fait beau, les enfants seraient sortis.",
+                "S'il avait fait beau, les enfants sortaient.",
+                "S'il ferait beau, les enfants seraient sortis."
+            ],
+            answer: 1,
+            explain: "التمرين الرابع في ص٤٠: الحالة في الماضي (il a plu, ils sont restés)، فتُصاغ بشرط غير محقّق: « si » + plus-que-parfait ثم conditionnel passé: « S'il avait fait beau, les enfants seraient sortis. » والـ imparfait مع conditionnel présent يخصّ الحاضر لا الماضي."
+        },
+        {
+            id: "fr2su3-989",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            topic: "condition passée",
+            level: "متوسط",
+            text: "Transformez en employant les éléments donnés : « Je n'ai pas gagné d'argent alors je ne suis pas parti en vacances. » (je / gagner / je / partir)",
+            options: [
+                "Si je gagnais de l'argent, je partirais en vacances.",
+                "Si j'avais gagné de l'argent, je partais en vacances.",
+                "Si j'avais gagné de l'argent, je serais parti en vacances.",
+                "Si j'aurais gagné de l'argent, je serais parti en vacances."
+            ],
+            answer: 2,
+            explain: "التمرين الرابع في ص٤٠: الماضي التام بعد « si » (« j'avais gagné ») وconditionnel passé في الجواب (« je serais parti »)، ولا يصحّ conditionnel بعد « si »."
+        },
+        {
+            id: "fr2su3-990",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و٤٠)",
+            topic: "condition passée",
+            level: "متوسط",
+            text: "Transformez en employant les éléments donnés : « Vous étiez invités chez vos parents et vous n'avez pas pu aller au théâtre. » (vous / ne pas être invités / vous / aller au théâtre)",
+            options: [
+                "Si vous n'étiez pas invités, vous iriez au théâtre.",
+                "Si vous n'aviez pas été invités, vous alliez au théâtre.",
+                "Si vous ne seriez pas invités, vous seriez allés au théâtre.",
+                "Si vous n'aviez pas été invités, vous seriez allés au théâtre."
+            ],
+            answer: 3,
+            explain: "التمرين الرابع في ص٤٠: النفي يقع على الشرط (« si vous n'aviez pas été invités »)، والجواب في conditionnel passé (« vous seriez allés ») لأنه يخصّ ما لم يحدث في الماضي."
+        },
+        {
+            id: "fr2su4-972",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "puisque / comme",
+            level: "متوسط",
+            text: "Complétez : « ... tu n'arrives pas à arrêter de fumer, va consulter un médecin. »",
+            options: [
+                "Puisque",
+                "Pour que",
+                "Afin que",
+                "Bien que"
+            ],
+            answer: 0,
+            explain: "من تمرين ص٥٥ يطلب التعبير عن السبب بـ « puisque »: « Puisque tu n'arrives pas à arrêter de fumer, va consulter un médecin. » و« puisque » تُتبع بالـ indicatif وتقدّم سببًا معروفًا للمخاطَب، بخلاف « pour que » و« afin que » (الغرض) و« bien que » (التنازل)."
+        },
+        {
+            id: "fr2su4-973",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "comme",
+            level: "متوسط",
+            text: "Complétez : « ... vous ne vous sentez pas en forme, prenez quelques jours de vacances. »",
+            options: [
+                "Pour que",
+                "Comme",
+                "Si bien que",
+                "À condition que"
+            ],
+            answer: 1,
+            explain: "من تمرين ص٥٥: « Comme vous ne vous sentez pas en forme, prenez quelques jours de vacances. » و« comme » لسبب في بداية الجملة، و« si bien que » للنتيجة لا للسبب، و« pour que » و« à condition que » يطلبان الـ subjonctif لمعنى آخر."
+        },
+        {
+            id: "fr2su4-974",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "à cause de + nom",
+            level: "متوسط",
+            text: "Transformez avec « à cause de » : « Nous avons fait un gros dîner hier soir. Nous sautons le déjeuner aujourd'hui. »",
+            options: [
+                "À cause de nous avons fait un gros dîner hier soir, nous sautons le déjeuner.",
+                "Grâce au gros dîner d'hier soir, nous sautons le déjeuner aujourd'hui.",
+                "À cause du gros dîner d'hier soir, nous sautons le déjeuner aujourd'hui.",
+                "À cause du gros dîner d'hier soir, nous sautions le déjeuner aujourd'hui."
+            ],
+            answer: 2,
+            explain: "قاعدة ص٥٤: « à cause de » تُتبع باسم لا بجملة، وتدلّ على سبب سلبي. وهنا « grâce à » خطأ لأن نتيجتها سلبية (تخطّي الغداء)، والزمن يبقى حاضرًا كما في الجملة الأصلية."
+        },
+        {
+            id: "fr2su4-975",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "grâce à + nom",
+            level: "متوسط",
+            text: "Transformez avec « grâce à » : « Il fait du jogging tous les matins ; il est très en forme physiquement. »",
+            options: [
+                "Grâce à il fait du jogging tous les matins, il est très en forme physiquement.",
+                "À cause du jogging qu'il fait tous les matins, il est très en forme physiquement.",
+                "Grâce au jogging qu'il fait tous les matins, il était très en forme physiquement.",
+                "Grâce au jogging qu'il fait tous les matins, il est très en forme physiquement."
+            ],
+            answer: 3,
+            explain: "من تمرين ص٥٥: « grâce à » + اسم (« le jogging qu'il fait tous les matins ») وتدلّ على سبب إيجابي، بخلاف « à cause de » السلبية. والزمن يبقى حاضرًا لأن الحالة مستمرة."
+        },
+        {
+            id: "fr2su4-976",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "parce que",
+            level: "متوسط",
+            text: "Transformez avec « parce que » : « Sophie commence un régime ; elle voudrait perdre quelques kilos. »",
+            options: [
+                "Sophie commence un régime parce qu'elle voudrait perdre quelques kilos.",
+                "Sophie commence un régime parce qu'elle perd quelques kilos.",
+                "Parce que Sophie commence un régime, elle voudrait perdre quelques kilos.",
+                "Sophie commence un régime pour qu'elle voudrait perdre quelques kilos."
+            ],
+            answer: 0,
+            explain: "من تمرين ص٥٥: السبب هو الرغبة في خسارة الوزن، فيأتي « parce que » + الجملة السببية كاملة (« elle voudrait perdre quelques kilos »)، ولا يُقلب الترتيب فيصير السبب نتيجة."
+        },
+        {
+            id: "fr2su4-977",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "si bien que",
+            level: "متوسط",
+            text: "Réécrivez en remplaçant la cause par la conséquence : « Comme Pierre s'est fait mal au bras, il est allé à l'hôpital. »",
+            options: [
+                "Pierre s'est fait mal au bras, comme il est allé à l'hôpital.",
+                "Pierre s'est fait mal au bras, si bien qu'il est allé à l'hôpital.",
+                "Pierre s'est fait mal au bras, bien qu'il soit allé à l'hôpital.",
+                "Pierre s'est fait mal au bras, afin qu'il aille à l'hôpital."
+            ],
+            answer: 1,
+            explain: "التمرين الخامس (ب) في ص٥٦: المطلوب قلب العلاقة، فيصير السبب أولًا والنتيجة بعده بـ « si bien que » + indicatif: « Pierre s'est fait mal au bras, si bien qu'il est allé à l'hôpital. »"
+        },
+        {
+            id: "fr2su4-978",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "c'est pourquoi",
+            level: "متوسط",
+            text: "Réécrivez en remplaçant la cause par la conséquence : « Elle est désolée ; elle ne viendra pas chez vous ce soir parce qu'elle a très mal à la tête. »",
+            options: [
+                "Elle a très mal à la tête, parce qu'elle ne viendra pas chez vous ce soir.",
+                "Elle a très mal à la tête, c'est pourquoi elle viendra chez vous ce soir.",
+                "Elle a très mal à la tête, c'est pourquoi elle ne viendra pas chez vous ce soir.",
+                "Elle a très mal à la tête, si bien qu'elle est venue chez vous ce soir."
+            ],
+            answer: 2,
+            explain: "التمرين الخامس (ب) في ص٥٦: السبب (« elle a très mal à la tête ») يتقدّم، والنتيجة (« elle ne viendra pas ») تأتي بعده بـ « c'est pourquoi »، مع الحفاظ على النفي وعلى الزمن المستقبلي."
+        },
+        {
+            id: "fr2su4-979",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            topic: "les synonymes: l'intrus",
+            level: "متوسط",
+            text: "Quel est l'intrus dans la série « cesser, arrêter, finir, suivre, abandonner » ?",
+            options: [
+                "cesser",
+                "finir",
+                "abandonner",
+                "suivre"
+            ],
+            answer: 3,
+            explain: "تمرين « Retrouvez l'intrus » في ص٥٤: الأفعال cesser وarrêter وfinir وabandonner تدور كلها حول التوقّف عن شيء، أما « suivre » فمعناها المتابعة أو الاتّباع، وهي نقيض المعنى المشترك."
+        },
+        {
+            id: "fr2su4-980",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            topic: "les synonymes: l'intrus",
+            level: "متوسط",
+            text: "Quel est l'intrus dans la série « souhaiter, désirer, vouloir, refuser » ?",
+            options: [
+                "refuser",
+                "souhaiter",
+                "désirer",
+                "vouloir"
+            ],
+            answer: 0,
+            explain: "تمرين ص٥٤: souhaiter وdésirer وvouloir تعبّر عن الرغبة في شيء، أما « refuser » فتعبّر عن رفضه، فهي المخالفة لمعنى السلسلة."
         }
     ]
 };
