@@ -295,7 +295,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "الكحول اللى مش بيتأكسد بعوامل الأكسدة العادية هو كحول ثالثى: نزع ماء ثم هدرجة بيدّى ألكان مشبع.",
             scored: true
-        }
+        },
         {
             n: 6,
             text: "Which of the following pairs of salts can be distinguished by using hydrochloric acid?",
