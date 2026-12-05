@@ -296,6 +296,71 @@ export const paper: ModelPaper = {
             why: "الكحول اللى مش بيتأكسد بعوامل الأكسدة العادية هو كحول ثالثى: نزع ماء ثم هدرجة بيدّى ألكان مشبع.",
             scored: true
         }
+        {
+            n: 6,
+            text: "Which of the following pairs of salts can be distinguished by using hydrochloric acid?",
+            options: [
+                "Na3PO4 and Na2SO3",
+                "NaBr and NaCl",
+                "NaNO3 and NaI",
+                "Na2CO3 and NaHCO3"
+            ],
+            answer: 0,
+            why: "حمض الهيدروكلوريك بيفاعل مع كبريتيت الصوديوم ويطلّع غاز ثانى أكسيد الكبريت بريحته النفاذة، لكنه مابيديش غاز مع الفوسفات، فبيفرّق بينهم. باقى الأزواج الاتنين فيهم بيدوا نفس النتيجة (غاز أو أكسيد نيتريك) فمش بيتفرقوا بالحمض.",
+            scored: true
+        },
+        {
+            n: 9,
+            text: "Salt solution (X) reacted with silver nitrate solution forming a white precipitate, and with ammonium carbonate solution forming a white precipitate. Which of the following represents salt (X)?",
+            options: [
+                "Calcium chloride",
+                "Calcium phosphate",
+                "Sodium chloride",
+                "Lead (II) nitrate"
+            ],
+            answer: 0,
+            why: "كلوريد الكالسيوم بيدى مع نترات الفضة راسب أبيض من كلوريد الفضة، ومع كربونات الأمونيوم راسب أبيض من كربونات الكالسيوم. فوسفات الكالسيوم مش بيذوب أصلًا، وكلوريد الصوديوم مابيديش راسب مع الكربونات، ونترات الرصاص مابيديش راسب مع نترات الفضة.",
+            scored: true
+        },
+        {
+            n: 10,
+            text: "From the experiment shown in the figure: a solution containing Al3+, Fe3+ and Cl- is treated with excess sodium hydroxide, giving a precipitate and a solution in test tube (B). Which of the following represents some of the contents of test tube (B)?",
+            options: [
+                "Al3+(aq), Na+(aq), AlO2-(aq), Cl-(aq)",
+                "Al(OH)3(s), Fe3+(aq), AlO2-(aq), Cl-(aq)",
+                "Fe(OH)3(s), Fe3+(aq), Al3+(aq), AlO2-(aq)",
+                "Fe(OH)3(s), Na+(aq), AlO2-(aq), Cl-(aq)"
+            ],
+            answer: 3,
+            why: "مع زيادة هيدروكسيد الصوديوم: هيدروكسيد الحديد الثالث بيفضل راسب بنى محمر، وهيدروكسيد الألومنيوم بيذوب فى الزيادة ويكوّن أيون ألومينات AlO2-، وفى المحلول كمان أيونات الصوديوم والكلوريد.",
+            scored: true
+        },
+        {
+            n: 11,
+            text: "Which of the following equations represents a process where the rate of the forward reaction is equal to the rate of the backward reaction?",
+            options: [
+                "AgNO3(aq) + NaCl(aq) = AgCl(s) + NaNO3(aq)",
+                "HCl(aq) + H2O(l) = H3O+(aq) + Cl-(aq)",
+                "N2(g) + 3H2(g) = 2NH3(g) in an open vessel",
+                "CH3COOH(aq) + H2O(l) = CH3COO-(aq) + H3O+(aq)"
+            ],
+            answer: 3,
+            why: "الاتزان بيتحقق فى تفاعل انعكاسى معدل التفاعل الطردى فيه بيساوى العكسى. حمض الإيثانويك ضعيف وبيتأين تأينًا جزئيًا انعكاسيًا فبيوصل لاتزان، أما الترسيب فبيكتمل، وحمض الهيدروكلوريك قوى بيتأين كليًا، والتفاعل فى وعاء مفتوح بيطير منه النشادر فمش بيتزن.",
+            scored: true
+        },
+        {
+            n: 16,
+            text: "In the following equilibrium reaction: 2NO2(g) = N2(g) + 2O2(g). The total pressure at equilibrium is 3.2 atm, the partial pressure of NO2 is 2 atm, and the partial pressure of O2 is 1 atm. Which of the following represents the value of Kp for the reaction?",
+            options: [
+                "0.1",
+                "0.2",
+                "0.05",
+                "5"
+            ],
+            answer: 2,
+            why: "ضغط N2 = ٣٫٢ − (٢ + ١) = ٠٫٢ ضغط جوى. وKp = (pN2 × pO2²) ÷ pNO2² = (٠٫٢ × ١) ÷ ٤ = ٠٫٠٥.",
+            scored: true
+        },
     ],
     skipped: "الأسئلة اللي فيها رسومات أو جداول أو نص ناقص (١٠، ١١، ١٩، ٢٥، ٣٧، ٣٨، ٤١، ٤٣ وغيرها) مش منشورة لحد ما تراجع على صفحة الـPDF. والسؤال ٣٢ منشور ومعلّم «غير محسوب»."
 };
