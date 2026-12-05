@@ -38,6 +38,7 @@ import { paper as p33 } from './arabic-sec3-model-1';
 import { paper as p34 } from './arabic-sec3-model-2';
 import { paper as p35 } from './eng-sec3-model-1';
 import { paper as p36 } from './eng-sec3-model-2';
+import { paper as p37 } from './french-sec3-m1';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -77,6 +78,7 @@ const RAW: ModelPaper[] = [
     p34,
     p35,
     p36,
+    p37,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
