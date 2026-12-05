@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
-    unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution »",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح",
+    unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? » + Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison » + Unité 3 : Environnement et pollution — « Lutte antipollution » + Unité 4 : Santé — « Espace non-fumeurs »",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–١٨ من الكتاب + الوحدة الثانية: ص١٩–٣١ من الكتاب + الوحدة الثالثة: ص٣٢–٤٦ من الكتاب (وتشمل Bilan ١) + الوحدة الرابعة: ص٤٧–٥٧ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: تمارين التعبير الحر والمناقشة (ماذا تتخيل عن حياة أسرة ناتالي؟، هل تفضل النساء البقاء في البيت؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | ملء الجداول والفراغات بكتابة الكلمات في التمرين لا يُنقل حرفيًا، وبُنيت أسئلة على المعنى الذي يثبته التمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (استخدام الحاسوب في الفصل، رسالة إلى صديق) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمارين ملء الفراغات في الكتاب لم تُنقل حرفيًا؛ بُنيت أسئلة على القاعدة التي يثبتها كل تمرين | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر والمناقشة (هل يمكن العيش بلا سيارة؟ هل تُمنع السيارات من المدن؟) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٣٥ وتمرين لوحة الإرشادات في صفحة ٤١ أنشطة إنتاج حر، وبُنيت الأسئلة على المعلومات والقواعد التي تثبتها | صفحة ٤٤ إعلان مصور بخط يد يصعب قراءته بالكامل، ولم يُبنَ عليها سؤال إلا في حدود النص المطبوع الواضح | التمارين الصوتية (Ecoutez et imitez / Réécoutez) لا تُبنى عليها أسئلة لأنها تعتمد على الاستماع | تمارين التعبير الحر (ماذا تفعل لو كنت مكان بولين؟ اكتب ردًا على الفتاة، قدّم النصائح) لا تُحوَّل إلى أسئلة اختيار من متعدد | تمرين ملء الجدول في صفحة ٤٩ وتمرين تصنيف العبارات نشاط إنتاج، وبُنيت الأسئلة على معنى العبارات لا على ترتيبها في الجدول | الرسالة المصورة في صفحة ٥٣ مكتوبة بخط اليد ويصعب قراءة أجزاء منها، فاعتُمدت المعلومات الواضحة فقط",
     questions: [
         {
             id: "fr2su1-901",
@@ -2088,6 +2088,614 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "في Bilan ١: عند نقل الكلام إلى الماضي يتحول المضارع إلى imparfait في الجملة التابعة."
+        },
+        {
+            id: "fr2su4-901",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Pourquoi Pauline refuse-t-elle la table proposée par Mattias ?",
+            options: [
+                "parce qu'il y a trop de bruit",
+                "parce qu'elle est trop près de la porte",
+                "parce qu'elle est réservée",
+                "parce que c'est un espace fumeurs"
+            ],
+            answer: 3,
+            explain: "بولين ترفض الطاولة في الزاوية الهادئة لأنها تقع في ركن المدخنين."
+        },
+        {
+            id: "fr2su4-902",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Depuis combien de temps Mattias avait-il arrêté de fumer avant de recommencer ?",
+            options: [
+                "deux semaines",
+                "un an",
+                "dix ans",
+                "deux mois"
+            ],
+            answer: 3,
+            explain: "ماتياس يقول إنه استشار طبيبًا وأقلع عن التدخين منذ شهرين، ثم عاد بسبب ضغط الامتحانات."
+        },
+        {
+            id: "fr2su4-903",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Pourquoi Mattias a-t-il recommencé à fumer ?",
+            options: [
+                "parce qu'il a grossi",
+                "à cause du stress et de ses problèmes d'examen",
+                "parce que sa fiancée fume",
+                "parce que le médecin le lui a conseillé"
+            ],
+            answer: 1,
+            explain: "ماتياس يشرح أنه عاد إلى سيجارتين أو ثلاث يوميًا بسبب مشاكل الامتحانات والتوتر."
+        },
+        {
+            id: "fr2su4-904",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quelle proposition Mattias fait-il pour résoudre le désaccord ?",
+            options: [
+                "prendre une table à la limite des deux espaces",
+                "fumer dehors pendant le repas",
+                "ne pas dîner ensemble",
+                "changer de restaurant"
+            ],
+            answer: 0,
+            explain: "ماتياس يقترح الجلوس على الحد الفاصل بين ركن المدخنين وغير المدخنين."
+        },
+        {
+            id: "fr2su4-905",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quelle solution Pauline propose-t-elle ?",
+            options: [
+                "il dîne au restaurant et elle dîne chez elle",
+                "ils commandent à emporter",
+                "ils dînent dans un espace non-fumeurs",
+                "ils rentrent tous les deux"
+            ],
+            answer: 0,
+            explain: "بولين تقترح أن يتعشى هو في المطعم وهي في بيتها، لأنها لا تتحمل التدخين على المائدة."
+        },
+        {
+            id: "fr2su4-906",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "الفهم",
+            level: "متوسط",
+            text: "Quand se reverront-ils selon Pauline ?",
+            options: [
+                "la semaine prochaine",
+                "le lendemain",
+                "à leur mariage",
+                "quand il arrêtera vraiment de fumer"
+            ],
+            answer: 3,
+            explain: "بولين تختم الحوار بقولها إن اللقاء سيكون عندما يقلع عن التدخين فعليًا."
+        },
+        {
+            id: "fr2su4-907",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « se priver de » ?",
+            options: [
+                "profiter de quelque chose",
+                "offrir quelque chose",
+                "renoncer volontairement à quelque chose",
+                "acheter quelque chose"
+            ],
+            answer: 2,
+            explain: "« Se priver de » تعني الحرمان الطوعي من شيء، وقد استعملها ماتياس عن السيجارة."
+        },
+        {
+            id: "fr2su4-908",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « sous prétexte que » ?",
+            options: [
+                "en plaisantant",
+                "en criant",
+                "en refusant de parler",
+                "en donnant comme raison"
+            ],
+            answer: 3,
+            explain: "« Sous prétexte que » تعني اتخاذ أمر ذريعة أو حجة، وهي تُستعمل للسبب المرفوض."
+        },
+        {
+            id: "fr2su4-909",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « à la limite » dans ce dialogue ?",
+            options: [
+                "loin",
+                "au centre",
+                "dehors",
+                "entre"
+            ],
+            answer: 3,
+            explain: "في الحوار تعني « على الحد الفاصل »، أي بين المساحتين."
+        },
+        {
+            id: "fr2su4-910",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "الغضب",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime la colère ?",
+            options: [
+                "Non, mais, tu me prends pour qui ?",
+                "Ça m'est complètement égal.",
+                "Je n'ai pas d'idée sur la question.",
+                "Faites pour le mieux !"
+            ],
+            answer: 0,
+            explain: "« Tu me prends pour qui ? » تعبير غاضب عن الاستنكار وعدم القبول."
+        },
+        {
+            id: "fr2su4-911",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "اللامبالاة",
+            level: "متوسط",
+            text: "Laquelle de ces phrases exprime l'indifférence ?",
+            options: [
+                "Je m'en moque !",
+                "Vous êtes complètement folle !",
+                "Qu'est-ce que ça veut dire ?",
+                "J'en ai assez de vos histoires !"
+            ],
+            answer: 0,
+            explain: "« Je m'en moque » و« ça m'est égal » تعبّران عن اللامبالاة وعدم الاهتمام."
+        },
+        {
+            id: "fr2su4-912",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "اللامبالاة",
+            level: "متوسط",
+            text: "Que dit-on pour laisser l'autre décider ?",
+            options: [
+                "Et vous voudriez que j'oublie tout ?",
+                "Je vous laisse décider.",
+                "Pour qui vous prenez-vous ?",
+                "J'en ai assez de vos cris !"
+            ],
+            answer: 1,
+            explain: "ترك القرار للطرف الآخر من صور اللامبالاة: « je vous laisse décider » أو « faites pour le mieux »."
+        },
+        {
+            id: "fr2su4-913",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "راديو",
+            level: "متوسط",
+            text: "Depuis combien de temps M. Prévost a-t-il arrêté de fumer ?",
+            options: [
+                "vingt ans",
+                "dix ans",
+                "quinze jours",
+                "deux mois"
+            ],
+            answer: 1,
+            explain: "في حوار راديو-صحة يقول السيد بريفوست إنه أقلع عن التدخين منذ عشر سنوات."
+        },
+        {
+            id: "fr2su4-914",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "راديو",
+            level: "متوسط",
+            text: "Dans quelle circonstance M. Prévost a-t-il pris la décision d'arrêter ?",
+            options: [
+                "un soir où ses amis et lui avaient fumé toutes leurs cigarettes",
+                "après la naissance de son fils",
+                "pendant un voyage",
+                "après une visite chez le médecin"
+            ],
+            answer: 0,
+            explain: "في عشاء عند أصدقاء، اكتشفوا بعد القهوة أنهم استهلكوا كل السجائر وأن الوقت متأخر لإيجاد محل تبغ مفتوح."
+        },
+        {
+            id: "fr2su4-915",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "راديو",
+            level: "متوسط",
+            text: "Quel engagement ont pris M. Prévost et son ami ?",
+            options: [
+                "ne plus toucher une cigarette jusqu'à leur prochain dîner",
+                "ne plus fumer pendant un mois",
+                "acheter moins de cigarettes",
+                "fumer seulement le dimanche"
+            ],
+            answer: 0,
+            explain: "قررا معًا الامتناع عن أي سيجارة حتى عشائهما القادم، وقد نجحا في ذلك."
+        },
+        {
+            id: "fr2su4-916",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "راديو",
+            level: "متوسط",
+            text: "Quel est le moment le plus difficile quand on arrête de fumer selon M. Prévost ?",
+            options: [
+                "le début",
+                "les vacances",
+                "la deuxième année",
+                "le soir seulement"
+            ],
+            answer: 0,
+            explain: "بريفوست يؤكد أن أصعب مرحلة هي البداية، وبعدها يكتسب المرء عادات أخرى."
+        },
+        {
+            id: "fr2su4-917",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "راديو",
+            level: "متوسط",
+            text: "Par quels moyens M. Prévost a-t-il compensé l'envie de fumer ?",
+            options: [
+                "en buvant un grand verre d'eau et en mâchant des chewing-gums ou des bonbons",
+                "en mangeant des fruits secs",
+                "en dormant plus longtemps",
+                "en faisant du sport toute la journée"
+            ],
+            answer: 0,
+            explain: "كان يشرب كوب ماء كبيرًا عند الرغبة، ويأكل العلكة أو الحلوى على مدار اليوم."
+        },
+        {
+            id: "fr2su4-918",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "راديو",
+            level: "متوسط",
+            text: "Quels bienfaits M. Prévost a-t-il constatés ?",
+            options: [
+                "il a changé de travail",
+                "il a recommencé à sentir les odeurs et il s'est mis à courir le matin",
+                "il a arrêté de voir ses amis",
+                "il a grossi et il dort mieux"
+            ],
+            answer: 1,
+            explain: "بعد الإقلاع عادت حاسة الشم لديه (رائحة المخابز والزهور)، وبدأ يجري كل صباح فأصبح أقل تعبًا."
+        },
+        {
+            id: "fr2su4-919",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
+            topic: "السبب",
+            level: "متوسط",
+            text: "Quelles conjonctions introduisent un argument particulièrement évident ?",
+            options: [
+                "parce que et car",
+                "si bien que et aussi",
+                "puisque et comme",
+                "donc et alors"
+            ],
+            answer: 2,
+            explain: "« Puisque » و« comme » تُقدّمان حجة واضحة يعرفها الطرفان، أما « parce que » فهي الأكثر استعمالًا عمومًا."
+        },
+        {
+            id: "fr2su4-920",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
+            topic: "السبب",
+            level: "متوسط",
+            text: "Complétez : « ... tu ne veux pas arrêter de fumer, je m'en vais. »",
+            options: [
+                "Puisque",
+                "Si bien que",
+                "Parce que",
+                "Donc"
+            ],
+            answer: 0,
+            explain: "« Puisque » تناسب هنا لأن السبب واضح ومعروف بين المتكلمين."
+        },
+        {
+            id: "fr2su4-921",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
+            topic: "السبب",
+            level: "متوسط",
+            text: "Quelle expression introduit la cause en gardant l'ordre des éléments dans « Ce n'est pas grave ; ce n'est pas la peine d'appeler les pompiers » ?",
+            options: [
+                "ce n'est pas grave donc ce n'est pas la peine",
+                "ce n'est pas grave si bien que ce n'est pas la peine",
+                "puisque ce n'est pas grave, ce n'est pas la peine d'appeler les pompiers",
+                "ce n'est pas grave pour appeler les pompiers"
+            ],
+            answer: 2,
+            explain: "صياغة السبب تكون بربط الجملة الأولى بالثانية بـ puisque أو parce que."
+        },
+        {
+            id: "fr2su4-922",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            topic: "رفض الحجة",
+            level: "متوسط",
+            text: "Que expriment « ce n'est pas parce que... que » et « sous prétexte que » ?",
+            options: [
+                "des arguments que celui qui parle rejette",
+                "des arguments acceptés par tous",
+                "des conséquences positives",
+                "des ordres"
+            ],
+            answer: 0,
+            explain: "هاتان الصيغتان تُستخدمان لعرض حجة المتكلم الآخر ثم رفضها، كما في « ce n'est pas parce que tu fumes que je dois respirer la fumée »."
+        },
+        {
+            id: "fr2su4-923",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            topic: "رفض الحجة",
+            level: "متوسط",
+            text: "« Parce que tu fumes, toi, je dois respirer de la fumée ! » Reformulez en rejetant cet argument.",
+            options: [
+                "Ce n'est pas parce que tu fumes que je dois respirer de la fumée.",
+                "Puisque tu fumes, je dois respirer de la fumée.",
+                "Je dois respirer de la fumée grâce à toi.",
+                "Comme tu fumes, je respire de la fumée."
+            ],
+            answer: 0,
+            explain: "صيغة الرفض: « Ce n'est pas parce que … que … » تنفي العلاقة السببية التي يفرضها الطرف الآخر."
+        },
+        {
+            id: "fr2su4-924",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "طلب الإذن",
+            level: "متوسط",
+            text: "Quelle structure sert à demander poliment la permission ?",
+            options: [
+                "Ça te dérangerait que je fume ?",
+                "Il faut que tu arrêtes de fumer.",
+                "Je ne supporte pas qu'on fume.",
+                "Ce n'est pas parce que tu fumes."
+            ],
+            answer: 0,
+            explain: "« Ça te dérangerait que » + subjonctif أسلوب مهذب لطلب الإذن."
+        },
+        {
+            id: "fr2su4-925",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "طلب الإذن",
+            level: "متوسط",
+            text: "Après « ça te dérangerait que », quel mode emploie-t-on ?",
+            options: [
+                "le futur",
+                "l'indicatif présent",
+                "le conditionnel",
+                "le subjonctif"
+            ],
+            answer: 3,
+            explain: "« Ça te dérangerait que nous mettions de la musique » — الفعل بعدها في صيغة subjonctif."
+        },
+        {
+            id: "fr2su4-926",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "الشعور",
+            level: "متوسط",
+            text: "Après « je ne supporte pas que » et « c'est scandaleux que », quel mode emploie-t-on ?",
+            options: [
+                "le conditionnel",
+                "l'indicatif",
+                "le subjonctif",
+                "l'infinitif"
+            ],
+            answer: 2,
+            explain: "الأفعال والأسماء الدالة على الشعور أو الحكم تُتبع بـ subjonctif: « je ne supporte pas qu'on fume à table »."
+        },
+        {
+            id: "fr2su4-927",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "الشعور",
+            level: "متوسط",
+            text: "Quelle phrase exprime un sentiment sur le fait que certaines personnes fument à table ?",
+            options: [
+                "Je trouve désagréable de fumer à table.",
+                "Je trouve désagréable que vous fumiez à table.",
+                "Vous fumez à table, donc je pars.",
+                "Puisque vous fumez à table, je m'en vais."
+            ],
+            answer: 1,
+            explain: "التعبير عن الشعور يكون بـ « je trouve + adjectif + que » ثم subjonctif."
+        },
+        {
+            id: "fr2su4-928",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Depuis quel âge l'auteur de la lettre fume-t-il ?",
+            options: [
+                "depuis l'âge de vingt ans",
+                "depuis cinq ans",
+                "depuis l'âge de dix ans",
+                "depuis l'âge de seize ans"
+            ],
+            answer: 3,
+            explain: "صاحب الرسالة يقول إنه يدخن منذ السادسة عشرة، وعمره الآن أربعون عامًا."
+        },
+        {
+            id: "fr2su4-929",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Combien de cigarettes fume-t-il par jour aujourd'hui ?",
+            options: [
+                "trois paquets",
+                "une cigarette par semaine",
+                "deux cigarettes",
+                "un paquet par jour"
+            ],
+            answer: 3,
+            explain: "يكتب أنه يدخن علبة كاملة يوميًا، ويعرف أنه معرض لسرطان الرئة والحنجرة."
+        },
+        {
+            id: "fr2su4-930",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Pourquoi sa femme l'a-t-elle quitté ?",
+            options: [
+                "parce qu'il était malade",
+                "parce qu'il ne voulait pas d'enfants",
+                "parce qu'il avait perdu son travail",
+                "parce qu'elle ne supportait plus la fumée"
+            ],
+            answer: 3,
+            explain: "الزوجة رحلت بحجة أنها لم تعد تتحمل الدخان، وهو ما يذكره الكاتب في رسالته."
+        },
+        {
+            id: "fr2su4-931",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            topic: "النص",
+            level: "متوسط",
+            text: "Quel conseil le journal donne-t-il à cet homme ?",
+            options: [
+                "partir en vacances",
+                "consulter un médecin du centre antitabac",
+                "acheter des cigarettes plus légères",
+                "fumer seulement dehors"
+            ],
+            answer: 1,
+            explain: "الرد ينصحه بالذهاب إلى طبيب في مركز مكافحة التبغ، لمساعدته بوسائل معينة ولقاء آخرين يرغبون في الإقلاع."
+        },
+        {
+            id: "fr2su4-932",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Quel est l'intrus dans la série « calme, détendu, stressé, équilibré » ?",
+            options: [
+                "calme",
+                "détendu",
+                "équilibré",
+                "stressé"
+            ],
+            answer: 3,
+            explain: "كلمة « stressé » تعبّر عن التوتر، أما الكلمات الأخرى فتدل على الهدوء والاتزان."
+        },
+        {
+            id: "fr2su4-933",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "السبب",
+            level: "متوسط",
+            text: "Quelles expressions expriment la cause suivies d'un nom ?",
+            options: [
+                "alors, donc, aussi",
+                "puisque, comme, parce que",
+                "si bien que, c'est pourquoi",
+                "à cause de, en raison de, grâce à"
+            ],
+            answer: 3,
+            explain: "السبب (٤) يُعبَّر عنه بعبارات تتبعها اسم: à cause de، en raison de، grâce à."
+        },
+        {
+            id: "fr2su4-934",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "السبب",
+            level: "متوسط",
+            text: "Quelle expression marque une cause positive ?",
+            options: [
+                "sous prétexte que",
+                "grâce à",
+                "en raison de",
+                "à cause de"
+            ],
+            answer: 1,
+            explain: "« Grâce à » تفيد السبب الإيجابي: « Grâce à ce médecin, il va bien aujourd'hui »."
+        },
+        {
+            id: "fr2su4-935",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "السبب",
+            level: "متوسط",
+            text: "Quels verbes expriment la cause suivis d'un nom ?",
+            options: [
+                "supporter, accepter, vouloir",
+                "provoquer, causer, entraîner, occasionner",
+                "souhaiter, désirer, refuser",
+                "cesser, arrêter, abandonner"
+            ],
+            answer: 1,
+            explain: "هذه الأفعال تعبّر عن السببية وتُتبع باسم: « La pluie a provoqué des accidents »."
+        },
+        {
+            id: "fr2su4-936",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "النتيجة",
+            level: "متوسط",
+            text: "Quelles expressions expriment la conséquence ?",
+            options: [
+                "sous prétexte que, ce n'est pas parce que",
+                "à cause de, grâce à",
+                "puisque, comme, parce que",
+                "si bien que, alors, aussi, c'est pourquoi, donc"
+            ],
+            answer: 3,
+            explain: "النتيجة تُعبَّر عنها بـ si bien que، alors، aussi، c'est pourquoi، donc."
+        },
+        {
+            id: "fr2su4-937",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "النتيجة",
+            level: "متوسط",
+            text: "Où se place « donc » dans la phrase ?",
+            options: [
+                "toujours en début de phrase",
+                "avant le sujet seulement",
+                "en fin de phrase",
+                "souvent après le verbe"
+            ],
+            answer: 3,
+            explain: "« Donc » تُوضع عادة بعد الفعل: « J'ai lu tard, je n'ai donc pas beaucoup dormi »."
+        },
+        {
+            id: "fr2su4-938",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
+            topic: "النتيجة",
+            level: "متوسط",
+            text: "Quelle particularité a l'emploi de « aussi » pour exprimer la conséquence ?",
+            options: [
+                "il exige le subjonctif",
+                "il entraîne l'inversion du sujet et du verbe",
+                "il s'emploie seulement à l'oral",
+                "il se place après le verbe"
+            ],
+            answer: 1,
+            explain: "« Aussi » في التعبير عن النتيجة يتبعها قلب الفاعل والمساعد: « aussi a-t-il pris cinq kilos »."
         }
     ]
 };
