@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الأول الثانوي",
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
-    unit: "Unité 1 : Voyager autrement + Unité 2 : Sport et alimentation + Unité 3 : Mode, identité et consommation",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الأول الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–٤٥ (Leçon 1 ص٨–١٥، Leçon 2 ص١٦–٢٣، Leçon 3 ص٢٤–٣١، Leçon 4 ص٣٢–٣٩، Point culture ص٤٠–٤١) + الوحدة الثانية: ص٤٦–٧٩ (Leçon 1 ص٤٦–٥٣، Leçon 2 ص٥٤–٦١، Leçon 3 ص٦٢–٦٩، Leçon 4 ص٧٠–٧٧، Point culture ص٧٨–٧٩) + الوحدة الثالثة: ص٨٤–١١٧ (Leçon 1 ص٨٤–٩١، Leçon 2 ص٩٢–٩٩، Leçon 3 ص١٠٠–١٠٧، Leçon 4 ص١٠٨–١١٥، Point culture ص١١٦–١١٧). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها | أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها | أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها",
+    unit: "Unité 1 : Voyager autrement + Unité 2 : Sport et alimentation + Unité 3 : Mode, identité et consommation + Unité 4 : Art moderne, cinéma et théâtre",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الأول الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–٤٥ (Leçon 1 ص٨–١٥، Leçon 2 ص١٦–٢٣، Leçon 3 ص٢٤–٣١، Leçon 4 ص٣٢–٣٩، Point culture ص٤٠–٤١) + الوحدة الثانية: ص٤٦–٧٩ (Leçon 1 ص٤٦–٥٣، Leçon 2 ص٥٤–٦١، Leçon 3 ص٦٢–٦٩، Leçon 4 ص٧٠–٧٧، Point culture ص٧٨–٧٩) + الوحدة الثالثة: ص٨٤–١١٧ (Leçon 1 ص٨٤–٩١، Leçon 2 ص٩٢–٩٩، Leçon 3 ص١٠٠–١٠٧، Leçon 4 ص١٠٨–١١٥، Point culture ص١١٦–١١٧) + الوحدة الرابعة: ص١٢٢–١٥٥ (Leçon 1 ص١٢٢–١٢٩، Leçon 2 ص١٣٠–١٣٧، Leçon 3 ص١٣٨–١٤٥، Leçon 4 ص١٤٦–١٥٣، Point culture ص١٥٤–١٥٥). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها | أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها | أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها | أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها",
     questions: [
         {
             id: "fr1su1-901",
@@ -1864,6 +1864,598 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "المقارنة بين مجتمع المظاهر والمال عند بلزاك ومجتمع الصور والاستهلاك عند إرنو، والسؤال المطروح: هل نحن أحرار أم أكثر تأثرًا؟"
+        },
+        {
+            id: "fr1su4-901",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 1 : L’art moderne et contemporain",
+            topic: "Art moderne",
+            level: "سهل",
+            text: "Quelle période couvre l’art moderne selon l’article ?",
+            options: [
+                "À partir des années soixante",
+                "Le XXIe siècle uniquement",
+                "Le XVIIe siècle seulement",
+                "De la fin du XIXe siècle au milieu du XXe siècle"
+            ],
+            answer: 3,
+            explain: "الفن الحديث يمتد من نهاية القرن التاسع عشر إلى منتصف القرن العشرين، وفيه شكّك الفنانون في التمثيل الحرفي للواقع."
+        },
+        {
+            id: "fr1su4-902",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 1 : L’art moderne et contemporain",
+            topic: "Art contemporain",
+            level: "متوسط",
+            text: "À partir de quand les artistes de l’art contemporain diversifient-ils les supports ?",
+            options: [
+                "Au XVIIe siècle",
+                "À la fin du XIXe siècle",
+                "Avant le cubisme",
+                "À partir des années soixante"
+            ],
+            answer: 3,
+            explain: "الفن المعاصر يبدأ من الستينيات، حيث تنوّعت الوسائط: التصوير والفيديو والتركيب والأداء والفن الحضري والإبداع الرقمي."
+        },
+        {
+            id: "fr1su4-903",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 1 : L’art moderne et contemporain",
+            topic: "Le cubisme",
+            level: "متوسط",
+            text: "Qu’est-ce que le cubisme ?",
+            options: [
+                "Une technique de photographie de nuit",
+                "Un mouvement qui montre parfois un même sujet sous plusieurs angles et le décompose en formes géométriques",
+                "Un mouvement de théâtre comique",
+                "Un style de musique électronique"
+            ],
+            answer: 1,
+            explain: "التكعيبية حركة فنية شارك في تطويرها بيكاسو وجورج براك، تعرض الموضوع من زوايا متعددة وتفككه إلى أشكال هندسية."
+        },
+        {
+            id: "fr1su4-904",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 1 : L’art moderne et contemporain",
+            topic: "Œuvre et public",
+            level: "متوسط",
+            text: "Que peut faire l’œuvre d’art contemporain selon l’article ?",
+            options: [
+                "Servir uniquement à décorer",
+                "Inviter le public à participer, transformer un lieu ou poser une question",
+                "Remplacer les musées",
+                "Seulement être regardée en silence"
+            ],
+            answer: 1,
+            explain: "العمل المعاصر لم يعد مجرد شيء يُنظر إليه، بل يمكن أن يدعو الجمهور للمشاركة أو يغيّر مكانًا أو يطرح سؤالًا."
+        },
+        {
+            id: "fr1su4-905",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 1 : L’art moderne et contemporain",
+            topic: "Pronoms relatifs",
+            level: "متوسط",
+            text: "Quel pronom relatif est le sujet du verbe qui suit ?",
+            options: [
+                "dont",
+                "que",
+                "où",
+                "qui"
+            ],
+            answer: 3,
+            explain: "«qui» يعمل فاعلًا للفعل الذي يليه، و«que» مفعولًا مباشرًا، و«où» للمكان أو الزمان، و«dont» لتكملة بـ«de»."
+        },
+        {
+            id: "fr1su4-906",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 1 : L’art moderne et contemporain",
+            topic: "Connecteurs chronologiques",
+            level: "متوسط",
+            text: "Quels mots organisent un texte en étapes successives ?",
+            options: [
+                "D’abord, ensuite, puis, enfin",
+                "Pour, afin de",
+                "Parce que, à cause de",
+                "Pourtant, cependant, en revanche"
+            ],
+            answer: 0,
+            explain: "روابط الترتيب مثل «أولًا، ثم، بعد ذلك، أخيرًا» تنظّم عرض الأفكار والأحداث في النص."
+        },
+        {
+            id: "fr1su4-907",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 1 : L’art moderne et contemporain",
+            topic: "Art moderne et styles",
+            level: "متوسط",
+            text: "Que précise l’article sur l’art moderne ?",
+            options: [
+                "Il se limite au cubisme",
+                "Il ne comprend qu’un seul artiste",
+                "Il regroupe des démarches très diverses et ne se résume pas à un seul style",
+                "Il s’est arrêté au XIXe siècle"
+            ],
+            answer: 2,
+            explain: "الفن الحديث يجمع اتجاهات متنوعة جدًا، فلا يختصر في أسلوب واحد رغم شهرة التكعيبية فيه."
+        },
+        {
+            id: "fr1su4-908",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 2 : Le cinéma",
+            topic: "Le film",
+            level: "متوسط",
+            text: "Quelle impression le film « Fragments d’une ville invisible » laisse-t-il au critique ?",
+            options: [
+                "Un échec total",
+                "Une réussite complète",
+                "Une impression partagée : certaines images restent en mémoire, mais le récit manque parfois d’élan",
+                "Un film comique"
+            ],
+            answer: 2,
+            explain: "الناقد يصف انطباعًا متباينًا: صور تبقى في الذاكرة، لكن الحكاية تفتقد الحركية أحيانًا."
+        },
+        {
+            id: "fr1su4-909",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 2 : Le cinéma",
+            topic: "La réalisatrice",
+            level: "متوسط",
+            text: "Qui a réalisé « Fragments d’une ville invisible » ?",
+            options: [
+                "Nadia Farid",
+                "Leila Mansour",
+                "Adam",
+                "Nora Mansour, réalisatrice franco-égyptienne"
+            ],
+            answer: 3,
+            explain: "الفيلم من إخراج نورا منصور، مخرجة فرنسية مصرية، وهو آخر أفلامها الطويلة."
+        },
+        {
+            id: "fr1su4-910",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 2 : Le cinéma",
+            topic: "Les plans",
+            level: "متوسط",
+            text: "Pourquoi les plans sont-ils longs et souvent fixes ?",
+            options: [
+                "Pour économiser le budget",
+                "Pour accélérer le récit",
+                "Parce que la caméra est cassée",
+                "Parce que la réalisatrice veut faire ressentir la solitude des personnages"
+            ],
+            answer: 3,
+            explain: "المخرجة تختار اللقطات الطويلة الثابتة لتنقل إحساس العزلة، فيتقدّم المونتاج ببطء وتقلّ الحوارات."
+        },
+        {
+            id: "fr1su4-911",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 2 : Le cinéma",
+            topic: "La séquence du métro",
+            level: "متوسط",
+            text: "Comment la séquence du métro est-elle jugée ?",
+            options: [
+                "Identique au reste du film",
+                "Trop courte pour être vue",
+                "Particulièrement réussie",
+                "Ratée et inutile"
+            ],
+            answer: 2,
+            explain: "مشهد المترو يُعدّ من أنجح مقاطع الفيلم، إذ تخفق الأضواء ويشتد الصوت."
+        },
+        {
+            id: "fr1su4-912",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 2 : Le cinéma",
+            topic: "Style répétitif",
+            level: "متوسط",
+            text: "Que reproche le critique au style du film ?",
+            options: [
+                "Les acteurs jouent trop fort",
+                "Les dialogues sont trop nombreux",
+                "Certains plans durent si longtemps que la tension disparaît",
+                "Le film est trop court"
+            ],
+            answer: 2,
+            explain: "من عيوب الفيلم أن بعض اللقطات تطول حتى تذهب بالتوتر، فتشبه installation مصوّرة أكثر من حكاية تتقدم."
+        },
+        {
+            id: "fr1su4-913",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 2 : Le cinéma",
+            topic: "Verbes de perception",
+            level: "متوسط",
+            text: "Quels verbes expriment la perception dans une critique de film ?",
+            options: [
+                "acheter, vendre, payer",
+                "courir, sauter, nager",
+                "voir, regarder, entendre, remarquer",
+                "écrire, lire, compter"
+            ],
+            answer: 2,
+            explain: "أفعال الإدراك مثل «voir, regarder, entendre, remarquer» تُستخدم لوصف ما نراه ونسمعه في العمل الفني."
+        },
+        {
+            id: "fr1su4-914",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 2 : Le cinéma",
+            topic: "Lexique du cinéma",
+            level: "متوسط",
+            text: "Quel mot désigne la personne qui met le film en scène ?",
+            options: [
+                "le décor",
+                "le réalisateur / la réalisatrice",
+                "le spectateur",
+                "le montage"
+            ],
+            answer: 1,
+            explain: "المخرج هو من يضع الفيلم في صورة سينمائية، أما المونتاج فهو تجميع المشاهد."
+        },
+        {
+            id: "fr1su4-915",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 2 : Le cinéma",
+            topic: "Exprimer un sentiment",
+            level: "متوسط",
+            text: "Quelle phrase exprime un sentiment du spectateur ?",
+            options: [
+                "Le film dure deux heures.",
+                "Le film sort mercredi.",
+                "Le film a été tourné en Égypte.",
+                "Le film m’a laissé une impression partagée."
+            ],
+            answer: 3,
+            explain: "التعبير عن الشعور يكون بجملة مثل «الفيلم ترك فيّ انطباعًا متباينًا»، لا بذكر مدة الفيلم أو مكان تصويره."
+        },
+        {
+            id: "fr1su4-916",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 3 : Le théâtre",
+            topic: "La pièce",
+            level: "متوسط",
+            text: "Comment s’appelle la pièce dont parle la chronique ?",
+            options: [
+                "Le Silence des murs",
+                "Le Misanthrope",
+                "Fragments d’une ville invisible",
+                "Villes invisibles"
+            ],
+            answer: 0,
+            explain: "المسرحية هي «Le Silence des murs» أي «صمت الجدران»، من إخراج نادية فريد."
+        },
+        {
+            id: "fr1su4-917",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 3 : Le théâtre",
+            topic: "La mise en scène",
+            level: "متوسط",
+            text: "Qui a mis en scène la pièce ?",
+            options: [
+                "Nora Mansour",
+                "Nadia Farid",
+                "Adam",
+                "Leila Mansour"
+            ],
+            answer: 1,
+            explain: "مخرجة المسرحية هي نادية فريد، أما ليلى منصور فهي الممثلة الرئيسية."
+        },
+        {
+            id: "fr1su4-918",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 3 : Le théâtre",
+            topic: "Le décor",
+            level: "متوسط",
+            text: "Comment est le décor de la pièce ?",
+            options: [
+                "Une rue entière reconstituée",
+                "Riche en effets spectaculaires",
+                "Rempli de projections vidéo",
+                "Presque vide : une table, deux chaises et une lumière froide"
+            ],
+            answer: 3,
+            explain: "الديكور شبه خالٍ: طاولة وكرسيان وإضاءة باردة، لأن العرض يعتمد على العلاقة المباشرة مع الجمهور لا على المؤثرات."
+        },
+        {
+            id: "fr1su4-919",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 3 : Le théâtre",
+            topic: "L’entrée de l’actrice",
+            level: "متوسط",
+            text: "Comment l’actrice principale entre-t-elle sur scène ?",
+            options: [
+                "En chantant",
+                "En courant et en criant",
+                "Derrière un rideau fermé",
+                "Lentement, puis elle regarde le public en silence"
+            ],
+            answer: 3,
+            explain: "الممثلة تدخل ببطء وتنظر إلى الجمهور في صمت ثم تقول بصوت هادئ: «لم تعد لي كلمات»."
+        },
+        {
+            id: "fr1su4-920",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 3 : Le théâtre",
+            topic: "Le silence",
+            level: "متوسط",
+            text: "Pourquoi la metteuse en scène laisse-t-elle de longues pauses ?",
+            options: [
+                "Parce que les acteurs oublient leur texte",
+                "Pour gagner du temps",
+                "Parce que le silence fait partie du texte et permet au public de ressentir ce qui n’est pas dit",
+                "Pour changer les décors"
+            ],
+            answer: 2,
+            explain: "الصمت اختيار إخراجي: يساعد الجمهور على الإحساس بما لا يُقال، وليس نتيجة نسيان أو انتظار."
+        },
+        {
+            id: "fr1su4-921",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 3 : Le théâtre",
+            topic: "Émotions du public",
+            level: "متوسط",
+            text: "Comment la journaliste décrit-elle la salle pendant la pièce ?",
+            options: [
+                "La salle était vide",
+                "La salle était bruyante",
+                "Les spectateurs parlaient entre eux",
+                "On entendait à peine les spectateurs respirer"
+            ],
+            answer: 3,
+            explain: "الجمهور كان مشدودًا إلى حد أن أنفاسه تكاد لا تُسمع، وهي صورة على شدة التأثر."
+        },
+        {
+            id: "fr1su4-922",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 3 : Le théâtre",
+            topic: "Verbes de perception au passé",
+            level: "متوسط",
+            text: "Dans « j’ai compris que ce spectacle utiliserait peu d’effets », quel sentiment est exprimé ?",
+            options: [
+                "Une compréhension immédiate du choix de mise en scène",
+                "Une envie de partir",
+                "Un refus du spectacle",
+                "Une colère contre l’actrice"
+            ],
+            answer: 0,
+            explain: "الصحفية فهمت من الدقائق الأولى أن العرض سيعتمد على العلاقة بالجمهور أكثر من المؤثرات."
+        },
+        {
+            id: "fr1su4-923",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 3 : Le théâtre",
+            topic: "Décrire un personnage",
+            level: "متوسط",
+            text: "Quelle phrase décrit le personnage principal pendant la pièce ?",
+            options: [
+                "Elle portait un costume de roi.",
+                "Elle lisait un journal.",
+                "Elle avait l’air fragile, tandis que son regard paraissait déterminé.",
+                "Elle chantait une chanson triste."
+            ],
+            answer: 2,
+            explain: "وصف الشخصية يجمع بين الهشاشة الظاهرة والعزيمة في النظرة، وهو ما تعتمده الكتابة الوصفية للمسرح."
+        },
+        {
+            id: "fr1su4-924",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 4 : Créer et diffuser son art",
+            topic: "Adam et ses créations",
+            level: "متوسط",
+            text: "Que faisait Adam au début avec ses créations ?",
+            options: [
+                "Il gardait tout pour lui",
+                "Il les exposait en galerie",
+                "Il les vendait",
+                "Il les publiait chaque jour"
+            ],
+            answer: 0,
+            explain: "آدم كان يحتفظ بأعماله لنفسه، ثم قرر مشاركة جزء منها، فتعلّم أن النشر يحتاج تفكيرًا كالإبداع نفسه."
+        },
+        {
+            id: "fr1su4-925",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 4 : Créer et diffuser son art",
+            topic: "Pourquoi diffuser",
+            level: "متوسط",
+            text: "Pourquoi Adam souhaite-t-il diffuser ses images ?",
+            options: [
+                "Pour imiter d’autres artistes",
+                "Pour qu’elles rencontrent des personnes qu’il ne verrait jamais dans une galerie",
+                "Pour gagner beaucoup d’argent",
+                "Pour vendre son ordinateur"
+            ],
+            answer: 1,
+            explain: "آدم يريد أن تصل صوره إلى أشخاص لا يمكن أن يلتقيهم في صالة عرض، وأن تفيده ردود الفعل."
+        },
+        {
+            id: "fr1su4-926",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 4 : Créer et diffuser son art",
+            topic: "Les likes",
+            level: "متوسط",
+            text: "Que pense Adam du nombre de « likes » ?",
+            options: [
+                "Il remplace les commentaires",
+                "Il prouve la qualité d’une œuvre",
+                "Il est la seule mesure du succès",
+                "Il ne mesure pas la qualité d’une œuvre"
+            ],
+            answer: 3,
+            explain: "آدم يرى أن الإعجابات لا تقيس جودة العمل، وأن بعض التعليقات غير بنّاء."
+        },
+        {
+            id: "fr1su4-927",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 4 : Créer et diffuser son art",
+            topic: "Droits et sources",
+            level: "متوسط",
+            text: "Que fait Adam quand il utilise une musique, une photographie ou un texte qui ne lui appartient pas ?",
+            options: [
+                "Il les modifie pour cacher l’origine",
+                "Il les supprime",
+                "Il vérifie les droits et cite la source",
+                "Il les utilise sans rien dire"
+            ],
+            answer: 2,
+            explain: "آدم يتحقق من الحقوق ويذكر المصدر، ويطلب إذن الأشخاص الذين يمكن التعرف عليهم في صوره."
+        },
+        {
+            id: "fr1su4-928",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 4 : Créer et diffuser son art",
+            topic: "Nouveau projet",
+            level: "متوسط",
+            text: "Quel projet Adam prévoit-il pour les prochains mois ?",
+            options: [
+                "Écrire une pièce de théâtre",
+                "Tourner un long-métrage",
+                "Lancer une série appelée « Villes invisibles » avec une image par semaine",
+                "Ouvrir une galerie"
+            ],
+            answer: 2,
+            explain: "آدم يخطط لسلسلة «مدن غير مرئية»، ينشر فيها صورة أسبوعيًا على منصة شخصية."
+        },
+        {
+            id: "fr1su4-929",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 4 : Créer et diffuser son art",
+            topic: "Structures du projet",
+            level: "متوسط",
+            text: "Quelle expression sert à exprimer un projet ou un but ?",
+            options: [
+                "Il ne faut pas",
+                "Pourtant / en revanche",
+                "Je compte / je prévois de / afin de",
+                "À cause de / parce que"
+            ],
+            answer: 2,
+            explain: "التعبير عن المشروع والهدف يكون بـ«je compte, je prévois de, afin de, pour»."
+        },
+        {
+            id: "fr1su4-930",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 4 : Créer et diffuser son art",
+            topic: "Format et légende",
+            level: "متوسط",
+            text: "Que fait Adam avant de publier une création ?",
+            options: [
+                "Il copie une légende existante",
+                "Il choisit un format adapté à la plateforme et écrit une légende pour expliquer son intention",
+                "Il publie sans préparation",
+                "Il attend les commentaires"
+            ],
+            answer: 1,
+            explain: "قبل النشر يختار آدم الصيغة المناسبة للمنصة ويكتب تعليقًا يوضح نيته من العمل."
+        },
+        {
+            id: "fr1su4-931",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Leçon 4 : Créer et diffuser son art",
+            topic: "Diffuser et créer",
+            level: "متوسط",
+            text: "Quelle leçon Adam tire-t-il de son expérience ?",
+            options: [
+                "Diffuser une création demande autant de réflexion que la créer",
+                "Diffuser est plus facile que créer",
+                "Publier est inutile",
+                "Créer suffit sans réfléchir"
+            ],
+            answer: 0,
+            explain: "خلاصة آدم أن النشر يحتاج تفكيرًا مماثلًا للإنشاء، من الحقوق إلى الصيغة والجمهور."
+        },
+        {
+            id: "fr1su4-932",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Théâtre et expression artistique",
+            topic: "Molière",
+            level: "متوسط",
+            text: "Qui est Molière ?",
+            options: [
+                "Un réalisateur de cinéma",
+                "Un romancier du XIXe siècle",
+                "Un peintre cubiste",
+                "Le plus grand auteur de théâtre comique français, acteur, metteur en scène et dramaturge"
+            ],
+            answer: 3,
+            explain: "موليير أكبر كاتب كوميدي في المسرح الفرنسي، وكان ممثلًا ومخرجًا وكاتبًا، وانتقد مجتمعه بال humor والذكاء."
+        },
+        {
+            id: "fr1su4-933",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Théâtre et expression artistique",
+            topic: "Le Misanthrope",
+            level: "متوسط",
+            text: "De quoi parle « Le Misanthrope » ?",
+            options: [
+                "D’une famille ruinée par l’argent",
+                "D’un peintre et de son tableau blanc",
+                "D’un jeune surfeur accidenté",
+                "Du conflit entre sincérité et conventions sociales : Alceste déteste l’hypocrisie et aime Célimène"
+            ],
+            answer: 3,
+            explain: "الرواية المسرحية تعرض ألسست الذي يكره النفاق ويحب سيليمين المنافقة اجتماعيًا، فتصطدم الصراحة بالأعراف."
+        },
+        {
+            id: "fr1su4-934",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Théâtre et expression artistique",
+            topic: "Le théâtre de Molière",
+            level: "متوسط",
+            text: "À quoi Molière utilisait-il la comédie ?",
+            options: [
+                "Pour vendre des billets",
+                "Pour amuser sans message",
+                "Pour faire l’éloge du pouvoir",
+                "Pour dénoncer l’hypocrisie, le faux savoir et les ridicules de la société"
+            ],
+            answer: 3,
+            explain: "استخدم موليير الكوميديا لفضح النفاق والعلم الزائف وسخافات المجتمع، ولذلك ما زالت مسرحياته تُعرض في العالم."
+        },
+        {
+            id: "fr1su4-935",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Théâtre et expression artistique",
+            topic: "Yasmina Reza",
+            level: "متوسط",
+            text: "Quels thèmes Yasmina Reza explore-t-elle ?",
+            options: [
+                "Les relations humaines, l’art, le pouvoir et les non-dits",
+                "Les voyages et la nature",
+                "La mode et le budget",
+                "Le sport et l’alimentation"
+            ],
+            answer: 0,
+            explain: "ياسمينة رضا كاتبة مسرحية وروائية معاصرة تستكشف العلاقات الإنسانية والفن والسلطة وما لا يُقال، بأسلوب دقيق وطريف."
+        },
+        {
+            id: "fr1su4-936",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Théâtre et expression artistique",
+            topic: "« Art »",
+            level: "متوسط",
+            text: "Que raconte la pièce « Art » de Yasmina Reza ?",
+            options: [
+                "Trois amis se disputent après que l’un d’eux a acheté un tableau tout blanc très cher",
+                "Une actrice entre en scène en silence",
+                "Un père se ruine pour ses filles",
+                "Un peintre cubiste explique son œuvre"
+            ],
+            answer: 0,
+            explain: "المسرحية تبدأ بلوحة بيضاء باهظة الثمن، فتتحول المناقشة في الفن إلى جدال في الصداقة والذوق والأنانية والتلاعب."
+        },
+        {
+            id: "fr1su4-937",
+            unit: "Unité 4 : Art moderne, cinéma et théâtre",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Théâtre et expression artistique",
+            topic: "Comparaison des deux auteurs",
+            level: "متوسط",
+            text: "Quelle comparaison le Point culture propose-t-il entre les deux auteurs ?",
+            options: [
+                "Molière critiquait la société de son temps et Yasmina Reza parle de nos relations et de l’art aujourd’hui",
+                "Les deux écrivent la même pièce",
+                "Molière écrit pour le cinéma et Reza pour la télévision",
+                "Les deux sont des romanciers du XIXe siècle"
+            ],
+            answer: 0,
+            explain: "المقارنة بين مسرح موليير الذي ينتقد مجتمع القرن السابع عشر ومسرح رضا الذي يناقش علاقاتنا والفن اليوم."
         }
     ]
 };
