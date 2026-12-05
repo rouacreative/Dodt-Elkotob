@@ -1143,7 +1143,7 @@ export const bank: Bank = {
                 "ibamos"
             ],
             answer: 0,
-            explain: "مع nosotros: íbamos، بتشديد الياء في الماضي الناقص. (ص٩٥)"
+            explain: "مع nosotros: íbamos، بعلامة الأكسنت على حرف i في الماضي الناقص. (ص٩٥)"
         },
         {
             id: "es3s-3010",
