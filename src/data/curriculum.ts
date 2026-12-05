@@ -1020,6 +1020,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "العلوم",
                         "name": "العلوم",
+                    "bankId": "sci2p-t1",
                         "resources": [
                             {
                                 "label": "العلوم باللغة العربية",

@@ -72,18 +72,19 @@ import { bank as b68 } from './rel1-t1';
 import { bank as b69 } from './sc5-t1';
 import { bank as b70 } from './sc6-t1';
 import { bank as b71 } from './sci1p-t1';
-import { bank as b72 } from './sci3prep-t1-l1';
-import { bank as b73 } from './science4-t1';
-import { bank as b74 } from './so5-t1';
-import { bank as b75 } from './soc1p-t1';
-import { bank as b76 } from './soc2p-t1';
-import { bank as b77 } from './soc3p-t1';
-import { bank as b78 } from './soc4-t1';
-import { bank as b79 } from './soc6-t1';
-import { bank as b80 } from './th5-t1';
-import { bank as b81 } from './thr1p-t1';
-import { bank as b82 } from './thr3p-t1';
-import { bank as b83 } from './thr4-t1';
+import { bank as b72 } from './sci2p-t1';
+import { bank as b73 } from './sci3prep-t1-l1';
+import { bank as b74 } from './science4-t1';
+import { bank as b75 } from './so5-t1';
+import { bank as b76 } from './soc1p-t1';
+import { bank as b77 } from './soc2p-t1';
+import { bank as b78 } from './soc3p-t1';
+import { bank as b79 } from './soc4-t1';
+import { bank as b80 } from './soc6-t1';
+import { bank as b81 } from './th5-t1';
+import { bank as b82 } from './thr1p-t1';
+import { bank as b83 } from './thr3p-t1';
+import { bank as b84 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -170,4 +171,5 @@ export const banks: Bank[] = [
     b81,
     b82,
     b83,
+    b84,
 ];
