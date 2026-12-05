@@ -8664,6 +8664,54 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "نفس التمرين: صيغة « être » مع « les magasins » في subjonctif هي « soient »، مع بقاء « encore ouverts » كما هي في الجملة الأصلية."
+        },
+        {
+            id: "fr2su2-957",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            topic: "laisser/faire + infinitif",
+            level: "متوسط",
+            text: "Avec quel type de verbe « laisser » et « faire » se construisent-ils dans ce chapitre ?",
+            options: [
+                "avec un infinitif",
+                "avec un participe passé",
+                "avec un subjonctif",
+                "avec un gérondif"
+            ],
+            answer: 0,
+            explain: "جدول « L'infinitif » في ص٢٤ ينص على أن « laisser » و« faire » يُبنيان مع جملة فعلها في المصدر: « Il faut laisser lire votre enfant. Il faut faire lire votre enfant. »"
+        },
+        {
+            id: "fr2su2-958",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            topic: "فهم النموذج",
+            level: "متوسط",
+            text: "Que veut dire : « Vos enfants, il faut les faire travailler mais il faut aussi les laisser jouer. » ?",
+            options: [
+                "il faut les laisser travailler et les obliger à jouer",
+                "il faut les obliger à travailler et leur permettre de jouer",
+                "il faut les empêcher de travailler et de jouer",
+                "il faut travailler et jouer avec eux"
+            ],
+            answer: 1,
+            explain: "المثال المطبوع في ص٢٤ يفرّق بين الفعلين: « faire » تعني الإلزام والحمل على الفعل، و« laisser » تعني الإذن والسماح، فالجملة تجمع بين الواجب (« travailler ») والمسموح (« jouer »)."
+        },
+        {
+            id: "fr2su3-968",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            topic: "فهم الشهادة",
+            level: "متوسط",
+            text: "Comment Jean circule-t-il dans Paris ?",
+            options: [
+                "il prend sa voiture chaque jour pour aller travailler",
+                "il circule uniquement à vélo dans la capitale",
+                "il marche, prend le train, le métro, l'autobus et parfois un taxi",
+                "il loue une voiture avec chauffeur pour la semaine"
+            ],
+            answer: 2,
+            explain: "يقول Jean في شهادته: « Je marche pas mal, je prends le train, le métro, l'autobus, des taxis… Je fais aussi de l'auto-stop. Même dans Paris, ça marche ! » أما استئجار سيارة مع سائق فهي طريقة Yann في نهاية الأسبوع."
         }
     ]
 };
