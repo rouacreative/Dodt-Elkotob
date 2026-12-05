@@ -24,6 +24,8 @@ import { paper as p19, images as i19 } from './physics-sec3-m3';
 import { paper as p20, images as i20 } from './physics-sec3-m4';
 import { paper as p21 } from './phy-sec3-model-1';
 import { paper as p22 } from './phy-sec3-model-2';
+import { paper as p23 } from './chem-sec3-model-1';
+import { paper as p24 } from './chem-sec3-model-2';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -49,6 +51,8 @@ const RAW: ModelPaper[] = [
     p20,
     p21,
     p22,
+    p23,
+    p24,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
