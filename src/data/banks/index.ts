@@ -33,26 +33,27 @@ import { bank as b29 } from './islamic3-t1';
 import { bank as b30 } from './islamic5-t1';
 import { bank as b31 } from './lib4-t1';
 import { bank as b32 } from './lib5-t1';
-import { bank as b33 } from './ma5-t1';
-import { bank as b34 } from './math1-t1';
-import { bank as b35 } from './math1p-t1';
-import { bank as b36 } from './math2-t1';
-import { bank as b37 } from './math3-t1';
-import { bank as b38 } from './math3p-t1-u1';
-import { bank as b39 } from './math6-t1-u1';
-import { bank as b40 } from './mt4-t1';
-import { bank as b41 } from './rc1-t1';
-import { bank as b42 } from './rel1-t1';
-import { bank as b43 } from './sc5-t1';
-import { bank as b44 } from './sc6-t1';
-import { bank as b45 } from './sci1p-t1';
-import { bank as b46 } from './sci3prep-t1-l1';
-import { bank as b47 } from './science4-t1';
-import { bank as b48 } from './so5-t1';
-import { bank as b49 } from './soc1p-t1';
-import { bank as b50 } from './soc4-t1';
-import { bank as b51 } from './soc6-t1';
-import { bank as b52 } from './thr4-t1';
+import { bank as b33 } from './lib6-t1';
+import { bank as b34 } from './ma5-t1';
+import { bank as b35 } from './math1-t1';
+import { bank as b36 } from './math1p-t1';
+import { bank as b37 } from './math2-t1';
+import { bank as b38 } from './math3-t1';
+import { bank as b39 } from './math3p-t1-u1';
+import { bank as b40 } from './math6-t1-u1';
+import { bank as b41 } from './mt4-t1';
+import { bank as b42 } from './rc1-t1';
+import { bank as b43 } from './rel1-t1';
+import { bank as b44 } from './sc5-t1';
+import { bank as b45 } from './sc6-t1';
+import { bank as b46 } from './sci1p-t1';
+import { bank as b47 } from './sci3prep-t1-l1';
+import { bank as b48 } from './science4-t1';
+import { bank as b49 } from './so5-t1';
+import { bank as b50 } from './soc1p-t1';
+import { bank as b51 } from './soc4-t1';
+import { bank as b52 } from './soc6-t1';
+import { bank as b53 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -108,4 +109,5 @@ export const banks: Bank[] = [
     b50,
     b51,
     b52,
+    b53,
 ];
