@@ -6376,6 +6376,342 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "اللاحق يُعبَّر عنه بـ « après que » أو « après + infinitif passé »، كما في: « Nous avons décidé de partir après avoir écouté les informations. »، والأسبق بـ « avant que » + subjonctif."
+        },
+        {
+            id: "fr2su4-939",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "الغضب واللامبالاة",
+            level: "متوسط",
+            text: "Quelle phrase reproche à l'autre de se donner de l'importance ?",
+            options: [
+                "Pour qui vous prenez-vous ?",
+                "Je m'en moque !",
+                "Ça m'est complètement égal.",
+                "Faites pour le mieux !"
+            ],
+            answer: 0,
+            explain: "من عبارات الغضب في الدرس: « Pour qui vous prenez-vous ? » و« Non, mais, tu me prends pour qui ? »، وكلتاهما تعبير عن الاستنكار والغضب."
+        },
+        {
+            id: "fr2su4-940",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "الغضب واللامبالاة",
+            level: "متوسط",
+            text: "Quelle phrase montre que l'on n'a pas d'avis sur la question ?",
+            options: [
+                "J'en ai assez de vos histoires !",
+                "Je n'ai pas d'idée sur la question.",
+                "Et vous voudriez que j'oublie tout ?",
+                "Vous êtes complètement folle !"
+            ],
+            answer: 1,
+            explain: "عبارات اللامبالاة في الدرس تشمل: « Je n'ai pas d'idée sur la question. » و« Je m'en moque ! » و« Ça ne m'intéresse pas. »"
+        },
+        {
+            id: "fr2su4-941",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
+            topic: "الغضب واللامبالاة",
+            level: "صعب",
+            text: "Dans quel but emploie-t-on « J'en ai assez de vos histoires ! » ?",
+            options: [
+                "pour exprimer l'indifférence",
+                "pour demander une permission",
+                "pour exprimer la colère et la lassitude",
+                "pour exprimer l'incompréhension"
+            ],
+            answer: 2,
+            explain: "العبارة من مجموعة « La colère »، وهي تفيد الضيق من كثرة ما يرويه الآخر، لا اللامبالاة."
+        },
+        {
+            id: "fr2su4-942",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
+            topic: "التعبير عن السبب",
+            level: "متوسط",
+            text: "Par quel type de proposition la cause est-elle le plus fréquemment exprimée ?",
+            options: [
+                "une proposition qui commence par « puisque »",
+                "une proposition qui commence par « comme »",
+                "un groupe nominal introduit par « malgré »",
+                "une proposition qui commence par « parce que »"
+            ],
+            answer: 3,
+            explain: "جدول « LA CAUSE (2) » ينص على أن السبب يُعبَّر عنه في أغلب الأحيان بجملة تبدأ بـ « parce que »، أما « puisque » و« comme » فيقدمان حججًا واضحة بشكل خاص."
+        },
+        {
+            id: "fr2su4-943",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
+            topic: "التعبير عن السبب",
+            level: "صعب",
+            text: "Où se placent généralement les propositions introduites par « puisque » et « comme » ?",
+            options: [
+                "avant la proposition principale",
+                "après la proposition principale",
+                "en fin de phrase, après le verbe",
+                "entre le sujet et le verbe"
+            ],
+            answer: 0,
+            explain: "تنبيه الدرس: الجمل التي تبدأ بـ « puisque » أو « comme » تُوضع عادة قبل الجملة الرئيسية، كما في: « Puisque tu ne veux pas arrêter de fumer, je m'en vais. »"
+        },
+        {
+            id: "fr2su4-944",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            topic: "التعبير عن السبب",
+            level: "متوسط",
+            text: "Complétez en rejetant l'argument : « Je ne dois pas respirer la fumée ... tu fumes. »",
+            options: [
+                "parce que",
+                "sous prétexte que",
+                "puisque",
+                "grâce à ce que"
+            ],
+            answer: 1,
+            explain: "« sous prétexte que » يقدّم حجة يرفضها المتكلم، كما في: « Je ne dois pas respirer la fumée sous prétexte que tu fumes. »"
+        },
+        {
+            id: "fr2su4-945",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            topic: "التعبير عن السبب",
+            level: "صعب",
+            text: "Rejetez l'argument : « Vous êtes en retard : vous pouvez dépasser la vitesse autorisée. »",
+            options: [
+                "Ce n'est pas parce que vous dépassez la vitesse autorisée que vous êtes en retard.",
+                "Puisque vous êtes en retard, vous pouvez dépasser la vitesse autorisée.",
+                "Ce n'est pas parce que vous êtes en retard que vous pouvez dépasser la vitesse autorisée.",
+                "Sous prétexte que vous êtes en retard, vous ne pouvez pas dépasser la vitesse autorisée."
+            ],
+            answer: 2,
+            explain: "صيغة الرفض هي « Ce n'est pas parce que… que… »، فتأتي الحجة المرفوضة بعد « parce que » والنتيجة بعد « que »."
+        },
+        {
+            id: "fr2su4-946",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "طلب الإذن",
+            level: "متوسط",
+            text: "Comment demande-t-on poliment la permission de sortir ce soir, sur le modèle du livre ?",
+            options: [
+                "Ça te dérangerait de sortir ce soir ?",
+                "Je veux que tu sortes ce soir.",
+                "Ça me dérangerait que tu sortes ce soir.",
+                "Ça te dérangerait que je sorte ce soir ?"
+            ],
+            answer: 3,
+            explain: "الطلب المؤدب يكون بـ « Ça te dérangerait que + subjonctif »، كما في: « Ça te dérangerait qu'on mette un peu de musique ? »"
+        },
+        {
+            id: "fr2su4-947",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "التعبير عن الشعور",
+            level: "متوسط",
+            text: "Quelle expression du livre exprime qu'on ne trouve pas une chose normale ?",
+            options: [
+                "Je ne trouve pas normal que…",
+                "Je ne trouve pas que…",
+                "Il est normal de…",
+                "Je trouve normal que…"
+            ],
+            answer: 0,
+            explain: "من عبارات الشعور والرأي في الدرس: « Je ne trouve pas normal que… » و« Je trouve désagréable que… »، وكلتاهما تتبعها صيغة subjonctif."
+        },
+        {
+            id: "fr2su4-948",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            topic: "فهم الحوار",
+            level: "متوسط",
+            text: "À quelle fréquence M. Prévost voit-il ses amis depuis qu'il a arrêté de fumer ?",
+            options: [
+                "tous les deux mois",
+                "tous les quinze jours",
+                "une fois par an",
+                "tous les jours"
+            ],
+            answer: 1,
+            explain: "يقول السيد بريفو في الحوار إنهما يلتقيان « on se voit à peu près tous les quinze jours »."
+        },
+        {
+            id: "fr2su5-937",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "التهديد",
+            level: "متوسط",
+            text: "Quelle phrase menace l'autre en l'avertissant sur ses paroles ?",
+            options: [
+                "Vous pouvez répéter ?",
+                "Sincèrement, je n'y comprends rien.",
+                "Vous devriez faire attention à ce que vous dites !",
+                "Ça ne me paraît pas très clair !"
+            ],
+            answer: 2,
+            explain: "من عبارات التهديد في الدرس: « Vous devriez faire attention à ce que vous dites ! » و« À votre place, je parlerais autrement ! »"
+        },
+        {
+            id: "fr2su5-938",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "عدم الفهم",
+            level: "متوسط",
+            text: "Quelle phrase demande à l'interlocuteur de répéter ?",
+            options: [
+                "Vous pouvez m'expliquer ?",
+                "Je ne vois pas du tout.",
+                "Ça ne se passera pas comme ça !",
+                "Vous pouvez répéter ?"
+            ],
+            answer: 3,
+            explain: "عبارات عدم الفهم تشمل طلب الإعادة: « Vous pouvez répéter ? »، وطلب الشرح: « Vous pouvez m'expliquer ? »"
+        },
+        {
+            id: "fr2su5-939",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
+            topic: "عدم الفهم",
+            level: "صعب",
+            text: "Quelle phrase dit qu'on n'a absolument rien compris ?",
+            options: [
+                "C'est bien simple ; je n'ai absolument rien compris.",
+                "C'est bien simple ; je ne vois pas.",
+                "Ça ne me paraît pas très clair !",
+                "Je vous assure que cette affaire n'est pas finie !"
+            ],
+            answer: 0,
+            explain: "العبارة الأخيرة في قائمة « L'incompréhension » هي: « C'est bien simple ; je n'ai absolument rien compris. »، وفيها توكيد تام بعدم الفهم."
+        },
+        {
+            id: "fr2su5-940",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "فهم الحوارات",
+            level: "متوسط",
+            text: "Combien de fois par an la première personne interrogée achète-t-elle des vêtements ?",
+            options: [
+                "une fois par mois",
+                "deux ou trois fois par an",
+                "quatre fois par an",
+                "une fois tous les deux ans"
+            ],
+            answer: 1,
+            explain: "تقول السيدة في الحوار الأول: « nous sommes quatre à la maison, alors deux ou trois fois par an, nous prenons la voiture pour aller à Troyes »."
+        },
+        {
+            id: "fr2su5-941",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "فهم الحوارات",
+            level: "متوسط",
+            text: "Pourquoi l'homme interrogé n'aime-t-il pas entrer dans un magasin ?",
+            options: [
+                "parce qu'il trouve les prix trop élevés",
+                "parce qu'il n'aime pas les grands magasins",
+                "parce qu'il se sent mal dès qu'il entre dans un magasin",
+                "parce qu'il préfère les magasins d'usine"
+            ],
+            answer: 2,
+            explain: "يقول الرجل: « dès que j'entre dans un magasin, je me sens mal »، ولهذا زوجته هي التي تشتري ملابسه."
+        },
+        {
+            id: "fr2su5-942",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "فهم الحوارات",
+            level: "صعب",
+            text: "Quel avantage la jeune fille trouve-t-elle aux magasins de dépôt-vente ?",
+            options: [
+                "on y trouve des articles de l'année précédente",
+                "on y trouve tout sans courir à droite et à gauche",
+                "on y paie moins cher parce que ce sont des magasins d'usine",
+                "on y achète des vêtements d'occasion et on y fait de bonnes affaires"
+            ],
+            answer: 3,
+            explain: "تقول الفتاة إنها تجد في « magasins de dépôt-vente » ملابس مستعملة « des vêtements d'occasion » و« On peut y faire de bonnes affaires ! »"
+        },
+        {
+            id: "fr2su5-943",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
+            topic: "التعبير عن الغرض",
+            level: "صعب",
+            text: "Que remarque le livre à propos de « pour que… il faut que… » ?",
+            options: [
+                "ils expriment une condition nécessaire à la réalisation d'un objectif",
+                "ils expriment une conséquence déjà réalisée",
+                "ils expriment une opposition entre deux idées",
+                "ils expriment une hypothèse impossible"
+            ],
+            answer: 0,
+            explain: "ملاحظة الدرس: « pour que…, il faut que… » يعبّران عن شرط لازم لتحقيق هدف، كما في: « Pour que vous ayez la réduction, il faut que… »"
+        },
+        {
+            id: "fr2su5-944",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            topic: "صيغة المصدر مع en",
+            level: "متوسط",
+            text: "Complétez sur le modèle du livre : « ... deux CD, vous payez moins. »",
+            options: [
+                "Acheter",
+                "En achetant",
+                "Achetant",
+                "Pour acheter"
+            ],
+            answer: 1,
+            explain: "النموذج في الدرس: « En achetant deux CD, vous payez moins. »، أي « si vous achetez deux CD », فـ« en + participe présent » تفيد الشرط هنا."
+        },
+        {
+            id: "fr2su5-945",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Selon la réponse du courrier des lecteurs, quel est l'objectif d'une publicité ?",
+            options: [
+                "faire acheter à tout prix",
+                "annoncer des réductions sur des articles indisponibles",
+                "informer les clients",
+                "obliger le commerçant à vendre tout ce qui est affiché"
+            ],
+            answer: 2,
+            explain: "ترد الإجابة: « Une publicité a pour objectif d'informer les clients. »، ثم تبيّن أن الإعلان عن تخفيضات على سلع غير متاحة يخالف القانون."
+        },
+        {
+            id: "fr2su5-946",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "فهم النص",
+            level: "صعب",
+            text: "Que risque un commerçant qui vend des produits à des prix supérieurs à ceux affichés ?",
+            options: [
+                "il doit seulement rembourser la différence",
+                "il ne risque rien si l'article est encore disponible",
+                "il peut être poursuivi pour refus de vente",
+                "il est coupable de publicité mensongère"
+            ],
+            answer: 3,
+            explain: "تقول الإجابة: « un commerçant qui vend des produits à des prix supérieurs à ceux affichés est coupable de publicité mensongère »، ويمكن تقديم شكوى ضده."
+        },
+        {
+            id: "fr2su5-947",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "العبارة المشاركة",
+            level: "صعب",
+            text: "Dans « Le vendeur ne pouvant me renseigner, j'ai appelé un responsable », quelle construction est employée ?",
+            options: [
+                "une proposition participiale, car les deux sujets sont différents",
+                "un gérondif, car le sujet est le même",
+                "une subordonnée de but introduite par « afin que »",
+                "une complétive au subjonctif"
+            ],
+            answer: 0,
+            explain: "حين يختلف الفاعلان تُستعمل العبارة المشاركة (proposition participiale)، كما في المثال، وحين يتحد الفاعلان يكون اسم الفاعل معطوفًا على فاعل الجملة الرئيسية."
         }
     ]
 };
