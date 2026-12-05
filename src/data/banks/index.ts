@@ -71,13 +71,14 @@ import { bank as b67 } from './sci3prep-t1-l1';
 import { bank as b68 } from './science4-t1';
 import { bank as b69 } from './so5-t1';
 import { bank as b70 } from './soc1p-t1';
-import { bank as b71 } from './soc3p-t1';
-import { bank as b72 } from './soc4-t1';
-import { bank as b73 } from './soc6-t1';
-import { bank as b74 } from './th5-t1';
-import { bank as b75 } from './thr1p-t1';
-import { bank as b76 } from './thr3p-t1';
-import { bank as b77 } from './thr4-t1';
+import { bank as b71 } from './soc2p-t1';
+import { bank as b72 } from './soc3p-t1';
+import { bank as b73 } from './soc4-t1';
+import { bank as b74 } from './soc6-t1';
+import { bank as b75 } from './th5-t1';
+import { bank as b76 } from './thr1p-t1';
+import { bank as b77 } from './thr3p-t1';
+import { bank as b78 } from './thr4-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -158,4 +159,5 @@ export const banks: Bank[] = [
     b75,
     b76,
     b77,
+    b78,
 ];
