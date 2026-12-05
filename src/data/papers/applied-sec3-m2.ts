@@ -46,6 +46,7 @@ export const paper: ModelPaper = {
     year: "sec-3",
     kind: "ministry",
     sourceUrl: "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/Guidance_models_2025_2026/Applid_Math_AR_3Secondary_2.pdf",
+    minutes: 120,
     questions: [
         {
             n: 1,

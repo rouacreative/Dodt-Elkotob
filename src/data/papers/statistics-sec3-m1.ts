@@ -18,6 +18,7 @@ export const paper: ModelPaper = {
     year: "sec-3",
     kind: "ministry",
     sourceUrl: "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/Guidance_models_2025_2026/Statistics_EN__3_Secondary_1.pdf",
+    minutes: 180,
     questions: [
         {
             n: 1,
