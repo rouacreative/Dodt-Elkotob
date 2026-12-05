@@ -43,7 +43,7 @@ import { bank as b39 } from './isl2p-t1';
 import { bank as b40 } from './isl4-t1';
 import { bank as b41 } from './islamic2-t1';
 import { bank as b42 } from './islamic3-t1';
-import { bank as b43 } from './islamic3p-t1-u1';
+import { bank as b43 } from './islamic3p-t1';
 import { bank as b44 } from './islamic5-t1';
 import { bank as b45 } from './lib1p-t1';
 import { bank as b46 } from './lib4-t1';
