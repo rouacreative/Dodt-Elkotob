@@ -1827,7 +1827,7 @@ export const bank: Bank = {
             options: [
                 "C’est une romancière du XIXe siècle",
                 "C’est une réalisatrice de cinéma",
-                "C’est une écrivaine française contemporaine, prix Nobel de littérature ٢٠٢٢",
+                "C’est une écrivaine française contemporaine, prix Nobel de littérature 2022",
                 "C’est une journaliste sportive"
             ],
             answer: 2,

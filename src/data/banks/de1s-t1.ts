@@ -705,7 +705,7 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Welche Wohnung hat zwei Zimmer?",
             options: [
-                "die ٢-Zimmer-Wohnung",
+                "die 2-Zimmer-Wohnung",
                 "die Ferienwohnung",
                 "die Kaution",
                 "die Monatsmiete"

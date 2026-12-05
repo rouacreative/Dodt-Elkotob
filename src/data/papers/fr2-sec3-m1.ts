@@ -27,7 +27,7 @@ export const paper: ModelPaper = {
                 "être au + sport"
             ],
             answer: 1,
-            why: "La règle de l'unité ١ : en général on utilise faire du / de la / d' + sport, par exemple je fais du judo.",
+            why: "La règle de l'unité 1 : en général on utilise faire du / de la / d' + sport, par exemple je fais du judo.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -102,7 +102,7 @@ export const paper: ModelPaper = {
                 "jouer du"
             ],
             answer: 1,
-            why: "Pour un sport avec ballon on dit jouer au hand, comme dans le dialogue de l'unité ١.",
+            why: "Pour un sport avec ballon on dit jouer au hand, comme dans le dialogue de l'unité 1.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -192,7 +192,7 @@ export const paper: ModelPaper = {
                 "leurs"
             ],
             answer: 1,
-            why: "Le pronom COI qui remplace « à tes parents » est leur : je leur envoie un SMS (leçon ٢, unité ١).",
+            why: "Le pronom COI qui remplace « à tes parents » est leur : je leur envoie un SMS (leçon 2, unité 1).",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -312,7 +312,7 @@ export const paper: ModelPaper = {
                 "Oui"
             ],
             answer: 1,
-            why: "La question est négative et la réponse est affirmative, donc on emploie Si (leçon ٣, unité ١).",
+            why: "La question est négative et la réponse est affirmative, donc on emploie Si (leçon 3, unité 1).",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -597,14 +597,14 @@ export const paper: ModelPaper = {
                 "en"
             ],
             answer: 3,
-            why: "Avec une quantité précise on garde en : j'en mets cinq, comme j'en mets ٢٥٠ grammes.",
+            why: "Avec une quantité précise on garde en : j'en mets cinq, comme j'en mets 250 grammes.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 40,
-            text: "Le nombre ٢٠٠ s'écrit",
+            text: "Le nombre 200 s'écrit",
             options: [
                 "deux centss",
                 "deux centes",
@@ -612,14 +612,14 @@ export const paper: ModelPaper = {
                 "deux cent"
             ],
             answer: 2,
-            why: "Cent prend un s quand il est multiplié et terminé : ٢٠٠ s'écrit deux cents.",
+            why: "Cent prend un s quand il est multiplié et terminé : 200 s'écrit deux cents.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 41,
-            text: "Le nombre ٢٠٤ s'écrit",
+            text: "Le nombre 204 s'écrit",
             options: [
                 "deux cent quatre",
                 "deux cents quatres",
@@ -627,7 +627,7 @@ export const paper: ModelPaper = {
                 "deux cent quatre cents"
             ],
             answer: 0,
-            why: "Cent s'écrit sans s quand il est suivi d'un autre nombre : ٢٠٤ s'écrit deux cent quatre.",
+            why: "Cent s'écrit sans s quand il est suivi d'un autre nombre : 204 s'écrit deux cent quatre.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -642,7 +642,7 @@ export const paper: ModelPaper = {
                 "Où est-ce que tu achètes le lait ?"
             ],
             answer: 3,
-            why: "Après le mot interrogatif on place est-ce que : où est-ce que j'achète le lait ? (leçon ٣, unité ٢).",
+            why: "Après le mot interrogatif on place est-ce que : où est-ce que j'achète le lait ? (leçon 3, unité 2).",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"

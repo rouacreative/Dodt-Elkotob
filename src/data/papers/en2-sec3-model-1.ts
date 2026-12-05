@@ -27,7 +27,7 @@ export const paper: ModelPaper = {
                 "a short holiday from school"
             ],
             answer: 2,
-            why: "Ambition is the strong wish to achieve something in the future, as in Unit ١ 'Learning & Ambition'.",
+            why: "Ambition is the strong wish to achieve something in the future, as in Unit 1 'Learning & Ambition'.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -57,7 +57,7 @@ export const paper: ModelPaper = {
                 "a difficult question in an exam"
             ],
             answer: 0,
-            why: "Achievement is something good that you succeed in doing after effort, and it is part of the Unit ١ vocabulary.",
+            why: "Achievement is something good that you succeed in doing after effort, and it is part of the Unit 1 vocabulary.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -87,7 +87,7 @@ export const paper: ModelPaper = {
                 "competing against your classmates"
             ],
             answer: 2,
-            why: "Teamwork means working together with other people to reach a goal, and it is a core value in Units ١ and ٣.",
+            why: "Teamwork means working together with other people to reach a goal, and it is a core value in Units 1 and 3.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -177,7 +177,7 @@ export const paper: ModelPaper = {
                 "actions happening now"
             ],
             answer: 3,
-            why: "Unit ١ grammar explains that the present continuous describes actions happening now.",
+            why: "Unit 1 grammar explains that the present continuous describes actions happening now.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -252,7 +252,7 @@ export const paper: ModelPaper = {
                 "a person who works without payment to help others"
             ],
             answer: 3,
-            why: "A volunteer works without payment to help others, and volunteering is part of the Unit ٢ vocabulary.",
+            why: "A volunteer works without payment to help others, and volunteering is part of the Unit 2 vocabulary.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -267,7 +267,7 @@ export const paper: ModelPaper = {
                 "a doctor who treats players"
             ],
             answer: 2,
-            why: "A coach is the person who trains a sports team, one of the Unit ٢ words.",
+            why: "A coach is the person who trains a sports team, one of the Unit 2 words.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -282,7 +282,7 @@ export const paper: ModelPaper = {
                 "a prize you win in a match"
             ],
             answer: 1,
-            why: "Responsibility is a duty you must take care of, and it is a core value in Units ١, ٢ and ٣.",
+            why: "Responsibility is a duty you must take care of, and it is a core value in Units 1, 2 and 3.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -297,7 +297,7 @@ export const paper: ModelPaper = {
                 "travelling to another country"
             ],
             answer: 0,
-            why: "Civic engagement means taking part in the life of your community, a Unit ٢ life skill.",
+            why: "Civic engagement means taking part in the life of your community, a Unit 2 life skill.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -312,7 +312,7 @@ export const paper: ModelPaper = {
                 "a person who wins first place in a competition"
             ],
             answer: 3,
-            why: "A champion is a person who wins first place in a competition, from the Unit ٢ vocabulary list.",
+            why: "A champion is a person who wins first place in a competition, from the Unit 2 vocabulary list.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -327,7 +327,7 @@ export const paper: ModelPaper = {
                 "adjective + er"
             ],
             answer: 0,
-            why: "Unit ٢ grammar shows that long adjectives form the comparative with 'more' (e.g. more difficult) and the superlative with 'most'.",
+            why: "Unit 2 grammar shows that long adjectives form the comparative with 'more' (e.g. more difficult) and the superlative with 'most'.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -357,7 +357,7 @@ export const paper: ModelPaper = {
                 "the most + adjective"
             ],
             answer: 3,
-            why: "Long adjectives form the superlative with 'the most' (e.g. the most difficult), as shown in Unit ٢ grammar.",
+            why: "Long adjectives form the superlative with 'the most' (e.g. the most difficult), as shown in Unit 2 grammar.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -417,7 +417,7 @@ export const paper: ModelPaper = {
                 "advice"
             ],
             answer: 0,
-            why: "Unit ٣ grammar explains that 'can' expresses ability, as in 'She can write code'.",
+            why: "Unit 3 grammar explains that 'can' expresses ability, as in 'She can write code'.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -432,7 +432,7 @@ export const paper: ModelPaper = {
                 "a completed action"
             ],
             answer: 2,
-            why: "Unit ٣ grammar explains that 'should' is used to give advice, as in 'You should practise every day'.",
+            why: "Unit 3 grammar explains that 'should' is used to give advice, as in 'You should practise every day'.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -462,7 +462,7 @@ export const paper: ModelPaper = {
                 "a person who teaches sports"
             ],
             answer: 2,
-            why: "A programmer is a person who writes computer programs, from the Unit ٣ vocabulary list.",
+            why: "A programmer is a person who writes computer programs, from the Unit 3 vocabulary list.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -492,7 +492,7 @@ export const paper: ModelPaper = {
                 "pieces of office furniture"
             ],
             answer: 0,
-            why: "Apps are the programs you use on a phone or tablet, part of the Unit ٣ vocabulary.",
+            why: "Apps are the programs you use on a phone or tablet, part of the Unit 3 vocabulary.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -507,7 +507,7 @@ export const paper: ModelPaper = {
                 "unable to understand ideas"
             ],
             answer: 1,
-            why: "A patient person is able to wait calmly without getting angry, one of the Unit ٣ words.",
+            why: "A patient person is able to wait calmly without getting angry, one of the Unit 3 words.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -522,7 +522,7 @@ export const paper: ModelPaper = {
                 "a person who writes stories"
             ],
             answer: 1,
-            why: "An engineer designs or builds machines and structures, from the Unit ٣ vocabulary list.",
+            why: "An engineer designs or builds machines and structures, from the Unit 3 vocabulary list.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -537,14 +537,14 @@ export const paper: ModelPaper = {
                 "to work alone in silence"
             ],
             answer: 2,
-            why: "To communicate means to share information with other people, a Unit ٣ vocabulary item.",
+            why: "To communicate means to share information with other people, a Unit 3 vocabulary item.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 36,
-            text: "In Unit ١, students write a social media post about",
+            text: "In Unit 1, students write a social media post about",
             options: [
                 "a sports match",
                 "their favourite food",
@@ -552,14 +552,14 @@ export const paper: ModelPaper = {
                 "a computer program"
             ],
             answer: 2,
-            why: "Unit ١ writing task is a social media post about study habits and goals of about ٣٠ to ٤٠ words.",
+            why: "Unit 1 writing task is a social media post about study habits and goals of about 30 to 40 words.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 37,
-            text: "In Unit ٢, students write a paragraph about",
+            text: "In Unit 2, students write a paragraph about",
             options: [
                 "their future job only",
                 "a computer programmer",
@@ -567,14 +567,14 @@ export const paper: ModelPaper = {
                 "a sports hero and community participation"
             ],
             answer: 3,
-            why: "Unit ٢ writing task is a paragraph about a sports hero and community participation.",
+            why: "Unit 2 writing task is a paragraph about a sports hero and community participation.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 38,
-            text: "In Unit ٣, students write a blog post about",
+            text: "In Unit 3, students write a blog post about",
             options: [
                 "their favourite book",
                 "a football match",
@@ -582,14 +582,14 @@ export const paper: ModelPaper = {
                 "how technology helps people at work"
             ],
             answer: 3,
-            why: "Unit ٣ writing task is a blog post about how technology helps people at work.",
+            why: "Unit 3 writing task is a blog post about how technology helps people at work.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 39,
-            text: "The life skills and core values of Unit ١ include",
+            text: "The life skills and core values of Unit 1 include",
             options: [
                 "digital literacy and coding",
                 "self-motivation, goal setting, perseverance and focus",
@@ -597,14 +597,14 @@ export const paper: ModelPaper = {
                 "career awareness only"
             ],
             answer: 1,
-            why: "Unit ١ life skills and core values are self-motivation, goal setting, perseverance and focus.",
+            why: "Unit 1 life skills and core values are self-motivation, goal setting, perseverance and focus.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 40,
-            text: "The life skills and core values of Unit ٢ include",
+            text: "The life skills and core values of Unit 2 include",
             options: [
                 "teamwork, respect, sportsmanship and civic responsibility",
                 "digital literacy and responsibility",
@@ -612,14 +612,14 @@ export const paper: ModelPaper = {
                 "career awareness and coding"
             ],
             answer: 0,
-            why: "Unit ٢ core values are teamwork, respect, sportsmanship and civic responsibility.",
+            why: "Unit 2 core values are teamwork, respect, sportsmanship and civic responsibility.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 41,
-            text: "The life skills and core values of Unit ٣ include",
+            text: "The life skills and core values of Unit 3 include",
             options: [
                 "perseverance and focus",
                 "digital literacy, collaboration, responsibility and career awareness",
@@ -627,7 +627,7 @@ export const paper: ModelPaper = {
                 "sportsmanship and civic responsibility"
             ],
             answer: 1,
-            why: "Unit ٣ core values are digital literacy, collaboration, responsibility and career awareness.",
+            why: "Unit 3 core values are digital literacy, collaboration, responsibility and career awareness.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -649,7 +649,7 @@ export const paper: ModelPaper = {
         },
         {
             n: 43,
-            text: "One of the speaking skills practised in Unit ١ is",
+            text: "One of the speaking skills practised in Unit 1 is",
             options: [
                 "solving equations",
                 "word stress and sentence rhythm",
@@ -657,7 +657,7 @@ export const paper: ModelPaper = {
                 "reading maps"
             ],
             answer: 1,
-            why: "Unit ١ speaking practice includes discussing future ambitions and practising word stress and sentence rhythm.",
+            why: "Unit 1 speaking practice includes discussing future ambitions and practising word stress and sentence rhythm.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"

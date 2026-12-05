@@ -399,7 +399,7 @@ export const bank: Bank = {
             lesson: "Unità 2: Ti piace lo sport?",
             topic: "Unità 2",
             level: "صعب",
-            text: "Secondo il testo «La pallavolo in Italia», che cosa ha vinto la nazionale femminile alle Olimpiadi del ٢٠٢٤?",
+            text: "Secondo il testo «La pallavolo in Italia», che cosa ha vinto la nazionale femminile alle Olimpiadi del 2024?",
             options: [
                 "la medaglia d'oro",
                 "la medaglia d'argento",
@@ -415,7 +415,7 @@ export const bank: Bank = {
             lesson: "Unità 2: Ti piace lo sport?",
             topic: "Unità 2",
             level: "صعب",
-            text: "Nel ٢٠٢٥ quale risultato hanno ottenuto la squadra femminile e la squadra maschile italiane?",
+            text: "Nel 2025 quale risultato hanno ottenuto la squadra femminile e la squadra maschile italiane?",
             options: [
                 "hanno vinto il campionato Mondiale",
                 "hanno vinto le Olimpiadi",
@@ -705,10 +705,10 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A che ora apre di mattina la maggior parte dei negozi in Italia?",
             options: [
-                "dalle ٨:٠٠ alle ١٢:٣٠",
-                "dalle ٩:٠٠ alle ٢١:٠٠",
-                "dalle ١٥:٣٠ alle ٢٠:٠٠",
-                "dalle ١٣:٠٠ alle ١٥:٣٠"
+                "dalle 8:00 alle 12:30",
+                "dalle 9:00 alle 21:00",
+                "dalle 15:30 alle 20:00",
+                "dalle 13:00 alle 15:30"
             ],
             answer: 0,
             explain: "حسب النص تفتح المتاجر عادة من الثامنة صباحًا حتى الثانية عشرة والنصف، ثم تعود بعد الظهر. (ص٦٠)"
@@ -721,10 +721,10 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale orario ha il supermercato secondo il testo?",
             options: [
-                "dalle ٩:٠٠ alle ٢١:٠٠ dal lunedì al sabato",
+                "dalle 9:00 alle 21:00 dal lunedì al sabato",
                 "dalle ٨:٠٠ alle ١٢:٣٠ فقط",
                 "solo di domenica",
-                "dalle ١٣:٠٠ alle ١٥:٣٠"
+                "dalle 13:00 alle 15:30"
             ],
             answer: 0,
             explain: "السوبر ماركت يبقى مفتوحًا طوال اليوم من التاسعة صباحًا حتى التاسعة مساءً من الاثنين إلى السبت. (ص٦٠)"
@@ -799,7 +799,7 @@ export const bank: Bank = {
             lesson: "Unità 4: A che ora ti svegli?",
             topic: "Unità 4",
             level: "متوسط",
-            text: "Completa: «Il negozio è aperto ___ ٩ ___ ١٢.»",
+            text: "Completa: «Il negozio è aperto ___ 9 ___ 12.»",
             options: [
                 "dalle / alle",
                 "dal / al",
@@ -1519,7 +1519,7 @@ export const bank: Bank = {
             lesson: "Unità 8: Gli italiani famosi: sport e musica",
             topic: "Unità 8",
             level: "متوسط",
-            text: "Chi vince il Festival di Sanremo nel ٢٠١٩?",
+            text: "Chi vince il Festival di Sanremo nel 2019?",
             options: [
                 "Mahmood",
                 "Giorgia",
@@ -1551,7 +1551,7 @@ export const bank: Bank = {
             lesson: "Unità 8: Gli italiani famosi: sport e musica",
             topic: "Unità 8",
             level: "متوسط",
-            text: "Chi ha vinto il Festival di Sanremo nel ١٩٩٥ con la canzone «Come saprei»?",
+            text: "Chi ha vinto il Festival di Sanremo nel 1995 con la canzone «Come saprei»?",
             options: [
                 "Giorgia",
                 "Mahmood",

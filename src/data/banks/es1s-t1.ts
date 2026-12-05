@@ -383,7 +383,7 @@ export const bank: Bank = {
             lesson: "Unidad 2: Mi clase",
             topic: "Unidad 2",
             level: "سهل",
-            text: "¿Cómo se escribe el número ٥ en español?",
+            text: "¿Cómo se escribe el número 5 en español?",
             options: [
                 "cinco",
                 "quince",
@@ -399,7 +399,7 @@ export const bank: Bank = {
             lesson: "Unidad 2: Mi clase",
             topic: "Unidad 2",
             level: "سهل",
-            text: "¿Cómo se escribe el número ١٠ en español?",
+            text: "¿Cómo se escribe el número 10 en español?",
             options: [
                 "diez",
                 "doce",
@@ -799,7 +799,7 @@ export const bank: Bank = {
             lesson: "Unidad 4: Mi escuela",
             topic: "Unidad 4",
             level: "متوسط",
-            text: "¿Cuál es el número ordinal de ١ en español?",
+            text: "¿Cuál es el número ordinal de 1 en español?",
             options: [
                 "primero",
                 "uno",

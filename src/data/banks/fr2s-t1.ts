@@ -2239,7 +2239,7 @@ export const bank: Bank = {
             lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
             topic: "الأعمال المنزلية",
             level: "متوسط",
-            text: "Dans le dialogue de la page ١١, qui fait les courses et promène le chien ?",
+            text: "Dans le dialogue de la page 11, qui fait les courses et promène le chien ?",
             options: [
                 "le mari",
                 "la femme",
@@ -2639,7 +2639,7 @@ export const bank: Bank = {
             lesson: "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             topic: "النص",
             level: "متوسط",
-            text: "De quel type est le premier document de la page ١٤ ?",
+            text: "De quel type est le premier document de la page 14 ?",
             options: [
                 "un mode d'emploi",
                 "une lettre personnelle",
@@ -3167,7 +3167,7 @@ export const bank: Bank = {
             lesson: "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             topic: "النصوص",
             level: "متوسط",
-            text: "Selon le document ١, quels services Internet propose-t-il ?",
+            text: "Selon le document 1, quels services Internet propose-t-il ?",
             options: [
                 "communiquer avec des amis éloignés, obtenir des informations et organiser des sorties",
                 "former les enseignants",
@@ -3183,7 +3183,7 @@ export const bank: Bank = {
             lesson: "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             topic: "النصوص",
             level: "متوسط",
-            text: "Quelle offre de bienvenue le document ١ propose-t-il ?",
+            text: "Quelle offre de bienvenue le document 1 propose-t-il ?",
             options: [
                 "dix heures de connexion gratuites",
                 "une imprimante offerte",
@@ -3199,7 +3199,7 @@ export const bank: Bank = {
             lesson: "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             topic: "النصوص",
             level: "متوسط",
-            text: "Quelle condition faut-il remplir pour que le monde entier entre chez vous selon le document ١ ?",
+            text: "Quelle condition faut-il remplir pour que le monde entier entre chez vous selon le document 1 ?",
             options: [
                 "avoir un téléviseur et une radio",
                 "avoir un abonnement à un journal",
@@ -3215,7 +3215,7 @@ export const bank: Bank = {
             lesson: "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             topic: "النصوص",
             level: "متوسط",
-            text: "Quelle annonce le ministre de l'Éducation a-t-il faite dans le document ٢ ?",
+            text: "Quelle annonce le ministre de l'Éducation a-t-il faite dans le document 2 ?",
             options: [
                 "les enseignants seraient formés à l'étranger",
                 "tous les élèves recevraient un ordinateur portable",
@@ -3247,7 +3247,7 @@ export const bank: Bank = {
             lesson: "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             topic: "النصوص",
             level: "متوسط",
-            text: "Est-il certain que chaque école sera connectée à Internet selon le document ٢ ?",
+            text: "Est-il certain que chaque école sera connectée à Internet selon le document 2 ?",
             options: [
                 "oui, la connexion est gratuite pour tous",
                 "non, seulement si le budget le permet",
@@ -3263,7 +3263,7 @@ export const bank: Bank = {
             lesson: "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             topic: "النصوص",
             level: "متوسط",
-            text: "Selon le document ٣, combien de temps les enfants peuvent-ils regarder la télévision par jour ?",
+            text: "Selon le document 3, combien de temps les enfants peuvent-ils regarder la télévision par jour ?",
             options: [
                 "deux heures",
                 "trois heures",
@@ -4063,7 +4063,7 @@ export const bank: Bank = {
             lesson: "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             topic: "المراجعة",
             level: "متوسط",
-            text: "Dans le Bilan ١, quel mode exige « il vaudrait mieux que » ?",
+            text: "Dans le Bilan 1, quel mode exige « il vaudrait mieux que » ?",
             options: [
                 "le subjonctif",
                 "le futur",
@@ -5903,7 +5903,7 @@ export const bank: Bank = {
             lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
             topic: "المراجعة",
             level: "متوسط",
-            text: "Dans Bilan ٢, quelle expression exprime la conséquence ?",
+            text: "Dans Bilan 2, quelle expression exprime la conséquence ?",
             options: [
                 "si bien que",
                 "malgré",

@@ -239,7 +239,7 @@ export const bank: Bank = {
             lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
             topic: "Vocabulary",
             level: "متوسط",
-            text: "Complete: « Egypt Vision ٢٠٣٠ is a long-term plan for ... development. »",
+            text: "Complete: « Egypt Vision 2030 is a long-term plan for ... development. »",
             options: [
                 "temporary",
                 "random",
@@ -1235,7 +1235,7 @@ export const bank: Bank = {
             options: [
                 "cancer and flu",
                 "polio and measles",
-                "malaria, hepatitis and COVID-١٩",
+                "malaria, hepatitis and COVID-19",
                 "diabetes and asthma"
             ],
             answer: 2,
@@ -2351,7 +2351,7 @@ export const bank: Bank = {
             lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             topic: "Reading",
             level: "متوسط",
-            text: "What is the main goal of Egypt Vision ٢٠٣٠ ?",
+            text: "What is the main goal of Egypt Vision 2030 ?",
             options: [
                 "to depend only on international partners",
                 "to reduce education opportunities",
@@ -2383,7 +2383,7 @@ export const bank: Bank = {
             lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             topic: "Reading",
             level: "متوسط",
-            text: "Which three main pillars does Egypt Vision ٢٠٣٠ focus on ?",
+            text: "Which three main pillars does Egypt Vision 2030 focus on ?",
             options: [
                 "education, transport and technology",
                 "the economy, society and the environment",
@@ -2543,7 +2543,7 @@ export const bank: Bank = {
             lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
             topic: "Reading",
             level: "متوسط",
-            text: "What does Egypt Vision ٢٠٣٠ aim to provide in healthcare ?",
+            text: "What does Egypt Vision 2030 aim to provide in healthcare ?",
             options: [
                 "healthcare in cities only",
                 "private clinics only",
@@ -2675,7 +2675,7 @@ export const bank: Bank = {
             options: [
                 "students prefer vocational training",
                 "technology is replacing teachers",
-                "Egypt Vision ٢٠٣٠ aims to transform education to support development",
+                "Egypt Vision 2030 aims to transform education to support development",
                 "Egypt is struggling to fund its education system"
             ],
             answer: 2,
@@ -2751,7 +2751,7 @@ export const bank: Bank = {
             lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
             topic: "Reading",
             level: "متوسط",
-            text: "Which areas does Egypt Vision ٢٠٣٠ focus on besides curricula ?",
+            text: "Which areas does Egypt Vision 2030 focus on besides curricula ?",
             options: [
                 "reducing the number of teachers",
                 "building stadiums and museums",
@@ -3247,7 +3247,7 @@ export const bank: Bank = {
             lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
             topic: "Reading",
             level: "متوسط",
-            text: "What happened in the coastal town in ٢٠٢٣ ?",
+            text: "What happened in the coastal town in 2023 ?",
             options: [
                 "a flood closed the airport only",
                 "a powerful storm destroyed homes and blocked roads for days",

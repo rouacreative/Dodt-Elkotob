@@ -27,7 +27,7 @@ export const paper: ModelPaper = {
                 "savoir + nom"
             ],
             answer: 1,
-            why: "La règle de la leçon ١ (unité ٣) : savoir + infinitif, par exemple je sais nager, tu sais monter à cheval.",
+            why: "La règle de la leçon 1 (unité 3) : savoir + infinitif, par exemple je sais nager, tu sais monter à cheval.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -72,7 +72,7 @@ export const paper: ModelPaper = {
                 "quand"
             ],
             answer: 2,
-            why: "On demande avec pourquoi et on répond avec parce que (leçon ٢, unité ٣).",
+            why: "On demande avec pourquoi et on répond avec parce que (leçon 2, unité 3).",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -192,7 +192,7 @@ export const paper: ModelPaper = {
                 "manger, boire et prendre"
             ],
             answer: 1,
-            why: "Avec être : aller, venir, arriver et les verbes pronominaux (il est venu, tu t'es levé à ٨ heures).",
+            why: "Avec être : aller, venir, arriver et les verbes pronominaux (il est venu, tu t'es levé à 8 heures).",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -357,7 +357,7 @@ export const paper: ModelPaper = {
                 "Je vais à la plage en bus."
             ],
             answer: 3,
-            why: "Avec les moyens de transport on emploie en : en bus, en train, en voiture (se déplacer, unité ٤).",
+            why: "Avec les moyens de transport on emploie en : en bus, en train, en voiture (se déplacer, unité 4).",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"

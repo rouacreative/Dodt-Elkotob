@@ -492,7 +492,7 @@ export const paper: ModelPaper = {
                 "laughing at other people"
             ],
             answer: 0,
-            why: "Respect means showing that you value other people, one of the Unit ٢ core values.",
+            why: "Respect means showing that you value other people, one of the Unit 2 core values.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -507,7 +507,7 @@ export const paper: ModelPaper = {
                 "a person who sells tickets"
             ],
             answer: 2,
-            why: "A leader is a person who guides a group, from the Unit ٢ vocabulary.",
+            why: "A leader is a person who guides a group, from the Unit 2 vocabulary.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -522,7 +522,7 @@ export const paper: ModelPaper = {
                 "a place where cars are repaired"
             ],
             answer: 0,
-            why: "An office is a place where people work at desks, a Unit ٣ vocabulary item.",
+            why: "An office is a place where people work at desks, a Unit 3 vocabulary item.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -537,7 +537,7 @@ export const paper: ModelPaper = {
                 "training for many hours"
             ],
             answer: 2,
-            why: "Sportsmanship means fair and honest behaviour in sport, a Unit ٢ core value.",
+            why: "Sportsmanship means fair and honest behaviour in sport, a Unit 2 core value.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -552,7 +552,7 @@ export const paper: ModelPaper = {
                 "the ability to play sport well"
             ],
             answer: 1,
-            why: "Digital literacy is the ability to use technology well and safely, a Unit ٣ core value.",
+            why: "Digital literacy is the ability to use technology well and safely, a Unit 3 core value.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -567,7 +567,7 @@ export const paper: ModelPaper = {
                 "knowing about school subjects only"
             ],
             answer: 0,
-            why: "Career awareness means knowing about jobs and the paths that lead to them, a Unit ٣ core value.",
+            why: "Career awareness means knowing about jobs and the paths that lead to them, a Unit 3 core value.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -582,7 +582,7 @@ export const paper: ModelPaper = {
                 "a kind of competition"
             ],
             answer: 1,
-            why: "A team is a group of people who work or play together, from the Unit ٢ vocabulary.",
+            why: "A team is a group of people who work or play together, from the Unit 2 vocabulary.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
@@ -619,7 +619,7 @@ export const paper: ModelPaper = {
         },
         {
             n: 41,
-            text: "One of the listening skills practised in Unit ٢ is",
+            text: "One of the listening skills practised in Unit 2 is",
             options: [
                 "reading a map",
                 "writing a formal letter",
@@ -627,14 +627,14 @@ export const paper: ModelPaper = {
                 "solving equations"
             ],
             answer: 2,
-            why: "The Unit ٢ plan lists listening to understand details about a community sports event.",
+            why: "The Unit 2 plan lists listening to understand details about a community sports event.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 42,
-            text: "One of the reading skills practised in Unit ٢ is",
+            text: "One of the reading skills practised in Unit 2 is",
             options: [
                 "giving a speech",
                 "writing a blog post",
@@ -642,14 +642,14 @@ export const paper: ModelPaper = {
                 "identifying the main idea and details in texts about sports and community heroes"
             ],
             answer: 3,
-            why: "Unit ٢ reading skills include identifying the main idea and details in texts about sports and community heroes.",
+            why: "Unit 2 reading skills include identifying the main idea and details in texts about sports and community heroes.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 43,
-            text: "The Unit ١ writing task is a social media post of about",
+            text: "The Unit 1 writing task is a social media post of about",
             options: [
                 "two pages",
                 "one sentence",
@@ -657,14 +657,14 @@ export const paper: ModelPaper = {
                 "six to eight sentences"
             ],
             answer: 3,
-            why: "The Unit ١ writing task asks for a social media post of six to eight sentences about study habits and goals.",
+            why: "The Unit 1 writing task asks for a social media post of six to eight sentences about study habits and goals.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
             n: 44,
-            text: "The Unit ٣ speaking task asks students to discuss",
+            text: "The Unit 3 speaking task asks students to discuss",
             options: [
                 "the history of Egypt",
                 "job ambitions and the role of teamwork",
@@ -672,7 +672,7 @@ export const paper: ModelPaper = {
                 "the weather"
             ],
             answer: 1,
-            why: "Unit ٣ speaking asks students to discuss job ambitions and the role of teamwork.",
+            why: "Unit 3 speaking asks students to discuss job ambitions and the role of teamwork.",
             scored: true,
             marks: 1,
             section: "أولاً: الأسئلة الموضوعية (الاختيار من متعدد)"

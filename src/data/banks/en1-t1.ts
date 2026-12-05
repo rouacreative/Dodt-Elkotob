@@ -257,10 +257,10 @@ export const bank: Bank = {
             level: "سهل",
             text: "How many sides does a triangle have?",
             options: [
-                "٣",
-                "٢",
-                "٤",
-                "٥"
+                "3",
+                "2",
+                "4",
+                "5"
             ],
             answer: 0,
             explain: "الكتاب يقول: The triangle has ٣ sides. أي للمثلث ثلاثة أضلاع."
@@ -273,10 +273,10 @@ export const bank: Bank = {
             level: "سهل",
             text: "How many sides does a rectangle have?",
             options: [
-                "٢",
-                "٤",
-                "٣",
-                "٥"
+                "2",
+                "4",
+                "3",
+                "5"
             ],
             answer: 1,
             explain: "الكتاب يقول: The rectangle has ٤ sides. أي للمستطيل أربعة أضلاع."
@@ -321,10 +321,10 @@ export const bank: Bank = {
             level: "سهل",
             text: "Sara says: \"I have ___ brother.\" How many brothers does Sara have?",
             options: [
-                "٣",
-                "١",
-                "٤",
-                "٢"
+                "3",
+                "1",
+                "4",
+                "2"
             ],
             answer: 1,
             explain: "تقول سارة: I have ١ brother. أي لها أخ واحد."
@@ -337,10 +337,10 @@ export const bank: Bank = {
             level: "سهل",
             text: "How many sisters does Maya have in the dialog?",
             options: [
-                "٢",
-                "٤",
-                "١",
-                "٣"
+                "2",
+                "4",
+                "1",
+                "3"
             ],
             answer: 0,
             explain: "تقول مايا: I have ٢ sisters. أي لها أختان."
@@ -383,12 +383,12 @@ export const bank: Bank = {
             lesson: "Lesson 3: Numbers From 1 to 5",
             topic: "Numbers",
             level: "سهل",
-            text: "Aly counts: \"١, ٢, ٣. There are ٣ books.\" How many books are there?",
+            text: "Aly counts: \"1, 2, 3. There are 3 books.\" How many books are there?",
             options: [
-                "٣",
-                "٤",
-                "٥",
-                "١"
+                "3",
+                "4",
+                "5",
+                "1"
             ],
             answer: 0,
             explain: "قال علي في الحوار: There are ٣ books. أي ثلاثة كتب."
@@ -399,12 +399,12 @@ export const bank: Bank = {
             lesson: "Lesson 3: Numbers From 1 to 5",
             topic: "Numbers",
             level: "سهل",
-            text: "Aly counts the flowers: ١, ٢, ٣, ٤. How many flowers are there?",
+            text: "Aly counts the flowers: 1, 2, 3, 4. How many flowers are there?",
             options: [
-                "٤",
-                "٣",
-                "٥",
-                "٢"
+                "4",
+                "3",
+                "5",
+                "2"
             ],
             answer: 0,
             explain: "قال علي: There are ٤ flowers! أي أربع زهرات."
@@ -415,12 +415,12 @@ export const bank: Bank = {
             lesson: "Lesson 3: Numbers From 1 to 5",
             topic: "Numbers",
             level: "سهل",
-            text: "Omar says: \"I have ٥ apples.\" How many apples does Omar have?",
+            text: "Omar says: \"I have 5 apples.\" How many apples does Omar have?",
             options: [
-                "٤",
-                "١",
-                "٣",
-                "٥"
+                "4",
+                "1",
+                "3",
+                "5"
             ],
             answer: 3,
             explain: "قال عمر: I have ٥ apples. أي خمس تفاحات."
@@ -481,10 +481,10 @@ export const bank: Bank = {
             level: "سهل",
             text: "How many legs does a tiger have, as the dialog says?",
             options: [
-                "٣",
-                "٢",
-                "٦",
-                "٤"
+                "3",
+                "2",
+                "6",
+                "4"
             ],
             answer: 3,
             explain: "تقول ليلى: A tiger has ٤ legs. أي للنمر أربع أرجل."

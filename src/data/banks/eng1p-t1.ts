@@ -305,10 +305,10 @@ export const bank: Bank = {
             level: "سهل",
             text: "When was Dr. Samira Moussa born?",
             options: [
-                "In ١٩١٧",
-                "In ١٩٥٢",
-                "In ١٩٣٧",
-                "In ١٩٠٧"
+                "In 1917",
+                "In 1952",
+                "In 1937",
+                "In 1907"
             ],
             answer: 0,
             explain: "وُلدت الدكتورة سميرة موسى في مصر عام ١٩١٧ وأحبت العلم منذ صغرها (ص٤٢)."

@@ -15,7 +15,7 @@ export const bank: Bank = {
             lesson: "Lektion 5: Mein Tag",
             topic: "Lektion 5",
             level: "سهل",
-            text: "Es ist ٧:٠٤ Uhr. Wie sagt man diese Uhrzeit inoffiziell?",
+            text: "Es ist 7:04 Uhr. Wie sagt man diese Uhrzeit inoffiziell?",
             options: [
                 "kurz nach sieben",
                 "kurz vor sieben",
@@ -49,10 +49,10 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Was bedeutet «halb drei»?",
             options: [
-                "٢:٣٠",
-                "٣:٣٠",
-                "٢:٤٥",
-                "٣:١٥"
+                "2:30",
+                "3:30",
+                "2:45",
+                "3:15"
             ],
             answer: 0,
             explain: "في الألمانية halb drei تعني الثانية والنصف، أي ١٤:٣٠ Uhr في التوقيت الرسمي. (ص١٤)"
@@ -223,7 +223,7 @@ export const bank: Bank = {
             lesson: "Lektion 5: Mein Tag",
             topic: "Lektion 5",
             level: "متوسط",
-            text: "Was machen Sie, wenn die Praxis «von ٨.٣٠ bis ١٦.٣٠ Uhr» geöffnet ist?",
+            text: "Was machen Sie, wenn die Praxis «von 8.30 bis 16.30 Uhr» geöffnet ist?",
             options: [
                 "Man kann die Praxis zwischen halb neun und halb fünf besuchen.",
                 "Die Praxis ist nur am Morgen offen.",
@@ -239,7 +239,7 @@ export const bank: Bank = {
             lesson: "Lektion 6: Freizeit",
             topic: "Lektion 6",
             level: "سهل",
-            text: "Ergänze: «Es ___ ٢٥ Grad.»",
+            text: "Ergänze: «Es ___ 25 Grad.»",
             options: [
                 "sind",
                 "ist",
@@ -735,7 +735,7 @@ export const bank: Bank = {
             lesson: "Lektion 8: Beruf und Arbeit",
             topic: "Lektion 8",
             level: "متوسط",
-            text: "Ergänze: «Wir ___ ٣٠ Grad.» (Präteritum von haben)",
+            text: "Ergänze: «Wir ___ 30 Grad.» (Präteritum von haben)",
             options: [
                 "hatten",
                 "haben",
@@ -847,7 +847,7 @@ export const bank: Bank = {
             lesson: "Lektion 8: Beruf und Arbeit",
             topic: "Lektion 8",
             level: "متوسط",
-            text: "Wie sagt man das Jahr «١٩٩٤» auf Deutsch?",
+            text: "Wie sagt man das Jahr «1994» auf Deutsch?",
             options: [
                 "neunzehnhundertvierundneunzig",
                 "eintausendneunhundertvierundneunzig",
@@ -991,7 +991,7 @@ export const bank: Bank = {
             lesson: "Lektion 9: In einer fremden Stadt",
             topic: "Lektion 9",
             level: "سهل",
-            text: "Ergänze: «Der Dom ist ___ ٢٢ Uhr geöffnet.»",
+            text: "Ergänze: «Der Dom ist ___ 22 Uhr geöffnet.»",
             options: [
                 "bis",
                 "um",
@@ -1073,10 +1073,10 @@ export const bank: Bank = {
             level: "سهل",
             text: "Der «Steffl» ist der südliche Turm des Stephansdoms. Wie hoch ist er?",
             options: [
-                "١٣٧ Meter",
-                "١٧٣ Meter",
-                "٧٠ Meter",
-                "٣٧ Meter"
+                "137 Meter",
+                "173 Meter",
+                "70 Meter",
+                "37 Meter"
             ],
             answer: 0,
             explain: "يذكر الدليل أن ارتفاع البرج الجنوبي ١٣٧ مترًا، ويصعد الزائر بالدرج إلى نحو ٧٠ مترًا. (ص٥٣)"
@@ -1089,10 +1089,10 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Wie lange dauert eine Domführung im Stephansdom?",
             options: [
-                "etwa ٣٠ Minuten",
-                "etwa ٦٠ Minuten",
-                "etwa ٤٥ Minuten",
-                "etwa ٩٠ Minuten"
+                "etwa 30 Minuten",
+                "etwa 60 Minuten",
+                "etwa 45 Minuten",
+                "etwa 90 Minuten"
             ],
             answer: 0,
             explain: "مكتوب في الدليل: Domführungen (ganzjährig, Dauer: etwa ٣٠ Minuten). (ص٥٣)"

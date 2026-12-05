@@ -207,7 +207,7 @@ export const bank: Bank = {
             lesson: "Unità 2: Il ragazzo o la ragazza?",
             topic: "Unità 2",
             level: "سهل",
-            text: "Come si scrive il numero ٣ in italiano?",
+            text: "Come si scrive il numero 3 in italiano?",
             options: [
                 "tre",
                 "tres",
@@ -223,7 +223,7 @@ export const bank: Bank = {
             lesson: "Unità 2: Il ragazzo o la ragazza?",
             topic: "Unità 2",
             level: "سهل",
-            text: "Come si scrive il numero ٨ in italiano?",
+            text: "Come si scrive il numero 8 in italiano?",
             options: [
                 "otto",
                 "ottavo",
@@ -239,7 +239,7 @@ export const bank: Bank = {
             lesson: "Unità 2: Il ragazzo o la ragazza?",
             topic: "Unità 2",
             level: "متوسط",
-            text: "Come si scrive il numero ١١ in italiano?",
+            text: "Come si scrive il numero 11 in italiano?",
             options: [
                 "undici",
                 "dodici",
@@ -255,7 +255,7 @@ export const bank: Bank = {
             lesson: "Unità 2: Il ragazzo o la ragazza?",
             topic: "Unità 2",
             level: "متوسط",
-            text: "Come si scrive il numero ٢١ in italiano?",
+            text: "Come si scrive il numero 21 in italiano?",
             options: [
                 "ventuno",
                 "ventidue",
@@ -271,7 +271,7 @@ export const bank: Bank = {
             lesson: "Unità 2: Il ragazzo o la ragazza?",
             topic: "Unità 2",
             level: "متوسط",
-            text: "Come si scrive il numero ٢٣ in italiano?",
+            text: "Come si scrive il numero 23 in italiano?",
             options: [
                 "ventitré",
                 "ventitre",
@@ -287,7 +287,7 @@ export const bank: Bank = {
             lesson: "Unità 2: Il ragazzo o la ragazza?",
             topic: "Unità 2",
             level: "سهل",
-            text: "Come si scrive il numero ٣٠ in italiano?",
+            text: "Come si scrive il numero 30 in italiano?",
             options: [
                 "trenta",
                 "trentuno",
@@ -303,7 +303,7 @@ export const bank: Bank = {
             lesson: "Unità 2: Il ragazzo o la ragazza?",
             topic: "Unità 2",
             level: "متوسط",
-            text: "Come si scrive il numero ١٥ in italiano?",
+            text: "Come si scrive il numero 15 in italiano?",
             options: [
                 "quindici",
                 "cinquanta",
@@ -863,7 +863,7 @@ export const bank: Bank = {
             lesson: "Unità 6: Perché non venite a casa mia?",
             topic: "Unità 6",
             level: "سهل",
-            text: "Qual è il numero ordinale di ١?",
+            text: "Qual è il numero ordinale di 1?",
             options: [
                 "primo",
                 "uno",
@@ -879,7 +879,7 @@ export const bank: Bank = {
             lesson: "Unità 6: Perché non venite a casa mia?",
             topic: "Unità 6",
             level: "متوسط",
-            text: "Qual è il numero ordinale di ٣?",
+            text: "Qual è il numero ordinale di 3?",
             options: [
                 "terzo",
                 "tresimo",
@@ -895,7 +895,7 @@ export const bank: Bank = {
             lesson: "Unità 6: Perché non venite a casa mia?",
             topic: "Unità 6",
             level: "متوسط",
-            text: "Qual è il numero ordinale di ٥?",
+            text: "Qual è il numero ordinale di 5?",
             options: [
                 "quinto",
                 "cinquantesimo",
@@ -911,7 +911,7 @@ export const bank: Bank = {
             lesson: "Unità 6: Perché non venite a casa mia?",
             topic: "Unità 6",
             level: "متوسط",
-            text: "Qual è il numero ordinale di ١٠?",
+            text: "Qual è il numero ordinale di 10?",
             options: [
                 "decimo",
                 "diecimo",
@@ -927,7 +927,7 @@ export const bank: Bank = {
             lesson: "Unità 6: Perché non venite a casa mia?",
             topic: "Unità 6",
             level: "متوسط",
-            text: "Qual è il numero ordinale di ١١?",
+            text: "Qual è il numero ordinale di 11?",
             options: [
                 "undicesimo",
                 "undici",
@@ -943,7 +943,7 @@ export const bank: Bank = {
             lesson: "Unità 6: Perché non venite a casa mia?",
             topic: "Unità 6",
             level: "متوسط",
-            text: "Come si dice l'ora ٩:١٥?",
+            text: "Come si dice l'ora 9:15?",
             options: [
                 "Sono le nove e un quarto",
                 "Sono le nove e mezzo",
@@ -975,7 +975,7 @@ export const bank: Bank = {
             lesson: "Unità 6: Perché non venite a casa mia?",
             topic: "Unità 6",
             level: "متوسط",
-            text: "Come si dice l'ora ٧:٤٥?",
+            text: "Come si dice l'ora 7:45?",
             options: [
                 "Sono le otto meno un quarto",
                 "Sono le sette e un quarto",
