@@ -1,4 +1,5 @@
 import type { ModelPaper } from '../types';
+import { PAPER_HEADERS } from './examInfo';
 
 import { paper as p0, images as i0 } from './eng-sec3-m1';
 import { paper as p1, images as i1 } from './eng-sec3-m2';
@@ -22,7 +23,7 @@ import { paper as p18, images as i18 } from './physics-sec3-m2';
 import { paper as p19, images as i19 } from './physics-sec3-m3';
 import { paper as p20, images as i20 } from './physics-sec3-m4';
 
-export const PAPERS: ModelPaper[] = [
+const RAW: ModelPaper[] = [
     p0,
     p1,
     p2,
@@ -69,3 +70,6 @@ export const MODEL_IMAGES: Record<string, string> = {
     ...i19,
     ...i20,
 };
+
+// الزمن وتوزيع الدرجات من ترويسة كل ورقة، بتتضاف على الورقة وقت التحميل.
+export const PAPERS: ModelPaper[] = RAW.map((paper) => ({ ...paper, ...(PAPER_HEADERS[paper.id] || {}) }));

@@ -1,7 +1,8 @@
 import type { Bank, Question, ModelPaper } from '../data/types';
+import { PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
 
 // سؤال جاي من نموذج وزارة: نص السؤال للوزارة، والإجابة والشرح من دودة الكتب.
-export type QuizQ = Question & { passage?: string; scored?: boolean; image?: string };
+export type QuizQ = Question & { passage?: string; scored?: boolean; image?: string; marks?: number; section?: string };
 
 export const EXAM_SIZE = 10;
 export const FULL_EXAM_SIZE = 30;
@@ -50,8 +51,20 @@ export function paperQuestions(paper: ModelPaper, images: Record<string, string>
         explain: q.why,
         passage: q.passage || undefined,
         scored: q.scored,
+        marks: q.scored === false ? 0 : (q.marks === undefined ? 1 : q.marks),
+        section: q.section,
         image: q.image ? images[q.image] : undefined,
     }));
+}
+
+// درجة الورقة على الأسئلة المنشورة: مجموع درجات الأسئلة المحسوبة.
+// دي مش الدرجة الرسمية للورقة، لأن الأسئلة المقالية مش منشورة.
+export function paperMarks(paper: ModelPaper): number {
+    return paper.questions.reduce((sum, q) => sum + (q.scored === false ? 0 : (q.marks === undefined ? 1 : q.marks)), 0);
+}
+
+export function paperMinutes(paper: ModelPaper): number {
+    return paper.minutes || PAPER_MINUTES_FALLBACK;
 }
 
 // كل سؤال بينتمي لوحدة ودرس، والدرس هو أصغر وحدة يذاكرها الطفل.

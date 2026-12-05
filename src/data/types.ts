@@ -32,6 +32,9 @@ export type ModelQuestion = {
     why: string;
     passage?: string | null;
     scored: boolean;
+    // درجة السؤال في الورقة، وبتتحسب من توزيع درجات القسم لما يكون مذكور
+    marks?: number;
+    section?: string;
 };
 
 export type ModelPaper = {
@@ -42,4 +45,8 @@ export type ModelPaper = {
     sourceUrl: string;
     questions: ModelQuestion[];
     skipped?: string | null;
+    // من ترويسة الورقة نفسها، وبتتساب فاضية لما ماتكونش مذكورة
+    minutes?: number;
+    sections?: { title: string; marks?: number }[];
+    note?: string;
 };

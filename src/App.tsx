@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { STAGES } from './data/curriculum';
 import { banks } from './data/banks';
 import { PAPERS, MODEL_IMAGES } from './data/papers';
-import { prepare, paperQuestions, questionsForLesson } from './lib/quiz';
+import { prepare, paperQuestions, questionsForLesson, paperMinutes } from './lib/quiz';
 import type { QuizQ } from './lib/quiz';
 import { HomeScreen } from './screens/HomeScreen';
 import { StageScreen } from './screens/StageScreen';
@@ -84,6 +84,7 @@ export function App() {
         setPaperId(paper.id);
         setMode('paper');
         setQueue(paperQuestions(paper, MODEL_IMAGES));
+        setDeadline(Date.now() + paperMinutes(paper) * 60 * 1000);
         setAnswers({});
         setPos(0);
         setPicked(null);
@@ -121,7 +122,7 @@ export function App() {
         return <PaperDoneScreen
             queue={queue}
             answers={answers}
-            paperTitle={paper ? paper.title : ''}
+            paper={paper}
             onHome={goHome}
             onBack={() => go('subject')}
             onRetry={() => startPaper(paperId)}

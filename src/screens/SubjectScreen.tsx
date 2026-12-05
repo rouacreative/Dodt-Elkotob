@@ -3,7 +3,7 @@ import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
 import { ar } from '../lib/text';
-import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, examVariants, groupLessons } from '../lib/quiz';
+import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, examVariants, groupLessons, paperMarks, paperMinutes } from '../lib/quiz';
 import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
 
@@ -84,7 +84,7 @@ export function SubjectScreen({ subject, subjectPapers, bank, onHome, onBack, on
                             <span className="bwq-bank-grade">{paper.title}</span>
                             <span className="bwq-bank-row">
                                 <span className="bwq-bank-count is-on">{ar(paper.questions.length)} سؤال</span>
-                                <span className="bwq-bank-sub">بإجابات دودة الكتب</span>
+                                <span className="bwq-bank-sub">{ar(paperMinutes(paper))} دقيقة · {ar(paperMarks(paper))} درجة محسوبة</span>
                             </span>
                         </button>)}
                     </div>

@@ -3,28 +3,39 @@ import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
 import { fmt, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
+import { paperMarks, paperMinutes } from '../lib/quiz';
+import type { ModelPaper } from '../data/types';
 
 // نتيجة امتحان نموذج وزارة: الدرجة على الأسئلة المحسوبة، ومراجعة كل سؤال بإجابته.
-export function PaperDoneScreen({ queue, answers, paperTitle, onHome, onBack, onRetry }: {
+export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry }: {
     queue: QuizQ[];
     answers: Record<string, number>;
-    paperTitle: string;
+    paper?: ModelPaper;
     onHome: () => void;
     onBack: () => void;
     onRetry: () => void;
 }) {
     const scoredList = queue.filter((q) => q.scored !== false);
     const right = scoredList.filter((q) => answers[q.id] === q.answer).length;
+    const earned = scoredList.filter((q) => answers[q.id] === q.answer).reduce((sum, q) => sum + (q.marks === undefined ? 1 : q.marks), 0);
+    const total = paper ? paperMarks(paper) : scoredList.length;
+    const minutes = paper ? paperMinutes(paper) : 30;
+    const declaredTime = paper && paper.minutes ? `${ar(paper.minutes)} دقيقة (من ترويسة الورقة)` : `${ar(minutes)} دقيقة (الزمن مش مذكور في الورقة، فده مؤقت الموقع)`;
     return <PageShell>
         <div className="bwq-shell">
             <SiteHead onHome={onHome} />
             <div className="bwq-quizrow">
                 <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
-                <span className="bwq-count-sm">{paperTitle}</span>
+                <span className="bwq-count-sm">{paper ? paper.title : ''}</span>
             </div>
             <div className="bwq-done">
                 <p className="bwq-done-label">خلّصت النموذج</p>
-                <p className="bwq-done-score">جاوبت {ar(right)} صح من {ar(scoredList.length)}</p>
+                <p className="bwq-done-score">درجتك {ar(earned)} من {ar(total)}</p>
+                <p className="bwq-done-sub">جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال</p>
+                <p className="bwq-done-sub">الدرجة دي محسوبة على الأسئلة المنشورة عندنا، مش الدرجة الرسمية للورقة</p>
+                <p className="bwq-done-sub">الزمن: {declaredTime}</p>
+                {paper && paper.sections && paper.sections.length ? <p className="bwq-done-sub">توزيع الدرجات في الورقة: {paper.sections.map((sec) => sec.marks ? `${sec.title} (${ar(sec.marks)} لكل سؤال)` : sec.title).join(' · ')}</p> : null}
+                {paper && paper.note ? <p className="bwq-done-sub">{paper.note}</p> : null}
                 {scoredList.length < queue.length ? <p className="bwq-done-sub">فيه {ar(queue.length - scoredList.length)} سؤال مش محسوب فى الدرجة</p> : null}
             </div>
             <main className="bwq-dmain">
