@@ -183,7 +183,7 @@ export const bank: Bank = {
                 "per parlare di abitudini"
             ],
             answer: 0,
-            explain: "يُستخدم المستقبل للتعبير عن مشروع أو توقع أو وعد أو فرضية. (ص٨٥)"
+            explain: "يُستخدم المستقبل للتعبير عن مشروع أو توقع أو وعد أو فرضية. (ص٨٤ و٨٥)"
         },
         {
             id: "it3s-1012",
@@ -663,7 +663,7 @@ export const bank: Bank = {
                 "ne"
             ],
             answer: 0,
-            explain: "مع الأفعال الناقصة يمكن وضع الضمير قبل الفعل الناقص: non la posso comprare. (ص٨٦)"
+            explain: "مع الأفعال الناقصة يوضع الضمير قبل الفعل الناقص أو بعد المصدر: non la posso comprare = non posso comprarla. (ص٨٦)"
         },
         {
             id: "it3s-2010",
@@ -983,7 +983,7 @@ export const bank: Bank = {
                 "potete"
             ],
             answer: 0,
-            explain: "لتحديد موعد: a che ora ci possiamo vedere؟ أي في أي ساعة نلتقي. (ص٤١)"
+            explain: "لتحديد موعد نقول: A che ora ci possiamo vedere? أي في أي ساعة نلتقي، والضمير ci مع noi. (ص٤٣)"
         },
         {
             id: "it3s-2030",
@@ -999,7 +999,7 @@ export const bank: Bank = {
                 "vedete"
             ],
             answer: 0,
-            explain: "لتحديد اللقاء نستخدم الفعل الانعكاسي المتبادل: ci vediamo alle sei. (ص٤١)"
+            explain: "الفعل المتبادل مع noi يأخذ ci: (noi) ci vediamo alle sei. (ص٨٧)"
         }
     ]
 };
