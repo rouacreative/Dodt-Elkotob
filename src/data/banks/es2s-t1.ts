@@ -455,7 +455,7 @@ export const bank: Bank = {
                 "llover"
             ],
             answer: 0,
-            explain: "من وصف الطقس: llueve أي تمطر، وnieva أي تثلج، وhace viento أي الجو عاصف. (ص٤٧)"
+            explain: "من وصف الطقس: llueve أي تمطر، وnieva أي تثلج، وhace viento أي الجو عاصف. (ص٤٩)"
         },
         {
             id: "es2s-2002",
@@ -471,7 +471,7 @@ export const bank: Bank = {
                 "hay"
             ],
             answer: 0,
-            explain: "الطقس يكون مع الفعل hacer: hace frío, hace calor, hace viento, hace buen tiempo. (ص٤٧)"
+            explain: "الطقس يكون مع الفعل hacer: hace frío, hace calor, hace viento, hace buen tiempo. (ص٤٩)"
         },
         {
             id: "es2s-2003",
@@ -679,7 +679,7 @@ export const bank: Bank = {
                 "fue"
             ],
             answer: 0,
-            explain: "صيغة yo من ir في الماضي البسيط هي fui: Yo fui al cine. (ص٧١)"
+            explain: "صيغة yo من ir في الماضي البسيط هي fui: Yo fui al cine. (ص٧٩)"
         },
         {
             id: "es2s-2016",
@@ -711,7 +711,7 @@ export const bank: Bank = {
                 "hicieron"
             ],
             answer: 0,
-            explain: "hacer شاذ في الماضي: hice, hiciste, hizo, hicimos, hicisteis, hicieron. (ص٧٢)"
+            explain: "hacer شاذ في الماضي: hice, hiciste, hizo, hicimos, hicisteis, hicieron. (ص٧٩)"
         },
         {
             id: "es2s-2018",
@@ -727,7 +727,7 @@ export const bank: Bank = {
                 "estuvieron"
             ],
             answer: 0,
-            explain: "estar شاذ في الماضي: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron. (ص٧٢)"
+            explain: "estar شاذ في الماضي: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron. (ص٧٩)"
         },
         {
             id: "es2s-2019",
@@ -743,7 +743,7 @@ export const bank: Bank = {
                 "tuvo"
             ],
             answer: 0,
-            explain: "tener شاذ في الماضي: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron. (ص٧٣)"
+            explain: "tener شاذ في الماضي: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron. (ص٧٩)"
         },
         {
             id: "es2s-2020",
@@ -1175,7 +1175,7 @@ export const bank: Bank = {
                 "estoy"
             ],
             answer: 0,
-            explain: "هذا الصباح فترة لم تنتهِ، فنستخدم الماضي التام: Esta mañana he ido al parque. (ص١٠٤)"
+            explain: "هذا الصباح فترة لم تنتهِ، فنستخدم الماضي التام: Esta mañana he ido al parque. (ص٩٨)"
         },
         {
             id: "es2s-3021",
@@ -1239,7 +1239,7 @@ export const bank: Bank = {
                 "hoy"
             ],
             answer: 0,
-            explain: "esta semana أي هذا الأسبوع، وهي فترة لم تنتهِ تُستخدم مع الماضي التام. (ص١٠٤)"
+            explain: "esta semana أي هذا الأسبوع، وهي فترة لم تنتهِ تُستخدم مع الماضي التام. (ص٩٨)"
         },
         {
             id: "es2s-3025",
