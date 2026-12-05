@@ -733,4 +733,11 @@ Every boundary below was read off the paper's own page, not assumed:
 
 - النشر من نسخة main نفسها (مش من مجلد الشغل): /tmp/repo على 0354a85، ثم vercel deploy --prod. الناتج https://dodt-elkotob-lbu8g071d-rouacreative-9424.vercel.app واتربط بـ https://dodt-elkotob.vercel.app، Ready in 29s.
 - فحص مباشر ١ (نجح): ورقة isl-sec3-m1 بتفتح على سؤال ١ من ٤٤، المؤقت شغال، شارة «نموذج دودة الكتب».
-- فحص مباشر ٢ و٣ (لسه): وضع الامتحان مش بيعرض الشرح بعد كل سؤال، والشرح بصفحته بيظهر في شاشة النتيجة بعد آخر سؤال. فالتأكد من إحالة أحياء ومن غياب إحالة تاريخ وحدة ١ محتاج إكمال امتحان الدرس (١٠ أسئلة).
+- فحص مباشر ٢ و٣ (نجحا في التشغيل اللي بعده): وضع الامتحان مش بيعرض شرح، لكن وضع الدراسة بيعرضه بعد الإجابة. أحياء k1wjjijp: الشرح فيه «(ص ٧)» على الشاشة. تاريخ 2ث kj9xp25: الشرح بلا إحالة زي المتوقع.
+- إضافة سطر تحت أرقام الكارت لأي ورقة بلا زمن مطبوع: «السايت بيمشي بمؤقت ٣٠ دقيقة، والورقة نفسها مش مذكورة فيها مدة» (كوميت 8dc1bde، نشر ch218z97d، واتأكد على الموقع الحي).
+
+## history2s unit 1 lesson 1 refs (2026-12-05)
+- Bank `history2s-t1.ts`: appended page refs to all 52 explanations of درس ١ (حضارات شبه الجزيرة) from printed folios read off the page images (files 13-19 = printed ١٢-١٨, offset +1 confirmed at 600 dpi).
+- Refs: ص١٢ → 1-6, ص١٣ → 7-13, ص١٤ → 14-21, ص١٥ → 22-30 + 51, ص١٦ → 31-35, ص١٧ → 36-44, ص١٨ → 45-50 + 52.
+- Bank note updated: unit 1 now has refs starting from lesson 1.
+- Counts after: lesson 1 52/52, lesson 2 0/55, lesson 3 0/33, lesson 4 0/68, unit 1 52/208, unit 2 0/179, whole bank 473/808.
