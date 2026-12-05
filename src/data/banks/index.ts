@@ -20,7 +20,7 @@ import { bank as b16 } from './fam4-t1';
 import { bank as b17 } from './farm4-t1';
 import { bank as b18 } from './ict4-t1';
 import { bank as b19 } from './is6-t1';
-import { bank as b20 } from './isl4-t1-u1';
+import { bank as b20 } from './isl4-t1';
 import { bank as b21 } from './islamic2-t1';
 import { bank as b22 } from './islamic3-t1';
 import { bank as b23 } from './islamic5-t1';
