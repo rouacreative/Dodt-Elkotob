@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الأول الثانوي",
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
-    unit: "Unité 1 : Voyager autrement",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الأول الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–٤٥ (Leçon 1 ص٨–١٥، Leçon 2 ص١٦–٢٣، Leçon 3 ص٢٤–٣١، Leçon 4 ص٣٢–٣٩، Point culture ص٤٠–٤١). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها",
+    unit: "Unité 1 : Voyager autrement + Unité 2 : Sport et alimentation",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الأول الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–٤٥ (Leçon 1 ص٨–١٥، Leçon 2 ص١٦–٢٣، Leçon 3 ص٢٤–٣١، Leçon 4 ص٣٢–٣٩، Point culture ص٤٠–٤١) + الوحدة الثانية: ص٤٦–٧٩ (Leçon 1 ص٤٦–٥٣، Leçon 2 ص٥٤–٦١، Leçon 3 ص٦٢–٦٩، Leçon 4 ص٧٠–٧٧، Point culture ص٧٨–٧٩). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها | أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها",
     questions: [
         {
             id: "fr1su1-901",
@@ -696,6 +696,598 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "تيسون يدافع عن سفر بطيء وفردي يحترم الطبيعة، وينتقد الإفراط في التنقل."
+        },
+        {
+            id: "fr1su2-901",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 1 : Pratiquer un sport",
+            topic: "La course à pied",
+            level: "سهل",
+            text: "Pourquoi la course à pied est-elle l’une des activités les plus accessibles ?",
+            options: [
+                "Il faut un entraîneur personnel",
+                "Une paire de chaussures adaptées suffit",
+                "Il faut une piscine",
+                "Il faut un terrain et des partenaires"
+            ],
+            answer: 1,
+            explain: "الجري من أيسر الأنشطة لأن ما يحتاجه حذاء مناسب فقط، وهو غالبًا أقل تكلفة من السباحة أو التنس."
+        },
+        {
+            id: "fr1su2-902",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 1 : Pratiquer un sport",
+            topic: "La natation",
+            level: "متوسط",
+            text: "Quel avantage la natation présente-t-elle ?",
+            options: [
+                "Elle ne demande aucun effort",
+                "Elle se pratique sans eau",
+                "Elle ne muscle aucun membre",
+                "Elle sollicite de nombreux muscles en exerçant moins de pression sur le corps"
+            ],
+            answer: 3,
+            explain: "السباحة تشغّل عضلات كثيرة، ويخفف الماء الضغط على الجسم، فتناسب من يحتاج جهدًا أقل تأثيرًا على المفاصل."
+        },
+        {
+            id: "fr1su2-903",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 1 : Pratiquer un sport",
+            topic: "La musculation",
+            level: "متوسط",
+            text: "Que permet la musculation ?",
+            options: [
+                "Remplacer les sports collectifs",
+                "Renforcer les muscles de façon ciblée et adapter les exercices à ses objectifs",
+                "Éviter tout conseil d’entraîneur",
+                "Développer seulement l’endurance"
+            ],
+            answer: 1,
+            explain: "تمارين القوة تقوّي العضلات بشكل موجّه ويمكن تكييفها حسب الهدف، لكن Technique الصحيحة مهمة في البداية."
+        },
+        {
+            id: "fr1su2-904",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 1 : Pratiquer un sport",
+            topic: "Sports collectifs",
+            level: "متوسط",
+            text: "Qu’est-ce que le football développe selon l’article ?",
+            options: [
+                "La coordination, la communication et l’esprit d’équipe",
+                "La force des bras",
+                "La mémoire des règles seulement",
+                "L’endurance en solitaire"
+            ],
+            answer: 0,
+            explain: "الرياضات الجماعية ككرة القدم تنمّي التناسق والتواصل وروح الفريق، لكنها تحتاج ملعبًا ورفاقًا."
+        },
+        {
+            id: "fr1su2-905",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 1 : Pratiquer un sport",
+            topic: "L’e-sport",
+            level: "متوسط",
+            text: "Quelles qualités l’e-sport mobilise-t-il ?",
+            options: [
+                "La souplesse et l’équilibre",
+                "La concentration, la stratégie et la rapidité de réaction",
+                "La voix et le chant",
+                "La force physique et l’endurance"
+            ],
+            answer: 1,
+            explain: "الرياضة الإلكترونية تعتمد على التركيز والاستراتيجية وسرعة رد الفعل، وتُقام لها منافسات."
+        },
+        {
+            id: "fr1su2-906",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 1 : Pratiquer un sport",
+            topic: "Le comparatif",
+            level: "متوسط",
+            text: "Quelle est la forme du comparatif avec un adjectif ?",
+            options: [
+                "plus de / moins de + nom",
+                "plus / moins / aussi + adjectif + que",
+                "verbe + le plus",
+                "le / la / les plus + adjectif"
+            ],
+            answer: 1,
+            explain: "المقارنة بين عنصرين بالصفة تكون بـ«plus / moins / aussi + صفة + que»."
+        },
+        {
+            id: "fr1su2-907",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 1 : Pratiquer un sport",
+            topic: "Le superlatif",
+            level: "متوسط",
+            text: "Quelle est la forme du superlatif avec un adjectif ?",
+            options: [
+                "le / la / les plus (ou moins) + adjectif",
+                "plus + adjectif + que",
+                "moins de + nom",
+                "autant de + nom + que"
+            ],
+            answer: 0,
+            explain: "التفضيل يُصاغ بـ«le / la / les plus أو moins + الصفة»، كما في: «l’activité la plus adaptée»."
+        },
+        {
+            id: "fr1su2-908",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 1 : Pratiquer un sport",
+            topic: "Formes irrégulières",
+            level: "متوسط",
+            text: "Quel est le comparatif irrégulier de « bon » ?",
+            options: [
+                "le plus bon",
+                "mieux",
+                "plus bon",
+                "meilleur"
+            ],
+            answer: 3,
+            explain: "«bon» شاذة، فمقارنتها «meilleur» وتفضيلها «le meilleur»، أما «bien» فمقارنتها «mieux»."
+        },
+        {
+            id: "fr1su2-909",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 1 : Pratiquer un sport",
+            topic: "Comparer des noms",
+            level: "متوسط",
+            text: "Pour comparer deux noms on utilise :",
+            options: [
+                "plus de / moins de / autant de + nom + que",
+                "le plus de + verbe",
+                "plus + adjectif + que",
+                "aussi + verbe + que"
+            ],
+            answer: 0,
+            explain: "مقارنة الكميات بين اسمين تكون بـ«plus de / moins de / autant de + اسم + que»."
+        },
+        {
+            id: "fr1su2-910",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 2 : Alimentation et santé",
+            topic: "Sophie",
+            level: "متوسط",
+            text: "Que mange Sophie le matin ?",
+            options: [
+                "Des chips et un soda",
+                "Des céréales complètes, un fruit et un peu de yaourt",
+                "Un sandwich et une barre chocolatée",
+                "Rien du tout"
+            ],
+            answer: 1,
+            explain: "صوفي تبدأ يومها بحبوب كاملة وفاكهة وقليل من الزبادي، وتحرص على تنويع وجباتها."
+        },
+        {
+            id: "fr1su2-911",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 2 : Alimentation et santé",
+            topic: "Karim_gamer",
+            level: "متوسط",
+            text: "Quelles sont les habitudes alimentaires de Karim pendant les tournois ?",
+            options: [
+                "Il mange beaucoup de légumes",
+                "Il mange trop de sandwichs, de chips et de barres chocolatées",
+                "Il prend trois repas équilibrés",
+                "Il boit surtout de l’eau"
+            ],
+            answer: 1,
+            explain: "كريم يعترف بأن عاداته غير منتظمة في البطولات: سندويتشات وشيبس وألواح شوكولاتة وكثير من المشروبات الغازية."
+        },
+        {
+            id: "fr1su2-912",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 2 : Alimentation et santé",
+            topic: "Hydratation",
+            level: "متوسط",
+            text: "Que reproche Karim à ses propres habitudes ?",
+            options: [
+                "Il mange trop de légumes",
+                "Il dort trop tôt",
+                "Il boit beaucoup de soda et pas assez d’eau",
+                "Il boit trop d’eau"
+            ],
+            answer: 2,
+            explain: "كريم يشرب كثيرًا من المشروبات الغازية وقليلًا من الماء، ويعرف أن هذا ليس مثاليًا."
+        },
+        {
+            id: "fr1su2-913",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 2 : Alimentation et santé",
+            topic: "Articles partitifs",
+            level: "متوسط",
+            text: "Quand la quantité n’est pas précisée, on emploie :",
+            options: [
+                "le / la / les",
+                "un / une",
+                "beaucoup de",
+                "du / de la / de l’ / des"
+            ],
+            answer: 3,
+            explain: "عند عدم تحديد الكمية تُستخدم أدوات التجزئة «du, de la, de l’, des»، كما في: «Je mange du pain»."
+        },
+        {
+            id: "fr1su2-914",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 2 : Alimentation et santé",
+            topic: "Quantificateurs",
+            level: "متوسط",
+            text: "Quelles expressions précisent une quantité ?",
+            options: [
+                "du / de la / des",
+                "pour / afin de",
+                "le / la / les",
+                "beaucoup de / un peu de / trop de / assez de"
+            ],
+            answer: 3,
+            explain: "الكميات المحددة تُعبَّر عنها بـ«beaucoup de, un peu de, trop de, assez de, pas assez de»."
+        },
+        {
+            id: "fr1su2-915",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 2 : Alimentation et santé",
+            topic: "Négation avec quantité",
+            level: "متوسط",
+            text: "À la forme négative, comment dit-on « Je bois du soda » ?",
+            options: [
+                "Je ne bois pas du soda",
+                "Je ne bois pas de soda",
+                "Je ne bois de soda pas",
+                "Je bois pas de soda"
+            ],
+            answer: 1,
+            explain: "في النفي تتحول «du» إلى «de»: «Je ne bois pas de soda»، وكذلك «je ne mange jamais de chips»."
+        },
+        {
+            id: "fr1su2-916",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 2 : Alimentation et santé",
+            topic: "Alimentation équilibrée",
+            level: "متوسط",
+            text: "Qu’est-ce qu’une alimentation équilibrée selon le forum ?",
+            options: [
+                "Uniquement des barres chocolatées",
+                "Un seul type d’aliment chaque jour",
+                "Une alimentation variée avec des légumes, des féculents, des protéines et de l’eau",
+                "Des repas sautés régulièrement"
+            ],
+            answer: 2,
+            explain: "التغذية المتوازنة تعني التنويع: خضروات ونشويات وبروتينات وماء، مع تقليل الشيبس والمشروبات الغازية."
+        },
+        {
+            id: "fr1su2-917",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 3 : Sport et performance",
+            topic: "Avant l’effort",
+            level: "متوسط",
+            text: "Quel est l’objectif de l’alimentation avant l’effort ?",
+            options: [
+                "Boire seulement du soda",
+                "Arriver avec assez d’énergie, sans inconfort",
+                "Manger le plus possible",
+                "Sauter tous les repas"
+            ],
+            answer: 1,
+            explain: "قبل الجهد يُستهدف الوصول بطاقة كافية دون انزعاج، فوجبة متنوعة قبل ساعات أفضل من وجبة ثقيلة قبل النشاط مباشرة."
+        },
+        {
+            id: "fr1su2-918",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 3 : Sport et performance",
+            topic: "Féculents",
+            level: "متوسط",
+            text: "Quels aliments peuvent faire partie du repas avant l’effort ?",
+            options: [
+                "Les féculents comme le riz, les pâtes, le pain ou la semoule",
+                "Les boissons énergisantes",
+                "Les sucreries",
+                "Les compléments alimentaires seulement"
+            ],
+            answer: 0,
+            explain: "النشويات كالأرز والمعكرونة والخبز والسميد تمدّ الجسم بالطاقة قبل الجهد."
+        },
+        {
+            id: "fr1su2-919",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 3 : Sport et performance",
+            topic: "Pendant l’effort",
+            level: "متوسط",
+            text: "Que suffit-il souvent de boire pendant une activité courte ou modérée ?",
+            options: [
+                "Du soda",
+                "Du jus très sucré",
+                "De l’eau",
+                "Rien du tout"
+            ],
+            answer: 2,
+            explain: "في النشاط القصير أو المتوسط يكفي الماء غالبًا، مع الشرب بانتظام وتعديل الكمية حسب الحرارة وشدة الجهد."
+        },
+        {
+            id: "fr1su2-920",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 3 : Sport et performance",
+            topic: "Après l’effort",
+            level: "متوسط",
+            text: "Que comprend la récupération après l’effort ?",
+            options: [
+                "Un entraînement plus intense",
+                "Le repos, l’hydratation et un repas ou une collation adaptés",
+                "L’arrêt total de l’eau",
+                "La prise de compléments uniquement"
+            ],
+            answer: 1,
+            explain: "الاستشفاء يشمل الراحة وشرب الماء ووجبة أو وجبة خفيفة مناسبة، فالنشويات تعيد مخزون الطاقة والبروتينات تعتني بالعضلات."
+        },
+        {
+            id: "fr1su2-921",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 3 : Sport et performance",
+            topic: "Les compléments",
+            level: "متوسط",
+            text: "Que dit le texte à propos des compléments alimentaires ?",
+            options: [
+                "Ils sont obligatoires pour tous",
+                "Ils ne remplacent pas une alimentation variée et doivent être utilisés avec prudence",
+                "Ils sont sans aucun risque",
+                "Ils remplacent les repas"
+            ],
+            answer: 1,
+            explain: "المكمّلات لا تعوّض الغذاء المتنوع، ويجب استخدامها بحذر."
+        },
+        {
+            id: "fr1su2-922",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 3 : Sport et performance",
+            topic: "Pronoms COD",
+            level: "متوسط",
+            text: "Quel pronom remplace un COD (personne ou chose, sans préposition) ?",
+            options: [
+                "le / la / l’ / les",
+                "y",
+                "lui / leur",
+                "en"
+            ],
+            answer: 0,
+            explain: "ضمائر المفعول المباشر هي «le, la, l’, les»، كما في: «Je prépare la collation → Je la prépare»."
+        },
+        {
+            id: "fr1su2-923",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 3 : Sport et performance",
+            topic: "Pronoms COI",
+            level: "متوسط",
+            text: "Quel pronom remplace un COI introduit par « à » et désignant une personne ?",
+            options: [
+                "lui / leur",
+                "le / la / les",
+                "en",
+                "y"
+            ],
+            answer: 0,
+            explain: "ضمير المفعول غير المباشر للشخص بعد «à» هو «lui / leur»، كما في: «Il parle aux joueurs → Il leur parle»."
+        },
+        {
+            id: "fr1su2-924",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 3 : Sport et performance",
+            topic: "Le pronom en",
+            level: "متوسط",
+            text: "Quel pronom remplace un groupe introduit par « de, du, de la, des » ?",
+            options: [
+                "en",
+                "le",
+                "leur",
+                "y"
+            ],
+            answer: 0,
+            explain: "الضمير «en» يعوّض مجموعة مسبوقة بـ«de» أو أداة تجزئة، كما في: «Nous buvons de l’eau → Nous en buvons»."
+        },
+        {
+            id: "fr1su2-925",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 3 : Sport et performance",
+            topic: "Le pronom y",
+            level: "متوسط",
+            text: "Quel pronom remplace un lieu ou un complément introduit par « à » ?",
+            options: [
+                "le",
+                "leur",
+                "en",
+                "y"
+            ],
+            answer: 3,
+            explain: "الضمير «y» يعوّض مكانًا أو تكملة بـ«à» لغير الأشخاص، كما في: «Elle va à la salle de sport → Elle y va»."
+        },
+        {
+            id: "fr1su2-926",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 4 : Équilibre de vie",
+            topic: "Routine de Léa",
+            level: "متوسط",
+            text: "Comment étaient les journées de Léa il y a un an ?",
+            options: [
+                "Parfaitement organisées",
+                "Sans aucun écran",
+                "Consacrées uniquement au sport",
+                "Mal organisées : elle se couchait tard et préparait tout au dernier moment"
+            ],
+            answer: 3,
+            explain: "ليا تصف نفسها قبل سنة: سهر متأخر وتحضير في اللحظة الأخيرة ووقت قليل للحركة والأصدقاء."
+        },
+        {
+            id: "fr1su2-927",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 4 : Équilibre de vie",
+            topic: "Le matin",
+            level: "متوسط",
+            text: "Que fait Léa le matin pour commencer la journée plus calmement ?",
+            options: [
+                "Elle court une heure",
+                "Elle allume les écrans dès le réveil",
+                "Elle consulte son téléphone seulement après s’être préparée",
+                "Elle saute le petit-déjeuner"
+            ],
+            answer: 2,
+            explain: "ليا تحاول تأجيل النظر إلى الهاتف حتى بعد الاستعداد، لتبدأ يومها بهدوء أكبر."
+        },
+        {
+            id: "fr1su2-928",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 4 : Équilibre de vie",
+            topic: "Pendant la journée",
+            level: "متوسط",
+            text: "Que fait Léa entre les cours ?",
+            options: [
+                "Elle dort en classe",
+                "Elle boit du soda",
+                "Elle mange des chips",
+                "Elle boit de l’eau et prend un fruit ou un yaourt si elle a faim"
+            ],
+            answer: 3,
+            explain: "بين الحصص تشرب ليا الماء وتأخذ فاكهة أو زبادي إن جاعت، وتدوّن أولوياتها في أجندة."
+        },
+        {
+            id: "fr1su2-929",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 4 : Équilibre de vie",
+            topic: "Le soir",
+            level: "متوسط",
+            text: "Pourquoi Léa prépare-t-elle ses affaires le soir ?",
+            options: [
+                "Pour éviter les devoirs",
+                "Pour dormir plus longtemps le matin",
+                "Pour sortir plus tard",
+                "Pour réduire le stress du matin"
+            ],
+            answer: 3,
+            explain: "تحضير الأشياء في الليل يقلل توتر الصباح، وهي تحاول أيضًا إطفاء الشاشات قبل النوم."
+        },
+        {
+            id: "fr1su2-930",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 4 : Équilibre de vie",
+            topic: "Doubles pronoms",
+            level: "متوسط",
+            text: "Dans « Je montre ma routine à mon frère », comment remplace-t-on les deux compléments ?",
+            options: [
+                "Je le lui montre",
+                "Je la lui montre",
+                "Je lui la montre",
+                "Je la le montre"
+            ],
+            answer: 1,
+            explain: "عند اجتماع ضمير المفعول المباشر مع غير المباشر يتقدم المفعول المباشر: «Je la lui montre»."
+        },
+        {
+            id: "fr1su2-931",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 4 : Équilibre de vie",
+            topic: "Ordre des pronoms",
+            level: "متوسط",
+            text: "Dans « Tu me prêtes ton agenda ? », quelle est la forme correcte avec deux pronoms ?",
+            options: [
+                "Tu le me prêtes ?",
+                "Tu me le prêtes ?",
+                "Tu le lui prêtes ?",
+                "Tu me lui prêtes ?"
+            ],
+            answer: 1,
+            explain: "مع ضميري المتكلم والمفعول المباشر يتقدم «me» على «le»: «Tu me le prêtes»."
+        },
+        {
+            id: "fr1su2-932",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Leçon 4 : Équilibre de vie",
+            topic: "Équilibre de vie",
+            level: "متوسط",
+            text: "Qu’est-ce qu’une routine équilibrée selon Léa ?",
+            options: [
+                "Une journée sans aucune activité physique",
+                "Un emploi du temps très chargé",
+                "Quelques habitudes simples qui conviennent à chacun, sans chercher la perfection",
+                "Une routine parfaite et identique pour tous"
+            ],
+            answer: 2,
+            explain: "ليا تقول إنها لم تصل إلى روتين مثالي، لكنها وجدت عادات بسيطة تناسبها، وهذا جوهر التوازن."
+        },
+        {
+            id: "fr1su2-933",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Corps, santé et mode de vie",
+            topic: "Colette",
+            level: "متوسط",
+            text: "De quoi parlent les romans de Colette ?",
+            options: [
+                "Du corps, des sensations, de la nature et de la liberté féminine",
+                "Des voyages en avion",
+                "De la médecine et des hôpitaux",
+                "Du commerce et de l’argent"
+            ],
+            answer: 0,
+            explain: "كوليت كاتبة فرنسية كبيرة كتبت عن الجسد والإحساس والطبيعة وحرية المرأة."
+        },
+        {
+            id: "fr1su2-934",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Corps, santé et mode de vie",
+            topic: "La Maison de Claudine",
+            level: "متوسط",
+            text: "De quoi parle « La Maison de Claudine » ?",
+            options: [
+                "D’un accident de surf",
+                "D’un tournoi d’e-sport",
+                "De l’enfance de Colette à la campagne, des odeurs, des goûts et du plaisir simple de vivre",
+                "D’un voyage au lac Baïkal"
+            ],
+            answer: 2,
+            explain: "الكتاب يستعيد طفولة كوليت في الريف، ويحتفي بعلاقة حسّية سعيدة بالجسد والطبيعة."
+        },
+        {
+            id: "fr1su2-935",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Corps, santé et mode de vie",
+            topic: "Maylis de Kerangal",
+            level: "متوسط",
+            text: "Quels thèmes intéressent Maylis de Kerangal ?",
+            options: [
+                "Le corps, l’effort, la médecine et les gestes précis",
+                "Les voyages virtuels",
+                "L’argent et la mode",
+                "Le théâtre classique"
+            ],
+            answer: 0,
+            explain: "مايليس دي كيرانغال روائية معاصرة تهتم بالجسد والجهد والطب والحركات الدقيقة."
+        },
+        {
+            id: "fr1su2-936",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Corps, santé et mode de vie",
+            topic: "Réparer les vivants",
+            level: "متوسط",
+            text: "Que raconte « Réparer les vivants » ?",
+            options: [
+                "Les heures qui suivent l’accident d’un jeune surfeur et le parcours de son cœur destiné à une transplantation",
+                "La vie d’une joueuse de tennis",
+                "Un séjour dans un écolodge",
+                "L’histoire d’un explorateur du XIVe siècle"
+            ],
+            answer: 0,
+            explain: "الرواية تحكي الساعات التي تلي حادث شاب يمارس ركوب الأمواج، ورحلة قلبه المخصص للزرع."
+        },
+        {
+            id: "fr1su2-937",
+            unit: "Unité 2 : Sport et alimentation",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Corps, santé et mode de vie",
+            topic: "Deux visions du corps",
+            level: "متوسط",
+            text: "Quelle opposition le Point culture met-il en valeur ?",
+            options: [
+                "Une vision sportive chez Colette et une vision commerciale chez Kerangal",
+                "Deux visions identiques du corps",
+                "Une vision religieuse et une vision politique",
+                "Une vision libre et sensorielle du corps chez Colette et une vision médicalisée chez Maylis de Kerangal"
+            ],
+            answer: 3,
+            explain: "المقارنة بين رؤية كوليت الحسّية الحرة للجسد ورؤية دي كيرانغال الطبية التي ترى الجسد هشًا وثمينًا."
         }
     ]
 };
