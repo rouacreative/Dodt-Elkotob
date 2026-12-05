@@ -813,3 +813,5 @@ Every boundary below was read off the paper's own page, not assumed:
 - Lesson 6: requirements on ص٦٠ (1070), providers on ص٦١ (1071). Cost benefit confirmed on ص٥٧, left as cited.
 - Lesson 7: New meeting → instant start on ص٦٧ (1075), meeting etiquette / raise hand / share screen on ص٧٠ (1078–1080). Stop sharing on ص٧١ was already right.
 - Build green. Lessons 8–10 (~30 refs) still to verify; 1073 (Google account requirement on ص٦٦) needs a page check.
+
+- ict1p-t1 folio audit closed (lessons 8-10 ref fixes; refs now on the page that prints the fact). Push only, no deploy.
