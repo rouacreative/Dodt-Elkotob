@@ -3783,7 +3783,7 @@ export const bank: Bank = {
                 "Il faut que vous vous reposez."
             ],
             answer: 2,
-            explain: "« Il faudrait que » يتبعه subjonctif ويعبّر عن نصيحة أو التزام مخفف."
+            explain: "ص٣٧: « Il faudrait que » يتبعه subjonctif ويعبّر عن نصيحة أو التزام مخفف."
         },
         {
             id: "fr2su3-924",
@@ -3799,7 +3799,7 @@ export const bank: Bank = {
                 "L'État doit prévoir des amendes."
             ],
             answer: 0,
-            explain: "« Devoir » في الشرطية الحاضرة (devrait) يعبّر أيضًا عن نصيحة أو التزام مخفف."
+            explain: "ص٣٧: « Devoir » في الشرطية الحاضرة (devrait) يعبّر أيضًا عن نصيحة أو التزام مخفف."
         },
         {
             id: "fr2su3-925",
@@ -3815,7 +3815,7 @@ export const bank: Bank = {
                 "le subjonctif"
             ],
             answer: 3,
-            explain: "« Il faudrait que » من التراكيب التي تتطلب صيغة subjonctif: que l'État prévoie."
+            explain: "ص٣٧: « Il faudrait que » من التراكيب التي تتطلب صيغة subjonctif: que l'État prévoie."
         },
         {
             id: "fr2su3-926",
@@ -4919,7 +4919,7 @@ export const bank: Bank = {
                 "sur Internet"
             ],
             answer: 1,
-            explain: "السيدة الأولى تذهب مرتين أو ثلاثًا في السنة بالسيارة إلى متاجر المصنع في تروا."
+            explain: "ص٦١: السيدة الأولى تذهب مرتين أو ثلاثًا في السنة بالسيارة إلى متاجر المصنع في تروا."
         },
         {
             id: "fr2su5-915",
@@ -4935,7 +4935,7 @@ export const bank: Bank = {
                 "parce qu'ils sont de mauvaise qualité"
             ],
             answer: 0,
-            explain: "البائعون يوضحون أن القطع نفسها الموجودة في المتاجر التقليدية، لكنها من العام الماضي."
+            explain: "ص٦١: البائعون يوضحون أن القطع نفسها الموجودة في المتاجر التقليدية، لكنها من العام الماضي."
         },
         {
             id: "fr2su5-916",
@@ -4951,7 +4951,7 @@ export const bank: Bank = {
                 "lui-même"
             ],
             answer: 1,
-            explain: "الرجل يقول إنه لا يشتري ملابسه بنفسه، بل زوجته، لأنه يشعر بالضيق داخل المتاجر."
+            explain: "ص٦١: الرجل يقول إنه لا يشتري ملابسه بنفسه، بل زوجته، لأنه يشعر بالضيق داخل المتاجر."
         },
         {
             id: "fr2su5-917",
@@ -4967,7 +4967,7 @@ export const bank: Bank = {
                 "parce qu'elle y travaille"
             ],
             answer: 2,
-            explain: "هي ترى أن الثمن أعلى قليلًا، لكنها تجد كل ما تحتاجه في مكان واحد."
+            explain: "ص٦١: هي ترى أن الثمن أعلى قليلًا، لكنها تجد كل ما تحتاجه في مكان واحد."
         },
         {
             id: "fr2su5-918",
@@ -4983,7 +4983,7 @@ export const bank: Bank = {
                 "dans les marchés de plein air"
             ],
             answer: 1,
-            explain: "الشابة تشتري من متاجر صغيرة قرب عملها، وتستفيد من التخفيضات الموسمية ومن متاجر بيع الملابس المستعملة."
+            explain: "ص٦١: الشابة تشتري من متاجر صغيرة قرب عملها، وتستفيد من التخفيضات الموسمية ومن متاجر بيع الملابس المستعملة."
         },
         {
             id: "fr2su5-919",
@@ -5863,7 +5863,7 @@ export const bank: Bank = {
                 "on reçoit des cassettes à écouter"
             ],
             answer: 2,
-            explain: "الطريقة الهاتفية تقوم على محادثة مع متحدث لمدة نصف ساعة، في المنزل أو المكتب، وفي أوقات تناسب المتعلم."
+            explain: "ص٧٣: الطريقة الهاتفية تقوم على محادثة مع متحدث لمدة نصف ساعة، في المنزل أو المكتب، وفي أوقات تناسب المتعلم."
         },
         {
             id: "fr2su6-934",
@@ -5879,7 +5879,7 @@ export const bank: Bank = {
                 "cinquante euros"
             ],
             answer: 0,
-            explain: "النص يذكر أن ثمن الحصة نحو ثلاثين يورو، ويرى أن الثمن مقبول لمن له علاقات مهنية مع أجانب."
+            explain: "ص٧٣: النص يذكر أن ثمن الحصة نحو ثلاثين يورو، ويرى أن الثمن مقبول لمن له علاقات مهنية مع أجانب."
         },
         {
             id: "fr2su6-935",
@@ -5895,7 +5895,7 @@ export const bank: Bank = {
                 "une école avec des examens obligatoires"
             ],
             answer: 0,
-            explain: "النادي يشبه قاعة رياضة للغات: مجموعات صغيرة (اثنان إلى أربعة أشخاص) تتحادث في جو هادئ."
+            explain: "ص٧٣: النادي يشبه قاعة رياضة للغات: مجموعات صغيرة (اثنان إلى أربعة أشخاص) تتحادث في جو هادئ."
         },
         {
             id: "fr2su6-936",
@@ -5911,7 +5911,7 @@ export const bank: Bank = {
                 "deux"
             ],
             answer: 0,
-            explain: "النص يوضح أن المجموعات لا تضم أكثر من أربعة أشخاص."
+            explain: "ص٧٣: النص يوضح أن المجموعات لا تضم أكثر من أربعة أشخاص."
         },
         {
             id: "fr2su6-937",
@@ -5927,7 +5927,7 @@ export const bank: Bank = {
                 "trente euros par séance"
             ],
             answer: 2,
-            explain: "يشير النص إلى اختبار لغة بثمانية يورو ثم اشتراك شهري بثلاثة وعشرين يورو."
+            explain: "ص٧٣: يشير النص إلى اختبار لغة بثمانية يورو ثم اشتراك شهري بثلاثة وعشرين يورو."
         },
         {
             id: "fr2su6-938",
@@ -5943,7 +5943,7 @@ export const bank: Bank = {
                 "ses locaux trop petits"
             ],
             answer: 0,
-            explain: "الميزة والعيب في النادي معًا هو طابعه العفوي: ليس دائمًا يوجد متحدث إيطالي أو ألماني لتنظيم المجموعات."
+            explain: "ص٧٣: الميزة والعيب في النادي معًا هو طابعه العفوي: ليس دائمًا يوجد متحدث إيطالي أو ألماني لتنظيم المجموعات."
         },
         {
             id: "fr2su6-939",
@@ -6663,7 +6663,7 @@ export const bank: Bank = {
                 "une fois tous les deux ans"
             ],
             answer: 1,
-            explain: "تقول السيدة في الحوار الأول: « nous sommes quatre à la maison, alors deux ou trois fois par an, nous prenons la voiture pour aller à Troyes »."
+            explain: "ص٦١: تقول السيدة في الحوار الأول: « nous sommes quatre à la maison, alors deux ou trois fois par an, nous prenons la voiture pour aller à Troyes »."
         },
         {
             id: "fr2su5-941",
@@ -6679,7 +6679,7 @@ export const bank: Bank = {
                 "parce qu'il préfère les magasins d'usine"
             ],
             answer: 2,
-            explain: "يقول الرجل: « dès que j'entre dans un magasin, je me sens mal »، ولهذا زوجته هي التي تشتري ملابسه."
+            explain: "ص٦١: يقول الرجل: « dès que j'entre dans un magasin, je me sens mal »، ولهذا زوجته هي التي تشتري ملابسه."
         },
         {
             id: "fr2su5-942",
@@ -6695,7 +6695,7 @@ export const bank: Bank = {
                 "on y achète des vêtements d'occasion et on y fait de bonnes affaires"
             ],
             answer: 3,
-            explain: "تقول الفتاة إنها تجد في « magasins de dépôt-vente » ملابس مستعملة « des vêtements d'occasion » و« On peut y faire de bonnes affaires ! »"
+            explain: "ص٦١: تقول الفتاة إنها تجد في « magasins de dépôt-vente » ملابس مستعملة « des vêtements d'occasion » و« On peut y faire de bonnes affaires ! »"
         },
         {
             id: "fr2su5-943",
@@ -7063,7 +7063,7 @@ export const bank: Bank = {
                 "un conseil et une obligation atténuée"
             ],
             answer: 3,
-            explain: "جدول « DEVOIR / IL FAUT QUE… »: الفعلان في صيغة الشرطية يعبّران عن نصيحة (Vous devriez vous reposer) أو التزام مخفف (L'État devrait prévoir des amendes)."
+            explain: "ص٣٧: جدول « DEVOIR / IL FAUT QUE… »: الفعلان في صيغة الشرطية يعبّران عن نصيحة (Vous devriez vous reposer) أو التزام مخفف (L'État devrait prévoir des amendes)."
         },
         {
             id: "fr2su3-947",
@@ -7079,7 +7079,7 @@ export const bank: Bank = {
                 "Il faudrait qu'on prévoirait des amendes."
             ],
             answer: 0,
-            explain: "« Il faudrait que » تتبعها صيغة subjonctif: que l'on prévoie، على نمط « Il faudrait que l'État prévoie des amendes. »"
+            explain: "ص٣٧: « Il faudrait que » تتبعها صيغة subjonctif: que l'on prévoie، على نمط « Il faudrait que l'État prévoie des amendes. »"
         },
         {
             id: "fr2su3-948",
@@ -11736,6 +11736,166 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "الحوار ص٥٠: « Et pourtant, vous n'avez pas refumé, et votre ami ? — Lui non plus. » فالصديق نجح أيضًا، والنص ينصّ على ذلك صراحةً."
+        },
+        {
+            id: "fr2su3-991",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            topic: "il faudrait que + subjonctif",
+            level: "متوسط",
+            text: "Transformez selon le modèle de l'exercice : « Il faudrait que vous ... la cuisine ! » (faire)",
+            options: [
+                "fassiez",
+                "faites",
+                "ferez",
+                "feriez"
+            ],
+            answer: 0,
+            explain: "التمرين السابع (ب) في ص٣٧ يطلب التحويل باستعمال « il faudrait que »، وهذا التركيب يتبعه الـ subjonctif (« Il faudrait que l'État prévoie des amendes »). وصيغة « faire » مع « vous » في الـ subjonctif هي « fassiez »، لا المضارع ولا المستقبل ولا الشرطي."
+        },
+        {
+            id: "fr2su3-992",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            topic: "il faudrait que + subjonctif",
+            level: "متوسط",
+            text: "Transformez selon le modèle : « Il faudrait qu'elle ... en voyage ! » (partir)",
+            options: [
+                "part",
+                "parte",
+                "partira",
+                "partirait"
+            ],
+            answer: 1,
+            explain: "نفس التمرين في ص٣٧: بعد « il faudrait que » يلزم الـ subjonctif، وصيغة « partir » مع « elle » هي « parte ». والمضارع « part » والمستقبل « partira » والشرطي « partirait » كلها خارج هذا التركيب."
+        },
+        {
+            id: "fr2su5-976",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "la grille du sondage",
+            level: "متوسط",
+            text: "Quel inconvénient la première personne interrogée reconnaît-elle aux magasins d'usine ?",
+            options: [
+                "on n'y trouve que des articles de l'année précédente",
+                "les prix y sont plus élevés qu'ailleurs",
+                "on n'y trouve pas toutes les tailles",
+                "il faut y aller plusieurs fois par mois"
+            ],
+            answer: 0,
+            explain: "الحوار الأول في ص٦١: « La seule différence, c'est que ce sont des articles de l'année précédente. Mais nous, la mode, on s'en moque complètement. » فالعيب الوحيد المذكور هو قِدَم الطُراز لا السعر ولا المقاسات."
+        },
+        {
+            id: "fr2su5-977",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "la grille du sondage",
+            level: "متوسط",
+            text: "Quel inconvénient la femme de l'homme interrogé trouve-t-elle aux grands magasins ?",
+            options: [
+                "on n'y trouve pas tout ce qu'elle cherche",
+                "c'est un peu plus cher",
+                "il faut courir à droite et à gauche",
+                "les articles sont de l'année précédente"
+            ],
+            answer: 1,
+            explain: "الحوار الثاني في ص٦١: « Je crois qu'elle va dans les grands magasins : elle dit que c'est un peu plus cher mais qu'elle trouve tout, sans courir à droite à gauche. » فالعيب هو السعر الأعلى قليلًا، أما « trouver tout » و« sans courir à droite à gauche » فميزتان لا عيبان."
+        },
+        {
+            id: "fr2su5-978",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
+            topic: "la grille du sondage",
+            level: "متوسط",
+            text: "Comment la jeune fille peut-elle acheter dans les petites boutiques malgré des prix élevés ?",
+            options: [
+                "elle négocie les prix avec la vendeuse",
+                "elle attend la fin des collections",
+                "elle profite des soldes",
+                "elle y va toujours accompagnée de sa mère"
+            ],
+            answer: 2,
+            explain: "الحوار الثالث في ص٦١: « Je vais dans de petites boutiques près de mon bureau. Il y a de très jolies choses mais comme c'est un peu cher, je profite des soldes. » فحلّها هو الاستفادة من التخفيضات، ولا ذكر للتفاوض ولا لانتظار نهاية المجموعات."
+        },
+        {
+            id: "fr2su6-986",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "la méthode par téléphone",
+            level: "متوسط",
+            text: "À quels besoins la méthode par téléphone est-elle particulièrement adaptée ?",
+            options: [
+                "aux besoins professionnels",
+                "aux besoins scolaires des enfants",
+                "aux séjours touristiques de courte durée",
+                "à la préparation des examens officiels"
+            ],
+            answer: 0,
+            explain: "الإعلان الأول في ص٧٣ يبدأ بـ « Bien adaptée aux besoins professionnels, cette méthode permet d'apprendre à la maison ou au bureau au rythme qui vous convient. » فالتوجيه مهني صريح، ولا ذكر للمدرسة ولا للسياحة ولا للامتحانات."
+        },
+        {
+            id: "fr2su6-987",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "la méthode par téléphone",
+            level: "متوسط",
+            text: "Combien de temps dure une conversation au téléphone avec le correspondant ?",
+            options: [
+                "un quart d'heure",
+                "une demi-heure",
+                "une heure",
+                "deux heures"
+            ],
+            answer: 1,
+            explain: "نص الإعلان في ص٧٣: « Un aimable correspondant vous invite à parler avec lui en anglais … pendant une demi-heure ». فالمدة المطبوعة نصف ساعة لا أكثر ولا أقلّ."
+        },
+        {
+            id: "fr2su6-988",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "la méthode par téléphone",
+            level: "متوسط",
+            text: "À quels moments de la journée peut-on parler avec le correspondant ?",
+            options: [
+                "uniquement le matin, à sept heures et demie",
+                "de huit heures à dix heures du soir seulement",
+                "à sept heures et demie du matin comme à huit heures du soir",
+                "à toute heure du jour et de la nuit"
+            ],
+            answer: 2,
+            explain: "الإعلان الأول في ص٧٣: « pendant une demi-heure, à 7 heures et demie du matin comme à 8 heures du soir ». فالميعادان المذكوران هما السابعة والنصف صباحًا والثامنة مساءً، وليس مدى متصلًا ولا خدمة على مدار الساعة."
+        },
+        {
+            id: "fr2su6-989",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "le club de conversation",
+            level: "متوسط",
+            text: "Quel inconvénient de la vie parisienne l'étudiante égyptienne mentionne-t-elle ?",
+            options: [
+                "les cafés du quartier sont trop chers",
+                "les trajets entre les cours sont trop longs",
+                "les groupes de conversation sont trop rapides",
+                "rencontrer des Parisiens n'est pas toujours facile"
+            ],
+            answer: 3,
+            explain: "الإعلان الثاني في ص٧٣: « Rencontrer des Parisiens, ce n'est pas toujours facile », remarque une étudiante égyptienne. وهذه هي الصعوبة الوحيدة التي تنسبها إلى العيش في باريس، لا الأسعار ولا المواصلات."
+        },
+        {
+            id: "fr2su6-990",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السابع: نص « Les langues autrement » (ص٧٣)",
+            topic: "le club de conversation",
+            level: "متوسط",
+            text: "Quelles langues ne trouve-t-on pas toujours au club de conversation ?",
+            options: [
+                "l'italien et l'allemand",
+                "l'anglais et l'espagnol",
+                "l'arabe et le japonais",
+                "le français et l'anglais"
+            ],
+            answer: 0,
+            explain: "الإعلان الثاني في ص٧٣: « Cependant, pour organiser les groupes, il n'y a pas toujours l'italien ou l'Allemand attendu. » أما الإنجليزية والإسبانية والعربية فمذكورة ضمن اللغات التي يتحدّث بها أعضاء النادي."
         }
     ]
 };
