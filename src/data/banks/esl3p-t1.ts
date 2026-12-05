@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثالث الإعدادي",
     subject: "اللغة الإنجليزية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unit 1: School Life + Unit 2: My Town",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (لغة ثانية) (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ٣–٢٤ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF) + ٢٥–٤٧ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص٨: نص القراءة «Learning Outside the Classroom» لم يظهر في طبقة النص (صورة)، فبُنيت أسئلة الدرس على المفردات والصوتيات والتعبير المطبوع في ص٩–١٠ لا على أحداث النص | أسئلة «Listen and repeat» والتكرار السماعي غير قابلة للتحويل إلى اختيار من متعدد | تمارين الترتيب والملء المفتوحة (اكتب ثلاث جمل، اكتب بريدًا) تُركت لأنها إنتاج حر لا سؤال مغلق | Project: My School Interview (ص٢٠) وSelf-Assessment (ص٢١) ليستا درسًا بمحتوى معرفي، فلم تُبنَ عليهما أسئلة | أسئلة «Look at the picture and answer» (ص٢٩) و«Look at the map» (ص٤٦) تحتاج صورة، فتُركت | تمارين الترتيب والملء المفتوحة والكتابة الحرة (اكتب ثلاث جمل/بطاقة بريدية) لم تُحوَّل إلى أسئلة مغلقة | Project: My Town Map (ص٤٣) وSelf-Assessment (ص٤٤) ليستا درسًا بمحتوى معرفي، فلم تُبنَ عليهما أسئلة",
+    unit: "Unit 1: School Life + Unit 2: My Town + Unit 3: People",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (لغة ثانية) (الصف الثالث الإعدادي) — الترم الأول. الصفحات: ٣–٢٤ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF) + ٢٥–٤٧ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF) + ٤٨–٧٠ (نص الكتاب مقروء؛ رقم الصفحة المطبوع = رقم صفحة PDF). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص٨: نص القراءة «Learning Outside the Classroom» لم يظهر في طبقة النص (صورة)، فبُنيت أسئلة الدرس على المفردات والصوتيات والتعبير المطبوع في ص٩–١٠ لا على أحداث النص | أسئلة «Listen and repeat» والتكرار السماعي غير قابلة للتحويل إلى اختيار من متعدد | تمارين الترتيب والملء المفتوحة (اكتب ثلاث جمل، اكتب بريدًا) تُركت لأنها إنتاج حر لا سؤال مغلق | Project: My School Interview (ص٢٠) وSelf-Assessment (ص٢١) ليستا درسًا بمحتوى معرفي، فلم تُبنَ عليهما أسئلة | أسئلة «Look at the picture and answer» (ص٢٩) و«Look at the map» (ص٤٦) تحتاج صورة، فتُركت | تمارين الترتيب والملء المفتوحة والكتابة الحرة (اكتب ثلاث جمل/بطاقة بريدية) لم تُحوَّل إلى أسئلة مغلقة | Project: My Town Map (ص٤٣) وSelf-Assessment (ص٤٤) ليستا درسًا بمحتوى معرفي، فلم تُبنَ عليهما أسئلة | جملة القراءة في ص٥٣ غير متماسكة في طبقة النص (تكرار اسم Noha في موضع غريب)، فبُنيت أسئلة الدرس على المعلومات الواضحة فقط: مهنة نهى ومكان عملها وعملها اليومي | تمارين «اكتب ثلاث جمل» والملء المفتوح والترتيب لم تُحوَّل إلى أسئلة مغلقة | Project: People and Jobs Poster (ص٦٧) وSelf-Assessment (ص٦٨) ليستا درسًا بمحتوى معرفي، فلم تُبنَ عليهما أسئلة",
     questions: [
         {
             id: "english23pu1-1",
@@ -2168,6 +2168,1206 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "مع الجمع people نستخدم there are، وهذه هي الجملة الصحيحة في النموذج."
+        },
+        {
+            id: "english23pu3-1",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Who is a person who teaches students?",
+            options: [
+                "A doctor",
+                "A teacher",
+                "A nurse",
+                "A chef"
+            ],
+            answer: 1,
+            explain: "كلمة teacher تعني الشخص الذي يعلّم الطلاب."
+        },
+        {
+            id: "english23pu3-2",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Who is a person who helps sick people?",
+            options: [
+                "A doctor",
+                "A chef",
+                "A teacher",
+                "A cook"
+            ],
+            answer: 0,
+            explain: "كلمة doctor تعني الشخص الذي يساعد المرضى ويعالجهم."
+        },
+        {
+            id: "english23pu3-3",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Who helps doctors and patients?",
+            options: [
+                "A teacher",
+                "A chef",
+                "A cook",
+                "A nurse"
+            ],
+            answer: 3,
+            explain: "كلمة nurse تعني الممرض أو الممرضة الذي يساعد الأطباء والمرضى."
+        },
+        {
+            id: "english23pu3-4",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'kind' mean?",
+            options: [
+                "Very tall",
+                "Very fast",
+                "Nice and helpful to others",
+                "Very quiet"
+            ],
+            answer: 2,
+            explain: "كلمة kind تعني شخصًا لطيفًا ومساعدًا للآخرين."
+        },
+        {
+            id: "english23pu3-5",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'teach' mean?",
+            options: [
+                "To cook food",
+                "To help students learn",
+                "To help sick people",
+                "To build a house"
+            ],
+            answer: 1,
+            explain: "الفعل teach يعني مساعدة الطلاب على التعلم."
+        },
+        {
+            id: "english23pu3-6",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What is a school?",
+            options: [
+                "A place where students learn",
+                "A place where people cook",
+                "A place where sick people go",
+                "A place where people buy food"
+            ],
+            answer: 0,
+            explain: "المدرسة school مكان يتعلم فيه الطلاب."
+        },
+        {
+            id: "english23pu3-7",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What is Mr Adel's job?",
+            options: [
+                "He is a doctor",
+                "He is a chef",
+                "He is a nurse",
+                "He is a teacher"
+            ],
+            answer: 3,
+            explain: "النص يقول إن السيد عادل مدرس: Mr Adel is a teacher."
+        },
+        {
+            id: "english23pu3-8",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Where does Mr Adel work?",
+            options: [
+                "In a hospital",
+                "In a kitchen",
+                "In a school",
+                "In a market"
+            ],
+            answer: 2,
+            explain: "النص يقول إنه يعمل في مدرسة ويعلم الطلاب كل يوم."
+        },
+        {
+            id: "english23pu3-9",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "How does Mr Adel help children?",
+            options: [
+                "He gives them food",
+                "He helps them learn many things",
+                "He treats their illnesses",
+                "He drives them home"
+            ],
+            answer: 1,
+            explain: "النص يقول إنه طيب ويساعد الأطفال على تعلم أشياء كثيرة."
+        },
+        {
+            id: "english23pu3-10",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Why do the students like Mr Adel?",
+            options: [
+                "Because he explains lessons well and makes learning easy and fun",
+                "Because he is tall",
+                "Because he gives them presents",
+                "Because he is a doctor"
+            ],
+            answer: 0,
+            explain: "الطلاب يحبونه لأنه يشرح الدروس جيدًا ويجعل التعلم سهلًا وممتعًا."
+        },
+        {
+            id: "english23pu3-11",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Grammar",
+            level: "سهل",
+            text: "He ______ in a school.",
+            options: [
+                "work",
+                "working",
+                "worked",
+                "works"
+            ],
+            answer: 3,
+            explain: "مع he في المضارع البسيط نضيف s للفعل، فنقول works."
+        },
+        {
+            id: "english23pu3-12",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Grammar",
+            level: "سهل",
+            text: "She ______ people.",
+            options: [
+                "help",
+                "helping",
+                "helps",
+                "helped"
+            ],
+            answer: 2,
+            explain: "مع she نضيف s للفعل help فيصبح helps."
+        },
+        {
+            id: "english23pu3-13",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "He ______ students.",
+            options: [
+                "teach",
+                "teaches",
+                "teaching",
+                "taught"
+            ],
+            answer: 1,
+            explain: "مع he نضيف es للفعل teach فيصبح teaches."
+        },
+        {
+            id: "english23pu3-14",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: She ______ (like) people.",
+            options: [
+                "likes",
+                "like",
+                "liking",
+                "liked"
+            ],
+            answer: 0,
+            explain: "مع she نضيف s للفعل like فيصبح likes."
+        },
+        {
+            id: "english23pu3-15",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: He ______ (study) English.",
+            options: [
+                "study",
+                "studying",
+                "studied",
+                "studies"
+            ],
+            answer: 3,
+            explain: "الفعل study ينتهي بحرف y مسبوق بحرف ساكن، فنحوّله إلى ies مع he فيصبح studies."
+        },
+        {
+            id: "english23pu3-16",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Which sentence is correct?",
+            options: [
+                "He work in a hospital.",
+                "He working in a hospital.",
+                "He works in a hospital.",
+                "He works in a hospital every days."
+            ],
+            answer: 2,
+            explain: "في المضارع البسيط مع he نضيف s، والجملة الصحيحة هي He works in a hospital."
+        },
+        {
+            id: "english23pu3-17",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "Amir asks: What is his job? Which answer fits?",
+            options: [
+                "He works in a school.",
+                "He is a teacher.",
+                "He is kind.",
+                "He is tall."
+            ],
+            answer: 1,
+            explain: "السؤال عن المهنة، فالإجابة تذكر المهنة: He is a teacher."
+        },
+        {
+            id: "english23pu3-18",
+            unit: "Unit 3: People",
+            lesson: "Lesson 1: People Around Us",
+            topic: "Speaking",
+            level: "متوسط",
+            text: "Amir asks: Where does he work? Which answer fits?",
+            options: [
+                "He works in a school.",
+                "He is a teacher.",
+                "He is kind.",
+                "He is my friend."
+            ],
+            answer: 0,
+            explain: "السؤال عن مكان العمل، والإجابة تكون He works in a school."
+        },
+        {
+            id: "english23pu3-19",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What is a hospital?",
+            options: [
+                "A place where people exercise",
+                "A place where students learn",
+                "A place where people cook",
+                "A place where sick people go to get help"
+            ],
+            answer: 3,
+            explain: "المستشفى hospital مكان يذهب إليه المرضى للحصول على المساعدة."
+        },
+        {
+            id: "english23pu3-20",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What is a gym?",
+            options: [
+                "A place where people eat",
+                "A place where people study",
+                "A place where people exercise",
+                "A place where people cook"
+            ],
+            answer: 2,
+            explain: "الصالة الرياضية gym مكان يمارس فيه الناس التمارين."
+        },
+        {
+            id: "english23pu3-21",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What is a giraffe?",
+            options: [
+                "A small animal with a short tail",
+                "A tall animal with a long neck",
+                "A big bird",
+                "A sea animal"
+            ],
+            answer: 1,
+            explain: "الزرافة giraffe حيوان طويل برقبة طويلة."
+        },
+        {
+            id: "english23pu3-22",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'giant' mean?",
+            options: [
+                "Something very big",
+                "Something very small",
+                "Something very fast",
+                "Something very old"
+            ],
+            answer: 0,
+            explain: "كلمة giant تعني شيئًا ضخمًا جدًا."
+        },
+        {
+            id: "english23pu3-23",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'gentle' mean?",
+            options: [
+                "Loud and angry",
+                "Fast and careless",
+                "Tall and thin",
+                "Kind and soft in behaviour"
+            ],
+            answer: 3,
+            explain: "كلمة gentle تعني لطيفًا هادئًا في تعامله."
+        },
+        {
+            id: "english23pu3-24",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What does 'read' mean?",
+            options: [
+                "To cook food",
+                "To clean a room",
+                "To look at and understand words in a book",
+                "To run fast"
+            ],
+            answer: 2,
+            explain: "الفعل read يعني النظر إلى الكلمات في الكتاب وفهمها."
+        },
+        {
+            id: "english23pu3-25",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What is Noha's job?",
+            options: [
+                "She is a doctor",
+                "She is a nurse",
+                "She is a teacher",
+                "She is a chef"
+            ],
+            answer: 1,
+            explain: "النص يقول إن نهى ممرضة: Noha is a nurse."
+        },
+        {
+            id: "english23pu3-26",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Where does Noha work?",
+            options: [
+                "In a hospital",
+                "In a school",
+                "In a kitchen",
+                "In a market"
+            ],
+            answer: 0,
+            explain: "النص يقول إنها تعمل في مستشفى وتساعد المرضى كل يوم."
+        },
+        {
+            id: "english23pu3-27",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What does Noha do every day?",
+            options: [
+                "She cooks meals",
+                "She teaches students",
+                "She sells things",
+                "She helps sick people"
+            ],
+            answer: 3,
+            explain: "نهى تساعد المرضى كل يوم: she helps sick people every day."
+        },
+        {
+            id: "english23pu3-28",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Which sentence about Noha is true?",
+            options: [
+                "She works in a school.",
+                "She is a doctor.",
+                "She enjoys reading at the hospital library.",
+                "She cooks food in a kitchen."
+            ],
+            answer: 2,
+            explain: "النص يذكر أنها تستمتع بالقراءة في مكتبة المستشفى."
+        },
+        {
+            id: "english23pu3-29",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Phonics",
+            level: "سهل",
+            text: "When does the letter g have a soft sound /j/?",
+            options: [
+                "When it comes before a, o or u",
+                "When it comes before e, i or y",
+                "When it comes at the end of a word",
+                "When it is doubled"
+            ],
+            answer: 1,
+            explain: "قاعدة الدرس: الحرف g يُنطق ناعمًا عندما يأتي قبل e أو i أو y."
+        },
+        {
+            id: "english23pu3-30",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has a soft g?",
+            options: [
+                "Giraffe",
+                "Goat",
+                "Game",
+                "Good"
+            ],
+            answer: 0,
+            explain: "كلمة giraffe فيها g ناعمة لأنها تأتي قبل i، وتُنطق j."
+        },
+        {
+            id: "english23pu3-31",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has a soft g, gym or go?",
+            options: [
+                "Go",
+                "Give",
+                "Great",
+                "Gym"
+            ],
+            answer: 3,
+            explain: "كلمة gym فيها g ناعمة لأنها تأتي قبل y."
+        },
+        {
+            id: "english23pu3-32",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Complete: g______ (a place where people exercise).",
+            options: [
+                "am",
+                "oo",
+                "ym",
+                "ive"
+            ],
+            answer: 2,
+            explain: "الكلمة gym، والحروف الناقصة ym."
+        },
+        {
+            id: "english23pu3-33",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Complete: g______ (something very big).",
+            options: [
+                "ame",
+                "iant",
+                "ood",
+                "irl"
+            ],
+            answer: 1,
+            explain: "الكلمة giant، والحروف الناقصة iant، وفيها g ناعمة."
+        },
+        {
+            id: "english23pu3-34",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which word does NOT have a soft g?",
+            options: [
+                "Goat",
+                "Giant",
+                "Gentle",
+                "Giraffe"
+            ],
+            answer: 0,
+            explain: "goat فيها g قوية لأنها تأتي قبل a، أما الباقي ففيه g ناعمة."
+        },
+        {
+            id: "english23pu3-35",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Reorder the letters: y g m",
+            options: [
+                "myg",
+                "gmy",
+                "mgy",
+                "gym"
+            ],
+            answer: 3,
+            explain: "ترتيب الحروف يعطي كلمة gym، وفيها g ناعمة."
+        },
+        {
+            id: "english23pu3-36",
+            unit: "Unit 3: People",
+            lesson: "Lesson 2: Describe People",
+            topic: "Reading",
+            level: "متوسط",
+            text: "In the practice sentence, what does the giant giraffe do?",
+            options: [
+                "It goes to school",
+                "It eats a giant beanstalk",
+                "It goes to the gym",
+                "It reads a book"
+            ],
+            answer: 2,
+            explain: "جملة التدريب تقول The giant giraffe goes to the gym."
+        },
+        {
+            id: "english23pu3-37",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What is a family?",
+            options: [
+                "A place where people work",
+                "A group of people who live together",
+                "A group of students in a class",
+                "A kind of food"
+            ],
+            answer: 1,
+            explain: "الأسرة family مجموعة أشخاص يعيشون معًا مثل الأب والأم والأبناء."
+        },
+        {
+            id: "english23pu3-38",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What is the evening?",
+            options: [
+                "The time at the end of the day",
+                "The time at the beginning of the day",
+                "The middle of the night",
+                "The time for breakfast"
+            ],
+            answer: 0,
+            explain: "كلمة evening تعني وقت نهاية اليوم."
+        },
+        {
+            id: "english23pu3-39",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'share' mean?",
+            options: [
+                "To keep something alone",
+                "To buy something new",
+                "To break something",
+                "To give something to others and use it together"
+            ],
+            answer: 3,
+            explain: "الفعل share يعني إعطاء شيء للآخرين واستخدامه معًا."
+        },
+        {
+            id: "english23pu3-40",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'proud' mean?",
+            options: [
+                "Feeling tired",
+                "Feeling angry",
+                "Feeling happy about someone or something",
+                "Feeling afraid"
+            ],
+            answer: 2,
+            explain: "كلمة proud تعني الشعور بالسعادة تجاه شخص أو شيء."
+        },
+        {
+            id: "english23pu3-41",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'caring' mean?",
+            options: [
+                "Working very fast",
+                "Helping and looking after people",
+                "Speaking very loudly",
+                "Eating a lot"
+            ],
+            answer: 1,
+            explain: "كلمة caring تعني الاهتمام بالآخرين ورعايتهم ومساعدتهم."
+        },
+        {
+            id: "english23pu3-42",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'kindness' mean?",
+            options: [
+                "Being nice and gentle to others",
+                "Being rich",
+                "Being tall",
+                "Being quick"
+            ],
+            answer: 0,
+            explain: "كلمة kindness تعني اللطف والود في التعامل مع الآخرين."
+        },
+        {
+            id: "english23pu3-43",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "Where does Ali live?",
+            options: [
+                "In a big hotel",
+                "In a school",
+                "In a hospital",
+                "In a small house with his family"
+            ],
+            answer: 3,
+            explain: "النص يقول إن عليًا يعيش مع أسرته في منزل صغير."
+        },
+        {
+            id: "english23pu3-44",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What is Ali's father's job?",
+            options: [
+                "He is a teacher",
+                "He is a chef",
+                "He is a doctor",
+                "He is a nurse"
+            ],
+            answer: 2,
+            explain: "النص يقول إن والد علي طبيب ويعمل في مستشفى."
+        },
+        {
+            id: "english23pu3-45",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Where does Ali's mother work?",
+            options: [
+                "In a hospital",
+                "At a school",
+                "In a kitchen",
+                "In a market"
+            ],
+            answer: 1,
+            explain: "النص يقول إن والدته مدرسة تعمل في مدرسة."
+        },
+        {
+            id: "english23pu3-46",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "How does the family spend the evening?",
+            options: [
+                "They share dinner and talk happily",
+                "They watch a film at the cinema",
+                "They go to the market",
+                "They study together"
+            ],
+            answer: 0,
+            explain: "كل مساء تتشارك الأسرة العشاء ويتحدثون بسعادة."
+        },
+        {
+            id: "english23pu3-47",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Why does Ali feel proud of his family?",
+            options: [
+                "Because they are rich",
+                "Because they live in a big house",
+                "Because they work in a hospital",
+                "Because they are caring and teach him kindness"
+            ],
+            answer: 3,
+            explain: "علي يشعر بالفخر لأن أسرته حنونة ويعلمه أفرادها اللطف كل يوم."
+        },
+        {
+            id: "english23pu3-48",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Grammar",
+            level: "سهل",
+            text: "Which sentence shows possession correctly?",
+            options: [
+                "Ali father is a doctor.",
+                "Alis father is a doctor.",
+                "Ali's father is a doctor.",
+                "Ali's father are a doctor."
+            ],
+            answer: 2,
+            explain: "نضيف 's بعد اسم الشخص لنبين الملكية: Ali's father."
+        },
+        {
+            id: "english23pu3-49",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "What does 'Sara's mother' mean?",
+            options: [
+                "The sister of Sara",
+                "The mother of Sara",
+                "The friend of Sara",
+                "The teacher of Sara"
+            ],
+            answer: 1,
+            explain: "إضافة 's تعني أن الشيء يخص الشخص، فـ Sara's mother تعني والدة سارة."
+        },
+        {
+            id: "english23pu3-50",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: ______ mother is a teacher.",
+            options: [
+                "Sara's",
+                "Sara",
+                "Saras",
+                "Sara is"
+            ],
+            answer: 0,
+            explain: "الصواب Sara's لأننا نضيف 's بعد الاسم للتعبير عن الملكية."
+        },
+        {
+            id: "english23pu3-51",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Ahmed's sister ______ kind.",
+            options: [
+                "are",
+                "am",
+                "be",
+                "is"
+            ],
+            answer: 3,
+            explain: "الفاعل مفرد هو sister، فنستخدم is."
+        },
+        {
+            id: "english23pu3-52",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Reorder: Ali's / father / doctor / is",
+            options: [
+                "Ali's father doctor is.",
+                "Father Ali's is a doctor.",
+                "Ali's father is a doctor.",
+                "Is Ali's father a doctor."
+            ],
+            answer: 2,
+            explain: "الترتيب: اسم الشخص بـ 's ثم المبتدأ ثم is ثم الخبر: Ali's father is a doctor."
+        },
+        {
+            id: "english23pu3-53",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Grammar",
+            level: "صعب",
+            text: "Which question asks about a person's job?",
+            options: [
+                "Where does his father live?",
+                "What does his father do?",
+                "How old is his father?",
+                "What is his father's name?"
+            ],
+            answer: 1,
+            explain: "السؤال What does ... do? يسأل عن المهنة."
+        },
+        {
+            id: "english23pu3-54",
+            unit: "Unit 3: People",
+            lesson: "Lesson 3: My People Day",
+            topic: "Values",
+            level: "سهل",
+            text: "According to the values tip, how should we treat all jobs?",
+            options: [
+                "With respect",
+                "With anger",
+                "With fear",
+                "With doubt"
+            ],
+            answer: 0,
+            explain: "نصيحة القيم تقول إننا نحترم كل المهن والأشخاص الذين يقومون بها."
+        },
+        {
+            id: "english23pu3-55",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What is a chef?",
+            options: [
+                "A person who teaches students",
+                "A person who helps sick people",
+                "A person who sells clothes",
+                "A person who cooks food"
+            ],
+            answer: 3,
+            explain: "كلمة chef تعني الشخص الذي يطبخ الطعام، أي الطاهي."
+        },
+        {
+            id: "english23pu3-56",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What is a kitchen?",
+            options: [
+                "A place where people sleep",
+                "A place where people study",
+                "A place where people cook food",
+                "A place where people exercise"
+            ],
+            answer: 2,
+            explain: "المطبخ kitchen مكان طهي الطعام."
+        },
+        {
+            id: "english23pu3-57",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'group' mean?",
+            options: [
+                "One person working alone",
+                "People working together",
+                "A kind of food",
+                "A place in town"
+            ],
+            answer: 1,
+            explain: "كلمة group تعني مجموعة من الأشخاص يعملون معًا."
+        },
+        {
+            id: "english23pu3-58",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'meal' mean?",
+            options: [
+                "Food we eat, like breakfast, lunch or dinner",
+                "A place where we cook",
+                "A kind of job",
+                "A part of the house"
+            ],
+            answer: 0,
+            explain: "كلمة meal تعني وجبة الطعام مثل الفطور والغداء والعشاء."
+        },
+        {
+            id: "english23pu3-59",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'active' mean?",
+            options: [
+                "Sleeping a lot",
+                "Speaking slowly",
+                "Eating little",
+                "Doing things with energy"
+            ],
+            answer: 3,
+            explain: "كلمة active تعني شخصًا نشيطًا يفعل الأشياء بطاقة."
+        },
+        {
+            id: "english23pu3-60",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does 'enjoy' mean?",
+            options: [
+                "To hate something",
+                "To forget something",
+                "To like doing something",
+                "To buy something"
+            ],
+            answer: 2,
+            explain: "الفعل enjoy يعني أن تحب فعل شيء ما."
+        },
+        {
+            id: "english23pu3-61",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Comprehension",
+            level: "سهل",
+            text: "What is his job in the text?",
+            options: [
+                "He is a teacher",
+                "He is a chef",
+                "He is a doctor",
+                "He is a nurse"
+            ],
+            answer: 1,
+            explain: "النص يبدأ بـ He is a chef، أي أنه طاهٍ."
+        },
+        {
+            id: "english23pu3-62",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Where does the chef work?",
+            options: [
+                "In a big kitchen",
+                "In a hospital",
+                "In a school",
+                "In a library"
+            ],
+            answer: 0,
+            explain: "النص يقول إنه يعمل في مطبخ كبير: a big kitchen."
+        },
+        {
+            id: "english23pu3-63",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "What does the chef give to people?",
+            options: [
+                "New books",
+                "Clean clothes",
+                "School bags",
+                "Good meals"
+            ],
+            answer: 3,
+            explain: "النص يقول إنه يقدم وجبات جيدة للناس: he gives good meals to people."
+        },
+        {
+            id: "english23pu3-64",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Comprehension",
+            level: "متوسط",
+            text: "Who does the chef work with?",
+            options: [
+                "A doctor only",
+                "His family",
+                "A group",
+                "Students"
+            ],
+            answer: 2,
+            explain: "النص يقول إنه يعمل مع مجموعة: he works with a group."
+        },
+        {
+            id: "english23pu3-65",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Comprehension",
+            level: "صعب",
+            text: "Which words describe the chef?",
+            options: [
+                "Lazy and sad",
+                "Kind, active and he enjoys his job",
+                "Tall and quiet",
+                "Angry and tired"
+            ],
+            answer: 1,
+            explain: "النص يصفه بأنه طيب ونشيط ويستمتع بعمله كثيرًا."
+        },
+        {
+            id: "english23pu3-66",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Phonics",
+            level: "سهل",
+            text: "When does the letter g have a hard sound /g/?",
+            options: [
+                "When it comes before a, o or u",
+                "When it comes before e, i or y",
+                "When it comes at the start of a word",
+                "When it follows s"
+            ],
+            answer: 0,
+            explain: "قاعدة الدرس: الحرف g يُنطق قويًا قبل a أو o أو u."
+        },
+        {
+            id: "english23pu3-67",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has a hard g?",
+            options: [
+                "Giant",
+                "Gym",
+                "Gentle",
+                "Game"
+            ],
+            answer: 3,
+            explain: "كلمة game فيها g قوية لأنها تأتي قبل a."
+        },
+        {
+            id: "english23pu3-68",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Phonics",
+            level: "متوسط",
+            text: "Which word has a hard g: give or giraffe?",
+            options: [
+                "Giraffe",
+                "Gentle",
+                "Give",
+                "Gym"
+            ],
+            answer: 2,
+            explain: "كلمة give فيها g قوية لأنها تأتي قبل i لكنها من كلمات g القوية في الدرس مثل go وget وgood."
+        },
+        {
+            id: "english23pu3-69",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Complete: ______ood",
+            options: [
+                "j",
+                "g",
+                "sh",
+                "th"
+            ],
+            answer: 1,
+            explain: "الكلمة good، وفيها g قوية تُنطق /g/."
+        },
+        {
+            id: "english23pu3-70",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Complete: ______ame",
+            options: [
+                "g",
+                "j",
+                "sh",
+                "ch"
+            ],
+            answer: 0,
+            explain: "الكلمة game، وفيها g قوية قبل a."
+        },
+        {
+            id: "english23pu3-71",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Phonics",
+            level: "صعب",
+            text: "Which pair is correct?",
+            options: [
+                "Soft g: go, game / Hard g: gym, giant",
+                "Soft g: gym, go / Hard g: giant, game",
+                "Soft g: giant, game / Hard g: gym, go",
+                "Soft g: gym, giant / Hard g: go, game"
+            ],
+            answer: 3,
+            explain: "الكلمات gym وgiant فيها g ناعمة، والكلمات go وgame فيها g قوية، وهذا ما يوضحه جدول المقارنة في الدرس."
+        },
+        {
+            id: "english23pu3-72",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Writing",
+            level: "سهل",
+            text: "Which structure shows the place of work?",
+            options: [
+                "He is a nurse.",
+                "He is kind.",
+                "He works in a hospital.",
+                "He helps people."
+            ],
+            answer: 2,
+            explain: "قاعدة الكتابة تقول استخدم works in لبيان مكان العمل."
+        },
+        {
+            id: "english23pu3-73",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which sentence uses He/She + verb with s correctly?",
+            options: [
+                "She help sick people every day.",
+                "She helps sick people every day.",
+                "She helping sick people.",
+                "She is help sick people."
+            ],
+            answer: 1,
+            explain: "في المضارع البسيط مع she نضيف s للفعل: helps."
+        },
+        {
+            id: "english23pu3-74",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which words are job words used in the writing tip?",
+            options: [
+                "Teacher, doctor, chef, nurse",
+                "Park, market, shop, cinema",
+                "Kind, tall, nice, helpful",
+                "Morning, evening, night, day"
+            ],
+            answer: 0,
+            explain: "كلمات المهن المذكورة في قاعدة الكتابة هي teacher وdoctor وchef وnurse."
+        },
+        {
+            id: "english23pu3-75",
+            unit: "Unit 3: People",
+            lesson: "Lesson 4: Great Jobs, Great People",
+            topic: "Writing",
+            level: "صعب",
+            text: "Which set of sentences describes a helpful person correctly?",
+            options: [
+                "She is a nurse. She work in a hospital. She help people.",
+                "She a nurse. She works in hospital. She kind.",
+                "She is nurse. She working in a hospital.",
+                "She is a nurse. She works in a hospital. She helps sick people. She is kind."
+            ],
+            answer: 3,
+            explain: "الوصف الصحيح يستخدم She is + المهنة، وworks in + المكان، وفعلًا معه s، وصفة للشخصية."
         }
     ]
 };
