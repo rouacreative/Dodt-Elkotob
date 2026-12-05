@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الأول الثانوي",
     subject: "اللغة الفرنسية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unité 1 : Le Club de ma classe + Unité 2 : Le Club des artistes",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الأول الثانوي) — الترم الأول. الصفحات: PDF ٧–٢٠ (Unité 1 : Le Club de ma classe) + PDF ٢١–٣٥ (Unité 2 : Le Club des artistes). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: التمارين القائمة على الاستماع (Écoute et lis، Piste 1، Le son [r]، les intonations) لا نص مطبوع لها فلم أضع عليها أسئلة | التمارين الشفهية (jeu de mots mêlés، montre un copain) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الكتابية الحرة (préparer une fiche de présentation) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد | التمارين القائمة على الاستماع (Avant l'écoute، Piste 10، la liaison) لا نص مطبوع لها فلم أضع عليها أسئلة | الأنشطة الشفهية والألعاب (puzzle، jeu de mots mêlés) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الحرة (exprimer nos goûts، préparer une affiche) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد",
+    unit: "Unité 1 : Le Club de ma classe + Unité 2 : Le Club des artistes + Unité 3 : Le Club des lecteurs",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الأول الثانوي) — الترم الأول. الصفحات: PDF ٧–٢٠ (Unité 1 : Le Club de ma classe) + PDF ٢١–٣٥ (Unité 2 : Le Club des artistes) + PDF ٣٦–٤٨ (Unité 3 : Le Club des lecteurs). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: التمارين القائمة على الاستماع (Écoute et lis، Piste 1، Le son [r]، les intonations) لا نص مطبوع لها فلم أضع عليها أسئلة | التمارين الشفهية (jeu de mots mêlés، montre un copain) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الكتابية الحرة (préparer une fiche de présentation) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد | التمارين القائمة على الاستماع (Avant l'écoute، Piste 10، la liaison) لا نص مطبوع لها فلم أضع عليها أسئلة | الأنشطة الشفهية والألعاب (puzzle، jeu de mots mêlés) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الحرة (exprimer nos goûts، préparer une affiche) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 17-23، le son [ʒ]) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق (le son [ʒ]) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Décris ton lycée، le jeu de rôles، le projet final) لا إجابة واحدة لها",
     questions: [
         {
             id: "fr2nd1s-791",
@@ -968,6 +968,454 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "Je déteste معناها بكره، فهي بتعبر عن رأي سلبي."
+        },
+        {
+            id: "fr2nd1s-851",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            topic: "les lieux du lycée",
+            level: "سهل",
+            text: "Où est-ce qu'on emprunte des livres et on fait ses devoirs au lycée ?",
+            options: [
+                "au terrain de sport",
+                "au self",
+                "au gymnase",
+                "au CDI"
+            ],
+            answer: 3,
+            explain: "الـ CDI هو مركز التوثيق والمعلومات، فيه الكتب والمراجع وبنعمل فيه الواجبات."
+        },
+        {
+            id: "fr2nd1s-852",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            topic: "les lieux du lycée",
+            level: "سهل",
+            text: "Où est-ce qu'on mange à midi au lycée ?",
+            options: [
+                "au CDI",
+                "à la cour de récréation",
+                "au self",
+                "au gymnase"
+            ],
+            answer: 2,
+            explain: "الـ self (self service) هو مكان الأكل في المدرسة، بنتغدى فيه وقت الراحة."
+        },
+        {
+            id: "fr2nd1s-853",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            topic: "les lieux du lycée",
+            level: "سهل",
+            text: "Où est-ce qu'on fait du sport quand il pleut ?",
+            options: [
+                "au CDI",
+                "au gymnase",
+                "au self",
+                "à la bibliothèque"
+            ],
+            answer: 1,
+            explain: "الجيمنازيوم (le gymnase) قاعة مغلقة للرياضة، فبنلعب فيها حتى لو الدنيا بتمطر."
+        },
+        {
+            id: "fr2nd1s-854",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            topic: "les objets de la classe",
+            level: "سهل",
+            text: "Avec quel objet est-ce qu'on regarde une carte de France en classe ?",
+            options: [
+                "la carte de France",
+                "l'horloge",
+                "le squelette",
+                "le dictionnaire"
+            ],
+            answer: 0,
+            explain: "خريطة فرنسا (la carte de France) هي اللي بنشوف عليها الأماكن، ومش بنقيس بيها الوقت زي الساعة."
+        },
+        {
+            id: "fr2nd1s-855",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            topic: "l'interrogation avec combien",
+            level: "متوسط",
+            text: "Complète : … élèves il y a dans ta classe ?",
+            options: [
+                "Combien de",
+                "Combien du",
+                "Combien des",
+                "Combien d'"
+            ],
+            answer: 3,
+            explain: "بنستعمل combien de، ولو الكلمة اللي بعدها بتبدأ بحرف متحرك أو h صامتة بنكتب combien d' زي d'élèves."
+        },
+        {
+            id: "fr2nd1s-856",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            topic: "l'interrogation avec combien",
+            level: "متوسط",
+            text: "Complète : Tu as … professeurs cette année ?",
+            options: [
+                "combien du",
+                "combien d'",
+                "combien de",
+                "combien des"
+            ],
+            answer: 2,
+            explain: "professeurs بتبدأ بحرف ساكن، فبنكتب combien de من غير حذف."
+        },
+        {
+            id: "fr2nd1s-857",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            topic: "la description du lycée",
+            level: "متوسط",
+            text: "Quelle phrase décrit correctement ton lycée ?",
+            options: [
+                "Il y a un terrains de sport et deux CDI.",
+                "Il y a deux terrains de sport et un CDI.",
+                "Il y a deux terrains de sports et un CDI.",
+                "Il y a deux terrain de sport et un CDI."
+            ],
+            answer: 1,
+            explain: "بعد كلمة il y a بنستخدم صيغة واحدة للجمع: deux terrains، ومش بنجمع الكلمة بعد العدد لو هي في صيغة ثابتة زي terrain de sport."
+        },
+        {
+            id: "fr2nd1s-858",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "les matières scolaires",
+            level: "سهل",
+            text: "Quelle matière étudie les animaux, les plantes et la Terre ?",
+            options: [
+                "les SVT",
+                "les arts plastiques",
+                "les maths",
+                "l'éducation musicale"
+            ],
+            answer: 0,
+            explain: "SVT معناها علوم الحياة والأرض، اللي بتدرس الكائنات الحية والأرض."
+        },
+        {
+            id: "fr2nd1s-859",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "les matières scolaires",
+            level: "سهل",
+            text: "Quelle matière pratique-t-on au terrain de sport ?",
+            options: [
+                "la technologie",
+                "la géographie",
+                "la chimie",
+                "l'EPS"
+            ],
+            answer: 3,
+            explain: "EPS هي التربية البدنية والرياضية، وبنطبقها في الملعب أو الجيمنازيوم."
+        },
+        {
+            id: "fr2nd1s-860",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "les matières scolaires",
+            level: "سهل",
+            text: "Quelle matière apprend les nombres et les calculs ?",
+            options: [
+                "le français",
+                "l'éducation civique",
+                "les mathématiques",
+                "l'histoire"
+            ],
+            answer: 2,
+            explain: "الرياضيات (les mathématiques، أو les maths باختصار) هي مادة الأرقام والحساب."
+        },
+        {
+            id: "fr2nd1s-861",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "les matières scolaires",
+            level: "متوسط",
+            text: "Que veut dire l'abréviation « les maths » ?",
+            options: [
+                "les matières",
+                "les mathématiques",
+                "les méthodes",
+                "les machines"
+            ],
+            answer: 1,
+            explain: "les maths هي اختصار les mathématiques، من الاختصارات اللي شرحها الكتاب في الحوار."
+        },
+        {
+            id: "fr2nd1s-862",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "les jours de la semaine",
+            level: "سهل",
+            text: "Quel jour vient juste après mardi ?",
+            options: [
+                "mercredi",
+                "lundi",
+                "jeudi",
+                "vendredi"
+            ],
+            answer: 0,
+            explain: "ترتيب أيام الأسبوع في الكتاب: lundi، mardi، mercredi، jeudi، vendredi."
+        },
+        {
+            id: "fr2nd1s-863",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "les jours de la semaine",
+            level: "متوسط",
+            text: "Combien y a-t-il de jours de classe dans la semaine en Égypte, selon le livre ?",
+            options: [
+                "quatre",
+                "sept",
+                "six",
+                "cinq"
+            ],
+            answer: 3,
+            explain: "أسبوع الدراسة في مصر عندنا من الأحد للخميس، يعني خمسة أيام."
+        },
+        {
+            id: "fr2nd1s-864",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "l'interrogation avec quel",
+            level: "متوسط",
+            text: "Complète : … matière tu préfères ?",
+            options: [
+                "Quel",
+                "Quelles",
+                "Quelle",
+                "Quels"
+            ],
+            answer: 2,
+            explain: "matière مفرد مؤنث، فبنستخدم Quelle معاها."
+        },
+        {
+            id: "fr2nd1s-865",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "l'interrogation avec quel",
+            level: "متوسط",
+            text: "Complète : … jours tu n'as pas cours ?",
+            options: [
+                "Quelles",
+                "Quels",
+                "Quelle",
+                "Quel"
+            ],
+            answer: 1,
+            explain: "jours جمع مذكر، فبنستخدم معاه Quels."
+        },
+        {
+            id: "fr2nd1s-866",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "l'interrogation avec quel",
+            level: "متوسط",
+            text: "Complète : … professeur tu aimes ?",
+            options: [
+                "Quel",
+                "Quelles",
+                "Quels",
+                "Quelle"
+            ],
+            answer: 0,
+            explain: "professeur مفرد مذكر، فبنستخدم Quel."
+        },
+        {
+            id: "fr2nd1s-867",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "l'interrogation avec quel",
+            level: "متوسط",
+            text: "Complète : … musiques tu détestes ?",
+            options: [
+                "Quel",
+                "Quelle",
+                "Quels",
+                "Quelles"
+            ],
+            answer: 3,
+            explain: "musiques جمع مؤنث، فبنستخدم Quelles."
+        },
+        {
+            id: "fr2nd1s-868",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "dire l'heure",
+            level: "متوسط",
+            text: "Il est sept heures et demie. Quelle heure est-il ?",
+            options: [
+                "il est sept heures et quart",
+                "il est six heures et demie",
+                "il est sept heures trente",
+                "il est huit heures moins le quart"
+            ],
+            answer: 2,
+            explain: "et demie معناها «ونص»، يعني سبع ساعات وتلاتين دقيقة."
+        },
+        {
+            id: "fr2nd1s-869",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "dire l'heure",
+            level: "متوسط",
+            text: "Il est midi. C'est quelle heure ?",
+            options: [
+                "il est une heure",
+                "il est douze heures",
+                "il est minuit",
+                "il est deux heures"
+            ],
+            answer: 1,
+            explain: "midi هي الساعة اتناشر الضهر، لكن minuit هي اتناشر بالليل."
+        },
+        {
+            id: "fr2nd1s-870",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "dire l'heure",
+            level: "صعب",
+            text: "Comment dit-on « huit heures moins le quart » ?",
+            options: [
+                "sept heures quarante-cinq",
+                "sept heures quinze",
+                "huit heures quinze",
+                "huit heures quarante-cinq"
+            ],
+            answer: 0,
+            explain: "moins le quart معناها قبل الساعة بربع ساعة، فثمانية إلا ربع = سبع ساعات وخمسة وأربعين دقيقة."
+        },
+        {
+            id: "fr2nd1s-871",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            topic: "parler de son emploi du temps",
+            level: "متوسط",
+            text: "À quelle heure commence le cours du matin selon l'emploi du temps de Thomas ?",
+            options: [
+                "à neuf heures",
+                "à sept heures et demie",
+                "à dix heures",
+                "à huit heures"
+            ],
+            answer: 3,
+            explain: "جدول توماس في الكتاب بيبدأ بحصة الثمانية صباحًا."
+        },
+        {
+            id: "fr2nd1s-872",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            topic: "les adjectifs possessifs",
+            level: "سهل",
+            text: "Complète : C'est … trousse. (la trousse est à moi)",
+            options: [
+                "mes",
+                "ton",
+                "ma",
+                "mon"
+            ],
+            answer: 2,
+            explain: "trousse مؤنث مفرد، فبنقول ma trousse."
+        },
+        {
+            id: "fr2nd1s-873",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            topic: "les adjectifs possessifs",
+            level: "متوسط",
+            text: "Complète : Voici … livres. (les livres sont à moi)",
+            options: [
+                "tes",
+                "mes",
+                "ma",
+                "mon"
+            ],
+            answer: 1,
+            explain: "livres جمع، فبنستخدم mes مع الجمع في الملكية بتاعتي."
+        },
+        {
+            id: "fr2nd1s-874",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            topic: "les adjectifs possessifs",
+            level: "متوسط",
+            text: "Complète : … amie s'appelle Julie. (l'amie est à Léa)",
+            options: [
+                "Son",
+                "Sa",
+                "Ton",
+                "Ses"
+            ],
+            answer: 0,
+            explain: "amie مؤنث لكنها بتبدأ بحرف متحرك، فبنستخدم son بدل sa مع الكلمات اللي بتبدأ بحرف متحرك أو h صامتة."
+        },
+        {
+            id: "fr2nd1s-875",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            topic: "les adjectifs possessifs",
+            level: "متوسط",
+            text: "Complète : Les stylos sont à Lucas. Ce sont … stylos.",
+            options: [
+                "son",
+                "sa",
+                "leur",
+                "ses"
+            ],
+            answer: 3,
+            explain: "stylos جمع، والملكية لشخص واحد (Lucas)، فبنقول ses stylos."
+        },
+        {
+            id: "fr2nd1s-876",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            topic: "la possession",
+            level: "متوسط",
+            text: "Comment dit-on que le bracelet est à moi ?",
+            options: [
+                "le bracelet est à nous",
+                "le bracelet est à lui",
+                "le bracelet est à moi",
+                "le bracelet est à toi"
+            ],
+            answer: 2,
+            explain: "التعبير عن الملكية في الدرس بيستخدم à + الضمير: à moi، à toi، à lui."
+        },
+        {
+            id: "fr2nd1s-877",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            topic: "le CDI",
+            level: "متوسط",
+            text: "De quoi a-t-on besoin pour traduire un texte en français au CDI ?",
+            options: [
+                "d'un DVD",
+                "d'un dictionnaire",
+                "d'un roman",
+                "d'un atlas"
+            ],
+            answer: 1,
+            explain: "الترجمة بتحتاج قاموس (un dictionnaire)، وده اللي وضحه تمرين الـ CDI."
+        },
+        {
+            id: "fr2nd1s-878",
+            unit: "Unité 3 : Le Club des lecteurs",
+            lesson: "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            topic: "le CDI",
+            level: "سهل",
+            text: "De quoi a-t-on besoin pour regarder un film au CDI ?",
+            options: [
+                "d'un DVD",
+                "d'un roman",
+                "d'un dictionnaire",
+                "d'un magazine"
+            ],
+            answer: 0,
+            explain: "الأفلام بنشوفها على DVD، والقواميس للترجمة والمجلات للقراءة السريعة."
         }
     ]
 };
