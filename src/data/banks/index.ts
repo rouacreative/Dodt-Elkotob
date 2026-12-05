@@ -9,26 +9,28 @@ import { bank as b5 } from './ar6-t1';
 import { bank as b6 } from './christian2-t1';
 import { bank as b7 } from './en1-t1';
 import { bank as b8 } from './en2-t1';
-import { bank as b9 } from './en4-t1';
-import { bank as b10 } from './en5-t1';
-import { bank as b11 } from './en6-t1';
-import { bank as b12 } from './is5-t1-u1';
-import { bank as b13 } from './islamic2-t1';
-import { bank as b14 } from './ma5-t1';
-import { bank as b15 } from './math1-t1';
-import { bank as b16 } from './math2-t1-concepts';
-import { bank as b17 } from './math3-t1-u1';
-import { bank as b18 } from './math3prep-t1-u1';
-import { bank as b19 } from './math6-t1-u1';
-import { bank as b20 } from './mt4-t1';
-import { bank as b21 } from './rc1-t1';
-import { bank as b22 } from './rel1-t1';
-import { bank as b23 } from './sc5-t1';
-import { bank as b24 } from './sci3prep-t1-l1';
-import { bank as b25 } from './science4-t1';
-import { bank as b26 } from './so5-t1';
-import { bank as b27 } from './soc4-t1';
-import { bank as b28 } from './soc6-t1';
+import { bank as b9 } from './en3-t1';
+import { bank as b10 } from './en4-t1';
+import { bank as b11 } from './en5-t1';
+import { bank as b12 } from './en6-t1';
+import { bank as b13 } from './is5-t1-u1';
+import { bank as b14 } from './is6-t1';
+import { bank as b15 } from './islamic2-t1';
+import { bank as b16 } from './ma5-t1';
+import { bank as b17 } from './math1-t1';
+import { bank as b18 } from './math2-t1-concepts';
+import { bank as b19 } from './math3-t1-u1';
+import { bank as b20 } from './math3prep-t1-u1';
+import { bank as b21 } from './math6-t1-u1';
+import { bank as b22 } from './mt4-t1';
+import { bank as b23 } from './rc1-t1';
+import { bank as b24 } from './rel1-t1';
+import { bank as b25 } from './sc5-t1';
+import { bank as b26 } from './sci3prep-t1-l1';
+import { bank as b27 } from './science4-t1';
+import { bank as b28 } from './so5-t1';
+import { bank as b29 } from './soc4-t1';
+import { bank as b30 } from './soc6-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -60,4 +62,6 @@ export const banks: Bank[] = [
     b26,
     b27,
     b28,
+    b29,
+    b30,
 ];
