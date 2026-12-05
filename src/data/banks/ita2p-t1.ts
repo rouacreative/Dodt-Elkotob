@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الإعدادي",
     subject: "اللغة الإيطالية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unità 1: Tempo libero e interessi + Unità 2: Ti piace lo sport? + Unità 3: Gatto o cane? + Unità 4: A che ora ti svegli? + Unità 5: Italia ed Egitto + Unità 6: Andiamo a mangiare la pizza?",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإيطالية (لغة ثانية) (الصف الثاني الإعدادي) — الترم الأول. الصفحات: ص١١-ص٤٨ (قُرئ الكتاب من طبقة النص، الوحدات ١-٣) + ص٥٨-ص١٠٢ (قُرئ الكتاب من طبقة النص، الوحدات ٤-٦). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object]",
+    unit: "Unità 1: Tempo libero e interessi + Unità 2: Ti piace lo sport? + Unità 3: Gatto o cane? + Unità 4: A che ora ti svegli? + Unità 5: Italia ed Egitto + Unità 6: Andiamo a mangiare la pizza? + Unità 7: Che cosa mi metto? + Unità 8: Gli italiani famosi: sport e musica",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإيطالية (لغة ثانية) (الصف الثاني الإعدادي) — الترم الأول. الصفحات: ص١١-ص٤٨ (قُرئ الكتاب من طبقة النص، الوحدات ١-٣) + ص٥٨-ص١٠٢ (قُرئ الكتاب من طبقة النص، الوحدات ٤-٦) + ص١٠٤-ص١٣٢ (قُرئ الكتاب من طبقة النص، الوحدتان ٧-٨). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object]",
     questions: [
         {
             id: "ita2p-1001",
@@ -1208,6 +1208,390 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "من الأطباق المصورة في الدرس pizza margherita إلى جانب penne وlasagna وrisotto. (ص٩١)"
+        },
+        {
+            id: "ita2p-3001",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "سهل",
+            text: "Quale di questi è un capo di abbigliamento?",
+            options: [
+                "maglione",
+                "marmellata",
+                "montagna",
+                "gelato"
+            ],
+            answer: 0,
+            explain: "maglione من الملابس، ومن الأسماء في الدرس camicia وpantaloni وgonna وfelpa وtuta. (ص١٠٥)"
+        },
+        {
+            id: "ita2p-3002",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "متوسط",
+            text: "Che cosa significa «una maglietta a maniche lunghe»?",
+            options: [
+                "una maglietta con le maniche lunghe",
+                "una maglietta senza maniche",
+                "una maglietta corta",
+                "un paio di scarpe"
+            ],
+            answer: 0,
+            explain: "a maniche lunghe تعني بأكمام طويلة، وهي من أوصاف الملابس في الدرس. (ص١٠٥)"
+        },
+        {
+            id: "ita2p-3003",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "متوسط",
+            text: "Completa l'accordo: «Le scarpe ___» (nero)",
+            options: [
+                "nere",
+                "neri",
+                "nera",
+                "nero"
+            ],
+            answer: 0,
+            explain: "الصفة تتبع الاسم في الجنس والعدد: scarpe مؤنث جمع فتأخذ nere. (ص١٠٤)"
+        },
+        {
+            id: "ita2p-3004",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "متوسط",
+            text: "Completa l'accordo: «I libri ___» (rosso)",
+            options: [
+                "rossi",
+                "rosse",
+                "rosso",
+                "rossa"
+            ],
+            answer: 0,
+            explain: "libri مذكر جمع، فتأخذ الصفة rossi كما في مثال الدرس. (ص١٠٤)"
+        },
+        {
+            id: "ita2p-3005",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "متوسط",
+            text: "Quale pronome dimostrativo si usa con un nome femminile singolare?",
+            options: [
+                "quella",
+                "quello",
+                "quelli",
+                "quelle"
+            ],
+            answer: 0,
+            explain: "من أسماء الإشارة في الدرس: quello للمذكر المفرد وquella للمؤنث المفرد. (ص١٠٤)"
+        },
+        {
+            id: "ita2p-3006",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "متوسط",
+            text: "Quale pronome dimostrativo si usa con un nome maschile plurale?",
+            options: [
+                "quelli",
+                "quelle",
+                "quella",
+                "quello"
+            ],
+            answer: 0,
+            explain: "quelli للمذكر الجمع وquelle للمؤنث الجمع، حسب ما ورد في الوحدة. (ص١٠٤)"
+        },
+        {
+            id: "ita2p-3007",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "متوسط",
+            text: "I verbi «mettersi» e «cambiarsi» sono:",
+            options: [
+                "verbi riflessivi",
+                "verbi irregolari",
+                "nomi",
+                "aggettivi"
+            ],
+            answer: 0,
+            explain: "mettersi وcambiarsi من الأفعال الانعكاسية (riflessivi) التي تُستخدم مع الملابس. (ص١٠٤)"
+        },
+        {
+            id: "ita2p-3008",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "متوسط",
+            text: "Che cosa chiedi di solito in un negozio di vestiti?",
+            options: [
+                "la taglia e il prezzo",
+                "l'orario dei treni",
+                "il nome del commesso",
+                "il meteo"
+            ],
+            answer: 0,
+            explain: "في متجر الملابس نسأل عن المقاس (taglia) والسعر، وهذا من أهداف الوحدة. (ص١٠٤)"
+        },
+        {
+            id: "ita2p-3009",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "متوسط",
+            text: "Che cosa indica la parola «taglia»?",
+            options: [
+                "la misura del capo",
+                "il colore del capo",
+                "il prezzo del capo",
+                "il negozio"
+            ],
+            answer: 0,
+            explain: "taglia تعني المقاس، وفي الحوار ذُكرت taglia M للمقاس المتوسط. (ص١٠٦)"
+        },
+        {
+            id: "ita2p-3010",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "سهل",
+            text: "Per che cosa si usa la domanda «Quanto costa?»",
+            options: [
+                "per chiedere il prezzo",
+                "per chiedere la taglia",
+                "per chiedere il colore",
+                "per chiedere l'ora"
+            ],
+            answer: 0,
+            explain: "Quanto costa؟ سؤال عن السعر، والوحدة تهدف إلى قول وفهم الأسعار. (ص١٠٤)"
+        },
+        {
+            id: "ita2p-3011",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "سهل",
+            text: "Quale di questi è un colore?",
+            options: [
+                "azzurro",
+                "pantaloni",
+                "gonna",
+                "felpa"
+            ],
+            answer: 0,
+            explain: "azzurro من الألوان في الدرس مع giallo وviola وblu وnero وverde. (ص١٠٧)"
+        },
+        {
+            id: "ita2p-3012",
+            unit: "Unità 7: Che cosa mi metto?",
+            lesson: "Unità 7: Che cosa mi metto?",
+            topic: "Unità 7",
+            level: "متوسط",
+            text: "Completa al plurale: «Mi piace la maglietta viola» → «___ le magliette viola»",
+            options: [
+                "Mi piacciono",
+                "Mi piace",
+                "Mi piaceva",
+                "Mi piaci"
+            ],
+            answer: 0,
+            explain: "مع الجمع نستخدم Mi piacciono، كما في مثال الدرس. (ص١٠٧)"
+        },
+        {
+            id: "ita2p-3013",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Qual è il femminile di «attore»?",
+            options: [
+                "attrice",
+                "attora",
+                "attore femmina",
+                "attrici"
+            ],
+            answer: 0,
+            explain: "مؤنث attore هو attrice، كما في قائمة المهن في الدرس. (ص١١٩)"
+        },
+        {
+            id: "ita2p-3014",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Qual è il femminile di «dottore»?",
+            options: [
+                "dottoressa",
+                "dottora",
+                "dottrice",
+                "dottori"
+            ],
+            answer: 0,
+            explain: "مؤنث dottore هو dottoressa، ووردت في قائمة المهن. (ص١١٩)"
+        },
+        {
+            id: "ita2p-3015",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Qual è il femminile di «calciatore»?",
+            options: [
+                "calciatrice",
+                "calciatora",
+                "calciatorice",
+                "calciatori"
+            ],
+            answer: 0,
+            explain: "مؤنث calciatore هو calciatrice، ومعه في القائمة sportiva وcantante. (ص١١٩)"
+        },
+        {
+            id: "ita2p-3016",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Quando si usa «mi piacciono» invece di «mi piace»?",
+            options: [
+                "con i nomi al plurale",
+                "con i nomi al singolare",
+                "con i verbi",
+                "con gli avverbi"
+            ],
+            answer: 0,
+            explain: "نقول mi piace مع المفرد وmi piacciono مع الجمع: mi piace la pasta / mi piacciono gli spaghetti. (ص١١٨)"
+        },
+        {
+            id: "ita2p-3017",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "سهل",
+            text: "Dove nasce il gruppo I Pinguini Tattici Nucleari?",
+            options: [
+                "a Bergamo",
+                "a Milano",
+                "a Roma",
+                "a Napoli"
+            ],
+            answer: 0,
+            explain: "حسب نص الدرس نشأت الفرقة في مدينة بيرغامو في شمال إيطاليا. (ص١٢٣)"
+        },
+        {
+            id: "ita2p-3018",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Come si chiama il cantante dei Pinguini Tattici Nucleari?",
+            options: [
+                "Riccardo",
+                "Alessandro",
+                "Jannik",
+                "Mahmood"
+            ],
+            answer: 0,
+            explain: "مغني الفرقة اسمه Riccardo، والفرقة تتكون من ستة أصدقاء. (ص١٢٣)"
+        },
+        {
+            id: "ita2p-3019",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Qual è una delle canzoni più famose dei Pinguini Tattici Nucleari?",
+            options: [
+                "Ringo Starr",
+                "Soldi soldi",
+                "Come saprei",
+                "La vita è bella"
+            ],
+            answer: 0,
+            explain: "من أشهر أغانيهم Ringo Starr حسب نص الدرس. (ص١٢٣)"
+        },
+        {
+            id: "ita2p-3020",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Chi vince il Festival di Sanremo nel ٢٠١٩?",
+            options: [
+                "Mahmood",
+                "Giorgia",
+                "Riccardo",
+                "Jannik Sinner"
+            ],
+            answer: 0,
+            explain: "فاز محمود بمهرجان سان ريمو ٢٠١٩ بأغنية Soldi, soldi. (ص١٢٣)"
+        },
+        {
+            id: "ita2p-3021",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Quale origine ha il papà di Mahmood?",
+            options: [
+                "egiziana",
+                "italiana",
+                "francese",
+                "spagnola"
+            ],
+            answer: 0,
+            explain: "والد محمود مصري، وهو ما ذكره نص الدرس عن أصوله. (ص١٢٣)"
+        },
+        {
+            id: "ita2p-3022",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Chi ha vinto il Festival di Sanremo nel ١٩٩٥ con la canzone «Come saprei»?",
+            options: [
+                "Giorgia",
+                "Mahmood",
+                "Riccardo",
+                "Sinner"
+            ],
+            answer: 0,
+            explain: "فازت جورجيا بمهرجان سان ريمو ١٩٩٥ بأغنية Come saprei. (ص١٢٣)"
+        },
+        {
+            id: "ita2p-3023",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Come si forma il superlativo assoluto di un aggettivo?",
+            options: [
+                "aggiungendo -issimo o -issima",
+                "aggiungendo più davanti all'aggettivo",
+                "aggiungendo meno davanti all'aggettivo",
+                "cambiando la desinenza in -mente"
+            ],
+            answer: 0,
+            explain: "صيغة التفضيل المطلق تُكوَّن بإضافة -issimo أو -issima، مثل famosissimo وbellissima. (ص١٢٤)"
+        },
+        {
+            id: "ita2p-3024",
+            unit: "Unità 8: Gli italiani famosi: sport e musica",
+            lesson: "Unità 8: Gli italiani famosi: sport e musica",
+            topic: "Unità 8",
+            level: "متوسط",
+            text: "Che cosa sono «anche» e «invece»?",
+            options: [
+                "congiunzioni",
+                "avverbi di quantità",
+                "aggettivi",
+                "pronomi"
+            ],
+            answer: 0,
+            explain: "anche وinvece من أدوات الربط (congiunzioni) في الوحدة الثامنة، وpoco وmolto ظرفا كمية. (ص١١٨)"
         }
     ]
 };

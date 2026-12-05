@@ -1419,6 +1419,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الفلسفة-والمنطق",
                         "name": "الفلسفة والمنطق",
+                    "bankId": "phil1s-t1",
                         "resources": [
                             {
                                 "label": "الفلسفة والمنطق",
