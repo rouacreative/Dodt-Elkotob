@@ -488,7 +488,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "التربية-الدينية-الإسلامية",
                         "name": "التربية الدينية الإسلامية",
-                    "bankId": "is5-t1-u1",
+                    "bankId": "islamic5-t1",
                         "resources": [
                             {
                                 "label": "التربية الدينية الإسلامية",
