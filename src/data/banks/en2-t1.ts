@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الابتدائي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Let's Get Started! + Unit 2: Colors, Shapes, and Numbers + Unit 3: Classroom Actions and Routines + Unit 4: Everyday Life + Unit 5: My Home + Unit 6: Rooms at Home",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الابتدائي) — الترم الأول. الصفحات: ٤–٩٦ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات والـ Scope and Sequence وصفحات الدروس؛ رقم الصفحة المطبوع = رقم صفحة PDF). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: صفحات المراجعة ص٤٤–٤٨ وص٩٣–١٠١: لم تُقرأ بعد | أسئلة الاستماع: ملفات الصوت غير متاحة، لم تُدرج | أسئلة الصور (ربط الكلمة بالصورة): تحتاج صورة، لم تُدرج",
+    unit: "Unit 1: Let's Get Started! + Unit 2: Colors, Shapes, and Numbers + Unit 3: Classroom Actions and Routines + Unit 4: Everyday Life + Unit 5: My Home + Unit 6: Rooms at Home + Review: Units 1, 2, and 3 + Review: Units 4, 5, and 6",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الابتدائي) — الترم الأول. الصفحات: ٤–٩٦ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات والـ Scope and Sequence وصفحات الدروس؛ رقم الصفحة المطبوع = رقم صفحة PDF) + ٤٤–٤٨ و٩٣–٩٧ (الكتاب بلا طبقة نصية؛ قُرئت صور الصفحات؛ رقم الصفحة المطبوع = رقم صفحة PDF). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: صفحات المراجعة ص٤٤–٤٨ وص٩٣–١٠١: لم تُقرأ بعد | أسئلة الاستماع: ملفات الصوت غير متاحة، لم تُدرج | أسئلة الصور (ربط الكلمة بالصورة): تحتاج صورة، لم تُدرج | أسئلة الصور وأنشطة الاستماع والكتابة الحرة: تحتاج صورة أو صوتًا أو إجابة مفتوحة، لم تُدرج | ص٩٨–١٠١: تمارين ترتيب حروف مصورة وحروف ناقصة، لم تُدرج",
     questions: [
         {
             id: "en2-901",
@@ -504,6 +504,502 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "كلمات ch في الكتاب: chair وchin وlunch."
+        },
+        {
+            id: "en2r-1",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Sentences",
+            level: "سهل",
+            text: "Complete: This is a ______ desk. (one / big / three)",
+            options: [
+                "one",
+                "big",
+                "three",
+                "four"
+            ],
+            answer: 1,
+            explain: "في تمرين المراجعة نكمل الجملة بكلمة big: This is a big desk."
+        },
+        {
+            id: "en2r-2",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Sentences",
+            level: "سهل",
+            text: "Complete: I have ______ eraser. (one / big / three)",
+            options: [
+                "one",
+                "big",
+                "three",
+                "two"
+            ],
+            answer: 0,
+            explain: "نقول I have one eraser لأن eraser مفرد."
+        },
+        {
+            id: "en2r-3",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Spelling",
+            level: "سهل",
+            text: "Reorder the letters to make a word: t c a",
+            options: [
+                "act",
+                "tac",
+                "cta",
+                "cat"
+            ],
+            answer: 3,
+            explain: "الحروف t c a تكوّن كلمة cat."
+        },
+        {
+            id: "en2r-4",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Spelling",
+            level: "سهل",
+            text: "Reorder the letters to make a word: n e p",
+            options: [
+                "pne",
+                "enp",
+                "pen",
+                "nep"
+            ],
+            answer: 2,
+            explain: "الحروف n e p تكوّن كلمة pen."
+        },
+        {
+            id: "en2r-5",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Spelling",
+            level: "سهل",
+            text: "Reorder the letters to make a word: d b e",
+            options: [
+                "deb",
+                "bed",
+                "edb",
+                "bde"
+            ],
+            answer: 1,
+            explain: "الحروف d b e تكوّن كلمة bed."
+        },
+        {
+            id: "en2r-6",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Spelling",
+            level: "سهل",
+            text: "Reorder the letters to make a word: x o b",
+            options: [
+                "box",
+                "xob",
+                "obx",
+                "bxo"
+            ],
+            answer: 0,
+            explain: "الحروف x o b تكوّن كلمة box."
+        },
+        {
+            id: "en2r-7",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Spelling",
+            level: "سهل",
+            text: "Reorder the letters to make a word: n u s",
+            options: [
+                "nus",
+                "usn",
+                "snu",
+                "sun"
+            ],
+            answer: 3,
+            explain: "الحروف n u s تكوّن كلمة sun."
+        },
+        {
+            id: "en2r-8",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Spelling",
+            level: "سهل",
+            text: "Reorder the letters to make a word: o d g",
+            options: [
+                "god",
+                "odg",
+                "dog",
+                "gdo"
+            ],
+            answer: 2,
+            explain: "الحروف o d g تكوّن كلمة dog."
+        },
+        {
+            id: "en2r-9",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Review box",
+            level: "متوسط",
+            text: "How do we answer: \"How many chairs are there?\"",
+            options: [
+                "This is a red chair.",
+                "There are four chairs.",
+                "I have a ruler.",
+                "Hello, goodbye."
+            ],
+            answer: 1,
+            explain: "في المراجعة السؤال How many chairs are there؟ جوابه There are four chairs."
+        },
+        {
+            id: "en2r-10",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Review box",
+            level: "سهل",
+            text: "Which word is a shape?",
+            options: [
+                "triangle",
+                "ruler",
+                "window",
+                "green"
+            ],
+            answer: 0,
+            explain: "في صندوق المراجعة الأشكال هي circle و square و triangle."
+        },
+        {
+            id: "en2r-11",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Review box",
+            level: "سهل",
+            text: "Which word is a color?",
+            options: [
+                "circle",
+                "board",
+                "door",
+                "yellow"
+            ],
+            answer: 3,
+            explain: "الألوان في المراجعة: red, blue, green, yellow."
+        },
+        {
+            id: "en2r-12",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Review box",
+            level: "سهل",
+            text: "Which word is a classroom object?",
+            options: [
+                "blue",
+                "three",
+                "ruler",
+                "triangle"
+            ],
+            answer: 2,
+            explain: "من أدوات الفصل في المراجعة: chair, desk, book, eraser, bag, ruler, door, window, board."
+        },
+        {
+            id: "en2r-13",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Review box",
+            level: "سهل",
+            text: "What number comes after seven?",
+            options: [
+                "six",
+                "eight",
+                "nine",
+                "ten"
+            ],
+            answer: 1,
+            explain: "الترتيب في المراجعة: seven ثم eight ثم nine."
+        },
+        {
+            id: "en2r-14",
+            unit: "Review: Units 1, 2, and 3",
+            lesson: "Review: Units 1, 2, and 3",
+            topic: "Review box",
+            level: "سهل",
+            text: "Which sentence is a classroom phrase from the review?",
+            options: [
+                "I see a blue square.",
+                "There is a bed in the bedroom.",
+                "My father cooks.",
+                "Who washes the dishes?"
+            ],
+            answer: 0,
+            explain: "I see a blue square جملة مذكورة في عبارات الفصل في مراجعة الوحدات ١ و٢ و٣."
+        },
+        {
+            id: "en2r-15",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Sentences",
+            level: "سهل",
+            text: "Fill in the blank: I ______ in my notebook. (read, draw, play, clean, write)",
+            options: [
+                "clean",
+                "play",
+                "sleep",
+                "write"
+            ],
+            answer: 3,
+            explain: "الكلمة المناسبة في التمرين هي write: I write in my notebook."
+        },
+        {
+            id: "en2r-16",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Sentences",
+            level: "سهل",
+            text: "Fill in the blank: I ______ my desk. (read, draw, play, clean, write)",
+            options: [
+                "play",
+                "sleep",
+                "clean",
+                "eat"
+            ],
+            answer: 2,
+            explain: "نقول I clean my desk."
+        },
+        {
+            id: "en2r-17",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Sentences",
+            level: "سهل",
+            text: "Fill in the blank: I ______ a picture. (read, draw, play, clean, write)",
+            options: [
+                "clean",
+                "draw",
+                "read",
+                "write"
+            ],
+            answer: 1,
+            explain: "نقول I draw a picture."
+        },
+        {
+            id: "en2r-18",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Sentences",
+            level: "سهل",
+            text: "Fill in the blank: I ______ with my friends. (read, draw, play, clean, write)",
+            options: [
+                "play",
+                "read",
+                "clean",
+                "write"
+            ],
+            answer: 0,
+            explain: "نقول I play with my friends."
+        },
+        {
+            id: "en2r-19",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Word order",
+            level: "متوسط",
+            text: "Reorder the words: read / I / book. / my",
+            options: [
+                "Read I my book.",
+                "My I read book.",
+                "Book I my read.",
+                "I read my book."
+            ],
+            answer: 3,
+            explain: "ترتيب الجملة الصحيح: I read my book."
+        },
+        {
+            id: "en2r-20",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Word order",
+            level: "متوسط",
+            text: "Reorder the words: up / Stand / !",
+            options: [
+                "Up stand!",
+                "Stand! up",
+                "Stand up!",
+                "Up! stand"
+            ],
+            answer: 2,
+            explain: "ترتيب الجملة الصحيح: Stand up!"
+        },
+        {
+            id: "en2r-21",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Word order",
+            level: "متوسط",
+            text: "Reorder the words: my / I / clean / desk.",
+            options: [
+                "My I clean desk.",
+                "I clean my desk.",
+                "Clean my I desk.",
+                "Desk my clean I."
+            ],
+            answer: 1,
+            explain: "ترتيب الجملة الصحيح: I clean my desk."
+        },
+        {
+            id: "en2r-22",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Rooms",
+            level: "سهل",
+            text: "Where do we sleep?",
+            options: [
+                "bedroom",
+                "kitchen",
+                "garden",
+                "bathroom"
+            ],
+            answer: 0,
+            explain: "في المراجعة: This is where you sleep. The bedroom!"
+        },
+        {
+            id: "en2r-23",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Rooms",
+            level: "سهل",
+            text: "Complete: I eat in the ______.",
+            options: [
+                "bed",
+                "book",
+                "TV",
+                "kitchen"
+            ],
+            answer: 3,
+            explain: "في تمرين المراجعة: I eat in the kitchen."
+        },
+        {
+            id: "en2r-24",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Words",
+            level: "سهل",
+            text: "Complete: I read a ______. (bed / kitchen / book / TV / room)",
+            options: [
+                "bed",
+                "kitchen",
+                "book",
+                "TV"
+            ],
+            answer: 2,
+            explain: "نقول I read a book."
+        },
+        {
+            id: "en2r-25",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Words",
+            level: "سهل",
+            text: "Complete: My father watches ______. (bed / kitchen / book / TV / room)",
+            options: [
+                "bed",
+                "TV",
+                "kitchen",
+                "book"
+            ],
+            answer: 1,
+            explain: "نقول My father watches TV."
+        },
+        {
+            id: "en2r-26",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Words",
+            level: "سهل",
+            text: "Complete: I clean my ______. (bed / kitchen / book / TV / room)",
+            options: [
+                "room",
+                "TV",
+                "kitchen",
+                "book"
+            ],
+            answer: 0,
+            explain: "نقول I clean my room."
+        },
+        {
+            id: "en2r-27",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Review box",
+            level: "سهل",
+            text: "Which word names a family member?",
+            options: [
+                "bathroom",
+                "kitchen",
+                "balcony",
+                "grandmother"
+            ],
+            answer: 3,
+            explain: "أفراد العائلة في المراجعة: father, mother, sister, brother, grandfather, grandmother."
+        },
+        {
+            id: "en2r-28",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Review box",
+            level: "سهل",
+            text: "Which word names a room in the house?",
+            options: [
+                "cook",
+                "brother",
+                "balcony",
+                "wash"
+            ],
+            answer: 2,
+            explain: "الغرف في المراجعة: bathroom, kitchen, living room, bedroom, dining room, garden, hall, balcony."
+        },
+        {
+            id: "en2r-29",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Review box",
+            level: "سهل",
+            text: "Which word is a daily routine action?",
+            options: [
+                "hall",
+                "wash",
+                "father",
+                "garden"
+            ],
+            answer: 1,
+            explain: "من الأفعال اليومية في المراجعة: cook, clean, eat, sleep, watch, read, wash, sit, help."
+        },
+        {
+            id: "en2r-30",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct sentence.",
+            options: [
+                "There is a bed in the bedroom.",
+                "There are a bed in the bedroom.",
+                "There is four chairs.",
+                "There am a bed."
+            ],
+            answer: 0,
+            explain: "للمفرد نقول There is، وللجمع There are، كما في صندوق قواعد المراجعة."
+        },
+        {
+            id: "en2r-31",
+            unit: "Review: Units 4, 5, and 6",
+            lesson: "Review: Units 4, 5, and 6",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct sentence.",
+            options: [
+                "There is four chairs at the table.",
+                "There am four chairs.",
+                "There a four chairs.",
+                "There are four chairs at the table."
+            ],
+            answer: 3,
+            explain: "للجمع نستخدم There are: There are four chairs at the table."
         }
     ]
 };
