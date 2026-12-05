@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الأول الثانوي",
     subject: "اللغة الفرنسية (لغة ثانية)",
     term: "الترم الأول",
-    unit: "Unité 1 : Le Club de ma classe + Unité 2 : Le Club des artistes + Unité 3 : Le Club des lecteurs",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الأول الثانوي) — الترم الأول. الصفحات: PDF ٧–٢٠ (Unité 1 : Le Club de ma classe) + PDF ٢١–٣٥ (Unité 2 : Le Club des artistes) + PDF ٣٦–٤٨ (Unité 3 : Le Club des lecteurs). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: التمارين القائمة على الاستماع (Écoute et lis، Piste 1، Le son [r]، les intonations) لا نص مطبوع لها فلم أضع عليها أسئلة | التمارين الشفهية (jeu de mots mêlés، montre un copain) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الكتابية الحرة (préparer une fiche de présentation) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد | التمارين القائمة على الاستماع (Avant l'écoute، Piste 10، la liaison) لا نص مطبوع لها فلم أضع عليها أسئلة | الأنشطة الشفهية والألعاب (puzzle، jeu de mots mêlés) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الحرة (exprimer nos goûts، préparer une affiche) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 17-23، le son [ʒ]) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق (le son [ʒ]) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Décris ton lycée، le jeu de rôles، le projet final) لا إجابة واحدة لها",
+    unit: "Unité 1 : Le Club de ma classe + Unité 2 : Le Club des artistes + Unité 3 : Le Club des lecteurs + Unité 4 : Le Club des athlètes",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الأول الثانوي) — الترم الأول. الصفحات: PDF ٧–٢٠ (Unité 1 : Le Club de ma classe) + PDF ٢١–٣٨ (Unité 2 : Le Club des artistes) + PDF ٣٩–٥٢ (Unité 3 : Le Club des lecteurs) + PDF ٥٣–٧٠ (Unité 4 : Le Club des athlètes). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: التمارين القائمة على الاستماع (Écoute et lis، Piste 1، Le son [r]، les intonations) لا نص مطبوع لها فلم أضع عليها أسئلة | التمارين الشفهية (jeu de mots mêlés، montre un copain) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الكتابية الحرة (préparer une fiche de présentation) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد | التمارين القائمة على الاستماع (Avant l'écoute، Piste 10، la liaison) لا نص مطبوع لها فلم أضع عليها أسئلة | الأنشطة الشفهية والألعاب (puzzle، jeu de mots mêlés) لا إجابة واحدة لها فلم أضع عليها أسئلة | الأنشطة الحرة (exprimer nos goûts، préparer une affiche) لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 17-23، le son [ʒ]) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق (le son [ʒ]) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Décris ton lycée، le jeu de rôles، le projet final) لا إجابة واحدة لها | التمارين القائمة على الاستماع (Avant l'écoute، Pistes 27-32، le son [ɑ̃]) لا نص مطبوع كامل لها فلم أضع عليها أسئلة، ووضعت أسئلة في المفردات والقواعد والحوار المكتوب | أنشطة النطق (le son [ɑ̃]) تعتمد على الصوت فقط فلم أضع عليها أسئلة | الأنشطة الحرة والمشروعات (Décris un copain، l'arbre généalogique، le projet final) لا إجابة واحدة لها | جدول أجزاء الجسم (masculin / féminin / pluriel) ناقص في الصفحة المطبوعة، فاكتفيت بأسئلة واضحة عن أجزاء الجسم",
     questions: [
         {
             id: "fr2nd1s-791",
@@ -1416,6 +1416,486 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "الأفلام بنشوفها على DVD، والقواميس للترجمة والمجلات للقراءة السريعة."
+        },
+        {
+            id: "fr2nd1s-881",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 1 : Décrire des personnes",
+            topic: "le féminin des adjectifs",
+            level: "سهل",
+            text: "Mets au féminin : un garçon grand",
+            options: [
+                "une fille grandes",
+                "une fille grande",
+                "une fille grands",
+                "une fille grand"
+            ],
+            answer: 1,
+            explain: "بنضيف حرف e على صفة grand للمؤنث المفرد، فتبقى grande."
+        },
+        {
+            id: "fr2nd1s-882",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 1 : Décrire des personnes",
+            topic: "le féminin des adjectifs",
+            level: "متوسط",
+            text: "Mets au féminin : il est roux",
+            options: [
+                "elle est rousse",
+                "elle est roux",
+                "elle est rouxe",
+                "elle est rouxse"
+            ],
+            answer: 0,
+            explain: "الصفة roux بتبدل آخرها في المؤنث لتبقى rousse."
+        },
+        {
+            id: "fr2nd1s-883",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 1 : Décrire des personnes",
+            topic: "le féminin des adjectifs",
+            level: "متوسط",
+            text: "Mets au féminin : il est gros",
+            options: [
+                "elle est gross",
+                "elle est grose",
+                "elle est grosses",
+                "elle est grosse"
+            ],
+            answer: 3,
+            explain: "gros بتبقى grosse في المؤنث، بنضاعف حرف s وبنضيف e."
+        },
+        {
+            id: "fr2nd1s-884",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 1 : Décrire des personnes",
+            topic: "le pluriel des adjectifs",
+            level: "متوسط",
+            text: "Mets au pluriel féminin : une fille blonde",
+            options: [
+                "des filles blonde",
+                "des filles blonds",
+                "des filles blondes",
+                "des filles blondeses"
+            ],
+            answer: 2,
+            explain: "الجمع بنضيف s على المؤنث: blonde بتبقى blondes."
+        },
+        {
+            id: "fr2nd1s-885",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 1 : Décrire des personnes",
+            topic: "le féminin des adjectifs",
+            level: "صعب",
+            text: "Quelle est la forme correcte au féminin de « châtain » ?",
+            options: [
+                "châtainnes",
+                "châtain",
+                "châtains",
+                "châtaine"
+            ],
+            answer: 1,
+            explain: "châtain صفة لون الشعر وبتفضل زي ما هي في المؤنث، مفيش e بتتضاف لها."
+        },
+        {
+            id: "fr2nd1s-886",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 1 : Décrire des personnes",
+            topic: "les parties du corps",
+            level: "سهل",
+            text: "Quelle partie du corps sert à voir ?",
+            options: [
+                "les yeux",
+                "la bouche",
+                "les oreilles",
+                "le nez"
+            ],
+            answer: 0,
+            explain: "بنشوف بالعينين (les yeux)، والودان للسمع والأنف للشم."
+        },
+        {
+            id: "fr2nd1s-887",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 1 : Décrire des personnes",
+            topic: "les parties du corps",
+            level: "سهل",
+            text: "Avec quelle partie du corps est-ce qu'on tient un objet ?",
+            options: [
+                "le genou",
+                "l'épaule",
+                "le pied",
+                "la main"
+            ],
+            answer: 3,
+            explain: "بنمسك الأشياء بالإيد (la main)، والرجل (le pied) للمشي."
+        },
+        {
+            id: "fr2nd1s-888",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 1 : Décrire des personnes",
+            topic: "les parties du corps",
+            level: "سهل",
+            text: "Quelle partie du corps se trouve sur le visage et sert à mordre ?",
+            options: [
+                "les épaules",
+                "les doigts",
+                "les dents",
+                "les cheveux"
+            ],
+            answer: 2,
+            explain: "الأسنان (les dents) في الوش وبنعض بيها، والأصابع في الإيد."
+        },
+        {
+            id: "fr2nd1s-889",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 1 : Décrire des personnes",
+            topic: "la description physique",
+            level: "متوسط",
+            text: "Quelle phrase décrit correctement une fille ?",
+            options: [
+                "Elle est grands et minces.",
+                "Elle est grande et mince.",
+                "Il est grand et mince.",
+                "Elle est grand et mince."
+            ],
+            answer: 1,
+            explain: "مع المؤنث بنستخدم elle، وبنطابق الصفات معاها: grande et mince."
+        },
+        {
+            id: "fr2nd1s-890",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 2 : Présenter et identifier sa famille",
+            topic: "la famille",
+            level: "سهل",
+            text: "Le père de ma mère, c'est …",
+            options: [
+                "mon grand-père",
+                "mon père",
+                "mon oncle",
+                "mon cousin"
+            ],
+            answer: 0,
+            explain: "أبو أمي هو جدي (mon grand-père)، وده اللي الكتاب بيشرحه في شجرة العيلة."
+        },
+        {
+            id: "fr2nd1s-891",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 2 : Présenter et identifier sa famille",
+            topic: "la famille",
+            level: "سهل",
+            text: "La sœur de ma mère, c'est …",
+            options: [
+                "ma cousine",
+                "ma sœur",
+                "ma grand-mère",
+                "ma tante"
+            ],
+            answer: 3,
+            explain: "أخت أمي هي خالتي (ma tante)، وبنتها تبقى بنت الخالة (ma cousine)."
+        },
+        {
+            id: "fr2nd1s-892",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 2 : Présenter et identifier sa famille",
+            topic: "la famille",
+            level: "متوسط",
+            text: "Le mari de ma tante, c'est …",
+            options: [
+                "mon grand-père",
+                "mon cousin",
+                "mon oncle",
+                "mon frère"
+            ],
+            answer: 2,
+            explain: "جوز الخالة هو الخال (mon oncle)، وده تعريف الكتاب ليه."
+        },
+        {
+            id: "fr2nd1s-893",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 2 : Présenter et identifier sa famille",
+            topic: "la famille",
+            level: "متوسط",
+            text: "Le fils de mon oncle, c'est …",
+            options: [
+                "mon neveu",
+                "mon cousin",
+                "mon oncle",
+                "mon frère"
+            ],
+            answer: 1,
+            explain: "ابن العم أو الخال هو ابن عمي (mon cousin)، مش أخويا."
+        },
+        {
+            id: "fr2nd1s-894",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 2 : Présenter et identifier sa famille",
+            topic: "la négation ne… pas",
+            level: "متوسط",
+            text: "Mets à la forme négative : J'ai une sœur.",
+            options: [
+                "Je n'ai pas de sœur.",
+                "Je n'ai pas de frères.",
+                "J'ai pas une sœur.",
+                "Je n'ai pas une sœur."
+            ],
+            answer: 0,
+            explain: "في النفي ne… pas بنحول une أو des لـ de: je n'ai pas de sœur."
+        },
+        {
+            id: "fr2nd1s-895",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 2 : Présenter et identifier sa famille",
+            topic: "la négation ne… pas",
+            level: "متوسط",
+            text: "Complète : Tu as des frères ? Non, je n'ai pas … frères.",
+            options: [
+                "d'",
+                "les",
+                "des",
+                "de"
+            ],
+            answer: 3,
+            explain: "بعد النفي بنستخدم de بدل des: je n'ai pas de frères."
+        },
+        {
+            id: "fr2nd1s-896",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 2 : Présenter et identifier sa famille",
+            topic: "la négation ne… pas",
+            level: "متوسط",
+            text: "Complète : Tu as un oncle ? Non, je n'ai pas … oncle.",
+            options: [
+                "des",
+                "un",
+                "d'",
+                "de"
+            ],
+            answer: 2,
+            explain: "oncle بتبدأ بحرف متحرك، فبنكتب d' بدل de: je n'ai pas d'oncle."
+        },
+        {
+            id: "fr2nd1s-897",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 2 : Présenter et identifier sa famille",
+            topic: "la négation ne… pas",
+            level: "صعب",
+            text: "Mets à la forme négative : Sandrine a onze ans.",
+            options: [
+                "Sandrine ne a pas onze ans.",
+                "Sandrine n'a pas onze ans.",
+                "Sandrine n'a pas d'onze ans.",
+                "Sandrine a ne pas onze ans."
+            ],
+            answer: 1,
+            explain: "ne بتبقى n' قبل الفعل اللي بيبدأ بحرف متحرك، والعدد هنا بيفضل زي ما هو من غير de."
+        },
+        {
+            id: "fr2nd1s-898",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 2 : Présenter et identifier sa famille",
+            topic: "la négation ne… pas",
+            level: "متوسط",
+            text: "Mets à la forme négative : Ils dessinent bien.",
+            options: [
+                "Ils ne dessinent pas bien.",
+                "Ils dessinent ne pas bien.",
+                "Ils ne dessinent bien pas.",
+                "Ils n'dessinent pas bien."
+            ],
+            answer: 0,
+            explain: "ne بتحيط بالفعل و pas بتيجي بعده على طول: ne dessinent pas، وبعدها bien."
+        },
+        {
+            id: "fr2nd1s-899",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "on = nous",
+            level: "سهل",
+            text: "Quel pronom remplace « on » dans le sens de « nous » ?",
+            options: [
+                "ils",
+                "je",
+                "vous",
+                "nous"
+            ],
+            answer: 3,
+            explain: "في الدرس on بتستخدم بمعنى nous، والفعل معاها بيبقى في صيغة الغائب المفرد."
+        },
+        {
+            id: "fr2nd1s-900",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "on = nous",
+            level: "متوسط",
+            text: "Transforme avec nous : On regarde la télé.",
+            options: [
+                "Ils regardons la télé.",
+                "Nous regarde la télé.",
+                "Nous regardons la télé.",
+                "On regardons la télé."
+            ],
+            answer: 2,
+            explain: "لما بنحول لـ nous لازم الفعل ياخد النهاية ons: nous regardons."
+        },
+        {
+            id: "fr2nd1s-901",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "on = nous",
+            level: "متوسط",
+            text: "Complète : On … au tennis tous les jours.",
+            options: [
+                "jouent",
+                "joue",
+                "joues",
+                "jouons"
+            ],
+            answer: 1,
+            explain: "مع on الفعل بيبقى في صيغة الغائب المفرد: on joue، زي il joue."
+        },
+        {
+            id: "fr2nd1s-902",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "le verbe aller",
+            level: "سهل",
+            text: "Complète : Nous … au gymnase.",
+            options: [
+                "allons",
+                "vont",
+                "va",
+                "allez"
+            ],
+            answer: 0,
+            explain: "تصريف aller مع nous هو nous allons."
+        },
+        {
+            id: "fr2nd1s-903",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "le verbe aller",
+            level: "سهل",
+            text: "Complète : Je … au club de sport le samedi.",
+            options: [
+                "va",
+                "vas",
+                "allons",
+                "vais"
+            ],
+            answer: 3,
+            explain: "مع je بنقول je vais، وده تصريف aller في الحاضر."
+        },
+        {
+            id: "fr2nd1s-904",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "les articles contractés",
+            level: "متوسط",
+            text: "Complète : Je vais … cinéma.",
+            options: [
+                "à la",
+                "à le",
+                "au",
+                "aux"
+            ],
+            answer: 2,
+            explain: "à + le بتدغم وتبقى au، فبنقول je vais au cinéma."
+        },
+        {
+            id: "fr2nd1s-905",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "les articles contractés",
+            level: "متوسط",
+            text: "Complète : Je vais … toilettes.",
+            options: [
+                "à les",
+                "aux",
+                "au",
+                "à la"
+            ],
+            answer: 1,
+            explain: "à + les بتدغم وتبقى aux، فبنقول je vais aux toilettes."
+        },
+        {
+            id: "fr2nd1s-906",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "les articles contractés",
+            level: "متوسط",
+            text: "Complète : Je suis … piscine.",
+            options: [
+                "à la",
+                "aux",
+                "à l'",
+                "au"
+            ],
+            answer: 0,
+            explain: "piscine مؤنث مفرد، فبنستخدم à la من غير إدغام."
+        },
+        {
+            id: "fr2nd1s-907",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "les articles contractés",
+            level: "متوسط",
+            text: "Complète : Ils vont … hôpital.",
+            options: [
+                "aux",
+                "au",
+                "à la",
+                "à l'"
+            ],
+            answer: 3,
+            explain: "hôpital بتبدأ بحرف h صامت، فبنكتب à l' قبلها."
+        },
+        {
+            id: "fr2nd1s-908",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "les pronoms toniques",
+            level: "متوسط",
+            text: "Complète : …, il adore le foot.",
+            options: [
+                "Eux",
+                "Toi",
+                "Lui",
+                "Il"
+            ],
+            answer: 2,
+            explain: "الضمير المنفصل اللي بيشير لشخص مذكر غائب هو Lui."
+        },
+        {
+            id: "fr2nd1s-909",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "les pronoms toniques",
+            level: "متوسط",
+            text: "Complète : …, nous allons à la piscine.",
+            options: [
+                "Elle",
+                "Nous",
+                "Eux",
+                "Vous"
+            ],
+            answer: 1,
+            explain: "الضمير المنفصل المطابق لـ nous هو Nous نفسه، وبيتكرر للتوكيد."
+        },
+        {
+            id: "fr2nd1s-910",
+            unit: "Unité 4 : Le Club des athlètes",
+            lesson: "Leçon 3 : Parler de ses activités et de ses loisirs",
+            topic: "les pronoms toniques",
+            level: "متوسط",
+            text: "Complète : Toi, … vas à l'école.",
+            options: [
+                "tu",
+                "il",
+                "vous",
+                "toi"
+            ],
+            answer: 0,
+            explain: "Toi ضمير منفصل للتوكيد، لكن الفعل بياخد الضمير المتصل tu مع vas."
         }
     ]
 };
