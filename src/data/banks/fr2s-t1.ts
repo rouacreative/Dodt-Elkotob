@@ -11112,6 +11112,150 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "التمرين الرابع (ب) في ص١١٤ يطلب شرح العبارة، ومعناها أنّ المبلغ المخصّص (٦٤٠ مليون يورو) قد يكون أقلّ من المطلوب بالنظر إلى حجم المشكلة والبرنامج: « bien juste » أي بالكاد يكفي، و« risque » تفيد الاحتمال لا اليقين."
+        },
+        {
+            id: "fr2su1-958",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            topic: "l'organisation de la maison",
+            level: "متوسط",
+            text: "Que fait la jeune femme qui vient chez Véronique trois fois par semaine ?",
+            options: [
+                "elle fait tout le repassage de la famille",
+                "elle prépare les repas de la semaine",
+                "elle range les chambres des enfants",
+                "elle fait les courses du samedi matin"
+            ],
+            answer: 0,
+            explain: "الحوار في ص١٢: « pour le ménage, nous avons une jeune femme qui vient trois fois par semaine ; elle fait aussi tout le repassage de la famille ». أما ترتيب الغرف فيتولّاه الأطفال أنفسهم (« les enfants doivent ranger eux-mêmes leur chambre »)، والوجبات تتولّاها Véronique، والتسويق يقوم به الزوج."
+        },
+        {
+            id: "fr2su1-959",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            topic: "l'organisation de la maison",
+            level: "متوسط",
+            text: "Que fait Véronique elle-même pour la famille ?",
+            options: [
+                "elle fait le repassage",
+                "elle s'occupe des repas",
+                "elle fait les courses",
+                "elle range les chambres"
+            ],
+            answer: 1,
+            explain: "في الحوار: « Les repas, je m'en occupe mais c'est vite fait ». فـ Véronique تتولّى الوجبات، بينما الكيّ للمرأة التي تأتي ثلاث مرات أسبوعيًا، والتسويق للزوج، وترتيب الغرف للأطفال."
+        },
+        {
+            id: "fr2su1-960",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            topic: "l'organisation de la maison",
+            level: "متوسط",
+            text: "Qui rentre le plus tôt du travail, d'après la fin du dialogue ?",
+            options: [
+                "Véronique, qui est médecin",
+                "les deux rentrent à la même heure",
+                "son mari, qui est professeur",
+                "aucun des deux ne rentre avant le soir"
+            ],
+            answer: 2,
+            explain: "آخر الحوار: « Mon mari est professeur alors il rentre souvent de bonne heure ; c'est lui qui les aide à faire leurs devoirs. » فالأب هو من يعود مبكّرًا لأنه أستاذ، وVéronique طبيبة ولا يُذكر أنها تعود قبله."
+        },
+        {
+            id: "fr2su1-961",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            topic: "concordance présent / imparfait",
+            level: "متوسط",
+            text: "« Elle dit : ce n'est pas facile. » Mettez le verbe introducteur au passé.",
+            options: [
+                "Elle a dit que ce n'est pas facile.",
+                "Elle a dit que ce ne serait pas facile.",
+                "Elle a dit que ce n'avait pas été facile.",
+                "Elle a dit que ce n'était pas facile."
+            ],
+            answer: 3,
+            explain: "جدول « LA CONCORDANCE DES TEMPS (1) » في ص١٢: الفعل الناقل في الماضي يستدعي الـ imparfait في الجملة التابعة إذا كان فعلها في الحاضر (« n'est pas facile » تصير « n'était pas facile »). والـ conditionnel يخصّ المستقبل لا الحاضر."
+        },
+        {
+            id: "fr2su1-962",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            topic: "concordance présent / futur",
+            level: "متوسط",
+            text: "« Elle dit qu'elle ira au cinéma. » Mettez le verbe introducteur au passé.",
+            options: [
+                "Elle a dit qu'elle irait au cinéma.",
+                "Elle a dit qu'elle ira au cinéma.",
+                "Elle a dit qu'elle allait au cinéma.",
+                "Elle a dit qu'elle était allée au cinéma."
+            ],
+            answer: 0,
+            explain: "جدول « LA CONCORDANCE DES TEMPS (2) » في ص١٣: المستقبل البسيط في الجملة التابعة يصير conditionnel présent بعد فعل ناقل في الماضي، أي « elle ira » تصير « elle irait ». والـ imparfait يحكي الحاضر لا المستقبل."
+        },
+        {
+            id: "fr2su1-963",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و١٥–١٦)",
+            topic: "concordance présent / imparfait",
+            level: "متوسط",
+            text: "« Elle dit qu'elle a envie d'en trouver. » Mettez le verbe introducteur au passé.",
+            options: [
+                "Elle a dit qu'elle a envie d'en trouver.",
+                "Elle a dit qu'elle avait envie d'en trouver.",
+                "Elle a dit qu'elle aurait envie d'en trouver.",
+                "Elle a dit qu'elle eut envie d'en trouver."
+            ],
+            answer: 1,
+            explain: "تمرين ص١٢ (ب): كلّ الأفعال في الحاضر بعد « elle dit » تنتقل إلى الـ imparfait بعد « elle a dit »، ومنها « a envie » التي تصير « avait envie ». والـ conditionnel « aurait envie » يخصّ « elle aurait envie » في صيغة أخرى لا في هذه الجملة."
+        },
+        {
+            id: "fr2su1-964",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السابع: التعبير عن المدة (ص١٧)",
+            topic: "marquer la durée avec un verbe",
+            level: "متوسط",
+            text: "Transformez en utilisant un verbe et en respectant le temps : « Elle mangeait toute la journée. »",
+            options: [
+                "Elle n'a pas arrêté de manger.",
+                "Elle ne cesse de manger.",
+                "Elle ne cessait de manger.",
+                "Elle ne cesserait de manger."
+            ],
+            answer: 2,
+            explain: "تمرين ص١٣ (ب): الـ imparfait (« mangeait ») يبقى في الماضي، فيأتي « ne cesser de » في الـ imparfait أيضًا: « elle ne cessait de manger ». و« n'a pas arrêté » passé composé و« ne cesse » présent يخالفان قاعدة احترام الزمن."
+        },
+        {
+            id: "fr2su1-965",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السابع: التعبير عن المدة (ص١٧)",
+            topic: "marquer la durée avec un verbe",
+            level: "متوسط",
+            text: "Transformez en utilisant un verbe et en respectant le temps : « Elle a joué au tennis sans arrêt. »",
+            options: [
+                "Elle n'arrêtait pas de jouer au tennis.",
+                "Elle ne cessait de jouer au tennis.",
+                "Elle n'arrête pas de jouer au tennis.",
+                "Elle n'a pas arrêté de jouer au tennis."
+            ],
+            answer: 3,
+            explain: "تمرين ص١٣ (ب): الفعل « a joué » في الـ passé composé، فيبقى التحويل في الماضي المركّب: « elle n'a pas arrêté de jouer au tennis ». والـ imparfait (« n'arrêtait pas », « ne cessait de ») والـ présent (« n'arrête pas ») لا تحترم زمن الجملة الأصلية."
+        },
+        {
+            id: "fr2su1-966",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس السابع: التعبير عن المدة (ص١٧)",
+            topic: "les expressions de la durée",
+            level: "متوسط",
+            text: "Quels verbes le livre propose-t-il pour marquer une action qui dure ou qui se répète ?",
+            options: [
+                "ne pas arrêter de… et ne cesser de…",
+                "commencer à… et finir de…",
+                "devoir… et pouvoir…",
+                "aller… et venir…"
+            ],
+            answer: 0,
+            explain: "الجدول الأزرق في ص١٣ يذكر وسيلتين للتعبير عن فعل يستمرّ أو يتكرّر: ظرف مثل « tout le temps, en permanence, sans arrêt »، وأفعال مثل « ne pas arrêter de…, ne cesser de… ». أما « commencer à » و« finir de » فيحدّدان البداية والنهاية لا الاستمرار."
         }
     ]
 };
