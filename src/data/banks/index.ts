@@ -17,6 +17,8 @@ import { bank as b13 } from './rel1-t1';
 import { bank as b14 } from './sci3prep-t1-l1';
 import { bank as b15 } from './science4-t1';
 import { bank as b16 } from './ma5-t1';
+import { bank as b17 } from './soc4-t1';
+import { bank as b18 } from './rc1-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -36,4 +38,6 @@ export const banks: Bank[] = [
     b14,
     b15,
     b16,
+    b17,
+    b18,
 ];
