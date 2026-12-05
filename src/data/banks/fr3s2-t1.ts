@@ -1,0 +1,1901 @@
+import type { Bank } from '../types';
+
+export const bank: Bank = {
+    id: "fr3s2-t1",
+    stage: "المرحلة الثانوية",
+    grade: "الصف الثالث الثانوي",
+    subject: "اللغة الفرنسية (لغة ثانية)",
+    term: "الترم الأول",
+    unit: "Unité 1 : Le Club des sportifs + Unité 2 : Le Club des gourmands + Unité 3 : Le Club des explorateurs + Unité 4 : Le Club des voyageurs",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (لغة ثانية) (الصف الثالث الثانوي) — الترم الأول. الصفحات: PDF 6-19 (Unité 1 : Le Club des sportifs) + PDF 21-34 (Unité 2 : Le Club des gourmands) + PDF 35-50 (Unité 3 : Le Club des explorateurs) + PDF 52-66 (Unité 4 : Le Club des voyageurs). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Les exercices de compréhension orale (pistes audio) n'ont pas de script imprimé, donc aucune question n'a été écrite dessus | Les activités de production libre (le projet de slogans, le forum d'opinion) n'ont pas de réponse unique | Les exercices de compréhension orale (pistes audio) n'ont pas de script imprimé, donc aucune question n'a été écrite dessus | Le projet de comparaison des repas français et égyptiens n'a pas de réponse unique | Les exercices de compréhension orale (pistes audio) n'ont pas de script imprimé, donc aucune question n'a été écrite dessus | Le projet « raconter son week-end » n'a pas de réponse unique | Les exercices de compréhension orale (pistes audio) n'ont pas de script imprimé, donc aucune question n'a été écrite dessus | Les activités de production libre (projets de vacances, recherche sur Internet) n'ont pas de réponse unique",
+    questions: [
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-1",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 1 : Dire quel sport on fait",
+            topic: "Lexique du sport",
+            level: "سهل",
+            text: "Comment appelle-t-on la personne qui dirige un match et fait respecter les règles ?",
+            options: [
+                "un joueur",
+                "un entraîneur",
+                "un gardien de but",
+                "un arbitre"
+            ],
+            answer: 3,
+            explain: "كلمة arbitre تعني الحكم الذي يدير المباراة ويطبق القوانين، أما entraîneur فمدرب الفريق."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-2",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 1 : Dire quel sport on fait",
+            topic: "Lexique du sport",
+            level: "سهل",
+            text: "Quel est le rôle du gardien de but dans une équipe ?",
+            options: [
+                "Il arbitre la compétition.",
+                "Il dirige l'entraînement.",
+                "Il protège le but de son équipe.",
+                "Il vend les billets du match."
+            ],
+            answer: 2,
+            explain: "حارس المرمى gardien de but هو اللاعب الذي يحمي مرمى فريقه من الأهداف."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-3",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 1 : Dire quel sport on fait",
+            topic: "Lexique du sport",
+            level: "سهل",
+            text: "Où joue-t-on au tennis ?",
+            options: [
+                "dans le vestiaire",
+                "sur le court",
+                "dans la piscine",
+                "sur la piste"
+            ],
+            answer: 1,
+            explain: "التنس يُلعب على الملعب court، أما piste فلمضمار الجري وpiscine فحمام السباحة."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-4",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 1 : Dire quel sport on fait",
+            topic: "Lexique du sport",
+            level: "سهل",
+            text: "Où est-ce qu'on nage ?",
+            options: [
+                "à la piscine",
+                "au gymnase",
+                "sur le terrain",
+                "au stade"
+            ],
+            answer: 0,
+            explain: "السباحة تكون في المسبح la piscine، أما stade فالملعب الكبير وgymnase فصالة الألعاب."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-5",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 1 : Dire quel sport on fait",
+            topic: "Grammaire : faire ou jouer",
+            level: "متوسط",
+            text: "Complète : « Je ...... du vélo tous les dimanches. »",
+            options: [
+                "fait",
+                "joue",
+                "faisons",
+                "fais"
+            ],
+            answer: 3,
+            explain: "مع رياضات faire du / de la نستخدم الفعل faire، ومع je تكون fais: je fais du vélo."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-6",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 1 : Dire quel sport on fait",
+            topic: "Grammaire : faire ou jouer",
+            level: "متوسط",
+            text: "Complète : « Nous ...... de la natation le vendredi. »",
+            options: [
+                "fait",
+                "jouons",
+                "faisons",
+                "fais"
+            ],
+            answer: 2,
+            explain: "الفاعل nous يحتاج تصريف faisons، والتعبير الصحيح هو faire de la natation."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-7",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 1 : Dire quel sport on fait",
+            topic: "Grammaire : faire ou jouer",
+            level: "متوسط",
+            text: "Complète : « Il ...... au handball avec ses copains. »",
+            options: [
+                "joue au",
+                "joue",
+                "fait",
+                "jouer"
+            ],
+            answer: 1,
+            explain: "الألعاب التي نستخدم معها jouer au مثل handball تأخذ joue مع الفاعل il."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-8",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 1 : Dire quel sport on fait",
+            topic: "Lexique du sport",
+            level: "متوسط",
+            text: "Que veut dire « un entraînement » ?",
+            options: [
+                "une séance de préparation pour un sport",
+                "un match officiel",
+                "le lieu où on joue",
+                "le vêtement du sportif"
+            ],
+            answer: 0,
+            explain: "entraînement تعني حصة تدريبية تحضيرية، أما المباراة الرسمية فهي match."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-9",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 1 : Dire quel sport on fait",
+            topic: "Lexique du sport",
+            level: "متوسط",
+            text: "Qu'est-ce qu'un entraîneur ?",
+            options: [
+                "la personne qui vend les équipements",
+                "la personne qui arbitre le match",
+                "la personne qui garde le but",
+                "la personne qui prépare et dirige une équipe"
+            ],
+            answer: 3,
+            explain: "المدرب entraîneur هو من يعد الفريق ويدربه، ويختلف عن الحكم arbitre."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-10",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 1 : Dire quel sport on fait",
+            topic: "Lexique du sport",
+            level: "سهل",
+            text: "Quel vêtement porte un joueur pendant un match ?",
+            options: [
+                "un filet",
+                "une serviette",
+                "un maillot",
+                "un ballon"
+            ],
+            answer: 2,
+            explain: "maillot هو قميص اللاعب في المباراة، أما serviette فالمنشفة وballon فالكرة."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-11",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 2 : Exprimer la possession et les pronoms compléments",
+            topic: "Les adjectifs possessifs",
+            level: "متوسط",
+            text: "Complète : « C'est la trousse de Jules. C'est ...... trousse. »",
+            options: [
+                "leur",
+                "sa",
+                "ses",
+                "son"
+            ],
+            answer: 1,
+            explain: "trousse اسم مؤنث مفرد، ولذلك نستخدم sa مع الغائب المفرد: c'est sa trousse."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-12",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 2 : Exprimer la possession et les pronoms compléments",
+            topic: "Les adjectifs possessifs",
+            level: "متوسط",
+            text: "Complète : « Ce sont les chaussures de mes frères. Ce sont ...... chaussures. »",
+            options: [
+                "leurs",
+                "vos",
+                "ses",
+                "nos"
+            ],
+            answer: 0,
+            explain: "الأخوة جمع غائب، فالصفة الملكية المناسبة هي leurs مع الجمع."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-13",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 2 : Exprimer la possession et les pronoms compléments",
+            topic: "Les adjectifs possessifs",
+            level: "متوسط",
+            text: "Complète : « Ces raquettes sont à vous. Ce sont ...... raquettes. »",
+            options: [
+                "ses",
+                "tes",
+                "leurs",
+                "vos"
+            ],
+            answer: 3,
+            explain: "الملكية تعود على vous، فالصفة المناسبة هي vos مع الجمع المؤنث raquettes."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-14",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 2 : Exprimer la possession et les pronoms compléments",
+            topic: "Les adjectifs possessifs",
+            level: "متوسط",
+            text: "Complète : « Ce lecteur mp trois est à toi. C'est ...... lecteur. »",
+            options: [
+                "votre",
+                "tes",
+                "ton",
+                "ta"
+            ],
+            answer: 2,
+            explain: "lecteur اسم مذكر مفرد، فنستخدم ton مع المخاطب المفرد: c'est ton lecteur."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-15",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 2 : Exprimer la possession et les pronoms compléments",
+            topic: "Les adjectifs possessifs",
+            level: "صعب",
+            text: "Pourquoi dit-on « mon équipe » et non « ma équipe » ?",
+            options: [
+                "Parce que équipe est un nom masculin.",
+                "Parce que le nom commence par une voyelle : ma devient mon.",
+                "Parce que le possesseur est un homme.",
+                "Parce que le nom est au pluriel."
+            ],
+            answer: 1,
+            explain: "القاعدة في الكتاب: ma وta وsa تتحول إلى mon وton وson قبل حرف متحرك أو h صامتة، ومنها mon équipe."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-16",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 2 : Exprimer la possession et les pronoms compléments",
+            topic: "Les adjectifs possessifs",
+            level: "متوسط",
+            text: "Complète : « Pour le cours de sport, nous prenons ...... raquettes. »",
+            options: [
+                "nos",
+                "leurs",
+                "ses",
+                "vos"
+            ],
+            answer: 0,
+            explain: "الفاعل nous، فالصفة الملكية المناسبة مع الجمع هي nos raquettes."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-17",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 2 : Exprimer la possession et les pronoms compléments",
+            topic: "Les pronoms compléments",
+            level: "متوسط",
+            text: "Remplace « la balle » par un pronom : « Elle lance la balle à Charlotte. »",
+            options: [
+                "Elle les lance à Charlotte.",
+                "Elle le lance à Charlotte.",
+                "Elle lui lance à Charlotte.",
+                "Elle la lance à Charlotte."
+            ],
+            answer: 3,
+            explain: "balle اسم مؤنث مفرد ومفعول مباشر، فيُستبدل بـ la الذي يوضع قبل الفعل: elle la lance."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-18",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 2 : Exprimer la possession et les pronoms compléments",
+            topic: "Les pronoms compléments",
+            level: "متوسط",
+            text: "Remplace « à Marc » par un pronom : « Nous donnons le ballon à Marc. »",
+            options: [
+                "Nous leur donnons le ballon.",
+                "Nous les donnons le ballon.",
+                "Nous lui donnons le ballon.",
+                "Nous le donnons le ballon."
+            ],
+            answer: 2,
+            explain: "المفعول غير المباشر المفرد à Marc يُستبدل بـ lui، ويوضع قبل الفعل: nous lui donnons."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-19",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 2 : Exprimer la possession et les pronoms compléments",
+            topic: "Les pronoms compléments",
+            level: "متوسط",
+            text: "Complète : « Je veux prendre une photo. Tu ...... prêtes ton appareil ? »",
+            options: [
+                "lui",
+                "me",
+                "leur",
+                "te"
+            ],
+            answer: 1,
+            explain: "المتحدث هو من يطلب الآلة، فيكون المفعول غير المباشر me قبل الفعل: tu me prêtes."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-20",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 2 : Exprimer la possession et les pronoms compléments",
+            topic: "Les pronoms compléments",
+            level: "متوسط",
+            text: "Complète : « Amandine et Céline sont absentes. Tu ...... téléphones ? »",
+            options: [
+                "leur",
+                "vous",
+                "lui",
+                "les"
+            ],
+            answer: 0,
+            explain: "المفعول غير المباشر الجمع يُستبدل بـ leur، والمقصود الفتاتان الغائبتان."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-21",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 3 : Proposer, accepter ou refuser des activités",
+            topic: "L'impératif et les pronoms",
+            level: "متوسط",
+            text: "Transforme : « Passe le ballon au gardien ! » (pronom COD)",
+            options: [
+                "Passe lui le ballon !",
+                "Passe-le lui au gardien !",
+                "Le passe au gardien !",
+                "Passe-le au gardien !"
+            ],
+            answer: 3,
+            explain: "في الأمر المثبت يوضع الضمير بعد الفعل موصولًا بشرطة: passe-le au gardien."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-22",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 3 : Proposer, accepter ou refuser des activités",
+            topic: "L'impératif et les pronoms",
+            level: "متوسط",
+            text: "Transforme : « Passe le ballon au gardien ! » (pronom COI)",
+            options: [
+                "Passe-lui au ballon !",
+                "Lui passe le ballon !",
+                "Passe-lui le ballon !",
+                "Passe le lui ballon !"
+            ],
+            answer: 2,
+            explain: "المفعول غير المباشر au gardien يُستبدل بـ lui ويوضع بعد الفعل في الأمر المثبت: passe-lui le ballon."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-23",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 3 : Proposer, accepter ou refuser des activités",
+            topic: "L'impératif et les pronoms",
+            level: "صعب",
+            text: "Transforme à la forme négative : « Passe le ballon aux autres joueurs ! »",
+            options: [
+                "Ne leur passe le ballon pas !",
+                "Ne leur passe pas le ballon !",
+                "Ne les passe pas le ballon !",
+                "Ne passe pas leur le ballon !"
+            ],
+            answer: 1,
+            explain: "في الأمر المنفي يعود الضمير قبل الفعل: ne leur passe pas، مع leur للمفعول غير المباشر الجمع."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-24",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 3 : Proposer, accepter ou refuser des activités",
+            topic: "L'impératif et les pronoms",
+            level: "متوسط",
+            text: "Complète : « Donne la balle à moi ! » avec le pronom correct.",
+            options: [
+                "Donne-moi la balle !",
+                "Donne-moi à la balle !",
+                "Me donne la balle !",
+                "Donne-me la balle !"
+            ],
+            answer: 0,
+            explain: "في الأمر المثبت يتحول me إلى moi: donne-moi la balle، وكذلك te تصبح toi."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-25",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 3 : Proposer, accepter ou refuser des activités",
+            topic: "Proposer, accepter, refuser",
+            level: "متوسط",
+            text: "On te demande : « Tu ne viens pas avec nous au stade ? » Tu veux venir. Que réponds-tu ?",
+            options: [
+                "Si, je ne viens pas.",
+                "Non, je viens avec vous !",
+                "Oui, je viens avec vous !",
+                "Si, je viens avec vous !"
+            ],
+            answer: 3,
+            explain: "الرد على سؤال منفي بالإيجاب يكون بـ si لا oui، لأن oui ترد على سؤال مثبت."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-26",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 3 : Proposer, accepter ou refuser des activités",
+            topic: "Proposer, accepter, refuser",
+            level: "متوسط",
+            text: "Que veut dire « Bof, ça ne me dit rien » ?",
+            options: [
+                "Qu'on propose une autre activité.",
+                "Qu'on ne comprend pas la question.",
+                "Que l'activité proposée ne plaît pas et qu'on refuse.",
+                "Qu'on accepte avec plaisir."
+            ],
+            answer: 2,
+            explain: "التعبير ça ne me dit rien يعني أن الفكرة لا تروق لي، وهو رفض غير مباشر للعرض."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-27",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 3 : Proposer, accepter ou refuser des activités",
+            topic: "Proposer, accepter, refuser",
+            level: "متوسط",
+            text: "Quelle phrase sert à proposer une activité à un ami ?",
+            options: [
+                "Tu dois aller au cinéma.",
+                "Ça te dit d'aller au cinéma ?",
+                "Il ne va pas au cinéma.",
+                "Je suis allé au cinéma."
+            ],
+            answer: 1,
+            explain: "العبارة ça te dit... هي صيغة شائعة لعرض نشاط على صديق، وردّها الإيجابي: très bonne idée."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-28",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 3 : Proposer, accepter ou refuser des activités",
+            topic: "Exprimer l'obligation",
+            level: "متوسط",
+            text: "Complète avec devoir : « Vous ...... répondre à toutes les questions. »",
+            options: [
+                "devez",
+                "doit",
+                "devons",
+                "doivent"
+            ],
+            answer: 0,
+            explain: "الفعل devoir مع الفاعل vous يُصرّف devez للتعبير عن الإلزام."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-29",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            topic: "Le coin de la grammaire",
+            level: "متوسط",
+            text: "Choisis la forme correcte : « Nous ...... de la natation. »",
+            options: [
+                "fais de la",
+                "faisons du",
+                "jouons de la",
+                "faisons"
+            ],
+            answer: 3,
+            explain: "التعبير الصحيح هو faire de la natation مع تصريف faisons للفاعل nous."
+        },
+        {
+            id: "fr3s2-t1-u1-16b8f41c.json-30",
+            unit: "Unité 1 : Le Club des sportifs",
+            lesson: "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            topic: "Le coin du lexique",
+            level: "متوسط",
+            text: "Quel lieu correspond au cyclisme ?",
+            options: [
+                "la piscine",
+                "le court",
+                "la route",
+                "la piste de danse"
+            ],
+            answer: 2,
+            explain: "ركوب الدراجة يكون على الطريق la route، أما court فللتنس وpiscine للسباحة."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-1",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Les articles partitifs",
+            level: "سهل",
+            text: "Complète : « Tu veux ...... saucisson ? »",
+            options: [
+                "du",
+                "de l'",
+                "des",
+                "de la"
+            ],
+            answer: 0,
+            explain: "saucisson اسم مذكر مفرد، فأداة التجزئة المناسبة هي du."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-2",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Les articles partitifs",
+            level: "سهل",
+            text: "Complète : « Tu achètes ...... confiture pour le petit déjeuner. »",
+            options: [
+                "du",
+                "de l'",
+                "des",
+                "de la"
+            ],
+            answer: 3,
+            explain: "confiture اسم مؤنث مفرد، فتأخذ de la."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-3",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Les articles partitifs",
+            level: "متوسط",
+            text: "Complète : « Ils boivent ...... eau après le match. »",
+            options: [
+                "des",
+                "du",
+                "de l'",
+                "de la"
+            ],
+            answer: 2,
+            explain: "eau تبدأ بحرف متحرك، فتستخدم de l' مع المفرد المذكر أو المؤنث الذي يبدأ بحرف متحرك أو h صامتة."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-4",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Les articles partitifs",
+            level: "متوسط",
+            text: "Complète : « On mange ...... pâtes aujourd'hui ? »",
+            options: [
+                "du",
+                "des",
+                "de la",
+                "de l'"
+            ],
+            answer: 1,
+            explain: "pâtes جمع، فأداة التجزئة مع الجمع هي des."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-5",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Les articles partitifs",
+            level: "متوسط",
+            text: "Complète à la forme négative : « Il n'y a ...... fromage dans le frigo. »",
+            options: [
+                "pas de",
+                "pas de la",
+                "pas des",
+                "pas du"
+            ],
+            answer: 0,
+            explain: "في النفي تتحول أدوات التجزئة إلى pas de أو pas d'، فنقول pas de fromage."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-6",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Les articles partitifs",
+            level: "متوسط",
+            text: "Complète à la forme négative : « Je ne veux pas ...... ananas. »",
+            options: [
+                "du",
+                "des",
+                "de",
+                "d'"
+            ],
+            answer: 3,
+            explain: "ananas يبدأ بحرف متحرك، فتصبح pas de + حرف متحرك = pas d'ananas."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-7",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Les verbes manger et boire",
+            level: "متوسط",
+            text: "Complète : « Nous ...... du lait et nous mangeons des céréales. »",
+            options: [
+                "buvont",
+                "boivons",
+                "buvons",
+                "boire"
+            ],
+            answer: 2,
+            explain: "تصريف boire مع nous هو buvons، أما boivent فمع ils وelles."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-8",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Les verbes manger et boire",
+            level: "متوسط",
+            text: "Complète : « Ils ...... un diabolo menthe à la terrasse d'un café. »",
+            options: [
+                "buvez",
+                "boivent",
+                "buvons",
+                "bois"
+            ],
+            answer: 1,
+            explain: "تصريف boire مع ils هو boivent، وهي من الأفعال الشاذة التي يجب حفظها."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-9",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Les verbes manger et boire",
+            level: "متوسط",
+            text: "Complète : « Félix et Sabine ...... cinq fruits et légumes par jour. »",
+            options: [
+                "mangent",
+                "mangez",
+                "mange",
+                "mangeons"
+            ],
+            answer: 0,
+            explain: "الفاعل جمع غائب Félix et Sabine، فتصريف manger هو mangent مع الحفاظ على e قبل النهاية."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-10",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Lexique des aliments",
+            level: "سهل",
+            text: "À quel groupe d'aliments appartient le beurre ?",
+            options: [
+                "les viandes",
+                "les boissons",
+                "les fruits",
+                "les matières grasses"
+            ],
+            answer: 3,
+            explain: "الزبدة من المواد الدهنية matières grasses حسب هرم الغذاء في الكتاب، وليست من الفواكه أو اللحوم."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-11",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 1 : Parler des aliments et des boissons",
+            topic: "Lexique des aliments",
+            level: "سهل",
+            text: "Quel aliment est un légume ?",
+            options: [
+                "le raisin",
+                "la fraise",
+                "la carotte",
+                "le yaourt"
+            ],
+            answer: 2,
+            explain: "الجزرة خضار، أما العنب والفراولة ففواكه والزبادي فمنتجات الألبان."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-12",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            topic: "Le pronom en",
+            level: "متوسط",
+            text: "Complète : « Tu as du jus de pomme ? — Non, je n'...... ai pas. »",
+            options: [
+                "la",
+                "en",
+                "le",
+                "y"
+            ],
+            answer: 1,
+            explain: "الضمير en يعوض اسمًا مسبوقًا بأداة تجزئة مثل du jus، ويوضع قبل الفعل: je n'en ai pas."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-13",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            topic: "Le pronom en",
+            level: "متوسط",
+            text: "Où se place le pronom en dans la phrase ?",
+            options: [
+                "avant le verbe",
+                "après le verbe",
+                "avant le sujet",
+                "à la fin de la phrase"
+            ],
+            answer: 0,
+            explain: "قاعدة الكتاب أن الضمير en يوضع قبل الفعل: il en mange، je n'en veux pas."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-14",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            topic: "Le pronom en",
+            level: "متوسط",
+            text: "Que signifie la question « Tu en veux ? » dans une pâtisserie ?",
+            options: [
+                "Tu veux payer maintenant ?",
+                "Tu veux changer de rayon ?",
+                "Tu veux sortir du magasin ?",
+                "Tu veux une part de ce que je viens de montrer ?"
+            ],
+            answer: 3,
+            explain: "الضمير en يعود على شيء سبق ذكره، فالسؤال يعني: هل تريد بعضًا منه؟"
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-15",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            topic: "Les rayons du supermarché",
+            level: "سهل",
+            text: "Dans quel rayon se trouve le lait ?",
+            options: [
+                "le rayon des boissons",
+                "le rayon des fruits",
+                "le rayon des produits laitiers",
+                "le rayon de la viande"
+            ],
+            answer: 2,
+            explain: "الحليب ومنتجاته في رف منتجات الألبان produits laitiers."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-16",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 3 : Exprimer des quantités",
+            topic: "Les quantités et le pronom en",
+            level: "متوسط",
+            text: "Transforme : « On veut deux bananes. »",
+            options: [
+                "On les veut deux.",
+                "On en veut deux.",
+                "On en deux veut.",
+                "On veut en deux."
+            ],
+            answer: 1,
+            explain: "مع الأعداد نستخدم en قبل الفعل ونحتفظ بالعدد بعده: on en veut deux."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-17",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 3 : Exprimer des quantités",
+            topic: "Les quantités et le pronom en",
+            level: "صعب",
+            text: "Transforme : « Marc et Pierre achètent deux cent cinquante grammes de fraises. »",
+            options: [
+                "Ils en achètent deux cent cinquante grammes.",
+                "Ils achètent en deux cent cinquante grammes.",
+                "Ils les achètent deux cent cinquante grammes.",
+                "Ils en deux cent cinquante grammes achètent."
+            ],
+            answer: 0,
+            explain: "الكمية تُعبر عنها بـ en + الفعل + الكمية: ils en achètent deux cent cinquante grammes."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-18",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 3 : Exprimer des quantités",
+            topic: "Les grands nombres",
+            level: "متوسط",
+            text: "Quelle écriture est correcte ?",
+            options: [
+                "deux cents quatre",
+                "deux cents quatre cents",
+                "deux centquatre",
+                "deux cent quatre"
+            ],
+            answer: 3,
+            explain: "قاعدة الكتاب: cent تأخذ s عندما تكون وحدها أو في نهاية العدد، ولا تأخذها إذا تلاها عدد آخر، فنكتب deux cent quatre."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-19",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 3 : Exprimer des quantités",
+            topic: "Les grands nombres",
+            level: "متوسط",
+            text: "Quelle écriture est correcte pour trois mille ?",
+            options: [
+                "trois-mille",
+                "trois milles",
+                "trois mille",
+                "trois mil"
+            ],
+            answer: 2,
+            explain: "كلمة mille لا تتغير أبدًا ولا تأخذ s، فنكتب trois mille."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-20",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 3 : Exprimer des quantités",
+            topic: "Les quantités imprécises",
+            level: "متوسط",
+            text: "Complète : « Les gens riches ont ...... argent. »",
+            options: [
+                "beaucoup de",
+                "beaucoup d'",
+                "un peu de",
+                "beaucoup des"
+            ],
+            answer: 1,
+            explain: "beaucoup مع اسم يبدأ بحرف متحرك تصبح beaucoup d'argent، والمعنى: يمتلكون مالًا كثيرًا."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-21",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 3 : Exprimer des quantités",
+            topic: "Les quantités imprécises",
+            level: "متوسط",
+            text: "Complète : « Pour être en bonne santé, tu dois manger un ...... de tout. »",
+            options: [
+                "peu",
+                "beaucoup",
+                "plus",
+                "autant"
+            ],
+            answer: 0,
+            explain: "التعبير manger un peu de tout يعني أن تأكل قليلًا من كل شيء، وهو ما ينصح به الكتاب للصحة."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-22",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 3 : Exprimer des quantités",
+            topic: "Les quantités imprécises",
+            level: "صعب",
+            text: "Complète : « Tu mets cinq pommes dans la recette ? — Non, il faut deux pommes, j'en mets ...... »",
+            options: [
+                "beaucoup",
+                "autant",
+                "plus",
+                "moins"
+            ],
+            answer: 3,
+            explain: "المقارنة هنا بين خمس تفاحات في السؤال واثنتين في الجواب، فالصحيح هو moins أي أقل."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-23",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 4 : Faire des achats et le coin de la grammaire",
+            topic: "Faire des achats",
+            level: "سهل",
+            text: "Quelle question utilise-t-on pour demander le prix ?",
+            options: [
+                "C'est qui ?",
+                "C'est quand ?",
+                "C'est combien ?",
+                "C'est où ?"
+            ],
+            answer: 2,
+            explain: "للسؤال عن السعر نستخدم C'est combien ? أو Combien ça coûte ? كما في حوار الكتاب."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-24",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 4 : Faire des achats et le coin de la grammaire",
+            topic: "Faire des achats",
+            level: "متوسط",
+            text: "Quelle formule est polie pour commander dans un magasin ?",
+            options: [
+                "Tu vends du saucisson ?",
+                "Je voudrais du saucisson, s'il vous plaît.",
+                "Je veux du saucisson, vite.",
+                "Donne-moi du saucisson."
+            ],
+            answer: 1,
+            explain: "الصيغة المهذبة في الشراء هي Je voudrais... s'il vous plaît، أما Donne-moi فمباشرة وغير مهذبة مع البائع."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-25",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 4 : Faire des achats et le coin de la grammaire",
+            topic: "L'interrogation avec est-ce que",
+            level: "متوسط",
+            text: "Transforme : « Où tu vas avec le chien ? »",
+            options: [
+                "Où est-ce que tu vas avec le chien ?",
+                "Où vas-tu est-ce que avec le chien ?",
+                "Où tu est-ce que vas avec le chien ?",
+                "Est-ce que où tu vas avec le chien ?"
+            ],
+            answer: 0,
+            explain: "مع est-ce que نضعها بعد أداة الاستفهام وقبل الفاعل: où est-ce que tu vas."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-26",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 4 : Faire des achats et le coin de la grammaire",
+            topic: "L'interrogation avec est-ce que",
+            level: "متوسط",
+            text: "Transforme : « Combien de chats tu as ? »",
+            options: [
+                "Combien est-ce que de chats tu as ?",
+                "Combien de chats tu as est-ce que ?",
+                "Est-ce que combien de chats tu as ?",
+                "Combien de chats est-ce que tu as ?"
+            ],
+            answer: 3,
+            explain: "أداة الاستفهام combien de chats تبقى في البداية ثم est-ce que ثم الجملة: combien de chats est-ce que tu as."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-27",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 4 : Faire des achats et le coin de la grammaire",
+            topic: "L'interrogation avec est-ce que",
+            level: "سهل",
+            text: "Quelle est la forme interrogative correcte ?",
+            options: [
+                "Est-ce que des pommes vous avez ?",
+                "Vous avez est-ce que des pommes ?",
+                "Est-ce que vous avez des pommes ?",
+                "Est-ce que vous avez de pommes ?"
+            ],
+            answer: 2,
+            explain: "بعد est-ce que تأتي الجملة بترتيبها العادي، ومع الجمع نستخدم des pommes."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-28",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 4 : Faire des achats et le coin de la grammaire",
+            topic: "Compréhension du dialogue",
+            level: "متوسط",
+            text: "Dans le dialogue, pourquoi Cyril ne prend-il pas de pépites de chocolat dans sa glace ?",
+            options: [
+                "Parce que sa sœur a déjà choisi le chocolat.",
+                "Parce que la vendeuse n'en a pas.",
+                "Parce que c'est trop cher.",
+                "Parce qu'il n'aime pas le chocolat."
+            ],
+            answer: 1,
+            explain: "البائعة قالت إنها لا تملك pépites de chocolat، فاختار سيريل الفانيليا والفراولة بدلًا منها."
+        },
+        {
+            id: "fr3s2-t1-u2-u2-c44a28bf.json-29",
+            unit: "Unité 2 : Le Club des gourmands",
+            lesson: "Leçon 4 : Faire des achats et le coin de la grammaire",
+            topic: "Compréhension du dialogue",
+            level: "متوسط",
+            text: "Qu'est-ce que Julie commande à la pâtisserie ?",
+            options: [
+                "une glace à l'ananas avec de la chantilly",
+                "une omelette aux fromages",
+                "une glace à la vanille avec du chocolat",
+                "une salade de fruits"
+            ],
+            answer: 0,
+            explain: "جولي طلبت آيس كريم بالأناناس مع الكريمة المخفوقة chantilly، بينما اختار سيريل الفانيليا والفراولة."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-1",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 1 : Dire ce qu'on sait faire",
+            topic: "Le verbe savoir",
+            level: "متوسط",
+            text: "Complète : « Lucas et Mathieu ...... chanter. »",
+            options: [
+                "sait",
+                "savent",
+                "savez",
+                "savons"
+            ],
+            answer: 1,
+            explain: "الفاعل جمع غائب، فتصريف savoir هو savent: ils savent chanter."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-2",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 1 : Dire ce qu'on sait faire",
+            topic: "Le verbe savoir",
+            level: "متوسط",
+            text: "Complète : « Nous ...... monter à cheval. »",
+            options: [
+                "savons",
+                "savez",
+                "savent",
+                "sait"
+            ],
+            answer: 0,
+            explain: "مع nous يكون التصريف savons: nous savons monter à cheval."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-3",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 1 : Dire ce qu'on sait faire",
+            topic: "Le verbe savoir",
+            level: "متوسط",
+            text: "Complète à la forme négative : « Je ...... plonger dans le lac. »",
+            options: [
+                "ne savez pas",
+                "ne sait pas",
+                "ne savons pas",
+                "ne sais pas"
+            ],
+            answer: 3,
+            explain: "مع je يكون savoir في النفي ne sais pas، أي: je ne sais pas plonger."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-4",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 1 : Dire ce qu'on sait faire",
+            topic: "Le verbe savoir",
+            level: "متوسط",
+            text: "Que signifie « savoir + infinitif » ?",
+            options: [
+                "Vouloir absolument faire quelque chose.",
+                "Commencer à faire quelque chose.",
+                "Être capable de faire quelque chose grâce à une compétence apprise.",
+                "Devoir faire quelque chose."
+            ],
+            answer: 2,
+            explain: "الفعل savoir مع مصدر يعني إتقان فعل ما وتعلّمه، مثل je sais nager أي أعرف السباحة."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-5",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            topic: "Les animaux de la ferme",
+            level: "متوسط",
+            text: "Quel est le pluriel de « un cheval » ?",
+            options: [
+                "des chevaus",
+                "des chevaux",
+                "des chevals",
+                "des chevauxs"
+            ],
+            answer: 1,
+            explain: "الجمع الشاذ un cheval → des chevaux مذكور في ملاحظة الكتاب عن جمع الحيوانات."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-6",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 1 : Dire ce qu'on sait faire",
+            topic: "Les animaux de la ferme",
+            level: "متوسط",
+            text: "Quel est le pluriel de « un agneau » ?",
+            options: [
+                "des agneaux",
+                "des agneaus",
+                "des agneau",
+                "des agneausx"
+            ],
+            answer: 0,
+            explain: "الجمع un agneau → des agneaux، وكذلك un animal → des animaux."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-7",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 1 : Dire ce qu'on sait faire",
+            topic: "Les animaux de la ferme",
+            level: "متوسط",
+            text: "Où vit la poule ?",
+            options: [
+                "dans la bergerie",
+                "dans l'écurie",
+                "dans l'étable",
+                "dans le poulailler"
+            ],
+            answer: 3,
+            explain: "الدجاجة تعيش في قن الدجاج le poulailler، أما écurie فللخيل وbergerie للغنم وétable للبقر."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-8",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 1 : Dire ce qu'on sait faire",
+            topic: "Les animaux de la ferme",
+            level: "متوسط",
+            text: "Où vit le cheval ?",
+            options: [
+                "dans la bergerie",
+                "dans le poulailler",
+                "dans l'écurie",
+                "dans l'étable"
+            ],
+            answer: 2,
+            explain: "الخيل تعيش في الإصطبل l'écurie، كما في تمرين ربط الحيوان بمكان حياته."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-9",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 2 : Demander et donner une explication",
+            topic: "Pourquoi et parce que",
+            level: "سهل",
+            text: "Complète : « Pourquoi tu ne manges pas ? — ...... je n'ai pas très faim. »",
+            options: [
+                "Mais",
+                "Parce que",
+                "Donc",
+                "Pourquoi"
+            ],
+            answer: 1,
+            explain: "pourquoi للسؤال عن السبب، وparce que للإجابة وتقديم السبب: parce que je n'ai pas faim."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-10",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 2 : Demander et donner une explication",
+            topic: "Pourquoi et parce que",
+            level: "متوسط",
+            text: "Quelle phrase donne une explication correcte ?",
+            options: [
+                "Pourquoi est-ce qu'il est fatigué ? Parce qu'il vient de courir.",
+                "Pourquoi parce qu'il est fatigué ? Il vient de courir.",
+                "Parce qu'il est fatigué ? Pourquoi il vient de courir.",
+                "Pourquoi il vient de courir ? Parce qu'il est fatigué."
+            ],
+            answer: 0,
+            explain: "السؤال يبدأ بـ pourquoi، والجواب يبدأ بـ parce que ثم السبب، كما في تمرين ربط الأسئلة بالإجابات."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-11",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 2 : Demander et donner une explication",
+            topic: "La négation : ne... plus",
+            level: "متوسط",
+            text: "Complète : « Tu veux un autre gâteau ? — Non, je n'en veux ......, merci. »",
+            options: [
+                "jamais",
+                "personne",
+                "rien",
+                "plus"
+            ],
+            answer: 3,
+            explain: "ne... plus تعني لم يعد، وهي المناسبة هنا لأن المعنى: لم أعد أريد المزيد من الكعك."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-12",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 2 : Demander et donner une explication",
+            topic: "La négation : ne... personne",
+            level: "متوسط",
+            text: "Complète : « Tu as des amis ici ? — Non, je ne connais ...... »",
+            options: [
+                "rien",
+                "plus",
+                "personne",
+                "jamais"
+            ],
+            answer: 2,
+            explain: "ne... personne تعني ولا أحد، وهي المناسبة للسؤال عن الأشخاص: je ne connais personne."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-13",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 2 : Demander et donner une explication",
+            topic: "La négation : ne... rien",
+            level: "متوسط",
+            text: "Complète : « Regarde, un moustique ! — Où ? Je ne vois ...... »",
+            options: [
+                "personne",
+                "rien",
+                "jamais",
+                "plus"
+            ],
+            answer: 1,
+            explain: "ne... rien تعني ولا شيء، وهي المناسبة للسؤال عن الأشياء: je ne vois rien."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-14",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 2 : Demander et donner une explication",
+            topic: "La négation : ne... jamais",
+            level: "متوسط",
+            text: "Complète : « Tu aimes la nature ? — Non, je ne vais ...... à la campagne. »",
+            options: [
+                "jamais",
+                "personne",
+                "plus",
+                "rien"
+            ],
+            answer: 0,
+            explain: "ne... jamais تعني ولا مرة، وهي عكس toujours، وتناسب رفض الذهاب إلى الريف دائمًا."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-15",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 2 : Demander et donner une explication",
+            topic: "La négation",
+            level: "صعب",
+            text: "Mets à la forme négative : « Il y a quelqu'un dans la classe. »",
+            options: [
+                "Il n'y a jamais dans la classe.",
+                "Il n'y a rien dans la classe.",
+                "Il n'y a plus dans la classe.",
+                "Il n'y a personne dans la classe."
+            ],
+            answer: 3,
+            explain: "quelqu'un يقابلها في النفي personne: il n'y a personne dans la classe."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-16",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            topic: "La négation",
+            level: "صعب",
+            text: "Mets à la forme négative : « Elle écoute souvent ce CD. »",
+            options: [
+                "Elle n'écoute personne ce CD.",
+                "Elle n'écoute rien ce CD.",
+                "Elle n'écoute jamais ce CD.",
+                "Elle n'écoute plus ce CD."
+            ],
+            answer: 2,
+            explain: "souvent عكسها jamais في النفي: elle n'écoute jamais ce CD."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-17",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "Le passé composé : auxiliaire",
+            level: "سهل",
+            text: "Complète : « J'...... mangé une glace. »",
+            options: [
+                "est",
+                "ai",
+                "a",
+                "as"
+            ],
+            answer: 1,
+            explain: "معظم الأفعال تأخذ avoir، ومع je يكون ai: j'ai mangé une glace."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-18",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "Le passé composé : auxiliaire",
+            level: "متوسط",
+            text: "Complète : « Elle ...... allée à la mer. »",
+            options: [
+                "est",
+                "sont",
+                "a",
+                "as"
+            ],
+            answer: 0,
+            explain: "الفعل aller من أفعال être، ومع elle نستخدم est: elle est allée à la mer."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-19",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "Le participe passé",
+            level: "متوسط",
+            text: "Quel est le participe passé du verbe faire ?",
+            options: [
+                "faisu",
+                "faisé",
+                "fairé",
+                "fait"
+            ],
+            answer: 3,
+            explain: "participe passé للفعل faire هو fait، كما في j'ai fait du VTT في الحوار."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-20",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "Le participe passé",
+            level: "متوسط",
+            text: "Quel est le participe passé du verbe prendre ?",
+            options: [
+                "prisit",
+                "prendé",
+                "pris",
+                "prendu"
+            ],
+            answer: 2,
+            explain: "الأفعال المنتهية بصوت [i] مثل prendre تأخذ pris، ومنها mettre → mis وfinir → fini."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-21",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "Le participe passé",
+            level: "متوسط",
+            text: "Quel est le participe passé du verbe boire ?",
+            options: [
+                "boiri",
+                "bu",
+                "boivu",
+                "bué"
+            ],
+            answer: 1,
+            explain: "الأفعال المنتهية بصوت [y] مثل boire تأخذ bu، ومنها lire → lu وvenir → venu."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-22",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "L'accord du participe passé",
+            level: "متوسط",
+            text: "Avec l'auxiliaire être, le participe passé s'accorde...",
+            options: [
+                "en genre et en nombre avec le sujet.",
+                "jamais, il reste invariable.",
+                "avec l'auxiliaire.",
+                "avec le complément d'objet."
+            ],
+            answer: 0,
+            explain: "قاعدة الكتاب: مع être يتطابق اسم المفعول مع الفاعل في الجنس والعدد، فنقول elle est arrivée."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-23",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "L'accord du participe passé",
+            level: "صعب",
+            text: "Complète : « Emma et Chloé ...... à la piscine. » (aller, passé composé)",
+            options: [
+                "ont allé",
+                "sont allé",
+                "ont allées",
+                "sont allées"
+            ],
+            answer: 3,
+            explain: "aller يأخذ être، والفاعل مؤنث جمع Emma et Chloé، فيتطابق اسم المفعول: sont allées."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-24",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "L'accord du participe passé",
+            level: "متوسط",
+            text: "Complète : « Mon frère ...... au basket. » (jouer, passé composé)",
+            options: [
+                "a jouer",
+                "est jouée",
+                "a joué",
+                "est joué"
+            ],
+            answer: 2,
+            explain: "jouer من أفعال avoir، ومع المفرد المذكر لا يحدث تطابق: il a joué."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-25",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "Le passé composé",
+            level: "متوسط",
+            text: "Complète : « Nous ...... en Allemagne. » (habiter, passé composé)",
+            options: [
+                "avons habiter",
+                "avons habité",
+                "sommes habité",
+                "sommes habitées"
+            ],
+            answer: 1,
+            explain: "habiter يأخذ avoir، ومع nous يكون avons habité دون تطابق اسم المفعول."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-26",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "Le passé composé",
+            level: "صعب",
+            text: "Complète : « Elle ...... tard. » (se lever, passé composé)",
+            options: [
+                "s'est levée",
+                "s'est levé",
+                "a levé",
+                "est levée"
+            ],
+            answer: 0,
+            explain: "الأفعال الانعكاسية تأخذ être، فيتطابق اسم المفعول مع الفاعل المؤنث: elle s'est levée."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-27",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "Compréhension du dialogue",
+            level: "متوسط",
+            text: "Où est-ce que Jeanne et Laure ont passé le week-end ?",
+            options: [
+                "en ville, au cinéma",
+                "à la montagne, dans un hôtel",
+                "à la mer, chez des amis",
+                "à la campagne, chez leurs grands-parents"
+            ],
+            answer: 3,
+            explain: "في الحوار تقول جيان إنهما ذهبتا إلى الريف عند جديهما: nous sommes allées à la campagne chez nos grands-parents."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-28",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "Compréhension du dialogue",
+            level: "متوسط",
+            text: "Qu'est-ce que Laure a fait pendant le week-end ?",
+            options: [
+                "Elle est restée à la maison et a regardé un film.",
+                "Elle a joué aux jeux vidéo avec Arthur.",
+                "Elle s'est baignée dans la rivière, a fait du VTT et s'est promenée à cheval.",
+                "Elle a donné à manger aux lapins et ramassé des œufs."
+            ],
+            answer: 2,
+            explain: "لور حكت أنها استحمت في النهر وركبت الدراجة الجبلية وتنزهت على الحصان في الغابة."
+        },
+        {
+            id: "fr3s2-t1-u3-u3-174c02b9.json-29",
+            unit: "Unité 3 : Le Club des explorateurs",
+            lesson: "Leçon 3 : Raconter au passé (le passé composé)",
+            topic: "Compréhension du dialogue",
+            level: "متوسط",
+            text: "Qu'est-ce que Bruno a fait ce week-end ?",
+            options: [
+                "Il a cassé un œuf chez les voisins.",
+                "Il est resté à la maison, il a joué aux jeux vidéo et il a regardé un film.",
+                "Il est allé à la campagne chez ses grands-parents.",
+                "Il a fait du VTT dans les champs."
+            ],
+            answer: 1,
+            explain: "برونو قال إنه بقي في المنزل ولعب ألعاب الفيديو مع آرثر وشاهد فيلمًا، ووصف يومه بأنه غير مبتكر."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-1",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 1 : Parler des moyens de transport",
+            topic: "Les prépositions de transport",
+            level: "سهل",
+            text: "Complète : « Je vais à la plage ...... bus. »",
+            options: [
+                "dans",
+                "à",
+                "en",
+                "sur"
+            ],
+            answer: 2,
+            explain: "وسائل النقل المغلقة تأخذ en: en bus، en train، en voiture، en avion."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-2",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 1 : Parler des moyens de transport",
+            topic: "Les prépositions de transport",
+            level: "متوسط",
+            text: "Complète : « Noé et Emma vont au lycée ...... pied. »",
+            options: [
+                "dans",
+                "à",
+                "en",
+                "de"
+            ],
+            answer: 1,
+            explain: "التعبير الثابت هو à pied أي سيرًا على الأقدام، ولا نقول en pied."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-3",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 1 : Parler des moyens de transport",
+            topic: "Les prépositions de transport",
+            level: "متوسط",
+            text: "Complète : « Tu aimes te déplacer ...... moto ? »",
+            options: [
+                "à",
+                "sur",
+                "en",
+                "de"
+            ],
+            answer: 0,
+            explain: "قاعدة الكتاب: à moto وà vélo وà bicyclette، بينما en voiture وen bus."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-4",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 1 : Parler des moyens de transport",
+            topic: "Le verbe attendre",
+            level: "متوسط",
+            text: "Complète : « J'...... le bus numéro trois. »",
+            options: [
+                "attendent",
+                "attendez",
+                "attend",
+                "attends"
+            ],
+            answer: 3,
+            explain: "attendre يُصرّف مع je إلى attends، وهو على نفس وزن descendre وrépondre وperdre."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-5",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 1 : Parler des moyens de transport",
+            topic: "Les verbes de déplacement",
+            level: "متوسط",
+            text: "Complète : « Nous ...... à l'arrêt Place centrale. » (descendre)",
+            options: [
+                "descendent",
+                "descendez",
+                "descendons",
+                "descendons de"
+            ],
+            answer: 2,
+            explain: "تصريف descendre مع nous هو descendons، ويأتي بعده à l'arrêt للدلالة على مكان النزول."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-6",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 1 : Parler des moyens de transport",
+            topic: "Les verbes de déplacement",
+            level: "متوسط",
+            text: "Complète : « Les passagers ...... de l'avion. » (descendre)",
+            options: [
+                "descend",
+                "descendent",
+                "descendons",
+                "descendez"
+            ],
+            answer: 1,
+            explain: "الفاعل جمع غائب، فالتصريف descendent، ويأتي بعده de l'avion."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-7",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 1 : Parler des moyens de transport",
+            topic: "Les verbes de déplacement",
+            level: "متوسط",
+            text: "Complète : « Vous ...... le train à quelle heure ? » (prendre)",
+            options: [
+                "prenez",
+                "prenons",
+                "prend",
+                "prennent"
+            ],
+            answer: 0,
+            explain: "تصريف prendre مع vous هو prenez، والفعل يأخذ المفعول المباشر بدون حرف جر: prendre le train."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-8",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 1 : Parler des moyens de transport",
+            topic: "Les moyens de transport",
+            level: "سهل",
+            text: "Quel moyen de transport roule sur des rails en ville ?",
+            options: [
+                "l'autocar",
+                "la moto",
+                "le bateau",
+                "le tramway"
+            ],
+            answer: 3,
+            explain: "الترامواي يسير على قضبان في المدينة، أما autocar فحافلة سفر وbateau فقارب."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-9",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 1 : Parler des moyens de transport",
+            topic: "Les moyens de transport",
+            level: "سهل",
+            text: "Quel moyen de transport utilise la mer ?",
+            options: [
+                "le train",
+                "le métro",
+                "le bateau",
+                "l'avion"
+            ],
+            answer: 2,
+            explain: "الباخرة تنقل عبر البحر، وقد ورد في الكتاب تعبير faire une croisière en Méditerranée."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-10",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 1 : Parler des moyens de transport",
+            topic: "Les verbes de déplacement",
+            level: "متوسط",
+            text: "Complète : « On descend ...... l'autobus à la prochaine station. »",
+            options: [
+                "à",
+                "de",
+                "dans",
+                "sur"
+            ],
+            answer: 1,
+            explain: "ننزل من الحافلة بـ descendre de l'autobus، أما الصعود فيكون monter dans l'autobus."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-11",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            topic: "La préposition chez",
+            level: "متوسط",
+            text: "Complète : « Je vais ...... Anthony demain matin. »",
+            options: [
+                "chez",
+                "au",
+                "dans",
+                "à"
+            ],
+            answer: 0,
+            explain: "قبل أسماء الأشخاص نستخدم chez: chez Anthony، وليس à."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-12",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            topic: "La préposition chez",
+            level: "متوسط",
+            text: "Complète : « Elle rentre ...... elle après les cours. »",
+            options: [
+                "au",
+                "à",
+                "dans",
+                "chez"
+            ],
+            answer: 3,
+            explain: "مع الضمائر المنفصلة نستخدم chez + pronom tonique: chez elle، chez moi، chez nous."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-13",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            topic: "La préposition chez",
+            level: "متوسط",
+            text: "Que signifie « Ils sont chez le libraire » ?",
+            options: [
+                "Ils sont à la bibliothèque.",
+                "Ils sont chez eux.",
+                "Ils sont à la librairie.",
+                "Ils sont au marché."
+            ],
+            answer: 2,
+            explain: "قاعدة الكتاب: chez + اسم مهنة يعني المكان الذي يعمل فيه، فـ chez le libraire = في المكتبة."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-14",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            topic: "Le pronom y",
+            level: "متوسط",
+            text: "Réponds affirmativement : « Ils vont à la bibliothèque ? »",
+            options: [
+                "Oui, ils vont y.",
+                "Oui, ils y vont.",
+                "Oui, ils la vont.",
+                "Oui, ils en vont."
+            ],
+            answer: 1,
+            explain: "الضمير y يعوض مكانًا مسبوقًا بـ à أو en أو chez، ويوضع قبل الفعل: ils y vont."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-15",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            topic: "Le pronom y",
+            level: "متوسط",
+            text: "Réponds négativement : « Tu vas en ville ? »",
+            options: [
+                "Non, je n'y vais pas.",
+                "Non, je ne vais pas y.",
+                "Non, je ne y vais pas.",
+                "Non, je n'en vais pas."
+            ],
+            answer: 0,
+            explain: "في النفي يوضع y قبل الفعل وبعد ne: je n'y vais pas."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-16",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            topic: "Les commerces",
+            level: "متوسط",
+            text: "Où travaille le poissonnier ?",
+            options: [
+                "à la boulangerie",
+                "à l'épicerie",
+                "à la boucherie",
+                "à la poissonnerie"
+            ],
+            answer: 3,
+            explain: "بائع السمك يعمل في محل السمك la poissonnerie، أما boucherie فللجزارة وboulangerie للمخبز."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-17",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            topic: "Les commerces",
+            level: "متوسط",
+            text: "Où est-ce qu'on achète des médicaments ?",
+            options: [
+                "à la pâtisserie",
+                "à la librairie",
+                "à la pharmacie",
+                "au magasin de chaussures"
+            ],
+            answer: 2,
+            explain: "الأدوية تُشترى من الصيدلية la pharmacie، كما في تمرين الكتاب عن المحلات."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-18",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            topic: "Faire des courses",
+            level: "متوسط",
+            text: "Quelle est la différence entre « faire des courses » et « faire les courses » ?",
+            options: [
+                "Faire des courses se dit seulement le samedi.",
+                "Faire les courses, c'est acheter des produits d'alimentation ; faire des courses, c'est faire des achats en général.",
+                "Il n'y a aucune différence entre les deux expressions.",
+                "Faire les courses veut dire faire du sport."
+            ],
+            answer: 1,
+            explain: "الكتاب يوضح أن faire les courses خاصة بشراء مواد الغذاء، أما faire des courses فتعني الشراء بوجه عام."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-19",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 3 : Exprimer la douleur physique et les sensations",
+            topic: "Avoir mal à",
+            level: "سهل",
+            text: "Complète : « Tu as mal ...... tête ? Prends une aspirine. »",
+            options: [
+                "à la",
+                "aux",
+                "au",
+                "à l'"
+            ],
+            answer: 0,
+            explain: "tête اسم مؤنث مفرد، فنستخدم avoir mal à la tête."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-20",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 3 : Exprimer la douleur physique et les sensations",
+            topic: "Avoir mal à",
+            level: "متوسط",
+            text: "Complète : « On a mangé trop de bonbons ! On a mal ...... ventre. »",
+            options: [
+                "à la",
+                "aux",
+                "à l'",
+                "au"
+            ],
+            answer: 3,
+            explain: "ventre اسم مذكر مفرد، فالصيغة الصحيحة avoir mal au ventre."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-21",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 3 : Exprimer la douleur physique et les sensations",
+            topic: "Avoir mal à",
+            level: "متوسط",
+            text: "Complète : « Ils ont marché quinze kilomètres, ils ont mal ...... pieds. »",
+            options: [
+                "à la",
+                "à l'",
+                "aux",
+                "au"
+            ],
+            answer: 2,
+            explain: "pieds جمع، فتستخدم aux: avoir mal aux pieds."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-22",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 3 : Exprimer la douleur physique et les sensations",
+            topic: "Avoir mal à",
+            level: "متوسط",
+            text: "Complète : « Elle n'entend pas bien parce qu'elle a mal ...... oreille. »",
+            options: [
+                "à la",
+                "à l'",
+                "aux",
+                "au"
+            ],
+            answer: 1,
+            explain: "oreille مفرد مؤنث يبدأ بحرف متحرك، فتستخدم à l'oreille."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-23",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 3 : Exprimer la douleur physique et les sensations",
+            topic: "Les sensations",
+            level: "متوسط",
+            text: "Complète : « Elle ...... en avion, elle préfère le train. »",
+            options: [
+                "a peur",
+                "a froid",
+                "a chaud",
+                "a mal"
+            ],
+            answer: 0,
+            explain: "التعبير avoir peur يعني الخوف، وهو ما يفسر تفضيلها القطار على الطائرة."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-24",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 3 : Exprimer la douleur physique et les sensations",
+            topic: "Les sensations",
+            level: "متوسط",
+            text: "Complète : « Si tu ...... froid, ferme la fenêtre ! »",
+            options: [
+                "a",
+                "es",
+                "est",
+                "as"
+            ],
+            answer: 3,
+            explain: "التعبير avoir froid يحتاج avoir مع tu أي as: si tu as froid."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-25",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 3 : Exprimer la douleur physique et les sensations",
+            topic: "Compréhension du dialogue",
+            level: "متوسط",
+            text: "Pourquoi la mère de Lucas ne peut-elle pas aller faire les courses ?",
+            options: [
+                "Parce qu'elle a mal aux pieds.",
+                "Parce qu'elle travaille samedi matin.",
+                "Parce qu'elle a très mal à la tête et n'a pas bien dormi.",
+                "Parce qu'elle est partie chez ses parents."
+            ],
+            answer: 2,
+            explain: "في الحوار تقول الأم إنها لم تنم جيدًا وتشعر بألم شديد في رأسها، فتطلب من لوكاس أن يذهب بدلًا منها."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-26",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 3 : Exprimer la douleur physique et les sensations",
+            topic: "Compréhension du dialogue",
+            level: "متوسط",
+            text: "Quel moyen de transport Lucas prend-il pour aller en ville ?",
+            options: [
+                "la voiture de son père",
+                "le bus",
+                "le métro",
+                "le vélo"
+            ],
+            answer: 1,
+            explain: "الأب ذهب إلى بيت الجدين، فطلبت الأم من لوكاس أن يأخذ الحافلة وينزل في ساحة Boileau."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-27",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            topic: "Le passé composé négatif",
+            level: "متوسط",
+            text: "Transforme à la forme négative : « Ils sont allés au cinéma. »",
+            options: [
+                "Ils ne sont pas allés au cinéma.",
+                "Ils n'ont pas allés au cinéma.",
+                "Ils ne pas sont allés au cinéma.",
+                "Ils ne sont allés pas au cinéma."
+            ],
+            answer: 0,
+            explain: "في النفي توضع pas بعد الفعل المساعد وقبل اسم المفعول: ils ne sont pas allés."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-28",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            topic: "Le passé composé négatif",
+            level: "متوسط",
+            text: "Transforme à la forme négative : « Nous avons mangé au restaurant hier. »",
+            options: [
+                "Nous ne avons pas mangé au restaurant hier.",
+                "Nous ne sommes pas mangé au restaurant hier.",
+                "Nous n'avons mangé pas au restaurant hier.",
+                "Nous n'avons pas mangé au restaurant hier."
+            ],
+            answer: 3,
+            explain: "manger يأخذ avoir، وفي النفي: n'avons pas mangé، مع وضع pas قبل اسم المفعول."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-29",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            topic: "Le passé composé négatif",
+            level: "متوسط",
+            text: "Complète : « Elle (ne pas aller) ...... au cinéma. »",
+            options: [
+                "n'est pas allé",
+                "n'a pas allé",
+                "n'est pas allée",
+                "ne est pas allée"
+            ],
+            answer: 2,
+            explain: "aller يأخذ être، والفاعل مؤنث، فيتطابق اسم المفعول: elle n'est pas allée."
+        },
+        {
+            id: "fr3s2-t1-u4-u4-cf329b55.json-30",
+            unit: "Unité 4 : Le Club des voyageurs",
+            lesson: "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            topic: "Le passé composé négatif",
+            level: "متوسط",
+            text: "Où se place « pas » au passé composé négatif ?",
+            options: [
+                "avant l'auxiliaire",
+                "entre l'auxiliaire et le participe passé",
+                "à la fin de la phrase",
+                "après le participe passé"
+            ],
+            answer: 1,
+            explain: "قاعدة الكتاب: pas توضع قبل اسم المفعول، مثل je ne suis pas venu en bus."
+        }
+    ]
+};
