@@ -8712,6 +8712,294 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "يقول Jean في شهادته: « Je marche pas mal, je prends le train, le métro, l'autobus, des taxis… Je fais aussi de l'auto-stop. Même dans Paris, ça marche ! » أما استئجار سيارة مع سائق فهي طريقة Yann في نهاية الأسبوع."
+        },
+        {
+            id: "fr2su2-959",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
+            topic: "à condition que + subjonctif",
+            level: "متوسط",
+            text: "Reformulez avec « à condition que » : « Nous sortirons ce soir, si nous ne rentrons pas trop tard. »",
+            options: [
+                "Nous sortirons ce soir à condition que nous ne rentrions pas trop tard.",
+                "Nous sortirons ce soir à condition que nous ne rentrerons pas trop tard.",
+                "Nous sortirons ce soir à condition que nous ne rentrons pas trop tard.",
+                "Nous sortirons ce soir à condition de ne rentrer pas trop tard."
+            ],
+            answer: 0,
+            explain: "قاعدة ص٢٩ تنص على أن « à condition que » يُتبع دائمًا بالـ subjonctif لأنه شرط لازم ومعلَّق: « Vous aurez un chat à condition que vous vous occupiez de lui. » وصيغة « rentrer » مع « nous » في الـ subjonctif الحاضر هي « rentrions »."
+        },
+        {
+            id: "fr2su2-960",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
+            topic: "à condition que + subjonctif",
+            level: "متوسط",
+            text: "Reformulez avec « à condition que » : « Je réserverai une table dans un restaurant, si c'est encore possible. »",
+            options: [
+                "Je réserverai une table dans un restaurant à condition que c'est encore possible.",
+                "Je réserverai une table dans un restaurant à condition que ce soit encore possible.",
+                "Je réserverai une table dans un restaurant à condition que ce sera encore possible.",
+                "Je réserverai une table dans un restaurant à condition d'être encore possible."
+            ],
+            answer: 1,
+            explain: "« à condition que » يطلب الـ subjonctif (ص٢٩)، وصيغة « être » مع « ce » هي « soit »: « à condition que ce soit encore possible ». الصيغتان « c'est » و« ce sera » من الـ indicatif ولا تصلحان بعده."
+        },
+        {
+            id: "fr2su2-961",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
+            topic: "à condition que + subjonctif",
+            level: "متوسط",
+            text: "Reformulez avec « à condition que » : « S'il ne fait pas trop froid, je mettrai ma petite robe noire. »",
+            options: [
+                "Je mettrai ma petite robe noire à condition qu'il ne fait pas trop froid.",
+                "Je mettrai ma petite robe noire à condition qu'il ne fera pas trop froid.",
+                "Je mettrai ma petite robe noire à condition qu'il ne fasse pas trop froid.",
+                "Je mettrai ma petite robe noire à condition de ne pas faire trop froid."
+            ],
+            answer: 2,
+            explain: "الجملة المطبوعة في ص٢٩ من تمارين التحويل بالـ « à condition que »: الفعل « faire » في الـ subjonctif هو « fasse »، والشرط يبقى منفيًّا كما في الأصل: « à condition qu'il ne fasse pas trop froid »."
+        },
+        {
+            id: "fr2su2-962",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
+            topic: "l'hypothèse avec devoir",
+            level: "متوسط",
+            text: "Complétez avec le verbe « devoir » : « Je lui ai envoyé une carte ; ... » (recevoir)",
+            options: [
+                "il doit la recevoir",
+                "il devait la recevoir",
+                "il aurait dû la recevoir",
+                "il a dû la recevoir"
+            ],
+            answer: 3,
+            explain: "قاعدة ص٢٩-٣٠: « devoir » يعبّر عن الافتراض، وفي الماضي يأتي في الـ passé composé: « Il a dû avoir un travail urgent à finir. » والافتراض هنا يخصّ ما جرى بعد إرسال البطاقة، مع ضمير المفعول « la » العائد على « une carte »: « il a dû la recevoir »."
+        },
+        {
+            id: "fr2su2-963",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
+            topic: "l'hypothèse avec devoir",
+            level: "متوسط",
+            text: "Complétez avec le verbe « devoir » : « M. Leroux ne répond pas au téléphone ; il ... de bonne heure. »",
+            options: [
+                "a dû partir",
+                "doit partir",
+                "devra partir",
+                "aurait dû partir"
+            ],
+            answer: 0,
+            explain: "هذه الجملة من تمرين الافتراض في ص٣٠: الغياب عن الهاتف يفسَّر بحدث سابق، فيأتي « devoir » في الـ passé composé: « il a dû partir de bonne heure ». و« aurait dû » تفيد اللوم على ما لم يُفعل، لا الافتراض."
+        },
+        {
+            id: "fr2su2-964",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
+            topic: "l'hypothèse avec devoir",
+            level: "متوسط",
+            text: "Complétez avec le verbe « devoir » : « Brigitte a beaucoup maigri ; elle ... un régime. »",
+            options: [
+                "doit suivre",
+                "a dû suivre",
+                "devait suivre",
+                "aurait dû suivre"
+            ],
+            answer: 1,
+            explain: "من تمرين ص٣٠ نفسه: النحافة نتيجة تُفسَّر بافتراض في الماضي، فيُستعمل « devoir » في الـ passé composé متبوعًا بالمصدر: « elle a dû suivre un régime ». و« devait » تفيد الالتزام الماضي لا الافتراض."
+        },
+        {
+            id: "fr2su5-954",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "afin de + infinitif",
+            level: "متوسط",
+            text: "Complétez : « Nous avons choisi ce supermarché afin ... » (nous / bénéficier de certaines promotions)",
+            options: [
+                "que nous bénéficions de certaines promotions",
+                "de bénéficions de certaines promotions",
+                "de bénéficier de certaines promotions",
+                "à bénéficier de certaines promotions"
+            ],
+            answer: 2,
+            explain: "تمرين الغرض في ص٦٤: الفاعل واحد (« nous » في الجملتين)، فتُستعمل « afin de » مع المصدر مباشرة: « afin de bénéficier de certaines promotions ». أما « afin que » فتُستعمل عند اختلاف الفاعل."
+        },
+        {
+            id: "fr2su5-955",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "pour que + subjonctif",
+            level: "متوسط",
+            text: "Complétez : « Vous faites de la publicité pour ... » (les clients / venir plus nombreux)",
+            options: [
+                "de venir plus nombreux",
+                "que les clients venir plus nombreux",
+                "les clients viennent plus nombreux",
+                "que les clients viennent plus nombreux"
+            ],
+            answer: 3,
+            explain: "في ص٦٤ الفاعل مختلف: « vous » يقوم بالإعلان و« les clients » هم الذين يأتون، فتُستعمل « pour que » مع الـ subjonctif: « pour que les clients viennent plus nombreux ». و« pour » وحدها لا تُتبع بـ « que »."
+        },
+        {
+            id: "fr2su5-956",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "afin que + subjonctif",
+            level: "متوسط",
+            text: "Complétez : « J'ai porté plainte contre ce commerçant afin ... » (il / faire plus attention à ses prix)",
+            options: [
+                "qu'il fasse plus attention à ses prix",
+                "qu'il fait plus attention à ses prix",
+                "de faire plus attention à ses prix",
+                "qu'il ferait plus attention à ses prix"
+            ],
+            answer: 0,
+            explain: "اختلاف الفاعل (« j' » / « il ») يفرض « afin que » + subjonctif، وصيغة « faire » هي « fasse »: « afin qu'il fasse plus attention à ses prix » (تمرين ص٦٤)."
+        },
+        {
+            id: "fr2su5-957",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "de manière que + subjonctif",
+            level: "متوسط",
+            text: "Complétez : « N'attendez pas plus d'une semaine de manière ... » (vous / pouvoir annuler votre commande)",
+            options: [
+                "que vous pouvez annuler votre commande",
+                "que vous puissiez annuler votre commande",
+                "de pouvoir annuler votre commande",
+                "que vous pourrez annuler votre commande"
+            ],
+            answer: 1,
+            explain: "« de manière que » تسلك مسلك « de façon que »: تُتبع بالـ subjonctif، وصيغة « pouvoir » مع « vous » هي « puissiez »: « de manière que vous puissiez annuler votre commande » (ص٦٤)."
+        },
+        {
+            id: "fr2su5-958",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "de façon que + subjonctif",
+            level: "متوسط",
+            text: "Complétez : « Elle passe sa commande maintenant de façon ... » (sa table / arriver samedi prochain)",
+            options: [
+                "que sa table arrivera samedi prochain",
+                "d'arriver samedi prochain",
+                "que sa table arrive samedi prochain",
+                "de façon sa table arrive samedi prochain"
+            ],
+            answer: 2,
+            explain: "الفاعل مختلف (« elle » / « sa table ») فيلزم « de façon que » + subjonctif، وصيغة « arriver » هي « arrive »: « de façon que sa table arrive samedi prochain » (تمرين ص٦٤)."
+        },
+        {
+            id: "fr2su5-959",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "pour que + subjonctif",
+            level: "متوسط",
+            text: "Complétez : « Versez un acompte pour ... » (votre commande / être définitive)",
+            options: [
+                "que votre commande est définitive",
+                "votre commande soit définitive",
+                "que votre commande sera définitive",
+                "que votre commande soit définitive"
+            ],
+            answer: 3,
+            explain: "« pour » + فاعل مختلف تستلزم « que » والـ subjonctif، وصيغة « être » هي « soit »: « pour que votre commande soit définitive » (ص٦٤)."
+        },
+        {
+            id: "fr2su5-960",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "participe présent et proposition participiale",
+            level: "متوسط",
+            text: "Transformez avec un participe présent : « Mes parents ont du temps libre ; ils visitent souvent des expositions de peinture. »",
+            options: [
+                "Ayant du temps libre, mes parents visitent souvent des expositions de peinture.",
+                "Mes parents ont du temps libre, visitant souvent des expositions de peinture.",
+                "Ayant eu du temps libre, mes parents visiteront souvent des expositions de peinture.",
+                "En ayant du temps libre, mes parents visiteraient souvent des expositions de peinture."
+            ],
+            answer: 0,
+            explain: "قاعدة ص٦٤: النعت الحالي يُعلَّق على فاعل الجملة الرئيسية إذا كان الفاعل واحدًا، بلا ضمير وبلا « en »: « Ne pouvant me renseigner, le vendeur a appelé un responsable. » وهنا الفاعل واحد (mes parents) فالحل: « Ayant du temps libre, mes parents visitent souvent des expositions de peinture. »"
+        },
+        {
+            id: "fr2su5-961",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "proposition participiale",
+            level: "متوسط",
+            text: "Transformez avec une proposition participiale : « Les promotions sont terminées ; je n'achète plus rien dans les grands magasins. »",
+            options: [
+                "Les promotions sont terminées, je n'achète plus rien dans les grands magasins.",
+                "Les promotions étant terminées, je n'achète plus rien dans les grands magasins.",
+                "Étant terminées, je n'achète plus rien dans les grands magasins.",
+                "Les promotions étant terminées, je n'achèterai plus rien dans les grands magasins."
+            ],
+            answer: 1,
+            explain: "الفاعلان مختلفان (« les promotions » / « je »)، فتُستعمل الجملة المشاركة بفاعلها المستقل كما في مثال ص٦٤: « Le vendeur ne pouvant me renseigner, j'ai appelé un responsable. » ولا يصحّ حذف الفاعل ولا استعمال « en »."
+        },
+        {
+            id: "fr2su5-962",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٤)",
+            topic: "proposition participiale au passé",
+            level: "متوسط",
+            text: "Transformez avec une proposition participiale : « Les clients ont porté plainte contre le directeur ; le supermarché a fermé le mois dernier. »",
+            options: [
+                "Ayant porté plainte contre le directeur, le supermarché a fermé le mois dernier.",
+                "Les clients ont porté plainte contre le directeur, le supermarché a fermé le mois dernier.",
+                "Les clients ayant porté plainte contre le directeur, le supermarché a fermé le mois dernier.",
+                "Les clients portant plainte contre le directeur, le supermarché ferme le mois dernier."
+            ],
+            answer: 2,
+            explain: "الفاعلان مختلفان، والحدث سابق، فتُصاغ الجملة المشاركة بـ « ayant » + اسم المفعول: « Les clients ayant porté plainte contre le directeur, le supermarché a fermé le mois dernier » (تمرين ص٦٤)."
+        },
+        {
+            id: "fr2su2-965",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            topic: "place des pronoms compléments",
+            level: "متوسط",
+            text: "Reformulez en remplaçant les noms par des pronoms : « Vous devez emmener vos enfants à la bibliothèque régulièrement. »",
+            options: [
+                "Vous devez y les emmener régulièrement.",
+                "Vous devez leur y emmener régulièrement.",
+                "Vous devez les emmener y régulièrement.",
+                "Vous devez les y emmener régulièrement."
+            ],
+            answer: 3,
+            explain: "تمرين ص٣٠: ضمير المفعول المباشر « les » (vos enfants) يتقدّم على ضمير المكان « y » (à la bibliothèque)، والاثنان يتقدّمان على المصدر: « Vous devez les y emmener régulièrement. »"
+        },
+        {
+            id: "fr2su2-966",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            topic: "place des pronoms compléments",
+            level: "متوسط",
+            text: "Reformulez en remplaçant les noms par des pronoms : « Il faut offrir des livres à votre fille. »",
+            options: [
+                "Il faut lui en offrir.",
+                "Il faut en lui offrir.",
+                "Il faut les lui offrir.",
+                "Il faut lui les offrir."
+            ],
+            answer: 0,
+            explain: "« à votre fille » تصير « lui »، و« des livres » كمية غير محدّدة تصير « en »؛ والترتيب المطبوع في تمارين ص٢٥ و٣٠: المفعول غير المباشر ثم « en »: « Il faut lui en offrir. »"
+        },
+        {
+            id: "fr2su2-967",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            topic: "place des pronoms compléments",
+            level: "متوسط",
+            text: "Reformulez en remplaçant les noms par des pronoms : « Je vous conseille de demander un rendez-vous au professeur de votre fils. »",
+            options: [
+                "Je vous conseille de lui le demander.",
+                "Je vous conseille de le lui demander.",
+                "Je vous conseille de lui en demander.",
+                "Je vous conseille de le demander lui."
+            ],
+            answer: 1,
+            explain: "« un rendez-vous » مفعول مباشر محدّد فيصير « le »، و« au professeur » يصير « lui »؛ والترتيب المطلوب: المباشر قبل غير المباشر: « Je vous conseille de le lui demander » (تمرين ص٣٠)."
         }
     ]
 };
