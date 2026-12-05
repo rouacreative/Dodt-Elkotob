@@ -967,7 +967,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "اللغة-العربية",
                         "name": "اللغة العربية",
-                    "bankId": "arabic2p-t1-u1",
+                    "bankId": "arabic2p-t1",
                         "resources": [
                             {
                                 "label": "اللغة العربية",
