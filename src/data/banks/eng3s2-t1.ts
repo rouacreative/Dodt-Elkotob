@@ -5,16 +5,16 @@ export const bank: Bank = {
     stage: "secondary",
     grade: "3",
     subject: "english-second-language",
-    term: "1",
+    term: "الترم الأول",
     unit: "Unit 1: Learning & Ambition + Unit 2: Sports & Community + Unit 3: Jobs & Technology",
-    note: "أسئلة من إعداد دودة الكتب على كتاب english-second-language (3) — 1. الصفحات: ص٧-ص١٨ (الكتاب بطبقة نص مقروءة) + ص١٩-ص٣٠ (الكتاب بطبقة نص مقروءة) + ص٣١-ص٤٢ (الكتاب بطبقة نص مقروءة). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object]",
+    note: "أسئلة من إعداد دودة الكتب على كتاب english-second-language (3) — الترم الأول. الصفحات: ص٧-ص١٨ (الكتاب بطبقة نص مقروءة) + ص١٩-ص٣٠ (الكتاب بطبقة نص مقروءة) + ص٣١-ص٤٢ (الكتاب بطبقة نص مقروءة). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object]",
     questions: [
         {
             id: "eng3s2-t1-u1-eee72c40.json-1",
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 1: Learning for the Future",
             topic: "Unit 1",
-            level: "easy",
+            level: "سهل",
             text: "According to the text, what helps us reach our dreams?",
             options: [
                 "Education",
@@ -30,7 +30,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 1: Learning for the Future",
             topic: "Unit 1",
-            level: "easy",
+            level: "سهل",
             text: "Why is having an ambition important?",
             options: [
                 "It gives you a reason to work hard.",
@@ -46,7 +46,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 1: Learning for the Future",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "What must students do to prepare for their exams?",
             options: [
                 "Study hard every day",
@@ -62,7 +62,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 1: Learning for the Future",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "What is «homework»?",
             options: [
                 "School work you do at home",
@@ -78,7 +78,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 1: Learning for the Future",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "What does «ambition» mean?",
             options: [
                 "A strong desire to do something",
@@ -94,7 +94,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 1: Learning for the Future",
             topic: "Unit 1",
-            level: "easy",
+            level: "سهل",
             text: "Why does doing homework help students?",
             options: [
                 "It helps them practise what they learned in class.",
@@ -110,7 +110,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 2: A School Project",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Complete: «Look! The teacher ___ on the board.»",
             options: [
                 "is writing",
@@ -126,7 +126,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 2: A School Project",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Complete: «I ___ my homework at the moment.»",
             options: [
                 "am doing",
@@ -142,7 +142,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 2: A School Project",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Complete: «Shh! We ___ for our exams right now.»",
             options: [
                 "are studying",
@@ -158,7 +158,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 2: A School Project",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Complete: «He ___ hard to reach his goal this year.»",
             options: [
                 "is working",
@@ -174,7 +174,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 2: A School Project",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Which sentence is correct?",
             options: [
                 "She is reading a book about famous ambitions.",
@@ -190,7 +190,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 2: A School Project",
             topic: "Unit 2",
-            level: "easy",
+            level: "سهل",
             text: "When do we use the Present Continuous?",
             options: [
                 "For actions happening now",
@@ -206,7 +206,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 3: Planning for Success",
             topic: "Unit 3",
-            level: "easy",
+            level: "سهل",
             text: "According to the text, what is the first step to succeed in life?",
             options: [
                 "Setting goals",
@@ -222,7 +222,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 3: Planning for Success",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "How does teamwork help students during a project?",
             options: [
                 "It helps them share ideas and finish big projects on time.",
@@ -238,7 +238,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 3: Planning for Success",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "What do all successful students have in common, according to the lesson?",
             options: [
                 "They focus on their goals.",
@@ -254,7 +254,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 3: Planning for Success",
             topic: "Unit 3",
-            level: "easy",
+            level: "سهل",
             text: "Which word has the stress on the first syllable?",
             options: [
                 "focus",
@@ -270,7 +270,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 3: Planning for Success",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "Which word has the stress on the second syllable?",
             options: [
                 "exam",
@@ -286,7 +286,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 3: Planning for Success",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "In the word «ambition», which part is the strongest?",
             options: [
                 "The middle part",
@@ -302,7 +302,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 4: A Social Media Reflection",
             topic: "Unit 4",
-            level: "easy",
+            level: "سهل",
             text: "What is the writer's main goal this year in the post?",
             options: [
                 "To improve English",
@@ -318,7 +318,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 4: A Social Media Reflection",
             topic: "Unit 4",
-            level: "medium",
+            level: "متوسط",
             text: "According to the writer, what makes learning easier and more fun?",
             options: [
                 "Teamwork with classmates",
@@ -334,7 +334,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 4: A Social Media Reflection",
             topic: "Unit 4",
-            level: "easy",
+            level: "سهل",
             text: "Complete: «Right now, I ___ very hard for my English exam.» (study)",
             options: [
                 "am studying",
@@ -350,7 +350,7 @@ export const bank: Bank = {
             unit: "Unit 1: Learning & Ambition",
             lesson: "Lesson 4: A Social Media Reflection",
             topic: "Unit 4",
-            level: "medium",
+            level: "متوسط",
             text: "Complete: «Look! The students ___ on their science project together.» (work)",
             options: [
                 "are working",
@@ -366,7 +366,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 1: Sports for a Better Community",
             topic: "Unit 1",
-            level: "easy",
+            level: "سهل",
             text: "According to the text, what are sports in the community about?",
             options: [
                 "More than just winning games",
@@ -382,7 +382,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 1: Sports for a Better Community",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "What does the coach always say?",
             options: [
                 "Being a good person is as important as being a good athlete.",
@@ -398,7 +398,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 1: Sports for a Better Community",
             topic: "Unit 1",
-            level: "easy",
+            level: "سهل",
             text: "What is a «coach»?",
             options: [
                 "A person who teaches people how to play a sport",
@@ -414,7 +414,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 1: Sports for a Better Community",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "What is a «volunteer»?",
             options: [
                 "A person who works for free to help others",
@@ -430,7 +430,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 1: Sports for a Better Community",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "What do volunteers do at the local sports centre?",
             options: [
                 "They help keep it clean and safe.",
@@ -446,7 +446,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 1: Sports for a Better Community",
             topic: "Unit 1",
-            level: "easy",
+            level: "سهل",
             text: "What does «responsibility» mean?",
             options: [
                 "Something that is your duty to take care of",
@@ -462,7 +462,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 1: Sports for a Better Community",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "What does «respect» mean?",
             options: [
                 "Admiring someone and treating them well",
@@ -478,7 +478,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 2: Community Sports Events",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Complete: «Gold is ___ than silver.» (expensive)",
             options: [
                 "more expensive",
@@ -494,7 +494,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 2: Community Sports Events",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Complete: «This is the ___ phone.» (expensive)",
             options: [
                 "most expensive",
@@ -510,7 +510,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 2: Community Sports Events",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Which sentence is correct?",
             options: [
                 "Ali is more intelligent than Omar.",
@@ -526,7 +526,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 2: Community Sports Events",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Rearrange to make a correct sentence: (the – famous – is – Salah – most – player)",
             options: [
                 "Salah is the most famous player.",
@@ -542,7 +542,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 2: Community Sports Events",
             topic: "Unit 2",
-            level: "easy",
+            level: "سهل",
             text: "What is the comparative form of «good»?",
             options: [
                 "better",
@@ -558,7 +558,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 2: Community Sports Events",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "What is the superlative form of «bad»?",
             options: [
                 "the worst",
@@ -574,7 +574,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 3: Sports & Community Heroes",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "Who is described as the most successful Egyptian athlete?",
             options: [
                 "Mohamed Salah",
@@ -590,7 +590,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 3: Sports & Community Heroes",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "What is a «champion»?",
             options: [
                 "A person who has defeated all others in a competition",
@@ -606,7 +606,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 3: Sports & Community Heroes",
             topic: "Unit 3",
-            level: "easy",
+            level: "سهل",
             text: "What is a «national team»?",
             options: [
                 "A group of the best players who play for their country",
@@ -622,7 +622,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 3: Sports & Community Heroes",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "Which word has the same vowel sound as «clean»?",
             options: [
                 "team",
@@ -638,7 +638,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 3: Sports & Community Heroes",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "In connected speech, «help us» sounds like:",
             options: [
                 "hel-pus",
@@ -654,7 +654,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 4: Taking Action!",
             topic: "Unit 4",
-            level: "medium",
+            level: "متوسط",
             text: "What does «civic engagement» mean?",
             options: [
                 "Working together to help others and make the community better",
@@ -670,7 +670,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 4: Taking Action!",
             topic: "Unit 4",
-            level: "medium",
+            level: "متوسط",
             text: "What did the group of students do last week?",
             options: [
                 "They became volunteers and helped in the park and the library.",
@@ -686,7 +686,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 4: Taking Action!",
             topic: "Unit 4",
-            level: "easy",
+            level: "سهل",
             text: "What are «heroes»?",
             options: [
                 "People who are admired for their courage or great acts",
@@ -702,7 +702,7 @@ export const bank: Bank = {
             unit: "Unit 2: Sports & Community",
             lesson: "Lesson 4: Taking Action!",
             topic: "Unit 4",
-            level: "medium",
+            level: "متوسط",
             text: "Complete: «My house is ___ than yours.» (big)",
             options: [
                 "bigger",
@@ -718,7 +718,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 1: Jobs around Us",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "What is Amir's job?",
             options: [
                 "He is a programmer.",
@@ -734,7 +734,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 1: Jobs around Us",
             topic: "Unit 1",
-            level: "easy",
+            level: "سهل",
             text: "Where does Sana work?",
             options: [
                 "In a hospital",
@@ -750,7 +750,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 1: Jobs around Us",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "What can Amir do at work?",
             options: [
                 "He can write code and create simple apps.",
@@ -766,7 +766,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 1: Jobs around Us",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "What is the main idea of the text about Amir and Sana?",
             options: [
                 "Jobs and how people use technology",
@@ -782,7 +782,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 1: Jobs around Us",
             topic: "Unit 1",
-            level: "medium",
+            level: "متوسط",
             text: "Why do Sana and Amir use technology?",
             options: [
                 "To help them do their jobs",
@@ -798,7 +798,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 2: Technology at Work",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Which sentence follows the rule «subject + can + base verb»?",
             options: [
                 "She can read English.",
@@ -814,7 +814,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 2: Technology at Work",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Find and correct the mistake: «She can plays tennis.»",
             options: [
                 "She can play tennis.",
@@ -830,7 +830,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 2: Technology at Work",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Find and correct the mistake: «You should to eat healthy food.»",
             options: [
                 "You should eat healthy food.",
@@ -846,7 +846,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 2: Technology at Work",
             topic: "Unit 2",
-            level: "easy",
+            level: "سهل",
             text: "What is the negative form of «should»?",
             options: [
                 "should not / shouldn't",
@@ -862,7 +862,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 2: Technology at Work",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "Rearrange the words: (can – swim – I)",
             options: [
                 "I can swim.",
@@ -878,7 +878,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 2: Technology at Work",
             topic: "Unit 2",
-            level: "medium",
+            level: "متوسط",
             text: "What do we use «should» for?",
             options: [
                 "To give advice",
@@ -894,7 +894,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 3: Technology at Work",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "Why is teamwork important?",
             options: [
                 "Because people can share ideas and help each other.",
@@ -910,7 +910,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 3: Technology at Work",
             topic: "Unit 3",
-            level: "easy",
+            level: "سهل",
             text: "Who does a doctor work with in a hospital?",
             options: [
                 "Nurses",
@@ -926,7 +926,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 3: Technology at Work",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "According to the text, good teamwork makes work:",
             options: [
                 "easier, faster and better",
@@ -942,7 +942,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 3: Technology at Work",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "How does technology help people communicate online?",
             options: [
                 "They can send emails, share files and talk together.",
@@ -958,7 +958,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 3: Technology at Work",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "How many syllables are in the word «programmer»?",
             options: [
                 "Three",
@@ -974,7 +974,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 3: Technology at Work",
             topic: "Unit 3",
-            level: "medium",
+            level: "متوسط",
             text: "Which syllable is stressed in the word «computer»?",
             options: [
                 "The second syllable",
@@ -990,7 +990,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 4: Jobs and Technology",
             topic: "Unit 4",
-            level: "medium",
+            level: "متوسط",
             text: "According to the blog post, what does a doctor use computers for?",
             options: [
                 "To check patients and write reports",
@@ -1006,7 +1006,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 4: Jobs and Technology",
             topic: "Unit 4",
-            level: "medium",
+            level: "متوسط",
             text: "According to the blog post, how should we use technology?",
             options: [
                 "Safely and responsibly",
@@ -1022,7 +1022,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 4: Jobs and Technology",
             topic: "Unit 4",
-            level: "medium",
+            level: "متوسط",
             text: "What does a teacher use technology for, according to the blog post?",
             options: [
                 "To create lessons and videos",
@@ -1038,7 +1038,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 4: Jobs and Technology",
             topic: "Unit 4",
-            level: "easy",
+            level: "سهل",
             text: "What does a programmer use a computer for?",
             options: [
                 "To write code and create apps",
@@ -1054,7 +1054,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 4: Jobs and Technology",
             topic: "Unit 4",
-            level: "medium",
+            level: "متوسط",
             text: "According to the blog post, technology makes our jobs:",
             options: [
                 "easier and helps us learn new things",
@@ -1070,7 +1070,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 4: Jobs and Technology",
             topic: "Unit 4",
-            level: "easy",
+            level: "سهل",
             text: "A «patient» is someone who is:",
             options: [
                 "sick",
@@ -1086,7 +1086,7 @@ export const bank: Bank = {
             unit: "Unit 3: Jobs & Technology",
             lesson: "Lesson 4: Jobs and Technology",
             topic: "Unit 4",
-            level: "medium",
+            level: "متوسط",
             text: "Fill in: «We ___ be careful online.»",
             options: [
                 "should",
