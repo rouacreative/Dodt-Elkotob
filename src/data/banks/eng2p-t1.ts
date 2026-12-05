@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الإعدادي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Gen Alpha + Unit 2: My Digital Footprint",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الإعدادي) — الترم الأول. الصفحات: PDF ١٤–٢٧ (الوحدة الأولى: Gen Alpha)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٢٨–٤١ (الوحدة الثانية: My Digital Footprint)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: درس الاستماع (Listening: Gen Alpha's Digital Life) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص١٧ تدريب الاستماع مبني على تسجيل صوتي على رمز QR غير مطبوع في الكتاب، فاعتمدت على أهداف الدرس المطبوعة وعلى عبارات الصح والخطأ والفراغات الموجودة في الصفحة | أسئلة التحدث وكتابة المدونة مفتوحة ولا إجابة واحدة عليها، فوضعت أسئلة اختيار من متعدد في القواعد والمفردات المرتبطة بها فقط | لم أضع أسئلة على سنوات ميلاد الجيلين لأن الأرقام اللاتينية ممنوعة في الملف | ص٢٧ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Staying Safe Online) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على السوابق (prefixes) لأن الصفحات التي قرأتها لا تحتوي تدريبًا مطبوعًا عليها، والهدف مذكور في أهداف الوحدة فقط | جدول المترادفات والأضداد في ص٣٤ متروك للطالب بدون إجابات مطبوعة، فلم أبنِ عليه أسئلة | أسئلة التحدث وكتابة النصائح المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد المرتبطة بها | ص٤١ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا",
+    unit: "Unit 1: Gen Alpha + Unit 2: My Digital Footprint + Unit 3: Facing Challenges",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الإعدادي) — الترم الأول. الصفحات: PDF ١٤–٢٧ (الوحدة الأولى: Gen Alpha)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٢٨–٤١ (الوحدة الثانية: My Digital Footprint)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٤٢–٥٥ (الوحدة الثالثة: Facing Challenges)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: درس الاستماع (Listening: Gen Alpha's Digital Life) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص١٧ تدريب الاستماع مبني على تسجيل صوتي على رمز QR غير مطبوع في الكتاب، فاعتمدت على أهداف الدرس المطبوعة وعلى عبارات الصح والخطأ والفراغات الموجودة في الصفحة | أسئلة التحدث وكتابة المدونة مفتوحة ولا إجابة واحدة عليها، فوضعت أسئلة اختيار من متعدد في القواعد والمفردات المرتبطة بها فقط | لم أضع أسئلة على سنوات ميلاد الجيلين لأن الأرقام اللاتينية ممنوعة في الملف | ص٢٧ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Staying Safe Online) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على السوابق (prefixes) لأن الصفحات التي قرأتها لا تحتوي تدريبًا مطبوعًا عليها، والهدف مذكور في أهداف الوحدة فقط | جدول المترادفات والأضداد في ص٣٤ متروك للطالب بدون إجابات مطبوعة، فلم أبنِ عليه أسئلة | أسئلة التحدث وكتابة النصائح المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد المرتبطة بها | ص٤١ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Laila's story) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص٥٦ صفحة مراجعة Review 1 قائمة على تسجيل صوتي ومحادثة قصيرة عن جيل ألفا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة الفقرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أستخدم أرقام الخطوط والكباري (مثل خطوط المترو الجديدة) لأن الأرقام اللاتينية ممنوعة في الملف | ص٥٥ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا",
     questions: [
         {
             id: "eng2p-101",
@@ -920,6 +920,486 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "من أهم النصائح إن الاسم الكامل والعنوان والمدرسة ميتنشرش على الإنترنت."
+        },
+        {
+            id: "eng2p-301",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Overcoming Challenges",
+            topic: "reading: the challenge",
+            level: "سهل",
+            text: "What challenge did Soha face in her English class?",
+            options: [
+                "She had no friends in the class",
+                "Grammar lessons became very difficult, especially the passive voice",
+                "She could not find her English book",
+                "She forgot how to read English words"
+            ],
+            answer: 1,
+            explain: "سها اتحدت صعوبة في دروس القواعد وخصوصًا المبني للمجهول."
+        },
+        {
+            id: "eng2p-302",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Overcoming Challenges",
+            topic: "reading: feelings",
+            level: "سهل",
+            text: "How did Soha feel after she failed a quiz?",
+            options: [
+                "She felt discouraged",
+                "She felt bored",
+                "She felt proud of herself",
+                "She felt very confident"
+            ],
+            answer: 0,
+            explain: "النص بيقول إنها حسّت بالإحباط discouraged بعد ما رسبت في الكويز."
+        },
+        {
+            id: "eng2p-303",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Overcoming Challenges",
+            topic: "reading: teacher's advice",
+            level: "متوسط",
+            text: "What did Soha's teacher advise her to do?",
+            options: [
+                "Stop studying English and rest",
+                "Study all the rules in one night",
+                "Copy the answers from a friend",
+                "Take it step by step, focus on one rule at a time and ask for help"
+            ],
+            answer: 3,
+            explain: "المعلمة نصيحتها كانت تمشي خطوة خطوة وتركز على قاعدة واحدة ومتخافش تطلب مساعدة."
+        },
+        {
+            id: "eng2p-304",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Overcoming Challenges",
+            topic: "reading: determination",
+            level: "متوسط",
+            text: "How did Soha show determination?",
+            options: [
+                "She asked her teacher to make the quiz easier",
+                "She stopped going to her English class",
+                "She watched videos, practised with a friend and made grammar posters",
+                "She decided to change her school"
+            ],
+            answer: 2,
+            explain: "سها اشتغلت على نفسها أكتر، شافت فيديوهات واتدربت مع صاحبتها وعملت بوسترات للقواعد."
+        },
+        {
+            id: "eng2p-305",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Overcoming Challenges",
+            topic: "reading: conclusion",
+            level: "متوسط",
+            text: "Which word best describes Soha's feeling after she passed her next quiz?",
+            options: [
+                "Lazy",
+                "Proud",
+                "Sorry",
+                "Careless"
+            ],
+            answer: 1,
+            explain: "بعد ما نجحت في الكويز اللي بعده حسّت بالفخر proud."
+        },
+        {
+            id: "eng2p-306",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Overcoming Challenges",
+            topic: "vocabulary",
+            level: "متوسط",
+            text: "An obstacle is ___.",
+            options: [
+                "something that blocks your path",
+                "a difficult situation that you enjoy",
+                "a person who helps you study",
+                "a prize that you win at school"
+            ],
+            answer: 0,
+            explain: "obstacle معناها عقبة، يعني حاجة بتسد طريقك."
+        },
+        {
+            id: "eng2p-307",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Language in Use: Past Simple and Past Continuous",
+            topic: "past continuous",
+            level: "سهل",
+            text: "While I ___ to school, I ___ my friend.",
+            options: [
+                "walked / was seeing",
+                "walked / saw",
+                "was walking / was seeing",
+                "was walking / saw"
+            ],
+            answer: 3,
+            explain: "الحدث الطويل اللي كان مستمر نستخدم له الماضي المستمر was walking، والحدث القصير اللي قطعه نستخدم له الماضي البسيط saw."
+        },
+        {
+            id: "eng2p-308",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Language in Use: Past Simple and Past Continuous",
+            topic: "past continuous",
+            level: "متوسط",
+            text: "We ___ dinner when the phone ___.",
+            options: [
+                "were eating / was ringing",
+                "ate / was ringing",
+                "were eating / rang",
+                "ate / rang"
+            ],
+            answer: 2,
+            explain: "كنا بنتعشى والحدث مستمر، فبنقول were eating، والتليفون رن فجأة فنستخدم rang."
+        },
+        {
+            id: "eng2p-309",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Language in Use: Past Simple and Past Continuous",
+            topic: "past continuous",
+            level: "متوسط",
+            text: "My brother ___ while I ___ my homework.",
+            options: [
+                "was arriving / did",
+                "arrived / was doing",
+                "was arriving / was doing",
+                "arrived / did"
+            ],
+            answer: 1,
+            explain: "أخويا وصل فجأة في الماضي البسيط arrived، وأنا كنت بعمل الواجب فبنستخدم was doing."
+        },
+        {
+            id: "eng2p-310",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Language in Use: Past Simple and Past Continuous",
+            topic: "past continuous",
+            level: "متوسط",
+            text: "It ___ when we ___ the house.",
+            options: [
+                "was raining / left",
+                "rained / were leaving",
+                "rained / left",
+                "was raining / were leaving"
+            ],
+            answer: 0,
+            explain: "المطر كان مستمر فنستخدم was raining، وإحنا خرجنا في الماضي البسيط left."
+        },
+        {
+            id: "eng2p-311",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Language in Use: Past Simple and Past Continuous",
+            topic: "past continuous",
+            level: "صعب",
+            text: "The students ___ quietly when the teacher ___ in.",
+            options: [
+                "worked / came",
+                "were working / was coming",
+                "worked / was coming",
+                "were working / came"
+            ],
+            answer: 3,
+            explain: "الطلبة كانوا بيشتغلوا في هدوء was working، والمدرس دخل فجأة came."
+        },
+        {
+            id: "eng2p-312",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Facing Traffic Challenges",
+            topic: "traffic: results",
+            level: "سهل",
+            text: "What is one result of traffic jams in Cairo, according to the text?",
+            options: [
+                "Clean air",
+                "Empty streets",
+                "Pollution",
+                "Less travel"
+            ],
+            answer: 2,
+            explain: "النص بيقول إن الزحمة بتسبب تلوث pollution وبتخلي الهوا غير نضيف."
+        },
+        {
+            id: "eng2p-313",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Facing Traffic Challenges",
+            topic: "traffic: solutions",
+            level: "متوسط",
+            text: "Which of these bridges helps solve traffic problems in Egypt?",
+            options: [
+                "Peace Bridge",
+                "Tahya Misr Bridge",
+                "Nile River Bridge",
+                "Freedom Bridge"
+            ],
+            answer: 1,
+            explain: "النص ذكر كوبري تحيا مصر Tahya Misr Bridge كأحد المشروعات اللي بتسهل حركة العربيات."
+        },
+        {
+            id: "eng2p-314",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Facing Traffic Challenges",
+            topic: "traffic: purpose",
+            level: "متوسط",
+            text: "Why does Egypt want more metro lines and roads?",
+            options: [
+                "To make travel easier and cleaner",
+                "To stop people from walking",
+                "To make the streets narrower",
+                "To sell more cars"
+            ],
+            answer: 0,
+            explain: "الهدف إن السفر يبقى أسهل والقاهرة أنضف."
+        },
+        {
+            id: "eng2p-315",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Facing Traffic Challenges",
+            topic: "vocabulary: flyover",
+            level: "متوسط",
+            text: "A flyover is ___.",
+            options: [
+                "a passage built under the ground",
+                "a long line of cars that cannot move",
+                "a train that runs on a single rail",
+                "a road that passes over another road on a bridge"
+            ],
+            answer: 3,
+            explain: "flyover هو الكوبري اللي بيعدي فوق طريق تاني."
+        },
+        {
+            id: "eng2p-316",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Facing Traffic Challenges",
+            topic: "vocabulary: monorail",
+            level: "متوسط",
+            text: "A monorail is ___.",
+            options: [
+                "a tunnel under the mountain",
+                "a bus that carries many people",
+                "a train that runs on a single rail, usually above the ground",
+                "a road that passes over another road"
+            ],
+            answer: 2,
+            explain: "المونوريل قطار بيمشي على قضيب واحد وعادة بيكون فوق الشوارع."
+        },
+        {
+            id: "eng2p-317",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Reading: Facing Traffic Challenges",
+            topic: "vocabulary: stressed",
+            level: "سهل",
+            text: "The word stressed means ___.",
+            options: [
+                "feeling very relaxed",
+                "feeling worried, nervous or under pressure",
+                "feeling hungry",
+                "feeling proud"
+            ],
+            answer: 1,
+            explain: "stressed معناها إنك متوتر أو تحت ضغط."
+        },
+        {
+            id: "eng2p-318",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Story Time: The Little Inventor",
+            topic: "story: why proud",
+            level: "متوسط",
+            text: "Why did Amal feel proud at the end of the fair?",
+            options: [
+                "Because she expressed herself honestly and used digital tools responsibly",
+                "Because the children bought her robot",
+                "Because her robot was the biggest one",
+                "Because she won the first prize"
+            ],
+            answer: 0,
+            explain: "أمل حسّت بالفخر مش عشان كسبت جائزة، لكن لأنها عبرت عن نفسها بصدق واستخدمت الأدوات الرقمية بمسؤولية."
+        },
+        {
+            id: "eng2p-319",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Story Time: The Little Inventor",
+            topic: "story: the message",
+            level: "سهل",
+            text: "What message did Amal's robot give at the fair?",
+            options: [
+                "Never speak in front of people",
+                "Study hard only for exams",
+                "Buy the newest robot",
+                "Be yourself and never give up"
+            ],
+            answer: 3,
+            explain: "الروبوت قال: كن نفسك ولا تستسلم أبدًا."
+        },
+        {
+            id: "eng2p-320",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Story Time: The Little Inventor",
+            topic: "story: the children",
+            level: "متوسط",
+            text: "What did the children who once laughed at Amal do at the fair?",
+            options: [
+                "They asked her to stop building robots",
+                "They laughed at her again",
+                "They admired her hard work and creativity",
+                "They left the fair early"
+            ],
+            answer: 2,
+            explain: "الأطفال اللي كانوا بيضحكوا عليها بقوا معجبين بشغلها وإبداعها."
+        },
+        {
+            id: "eng2p-321",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Story Time: The Little Inventor",
+            topic: "story: teacher's words",
+            level: "متوسط",
+            text: "The teacher told Amal that she showed determination and ___.",
+            options: [
+                "a bad attitude",
+                "honesty",
+                "great humor",
+                "sadness"
+            ],
+            answer: 1,
+            explain: "المعلمة قالت إن أمل أظهرت الإصرار determination والصدق honesty."
+        },
+        {
+            id: "eng2p-322",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Story Time: The Little Inventor",
+            topic: "vocabulary: inspire",
+            level: "متوسط",
+            text: "In the story, the word inspire means ___.",
+            options: [
+                "to be a role model for others in doing good things",
+                "to make someone feel afraid",
+                "to copy someone's work",
+                "to stop someone from trying"
+            ],
+            answer: 0,
+            explain: "inspire معناها تلهم الناس وتكون قدوة لهم في عمل الحاجات الحلوة."
+        },
+        {
+            id: "eng2p-323",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Let's Talk: When Things Get Hard",
+            topic: "dialogue: the challenge",
+            level: "سهل",
+            text: "What was Hany's challenge?",
+            options: [
+                "He had to write a long story",
+                "He had to run a long race",
+                "He had to fix a robot",
+                "He gave a short speech to his class about facing problems"
+            ],
+            answer: 3,
+            explain: "تحدي هاني كان إنه يقدم كلمة قصيرة قدام فصله عن مواجهة المشاكل."
+        },
+        {
+            id: "eng2p-324",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Let's Talk: When Things Get Hard",
+            topic: "dialogue: feelings",
+            level: "متوسط",
+            text: "Why did Hany feel discouraged while he was speaking?",
+            options: [
+                "Because the teacher stopped him",
+                "Because his friends were not listening",
+                "Because he made a mistake while he was speaking",
+                "Because he forgot his name"
+            ],
+            answer: 2,
+            explain: "هاني حسّ بالإحباط لأنه غلط وهو بيتكلم."
+        },
+        {
+            id: "eng2p-325",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Let's Talk: When Things Get Hard",
+            topic: "dialogue: determination",
+            level: "متوسط",
+            text: "How did Hany keep going during the difficult moment?",
+            options: [
+                "He started crying",
+                "He told himself to stay calm and was sure he could do it",
+                "He asked his friend to speak instead of him",
+                "He left the classroom quickly"
+            ],
+            answer: 1,
+            explain: "هاني قال لنفسه يفضل هادي وكان واثق إنه يقدر يكمل."
+        },
+        {
+            id: "eng2p-326",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Let's Talk: When Things Get Hard",
+            topic: "dialogue: honesty",
+            level: "متوسط",
+            text: "What did Hany do when he was asked a question he was not sure of?",
+            options: [
+                "He said honestly that he was not sure and that he would do more research",
+                "He refused to answer and sat down",
+                "He guessed any answer",
+                "He asked the teacher for the answer"
+            ],
+            answer: 0,
+            explain: "هاني قال بصراحة إنه مش متأكد وإنه هيعمل بحث أكتر، وده اللي وصفه سامي بالشجاعة."
+        },
+        {
+            id: "eng2p-327",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Role-Play and Target Vocabulary",
+            topic: "role-play: feelings",
+            level: "سهل",
+            text: "In the role-play, why is Fatma upset?",
+            options: [
+                "She has no homework to give",
+                "She is late for school",
+                "She lost her science project",
+                "She has to stand in front of the whole class tomorrow"
+            ],
+            answer: 3,
+            explain: "فاطمة متضايقة لأنها لازم تقف قدام الفصل كله بكرة."
+        },
+        {
+            id: "eng2p-328",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Role-Play and Target Vocabulary",
+            topic: "role-play: advice",
+            level: "متوسط",
+            text: "What does Mr. Shaker tell Fatma to do?",
+            options: [
+                "Ask a friend to speak for her",
+                "Stay at home and rest",
+                "Take a deep breath, relax and remember that she has prepared well",
+                "Cancel her presentation"
+            ],
+            answer: 2,
+            explain: "أبوها قال لها تاخد نفس عميق وتهدى وتفتكر إنها متحضرة كويس."
+        },
+        {
+            id: "eng2p-329",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Writing: The Power of Facing Challenges",
+            topic: "writing: topic sentence",
+            level: "متوسط",
+            text: "What is a topic sentence?",
+            options: [
+                "A sentence that asks the reader a question",
+                "A clear sentence that tells the reader what the paragraph is about",
+                "The last sentence of the paragraph",
+                "A sentence that gives an example only"
+            ],
+            answer: 1,
+            explain: "الجملة الافتتاحية topic sentence بتقول للقارئ موضوع الفقرة."
+        },
+        {
+            id: "eng2p-330",
+            unit: "Unit 3: Facing Challenges",
+            lesson: "Writing: The Power of Facing Challenges",
+            topic: "writing: concluding sentence",
+            level: "متوسط",
+            text: "What does a concluding sentence do?",
+            options: [
+                "It summarizes the idea or shares the writer's opinion or feeling",
+                "It repeats the topic sentence word for word",
+                "It lists all the vocabulary words",
+                "It gives new unrelated information"
+            ],
+            answer: 0,
+            explain: "الجملة الختامية بتلخص الفكرة أو بتعرض رأي الكاتب."
         }
     ]
 };
