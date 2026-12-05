@@ -10184,6 +10184,326 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "من أسئلة « Cochez les phrases vraies » في ص١١١: النص يقول « Il y a aujourd'hui 120 filles pour 100 garçons dans l'enseignement supérieur »، فنسبة الفتيات أكبر لا مساوية، والبنون ليسوا أكثر عددًا."
+        },
+        {
+            id: "fr2seval-1011",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "تحديد الوثيقة",
+            level: "متوسط",
+            text: "De quel document ce texte est-il tiré ?",
+            options: [
+                "de la revue Valeurs mutualistes, numéro deux cent vingt-cinq, mai deux mille trois",
+                "du quotidien Le Monde, mars deux mille trois",
+                "de la revue L'Étudiant, édition deux mille trois hors série",
+                "d'un rapport de l'Institut national du cancer"
+            ],
+            answer: 0,
+            explain: "أسفل النص في ص١١٢: « D'après Valeurs mutualistes, n°225, mai 2003 ». أما L'Étudiant فهو مصدر نصّ « Étudier à l'étranger » في الصفحة التالية، وتاريخ التخطيط (mars dernier) يخصّ إعلان الخطة لا مصدر الوثيقة."
+        },
+        {
+            id: "fr2seval-1012",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "تحديد الوثيقة",
+            level: "متوسط",
+            text: "Quelle est la nature de ce document ?",
+            options: [
+                "un conte",
+                "un article informatif",
+                "une lettre personnelle",
+                "un dialogue entre deux malades"
+            ],
+            answer: 1,
+            explain: "النص يعرض معطيات وأرقامًا عن المرض ثم يشرح خطة وطنية بأجزائها وميزانيتها، فهو نصّ إخباري (informatif) لا حكاية ولا مراسلة ولا حوار. وهذا هو أحد بنود سؤال « Identifiez ce document » في ص١١٣."
+        },
+        {
+            id: "fr2seval-1013",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Qui a décidé ce plan de lutte contre le cancer ?",
+            options: [
+                "l'Institut national du cancer, qui en a pris l'initiative",
+                "les chercheurs des grands laboratoires publics",
+                "le président de la République et le gouvernement",
+                "les médecins des hôpitaux universitaires"
+            ],
+            answer: 2,
+            explain: "ص١١٢: « le président de la République et le gouvernement ont présenté, en mars dernier, un plan quinquennal de lutte contre le cancer ». أما المعهد الوطني للسرطان فقد أُنشئ بهذه المناسبة ليتولّى التنسيق والقيادة، لا القرار."
+        },
+        {
+            id: "fr2seval-1014",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Sur combien d'années s'étend ce plan ?",
+            options: [
+                "trois ans",
+                "dix ans",
+                "un an",
+                "cinq ans"
+            ],
+            answer: 3,
+            explain: "النص يسمّي الخطة « un plan quinquennal » ويحدّد هدفها « d'ici à cinq ans ». وكلمة « quinquennal » نفسها تعني الممتدّ على خمس سنوات، كما في جدول المترادفات في ص١١٤."
+        },
+        {
+            id: "fr2seval-1015",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "À quoi est consacrée la première partie du plan ?",
+            options: [
+                "à rattraper le retard de la France en matière de prévention",
+                "à la formation des professionnels de santé",
+                "à la qualité des soins et à l'accompagnement des malades",
+                "au renforcement de la recherche médicale"
+            ],
+            answer: 0,
+            explain: "ص١١٢: « La première partie se donne pour ambition de rattraper le retard de la France en matière de prévention. » أما التكوين فهو الجزء الخامس، وجودة العلاج ومرافقة المرضى هما الجزآن الثالث والرابع، والبحث هو الجزء السادس."
+        },
+        {
+            id: "fr2seval-1016",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « la prévention » ?",
+            options: [
+                "le traitement d'une maladie déjà déclarée",
+                "la précaution que l'on prend contre certains risques",
+                "la recherche d'une maladie encore invisible",
+                "l'argent versé pour soigner les malades"
+            ],
+            answer: 1,
+            explain: "شرح المفردات في ص١١٣: « la prévention : la précaution que l'on prend contre certains risques ». والنص يربطها بتغيير السلوك تجاه التبغ والكحول وتعرّض الأطفال للشمس، أي الوقاية قبل المرض."
+        },
+        {
+            id: "fr2seval-1017",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « précoce » ?",
+            options: [
+                "qui apparaît très tard",
+                "qui ne se soigne pas",
+                "dont le développement est très rapide",
+                "qui touche seulement les enfants"
+            ],
+            answer: 2,
+            explain: "شرح المفردات في ص١١٣: « précoce : dont le développement est très rapide ». ومنه « un diagnostic précoce » أي تشخيص مبكّر قبل استفحال المرض."
+        },
+        {
+            id: "fr2seval-1018",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "vrai ou faux",
+            level: "متوسط",
+            text: "« Un dépistage précoce entraîne des soins plus pénibles mais plus efficaces. » Cette affirmation est ...",
+            options: [
+                "vraie : le texte l'affirme explicitement",
+                "vraie, mais seulement chez les enfants",
+                "on ne sait pas : le texte ne le précise pas",
+                "fausse : le texte parle de traitements moins pénibles et moins invalidants"
+            ],
+            answer: 3,
+            explain: "ص١١٢: « plus le diagnostic est précoce, plus la chance de guérison est grande, avec des traitements moins pénibles et moins invalidants ». فالكشف المبكر يخفّف العلاج لا يزيده إيلامًا."
+        },
+        {
+            id: "fr2seval-1019",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "vrai ou faux",
+            level: "متوسط",
+            text: "« On va créer de grands centres de malades du cancer pour qu'ils restent entre eux. » Cette affirmation est ...",
+            options: [
+                "fausse : les « cancéropôles » annoncés sont de grands ensembles de recherche",
+                "vraie : ce sont les cancéropôles annoncés par le plan",
+                "vraie, mais seulement pour les enfants malades",
+                "on ne sait pas : le texte reste vague sur ce point"
+            ],
+            answer: 0,
+            explain: "ص١١٢: « Elle annonce aussi la constitution de grands ensembles de recherche, des « cancéropôles ». » فهي مراكز بحث لا مراكز إقامة للمرضى، والجملة تحريف لما يقوله النص."
+        },
+        {
+            id: "fr2seval-1020",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "تفسير الجمل",
+            level: "متوسط",
+            text: "Que signifie : « Plus le dépistage est précoce, plus la chance de guérison est grande » ?",
+            options: [
+                "il faut dépister le cancer le plus tard possible",
+                "le diagnostic pris à temps augmente les chances de guérir",
+                "le dépistage précoce rend les soins plus pénibles",
+                "la guérison dépend surtout de l'âge du malade"
+            ],
+            answer: 1,
+            explain: "ص١١٢ يشرح الفكرة: « plus le diagnostic est précoce, plus la chance de guérison est grande ». فالتشخيص المبكر يرفع فرص الشفاء، والنص لا يربط الشفاء بالعمر بل بوقت الكشف."
+        },
+        {
+            id: "fr2seval-1021",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "تحديد الوثيقة",
+            level: "متوسط",
+            text: "Ce texte est ...",
+            options: [
+                "un dialogue entre étudiants",
+                "une lettre de candidature",
+                "un article de revue informatif",
+                "un règlement universitaire"
+            ],
+            answer: 2,
+            explain: "النص مقال من مجلة الطالب (« d'après article dans revue L'Étudiant ») يعرض شهادات ونصائح ومعلومات عملية عن الدراسة في الخارج، فهو مقال إخباري لا حوار ولا مراسلة ولا لائحة قوانين."
+        },
+        {
+            id: "fr2seval-1022",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Cette formule d'études à l'étranger concerne-t-elle uniquement l'apprentissage d'une langue étrangère ?",
+            options: [
+                "oui : elle ne sert qu'à apprendre une langue étrangère",
+                "oui : elle remplace les cours de langue de l'université",
+                "non : elle ne sert qu'à obtenir une équivalence au retour",
+                "non : elle apporte aussi une connaissance d'une culture et une expérience de la communication interculturelle"
+            ],
+            answer: 3,
+            explain: "مطلع النص في ص١١٥: « Maîtrise d'une langue étrangère (ou de plusieurs), mais aussi connaissance d'une culture et expérience de la communication interculturelle... nombreux sont les atouts à retirer d'une expérience d'études à l'étranger. » فالفائدة أوسع من اللغة وحدها."
+        },
+        {
+            id: "fr2seval-1023",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Faut-il déjà bien connaître la langue étrangère avant le départ ?",
+            options: [
+                "oui : peaufiner son niveau en langues reste indispensable",
+                "non : on peut partir sans aucune base",
+                "non : les cours sur place suffisent toujours",
+                "oui, mais seulement pour les pays anglophones"
+            ],
+            answer: 0,
+            explain: "ص١١٥: « Mais avant de partir, peaufiner son niveau en langues reste indispensable. » أي أن تحسين المستوى اللغوي شرط مسبق، وليس الأمر خاصًّا ببلد دون آخر."
+        },
+        {
+            id: "fr2seval-1024",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "فهم النص",
+            level: "متوسط",
+            text: "Quel conseil le directeur de l'EPF donne-t-il à la fin du texte ?",
+            options: [
+                "choisir le Royaume-Uni pour progresser plus vite",
+                "maîtriser deux langues étrangères, sinon c'est un handicap à l'embauche",
+                "partir dès la première année d'université",
+                "éviter les programmes d'échanges trop chers"
+            ],
+            answer: 1,
+            explain: "ختام النص على لسان Alain Jeneveau: « Il y a dix ans, si vous maîtrisiez deux langues étrangères, c'était un plus à l'embauche ; aujourd'hui, si vous ne les avez pas, c'est un handicap. » فالنصيحة تخصّ اللغتين لا البلد ولا التوقيت."
+        },
+        {
+            id: "fr2seval-1025",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "تفسير التعبيرات",
+            level: "متوسط",
+            text: "Que signifie « Peaufiner son niveau en langues reste indispensable » ?",
+            options: [
+                "il faut commencer l'apprentissage d'une langue étrangère",
+                "il faut maîtriser parfaitement la langue étrangère",
+                "il faut améliorer ses connaissances linguistiques",
+                "il faut choisir une langue rare et difficile"
+            ],
+            answer: 2,
+            explain: "من سؤال « Que signifient les expressions suivantes » في ص١١٦: « Peaufiner son niveau en langues » تعني تحسين المعرفة القائمة وإتقانها أكثر، لا البدء من الصفر ولا بلوغ الكمال."
+        },
+        {
+            id: "fr2seval-1026",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "تفسير التعبيرات",
+            level: "متوسط",
+            text: "Que signifie « Choisir une aventure sans filet » ?",
+            options: [
+                "faire un choix raisonnable",
+                "faire un choix facile",
+                "partir sans argent",
+                "prendre des risques"
+            ],
+            answer: 3,
+            explain: "من سؤال ص١١٦: « Choisir une aventure sans filet » تعني الإقدام على تجربة بلا شبكة أمان، أي قبول المخاطرة، وهي نقيض « faire un choix raisonnable »."
+        },
+        {
+            id: "fr2seval-1027",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "تفسير التعبيرات",
+            level: "متوسط",
+            text: "Que signifie « Bénéficier d'une équivalence » ?",
+            options: [
+                "faire reconnaître ses études",
+                "payer pour avoir un diplôme",
+                "faire des études équivalentes dans deux pays",
+                "obtenir une bourse d'études"
+            ],
+            answer: 0,
+            explain: "من سؤال ص١١٦: « Bénéficier d'une équivalence » تعني أن تُعترف بالدراسة التي أُنجزت في الخارج، وقد نبّه النص إلى أنها غير مضمونة دائمًا: « mais pas toujours de bénéficier d'une équivalence au retour »."
+        },
+        {
+            id: "fr2seval-1028",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "تفسير التعبيرات",
+            level: "متوسط",
+            text: "Que signifie « Être relégué sur une file d'attente » ?",
+            options: [
+                "être sélectionné pour le premier vœu",
+                "devoir attendre l'examen de son cas",
+                "être refusé définitivement",
+                "être obligé de changer d'université"
+            ],
+            answer: 1,
+            explain: "من سؤال ص١١٧: « Être relégué sur une file d'attente » تعني أن الطالب يُؤجَّل إلى قائمة الانتظار، كما في النص: « les mieux classés obtiennent leur premier vœu, les moins bien notés sont relégués sur une liste d'attente »."
+        },
+        {
+            id: "fr2seval-1029",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « une exonération » ?",
+            options: [
+                "une obligation",
+                "un examen universitaire",
+                "une dispense, une annulation",
+                "un aspect positif"
+            ],
+            answer: 2,
+            explain: "من جدول المترادفات في ص١١٦: « Exonération : une dispense, une annulation. » وهي غير « un impératif » الذي يعني « une obligation »، وغير « un atout » الذي يعني « un aspect positif »."
+        },
+        {
+            id: "fr2seval-1030",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "المفردات",
+            level: "متوسط",
+            text: "Que signifie « un impératif » ?",
+            options: [
+                "un choix",
+                "une dispense",
+                "un aspect positif",
+                "une obligation"
+            ],
+            answer: 3,
+            explain: "من جدول المترادفات في ص١١٦: « Un impératif : une obligation ». والنص يستعمله بهذا المعنى: « Déposer un dossier. Premier impératif », أي أول واجب على الطالب."
         }
     ]
 };
