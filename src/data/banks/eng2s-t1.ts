@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG) + الوحدة الرابعة: Natural Disasters",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب + الوحدة الرابعة: ص٤٨–٥٨ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank | Listening exercises (emergency awareness audio and the disasters audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play and the report writing task were skipped because they are free production activities | The word-table exercises (suffixes, synonyms and antonyms) were skipped because their answers are not printed in the book",
+    unit: "الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG) + الوحدة الرابعة: Natural Disasters + الوحدة الخامسة: Media Manipulation",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب + الوحدة الرابعة: ص٤٨–٥٨ من الكتاب + الوحدة الخامسة: ص٥٩–٧٠ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank | Listening exercises (emergency awareness audio and the disasters audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play and the report writing task were skipped because they are free production activities | The word-table exercises (suffixes, synonyms and antonyms) were skipped because their answers are not printed in the book | Listening exercises (the radio debate and the media contexts audio) were not turned into questions because they depend on audio that is not printed on the page | The simulated radio debate, the source evaluation task and the opinion essay writing task were skipped because they are free production activities | The paragraph-matching exercise in Lesson 1 was skipped because its answer key is not printed in the book",
     questions: [
         {
             id: "en2su1-901",
@@ -2280,6 +2280,582 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "التقرير النموذجي ينصح بتخزين أربعة لترات لكل شخص لما لا يقل عن ثلاثة أيام."
+        },
+        {
+            id: "en2su5-901",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How much faster do false news stories spread on social media than true stories according to the text ?",
+            options: [
+                "ten times faster",
+                "they spread at the same speed",
+                "six times faster",
+                "twice as fast"
+            ],
+            answer: 2,
+            explain: "دراسة ذكرها النص تقول إن الأخبار الكاذبة تنتشر أسرع بست مرات من الأخبار الصحيحة."
+        },
+        {
+            id: "en2su5-902",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is the first red flag of fake news according to the media literacy expert ?",
+            options: [
+                "pictures of people",
+                "long articles",
+                "sensational headlines designed to trigger strong emotions",
+                "official dates"
+            ],
+            answer: 2,
+            explain: "أول علامة خطر هي العناوين المثيرة التي تستهدف إثارة مشاعر قوية."
+        },
+        {
+            id: "en2su5-903",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which phrases are examples of misleading headlines ?",
+            options: [
+                "The study included five schools",
+                "You won't believe what happened next!",
+                "The report was published in May",
+                "According to the ministry of health"
+            ],
+            answer: 1,
+            explain: "العبارات مثل You won't believe what happened next وThis will shock you من علامات الإثارة والتضليل."
+        },
+        {
+            id: "en2su5-904",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Name three characteristics of reliable journalism.",
+            options: [
+                "using emotional words and shocking titles",
+                "citing information, including quotes from multiple views and providing publication dates",
+                "sharing only one opinion",
+                "hiding the author, using misprints and making claims without evidence"
+            ],
+            answer: 1,
+            explain: "الصحافة الموثوقة تستشهد بمصادرها وتنقل آراء متعددة وتذكر تاريخ النشر."
+        },
+        {
+            id: "en2su5-905",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What do fake news articles often hide ?",
+            options: [
+                "their language",
+                "their pictures",
+                "who wrote them",
+                "their country"
+            ],
+            answer: 2,
+            explain: "الأخبار المزيفة كثيرًا ما تخفي هوية كاتبها وتكثر فيها الأخطاء المطبعية والادعاءات بلا دليل."
+        },
+        {
+            id: "en2su5-906",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What are « echo chambers » ?",
+            options: [
+                "situations where you mostly see content that already agrees with what you think",
+                "websites that check facts",
+                "rooms where journalists work",
+                "official news agencies"
+            ],
+            answer: 0,
+            explain: "غرف الصدى تعني أن المستخدم يرى غالبًا ما يوافق رأيه، فتُعزَّز قناعاته دون تحقق."
+        },
+        {
+            id: "en2su5-907",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which advice does the expert give to news consumers ?",
+            options: [
+                "believe the first source you read",
+                "avoid all news websites",
+                "share news quickly to warn others",
+                "check more than one source before trusting the news"
+            ],
+            answer: 3,
+            explain: "من نصائح الخبير: لا تصدّق الخبر المشبوه فورًا، وتحقق من أكثر من مصدر، وارجع إلى الجهات الرسمية."
+        },
+        {
+            id: "en2su5-908",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « sensational » mean ?",
+            options: [
+                "very accurate",
+                "very short",
+                "causing great public excitement or interest",
+                "very old"
+            ],
+            answer: 2,
+            explain: "كلمة sensational تعني المثير للاهتمام والضجة."
+        },
+        {
+            id: "en2su5-909",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « misleading » mean ?",
+            options: [
+                "completely true",
+                "carefully checked",
+                "giving the wrong idea or impression; deceptive",
+                "well organised"
+            ],
+            answer: 2,
+            explain: "كلمة misleading تعني المضلل الذي يعطي انطباعًا خاطئًا."
+        },
+        {
+            id: "en2su5-910",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What do « algorithms » mean ?",
+            options: [
+                "official documents",
+                "a set of rules a computer follows to solve a problem or complete a task",
+                "human editors",
+                "printed mistakes in a text"
+            ],
+            answer: 1,
+            explain: "الخوارزميات قواعد يتبعها الحاسوب لإنجاز مهمة، وهي التي تشكل ما نراه على المنصات."
+        },
+        {
+            id: "en2su5-911",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What do « misprints » mean ?",
+            options: [
+                "strong emotions",
+                "false identities",
+                "secret sources",
+                "errors in printing; mistakes in written text"
+            ],
+            answer: 3,
+            explain: "الأخطاء المطبعية من علامات ضعف المصداقية في الأخبار المزيفة."
+        },
+        {
+            id: "en2su5-912",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « regulation » mean ?",
+            options: [
+                "the act of checking facts",
+                "a rule or law made by a government or authority to control how something is done",
+                "the act of removing something",
+                "the quality of being honest and open"
+            ],
+            answer: 1,
+            explain: "كلمة regulation تعني لائحة أو قانونًا تنظيميًا."
+        },
+        {
+            id: "en2su5-913",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « transparency » mean ?",
+            options: [
+                "the quality of being popular",
+                "the act of removing content",
+                "the quality of being open, honest and easy to understand",
+                "the act of hiding information"
+            ],
+            answer: 2,
+            explain: "الشفافية تعني الانفتاح والصدق وسهولة الفهم بلا أسرار."
+        },
+        {
+            id: "en2su5-914",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « deception » mean ?",
+            options: [
+                "the act of regulating platforms",
+                "the act of verifying facts",
+                "the act of tricking someone into believing something that is not true",
+                "the act of removing content"
+            ],
+            answer: 2,
+            explain: "الخداع هو إيهام الشخص بأمر غير صحيح."
+        },
+        {
+            id: "en2su5-915",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            topic: "Listening",
+            level: "متوسط",
+            text: "What does Professor Mike Chen compare social media regulation to ?",
+            options: [
+                "rules for newspapers only",
+                "existing rules for TV and radio",
+                "rules for telephone companies",
+                "rules for schools"
+            ],
+            answer: 1,
+            explain: "الأستاذ تشن يقول إننا ننظّم التلفزيون والراديو بالفعل، فلا يصح معاملة المنصات الرقمية بشكل مختلف."
+        },
+        {
+            id: "en2su5-916",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            topic: "Listening",
+            level: "متوسط",
+            text: "What does Professor Chen believe is a better long-term solution than censorship ?",
+            options: [
+                "removing all suspicious content automatically",
+                "banning all opinions that differ",
+                "education",
+                "closing social media platforms"
+            ],
+            answer: 2,
+            explain: "تشن يرى أن التعليم (الوعي الإعلامي) حل أفضل على المدى الطويل من الرقابة."
+        },
+        {
+            id: "en2su5-917",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            topic: "Listening",
+            level: "متوسط",
+            text: "What does Dr. Lisa Park suggest about content removal ?",
+            options: [
+                "removal is always the best solution",
+                "removal should be done by companies only",
+                "mandatory content removal could threaten free speech and lead to censorship",
+                "removal has no effect at all"
+            ],
+            answer: 2,
+            explain: "د. بارك تحذر من أن الإزالة الإلزامية للمحتوى قد تهدد حرية التعبير وتؤدي إلى رقابة."
+        },
+        {
+            id: "en2su5-918",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            topic: "Grammar",
+            level: "سهل",
+            text: "How is a tag question formed after a positive statement ?",
+            options: [
+                "with an infinitive",
+                "with a negative tag",
+                "with a question word",
+                "with a positive tag"
+            ],
+            answer: 1,
+            explain: "الجملة المثبتة تأخذ ذيلًا منفيًا: You look happy, don't you?"
+        },
+        {
+            id: "en2su5-919",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "How is a tag question formed after a negative statement ?",
+            options: [
+                "with a modal only",
+                "with no auxiliary",
+                "with a negative tag",
+                "with a positive tag"
+            ],
+            answer: 3,
+            explain: "الجملة المنفية تأخذ ذيلًا مثبتًا: Mariam hasn't gone shopping, has she?"
+        },
+        {
+            id: "en2su5-920",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Which auxiliaries do we use to make tag questions ?",
+            options: [
+                "only modals",
+                "do, be, have or a modal",
+                "only have",
+                "only do"
+            ],
+            answer: 1,
+            explain: "نستخدم المساعد المناسب: do أو be أو have أو فعلًا ناقصًا."
+        },
+        {
+            id: "en2su5-921",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "What kind of tag follows statements with « hardly », « never » or « nobody » ?",
+            options: [
+                "a question word",
+                "no tag",
+                "a negative tag",
+                "an affirmative tag"
+            ],
+            answer: 3,
+            explain: "مع hardly وnever وnobody تكون الجملة في معنى منفي، فيأتي الذيل مثبتًا: Babies can hardly depend on themselves, can they?"
+        },
+        {
+            id: "en2su5-922",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "When does the intonation of a tag question fall ?",
+            options: [
+                "when the tag is positive",
+                "when the statement is negative",
+                "when the speaker is sure the statement is true",
+                "when the speaker asks a real question"
+            ],
+            answer: 2,
+            explain: "ينخفض النبر عندما يكون المتكلم واثقًا من صحة كلامه، ويرتفع عند السؤال الحقيقي."
+        },
+        {
+            id: "en2su5-923",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « They went to the cinema, ... ? »",
+            options: [
+                "don't they",
+                "didn't they",
+                "weren't they",
+                "did they"
+            ],
+            answer: 1,
+            explain: "الجملة مثبتة في الماضي، فالذيل منفي بـ didn't they."
+        },
+        {
+            id: "en2su5-924",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: « She won't forget, ... ? »",
+            options: [
+                "won't she",
+                "is she",
+                "will she",
+                "does she"
+            ],
+            answer: 2,
+            explain: "الجملة منفية بـ won't، فالذيل مثبت: will she."
+        },
+        {
+            id: "en2su5-925",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Find the mistake: « She's your sister, doesn't she ? »",
+            options: [
+                "there is no mistake",
+                "the tag should be does she",
+                "the statement should be negative",
+                "the tag should be isn't she"
+            ],
+            answer: 3,
+            explain: "الفعل في الجملة هو is، فالذيل الصحيح isn't she."
+        },
+        {
+            id: "en2su5-926",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is the main idea of « The Puppet Masters » ?",
+            options: [
+                "people should stop using the internet completely",
+                "scientists create online content",
+                "social media is the best way to stay informed",
+                "media subtly shapes thoughts and behaviours using psychological techniques"
+            ],
+            answer: 3,
+            explain: "الفكرة أن الإعلام يشكّل أفكارنا وسلوكنا بوسائل نفسية غير مباشرة."
+        },
+        {
+            id: "en2su5-927",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What does « emotional manipulation » mean in media ?",
+            options: [
+                "choosing words that spark strong feelings so people react without thinking",
+                "explaining facts calmly",
+                "checking information twice",
+                "hiding the author's name"
+            ],
+            answer: 0,
+            explain: "التلاعب العاطفي هو اختيار كلمات مثل shocking لاستثارة المشاعر وإضعاف التفكير النقدي."
+        },
+        {
+            id: "en2su5-928",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is the « either-or framing » tactic ?",
+            options: [
+                "giving many detailed options",
+                "providing statistics",
+                "citing several sources",
+                "simplifying complex topics into two extreme options"
+            ],
+            answer: 3,
+            explain: "الإطار الثنائي يبسّط الموضوعات المعقدة إلى خيارين متطرفين، فيقلل الفضول والتحليل."
+        },
+        {
+            id: "en2su5-929",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How does social proof work ?",
+            options: [
+                "by hiding mistakes",
+                "by publishing dates",
+                "by proving facts scientifically",
+                "phrases like « going viral » or « everyone is trying this » create urgency and belonging"
+            ],
+            answer: 3,
+            explain: "الدليل الاجتماعي يستخدم عبارات مثل going viral لخلق إحساس بالإلحاح والانتماء والخوف من فوات الشيء."
+        },
+        {
+            id: "en2su5-930",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "How do algorithms create a feedback loop ?",
+            options: [
+                "they publish official news only",
+                "they delete old content",
+                "they show content similar to what users engaged with before, limiting new ideas",
+                "they block all advertisements"
+            ],
+            answer: 2,
+            explain: "الخوارزميات تعرض ما يشبه تفاعلات المستخدم السابقة، فتكرّس تفضيلاته وتضيّق رؤيته للعالم."
+        },
+        {
+            id: "en2su5-931",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Why is attention described as the most valuable resource in the digital age ?",
+            options: [
+                "because people need more sleep",
+                "because companies profit when users click, watch or share content",
+                "because internet speed is limited",
+                "because schools use more technology"
+            ],
+            answer: 1,
+            explain: "انتباه المستخدم هو المورد الأثمن لأن الشركات تربح من النقرات والمشاهدة والمشاركة."
+        },
+        {
+            id: "en2su5-932",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What helps people gain control according to the text ?",
+            options: [
+                "sharing more content",
+                "recognising these patterns and developing mindful media habits",
+                "stopping trusting scientists",
+                "deleting all applications"
+            ],
+            answer: 1,
+            explain: "الوعي بالأنماط وتطوير عادات استخدام واعية، مع التوقف للسؤال: لماذا أرى هذا؟ من يستفيد؟"
+        },
+        {
+            id: "en2su5-933",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "What is an opinion essay ?",
+            options: [
+                "a story about personal experience only",
+                "an essay that presents the writer's viewpoint supported by evidence and reasoning",
+                "a report with findings and recommendations",
+                "a formal letter of complaint"
+            ],
+            answer: 1,
+            explain: "مقال الرأي يعرض وجهة نظر الكاتب ويدعمها بالأدلة والتفكير المنطقي لإقناع القارئ."
+        },
+        {
+            id: "en2su5-934",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which phrases are useful for starting an opinion essay ?",
+            options: [
+                "Nowadays many people talk about…, In my opinion…, I believe that…",
+                "Once upon a time…",
+                "To/From…",
+                "Yours faithfully…"
+            ],
+            answer: 0,
+            explain: "من عبارات المقدمة: Nowadays many people talk about…، In my opinion…، I believe that…"
+        },
+        {
+            id: "en2su5-935",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which phrases are useful in the body of an opinion essay ?",
+            options: [
+                "Best regards…",
+                "First of all…, Secondly…, This is because…, For example…",
+                "In conclusion…",
+                "Dear Sir/Madam…"
+            ],
+            answer: 1,
+            explain: "في صلب المقال: First of all، Secondly، This is because، For example، مع أمثلة محلية مثل In Egypt many students…"
+        },
+        {
+            id: "en2su5-936",
+            unit: "الوحدة الخامسة: Media Manipulation",
+            lesson: "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which phrase begins the conclusion of an opinion essay ?",
+            options: [
+                "I am writing to…",
+                "In conclusion…",
+                "First of all…",
+                "Could you please…"
+            ],
+            answer: 1,
+            explain: "الخاتمة تبدأ بـ In conclusion أو To summarize ثم تلخيص الفكرة الأساسية."
         }
     ]
 };
