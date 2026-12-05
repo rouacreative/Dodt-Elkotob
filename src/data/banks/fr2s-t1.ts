@@ -11368,6 +11368,102 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "نفس تمرين ص٢٣ (ج): « pouvoir » في الـ imparfait تصير « je pouvais » بعد « si »، والجواب في conditionnel présent « je choisirais ». والـ imparfait « je choisissais » يحكي عادة في الماضي لا نتيجة افتراضية."
+        },
+        {
+            id: "fr2su1-967",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "le dialogue et les personnages",
+            level: "متوسط",
+            text: "Qui sont les deux femmes qui parlent dans ce dialogue ?",
+            options: [
+                "une mère et sa fille",
+                "deux collègues de travail",
+                "deux voisines du même immeuble",
+                "une mère et sa belle-fille"
+            ],
+            answer: 0,
+            explain: "الحوار في ص١١ يبدأ بـ « Ma pauvre chérie, tu as l'air vraiment fatiguée » وتجيبه بـ « Mais, maman »، وفي آخره تقول الأم « ton père ne faisait rien avant d'être à la retraite ». فالعلاقة أمّ وابنتها لا زميلتان ولا جارتان."
+        },
+        {
+            id: "fr2su1-968",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "le dialogue et les personnages",
+            level: "متوسط",
+            text: "Qu'est-ce qui provoque cette conversation ?",
+            options: [
+                "le mari de la fille vient de perdre son travail",
+                "la fille a l'air fatiguée et sa mère lui dit que son mari ne fait pas grand-chose",
+                "les enfants du couple sont malades depuis une semaine",
+                "la mère cherche quelqu'un pour faire son ménage"
+            ],
+            answer: 1,
+            explain: "بداية الحوار تحمل السبب: « tu as l'air vraiment fatiguée. Mais c'est vrai, on ne peut pas dire que ton mari fasse grand-chose dans la maison ». فالشكوى من التعب وتقصير الزوج هي ما أطلق الحديث، ولا ذكر لمرض ولا لبطالة."
+        },
+        {
+            id: "fr2su1-969",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "le dialogue et les personnages",
+            level: "متوسط",
+            text: "À la fin de la conversation, la femme la plus âgée a-t-elle changé d'avis ?",
+            options: [
+                "non, elle continue de dire que le mari ne fait rien",
+                "oui, elle décide de venir faire le ménage chez sa fille",
+                "oui, parce que sa fille lui a énuméré tout ce que son mari fait",
+                "non, elle préfère parler de son propre mari et s'en aller"
+            ],
+            answer: 2,
+            explain: "بعد أن عدّدت الابنة أعمال زوجها (« il fait les courses, il promène le chien… c'est Michel qui passe l'aspirateur… il fait très souvent le repassage »)، تقول الأم: « Alors écoute, ma chérie, tu as un mari parfait. Je ne comprends vraiment pas pourquoi tu as cette mine ! ». فهي غيّرت رأيها صراحةً."
+        },
+        {
+            id: "fr2su1-970",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "le partage des tâches",
+            level: "متوسط",
+            text: "Quelle tâche le mari fait-il tous les matins ?",
+            options: [
+                "il fait la cuisine pour toute la famille",
+                "il fait la lessive",
+                "il fait le ménage de la maison",
+                "il amène les enfants à l'école"
+            ],
+            answer: 3,
+            explain: "في نهاية الحوار: « il s'occupe des enfants ? — Enfin si, il les amène à l'école tous les matins. » فالاصطحاب إلى المدرسة كل صباح من عمل الزوج، أما الطبخ اليومي والغسيل فمن عمل الزوجة، والتنظيف العام (« le ménage ») عليها أيضًا، لكن المكنسة الكهربائية على الزوج (« c'est Michel qui passe l'aspirateur »)."
+        },
+        {
+            id: "fr2su1-971",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "le partage des tâches",
+            level: "متوسط",
+            text: "Qui passe l'aspirateur dans cette maison ?",
+            options: [
+                "le mari",
+                "la femme",
+                "les enfants",
+                "une femme de ménage"
+            ],
+            answer: 0,
+            explain: "الحوار: « Le ménage, oui, mais c'est Michel qui passe l'aspirateur. » فالمكنسة الكهربائية من نصيب الزوج، والتنظيف العام (« le ménage ») تذكره الزوجة كعملها هي، ولا تُذكر امرأة تعمل عندهم."
+        },
+        {
+            id: "fr2su1-972",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            topic: "le partage des tâches",
+            level: "متوسط",
+            text: "Qui s'occupe de la cuisine tous les jours ?",
+            options: [
+                "le mari",
+                "la femme",
+                "le mari et la femme à tour de rôle",
+                "les enfants"
+            ],
+            answer: 1,
+            explain: "الحوار: « Et tu vas me dire aussi que c'est ton mari qui fait la cuisine ? — Tous les jours, non, c'est moi qui m'en occupe ». فالزوج يطبخ في مناسبات محددة فقط، أما الطبخ اليومي فعلى الزوجة."
         }
     ]
 };

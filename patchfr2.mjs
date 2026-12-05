@@ -33,6 +33,10 @@ const fixEx = (id) => set(id, 'explain', q => {
     'التمرين ' + (ord[n] || n) + (l ? ' (' + (let_[l] || l) + ')' : '') + ' في ص١٢٤');
 });
 ['fr2seval-988','fr2seval-989','fr2seval-991','fr2seval-993','fr2seval-994','fr2seval-995','fr2seval-996'].forEach(fixEx);
+set('fr2su1-970', 'explain', q => {
+  q.explain = q.explain.replace('أما الطبخ اليومي والغسيل والتنظيف فعلى الزوجة.',
+    'أما الطبخ اليومي والغسيل فمن عمل الزوجة، والتنظيف العام (« le ménage ») عليها أيضًا، لكن المكنسة الكهربائية على الزوج (« c\'est Michel qui passe l\'aspirateur »).');
+});
 set('fr2seval-1036', 'options', q => {
   q.options = q.options.map(o => o.replace(/^à la /, 'la ').replace(/^à /, '').replace(/^au /, 'le ').replace(/^aux /, 'les '));
 });
