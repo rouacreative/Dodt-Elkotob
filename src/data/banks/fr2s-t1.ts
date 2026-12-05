@@ -3575,7 +3575,7 @@ export const bank: Bank = {
                 "Pourquoi as-tu répondu de cette façon ?"
             ],
             answer: 0,
-            explain: "عبارات التأييد تُظهر الموافقة، ومنها « Je partage votre opinion »."
+            explain: "ص٣٤: عبارات التأييد تُظهر الموافقة، ومنها « Je partage votre opinion »."
         },
         {
             id: "fr2su3-911",
@@ -3591,7 +3591,7 @@ export const bank: Bank = {
                 "Vous auriez dû nous donner des nouvelles !"
             ],
             answer: 3,
-            explain: "صيغة « vous auriez dû + infinitif » من أبرز أساليب التوبيخ على ما كان يجب فعله."
+            explain: "ص٣٤: صيغة « vous auriez dû + infinitif » من أبرز أساليب التوبيخ على ما كان يجب فعله."
         },
         {
             id: "fr2su3-912",
@@ -3607,7 +3607,7 @@ export const bank: Bank = {
                 "À votre place, je n'aurais pas invité Paul."
             ],
             answer: 3,
-            explain: "« À votre place, je n'aurais pas… » أسلوب لطيف للتوبيخ، إذ يضع المتكلم نفسه مكان الطرف الآخر."
+            explain: "ص٣٤: « À votre place, je n'aurais pas… » أسلوب لطيف للتوبيخ، إذ يضع المتكلم نفسه مكان الطرف الآخر."
         },
         {
             id: "fr2su3-913",
@@ -7015,7 +7015,7 @@ export const bank: Bank = {
                 "Je ne te comprends pas !"
             ],
             answer: 0,
-            explain: "من عبارات « Le soutien »: « Je pense exactement la même chose que vous. » و« Je suis tout à fait de votre avis. » و« C'est vrai, ce que vous dites. »"
+            explain: "ص٣٤: من عبارات « Le soutien »: « Je pense exactement la même chose que vous. » و« Je suis tout à fait de votre avis. » و« C'est vrai, ce que vous dites. »"
         },
         {
             id: "fr2su3-944",
@@ -7031,7 +7031,7 @@ export const bank: Bank = {
                 "C'est vrai, ce que vous dites."
             ],
             answer: 1,
-            explain: "« Ce que tu as fait ne me plaît pas du tout. » من قائمة « Le reproche »، أما البواقي فمن قائمة « Le soutien »."
+            explain: "ص٣٤: « Ce que tu as fait ne me plaît pas du tout. » من قائمة « Le reproche »، أما البواقي فمن قائمة « Le soutien »."
         },
         {
             id: "fr2su3-945",
@@ -7047,7 +7047,7 @@ export const bank: Bank = {
                 "Si j'étais vous, j'aurais choisi une voiture moins chère."
             ],
             answer: 2,
-            explain: "السؤال « Pourquoi as-tu répondu de cette façon ? » توبيخ ضمني، أما العبارات الثلاث الأخرى فتوبيخ بالشرطية الماضية أو بـ « à votre place »، وهي موجودة أصلًا في البنك."
+            explain: "ص٣٤: السؤال « Pourquoi as-tu répondu de cette façon ? » توبيخ ضمني، أما العبارات الثلاث الأخرى فتوبيخ بالشرطية الماضية أو بـ « à votre place »، وهي موجودة أصلًا في البنك."
         },
         {
             id: "fr2su3-946",
@@ -12072,6 +12072,54 @@ export const bank: Bank = {
             ],
             answer: 2,
             explain: "تمرين ص٧٢ (ب): الـ subjonctif واجب بعد « ça m'étonnerait que »، وصيغة « comprendre » مع « elle » هي « comprenne ». والجملة تبقى في الحاضر لأن الشكّ يخصّ الوضع الحالي."
+        },
+        {
+            id: "fr2su3-993",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "classer soutien et reproche",
+            level: "متوسط",
+            text: "Classez cette phrase : « Pourquoi êtes-vous partis si tôt ? Vous auriez dû rester jusqu'au dessert ! »",
+            options: [
+                "le reproche",
+                "le soutien",
+                "l'embarras",
+                "la concession"
+            ],
+            answer: 0,
+            explain: "التمرين الثالث في ص٣٤ يصنّف سبع جمل بين « Soutien » و« Reproche ». هنا سؤال لومي (« Pourquoi êtes-vous partis si tôt ? ») يتبعه « Vous auriez dû… »، وهما بنيتان من قائمة « Le reproche » في التمرين الثاني."
+        },
+        {
+            id: "fr2su3-994",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "classer soutien et reproche",
+            level: "متوسط",
+            text: "Classez cette phrase : « Vraiment, on a passé une mauvaise soirée. On aurait pu bien s'amuser si on avait mis de la musique pour danser ! »",
+            options: [
+                "le soutien",
+                "le reproche",
+                "l'impatience",
+                "l'indifférence"
+            ],
+            answer: 1,
+            explain: "تمرين ص٣٤: المتكلّم يلوم على ما لم يُفعل بصيغة « On aurait pu… si on avait… » (شرط ماضٍ يعبّر عن أسف وتقريع)، وهو من باب « Le reproche ». أما « Le soutien » فيقوم على الموافقة والتصديق لا على العتاب."
+        },
+        {
+            id: "fr2su3-995",
+            unit: "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            lesson: "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            topic: "classer soutien et reproche",
+            level: "متوسط",
+            text: "Classez cette phrase : « C'est vrai, je suis d'accord avec toi. On s'est ennuyés. »",
+            options: [
+                "le reproche",
+                "le doute",
+                "le soutien",
+                "l'ordre"
+            ],
+            answer: 2,
+            explain: "تمرين ص٣٤: « C'est vrai, je suis d'accord avec toi » من قائمة « Le soutien » في التمرين الأول (« C'est vrai, ce que vous dites », « Je suis tout à fait d'accord avec vous »)، ويتبعها تأكيد رأي الطرف الآخر، فلا لوم فيها."
         }
     ]
 };
