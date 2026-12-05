@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الأول الثانوي",
     subject: "اللغة الفرنسية",
     term: "الترم الأول",
-    unit: "Unité 1 : Voyager autrement + Unité 2 : Sport et alimentation",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الأول الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–٤٥ (Leçon 1 ص٨–١٥، Leçon 2 ص١٦–٢٣، Leçon 3 ص٢٤–٣١، Leçon 4 ص٣٢–٣٩، Point culture ص٤٠–٤١) + الوحدة الثانية: ص٤٦–٧٩ (Leçon 1 ص٤٦–٥٣، Leçon 2 ص٥٤–٦١، Leçon 3 ص٦٢–٦٩، Leçon 4 ص٧٠–٧٧، Point culture ص٧٨–٧٩). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها | أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها",
+    unit: "Unité 1 : Voyager autrement + Unité 2 : Sport et alimentation + Unité 3 : Mode, identité et consommation",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الفرنسية (الصف الأول الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٨–٤٥ (Leçon 1 ص٨–١٥، Leçon 2 ص١٦–٢٣، Leçon 3 ص٢٤–٣١، Leçon 4 ص٣٢–٣٩، Point culture ص٤٠–٤١) + الوحدة الثانية: ص٤٦–٧٩ (Leçon 1 ص٤٦–٥٣، Leçon 2 ص٥٤–٦١، Leçon 3 ص٦٢–٦٩، Leçon 4 ص٧٠–٧٧، Point culture ص٧٨–٧٩) + الوحدة الثالثة: ص٨٤–١١٧ (Leçon 1 ص٨٤–٩١، Leçon 2 ص٩٢–٩٩، Leçon 3 ص١٠٠–١٠٧، Leçon 4 ص١٠٨–١١٥، Point culture ص١١٦–١١٧). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها | أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها | أسئلة الاستماع (compréhension de l’oral) لم تُدرج التزامًا بتعليمات العمل | تمارين «Vrai ou Faux» و«Répondez aux questions» المكتوبة في الكتاب لم تُنسخ حرفيًا، وبُنيت أسئلة جديدة من نصوص الدروس نفسها",
     questions: [
         {
             id: "fr1su1-901",
@@ -1288,6 +1288,582 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "المقارنة بين رؤية كوليت الحسّية الحرة للجسد ورؤية دي كيرانغال الطبية التي ترى الجسد هشًا وثمينًا."
+        },
+        {
+            id: "fr1su3-901",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 1 : Mode et image de soi",
+            topic: "La mode",
+            level: "سهل",
+            text: "Que peut exprimer la mode selon le magazine « Style & Identité » ?",
+            options: [
+                "Son niveau scolaire",
+                "Son adresse",
+                "Ses goûts, son humeur ou son appartenance à un groupe",
+                "Son salaire et son métier"
+            ],
+            answer: 2,
+            explain: "الموضة وسيلة للتعبير عن الأذواق والمزاج والانتماء إلى جماعة، لكنها لا تلخص الشخصية كلها."
+        },
+        {
+            id: "fr1su3-902",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 1 : Mode et image de soi",
+            topic: "Style de Sophie",
+            level: "متوسط",
+            text: "Comment Sophie décrit-elle son style ?",
+            options: [
+                "Traditionnel uniquement",
+                "Joyeux et audacieux, avec des couleurs vives et des accessoires insolites",
+                "Épuré et classique",
+                "Simple, urbain et décontracté"
+            ],
+            answer: 1,
+            explain: "صوفي تصف أسلوبها بالمرح والجرأة: ألوان زاهية ونقوش أصلية وإكسسوارات غير مألوفة تلفت الانتباه."
+        },
+        {
+            id: "fr1su3-903",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 1 : Mode et image de soi",
+            topic: "Style de Karim",
+            level: "متوسط",
+            text: "Quel style Karim préfère-t-il ?",
+            options: [
+                "Un style très coloré",
+                "Un style élégant et formel",
+                "Le streetwear : sweats, baskets et jeans, simple et décontracté",
+                "Un style traditionnel"
+            ],
+            answer: 2,
+            explain: "كريم يختار الستريت وير: سويت شيرت وأحذية رياضية وجينز، ويقول إنه يلبس أولًا ليشعر بالراحة."
+        },
+        {
+            id: "fr1su3-904",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 1 : Mode et image de soi",
+            topic: "Style de Nina",
+            level: "متوسط",
+            text: "Comment Nina définit-elle son style ?",
+            options: [
+                "Coloré et voyant",
+                "Épuré et classique, avec des couleurs neutres et des coupes simples",
+                "Chargé en accessoires",
+                "Urbain et sportif"
+            ],
+            answer: 1,
+            explain: "نينا تفضل البساطة: ألوان محايدة وقصّات بسيطة وإكسسوارات هادئة تعكس ميلها إلى البساطة."
+        },
+        {
+            id: "fr1su3-905",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 1 : Mode et image de soi",
+            topic: "L’accord de l’adjectif",
+            level: "متوسط",
+            text: "Avec quoi l’adjectif s’accorde-t-il ?",
+            options: [
+                "En genre et en nombre avec le nom",
+                "Avec le sujet de la phrase seulement",
+                "Avec le verbe",
+                "Avec l’article seulement"
+            ],
+            answer: 0,
+            explain: "الصفة تطابق الاسم تذكيرًا وتأنيثًا وإفرادًا وجمعًا: «un look simple / des tenues simples / une veste élégante»."
+        },
+        {
+            id: "fr1su3-906",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 1 : Mode et image de soi",
+            topic: "Place de l’adjectif",
+            level: "متوسط",
+            text: "Où se placent la plupart des adjectifs descriptifs ?",
+            options: [
+                "Au début de la phrase",
+                "Avant le nom",
+                "Après le nom",
+                "Après le verbe"
+            ],
+            answer: 2,
+            explain: "معظم الصفات الوصفية تأتي بعد الاسم مثل «une veste noire»، وبعضها الشائع يتقدم مثل «un beau manteau»."
+        },
+        {
+            id: "fr1su3-907",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 1 : Mode et image de soi",
+            topic: "Pronoms possessifs",
+            level: "متوسط",
+            text: "Quelle est la forme correcte du pronom possessif féminin singulier à la première personne ?",
+            options: [
+                "la tien",
+                "le mien",
+                "les miens",
+                "la mienne"
+            ],
+            answer: 3,
+            explain: "ضمير الملكية للمؤنث المفرد مع المتكلم هو «la mienne»، وللمذكر «le mien»، وللجمع «les miens / les miennes»."
+        },
+        {
+            id: "fr1su3-908",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 1 : Mode et image de soi",
+            topic: "Image de soi",
+            level: "متوسط",
+            text: "Que disent les témoignages sur le rapport entre style et personnalité ?",
+            options: [
+                "Le style donne une image de soi mais ne résume pas toute la personnalité",
+                "Le style n’a aucun rapport avec la personnalité",
+                "Le style révèle entièrement la personnalité",
+                "Le style dépend seulement du prix"
+            ],
+            answer: 0,
+            explain: "صوفي تقول إن مظهرها يعطي صورة إبداعية عنها، لكنه لا يلخص شخصيتها كلها، وهو ما يوافق عليه بقية الشهود."
+        },
+        {
+            id: "fr1su3-909",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 2 : Consommation et argent",
+            topic: "Publicité persuasive",
+            level: "متوسط",
+            text: "Qu’est-ce qui a poussé Sophie à acheter des baskets dont elle n’avait pas besoin ?",
+            options: [
+                "Le conseil d’une amie",
+                "Une liste de courses",
+                "Une publicité apparue sur son réseau social",
+                "Une promotion dans un magasin"
+            ],
+            answer: 2,
+            explain: "صوفي اشترت حذاءً لا تحتاجه لأن إعلانًا ظهر على شبكتها الاجتماعية أغراها بسعر يبدو مناسبًا."
+        },
+        {
+            id: "fr1su3-910",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 2 : Consommation et argent",
+            topic: "Stratégie de Sophie",
+            level: "متوسط",
+            text: "Quelle stratégie Sophie veut-elle adopter la prochaine fois ?",
+            options: [
+                "Supprimer tous ses réseaux sociaux",
+                "Attendre deux jours avant de cliquer et vérifier son budget",
+                "Emprunter de l’argent",
+                "Acheter immédiatement pour profiter du prix"
+            ],
+            answer: 1,
+            explain: "صوفي تخطط للتريث يومين قبل الشراء ومراجعة ميزانيتها، لتفادي الشراء الاندفاعي."
+        },
+        {
+            id: "fr1su3-911",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 2 : Consommation et argent",
+            topic: "Budget de Karim",
+            level: "متوسط",
+            text: "Que veut faire Karim avec son budget mensuel ?",
+            options: [
+                "L’oublier",
+                "En mettre une partie de côté pour les imprévus",
+                "Le dépenser entièrement en jeux",
+                "Le prêter à ses amis"
+            ],
+            answer: 1,
+            explain: "كريم يريد تخصيص جزء من ميزانية الشهر للطوارئ، وانتظار تخفيض اللعبة التي يرغب فيها."
+        },
+        {
+            id: "fr1su3-912",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 2 : Consommation et argent",
+            topic: "Achats réfléchis",
+            level: "متوسط",
+            text: "Que fait Nina avant d’acheter ?",
+            options: [
+                "Elle achète sans réfléchir",
+                "Elle copie les publicités",
+                "Elle demande toujours l’avis d’un vendeur",
+                "Elle prépare une liste, compare les prix et se demande si l’achat est prioritaire"
+            ],
+            answer: 3,
+            explain: "نينا كانت تشتري باندفاع، والآن تعدّ قائمة وتقارن الأسعار وتسأل نفسها هل الشراء أولوية."
+        },
+        {
+            id: "fr1su3-913",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 2 : Consommation et argent",
+            topic: "Pronom relatif qui",
+            level: "متوسط",
+            text: "Quelle est la fonction du pronom relatif « qui » ?",
+            options: [
+                "Complément d’objet direct",
+                "Complément de lieu",
+                "Sujet du verbe qui suit",
+                "Complément introduit par « de »"
+            ],
+            answer: 2,
+            explain: "«qui» يعمل فاعلًا للفعل الذي يليه، كما في: «La publicité qui apparaît sur l’écran»."
+        },
+        {
+            id: "fr1su3-914",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 2 : Consommation et argent",
+            topic: "Pronom relatif que",
+            level: "متوسط",
+            text: "Quelle est la fonction du pronom relatif « que » ?",
+            options: [
+                "Complément de lieu",
+                "Complément introduit par « de »",
+                "Complément d’objet direct",
+                "Sujet du verbe"
+            ],
+            answer: 2,
+            explain: "«que» يعمل مفعولًا مباشرًا، كما في: «Le produit que j’ai commandé»."
+        },
+        {
+            id: "fr1su3-915",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 2 : Consommation et argent",
+            topic: "Pronom relatif où",
+            level: "متوسط",
+            text: "Quel pronom relatif remplace un lieu ou un moment ?",
+            options: [
+                "que",
+                "où",
+                "qui",
+                "dont"
+            ],
+            answer: 1,
+            explain: "«où» يعوّض مكانًا أو زمنًا، كما في: «Le site où j’ai vu la promotion»."
+        },
+        {
+            id: "fr1su3-916",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 2 : Consommation et argent",
+            topic: "Pronom relatif dont",
+            level: "متوسط",
+            text: "Quel pronom relatif remplace un complément introduit par « de » ?",
+            options: [
+                "qui",
+                "où",
+                "que",
+                "dont"
+            ],
+            answer: 3,
+            explain: "«dont» يعوّض تكملة مسبوقة بـ«de»، كما في: «Le budget dont je dispose est limité»."
+        },
+        {
+            id: "fr1su3-917",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 2 : Consommation et argent",
+            topic: "Accord du participe",
+            level: "متوسط",
+            text: "Comment écrit-on correctement : « la publicité que j’ai ... » ?",
+            options: [
+                "vue",
+                "vues",
+                "voir",
+                "vu"
+            ],
+            answer: 0,
+            explain: "مع «que» وفعل في الماضي المركب بـ«avoir» يطابق اسم المفعول الفاعلَ المباشر المتقدم: «la publicité que j’ai vue»."
+        },
+        {
+            id: "fr1su3-918",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 3 : Consommer autrement",
+            topic: "Fast fashion",
+            level: "متوسط",
+            text: "Sur quoi repose la « fast fashion » ?",
+            options: [
+                "Des collections présentées une fois par an",
+                "Des vêtements uniques faits à la main",
+                "Des collections renouvelées très rapidement et des vêtements produits en grande quantité à bas prix",
+                "Des vêtements uniquement d’occasion"
+            ],
+            answer: 2,
+            explain: "الموضة السريعة تقوم على تجديد المجموعات بسرعة وإنتاج كميات ضخمة بأسعار منخفضة، وهو ما يشجع الشراء المتكرر."
+        },
+        {
+            id: "fr1su3-919",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 3 : Consommer autrement",
+            topic: "La seconde main",
+            level: "متوسط",
+            text: "Quel avantage présente l’achat de vêtements de seconde main ?",
+            options: [
+                "Il coûte plus cher que le neuf",
+                "Il garantit toujours la bonne taille",
+                "Il permet de prolonger l’utilisation d’un vêtement à un prix accessible",
+                "Il empêche toute réparation"
+            ],
+            answer: 2,
+            explain: "الشراء المستعمل يطيل عمر الملابس وبأسعار في المتناول، لكنه يحتاج بحثًا أطول لإيجاد المقاس أو الطراز."
+        },
+        {
+            id: "fr1su3-920",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 3 : Consommer autrement",
+            topic: "Réparation",
+            level: "متوسط",
+            text: "Que peut-on faire d’un vêtement auquel il manque un bouton ?",
+            options: [
+                "Le jeter immédiatement",
+                "Le vendre au prix du neuf",
+                "Le brûler",
+                "Le réparer, l’adapter ou l’échanger"
+            ],
+            answer: 3,
+            explain: "الزر الناقص أو الدرز المفتوح لا يجعل الثوب غير صالح، فيمكن إصلاحه أو تعديله أو مبادلته، وهناك ورشات لتعلّم ذلك."
+        },
+        {
+            id: "fr1su3-921",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 3 : Consommer autrement",
+            topic: "Upcycling",
+            level: "متوسط",
+            text: "Qu’est-ce que le surcyclage (upcycling) ?",
+            options: [
+                "Acheter des vêtements neufs chaque mois",
+                "Jeter les vêtements usés",
+                "Transformer un objet ou un vêtement usé pour lui donner un nouvel usage ou une nouvelle valeur",
+                "Vendre des vêtements importés"
+            ],
+            answer: 2,
+            explain: "إعادة التدوير الإبداعي تعني تحويل قطعة مستهلكة إلى استخدام جديد أو قيمة جديدة، كتحويل جينز إلى حقيبة."
+        },
+        {
+            id: "fr1su3-922",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 3 : Consommer autrement",
+            topic: "Mode durable",
+            level: "متوسط",
+            text: "Pourquoi la mode durable demande-t-elle parfois plus d’efforts ?",
+            options: [
+                "Parce qu’elle ne protège pas la planète",
+                "Parce qu’elle est réservée aux adultes",
+                "Parce qu’il faut chercher davantage et apprendre certains gestes",
+                "Parce qu’elle est interdite"
+            ],
+            answer: 2,
+            explain: "الأزياء المستدامة تحتاج بحثًا أطول للعثور على المقاس المناسب، وتعلّم مهارات الإصلاح والتعديل."
+        },
+        {
+            id: "fr1su3-923",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 3 : Consommer autrement",
+            topic: "Expression de l’opposition",
+            level: "متوسط",
+            text: "Quelle expression marque une opposition directe entre deux propositions ?",
+            options: [
+                "pourtant",
+                "même si",
+                "mais",
+                "afin de"
+            ],
+            answer: 2,
+            explain: "«mais» تربط بين جملتين متعارضتين تعارضًا مباشرًا، مثل: «J’aime la mode, mais je n’achète presque plus»."
+        },
+        {
+            id: "fr1su3-924",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 3 : Consommer autrement",
+            topic: "Pourtant",
+            level: "متوسط",
+            text: "Quelle est la valeur de « pourtant » ?",
+            options: [
+                "Une cause",
+                "Un contraste ou un résultat inattendu",
+                "Un but",
+                "Une obligation"
+            ],
+            answer: 1,
+            explain: "«pourtant» تعبّر عن تناقض أو نتيجة غير متوقعة، كما في: «Cette veste est d’occasion ; pourtant, elle est en très bon état»."
+        },
+        {
+            id: "fr1su3-925",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 3 : Consommer autrement",
+            topic: "En revanche",
+            level: "متوسط",
+            text: "Que fait « en revanche » ?",
+            options: [
+                "Il exprime une conséquence",
+                "Il met en balance deux aspects",
+                "Il pose une condition",
+                "Il donne un ordre"
+            ],
+            answer: 1,
+            explain: "«en revanche» يوازن بين ناحيتين: قد تكون الموضة الأخلاقية أغلى، لكن الشراء أقل تكرارًا."
+        },
+        {
+            id: "fr1su3-926",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 3 : Consommer autrement",
+            topic: "Même si",
+            level: "متوسط",
+            text: "Quelle est la valeur de « même si » ?",
+            options: [
+                "La cause",
+                "La concession : le premier fait ne change pas la décision",
+                "L’opposition directe",
+                "La comparaison"
+            ],
+            answer: 1,
+            explain: "«même si» تفيد التنازل: كون السويت شبه مستهلك لا يمنع تحويله، فالحقيقة الأولى لا تغيّر القرار."
+        },
+        {
+            id: "fr1su3-927",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 4 : Choisir son mode de vie",
+            topic: "Le choix de Léa",
+            level: "متوسط",
+            text: "Quel changement Léa a-t-elle décidé il y a deux ans ?",
+            options: [
+                "Arrêter de travailler",
+                "Déménager à l’étranger",
+                "Acheter plus de vêtements",
+                "Posséder moins de choses et garder surtout ce qui est utile"
+            ],
+            answer: 3,
+            explain: "ليا قررت تقليل ما تملك والاحتفاظ بما ينفع، بعد أن كانت تشتري أشياء كثيرة تستخدمها قليلًا."
+        },
+        {
+            id: "fr1su3-928",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 4 : Choisir son mode de vie",
+            topic: "Bonheur et achats",
+            level: "متوسط",
+            text: "Que pense Léa du lien entre bonheur et achats ?",
+            options: [
+                "Le bonheur augmente avec le nombre d’achats",
+                "Le bonheur dépend du prix des vêtements",
+                "Il faut arrêter de croire que le bonheur dépend des achats",
+                "Les achats sont la seule source de plaisir"
+            ],
+            answer: 2,
+            explain: "ليا ترى أن السعادة لا تعتمد على الشراء، وترى من العبث رمي ملابس شبه جديدة."
+        },
+        {
+            id: "fr1su3-929",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 4 : Choisir son mode de vie",
+            topic: "Minimalisme",
+            level: "متوسط",
+            text: "Comment Léa applique-t-elle le minimalisme ?",
+            options: [
+                "Elle garde tout sans trier",
+                "Elle jette tout et rachète",
+                "Elle possède moins de vêtements mais les choisit avec soin, et préfère emprunter, échanger ou réparer",
+                "Elle achète uniquement en solde"
+            ],
+            answer: 2,
+            explain: "التقليلية عند ليا تعني اختيارًا أنقى لعدد أقل، مع الاستعارة والمبادلة والإصلاح بدل الشراء الجديد."
+        },
+        {
+            id: "fr1su3-930",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 4 : Choisir son mode de vie",
+            topic: "Ce que défend Léa",
+            level: "متوسط",
+            text: "Que souhaite surtout Léa ?",
+            options: [
+                "Imposer son mode de vie à tous",
+                "Encourager les autres à réfléchir avant d’acheter",
+                "Obliger les gens à vendre leurs vêtements",
+                "Interdire la publicité"
+            ],
+            answer: 1,
+            explain: "ليا لا تطلب من الجميع أن يعيشوا مثلها، بل تشجع على التفكير قبل الشراء، لأن الإعلان يدفعنا إلى الرغبة في المزيد."
+        },
+        {
+            id: "fr1su3-931",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Leçon 4 : Choisir son mode de vie",
+            topic: "Priorités de Léa",
+            level: "متوسط",
+            text: "Quelles sont les priorités de Léa aujourd’hui ?",
+            options: [
+                "Le temps, les relations et la planète",
+                "Les voyages et les hôtels",
+                "Les jeux et les écrans",
+                "L’argent et les marques"
+            ],
+            answer: 0,
+            explain: "ليا تحدد أولوياتها اليوم في الوقت والعلاقات والكوكب، لا في الممتلكات."
+        },
+        {
+            id: "fr1su3-932",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Identité, consommation et mode de vie",
+            topic: "Balzac",
+            level: "متوسط",
+            text: "Quel portrait Balzac dresse-t-il dans « La Comédie humaine » ?",
+            options: [
+                "Une analyse du sport moderne",
+                "Un récit de voyages en Asie",
+                "Un portrait de la paysannerie égyptienne",
+                "Un portrait complet de la société de son époque : l’argent, l’ambition, les apparences et la consommation"
+            ],
+            answer: 3,
+            explain: "بلزاك يرسم في «الكوميديا البشرية» صورة كاملة لمجتمع عصره: المال والطموح والمظاهر والاستهلاك."
+        },
+        {
+            id: "fr1su3-933",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Identité, consommation et mode de vie",
+            topic: "Le Père Goriot",
+            level: "متوسط",
+            text: "Que raconte « Le Père Goriot » ?",
+            options: [
+                "L’histoire d’une styliste célèbre",
+                "L’histoire d’un père qui se ruine pour ses filles et d’un jeune homme ambitieux",
+                "L’histoire d’un sportif professionnel",
+                "L’histoire d’un explorateur du XIVe siècle"
+            ],
+            answer: 1,
+            explain: "الرواية تحكي أبًا يفقّر نفسه من أجل ابنتيه وشابًا طموحًا يريد النجاح في باريس، وتُظهر وزن المال والمظاهر."
+        },
+        {
+            id: "fr1su3-934",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Identité, consommation et mode de vie",
+            topic: "Annie Ernaux",
+            level: "متوسط",
+            text: "Que sait-on d’Annie Ernaux d’après le Point culture ?",
+            options: [
+                "C’est une romancière du XIXe siècle",
+                "C’est une réalisatrice de cinéma",
+                "C’est une écrivaine française contemporaine, prix Nobel de littérature ٢٠٢٢",
+                "C’est une journaliste sportive"
+            ],
+            answer: 2,
+            explain: "آني إرنو كاتبة فرنسية معاصرة حصلت على نوبل الأدب، وتكتب بصيغة المتكلم عن حياتها وطبقتها الاجتماعية والاستهلاك."
+        },
+        {
+            id: "fr1su3-935",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Identité, consommation et mode de vie",
+            topic: "Les Années",
+            level: "متوسط",
+            text: "Que raconte « Les Années » d’Annie Ernaux ?",
+            options: [
+                "Soixante ans de vie française à travers les objets, les publicités, les modes et les événements collectifs",
+                "Une carrière sportive",
+                "Un voyage autour du monde en train",
+                "L’histoire d’une entreprise de mode"
+            ],
+            answer: 0,
+            explain: "الكتاب يحكي ستين عامًا من الحياة الفرنسية عبر الأشياء والإعلانات والأزياء والأحداث الجماعية، ويبيّن كيف غيّر الاستهلاك حياة الأفراد."
+        },
+        {
+            id: "fr1su3-936",
+            unit: "Unité 3 : Mode, identité et consommation",
+            lesson: "Point culture : Écrivains d’hier et d’aujourd’hui — Identité, consommation et mode de vie",
+            topic: "Deux regards",
+            level: "متوسط",
+            text: "Quelle comparaison le Point culture propose-t-il ?",
+            options: [
+                "Une société de l’apparence au XIXe siècle et une société saturée d’images et de consommation aujourd’hui",
+                "Deux sociétés identiques",
+                "Une société sportive et une société artistique",
+                "Une société rurale et une société industrielle seulement"
+            ],
+            answer: 0,
+            explain: "المقارنة بين مجتمع المظاهر والمال عند بلزاك ومجتمع الصور والاستهلاك عند إرنو، والسؤال المطروح: هل نحن أحرار أم أكثر تأثرًا؟"
         }
     ]
 };
