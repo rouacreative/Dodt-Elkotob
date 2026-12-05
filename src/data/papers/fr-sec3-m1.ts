@@ -29,7 +29,7 @@ export const paper: ModelPaper = {
             text: "………………. états et gouvernements font partie de l’OIF.",
             options: [
                 "Quatre-vingt-huit",
-                "Soixante quatorze P a g e | 1 النموذج االسترشبدي االو ل – )لغة فرنسية (لغة أولى 0202",
+                "Soixante quatorze P a g e | ١ النموذج االسترشبدي االو ل – )لغة فرنسية (لغة أولى ٠٢٠٢",
                 "Quatre-vingt quinze",
                 "Cent vingt huit"
             ],
@@ -122,7 +122,7 @@ export const paper: ModelPaper = {
         },
         {
             n: 9,
-            text: "Choisissez l'antonyme de ce mot : « Collaboration» P a g e | 2 النموذج االسترشبدي االو ل – )لغة فرنسية (لغة أولى 0202",
+            text: "Choisissez l'antonyme de ce mot : « Collaboration» P a g e | ٢ النموذج االسترشبدي االو ل – )لغة فرنسية (لغة أولى ٠٢٠٢",
             options: [
                 "Résistance",
                 "Coopération",
@@ -148,7 +148,7 @@ export const paper: ModelPaper = {
         },
         {
             n: 11,
-            text: "Le thème principal abordé dans ce texte est : P a g e | 3 النموذج االسترشبدي االو ل – )لغة فرنسية (لغة أولى 0202",
+            text: "Le thème principal abordé dans ce texte est : P a g e | ٣ النموذج االسترشبدي االو ل – )لغة فرنسية (لغة أولى ٠٢٠٢",
             options: [
                 "Les projets d’investissements à travers l’énergie renouvelable.",
                 "La voie ouverte entre les pays africains et l’Europe.",
@@ -258,7 +258,7 @@ export const paper: ModelPaper = {
         },
         {
             n: 19,
-            text: "Choisissez l'antonyme de ce mot : « Renouvelable » P a g e | 4 النموذج االسترشبدي االو ل – )لغة فرنسية (لغة أولى 0202",
+            text: "Choisissez l'antonyme de ce mot : « Renouvelable » P a g e | ٤ النموذج االسترشبدي االو ل – )لغة فرنسية (لغة أولى ٠٢٠٢",
             options: [
                 "Terminable",
                 "durable",
@@ -336,7 +336,7 @@ export const paper: ModelPaper = {
         },
         {
             n: 25,
-            text: "Quand on parle d'un ouragan, nous voulons dire : ……………… P a g e | 5 النموذج االسترشبدي االو ل – )لغة فرنسية (لغة أولى 0202",
+            text: "Quand on parle d'un ouragan, nous voulons dire : ……………… P a g e | ٥ النموذج االسترشبدي االو ل – )لغة فرنسية (لغة أولى ٠٢٠٢",
             options: [
                 "Un évent dans la croûte terrestre d'où sortent de la roche fondue.",
                 "Un grand feu qui se propage tout en causant des dégâts.",
