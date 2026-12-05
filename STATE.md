@@ -801,3 +801,10 @@ Every boundary below was read off the paper's own page, not assumed:
 - Lesson 1 refs (ص٤–ص٧) were all one page early: ص٤ is a blank page with only «4», the concept sits on ص٥, the green-tech uses on ص٦, waste/water/sensors on ص٧, sensor uses on ص٨.
 - Corrected 14 refs (1001–1014) to the page that prints each fact. Bank is 114 questions / 114 refs, min ص٥ max ص١٠٧. Build green.
 - Lessons 2–10 still to verify (100 refs); the automated phrase matcher is not reliable for this book (explanations are our own paraphrases), so each lesson gets read page by page.
+
+## 2026-12-05 — ict1p-t1 refs corrected lessons 1–5 (39 refs)
+- Lesson 2: importance items on ص١٢ (1016, 1017), منصة مصر الرقمية on ص١٣ (1018), the two-green-tech table on ص١٤ (1023, 1024), examples on ص١٥ (1025).
+- Lesson 3: device lists sit on ص٢١–ص٢٣ (1028, 1029, 1031, 1035), desktop icons/bars on ص٢٤ (1036, 1037).
+- Lesson 4: CD-install steps on ص٢٨ (1038, 1039), Plug and Play on ص٣٠ (1045), test page on ص٣٥ (1048).
+- Lesson 5: advantages/disadvantages/Spam on ص٤٣ (1054–1056), Google account on ص٤٤ (1057, 1058), alternate email on ص٤٧ (1059), Gmail language on ص٥١ (1060), sign-out on ص٥٢ (1061), cloud definitions on ص٥٧ (1062–1064).
+- Build green. Lessons 6–10 still to verify (~75 refs).
