@@ -138,6 +138,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "التربية-الدينية-الإسلامية",
                         "name": "التربية الدينية الإسلامية",
+                    "bankId": "islamic2-t1-u1",
                         "resources": [
                             {
                                 "label": "التربية الدينية الإسلامية",
@@ -167,6 +168,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "اللغة-العربية",
                         "name": "اللغة العربية",
+                    "bankId": "ar3-t1",
                         "resources": [
                             {
                                 "label": "اللغة العربية",

@@ -21,6 +21,8 @@ import { bank as b17 } from './soc4-t1';
 import { bank as b18 } from './rc1-t1';
 import { bank as b19 } from './en2-t1';
 import { bank as b20 } from './sc5-t1';
+import { bank as b21 } from './islamic2-t1-u1';
+import { bank as b22 } from './ar3-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -44,4 +46,6 @@ export const banks: Bank[] = [
     b18,
     b19,
     b20,
+    b21,
+    b22,
 ];
