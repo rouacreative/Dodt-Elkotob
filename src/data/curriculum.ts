@@ -875,6 +875,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الإعلام-التربوي",
                         "name": "الإعلام التربوي",
+                    "bankId": "edm1p-t1",
                         "resources": [
                             {
                                 "label": "الإعلام التربوي",
