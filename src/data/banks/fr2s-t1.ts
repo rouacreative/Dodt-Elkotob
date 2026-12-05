@@ -9640,6 +9640,182 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "تعريف ص٣٣: « Prudent : qui fait attention au danger. » ويقول M. Dubois: « Si les amendes étaient plus élevées, je suis sûr que les gens seraient plus prudents », أي أشدّ حذرًا على الطريق."
+        },
+        {
+            id: "fr2su6-977",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            topic: "bien que + subjonctif",
+            level: "متوسط",
+            text: "Transformez en utilisant « bien que » : « Les cours sont rigoureux, et pourtant motivants. »",
+            options: [
+                "Bien que les cours soient rigoureux, ils sont motivants.",
+                "Bien que les cours sont rigoureux, ils sont motivants.",
+                "Bien que les cours soient rigoureux, et pourtant motivants.",
+                "Bien que les cours soient rigoureux, pourtant ils sont motivants."
+            ],
+            answer: 0,
+            explain: "جدول « LA CONCESSION » في ص٧١ ينصّ على أن « bien que » يُتبع بالـ subjonctif: « Bien que je ne sache parler aucune langue étrangère, j'aime voyager. » فالفعل « être » يصير « soient »، ويُحذف الرابط « et pourtant » لأن أداة التنازل تحمل معناه."
+        },
+        {
+            id: "fr2su6-978",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            topic: "bien que + subjonctif",
+            level: "متوسط",
+            text: "Transformez en utilisant « bien que » : « Ma femme apprend très vite, mais elle a abandonné son cours de langue. »",
+            options: [
+                "Bien que ma femme apprend très vite, elle a abandonné son cours de langue.",
+                "Bien que ma femme apprenne très vite, elle a abandonné son cours de langue.",
+                "Bien que ma femme apprenne très vite, mais elle a abandonné son cours de langue.",
+                "Bien que ma femme apprenne très vite, elle abandonnera son cours de langue."
+            ],
+            answer: 1,
+            explain: "من تمرين التحويل في ص٧١: صيغة « apprendre » في الـ subjonctif هي « apprenne »، ولا تُجمع « bien que » مع « mais » في الجملة نفسها، والزمن يبقى كما هو في الأصل (passé composé)."
+        },
+        {
+            id: "fr2su6-979",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧١)",
+            topic: "malgré + nom",
+            level: "متوسط",
+            text: "Transformez avec « malgré » : « Bien que je ne sache parler aucune langue étrangère, j'aime voyager. »",
+            options: [
+                "Malgré je ne sache parler aucune langue étrangère, j'aime voyager.",
+                "Malgré que je ne sache parler aucune langue étrangère, j'aime voyager.",
+                "Malgré mon manque d'expérience en langues étrangères, j'aime voyager.",
+                "Malgré mon manque d'expérience en langues étrangères, j'aimerais voyager."
+            ],
+            answer: 2,
+            explain: "ص٧١ يعرض الصيغتين متقابلتين: « Bien que je ne sache parler aucune langue étrangère, j'aime voyager. » و« Malgré mon manque d'expérience en langues étrangères, j'aime voyager. » فـ « malgré » تُتبع باسم لا بجملة، والجملة الرئيسية تبقى على حالها."
+        },
+        {
+            id: "fr2su6-980",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "quand bien même + conditionnel",
+            level: "متوسط",
+            text: "Complétez : « Quand bien même Pierre ... étudier aux États-Unis, il ne vivrait pas là-bas. »",
+            options: [
+                "parte",
+                "partira",
+                "part",
+                "partirait"
+            ],
+            answer: 3,
+            explain: "جدول « LA CONDITION CONCESSIVE » في ص٧٥: « quand bien même » + conditionnel، ومثاله « Quand bien même j'aurais étudié l'allemand au lycée, je n'aurais pas effectué ce stage à Berlin. » فالصيغة هنا « partirait » لا الـ subjonctif ولا المستقبل."
+        },
+        {
+            id: "fr2su6-981",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "à supposer que + subjonctif",
+            level: "متوسط",
+            text: "Complétez : « À supposer que Sophie ... son bac, elle ne pourra pas suivre ces cours. »",
+            options: [
+                "obtienne",
+                "obtiendra",
+                "obtient",
+                "obtiendrait"
+            ],
+            answer: 0,
+            explain: "« à supposer que » يطلب الـ subjonctif (ص٧٢ و٧٥)، وصيغة « obtenir » مع « Sophie » هي « obtienne ». والجملة الرئيسية تبقى على مستقبلها « elle ne pourra pas »."
+        },
+        {
+            id: "fr2su6-982",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "même si + indicatif",
+            level: "متوسط",
+            text: "Complétez : « Même si mes parents ... parler de cette école, ils ne pourront pas payer les frais de scolarité. »",
+            options: [
+                "entendront",
+                "entendent",
+                "entendraient",
+                "entendissent"
+            ],
+            answer: 1,
+            explain: "« même si » يتبع بالـ indicatif ويخضع لقواعد « si » نفسها (ص٧٢): لا مستقبل بعده، فالمضارع « entendent » هو الصحيح، كما في « Même si j'ai du temps, je n'y arriverai pas »."
+        },
+        {
+            id: "fr2su6-983",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "ça m'étonnerait que + subjonctif",
+            level: "متوسط",
+            text: "Exprimez votre doute : « Tu es sûr que ton fils obtiendra ce prêt ? »",
+            options: [
+                "Ça m'étonnerait que ton fils obtiendra ce prêt.",
+                "Ça m'étonnerait que ton fils obtient ce prêt.",
+                "Ça m'étonnerait que ton fils obtienne ce prêt.",
+                "Ça m'étonnerait que ton fils obtiendrait ce prêt."
+            ],
+            answer: 2,
+            explain: "من تمرين ص٧٢: للتعبير عن الشك في كلام الآخر نستعمل « ça m'étonnerait que » + subjonctif، كما في المثال المطبوع « Non, ça m'étonnerait que ça lui aille. » وصيغة « obtenir » هي « obtienne »."
+        },
+        {
+            id: "fr2su6-984",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "ça m'étonnerait que + subjonctif",
+            level: "متوسط",
+            text: "Exprimez votre doute : « Vous pensez qu'on peut stationner ici ? »",
+            options: [
+                "Ça m'étonnerait qu'on peut stationner ici.",
+                "Ça m'étonnerait qu'on pourra stationner ici.",
+                "Ça m'étonnerait qu'on pourrait stationner ici.",
+                "Ça m'étonnerait qu'on puisse stationner ici."
+            ],
+            answer: 3,
+            explain: "« ça m'étonnerait que » + subjonctif (ص٧٢)، وصيغة « pouvoir » مع « on » هي « puisse ». والـ indicatif والمستقبل والشرطي لا تصلح بعد هذه العبارة."
+        },
+        {
+            id: "fr2su5-969",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "فهم نص",
+            level: "متوسط",
+            text: "Que peut faire la lectrice après la réponse du courrier des lecteurs ?",
+            options: [
+                "porter plainte contre le magasin, qui est en infraction",
+                "annuler son achat dans les huit jours",
+                "exiger le remboursement immédiat de son achat",
+                "saisir le médiateur de la foire commerciale"
+            ],
+            answer: 0,
+            explain: "نهاية الرد في ص٦٣: « Vous pouvez donc porter plainte contre ce magasin qui est en infraction. » ومهلة الثمانية أيام تخصّ حالة الشراء بعد دعوة من البائع، لا حالة هذه القارئة."
+        },
+        {
+            id: "fr2su5-970",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            topic: "فهم نص",
+            level: "متوسط",
+            text: "Quel exemple de promotion la lectrice cite-t-elle au rayon épicerie ?",
+            options: [
+                "les savons, quatre plus un gratuit pour deux euros",
+                "le café, cinq euros les quatre paquets",
+                "les pellicules, cinq euros de réduction",
+                "les tee-shirts, deux achetés un offert"
+            ],
+            answer: 1,
+            explain: "ص٦٣: « Au rayon épicerie, impossible de trouver le café en promotion (5 euros les quatre paquets). » أما « 4 savons + 1 gratuit pour 2 euros » فهي لافتة كبيرة أخرى ذكرتها القارئة، وليست من rayon épicerie."
+        },
+        {
+            id: "fr2su6-985",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٤–٧٧)",
+            topic: "proposition participiale au passé",
+            level: "متوسط",
+            text: "Transformez : « Pierre s'est perfectionné en allemand, puis il a accepté un poste de professeur de français à Berlin. »",
+            options: [
+                "Ayant perfectionné en allemand, Pierre a accepté un poste de professeur de français à Berlin.",
+                "S'étant perfectionné en allemand, Pierre accepte un poste de professeur de français à Berlin.",
+                "S'étant perfectionné en allemand, Pierre a accepté un poste de professeur de français à Berlin.",
+                "Étant perfectionné en allemand, Pierre a accepté un poste de professeur de français à Berlin."
+            ],
+            answer: 2,
+            explain: "تمرين ص٧٥: الفعل الانعكاسي « se perfectionner » يبقى انعكاسيًّا في العبارة المشاركة الماضية فيصير « s'étant perfectionné »، والزمن يبقى ماضيًا مركّبًا في الجملة الرئيسية. و« ayant perfectionné » تحتاج مفعولًا به، و« étant perfectionné » اسم مفعول لا عبارة مشاركة."
         }
     ]
 };
