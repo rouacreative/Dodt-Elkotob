@@ -11464,6 +11464,102 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "الحوار: « Et tu vas me dire aussi que c'est ton mari qui fait la cuisine ? — Tous les jours, non, c'est moi qui m'en occupe ». فالزوج يطبخ في مناسبات محددة فقط، أما الطبخ اليومي فعلى الزوجة."
+        },
+        {
+            id: "fr2su4-981",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            topic: "rejeter un argument",
+            level: "متوسط",
+            text: "Rejetez l'argument de la même manière que dans le modèle : « Le chien du voisin fait du bruit : le vôtre a le droit d'en faire aussi. »",
+            options: [
+                "Ce n'est pas parce que le chien du voisin fait du bruit que le vôtre a le droit d'en faire aussi.",
+                "Ce n'est pas parce que le vôtre a le droit d'en faire aussi que le chien du voisin fait du bruit.",
+                "Le chien du voisin ne fait pas de bruit parce que le vôtre a le droit d'en faire.",
+                "Sous prétexte que le chien du voisin fait du bruit, le vôtre n'a pas le droit d'en faire."
+            ],
+            answer: 0,
+            explain: "تمرين ص٥٢ (ب) يطلب رفض الحجج على النمط نفسه: « Ce n'est pas parce que… que… ». والحجّة المرفوضة هي ضجيج كلب الجار، أما النتيجة المدّعاة فهي حقّ كلبك في الضجيج، فلا يُقلب الترتيب."
+        },
+        {
+            id: "fr2su4-982",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            topic: "rejeter un argument",
+            level: "متوسط",
+            text: "Rejetez l'argument : « La pollution vous rend fou : vous avez le droit d'obliger votre famille à vivre à la campagne. »",
+            options: [
+                "Ce n'est pas parce que vous avez le droit d'obliger votre famille à vivre à la campagne que la pollution vous rend fou.",
+                "Ce n'est pas parce que la pollution vous rend fou que vous avez le droit d'obliger votre famille à vivre à la campagne.",
+                "La pollution ne vous rend pas fou parce que vous avez le droit de vivre à la campagne.",
+                "Sous prétexte que la pollution vous rend fou, vous n'avez pas le droit de vivre à la campagne."
+            ],
+            answer: 1,
+            explain: "نفس التمرين ص٥٢ (ب): الحجّة التي يرفضها المتكلّم هي « la pollution vous rend fou »، والادّعاء الذي ينفيه هو الحقّ في فرض الحياة في الريف على الأسرة، فتبقى الحجّة بعد « ce n'est pas parce que » والنتيجة بعد « que »."
+        },
+        {
+            id: "fr2su4-983",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            topic: "rejeter un argument",
+            level: "متوسط",
+            text: "Rejetez l'argument : « Après votre travail, vous avez besoin de vous reposer : vous pouvez regarder la télévision toute la soirée. »",
+            options: [
+                "Ce n'est pas parce que vous pouvez regarder la télévision toute la soirée que vous avez besoin de vous reposer.",
+                "Vous n'avez pas besoin de vous reposer parce que vous regardez la télévision toute la soirée.",
+                "Ce n'est pas parce qu'après votre travail vous avez besoin de vous reposer que vous pouvez regarder la télévision toute la soirée.",
+                "Bien qu'après votre travail vous ayez besoin de vous reposer, vous ne pouvez pas regarder la télévision."
+            ],
+            answer: 2,
+            explain: "تمرين ص٥٢ (ب): الحاجة إلى الراحة سبب لا يبرّر مشاهدة التلفاز طوال السهرة، فيُرفض بصيغة « ce n'est pas parce que… que… » مع الحفاظ على موضعي السبب والنتيجة."
+        },
+        {
+            id: "fr2su4-984",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "demander la permission",
+            level: "متوسط",
+            text: "Demandez poliment la permission de prendre la voiture, sur le modèle du livre.",
+            options: [
+                "Ça te dérangerait que je prends la voiture ?",
+                "Ça te dérangerait que j'aie pris la voiture ?",
+                "Ça te dérangerait que je prendrai la voiture ?",
+                "Ça te dérangerait que je prenne la voiture ?"
+            ],
+            answer: 3,
+            explain: "نموذج ص٥٢: « Ça te dérangerait que je fume ? »، والفعل بعد « ça te dérangerait que » في الـ subjonctif، فتصير « prendre » مع « je »: « que je prenne ». والمضارع والمستقبل لا يصلحان بعد هذا التركيب."
+        },
+        {
+            id: "fr2su4-985",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "demander la permission",
+            level: "متوسط",
+            text: "Demandez poliment la permission de choisir une autre table.",
+            options: [
+                "Ça te dérangerait que je choisisse une autre table ?",
+                "Ça te dérangerait que je choisis une autre table ?",
+                "Ça te dérangerait que je choisirai une autre table ?",
+                "Ça te dérangerait de je choisisse une autre table ?"
+            ],
+            answer: 0,
+            explain: "نفس النموذج في ص٥٢: الـ subjonctif بعد « ça te dérangerait que »، وصيغة « choisir » مع « je » هي « choisisse ». وبعد « de » يأتي المصدر لا جملة بـ « que »."
+        },
+        {
+            id: "fr2su4-986",
+            unit: "Unité 4 : Santé — « Espace non-fumeurs »",
+            lesson: "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            topic: "exprimer un sentiment",
+            level: "متوسط",
+            text: "Complétez en exprimant le sentiment : « Je ne trouve pas normal que vous ne ... pas compte des mesures pour protéger l'environnement. » (tenir)",
+            options: [
+                "tenez",
+                "teniez",
+                "tiendrez",
+                "tiendriez"
+            ],
+            answer: 1,
+            explain: "جدول « Attention ! » في ص٥٢: الأفعال والصفات الدالّة على الشعور أو الرأي تُبنى مع الـ subjonctif (« je ne trouve pas normal que… »). وصيغة « tenir » مع « vous » في الـ subjonctif هي « teniez »، لا المضارع ولا المستقبل."
         }
     ]
 };
