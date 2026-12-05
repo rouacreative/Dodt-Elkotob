@@ -1,4 +1,4 @@
-import type { Question, ModelPaper } from '../data/types';
+import type { Bank, Question, ModelPaper } from '../data/types';
 
 // سؤال جاي من نموذج وزارة: نص السؤال للوزارة، والإجابة والشرح من دودة الكتب.
 export type QuizQ = Question & { passage?: string; scored?: boolean; image?: string };
@@ -42,4 +42,34 @@ export function paperQuestions(paper: ModelPaper, images: Record<string, string>
         scored: q.scored,
         image: q.image ? images[q.image] : undefined,
     }));
+}
+
+// كل سؤال بينتمي لوحدة ودرس، والدرس هو أصغر وحدة يذاكرها الطفل.
+export type LessonItem = { key: string; lesson: string; count: number };
+export type LessonGroup = { unit: string; lessons: LessonItem[] };
+
+export function lessonKey(q: Question): string {
+    return `${q.unit || ''}||${q.lesson}`;
+}
+
+export function groupLessons(bank: Bank): LessonGroup[] {
+    const groups: LessonGroup[] = [];
+    const index: Record<string, LessonGroup> = {};
+    bank.questions.forEach((q) => {
+        const unit = q.unit || bank.unit;
+        const key = lessonKey({ ...q, unit } as Question);
+        if (!index[unit]) {
+            index[unit] = { unit, lessons: [] };
+            groups.push(index[unit]);
+        }
+        const found = index[unit].lessons.filter((l) => l.key === key)[0];
+        if (found) found.count += 1;
+        else index[unit].lessons.push({ key, lesson: q.lesson, count: 1 });
+    });
+    return groups;
+}
+
+export function questionsForLesson(list: Question[], key: string | null): Question[] {
+    if (!key) return list;
+    return list.filter((q) => lessonKey(q) === key);
 }

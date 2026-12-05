@@ -581,3 +581,16 @@ html, body, #root { min-height: 100%; }
     font-weight: 700;
     cursor: pointer;
 }
+
+.bwq-lessons { display: flex; flex-direction: column; gap: 10px; }
+.bwq-lesson {
+    background: #fff; border: 1px solid var(--k-line, #e6dfd0); border-radius: 14px;
+    padding: 12px 14px; display: flex; flex-direction: column; gap: 8px;
+}
+.bwq-lesson-name { font-weight: 700; font-size: 16px; color: var(--k-ink); text-align: right; }
+.bwq-lesson-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.bwq-mini {
+    border: 0; border-radius: 10px; padding: 9px 14px; font: inherit; font-size: 14px; font-weight: 700;
+    background: var(--bwq-gold, #f2c14e); color: #3a2a00; cursor: pointer;
+}
+.bwq-mini-alt { background: #1d3f8f; color: #fff; }

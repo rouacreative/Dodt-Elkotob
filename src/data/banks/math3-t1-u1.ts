@@ -11,6 +11,7 @@ export const bank: Bank = {
     questions: [
         {
             id: "m1",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "معنى الضرب",
             text: "٤ + ٤ + ٤ تساوي...",
             options: [
@@ -24,6 +25,7 @@ export const bank: Bank = {
         },
         {
             id: "m2",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "معنى الضرب",
             text: "٥ × ٣ معناها...",
             options: [
@@ -37,6 +39,7 @@ export const bank: Bank = {
         },
         {
             id: "m3",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "معنى الضرب",
             text: "في الفصل ٤ صفوف من الكراسي، في كل صف ٦ كراسي. عدد الكراسي كلها...",
             options: [
@@ -50,6 +53,7 @@ export const bank: Bank = {
         },
         {
             id: "m4",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "خواص الضرب",
             text: "٨ × ٢ = ١٦، إذن ٢ × ٨ تساوي...",
             options: [
@@ -63,6 +67,7 @@ export const bank: Bank = {
         },
         {
             id: "m5",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "خواص الضرب",
             text: "٣ × (٢ × ٥) = (٣ × ٢) × ٥. اسم الخاصية دي...",
             options: [
@@ -76,6 +81,7 @@ export const bank: Bank = {
         },
         {
             id: "m6",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "خواص الضرب",
             text: "٦ × ١ تساوي...",
             options: [
@@ -89,6 +95,7 @@ export const bank: Bank = {
         },
         {
             id: "m7",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "الضرب في ١٠",
             text: "٧ × ١٠ تساوي...",
             options: [
@@ -102,6 +109,7 @@ export const bank: Bank = {
         },
         {
             id: "m8",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "الضرب في صفر",
             text: "٩ × ٠ تساوي...",
             options: [
@@ -115,6 +123,7 @@ export const bank: Bank = {
         },
         {
             id: "m9",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "العدد المجهول",
             text: "٤ × ... = ٢٠",
             options: [
@@ -128,6 +137,7 @@ export const bank: Bank = {
         },
         {
             id: "m10",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "جدول الضرب",
             text: "٦ × ٧ تساوي...",
             options: [
@@ -141,6 +151,7 @@ export const bank: Bank = {
         },
         {
             id: "m11",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "جدول الضرب",
             text: "٨ × ٨ تساوي...",
             options: [
@@ -154,6 +165,7 @@ export const bank: Bank = {
         },
         {
             id: "m12",
+            unit: "الوحدة الأولى: قواعد الضرب",
             lesson: "مسائل كلامية",
             text: "٦ علب، في كل علبة ٥ أقلام. عدد الأقلام كلها...",
             options: [

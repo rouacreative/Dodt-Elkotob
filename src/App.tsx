@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { STAGES } from './data/curriculum';
 import { banks } from './data/banks';
 import { PAPERS, MODEL_IMAGES } from './data/papers';
-import { prepare, paperQuestions } from './lib/quiz';
+import { prepare, paperQuestions, questionsForLesson } from './lib/quiz';
 import type { QuizQ } from './lib/quiz';
 import { HomeScreen } from './screens/HomeScreen';
 import { StageScreen } from './screens/StageScreen';
@@ -20,6 +20,7 @@ export function App() {
     const [yearId, setYearId] = useState(STAGES[0].years[0].id);
     const [subjectId, setSubjectId] = useState('');
     const [bankId, setBankId] = useState('');
+    const [lesson, setLesson] = useState<string | null>(null);
     const [mode, setMode] = useState<Mode>('study');
     const [paperId, setPaperId] = useState('');
     const [queue, setQueue] = useState<QuizQ[]>([]);
@@ -58,12 +59,14 @@ export function App() {
         go('home');
     };
 
-    const start = (nextMode: 'study' | 'exam', id?: string) => {
+    const start = (nextMode: 'study' | 'exam', id?: string, key: string | null = null) => {
         const target = banks.filter((b) => b.id === (id || bankId))[0];
         if (!target) return;
         setBankId(target.id);
+        setLesson(key);
         setMode(nextMode);
-        setQueue(prepare(target.questions, nextMode === 'exam' ? 10 : undefined));
+        const pool = questionsForLesson(target.questions, key);
+        setQueue(prepare(pool, nextMode === 'exam' ? 10 : undefined));
         setAnswers({});
         setPos(0);
         setPicked(null);
@@ -102,8 +105,9 @@ export function App() {
             subjectPapers={subjectPapers}
             onHome={goHome}
             onBack={() => go('year')}
-            onStudy={() => subject && subject.bankId ? start('study', subject.bankId) : undefined}
-            onExam={() => subject && subject.bankId ? start('exam', subject.bankId) : undefined}
+            bank={subject && subject.bankId ? banks.filter((b) => b.id === subject.bankId)[0] : undefined}
+            onStudy={(key) => subject && subject.bankId ? start('study', subject.bankId, key) : undefined}
+            onExam={(key) => subject && subject.bankId ? start('exam', subject.bankId, key) : undefined}
             onPaper={startPaper}
         />;
     }
@@ -126,7 +130,7 @@ export function App() {
             answers={answers}
             onHome={goHome}
             onBack={() => go('subject')}
-            onRetry={() => start(mode === 'exam' ? 'exam' : 'study', bankId)}
+            onRetry={() => start(mode === 'exam' ? 'exam' : 'study', bankId, lesson)}
         />;
     }
 

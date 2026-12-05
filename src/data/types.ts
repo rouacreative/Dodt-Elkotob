@@ -2,7 +2,9 @@
 
 export type Question = {
     id: string;
+    unit?: string;
     lesson: string;
+    topic?: string;
     level?: 'سهل' | 'متوسط' | 'صعب';
     text: string;
     options: string[];

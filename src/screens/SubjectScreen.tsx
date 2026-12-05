@@ -3,17 +3,18 @@ import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
 import { ar } from '../lib/text';
-import { EXAM_SIZE } from '../lib/quiz';
-import type { ModelPaper } from '../data/types';
+import { EXAM_SIZE, groupLessons } from '../lib/quiz';
+import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
 
-export function SubjectScreen({ subject, subjectPapers, onHome, onBack, onStudy, onExam, onPaper }: {
+export function SubjectScreen({ subject, subjectPapers, bank, onHome, onBack, onStudy, onExam, onPaper }: {
     subject?: Subject;
     subjectPapers: ModelPaper[];
+    bank?: Bank;
     onHome: () => void;
     onBack: () => void;
-    onStudy: () => void;
-    onExam: () => void;
+    onStudy: (lesson: string | null) => void;
+    onExam: (lesson: string | null) => void;
     onPaper: (id: string) => void;
 }) {
     const books = subject ? subject.resources.filter((r) => r.kind === 'book') : [];
@@ -23,15 +24,31 @@ export function SubjectScreen({ subject, subjectPapers, onHome, onBack, onStudy,
             <SiteHead onHome={onHome} />
             <Crumb title={subject ? subject.name : ''} onBack={onBack} />
             <section className="bwq-sec">
-                {subject && subject.bankId
+                {bank
                     ? <>
-                        <button type="button" className="bwq-big bwq-big-main" onClick={onStudy}>ذاكر بالأسئلة</button>
-                        <button type="button" className="bwq-big bwq-big-alt" onClick={onExam}>امتحان {ar(EXAM_SIZE)} أسئلة</button>
+                        <button type="button" className="bwq-big bwq-big-main" onClick={() => onStudy(null)}>ذاكر كل الدروس</button>
+                        <button type="button" className="bwq-big bwq-big-alt" onClick={() => onExam(null)}>امتحان {ar(EXAM_SIZE)} من كل الدروس</button>
+                        <p className="bwq-note-line">{ar(bank.questions.length)} سؤال على المنهج. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
                     </>
                     : subjectPapers.length > 0
                         ? null
                         : <p className="bwq-note-line">الأسئلة قريبًا. لحد ما نخلّصها، تقدر تفتح كتاب الوزارة والنماذج الرسمية من تحت.</p>}
             </section>
+            {bank
+                ? groupLessons(bank).map((group) => <section className="bwq-sec" key={group.unit}>
+                    <h2 className="bwq-sec-t">{group.unit}</h2>
+                    <div className="bwq-lessons">
+                        {group.lessons.map((item) => <div className="bwq-lesson" key={item.key}>
+                            <div className="bwq-lesson-name">{item.lesson}</div>
+                            <div className="bwq-lesson-row">
+                                <span className="bwq-bank-count is-on">{ar(item.count)} سؤال</span>
+                                <button type="button" className="bwq-mini" onClick={() => onStudy(item.key)}>ذاكر</button>
+                                <button type="button" className="bwq-mini bwq-mini-alt" onClick={() => onExam(item.key)}>امتحان {ar(Math.min(EXAM_SIZE, item.count))}</button>
+                            </div>
+                        </div>)}
+                    </div>
+                </section>)
+                : null}
             {subjectPapers.length > 0
                 ? <section className="bwq-sec">
                     <h2 className="bwq-sec-t">أسئلة نماذج الوزارة</h2>
