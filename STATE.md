@@ -741,3 +741,10 @@ Every boundary below was read off the paper's own page, not assumed:
 - Refs: ص١٢ → 1-6, ص١٣ → 7-13, ص١٤ → 14-21, ص١٥ → 22-30 + 51, ص١٦ → 31-35, ص١٧ → 36-44, ص١٨ → 45-50 + 52.
 - Bank note updated: unit 1 now has refs starting from lesson 1.
 - Counts after: lesson 1 52/52, lesson 2 0/55, lesson 3 0/33, lesson 4 0/68, unit 1 52/208, unit 2 0/179, whole bank 473/808.
+
+## history2s unit 1 lessons 2 and 3 refs (2026-12-05)
+- Lesson 2 (ظهور الإسلام, ids 53-107, 55 q): refs from printed ٢٠-٢٨. Page map added to /downloads/hist2s-folio-map.md.
+- Lesson 3 (دعائم بناء الدولة, ids 108-140, 33 q): refs from printed ٣٠-٣٤.
+- Bank note updated: unit 1 has refs on its first three lessons (140 questions).
+- Counts after: unit 1 140/208 (52+55+33), unit 2 0/179, whole bank 561/808.
+- Remaining in unit 1: lesson 4 (68 q).
