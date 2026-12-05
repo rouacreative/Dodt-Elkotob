@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الإعدادي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Gen Alpha + Unit 2: My Digital Footprint + Unit 3: Facing Challenges",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الإعدادي) — الترم الأول. الصفحات: PDF ١٤–٢٧ (الوحدة الأولى: Gen Alpha)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٢٨–٤١ (الوحدة الثانية: My Digital Footprint)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٤٢–٥٥ (الوحدة الثالثة: Facing Challenges)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: درس الاستماع (Listening: Gen Alpha's Digital Life) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص١٧ تدريب الاستماع مبني على تسجيل صوتي على رمز QR غير مطبوع في الكتاب، فاعتمدت على أهداف الدرس المطبوعة وعلى عبارات الصح والخطأ والفراغات الموجودة في الصفحة | أسئلة التحدث وكتابة المدونة مفتوحة ولا إجابة واحدة عليها، فوضعت أسئلة اختيار من متعدد في القواعد والمفردات المرتبطة بها فقط | لم أضع أسئلة على سنوات ميلاد الجيلين لأن الأرقام اللاتينية ممنوعة في الملف | ص٢٧ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Staying Safe Online) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على السوابق (prefixes) لأن الصفحات التي قرأتها لا تحتوي تدريبًا مطبوعًا عليها، والهدف مذكور في أهداف الوحدة فقط | جدول المترادفات والأضداد في ص٣٤ متروك للطالب بدون إجابات مطبوعة، فلم أبنِ عليه أسئلة | أسئلة التحدث وكتابة النصائح المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد المرتبطة بها | ص٤١ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Laila's story) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص٥٦ صفحة مراجعة Review 1 قائمة على تسجيل صوتي ومحادثة قصيرة عن جيل ألفا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة الفقرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أستخدم أرقام الخطوط والكباري (مثل خطوط المترو الجديدة) لأن الأرقام اللاتينية ممنوعة في الملف | ص٥٥ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا",
+    unit: "Unit 1: Gen Alpha + Unit 2: My Digital Footprint + Unit 3: Facing Challenges + Unit 4: Art and Expression",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الإعدادي) — الترم الأول. الصفحات: PDF ١٤–٢٧ (الوحدة الأولى: Gen Alpha)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٢٨–٤١ (الوحدة الثانية: My Digital Footprint)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٤٢–٥٥ (الوحدة الثالثة: Facing Challenges)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٥٩–٧٢ (الوحدة الرابعة: Art and Expression)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: درس الاستماع (Listening: Gen Alpha's Digital Life) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص١٧ تدريب الاستماع مبني على تسجيل صوتي على رمز QR غير مطبوع في الكتاب، فاعتمدت على أهداف الدرس المطبوعة وعلى عبارات الصح والخطأ والفراغات الموجودة في الصفحة | أسئلة التحدث وكتابة المدونة مفتوحة ولا إجابة واحدة عليها، فوضعت أسئلة اختيار من متعدد في القواعد والمفردات المرتبطة بها فقط | لم أضع أسئلة على سنوات ميلاد الجيلين لأن الأرقام اللاتينية ممنوعة في الملف | ص٢٧ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Staying Safe Online) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على السوابق (prefixes) لأن الصفحات التي قرأتها لا تحتوي تدريبًا مطبوعًا عليها، والهدف مذكور في أهداف الوحدة فقط | جدول المترادفات والأضداد في ص٣٤ متروك للطالب بدون إجابات مطبوعة، فلم أبنِ عليه أسئلة | أسئلة التحدث وكتابة النصائح المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد المرتبطة بها | ص٤١ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Laila's story) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص٥٦ صفحة مراجعة Review 1 قائمة على تسجيل صوتي ومحادثة قصيرة عن جيل ألفا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة الفقرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أستخدم أرقام الخطوط والكباري (مثل خطوط المترو الجديدة) لأن الأرقام اللاتينية ممنوعة في الملف | ص٥٥ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: the interview with the artist Youssef) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على سنوات ميلاد محمود مختار ووفاته لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة الإيميل المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | ص٧٢ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا",
     questions: [
         {
             id: "eng2p-101",
@@ -1400,6 +1400,486 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "الجملة الختامية بتلخص الفكرة أو بتعرض رأي الكاتب."
+        },
+        {
+            id: "eng2p-401",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: A Journey Through Art",
+            topic: "what is an artwork",
+            level: "سهل",
+            text: "What is an artwork?",
+            options: [
+                "Anything an artist makes to express ideas and emotions",
+                "A room where artists work",
+                "Any picture that is printed in a book",
+                "A tool that artists use to paint"
+            ],
+            answer: 0,
+            explain: "العمل الفني هو أي حاجة الفنان بيعملها عشان يعبر عن أفكاره ومشاعره."
+        },
+        {
+            id: "eng2p-402",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: A Journey Through Art",
+            topic: "creativity as a life skill",
+            level: "متوسط",
+            text: "Why is creativity considered an important life skill?",
+            options: [
+                "It stops us from making mistakes",
+                "It makes us spend more money on art",
+                "It helps us copy other artists' work",
+                "It helps us solve problems, think in new ways and express ourselves"
+            ],
+            answer: 3,
+            explain: "النص بيقول إن الإبداع بيساعدنا نحل مشاكل ونفكر بطرق جديدة ونعبر عن نفسنا."
+        },
+        {
+            id: "eng2p-403",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: A Journey Through Art",
+            topic: "what you see in a gallery",
+            level: "متوسط",
+            text: "What else can you see in some galleries besides paintings?",
+            options: [
+                "Only books about art",
+                "Nothing at all",
+                "Exciting performances in lively places",
+                "Only old machines"
+            ],
+            answer: 2,
+            explain: "النص ذكر إن بعض الجاليري فيها عروض حية ومثيرة للاهتمام غير اللوحات."
+        },
+        {
+            id: "eng2p-404",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: A Journey Through Art",
+            topic: "the artist's message",
+            level: "متوسط",
+            text: "What message does every artwork carry, according to the passage?",
+            options: [
+                "A copy of the artist's previous work",
+                "A hidden story or a strong feeling",
+                "A historical fact or date",
+                "Instructions on how to make art"
+            ],
+            answer: 1,
+            explain: "كل عمل فني فيه رسالة خاصة، زي قصة مخفية أو إحساس قوي."
+        },
+        {
+            id: "eng2p-405",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: A Journey Through Art",
+            topic: "vocabulary: sculpture",
+            level: "سهل",
+            text: "A sculpture is ___.",
+            options: [
+                "an object made by shaping materials like stone or wood",
+                "a song about art",
+                "a book about artists",
+                "a painting made with bright colours"
+            ],
+            answer: 0,
+            explain: "التمثال sculpture بيتعمل من تشكيل مواد زي الحجر أو الخشب."
+        },
+        {
+            id: "eng2p-406",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: A Journey Through Art",
+            topic: "vocabulary: original",
+            level: "متوسط",
+            text: "The word original means ___.",
+            options: [
+                "more important than usual",
+                "very old and broken",
+                "worth a lot of money",
+                "the first copy of its kind"
+            ],
+            answer: 3,
+            explain: "original معناها إن الحاجة أول نسخة من نوعها، يعني مبتكرة ومش مقلدة."
+        },
+        {
+            id: "eng2p-407",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Language in Use: Connectors",
+            topic: "connector: contrast",
+            level: "سهل",
+            text: "I failed my first test, ___ I didn't give up.",
+            options: [
+                "because",
+                "so",
+                "but",
+                "although"
+            ],
+            answer: 2,
+            explain: "الرابط but بيوضح التناقض: رسبت بس مااستسلمتش."
+        },
+        {
+            id: "eng2p-408",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Language in Use: Connectors",
+            topic: "connector: contrast",
+            level: "متوسط",
+            text: "___ he was afraid of speaking, he still gave the presentation.",
+            options: [
+                "Because",
+                "Although",
+                "So",
+                "But"
+            ],
+            answer: 1,
+            explain: "Although بتوضع في أول الجملة للتناقض: رغم إنه كان خايف بس قدم العرض."
+        },
+        {
+            id: "eng2p-409",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Language in Use: Connectors",
+            topic: "connector: result",
+            level: "متوسط",
+            text: "He showed great effort, ___ the teacher was proud of him.",
+            options: [
+                "so",
+                "although",
+                "because",
+                "but"
+            ],
+            answer: 0,
+            explain: "so بتوضح النتيجة: بذل مجهود كبير فالمدرس بقى فخور بيه."
+        },
+        {
+            id: "eng2p-410",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Language in Use: Connectors",
+            topic: "connector: cause",
+            level: "متوسط",
+            text: "I was nervous ___ it was my first time on stage.",
+            options: [
+                "so",
+                "but",
+                "although",
+                "because"
+            ],
+            answer: 3,
+            explain: "because بتوضح السبب: كنت متوتر لأنها أول مرة أقف على المسرح."
+        },
+        {
+            id: "eng2p-411",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Language in Use: Connectors",
+            topic: "connector: result",
+            level: "سهل",
+            text: "I felt tired ___ I went to bed early.",
+            options: [
+                "but",
+                "because",
+                "so",
+                "although"
+            ],
+            answer: 2,
+            explain: "النتيجة إنه نام بدري، فالرابط المناسب هو so."
+        },
+        {
+            id: "eng2p-412",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Language in Use: Connectors",
+            topic: "connector: contrast",
+            level: "صعب",
+            text: "Rahma was smiling ___ she wasn't feeling well.",
+            options: [
+                "so",
+                "although",
+                "but",
+                "because"
+            ],
+            answer: 1,
+            explain: "هنا بنستخدم although لأن الجملة فيها تناقض: كانت بتضحك رغم إنها تعبانة."
+        },
+        {
+            id: "eng2p-413",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: An Article about an Artist",
+            topic: "article: education",
+            level: "متوسط",
+            text: "Where did Mahmoud Mokhtar go to art schools?",
+            options: [
+                "In Egypt and Paris",
+                "Only in Cairo",
+                "In London and Rome",
+                "In Alexandria and Athens"
+            ],
+            answer: 0,
+            explain: "النص بيقول إنه اتعلم في مدارس فنية في مصر وباريس."
+        },
+        {
+            id: "eng2p-414",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: An Article about an Artist",
+            topic: "article: famous work",
+            level: "سهل",
+            text: "What is Mokhtar's most famous work?",
+            options: [
+                "The Sphinx Mask",
+                "A museum in Cairo",
+                "Al-Khamaseen",
+                "Nahdat Misr Statue"
+            ],
+            answer: 3,
+            explain: "أشهر أعمال محمود مختار هو تمثال نهضة مصر."
+        },
+        {
+            id: "eng2p-415",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: An Article about an Artist",
+            topic: "article: details",
+            level: "متوسط",
+            text: "What does the Nahdat Misr statue show?",
+            options: [
+                "A peasant woman in a storm",
+                "Two soldiers on horses",
+                "A woman and a Sphinx",
+                "A group of children at school"
+            ],
+            answer: 2,
+            explain: "التمثال بيوضح ست وأبو الهول، وده بيرمز لتاريخ مصر وزراعتها."
+        },
+        {
+            id: "eng2p-416",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: An Article about an Artist",
+            topic: "article: al-Khamaseen",
+            level: "متوسط",
+            text: "What does Mokhtar's sculpture al-Khamaseen show?",
+            options: [
+                "A woman and a Sphinx",
+                "A peasant woman battling sandstorms",
+                "An art school in Cairo",
+                "A famous singer in Paris"
+            ],
+            answer: 1,
+            explain: "تمثال الخماسين بيوضح فلاحة بتقاوم العواصف الرملية."
+        },
+        {
+            id: "eng2p-417",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: An Article about an Artist",
+            topic: "article: style",
+            level: "متوسط",
+            text: "What kind of art did Mokhtar mix together?",
+            options: [
+                "Ancient Egyptian art and modern European art",
+                "Only modern European art",
+                "African and Asian art",
+                "Old Roman and Greek art"
+            ],
+            answer: 0,
+            explain: "النص قال إنه خلط الفن المصري القديم بالفن الأوروبي الحديث."
+        },
+        {
+            id: "eng2p-418",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Reading: An Article about an Artist",
+            topic: "vocabulary: recognition",
+            level: "متوسط",
+            text: "In the article, recognition means ___.",
+            options: [
+                "a kind of sculpture",
+                "a school exam",
+                "money paid for a ticket",
+                "attention and praise for your work"
+            ],
+            answer: 3,
+            explain: "recognition معناها إن الناس تعترف بشغلك وتقدره."
+        },
+        {
+            id: "eng2p-419",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: the discovery",
+            level: "سهل",
+            text: "What did the group of friends find one sunny morning?",
+            options: [
+                "A treasure box in the sand",
+                "A big boat on the beach",
+                "An old map that showed a Hidden Island across the sea",
+                "A compass inside a cave"
+            ],
+            answer: 2,
+            explain: "الأصدقاء لقوا خريطة قديمة بتوضح جزيرة مخفية في البحر."
+        },
+        {
+            id: "eng2p-420",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: the rule",
+            level: "متوسط",
+            text: "What rule did the friends agree on?",
+            options: [
+                "The bravest friend decides everything",
+                "No one is the boss; they work together and listen to everyone's ideas",
+                "They must not talk while sailing",
+                "Everyone must travel alone"
+            ],
+            answer: 1,
+            explain: "اتفقوا إن مفيش حد رئيس، وبيشتغلوا مع بعض ويسمعوا أفكار بعض."
+        },
+        {
+            id: "eng2p-421",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: Malik",
+            level: "سهل",
+            text: "What did Malik enjoy doing as they sailed?",
+            options: [
+                "Drawing the scenery",
+                "Cooking food",
+                "Fishing in the sea",
+                "Singing songs"
+            ],
+            answer: 0,
+            explain: "مالك كان بيحب يرسم المناظر وهو بيحب الرسم."
+        },
+        {
+            id: "eng2p-422",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "story: respect",
+            level: "متوسط",
+            text: "Although they were all different, the friends ___ each other's thoughts.",
+            options: [
+                "forgot",
+                "criticized",
+                "ignored",
+                "respected"
+            ],
+            answer: 3,
+            explain: "رغم إنهم مختلفين، كانوا بيحترموا أفكار بعض."
+        },
+        {
+            id: "eng2p-423",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Story Time: The Adventure of the Hidden Island",
+            topic: "vocabulary: appreciate",
+            level: "متوسط",
+            text: "The word appreciate means ___.",
+            options: [
+                "to buy something quickly",
+                "to destroy something",
+                "to understand and enjoy the value of something",
+                "to forget something"
+            ],
+            answer: 2,
+            explain: "appreciate معناها تقدّر قيمة الحاجة وتستمتع بيها."
+        },
+        {
+            id: "eng2p-424",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Let's Talk: Art in the Museum",
+            topic: "dialogue: the sculpture",
+            level: "سهل",
+            text: "What did the student see in the modern art section?",
+            options: [
+                "A statue made of gold",
+                "A sculpture made from paper and metal",
+                "A photograph of a museum",
+                "A painting made of sand"
+            ],
+            answer: 1,
+            explain: "الطالب شاف تمثال معمول من الورق والمعدن."
+        },
+        {
+            id: "eng2p-425",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Let's Talk: Art in the Museum",
+            topic: "dialogue: recognition",
+            level: "متوسط",
+            text: "Why doesn't all art receive recognition immediately?",
+            options: [
+                "Because it can take time for people to connect with an artist's style",
+                "Because artists hide their work",
+                "Because museums never show new art",
+                "Because good art is always ugly"
+            ],
+            answer: 0,
+            explain: "المعلمة قالت إن الاعتراف بالفنان ممكن ياخد وقت لحد ما الناس تتصل بأسلوبه."
+        },
+        {
+            id: "eng2p-426",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Let's Talk: Art in the Museum",
+            topic: "dialogue: simple art",
+            level: "متوسط",
+            text: "What does the tourist believe about simple art?",
+            options: [
+                "It is never shown in museums",
+                "It is always boring",
+                "It must be perfect",
+                "It can still have a powerful message"
+            ],
+            answer: 3,
+            explain: "الزائر شايف إن الفن البسيط ممكن تكون له رسالة قوية."
+        },
+        {
+            id: "eng2p-427",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Role-Play and Target Vocabulary",
+            topic: "target vocabulary: materials",
+            level: "سهل",
+            text: "The artist used different ___ like fabric and metal.",
+            options: [
+                "messages",
+                "deserves",
+                "materials",
+                "recognition"
+            ],
+            answer: 2,
+            explain: "المواد اللي الفنان بيستخدمها اسمها materials زي القماش والمعدن."
+        },
+        {
+            id: "eng2p-428",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Role-Play and Target Vocabulary",
+            topic: "target vocabulary: deserves",
+            level: "متوسط",
+            text: "He is not very famous yet, but I think he ___ more recognition.",
+            options: [
+                "describes",
+                "deserves",
+                "decides",
+                "discovers"
+            ],
+            answer: 1,
+            explain: "deserves معناها يستاهل، فهو يستاهل اعتراف أكتر بشغله."
+        },
+        {
+            id: "eng2p-429",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Writing: An Email about Art",
+            topic: "writing: email opening",
+            level: "سهل",
+            text: "How should you start an email to a friend about art?",
+            options: [
+                "Hi, then your friend's name",
+                "Dear Sir or Madam",
+                "Once upon a time",
+                "To the manager"
+            ],
+            answer: 0,
+            explain: "الإيميل لصاحبك بيبدأ بتحية بسيطة زي Hi وبعدها اسمه."
+        },
+        {
+            id: "eng2p-430",
+            unit: "Unit 4: Art and Expression",
+            lesson: "Writing: An Email about Art",
+            topic: "writing: email closing",
+            level: "سهل",
+            text: "Which sentence is a good way to close an email to a friend?",
+            options: [
+                "This email is finished now.",
+                "Yours faithfully, the manager",
+                "Please send me money.",
+                "Write back soon!"
+            ],
+            answer: 3,
+            explain: "من طرق إغلاق الإيميل الودي إنك تقول Write back soon."
         }
     ]
 };
