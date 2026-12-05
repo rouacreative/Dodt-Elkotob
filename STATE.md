@@ -788,3 +788,10 @@ Every boundary below was read off the paper's own page, not assumed:
 - Book prints no numeral for the 66/39/27 books anywhere: the abbreviation tables (files 4–5, front matter) list all 39 OT + 27 NT books but carry no printed folio. Dropped «(ص٧)» from chrp1-1001, 1002, 1003 rather than leave a plausible ref.
 - Printed ص٩ (file 10) does print «بقلم أربعين كاتبًا مختلفًا», «كُتب على مدار أكثر من ألف وخمسمائة عام», «لكن الروح القدس كان الرسام الحقيقي» → moved 1004/1005/1006 refs ص٧→ص٩; 1004 explanation now «أكثر من ألف وخمسمائة عام (نحو ١٦٠٠ سنة)», 1006 aligned to the book's wording.
 - 1007 keeps ص٧ (lesson title + objectives). folio-audit.md chr1p row/bullet updated. Build green.
+
+## 2026-12-05 — math1-t1 folio audit: offset 0, match 3/3
+- Book URL re-derived from curriculum.ts: Primary/Primary1 (my earlier scrape took a Prepratory path and 404'd). math1.pdf, 96 pp, now in /downloads/books/.
+- Printed = PDF file throughout: file 8 prints ٨, file 56 prints ٥٦, file 92 prints ٩٢.
+- Content matches: ص٨ = درس ١-٢ الأعداد من ١ إلى ٥ (سؤال ٩٠١: ثلاثة = ٣); ص٥٦ = درس ٥-٢ كيف يمكننا القياس (١٠٠٣: شريط القياس); ص٩٢ = درس ٩-٣ الحساب بثلاثة أعداد (١٠٦٧: ٧−٤+٣=٦).
+- Bank is 130 questions / 130 refs, all printed-page numbers. No edits needed.
+- folio-audit.md updated (row + books list + queue). Next: ict1p-t1 (book fetched, 109 pp).
