@@ -6712,6 +6712,230 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "حين يختلف الفاعلان تُستعمل العبارة المشاركة (proposition participiale)، كما في المثال، وحين يتحد الفاعلان يكون اسم الفاعل معطوفًا على فاعل الجملة الرئيسية."
+        },
+        {
+            id: "fr2su5-948",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            topic: "gérondif والشرط",
+            level: "متوسط",
+            text: "Réécrivez avec un gérondif : « On peut obtenir un rabais quand on est un bon client. »",
+            options: [
+                "En étant un bon client, on peut obtenir un rabais.",
+                "En être un bon client, on peut obtenir un rabais.",
+                "Pour être un bon client, on peut obtenir un rabais.",
+                "On peut obtenir un rabais en est un bon client."
+            ],
+            answer: 0,
+            explain: "صيغة gérondif تُبنى بـ « en + participe présent »: en étant. وهي تعوّض هنا جملة الشرط « quand on est »."
+        },
+        {
+            id: "fr2su5-949",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            topic: "gérondif والشرط",
+            level: "متوسط",
+            text: "Dans « Tu arriveras plus vite en prenant les transports en commun », que exprime le gérondif ?",
+            options: [
+                "la cause",
+                "la condition",
+                "l'opposition",
+                "le but"
+            ],
+            answer: 1,
+            explain: "أمثلة الدرس: « En arrêtant de fumer, tu serais en meilleure santé. » و« Tu arriveras plus vite en prenant les transports en commun. »، وفيها يفيد gérondif الشرط (si tu prends…)."
+        },
+        {
+            id: "fr2su5-950",
+            unit: "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            lesson: "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٥)",
+            topic: "gérondif والشرط",
+            level: "صعب",
+            text: "Réécrivez avec un gérondif : « La vendeuse ne respecte pas la loi si elle t'oblige à signer ce contrat. »",
+            options: [
+                "En obligeant à signer ce contrat, la vendeuse ne respecte pas la loi.",
+                "En t'obligeant à signer ce contrat, la loi n'est pas respectée par la vendeuse.",
+                "En t'obligeant à signer ce contrat, la vendeuse ne respecte pas la loi.",
+                "Pour t'obliger à signer ce contrat, la vendeuse ne respecte pas la loi."
+            ],
+            answer: 2,
+            explain: "شرط التحويل: أن يكون فاعل gérondif هو نفسه فاعل الجملة الرئيسية، وهو « la vendeuse »، مع إبقاء الضمير t' في الفعل."
+        },
+        {
+            id: "fr2su6-943",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "التعبير عن الأسف",
+            level: "متوسط",
+            text: "Quelle phrase exprime le regret de n'avoir pas pu vivre un événement ?",
+            options: [
+                "On connaît la chanson !",
+                "Je n'en peux plus !",
+                "Change un peu de sujet, tu veux !",
+                "Quel dommage, je n'ai pas pu voir la fin du film !"
+            ],
+            answer: 3,
+            explain: "« Quel dommage… ! » من قائمة « Le regret »، أما العبارات الثلاث الأخرى فمن قائمة « L'exaspération »."
+        },
+        {
+            id: "fr2su6-944",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "التعبير عن الضيق",
+            level: "متوسط",
+            text: "Quelle phrase exprime l'exaspération devant une chose déjà entendue ?",
+            options: [
+                "On connaît la chanson !",
+                "J'aurais tellement voulu venir !",
+                "Ah, si j'étais plus jeune… !",
+                "Ça devait être tellement beau…"
+            ],
+            answer: 0,
+            explain: "« On connaît la chanson ! » من عبارات الضيق، ومعناها أن الموضوع مكرر ومعروف سلفًا، أما البواقي فتعبّر عن التحسّر."
+        },
+        {
+            id: "fr2su6-945",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الثاني: التعبير عن الأسف والضيق (ص٦٩)",
+            topic: "التمييز بين الأسف والضيق",
+            level: "صعب",
+            text: "« Si nous avions su, nous serions arrivés un peu plus tôt ! » Cette phrase exprime…",
+            options: [
+                "l'exaspération",
+                "le regret",
+                "l'impatience",
+                "la concession"
+            ],
+            answer: 1,
+            explain: "الشرط الماضي مع الشرطية الماضية (si + plus-que-parfait / conditionnel passé) يعبّر عن التحسّر على ما لم يحدث: « لو كنا علمنا لجئنا أبكر »."
+        },
+        {
+            id: "fr2su6-946",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "التنازل الشرطي",
+            level: "متوسط",
+            text: "Quelles structures marquent une concession sans être sûr de la réalité du fait ?",
+            options: [
+                "bien que + subjonctif et malgré + nom",
+                "parce que + indicatif et puisque + indicatif",
+                "même si + indicatif et à supposer que + subjonctif",
+                "pour que + subjonctif et afin de + infinitif"
+            ],
+            answer: 2,
+            explain: "جدول « LA CONCESSION CONDITIONNELLE »: للتنازل مع عدم التأكد من واقعية الفعل نستعمل « même si + indicatif » و« à supposer que + subjonctif »."
+        },
+        {
+            id: "fr2su6-947",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "التنازل الشرطي",
+            level: "متوسط",
+            text: "Complétez : « ... que j'aie le temps, je n'y arriverai pas. »",
+            options: [
+                "Bien",
+                "Même",
+                "Pourvu",
+                "À supposer"
+            ],
+            answer: 3,
+            explain: "النموذج في الدرس: « À supposer que j'aie le temps, je n'y arriverai pas. »، و« à supposer que » تتبعها صيغة subjonctif (j'aie)."
+        },
+        {
+            id: "fr2su6-948",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٢ و٧٥)",
+            topic: "التنازل الشرطي",
+            level: "صعب",
+            text: "Que remarque le livre à propos de « même si » ?",
+            options: [
+                "il suit les mêmes règles que la proposition de condition introduite par « si »",
+                "il est toujours suivi du subjonctif",
+                "il ne s'emploie qu'au passé",
+                "il remplace « bien que » sans changer de mode"
+            ],
+            answer: 0,
+            explain: "ملاحظة الجدول: « même si » تخضع للقواعد نفسها التي تخضع لها جملة الشرط بـ « si »، ويُختار زمن الجملة الرئيسية حسب درجة واقعية الفعل."
+        },
+        {
+            id: "fr2su6-949",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "التعبير عن الشك",
+            level: "متوسط",
+            text: "Sur le modèle du livre, comment exprime-t-on le doute à propos de l'avis de l'autre ?",
+            options: [
+                "Ça m'étonnerait de + infinitif passé",
+                "Ça m'étonnerait que + subjonctif",
+                "Je suis sûr que + indicatif",
+                "Il paraît que + indicatif"
+            ],
+            answer: 1,
+            explain: "نموذج الدرس: « Tu penses que cette veste irait à ma femme ? — Non, ça m'étonnerait que ça lui aille. » فالفعل بعد « ça m'étonnerait que » يأتي في صيغة subjonctif."
+        },
+        {
+            id: "fr2su6-950",
+            unit: "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            lesson: "الدرس السادس: التعبير عن الشك (ص٧٢)",
+            topic: "التعبير عن الشك",
+            level: "صعب",
+            text: "Exprimez le doute : « Tu penses que cette veste irait à ma femme ? »",
+            options: [
+                "Non, ça m'étonnerait que ça lui va.",
+                "Non, ça m'étonnerait qu'elle lui irait.",
+                "Non, ça m'étonnerait que ça lui aille.",
+                "Non, ça m'étonnerait de ça lui aille."
+            ],
+            answer: 2,
+            explain: "الجواب الصحيح يجمع بين صيغة subjonctif (aille) والضمير غير المباشر « lui »، كما في النموذج المطبوع."
+        },
+        {
+            id: "fr2su2-944",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            topic: "نفاد الصبر",
+            level: "متوسط",
+            text: "Quelle phrase exprime l'impatience en rappelant que la demande a déjà été faite plusieurs fois ?",
+            options: [
+                "Tu as raison mais écoute-moi quand même !",
+                "Je ne suis pas tout à fait de ton avis !",
+                "On peut voir les choses autrement !",
+                "Ça fait dix fois que je te demande de fermer la porte."
+            ],
+            answer: 3,
+            explain: "من عبارات « L'impatience »: « Ça fait dix fois que je te demande de fermer la porte. » و« J'en ai assez de répéter la même chose. »"
+        },
+        {
+            id: "fr2su2-945",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            topic: "التنازل",
+            level: "متوسط",
+            text: "Quelle phrase exprime la concession tout en maintenant son avis ?",
+            options: [
+                "Tu as raison mais écoute-moi quand même !",
+                "Il faut absolument que tu sortes le chien.",
+                "J'en ai assez de répéter la même chose : range ta chambre !",
+                "Pour la dernière fois… finis ton exercice !"
+            ],
+            answer: 0,
+            explain: "عبارات « La concession » تبدأ عادة بالإقرار بحق الطرف الآخر ثم تُثبت الرأي: « Tu as raison mais… », « Je suis d'accord avec toi mais… »"
+        },
+        {
+            id: "fr2su2-946",
+            unit: "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            lesson: "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            topic: "نفاد الصبر",
+            level: "صعب",
+            text: "Quelle phrase exprime l'impatience sous la forme d'un dernier avertissement ?",
+            options: [
+                "Je ne dis pas le contraire mais…",
+                "Pour la dernière fois… finis ton exercice !",
+                "Je suis d'accord avec toi mais…",
+                "Oui, c'est vrai mais enfin, il y a autre chose…"
+            ],
+            answer: 1,
+            explain: "« Pour la dernière fois… » إنذار أخير يعبّر عن نفاد الصبر، وهو آخر عبارات قائمة « L'impatience » في الدرس."
         }
     ]
 };
