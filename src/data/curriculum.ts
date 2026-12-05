@@ -701,6 +701,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الإعلام-التربوي",
                         "name": "الإعلام التربوي",
+                    "bankId": "media6-t1",
                         "resources": [
                             {
                                 "label": "الإعلام التربوى",
@@ -1161,7 +1162,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الرياضيات",
                         "name": "الرياضيات",
-                        "bankId": "math3p-t1-u1",
+                        "bankId": "math3p-t1",
                         "resources": [
                             {
                                 "label": "الرياضيات باللغة العربية",
