@@ -756,3 +756,8 @@ Every boundary below was read off the paper's own page, not assumed:
 - Lesson 4 (الأخطار التي واجهت الدولة الإسلامية, ids 141-208, 68 q): refs from printed ٣٦-٤٣. Page map added to /downloads/hist2s-folio-map.md.
 - Unit 1 now 208/208 (52+55+33+68). Unit 2 0/179. Whole bank 629/808.
 - Bank note updated: unit 1 has refs on all four lessons; unit 2 still pending.
+
+## 2026-12-05 — history2s unit 2 lesson 2 refs (55/55)
+- hist2su2-39..93 got «(ص N)» from the book's own pages (ص ٥٢–٥٩، ملفات ٥٣–٦٠).
+- Placement by what each question asks: مقدمة العصر (٥٢)، العراق (٥٣)، فارس (٥٤)، الشام واليرموك وأجنادين (٥٥–٥٦)، بيت المقدس وعهد الأمان (٥٧)، كنيسة القيامة وشمال إفريقيا والبقط (٥٨)، سبيطلة والختام (٥٩).
+- Unit 2 now 93/179; whole bank 722/808. Build green. Pushed.
