@@ -487,7 +487,7 @@ export const bank: Bank = {
                 "dürfen"
             ],
             answer: 0,
-            explain: "können تعبر عن القدرة، وwollen عن الإرادة والنية، وmüssen عن الضرورة. (ص٣٠)"
+            explain: "können تعبر عن القدرة: Sie können aber gut Gitarre spielen. أما wollen فللرغبة، مثل Ich will noch schlafen. (ص٣٠)"
         },
         {
             id: "de2s-1031",
@@ -647,7 +647,7 @@ export const bank: Bank = {
                 "arbeiten, spielen, sprechen"
             ],
             answer: 0,
-            explain: "في الدرس ثلاثة أفعال فقط تكوّن الماضي التام مع sein: gehen وfahren وkommen. (ص٣٥)"
+            explain: "أفعال الحركة مثل gehen وfahren وkommen تكوّن الماضي التام مع sein: er ist gegangen / gefahren / gekommen. (ص٣٥)"
         },
         {
             id: "de2s-1041",
@@ -791,7 +791,7 @@ export const bank: Bank = {
                 "um"
             ],
             answer: 0,
-            explain: "für + Akkusativ تحدد مدة مستقبلية: für ein Jahr, für zwei Monate. (ص٤٣)"
+            explain: "نقول Ich suche für ein Jahr ein Praktikum، فـ für تُستخدم لمدة الشيء المطلوب: für einen Monat, für ein Jahr, für eine Woche. (ص٤٣)"
         },
         {
             id: "de2s-1050",
@@ -855,7 +855,7 @@ export const bank: Bank = {
                 "vierzehnhundertneunundneunzig"
             ],
             answer: 0,
-            explain: "السنوات تُقرأ بالمئات: ١٩٩٤ = neunzehnhundertvierundneunzig، و٢٠٠٤ = zweitausendvier. (ص٤١)"
+            explain: "السنوات تُقرأ بالمئات: 1994 تُكتب في الكتاب 19hundert94، أي neunzehnhundertvierundneunzig، و2004 هي 2tausend4، أي zweitausendvier. (ص٤١)"
         },
         {
             id: "de2s-1054",
@@ -935,7 +935,7 @@ export const bank: Bank = {
                 "أنت وحدك"
             ],
             answer: 0,
-            explain: "man تعني الشخص عمومًا أو كل الناس، وليست Mann أي الرجل: Dann muss man bezahlen. (ص٥٠)"
+            explain: "man تعني الشخص عمومًا أو كل الناس: man = generell (alle, jede Person)، وهي ليست Mann أي الرجل. (ص٥٠)"
         },
         {
             id: "de2s-1059",
@@ -951,7 +951,7 @@ export const bank: Bank = {
                 "Machen"
             ],
             answer: 0,
-            explain: "صيغة الأمر مع du من machen هي Mach، ويُحذف حرف e النهائي: Mach das Fenster zu! (ص٥١)"
+            explain: "صيغة الأمر مع du من machen هي Mach: Mach das Fenster zu! (ص٥١)"
         },
         {
             id: "de2s-1060",

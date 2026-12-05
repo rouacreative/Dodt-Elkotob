@@ -826,3 +826,4 @@ Every boundary below was read off the paper's own page, not assumed:
 - es2s-t1 folio audit: offset 2, 8 refs moved (2001/2002 to 49, 2015/2017-2019 to 79, 3020/3024 to 98), no text changes. No deploy.
 - es1s-t1 folio audit: offset 0, 16 refs moved, 7 explanations reworded to printed text. No deploy.
 - it2s-t1 folio audit: offset 0, 2 refs moved (1011, 2024), 6 explanations reworded to printed text. No deploy.
+- de2s-t1 folio audit: offset 0, no refs moved, 6 explanations reworded to printed text. No deploy.
