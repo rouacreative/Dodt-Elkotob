@@ -530,6 +530,58 @@ export const paper: ModelPaper = {
             why: "٢٫٢-ثنائى ميثيل-١-بروبانول كحول أولى فبيتأكسد بثنائى كرومات البوتاسيوم المحمضة، ونزع الماء منه بيدى ٢-ميثيل-٢-بيوتين مش ٢-ميثيل-١-بيوتين. الكحولين الثالثيين مش بيتأكسدوا، و٢-ميثيل-١-بيوتانول بيدى ٢-ميثيل-١-بيوتين.",
             scored: true
         },
+        {
+            n: 11,
+            text: "From the following graphs of concentration against time for a reversible reaction: graph (X) shows the products' concentration ending higher than the reactants', and graph (Y) shows the two concentrations ending equal. Which of the following statements is correct?",
+            options: [
+                "Graph (X): Kc = 1, the backward reaction is the predominant.",
+                "Graph (Y): Kc = 1, the forward reaction is the predominant.",
+                "Graph (X): Kc > 1, the forward reaction is the predominant.",
+                "Graph (Y): Kc > 1, the backward reaction is the predominant."
+            ],
+            answer: 2,
+            why: "فى الرسم (X) تركيز النواتج استقر أعلى من تركيز المتفاعلات، فـ Kc أكبر من ١ والتفاعل الطردى هو السائد. أما (Y) فالتركيزين بيتساووا عند الاتزان فـ Kc = ١.",
+            scored: true
+        },
+        {
+            n: 26,
+            text: "From the following diagram: organic acid (A) + NaOH gives salt (B); salt (B) undergoes process (C) to give (D) with the formula CnH2n+2O; complete oxidation of (D) gives (E) with the formula CnH2nO2. If you know that organic acid (A) causes muscle contraction when its level in the body increases, which of the following expresses the correct name for each of (D) and (E) and the name of process (C)?",
+            options: [
+                "D: propanol, E: propanoic acid, C: dry distillation",
+                "D: ethanol, E: ethanoic acid, C: dehydration",
+                "D: ethanol, E: ethanoic acid, C: dry distillation",
+                "D: propanol, E: propanoic acid, C: dehydration"
+            ],
+            answer: 2,
+            why: "الحمض العضوى اللى زيادته فى الجسم بتسبب تقلص العضلات هو حمض اللاكتيك، ومع الصودا الكاوية بيدى ملح الصوديوم (B). العملية (C) لازم تبدأ من الملح، فهى التقطير الجاف (مش نزع الماء اللى بيبدأ من كحول)، والناتج كحول إيثيلى (D) اللى أكسدته الكاملة بتديه حمض الإيثانويك (E).",
+            scored: true
+        },
+        {
+            n: 31,
+            text: "Study the following compound: a benzene ring carrying a carboxyl group, a hydroxyl group and an ester linkage with glycine. Which of the following expresses the correct results when conducting the following experiments on this compound? (1) addition of sodium bicarbonate, (2) reduction with hydrogen then addition of iron III chloride solution, (3) hydrolysis in an acidic medium.",
+            options: [
+                "Effervescence occurs and a gas evolves that clouds lime water; the solution turns purple; benzoic acid is formed.",
+                "No effervescence occurs; the solution turns purple; acetic acid is formed.",
+                "No effervescence occurs; the colour does not change; glycine is formed.",
+                "Effervescence occurs and a gas rises that clouds lime water; the solution turns purple; glycine is formed."
+            ],
+            answer: 3,
+            why: "المركب فيه مجموعة كربوكسيل حرة فبيكوّن فوران مع بيكربونات الصوديوم وتتصاعد CO2 اللى بتعكّر ماء الجير، وفيه رابطة فينول بتدى اللون البنفسجى مع كلوريد الحديد الثالث، والتحلل المائى الحمضى للإستر بيفصل الحمض الفينولى وجليسين.",
+            scored: true
+        },
+        {
+            n: 39,
+            text: "The following figure shows two galvanic cells: cell (1) has electrodes (A) and (B) with emf 0.90 V, and cell (2) has electrodes (C) and (B) with emf 1.11 V; the electrons flow from (A) to (B) in cell (1) and from (C) to (B) in cell (2). Which of the following is correct for the electrodes (A, B, C)?",
+            options: [
+                "(A) is the strongest reducing agent.",
+                "(C) has the lowest oxidation potential.",
+                "(B) is the least active electrode.",
+                "(C) electrode mass increases."
+            ],
+            answer: 2,
+            why: "الإلكترونات بتتحرك من (A) لـ (B) ومن (C) لـ (B)، يعنى (B) هو الكاثود فى الخليتين وده معناه إنه أقل الفلزات نشاطًا (أعلى جهد اختزال). ومن فرق الجهد: جهد B أعلى من A بـ ٠٫٩٠ وأعلى من C بـ ١٫١١، فـ C هو الأنشط وأقوى عامل مختزل وكتلته بتقل لأنه أنود.",
+            scored: true
+        },
     ],
-    skipped: "الأسئلة ١١ و٢٦ و٣١ و٣٩ فيها رسومات وبيانات لسه محتاجة مراجعة على صورة صفحة الـPDF، والسؤالين ٤٥ و٤٦ مقالى. والأسئلة ٨ و٢٥ نصها فى الورقة الأصلى مش مكتمل. والأسئلة ٤ و١٨ و٢٤ و٤١ و٤٢ منشورة ومعلّمة «غير محسوب»."
+    skipped: "السؤالين ٤٥ و٤٦ مقالى. والأسئلة ٨ و٢٥ نصها فى الورقة الأصلى مش مكتمل. والأسئلة ٤ و١٨ و٢٤ و٤١ و٤٢ منشورة ومعلّمة «غير محسوب»."
 };

@@ -2168,6 +2168,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الجغرافيا-السياسية",
                         "name": "الجغرافيا السياسية",
+                    "bankId": "geo3s-t1",
                         "resources": [
                             {
                                 "label": "الجغرافيا السياسية",
