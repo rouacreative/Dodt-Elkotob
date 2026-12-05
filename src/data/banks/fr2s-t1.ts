@@ -9831,7 +9831,7 @@ export const bank: Bank = {
                 "viendront"
             ],
             answer: 0,
-            explain: "تمرين ص١٢٤ ex.1: بعد فعل قول في الماضي، فعل التمني « aimerions » يبقى في الـ conditionnel، والفعل التابع له يبقى في الـ subjonctif الحاضر « viennent » لأن الرغبة ما زالت قائمة، لا في الشرطي ولا في المستقبل."
+            explain: "التمرين الأول في ص١٢٤: بعد فعل قول في الماضي، فعل التمني « aimerions » يبقى في الـ conditionnel، والفعل التابع له يبقى في الـ subjonctif الحاضر « viennent » لأن الرغبة ما زالت قائمة، لا في الشرطي ولا في المستقبل."
         },
         {
             id: "fr2seval-989",
@@ -9847,7 +9847,7 @@ export const bank: Bank = {
                 "pourrions"
             ],
             answer: 1,
-            explain: "ص١٢٤ ex.1: « ... et ils souhaitent que nous puissions bientôt nous voir. » تعبير الرغبة « souhaitent que » يطلب الـ subjonctif، وصيغة « pouvoir » مع « nous » هي « puissions »، لا المضارع ولا المستقبل."
+            explain: "التمرين الأول في ص١٢٤: « ... et ils souhaitent que nous puissions bientôt nous voir. » تعبير الرغبة « souhaitent que » يطلب الـ subjonctif، وصيغة « pouvoir » مع « nous » هي « puissions »، لا المضارع ولا المستقبل."
         },
         {
             id: "fr2seval-990",
@@ -9879,7 +9879,7 @@ export const bank: Bank = {
                 "aille"
             ],
             answer: 3,
-            explain: "ص١٢٤ ex.1: بعد تعبير الشعور « ils sont contents que » يلزم الـ subjonctif، وصيغة « aller » هي « aille ». والـ indicatif « va » والمستقبل « ira » لا يصلحان بعد هذا التعبير."
+            explain: "التمرين الأول في ص١٢٤: بعد تعبير الشعور « ils sont contents que » يلزم الـ subjonctif، وصيغة « aller » هي « aille ». والـ indicatif « va » والمستقبل « ira » لا يصلحان بعد هذا التعبير."
         },
         {
             id: "fr2seval-992",
@@ -9911,7 +9911,7 @@ export const bank: Bank = {
                 "soient / peuvent"
             ],
             answer: 1,
-            explain: "ص١٢٤ ex.3c: « Je regrette que » تعبير شعور يطلب الـ subjonctif في الفعلين معًا: « soient » و« puissent ». ولا يجوز الخلط بين الـ subjonctif والـ indicatif في الجملتين المنسوقتين."
+            explain: "التمرين الثالث (ج) في ص١٢٤: « Je regrette que » تعبير شعور يطلب الـ subjonctif في الفعلين معًا: « soient » و« puissent ». ولا يجوز الخلط بين الـ subjonctif والـ indicatif في الجملتين المنسوقتين."
         },
         {
             id: "fr2seval-994",
@@ -9927,7 +9927,7 @@ export const bank: Bank = {
                 "fasses"
             ],
             answer: 2,
-            explain: "ص١٢٤ ex.3e: التعبير « faire mieux de » يُستعمل في الـ conditionnel للنصيحة أو اللوم: « Tu ferais mieux de prendre le métro. » و« feras » مستقبل و« fasses » subjonctif، ولا يصلحان هنا."
+            explain: "التمرين الثالث (هـ) في ص١٢٤: التعبير « faire mieux de » يُستعمل في الـ conditionnel للنصيحة أو اللوم: « Tu ferais mieux de prendre le métro. » و« feras » مستقبل و« fasses » subjonctif، ولا يصلحان هنا."
         },
         {
             id: "fr2seval-995",
@@ -9943,7 +9943,7 @@ export const bank: Bank = {
                 "utiliserait"
             ],
             answer: 3,
-            explain: "ص١٢٤ ex.3g: بعد فعل قول في الماضي، المستقبل يتحوّل إلى شرطي: « a annoncé ... qu'on utiliserait ». والـ imparfait « utilisait » يصلح للوصف لا للإعلان عن أمر مستقبلي."
+            explain: "التمرين الثالث (ز) في ص١٢٤: بعد فعل قول في الماضي، المستقبل يتحوّل إلى شرطي: « a annoncé ... qu'on utiliserait ». والـ imparfait « utilisait » يصلح للوصف لا للإعلان عن أمر مستقبلي."
         },
         {
             id: "fr2seval-996",
@@ -9959,7 +9959,7 @@ export const bank: Bank = {
                 "consommera"
             ],
             answer: 0,
-            explain: "ص١٢٤ ex.3g: الفعل « a expliqué » في الماضي، والوصف المستمر في الماضي يكون في الـ imparfait: « on consommait sans compter ». أما الشرطي فيعبّر عن أمر آتٍ، ولا يناسب « depuis quelques années »."
+            explain: "التمرين الثالث (ز) في ص١٢٤: الفعل « a expliqué » في الماضي، والوصف المستمر في الماضي يكون في الـ imparfait: « on consommait sans compter ». أما الشرطي فيعبّر عن أمر آتٍ، ولا يناسب « depuis quelques années »."
         },
         {
             id: "fr2seval-997",
@@ -10920,6 +10920,198 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "التمرين الثالث (ي) في ص١٢٠: الوصف في الماضي (« hier soir ») يقتضي الـ imparfait في الفعلين، مع عود الضمير في الفعل الانعكاسي « se retenir »: « je me retenais de fumer devant elle et j'attendais la fin de la soirée ». والـ passé composé يحكي حدثًا منتهيًا لا حالة مستمرة."
+        },
+        {
+            id: "fr2seval-1040",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "le sujet et le destinataire",
+            level: "متوسط",
+            text: "Quel est le sujet de ce texte ?",
+            options: [
+                "les atouts et les conditions d'une année d'études à l'étranger",
+                "les difficultés des universités françaises",
+                "le niveau des étudiants étrangers en France",
+                "les bourses accordées aux lycéens"
+            ],
+            answer: 0,
+            explain: "العنوان نفسه « Étudier à l'étranger : une formule gagnante » والنص كلّه يعرض مزايا الدراسة في الخارج (« de nombreux atouts ») ثم شروطها: الملف، والانتقاء، واختيار البلد. فالنص لا يتحدّث عن الجامعات الفرنسية ولا عن مستوى الطلاب الأجانب ولا عن منح الثانويين."
+        },
+        {
+            id: "fr2seval-1041",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "le sujet et le destinataire",
+            level: "متوسط",
+            text: "À qui ce texte s'adresse-t-il ?",
+            options: [
+                "aux professeurs de langues étrangères",
+                "aux étudiants qui envisagent d'étudier à l'étranger",
+                "aux parents des élèves de seconde",
+                "aux directeurs des universités d'accueil"
+            ],
+            answer: 1,
+            explain: "النص مأخوذ من مجلة L'Étudiant ويقدّم نصائح عملية موجهة إلى الطالب نفسه: « Déposer un dossier », « poser sa candidature autour du mois de mars », « choisir les modules à suivre ». فالمخاطَب هو الطالب الذي يفكّر في الدراسة بالخارج."
+        },
+        {
+            id: "fr2seval-1042",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "le coût de la formule",
+            level: "متوسط",
+            text: "Cette formule d'études coûte-t-elle très cher, d'après le texte ?",
+            options: [
+                "oui, il faut payer l'université d'accueil",
+                "oui, sauf si l'on obtient une équivalence au retour",
+                "non, car un programme d'échanges permet de partir sans se ruiner",
+                "non, car l'État prend tous les frais en charge"
+            ],
+            answer: 2,
+            explain: "النص: « une bonne solution : un programme d'échanges qui permet d'effectuer une année d'études à l'étranger sans se ruiner… ». وذكر البورصة (« Vous pouvez bénéficier d'une bourse ») يخفّف الكلفة، لكن النص لا يقول إن الدولة تتحمّل كل المصاريف. أما « l'équivalence » فتخصّ الاعتراف بالدراسة لا المال."
+        },
+        {
+            id: "fr2seval-1043",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "les expressions du texte",
+            level: "متوسط",
+            text: "Que signifie « étudier à la loupe » ?",
+            options: [
+                "examiner rapidement",
+                "apprendre par cœur",
+                "étudier sans aucun intérêt",
+                "examiner avec attention"
+            ],
+            answer: 3,
+            explain: "جدول التمرين الثاني في ص١٢٠ يقابل « étudier à la loupe » بـ « examiner, étudier avec attention ». والتعبير مأخوذ من العدسة المكبّرة: النظر في الشيء عن قرب وبتمعّن، لا بسرعة ولا حفظًا."
+        },
+        {
+            id: "fr2seval-1044",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "les expressions du texte",
+            level: "متوسط",
+            text: "Que signifie « un vœu » dans ce texte ?",
+            options: [
+                "un choix",
+                "une prière",
+                "un regret",
+                "un ordre"
+            ],
+            answer: 0,
+            explain: "جدول ص١٢٠ يقابل « un vœu » بـ « un choix ». وفي النص: « Les mieux classés obtiennent leur premier vœu », أي اختيارهم الأول في قائمة الرغبات، لا دعاء ولا ندمًا."
+        },
+        {
+            id: "fr2seval-1045",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "les expressions du texte",
+            level: "متوسط",
+            text: "Que signifie « faute de candidats » ?",
+            options: [
+                "grâce aux candidats",
+                "par manque de candidats",
+                "malgré les candidats",
+                "auprès des candidats"
+            ],
+            answer: 1,
+            explain: "جدول ص١٢٠ يقابل « faute de » بـ « par manque de ». والنص: « les bourses ne sont pas distribuées faute de candidats pour certaines destinations »، أي لعدم وجود مترشّحين لا بفضلهم ولا على الرغم منهم."
+        },
+        {
+            id: "fr2seval-1046",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "les expressions du texte",
+            level: "متوسط",
+            text: "Que signifie « être au fait des critères de sélection » ?",
+            options: [
+                "être très bon dans la matière étudiée",
+                "être déjà dans les premiers sélectionnés",
+                "bien connaître l'organisation de la sélection des étudiants",
+                "avoir déjà déposé son dossier de candidature"
+            ],
+            answer: 2,
+            explain: "التمرين الثالث (د) في ص١٢٠ يعطي الجواب: « Bien connaître l'organisation de la sélection des étudiants ». و« être au fait de » تعني الإلمام بالأمر ومعرفته، لا التفوّق في المادة ولا الفوز بالانتقاء."
+        },
+        {
+            id: "fr2seval-1047",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "les expressions du texte",
+            level: "متوسط",
+            text: "Que signifie « choisir en conséquence » ?",
+            options: [
+                "faire un choix au hasard",
+                "faire un choix selon ses goûts personnels",
+                "faire un choix le plus vite possible",
+                "faire un choix en fonction des données"
+            ],
+            answer: 3,
+            explain: "التمرين الثالث (ز) في ص١٢١: « choisir en conséquence » = « faire un choix en fonction de données ». والسياق يوضّح ذلك: « mieux vaut regarder de près la liste des postes octroyés par pays et choisir en conséquence »، أي بناءً على أرقام المقاعد لا عشوائيًا ولا بحسب المزاج."
+        },
+        {
+            id: "fr2seval-1048",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٥–١١٧)",
+            topic: "les expressions du texte",
+            level: "متوسط",
+            text: "Que signifie « choisir un pays peu couru » ?",
+            options: [
+                "faire le choix d'un pays peu recherché",
+                "préférer un pays où l'on fait du sport",
+                "faire la course pour partir le plus tôt",
+                "choisir le pays le plus demandé"
+            ],
+            answer: 0,
+            explain: "التمرين الثالث (و) في ص١٢١: « choisir un pays peu couru » = « faire le choix d'un pays peu recherché ». و« couru » هنا بمعنى مطلوب ومقصود بكثرة، وضدّه « le plus demandé »، لا علاقة له بالرياضة ولا بالسرعة."
+        },
+        {
+            id: "fr2seval-1049",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "l'organisation du plan",
+            level: "متوسط",
+            text: "Quel organisme a été créé pour coordonner et piloter ce plan ?",
+            options: [
+                "l'Institut national de la recherche médicale",
+                "l'Institut national du cancer",
+                "le ministère de la Recherche",
+                "l'Union internationale contre le cancer"
+            ],
+            answer: 1,
+            explain: "النص: « Ce plan sera coordonné et piloté stratégiquement par l'Institut national du cancer, créé à cette occasion. » فالجهاز المذكور باسمه هو المعهد الوطني للسرطان، ولم يذكر النص أي مؤسسة أخرى من هذه الخيارات."
+        },
+        {
+            id: "fr2seval-1050",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "l'organisation du plan",
+            level: "متوسط",
+            text: "Le plan comporte-t-il uniquement des mesures d'organisation ?",
+            options: [
+                "oui, uniquement des mesures d'organisation",
+                "non, il ne comporte aucune mesure d'organisation",
+                "non, il comporte aussi des mesures de moyens",
+                "oui, mais il ne comporte aucune mesure de prévention"
+            ],
+            answer: 2,
+            explain: "الفقرة الأخيرة: « Le plan privilégie donc des mesures d'organisation. Mais il comporte néanmoins des mesures de moyens : remise à niveau d'équipements techniques, amélioration à l'accès de traitements innovants… ». فـ « néanmoins » تنفي الحصر في التنظيم وحده."
+        },
+        {
+            id: "fr2seval-1051",
+            unit: "Évaluation — تقييم نهاية الترم الأول",
+            lesson: "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٢–١١٤)",
+            topic: "le budget du plan",
+            level: "متوسط",
+            text: "Que signifie « un effort financier qui risque d'être bien juste au regard des enjeux » ?",
+            options: [
+                "un budget largement suffisant pour le programme",
+                "un budget déjà entièrement dépensé",
+                "un budget refusé par le gouvernement",
+                "un budget qui pourrait ne pas suffire aux besoins"
+            ],
+            answer: 3,
+            explain: "التمرين الرابع (ب) في ص١١٤ يطلب شرح العبارة، ومعناها أنّ المبلغ المخصّص (٦٤٠ مليون يورو) قد يكون أقلّ من المطلوب بالنظر إلى حجم المشكلة والبرنامج: « bien juste » أي بالكاد يكفي، و« risque » تفيد الاحتمال لا اليقين."
         }
     ]
 };

@@ -26,6 +26,13 @@ set('fr2seval-977', 'options', q => {
 set('fr2seval-989', 'explain', q => {
   q.explain = q.explain.replace('ص٤٢٤', 'ص١٢٤');
 });
+const fixEx = (id) => set(id, 'explain', q => {
+  const ord = { '1': 'الأول', '3': 'الثالث' };
+  const let_ = { c: 'ج', e: 'هـ', g: 'ز' };
+  q.explain = q.explain.replace(/(تمرين\s*)?ص١٢٤\s*ex\.(\d)([a-z])?/g, (m, pre, n, l) =>
+    'التمرين ' + (ord[n] || n) + (l ? ' (' + (let_[l] || l) + ')' : '') + ' في ص١٢٤');
+});
+['fr2seval-988','fr2seval-989','fr2seval-991','fr2seval-993','fr2seval-994','fr2seval-995','fr2seval-996'].forEach(fixEx);
 set('fr2seval-1036', 'options', q => {
   q.options = q.options.map(o => o.replace(/^à la /, 'la ').replace(/^à /, '').replace(/^au /, 'le ').replace(/^aux /, 'les '));
 });
