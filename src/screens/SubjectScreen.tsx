@@ -3,7 +3,8 @@ import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
 import { ar } from '../lib/text';
-import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, examVariants, groupLessons, paperMarks, paperMinutes } from '../lib/quiz';
+import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, examVariants, groupLessons, paperMarks } from '../lib/quiz';
+import { PAPER_HEADERS } from '../data/papers/examInfo';
 import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
 
@@ -11,6 +12,8 @@ export type SubjectTab = 'lessons' | 'exams' | 'books';
 
 function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string) => void }) {
     const ours = paper.kind === 'ours';
+    const header = PAPER_HEADERS[paper.id];
+    const minutes = paper.minutes || (header ? header.minutes : undefined);
     return <button type="button" className="bwq-paper" onClick={() => onPaper(paper.id)}>
         <span className="bwq-paper-head">
             <span className="bwq-paper-title">{paper.title}</span>
@@ -18,8 +21,8 @@ function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string
         </span>
         <span className="bwq-paper-meta">
             <span className="bwq-paper-n">{ar(paper.questions.length)} سؤال</span>
-            <span>{ar(paperMinutes(paper))} دقيقة</span>
-            <span>{ar(paperMarks(paper))} درجة</span>
+            {minutes ? <span>{ar(minutes)} دقيقة</span> : <span>الزمن مش محدد فى الورقة</span>}
+            <span>{ar(paperMarks(paper))} درجة محسوبة</span>
         </span>
     </button>;
 }
