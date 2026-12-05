@@ -1689,6 +1689,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الكيمياء",
                         "name": "الكيمياء",
+                    "bankId": "chem2s-t1",
                         "resources": [
                             {
                                 "label": "الكيمياء باللغة العربية",
