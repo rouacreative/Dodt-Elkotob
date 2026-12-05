@@ -361,6 +361,123 @@ export const paper: ModelPaper = {
             why: "ضغط N2 = ٣٫٢ − (٢ + ١) = ٠٫٢ ضغط جوى. وKp = (pN2 × pO2²) ÷ pNO2² = (٠٫٢ × ١) ÷ ٤ = ٠٫٠٥.",
             scored: true
         },
+        {
+            n: 19,
+            text: "An electric current is passed through a copper (II) nitrate solution using a pure copper electrode connected to the positive pole of the battery and an iron electrode connected to the negative pole. Which of the following is true when the electric current is passed?",
+            options: [
+                "The concentration of nitrate ions in the solution increases while the concentration of copper ions remains constant.",
+                "Copper ions are reduced at the cathode, and the solution remains electrically neutral.",
+                "The concentration of copper ions increases while the concentration of nitrate ions in the solution decreases.",
+                "The copper at the anode is oxidized, and the total charge of the solution becomes positive."
+            ],
+            answer: 1,
+            why: "الأنود نحاس بيسيح ويتأكسد Cu → Cu2+ + 2e، وعند الكاثود أيونات النحاس بتختزل وتترسب، فتركيز أيونات النحاس ثابت تقريبًا وتركيز النترات ثابت، والمحلول بيفضل متعادل كهربيًا.",
+            scored: true
+        },
+        {
+            n: 20,
+            text: "Three electrolytic cells are connected in series, each containing inert electrodes and the following electrolytes: molten Al2O3, molten Mg3N2 and molten NaCl. Which of the following represents the ratio between the volumes of the gases emitted from these cells (oxygen : nitrogen : chlorine)?",
+            options: [
+                "2 : 3 : 1",
+                "0.166 : 0.250 : 0.330",
+                "1 : 2 : 3",
+                "0.250 : 0.166 : 0.500"
+            ],
+            answer: 3,
+            why: "الخلايا على التوالى فكمية الكهرباء واحدة. عدد مولات الغاز = Q ÷ (nF): الأكسجين ٤ إلكترونات للمول، النيتروجين ٦، الكلور ٢. فالنسبة ١/٤ : ١/٦ : ١/٢ = ٠٫٢٥٠ : ٠٫١٦٦ : ٠٫٥٠٠.",
+            scored: true
+        },
+        {
+            n: 21,
+            text: "The following reaction occurs in a galvanic half-cell: X(n+) + ne- = X. Which of the following represents element (X) and the use of this cell?",
+            options: [
+                "Hg, ear phones",
+                "Pb, medical devices",
+                "H2, drinking water for astronauts",
+                "O2, spacecraft"
+            ],
+            answer: 2,
+            why: "صف H2 (خلية الوقود) مشهور بأنه بيدى ماء صالح للشرب لرواد الفضاء، لكن صف الزئبق كمان ممكن يتحلّى على سماعات الأذن، ففيه أكتر من احتمال صح والسؤال غير محسوب.",
+            scored: false
+        },
+        {
+            n: 22,
+            text: "Which of the following is correct during the discharge of a lithium ion cell?",
+            options: [
+                "Lithium ions move from the positive electrode to the negative electrode.",
+                "Electrons move from the positive electrode to the negative electrode.",
+                "Lithium ions move to the negative electrode.",
+                "Lithium ions move to the positive electrode."
+            ],
+            answer: 3,
+            why: "أثناء التفريغ الإلكترونات بتتحرك من الأنود (السالب) للكاثود (الموجب) فى الدايرة الخارجية، وأيونات الليثيوم بتتحرك جوه الخلية ناحية القطب الموجب.",
+            scored: true
+        },
+        {
+            n: 27,
+            text: "Two compounds (X, Y) have the following formulas: X is C2H5C(CH3)=CH2 and Y is CH3CH=C(CH3)2. Which of the following is the IUPAC name for the compounds formed by the addition of hydrogen bromide to compounds X and Y?",
+            options: [
+                "2-bromo-2-methyl pentane and 2-bromo-2-methyl butane",
+                "2-bromo-2-methyl pentane and 2-bromo-3-methyl pentane",
+                "2-bromo-4-methyl butane and 1-bromo-3-methyl butane",
+                "2-bromo-3-methyl butane and 2-bromo-2-methyl butane"
+            ],
+            answer: 0,
+            why: "الإضافة بتمشى على قاعدة ماركونيكوف (الهيدروجين على الكربون اللى عليه هيدروجين أكتر): X (٢-ميثيل-١-بنتين) بيدى ٢-برومو-٢-ميثيل بنتان، وY (٢-ميثيل-٢-بيوتين) بيدى ٢-برومو-٢-ميثيل بيوتان.",
+            scored: true
+        },
+        {
+            n: 33,
+            text: "All of the following are intermetallic compounds except:",
+            options: [
+                "Cementite",
+                "Brass",
+                "Duralumin",
+                "Lead and gold"
+            ],
+            answer: 3,
+            why: "السمنتيت والبراس والدورالومين مركبات بين فلزية (سبائك)، أما الرصاص والذهب فمابيتسبكوش مع بعض ومابيكوّنوش مركب بين فلزى.",
+            scored: true
+        },
+        {
+            n: 34,
+            text: "Coke plays the role of a reducing agent in extracting zinc from its ores: 2ZnO + C = 2Zn + CO. Which of the following materials plays the same role as coke in extracting iron?",
+            options: [
+                "A mixture of (CO + H2)",
+                "Methane gas",
+                "Coke",
+                "A mixture of (CO2 + H2O)"
+            ],
+            answer: 0,
+            why: "فى الفرن العالى اختزال أكسيد الحديد بيتم بغازى أول أكسيد الكربون والهيدروجين الناتجين من احتراق الكوك وتفاعل بخار الماء، فهما العاملان المختزلان الفعليان.",
+            scored: true
+        },
+        {
+            n: 35,
+            text: "44.8 g of potassium hydroxide was dissolved in water to make 500 mL of solution. 10 mL of this solution was titrated using 0.2 M sulphuric acid. Which of the following represents the volume of the consumed acid? [K=39, H=1, O=16]",
+            options: [
+                "8 mL",
+                "40 mL",
+                "180 mL",
+                "160 mL"
+            ],
+            answer: 1,
+            why: "كتلة المول KOH = ٥٦ جم، فعدد المولات = ٤٤٫٨ ÷ ٥٦ = ٠٫٨ مول فى ٥٠٠ مل أى ١٫٦ مولر. فى ١٠ مل فيه ٠٫٠١٦ مول KOH، و2KOH + H2SO4 يعنى عدد مولات الحمض ٠٫٠٠٨، والحجم = ٠٫٠٠٨ ÷ ٠٫٢ = ٠٫٠٤ لتر = ٤٠ مل.",
+            scored: true
+        },
+        {
+            n: 36,
+            text: "1.437 g of ZnSO4.xH2O was dissolved in water, and then barium chloride solution was added, and 1.165 g of barium sulphate precipitated. Which of the following represents the molecular formula of hydrated zinc sulphate? [Zn=65.4, Ba=137.3, S=32, O=16]",
+            options: [
+                "ZnSO4.5H2O",
+                "ZnSO4.6H2O",
+                "ZnSO4.7H2O",
+                "ZnSO4.8H2O"
+            ],
+            answer: 2,
+            why: "كتلة مول BaSO4 = ٢٣٣٫٣ جم، فعدد المولات = ١٫١٦٥ ÷ ٢٣٣٫٣ = ٠٫٠٠٥ مول = عدد مولات الملح المتهدرت. كتلة المول = ١٫٤٣٧ ÷ ٠٫٠٠٥ = ٢٨٧٫٤ جم، وZnSO4 = ١٦١٫٤، فالماء = ١٢٦ جم = ٧ مولات، أى ZnSO4.7H2O.",
+            scored: true
+        },
     ],
     skipped: "الأسئلة اللي فيها رسومات أو جداول أو نص ناقص (١٠، ١١، ١٩، ٢٥، ٣٧، ٣٨، ٤١، ٤٣ وغيرها) مش منشورة لحد ما تراجع على صفحة الـPDF. والسؤال ٣٢ منشور ومعلّم «غير محسوب»."
 };
