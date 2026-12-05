@@ -611,3 +611,22 @@
 
 - **his-sec3-model-4** (`sec-3--his--model-4-633be287.json`): 44 MCQs, `kind: 'ours'`, one section «الأسئلة الموضوعية», marks 1 uniform, no minutes and no total because the borrowed official history paper prints neither. Worker's design note kept verbatim: chapter 8 as the centre (26 items), tail of chapter 7 for the rest, because chapter 8 is three pages. Validated: 44 items, 4 options each, answer in range, no duplicate options, no duplicate stems, no Latin digits or letters in Arabic text, zero stem overlap with his-sec3-model-1/2/3 and hist-sec3-m2. Papers: 68 → 69.
 - **statistics-sec3-m1** (English-medium statistics model 1): header read on `Statistics_EN__3_Secondary_1.pdf` p2 — «Second: Multiple choice questions two marks for each item» starts at Q11. Marks set: Q1-10 = 1, Q11 onward = 2. Paper runs 27 questions on the sheet; our file carries 34, the extra ones follow the same scheme.
+
+## 2026-12-05 — the thirteen-paper marks sweep finished
+
+Every boundary below was read off the paper's own page, not assumed:
+
+| paper | section 1 | section 2 | section 3 |
+| --- | --- | --- | --- |
+| puremath-sec3-m1 / m2, applied-sec3-m2, puremath-sec3-en1 | 1 mark Q1-10 | 2 marks Q11+ | — |
+| statistics-sec3-m1 (EN) | 1 mark Q1-10 | 2 marks Q11-33 | essays Q34-35 (not in file) |
+| statistics-sec3-en2 | 1 mark Q1-10 | 2 marks Q11-33 | essays Q34-35 (not in file) |
+| statistics-sec3-m2 | 1 mark Q1-10 | 2 marks Q11-33 | 2 marks Q34-35 |
+| eng-sec3-m1 | 1 mark Q1-27 | 2 marks Q28-39 | essay 2 marks Q40-41, essay 5 marks Q42+ |
+| eng-sec3-m2 | 1 mark Q1-27 | 2 marks Q28-39 | essay 2 marks Q40-41, essay 5 marks Q42+ |
+| physics-sec3-m1..m4 | 1 mark Q1-32 | 2 marks Q33+ | essays after |
+
+- Correction to my own earlier report: Statistics_EN_1 carries 33 MCQs on pages 1-7, not 27 — page 5 ends at Q27 and the paper continues. `statistics-sec3-m1` in the app holds exactly those 33 MCQs, so no item is scored at a rate the paper does not print. The "34 items" figure came from a bad grep count.
+- examInfo: ENGLISH_M2 gained its fourth section (essay, 5 marks) that the paper prints at Q42. Physics m1-m4 and English m1/m2 now carry the note «الزمن مش مكتوب في الورقة» — none of those sheets prints a time.
+- Verified in the built site, one full paper run each: all thirteen now show a score, none shows «درجات الورقة مش محمّلة». Totals: puremath m1 11, m2 24, applied-m2 18, puremath-en1 22, statistics m1 56, m2 49, en2 55, eng m1 43, m2 51, physics m1 53, m2 51, m3 53, m4 51.
+- Known gap, not a marks issue: `eng-sec3-m1` holds the sheet's MCQs through printed Q35 (35 items); printed Q36-39 are not in the file.

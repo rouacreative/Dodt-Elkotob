@@ -23,6 +23,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "marginalized groups = groups lacking equal opportunities",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -37,6 +38,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "underestimate the difficulty = not realise how hard it is",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -51,6 +53,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "overcast sky explains why the sun could not be seen",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -65,6 +68,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "a hungry baby moans",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -79,6 +83,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "chicks hatch from eggs",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -93,6 +98,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "cars produce emissions",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -107,6 +113,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "raining cats and dogs = raining heavily",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -121,6 +128,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "past continuous for an action in progress at a past time",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -135,6 +143,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "the University of Oxford takes the definite article",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -149,6 +158,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "backshift present to past in reported speech",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -163,6 +173,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "remember + -ing for a past memory",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -177,6 +188,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "the holiday takes an unexpected turn with the old man",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -191,6 +203,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "the old man sat at the wooden table outside the restaurant",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -205,6 +218,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "the owner calls him the village mysterious man",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -219,6 +233,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "middle part = meeting the old man who told his past",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -233,6 +248,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "he changes his mind when his past is revealed",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -247,6 +263,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "excited but shocked at hearing true details",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -261,6 +278,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "from disbelief to surprise across the story",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -275,6 +293,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "he vanishes before Mr Hassan returns so as not to be seen",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -289,6 +308,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "renewable energy can replace fossil fuels sustainably",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -303,6 +323,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "writer urges recognition and action on resource depletion",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -317,6 +338,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "solar power comes from sunlight",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -331,6 +353,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "renewables depend on weather conditions",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -345,6 +368,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "the passage informs",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -359,6 +383,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "the passage implies continued growth",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -373,6 +398,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "Iceland is the geothermal example",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -387,6 +413,7 @@ export const paper: ModelPaper = {
             answer: null,
             why: "summary of paragraph 2 needs the passage text; not verified, so unscored",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -401,6 +428,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "past continuous needed for the interrupted action: were watching",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -415,6 +443,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "no comma needed in a defining relative clause",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -429,6 +458,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "'that you gave me' is a relative clause",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -443,6 +473,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "third conditional kept, backshifted reporting",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -457,6 +488,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "past continuous interrupted by past simple",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -471,6 +503,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "dangling modifier fixed: the runner is I",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -485,6 +518,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "'does' here is emphatic",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -499,6 +533,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "causative have + object + past participle",
             passage: "",
+            marks: 2,
             scored: true
         }
     ],

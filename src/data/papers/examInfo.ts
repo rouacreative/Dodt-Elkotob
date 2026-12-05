@@ -27,6 +27,7 @@ const ENGLISH_M2 = [
     { title: 'أولاً: موضوعية', marks: 1 },
     { title: 'ثانياً: موضوعية', marks: 2 },
     { title: 'ثالثاً: مقالية', marks: 2 },
+    { title: 'رابعاً: مقالية', marks: 5 },
 ];
 
 const ESSAY_ONLY = [{ title: 'قسم مقالي (الدرجات غير مذكورة)' }];
@@ -41,12 +42,12 @@ export const PAPER_HEADERS: Record<string, PaperHeader> = {
     'statistics-sec3-m1': { minutes: 180, sections: OBJECTIVE_2 },
     'statistics-sec3-m2': { minutes: 180, sections: OBJECTIVE_2 },
     'statistics-sec3-en2': { minutes: 180, sections: OBJECTIVE_2 },
-    'eng-sec3-m1': { sections: ENGLISH_M1 },
-    'eng-sec3-m2': { sections: ENGLISH_M2 },
-    'physics-sec3-m1': { sections: OBJECTIVE_2 },
-    'physics-sec3-m2': { sections: OBJECTIVE_2 },
-    'physics-sec3-m3': { sections: OBJECTIVE_2 },
-    'physics-sec3-m4': { sections: OBJECTIVE_2 },
+    'eng-sec3-m1': { sections: ENGLISH_M1, note: 'الزمن مش مكتوب في الورقة' },
+    'eng-sec3-m2': { sections: ENGLISH_M2, note: 'الزمن مش مكتوب في الورقة' },
+    'physics-sec3-m1': { sections: OBJECTIVE_2, note: 'الزمن مش مكتوب في الورقة' },
+    'physics-sec3-m2': { sections: OBJECTIVE_2, note: 'الزمن مش مكتوب في الورقة' },
+    'physics-sec3-m3': { sections: OBJECTIVE_2, note: 'الزمن مش مكتوب في الورقة' },
+    'physics-sec3-m4': { sections: OBJECTIVE_2, note: 'الزمن مش مكتوب في الورقة' },
     'chem-sec3-m1': { sections: ESSAY_ONLY, note: 'الترويسة فيها قسم مقالي بدون درجات مكتوبة.' },
     'chem-sec3-m2': { sections: ESSAY_ONLY, note: 'الترويسة فيها قسم مقالي بدون درجات مكتوبة.' },
     'chem-sec3-m3': { sections: ESSAY_ONLY, note: 'الترويسة فيها قسم مقالي بدون درجات مكتوبة.' },

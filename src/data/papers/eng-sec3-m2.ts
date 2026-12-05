@@ -23,6 +23,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "«the … posed by the rising Nile» محتاج اسم، و«challenges» هى الاسم الوحيد بين الاختيارات.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -37,6 +38,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "troubleshoot = يشخّص المشكلة ويحدد سببها، يعنى diagnose.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -51,6 +53,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "«severe climate changes … effects» يعنى تأثيرات عميقة، profound.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -65,6 +68,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "«accurate … of the project» التنفيذ الدقيق للمشروع = implementation.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -79,6 +83,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "implications هنا بمعنى إشارات/تلميحات، hints.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -93,6 +98,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "«got myself entangled in problems» يعنى اتورّط فيها.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -107,6 +113,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "«pretended not to have noticed» = turn a blind eye (يغضّ الطرف).",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -121,6 +128,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "«invest in innovations rather than in capital» = يستثمر فى الابتكار.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -135,6 +143,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "الطلبة بيدأوا التحضير من فترة والنتيجة ظاهرة دلوقتى، فالمضارع التام المستمر have been preparing.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -149,6 +158,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "بعد ordered that مع تحويل الكلام لغير مباشر: «had to be carried out» هى الصيغة السليمة.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -163,6 +173,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "get something done: «get all reports typed» يعنى يخلّى التقارير تتكتب.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -177,6 +188,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "عنوان مناسب: حياة ضاعت ودرس اتاخد — A life lost, a lesson learned.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -191,6 +203,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "النص: «a pedestrian stepped off the pavement» = حد نزل فى الطريق فجأة.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -205,6 +218,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "الفقرة الأخيرة عن الإشارات والتحذير، فالجملة الملخِّصة هى (c).",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -219,6 +233,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "«One person killed, one car damaged» = وفاة واحدة وعربية اتخربت.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -233,6 +248,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "النص: كان ممكن نتجنّبها لو الناس اتبعت القواعد التلاتة.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -247,6 +263,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "كل ما التشويش يزيد، كل ما التحكم فى العربية يقل.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -261,6 +278,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "السواق كان مشتت والمشاة مش منتبهين: الاتنين ما كانوش مركّزين فى الطريق.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -275,6 +293,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "صورة الدم على التراب مشهد موجع، painful.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -289,6 +308,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "الفكرة الأساسية: إنه حسّ إنه جزء من العرض نفسه وهو متفرج.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -303,6 +323,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "«We all laughed» = الفكرة ضحّكت الكل.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -317,6 +338,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "الفقرة التانية: حاول يساعد راجل فى الممر فاتحرج.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -331,6 +353,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "الراجل فى الممر كان بيمثّل دور فى المسرحية.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -345,6 +368,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "لو قال السر، المسرحية كانت هتتخرب (he would have ruined the play).",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -359,6 +383,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "الدرس العملى: المرة الجاية يتجنب يقعد جنب الممر.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -373,6 +398,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "النص: الراجل كمل تمثيله والناس عجبتها المشهد، فـ (a).",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -387,6 +413,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "اللى نتعلمه: المواقف المحرجة بتعلّمنا حاجة.",
             passage: "",
+            marks: 1,
             scored: true
         },
         {
@@ -401,6 +428,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "«wanted to know what I had done» — سؤال غير مباشر بترتيب الجملة العادى.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -415,6 +443,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "causative: «shall I get it made for you» = أعمله لك.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -429,6 +458,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "الصيغة الصح: Ali, my best friend, is thirty years old.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -443,6 +473,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "التمثال هو اللى اتعجب منه الزوار: was admired by.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -457,6 +488,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "فى الإيميل الرسمى مايصحّش تحيّات ودّية زى Hi/What's up، إنما تعرّف بنفسك وتوضح الموضوع.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -471,6 +503,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "«Must you use this slow laptop?» استنكار إنه لازم يستخدمه.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -485,6 +518,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "allow + مفعول + to + مصدر: allow anyone to violate the law.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -499,6 +533,7 @@ export const paper: ModelPaper = {
             answer: 2,
             why: "مفيش ناجين، فالاستنتاج القوى: must have been buried.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -513,6 +548,7 @@ export const paper: ModelPaper = {
             answer: 1,
             why: "(b) هى اللى فيها «أسرار الكون» و«لم يستطع مقاومة رغبته»، زى النص الإنجليزى بالظبط.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -527,6 +563,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "(a): يقال إن النقل البرى بدأ مع اختراع العجلة فى بلاد الرافدين… فكان يسير على قدميه أو يمتطى ظهر حيوان.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -541,6 +578,7 @@ export const paper: ModelPaper = {
             answer: 3,
             why: "(d) هى الترجمه السليمة: complex foundation… looking closely… patients. الباقى فيها locking / patience / signed.",
             passage: "",
+            marks: 2,
             scored: true
         },
         {
@@ -555,6 +593,7 @@ export const paper: ModelPaper = {
             answer: 0,
             why: "(a) هى الأدق: reasons for joining university… the majority… the real passion and interest.",
             passage: "",
+            marks: 2,
             scored: true
         }
     ],
