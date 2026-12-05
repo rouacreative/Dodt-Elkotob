@@ -6,8 +6,8 @@ export const bank: Bank = {
     grade: "الصف الثاني الثانوي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG)",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank",
+    unit: "الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG) + الوحدة الرابعة: Natural Disasters",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب + الوحدة الرابعة: ص٤٨–٥٨ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank | Listening exercises (emergency awareness audio and the disasters audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play and the report writing task were skipped because they are free production activities | The word-table exercises (suffixes, synonyms and antonyms) were skipped because their answers are not printed in the book",
     questions: [
         {
             id: "en2su1-901",
@@ -1736,6 +1736,550 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "الخاتمة القوية تترك للقارئ ما يفكر فيه أو تدعوه إلى التصرف."
+        },
+        {
+            id: "en2su4-901",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What has improved in weather prediction over the past century ?",
+            options: [
+                "scientists can now stop hurricanes",
+                "satellites are no longer needed",
+                "scientists can now predict many weather patterns with impressive accuracy",
+                "weather no longer changes"
+            ],
+            answer: 2,
+            explain: "التنبؤ بالطقس تقدم كثيرًا بفضل التقنية وفهم علم الغلاف الجوي، حتى أنه يتوقع أنماطًا كثيرة بدقة."
+        },
+        {
+            id: "en2su4-902",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which tools do meteorologists use to monitor weather ?",
+            options: [
+                "paper charts only",
+                "drones only",
+                "telescopes and microscopes",
+                "satellites, radar systems and computer models"
+            ],
+            answer: 3,
+            explain: "علماء الأرصاد يستخدمون الأقمار الصناعية وأنظمة الرادار ونماذج الحاسوب لرصد الحرارة والرياح والضغط والرطوبة."
+        },
+        {
+            id: "en2su4-903",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Why is hurricane prediction important ?",
+            options: [
+                "it stops the hurricane",
+                "governments can organize evacuations, hospitals can prepare and lives can be saved",
+                "it helps farmers sell crops",
+                "it reduces the price of electricity"
+            ],
+            answer: 1,
+            explain: "التنبؤ بمسار الإعصار يتيح تنظيم الإخلاء واستعداد المستشفيات، فينقذ الأرواح."
+        },
+        {
+            id: "en2su4-904",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Why can't scientists predict earthquakes like storms ?",
+            options: [
+                "because there are no scientists studying them",
+                "because they are caused by weather",
+                "because earthquakes happen only at sea",
+                "because seismic activity occurs deep beneath the Earth's surface with no clear warning signs"
+            ],
+            answer: 3,
+            explain: "الزلازل تحدث في أعماق الأرض نتيجة حركة الصفائح، ولا تسبقها علامات تحذير واضحة."
+        },
+        {
+            id: "en2su4-905",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What remains a major challenge even with advanced models ?",
+            options: [
+                "the exact intensity and timing of natural disasters",
+                "the cost of computers",
+                "the colour of the sky",
+                "the number of satellites"
+            ],
+            answer: 0,
+            explain: "حتى مع النماذج المتقدمة يبقى تحديد شدة الكارثة وتوقيتها بالضبط تحديًا كبيرًا."
+        },
+        {
+            id: "en2su4-906",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What should have been done years ago to reduce the impact of disasters ?",
+            options: [
+                "strong building rules, health and safety lessons and practice drills",
+                "moving all people to cities",
+                "stopping weather forecasts",
+                "building more airports"
+            ],
+            answer: 0,
+            explain: "النص يقول إن قواعد البناء القوية ودروس السلامة والتدريبات العملية كان يجب أن تكون موجودة منذ سنوات."
+        },
+        {
+            id: "en2su4-907",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « accuracy » mean ?",
+            options: [
+                "how correct or exact something is",
+                "the amount of water in the air",
+                "how strong something is",
+                "a practice activity"
+            ],
+            answer: 0,
+            explain: "كلمة accuracy تعني مدى الدقة والصحة."
+        },
+        {
+            id: "en2su4-908",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « humidity » mean ?",
+            options: [
+                "the strength of a storm",
+                "the depth of the sea",
+                "the amount of water in the air",
+                "the speed of wind"
+            ],
+            answer: 2,
+            explain: "الرطوبة هي كمية بخار الماء في الهواء."
+        },
+        {
+            id: "en2su4-909",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What are « tectonic plates » ?",
+            options: [
+                "types of storms",
+                "huge pieces of Earth's surface that move and cause earthquakes",
+                "safety rules for buildings",
+                "screens used by meteorologists"
+            ],
+            answer: 1,
+            explain: "الصفائح التكتونية قطع ضخمة من سطح الأرض تتحرك وتسبب الزلازل."
+        },
+        {
+            id: "en2su4-910",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What are « drills » ?",
+            options: [
+                "weather reports",
+                "tools used by doctors",
+                "practice activities to prepare for real emergencies",
+                "computer programs"
+            ],
+            answer: 2,
+            explain: "التدريبات (drills) أنشطة عملية للاستعداد للطوارئ الحقيقية."
+        },
+        {
+            id: "en2su4-911",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            topic: "Listening",
+            level: "متوسط",
+            text: "Why should families choose an out-of-state contact person ?",
+            options: [
+                "because they can send money",
+                "because they live closer",
+                "because they know the police",
+                "because long-distance calls often work when local calls do not"
+            ],
+            answer: 3,
+            explain: "في الكوارث تتعطل خطوط الهاتف المحلية، لذلك يُختار شخص خارج المدينة للتواصل."
+        },
+        {
+            id: "en2su4-912",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            topic: "Listening",
+            level: "متوسط",
+            text: "Where should copies of important documents be stored ?",
+            options: [
+                "in a backpack",
+                "in a waterproof container",
+                "in a bank vault",
+                "in the kitchen"
+            ],
+            answer: 1,
+            explain: "الوثائق المهمة تُحفظ في حاوية مقاومة للماء لحمايتها من الفيضان."
+        },
+        {
+            id: "en2su4-913",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            topic: "Listening",
+            level: "متوسط",
+            text: "What should families prepare before a disaster ?",
+            options: [
+                "a new car",
+                "a bank loan",
+                "an emergency kit with water, food, a flashlight and medicine",
+                "a big house"
+            ],
+            answer: 2,
+            explain: "الاستعداد يكون قبل الكارثة بتجهيز حقيبة طوارئ تحتوي ماءً وطعامًا ومصباحًا ودواءً."
+        },
+        {
+            id: "en2su4-914",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            topic: "Listening",
+            level: "متوسط",
+            text: "What is the main topic of the radio show في الدرس الثاني؟",
+            options: [
+                "the importance of non-local contacts only",
+                "preventing fires",
+                "creating family emergency plans",
+                "storing non-perishable food only"
+            ],
+            answer: 2,
+            explain: "موضوع الحلقة هو إعداد خطط طوارئ للأسرة والاستعداد قبل الكوارث."
+        },
+        {
+            id: "en2su4-915",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does « preparedness » mean ?",
+            options: [
+                "the habit of sleeping early",
+                "the state of being afraid",
+                "the act of travelling",
+                "the state of being ready for something, especially an emergency"
+            ],
+            answer: 3,
+            explain: "كلمة preparedness تعني حالة الاستعداد للطوارئ."
+        },
+        {
+            id: "en2su4-916",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
+            topic: "Grammar",
+            level: "سهل",
+            text: "What do comparative adjectives do ?",
+            options: [
+                "compare three or more things",
+                "describe only one thing",
+                "compare two things or people",
+                "replace verbs"
+            ],
+            answer: 2,
+            explain: "المقارنة (comparative) تُستخدم بين شيئين أو شخصين: taller, faster."
+        },
+        {
+            id: "en2su4-917",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "What do superlative adjectives do ?",
+            options: [
+                "give an order",
+                "describe a habit",
+                "compare only two things",
+                "show the highest degree among three or more things or people"
+            ],
+            answer: 3,
+            explain: "التفضيل (superlative) يُظهر أعلى درجة بين ثلاثة أو أكثر: the tallest."
+        },
+        {
+            id: "en2su4-918",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "How do we form the comparative of short adjectives like « tall » ?",
+            options: [
+                "add -er",
+                "add -est",
+                "use the most",
+                "use more"
+            ],
+            answer: 0,
+            explain: "الصفات القصيرة تأخذ er- في المقارنة وest- في التفضيل."
+        },
+        {
+            id: "en2su4-919",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "How do we form the superlative of long adjectives like « beautiful » ?",
+            options: [
+                "use more",
+                "add -er",
+                "use the most",
+                "add -est"
+            ],
+            answer: 2,
+            explain: "الصفات الطويلة تأخذ more في المقارنة وthe most في التفضيل."
+        },
+        {
+            id: "en2su4-920",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "What is the comparative and superlative of « good » ?",
+            options: [
+                "best and better",
+                "gooder and the goodest",
+                "more good and the most good",
+                "better and the best"
+            ],
+            answer: 3,
+            explain: "الصفة good شاذة: better في المقارنة وthe best في التفضيل."
+        },
+        {
+            id: "en2su4-921",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct answer: « The Nile is the ... river in the world. »",
+            options: [
+                "most long",
+                "longest",
+                "longer",
+                "long"
+            ],
+            answer: 1,
+            explain: "التفضيل بين أكثر من شيئين: the longest river."
+        },
+        {
+            id: "en2su4-922",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct answer: « Cairo is ... than many other African cities. »",
+            options: [
+                "busy",
+                "busier",
+                "the busier",
+                "busiest"
+            ],
+            answer: 1,
+            explain: "المقارنة بين شيئين تأخذ صيغة المقارنة: busier than."
+        },
+        {
+            id: "en2su4-923",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct answer: « Yesterday was the ... day of the summer; it reached forty-five degrees. »",
+            options: [
+                "hotter",
+                "hot",
+                "most hot",
+                "hottest"
+            ],
+            answer: 3,
+            explain: "التفضيل: the hottest day."
+        },
+        {
+            id: "en2su4-924",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What happened in the coastal town in ٢٠٢٣ ?",
+            options: [
+                "a flood closed the airport only",
+                "a powerful storm destroyed homes and blocked roads for days",
+                "a fire burned the schools",
+                "an earthquake destroyed the port"
+            ],
+            answer: 1,
+            explain: "في ٢٠٢٣ ضرب عاصفة قوية بلدة ساحلية صغيرة فدمّرت منازل وأغلقت الطرق لأيام."
+        },
+        {
+            id: "en2su4-925",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What should people have done after hearing the early warnings ?",
+            options: [
+                "they should have stayed at home",
+                "they should have called the police",
+                "they should have evacuated in time",
+                "they should have ignored the warnings"
+            ],
+            answer: 2,
+            explain: "الناس أدركوا بعد الكارثة أنهم كانوا يجب أن يستمعوا للتحذيرات المبكرة ويُخلوا المكان في الوقت المناسب."
+        },
+        {
+            id: "en2su4-926",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What could schools and hospitals have done before the storm season ?",
+            options: [
+                "practise evacuation drills",
+                "close permanently",
+                "cancel the school year",
+                "build new sports halls"
+            ],
+            answer: 0,
+            explain: "كان يمكن للمدارس والمستشفيات أن تتدرب على الإخلاء قبل موسم العواصف."
+        },
+        {
+            id: "en2su4-927",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What does disaster preparedness include ?",
+            options: [
+                "making a plan, staying informed and taking action before it is too late",
+                "buying a new house",
+                "travelling abroad",
+                "waiting for help"
+            ],
+            answer: 0,
+            explain: "الاستعداد للكوارث يشمل وضع خطة والبقاء على علم والتحرك قبل فوات الأوان."
+        },
+        {
+            id: "en2su4-928",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is the main idea of the text « Learning from the Past » ?",
+            options: [
+                "storms are not dangerous",
+                "preparation saves lives even though disasters cannot be stopped",
+                "governments cause disasters",
+                "disasters can be prevented completely"
+            ],
+            answer: 1,
+            explain: "الفكرة الأساسية أن الاستعداد ينقذ الأرواح، حتى وإن لم نستطع منع الكوارث."
+        },
+        {
+            id: "en2su4-929",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            topic: "Reading",
+            level: "متوسط",
+            text: "Which saying summarizes the lesson of the text ?",
+            options: [
+                "Easier said than done.",
+                "Time is money.",
+                "Practice makes perfect.",
+                "Better safe than sorry."
+            ],
+            answer: 3,
+            explain: "المثل المذكور في النص هو Better safe than sorry، أي الحيطة خير من الندم."
+        },
+        {
+            id: "en2su4-930",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            topic: "Writing",
+            level: "متوسط",
+            text: "What is a formal report ?",
+            options: [
+                "a short text message",
+                "a serious written document that gives information about a topic and usually includes advice",
+                "a story for children",
+                "a personal letter to a friend"
+            ],
+            answer: 1,
+            explain: "التقرير الرسمي وثيقة جدية تقدّم معلومات عن موضوع وتشمل عادة توصيات."
+        },
+        {
+            id: "en2su4-931",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which parts should a formal report include ?",
+            options: [
+                "only a title and a signature",
+                "an introduction and a poem",
+                "title, to/from, introduction, findings, recommendations and conclusion",
+                "findings only"
+            ],
+            answer: 2,
+            explain: "بنية التقرير: العنوان، ومن/إلى، والمقدمة، والنتائج، والتوصيات، والخاتمة."
+        },
+        {
+            id: "en2su4-932",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            topic: "Writing",
+            level: "متوسط",
+            text: "What is a key language feature of a formal report ?",
+            options: [
+                "slang and contractions",
+                "humour",
+                "formal language with no contractions",
+                "questions only"
+            ],
+            answer: 2,
+            explain: "التقرير الرسمي يستخدم لغة رسمية بلا اختصارات مثل don't، بل do not، وبنبرة مهذبة محايدة."
+        },
+        {
+            id: "en2su4-933",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            topic: "Writing",
+            level: "متوسط",
+            text: "Which phrase is useful in the recommendations of a report ?",
+            options: [
+                "Guess what!",
+                "See you soon!",
+                "Once upon a time...",
+                "It is recommended that..."
+            ],
+            answer: 3,
+            explain: "من عبارات التوصيات: It is recommended that…، ومن الخاتمة: In conclusion، To summarize."
+        },
+        {
+            id: "en2su4-934",
+            unit: "الوحدة الرابعة: Natural Disasters",
+            lesson: "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            topic: "Writing",
+            level: "متوسط",
+            text: "According to the model report, how much water should people store per person for at least three days ?",
+            options: [
+                "four litres",
+                "one litre",
+                "two litres",
+                "ten litres"
+            ],
+            answer: 0,
+            explain: "التقرير النموذجي ينصح بتخزين أربعة لترات لكل شخص لما لا يقل عن ثلاثة أيام."
         }
     ]
 };
