@@ -829,3 +829,4 @@ Every boundary below was read off the paper's own page, not assumed:
 - de2s-t1 folio audit: offset 0, no refs moved, 6 explanations reworded to printed text. No deploy.
 - eng3s2-t1 folio audit: offset 0, all refs confirmed, no edits. No deploy.
 - 2026-12-06 lib1p-t1: تدقيق الفوليو بالصور، الإزاحة -٤، ٣٦ إحالة اتصححت.
+- 2026-12-06 edm1p-t1: تدقيق الفوليو بالصور، الإزاحة -٤، ٤٦ إحالة اتصححت، ٣ أسئلة اتصححت محتوى.
