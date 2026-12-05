@@ -1,0 +1,1005 @@
+import type { Bank } from '../types';
+
+export const bank: Bank = {
+    id: "it3s-t1",
+    stage: "المرحلة الثانوية",
+    grade: "الصف الثالث الثانوي",
+    subject: "اللغة الإيطالية (لغة ثانية)",
+    term: "الترم الأول",
+    unit: "Unità 1: Progetti... extrascolastici + Unità 2: Saremo tutti delle stelle! + Unità 3: Ambiente ed ecologia + Unità 4: L'ho sentita! + Unità 5: Facciamo spese + Unità 6: Che numero porti?",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإيطالية (لغة ثانية) (الصف الثالث الثانوي) — الترم الأول. الصفحات: ص٧-ص٢٦ (الكتاب بطبقة نص مقروءة، مع الرجوع إلى ملحق القواعد ص٨٤-ص٨٦) + ص٢٧-ص٤٨ (الكتاب بطبقة نص مقروءة، مع الرجوع إلى ملحق القواعد ص٨٦-ص٨٧). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: [object Object] | [object Object] | [object Object] | [object Object] | [object Object] | [object Object]",
+    questions: [
+        {
+            id: "it3s-1001",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa il futuro semplice: «io ___ (mandare)»",
+            options: [
+                "manderò",
+                "mando",
+                "manderai",
+                "mandrò"
+            ],
+            answer: 0,
+            explain: "أفعال -are في المستقبل: manderò, manderai, manderà, manderemo. (ص٨٤)"
+        },
+        {
+            id: "it3s-1002",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa il futuro semplice: «tu ___ (scegliere)»",
+            options: [
+                "sceglierai",
+                "sceglierò",
+                "scegli",
+                "sceglierete"
+            ],
+            answer: 0,
+            explain: "scegliere في المستقبل: sceglierò, sceglierai, sceglierà، مثل أفعال -are. (ص٨٤)"
+        },
+        {
+            id: "it3s-1003",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa il futuro semplice: «noi ___ (pulire)»",
+            options: [
+                "puliremo",
+                "pulirò",
+                "pulirete",
+                "puliamo"
+            ],
+            answer: 0,
+            explain: "أفعال -ir في المستقبل: pulirò, pulirai, puliremo, pulirete. (ص٨٤)"
+        },
+        {
+            id: "it3s-1004",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa il futuro semplice: «loro ___ (mandare)»",
+            options: [
+                "manderanno",
+                "manderà",
+                "manderete",
+                "mandano"
+            ],
+            answer: 0,
+            explain: "مع loro: manderanno، والنهاية -anno في كل التصريفات. (ص٨٤)"
+        },
+        {
+            id: "it3s-1005",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "سهل",
+            text: "Qual è il futuro semplice di «essere» (io)?",
+            options: [
+                "sarò",
+                "serò",
+                "sarei",
+                "sono"
+            ],
+            answer: 0,
+            explain: "من الأفعال الشاذة في المستقبل: essere – sarò، وavere – avrò، وfare – farò. (ص٨٤)"
+        },
+        {
+            id: "it3s-1006",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "سهل",
+            text: "Qual è il futuro semplice di «avere» (io)?",
+            options: [
+                "avrò",
+                "averò",
+                "avrei",
+                "ho"
+            ],
+            answer: 0,
+            explain: "avere في المستقبل: avrò, avrai, avrà, avremo, avrete, avranno. (ص٨٤)"
+        },
+        {
+            id: "it3s-1007",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Qual è il futuro semplice di «fare» (io)?",
+            options: [
+                "farò",
+                "facerò",
+                "farei",
+                "faccio"
+            ],
+            answer: 0,
+            explain: "fare في المستقبل: farò, farai, farà، وهي صيغة شاذة يجب حفظها. (ص٨٤)"
+        },
+        {
+            id: "it3s-1008",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Qual è il futuro semplice di «andare» (io)?",
+            options: [
+                "andrò",
+                "anderò",
+                "andrei",
+                "vado"
+            ],
+            answer: 0,
+            explain: "andare في المستقبل: andrò، ومن الشاذة أيضًا venire – verrò وdovere – dovrò. (ص٨٤)"
+        },
+        {
+            id: "it3s-1009",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa il futuro: «cercare» (io)",
+            options: [
+                "cercherò",
+                "cercerò",
+                "cercherò di",
+                "cerco"
+            ],
+            answer: 0,
+            explain: "أفعال -care تأخذ حرف h قبل النهاية: cercherò، وكذلك spiegare – spiegherò. (ص٨٤)"
+        },
+        {
+            id: "it3s-1010",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa il futuro: «mangiare» (io)",
+            options: [
+                "mangerò",
+                "mangierò",
+                "mangherò",
+                "mangio"
+            ],
+            answer: 0,
+            explain: "أفعال -giare تفقد حرف i في المستقبل: mangerò، وكذلك cominciare – comincerò. (ص٨٤)"
+        },
+        {
+            id: "it3s-1011",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "سهل",
+            text: "Per che cosa usiamo il futuro semplice?",
+            options: [
+                "per progetti, previsioni, promesse e ipotesi",
+                "per descrivere il passato",
+                "per dare ordini al presente",
+                "per parlare di abitudini"
+            ],
+            answer: 0,
+            explain: "يُستخدم المستقبل للتعبير عن مشروع أو توقع أو وعد أو فرضية. (ص٨٥)"
+        },
+        {
+            id: "it3s-1012",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa: «Domenica non ___ .» (piovere, previsione)",
+            options: [
+                "pioverà",
+                "piove",
+                "pioveva",
+                "pioverebbe"
+            ],
+            answer: 0,
+            explain: "التوقع عن الطقس يكون بالمستقبل: domenica non pioverà. (ص٨٥)"
+        },
+        {
+            id: "it3s-1013",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Come si forma il futuro composto?",
+            options: [
+                "ausiliare essere o avere al futuro + participio passato",
+                "avere al presente + participio passato",
+                "essere al passato + gerundio",
+                "stare + gerundio"
+            ],
+            answer: 0,
+            explain: "المستقبل المركب = essere أو avere في المستقبل + اسم المفعول. (ص٨٥)"
+        },
+        {
+            id: "it3s-1014",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «Quando il concorso ___ finito, saremo delle stelle.»",
+            options: [
+                "sarà",
+                "è",
+                "era",
+                "sarebbe"
+            ],
+            answer: 0,
+            explain: "في المستقبل المركب نستخدم essere في المستقبل: sarà finito. (ص٨٥)"
+        },
+        {
+            id: "it3s-1015",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «Uscirete solo dopo che ___ finito i compiti.»",
+            options: [
+                "avrete",
+                "avete",
+                "avreste",
+                "avevate"
+            ],
+            answer: 0,
+            explain: "مع voi في المستقبل المركب: avrete finito. (ص٨٥)"
+        },
+        {
+            id: "it3s-1016",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Con quali congiunzioni si usa il futuro composto?",
+            options: [
+                "quando, dopo che, appena",
+                "perché, ma, però",
+                "se, come, dove",
+                "prima, poi, infine"
+            ],
+            answer: 0,
+            explain: "يأتي المستقبل المركب بعد quando وdopo che وappena وnon appena. (ص٨٥)"
+        },
+        {
+            id: "it3s-1017",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «Appena ___ arrivati, mangeremo qualcosa.»",
+            options: [
+                "saremo",
+                "siamo",
+                "eravamo",
+                "saremmo"
+            ],
+            answer: 0,
+            explain: "مع noi: saremo arrivati، أي فور وصولنا. (ص٨٥)"
+        },
+        {
+            id: "it3s-1018",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Che cosa esprime il futuro composto?",
+            options: [
+                "un'azione futura che accade prima di un'altra azione futura",
+                "un'azione passata lontana",
+                "una descrizione al presente",
+                "un'azione abituale"
+            ],
+            answer: 0,
+            explain: "يعبر عن فعل مستقبلي يسبق فعلًا مستقبليًا آخر: dopo che avrò finito... (ص٨٥)"
+        },
+        {
+            id: "it3s-1019",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «Perché non ___ risposto al nostro invito?» (dubbio)",
+            options: [
+                "avranno",
+                "hanno",
+                "avrebbero",
+                "avevano"
+            ],
+            answer: 0,
+            explain: "المستقبل المركب يعبر أيضًا عن الشك: perché non avranno risposto؟ (ص٨٥)"
+        },
+        {
+            id: "it3s-1020",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa: «Quando il concorso sarà finito, ___ tutti delle stelle.»",
+            options: [
+                "saremo",
+                "siamo",
+                "eravamo",
+                "saremmo"
+            ],
+            answer: 0,
+            explain: "من حوار الدرس: quando il concorso sarà finito, saremo tutti delle stelle. (ص١٣)"
+        },
+        {
+            id: "it3s-1021",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa il futuro semplice: «noi ___ (avere)»",
+            options: [
+                "avremo",
+                "avremmo",
+                "abbiamo",
+                "averemo"
+            ],
+            answer: 0,
+            explain: "avere في المستقبل مع noi: avremo. (ص٨٤)"
+        },
+        {
+            id: "it3s-1022",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa il futuro semplice: «voi ___ (essere)»",
+            options: [
+                "sarete",
+                "sarebbe",
+                "siete",
+                "serete"
+            ],
+            answer: 0,
+            explain: "essere في المستقبل مع voi: sarete. (ص٨٤)"
+        },
+        {
+            id: "it3s-1023",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Che cosa sostituisce un pronome diretto?",
+            options: [
+                "un oggetto diretto, cioè un nome non preceduto da preposizione",
+                "un complemento con preposizione",
+                "solo le persone",
+                "solo i verbi"
+            ],
+            answer: 0,
+            explain: "الضمير المباشر يحل محل مفعول مباشر غير مسبوق بحرف جر: leggo il giornale = lo leggo. (ص٨٥)"
+        },
+        {
+            id: "it3s-1024",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Leggo il giornale.» — «___ leggo.»",
+            options: [
+                "Lo",
+                "La",
+                "Gli",
+                "Le"
+            ],
+            answer: 0,
+            explain: "giornale مذكر مفرد، فيُستبدل بـ lo: lo leggo. (ص٨٥)"
+        },
+        {
+            id: "it3s-1025",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «La canzone? ___ canteremo in versione rock.»",
+            options: [
+                "La",
+                "Lo",
+                "Le",
+                "Li"
+            ],
+            answer: 0,
+            explain: "canzone مؤنث مفرد، فيُستبدل بـ la: la canteremo. (ص٨٥)"
+        },
+        {
+            id: "it3s-1026",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Dove mettiamo il pronome diretto di forma atona?",
+            options: [
+                "prima del verbo",
+                "sempre dopo il verbo",
+                "all'inizio della frase",
+                "alla fine della frase"
+            ],
+            answer: 0,
+            explain: "الضمير الأتونو يأتي قبل الفعل: Carlo mi saluta، أما التونيكو فبعد الفعل. (ص٨٥)"
+        },
+        {
+            id: "it3s-1027",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Signora, ___ posso aiutare?» (forma di cortesia)",
+            options: [
+                "La",
+                "Lo",
+                "Le",
+                "Ti"
+            ],
+            answer: 0,
+            explain: "في صيغة الاحترام نستخدم La للمفرد: Signora, La posso aiutare؟ (ص٨٦)"
+        },
+        {
+            id: "it3s-1028",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «A che ora comincia la partita?» — «Non ___ so.»",
+            options: [
+                "lo",
+                "la",
+                "ne",
+                "ci"
+            ],
+            answer: 0,
+            explain: "الضمير lo يمكن أن يحل محل جملة كاملة: non lo so أي لا أعرف ذلك. (ص٨٦)"
+        },
+        {
+            id: "it3s-1029",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Sapevi che la ricerca era per oggi?» — «No, non ___ sapevo.»",
+            options: [
+                "lo",
+                "la",
+                "li",
+                "ne"
+            ],
+            answer: 0,
+            explain: "lo تعود على الجملة كلها: non lo sapevo أي لم أكن أعرف ذلك. (ص٨٦)"
+        },
+        {
+            id: "it3s-1030",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Ragazzi, la canzone ___ canteremo benissimo.» (enfasi)",
+            options: [
+                "la",
+                "lo",
+                "le",
+                "ne"
+            ],
+            answer: 0,
+            explain: "للتأكيد نذكر المفعول والضمير معًا: la canzone la canteremo. (ص٨٦)"
+        },
+        {
+            id: "it3s-1031",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "سهل",
+            text: "Quali sono i pronomi diretti di terza persona singolare?",
+            options: [
+                "lo e la",
+                "gli e le",
+                "mi e ti",
+                "ci e vi"
+            ],
+            answer: 0,
+            explain: "الضمائر المباشرة: mi, ti, lo, la, La, ci, vi, li, le. (ص٨٥)"
+        },
+        {
+            id: "it3s-1032",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Carlo saluta ___ ogni volta che mi vede.» (forma tonica)",
+            options: [
+                "me",
+                "mi",
+                "io",
+                "mio"
+            ],
+            answer: 0,
+            explain: "الضمير التونيكو يأتي بعد الفعل: saluta me، أما الأتونو فقبل الفعل: mi saluta. (ص٨٦)"
+        },
+        {
+            id: "it3s-2001",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Hai visto il film?» — «Sì, ___ ho visto.»",
+            options: [
+                "l'",
+                "lo",
+                "la",
+                "li"
+            ],
+            answer: 0,
+            explain: "lo قبل الفعل avere تفقد حرف o وتأخذ apostrofo: l'ho visto. (ص٨٦)"
+        },
+        {
+            id: "it3s-2002",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Dove hai comprato la camicetta?» — «___ ho comprata a Roma.»",
+            options: [
+                "L'",
+                "La",
+                "Lo",
+                "Le"
+            ],
+            answer: 0,
+            explain: "la مع avere تصبح l': l'ho comprata، ويتطابق اسم المفعول مع المؤنث. (ص٨٦)"
+        },
+        {
+            id: "it3s-2003",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Avete visto Dino e Paolo?» — «Sì, ___ abbiamo incontrati.»",
+            options: [
+                "li",
+                "le",
+                "gli",
+                "lo"
+            ],
+            answer: 0,
+            explain: "مذكر جمع يُستبدل بـ li، ويتطابق اسم المفعول: li abbiamo incontrati. (ص٨٦)"
+        },
+        {
+            id: "it3s-2004",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Le mie chiavi? ___ ho messe nell'ingresso.»",
+            options: [
+                "Le",
+                "Li",
+                "La",
+                "Lo"
+            ],
+            answer: 0,
+            explain: "مؤنث جمع يُستبدل بـ le: le ho messe، مع مطابقة اسم المفعول. (ص٨٦)"
+        },
+        {
+            id: "it3s-2005",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Nei tempi composti, con i pronomi lo, la, li, le l'accordo del participio è:",
+            options: [
+                "obbligatorio",
+                "facoltativo",
+                "vietato",
+                "solo con le persone"
+            ],
+            answer: 0,
+            explain: "المطابقة إلزامية مع lo, la, li, le، واختيارية مع mi, ti, ci, vi. (ص٨٦)"
+        },
+        {
+            id: "it3s-2006",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Vuoi un caffè?» — «No, grazie, ___ ho già bevuti due.»",
+            options: [
+                "ne",
+                "li",
+                "lo",
+                "ci"
+            ],
+            answer: 0,
+            explain: "الضمير الجزئي ne يعني «بعضًا منه»: ne ho bevuti due. (ص٨٦)"
+        },
+        {
+            id: "it3s-2007",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Che cosa indica il pronome «ne»?",
+            options: [
+                "una parte di un tutto",
+                "la totalità di qualcosa",
+                "una persona",
+                "un luogo"
+            ],
+            answer: 0,
+            explain: "ne تدل على جزء من الكل، أما lo/la/li/le فتدل على الكل. (ص٨٦)"
+        },
+        {
+            id: "it3s-2008",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «La torta era buonissima, ___ ho mangiate due fette.»",
+            options: [
+                "ne",
+                "la",
+                "le",
+                "li"
+            ],
+            answer: 0,
+            explain: "ne مع الكمية: ne ho mangiate due fette، ويتطابق اسم المفعول مع fette. (ص٨٦)"
+        },
+        {
+            id: "it3s-2009",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Questa gonna è troppo cara, non ___ posso comprare.»",
+            options: [
+                "la",
+                "le",
+                "lo",
+                "ne"
+            ],
+            answer: 0,
+            explain: "مع الأفعال الناقصة يمكن وضع الضمير قبل الفعل الناقص: non la posso comprare. (ص٨٦)"
+        },
+        {
+            id: "it3s-2010",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Queste scarpe sono care, non ___ posso comprare.»",
+            options: [
+                "le",
+                "la",
+                "li",
+                "ne"
+            ],
+            answer: 0,
+            explain: "scarpe مؤنث جمع، فيأخذ le: non le posso comprare. (ص٨٦)"
+        },
+        {
+            id: "it3s-2011",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «io ___ (alzarsi)»",
+            options: [
+                "mi alzo",
+                "mi alza",
+                "si alza",
+                "ti alzi"
+            ],
+            answer: 0,
+            explain: "تصريف الأفعال الانعكاسية: mi alzo, ti alzi, si alza, ci alziamo. (ص٨٧)"
+        },
+        {
+            id: "it3s-2012",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «tu ___ (divertirsi)»",
+            options: [
+                "ti diverti",
+                "mi diverto",
+                "si diverte",
+                "ti diverte"
+            ],
+            answer: 0,
+            explain: "مع tu: ti diverti، ومع lui/lei: si diverte. (ص٨٧)"
+        },
+        {
+            id: "it3s-2013",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «noi ___ (vedersi)»",
+            options: [
+                "ci vediamo",
+                "si vediamo",
+                "ci vede",
+                "vi vediamo"
+            ],
+            answer: 0,
+            explain: "مع noi: ci vediamo، والضمير الانعكاسي يتغير مع الشخص. (ص٨٧)"
+        },
+        {
+            id: "it3s-2014",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «loro ___ (alzarsi)»",
+            options: [
+                "si alzano",
+                "si alza",
+                "ci alzano",
+                "si alziamo"
+            ],
+            answer: 0,
+            explain: "مع loro: si alzano، لأن الضمير si للغائبين. (ص٨٧)"
+        },
+        {
+            id: "it3s-2015",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Che cosa descrive un verbo riflessivo?",
+            options: [
+                "un'azione che ricade sul soggetto stesso",
+                "un'azione tra due persone",
+                "un'azione passata",
+                "un'azione futura"
+            ],
+            answer: 0,
+            explain: "الفعل الانعكاسي يصف فعلًا يعود على الفاعل نفسه: Maria si lava. (ص٨٧)"
+        },
+        {
+            id: "it3s-2016",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Che cosa descrive un verbo riflessivo reciproco?",
+            options: [
+                "un'azione che si svolge tra due o più persone",
+                "un'azione del soggetto su se stesso",
+                "un'azione senza soggetto",
+                "un'azione impersonale"
+            ],
+            answer: 0,
+            explain: "الانعكاسي المتبادل يصف فعلًا بين شخصين أو أكثر: Andrea e Alessia si amano. (ص٨٧)"
+        },
+        {
+            id: "it3s-2017",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Andrea e Alessia ___ amano.» (reciproco)",
+            options: [
+                "si",
+                "ci",
+                "mi",
+                "le"
+            ],
+            answer: 0,
+            explain: "مع الغائبين نستخدم si للفعل المتبادل: si amano. (ص٨٧)"
+        },
+        {
+            id: "it3s-2018",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Maria ___ lava.» (riflessivo)",
+            options: [
+                "si",
+                "la",
+                "mi",
+                "le"
+            ],
+            answer: 0,
+            explain: "الفاعل Maria غائب مفرد، فيأخذ si: Maria si lava. (ص٨٧)"
+        },
+        {
+            id: "it3s-2019",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Dove sta il pronome riflessivo con l'infinito?",
+            options: [
+                "dopo il verbo",
+                "prima del verbo",
+                "all'inizio della frase",
+                "non si usa"
+            ],
+            answer: 0,
+            explain: "مع المصدر والأمر والgerundio يأتي الضمير بعد الفعل: alzarsi. (ص٨٧)"
+        },
+        {
+            id: "it3s-2020",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Giulia ___ guarda allo specchio.»",
+            options: [
+                "si",
+                "ci",
+                "mi",
+                "la"
+            ],
+            answer: 0,
+            explain: "الفعل riflessivo مع الغائب المفرد: Giulia si guarda allo specchio. (ص٨٧)"
+        },
+        {
+            id: "it3s-2021",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Nei tempi composti, i verbi riflessivi prendono l'ausiliare:",
+            options: [
+                "essere",
+                "avere",
+                "stare",
+                "fare"
+            ],
+            answer: 0,
+            explain: "الأفعال الانعكاسية تأخذ دائمًا essere في الأزمنة المركبة: si è alzato. (ص٨٧)"
+        },
+        {
+            id: "it3s-2022",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Ieri Paolo ___ alzato tardi.»",
+            options: [
+                "si è",
+                "si ha",
+                "è",
+                "ha si"
+            ],
+            answer: 0,
+            explain: "التركيب: si + essere + اسم المفعول: si è alzato. (ص٨٧)"
+        },
+        {
+            id: "it3s-2023",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Le ragazze ___ divertite.»",
+            options: [
+                "si sono",
+                "si hanno",
+                "sono si",
+                "si era"
+            ],
+            answer: 0,
+            explain: "مع الجمع المؤنث: si sono divertite، مع مطابقة اسم المفعول. (ص٨٧)"
+        },
+        {
+            id: "it3s-2024",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Ieri ci ___ visti al cinema.»",
+            options: [
+                "siamo",
+                "abbiamo",
+                "siamo stati",
+                "eravamo"
+            ],
+            answer: 0,
+            explain: "الفعل الانعكاسي مع noi يأخذ essere: ci siamo visti. (ص٨٧)"
+        },
+        {
+            id: "it3s-2025",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Mi ___ comprata una gonna nuova.»",
+            options: [
+                "sono",
+                "ho",
+                "era",
+                "sia"
+            ],
+            answer: 0,
+            explain: "مع mi نستخدم essere: mi sono comprata، أي اشتريت لنفسي. (ص٨٧)"
+        },
+        {
+            id: "it3s-2026",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Con i verbi modali, il pronome riflessivo:",
+            options: [
+                "può stare prima del modale o dopo l'infinito",
+                "sta sempre dopo il participio",
+                "non si usa",
+                "sta sempre all'inizio della frase"
+            ],
+            answer: 0,
+            explain: "مع الأفعال الناقصة: mi devo alzare = devo alzarmi. (ص٨٧)"
+        },
+        {
+            id: "it3s-2027",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Devo ___ alzare presto domani.»",
+            options: [
+                "mi",
+                "si",
+                "ci",
+                "ti"
+            ],
+            answer: 0,
+            explain: "مع المتكلم: devo alzarmi أو mi devo alzare، والضمير mi. (ص٨٧)"
+        },
+        {
+            id: "it3s-2028",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Non posso ___ fermare adesso.»",
+            options: [
+                "mi",
+                "si",
+                "ti",
+                "ci"
+            ],
+            answer: 0,
+            explain: "مع io: non posso fermarmi أو non mi posso fermare. (ص٨٧)"
+        },
+        {
+            id: "it3s-2029",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «A che ora ci ___ vedere domani?»",
+            options: [
+                "possiamo",
+                "possono",
+                "posso",
+                "potete"
+            ],
+            answer: 0,
+            explain: "لتحديد موعد: a che ora ci possiamo vedere؟ أي في أي ساعة نلتقي. (ص٤١)"
+        },
+        {
+            id: "it3s-2030",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Ci ___ alle sei davanti al cinema.» (darsi appuntamento)",
+            options: [
+                "vediamo",
+                "vedono",
+                "vedo",
+                "vedete"
+            ],
+            answer: 0,
+            explain: "لتحديد اللقاء نستخدم الفعل الانعكاسي المتبادل: ci vediamo alle sei. (ص٤١)"
+        }
+    ]
+};
