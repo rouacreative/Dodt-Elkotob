@@ -2183,7 +2183,7 @@ export const bank: Bank = {
                 "Quand même, tu ne devrais pas faire le ménage comme ça !"
             ],
             answer: 3,
-            explain: "« Quand même, tu ne devrais pas… » تعبير عن الاستنكار وعدم الموافقة على ما يفعله الآخر."
+            explain: "ص١٠: « Quand même, tu ne devrais pas… » تعبير عن الاستنكار وعدم الموافقة على ما يفعله الآخر."
         },
         {
             id: "fr2su1-912",
@@ -2199,7 +2199,7 @@ export const bank: Bank = {
                 "À ta place, je trouverais une autre solution."
             ],
             answer: 0,
-            explain: "عبارات الإحراج تُظهر الحيرة وعدم وجود جواب، مثل « je n'ai pas d'idée »."
+            explain: "ص١٠: عبارات الإحراج تُظهر الحيرة وعدم وجود جواب، مثل « je n'ai pas d'idée »."
         },
         {
             id: "fr2su1-913",
@@ -2215,7 +2215,7 @@ export const bank: Bank = {
                 "Je ne te comprends pas."
             ],
             answer: 1,
-            explain: "« À ta place, je… » أسلوب نصائح يظهر عدم موافقة على تصرف الطرف الآخر."
+            explain: "ص١٠: « À ta place, je… » أسلوب نصائح يظهر عدم موافقة على تصرف الطرف الآخر."
         },
         {
             id: "fr2su1-914",
@@ -2231,7 +2231,7 @@ export const bank: Bank = {
                 "Laisse-moi réfléchir."
             ],
             answer: 3,
-            explain: "طلب مهلة للتفكير من عبارات الإحراج التي تسبق الجواب."
+            explain: "ص١٠: طلب مهلة للتفكير من عبارات الإحراج التي تسبق الجواب."
         },
         {
             id: "fr2su1-915",
@@ -8535,7 +8535,7 @@ export const bank: Bank = {
                 "la menace"
             ],
             answer: 1,
-            explain: "نفس التمرين: الحكم على الشخص نفسه بعبارة « complètement fou » تصريح بالاستنكار، بخلاف عبارات التردد التي تميّز الإحراج مثل « euh… je ne sais pas »."
+            explain: "ص١٠: نفس التمرين: الحكم على الشخص نفسه بعبارة « complètement fou » تصريح بالاستنكار، بخلاف عبارات التردد التي تميّز الإحراج مثل « euh… je ne sais pas »."
         },
         {
             id: "fr2su1-956",
@@ -8551,7 +8551,7 @@ export const bank: Bank = {
                 "l'indifférence"
             ],
             answer: 2,
-            explain: "نفس التمرين: السؤال « Qu'est-ce que tu veux que je te dise ? » ورفض الحسم « je ne peux pas répondre à ta place » يعبّران عن الإحراج وعدم القدرة على الرد."
+            explain: "ص١٠: نفس التمرين: السؤال « Qu'est-ce que tu veux que je te dise ? » ورفض الحسم « je ne peux pas répondre à ta place » يعبّران عن الإحراج وعدم القدرة على الرد."
         },
         {
             id: "fr2su1-957",
@@ -8567,7 +8567,7 @@ export const bank: Bank = {
                 "l'embarras"
             ],
             answer: 3,
-            explain: "نفس التمرين: « Alors là, vraiment, je ne vois pas » من عبارات الإحراج المطبوعة في القائمة الثانية، إذ يُعلن المتكلم عجزه عن إيجاد حل."
+            explain: "ص١٠: نفس التمرين: « Alors là, vraiment, je ne vois pas » من عبارات الإحراج المطبوعة في القائمة الثانية، إذ يُعلن المتكلم عجزه عن إيجاد حل."
         },
         {
             id: "fr2su5-951",
@@ -11896,6 +11896,70 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "الإعلان الثاني في ص٧٣: « Cependant, pour organiser les groupes, il n'y a pas toujours l'italien ou l'Allemand attendu. » أما الإنجليزية والإسبانية والعربية فمذكورة ضمن اللغات التي يتحدّث بها أعضاء النادي."
+        },
+        {
+            id: "fr2su1-973",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "classer réprobation et embarras",
+            level: "متوسط",
+            text: "Classez cette phrase : « Écoute, euh, je ne sais pas très bien. Demande conseil à ton mari. »",
+            options: [
+                "l'embarras",
+                "la réprobation",
+                "la concession",
+                "l'impatience"
+            ],
+            answer: 0,
+            explain: "التمرين الثالث في ص١٠ يصنّف ثماني جمل بين « Réprobation » و« Embarras ». هنا تردّد صريح (« euh, je ne sais pas très bien ») مع تحويل القرار إلى طرف آخر، وهو ما يطابق قائمة « L'embarras » في التمرين الثاني (« Euh, je ne comprends pas », « je ne sais pas quoi vous dire »)."
+        },
+        {
+            id: "fr2su1-974",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "classer réprobation et embarras",
+            level: "متوسط",
+            text: "Classez cette phrase : « Cet appartement a un certain charme, c'est vrai mais, euh, je crois que j'attendrais un peu avant de décider… »",
+            options: [
+                "la réprobation",
+                "l'embarras",
+                "l'indignation",
+                "l'ordre"
+            ],
+            answer: 1,
+            explain: "تمرين ص١٠: المتكلّم يلتمس عذرًا ويتلعثم (« euh ») ويؤجّل القرار (« j'attendrais un peu »)، فلا يرفض الشيء بل يتحرّج من الرفض، وهذا هو « l'embarras ». والاستنكار يكون بصيغ مثل « Je ne suis pas d'accord » أو « Quand même ! »."
+        },
+        {
+            id: "fr2su1-975",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "classer réprobation et embarras",
+            level: "متوسط",
+            text: "Classez cette phrase : « Écoute, fais comme tu veux ! Moi, je ne sais pas quoi te dire. »",
+            options: [
+                "la réprobation",
+                "la menace",
+                "l'embarras",
+                "la concession"
+            ],
+            answer: 2,
+            explain: "تمرين ص١٠: « je ne sais pas quoi te dire » مأخوذة حرفيًا من قائمة « L'embarras » في التمرين الثاني (« Écoutez, je… je ne sais pas quoi vous dire »)، مع ترك الأمر للطرف الآخر، فالجملة من باب الحرج لا من باب الاعتراض."
+        },
+        {
+            id: "fr2su1-976",
+            unit: "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            lesson: "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            topic: "classer réprobation et embarras",
+            level: "متوسط",
+            text: "Classez cette phrase : « Je ne suis vraiment pas d'accord avec vous, elle est très bien cette voiture ! »",
+            options: [
+                "l'embarras",
+                "l'indifférence",
+                "l'étonnement",
+                "la réprobation"
+            ],
+            answer: 3,
+            explain: "تمرين ص١٠: « Je ne suis vraiment pas d'accord avec vous » صيغة اعتراض صريح وردت في قائمة « La réprobation » في التمرين الأول، ويتبعها تبرير الموقف. ولا شيء من التردّد أو التلعثم الذي يميّز « l'embarras »."
         }
     ]
 };
