@@ -712,6 +712,470 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "من مفردات البحث عن شقة: die ٢-Zimmer-Wohnung أي شقة بغرفتين، ومعها die Miete وdie Kaution. (ص٤٥)"
+        },
+        {
+            id: "de1s-1045",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 1: Guten Tag. Mein Name ist ...",
+            topic: "Lektion 1",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Adresse»?",
+            options: [
+                "die",
+                "der",
+                "das",
+                "den"
+            ],
+            answer: 0,
+            explain: "Adresse اسم مؤنث فيأخذ الأداة die، وهو من مفردات البيانات الشخصية في الدرس. (ص٦٠)"
+        },
+        {
+            id: "de1s-1046",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 1: Guten Tag. Mein Name ist ...",
+            topic: "Lektion 1",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Land»?",
+            options: [
+                "der",
+                "die",
+                "den",
+                "das"
+            ],
+            answer: 3,
+            explain: "Land اسم محايد فيأخذ الأداة das، ومعه في القائمة Telefon وFax. (ص٦٠)"
+        },
+        {
+            id: "de1s-1047",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 1: Guten Tag. Mein Name ist ...",
+            topic: "Lektion 1",
+            level: "متوسط",
+            text: "Welcher Artikel gehört zu «Vorname»?",
+            options: [
+                "das",
+                "den",
+                "der",
+                "die"
+            ],
+            answer: 2,
+            explain: "Vorname اسم مذكر فيأخذ der، أما Familienname فهو مذكر أيضًا وAdresse مؤنثة. (ص٦٠)"
+        },
+        {
+            id: "de1s-1048",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 1: Guten Tag. Mein Name ist ...",
+            topic: "Lektion 1",
+            level: "متوسط",
+            text: "Welche Frage ist die höfliche (formelle) Form?",
+            options: [
+                "Woher kommst Sie?",
+                "Woher kommen Sie?",
+                "Woher kommst du?",
+                "Woher kommen du?"
+            ],
+            answer: 1,
+            explain: "مع صيغة الاحترام Sie يبقى الفعل في صيغة المصدر: Woher kommen Sie؟ أما مع du فالصيغة kommst. (ص٥٥)"
+        },
+        {
+            id: "de1s-1049",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 1: Guten Tag. Mein Name ist ...",
+            topic: "Lektion 1",
+            level: "متوسط",
+            text: "Ergänze: «Ich spreche Russisch und ___ bisschen Polnisch.»",
+            options: [
+                "ein",
+                "eine",
+                "einen",
+                "einem"
+            ],
+            answer: 0,
+            explain: "التعبير الثابت هو ein bisschen بمعنى قليلًا، ويأتي بعده اسم اللغة أو الصفة. (ص٥٥)"
+        },
+        {
+            id: "de1s-1050",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 1: Guten Tag. Mein Name ist ...",
+            topic: "Lektion 1",
+            level: "متوسط",
+            text: "Ergänze: «Was ___ du?» – «Ich spreche Arabisch.»",
+            options: [
+                "sprechen",
+                "spreche",
+                "sprecht",
+                "sprichst"
+            ],
+            answer: 3,
+            explain: "مع du يأخذ sprechen الصيغة sprichst بتغيير حرف العلة، كما في جدول التصريف بالدرس. (ص٥٦)"
+        },
+        {
+            id: "de1s-1051",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 2: Familie und Freunde",
+            topic: "Lektion 2",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Bruder»?",
+            options: [
+                "das",
+                "den",
+                "der",
+                "die"
+            ],
+            answer: 2,
+            explain: "Bruder اسم مذكر فيأخذ der، ومعه Vater وSohn، أما Schwester وMutter فمؤنثتان. (ص٧٠)"
+        },
+        {
+            id: "de1s-1052",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 2: Familie und Freunde",
+            topic: "Lektion 2",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Schwester»?",
+            options: [
+                "den",
+                "die",
+                "der",
+                "das"
+            ],
+            answer: 1,
+            explain: "Schwester اسم مؤنث فيأخذ die، وجمعها Schwestern. (ص٧٠)"
+        },
+        {
+            id: "de1s-1053",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 2: Familie und Freunde",
+            topic: "Lektion 2",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Kind»?",
+            options: [
+                "das",
+                "der",
+                "die",
+                "den"
+            ],
+            answer: 0,
+            explain: "Kind اسم محايد فيأخذ das، وجمعه Kinder، ومعه Baby. (ص٧٠)"
+        },
+        {
+            id: "de1s-1054",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 2: Familie und Freunde",
+            topic: "Lektion 2",
+            level: "متوسط",
+            text: "Wie antwortet man, wenn es weder sehr gut noch schlecht geht?",
+            options: [
+                "Sehr gut.",
+                "Danke, gut.",
+                "Guten Tag.",
+                "Es geht."
+            ],
+            answer: 3,
+            explain: "على سؤال Wie geht's؟ تأتي الإجابة Es geht بمعنى الحال مقبولة، أما sehr gut وgut فتعنيان أن الحال جيدة. (ص٧٠)"
+        },
+        {
+            id: "de1s-1055",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 2: Familie und Freunde",
+            topic: "Lektion 2",
+            level: "متوسط",
+            text: "Ergänze: «Ich wohne ___ der Schweiz.»",
+            options: [
+                "von",
+                "nach",
+                "in",
+                "aus"
+            ],
+            answer: 2,
+            explain: "للحديث عن مكان الإقامة نستخدم in: ich wohne in der Schweiz، أما aus فللأصل والجنسية. (ص٦٨)"
+        },
+        {
+            id: "de1s-1056",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 2: Familie und Freunde",
+            topic: "Lektion 2",
+            level: "متوسط",
+            text: "Ergänze: «Woher kommst du?» – «___ Spanien.»",
+            options: [
+                "Nach",
+                "Aus",
+                "In",
+                "Bei"
+            ],
+            answer: 1,
+            explain: "السؤال بـ Woher عن الأصل يُجاب بحرف الجر aus: aus Spanien. (ص٦٨)"
+        },
+        {
+            id: "de1s-1057",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 3: Essen und Trinken",
+            topic: "Lektion 3",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Milch»?",
+            options: [
+                "die",
+                "der",
+                "das",
+                "den"
+            ],
+            answer: 0,
+            explain: "Milch اسم مؤنث فيأخذ die، ومعه Butter وSahne، أما Käse وKaffee فمذكران. (ص٨٠)"
+        },
+        {
+            id: "de1s-1058",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 3: Essen und Trinken",
+            topic: "Lektion 3",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Brot»?",
+            options: [
+                "der",
+                "die",
+                "den",
+                "das"
+            ],
+            answer: 3,
+            explain: "Brot اسم محايد فيأخذ das، ومعه Brötchen وEi، أما Kuchen فمذكر. (ص٨٠)"
+        },
+        {
+            id: "de1s-1059",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 3: Essen und Trinken",
+            topic: "Lektion 3",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Käse»?",
+            options: [
+                "das",
+                "den",
+                "der",
+                "die"
+            ],
+            answer: 2,
+            explain: "Käse اسم مذكر فيأخذ der، ومعه Saft وReis وZucker في قائمة الأطعمة. (ص٨٠)"
+        },
+        {
+            id: "de1s-1060",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 3: Essen und Trinken",
+            topic: "Lektion 3",
+            level: "متوسط",
+            text: "Welcher Artikel gehört zu «Flasche»?",
+            options: [
+                "den",
+                "die",
+                "der",
+                "das"
+            ],
+            answer: 1,
+            explain: "Flasche اسم مؤنث فيأخذ die، ومعها Dose وPackung، أما Becher فمذكر. (ص٨١)"
+        },
+        {
+            id: "de1s-1061",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 3: Essen und Trinken",
+            topic: "Lektion 3",
+            level: "متوسط",
+            text: "Welcher Artikel gehört zu «Becher»?",
+            options: [
+                "der",
+                "die",
+                "das",
+                "den"
+            ],
+            answer: 0,
+            explain: "Becher اسم مذكر فيأخذ der، وهو من وحدات الكمية في الدرس. (ص٨١)"
+        },
+        {
+            id: "de1s-1062",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 3: Essen und Trinken",
+            topic: "Lektion 3",
+            level: "متوسط",
+            text: "Wie lautet der Plural von «die Tomate»?",
+            options: [
+                "die Tomate",
+                "die Tomäte",
+                "die Tomatens",
+                "die Tomaten"
+            ],
+            answer: 3,
+            explain: "جمع Tomate هو Tomaten بزيادة n فقط، ومعه Banane → Bananen وBirne → Birnen. (ص٧٥)"
+        },
+        {
+            id: "de1s-1063",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 3: Essen und Trinken",
+            topic: "Lektion 3",
+            level: "متوسط",
+            text: "Ergänze: «Ich trinke ___ Tee.» (أحب الشاي)",
+            options: [
+                "gestern",
+                "gerner",
+                "gern",
+                "gern nicht"
+            ],
+            answer: 2,
+            explain: "للتعبير عن التفضيل نستخدم gern بعد الفعل: ich trinke gern Tee، وللنفي nicht gern. (ص٨١)"
+        },
+        {
+            id: "de1s-1064",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 3: Essen und Trinken",
+            topic: "Lektion 3",
+            level: "متوسط",
+            text: "Ergänze: «Was ___ das?» – «Es kostet zwei Euro.»",
+            options: [
+                "gekostet",
+                "kostet",
+                "kosten",
+                "kost"
+            ],
+            answer: 1,
+            explain: "الفاعل هنا es مفرد، فيأخذ الفعل kosten الصيغة kostet. (ص٨٠)"
+        },
+        {
+            id: "de1s-1065",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 4: Meine Wohnung",
+            topic: "Lektion 4",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Schrank»?",
+            options: [
+                "der",
+                "die",
+                "das",
+                "den"
+            ],
+            answer: 0,
+            explain: "Schrank اسم مذكر فيأخذ der، وجمعه Schränke. (ص٩٣)"
+        },
+        {
+            id: "de1s-1066",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 4: Meine Wohnung",
+            topic: "Lektion 4",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Sofa»?",
+            options: [
+                "der",
+                "die",
+                "den",
+                "das"
+            ],
+            answer: 3,
+            explain: "Sofa اسم محايد فيأخذ das، ومعه Bett وZimmer. (ص٩٣)"
+        },
+        {
+            id: "de1s-1067",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 4: Meine Wohnung",
+            topic: "Lektion 4",
+            level: "سهل",
+            text: "Welcher Artikel gehört zu «Kühlschrank»?",
+            options: [
+                "das",
+                "den",
+                "der",
+                "die"
+            ],
+            answer: 2,
+            explain: "Kühlschrank اسم مذكر فيأخذ der، ومعه Herd وFernseher في قائمة الأجهزة. (ص٩٣)"
+        },
+        {
+            id: "de1s-1068",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 4: Meine Wohnung",
+            topic: "Lektion 4",
+            level: "متوسط",
+            text: "Welcher Artikel gehört zu «Waschmaschine»?",
+            options: [
+                "den",
+                "die",
+                "der",
+                "das"
+            ],
+            answer: 1,
+            explain: "Waschmaschine اسم مؤنث فيأخذ die، ومعه في قائمة الأجهزة Lampe وToilette، أما Herd وSchrank فمذكران. (ص٩٣)"
+        },
+        {
+            id: "de1s-1069",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 4: Meine Wohnung",
+            topic: "Lektion 4",
+            level: "متوسط",
+            text: "Ergänze: «Die Wohnung ___ mir sehr gut.»",
+            options: [
+                "gefällt",
+                "gefallen",
+                "gefällst",
+                "gefalle"
+            ],
+            answer: 0,
+            explain: "الفعل gefallen مع الفاعل المفرد die Wohnung يأخذ الصيغة gefällt: die Wohnung gefällt mir. (ص٩٣)"
+        },
+        {
+            id: "de1s-1070",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 4: Meine Wohnung",
+            topic: "Lektion 4",
+            level: "متوسط",
+            text: "Was ist das Gegenteil von «teuer»?",
+            options: [
+                "hell",
+                "neu",
+                "groß",
+                "billig"
+            ],
+            answer: 3,
+            explain: "من صفات الوصف في الدرس: billig رخيص وهي عكس teuer غالي، ومقابل hell هو dunkel. (ص٩٢)"
+        },
+        {
+            id: "de1s-1071",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 4: Meine Wohnung",
+            topic: "Lektion 4",
+            level: "متوسط",
+            text: "Im Text steht: «Ich habe drei Kinder, Sabine ist vier, Klaus fünf und Maria sieben Jahre alt.» Wie viele Töchter hat der Mann?",
+            options: [
+                "eins",
+                "vier",
+                "zwei",
+                "drei"
+            ],
+            answer: 2,
+            explain: "البنات Sabine وMaria، والابن Klaus، إذن عدد البنات اثنتان من بين ثلاثة أطفال. (ص٨٩)"
+        },
+        {
+            id: "de1s-1072",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 4: Meine Wohnung",
+            topic: "Lektion 4",
+            level: "متوسط",
+            text: "Im Text steht: «Das Haus hat zwei Badezimmer mit Toiletten.» Wie viele Badezimmer hat das Haus?",
+            options: [
+                "vier",
+                "zwei",
+                "eins",
+                "drei"
+            ],
+            answer: 1,
+            explain: "الجملة تنص صراحة على وجود حمامين مع مرحاضين، وواحد للوالدين والآخر للأطفال. (ص٨٩)"
+        },
+        {
+            id: "de1s-1073",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 4: Meine Wohnung",
+            topic: "Lektion 4",
+            level: "متوسط",
+            text: "Im Text steht: «Wir essen gern im Wohnzimmer.» Wo isst die Familie gern?",
+            options: [
+                "im Wohnzimmer",
+                "in der Küche",
+                "im Schlafzimmer",
+                "auf dem Balkon"
+            ],
+            answer: 0,
+            explain: "النص يقول إن الأسرة تحب الأكل في غرفة المعيشة، والمطبخ صغير وفيه الأجهزة فقط. (ص٨٩)"
         }
     ]
 };
