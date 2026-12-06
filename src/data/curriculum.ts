@@ -1243,6 +1243,7 @@ export const STAGES: Stage[] = [
                     {
                         "id": "التربية-الفنية",
                         "name": "التربية الفنية",
+                    "bankId": "art3p-t1",
                         "resources": []
                     },
                     {

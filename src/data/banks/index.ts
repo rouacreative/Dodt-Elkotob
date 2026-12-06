@@ -145,6 +145,7 @@ import { bank as b141 } from './th5-t1';
 import { bank as b142 } from './thr1p-t1';
 import { bank as b143 } from './thr3p-t1';
 import { bank as b144 } from './thr4-t1';
+import { bank as b145 } from './art3p-t1';
 
 export const banks: Bank[] = [
     b0,
@@ -292,4 +293,5 @@ export const banks: Bank[] = [
     b142,
     b143,
     b144,
+    b145,
 ];
