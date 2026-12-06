@@ -37,6 +37,14 @@ export function isArabic(text: string): boolean {
 export function ar(value: number): string {
     return value.toLocaleString('ar-EG');
 }
+// جمع العدد العربي: ١ درس واحد، ٢ درسان، ٣–١٠ دروس، ١١+ درسًا
+export function arLessons(n: number): string {
+    if (n === 1) return 'درس واحد';
+    if (n === 2) return 'درسان';
+    if (n >= 3 && n <= 10) return `${ar(n)} دروس`;
+    return `${ar(n)} درسًا`;
+}
+
 
 // نص مكتوب بالعربي وفيه جمل لاتينية (إنجليزي/ألماني): كل جملة لاتينية بتتلف في عنصر معزول
 // اتجاهه ltr، فعلامات الترقيم والأقواس بتفضل في مكانها جوه الجملة بدل ما تقفز لطرف السطر.

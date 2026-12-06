@@ -107,7 +107,7 @@ export function paperMinutes(paper: ModelPaper): number {
 
 // كل سؤال بينتمي لوحدة ودرس، والدرس هو أصغر وحدة يذاكرها الطفل.
 export type LessonItem = { key: string; lesson: string; official?: string; page?: string; count: number };
-export type LessonGroup = { unit: string; lessons: LessonItem[] };
+export type LessonGroup = { unit: string; official?: string; lessons: LessonItem[] };
 
 export function lessonKey(q: Question): string {
     return `${q.unit || ''}||${q.lesson}`;
@@ -122,7 +122,8 @@ export function groupLessons(bank: Bank): LessonGroup[] {
         const unit = q.unit || bank.unit;
         const key = lessonKey({ ...q, unit } as Question);
         if (!index[unit]) {
-            index[unit] = { unit, lessons: [] };
+            const uname = (bank.units || []).filter((u) => u.unit === unit)[0];
+            index[unit] = { unit, official: uname && uname.official, lessons: [] };
             groups.push(index[unit]);
         }
         const found = index[unit].lessons.filter((l) => l.key === key)[0];

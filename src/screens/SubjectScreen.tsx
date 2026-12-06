@@ -3,7 +3,7 @@ import { SiteLayout } from '../components/SiteLayout';
 import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
-import { ar } from '../lib/text';
+import { ar, arLessons } from '../lib/text';
 import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, LESSON_EXAM_SIZE, examVariants, groupLessons, paperMarks } from '../lib/quiz';
 import { PAPER_HEADERS, PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
 import type { Bank, ModelPaper } from '../data/types';
@@ -122,8 +122,8 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                 {bank
                     ? groupLessons(bank).map((group) => <section className="bwq-sec" key={group.unit}>
                         <div className="bwq-sec-head">
-                            <h2 className="bwq-sec-t">{group.unit}</h2>
-                            <span className="bwq-sec-n">{ar(group.lessons.length)} درس</span>
+                            <h2 className="bwq-sec-t">{group.official || group.unit}</h2>
+                            <span className="bwq-sec-n">{arLessons(group.lessons.length)}</span>
                         </div>
                         <div className="bwq-lessons">
                             {group.lessons.map((item) => <div className={`bwq-lesson${item.count ? '' : ' is-empty'}`} key={item.key}>

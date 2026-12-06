@@ -24,7 +24,15 @@ export type Bank = {
     note: string;
     // جدول أسماء الدروس الرسمية على مستوى البنك (بيمشي على الوحدة + اسم الدرس المخزن)
     lessons?: BankLesson[];
+    // أسماء الوحدات الرسمية من كتاب الوزارة
+    units?: BankUnit[];
     questions: Question[];
+};
+
+export type BankUnit = {
+    unit: string;
+    official: string;
+    page?: string;
 };
 
 export type BankLesson = {
