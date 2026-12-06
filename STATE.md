@@ -936,3 +936,4 @@ Every boundary below was read off the paper's own page, not assumed:
 - soc1p-t1 203->235 (+32 u2l3, the missing book lesson); ict3s-t1 107->124 (+17 m3); official unit names + TOC wording; arLessons plural fix
 - soc1p-t1 235->301 (+66: l1 21+12, l2 21+12; 0 dropped); scroll-padding now accounts for the sticky tabs bar
 - de3s-t1 63->114 (+51: Lektion 10/11/12; 0 dropped)
+- de3s-t1 114->147 (+34: Lektion 13/14; 0 dropped)

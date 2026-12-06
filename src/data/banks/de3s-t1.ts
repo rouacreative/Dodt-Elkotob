@@ -1816,6 +1816,550 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "في نص Call a Bike: Am Fahrradschloss sehen Sie ein Licht. Ist das Licht grün, dann ist das Fahrrad frei. (ص٣٣)"
+        },
+        {
+            id: "de3s-1114",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "سهل",
+            text: "Ergänze: «Die Bluse ___ mir sehr gut.»",
+            options: [
+                "gefällt",
+                "gefallen",
+                "gehört",
+                "passt"
+            ],
+            answer: 0,
+            explain: "الفاعل Die Bluse مفرد، فالفعل gefällt، والضمير في الداتيف mir. (ص٤١)"
+        },
+        {
+            id: "de3s-1115",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "Ergänze: «Die Jacken ___ mir nicht so gut.»",
+            options: [
+                "gefällt",
+                "gehört",
+                "steht",
+                "gefallen"
+            ],
+            answer: 3,
+            explain: "الفاعل جمع Die Jacken، فالفعل gefallen مع الداتيف mir. (ص٤١)"
+        },
+        {
+            id: "de3s-1116",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "Ergänze: «Das Hemd gehört ___.» (ich)",
+            options: [
+                "mein",
+                "ich",
+                "mir",
+                "mich"
+            ],
+            answer: 2,
+            explain: "الفعل gehören يأخذ الداتيف: gehört mir، أي يخصني. (ص٤١)"
+        },
+        {
+            id: "de3s-1117",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "Ergänze: «Welcher Pullover steht ___ besser?» (du)",
+            options: [
+                "du",
+                "dir",
+                "dich",
+                "dein"
+            ],
+            answer: 1,
+            explain: "الفعل stehen بمعنى يناسب يأخذ الداتيف: steht dir besser. (ص٤٥)"
+        },
+        {
+            id: "de3s-1118",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "Ergänze: «___ Rock ist super!» (Nominativ)",
+            options: [
+                "Der",
+                "Den",
+                "Dem",
+                "Des"
+            ],
+            answer: 0,
+            explain: "في حالة الرفع مع الاسم المذكر نقول Der Rock ist super. (ص٤٠)"
+        },
+        {
+            id: "de3s-1119",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "صعب",
+            text: "Ergänze: «___ finde ich langweilig.» (das Kleid, Akkusativ)",
+            options: [
+                "Der",
+                "Die",
+                "Dem",
+                "Das"
+            ],
+            answer: 3,
+            explain: "في حالة النصب مع das Kleid نقول Das finde ich langweilig. (ص٤٠)"
+        },
+        {
+            id: "de3s-1120",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "Ergänze: «___ Kleid gefällt dir?»",
+            options: [
+                "Welche",
+                "Welchen",
+                "Welches",
+                "Welcher"
+            ],
+            answer: 2,
+            explain: "الكلمة Kleid محايدة، فالسؤال بـ Welches في حالة الرفع. (ص٤٣)"
+        },
+        {
+            id: "de3s-1121",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "Ergänze: «___ Schuhe soll ich anziehen?»",
+            options: [
+                "Welchen",
+                "Welche",
+                "Welcher",
+                "Welches"
+            ],
+            answer: 1,
+            explain: "الكلمة Schuhe جمع، فالسؤال بـ Welche في حالة النصب. (ص٤٣)"
+        },
+        {
+            id: "de3s-1122",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "سهل",
+            text: "الدرجة الثانية (Komparativ) من «gern» هي:",
+            options: [
+                "lieber",
+                "am liebsten",
+                "mehr",
+                "besser"
+            ],
+            answer: 0,
+            explain: "gern – lieber – am liebsten، مثل gut – besser – am besten. (ص٤٢)"
+        },
+        {
+            id: "de3s-1123",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "سهل",
+            text: "الدرجة الثالثة (Superlativ) من «viel» هي:",
+            options: [
+                "mehr",
+                "am liebsten",
+                "am besten",
+                "am meisten"
+            ],
+            answer: 3,
+            explain: "viel – mehr – am meisten. (ص٤٢)"
+        },
+        {
+            id: "de3s-1124",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "Ergänze: «Timo sieht mit Hemd ___ aus.» (Komparativ von gut)",
+            options: [
+                "gut",
+                "lieber",
+                "besser",
+                "am besten"
+            ],
+            answer: 2,
+            explain: "المقارنة بين صورتين: mit Hemd sieht er besser aus. (ص٤٢)"
+        },
+        {
+            id: "de3s-1125",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "صعب",
+            text: "Ergänze: «Ich ___ klassische Musik.»",
+            options: [
+                "mögt",
+                "mag",
+                "magst",
+                "mögen"
+            ],
+            answer: 1,
+            explain: "تصريف mögen مع ich هو mag. (ص٤٣)"
+        },
+        {
+            id: "de3s-1126",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "Ergänze: «Ihr ___ gern ins Kino.»",
+            options: [
+                "mögt",
+                "mögen",
+                "mag",
+                "magst"
+            ],
+            answer: 0,
+            explain: "تصريف mögen مع ihr هو mögt. (ص٤٣)"
+        },
+        {
+            id: "de3s-1127",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "في قسم الكتب والصحف: «Wo finde ich ___ ?»",
+            options: [
+                "Kosmetik",
+                "Drogerie",
+                "Camping",
+                "Zeitschriften"
+            ],
+            answer: 3,
+            explain: "لوحة أقسام Kaufhaus: Bücher وZeitschriften في قسم واحد. (ص٤٤)"
+        },
+        {
+            id: "de3s-1128",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "Ergänze: «Die Hose passt mir nicht. Sie ist zu ___. Ich brauche Größe 52.»",
+            options: [
+                "kurz",
+                "teuer",
+                "klein",
+                "groß"
+            ],
+            answer: 2,
+            explain: "لو كانت المقاس المطلوب أكبر (52) فالحالية صغيرة جداً: Sie ist zu klein. (ص٤٤)"
+        },
+        {
+            id: "de3s-1129",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "متوسط",
+            text: "Ergänze: «Gibt es den Pullover auch ___ Schwarz?»",
+            options: [
+                "bei",
+                "in",
+                "auf",
+                "mit"
+            ],
+            answer: 1,
+            explain: "السؤال عن لون آخر: Gibt es den Pullover auch in Schwarz? (ص٤٤)"
+        },
+        {
+            id: "de3s-1130",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 13: Neue Kleider",
+            topic: "Lektion 13",
+            level: "سهل",
+            text: "Christian Adam fuhr 113 km Fahrrad ___ und spielte dabei Geige.",
+            options: [
+                "rückwärts",
+                "vorwärts",
+                "schnell",
+                "bergauf"
+            ],
+            answer: 0,
+            explain: "نص Weltrekord im «Fahrrad-Rückwärts-Geigen»: 113 كم على الدراجة إلى الخلف مع العزف. (ص٤٢)"
+        },
+        {
+            id: "de3s-1131",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "سهل",
+            text: "Ergänze: «Der ___ Mai ist ein Feiertag.» (1.)",
+            options: [
+                "erste",
+                "einste",
+                "ersten",
+                "erst"
+            ],
+            answer: 0,
+            explain: "من 1 إلى 19 تأخذ الأعداد الترتيبية النهاية -te: der erste Mai. (ص٥٠)"
+        },
+        {
+            id: "de3s-1132",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "Ergänze: «Am ___ Mai habe ich Geburtstag.» (2.)",
+            options: [
+                "zweite",
+                "zwei",
+                "zweit",
+                "zweiten"
+            ],
+            answer: 3,
+            explain: "بعد am يكون التاريخ في الداتيف: am zweiten Mai. (ص٥٠)"
+        },
+        {
+            id: "de3s-1133",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "صعب",
+            text: "Ergänze: «Heute ist der ___.» (21.)",
+            options: [
+                "einundzwanzigsten",
+                "einundzwanzigster",
+                "einundzwanzigste",
+                "einundzwanzig"
+            ],
+            answer: 2,
+            explain: "من 20 وما بعدها تأخذ النهاية -ste: der einundzwanzigste. (ص٥٠)"
+        },
+        {
+            id: "de3s-1134",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "الأعداد الترتيبية من 20 وما بعدها تنتهي بـ:",
+            options: [
+                "-en",
+                "-ste",
+                "-te",
+                "-er"
+            ],
+            answer: 1,
+            explain: "القاعدة في الكتاب: 1.–19. ← -te، وab 20 ← -ste. (ص٥٠)"
+        },
+        {
+            id: "de3s-1135",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "Ergänze: «Am 4. März ___ ich 20 und mache eine Party.»",
+            options: [
+                "werde",
+                "wirst",
+                "wird",
+                "werden"
+            ],
+            answer: 0,
+            explain: "تصريف werden مع ich هو werde: Am 4. März werde ich 20. (ص٤٩)"
+        },
+        {
+            id: "de3s-1136",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "Ergänze: «Du ___ 30.»",
+            options: [
+                "werde",
+                "wird",
+                "werdet",
+                "wirst"
+            ],
+            answer: 3,
+            explain: "تصريف werden مع du هو wirst. (ص٥٣)"
+        },
+        {
+            id: "de3s-1137",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "صعب",
+            text: "Ergänze: «Er ___ morgen 25.»",
+            options: [
+                "wirst",
+                "werden",
+                "wird",
+                "werde"
+            ],
+            answer: 2,
+            explain: "تصريف werden مع er/sie/es هو wird. (ص٥٣)"
+        },
+        {
+            id: "de3s-1138",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "سهل",
+            text: "صيغة النصب (Akkusativ) من الضمير «er» هي:",
+            options: [
+                "sie",
+                "ihn",
+                "ihm",
+                "es"
+            ],
+            answer: 1,
+            explain: "جدول الضمائر: ich–mich, du–dich, er–ihn, es–es, sie–sie. (ص٥١)"
+        },
+        {
+            id: "de3s-1139",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "Ergänze: «Ich lade ___ zu meiner Geburtstagsparty ein.» (du)",
+            options: [
+                "dich",
+                "dir",
+                "du",
+                "dein"
+            ],
+            answer: 0,
+            explain: "الفعل einladen يأخذ النصب: Ich lade dich ein. (ص٥١)"
+        },
+        {
+            id: "de3s-1140",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "Ergänze: «Können Sie meinen Drucker reparieren? – Ja, am Freitag können Sie ___ abholen.» (der Drucker)",
+            options: [
+                "ihm",
+                "es",
+                "sie",
+                "ihn"
+            ],
+            answer: 3,
+            explain: "der Drucker مذكر، فالضمير في النصب ihn: Sie können ihn abholen. (ص٥١)"
+        },
+        {
+            id: "de3s-1141",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "Ergänze: «Wir warten schon auf ___.» (ihr)",
+            options: [
+                "euer",
+                "sie",
+                "euch",
+                "ihr"
+            ],
+            answer: 2,
+            explain: "صيغة النصب من ihr هي euch: Wir warten auf euch. (ص٥١)"
+        },
+        {
+            id: "de3s-1142",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "Ergänze: «Ich kann leider nicht kommen, ___ ich habe eine Prüfung.»",
+            options: [
+                "aber",
+                "denn",
+                "weil",
+                "dass"
+            ],
+            answer: 1,
+            explain: "من قاعدة الدرس: الجملة الثانية بعد denn يبقى ترتيبها عادياً (فعل في المكان الثاني). (ص٥٢)"
+        },
+        {
+            id: "de3s-1143",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "Ergänze: «Ich lade euch ___ Grillfest ein.» (zu + dem)",
+            options: [
+                "zum",
+                "zur",
+                "zu",
+                "beim"
+            ],
+            answer: 0,
+            explain: "zu + dem = zum: zum Grillfest، وzu + der = zur مثل zur Hochzeit. (ص٥٣)"
+        },
+        {
+            id: "de3s-1144",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "Ergänze: «Ich lade dich ___ Hochzeit ein.» (zu + der)",
+            options: [
+                "zum",
+                "zu",
+                "bei der",
+                "zur"
+            ],
+            answer: 3,
+            explain: "Hochzeit مؤنث، فـ zu + der = zur: zur Hochzeit. (ص٥٣)"
+        },
+        {
+            id: "de3s-1145",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "سهل",
+            text: "أفضل تهنئة في عيد الميلاد:",
+            options: [
+                "Frohe Ostern!",
+                "Viel Erfolg!",
+                "Herzlichen Glückwunsch!",
+                "Gute Besserung!"
+            ],
+            answer: 2,
+            explain: "من عبارات التهنئة: Herzlichen Glückwunsch zum Geburtstag! (ص٥٤)"
+        },
+        {
+            id: "de3s-1146",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "متوسط",
+            text: "Ergänze: «Gute ___ !» (jemand ist krank)",
+            options: [
+                "Nacht",
+                "Besserung",
+                "Glück",
+                "Fahrt"
+            ],
+            answer: 1,
+            explain: "عبارة Gute Besserung! تُقال للمريض، ومعناها شفاءً عاجلاً. (ص٥٥)"
+        },
+        {
+            id: "de3s-1147",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 14: Feste",
+            topic: "Lektion 14",
+            level: "سهل",
+            text: "Das Fest am 31. Dezember heißt:",
+            options: [
+                "Silvester",
+                "Ostern",
+                "Weihnachten",
+                "Neujahr"
+            ],
+            answer: 0,
+            explain: "ليلة 31 ديسمبر اسمها Silvester، وأول يناير Neujahr. (ص٥٤)"
         }
     ]
 };
