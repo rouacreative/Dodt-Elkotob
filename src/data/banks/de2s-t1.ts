@@ -17,12 +17,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Es ist 7:04 Uhr. Wie sagt man diese Uhrzeit inoffiziell?",
             options: [
-                "kurz nach sieben",
+                "halb acht",
                 "kurz vor sieben",
                 "Viertel nach sieben",
-                "halb acht"
+                "kurz nach sieben"
             ],
-            answer: 0,
+            answer: 3,
             page: "10",
             explain: "الكتاب يعطي ٧:٠٤ Uhr بمعنى kurz nach sieben، أي بعد السابعة بقليل."
         },
@@ -51,12 +51,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Was bedeutet «halb drei»?",
             options: [
-                "2:30",
                 "3:30",
+                "2:30",
                 "2:45",
                 "3:15"
             ],
-            answer: 0,
+            answer: 1,
             page: "14",
             explain: "في الألمانية halb drei تعني الثانية والنصف، أي ١٤:٣٠ Uhr في التوقيت الرسمي."
         },
@@ -68,12 +68,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Ergänze: «Ich ___ die Wohnung auf.»",
             options: [
-                "räume",
-                "räumt",
                 "aufräume",
+                "räumt",
+                "räume",
                 "räumen"
             ],
-            answer: 0,
+            answer: 2,
             page: "11",
             explain: "الفعل aufräumen فعل منفصل، ومع ich يصبح räume ويبقى auf في نهاية الجملة."
         },
@@ -85,12 +85,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Ergänze: «Anton ___ früh auf.»",
             options: [
-                "steht",
                 "stehe",
+                "steht",
                 "aufsteht",
                 "stehen"
             ],
-            answer: 0,
+            answer: 1,
             page: "11",
             explain: "الفعل aufstehen منفصل: Anton steht früh auf، والجزء auf في آخر الجملة."
         },
@@ -102,12 +102,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Ergänze: «Timo kauft im Supermarkt ___.»",
             options: [
-                "ein",
+                "aus",
                 "auf",
                 "an",
-                "aus"
+                "ein"
             ],
-            answer: 0,
+            answer: 3,
             page: "11",
             explain: "الفعل einkaufen منفصل، فيأتي الجزء ein في نهاية الجملة: Timo kauft im Supermarkt ein."
         },
@@ -119,12 +119,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Corinna ___ fern.»",
             options: [
-                "sieht",
-                "sehe",
                 "siehst",
+                "sehe",
+                "sieht",
                 "fernsehen"
             ],
-            answer: 0,
+            answer: 2,
             page: "11",
             explain: "الفعل fernsehen منفصل: مع er/sie يصبح sieht، ويأتي fern في النهاية."
         },
@@ -136,12 +136,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Welche Präposition steht vor der Uhrzeit: «___ acht Uhr»?",
             options: [
-                "um",
+                "von",
                 "am",
                 "in",
-                "von"
+                "um"
             ],
-            answer: 0,
+            answer: 3,
             page: "15",
             explain: "مع الساعة نستخدم um: um acht Uhr، أما مع اليوم فـ am ومع الوقت الممتد von ... bis."
         },
@@ -153,12 +153,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Welche Präposition steht vor der Tageszeit: «___ Morgen»?",
             options: [
-                "am",
+                "an",
                 "um",
                 "in",
-                "an"
+                "am"
             ],
-            answer: 0,
+            answer: 3,
             page: "15",
             explain: "مع أوقات اليوم نستخدم am: am Morgen, am Abend، والاستثناء الوحيد in der Nacht."
         },
@@ -187,12 +187,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Du ___ viel.» (Verb: arbeiten)",
             options: [
-                "arbeitest",
-                "arbeitet",
                 "arbeite",
+                "arbeitet",
+                "arbeitest",
                 "arbeiten"
             ],
-            answer: 0,
+            answer: 2,
             page: "15",
             explain: "مع du يأخذ الفعل arbeiten الصيغة arbeitest لأنه ينتهي بـ t."
         },
@@ -204,12 +204,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Welche Tageszeit liegt zwischen Vormittag und Nachmittag?",
             options: [
-                "der Mittag",
                 "der Abend",
+                "der Mittag",
                 "die Nacht",
                 "der Morgen"
             ],
-            answer: 0,
+            answer: 1,
             page: "13",
             explain: "ترتيب أوقات اليوم في الدرس: am Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend, in der Nacht."
         },
@@ -221,12 +221,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Ergänze: «Von Montag ___ Freitag.»",
             options: [
-                "bis",
-                "um",
                 "am",
+                "um",
+                "bis",
                 "vor"
             ],
-            answer: 0,
+            answer: 2,
             page: "12",
             explain: "للتعبير عن فترة زمنية نستخدم von ... bis: von Montag bis Freitag."
         },
@@ -238,12 +238,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Was machen Sie, wenn die Praxis «von 8.30 bis 16.30 Uhr» geöffnet ist?",
             options: [
-                "Man kann die Praxis zwischen halb neun und halb fünf besuchen.",
+                "Die Praxis ist am Samstag und Sonntag offen.",
                 "Die Praxis ist nur am Morgen offen.",
                 "Die Praxis ist die ganze Nacht offen.",
-                "Die Praxis ist am Samstag und Sonntag offen."
+                "Man kann die Praxis zwischen halb neun und halb fünf besuchen."
             ],
-            answer: 0,
+            answer: 3,
             page: "14",
             explain: "Öffnungszeiten تُقرأ من ... bis، أي من الثامنة والنصف صباحًا إلى الرابعة والنصف عصرًا."
         },
@@ -289,12 +289,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Welche Jahreszeit kommt nach dem Sommer?",
             options: [
-                "der Herbst",
-                "der Frühling",
                 "der Winter",
+                "der Frühling",
+                "der Herbst",
                 "der Sommer"
             ],
-            answer: 0,
+            answer: 2,
             page: "20",
             explain: "ترتيب الفصول: der Frühling, der Sommer, der Herbst, der Winter."
         },
@@ -306,12 +306,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Welches Wort bedeutet «الشمال»?",
             options: [
-                "der Norden",
-                "der Süden",
                 "der Osten",
+                "der Süden",
+                "der Norden",
                 "der Westen"
             ],
-            answer: 0,
+            answer: 2,
             page: "20",
             explain: "الجهات الأربع في الدرس: im Norden, im Süden, im Osten, im Westen."
         },
@@ -340,12 +340,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze die Negation: «Ich habe ___ Anzug.»",
             options: [
-                "keinen",
                 "kein",
+                "keinen",
                 "keine",
                 "nicht"
             ],
-            answer: 0,
+            answer: 1,
             page: "25",
             explain: "نفي الاسم المذكر في حالة النصب يكون بـ keinen: Ich habe keinen Anzug."
         },
@@ -374,12 +374,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «___ du gern Fußball?» (Verb: spielen)",
             options: [
-                "Spielst",
                 "Spielt",
+                "Spielst",
                 "Spielen",
                 "Spiele"
             ],
-            answer: 0,
+            answer: 1,
             page: "22",
             explain: "السؤال بـ du: Spielst du gern Fußball؟ والإجابة Ich spiele gern Fußball."
         },
@@ -391,12 +391,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «___ Sie keine Cola?» (Verb: möchten)",
             options: [
-                "Möchten",
+                "Möchtet",
                 "Möchte",
                 "Möchtest",
-                "Möchtet"
+                "Möchten"
             ],
-            answer: 0,
+            answer: 3,
             page: "22",
             explain: "مع صيغة الاحترام Sie يبقى الفعل möchten كما هو: Möchten Sie keine Cola؟"
         },
@@ -408,12 +408,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Er ___ eine Suppe.» (Verb: nehmen)",
             options: [
-                "nimmt",
-                "nehmt",
                 "nehme",
+                "nehmt",
+                "nimmt",
                 "nehmen"
             ],
-            answer: 0,
+            answer: 2,
             page: "25",
             explain: "تصريف nehmen: ich nehme, du nimmst, er/sie nimmt."
         },
@@ -425,12 +425,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Du ___ sehr lange.» (Verb: schlafen)",
             options: [
-                "schläfst",
                 "schlaft",
+                "schläfst",
                 "schläft",
                 "schlafe"
             ],
-            answer: 0,
+            answer: 1,
             page: "25",
             explain: "تصريف schlafen: ich schlafe, du schläfst, er/sie schläft."
         },
@@ -442,12 +442,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Ihr ___ viele Bücher.» (Verb: lesen)",
             options: [
-                "lest",
+                "leset",
                 "liest",
                 "lesen",
-                "leset"
+                "lest"
             ],
-            answer: 0,
+            answer: 3,
             page: "25",
             explain: "تصريف lesen: ich lese, du liest, ihr lest, sie lesen."
         },
@@ -476,12 +476,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Ergänze: «Meine Hobbys ___ lesen und schwimmen.»",
             options: [
-                "sind",
-                "ist",
                 "habe",
+                "ist",
+                "sind",
                 "hat"
             ],
-            answer: 0,
+            answer: 2,
             page: "23",
             explain: "السؤال عن الهوايات: Was sind deine Hobbys؟ والإجابة Meine Hobbys sind lesen und schwimmen."
         },
@@ -510,12 +510,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Welches Modalverb drückt eine Fähigkeit aus?",
             options: [
-                "können",
-                "wollen",
                 "müssen",
+                "wollen",
+                "können",
                 "dürfen"
             ],
-            answer: 0,
+            answer: 2,
             page: "30",
             explain: "können تعبر عن القدرة: Sie können aber gut Gitarre spielen. أما wollen فللرغبة، مثل Ich will noch schlafen."
         },
@@ -527,12 +527,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Ergänze: «Ich ___ noch schlafen.»",
             options: [
-                "will",
-                "willst",
                 "wollen",
+                "willst",
+                "will",
                 "wollt"
             ],
-            answer: 0,
+            answer: 2,
             page: "31",
             explain: "تصريف wollen: ich will, du willst, er/sie will، وتأتي في الموضع الثاني والفعل الأصلي في النهاية."
         },
@@ -544,12 +544,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Ihr ___ einen Karatekurs machen.»",
             options: [
-                "wollt",
+                "willst",
                 "will",
                 "wollen",
-                "willst"
+                "wollt"
             ],
-            answer: 0,
+            answer: 3,
             page: "31",
             explain: "مع الضمير ihr تكون صيغة wollen هي wollt."
         },
@@ -578,12 +578,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze das Perfekt: «Ich ___ Deutsch gelernt.»",
             options: [
-                "habe",
                 "bin",
+                "habe",
                 "hat",
                 "ist"
             ],
-            answer: 0,
+            answer: 1,
             page: "35",
             explain: "الفعل lernen يكوّن الماضي التام مع haben: ich habe gelernt."
         },
@@ -595,12 +595,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Wie lautet das Partizip Perfekt von «sprechen»?",
             options: [
-                "gesprochen",
+                "gesprochenen",
                 "gesprecht",
                 "gesprechen",
-                "gesprochenen"
+                "gesprochen"
             ],
-            answer: 0,
+            answer: 3,
             page: "35",
             explain: "من جدول الدرس: sprechen – er spricht – er hat gesprochen."
         },
@@ -612,12 +612,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Wie lautet das Partizip Perfekt von «lesen»?",
             options: [
-                "gelesen",
+                "gelest",
                 "gesprecht",
                 "gegessen",
-                "gelest"
+                "gelesen"
             ],
-            answer: 0,
+            answer: 3,
             page: "35",
             explain: "من جدول الدرس: lesen – er liest – er hat gelesen."
         },
@@ -629,12 +629,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Wie lautet das Partizip Perfekt von «arbeiten»?",
             options: [
-                "gearbeitet",
-                "gearbeit",
                 "gearbetet",
+                "gearbeit",
+                "gearbeitet",
                 "arbeitet"
             ],
-            answer: 0,
+            answer: 2,
             page: "35",
             explain: "الأفعال المنتهية بـ t أو d تأخذ ge...et: arbeiten – er hat gearbeitet."
         },
@@ -646,12 +646,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze das Perfekt mit sein: «Sie ___ zwei Wochen nach England gefahren.»",
             options: [
-                "ist",
+                "haben",
                 "hat",
                 "sind",
-                "haben"
+                "ist"
             ],
-            answer: 0,
+            answer: 3,
             page: "35",
             explain: "أفعال الحركة مثل fahren وgehen وkommen تكوّن الماضي التام مع sein: sie ist gefahren."
         },
@@ -680,12 +680,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Welche Verben bilden das Perfekt mit «sein»?",
             options: [
-                "gehen, fahren, kommen",
+                "arbeiten, spielen, sprechen",
                 "lernen, machen, hören",
                 "lesen, essen, schreiben",
-                "arbeiten, spielen, sprechen"
+                "gehen, fahren, kommen"
             ],
-            answer: 0,
+            answer: 3,
             page: "35",
             explain: "أفعال الحركة مثل gehen وfahren وkommen تكوّن الماضي التام مع sein: er ist gegangen / gefahren / gekommen."
         },
@@ -748,12 +748,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze das Präteritum von «sein»: «Ich ___ in Italien.»",
             options: [
-                "war",
-                "bin",
                 "wart",
+                "bin",
+                "war",
                 "ware"
             ],
-            answer: 0,
+            answer: 2,
             page: "42",
             explain: "ماضي sein في الدرس: ich war, du warst, er/sie war, wir waren."
         },
@@ -765,12 +765,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze das Präteritum von «haben»: «Er ___ eine gute Idee.»",
             options: [
-                "hatte",
+                "hatten",
                 "hat",
                 "hattest",
-                "hatten"
+                "hatte"
             ],
-            answer: 0,
+            answer: 3,
             page: "42",
             explain: "ماضي haben: ich hatte, du hattest, er/sie hatte، كما في قصة Jan Kästner."
         },
@@ -782,12 +782,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Wir ___ 30 Grad.» (Präteritum von haben)",
             options: [
-                "hatten",
                 "haben",
+                "hatten",
                 "hatte",
                 "wart"
             ],
-            answer: 0,
+            answer: 1,
             page: "42",
             explain: "مع wir يكون ماضي haben هو hatten: Wir hatten ٣٠ Grad."
         },
@@ -799,12 +799,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Ich bin ___ drei Jahren nach Deutschland gekommen.»",
             options: [
-                "vor",
                 "seit",
+                "vor",
                 "für",
                 "in"
             ],
-            answer: 0,
+            answer: 1,
             page: "41",
             explain: "vor + Dativ تعبر عن نقطة في الماضي: vor drei Jahren، أما seit فللمدة المستمرة حتى الآن."
         },
@@ -816,12 +816,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Ich wohne ___ einem Monat in München.»",
             options: [
-                "seit",
                 "vor",
+                "seit",
                 "für",
                 "um"
             ],
-            answer: 0,
+            answer: 1,
             page: "45",
             explain: "seit + Dativ تعبر عن مدة بدأت في الماضي وما زالت مستمرة: seit einem Monat."
         },
@@ -833,12 +833,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Ich suche ___ ein Jahr ein Praktikum.»",
             options: [
-                "für",
+                "um",
                 "vor",
                 "seit",
-                "um"
+                "für"
             ],
-            answer: 0,
+            answer: 3,
             page: "43",
             explain: "نقول Ich suche für ein Jahr ein Praktikum، فـ für تُستخدم لمدة الشيء المطلوب: für einen Monat, für ein Jahr, für eine Woche."
         },
@@ -850,12 +850,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Wie antwortet man auf die Frage «Was bist du von Beruf?»",
             options: [
-                "Ich bin Student.",
                 "Ich heiße Student.",
+                "Ich bin Student.",
                 "Ich habe Student.",
                 "Ich komme Student."
             ],
-            answer: 0,
+            answer: 1,
             page: "40",
             explain: "للإجابة عن المهنة: Ich bin ... von Beruf، أو Ich arbeite als ..."
         },
@@ -867,12 +867,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Was bedeutet «Ich bin zurzeit arbeitslos»?",
             options: [
-                "أنا بلا عمل حاليًا",
-                "أنا أعمل حاليًا",
                 "أنا طالب حاليًا",
+                "أنا أعمل حاليًا",
+                "أنا بلا عمل حاليًا",
                 "أنا في إجازة حاليًا"
             ],
-            answer: 0,
+            answer: 2,
             page: "40",
             explain: "arbeitslos تعني بلا عمل، ومن التعبيرات المجاورة: Ich bin angestellt وIch bin selbstständig."
         },
@@ -884,12 +884,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Ich mache eine Ausbildung ___ Hotelfachfrau.»",
             options: [
-                "als",
+                "von",
                 "wie",
                 "für",
-                "von"
+                "als"
             ],
-            answer: 0,
+            answer: 3,
             page: "40",
             explain: "نقول eine Ausbildung als ... أي التدريب على مهنة معينة: als Hotelfachfrau."
         },
@@ -901,12 +901,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Wie sagt man das Jahr «1994» auf Deutsch?",
             options: [
-                "neunzehnhundertvierundneunzig",
+                "vierzehnhundertneunundneunzig",
                 "eintausendneunhundertvierundneunzig",
                 "neunzehnvierundneunzig",
-                "vierzehnhundertneunundneunzig"
+                "neunzehnhundertvierundneunzig"
             ],
-            answer: 0,
+            answer: 3,
             page: "41",
             explain: "السنوات تُقرأ بالمئات: 1994 تُكتب في الكتاب 19hundert94، أي neunzehnhundertvierundneunzig، و2004 هي 2tausend4، أي zweitausendvier."
         },
@@ -918,12 +918,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Wer betreut die Passagiere im Flugzeug?",
             options: [
-                "die Flugbegleiterin",
-                "die Verkäuferin",
                 "die Programmiererin",
+                "die Verkäuferin",
+                "die Flugbegleiterin",
                 "die Schäferin"
             ],
-            answer: 0,
+            answer: 2,
             page: "40",
             explain: "من أسماء المهن في الدرس die Flugbegleiterin أي المضيفة الجوية، ومعها der Journalist وder Programmierer."
         },
@@ -935,12 +935,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Du ___ unbedingt in die Allianz Arena gehen.»",
             options: [
-                "musst",
+                "müsst",
                 "muss",
                 "müssen",
-                "müsst"
+                "musst"
             ],
-            answer: 0,
+            answer: 3,
             page: "50",
             explain: "تصريف müssen: ich muss, du musst, er/sie muss، والفعل الأصلي في نهاية الجملة."
         },
@@ -952,12 +952,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Hier ___ man nicht telefonieren.»",
             options: [
-                "darf",
                 "dürfen",
+                "darf",
                 "darfst",
                 "dürft"
             ],
-            answer: 0,
+            answer: 1,
             page: "52",
             explain: "مع man يأتي الفعل في صيغة er: man darf، وتُستخدم للتعبير عن المسموح والممنوع."
         },
@@ -969,12 +969,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «___ wir fernsehen?»",
             options: [
-                "Dürfen",
                 "Darf",
+                "Dürfen",
                 "Dürft",
                 "Dürfe"
             ],
-            answer: 0,
+            answer: 1,
             page: "52",
             explain: "سؤال الاستئذان مع wir: Dürfen wir fernsehen؟"
         },
@@ -1020,12 +1020,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Imperativ mit ihr: «___ leise!» (Verb: sein)",
             options: [
-                "Seid",
-                "Sei",
                 "Seien Sie",
+                "Sei",
+                "Seid",
                 "Sein"
             ],
-            answer: 0,
+            answer: 2,
             page: "51",
             explain: "فعل sein في الأمر: (du) Sei leise!, (ihr) Seid leise!, (Sie) Seien Sie leise!"
         },
@@ -1054,12 +1054,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Ergänze: «Der Dom ist ___ 22 Uhr geöffnet.»",
             options: [
-                "bis",
                 "um",
+                "bis",
                 "seit",
                 "vor"
             ],
-            answer: 0,
+            answer: 1,
             page: "53",
             explain: "لتحديد موعد الإغلاق نستخدم von ... bis: Der Dom ist von ٦ bis ٢٢ Uhr geöffnet."
         },
@@ -1071,12 +1071,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Was bedeutet «Halbpension» im Hotel?",
             options: [
-                "Frühstück und Abendessen",
-                "nur Frühstück",
                 "Frühstück, Mittagessen und Abendessen",
+                "nur Frühstück",
+                "Frühstück und Abendessen",
                 "nur Mittagessen"
             ],
-            answer: 0,
+            answer: 2,
             page: "54",
             explain: "Halbpension تعني فطورًا وعشاءً، أما Vollpension فتشمل الوجبات الثلاث."
         },
@@ -1105,12 +1105,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Wie bittet man höflich darum, etwas zu wiederholen?",
             options: [
-                "Können Sie das bitte wiederholen?",
                 "Was kostet das?",
+                "Können Sie das bitte wiederholen?",
                 "Wie spät ist es?",
                 "Wo ist der Bahnhof?"
             ],
-            answer: 0,
+            answer: 1,
             page: "54",
             explain: "عند عدم الفهم نقول Können Sie das bitte wiederholen؟ أو Können Sie das bitte erklären؟"
         },
@@ -1122,12 +1122,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Ergänze: «Man muss die Fahrkarte ___.»",
             options: [
-                "stempeln",
                 "stempelt",
+                "stempeln",
                 "gestempelt",
                 "zu stempeln"
             ],
-            answer: 0,
+            answer: 1,
             page: "50",
             explain: "بعد müssen يأتي الفعل في صيغة المصدر في نهاية الجملة: Man muss die Fahrkarte stempeln."
         },
@@ -1139,12 +1139,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Der «Steffl» ist der südliche Turm des Stephansdoms. Wie hoch ist er?",
             options: [
-                "137 Meter",
-                "173 Meter",
                 "70 Meter",
+                "173 Meter",
+                "137 Meter",
                 "37 Meter"
             ],
-            answer: 0,
+            answer: 2,
             page: "53",
             explain: "يذكر الدليل أن ارتفاع البرج الجنوبي ١٣٧ مترًا، ويصعد الزائر بالدرج إلى نحو ٧٠ مترًا."
         },
@@ -1156,12 +1156,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Wie lange dauert eine Domführung im Stephansdom?",
             options: [
-                "etwa 30 Minuten",
                 "etwa 60 Minuten",
+                "etwa 30 Minuten",
                 "etwa 45 Minuten",
                 "etwa 90 Minuten"
             ],
-            answer: 0,
+            answer: 1,
             page: "53",
             explain: "مكتوب في الدليل: Domführungen (ganzjährig, Dauer: etwa ٣٠ Minuten)."
         }
