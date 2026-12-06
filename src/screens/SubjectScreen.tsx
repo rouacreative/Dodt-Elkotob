@@ -6,6 +6,7 @@ import { Crumb } from '../components/Crumb';
 import { ar, arLessons } from '../lib/text';
 import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, LESSON_EXAM_SIZE, examVariants, groupLessons, paperMarks } from '../lib/quiz';
 import { PAPER_HEADERS, PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
+import { subjectSections } from '../data/subjectSections';
 import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
 import { absoluteUrl, copyText, lessonPath } from '../lib/routes';
@@ -70,6 +71,8 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
         setCopied(ok ? 'اتنسخ رابط الدرس ✓' : 'مش قادر أنسخ الرابط');
         window.setTimeout(() => setCopied(''), 1800);
     };
+    // أقسام المادة: قسم لكل بنك. مادة من غير أقسام بتفضل زي ما هي.
+    const sections = subjectSections(yearId, subject ? subject.name : '');
     const hasExams = subjectPapers.length > 0;
     const hasBooks = books.length > 0 || models.length > 0;
     const tabButton = (id: SubjectTab, label: string, count?: number) => <button
@@ -117,6 +120,12 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                         <span className="bwq-term is-on">الترم الأول</span>
                         <span className="bwq-term is-soon">الترم الثاني — قريبًا</span>
                     </div>
+                    {sections && bank
+                        ? <div className="bwq-sec-head">
+                            <h2 className="bwq-sec-t">{sections[0].title}</h2>
+                            <span className="bwq-sec-n">{ar(bank.questions.length)} سؤال</span>
+                        </div>
+                        : null}
                     {bank
                         ? <>
                             <div className="bwq-actions">
@@ -150,6 +159,16 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                             </div>)}
                         </div>
                     </section>)
+                    : null}
+
+                {sections && sections[1]
+                    ? <section className="bwq-sec is-soon">
+                        <div className="bwq-sec-head">
+                            <h2 className="bwq-sec-t">{sections[1].title}</h2>
+                            <span className="bwq-sec-n">قريبًا</span>
+                        </div>
+                        <p className="bwq-sec-note">{sections[1].note}</p>
+                    </section>
                     : null}
 
                 {bank
