@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { STAGES } from './data/curriculum';
 import { banks } from './data/banks';
 import { PAPERS, MODEL_IMAGES } from './data/papers';
-import { prepare, paperQuestions, questionsForLesson, paperMinutes, EXAM_SIZE, FULL_EXAM_SIZE, LESSON_EXAM_SIZE, LESSON_EXAM_MINUTES } from './lib/quiz';
+import { prepare, paperQuestions, questionsForLesson, paperTime, EXAM_SIZE, FULL_EXAM_SIZE, LESSON_EXAM_SIZE, LESSON_EXAM_MINUTES } from './lib/quiz';
 import type { QuizQ } from './lib/quiz';
 import { HomeScreen } from './screens/HomeScreen';
 import { StageScreen } from './screens/StageScreen';
@@ -30,6 +30,8 @@ export function App() {
     const [bankId, setBankId] = useState('');
     const [lesson, setLesson] = useState<string | null>(null);
     const [deadline, setDeadline] = useState<number | undefined>(undefined);
+    // خلص وقت الورقة والطالب لسه في النص: شاشة النتيجة لازم تقول كده وتوري الأسئلة اللي ماوصلتلهاش.
+    const [timedOut, setTimedOut] = useState(false);
     // مدة المحاولة الحالية بالدقايق، عشان «حل تاني» يرجع نفس المدة بالظبط.
     const [spanMin, setSpanMin] = useState(10);
     const [mode, setMode] = useState<Mode>('study');
@@ -111,6 +113,7 @@ export function App() {
         setPos(0);
         setPicked(null);
         setDeadline(mode === 'study' ? undefined : Date.now() + spanMin * 60 * 1000);
+        setTimedOut(false);
         go('quiz');
     };
 
@@ -122,8 +125,10 @@ export function App() {
         setPaperId(paper.id);
         setMode('paper');
         setQueue(paperQuestions(paper, MODEL_IMAGES));
-        setSpanMin(paperMinutes(paper));
-        setDeadline(Date.now() + paperMinutes(paper) * 60 * 1000);
+        const paperClock = paperTime(paper);
+        setSpanMin(paperClock.minutes);
+        setDeadline(Date.now() + paperClock.minutes * 60 * 1000);
+        setTimedOut(false);
         setAnswers({});
         setPos(0);
         setPicked(null);
@@ -267,6 +272,7 @@ export function App() {
             onHome={goHome}
             onBack={() => go('subject')}
             onRetry={retrySameSet}
+            timedOut={timedOut}
         />;
     }
 
@@ -311,6 +317,8 @@ export function App() {
         setPicked(pickedAt(pos - 1));
     };
 
+    const currentPaper = mode === 'paper' ? PAPERS.filter((p) => p.id === paperId)[0] : undefined;
+
     return <QuizScreen
         queue={queue}
         mode={mode}
@@ -323,6 +331,7 @@ export function App() {
         onPrev={prev}
         onNext={next}
         deadline={deadline}
-        onTimeUp={() => go('done')}
+        onTimeUp={() => { setTimedOut(true); go('done'); }}
+        timeSource={mode === 'paper' && currentPaper ? paperTime(currentPaper).source : undefined}
     />;
 }

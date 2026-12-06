@@ -1,5 +1,4 @@
 import type { Bank, Question, ModelPaper } from '../data/types';
-import { PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
 
 // سؤال جاي من نموذج وزارة: نص السؤال للوزارة، والإجابة والشرح من دودة الكتب.
 export type QuizQ = Question & { passage?: string; passageId?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours'; n?: number; modelAnswer?: string; provisional?: boolean; hasMarks?: boolean };
@@ -107,8 +106,25 @@ export function paperOpenMarks(paper: ModelPaper): number {
     return paper.questions.reduce((sum, q) => sum + (q.scored === false ? (q.marks || 0) : 0), 0);
 }
 
+// مدة الورقة لما ماتكونش مكتوبة في الورقة نفسها: تقدير من عدد أسئلتها، مش رقم ثابت.
+// دقيقة ونص لكل سؤال اختيار من متعدد، وعشر دقايق لكل سؤال مقالي، مقرّبة لأقرب ٥ دقايق،
+// وبين ١٥ و١٨٠ دقيقة. التقدير ده بيتقال للطالب صريح إنه تقدير.
+export function paperEstimateMinutes(paper: ModelPaper): number {
+    const open = paper.questions.filter((q) => q.options.length === 0).length;
+    const mcq = paper.questions.length - open;
+    const raw = mcq * 1.5 + open * 10;
+    const rounded = Math.round(raw / 5) * 5;
+    return Math.min(180, Math.max(15, rounded));
+}
+
+// مدة الورقة ومصدرها: من ترويسة الورقة نفسها، أو تقدير من عدد الأسئلة.
+export function paperTime(paper: ModelPaper): { minutes: number; source: 'paper' | 'estimate' } {
+    if (paper.minutes) return { minutes: paper.minutes, source: 'paper' };
+    return { minutes: paperEstimateMinutes(paper), source: 'estimate' };
+}
+
 export function paperMinutes(paper: ModelPaper): number {
-    return paper.minutes || PAPER_MINUTES_FALLBACK;
+    return paperTime(paper).minutes;
 }
 
 // كل سؤال بينتمي لوحدة ودرس، والدرس هو أصغر وحدة يذاكرها الطفل.

@@ -4,7 +4,7 @@ import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
 import { fmt, fmtMixed, mixedDir, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
-import { paperMarks, paperMinutes, markingLoaded, paperPrintedTotal, paperOpenMarks } from '../lib/quiz';
+import { paperMarks, paperTime, markingLoaded, paperPrintedTotal, paperOpenMarks } from '../lib/quiz';
 import type { ModelPaper } from '../data/types';
 import type { Attempt } from '../lib/attempts';
 import { fingerprint, loadAttempts, recordAttempt } from '../lib/attempts';
@@ -182,28 +182,35 @@ function dirOf(text: string): 'rtl' | 'ltr' {
 }
 
 // نتيجة امتحان نموذج وزارة: الدرجة على الأسئلة المحسوبة، ومراجعة كل سؤال بإجابته.
-export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry }: {
+export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry, timedOut }: {
     queue: QuizQ[];
     answers: Record<string, number>;
     paper?: ModelPaper;
     onHome: () => void;
     onBack: () => void;
     onRetry: () => void;
+    // الوقت خلص والطالب لسه في النص: النتيجة مش نهائية، ولازم تتقال كده
+    timedOut?: boolean;
 }) {
     const scoredList = queue.filter((q) => q.scored !== false);
     const right = scoredList.filter((q) => answers[q.id] === q.answer).length;
     const earned = scoredList.filter((q) => answers[q.id] === q.answer).reduce((sum, q) => sum + (q.marks === undefined ? 1 : q.marks), 0);
     const total = paper ? paperMarks(paper) : scoredList.length;
-    const minutes = paper ? paperMinutes(paper) : 30;
+    const paperClock = paper ? paperTime(paper) : undefined;
+    const minutes = paperClock ? paperClock.minutes : 30;
     const pct = total > 0 ? Math.round((earned / total) * 100) : 0;
     const attempt = useAttempt(paper ? `paper:${paper.id}` : undefined, pct, earned, total, queue);
-    const declaredMinutes = paper && paper.minutes ? `${ar(paper.minutes)} دقيقة` : `${ar(minutes)} دقيقة`;
-    const minutesNote = paper && paper.minutes ? 'من ترويسة الورقة' : 'مؤقت الموقع، الورقة مش مذكورة فيها مدة';
+    const declaredMinutes = `${ar(minutes)} دقيقة`;
+    const minutesNote = paperClock && paperClock.source === 'paper' ? 'من ترويسة الورقة' : 'مدة تقديرية على عدد الأسئلة، الورقة مش مذكورة فيها مدة';
     const unscoredCount = queue.length - scoredList.length;
     const openList = queue.filter((q) => q.scored === false);
     const openCount = openList.length;
     const openMarks = paper ? paperOpenMarks(paper) : openList.reduce((sum, q) => sum + (q.marks || 0), 0);
     const printedTotal = paper ? paperPrintedTotal(paper) : total;
+    // الأسئلة اللي الطالب ماوصلش يجاوبها لما الوقت خلص.
+    const missed = timedOut ? queue.filter((q) => answers[q.id] === undefined) : [];
+    const reached = queue.length - missed.length;
+    const missedNums = missed.map((q, i) => q.n || i + 1);
     const marking = paper ? markingLoaded(paper) : true;
     return <PageShell>
         <div className="bwq-shell bwq-exam">
@@ -213,11 +220,23 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                     <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
                     <span className="ex-top-t">{paper ? paper.title : ''}</span>
                 </div>
+                {timedOut
+                    ? <section className="ex-timeup">
+                        <p className="ex-timeup-h">خلص وقت الورقة</p>
+                        <p className="ex-timeup-b">
+                            وصلت لـ{ar(reached)} سؤال من {ar(queue.length)}
+                            {missed.length > 0
+                                ? <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش: {missedNums.slice(0, 20).map((n) => ar(n)).join('، ')}{missedNums.length > 20 ? ' وكمان غيرهم' : ''}.</>
+                                : <>، ووصلت لكل الأسئلة.</>}
+                        </p>
+                        <p className="ex-timeup-b">الأسئلة اللي ماوصلتهاش محسوبة صفر، فالدرجة اللي تحت درجة على اللي جاوبته — مش نتيجتك النهائية في الورقة.</p>
+                    </section>
+                    : null}
                 {marking
                     ? <section className="ex-score">
                         <ScoreRing pct={pct} />
                         <div className="ex-score-txt">
-                            <p className="ex-score-label">{openCount > 0 ? 'درجتك في الأسئلة المصححة آليًا' : 'درجتك'}</p>
+                            <p className="ex-score-label">{timedOut ? 'درجتك على الأسئلة اللي جاوبتها' : (openCount > 0 ? 'درجتك في الأسئلة المصححة آليًا' : 'درجتك')}</p>
                             <p className="ex-score-big">{ar(earned)} <span>من {ar(total)}</span></p>
                             <p className="ex-score-sub">جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال اختيار من متعدد</p>
                             {openCount > 0

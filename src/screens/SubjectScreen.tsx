@@ -5,7 +5,8 @@ import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
 import { ar, arLessons } from '../lib/text';
 import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, LESSON_EXAM_SIZE, examVariants, groupLessons, paperMarks } from '../lib/quiz';
-import { PAPER_HEADERS, PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
+import { PAPER_HEADERS } from '../data/papers/examInfo';
+import { paperEstimateMinutes } from '../lib/quiz';
 import { subjectSections } from '../data/subjectSections';
 import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
@@ -29,14 +30,14 @@ function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string
         </span>
         <span className="ex-pcard-stats">
             <span className="ex-stat"><b>{ar(paper.questions.length)}</b> سؤال</span>
-            {minutes ? <span className="ex-stat"><b>{ar(minutes)}</b> دقيقة</span> : <span className="ex-stat is-none">الزمن مش مذكور</span>}
+            {minutes ? <span className="ex-stat"><b>{ar(minutes)}</b> دقيقة</span> : <span className="ex-stat is-none"><b>{ar(paperEstimateMinutes(paper))}</b> دقيقة تقديرية</span>}
             {printed > 0
                 ? <span className="ex-stat"><b>{ar(printed)}</b> درجة الورقة</span>
                 : <span className="ex-stat"><b>{ar(auto)}</b> درجة محسوبة</span>}
             {printed > 0 && auto > 0 && auto !== printed ? <span className="ex-stat"><b>{ar(auto)}</b> محسوبة آليًا</span> : null}
             {printed > 0 && auto === 0 ? <span className="ex-stat is-none">كلها مقالية بتتصحح يدويًا</span> : null}
         </span>
-        {minutes ? null : <span className="ex-pcard-timenote">السايت بيمشي بمؤقت {ar(PAPER_MINUTES_FALLBACK)} دقيقة، والورقة نفسها مش مذكورة فيها مدة.</span>}
+        {minutes ? null : <span className="ex-pcard-timenote">الورقة نفسها مش مذكورة فيها مدة. المؤقت هنا تقديري على عدد الأسئلة، ومكتوب على الشاشة إنه تقدير.</span>}
         <span className="ex-pcard-cta">ابدأ النموذج<span aria-hidden="true">‹</span></span>
     </button>;
 }

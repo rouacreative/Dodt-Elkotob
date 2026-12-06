@@ -2140,3 +2140,17 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 .bwq-lesson.is-empty .bwq-lesson-name {
     color: #6b7280;
 }
+
+/* خلص وقت الورقة: بانر واضح فوق النتيجة */
+.ex-timeup {
+    margin: 10px 0 4px; padding: 12px 14px; border-radius: 14px;
+    background: #fff4e5; border: 1px solid #f0cfa0;
+}
+.ex-timeup-h { margin: 0 0 4px; font-size: 15px; font-weight: 800; color: #8a4b00; }
+.ex-timeup-b { margin: 0 0 4px; font-size: 12.5px; line-height: 1.7; color: #7a5322; }
+.ex-timeup-b:last-child { margin-bottom: 0; }
+/* سطر صغير تحت شريط المؤقت لما المدة تكون تقديرية */
+.ex-time-note {
+    margin: 0 0 8px; padding: 6px 10px; border-radius: 10px;
+    background: #f3f5f9; color: #5a6579; font-size: 11.5px; line-height: 1.6;
+}

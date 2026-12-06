@@ -30,7 +30,7 @@ function dirOf(text: string): 'rtl' | 'ltr' {
     return AR_LETTERS.test(text) ? 'rtl' : 'ltr';
 }
 
-export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, onNext, footTitle, deadline, onTimeUp }: {
+export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, onNext, footTitle, deadline, onTimeUp, timeSource }: {
     queue: QuizQ[];
     mode: 'study' | 'exam' | 'paper';
     pos: number;
@@ -44,6 +44,8 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     footTitle?: string;
     deadline?: number;
     onTimeUp?: () => void;
+    // مصدر مدة الورقة: من الورقة نفسها، ولا تقدير من عدد الأسئلة
+    timeSource?: 'paper' | 'estimate';
 }) {
     const q = queue[pos];
     const showResult = mode !== 'exam' && picked !== null;
@@ -108,6 +110,9 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         ? <span className={`ex-clock${clockState}`} dir="ltr"><ClockIcon />{clock}</span>
                         : null}
                 </div>
+                {timeSource === 'estimate'
+                    ? <p className="ex-time-note">المدة دي تقديرية على عدد الأسئلة — الورقة نفسها مش مذكورة فيها مدة.</p>
+                    : null}
                 <main className="ex-main">
                     {mode === 'paper'
                         ? <p className="ex-src">
