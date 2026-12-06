@@ -926,3 +926,5 @@ Every boundary below was read off the paper's own page, not assumed:
 - fam4-t1 45->63 (+18 from worker 6, 0 dropped, lessons mapped to the bank's «الدرس N:» labels)
 - prep-3 french-2 spec paper 1 registered as p80 + subject «اللغة الفرنسية (لغة ثانية)» added to prep-3 (not deployed); fmtMixed now keeps punctuation inside Latin runs
 - soc1p-t1 45->77 (+32: l1 8, l2 8, l3 8, u2l1 8; 0 dropped, no mapping needed)
+- soc1p-t1 77->93 (+16: u3l1 8, u2l2 8; 0 dropped)
+- prep-3 islamic religion spec paper 1 registered as p81 (not deployed)
