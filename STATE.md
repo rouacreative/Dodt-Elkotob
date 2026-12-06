@@ -940,3 +940,4 @@ Every boundary below was read off the paper's own page, not assumed:
 - phy3s-t1 601->653 (+52: unit1 ch1 current/Ohm/Kirchhoff; 0 dropped)
 - phy3s-t1 653->703 (+50: unit1 ch2 magnetic effect; 0 dropped)
 - phy3s-t1 703->750 (+47: ch2 devices/laws + ch3 start induction; 0 dropped)
+- phy3s-t1 750->783 (+33: mutual/self induction, eddy currents, dynamo; 0 dropped)

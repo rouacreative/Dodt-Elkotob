@@ -4,7 +4,7 @@ import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
 import { ar, arLessons } from '../lib/text';
-import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, LESSON_EXAM_SIZE, examVariants, groupLessons, paperMarks } from '../lib/quiz';
+import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, LESSON_EXAM_SIZE, examVariants, groupLessons, paperMarks, paperPrintedTotal } from '../lib/quiz';
 import { PAPER_HEADERS, PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
 import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
@@ -17,6 +17,8 @@ function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string
     const ours = paper.kind === 'ours';
     const header = PAPER_HEADERS[paper.id];
     const minutes = paper.minutes || (header ? header.minutes : undefined);
+    const auto = paperMarks(paper);
+    const printed = paperPrintedTotal(paper);
     return <button type="button" className={ours ? 'ex-pcard is-ours' : 'ex-pcard is-gov'} onClick={() => onPaper(paper.id)}>
         <span className="ex-pcard-top">
             <span className="ex-pcard-title">{paper.title}</span>
@@ -25,7 +27,11 @@ function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string
         <span className="ex-pcard-stats">
             <span className="ex-stat"><b>{ar(paper.questions.length)}</b> سؤال</span>
             {minutes ? <span className="ex-stat"><b>{ar(minutes)}</b> دقيقة</span> : <span className="ex-stat is-none">الزمن مش مذكور</span>}
-            <span className="ex-stat"><b>{ar(paperMarks(paper))}</b> درجة محسوبة</span>
+            {printed > 0
+                ? <span className="ex-stat"><b>{ar(printed)}</b> درجة الورقة</span>
+                : <span className="ex-stat"><b>{ar(auto)}</b> درجة محسوبة</span>}
+            {printed > 0 && auto > 0 && auto !== printed ? <span className="ex-stat"><b>{ar(auto)}</b> محسوبة آليًا</span> : null}
+            {printed > 0 && auto === 0 ? <span className="ex-stat is-none">كلها مقالية بتتصحح يدويًا</span> : null}
         </span>
         {minutes ? null : <span className="ex-pcard-timenote">السايت بيمشي بمؤقت {ar(PAPER_MINUTES_FALLBACK)} دقيقة، والورقة نفسها مش مذكورة فيها مدة.</span>}
         <span className="ex-pcard-cta">ابدأ النموذج<span aria-hidden="true">‹</span></span>
@@ -52,7 +58,8 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
     const models = subject ? subject.resources.filter((r) => r.kind === 'models') : [];
     const ministryPapers = subjectPapers.filter((p) => p.kind !== 'ours');
     const ourPapers = subjectPapers.filter((p) => p.kind === 'ours');
-    const pdfLinks = subjectPapers.filter((p) => p.sourceUrl);
+    const pdfLinks = subjectPapers.filter((p) => p.sourceUrl && p.kind !== 'ours');
+    const specLinks = subjectPapers.filter((p) => p.sourceUrl && p.kind === 'ours');
     const skippedPapers = subjectPapers.filter((p) => p.skipped);
     // زرار نسخ رابط الدرس: الرابط بيفتح الدرس نفسه على طول.
     const [copied, setCopied] = useState('');
@@ -211,6 +218,19 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                             </li>)}
                         </ul>
                     </details>
+                    : null}
+                {specLinks.length > 0
+                    ? <section className="bwq-sec">
+                        <h2 className="bwq-sec-t">مصدر المواصفة على موقع الوزارة</h2>
+                        <div className="bwq-links">
+                            {specLinks.map((paper) => <a key={`${paper.id}-spec`} className="bwq-link" href={paper.sourceUrl} target="_blank" rel="noopener noreferrer">
+                                <span className="bwq-link-tag">صفحة</span>
+                                <span className="bwq-link-body">
+                                    <span className="bwq-link-t">{paper.title} — صفحة مواصفات الوزارة، والورقة نفسها من إعداد دودة الكتب</span>
+                                </span>
+                            </a>)}
+                        </div>
+                    </section>
                     : null}
                 {pdfLinks.length > 0
                     ? <section className="bwq-sec">
