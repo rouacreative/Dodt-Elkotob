@@ -17,12 +17,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Le ragazze ___ la musica.»",
             options: [
-                "amano",
-                "ama",
                 "amate",
+                "ama",
+                "amano",
                 "amo"
             ],
-            answer: 0,
+            answer: 2,
             page: "13",
             explain: "الفاعل جمع (Le ragazze) فيأخذ الفعل صيغة الجمع amano، كما في نص الدرس."
         },
@@ -34,12 +34,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «I ragazzi ___ a calcio.»",
             options: [
-                "giocano",
                 "gioca",
+                "giocano",
                 "gioco",
                 "giocate"
             ],
-            answer: 0,
+            answer: 1,
             page: "13",
             explain: "مع الفاعل الجمع i ragazzi نستخدم giocano، والفعل giocare من أفعال المجموعة الأولى."
         },
@@ -51,12 +51,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «I ragazzi e le ragazze ___ film al cinema ma non ___ molti libri.»",
             options: [
-                "vedono / leggono",
+                "vedo / leggo",
                 "vede / legge",
                 "vedete / leggete",
-                "vedo / leggo"
+                "vedono / leggono"
             ],
-            answer: 0,
+            answer: 3,
             page: "13",
             explain: "الفاعل جمع، فالفعلان يأخذان صيغة الجمع: vedono وleggono."
         },
@@ -68,12 +68,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «Io ___ la musica.» (verbo amare)",
             options: [
-                "amo",
                 "ami",
+                "amo",
                 "ama",
                 "amano"
             ],
-            answer: 0,
+            answer: 1,
             page: "15",
             explain: "مع الضمير io يأخذ الفعل amare الصيغة amo."
         },
@@ -85,12 +85,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «Tu ___ a pallavolo.» (verbo giocare)",
             options: [
-                "giochi",
-                "gioco",
                 "gioca",
+                "gioco",
+                "giochi",
                 "giocate"
             ],
-            answer: 0,
+            answer: 2,
             page: "15",
             explain: "مع الضمير tu يصبح giocare صيغة giochi، وهو من الأفعال المنتهية بـ -care."
         },
@@ -119,12 +119,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa indica il pronome «loro»?",
             options: [
-                "molte persone",
+                "un luogo",
                 "una sola persona",
                 "un oggetto",
-                "un luogo"
+                "molte persone"
             ],
-            answer: 0,
+            answer: 3,
             page: "14",
             explain: "loro يشير إلى أكثر من شخص، ففي النص «I ragazzi (LORO) giocano a calcio»."
         },
@@ -153,12 +153,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Perché davanti a «amico» e «amica» si usa l'apostrofo?",
             options: [
-                "perché i nomi iniziano con una vocale",
                 "perché sono nomi plurali",
+                "perché i nomi iniziano con una vocale",
                 "perché sono nomi maschili",
                 "perché sono nomi stranieri"
             ],
-            answer: 0,
+            answer: 1,
             page: "22",
             explain: "أداة التعريف تفقد حرفها وتأخذ علامة الأبوستروفو عندما يبدأ الاسم بحرف متحرك مثل amico وamica."
         },
@@ -170,12 +170,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il plurale di «l'amica»?",
             options: [
-                "le amiche",
                 "gli amiche",
+                "le amiche",
                 "le amica",
                 "i amiche"
             ],
-            answer: 0,
+            answer: 1,
             page: "22",
             explain: "جمع المؤنث المنتهي بـ -a يصبح -e مع الأداة le: l'amica تصبح le amiche."
         },
@@ -187,12 +187,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale articolo determinativo si usa con il nome maschile «sportivo»?",
             options: [
-                "lo",
                 "il",
+                "lo",
                 "la",
                 "le"
             ],
-            answer: 0,
+            answer: 1,
             page: "22",
             explain: "نستخدم lo مع الأسماء المذكرة التي تبدأ بحرف ساكن متبوع بحرف آخر، مثل lo sportivo."
         },
@@ -204,12 +204,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il plurale maschile con l'articolo «gli»?",
             options: [
-                "gli amici",
+                "gli amiche",
                 "gli amica",
                 "gli amico",
-                "gli amiche"
+                "gli amici"
             ],
-            answer: 0,
+            answer: 3,
             page: "22",
             explain: "الأداة gli هي جمع lo وتُستخدم مع الأسماء المذكرة الجمع مثل gli amici."
         },
@@ -238,12 +238,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa significa l'espressione «Che cosa ne pensate?»",
             options: [
-                "chiedere un'opinione agli altri",
                 "chiedere l'ora",
+                "chiedere un'opinione agli altri",
                 "salutare gli amici",
                 "ordinare al ristorante"
             ],
-            answer: 0,
+            answer: 1,
             page: "17",
             explain: "العبارة تُستخدم لطلب رأي الآخرين في أمر ما، مثل اختيار موعد الذهاب إلى السينما."
         },
@@ -255,12 +255,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Noi ___ gli allenamenti in palestra due volte la settimana.» (verbo avere)",
             options: [
-                "abbiamo",
                 "avete",
+                "abbiamo",
                 "hanno",
                 "ho"
             ],
-            answer: 0,
+            answer: 1,
             page: "39",
             explain: "مع الضمير noi يصبح الفعل avere صيغة abbiamo، كما في نص الدرس."
         },
@@ -272,12 +272,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Gli studenti italiani ___ due ore di ginnastica alla settimana.» (verbo avere)",
             options: [
-                "hanno",
+                "avete",
                 "ha",
                 "abbiamo",
-                "avete"
+                "hanno"
             ],
-            answer: 0,
+            answer: 3,
             page: "39",
             explain: "مع الفاعل الجمع gli studenti نستخدم hanno."
         },
@@ -289,12 +289,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ogni scuola ___ una palestra.» (verbo avere)",
             options: [
-                "ha",
                 "hanno",
+                "ha",
                 "ho",
                 "abbiamo"
             ],
-            answer: 0,
+            answer: 1,
             page: "39",
             explain: "الفاعل مفرد (Ogni scuola) فيأخذ الفعل الصيغة ha."
         },
@@ -323,12 +323,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il plurale irregolare di «il braccio»?",
             options: [
-                "le braccia",
                 "i bracci",
+                "le braccia",
                 "le braccie",
                 "gli braccia"
             ],
-            answer: 0,
+            answer: 1,
             page: "37",
             explain: "il braccio من الأسماء ذات الجمع غير القياسي، وجمعه le braccia بالمؤنث."
         },
@@ -340,12 +340,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il plurale di «la mano»?",
             options: [
-                "le mani",
+                "gli mani",
                 "i mani",
                 "le mano",
-                "gli mani"
+                "le mani"
             ],
-            answer: 0,
+            answer: 3,
             page: "37",
             explain: "la mano مؤنثة وجمعها le mani، وهي من الجموع التي تُكتب بالطريقة نفسها."
         },
@@ -374,12 +374,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale verbo è il contrario di «piegare»?",
             options: [
-                "allungare",
                 "afferrare",
+                "allungare",
                 "buttare",
                 "stringere"
             ],
-            answer: 0,
+            answer: 1,
             page: "34",
             explain: "عكس piegare هو allungare أو stendere، كما في جدول المترادفات والأضداد."
         },
@@ -391,12 +391,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale sinonimo corrisponde al verbo «prendere»?",
             options: [
-                "afferrare",
-                "lasciare",
                 "camminare",
+                "lasciare",
+                "afferrare",
                 "correre"
             ],
-            answer: 0,
+            answer: 2,
             page: "34",
             explain: "من مترادفات prendere في الدرس afferrare، أي يمسك."
         },
@@ -408,12 +408,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale sinonimo corrisponde al verbo «lanciare»?",
             options: [
-                "tirare",
+                "stringere",
                 "prendere",
                 "piegare",
-                "stringere"
+                "tirare"
             ],
-            answer: 0,
+            answer: 3,
             page: "34",
             explain: "من مترادفات lanciare في الدرس tirare."
         },
@@ -425,12 +425,12 @@ export const bank: Bank = {
             level: "صعب",
             text: "Secondo il testo «La pallavolo in Italia», che cosa ha vinto la nazionale femminile alle Olimpiadi del 2024?",
             options: [
-                "la medaglia d'oro",
-                "la medaglia d'argento",
                 "il campionato Mondiale",
+                "la medaglia d'argento",
+                "la medaglia d'oro",
                 "la coppa nazionale"
             ],
-            answer: 0,
+            answer: 2,
             page: "34",
             explain: "حسب نص الدرس فاز المنتخب النسائي بالميدالية الذهبية في أولمبياد ٢٠٢٤."
         },
@@ -442,12 +442,12 @@ export const bank: Bank = {
             level: "صعب",
             text: "Nel 2025 quale risultato hanno ottenuto la squadra femminile e la squadra maschile italiane?",
             options: [
-                "hanno vinto il campionato Mondiale",
+                "hanno vinto la coppa europea",
                 "hanno vinto le Olimpiadi",
                 "non hanno partecipato",
-                "hanno vinto la coppa europea"
+                "hanno vinto il campionato Mondiale"
             ],
-            answer: 0,
+            answer: 3,
             page: "34",
             explain: "في ٢٠٢٥ فاز المنتخبان النسائي والرجالي ببطولة العالم حسب نص الدرس."
         },
@@ -459,12 +459,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Come si chiama in italiano l'animale «السلحفاة»?",
             options: [
-                "tartaruga",
+                "pesce rosso",
                 "coniglio",
                 "pappagallo",
-                "pesce rosso"
+                "tartaruga"
             ],
-            answer: 0,
+            answer: 3,
             page: "45",
             explain: "tartaruga هي السلحفاة، ومن الحيوانات الأليفة في الدرس أيضًا coniglio وpappagallo."
         },
@@ -476,12 +476,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si chiama il cane di Sara e Amir?",
             options: [
-                "Lalla",
                 "Macchia",
+                "Lalla",
                 "Maria",
                 "Sara"
             ],
-            answer: 0,
+            answer: 1,
             page: "47",
             explain: "الكلب اسمه Lalla، والقطة اسمها Macchia."
         },
@@ -493,12 +493,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si chiama il gatto di Sara e Amir?",
             options: [
-                "Macchia",
+                "Bianca",
                 "Lalla",
                 "Maria",
-                "Bianca"
+                "Macchia"
             ],
-            answer: 0,
+            answer: 3,
             page: "47",
             explain: "القطة اسمها Macchia، وهي قطة رمادية."
         },
@@ -510,12 +510,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Di che colore è Lalla, il cane?",
             options: [
-                "bianco e marrone",
                 "grigio",
+                "bianco e marrone",
                 "nero",
                 "rosso"
             ],
-            answer: 0,
+            answer: 1,
             page: "47",
             explain: "وصف الدرس الكلب Lalla بأنه cane bianco e marrone."
         },
@@ -544,12 +544,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Qual è il colore del «pesce rosso» secondo i colori dell'unità?",
             options: [
-                "rosso",
                 "verde",
+                "rosso",
                 "blu",
                 "giallo"
             ],
-            answer: 0,
+            answer: 1,
             page: "47",
             explain: "pesce rosso أي السمكة الحمراء، ومن الألوان في الدرس verde وblu وgiallo."
         },
@@ -561,12 +561,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Di che colore è la tartaruga secondo i colori dell'unità?",
             options: [
-                "verde",
+                "bianco",
                 "rosso",
                 "grigio",
-                "bianco"
+                "verde"
             ],
-            answer: 0,
+            answer: 3,
             page: "47",
             explain: "وصف الدرس السلحفاة بأنها verde أي خضراء."
         },
@@ -578,12 +578,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il plurale di «il fiore»?",
             options: [
-                "i fiori",
-                "le fiori",
                 "i fiore",
+                "le fiori",
+                "i fiori",
                 "gli fiore"
             ],
-            answer: 0,
+            answer: 2,
             page: "48",
             explain: "الأسماء المذكرة المنتهية بـ -e تصبح -i في الجمع مع الأداة i: il fiore تصبح i fiori."
         },
@@ -612,12 +612,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa al plurale: «Il cane è tranquillo.» → «___ sono tranquilli.»",
             options: [
-                "I cani",
-                "Le cani",
                 "I cane",
+                "Le cani",
+                "I cani",
                 "Gli cani"
             ],
-            answer: 0,
+            answer: 2,
             page: "48",
             explain: "il cane اسم مذكر ينتهي بـ -e وجمعه i cani، ويطابقه الوصف tranquilli."
         },
@@ -629,12 +629,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Quale di questi è un aggettivo possessivo italiano?",
             options: [
-                "mio",
-                "cane",
                 "grigio",
+                "cane",
+                "mio",
                 "dovere"
             ],
-            answer: 0,
+            answer: 2,
             page: "44",
             explain: "mio وtuo وsuo من صفات الملكية في الإيطالية، ووردت في أهداف الوحدة."
         },
@@ -646,12 +646,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Il verbo «dovere» è un verbo:",
             options: [
-                "modale",
+                "aggettivo",
                 "irregolare senza coniugazione",
                 "nome",
-                "aggettivo"
+                "modale"
             ],
-            answer: 0,
+            answer: 3,
             page: "44",
             explain: "dovere من الأفعال الناقصة (modali) التي تُصرَّف مع أفعال أخرى، كما ورد في أهداف الوحدة."
         },
@@ -663,12 +663,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Chi cura gli animali quando sono malati, secondo il dialogo dell'unità?",
             options: [
-                "il veterinario",
                 "il medico",
+                "il veterinario",
                 "l'insegnante",
                 "il panettiere"
             ],
-            answer: 0,
+            answer: 1,
             page: "46",
             explain: "في حوار الدرس يجب أن تذهب Sara إلى الطبيب البيطري veterinario لأن حيوانها مريض."
         },
@@ -680,12 +680,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Dove compri il pane?",
             options: [
-                "in panetteria",
-                "in cartoleria",
                 "in pasticceria",
+                "in cartoleria",
+                "in panetteria",
                 "dal fruttivendolo"
             ],
-            answer: 0,
+            answer: 2,
             page: "59",
             explain: "panetteria هي مكان بيع الخبز pane، ومن أماكن الشراء في الدرس أيضًا pasticceria وcartoleria."
         },
@@ -697,12 +697,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa compri in pasticceria?",
             options: [
-                "torte e dolci",
-                "quaderni e penne",
                 "verdura e frutta",
+                "quaderni e penne",
+                "torte e dolci",
                 "pane e pizza"
             ],
-            answer: 0,
+            answer: 2,
             page: "60",
             explain: "في pasticceria نشتري الكعك والحلويات torte e dolci، أما quaderni وpenne فمن المكتبة."
         },
@@ -714,12 +714,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa trovi in cartoleria?",
             options: [
-                "quaderni e penne",
+                "carne e pesce",
                 "torte e dolci",
                 "verdura e frutta",
-                "carne e pesce"
+                "quaderni e penne"
             ],
-            answer: 0,
+            answer: 3,
             page: "60",
             explain: "cartoleria هي المكتبة التي نجد فيها الكراسات والأقلام."
         },
@@ -748,12 +748,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A che ora apre di mattina la maggior parte dei negozi in Italia?",
             options: [
-                "dalle 8:00 alle 12:30",
+                "dalle 13:00 alle 15:30",
                 "dalle 9:00 alle 21:00",
                 "dalle 15:30 alle 20:00",
-                "dalle 13:00 alle 15:30"
+                "dalle 8:00 alle 12:30"
             ],
-            answer: 0,
+            answer: 3,
             page: "60",
             explain: "حسب النص تفتح المتاجر عادة من الثامنة صباحًا حتى الثانية عشرة والنصف، ثم تعود بعد الظهر."
         },
@@ -833,12 +833,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Vado ___ scuola.»",
             options: [
-                "alla",
-                "al",
                 "della",
+                "al",
+                "alla",
                 "dalle"
             ],
-            answer: 0,
+            answer: 2,
             page: "58",
             explain: "مع الاسم المؤنث scuola نستخدم الأداة المركبة alla من a + la."
         },
@@ -850,12 +850,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Il negozio è aperto ___ 9 ___ 12.»",
             options: [
-                "dalle / alle",
-                "dal / al",
                 "della / alla",
+                "dal / al",
+                "dalle / alle",
                 "del / allo"
             ],
-            answer: 0,
+            answer: 2,
             page: "58",
             explain: "للتعبير عن فترة زمنية نستخدم dalle ... alle ... أي من ... إلى ...."
         },
@@ -867,12 +867,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Che cosa significa «fine settimana»?",
             options: [
-                "sabato e domenica",
-                "lunedì e martedì",
                 "la mattina",
+                "lunedì e martedì",
+                "sabato e domenica",
                 "il pomeriggio"
             ],
-            answer: 0,
+            answer: 2,
             page: "61",
             explain: "fine settimana تعني نهاية الأسبوع، أي يومي السبت والأحد."
         },
@@ -884,12 +884,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cos'è un'isola?",
             options: [
-                "una terra che ha intorno solo mare",
                 "una terra con il mare su tre lati",
+                "una terra che ha intorno solo mare",
                 "un lungo corso d'acqua",
                 "un ambiente secco senza alberi"
             ],
-            answer: 0,
+            answer: 1,
             page: "76",
             explain: "isola هي أرض يحيط بها البحر من كل الجهات، أما الأرض التي يحيط بها البحر من ثلاثة جهات فهي penisola."
         },
@@ -935,12 +935,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "L'Italia è una penisola a forma di:",
             options: [
-                "stivale",
-                "triangolo",
                 "isola",
+                "triangolo",
+                "stivale",
                 "pianura"
             ],
-            answer: 0,
+            answer: 2,
             page: "76",
             explain: "إيطاليا شبه جزيرة طويلة على شكل حذاء طويل (stivale) كما في نص الدرس."
         },
@@ -952,12 +952,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quali sono le due grandi isole italiane?",
             options: [
-                "Sardegna e Sicilia",
                 "Capri e Isola d'Elba",
+                "Sardegna e Sicilia",
                 "Garda e Maggiore",
                 "Alpi e Appennini"
             ],
-            answer: 0,
+            answer: 1,
             page: "76",
             explain: "إيطاليا تشمل جزيرتين كبيرتين هما سردينيا وصقلية، وجزرًا أصغر مثل كابري وإلبا."
         },
@@ -986,12 +986,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il fiume più lungo d'Italia secondo il testo?",
             options: [
-                "il Po",
-                "il Tevere",
                 "l'Arno",
+                "il Tevere",
+                "il Po",
                 "il Nilo"
             ],
-            answer: 0,
+            answer: 2,
             page: "76",
             explain: "أطول نهر في إيطاليا هو بو il Po الذي يجري في سهل باديانا."
         },
@@ -1003,12 +1003,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "In Italia ci sono deserti?",
             options: [
-                "No, non ci sono deserti",
-                "Sì, c'è un grande deserto",
                 "Sì, nel nord",
+                "Sì, c'è un grande deserto",
+                "No, non ci sono deserti",
                 "Sì, in Sicilia"
             ],
-            answer: 0,
+            answer: 2,
             page: "76",
             explain: "ينتهي نص الدرس بعبارة «In Italia non ci sono deserti» أي لا توجد صحارى في إيطاليا."
         },
@@ -1037,12 +1037,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quali sono i punti cardinali?",
             options: [
-                "nord, sud, ovest, est",
+                "qui, là, vicino, lontano",
                 "sopra, sotto, davanti, dietro",
                 "mare, fiume, monte, valle",
-                "qui, là, vicino, lontano"
+                "nord, sud, ovest, est"
             ],
-            answer: 0,
+            answer: 3,
             page: "74",
             explain: "الجهات الأصلية هي nord وsud وovest وest، وهي من مفردات الدرس."
         },
@@ -1054,12 +1054,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Le parole «sopra», «sotto», «davanti» e «dietro» sono:",
             options: [
-                "avverbi di luogo",
+                "verbi riflessivi",
                 "aggettivi possessivi",
                 "preposizioni articolate",
-                "verbi riflessivi"
+                "avverbi di luogo"
             ],
-            answer: 0,
+            answer: 3,
             page: "74",
             explain: "sopra وsotto وdavanti وdietro من ظروف المكان (avverbi di luogo) في الوحدة الخامسة."
         },
@@ -1088,12 +1088,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Qual è l'alimento italiano più popolare insieme alla pizza?",
             options: [
-                "la pasta",
                 "il riso",
+                "la pasta",
                 "il pane",
                 "la carne"
             ],
-            answer: 0,
+            answer: 1,
             page: "92",
             explain: "حسب نص الدرس الباستا هي الطعام الإيطالي الأكثر شعبية مع البيتزا."
         },
@@ -1105,12 +1105,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si chiama la pasta lunga?",
             options: [
-                "spaghetti",
+                "risotto",
                 "penne",
                 "lasagna",
-                "risotto"
+                "spaghetti"
             ],
-            answer: 0,
+            answer: 3,
             page: "92",
             explain: "الباستا الطويلة مثل spaghetti، أما القصيرة مثل penne."
         },
@@ -1139,12 +1139,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Di solito il secondo piatto italiano è con:",
             options: [
-                "carne o pesce e verdure o patate",
-                "solo pasta",
                 "solo dolci",
+                "solo pasta",
+                "carne o pesce e verdure o patate",
                 "solo pane"
             ],
-            answer: 0,
+            answer: 2,
             page: "92",
             explain: "الطبق الثاني يكون عادة باللحم أو السمك مع الخضار أو البطاطس."
         },
@@ -1156,12 +1156,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quali dolci italiani sono citati nel testo?",
             options: [
-                "tiramisù, cannoli, strudel e cantucci",
                 "cornetto e marmellata",
+                "tiramisù, cannoli, strudel e cantucci",
                 "gelato e mozzarella",
                 "pizza e lasagna"
             ],
-            answer: 0,
+            answer: 1,
             page: "92",
             explain: "من الحلويات الإيطالية المذكورة في النص tiramisù وcannoli وstrudel وcantucci."
         },
@@ -1190,12 +1190,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa mangiano gli studenti italiani a pranzo?",
             options: [
-                "un primo e un secondo con un contorno",
                 "solo un caffè",
+                "un primo e un secondo con un contorno",
                 "solo la pizza",
                 "solo la frutta"
             ],
-            answer: 0,
+            answer: 1,
             page: "92",
             explain: "يتناول الطلاب في الغداء طبقًا أول وثانيًا مع contorno، أي طبق جانبي من السلطة أو الخضار."
         },
@@ -1207,12 +1207,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Che cos'è il «contorno»?",
             options: [
-                "insalata o verdure",
+                "una bevanda",
                 "un dolce",
                 "un tipo di pasta",
-                "una bevanda"
+                "insalata o verdure"
             ],
-            answer: 0,
+            answer: 3,
             page: "92",
             explain: "حسب ملاحظة أسفل صفحة الدرس، contorno هو السلطة أو الخضار التي تُقدَّم مع الطبق الثاني."
         },
@@ -1224,12 +1224,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa mangia di solito la famiglia italiana a cena?",
             options: [
-                "pasta o riso e poi carne o pesce",
                 "solo dolci",
+                "pasta o riso e poi carne o pesce",
                 "solo un panino",
                 "solo la colazione"
             ],
-            answer: 0,
+            answer: 1,
             page: "92",
             explain: "في المساء تتناول الأسرة الباستا أو الأرز ثم اللحم أو السمك، حسب نص الدرس."
         },
@@ -1258,12 +1258,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa indica la costruzione «andare a + infinito»?",
             options: [
-                "il fine o lo scopo",
+                "la negazione",
                 "il passato",
                 "il possesso",
-                "la negazione"
+                "il fine o lo scopo"
             ],
-            answer: 0,
+            answer: 3,
             page: "90",
             explain: "التركيب andare a + مصدر يعبر عن الغاية أو الهدف، مثل andiamo a mangiare la pizza."
         },
@@ -1309,12 +1309,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa significa «una maglietta a maniche lunghe»?",
             options: [
-                "una maglietta con le maniche lunghe",
+                "un paio di scarpe",
                 "una maglietta senza maniche",
                 "una maglietta corta",
-                "un paio di scarpe"
+                "una maglietta con le maniche lunghe"
             ],
-            answer: 0,
+            answer: 3,
             page: "105",
             explain: "a maniche lunghe تعني بأكمام طويلة، وهي من أوصاف الملابس في الدرس."
         },
@@ -1326,12 +1326,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa l'accordo: «Le scarpe ___» (nero)",
             options: [
-                "nere",
                 "neri",
+                "nere",
                 "nera",
                 "nero"
             ],
-            answer: 0,
+            answer: 1,
             page: "104",
             explain: "الصفة تتبع الاسم في الجنس والعدد: scarpe مؤنث جمع فتأخذ nere."
         },
@@ -1343,12 +1343,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa l'accordo: «I libri ___» (rosso)",
             options: [
-                "rossi",
+                "rossa",
                 "rosse",
                 "rosso",
-                "rossa"
+                "rossi"
             ],
-            answer: 0,
+            answer: 3,
             page: "104",
             explain: "libri مذكر جمع، فتأخذ الصفة rossi كما في مثال الدرس."
         },
@@ -1360,12 +1360,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale pronome dimostrativo si usa con un nome femminile singolare?",
             options: [
-                "quella",
                 "quello",
+                "quella",
                 "quelli",
                 "quelle"
             ],
-            answer: 0,
+            answer: 1,
             page: "104",
             explain: "من أسماء الإشارة في الدرس: quello للمذكر المفرد وquella للمؤنث المفرد."
         },
@@ -1394,12 +1394,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "I verbi «mettersi» e «cambiarsi» sono:",
             options: [
-                "verbi riflessivi",
+                "aggettivi",
                 "verbi irregolari",
                 "nomi",
-                "aggettivi"
+                "verbi riflessivi"
             ],
-            answer: 0,
+            answer: 3,
             page: "104",
             explain: "mettersi وcambiarsi من الأفعال الانعكاسية (riflessivi) التي تُستخدم مع الملابس."
         },
@@ -1411,12 +1411,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa chiedi di solito in un negozio di vestiti?",
             options: [
-                "la taglia e il prezzo",
-                "l'orario dei treni",
                 "il nome del commesso",
+                "l'orario dei treni",
+                "la taglia e il prezzo",
                 "il meteo"
             ],
-            answer: 0,
+            answer: 2,
             page: "104",
             explain: "في متجر الملابس نسأل عن المقاس (taglia) والسعر، وهذا من أهداف الوحدة."
         },
@@ -1428,12 +1428,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa indica la parola «taglia»?",
             options: [
-                "la misura del capo",
-                "il colore del capo",
                 "il prezzo del capo",
+                "il colore del capo",
+                "la misura del capo",
                 "il negozio"
             ],
-            answer: 0,
+            answer: 2,
             page: "106",
             explain: "taglia تعني المقاس، وفي الحوار ذُكرت taglia M للمقاس المتوسط."
         },
@@ -1445,12 +1445,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Per che cosa si usa la domanda «Quanto costa?»",
             options: [
-                "per chiedere il prezzo",
-                "per chiedere la taglia",
                 "per chiedere il colore",
+                "per chiedere la taglia",
+                "per chiedere il prezzo",
                 "per chiedere l'ora"
             ],
-            answer: 0,
+            answer: 2,
             page: "112",
             explain: "Quanto costa؟ سؤال عن السعر، كما ورد في الدرس."
         },
@@ -1462,12 +1462,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Quale di questi è un colore?",
             options: [
-                "azzurro",
-                "pantaloni",
                 "gonna",
+                "pantaloni",
+                "azzurro",
                 "felpa"
             ],
-            answer: 0,
+            answer: 2,
             page: "107",
             explain: "azzurro من الألوان في الدرس مع giallo وviola وblu وnero وverde."
         },
@@ -1496,12 +1496,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il femminile di «attore»?",
             options: [
-                "attrice",
+                "attrici",
                 "attora",
                 "attore femmina",
-                "attrici"
+                "attrice"
             ],
-            answer: 0,
+            answer: 3,
             page: "119",
             explain: "مؤنث attore هو attrice، كما في قائمة المهن في الدرس."
         },
@@ -1513,12 +1513,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il femminile di «dottore»?",
             options: [
-                "dottoressa",
-                "dottora",
                 "dottrice",
+                "dottora",
+                "dottoressa",
                 "dottori"
             ],
-            answer: 0,
+            answer: 2,
             page: "119",
             explain: "مؤنث dottore هو dottoressa، ووردت في قائمة المهن."
         },
@@ -1530,12 +1530,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il femminile di «calciatore»?",
             options: [
-                "calciatrice",
+                "calciatori",
                 "calciatora",
                 "calciatorice",
-                "calciatori"
+                "calciatrice"
             ],
-            answer: 0,
+            answer: 3,
             page: "119",
             explain: "مؤنث calciatore هو calciatrice، ومعه في القائمة sportiva وcantante."
         },
@@ -1547,12 +1547,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quando si usa «mi piacciono» invece di «mi piace»?",
             options: [
-                "con i nomi al plurale",
+                "con gli avverbi",
                 "con i nomi al singolare",
                 "con i verbi",
-                "con gli avverbi"
+                "con i nomi al plurale"
             ],
-            answer: 0,
+            answer: 3,
             page: "118",
             explain: "نقول mi piace مع المفرد وmi piacciono مع الجمع: mi piace la pasta / mi piacciono gli spaghetti."
         },
@@ -1581,12 +1581,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si chiama il cantante dei Pinguini Tattici Nucleari?",
             options: [
-                "Riccardo",
-                "Alessandro",
                 "Jannik",
+                "Alessandro",
+                "Riccardo",
                 "Mahmood"
             ],
-            answer: 0,
+            answer: 2,
             page: "123",
             explain: "مغني الفرقة اسمه Riccardo، والفرقة تتكون من ستة أصدقاء."
         },
@@ -1598,12 +1598,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è una delle canzoni più famose dei Pinguini Tattici Nucleari?",
             options: [
-                "Ringo Starr",
-                "Soldi soldi",
                 "Come saprei",
+                "Soldi soldi",
+                "Ringo Starr",
                 "La vita è bella"
             ],
-            answer: 0,
+            answer: 2,
             page: "123",
             explain: "من أشهر أغانيهم Ringo Starr حسب نص الدرس."
         },
@@ -1615,12 +1615,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Chi vince il Festival di Sanremo nel 2019?",
             options: [
-                "Mahmood",
-                "Giorgia",
                 "Riccardo",
+                "Giorgia",
+                "Mahmood",
                 "Jannik Sinner"
             ],
-            answer: 0,
+            answer: 2,
             page: "123",
             explain: "فاز محمود بمهرجان سان ريمو ٢٠١٩ بأغنية Soldi, soldi."
         },
@@ -1632,12 +1632,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale origine ha il papà di Mahmood?",
             options: [
-                "egiziana",
                 "italiana",
+                "egiziana",
                 "francese",
                 "spagnola"
             ],
-            answer: 0,
+            answer: 1,
             page: "123",
             explain: "والد محمود مصري، وهو ما ذكره نص الدرس عن أصوله."
         },
@@ -1649,12 +1649,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Chi ha vinto il Festival di Sanremo nel 1995 con la canzone «Come saprei»?",
             options: [
-                "Giorgia",
                 "Mahmood",
+                "Giorgia",
                 "Riccardo",
                 "Sinner"
             ],
-            answer: 0,
+            answer: 1,
             page: "123",
             explain: "فازت جورجيا بمهرجان سان ريمو ١٩٩٥ بأغنية Come saprei."
         },
@@ -1666,12 +1666,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si forma il superlativo assoluto di un aggettivo?",
             options: [
-                "aggiungendo -issimo o -issima",
-                "aggiungendo più davanti all'aggettivo",
                 "aggiungendo meno davanti all'aggettivo",
+                "aggiungendo più davanti all'aggettivo",
+                "aggiungendo -issimo o -issima",
                 "cambiando la desinenza in -mente"
             ],
-            answer: 0,
+            answer: 2,
             page: "124",
             explain: "صيغة التفضيل المطلق تُكوَّن بإضافة -issimo أو -issima، مثل famosissimo وbellissima."
         },
@@ -1683,12 +1683,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa sono «anche» e «invece»?",
             options: [
-                "congiunzioni",
                 "avverbi di quantità",
+                "congiunzioni",
                 "aggettivi",
                 "pronomi"
             ],
-            answer: 0,
+            answer: 1,
             page: "118",
             explain: "anche وinvece من أدوات الربط (congiunzioni) في الوحدة الثامنة، وpoco وmolto ظرفا كمية."
         }
