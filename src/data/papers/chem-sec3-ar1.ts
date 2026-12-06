@@ -590,6 +590,7 @@ export const paper: ModelPaper = {
         {
             n: 45,
             type: "essay",
+            provisional: true,
             marks: 2,
             image: "chem1q45",
             section: "ثالثًا: الأسئلة المقالية — كل سؤال من درجتين",
@@ -603,6 +604,7 @@ export const paper: ModelPaper = {
         {
             n: 46,
             type: "essay",
+            provisional: true,
             marks: 2,
             image: "chem1q46",
             section: "ثالثًا: الأسئلة المقالية — كل سؤال من درجتين",

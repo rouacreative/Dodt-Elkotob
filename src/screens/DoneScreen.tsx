@@ -117,6 +117,7 @@ function ReviewItem({ q, chosen, n, sec }: { q: QuizQ; chosen: number | undefine
         {q.modelAnswer
             ? <>
                 <div className="ex-why is-mine"><span className="ex-why-l">إجابتك</span>{draft.trim() ? fmt(draft) : 'مكتبتش إجابة في السؤال ده'}</div>
+                {q.provisional ? <div className="ex-why is-prov"><span className="ex-why-l">ملاحظة</span>إجابة نموذجية مبدئية — تحتاج مراجعة مدرس</div> : null}
                 <div className="ex-why"><span className="ex-why-l">الإجابة النموذجية</span><span className="ex-why-t" dir={mixedDir(q.modelAnswer)}>{fmtMixed(q.modelAnswer)}</span></div>
             </>
             : null}

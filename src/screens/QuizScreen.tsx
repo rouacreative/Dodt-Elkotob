@@ -150,6 +150,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             {revealed
                                 ? <div className="ex-fb is-none">
                                     <p className="ex-fb-h"><span className="ex-fb-i" aria-hidden="true">!</span>الإجابة النموذجية</p>
+                                    {q.provisional ? <p className="ex-fb-e is-prov">إجابة نموذجية مبدئية — تحتاج مراجعة مدرس</p> : null}
                                     <p className="ex-fb-e" dir={mixedDir(q.modelAnswer || '')}>{fmtMixed(q.modelAnswer || '')}</p>
                                     {q.explain ? (mode === 'paper' ? <p className="ex-fb-e" dir={mixedDir(q.explain)}>{fmtMixed(q.explain)}</p> : <p className="ex-fb-e">{fmt(q.explain)}</p>) : null}
                                     <p className="ex-fb-by">إجابة دودة الكتب</p>
