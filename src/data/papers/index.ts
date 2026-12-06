@@ -80,6 +80,7 @@ import { paper as p75 } from './primary-6-combined-m1';
 import { paper as p76 } from './primary-6-combined-m2';
 import { paper as p77 } from './prep-3-arabic-spec-1';
 import { paper as p78 } from './prep-3-social-spec-1';
+import { paper as p79 } from './prep-3-english-spec-1';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -161,6 +162,7 @@ const RAW: ModelPaper[] = [
     p76,
     p77,
     p78,
+    p79,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
