@@ -3,9 +3,9 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     id: "prep-3-combined-m1",
     title: "نموذج ١ — امتحان مجمع متعدد التخصصات (الصف الثالث الإعدادي) — بأسلوب الوزارة",
+    "kind": "ours",
     subject: "امتحان مجمع متعدد التخصصات",
     year: "prep-3",
-    kind: 'ours',
     sourceUrl: "https://moe.gov.eg/media/lyxk0vqz/3prep_model1.pdf",
     minutes: 120,
     sections: [

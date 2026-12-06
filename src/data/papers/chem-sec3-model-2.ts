@@ -5,9 +5,9 @@ export const images: Record<string, string> = {};
 export const paper: ModelPaper = {
     id: "chem-sec3-model-2",
     title: "نموذج ٢ — كيمياء (بأسلوب الوزارة)",
+    "kind": "ours",
     subject: "الكيمياء",
     year: "sec-3",
-    kind: 'ours',
     sourceUrl: "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/Guidance_models_2025_2026/Chemistry_EN_3_Secondary_2.pdf",
     note: "بُني هذا النموذج على غرار ورقة الوزارة الرسمية (النموذج الإرشادي الثاني — كيمياء): ٤٤ سؤال اختيار من متعدد، ثم سؤالان مقاليان (٤٥ و٤٦) لم يُضمَّنا. ترويسة الورقة الرسمية لا تذكر زمن الامتحان ولا درجة لكل سؤال، فلم يُدرج حقل الزمن ولا الدرجات. الأسئلة مكتوبة من كتاب الطالب المدرسي للفصل الدراسي الأول (الأبواب الخمسة)، والإجابات والشروح من إعداد دودة الكتب وليست إجابات الوزارة.",
     skipped: "٢ سؤالان مقاليان (السؤالان ٤٥ و٤٦ في الورقة الرسمية) لأنهما ليسا اختيار من متعدد. لم يُحذف أي سؤال اختيار من متعدد لعدم وضوحه.",

@@ -5,9 +5,9 @@ export const images: Record<string, string> = {};
 export const paper: ModelPaper = {
     id: "fr2-sec3-m2",
     title: "نموذج ٢ — فرنسي لغة ثانية (بأسلوب الوزارة)",
+    "kind": "ours",
     subject: "اللغة الفرنسية (لغة ثانية)",
     year: "sec-3",
-    kind: 'ours',
     sourceUrl: "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Une_deuxieme_langue_francaise_Sec3.pdf",
     note: "لا توجد ورقة نموذج رسمية للغة الفرنسية (لغة ثانية) في فولدر نماذج الوزارة، فبحثنا بالأسماء المتوقعة ولم نجدها، فاستُعير شكل أقرب ورقة رسمية من العائلة نفسها (التاريخ والجغرافيا): ٤٤ سؤالاً موضوعياً بالاختيار من متعدد، ثم سؤالان مقاليان لم يُضمَّنا. والشكل مُستعار وليس شكلاً وزارياً لهذه المادة، والورقة المستعارة لا تذكر درجات ولا زمناً، فلم يُسجَّل زمن، وجُعلت درجة كل سؤال واحدة على سبيل التوحيد. المحتوى كله من كتاب الطالب Club@dos PLUS 3 (الصف الثالث الثانوي): الوحدة الثالثة «Le Club des explorateurs» (savoir + infinitif، pourquoi / parce que، ne... plus / jamais / rien / personne، le passé composé والجزء الماضي، مفردات حيوانات المزرعة وأماكنها) والوحدة الرابعة «Le Club des voyageurs» (وسائل النقل و en / à، attendre و descendre و monter و prendre، chez، le pronom y، avoir mal au / à la / à l' / aux وال sensations، le passé composé à la forme négative، المحلات التجارية). والنموذج الأول يغطي الوحدتين الأولى والثانية، ولا يتكرر بين النموذجين أي سؤال. والإجابات والشروح من إعداد دودة الكتب وليست إجابات الوزارة. والمؤقت اللي بيشتغل مؤقت الموقع (٣٠ دقيقة) مش زمن من ورقة.",
     skipped: "لا توجد ورقة رسمية لهذه المادة، فلم يُحذف سؤال مقالي من ورقة وزارة؛ لكن الشكل المستعار يتضمن بندين مقاليين، وقد استُبعدا لأن الأسئلة كلها اختيار من متعدد. ولم يُحذف أي درس من درسي الوحدة الثالثة والرابعة التي يغطيها النموذج.",

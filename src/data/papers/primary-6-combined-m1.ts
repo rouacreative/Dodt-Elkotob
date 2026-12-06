@@ -3,9 +3,9 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     id: "primary-6-combined-m1",
     title: "نموذج ١ — امتحان مجمع متعدد التخصصات (الصف السادس الابتدائي) — بأسلوب الوزارة",
+    "kind": "ours",
     subject: "امتحان مجمع متعدد التخصصات",
     year: "primary-6",
-    kind: 'ours',
     sourceUrl: "https://moe.gov.eg/media/yw3luooo/6prim_model1.pdf",
     minutes: 120,
     sections: [

@@ -5,9 +5,9 @@ export const images: Record<string, string> = {};
 export const paper: ModelPaper = {
     id: "eng-sec3-model-1",
     title: "نموذج ١ — إنجليزي لغة أولى (بأسلوب الوزارة)",
+    "kind": "ours",
     subject: "اللغة الإنجليزية",
     year: "sec-3",
-    kind: 'ours',
     sourceUrl: "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/Guidance_models_2025_2026/English_language1_3_Secondary_1.pdf",
     note: "بُني هذا النموذج على غرار ورقة الوزارة الرسمية الأولى للإنجليزية (لغة أولى): ٢٧ سؤالاً موضوعياً بدرجة واحدة (مفردات وقواعد ثم سؤالان في فهم نصين)، و١٢ سؤالاً موضوعياً بدرجتين (تراكيب وقواعد ثم ترجمة وأسئلة فهم)، ثم أسئلة مقالية لم تُضمن (٤٠ و٤١ بدرجتين لكل منهما، و٤٢ بخمس درجات). الورقة الرسمية لا تذكر زمناً في ترويستها، فلم يُسجَّل زمن، والدرجات مأخوذة من عناوين الأقسام فيها. المفردات والقواعد من كتاب الطالب (وحدات: Inside the World of Care — Present Perfect و Present Perfect Continuous، The Power of Machines — Reported statements and commands، Protect Nature, Protect Future — Modal verbs)، ونصوص القراءة مكتوبة بصياغتنا بمفردات وموضوعات من هذه الوحدات. والإجابات والشروح من إعداد دودة الكتب وليست إجابات الوزارة.",
     skipped: "٣ أسئلة مقالية في الورقة الرسمية: السؤال ٤٠ و٤١ (درجتان لكل منهما، عن رواية الكونت دي مونت كريستو) والسؤال ٤٢ (خمس درجات، كتابة فقرة من ستة أسطر) — لم تُضمن لأنها ليست اختياراً من متعدد. لم يُحذف أي سؤال اختيار من متعدد لعدم وضوحه.",

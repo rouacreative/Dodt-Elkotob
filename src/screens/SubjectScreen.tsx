@@ -4,7 +4,7 @@ import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
 import { ar, arLessons } from '../lib/text';
-import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, LESSON_EXAM_SIZE, examVariants, groupLessons, paperMarks, paperPrintedTotal } from '../lib/quiz';
+import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, LESSON_EXAM_SIZE, examVariants, groupLessons, paperMarks } from '../lib/quiz';
 import { PAPER_HEADERS, PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
 import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
@@ -18,7 +18,9 @@ function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string
     const header = PAPER_HEADERS[paper.id];
     const minutes = paper.minutes || (header ? header.minutes : undefined);
     const auto = paperMarks(paper);
-    const printed = paperPrintedTotal(paper);
+    const secTotal = (paper.sections || []).reduce((sum, sec) => sum + (sec.marks || 0), 0);
+    // مجموع الأقسام هو إجمالي الورقة بس لو مش أقل من المحسوب آليًا؛ أقل منه معناه إن الترويسة ناقصة
+    const printed = secTotal > 0 && secTotal >= auto ? secTotal : 0;
     return <button type="button" className={ours ? 'ex-pcard is-ours' : 'ex-pcard is-gov'} onClick={() => onPaper(paper.id)}>
         <span className="ex-pcard-top">
             <span className="ex-pcard-title">{paper.title}</span>
