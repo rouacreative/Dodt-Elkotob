@@ -38,7 +38,7 @@ function ScoreRing({ pct }: { pct: number }) {
                 style={{ strokeDasharray: circumference, strokeDashoffset: circumference * (1 - pct / 100) }}
             />
         </svg>
-        <span className="ex-ring-t"><b>{ar(pct)}</b><i>٪</i></span>
+        <span className="ex-ring-t">{pct === 0 ? <b className="is-zero">صفر</b> : <b>{ar(pct)}</b>}<i>٪</i></span>
     </div>;
 }
 

@@ -1923,7 +1923,7 @@ html, body, #root { min-height: 100%; }
 .ex-ring-track { fill: none; stroke: rgba(255, 255, 255, 0.24); stroke-width: 9; }
 .ex-ring-bar { fill: none; stroke: var(--k-sun); stroke-width: 9; stroke-linecap: round; transition: stroke-dashoffset 0.6s ease; }
 .ex-ring-t {
-    position: absolute; inset: 0; display: grid; place-items: center;
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
     font-size: clamp(15px, 2.2vh, 19px); font-weight: 700; color: #fff; font-variant-numeric: tabular-nums;
 }
 .ex-score-txt { min-width: 0; display: grid; gap: 2px; }
@@ -2159,3 +2159,5 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 .ex-ring-t { white-space: nowrap; }
 .ex-ring-t b { font-size: clamp(18px, 2.6vh, 22px); font-weight: 800; line-height: 1; }
 .ex-ring-t i { font-style: normal; font-size: clamp(11px, 1.5vh, 13px); font-weight: 700; margin-inline-start: 1px; }
+
+.ex-ring-t b.is-zero { font-size: clamp(13px, 1.9vh, 16px); }
