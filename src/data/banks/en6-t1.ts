@@ -600,6 +600,374 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "leak معناها تسرّب الماء أو الهواء من ثقب أو شق."
+        },
+        {
+            id: "en6-938",
+            unit: "Unit 1: Amazing places in Egypt",
+            lesson: "A Day in My School — ص١٦",
+            topic: "قراءة: بريد إلكتروني",
+            level: "سهل",
+            text: "What time does Fady wake up?",
+            options: [
+                "Around 6:30 a.m.",
+                "Around 7:30 a.m.",
+                "At 10:15 a.m.",
+                "At noon"
+            ],
+            answer: 0,
+            explain: "من إيميل فادي ص١٦: My day starts early. I wake up around 6:30 a.m."
+        },
+        {
+            id: "en6-939",
+            unit: "Unit 1: Amazing places in Egypt",
+            lesson: "A Day in My School — ص١٦",
+            topic: "قراءة: بريد إلكتروني",
+            level: "سهل",
+            text: "How does the school day begin?",
+            options: [
+                "By standing in line, saluting the flag and singing the national anthem",
+                "By eating breakfast in class",
+                "By playing football",
+                "By going home"
+            ],
+            answer: 0,
+            explain: "ص١٦: The school day begins at 7:30 … standing in line, saluting the flag, and singing the national anthem."
+        },
+        {
+            id: "en6-940",
+            unit: "Unit 1: Amazing places in Egypt",
+            lesson: "A Day in My School — ص١٦",
+            topic: "قراءة: بريد إلكتروني",
+            level: "سهل",
+            text: "Fady's first subject is usually ...",
+            options: [
+                "Arabic",
+                "English",
+                "math",
+                "science"
+            ],
+            answer: 0,
+            explain: "ص١٦–١٧: Our first subject is usually Arabic، ومن تدريب ص١٧ نفس الإجابة."
+        },
+        {
+            id: "en6-941",
+            unit: "Unit 1: Amazing places in Egypt",
+            lesson: "A Day in My School — ص١٧",
+            topic: "قراءة: بريد إلكتروني",
+            level: "سهل",
+            text: "At 10:15, students have a short ...",
+            options: [
+                "break",
+                "lesson",
+                "walk",
+                "exam"
+            ],
+            answer: 0,
+            explain: "ص١٦–١٧: At around 10:15, we have a short break."
+        },
+        {
+            id: "en6-942",
+            unit: "Unit 1: Amazing places in Egypt",
+            lesson: "A Day in My School — ص١٧",
+            topic: "مفردات: رسمي وغير رسمي",
+            level: "متوسط",
+            text: "In the lesson, the informal word \"Hi\" matches the formal meaning ...",
+            options: [
+                "Hello",
+                "Goodbye",
+                "Thank you",
+                "Please"
+            ],
+            answer: 0,
+            explain: "تدريب المطابقة ص١٧: Hi = Hello، وchat = talk، وtry my best = work hard."
+        },
+        {
+            id: "en6-943",
+            unit: "Unit 2: Our Nature",
+            lesson: "The Wonderful Nile River — ص٢٨",
+            topic: "قراءة: معلومات",
+            level: "سهل",
+            text: "How long is the Nile River?",
+            options: [
+                "About 6,650 kilometers",
+                "About 650 kilometers",
+                "About 66,500 kilometers",
+                "About 1,000 kilometers"
+            ],
+            answer: 0,
+            explain: "ص٢٨: The Nile is the longest river in the world. It is about 6,650 kilometers long."
+        },
+        {
+            id: "en6-944",
+            unit: "Unit 2: Our Nature",
+            lesson: "The Wonderful Nile River — ص٢٨",
+            topic: "قراءة: معلومات",
+            level: "متوسط",
+            text: "Which direction does the Nile flow through Egypt?",
+            options: [
+                "From south to north",
+                "From north to south",
+                "From east to west",
+                "From west to east"
+            ],
+            answer: 0,
+            explain: "ص٢٨: The Nile flows through Egypt from south to north."
+        },
+        {
+            id: "en6-945",
+            unit: "Unit 2: Our Nature",
+            lesson: "The Wonderful Nile River — ص٢٨",
+            topic: "قراءة: معلومات",
+            level: "سهل",
+            text: "Which of these animals lives in the Nile and is described as dangerous?",
+            options: [
+                "The crocodile",
+                "The kingfisher",
+                "The duck",
+                "The heron"
+            ],
+            answer: 0,
+            explain: "ص٢٨: Crocodiles live in the river too. They are dangerous animals."
+        },
+        {
+            id: "en6-946",
+            unit: "Unit 2: Our Nature",
+            lesson: "The Wonderful Nile River — ص٢٨",
+            topic: "قراءة: معلومات",
+            level: "متوسط",
+            text: "In the past, the river flooded and brought ...",
+            options: [
+                "good soil",
+                "more fish",
+                "new boats",
+                "cold weather"
+            ],
+            answer: 0,
+            explain: "ص٢٨: In the past, the river flooded and brought good soil. Farmers used this soil to grow food."
+        },
+        {
+            id: "en6-947",
+            unit: "Unit 3: Community Builders",
+            lesson: "Jobs that Help the Community — ص٣٧",
+            topic: "مفردات: وظائف",
+            level: "متوسط",
+            text: "What does the word \"research\" mean?",
+            options: [
+                "To look for information to learn more about something",
+                "Not being afraid of difficult things",
+                "Things people use to travel",
+                "A place where people work"
+            ],
+            answer: 0,
+            explain: "تدريب ص٣٧: research = to look for information to learn more about something."
+        },
+        {
+            id: "en6-948",
+            unit: "Unit 3: Community Builders",
+            lesson: "Jobs that Help the Community — ص٣٨",
+            topic: "استماع/قراءة: حوار",
+            level: "متوسط",
+            text: "What is Omar doing at the beginning of the conversation?",
+            options: [
+                "Doing research about jobs that help the community",
+                "Writing a story",
+                "Watching a movie",
+                "Fixing a car"
+            ],
+            answer: 0,
+            explain: "سؤال ص٣٨: Omar is doing research about jobs that help the community."
+        },
+        {
+            id: "en6-949",
+            unit: "Unit 3: Community Builders",
+            lesson: "Jobs that Help the Community — ص٣٨",
+            topic: "استماع/قراءة: حوار",
+            level: "سهل",
+            text: "What job does Youssef want to do?",
+            options: [
+                "A mechanic",
+                "A doctor",
+                "An engineer",
+                "A teacher"
+            ],
+            answer: 0,
+            explain: "سؤال ص٣٨: Youssef wants to be a mechanic."
+        },
+        {
+            id: "en6-950",
+            unit: "Unit 3: Community Builders",
+            lesson: "Jobs that Help the Community — ص٣٨",
+            topic: "استماع/قراءة: حوار",
+            level: "متوسط",
+            text: "Why does Youssef want to be a mechanic?",
+            options: [
+                "He enjoys fixing things",
+                "He likes wearing uniforms",
+                "He wants to work in an office",
+                "He likes helping people in emergencies"
+            ],
+            answer: 0,
+            explain: "سؤال ص٣٨: لأنه بيحب يصلّح الحاجات — He enjoys fixing things."
+        },
+        {
+            id: "en6-951",
+            unit: "Unit 3: Community Builders",
+            lesson: "The Proud Rose — ص٤٢",
+            topic: "مفردات: قصة",
+            level: "متوسط",
+            text: "What are thorns?",
+            options: [
+                "The sharp points that grow on the stem or branch of a plant to protect it",
+                "The soft, colorful parts of a flower",
+                "A bird's beak",
+                "A sweet smell"
+            ],
+            answer: 0,
+            explain: "تعريف ص٤٢: Thorns are the sharp points that grow on the stem or branch of a plant to protect it."
+        },
+        {
+            id: "en6-952",
+            unit: "Unit 3: Community Builders",
+            lesson: "The Proud Rose — ص٤٢",
+            topic: "مفردات: قصة",
+            level: "متوسط",
+            text: "What are petals?",
+            options: [
+                "The soft, colorful parts of a flower that surround its center",
+                "The sharp points on a plant",
+                "The roots under the ground",
+                "The seeds of a plant"
+            ],
+            answer: 0,
+            explain: "تعريف ص٤٢: Petals are the soft, colorful parts of a flower that surround its center."
+        },
+        {
+            id: "en6-953",
+            unit: "Unit 3: Community Builders",
+            lesson: "The Proud Rose — ص٤٢",
+            topic: "مفردات: قصة",
+            level: "متوسط",
+            text: "The word \"unpleasant\" means something that ...",
+            options: [
+                "is not nice and makes you feel unhappy or uncomfortable",
+                "is very beautiful",
+                "is easy to touch",
+                "smells sweet"
+            ],
+            answer: 0,
+            explain: "تعريف ص٤٢: Unpleasant is when something is not nice and makes you feel unhappy or uncomfortable."
+        },
+        {
+            id: "en6-954",
+            unit: "Unit 3: Community Builders",
+            lesson: "The Proud Rose — ص٤٣",
+            topic: "قراءة: قصة",
+            level: "سهل",
+            text: "Where did the rose live in the story?",
+            options: [
+                "In a dry desert",
+                "In a green garden",
+                "Near the Nile",
+                "On a mountain"
+            ],
+            answer: 0,
+            explain: "ص٤٣: Once upon a time, in a dry desert far away, there lived a beautiful rose."
+        },
+        {
+            id: "en6-955",
+            unit: "Unit 5: Made in Egypt",
+            lesson: "The Bundle of Sticks — ص٧٦",
+            topic: "مفردات: قصة",
+            level: "متوسط",
+            text: "What does the word \"bundle\" mean?",
+            options: [
+                "A group of things tied together",
+                "Being strong",
+                "Using your knowledge to make good decisions",
+                "To come together"
+            ],
+            answer: 0,
+            explain: "تدريب المطابقة ص٧٦: bundle = a group of things tied together."
+        },
+        {
+            id: "en6-956",
+            unit: "Unit 5: Made in Egypt",
+            lesson: "The Bundle of Sticks — ص٧٦",
+            topic: "مفردات: قصة",
+            level: "متوسط",
+            text: "What does the word \"wisdom\" mean?",
+            options: [
+                "Using your knowledge to make good decisions",
+                "A group of sticks",
+                "Being strong",
+                "To argue with someone"
+            ],
+            answer: 0,
+            explain: "تدريب ص٧٦: wisdom = using your knowledge to make good decisions."
+        },
+        {
+            id: "en6-957",
+            unit: "Unit 5: Made in Egypt",
+            lesson: "The Bundle of Sticks — ص٧٧",
+            topic: "قراءة: قصة",
+            level: "سهل",
+            text: "What is the moral of the story?",
+            options: [
+                "To work together",
+                "To work alone",
+                "To fight for your rights",
+                "To break everything"
+            ],
+            answer: 0,
+            explain: "سؤال ص٧٧: The moral of the story is to work together."
+        },
+        {
+            id: "en6-958",
+            unit: "Unit 5: Made in Egypt",
+            lesson: "The Bundle of Sticks — ص٧٧",
+            topic: "قراءة: قصة",
+            level: "سهل",
+            text: "The father in the story was a ...",
+            options: [
+                "farmer",
+                "fisherman",
+                "fighter",
+                "teacher"
+            ],
+            answer: 0,
+            explain: "تدريب ص٧٧: The father was a farmer."
+        },
+        {
+            id: "en6-959",
+            unit: "Unit 6: Water Savers",
+            lesson: "The Water Savers — ص٨٨",
+            topic: "قراءة: قصة",
+            level: "متوسط",
+            text: "What did the three friends notice at school?",
+            options: [
+                "A tap kept dripping and a broken pipe wasted water",
+                "The garden had no plants",
+                "The classroom was empty",
+                "The teacher was late"
+            ],
+            answer: 0,
+            explain: "ص٨٨: A tap in the school bathroom kept dripping, و water overflowed from a broken pipe."
+        },
+        {
+            id: "en6-960",
+            unit: "Unit 6: Water Savers",
+            lesson: "The Water Savers — ص٨٩",
+            topic: "قراءة: قصة",
+            level: "سهل",
+            text: "What did Farida make to help?",
+            options: [
+                "Bright, cheerful posters",
+                "A long video",
+                "A new tap",
+                "A notebook"
+            ],
+            answer: 0,
+            explain: "ص٨٩: Farida, the artist, brought out her colored markers and made bright, cheerful posters."
         }
     ]
 };
