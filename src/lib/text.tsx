@@ -49,8 +49,7 @@ function mathNodes(text: string, base: string): React.ReactNode {
 }
 
 // العربي بيتقرأ من اليمين، والأرقام والمعادلات من الشمال، فبنلف كل مقطع في سبان بتاعه.
-export function fmt(text: string): React.ReactNode {
-    if (!ARABIC.test(text)) return text;
+function runsOf(text: string, keyBase = ''): React.ReactNode[] {
     const parts: React.ReactNode[] = [];
     let last = 0;
     RUN.lastIndex = 0;
@@ -59,7 +58,7 @@ export function fmt(text: string): React.ReactNode {
         const core = match[0];
         if (match.index > last) parts.push(text.slice(last, match.index));
         if (core.trim()) {
-            parts.push(<span key={`run-${match.index}`} className="bwq-math">{mathNodes(core, `r${match.index}`)}</span>);
+            parts.push(<span key={`run-${keyBase}${match.index}`} className="bwq-math">{mathNodes(core, `${keyBase}r${match.index}`)}</span>);
         } else {
             parts.push(core);
         }
@@ -68,7 +67,35 @@ export function fmt(text: string): React.ReactNode {
         match = RUN.exec(text);
     }
     if (last < text.length) parts.push(text.slice(last));
-    return parts.length === 1 ? parts[0] : <>{parts}</>;
+    return parts;
+}
+
+// الأس والأس السفلي: العلامة نفسها بتتشال من النص وبتتحول لعنصر فوق السطر أو تحته،
+// والقاعدة ممكن تكون حروف عربي زي (س + ص)^ن، فبنقسم النص على العلامات الأول وبعدين
+// بنمرّر كل جزء على مقاطع العربي/اللاتيني.
+const POW = /([\^_])(\{[^}]*\}|[0-9\u0660-\u0669\u00B9\u00B2\u00B3\u2070-\u2079]+|[A-Za-z\u0621-\u064A])/g;
+
+export function fmt(text: string): React.ReactNode {
+    if (!ARABIC.test(text) && !/[\^_]/.test(text)) return text;
+    const parts: React.ReactNode[] = [];
+    let last = 0;
+    POW.lastIndex = 0;
+    let m = POW.exec(text);
+    if (!m) return runsOf(text).length === 1 ? runsOf(text)[0] : <>{runsOf(text)}</>;
+    while (m !== null) {
+        const chunk = text.slice(last, m.index);
+        if (chunk) parts.push(...runsOf(chunk, `c${m.index}-`));
+        const exp = m[2].startsWith('{') ? m[2].slice(1, -1) : m[2];
+        parts.push(m[1] === '^'
+            ? <sup key={`sup-${m.index}`} className="mt-sup">{exp}</sup>
+            : <sub key={`sub-${m.index}`} className="mt-sub">{exp}</sub>);
+        last = m.index + m[0].length;
+        POW.lastIndex = last;
+        m = POW.exec(text);
+    }
+    const tail = text.slice(last);
+    if (tail) parts.push(...runsOf(tail, 'tail-'));
+    return <>{parts}</>;
 }
 
 export function isArabic(text: string): boolean {

@@ -2167,3 +2167,7 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
     font-size: .68em; line-height: 0; vertical-align: super;
 }
 .bwq-math sub, .bwq-ltr sub { vertical-align: sub; }
+
+/* الأس والأس السفلي في أي نص، والقاعدة ممكن تكون عربي */
+.mt-sup { font-size: .68em; line-height: 0; vertical-align: super; }
+.mt-sub { font-size: .68em; line-height: 0; vertical-align: sub; }
