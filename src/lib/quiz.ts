@@ -2,7 +2,7 @@ import type { Bank, Question, ModelPaper } from '../data/types';
 import { PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
 
 // سؤال جاي من نموذج وزارة: نص السؤال للوزارة، والإجابة والشرح من دودة الكتب.
-export type QuizQ = Question & { passage?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours' };
+export type QuizQ = Question & { passage?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours'; n?: number };
 
 export const EXAM_SIZE = 10;
 // امتحان الدرس بياخد أسئلة الدرس كلها لحد ٢٠ سؤال، والوقت دقيقة لكل سؤال.
@@ -46,8 +46,11 @@ export function scrollToId(id: string) {
 }
 
 export function paperQuestions(paper: ModelPaper, images: Record<string, string>): QuizQ[] {
-    return paper.questions.map((q) => ({
-        id: `${paper.id}-q${q.n}`,
+    // المعرّف بيتاخد من ترتيب السؤال في الورقة مش من رقمه المطبوع، لأن الأوراق المجمعة
+    // بترقّم من جديد داخل كل مادة وده كان بيكرّر نفس المعرّف.
+    return paper.questions.map((q, i) => ({
+        id: `${paper.id}-q${i + 1}`,
+        n: q.n,
         lesson: paper.title,
         text: q.text,
         options: q.options,

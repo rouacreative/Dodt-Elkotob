@@ -92,13 +92,14 @@ function AnswerLine({ kind, label, text }: { kind: 'right' | 'wrong' | 'none'; l
     </p>;
 }
 
-function ReviewItem({ q, chosen, n }: { q: QuizQ; chosen: number | undefined; n: number }) {
+function ReviewItem({ q, chosen, n, sec }: { q: QuizQ; chosen: number | undefined; n: number; sec?: string }) {
     const status = statusOf(q, chosen);
     const chosenText = chosen === undefined ? '' : q.options[chosen];
     const rightText = q.answer >= 0 ? q.options[q.answer] : '';
     return <article className={`ex-ritem is-${status}`}>
         <header className="ex-ritem-h">
             <span className="ex-ritem-n">{ar(n)}</span>
+            {sec ? <span className="ex-ritem-sec">{sec}</span> : null}
             <span className={`ex-pill is-${status}`}>{STATUS_LABEL[status]}</span>
         </header>
         {q.image ? <ZoomFig src={q.image} small /> : null}
@@ -124,6 +125,9 @@ function ReviewList({ queue, answers }: { queue: QuizQ[]; answers: Record<string
         const status = statusOf(q, answers[q.id]);
         return status === 'wrong' || status === 'empty';
     }).length;
+    // الأوراق المجمعة بترقّم الأسئلة من جديد داخل كل مادة، فبنعرض رقم الورقة نفسه
+    // مع اسم القسم بدل الرقم المتصل؛ البنوك والأوراق العادية زي ما هي.
+    const perSection = new Set(queue.map((q) => q.n)).size < queue.length;
     const shown = filter === 'wrong'
         ? queue.filter((q) => {
             const status = statusOf(q, answers[q.id]);
@@ -153,7 +157,8 @@ function ReviewList({ queue, answers }: { queue: QuizQ[]; answers: Record<string
                     key={q.id}
                     q={q}
                     chosen={answers[q.id]}
-                    n={queue.indexOf(q) + 1}
+                    n={perSection && q.n ? q.n : queue.indexOf(q) + 1}
+                    sec={perSection ? q.section : undefined}
                 />)}
             </div>}
     </section>;
@@ -217,7 +222,7 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                 <div className="ex-facts">
                     <p><span>الزمن</span><b>{declaredMinutes}</b><em>{minutesNote}</em></p>
                     {paper && paper.sections && paper.sections.length
-                        ? <p><span>توزيع الدرجات</span><b>{paper.sections.map((sec) => sec.marks ? `${sec.title} (${ar(sec.marks)} لكل سؤال)` : sec.title).join(' · ')}</b></p>
+                        ? <p><span>{paper.sections.some((sec) => sec.marks) ? 'توزيع الدرجات' : 'أقسام الورقة'}</span><b>{paper.sections.map((sec) => sec.marks ? `${sec.title} (${ar(sec.marks)} لكل سؤال)` : sec.title).join(' · ')}</b></p>
                         : null}
                     {unscoredCount > 0
                         ? <p><span>مش محسوب</span><b>{ar(unscoredCount)} سؤال</b><em>إجابته مش منشورة، فمش داخل في الدرجة</em></p>
