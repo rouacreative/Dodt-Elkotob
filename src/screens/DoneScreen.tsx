@@ -227,10 +227,14 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                     ? <section className="ex-timeup">
                         <p className="ex-timeup-h">خلص وقت الورقة</p>
                         <p className="ex-timeup-b">
-                            وصلت لـ{ar(reached)} سؤال من {ar(queue.length)}
+                            {reached === 0
+                                ? `ماوصلتش ولا سؤال من ${ar(queue.length)}`
+                                : `وصلت لـ${ar(reached)} سؤال من ${ar(queue.length)}`}
                             {missed.length > 0
                                 ? (missedContiguous
-                                    ? <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش، من سؤال {ar(missedFrom)} لسؤال {ar(missedTo)}.</>
+                                    ? (missedFrom === 1
+                                        ? <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش، من أول سؤال لسؤال {ar(missedTo)}.</>
+                                        : <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش، من سؤال {ar(missedFrom)} لسؤال {ar(missedTo)}.</>)
                                     : <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش.</>)
                                 : <>، ووصلت لكل الأسئلة.</>}
                         </p>

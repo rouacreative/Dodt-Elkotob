@@ -2161,3 +2161,9 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 .ex-ring-t i { font-style: normal; font-size: clamp(11px, 1.5vh, 13px); font-weight: 700; margin-inline-start: 1px; }
 
 .ex-ring-t b.is-zero { font-size: clamp(13px, 1.9vh, 16px); }
+
+/* الأس والأس السفلي جوه المقاطع الرياضية */
+.bwq-math sup, .bwq-math sub, .bwq-ltr sup, .bwq-ltr sub {
+    font-size: .68em; line-height: 0; vertical-align: super;
+}
+.bwq-math sub, .bwq-ltr sub { vertical-align: sub; }

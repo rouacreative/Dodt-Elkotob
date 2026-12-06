@@ -5,7 +5,48 @@ const ARABIC = /[\u0600-\u06FF]/;
 // أي مقطع لاتيني أو رقمي جوه جملة عربية: أرقام، ورموز، ومتغيرات زي 2x³y²، ومعادلات كاملة.
 // المقطع كله بيتلف في سبان واحد، وإلا الأرقام والرموز بتتقفز للجهة التانية في السطر العربي.
 // الشرطة المائلة داخلة في المقطع كمان، وإلا الكسر بيتقسم لجزئين ويتقلب (١/٦ يظهر ٦/١).
-const RUN = /[-−(]?(?=[A-Za-z0-9\u0660-\u0669\u00B9\u00B2\u00B3\u2070-\u2079])[A-Za-z0-9\u0660-\u0669\s+\-−×÷=()\u066B\u066C\/٪%\u2070-\u2079\u00B9\u00B2\u00B3\u207A\u207B→⟶⇌]*/g;
+const RUN = /[-−(]?(?=[A-Za-z0-9\u0660-\u0669\u00B9\u00B2\u00B3\u2070-\u2079])[A-Za-z0-9\u0660-\u0669\s+\-−×÷=(){}\^_\u066B\u066C\/٪%\u2070-\u2079\u00B9\u00B2\u00B3\u207A\u207B→⟶⇌√]*/g;
+
+// الأس والأس السفلي: ١٠^٨ تبقى ١٠ وأسها ٨ فوقها، وبتترسم جوه مقطع ltr عشان الترتيب مايتقلبش.
+// بيدعم ^{...} و_{...} والرمز اللي بعد العلامة مباشرة (رقم أو حرف).
+const EXP_TOKEN = /^[0-9\u0660-\u0669\u00B9\u00B2\u00B3\u2070-\u2079]+|^[A-Za-z\u0621-\u064A]/;
+function mathNodes(text: string, base: string): React.ReactNode {
+    const out: React.ReactNode[] = [];
+    let buf = '';
+    let i = 0;
+    let k = 0;
+    const flush = () => { if (buf) { out.push(buf); buf = ''; } };
+    while (i < text.length) {
+        const ch = text[i];
+        if (ch === '^' || ch === '_') {
+            let exp = '';
+            let j = i + 1;
+            if (text[j] === '{') {
+                const end = text.indexOf('}', j);
+                if (end > j) { exp = text.slice(j + 1, end); j = end + 1; }
+            }
+            if (!exp) {
+                const m = EXP_TOKEN.exec(text.slice(j));
+                if (m) { exp = m[0]; j += exp.length; }
+            }
+            if (exp) {
+                flush();
+                out.push(ch === '^'
+                    ? <sup key={`${base}-sup-${k++}`}>{exp}</sup>
+                    : <sub key={`${base}-sub-${k++}`}>{exp}</sub>);
+                i = j;
+                continue;
+            }
+            buf += ch;
+            i += 1;
+            continue;
+        }
+        buf += ch;
+        i += 1;
+    }
+    flush();
+    return out.length ? out : text;
+}
 
 // العربي بيتقرأ من اليمين، والأرقام والمعادلات من الشمال، فبنلف كل مقطع في سبان بتاعه.
 export function fmt(text: string): React.ReactNode {
@@ -18,7 +59,7 @@ export function fmt(text: string): React.ReactNode {
         const core = match[0];
         if (match.index > last) parts.push(text.slice(last, match.index));
         if (core.trim()) {
-            parts.push(<span key={`run-${match.index}`} className="bwq-math">{core}</span>);
+            parts.push(<span key={`run-${match.index}`} className="bwq-math">{mathNodes(core, `r${match.index}`)}</span>);
         } else {
             parts.push(core);
         }
@@ -60,7 +101,7 @@ export function fmtMixed(text: string): React.ReactNode {
     while (m !== null) {
         const run = m[0].replace(TRAIL_OPEN, '');
         if (m.index > last) parts.push(text.slice(last, m.index));
-        parts.push(<bdi key={`l-${m.index}`} dir="ltr" className="bwq-ltr">{run}</bdi>);
+        parts.push(<bdi key={`l-${m.index}`} dir="ltr" className="bwq-ltr">{mathNodes(run, `l${m.index}`)}</bdi>);
         last = m.index + run.length;
         LATIN_RUN.lastIndex = last;
         m = LATIN_RUN.exec(text);
