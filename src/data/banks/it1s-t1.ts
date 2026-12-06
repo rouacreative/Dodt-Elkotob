@@ -68,12 +68,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale parola ha il suono «ghe»?",
             options: [
-                "margherita",
                 "gelato",
+                "margherita",
                 "pagina",
                 "giusto"
             ],
-            answer: 0,
+            answer: 1,
             page: "8",
             explain: "المجموعة ghe تُنطق «غيه» كما في margherita وUngheria."
         },
@@ -85,12 +85,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Qual è il plurale di «penna»?",
             options: [
-                "penne",
                 "penni",
+                "penne",
                 "pennae",
                 "pene"
             ],
-            answer: 0,
+            answer: 1,
             page: "9",
             explain: "الأسماء المؤنثة المنتهية بـ -a تصبح -e في الجمع كما في matita → matite، ومنها penna → penne."
         },
@@ -102,12 +102,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il plurale di «notte»?",
             options: [
-                "notti",
                 "notte",
+                "notti",
                 "nottes",
                 "nottie"
             ],
-            answer: 0,
+            answer: 1,
             page: "9",
             explain: "الأسماء المنتهية بـ -e تصبح -i في الجمع كما في studente → studenti، ومنها notte → notti."
         },
@@ -119,12 +119,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il plurale di «pesce»?",
             options: [
-                "pesci",
+                "peschere",
                 "pesce",
                 "pesche",
-                "peschere"
+                "pesci"
             ],
-            answer: 0,
+            answer: 3,
             page: "9",
             explain: "الاسم المنتهي بـ -e يصبح -i في الجمع كما في studente → studenti، ومنها pesce → pesci."
         },
@@ -136,12 +136,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Qual è il plurale di «treno»?",
             options: [
-                "treni",
+                "trenie",
                 "trenes",
                 "trena",
-                "trenie"
+                "treni"
             ],
-            answer: 0,
+            answer: 3,
             page: "9",
             explain: "الأسماء المذكرة المنتهية بـ -o تصبح -i كما في libro → libri، ومنها treno → treni."
         },
@@ -170,12 +170,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quali lettere dell'alfabeto italiano sono di origine straniera?",
             options: [
-                "j, k, w, x, y",
                 "a, b, c, d, e",
+                "j, k, w, x, y",
                 "h, q, z",
                 "s, t, u"
             ],
-            answer: 0,
+            answer: 1,
             page: "8",
             explain: "حسب الدرس فإن الحروف j وk وw وx وy تُستخدم في الكلمات ذات الأصل الأجنبي."
         },
@@ -204,12 +204,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «I libri sono ___» (nuovo)",
             options: [
-                "nuovi",
+                "nuova",
                 "nuove",
                 "nuovo",
-                "nuova"
+                "nuovi"
             ],
-            answer: 0,
+            answer: 3,
             page: "14",
             explain: "الصفة مع الاسم المذكر الجمع تصبح nuovi: i libri sono nuovi."
         },
@@ -221,12 +221,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Come si scrive il numero 3 in italiano?",
             options: [
-                "tre",
                 "tres",
+                "tre",
                 "terzo",
                 "trenta"
             ],
-            answer: 0,
+            answer: 1,
             page: "14",
             explain: "الأرقام من ١ إلى ١٠ في الدرس: uno, due, tre, quattro, cinque."
         },
@@ -238,12 +238,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Come si scrive il numero 8 in italiano?",
             options: [
-                "otto",
-                "ottavo",
                 "ottanta",
+                "ottavo",
+                "otto",
                 "nove"
             ],
-            answer: 0,
+            answer: 2,
             page: "14",
             explain: "الرقم ثمانية هو otto، ويأتي بعد sette وقبل nove."
         },
@@ -255,12 +255,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si scrive il numero 11 in italiano?",
             options: [
-                "undici",
                 "dodici",
+                "undici",
                 "ventuno",
                 "dieci"
             ],
-            answer: 0,
+            answer: 1,
             page: "16",
             explain: "أحد عشر هو undici، ثم dodici وtredici حتى diciannove."
         },
@@ -272,12 +272,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si scrive il numero 21 in italiano?",
             options: [
-                "ventuno",
-                "ventidue",
                 "ventitre",
+                "ventidue",
+                "ventuno",
                 "ventiuno"
             ],
-            answer: 0,
+            answer: 2,
             page: "16",
             explain: "واحد وعشرون هو ventuno، وتُحذف الحركة الأخيرة من venti قبل uno."
         },
@@ -306,12 +306,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Come si scrive il numero 30 in italiano?",
             options: [
-                "trenta",
+                "tredici",
                 "trentuno",
                 "trentina",
-                "tredici"
+                "trenta"
             ],
-            answer: 0,
+            answer: 3,
             page: "42",
             explain: "الأرقام من ٣٠ إلى ١٠٠ في الدرس: trenta (٣٠)، trentuno (٣١)، quarantacinque (٤٥)، cinquanta (٥٠)."
         },
@@ -340,12 +340,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa chiede la domanda «Quanti anni hai?»",
             options: [
-                "l'età di una persona",
                 "il nome di una persona",
+                "l'età di una persona",
                 "la città di una persona",
                 "la scuola di una persona"
             ],
-            answer: 0,
+            answer: 1,
             page: "15",
             explain: "السؤال Quanti anni hai؟ يسأل عن العمر، والجواب مثل Ho 12 anni."
         },
@@ -357,12 +357,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si chiede il permesso di uscire dall'aula?",
             options: [
-                "Posso andare in bagno?",
-                "Come si scrive?",
                 "Può ripetere, per favore?",
+                "Come si scrive?",
+                "Posso andare in bagno?",
                 "Di dove sei?"
             ],
-            answer: 0,
+            answer: 2,
             page: "17",
             explain: "من عبارات الفصل في الدرس: Posso andare in bagno؟ أي هل يمكنني الذهاب إلى الحمام؟"
         },
@@ -374,12 +374,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si chiede all'insegnante di ripetere?",
             options: [
-                "Può ripetere, per favore?",
                 "Posso andare in bagno?",
+                "Può ripetere, per favore?",
                 "Come si scrive?",
                 "Quanti anni ha?"
             ],
-            answer: 0,
+            answer: 1,
             page: "17",
             explain: "لطلب الإعادة نقول Può ripetere, per favore؟ بصيغة الاحترام."
         },
@@ -391,12 +391,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si chiede come si scrive una parola?",
             options: [
-                "Come si scrive?",
                 "Come ti chiami?",
+                "Come si scrive?",
                 "Dove abiti?",
                 "Quanti anni hai?"
             ],
-            answer: 0,
+            answer: 1,
             page: "17",
             explain: "السؤال Come si scrive؟ يُستخدم لطلب كتابة أو تهجئة كلمة."
         },
@@ -408,12 +408,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa il presente: «io ___» (lavorare)",
             options: [
-                "lavoro",
-                "lavori",
                 "lavora",
+                "lavori",
+                "lavoro",
                 "lavorano"
             ],
-            answer: 0,
+            answer: 2,
             page: "22",
             explain: "مع الضمير io ينتهي الفعل بـ -o كما في prendo وdormo في جدول التصريف، فيصبح io lavoro."
         },
@@ -425,12 +425,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa il presente: «noi ___» (lavorare)",
             options: [
-                "lavoriamo",
-                "lavorate",
                 "lavorano",
+                "lavorate",
+                "lavoriamo",
                 "lavoro"
             ],
-            answer: 0,
+            answer: 2,
             page: "22",
             explain: "مع noi تكون النهاية -iamo: noi lavoriamo."
         },
@@ -442,12 +442,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa il presente: «loro ___» (prendere)",
             options: [
-                "prendono",
-                "prendete",
                 "prende",
+                "prendete",
+                "prendono",
                 "prendiamo"
             ],
-            answer: 0,
+            answer: 2,
             page: "22",
             explain: "مع loro في الأفعال المنتهية بـ -ere تكون النهاية -ono: prendono."
         },
@@ -493,12 +493,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa il presente: «voi ___» (prendere)",
             options: [
-                "prendete",
-                "prendiamo",
                 "prendono",
+                "prendiamo",
+                "prendete",
                 "prende"
             ],
-            answer: 0,
+            answer: 2,
             page: "22",
             explain: "مع voi في الأفعال المنتهية بـ -ere تكون النهاية -ete: prendete."
         },
@@ -527,12 +527,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale di questi verbi appartiene alla seconda coniugazione?",
             options: [
-                "prendere",
                 "lavorare",
+                "prendere",
                 "dormire",
                 "studiare"
             ],
-            answer: 0,
+            answer: 1,
             page: "22",
             explain: "الأفعال المنتهية بـ -ere مثل prendere تنتمي إلى التصريف الثاني."
         },
@@ -544,12 +544,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è la desinenza della prima coniugazione con «noi»?",
             options: [
-                "-iamo",
                 "-ate",
+                "-iamo",
                 "-ano",
                 "-ete"
             ],
-            answer: 0,
+            answer: 1,
             page: "22",
             explain: "في التصريف الأول يأخذ noi النهاية -iamo كما في lavoriamo."
         },
@@ -561,12 +561,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è la desinenza della prima coniugazione con «loro»?",
             options: [
-                "-ano",
-                "-ono",
                 "-iamo",
+                "-ono",
+                "-ano",
                 "-ate"
             ],
-            answer: 0,
+            answer: 2,
             page: "22",
             explain: "في التصريف الأول يأخذ loro النهاية -ano كما في lavorano، أما -ono فللتصريف الثاني."
         },
@@ -578,12 +578,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Come si chiede a una persona di dove è?",
             options: [
-                "Di dove sei?",
+                "Come si scrive?",
                 "Che lavoro fa?",
                 "Quanti anni hai?",
-                "Come si scrive?"
+                "Di dove sei?"
             ],
-            answer: 0,
+            answer: 3,
             page: "26",
             explain: "السؤال Di dove sei؟ يسأل عن مكان الأصل، ويُجاب عنه مثل Sono di Bari."
         },
@@ -595,12 +595,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si chiede il lavoro a una persona adulta, con la forma di cortesia?",
             options: [
-                "Che lavoro fa?",
-                "Che lavoro fai?",
                 "Dove abiti?",
+                "Che lavoro fai?",
+                "Che lavoro fa?",
                 "Di dove sei?"
             ],
-            answer: 0,
+            answer: 2,
             page: "26",
             explain: "بصيغة الاحترام نسأل Che lavoro fa؟، ويُجاب عنه مثل È architetto."
         },
@@ -612,12 +612,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si chiede da quanto tempo qualcuno è in un posto?",
             options: [
-                "Da quanto tempo siete qui?",
-                "Dove abitate?",
                 "Che ore sono?",
+                "Dove abitate?",
+                "Da quanto tempo siete qui?",
                 "Quanti anni ha?"
             ],
-            answer: 0,
+            answer: 2,
             page: "26",
             explain: "السؤال Da quanto tempo...؟ يسأل عن المدة، ويُجاب عنه مثل Siamo qui da due mesi."
         },
@@ -629,12 +629,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Qual è una risposta possibile alla domanda «Di dove sei?»",
             options: [
-                "Sono di Bari.",
+                "Siamo qui da due mesi.",
                 "È architetto.",
                 "Fuori città.",
-                "Siamo qui da due mesi."
+                "Sono di Bari."
             ],
-            answer: 0,
+            answer: 3,
             page: "26",
             explain: "الإجابة عن الأصل تكون بـ Sono di + المدينة، كما في جدول الدرس."
         },
@@ -663,12 +663,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale forma si usa con una persona adulta che non conosci?",
             options: [
-                "Lei",
+                "noi",
                 "tu",
                 "voi",
-                "noi"
+                "Lei"
             ],
-            answer: 0,
+            answer: 3,
             page: "27",
             explain: "في الإيطالية نستخدم صيغة الاحترام Lei مع الكبار والغرباء، أما tu فللأصدقاء."
         },
@@ -680,12 +680,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Noi ___ qui da due mesi.» (verbo essere)",
             options: [
-                "siamo",
-                "siete",
                 "sono",
+                "siete",
+                "siamo",
                 "sei"
             ],
-            answer: 0,
+            answer: 2,
             page: "26",
             explain: "مع noi يأخذ essere الصيغة siamo، كما في الإجابة Siamo qui da due mesi."
         },
@@ -697,12 +697,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Che cosa significa la domanda «Dove abitate?»",
             options: [
-                "السؤال عن مكان السكن",
                 "السؤال عن العمل",
+                "السؤال عن مكان السكن",
                 "السؤال عن العمر",
                 "السؤال عن الأصل"
             ],
-            answer: 0,
+            answer: 1,
             page: "26",
             explain: "الفعل abitare يعني يسكن، والسؤال عن مكان السكن، ويُجاب عنه مثل Fuori città."
         },
@@ -714,12 +714,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Voi ___ Chiara, vero?» (verbo essere)",
             options: [
-                "siete",
-                "siamo",
                 "sono",
+                "siamo",
+                "siete",
                 "sei"
             ],
-            answer: 0,
+            answer: 2,
             page: "26",
             explain: "مع voi يأخذ essere الصيغة siete، كما في Tu sei Chiara, vero؟ في صيغة الجمع."
         },
@@ -765,12 +765,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa il presente: «noi ___» (andare)",
             options: [
-                "andiamo",
+                "vado",
                 "andate",
                 "vanno",
-                "vado"
+                "andiamo"
             ],
-            answer: 0,
+            answer: 3,
             page: "36",
             explain: "مع noi يصبح الفعل andare: andiamo، كما في andiamo al cinema."
         },
@@ -782,12 +782,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa il presente: «loro ___» (andare)",
             options: [
-                "vanno",
-                "andate",
                 "andiamo",
+                "andate",
+                "vanno",
                 "va"
             ],
-            answer: 0,
+            answer: 2,
             page: "36",
             explain: "مع loro تكون الصيغة vanno، وهي من الصيغ الشاذة في andare."
         },
@@ -799,12 +799,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa il presente: «io ___» (venire)",
             options: [
-                "vengo",
+                "veniamo",
                 "vieni",
                 "viene",
-                "veniamo"
+                "vengo"
             ],
-            answer: 0,
+            answer: 3,
             page: "36",
             explain: "الفعل venire فعل شاذ: io vengo, tu vieni, lui/lei viene."
         },
@@ -816,12 +816,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa il presente: «loro ___» (venire)",
             options: [
-                "vengono",
                 "venite",
+                "vengono",
                 "veniamo",
                 "viene"
             ],
-            answer: 0,
+            answer: 1,
             page: "36",
             explain: "مع loro تكون الصيغة vengono."
         },
@@ -833,12 +833,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa il presente: «tu ___» (venire)",
             options: [
-                "vieni",
+                "venite",
                 "vengo",
                 "viene",
-                "venite"
+                "vieni"
             ],
-            answer: 0,
+            answer: 3,
             page: "36",
             explain: "مع tu تكون الصيغة vieni، كما في Vieni con noi؟"
         },
@@ -850,12 +850,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale di questi verbi è irregolare al presente?",
             options: [
-                "andare",
                 "lavorare",
+                "andare",
                 "abitare",
                 "studiare"
             ],
-            answer: 0,
+            answer: 1,
             page: "36",
             explain: "andare وvenire وfare وuscire من الأفعال الشاذة في الوحدة الخامسة."
         },
@@ -867,12 +867,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si accetta un invito?",
             options: [
-                "Con piacere!",
+                "No, grazie, devo...",
                 "Mi dispiace, ma non posso.",
                 "Purtroppo non posso.",
-                "No, grazie, devo..."
+                "Con piacere!"
             ],
-            answer: 0,
+            answer: 3,
             page: "38",
             explain: "من عبارات قبول الدعوة: Con piacere وVolentieri وD'accordo، أما Mi dispiace فمن عبارات الرفض."
         },
@@ -884,12 +884,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si rifiuta un invito in modo gentile?",
             options: [
-                "Mi dispiace, ma non posso.",
+                "Perché no?",
                 "Con piacere!",
                 "Volentieri!",
-                "Perché no?"
+                "Mi dispiace, ma non posso."
             ],
-            answer: 0,
+            answer: 3,
             page: "38",
             explain: "الرفض المهذب يكون بـ Mi dispiace, ma non posso أو Purtroppo non posso."
         },
@@ -918,12 +918,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Qual è il numero ordinale di 1?",
             options: [
-                "primo",
-                "uno",
                 "secondo",
+                "uno",
+                "primo",
                 "terzo"
             ],
-            answer: 0,
+            answer: 2,
             page: "41",
             explain: "الأعداد الترتيبية تبدأ بـ primo ثم secondo وterzo، والأعداد الأصلية uno وdue."
         },
@@ -935,12 +935,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il numero ordinale di 3?",
             options: [
-                "terzo",
                 "tresimo",
+                "terzo",
                 "triplo",
                 "tre"
             ],
-            answer: 0,
+            answer: 1,
             page: "41",
             explain: "الترتيبي الثالث هو terzo، ويأتي بعد secondo وقبل quarto."
         },
@@ -952,12 +952,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il numero ordinale di 5?",
             options: [
-                "quinto",
+                "quarantesimo",
                 "cinquantesimo",
                 "cinque",
-                "quarantesimo"
+                "quinto"
             ],
-            answer: 0,
+            answer: 3,
             page: "41",
             explain: "الترتيبي الخامس هو quinto، والسادس sesto."
         },
@@ -969,12 +969,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il numero ordinale di 10?",
             options: [
-                "decimo",
-                "diecimo",
                 "diesimo",
+                "diecimo",
+                "decimo",
                 "decimoprimo"
             ],
-            answer: 0,
+            answer: 2,
             page: "41",
             explain: "الترتيبي العاشر هو decimo، وبعده undicesimo وdodicesimo."
         },
@@ -986,12 +986,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Qual è il numero ordinale di 11?",
             options: [
-                "undicesimo",
+                "undicisimo",
                 "undici",
                 "decimo primo",
-                "undicisimo"
+                "undicesimo"
             ],
-            answer: 0,
+            answer: 3,
             page: "41",
             explain: "من الرقم ١١ فصاعدًا تنتهي الأعداد الترتيبية بـ -esimo: undicesimo."
         },
@@ -1003,12 +1003,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si dice l'ora 9:15?",
             options: [
-                "Sono le nove e un quarto",
-                "Sono le nove e mezzo",
                 "Sono le otto e un quarto",
+                "Sono le nove e mezzo",
+                "Sono le nove e un quarto",
                 "Sono le nove meno un quarto"
             ],
-            answer: 0,
+            answer: 2,
             page: "43",
             explain: "الربع بعد الساعة يُقال e un quarto كما في Sono le undici e un quarto، وعلى النمط نفسه تُقال ٩:١٥: Sono le nove e un quarto."
         },
@@ -1054,12 +1054,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Vado ___ cinema.»",
             options: [
-                "al",
                 "in",
+                "al",
                 "a",
                 "da"
             ],
-            answer: 0,
+            answer: 1,
             page: "42",
             explain: "قبل cinema نستخدم الأداة المركبة al: al cinema، ومثلها al mare وal bar."
         },
@@ -1071,12 +1071,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Vado ___ Italia.»",
             options: [
-                "in",
+                "da",
                 "a",
                 "al",
-                "da"
+                "in"
             ],
-            answer: 0,
+            answer: 3,
             page: "42",
             explain: "قبل أسماء الدول نستخدم in: in Italia وin Spagna."
         },
@@ -1088,12 +1088,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Vado ___ Roma.»",
             options: [
-                "a",
+                "per",
                 "in",
                 "al",
-                "per"
+                "a"
             ],
-            answer: 0,
+            answer: 3,
             page: "42",
             explain: "قبل أسماء المدن نستخدم a: a Roma وa Parigi."
         }
