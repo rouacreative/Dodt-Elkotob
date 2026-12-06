@@ -17,12 +17,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Andiamo ___ cinema stasera.» (a + il)",
             options: [
-                "al",
                 "allo",
+                "al",
                 "alla",
                 "ai"
             ],
-            answer: 0,
+            answer: 1,
             page: "10",
             explain: "حرف الجر a مع الأداة il يندمجان في al: andiamo al cinema."
         },
@@ -34,12 +34,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «I libri sono ___ zaino.» (in + lo)",
             options: [
-                "nello",
-                "nel",
                 "nella",
+                "nel",
+                "nello",
                 "negli"
             ],
-            answer: 0,
+            answer: 2,
             page: "10",
             explain: "in مع lo تعطيان nello: nello zaino، ومع il nel ومع la nella."
         },
@@ -51,12 +51,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Le chiavi sono ___ borsa.» (in + la)",
             options: [
-                "nella",
+                "nelle",
                 "nel",
                 "nello",
-                "nelle"
+                "nella"
             ],
-            answer: 0,
+            answer: 3,
             page: "10",
             explain: "in + la = nella: nella borsa، كما في in + il = nel."
         },
@@ -68,12 +68,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Il regalo è ___ amico.» (di + l')",
             options: [
-                "dell'",
                 "del",
+                "dell'",
                 "dello",
                 "dei"
             ],
-            answer: 0,
+            answer: 1,
             page: "10",
             explain: "di مع l' تصبح dell': dell'amico، ومع il del ومع lo dello."
         },
@@ -85,12 +85,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Vengo ___ Olanda.» (da + l')",
             options: [
-                "dall'",
-                "dal",
                 "dalla",
+                "dal",
+                "dall'",
                 "dalle"
             ],
-            answer: 0,
+            answer: 2,
             page: "10",
             explain: "da + l' = dall': dall'Olanda، ومع la dalla ومع il dal."
         },
@@ -102,12 +102,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Il gatto è ___ tavolo.» (su + il)",
             options: [
-                "sul",
-                "sullo",
                 "sulla",
+                "sullo",
+                "sul",
                 "sui"
             ],
-            answer: 0,
+            answer: 2,
             page: "10",
             explain: "su + il = sul: sul tavolo، ومع la sulla ومع lo sullo."
         },
@@ -119,12 +119,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Come si chiede l'orario di apertura di un negozio?",
             options: [
-                "A che ora apre?",
+                "Come stai?",
                 "Quanto costa?",
                 "Dove abita?",
-                "Come stai?"
+                "A che ora apre?"
             ],
-            answer: 0,
+            answer: 3,
             page: "11",
             explain: "للسؤال عن مواعيد العمل نستخدم a che ora + الفعل، كما في «a che ora aprono e chiudono…؟»"
         },
@@ -153,12 +153,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale espressione esprime incertezza?",
             options: [
-                "Non sono sicuro, ma penso...",
+                "Senza dubbio!",
                 "Sono certo che...",
                 "Certamente!",
-                "Senza dubbio!"
+                "Non sono sicuro, ma penso..."
             ],
-            answer: 0,
+            answer: 3,
             page: "11",
             explain: "للتعبير عن الشك نقول Non sono sicuro, ma penso... أو Credo..."
         },
@@ -170,12 +170,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «I negozi sono aperti ___ quattro alle sette.»",
             options: [
-                "dalle",
+                "nelle",
                 "delle",
                 "alle",
-                "nelle"
+                "dalle"
             ],
-            answer: 0,
+            answer: 3,
             page: "11",
             explain: "لتحديد فترة زمنية نستخدم dalle ... alle: من الرابعة إلى السابعة."
         },
@@ -187,12 +187,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Dino è all'Internet point ___ dieci e mezza.»",
             options: [
-                "alle",
-                "all'",
                 "dalle",
+                "all'",
+                "alle",
                 "in"
             ],
-            answer: 0,
+            answer: 2,
             page: "11",
             explain: "مع الساعات نستخدم alle: «alle 18.00» و«dalle quattro alle sette e mezzo»."
         },
@@ -238,12 +238,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Il cestino è ___ la scrivania.»",
             options: [
-                "sotto",
                 "sopra",
+                "sotto",
                 "davanti",
                 "accanto"
             ],
-            answer: 0,
+            answer: 1,
             page: "14",
             explain: "sotto تعني تحت: il cestino è sotto la scrivania."
         },
@@ -272,12 +272,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quando usiamo «ci sono»?",
             options: [
-                "con i nomi al plurale",
                 "con i nomi al singolare",
+                "con i nomi al plurale",
                 "solo con le persone",
                 "solo al passato"
             ],
-            answer: 0,
+            answer: 1,
             page: "14",
             explain: "c'è مع المفرد وci sono مع الجمع: dentro l'armadio ci sono i vestiti."
         },
@@ -289,12 +289,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Dentro l'armadio ___ i vestiti.»",
             options: [
-                "ci sono",
+                "sono",
                 "c'è",
                 "è",
-                "sono"
+                "ci sono"
             ],
-            answer: 0,
+            answer: 3,
             page: "14",
             explain: "الاسم vestiti جمع، لذا نستخدم ci sono."
         },
@@ -306,12 +306,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «È il ___ libro, Carlo?» — «Sì, è mio.»",
             options: [
-                "tuo",
                 "tua",
+                "tuo",
                 "tuoi",
                 "tue"
             ],
-            answer: 0,
+            answer: 1,
             page: "16",
             explain: "libro اسم مذكر مفرد، فيأخذ tuo: è il tuo libro؟"
         },
@@ -340,12 +340,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si risponde a un ringraziamento?",
             options: [
-                "Prego!",
                 "Per favore!",
+                "Prego!",
                 "Scusa!",
                 "Figurati tu!"
             ],
-            answer: 0,
+            answer: 1,
             page: "20",
             explain: "الرد على الشكر يكون Prego! أو Non c'è di che!"
         },
@@ -357,12 +357,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Che cosa significa «grz» negli sms italiani?",
             options: [
-                "grazie",
                 "per favore",
+                "grazie",
                 "comunque",
                 "ci sei?"
             ],
-            answer: 0,
+            answer: 1,
             page: "19",
             explain: "من اختصارات الرسائل: grz = grazie، وpfv = per favore، وcmq = comunque."
         },
@@ -374,12 +374,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Che cosa significa «pfv»?",
             options: [
-                "per favore",
-                "perfetto",
                 "perché",
+                "perfetto",
+                "per favore",
                 "più veloce"
             ],
-            answer: 0,
+            answer: 2,
             page: "19",
             explain: "pfv اختصار per favore أي من فضلك، ومنها أيضًا xke = perché."
         },
@@ -391,12 +391,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «C'è ___ gelato in frigo?» (partitivo)",
             options: [
-                "del",
                 "il",
+                "del",
                 "un",
                 "di"
             ],
-            answer: 0,
+            answer: 1,
             page: "13",
             explain: "الجزئي del يعني «بعض»: c'è del gelato أي هناك بعض المثلجات."
         },
@@ -408,12 +408,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Come si forma il passato prossimo?",
             options: [
-                "avere o essere + participio passato",
                 "essere + gerundio",
+                "avere o essere + participio passato",
                 "avere + infinito",
                 "stare + participio"
             ],
-            answer: 0,
+            answer: 1,
             page: "24",
             explain: "الماضي القريب = مضارع avere أو essere + participio passato: ho mangiato, sono andato."
         },
@@ -425,12 +425,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ieri ___ mangiato la pizza.»",
             options: [
-                "ho",
+                "sei",
                 "sono",
                 "ha",
-                "sei"
+                "ho"
             ],
-            answer: 0,
+            answer: 3,
             page: "24",
             explain: "mangiare يأخذ avere: ieri ho mangiato la pizza."
         },
@@ -459,12 +459,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Marta e Pina ___ studiato per tre ore.»",
             options: [
-                "hanno",
+                "avete",
                 "ha",
                 "sono",
-                "avete"
+                "hanno"
             ],
-            answer: 0,
+            answer: 3,
             page: "24",
             explain: "مع هم نستخدم hanno: hanno studiato per tre ore."
         },
@@ -476,12 +476,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Sabato ___ andato a teatro.»",
             options: [
-                "sono",
                 "ho",
+                "sono",
                 "è",
                 "sei"
             ],
-            answer: 0,
+            answer: 1,
             page: "24",
             explain: "أفعال الحركة مثل andare تأخذ essere: sono andato a teatro."
         },
@@ -493,12 +493,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Siamo ___ due giorni fa.» (partire)",
             options: [
-                "partiti",
-                "partito",
                 "partire",
+                "partito",
+                "partiti",
                 "partendo"
             ],
-            answer: 0,
+            answer: 2,
             page: "24",
             explain: "مع essere يتغير اسم المفعول حسب الفاعل: siamo partiti."
         },
@@ -527,12 +527,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Che cosa hai ___ a Giulia?» (regalare)",
             options: [
-                "regalato",
                 "regalando",
+                "regalato",
                 "regalare",
                 "regalata"
             ],
-            answer: 0,
+            answer: 1,
             page: "23",
             explain: "مع avere يبقى اسم المفعول ثابتًا: hai regalato، كما في «Cosa hai regalato a Giulia؟»."
         },
@@ -544,12 +544,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Quale ausiliare usano i verbi di movimento come andare e partire?",
             options: [
-                "essere",
+                "fare",
                 "avere",
                 "stare",
-                "fare"
+                "essere"
             ],
-            answer: 0,
+            answer: 3,
             page: "24",
             explain: "أفعال الحركة والتغير تأخذ essere، مثل sono andato وsiamo partiti."
         },
@@ -561,12 +561,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ venuti tutti, tranne Paolo.»",
             options: [
-                "Sono",
+                "Avete",
                 "Hanno",
                 "È",
-                "Avete"
+                "Sono"
             ],
-            answer: 0,
+            answer: 3,
             page: "23",
             explain: "venire يأخذ essere مع الجمع: sono venuti tutti."
         },
@@ -578,12 +578,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Quale espressione usiamo per iniziare un racconto?",
             options: [
-                "per prima cosa",
                 "alla fine",
+                "per prima cosa",
                 "più tardi",
                 "dopo le due"
             ],
-            answer: 0,
+            answer: 1,
             page: "26",
             explain: "لتسلسل السرد: prima, per prima cosa, poi, dopo, alla fine."
         },
@@ -595,12 +595,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ fine siamo tornati a casa.»",
             options: [
-                "Alla",
-                "Al",
                 "In",
+                "Al",
+                "Alla",
                 "Dalla"
             ],
-            answer: 0,
+            answer: 2,
             page: "26",
             explain: "نقول alla fine أي في النهاية، وهي من تعبيرات السرد في الدرس."
         },
@@ -612,12 +612,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Rita, hai ___ finito di studiare?»",
             options: [
-                "già",
+                "mai",
                 "appena",
                 "ancora",
-                "mai"
+                "già"
             ],
-            answer: 0,
+            answer: 3,
             page: "29",
             explain: "من ظروف الزمن مع الماضي القريب: già أي بالفعل، وappena أي للتو، وancora أي بعد."
         },
@@ -629,12 +629,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Gianluca è ___ uscito di casa.»",
             options: [
-                "appena",
-                "già",
                 "mai",
+                "già",
+                "appena",
                 "ancora"
             ],
-            answer: 0,
+            answer: 2,
             page: "29",
             explain: "appena تعني «للتو»: è appena uscito أي خرج الآن."
         },
@@ -663,12 +663,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Paolo non è ___ venire alla festa.» (potere)",
             options: [
-                "potuto",
                 "potendo",
+                "potuto",
                 "potere",
                 "potuta"
             ],
-            answer: 0,
+            answer: 1,
             page: "31",
             explain: "الأفعال الناقصة في الماضي القريب تبقى اسم المفعول: non è potuto venire."
         },
@@ -697,12 +697,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Sono nato ___ novembre del millenovecentosettantanove.»",
             options: [
-                "nel",
-                "il",
                 "al",
+                "il",
+                "nel",
                 "in"
             ],
-            answer: 0,
+            answer: 2,
             page: "30",
             explain: "مع الشهر والسنة نستخدم nel: nel novembre del millenovecentosettantanove، ومع اليوم il."
         },
@@ -731,12 +731,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Qual è il mese che viene dopo marzo?",
             options: [
-                "aprile",
-                "maggio",
                 "febbraio",
+                "maggio",
+                "aprile",
                 "giugno"
             ],
-            answer: 0,
+            answer: 2,
             page: "30",
             explain: "ترتيب الأشهر: gennaio, febbraio, marzo, aprile, maggio, giugno."
         },
@@ -748,12 +748,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Qual è la stagione che viene dopo l'inverno?",
             options: [
-                "la primavera",
+                "il dicembre",
                 "l'estate",
                 "l'autunno",
-                "il dicembre"
+                "la primavera"
             ],
-            answer: 0,
+            answer: 3,
             page: "30",
             explain: "الفصول: inverno, primavera, estate, autunno."
         },
@@ -782,12 +782,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Hai ___ parlato di questa cosa?»",
             options: [
-                "mai",
                 "già",
+                "mai",
                 "ancora",
                 "appena"
             ],
-            answer: 0,
+            answer: 1,
             page: "29",
             explain: "mai تعني «أبدًا» في السؤال: hai mai parlato؟ أي هل تحدثت يومًا."
         },
@@ -799,12 +799,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ho ___ dormito un po'.»",
             options: [
-                "anche",
-                "ancora",
                 "mai",
+                "ancora",
+                "anche",
                 "appena"
             ],
-            answer: 0,
+            answer: 2,
             page: "29",
             explain: "anche تعني «أيضًا»: ho anche dormito، ومنها viene anche Alice."
         },
@@ -816,12 +816,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ nostra famiglia è molto unita.»",
             options: [
-                "La",
-                "Il",
                 "Le",
+                "Il",
+                "La",
                 "I"
             ],
-            answer: 0,
+            answer: 2,
             page: "38",
             explain: "famiglia مؤنثة مفردة، فنستخدم la nostra family: la nostra famiglia."
         },
@@ -833,12 +833,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Oggi vengono a pranzo ___ cugine.» (noi)",
             options: [
-                "le nostre",
                 "i nostri",
+                "le nostre",
                 "la nostra",
                 "il nostro"
             ],
-            answer: 0,
+            answer: 1,
             page: "38",
             explain: "cugine مؤنث جمع، فيأخذ le nostre: le nostre cugine."
         },
@@ -850,12 +850,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Hai visto la ___ casa al mare?» (loro)",
             options: [
-                "loro",
-                "lora",
                 "loro di",
+                "lora",
+                "loro",
                 "suo"
             ],
-            answer: 0,
+            answer: 2,
             page: "38",
             explain: "ضمير الملكية للغائبين loro لا يتغير: la loro casa."
         },
@@ -884,12 +884,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ nonni sono ancora molto giovani!» (Sergio)",
             options: [
-                "I suoi",
                 "I tuo",
+                "I suoi",
                 "Le sue",
                 "Il suo"
             ],
-            answer: 0,
+            answer: 1,
             page: "38",
             explain: "nonni مذكر جمع يخص Sergio، فنقول i suoi nonni."
         },
@@ -901,12 +901,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Come passate ___ giornate in estate?» (voi)",
             options: [
-                "le vostre",
+                "la vostra",
                 "le nostre",
                 "i vostri",
-                "la vostra"
+                "le vostre"
             ],
-            answer: 0,
+            answer: 3,
             page: "38",
             explain: "giornate مؤنث جمع مع voi: le vostre giornate."
         },
@@ -935,12 +935,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Chi sono i genitori dei tuoi genitori?",
             options: [
-                "i nonni",
                 "gli zii",
+                "i nonni",
                 "i cugini",
                 "i fratelli"
             ],
-            answer: 0,
+            answer: 1,
             page: "38",
             explain: "i nonni هم والدا الأب والأم، أي الأجداد."
         },
@@ -952,12 +952,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Hai dimenticato ___ libri a scuola!» (tu)",
             options: [
-                "i tuoi",
+                "il tuo",
                 "i suoi",
                 "le tue",
-                "il tuo"
+                "i tuoi"
             ],
-            answer: 0,
+            answer: 3,
             page: "38",
             explain: "libri مذكر جمع مع tu: i tuoi libri."
         },
@@ -986,12 +986,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Bello il ___ orologio!» (tu)",
             options: [
-                "tuo",
-                "tua",
                 "tuoi",
+                "tua",
+                "tuo",
                 "tue"
             ],
-            answer: 0,
+            answer: 2,
             page: "38",
             explain: "orologio مذكر مفرد: il tuo orologio."
         },
@@ -1003,12 +1003,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ale, devi collaborare con i ___ genitori.» (voi)",
             options: [
-                "vostri",
+                "tuoi",
                 "nostri",
                 "loro",
-                "tuoi"
+                "vostri"
             ],
-            answer: 0,
+            answer: 3,
             page: "36",
             explain: "من النص: con i vostri genitori أي مع أولياء أموركم."
         },
@@ -1037,12 +1037,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ le farfalle.»",
             options: [
-                "Mi piacciono",
-                "Mi piace",
                 "Mi piaci",
+                "Mi piace",
+                "Mi piacciono",
                 "Mi piace le"
             ],
-            answer: 0,
+            answer: 2,
             page: "42",
             explain: "مع الجمع نستخدم mi piacciono: mi piacciono le farfalle."
         },
@@ -1071,12 +1071,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Vorrei ___ gelato.»",
             options: [
-                "un",
-                "una",
                 "uno",
+                "una",
+                "un",
                 "dei"
             ],
-            answer: 0,
+            answer: 2,
             page: "42",
             explain: "gelato مذكر يبدأ بحرف عادي، فيأخذ un: vorrei un gelato."
         },
@@ -1105,12 +1105,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ci ___ circa otto minuti.»",
             options: [
-                "vogliono",
-                "vuole",
                 "metto",
+                "vuole",
+                "vogliono",
                 "mette"
             ],
-            answer: 0,
+            answer: 2,
             page: "43",
             explain: "minuti جمع، لذا نستخدم ci vogliono circa otto minuti."
         },
@@ -1122,12 +1122,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Serena, quanto ci ___ per fare i compiti?»",
             options: [
-                "metti",
+                "vogliono",
                 "mette",
                 "vuole",
-                "vogliono"
+                "metti"
             ],
-            answer: 0,
+            answer: 3,
             page: "43",
             explain: "metterci مع الضمير: quanto ci metti؟ أي كم تستغرق."
         },
@@ -1139,12 +1139,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ci ___ un paio d'ore.»",
             options: [
-                "metto",
-                "mette",
                 "vuole",
+                "mette",
+                "metto",
                 "vogliono"
             ],
-            answer: 0,
+            answer: 2,
             page: "43",
             explain: "الإجابة عن metterci: ci metto un paio d'ore أي أستغرق ساعتين تقريبًا."
         },
@@ -1156,12 +1156,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Quale di questi è un primo piatto?",
             options: [
-                "gli spaghetti alla carbonara",
+                "il gelato",
                 "la bistecca alla fiorentina",
                 "il filetto",
-                "il gelato"
+                "gli spaghetti alla carbonara"
             ],
-            answer: 0,
+            answer: 3,
             page: "41",
             explain: "الأطباق الأولى هي المعكرونة والشوربة، والثانية هي اللحوم: spaghetti alla carbonara."
         },
@@ -1173,12 +1173,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Quale di questi è un secondo piatto?",
             options: [
-                "la bistecca alla fiorentina",
                 "le penne all'arrabbiata",
+                "la bistecca alla fiorentina",
                 "gli spaghetti",
                 "la pizza"
             ],
-            answer: 0,
+            answer: 1,
             page: "41",
             explain: "bistecca أي الستيك من الأطباق الثانية، أما المعكرونة والبيتزا فمن الأولى."
         },
@@ -1190,12 +1190,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Con quale posata si mangia la pasta?",
             options: [
-                "con la forchetta",
+                "con il bicchiere",
                 "con il coltello",
                 "con il cucchiaio",
-                "con il bicchiere"
+                "con la forchetta"
             ],
-            answer: 0,
+            answer: 3,
             page: "44",
             explain: "la forchetta أي الشوكة، وهي أداة المائدة المطبوعة في الصفحة."
         },
