@@ -112,7 +112,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                         ? <>
                             <div className="bwq-actions">
                                 <button type="button" className="bwq-big bwq-big-main" onClick={() => onStudy(null)}>ذاكر كل الدروس</button>
-                                <button type="button" className="bwq-big bwq-big-alt" onClick={() => onExam(null)}>امتحان {ar(EXAM_SIZE)} من كل الدروس</button>
+                                <button type="button" className="bwq-big bwq-big-alt" onClick={() => onExam(null)}>امتحان {ar(EXAM_SIZE)} أسئلة من كل الدروس</button>
                             </div>
                             <p className="bwq-sec-note">{ar(bank.questions.length)} سؤال على المنهج. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
                         </>
