@@ -17,12 +17,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «Me ___ la pintura.»",
             options: [
-                "gusta",
+                "gustas",
                 "gustan",
                 "gusto",
-                "gustas"
+                "gusta"
             ],
-            answer: 0,
+            answer: 3,
             page: "22",
             explain: "مع الاسم المفرد نستخدم gusta: me gusta la pintura، ومع الجمع gustan."
         },
@@ -34,12 +34,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Nos ___ hacer fotos.» (Verb: encantar)",
             options: [
-                "encanta",
                 "encantan",
+                "encanta",
                 "encanto",
                 "encantas"
             ],
-            answer: 0,
+            answer: 1,
             page: "23",
             explain: "encantar يعمل مثل gustar: مع المصدر أو الاسم المفرد encanta."
         },
@@ -51,12 +51,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Te ___ la arquitectura?» (Verb: interesar)",
             options: [
-                "interesa",
+                "interesas",
                 "interesan",
                 "intereso",
-                "interesas"
+                "interesa"
             ],
-            answer: 0,
+            answer: 3,
             page: "23",
             explain: "interesar يعمل مثل gustar، ومع الاسم المفرد نقول interesa."
         },
@@ -85,12 +85,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Si alguien dice «No me gustan las películas de acción» y estamos de acuerdo, respondemos:",
             options: [
-                "A mí tampoco",
                 "A mí también",
+                "A mí tampoco",
                 "A mí sí",
                 "Yo también"
             ],
-            answer: 0,
+            answer: 1,
             page: "22",
             explain: "المشاركة في النفي تكون بـ tampoco: A mí tampoco."
         },
@@ -102,12 +102,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Qué expresión usamos para admirar algo bien hecho?",
             options: [
-                "¡Qué bien!",
                 "¡Qué pena!",
+                "¡Qué bien!",
                 "¡Qué lástima!",
                 "¡Qué aburrido!"
             ],
-            answer: 0,
+            answer: 1,
             page: "22",
             explain: "للتعبير عن الإعجاب نقول ¡Qué bien! أو ¡Qué mal! حسب الموقف."
         },
@@ -119,12 +119,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «No me gusta ___ la pintura.»",
             options: [
-                "nada",
-                "mucho",
                 "bastante",
+                "mucho",
+                "nada",
                 "también"
             ],
-            answer: 0,
+            answer: 2,
             page: "23",
             explain: "درجات الإعجاب: me gusta mucho / bastante / no me gusta nada."
         },
@@ -136,12 +136,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Me gusta ___ el cine.» (intensidad media)",
             options: [
-                "bastante",
+                "ni",
                 "nada",
                 "tampoco",
-                "ni"
+                "bastante"
             ],
-            answer: 0,
+            answer: 3,
             page: "23",
             explain: "من درجات التفضيل في الدرس: mucho وbastante، وللنفي nada."
         },
@@ -153,12 +153,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Con verbos como «gustar», el pronombre que acompaña a «ellos» es:",
             options: [
-                "les",
-                "los",
                 "se",
+                "los",
+                "les",
                 "las"
             ],
-            answer: 0,
+            answer: 2,
             page: "23",
             explain: "الضمائر مع أفعال مثل gustar: me, te, le, nos, os, les."
         },
@@ -204,12 +204,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuándo usamos el pretérito indefinido?",
             options: [
-                "con acciones en un periodo de tiempo ya terminado",
-                "con acciones dentro del periodo del ahora",
                 "para describir el futuro",
+                "con acciones dentro del periodo del ahora",
+                "con acciones en un periodo de tiempo ya terminado",
                 "para dar órdenes"
             ],
-            answer: 0,
+            answer: 2,
             page: "32",
             explain: "الماضي البسيط يأتي مع فترة منتهية: ayer, la semana pasada, el año pasado."
         },
@@ -238,12 +238,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «___ fui al cine con mis amigos.»",
             options: [
-                "Ayer",
-                "Hoy",
                 "Esta mañana",
+                "Hoy",
+                "Ayer",
                 "Este año"
             ],
-            answer: 0,
+            answer: 2,
             page: "32",
             explain: "ayer فترة منتهية، لذا تأخذ الماضي البسيط: ayer fui."
         },
@@ -255,12 +255,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ he visto a tu hermano.»",
             options: [
-                "Hoy",
                 "Ayer",
+                "Hoy",
                 "Anoche",
                 "El año pasado"
             ],
-            answer: 0,
+            answer: 1,
             page: "32",
             explain: "hoy فترة لم تنتهِ، لذا تأخذ الماضي التام: hoy he visto."
         },
@@ -272,12 +272,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué expresión de tiempo va con el indefinido?",
             options: [
-                "el año pasado",
-                "esta semana",
                 "hoy",
+                "esta semana",
+                "el año pasado",
                 "esta mañana"
             ],
-            answer: 0,
+            answer: 2,
             page: "32",
             explain: "من تعبيرات الماضي البسيط: el año pasado, el mes pasado, hace unos días."
         },
@@ -289,12 +289,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué expresión de tiempo va con el perfecto?",
             options: [
-                "esta semana",
+                "en mil novecientos ochenta y tres",
                 "la semana pasada",
                 "anoche",
-                "en mil novecientos ochenta y tres"
+                "esta semana"
             ],
-            answer: 0,
+            answer: 3,
             page: "32",
             explain: "من تعبيرات الماضي التام: esta semana, este mes, hoy."
         },
@@ -306,12 +306,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Qué significa «anteayer»?",
             options: [
-                "أول أمس",
+                "الليلة الماضية",
                 "بعد غد",
                 "اليوم",
-                "الليلة الماضية"
+                "أول أمس"
             ],
-            answer: 0,
+            answer: 3,
             page: "32",
             explain: "anteayer أي أول أمس، وهي من تعبيرات الماضي البسيط."
         },
@@ -323,12 +323,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Nació ___ mil novecientos ochenta y cinco.»",
             options: [
-                "en",
+                "de",
                 "el",
                 "a",
-                "de"
+                "en"
             ],
-            answer: 0,
+            answer: 3,
             page: "32",
             explain: "مع السنوات نستخدم en: en mil novecientos ochenta y cinco، ومع الأشهر en agosto."
         },
@@ -340,12 +340,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Conoces a Rosario? Sí, ___ conozco.»",
             options: [
-                "la",
-                "lo",
                 "le",
+                "lo",
+                "la",
                 "las"
             ],
-            answer: 0,
+            answer: 2,
             page: "33",
             explain: "ضمير المفعول المباشر للمؤنث المفرد هو la: sí, la conozco."
         },
@@ -357,12 +357,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Dónde están los libros? ___ he dejado en la mesa.»",
             options: [
-                "Los",
-                "Las",
                 "Les",
+                "Las",
+                "Los",
                 "Lo"
             ],
-            answer: 0,
+            answer: 2,
             page: "33",
             explain: "ضمير المفعول المباشر للمذكر الجمع هو los: los he dejado."
         },
@@ -391,12 +391,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Imperativo de «ser» para usted:",
             options: [
-                "sea",
                 "sé",
+                "sea",
                 "sed",
                 "es"
             ],
-            answer: 0,
+            answer: 1,
             page: "44",
             explain: "صيغ الأمر الشاذة مع usted: sea, haga, tenga, ponga, diga, vaya, venga, salga."
         },
@@ -408,12 +408,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Imperativo de «hacer» para usted:",
             options: [
-                "haga",
-                "haz",
                 "haced",
+                "haz",
+                "haga",
                 "hace"
             ],
-            answer: 0,
+            answer: 2,
             page: "44",
             explain: "hacer في الأمر مع usted هي haga، ومع tú haz."
         },
@@ -425,12 +425,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Imperativo de «ir» para usted:",
             options: [
-                "vaya",
                 "ve",
+                "vaya",
                 "id",
                 "va"
             ],
-            answer: 0,
+            answer: 1,
             page: "44",
             explain: "ir في الأمر مع usted هي vaya، ومع tú ve."
         },
@@ -442,12 +442,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Imperativo de «tener» para usted:",
             options: [
-                "tenga",
                 "ten",
+                "tenga",
                 "tened",
                 "tiene"
             ],
-            answer: 0,
+            answer: 1,
             page: "44",
             explain: "tener في الأمر مع usted هي tenga، ومع tú ten."
         },
@@ -476,12 +476,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué forma comparativa tiene «bueno»?",
             options: [
-                "mejor",
+                "bien",
                 "más bueno",
                 "buenísimo",
-                "bien"
+                "mejor"
             ],
-            answer: 0,
+            answer: 3,
             page: "45",
             explain: "من الصيغ الخاصة: bueno – mejor، وmalo – peor."
         },
@@ -527,12 +527,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Este móvil es ___ práctico que el otro.»",
             options: [
-                "más",
                 "tan",
+                "más",
                 "muy",
                 "tanto"
             ],
-            answer: 0,
+            answer: 1,
             page: "45",
             explain: "للتفضيل نستخدم más + صفة + que: más práctico que."
         },
@@ -561,12 +561,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ ser médico.» (deseo para el futuro)",
             options: [
-                "Me gustaría",
+                "Me gustan",
                 "Me gusta",
                 "Quiero que",
-                "Me gustan"
+                "Me gustaría"
             ],
-            answer: 0,
+            answer: 3,
             page: "61",
             explain: "me gustaría تعبر عن رغبة في المستقبل، أما me gusta فلتقييم شيء موجود."
         },
@@ -578,12 +578,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Para ser médico, ___ estudiar Medicina.»",
             options: [
-                "tienes que",
-                "tienes",
                 "hay",
+                "tienes",
+                "tienes que",
                 "quieres"
             ],
-            answer: 0,
+            answer: 2,
             page: "61",
             explain: "للتعبير عن الالتزام نستخدم tener que + مصدر: tienes que estudiar."
         },
@@ -595,12 +595,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué diferencia hay entre «me gusta» y «me gustaría»?",
             options: [
-                "Me gusta valora algo que existe y me gustaría habla de algo que quiero en el futuro",
+                "Me gustaría solo se usa con personas",
                 "Me gusta habla del futuro y me gustaría del presente",
                 "Las dos formas son iguales",
-                "Me gustaría solo se usa con personas"
+                "Me gusta valora algo que existe y me gustaría habla de algo que quiero en el futuro"
             ],
-            answer: 0,
+            answer: 3,
             page: "61",
             explain: "me gusta لتقييم أشخاص أو أشياء موجودة، وme gustaría لرغبة في المستقبل."
         },
@@ -612,12 +612,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ ser médico.» (deseo con el verbo querer)",
             options: [
-                "Quiero",
+                "Quiere",
                 "Quiero que",
                 "Querría",
-                "Quiere"
+                "Quiero"
             ],
-            answer: 0,
+            answer: 3,
             page: "61",
             explain: "للتعبير عن الرغبة نستخدم querer + مصدر: quiero ser médico."
         },
@@ -629,12 +629,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Para presentar un plan como algo seguro usamos:",
             options: [
-                "el presente de indicativo",
                 "el pretérito indefinido",
+                "el presente de indicativo",
                 "el imperfecto",
                 "el imperativo"
             ],
-            answer: 0,
+            answer: 1,
             page: "61",
             explain: "الخطط المؤكدة تُقال في الحاضر: el año que viene voy a España."
         },
@@ -646,12 +646,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «El año que viene ___ a España.» (plan seguro)",
             options: [
-                "viajo",
+                "viajaría",
                 "viajé",
                 "viajaba",
-                "viajaría"
+                "viajo"
             ],
-            answer: 0,
+            answer: 3,
             page: "61",
             explain: "الخطة المؤكدة في الحاضر: el año que viene viajo a España."
         },
@@ -663,12 +663,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ jugar al fútbol.» (valorar algo que ya existe)",
             options: [
-                "Me gusta",
                 "Me gustaría",
+                "Me gusta",
                 "Quiero",
                 "Tengo que"
             ],
-            answer: 0,
+            answer: 1,
             page: "61",
             explain: "me gusta لتقييم نشاط موجود بالفعل، وme gustaría لرغبة مستقبلية."
         },
@@ -697,12 +697,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «Tienes ___ estudiar mucho.»",
             options: [
-                "que",
+                "en",
                 "de",
                 "a",
-                "en"
+                "que"
             ],
-            answer: 0,
+            answer: 3,
             page: "61",
             explain: "التركيب هو tener que + مصدر: tienes que estudiar."
         },
@@ -731,12 +731,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo proponemos un plan a un amigo?",
             options: [
-                "¿Vamos al cine?",
-                "¿Fuiste al cine?",
                 "¡Ve al cine!",
+                "¿Fuiste al cine?",
+                "¿Vamos al cine?",
                 "Me gusta el cine"
             ],
-            answer: 0,
+            answer: 2,
             page: "73",
             explain: "للاقتراح نستخدم ¿Vamos ...؟ أو ¿Por qué no ...؟ أو ¿Qué tal si ...؟"
         },
@@ -748,12 +748,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Qué tal ___ vamos al centro?»",
             options: [
-                "si",
-                "que",
                 "como",
+                "que",
+                "si",
                 "cuando"
             ],
-            answer: 0,
+            answer: 2,
             page: "73",
             explain: "من صيغ الاقتراح: ¿Qué tal si ...؟ أي ما رأيك لو."
         },
@@ -765,12 +765,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo invitamos a alguien?",
             options: [
-                "Te invito a una pizza.",
+                "Quiero una pizza.",
                 "¿Vienes a una pizza?",
                 "Es una pizza.",
-                "Quiero una pizza."
+                "Te invito a una pizza."
             ],
-            answer: 0,
+            answer: 3,
             page: "73",
             explain: "للدعوة نستخدم te invito a + اسم أو مصدر."
         },
@@ -782,12 +782,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cómo aceptamos una invitación?",
             options: [
-                "Sí, vale, gracias.",
                 "Lo siento, es que no puedo.",
+                "Sí, vale, gracias.",
                 "No, muchísimas gracias.",
                 "No me gusta."
             ],
-            answer: 0,
+            answer: 1,
             page: "73",
             explain: "لقبول الدعوة نقول Sí, vale أو Sí, gracias، وللرفض lo siento, es que..."
         },
@@ -799,12 +799,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo rechazamos una invitación con educación?",
             options: [
-                "Lo siento, es que tengo examen.",
-                "No, y ya está.",
                 "¡Qué mal!",
+                "No, y ya está.",
+                "Lo siento, es que tengo examen.",
                 "No voy."
             ],
-            answer: 0,
+            answer: 2,
             page: "73",
             explain: "الرفض المهذب يكون بـ Lo siento, es que... مع ذكر السبب."
         },
@@ -833,12 +833,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Por qué no ___ un café?»",
             options: [
-                "tomamos",
-                "tomar",
                 "tomamos que",
+                "tomar",
+                "tomamos",
                 "tomado"
             ],
-            answer: 0,
+            answer: 2,
             page: "73",
             explain: "بعد ¿Por qué no نستخدم صيغة nosotros: ¿Por qué no tomamos un café؟"
         },
@@ -867,12 +867,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Qué significa «Te invito»?",
             options: [
-                "أدعوك وأنا من يدفع",
-                "أطلب منك أن تدفع",
                 "أشكرك",
+                "أطلب منك أن تدفع",
+                "أدعوك وأنا من يدفع",
                 "أرفض دعوتك"
             ],
-            answer: 0,
+            answer: 2,
             page: "73",
             explain: "te invito أي أدعوك، والعُرف أن الداعي هو من يدفع."
         },
@@ -918,12 +918,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «No ___ que preocuparse.»",
             options: [
-                "hay",
                 "tiene",
+                "hay",
                 "es",
                 "está"
             ],
-            answer: 0,
+            answer: 1,
             page: "85",
             explain: "لنفي الالتزام نستخدم no hay que + مصدر: لا داعي للقلق."
         },
@@ -935,12 +935,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «No he comido ___ en todo el día.»",
             options: [
-                "nada",
                 "nadie",
+                "nada",
                 "mucho",
                 "todo"
             ],
-            answer: 0,
+            answer: 1,
             page: "84",
             explain: "من أدوات الكمية: nada للأشياء وnadie للأشخاص."
         },
@@ -952,12 +952,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Hay ___ pirámides además de las de Giza?»",
             options: [
-                "otras",
+                "otra",
                 "otros",
                 "otro",
-                "otra"
+                "otras"
             ],
-            answer: 0,
+            answer: 3,
             page: "84",
             explain: "pirámides مؤنث جمع، فنستخدم otras أي أخرى."
         },
@@ -969,12 +969,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Hay ___ tráfico en la ciudad.»",
             options: [
-                "mucho",
-                "mucha",
                 "muchos",
+                "mucha",
+                "mucho",
                 "muchas"
             ],
-            answer: 0,
+            answer: 2,
             page: "84",
             explain: "tráfico مذكر مفرد، فنستخدم mucho."
         },
@@ -986,12 +986,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué palabra significa «الجميع» o «كل»؟",
             options: [
-                "todo",
+                "poco",
                 "otro",
                 "nadie",
-                "poco"
+                "todo"
             ],
-            answer: 0,
+            answer: 3,
             page: "85",
             explain: "من أدوات الكمية: todo أي كل، وpoco أي قليل، وdemasiado أي كثير جدًّا."
         },
@@ -1003,12 +1003,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo expresamos acuerdo?",
             options: [
-                "Estoy de acuerdo",
-                "No estoy de acuerdo",
                 "No sé",
+                "No estoy de acuerdo",
+                "Estoy de acuerdo",
                 "Bueno, no sé"
             ],
-            answer: 0,
+            answer: 2,
             page: "85",
             explain: "للاتفاق نقول Estoy de acuerdo أو Sí, es verdad، وللاختلاف No estoy de acuerdo."
         },
@@ -1020,12 +1020,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo expresamos desacuerdo?",
             options: [
-                "No estoy de acuerdo",
                 "Estoy de acuerdo",
+                "No estoy de acuerdo",
                 "Es verdad",
                 "Sí, claro"
             ],
-            answer: 0,
+            answer: 1,
             page: "85",
             explain: "للاعتراض نقول No estoy de acuerdo أو Sí, es verdad, pero..."
         },
@@ -1037,12 +1037,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ mí, el Nilo es impresionante.»",
             options: [
-                "Para",
-                "Por",
                 "De",
+                "Por",
+                "Para",
                 "En"
             ],
-            answer: 0,
+            answer: 2,
             page: "85",
             explain: "لإبداء الرأي نستخدم Para mí... أو Yo creo que..."
         },
@@ -1071,12 +1071,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Yo ___ en Luxor.» (vivir, imperfecto)",
             options: [
-                "vivía",
                 "viví",
+                "vivía",
                 "vivo",
                 "viviré"
             ],
-            answer: 0,
+            answer: 1,
             page: "95",
             explain: "الماضي الناقص لأفعال -ir: vivía, vivías, vivía, vivíamos."
         },
@@ -1088,12 +1088,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ellos ___ en el campo.» (llevar, imperfecto)",
             options: [
-                "llevaban",
                 "llevan",
+                "llevaban",
                 "llevaron",
                 "llevaban a"
             ],
-            answer: 0,
+            answer: 1,
             page: "95",
             explain: "لأفعال -ar: llevaba, llevabas, llevaba, llevábamos, llevabais, llevaban."
         },
@@ -1122,12 +1122,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Yo ___ niño.» (ser, imperfecto)",
             options: [
-                "era",
                 "fui",
+                "era",
                 "soy",
                 "estaba"
             ],
-            answer: 0,
+            answer: 1,
             page: "95",
             explain: "ser شاذ في الماضي الناقص: era, eras, era, éramos, erais, eran."
         },
@@ -1139,12 +1139,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Tú ___ al colegio.» (ir, imperfecto)",
             options: [
-                "ibas",
                 "vas",
+                "ibas",
                 "fuiste",
                 "irás"
             ],
-            answer: 0,
+            answer: 1,
             page: "95",
             explain: "ir في الماضي الناقص: iba, ibas, iba, íbamos, ibais, iban."
         },
@@ -1156,12 +1156,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ella ___ la televisión.» (ver, imperfecto)",
             options: [
-                "veía",
                 "vio",
+                "veía",
                 "ve",
                 "verá"
             ],
-            answer: 0,
+            answer: 1,
             page: "95",
             explain: "ver في الماضي الناقص: veía, veías, veía, veíamos, veíais, veían."
         },
@@ -1173,12 +1173,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Para qué se usa el pretérito imperfecto?",
             options: [
-                "para describir en pasado",
                 "para dar órdenes",
+                "para describir en pasado",
                 "para hablar del futuro",
                 "para saludar"
             ],
-            answer: 0,
+            answer: 1,
             page: "95",
             explain: "يُستخدم الماضي الناقص لوصف الماضي: الأشخاص والأماكن والعادات."
         },
@@ -1190,12 +1190,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ellos ___ muy famosos.» (ser, imperfecto)",
             options: [
-                "eran",
-                "fueron",
                 "son",
+                "fueron",
+                "eran",
                 "serán"
             ],
-            answer: 0,
+            answer: 2,
             page: "95",
             explain: "مع ellos تكون صيغة ser في الماضي الناقص eran."
         },
@@ -1207,12 +1207,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Nosotros ___ a la playa.» (ir, imperfecto)",
             options: [
-                "íbamos",
-                "fuimos",
                 "vamos",
+                "fuimos",
+                "íbamos",
                 "ibamos"
             ],
-            answer: 0,
+            answer: 2,
             page: "95",
             explain: "مع nosotros: íbamos، بعلامة الأكسنت على حرف i في الماضي الناقص."
         },
@@ -1224,12 +1224,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Tú ___ muchas películas.» (ver, imperfecto)",
             options: [
-                "veías",
-                "viste",
                 "ves",
+                "viste",
+                "veías",
                 "veias"
             ],
-            answer: 0,
+            answer: 2,
             page: "95",
             explain: "مع tú: veías، من صيغ ver في الماضي الناقص."
         },
@@ -1275,12 +1275,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo damos nuestra opinión?",
             options: [
-                "Yo pienso que...",
+                "Te invito a...",
                 "¿Qué tal si...?",
                 "Lo siento, es que...",
-                "Te invito a..."
+                "Yo pienso que..."
             ],
-            answer: 0,
+            answer: 3,
             page: "108",
             explain: "لإبداء الرأي: yo pienso que, yo creo que, para mí, según mi punto de vista."
         },
@@ -1292,12 +1292,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Según mi punto de vista, el mejor invento ___ sido la imprenta.»",
             options: [
-                "ha",
+                "está",
                 "es",
                 "fue",
-                "está"
+                "ha"
             ],
-            answer: 0,
+            answer: 3,
             page: "108",
             explain: "الرأي عن اختراع سابق يُقال بالماضي التام: ha sido."
         },
@@ -1309,12 +1309,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Qué palabra describe el tamaño de un objeto?",
             options: [
-                "grande",
                 "redondo",
+                "grande",
                 "azul",
                 "madera"
             ],
-            answer: 0,
+            answer: 1,
             page: "108",
             explain: "لوصف الشيء: الحجم (grande/pequeño)، الشكل (redondo/cuadrado)، المادة، واللون."
         },
@@ -1326,12 +1326,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Qué palabra describe la forma de un objeto?",
             options: [
-                "redondo",
+                "metal",
                 "pequeño",
                 "verde",
-                "metal"
+                "redondo"
             ],
-            answer: 0,
+            answer: 3,
             page: "108",
             explain: "redondo أي دائري، وهو من أوصاف الشكل، أما pequeño فمن الحجم."
         },
@@ -1343,12 +1343,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Es ___ color rojo.»",
             options: [
-                "de",
+                "con",
                 "en",
                 "del",
-                "con"
+                "de"
             ],
-            answer: 0,
+            answer: 3,
             page: "108",
             explain: "لذكر اللون نستخدم es de color + اللون: es de color rojo."
         },
@@ -1360,12 +1360,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «El libro es ___ .» (posesivo, ella)",
             options: [
-                "suyo",
+                "sus",
                 "suya",
                 "suyos",
-                "sus"
+                "suyo"
             ],
-            answer: 0,
+            answer: 3,
             page: "109",
             explain: "من ضمائر الملكية: mío, tuyo, suyo, nuestro, vuestro، وتطابق الاسم: el libro es suyo."
         },
@@ -1377,12 +1377,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Esta mochila es ___ .» (nosotros)",
             options: [
-                "nuestra",
+                "nuestras",
                 "nuestro",
                 "nuestros",
-                "nuestras"
+                "nuestra"
             ],
-            answer: 0,
+            answer: 3,
             page: "109",
             explain: "mochila مؤنث مفرد، فـ nousotros تأخذ nuestra."
         },
@@ -1394,12 +1394,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Los cuadernos son ___ .» (tú)",
             options: [
-                "tuyos",
-                "tuyo",
                 "tuya",
+                "tuyo",
+                "tuyos",
                 "tuyas"
             ],
-            answer: 0,
+            answer: 2,
             page: "109",
             explain: "cuadernos مذكر جمع، فيأخذ tuyos من ضمائر الملكية."
         },
@@ -1411,12 +1411,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo decimos que acabamos de hacer algo?",
             options: [
-                "Acabo de + infinitivo",
-                "Voy a + infinitivo",
                 "Tengo que + infinitivo",
+                "Voy a + infinitivo",
+                "Acabo de + infinitivo",
                 "Estoy + gerundio"
             ],
-            answer: 0,
+            answer: 2,
             page: "118",
             explain: "acabar de + مصدر تعبر عن فعل انتهى للتوّ: acabo de salir."
         },
@@ -1428,12 +1428,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ de salir de clase.»",
             options: [
-                "Acabo",
+                "Acaban",
                 "Acaba",
                 "Acabas",
-                "Acaban"
+                "Acabo"
             ],
-            answer: 0,
+            answer: 3,
             page: "118",
             explain: "مع المتكلم: acabo de + مصدر، مثل Acabo de salir de clase."
         },
@@ -1445,12 +1445,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué expresamos con «acabar de + infinitivo»?",
             options: [
-                "una acción recién terminada",
                 "una acción futura",
+                "una acción recién terminada",
                 "una obligación",
                 "una prohibición"
             ],
-            answer: 0,
+            answer: 1,
             page: "118",
             explain: "acabar de + مصدر تعني أن الفعل تم قبل قليل: Acaban de darme las notas."
         },
@@ -1479,12 +1479,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Imperativo de «hablar» para ustedes:",
             options: [
-                "hablen",
                 "hablad",
+                "hablen",
                 "hablan",
                 "habla"
             ],
-            answer: 0,
+            answer: 1,
             page: "117",
             explain: "أمر ustedes: hablen، وأمر vosotros: hablad."
         },
@@ -1513,12 +1513,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Imperativo de «ir» para ustedes:",
             options: [
-                "vayan",
+                "van",
                 "id",
                 "ve",
-                "van"
+                "vayan"
             ],
-            answer: 0,
+            answer: 3,
             page: "117",
             explain: "ir في الأمر: (vosotros) id، و(ustedes) vayan."
         },
@@ -1530,12 +1530,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Es necesario ___ ejercicio.»",
             options: [
-                "hacer",
-                "hace",
                 "hago",
+                "hace",
+                "hacer",
                 "haciendo"
             ],
-            answer: 0,
+            answer: 2,
             page: "112",
             explain: "بعد es necesario يأتي المصدر: es necesario hacer ejercicio."
         },
