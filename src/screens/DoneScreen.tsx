@@ -38,7 +38,7 @@ function ScoreRing({ pct }: { pct: number }) {
                 style={{ strokeDasharray: circumference, strokeDashoffset: circumference * (1 - pct / 100) }}
             />
         </svg>
-        <span className="ex-ring-t">{ar(pct)}٪</span>
+        <span className="ex-ring-t"><b>{ar(pct)}</b><i>٪</i></span>
     </div>;
 }
 
@@ -200,7 +200,7 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
     const minutes = paperClock ? paperClock.minutes : 30;
     const pct = total > 0 ? Math.round((earned / total) * 100) : 0;
     const attempt = useAttempt(paper ? `paper:${paper.id}` : undefined, pct, earned, total, queue);
-    const declaredMinutes = `${ar(minutes)} دقيقة`;
+    const declaredMinutes = minutes < 1 ? 'أقل من دقيقة' : `${ar(minutes)} دقيقة`;
     const minutesNote = paperClock && paperClock.source === 'paper' ? 'من ترويسة الورقة' : 'مدة تقديرية على عدد الأسئلة، الورقة مش مذكورة فيها مدة';
     const unscoredCount = queue.length - scoredList.length;
     const openList = queue.filter((q) => q.scored === false);
@@ -210,7 +210,10 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
     // الأسئلة اللي الطالب ماوصلش يجاوبها لما الوقت خلص.
     const missed = timedOut ? queue.filter((q) => answers[q.id] === undefined) : [];
     const reached = queue.length - missed.length;
-    const missedNums = missed.map((q, i) => q.n || i + 1);
+    const missedNums = missed.map((q, i) => Number(q.n) || i + 1);
+    const missedFrom = missedNums.length ? missedNums[0] : 0;
+    const missedTo = missedNums.length ? missedNums[missedNums.length - 1] : 0;
+    const missedContiguous = missedNums.every((n, i) => i === 0 || n === missedNums[i - 1] + 1);
     const marking = paper ? markingLoaded(paper) : true;
     return <PageShell>
         <div className="bwq-shell bwq-exam">
@@ -226,7 +229,9 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                         <p className="ex-timeup-b">
                             وصلت لـ{ar(reached)} سؤال من {ar(queue.length)}
                             {missed.length > 0
-                                ? <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش: {missedNums.slice(0, 20).map((n) => ar(n)).join('، ')}{missedNums.length > 20 ? ' وكمان غيرهم' : ''}.</>
+                                ? (missedContiguous
+                                    ? <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش، من سؤال {ar(missedFrom)} لسؤال {ar(missedTo)}.</>
+                                    : <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش.</>)
                                 : <>، ووصلت لكل الأسئلة.</>}
                         </p>
                         <p className="ex-timeup-b">الأسئلة اللي ماوصلتهاش محسوبة صفر، فالدرجة اللي تحت درجة على اللي جاوبته — مش نتيجتك النهائية في الورقة.</p>
@@ -238,7 +243,9 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                         <div className="ex-score-txt">
                             <p className="ex-score-label">{timedOut ? 'درجتك على الأسئلة اللي جاوبتها' : (openCount > 0 ? 'درجتك في الأسئلة المصححة آليًا' : 'درجتك')}</p>
                             <p className="ex-score-big">{ar(earned)} <span>من {ar(total)}</span></p>
-                            <p className="ex-score-sub">جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال اختيار من متعدد</p>
+                            <p className="ex-score-sub">{right === 0
+                                ? `ما جاوبتش ولا سؤال صح من أصل ${ar(scoredList.length)} سؤال اختيار من متعدد`
+                                : `جاوبت ${ar(right)} صح من أصل ${ar(scoredList.length)} سؤال اختيار من متعدد`}</p>
                             {openCount > 0
                                 ? <p className="ex-score-sub">وفيه {ar(openCount)} سؤالًا مقاليًا ({ar(openMarks)} درجة) بيتصحح يدويًا، وإجمالي الورقة {ar(printedTotal)} درجة</p>
                                 : null}
