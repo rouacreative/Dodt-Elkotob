@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "ai"
             ],
             answer: 0,
-            explain: "حرف الجر a مع الأداة il يندمجان في al: andiamo al cinema. (ص١٠)"
+            page: "10",
+            explain: "حرف الجر a مع الأداة il يندمجان في al: andiamo al cinema."
         },
         {
             id: "it2s-1002",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "negli"
             ],
             answer: 0,
-            explain: "in مع lo تعطيان nello: nello zaino، ومع il nel ومع la nella. (ص١٠)"
+            page: "10",
+            explain: "in مع lo تعطيان nello: nello zaino، ومع il nel ومع la nella."
         },
         {
             id: "it2s-1003",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "nelle"
             ],
             answer: 0,
-            explain: "in + la = nella: nella borsa، كما في in + il = nel. (ص١٠)"
+            page: "10",
+            explain: "in + la = nella: nella borsa، كما في in + il = nel."
         },
         {
             id: "it2s-1004",
@@ -71,7 +74,8 @@ export const bank: Bank = {
                 "dei"
             ],
             answer: 0,
-            explain: "di مع l' تصبح dell': dell'amico، ومع il del ومع lo dello. (ص١٠)"
+            page: "10",
+            explain: "di مع l' تصبح dell': dell'amico، ومع il del ومع lo dello."
         },
         {
             id: "it2s-1005",
@@ -87,7 +91,8 @@ export const bank: Bank = {
                 "dalle"
             ],
             answer: 0,
-            explain: "da + l' = dall': dall'Olanda، ومع la dalla ومع il dal. (ص١٠)"
+            page: "10",
+            explain: "da + l' = dall': dall'Olanda، ومع la dalla ومع il dal."
         },
         {
             id: "it2s-1006",
@@ -103,7 +108,8 @@ export const bank: Bank = {
                 "sui"
             ],
             answer: 0,
-            explain: "su + il = sul: sul tavolo، ومع la sulla ومع lo sullo. (ص١٠)"
+            page: "10",
+            explain: "su + il = sul: sul tavolo، ومع la sulla ومع lo sullo."
         },
         {
             id: "it2s-1007",
@@ -119,7 +125,8 @@ export const bank: Bank = {
                 "Come stai?"
             ],
             answer: 0,
-            explain: "للسؤال عن مواعيد العمل نستخدم a che ora + الفعل، كما في «a che ora aprono e chiudono…؟» (ص١١)"
+            page: "11",
+            explain: "للسؤال عن مواعيد العمل نستخدم a che ora + الفعل، كما في «a che ora aprono e chiudono…؟»"
         },
         {
             id: "it2s-1008",
@@ -135,7 +142,8 @@ export const bank: Bank = {
                 "Sono le nove e mezza"
             ],
             answer: 0,
-            explain: "للساعة نستخدم Sono le + العدد (Sono le 8)، ونضيف e mezza للنصف كما في «all'una e mezza». (ص١١)"
+            page: "11",
+            explain: "للساعة نستخدم Sono le + العدد (Sono le 8)، ونضيف e mezza للنصف كما في «all'una e mezza»."
         },
         {
             id: "it2s-1009",
@@ -151,7 +159,8 @@ export const bank: Bank = {
                 "Senza dubbio!"
             ],
             answer: 0,
-            explain: "للتعبير عن الشك نقول Non sono sicuro, ma penso... أو Credo... (ص١١)"
+            page: "11",
+            explain: "للتعبير عن الشك نقول Non sono sicuro, ma penso... أو Credo..."
         },
         {
             id: "it2s-1010",
@@ -167,7 +176,8 @@ export const bank: Bank = {
                 "nelle"
             ],
             answer: 0,
-            explain: "لتحديد فترة زمنية نستخدم dalle ... alle: من الرابعة إلى السابعة. (ص١١)"
+            page: "11",
+            explain: "لتحديد فترة زمنية نستخدم dalle ... alle: من الرابعة إلى السابعة."
         },
         {
             id: "it2s-1011",
@@ -183,7 +193,8 @@ export const bank: Bank = {
                 "in"
             ],
             answer: 0,
-            explain: "مع الساعات نستخدم alle: «alle 18.00» و«dalle quattro alle sette e mezzo». (ص١١)"
+            page: "11",
+            explain: "مع الساعات نستخدم alle: «alle 18.00» و«dalle quattro alle sette e mezzo»."
         },
         {
             id: "it2s-1012",
@@ -199,7 +210,8 @@ export const bank: Bank = {
                 "Dentro"
             ],
             answer: 0,
-            explain: "من ظروف المكان: accanto a أي بجانب، وsotto أي تحت، وsopra أي فوق. (ص١٤)"
+            page: "14",
+            explain: "من ظروف المكان: accanto a أي بجانب، وsotto أي تحت، وsopra أي فوق."
         },
         {
             id: "it2s-1013",
@@ -215,7 +227,8 @@ export const bank: Bank = {
                 "sopra"
             ],
             answer: 0,
-            explain: "davanti a تعني أمام، وdietro تعني خلف: davanti alla libreria. (ص١٤)"
+            page: "14",
+            explain: "davanti a تعني أمام، وdietro تعني خلف: davanti alla libreria."
         },
         {
             id: "it2s-1014",
@@ -231,7 +244,8 @@ export const bank: Bank = {
                 "accanto"
             ],
             answer: 0,
-            explain: "sotto تعني تحت: il cestino è sotto la scrivania. (ص١٤)"
+            page: "14",
+            explain: "sotto تعني تحت: il cestino è sotto la scrivania."
         },
         {
             id: "it2s-1015",
@@ -247,7 +261,8 @@ export const bank: Bank = {
                 "è"
             ],
             answer: 0,
-            explain: "مع الاسم المفرد نستخدم c'è: in frigo c'è della torta. (ص١٣)"
+            page: "13",
+            explain: "مع الاسم المفرد نستخدم c'è: in frigo c'è della torta."
         },
         {
             id: "it2s-1016",
@@ -263,7 +278,8 @@ export const bank: Bank = {
                 "solo al passato"
             ],
             answer: 0,
-            explain: "c'è مع المفرد وci sono مع الجمع: dentro l'armadio ci sono i vestiti. (ص١٤)"
+            page: "14",
+            explain: "c'è مع المفرد وci sono مع الجمع: dentro l'armadio ci sono i vestiti."
         },
         {
             id: "it2s-1017",
@@ -279,7 +295,8 @@ export const bank: Bank = {
                 "sono"
             ],
             answer: 0,
-            explain: "الاسم vestiti جمع، لذا نستخدم ci sono. (ص١٤)"
+            page: "14",
+            explain: "الاسم vestiti جمع، لذا نستخدم ci sono."
         },
         {
             id: "it2s-1018",
@@ -295,7 +312,8 @@ export const bank: Bank = {
                 "tue"
             ],
             answer: 0,
-            explain: "libro اسم مذكر مفرد، فيأخذ tuo: è il tuo libro؟ (ص١٦)"
+            page: "16",
+            explain: "libro اسم مذكر مفرد، فيأخذ tuo: è il tuo libro؟"
         },
         {
             id: "it2s-1019",
@@ -311,7 +329,8 @@ export const bank: Bank = {
                 "tuoi"
             ],
             answer: 0,
-            explain: "casa مؤنثة مفردة، فتأخذ tua: la tua casa. (ص١٦)"
+            page: "16",
+            explain: "casa مؤنثة مفردة، فتأخذ tua: la tua casa."
         },
         {
             id: "it2s-1020",
@@ -327,7 +346,8 @@ export const bank: Bank = {
                 "Figurati tu!"
             ],
             answer: 0,
-            explain: "الرد على الشكر يكون Prego! أو Non c'è di che! (ص٢٠)"
+            page: "20",
+            explain: "الرد على الشكر يكون Prego! أو Non c'è di che!"
         },
         {
             id: "it2s-1021",
@@ -343,7 +363,8 @@ export const bank: Bank = {
                 "ci sei?"
             ],
             answer: 0,
-            explain: "من اختصارات الرسائل: grz = grazie، وpfv = per favore، وcmq = comunque. (ص١٩)"
+            page: "19",
+            explain: "من اختصارات الرسائل: grz = grazie، وpfv = per favore، وcmq = comunque."
         },
         {
             id: "it2s-1022",
@@ -359,7 +380,8 @@ export const bank: Bank = {
                 "più veloce"
             ],
             answer: 0,
-            explain: "pfv اختصار per favore أي من فضلك، ومنها أيضًا xke = perché. (ص١٩)"
+            page: "19",
+            explain: "pfv اختصار per favore أي من فضلك، ومنها أيضًا xke = perché."
         },
         {
             id: "it2s-1023",
@@ -375,7 +397,8 @@ export const bank: Bank = {
                 "di"
             ],
             answer: 0,
-            explain: "الجزئي del يعني «بعض»: c'è del gelato أي هناك بعض المثلجات. (ص١٣)"
+            page: "13",
+            explain: "الجزئي del يعني «بعض»: c'è del gelato أي هناك بعض المثلجات."
         },
         {
             id: "it2s-1024",
@@ -391,7 +414,8 @@ export const bank: Bank = {
                 "stare + participio"
             ],
             answer: 0,
-            explain: "الماضي القريب = مضارع avere أو essere + participio passato: ho mangiato, sono andato. (ص٢٤)"
+            page: "24",
+            explain: "الماضي القريب = مضارع avere أو essere + participio passato: ho mangiato, sono andato."
         },
         {
             id: "it2s-1025",
@@ -407,7 +431,8 @@ export const bank: Bank = {
                 "sei"
             ],
             answer: 0,
-            explain: "mangiare يأخذ avere: ieri ho mangiato la pizza. (ص٢٤)"
+            page: "24",
+            explain: "mangiare يأخذ avere: ieri ho mangiato la pizza."
         },
         {
             id: "it2s-1026",
@@ -423,7 +448,8 @@ export const bank: Bank = {
                 "pulita"
             ],
             answer: 0,
-            explain: "فعل pulire ينتهي بـ -ire، فاسم المفعول pulito على نمط finire = finito. (ص٢٤)"
+            page: "24",
+            explain: "فعل pulire ينتهي بـ -ire، فاسم المفعول pulito على نمط finire = finito."
         },
         {
             id: "it2s-1027",
@@ -439,7 +465,8 @@ export const bank: Bank = {
                 "avete"
             ],
             answer: 0,
-            explain: "مع هم نستخدم hanno: hanno studiato per tre ore. (ص٢٤)"
+            page: "24",
+            explain: "مع هم نستخدم hanno: hanno studiato per tre ore."
         },
         {
             id: "it2s-1028",
@@ -455,7 +482,8 @@ export const bank: Bank = {
                 "sei"
             ],
             answer: 0,
-            explain: "أفعال الحركة مثل andare تأخذ essere: sono andato a teatro. (ص٢٤)"
+            page: "24",
+            explain: "أفعال الحركة مثل andare تأخذ essere: sono andato a teatro."
         },
         {
             id: "it2s-1029",
@@ -471,7 +499,8 @@ export const bank: Bank = {
                 "partendo"
             ],
             answer: 0,
-            explain: "مع essere يتغير اسم المفعول حسب الفاعل: siamo partiti. (ص٢٤)"
+            page: "24",
+            explain: "مع essere يتغير اسم المفعول حسب الفاعل: siamo partiti."
         },
         {
             id: "it2s-1030",
@@ -487,7 +516,8 @@ export const bank: Bank = {
                 "uscendo"
             ],
             answer: 0,
-            explain: "الفاعل Patrizia مؤنث، لذا نقول è uscita di casa. (ص٢٤)"
+            page: "24",
+            explain: "الفاعل Patrizia مؤنث، لذا نقول è uscita di casa."
         },
         {
             id: "it2s-1031",
@@ -503,7 +533,8 @@ export const bank: Bank = {
                 "regalata"
             ],
             answer: 0,
-            explain: "مع avere يبقى اسم المفعول ثابتًا: hai regalato، كما في «Cosa hai regalato a Giulia؟». (ص٢٣)"
+            page: "23",
+            explain: "مع avere يبقى اسم المفعول ثابتًا: hai regalato، كما في «Cosa hai regalato a Giulia؟»."
         },
         {
             id: "it2s-1032",
@@ -519,7 +550,8 @@ export const bank: Bank = {
                 "fare"
             ],
             answer: 0,
-            explain: "أفعال الحركة والتغير تأخذ essere، مثل sono andato وsiamo partiti. (ص٢٤)"
+            page: "24",
+            explain: "أفعال الحركة والتغير تأخذ essere، مثل sono andato وsiamo partiti."
         },
         {
             id: "it2s-1033",
@@ -535,7 +567,8 @@ export const bank: Bank = {
                 "Avete"
             ],
             answer: 0,
-            explain: "venire يأخذ essere مع الجمع: sono venuti tutti. (ص٢٣)"
+            page: "23",
+            explain: "venire يأخذ essere مع الجمع: sono venuti tutti."
         },
         {
             id: "it2s-1034",
@@ -551,7 +584,8 @@ export const bank: Bank = {
                 "dopo le due"
             ],
             answer: 0,
-            explain: "لتسلسل السرد: prima, per prima cosa, poi, dopo, alla fine. (ص٢٦)"
+            page: "26",
+            explain: "لتسلسل السرد: prima, per prima cosa, poi, dopo, alla fine."
         },
         {
             id: "it2s-1035",
@@ -567,7 +601,8 @@ export const bank: Bank = {
                 "Dalla"
             ],
             answer: 0,
-            explain: "نقول alla fine أي في النهاية، وهي من تعبيرات السرد في الدرس. (ص٢٦)"
+            page: "26",
+            explain: "نقول alla fine أي في النهاية، وهي من تعبيرات السرد في الدرس."
         },
         {
             id: "it2s-2001",
@@ -583,7 +618,8 @@ export const bank: Bank = {
                 "mai"
             ],
             answer: 0,
-            explain: "من ظروف الزمن مع الماضي القريب: già أي بالفعل، وappena أي للتو، وancora أي بعد. (ص٢٩)"
+            page: "29",
+            explain: "من ظروف الزمن مع الماضي القريب: già أي بالفعل، وappena أي للتو، وancora أي بعد."
         },
         {
             id: "it2s-2002",
@@ -599,7 +635,8 @@ export const bank: Bank = {
                 "ancora"
             ],
             answer: 0,
-            explain: "appena تعني «للتو»: è appena uscito أي خرج الآن. (ص٢٩)"
+            page: "29",
+            explain: "appena تعني «للتو»: è appena uscito أي خرج الآن."
         },
         {
             id: "it2s-2003",
@@ -615,7 +652,8 @@ export const bank: Bank = {
                 "mai"
             ],
             answer: 0,
-            explain: "ancora مع النفي تعني «بعد»: non è ancora arrivata. (ص٢٩)"
+            page: "29",
+            explain: "ancora مع النفي تعني «بعد»: non è ancora arrivata."
         },
         {
             id: "it2s-2004",
@@ -631,7 +669,8 @@ export const bank: Bank = {
                 "potuta"
             ],
             answer: 0,
-            explain: "الأفعال الناقصة في الماضي القريب تبقى اسم المفعول: non è potuto venire. (ص٣١)"
+            page: "31",
+            explain: "الأفعال الناقصة في الماضي القريب تبقى اسم المفعول: non è potuto venire."
         },
         {
             id: "it2s-2005",
@@ -647,7 +686,8 @@ export const bank: Bank = {
                 "dovuta"
             ],
             answer: 0,
-            explain: "dovere في الماضي القريب: sono dovuto tornare أي اضطررت للعودة. (ص٣١)"
+            page: "31",
+            explain: "dovere في الماضي القريب: sono dovuto tornare أي اضطررت للعودة."
         },
         {
             id: "it2s-2006",
@@ -663,7 +703,8 @@ export const bank: Bank = {
                 "in"
             ],
             answer: 0,
-            explain: "مع الشهر والسنة نستخدم nel: nel novembre del millenovecentosettantanove، ومع اليوم il. (ص٣٠)"
+            page: "30",
+            explain: "مع الشهر والسنة نستخدم nel: nel novembre del millenovecentosettantanove، ومع اليوم il."
         },
         {
             id: "it2s-2007",
@@ -679,7 +720,8 @@ export const bank: Bank = {
                 "di"
             ],
             answer: 0,
-            explain: "مع التاريخ (اليوم والشهر) نستخدم il: il ventotto aprile. (ص٣٠)"
+            page: "30",
+            explain: "مع التاريخ (اليوم والشهر) نستخدم il: il ventotto aprile."
         },
         {
             id: "it2s-2008",
@@ -695,7 +737,8 @@ export const bank: Bank = {
                 "giugno"
             ],
             answer: 0,
-            explain: "ترتيب الأشهر: gennaio, febbraio, marzo, aprile, maggio, giugno. (ص٣٠)"
+            page: "30",
+            explain: "ترتيب الأشهر: gennaio, febbraio, marzo, aprile, maggio, giugno."
         },
         {
             id: "it2s-2009",
@@ -711,7 +754,8 @@ export const bank: Bank = {
                 "il dicembre"
             ],
             answer: 0,
-            explain: "الفصول: inverno, primavera, estate, autunno. (ص٣٠)"
+            page: "30",
+            explain: "الفصول: inverno, primavera, estate, autunno."
         },
         {
             id: "it2s-2010",
@@ -727,7 +771,8 @@ export const bank: Bank = {
                 "nascita"
             ],
             answer: 0,
-            explain: "nascere يأخذ essere: sono nato nel millenovecentosettantanove، وللمؤنث sono nata. (ص٢٩)"
+            page: "29",
+            explain: "nascere يأخذ essere: sono nato nel millenovecentosettantanove، وللمؤنث sono nata."
         },
         {
             id: "it2s-2011",
@@ -743,7 +788,8 @@ export const bank: Bank = {
                 "appena"
             ],
             answer: 0,
-            explain: "mai تعني «أبدًا» في السؤال: hai mai parlato؟ أي هل تحدثت يومًا. (ص٢٩)"
+            page: "29",
+            explain: "mai تعني «أبدًا» في السؤال: hai mai parlato؟ أي هل تحدثت يومًا."
         },
         {
             id: "it2s-2012",
@@ -759,7 +805,8 @@ export const bank: Bank = {
                 "appena"
             ],
             answer: 0,
-            explain: "anche تعني «أيضًا»: ho anche dormito، ومنها viene anche Alice. (ص٢٩)"
+            page: "29",
+            explain: "anche تعني «أيضًا»: ho anche dormito، ومنها viene anche Alice."
         },
         {
             id: "it2s-2013",
@@ -775,7 +822,8 @@ export const bank: Bank = {
                 "I"
             ],
             answer: 0,
-            explain: "famiglia مؤنثة مفردة، فنستخدم la nostra family: la nostra famiglia. (ص٣٨)"
+            page: "38",
+            explain: "famiglia مؤنثة مفردة، فنستخدم la nostra family: la nostra famiglia."
         },
         {
             id: "it2s-2014",
@@ -791,7 +839,8 @@ export const bank: Bank = {
                 "il nostro"
             ],
             answer: 0,
-            explain: "cugine مؤنث جمع، فيأخذ le nostre: le nostre cugine. (ص٣٨)"
+            page: "38",
+            explain: "cugine مؤنث جمع، فيأخذ le nostre: le nostre cugine."
         },
         {
             id: "it2s-2015",
@@ -807,7 +856,8 @@ export const bank: Bank = {
                 "suo"
             ],
             answer: 0,
-            explain: "ضمير الملكية للغائبين loro لا يتغير: la loro casa. (ص٣٨)"
+            page: "38",
+            explain: "ضمير الملكية للغائبين loro لا يتغير: la loro casa."
         },
         {
             id: "it2s-2016",
@@ -823,7 +873,8 @@ export const bank: Bank = {
                 "vostro"
             ],
             answer: 0,
-            explain: "في صيغة الاحترام نكتب Suo بحرف كبير: il Suo cane. (ص٣٨)"
+            page: "38",
+            explain: "في صيغة الاحترام نكتب Suo بحرف كبير: il Suo cane."
         },
         {
             id: "it2s-2017",
@@ -839,7 +890,8 @@ export const bank: Bank = {
                 "Il suo"
             ],
             answer: 0,
-            explain: "nonni مذكر جمع يخص Sergio، فنقول i suoi nonni. (ص٣٨)"
+            page: "38",
+            explain: "nonni مذكر جمع يخص Sergio، فنقول i suoi nonni."
         },
         {
             id: "it2s-2018",
@@ -855,7 +907,8 @@ export const bank: Bank = {
                 "la vostra"
             ],
             answer: 0,
-            explain: "giornate مؤنث جمع مع voi: le vostre giornate. (ص٣٨)"
+            page: "38",
+            explain: "giornate مؤنث جمع مع voi: le vostre giornate."
         },
         {
             id: "it2s-2019",
@@ -871,7 +924,8 @@ export const bank: Bank = {
                 "loro"
             ],
             answer: 0,
-            explain: "amico مذكر مفرد يعود على Sergio: il suo migliore amico. (ص٣٨)"
+            page: "38",
+            explain: "amico مذكر مفرد يعود على Sergio: il suo migliore amico."
         },
         {
             id: "it2s-2020",
@@ -887,7 +941,8 @@ export const bank: Bank = {
                 "i fratelli"
             ],
             answer: 0,
-            explain: "i nonni هم والدا الأب والأم، أي الأجداد. (ص٣٨)"
+            page: "38",
+            explain: "i nonni هم والدا الأب والأم، أي الأجداد."
         },
         {
             id: "it2s-2021",
@@ -903,7 +958,8 @@ export const bank: Bank = {
                 "il tuo"
             ],
             answer: 0,
-            explain: "libri مذكر جمع مع tu: i tuoi libri. (ص٣٨)"
+            page: "38",
+            explain: "libri مذكر جمع مع tu: i tuoi libri."
         },
         {
             id: "it2s-2022",
@@ -919,7 +975,8 @@ export const bank: Bank = {
                 "I miei"
             ],
             answer: 0,
-            explain: "bicicletta مؤنثة مفردة: la mia nuova bicicletta. (ص٣٨)"
+            page: "38",
+            explain: "bicicletta مؤنثة مفردة: la mia nuova bicicletta."
         },
         {
             id: "it2s-2023",
@@ -935,7 +992,8 @@ export const bank: Bank = {
                 "tue"
             ],
             answer: 0,
-            explain: "orologio مذكر مفرد: il tuo orologio. (ص٣٨)"
+            page: "38",
+            explain: "orologio مذكر مفرد: il tuo orologio."
         },
         {
             id: "it2s-2024",
@@ -951,7 +1009,8 @@ export const bank: Bank = {
                 "tuoi"
             ],
             answer: 0,
-            explain: "من النص: con i vostri genitori أي مع أولياء أموركم. (ص٣٦)"
+            page: "36",
+            explain: "من النص: con i vostri genitori أي مع أولياء أموركم."
         },
         {
             id: "it2s-2025",
@@ -967,7 +1026,8 @@ export const bank: Bank = {
                 "Mi piaci"
             ],
             answer: 0,
-            explain: "مع الاسم المفرد نستخدم mi piace: mi piace molto il pesce. (ص٤٢)"
+            page: "42",
+            explain: "مع الاسم المفرد نستخدم mi piace: mi piace molto il pesce."
         },
         {
             id: "it2s-2026",
@@ -983,7 +1043,8 @@ export const bank: Bank = {
                 "Mi piace le"
             ],
             answer: 0,
-            explain: "مع الجمع نستخدم mi piacciono: mi piacciono le farfalle. (ص٤٢)"
+            page: "42",
+            explain: "مع الجمع نستخدم mi piacciono: mi piacciono le farfalle."
         },
         {
             id: "it2s-2027",
@@ -999,7 +1060,8 @@ export const bank: Bank = {
                 "piacere"
             ],
             answer: 0,
-            explain: "carne مفردة، لذا نقول ti piace la carne؟ (ص٤٢)"
+            page: "42",
+            explain: "carne مفردة، لذا نقول ti piace la carne؟"
         },
         {
             id: "it2s-2028",
@@ -1015,7 +1077,8 @@ export const bank: Bank = {
                 "dei"
             ],
             answer: 0,
-            explain: "gelato مذكر يبدأ بحرف عادي، فيأخذ un: vorrei un gelato. (ص٤٢)"
+            page: "42",
+            explain: "gelato مذكر يبدأ بحرف عادي، فيأخذ un: vorrei un gelato."
         },
         {
             id: "it2s-2029",
@@ -1031,7 +1094,8 @@ export const bank: Bank = {
                 "mettono"
             ],
             answer: 0,
-            explain: "volerci مع المفرد: ci vuole، ومع الجمع ci vogliono. (ص٤٣)"
+            page: "43",
+            explain: "volerci مع المفرد: ci vuole، ومع الجمع ci vogliono."
         },
         {
             id: "it2s-2030",
@@ -1047,7 +1111,8 @@ export const bank: Bank = {
                 "mette"
             ],
             answer: 0,
-            explain: "minuti جمع، لذا نستخدم ci vogliono circa otto minuti. (ص٤٣)"
+            page: "43",
+            explain: "minuti جمع، لذا نستخدم ci vogliono circa otto minuti."
         },
         {
             id: "it2s-2031",
@@ -1063,7 +1128,8 @@ export const bank: Bank = {
                 "vogliono"
             ],
             answer: 0,
-            explain: "metterci مع الضمير: quanto ci metti؟ أي كم تستغرق. (ص٤٣)"
+            page: "43",
+            explain: "metterci مع الضمير: quanto ci metti؟ أي كم تستغرق."
         },
         {
             id: "it2s-2032",
@@ -1079,7 +1145,8 @@ export const bank: Bank = {
                 "vogliono"
             ],
             answer: 0,
-            explain: "الإجابة عن metterci: ci metto un paio d'ore أي أستغرق ساعتين تقريبًا. (ص٤٣)"
+            page: "43",
+            explain: "الإجابة عن metterci: ci metto un paio d'ore أي أستغرق ساعتين تقريبًا."
         },
         {
             id: "it2s-2033",
@@ -1095,7 +1162,8 @@ export const bank: Bank = {
                 "il gelato"
             ],
             answer: 0,
-            explain: "الأطباق الأولى هي المعكرونة والشوربة، والثانية هي اللحوم: spaghetti alla carbonara. (ص٤١)"
+            page: "41",
+            explain: "الأطباق الأولى هي المعكرونة والشوربة، والثانية هي اللحوم: spaghetti alla carbonara."
         },
         {
             id: "it2s-2034",
@@ -1111,7 +1179,8 @@ export const bank: Bank = {
                 "la pizza"
             ],
             answer: 0,
-            explain: "bistecca أي الستيك من الأطباق الثانية، أما المعكرونة والبيتزا فمن الأولى. (ص٤١)"
+            page: "41",
+            explain: "bistecca أي الستيك من الأطباق الثانية، أما المعكرونة والبيتزا فمن الأولى."
         },
         {
             id: "it2s-2035",
@@ -1127,7 +1196,8 @@ export const bank: Bank = {
                 "con il bicchiere"
             ],
             answer: 0,
-            explain: "la forchetta أي الشوكة، وهي أداة المائدة المطبوعة في الصفحة. (ص٤٤)"
+            page: "44",
+            explain: "la forchetta أي الشوكة، وهي أداة المائدة المطبوعة في الصفحة."
         },
         {
             id: "it2s-2036",
@@ -1143,7 +1213,8 @@ export const bank: Bank = {
                 "mesi"
             ],
             answer: 0,
-            explain: "من الحوار: «Spizzico è dietro l'angolo, ci mettiamo cinque minuti». (ص٤١)"
+            page: "41",
+            explain: "من الحوار: «Spizzico è dietro l'angolo, ci mettiamo cinque minuti»."
         }
     ]
 };

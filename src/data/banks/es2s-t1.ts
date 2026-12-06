@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "una casa de pueblo"
             ],
             answer: 0,
-            explain: "من أنواع المساكن في الدرس: bloque de pisos أي عمارة سكنية، ومعها casa de pueblo وchalé وcasa de campo. (ص١٠)"
+            page: "10",
+            explain: "من أنواع المساكن في الدرس: bloque de pisos أي عمارة سكنية، ومعها casa de pueblo وchalé وcasa de campo."
         },
         {
             id: "es2s-1002",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "vivimos"
             ],
             answer: 0,
-            explain: "مع الضمير yo يكون الفعل vivir هو vivo: Yo vivo en un chalé. (ص١٠)"
+            page: "10",
+            explain: "مع الضمير yo يكون الفعل vivir هو vivo: Yo vivo en un chalé."
         },
         {
             id: "es2s-1003",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "tranquila"
             ],
             answer: 0,
-            explain: "أضداد وصف المسكن في الدرس: luminosa/oscura وgrande/pequeña وantigua/nueva وbonita/fea. (ص١٠)"
+            page: "10",
+            explain: "أضداد وصف المسكن في الدرس: luminosa/oscura وgrande/pequeña وantigua/nueva وbonita/fea."
         },
         {
             id: "es2s-1004",
@@ -71,7 +74,8 @@ export const bank: Bank = {
                 "pequeña"
             ],
             answer: 0,
-            explain: "مضاد antigua أي قديمة هو nueva أي جديدة، ومن الأضداد también ruidosa/tranquila. (ص١٠)"
+            page: "10",
+            explain: "مضاد antigua أي قديمة هو nueva أي جديدة، ومن الأضداد también ruidosa/tranquila."
         },
         {
             id: "es2s-1005",
@@ -87,7 +91,8 @@ export const bank: Bank = {
                 "terraza"
             ],
             answer: 0,
-            explain: "الأريكة والتلفاز في غرفة المعيشة: la sala de estar. (ص١٢)"
+            page: "12",
+            explain: "الأريكة والتلفاز في غرفة المعيشة: la sala de estar."
         },
         {
             id: "es2s-1006",
@@ -103,7 +108,8 @@ export const bank: Bank = {
                 "en el sofá"
             ],
             answer: 0,
-            explain: "من وظائف الأشياء في الدرس: el armario هو لـ guardar la ropa أي حفظ الملابس. (ص١٣)"
+            page: "13",
+            explain: "من وظائف الأشياء في الدرس: el armario هو لـ guardar la ropa أي حفظ الملابس."
         },
         {
             id: "es2s-1007",
@@ -119,7 +125,8 @@ export const bank: Bank = {
                 "en"
             ],
             answer: 0,
-            explain: "للتعبير عن الغرض نستخدم para + مصدر: La nevera es para conservar la comida. (ص١٣)"
+            page: "13",
+            explain: "للتعبير عن الغرض نستخدم para + مصدر: La nevera es para conservar la comida."
         },
         {
             id: "es2s-1008",
@@ -135,7 +142,8 @@ export const bank: Bank = {
                 "a el"
             ],
             answer: 0,
-            explain: "حرف الجر a مع أداة التعريف el يندمجان في al: al lado del sofá. (ص١٤)"
+            page: "14",
+            explain: "حرف الجر a مع أداة التعريف el يندمجان في al: al lado del sofá."
         },
         {
             id: "es2s-1009",
@@ -151,7 +159,8 @@ export const bank: Bank = {
                 "el"
             ],
             answer: 0,
-            explain: "حرف الجر de مع el يندمجان في del: delante del libro. (ص١٤)"
+            page: "14",
+            explain: "حرف الجر de مع el يندمجان في del: delante del libro."
         },
         {
             id: "es2s-1010",
@@ -167,7 +176,8 @@ export const bank: Bank = {
                 "debajo"
             ],
             answer: 0,
-            explain: "للوقوع بين شيئين نستخدم entre ... y: بين الحمام والمطبخ. (ص١٤)"
+            page: "14",
+            explain: "للوقوع بين شيئين نستخدم entre ... y: بين الحمام والمطبخ."
         },
         {
             id: "es2s-1011",
@@ -183,7 +193,8 @@ export const bank: Bank = {
                 "al lado de"
             ],
             answer: 0,
-            explain: "من ظروف المكان: encima de أي فوق، وdebajo de أي تحت، وdetrás de أي خلف. (ص١٥)"
+            page: "15",
+            explain: "من ظروف المكان: encima de أي فوق، وdebajo de أي تحت، وdetrás de أي خلف."
         },
         {
             id: "es2s-1012",
@@ -199,7 +210,8 @@ export const bank: Bank = {
                 "hay"
             ],
             answer: 0,
-            explain: "لتحديد موقع البيت نستخدم estar: Mi casa está en el centro، أما الوصف فبـ ser. (ص١٨)"
+            page: "18",
+            explain: "لتحديد موقع البيت نستخدم estar: Mi casa está en el centro، أما الوصف فبـ ser."
         },
         {
             id: "es2s-1013",
@@ -215,7 +227,8 @@ export const bank: Bank = {
                 "tener"
             ],
             answer: 0,
-            explain: "الوصف يكون بـ ser + صفة مثل Mi casa es grande، والموقع بـ estar + ظرف. (ص١٨)"
+            page: "18",
+            explain: "الوصف يكون بـ ser + صفة مثل Mi casa es grande، والموقع بـ estar + ظرف."
         },
         {
             id: "es2s-1014",
@@ -231,7 +244,8 @@ export const bank: Bank = {
                 "con"
             ],
             answer: 0,
-            explain: "للتعبير عن الغرض: sirve para + مصدر، أو es para + مصدر. (ص١٨)"
+            page: "18",
+            explain: "للتعبير عن الغرض: sirve para + مصدر، أو es para + مصدر."
         },
         {
             id: "es2s-1015",
@@ -247,7 +261,8 @@ export const bank: Bank = {
                 "son"
             ],
             answer: 0,
-            explain: "للتعبير عن وجود شيء نستخدم hay: En El Cairo hay muchos coches. (ص٣٤)"
+            page: "34",
+            explain: "للتعبير عن وجود شيء نستخدم hay: En El Cairo hay muchos coches."
         },
         {
             id: "es2s-1016",
@@ -263,7 +278,8 @@ export const bank: Bank = {
                 "son"
             ],
             answer: 0,
-            explain: "عند السؤال عن موقع مكان معروف نستخدم estar: ¿Dónde está la Ópera؟ (ص٣٤)"
+            page: "34",
+            explain: "عند السؤال عن موقع مكان معروف نستخدم estar: ¿Dónde está la Ópera؟"
         },
         {
             id: "es2s-1017",
@@ -279,7 +295,8 @@ export const bank: Bank = {
                 "el quiosco"
             ],
             answer: 0,
-            explain: "من أماكن الحي في الدرس: el hospital وla farmacia وla gasolinera وel quiosco. (ص٣٢)"
+            page: "32",
+            explain: "من أماكن الحي في الدرس: el hospital وla farmacia وla gasolinera وel quiosco."
         },
         {
             id: "es2s-1018",
@@ -295,7 +312,8 @@ export const bank: Bank = {
                 "la esquina"
             ],
             answer: 0,
-            explain: "في وصف الحي: al lado de mi casa hay una plaza donde hay muchas tiendas. (ص٣٢)"
+            page: "32",
+            explain: "في وصف الحي: al lado de mi casa hay una plaza donde hay muchas tiendas."
         },
         {
             id: "es2s-1019",
@@ -311,7 +329,8 @@ export const bank: Bank = {
                 "son"
             ],
             answer: 0,
-            explain: "عند ذكر وجود شيء غير محدد نستخدم hay: hay una gasolinera. (ص٣٢)"
+            page: "32",
+            explain: "عند ذكر وجود شيء غير محدد نستخدم hay: hay una gasolinera."
         },
         {
             id: "es2s-1020",
@@ -327,7 +346,8 @@ export const bank: Bank = {
                 "dar"
             ],
             answer: 0,
-            explain: "أفعال تأخذ g في صيغة yo: salir – salgo، ومعها poner وhacer وtraer. (ص٤١)"
+            page: "41",
+            explain: "أفعال تأخذ g في صيغة yo: salir – salgo، ومعها poner وhacer وtraer."
         },
         {
             id: "es2s-1021",
@@ -343,7 +363,8 @@ export const bank: Bank = {
                 "voy"
             ],
             answer: 0,
-            explain: "صيغة yo من ver هي veo، ومن dar هي doy ومن saber هي sé. (ص٤١)"
+            page: "41",
+            explain: "صيغة yo من ver هي veo، ومن dar هي doy ومن saber هي sé."
         },
         {
             id: "es2s-1022",
@@ -359,7 +380,8 @@ export const bank: Bank = {
                 "di"
             ],
             answer: 0,
-            explain: "صيغة yo من الفعل dar هي doy، وهي من الصيغ الشاذة في الحاضر. (ص٤١)"
+            page: "41",
+            explain: "صيغة yo من الفعل dar هي doy، وهي من الصيغ الشاذة في الحاضر."
         },
         {
             id: "es2s-1023",
@@ -375,7 +397,8 @@ export const bank: Bank = {
                 "sabio"
             ],
             answer: 0,
-            explain: "صيغة yo من saber هي sé: Yo no sé la respuesta. (ص٤١)"
+            page: "41",
+            explain: "صيغة yo من saber هي sé: Yo no sé la respuesta."
         },
         {
             id: "es2s-1024",
@@ -391,7 +414,8 @@ export const bank: Bank = {
                 "conduzho"
             ],
             answer: 0,
-            explain: "الأفعال المنتهية بـ -cir تغير c إلى zc في صيغة yo: conducir – conduzco. (ص٤١)"
+            page: "41",
+            explain: "الأفعال المنتهية بـ -cir تغير c إلى zc في صيغة yo: conducir – conduzco."
         },
         {
             id: "es2s-1025",
@@ -407,7 +431,8 @@ export const bank: Bank = {
                 "juegué"
             ],
             answer: 0,
-            explain: "jugar يغير u إلى ue في كل الصيغ ما عدا نحن: yo juego, tú juegas. (ص٤٦)"
+            page: "46",
+            explain: "jugar يغير u إلى ue في كل الصيغ ما عدا نحن: yo juego, tú juegas."
         },
         {
             id: "es2s-1026",
@@ -423,7 +448,8 @@ export const bank: Bank = {
                 "duermes"
             ],
             answer: 0,
-            explain: "dormir يغير o إلى ue: yo duermo, él duerme, nosotros dormimos. (ص٤٦)"
+            page: "46",
+            explain: "dormir يغير o إلى ue: yo duermo, él duerme, nosotros dormimos."
         },
         {
             id: "es2s-1027",
@@ -439,7 +465,8 @@ export const bank: Bank = {
                 "empiezan"
             ],
             answer: 0,
-            explain: "empezar يغير e إلى ie ما عدا nosotros وvosotros: nosotros empezamos. (ص٤٦)"
+            page: "46",
+            explain: "empezar يغير e إلى ie ما عدا nosotros وvosotros: nosotros empezamos."
         },
         {
             id: "es2s-2001",
@@ -455,7 +482,8 @@ export const bank: Bank = {
                 "llover"
             ],
             answer: 0,
-            explain: "من وصف الطقس: llueve أي تمطر، وnieva أي تثلج، وhace viento أي الجو عاصف. (ص٤٩)"
+            page: "49",
+            explain: "من وصف الطقس: llueve أي تمطر، وnieva أي تثلج، وhace viento أي الجو عاصف."
         },
         {
             id: "es2s-2002",
@@ -471,7 +499,8 @@ export const bank: Bank = {
                 "hay"
             ],
             answer: 0,
-            explain: "الطقس يكون مع الفعل hacer: hace frío, hace calor, hace viento, hace buen tiempo. (ص٤٩)"
+            page: "49",
+            explain: "الطقس يكون مع الفعل hacer: hace frío, hace calor, hace viento, hace buen tiempo."
         },
         {
             id: "es2s-2003",
@@ -487,7 +516,8 @@ export const bank: Bank = {
                 "dos"
             ],
             answer: 0,
-            explain: "السنة أربعة فصول: primavera وverano وotoño وinvierno. (ص٤٩)"
+            page: "49",
+            explain: "السنة أربعة فصول: primavera وverano وotoño وinvierno."
         },
         {
             id: "es2s-2004",
@@ -503,7 +533,8 @@ export const bank: Bank = {
                 "que"
             ],
             answer: 0,
-            explain: "للتعبير عن خطة مؤكدة نستخدم ir a + مصدر: Voy a estudiar español. (ص٥٠)"
+            page: "50",
+            explain: "للتعبير عن خطة مؤكدة نستخدم ir a + مصدر: Voy a estudiar español."
         },
         {
             id: "es2s-2005",
@@ -519,7 +550,8 @@ export const bank: Bank = {
                 "voy"
             ],
             answer: 0,
-            explain: "السؤال عن الخطة: ¿Qué vas a hacer؟ مع الضمير tú. (ص٥٠)"
+            page: "50",
+            explain: "السؤال عن الخطة: ¿Qué vas a hacer؟ مع الضمير tú."
         },
         {
             id: "es2s-2006",
@@ -535,7 +567,8 @@ export const bank: Bank = {
                 "vais"
             ],
             answer: 0,
-            explain: "لاقتراح خطة نستخدم ¿Por qué no + فعل؟ مثل ¿Por qué no vamos a la playa؟ (ص٥٠)"
+            page: "50",
+            explain: "لاقتراح خطة نستخدم ¿Por qué no + فعل؟ مثل ¿Por qué no vamos a la playa؟"
         },
         {
             id: "es2s-2007",
@@ -551,7 +584,8 @@ export const bank: Bank = {
                 "leer"
             ],
             answer: 0,
-            explain: "للأفعال الجارية نستخدم estar + gerundio: leer – leyendo. (ص٥٦)"
+            page: "56",
+            explain: "للأفعال الجارية نستخدم estar + gerundio: leer – leyendo."
         },
         {
             id: "es2s-2008",
@@ -567,7 +601,8 @@ export const bank: Bank = {
                 "hablar"
             ],
             answer: 0,
-            explain: "صيغة gerundio من hablar هي hablando، وتأتي مع estar للتعبير عن فعل جارٍ. (ص٥٦)"
+            page: "56",
+            explain: "صيغة gerundio من hablar هي hablando، وتأتي مع estar للتعبير عن فعل جارٍ."
         },
         {
             id: "es2s-2009",
@@ -583,7 +618,8 @@ export const bank: Bank = {
                 "escribido"
             ],
             answer: 0,
-            explain: "أفعال -ir تأخذ -iendo في الgerundio: escribir – escribiendo. (ص٥٦)"
+            page: "56",
+            explain: "أفعال -ir تأخذ -iendo في الgerundio: escribir – escribiendo."
         },
         {
             id: "es2s-2010",
@@ -599,7 +635,8 @@ export const bank: Bank = {
                 "adjetivo + de"
             ],
             answer: 0,
-            explain: "المقارنة: más + صفة + que، وللمساواة tan + صفة + como. (ص٥٢)"
+            page: "52",
+            explain: "المقارنة: más + صفة + que، وللمساواة tan + صفة + como."
         },
         {
             id: "es2s-2011",
@@ -615,7 +652,8 @@ export const bank: Bank = {
                 "muy + adjetivo"
             ],
             answer: 0,
-            explain: "المساواة تكون بـ tan + صفة + como، مثل tan alto como. (ص٥٢)"
+            page: "52",
+            explain: "المساواة تكون بـ tan + صفة + como، مثل tan alto como."
         },
         {
             id: "es2s-2012",
@@ -631,7 +669,8 @@ export const bank: Bank = {
                 "tan"
             ],
             answer: 0,
-            explain: "للتقييم نستخدم es + muy/bastante + صفة: El viaje es muy interesante. (ص٥٤)"
+            page: "54",
+            explain: "للتقييم نستخدم es + muy/bastante + صفة: El viaje es muy interesante."
         },
         {
             id: "es2s-2013",
@@ -647,7 +686,8 @@ export const bank: Bank = {
                 "Bastante bien"
             ],
             answer: 0,
-            explain: "للتقييم المتوسط نقول Así, así أو Regular، أما estar + bien/mal فللتقييم الواضح. (ص٥٤)"
+            page: "54",
+            explain: "للتقييم المتوسط نقول Así, así أو Regular، أما estar + bien/mal فللتقييم الواضح."
         },
         {
             id: "es2s-2014",
@@ -663,7 +703,8 @@ export const bank: Bank = {
                 "nieve"
             ],
             answer: 0,
-            explain: "في الصيف الحرارة شديدة: hace calor، وفي الشتاء hace frío. (ص٤٩)"
+            page: "49",
+            explain: "في الصيف الحرارة شديدة: hace calor، وفي الشتاء hace frío."
         },
         {
             id: "es2s-2015",
@@ -679,7 +720,8 @@ export const bank: Bank = {
                 "fue"
             ],
             answer: 0,
-            explain: "صيغة yo من ir في الماضي البسيط هي fui: Yo fui al cine. (ص٧٩)"
+            page: "79",
+            explain: "صيغة yo من ir في الماضي البسيط هي fui: Yo fui al cine."
         },
         {
             id: "es2s-2016",
@@ -695,7 +737,8 @@ export const bank: Bank = {
                 "Pasas"
             ],
             answer: 0,
-            explain: "صيغة tú من الأفعال المنتهية بـ -ar في الماضي هي -aste: pasaste. (ص٧١)"
+            page: "71",
+            explain: "صيغة tú من الأفعال المنتهية بـ -ar في الماضي هي -aste: pasaste."
         },
         {
             id: "es2s-2017",
@@ -711,7 +754,8 @@ export const bank: Bank = {
                 "hicieron"
             ],
             answer: 0,
-            explain: "hacer شاذ في الماضي: hice, hiciste, hizo, hicimos, hicisteis, hicieron. (ص٧٩)"
+            page: "79",
+            explain: "hacer شاذ في الماضي: hice, hiciste, hizo, hicimos, hicisteis, hicieron."
         },
         {
             id: "es2s-2018",
@@ -727,7 +771,8 @@ export const bank: Bank = {
                 "estuvieron"
             ],
             answer: 0,
-            explain: "estar شاذ في الماضي: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron. (ص٧٩)"
+            page: "79",
+            explain: "estar شاذ في الماضي: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron."
         },
         {
             id: "es2s-2019",
@@ -743,7 +788,8 @@ export const bank: Bank = {
                 "tuvo"
             ],
             answer: 0,
-            explain: "tener شاذ في الماضي: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron. (ص٧٩)"
+            page: "79",
+            explain: "tener شاذ في الماضي: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron."
         },
         {
             id: "es2s-2020",
@@ -759,7 +805,8 @@ export const bank: Bank = {
                 "acostaba"
             ],
             answer: 0,
-            explain: "مع yo في الماضي: me acosté، من عبارات الدرس Anoche me acosté tarde. (ص٧٣)"
+            page: "73",
+            explain: "مع yo في الماضي: me acosté، من عبارات الدرس Anoche me acosté tarde."
         },
         {
             id: "es2s-2021",
@@ -775,7 +822,8 @@ export const bank: Bank = {
                 "ahora mismo"
             ],
             answer: 0,
-            explain: "الماضي البسيط يأتي مع تعبيرات زمن منتهٍ: ayer, anoche, la semana pasada, hace un mes. (ص٧٩)"
+            page: "79",
+            explain: "الماضي البسيط يأتي مع تعبيرات زمن منتهٍ: ayer, anoche, la semana pasada, hace un mes."
         },
         {
             id: "es2s-2022",
@@ -791,7 +839,8 @@ export const bank: Bank = {
                 "mañana"
             ],
             answer: 0,
-            explain: "ayer تعني أمس، وanoche تعني الليلة الماضية، وكلتاهما من تعبيرات الماضي. (ص٧٩)"
+            page: "79",
+            explain: "ayer تعني أمس، وanoche تعني الليلة الماضية، وكلتاهما من تعبيرات الماضي."
         },
         {
             id: "es2s-2023",
@@ -807,7 +856,8 @@ export const bank: Bank = {
                 "duraron"
             ],
             answer: 0,
-            explain: "للتعبير عن مدة شيء انتهى نستخدم durar في الماضي: El partido duró una hora. (ص٧٤)"
+            page: "74",
+            explain: "للتعبير عن مدة شيء انتهى نستخدم durar في الماضي: El partido duró una hora."
         },
         {
             id: "es2s-2024",
@@ -823,7 +873,8 @@ export const bank: Bank = {
                 "Quién"
             ],
             answer: 0,
-            explain: "السؤال عن الجهة يكون بـ ¿Adónde fuiste؟ والإجابة A Alejandría. (ص٧٩)"
+            page: "79",
+            explain: "السؤال عن الجهة يكون بـ ¿Adónde fuiste؟ والإجابة A Alejandría."
         },
         {
             id: "es2s-2025",
@@ -839,7 +890,8 @@ export const bank: Bank = {
                 "Da igual."
             ],
             answer: 0,
-            explain: "لإبداء الاهتمام نقول ¿Sí؟ أو ¿Ah, sí؟، وللتفاعل ¡Qué bien! و¡Qué mal! (ص٧٩)"
+            page: "79",
+            explain: "لإبداء الاهتمام نقول ¿Sí؟ أو ¿Ah, sí؟، وللتفاعل ¡Qué bien! و¡Qué mal!"
         },
         {
             id: "es2s-2026",
@@ -855,7 +907,8 @@ export const bank: Bank = {
                 "cuál"
             ],
             answer: 0,
-            explain: "السؤال عن الرفقة يكون بـ ¿Con quién fuiste؟ أي مع من ذهبت. (ص٧٩)"
+            page: "79",
+            explain: "السؤال عن الرفقة يكون بـ ¿Con quién fuiste؟ أي مع من ذهبت."
         },
         {
             id: "es2s-3001",
@@ -871,7 +924,8 @@ export const bank: Bank = {
                 "doler"
             ],
             answer: 0,
-            explain: "عندما يكون العضو مفردًا نستخدم duele: Me duele la cabeza، ومع الجمع duelen. (ص٩٢)"
+            page: "92",
+            explain: "عندما يكون العضو مفردًا نستخدم duele: Me duele la cabeza، ومع الجمع duelen."
         },
         {
             id: "es2s-3002",
@@ -887,7 +941,8 @@ export const bank: Bank = {
                 "duelos"
             ],
             answer: 0,
-            explain: "مع العضو في الجمع نستخدم duelen: Me duelen las piernas، على نمط gustar. (ص٩٢)"
+            page: "92",
+            explain: "مع العضو في الجمع نستخدم duelen: Me duelen las piernas، على نمط gustar."
         },
         {
             id: "es2s-3003",
@@ -903,7 +958,8 @@ export const bank: Bank = {
                 "doler"
             ],
             answer: 0,
-            explain: "من تعبيرات الشكوى: tener dolor de + عضو، مثل dolor de cabeza. (ص٩٢)"
+            page: "92",
+            explain: "من تعبيرات الشكوى: tener dolor de + عضو، مثل dolor de cabeza."
         },
         {
             id: "es2s-3004",
@@ -919,7 +975,8 @@ export const bank: Bank = {
                 "Hay"
             ],
             answer: 0,
-            explain: "الجوع والعطش مع الفعل tener: Tengo hambre، وTengo sed. (ص٨١)"
+            page: "81",
+            explain: "الجوع والعطش مع الفعل tener: Tengo hambre، وTengo sed."
         },
         {
             id: "es2s-3005",
@@ -935,7 +992,8 @@ export const bank: Bank = {
                 "enfermo"
             ],
             answer: 0,
-            explain: "من حالات الجسم والنفس في الدرس: cansado أي متعب، ومعها contento وtriste وenfermo. (ص٨١)"
+            page: "81",
+            explain: "من حالات الجسم والنفس في الدرس: cansado أي متعب، ومعها contento وtriste وenfermo."
         },
         {
             id: "es2s-3006",
@@ -951,7 +1009,8 @@ export const bank: Bank = {
                 "sueño"
             ],
             answer: 0,
-            explain: "من أعراض المرض: tener fiebre أي ارتفاع الحرارة، ومعها dolor وgripe. (ص٨١)"
+            page: "81",
+            explain: "من أعراض المرض: tener fiebre أي ارتفاع الحرارة، ومعها dolor وgripe."
         },
         {
             id: "es2s-3007",
@@ -967,7 +1026,8 @@ export const bank: Bank = {
                 "cerrar"
             ],
             answer: 0,
-            explain: "صيغة الأمر مع usted: cierre، أما مع tú فهي cierra. (ص٩٣)"
+            page: "93",
+            explain: "صيغة الأمر مع usted: cierre، أما مع tú فهي cierra."
         },
         {
             id: "es2s-3008",
@@ -983,7 +1043,8 @@ export const bank: Bank = {
                 "comer"
             ],
             answer: 0,
-            explain: "صيغة الأمر مع tú للأفعال المنتهية بـ -er هي -e: come، ومع usted coma. (ص٩٣)"
+            page: "93",
+            explain: "صيغة الأمر مع tú للأفعال المنتهية بـ -er هي -e: come، ومع usted coma."
         },
         {
             id: "es2s-3009",
@@ -999,7 +1060,8 @@ export const bank: Bank = {
                 "subir"
             ],
             answer: 0,
-            explain: "صيغة الأمر مع usted للأفعال المنتهية بـ -ir هي -a: suba، ومع tú sube. (ص٩٣)"
+            page: "93",
+            explain: "صيغة الأمر مع usted للأفعال المنتهية بـ -ir هي -a: suba، ومع tú sube."
         },
         {
             id: "es2s-3010",
@@ -1015,7 +1077,8 @@ export const bank: Bank = {
                 "el estómago"
             ],
             answer: 0,
-            explain: "من أجزاء الجسم في الدرس: la cabeza وla pierna وel brazo وel estómago. (ص٩٢)"
+            page: "92",
+            explain: "من أجزاء الجسم في الدرس: la cabeza وla pierna وel brazo وel estómago."
         },
         {
             id: "es2s-3011",
@@ -1031,7 +1094,8 @@ export const bank: Bank = {
                 "¿Qué haces?"
             ],
             answer: 0,
-            explain: "للسؤال عن الحالة نستخدم ¿Qué te pasa؟ أو ¿Qué tal estás؟ (ص٩٢)"
+            page: "92",
+            explain: "للسؤال عن الحالة نستخدم ¿Qué te pasa؟ أو ¿Qué tal estás؟"
         },
         {
             id: "es2s-3012",
@@ -1047,7 +1111,8 @@ export const bank: Bank = {
                 "dónde"
             ],
             answer: 0,
-            explain: "في المكالمات الهاتفية نسأل ¿De parte de quién؟ أي من المتحدث. (ص٩٢)"
+            page: "92",
+            explain: "في المكالمات الهاتفية نسأل ¿De parte de quién؟ أي من المتحدث."
         },
         {
             id: "es2s-3013",
@@ -1063,7 +1128,8 @@ export const bank: Bank = {
                 "Tiene"
             ],
             answer: 0,
-            explain: "عند طلب شخص في الهاتف: ¿Está Said؟، والإجابة Soy Miguel. (ص٩٥)"
+            page: "95",
+            explain: "عند طلب شخص في الهاتف: ¿Está Said؟، والإجابة Soy Miguel."
         },
         {
             id: "es2s-3014",
@@ -1079,7 +1145,8 @@ export const bank: Bank = {
                 "hemos"
             ],
             answer: 0,
-            explain: "الماضي التام يتكون من haber + participio: yo he estudiado. (ص٩٦)"
+            page: "96",
+            explain: "الماضي التام يتكون من haber + participio: yo he estudiado."
         },
         {
             id: "es2s-3015",
@@ -1095,7 +1162,8 @@ export const bank: Bank = {
                 "he"
             ],
             answer: 0,
-            explain: "تصريف haber: he, has, ha, hemos, habéis, han. (ص٩٦)"
+            page: "96",
+            explain: "تصريف haber: he, has, ha, hemos, habéis, han."
         },
         {
             id: "es2s-3016",
@@ -1111,7 +1179,8 @@ export const bank: Bank = {
                 "ha"
             ],
             answer: 0,
-            explain: "مع ellos نستخدم han + participio: han salido. (ص٩٦)"
+            page: "96",
+            explain: "مع ellos نستخدم han + participio: han salido."
         },
         {
             id: "es2s-3017",
@@ -1127,7 +1196,8 @@ export const bank: Bank = {
                 "ir a + infinitivo"
             ],
             answer: 0,
-            explain: "الماضي التام = haber في الحاضر + participio، مثل he estudiado. (ص٩٦)"
+            page: "96",
+            explain: "الماضي التام = haber في الحاضر + participio، مثل he estudiado."
         },
         {
             id: "es2s-3018",
@@ -1143,7 +1213,8 @@ export const bank: Bank = {
                 "haciendo"
             ],
             answer: 0,
-            explain: "من المشاركات الشاذة في الدرس: hacer – hecho، وdecir – dicho، وver – visto. (ص٩٧)"
+            page: "97",
+            explain: "من المشاركات الشاذة في الدرس: hacer – hecho، وdecir – dicho، وver – visto."
         },
         {
             id: "es2s-3019",
@@ -1159,7 +1230,8 @@ export const bank: Bank = {
                 "vio"
             ],
             answer: 0,
-            explain: "ver – visto، ومعه poner – puesto وabrir – abierto وvolver – vuelto. (ص٩٧)"
+            page: "97",
+            explain: "ver – visto، ومعه poner – puesto وabrir – abierto وvolver – vuelto."
         },
         {
             id: "es2s-3020",
@@ -1175,7 +1247,8 @@ export const bank: Bank = {
                 "estoy"
             ],
             answer: 0,
-            explain: "هذا الصباح فترة لم تنتهِ، فنستخدم الماضي التام: Esta mañana he ido al parque. (ص٩٨)"
+            page: "98",
+            explain: "هذا الصباح فترة لم تنتهِ، فنستخدم الماضي التام: Esta mañana he ido al parque."
         },
         {
             id: "es2s-3021",
@@ -1191,7 +1264,8 @@ export const bank: Bank = {
                 "en el año pasado"
             ],
             answer: 0,
-            explain: "الماضي التام يأتي مع فترات لم تنتهِ: hoy, esta mañana, esta semana, este año. (ص١٠٤)"
+            page: "104",
+            explain: "الماضي التام يأتي مع فترات لم تنتهِ: hoy, esta mañana, esta semana, este año."
         },
         {
             id: "es2s-3022",
@@ -1207,7 +1281,8 @@ export const bank: Bank = {
                 "estás"
             ],
             answer: 0,
-            explain: "السؤال بصيغة tú يكون ¿Qué tal lo has pasado؟ أي كيف قضيت وقتك. (ص١٠٣)"
+            page: "103",
+            explain: "السؤال بصيغة tú يكون ¿Qué tal lo has pasado؟ أي كيف قضيت وقتك."
         },
         {
             id: "es2s-3023",
@@ -1223,7 +1298,8 @@ export const bank: Bank = {
                 "estoy"
             ],
             answer: 0,
-            explain: "للتعبير عما لم يحدث بعد: todavía no he hecho، أو aún no he hecho. (ص٩٩)"
+            page: "99",
+            explain: "للتعبير عما لم يحدث بعد: todavía no he hecho، أو aún no he hecho."
         },
         {
             id: "es2s-3024",
@@ -1239,7 +1315,8 @@ export const bank: Bank = {
                 "hoy"
             ],
             answer: 0,
-            explain: "esta semana أي هذا الأسبوع، وهي فترة لم تنتهِ تُستخدم مع الماضي التام. (ص٩٨)"
+            page: "98",
+            explain: "esta semana أي هذا الأسبوع، وهي فترة لم تنتهِ تُستخدم مع الماضي التام."
         },
         {
             id: "es2s-3025",
@@ -1255,7 +1332,8 @@ export const bank: Bank = {
                 "haciendo"
             ],
             answer: 0,
-            explain: "من حوار الدرس: ¿Qué habéis hecho hoy en la escuela؟ والجواب hemos visto mucho vocabulario. (ص٩٧)"
+            page: "97",
+            explain: "من حوار الدرس: ¿Qué habéis hecho hoy en la escuela؟ والجواب hemos visto mucho vocabulario."
         }
     ]
 };

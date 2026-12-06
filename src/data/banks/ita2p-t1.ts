@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "amo"
             ],
             answer: 0,
-            explain: "الفاعل جمع (Le ragazze) فيأخذ الفعل صيغة الجمع amano، كما في نص الدرس. (ص١٣)"
+            page: "13",
+            explain: "الفاعل جمع (Le ragazze) فيأخذ الفعل صيغة الجمع amano، كما في نص الدرس."
         },
         {
             id: "ita2p-1002",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "giocate"
             ],
             answer: 0,
-            explain: "مع الفاعل الجمع i ragazzi نستخدم giocano، والفعل giocare من أفعال المجموعة الأولى. (ص١٣)"
+            page: "13",
+            explain: "مع الفاعل الجمع i ragazzi نستخدم giocano، والفعل giocare من أفعال المجموعة الأولى."
         },
         {
             id: "ita2p-1003",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "vedo / leggo"
             ],
             answer: 0,
-            explain: "الفاعل جمع، فالفعلان يأخذان صيغة الجمع: vedono وleggono. (ص١٣)"
+            page: "13",
+            explain: "الفاعل جمع، فالفعلان يأخذان صيغة الجمع: vedono وleggono."
         },
         {
             id: "ita2p-1004",
@@ -71,7 +74,8 @@ export const bank: Bank = {
                 "amano"
             ],
             answer: 0,
-            explain: "مع الضمير io يأخذ الفعل amare الصيغة amo. (ص١٥)"
+            page: "15",
+            explain: "مع الضمير io يأخذ الفعل amare الصيغة amo."
         },
         {
             id: "ita2p-1005",
@@ -87,7 +91,8 @@ export const bank: Bank = {
                 "giocate"
             ],
             answer: 0,
-            explain: "مع الضمير tu يصبح giocare صيغة giochi، وهو من الأفعال المنتهية بـ -care. (ص١٥)"
+            page: "15",
+            explain: "مع الضمير tu يصبح giocare صيغة giochi، وهو من الأفعال المنتهية بـ -care."
         },
         {
             id: "ita2p-1006",
@@ -103,7 +108,8 @@ export const bank: Bank = {
                 "mio, tuo, suo, nostro"
             ],
             answer: 0,
-            explain: "الضمائر الشخصية الفاعلة في الإيطالية هي io, tu, lui, lei, noi, voi, loro. (ص١٥)"
+            page: "15",
+            explain: "الضمائر الشخصية الفاعلة في الإيطالية هي io, tu, lui, lei, noi, voi, loro."
         },
         {
             id: "ita2p-1007",
@@ -119,7 +125,8 @@ export const bank: Bank = {
                 "un luogo"
             ],
             answer: 0,
-            explain: "loro يشير إلى أكثر من شخص، ففي النص «I ragazzi (LORO) giocano a calcio». (ص١٤)"
+            page: "14",
+            explain: "loro يشير إلى أكثر من شخص، ففي النص «I ragazzi (LORO) giocano a calcio»."
         },
         {
             id: "ita2p-1008",
@@ -135,7 +142,8 @@ export const bank: Bank = {
                 "si usano solo al plurale"
             ],
             answer: 0,
-            explain: "في الإيطالية لا نكثر من استخدام ضمائر الفاعل، لأن صيغة الفعل توضح من يقوم بالعمل. (ص١٥)"
+            page: "15",
+            explain: "في الإيطالية لا نكثر من استخدام ضمائر الفاعل، لأن صيغة الفعل توضح من يقوم بالعمل."
         },
         {
             id: "ita2p-1009",
@@ -151,7 +159,8 @@ export const bank: Bank = {
                 "perché sono nomi stranieri"
             ],
             answer: 0,
-            explain: "أداة التعريف تفقد حرفها وتأخذ علامة الأبوستروفو عندما يبدأ الاسم بحرف متحرك مثل amico وamica. (ص٢٢)"
+            page: "22",
+            explain: "أداة التعريف تفقد حرفها وتأخذ علامة الأبوستروفو عندما يبدأ الاسم بحرف متحرك مثل amico وamica."
         },
         {
             id: "ita2p-1010",
@@ -167,7 +176,8 @@ export const bank: Bank = {
                 "i amiche"
             ],
             answer: 0,
-            explain: "جمع المؤنث المنتهي بـ -a يصبح -e مع الأداة le: l'amica تصبح le amiche. (ص٢٢)"
+            page: "22",
+            explain: "جمع المؤنث المنتهي بـ -a يصبح -e مع الأداة le: l'amica تصبح le amiche."
         },
         {
             id: "ita2p-1011",
@@ -183,7 +193,8 @@ export const bank: Bank = {
                 "le"
             ],
             answer: 0,
-            explain: "نستخدم lo مع الأسماء المذكرة التي تبدأ بحرف ساكن متبوع بحرف آخر، مثل lo sportivo. (ص٢٢)"
+            page: "22",
+            explain: "نستخدم lo مع الأسماء المذكرة التي تبدأ بحرف ساكن متبوع بحرف آخر، مثل lo sportivo."
         },
         {
             id: "ita2p-1012",
@@ -199,7 +210,8 @@ export const bank: Bank = {
                 "gli amiche"
             ],
             answer: 0,
-            explain: "الأداة gli هي جمع lo وتُستخدم مع الأسماء المذكرة الجمع مثل gli amici. (ص٢٢)"
+            page: "22",
+            explain: "الأداة gli هي جمع lo وتُستخدم مع الأسماء المذكرة الجمع مثل gli amici."
         },
         {
             id: "ita2p-1013",
@@ -215,7 +227,8 @@ export const bank: Bank = {
                 "a chiedere il luogo"
             ],
             answer: 0,
-            explain: "السؤال A che ora؟ يُستخدم لمعرفة موعد اللقاء، وفي الحوار جاء الجواب Alle 4. (ص١٧)"
+            page: "17",
+            explain: "السؤال A che ora؟ يُستخدم لمعرفة موعد اللقاء، وفي الحوار جاء الجواب Alle 4."
         },
         {
             id: "ita2p-1014",
@@ -231,7 +244,8 @@ export const bank: Bank = {
                 "ordinare al ristorante"
             ],
             answer: 0,
-            explain: "العبارة تُستخدم لطلب رأي الآخرين في أمر ما، مثل اختيار موعد الذهاب إلى السينما. (ص١٧)"
+            page: "17",
+            explain: "العبارة تُستخدم لطلب رأي الآخرين في أمر ما، مثل اختيار موعد الذهاب إلى السينما."
         },
         {
             id: "ita2p-1015",
@@ -247,7 +261,8 @@ export const bank: Bank = {
                 "ho"
             ],
             answer: 0,
-            explain: "مع الضمير noi يصبح الفعل avere صيغة abbiamo، كما في نص الدرس. (ص٣٩)"
+            page: "39",
+            explain: "مع الضمير noi يصبح الفعل avere صيغة abbiamo، كما في نص الدرس."
         },
         {
             id: "ita2p-1016",
@@ -263,7 +278,8 @@ export const bank: Bank = {
                 "avete"
             ],
             answer: 0,
-            explain: "مع الفاعل الجمع gli studenti نستخدم hanno. (ص٣٩)"
+            page: "39",
+            explain: "مع الفاعل الجمع gli studenti نستخدم hanno."
         },
         {
             id: "ita2p-1017",
@@ -279,7 +295,8 @@ export const bank: Bank = {
                 "abbiamo"
             ],
             answer: 0,
-            explain: "الفاعل مفرد (Ogni scuola) فيأخذ الفعل الصيغة ha. (ص٣٩)"
+            page: "39",
+            explain: "الفاعل مفرد (Ogni scuola) فيأخذ الفعل الصيغة ha."
         },
         {
             id: "ita2p-1018",
@@ -295,7 +312,8 @@ export const bank: Bank = {
                 "fare"
             ],
             answer: 0,
-            explain: "siamo من تصريف الفعل essere مع الضمير noi. (ص٣٩)"
+            page: "39",
+            explain: "siamo من تصريف الفعل essere مع الضمير noi."
         },
         {
             id: "ita2p-1019",
@@ -311,7 +329,8 @@ export const bank: Bank = {
                 "gli braccia"
             ],
             answer: 0,
-            explain: "il braccio من الأسماء ذات الجمع غير القياسي، وجمعه le braccia بالمؤنث. (ص٣٧)"
+            page: "37",
+            explain: "il braccio من الأسماء ذات الجمع غير القياسي، وجمعه le braccia بالمؤنث."
         },
         {
             id: "ita2p-1020",
@@ -327,7 +346,8 @@ export const bank: Bank = {
                 "gli mani"
             ],
             answer: 0,
-            explain: "la mano مؤنثة وجمعها le mani، وهي من الجموع التي تُكتب بالطريقة نفسها. (ص٣٧)"
+            page: "37",
+            explain: "la mano مؤنثة وجمعها le mani، وهي من الجموع التي تُكتب بالطريقة نفسها."
         },
         {
             id: "ita2p-1021",
@@ -343,7 +363,8 @@ export const bank: Bank = {
                 "lanciare"
             ],
             answer: 0,
-            explain: "من مترادفات allungare في الدرس stendere، أما piegare فهو العكس. (ص٣٤)"
+            page: "34",
+            explain: "من مترادفات allungare في الدرس stendere، أما piegare فهو العكس."
         },
         {
             id: "ita2p-1022",
@@ -359,7 +380,8 @@ export const bank: Bank = {
                 "stringere"
             ],
             answer: 0,
-            explain: "عكس piegare هو allungare أو stendere، كما في جدول المترادفات والأضداد. (ص٣٤)"
+            page: "34",
+            explain: "عكس piegare هو allungare أو stendere، كما في جدول المترادفات والأضداد."
         },
         {
             id: "ita2p-1023",
@@ -375,7 +397,8 @@ export const bank: Bank = {
                 "correre"
             ],
             answer: 0,
-            explain: "من مترادفات prendere في الدرس afferrare، أي يمسك. (ص٣٤)"
+            page: "34",
+            explain: "من مترادفات prendere في الدرس afferrare، أي يمسك."
         },
         {
             id: "ita2p-1024",
@@ -391,7 +414,8 @@ export const bank: Bank = {
                 "stringere"
             ],
             answer: 0,
-            explain: "من مترادفات lanciare في الدرس tirare. (ص٣٤)"
+            page: "34",
+            explain: "من مترادفات lanciare في الدرس tirare."
         },
         {
             id: "ita2p-1025",
@@ -407,7 +431,8 @@ export const bank: Bank = {
                 "la coppa nazionale"
             ],
             answer: 0,
-            explain: "حسب نص الدرس فاز المنتخب النسائي بالميدالية الذهبية في أولمبياد ٢٠٢٤. (ص٣٤)"
+            page: "34",
+            explain: "حسب نص الدرس فاز المنتخب النسائي بالميدالية الذهبية في أولمبياد ٢٠٢٤."
         },
         {
             id: "ita2p-1026",
@@ -423,7 +448,8 @@ export const bank: Bank = {
                 "hanno vinto la coppa europea"
             ],
             answer: 0,
-            explain: "في ٢٠٢٥ فاز المنتخبان النسائي والرجالي ببطولة العالم حسب نص الدرس. (ص٣٤)"
+            page: "34",
+            explain: "في ٢٠٢٥ فاز المنتخبان النسائي والرجالي ببطولة العالم حسب نص الدرس."
         },
         {
             id: "ita2p-1027",
@@ -439,7 +465,8 @@ export const bank: Bank = {
                 "pesce rosso"
             ],
             answer: 0,
-            explain: "tartaruga هي السلحفاة، ومن الحيوانات الأليفة في الدرس أيضًا coniglio وpappagallo. (ص٤٥)"
+            page: "45",
+            explain: "tartaruga هي السلحفاة، ومن الحيوانات الأليفة في الدرس أيضًا coniglio وpappagallo."
         },
         {
             id: "ita2p-1028",
@@ -455,7 +482,8 @@ export const bank: Bank = {
                 "Sara"
             ],
             answer: 0,
-            explain: "الكلب اسمه Lalla، والقطة اسمها Macchia. (ص٤٧)"
+            page: "47",
+            explain: "الكلب اسمه Lalla، والقطة اسمها Macchia."
         },
         {
             id: "ita2p-1029",
@@ -471,7 +499,8 @@ export const bank: Bank = {
                 "Bianca"
             ],
             answer: 0,
-            explain: "القطة اسمها Macchia، وهي قطة رمادية. (ص٤٧)"
+            page: "47",
+            explain: "القطة اسمها Macchia، وهي قطة رمادية."
         },
         {
             id: "ita2p-1030",
@@ -487,7 +516,8 @@ export const bank: Bank = {
                 "rosso"
             ],
             answer: 0,
-            explain: "وصف الدرس الكلب Lalla بأنه cane bianco e marrone. (ص٤٧)"
+            page: "47",
+            explain: "وصف الدرس الكلب Lalla بأنه cane bianco e marrone."
         },
         {
             id: "ita2p-1031",
@@ -503,7 +533,8 @@ export const bank: Bank = {
                 "verde"
             ],
             answer: 0,
-            explain: "وصف الدرس القطة Macchia بأنها gatto grigio. (ص٤٧)"
+            page: "47",
+            explain: "وصف الدرس القطة Macchia بأنها gatto grigio."
         },
         {
             id: "ita2p-1032",
@@ -519,7 +550,8 @@ export const bank: Bank = {
                 "giallo"
             ],
             answer: 0,
-            explain: "pesce rosso أي السمكة الحمراء، ومن الألوان في الدرس verde وblu وgiallo. (ص٤٧)"
+            page: "47",
+            explain: "pesce rosso أي السمكة الحمراء، ومن الألوان في الدرس verde وblu وgiallo."
         },
         {
             id: "ita2p-1033",
@@ -535,7 +567,8 @@ export const bank: Bank = {
                 "bianco"
             ],
             answer: 0,
-            explain: "وصف الدرس السلحفاة بأنها verde أي خضراء. (ص٤٧)"
+            page: "47",
+            explain: "وصف الدرس السلحفاة بأنها verde أي خضراء."
         },
         {
             id: "ita2p-1034",
@@ -551,7 +584,8 @@ export const bank: Bank = {
                 "gli fiore"
             ],
             answer: 0,
-            explain: "الأسماء المذكرة المنتهية بـ -e تصبح -i في الجمع مع الأداة i: il fiore تصبح i fiori. (ص٤٨)"
+            page: "48",
+            explain: "الأسماء المذكرة المنتهية بـ -e تصبح -i في الجمع مع الأداة i: il fiore تصبح i fiori."
         },
         {
             id: "ita2p-1035",
@@ -567,7 +601,8 @@ export const bank: Bank = {
                 "Gli notti"
             ],
             answer: 0,
-            explain: "la notte اسم مؤنث ينتهي بـ -e وجمعه le notti، ويطابقه الوصف buie. (ص٤٨)"
+            page: "48",
+            explain: "la notte اسم مؤنث ينتهي بـ -e وجمعه le notti، ويطابقه الوصف buie."
         },
         {
             id: "ita2p-1036",
@@ -583,7 +618,8 @@ export const bank: Bank = {
                 "Gli cani"
             ],
             answer: 0,
-            explain: "il cane اسم مذكر ينتهي بـ -e وجمعه i cani، ويطابقه الوصف tranquilli. (ص٤٨)"
+            page: "48",
+            explain: "il cane اسم مذكر ينتهي بـ -e وجمعه i cani، ويطابقه الوصف tranquilli."
         },
         {
             id: "ita2p-1037",
@@ -599,7 +635,8 @@ export const bank: Bank = {
                 "dovere"
             ],
             answer: 0,
-            explain: "mio وtuo وsuo من صفات الملكية في الإيطالية، ووردت في أهداف الوحدة. (ص٤٤)"
+            page: "44",
+            explain: "mio وtuo وsuo من صفات الملكية في الإيطالية، ووردت في أهداف الوحدة."
         },
         {
             id: "ita2p-1038",
@@ -615,7 +652,8 @@ export const bank: Bank = {
                 "aggettivo"
             ],
             answer: 0,
-            explain: "dovere من الأفعال الناقصة (modali) التي تُصرَّف مع أفعال أخرى، كما ورد في أهداف الوحدة. (ص٤٤)"
+            page: "44",
+            explain: "dovere من الأفعال الناقصة (modali) التي تُصرَّف مع أفعال أخرى، كما ورد في أهداف الوحدة."
         },
         {
             id: "ita2p-1039",
@@ -631,7 +669,8 @@ export const bank: Bank = {
                 "il panettiere"
             ],
             answer: 0,
-            explain: "في حوار الدرس يجب أن تذهب Sara إلى الطبيب البيطري veterinario لأن حيوانها مريض. (ص٤٦)"
+            page: "46",
+            explain: "في حوار الدرس يجب أن تذهب Sara إلى الطبيب البيطري veterinario لأن حيوانها مريض."
         },
         {
             id: "ita2p-2001",
@@ -647,7 +686,8 @@ export const bank: Bank = {
                 "dal fruttivendolo"
             ],
             answer: 0,
-            explain: "panetteria هي مكان بيع الخبز pane، ومن أماكن الشراء في الدرس أيضًا pasticceria وcartoleria. (ص٥٩)"
+            page: "59",
+            explain: "panetteria هي مكان بيع الخبز pane، ومن أماكن الشراء في الدرس أيضًا pasticceria وcartoleria."
         },
         {
             id: "ita2p-2002",
@@ -663,7 +703,8 @@ export const bank: Bank = {
                 "pane e pizza"
             ],
             answer: 0,
-            explain: "في pasticceria نشتري الكعك والحلويات torte e dolci، أما quaderni وpenne فمن المكتبة. (ص٦٠)"
+            page: "60",
+            explain: "في pasticceria نشتري الكعك والحلويات torte e dolci، أما quaderni وpenne فمن المكتبة."
         },
         {
             id: "ita2p-2003",
@@ -679,7 +720,8 @@ export const bank: Bank = {
                 "carne e pesce"
             ],
             answer: 0,
-            explain: "cartoleria هي المكتبة التي نجد فيها الكراسات والأقلام. (ص٦٠)"
+            page: "60",
+            explain: "cartoleria هي المكتبة التي نجد فيها الكراسات والأقلام."
         },
         {
             id: "ita2p-2004",
@@ -695,7 +737,8 @@ export const bank: Bank = {
                 "torte e dolci"
             ],
             answer: 0,
-            explain: "fruttivendolo بائع الخضار والفاكهة، فنشتري منه verdura e frutta. (ص٦٠)"
+            page: "60",
+            explain: "fruttivendolo بائع الخضار والفاكهة، فنشتري منه verdura e frutta."
         },
         {
             id: "ita2p-2005",
@@ -711,7 +754,8 @@ export const bank: Bank = {
                 "dalle 13:00 alle 15:30"
             ],
             answer: 0,
-            explain: "حسب النص تفتح المتاجر عادة من الثامنة صباحًا حتى الثانية عشرة والنصف، ثم تعود بعد الظهر. (ص٦٠)"
+            page: "60",
+            explain: "حسب النص تفتح المتاجر عادة من الثامنة صباحًا حتى الثانية عشرة والنصف، ثم تعود بعد الظهر."
         },
         {
             id: "ita2p-2006",
@@ -727,7 +771,8 @@ export const bank: Bank = {
                 "dalle 13:00 alle 15:30"
             ],
             answer: 0,
-            explain: "السوبر ماركت يبقى مفتوحًا طوال اليوم من التاسعة صباحًا حتى التاسعة مساءً من الاثنين إلى السبت. (ص٦٠)"
+            page: "60",
+            explain: "السوبر ماركت يبقى مفتوحًا طوال اليوم من التاسعة صباحًا حتى التاسعة مساءً من الاثنين إلى السبت."
         },
         {
             id: "ita2p-2007",
@@ -743,7 +788,8 @@ export const bank: Bank = {
                 "di venerdì"
             ],
             answer: 0,
-            explain: "البنوك والبريد والمكاتب العامة مفتوحة صباحًا حتى السبت، لكنها مغلقة دائمًا يوم الأحد. (ص٦٠)"
+            page: "60",
+            explain: "البنوك والبريد والمكاتب العامة مفتوحة صباحًا حتى السبت، لكنها مغلقة دائمًا يوم الأحد."
         },
         {
             id: "ita2p-2008",
@@ -759,7 +805,8 @@ export const bank: Bank = {
                 "aggettivi"
             ],
             answer: 0,
-            explain: "alzarsi وsvegliarsi من الأفعال الانعكاسية (riflessivi) التي تأخذ ضميرًا مع الفعل. (ص٥٨)"
+            page: "58",
+            explain: "alzarsi وsvegliarsi من الأفعال الانعكاسية (riflessivi) التي تأخذ ضميرًا مع الفعل."
         },
         {
             id: "ita2p-2009",
@@ -775,7 +822,8 @@ export const bank: Bank = {
                 "nomi"
             ],
             answer: 0,
-            explain: "andare وvenire من الأفعال الشاذة (irregolari) في الوحدة الرابعة. (ص٥٨)"
+            page: "58",
+            explain: "andare وvenire من الأفعال الشاذة (irregolari) في الوحدة الرابعة."
         },
         {
             id: "ita2p-2010",
@@ -791,7 +839,8 @@ export const bank: Bank = {
                 "dalle"
             ],
             answer: 0,
-            explain: "مع الاسم المؤنث scuola نستخدم الأداة المركبة alla من a + la. (ص٥٨)"
+            page: "58",
+            explain: "مع الاسم المؤنث scuola نستخدم الأداة المركبة alla من a + la."
         },
         {
             id: "ita2p-2011",
@@ -807,7 +856,8 @@ export const bank: Bank = {
                 "del / allo"
             ],
             answer: 0,
-            explain: "للتعبير عن فترة زمنية نستخدم dalle ... alle ... أي من ... إلى .... (ص٥٨)"
+            page: "58",
+            explain: "للتعبير عن فترة زمنية نستخدم dalle ... alle ... أي من ... إلى ...."
         },
         {
             id: "ita2p-2012",
@@ -823,7 +873,8 @@ export const bank: Bank = {
                 "il pomeriggio"
             ],
             answer: 0,
-            explain: "fine settimana تعني نهاية الأسبوع، أي يومي السبت والأحد. (ص٦١)"
+            page: "61",
+            explain: "fine settimana تعني نهاية الأسبوع، أي يومي السبت والأحد."
         },
         {
             id: "ita2p-2013",
@@ -839,7 +890,8 @@ export const bank: Bank = {
                 "un ambiente secco senza alberi"
             ],
             answer: 0,
-            explain: "isola هي أرض يحيط بها البحر من كل الجهات، أما الأرض التي يحيط بها البحر من ثلاثة جهات فهي penisola. (ص٧٦)"
+            page: "76",
+            explain: "isola هي أرض يحيط بها البحر من كل الجهات، أما الأرض التي يحيط بها البحر من ثلاثة جهات فهي penisola."
         },
         {
             id: "ita2p-2014",
@@ -855,7 +907,8 @@ export const bank: Bank = {
                 "un grande insieme di acqua salata"
             ],
             answer: 0,
-            explain: "penisola هي أرض يحيط بها البحر من ثلاثة جهات، وإيطاليا نفسها شبه جزيرة. (ص٧٦)"
+            page: "76",
+            explain: "penisola هي أرض يحيط بها البحر من ثلاثة جهات، وإيطاليا نفسها شبه جزيرة."
         },
         {
             id: "ita2p-2015",
@@ -871,7 +924,8 @@ export const bank: Bank = {
                 "un ambiente secco con molto vento"
             ],
             answer: 0,
-            explain: "fiume هو مجرى مائي طويل مستمر، وmare هو المسطح الكبير من المياه المالحة. (ص٧٦)"
+            page: "76",
+            explain: "fiume هو مجرى مائي طويل مستمر، وmare هو المسطح الكبير من المياه المالحة."
         },
         {
             id: "ita2p-2016",
@@ -887,7 +941,8 @@ export const bank: Bank = {
                 "pianura"
             ],
             answer: 0,
-            explain: "إيطاليا شبه جزيرة طويلة على شكل حذاء طويل (stivale) كما في نص الدرس. (ص٧٦)"
+            page: "76",
+            explain: "إيطاليا شبه جزيرة طويلة على شكل حذاء طويل (stivale) كما في نص الدرس."
         },
         {
             id: "ita2p-2017",
@@ -903,7 +958,8 @@ export const bank: Bank = {
                 "Alpi e Appennini"
             ],
             answer: 0,
-            explain: "إيطاليا تشمل جزيرتين كبيرتين هما سردينيا وصقلية، وجزرًا أصغر مثل كابري وإلبا. (ص٧٦)"
+            page: "76",
+            explain: "إيطاليا تشمل جزيرتين كبيرتين هما سردينيا وصقلية، وجزرًا أصغر مثل كابري وإلبا."
         },
         {
             id: "ita2p-2018",
@@ -919,7 +975,8 @@ export const bank: Bank = {
                 "il Tevere"
             ],
             answer: 0,
-            explain: "في الشمال توجد جبال الألب le Alpi التي تفصل إيطاليا عن الدول المجاورة. (ص٧٦)"
+            page: "76",
+            explain: "في الشمال توجد جبال الألب le Alpi التي تفصل إيطاليا عن الدول المجاورة."
         },
         {
             id: "ita2p-2019",
@@ -935,7 +992,8 @@ export const bank: Bank = {
                 "il Nilo"
             ],
             answer: 0,
-            explain: "أطول نهر في إيطاليا هو بو il Po الذي يجري في سهل باديانا. (ص٧٦)"
+            page: "76",
+            explain: "أطول نهر في إيطاليا هو بو il Po الذي يجري في سهل باديانا."
         },
         {
             id: "ita2p-2020",
@@ -951,7 +1009,8 @@ export const bank: Bank = {
                 "Sì, in Sicilia"
             ],
             answer: 0,
-            explain: "ينتهي نص الدرس بعبارة «In Italia non ci sono deserti» أي لا توجد صحارى في إيطاليا. (ص٧٦)"
+            page: "76",
+            explain: "ينتهي نص الدرس بعبارة «In Italia non ci sono deserti» أي لا توجد صحارى في إيطاليا."
         },
         {
             id: "ita2p-2021",
@@ -967,7 +1026,8 @@ export const bank: Bank = {
                 "molto ... e"
             ],
             answer: 0,
-            explain: "صيغة المقارنة بالأكثر تكون بـ più ... di، أما المقارنة بالأقل فتكون بـ meno ... di. (ص٧٤)"
+            page: "74",
+            explain: "صيغة المقارنة بالأكثر تكون بـ più ... di، أما المقارنة بالأقل فتكون بـ meno ... di."
         },
         {
             id: "ita2p-2022",
@@ -983,7 +1043,8 @@ export const bank: Bank = {
                 "qui, là, vicino, lontano"
             ],
             answer: 0,
-            explain: "الجهات الأصلية هي nord وsud وovest وest، وهي من مفردات الدرس. (ص٧٤)"
+            page: "74",
+            explain: "الجهات الأصلية هي nord وsud وovest وest، وهي من مفردات الدرس."
         },
         {
             id: "ita2p-2023",
@@ -999,7 +1060,8 @@ export const bank: Bank = {
                 "verbi riflessivi"
             ],
             answer: 0,
-            explain: "sopra وsotto وdavanti وdietro من ظروف المكان (avverbi di luogo) في الوحدة الخامسة. (ص٧٤)"
+            page: "74",
+            explain: "sopra وsotto وdavanti وdietro من ظروف المكان (avverbi di luogo) في الوحدة الخامسة."
         },
         {
             id: "ita2p-2024",
@@ -1015,7 +1077,8 @@ export const bank: Bank = {
                 "restare"
             ],
             answer: 0,
-            explain: "preferire من الأفعال التي تضيف -isc في التصريف، أما pagare وspiegare فمن أفعال -gare. (ص٧٤)"
+            page: "74",
+            explain: "preferire من الأفعال التي تضيف -isc في التصريف، أما pagare وspiegare فمن أفعال -gare."
         },
         {
             id: "ita2p-2025",
@@ -1031,7 +1094,8 @@ export const bank: Bank = {
                 "la carne"
             ],
             answer: 0,
-            explain: "حسب نص الدرس الباستا هي الطعام الإيطالي الأكثر شعبية مع البيتزا. (ص٩٢)"
+            page: "92",
+            explain: "حسب نص الدرس الباستا هي الطعام الإيطالي الأكثر شعبية مع البيتزا."
         },
         {
             id: "ita2p-2026",
@@ -1047,7 +1111,8 @@ export const bank: Bank = {
                 "risotto"
             ],
             answer: 0,
-            explain: "الباستا الطويلة مثل spaghetti، أما القصيرة مثل penne. (ص٩٢)"
+            page: "92",
+            explain: "الباستا الطويلة مثل spaghetti، أما القصيرة مثل penne."
         },
         {
             id: "ita2p-2027",
@@ -1063,7 +1128,8 @@ export const bank: Bank = {
                 "con la mozzarella"
             ],
             answer: 0,
-            explain: "الريزوتو على طريقة ميلانو يُعد بالزعفران zafferano حسب نص الدرس. (ص٩٢)"
+            page: "92",
+            explain: "الريزوتو على طريقة ميلانو يُعد بالزعفران zafferano حسب نص الدرس."
         },
         {
             id: "ita2p-2028",
@@ -1079,7 +1145,8 @@ export const bank: Bank = {
                 "solo pane"
             ],
             answer: 0,
-            explain: "الطبق الثاني يكون عادة باللحم أو السمك مع الخضار أو البطاطس. (ص٩٢)"
+            page: "92",
+            explain: "الطبق الثاني يكون عادة باللحم أو السمك مع الخضار أو البطاطس."
         },
         {
             id: "ita2p-2029",
@@ -1095,7 +1162,8 @@ export const bank: Bank = {
                 "pizza e lasagna"
             ],
             answer: 0,
-            explain: "من الحلويات الإيطالية المذكورة في النص tiramisù وcannoli وstrudel وcantucci. (ص٩٢)"
+            page: "92",
+            explain: "من الحلويات الإيطالية المذكورة في النص tiramisù وcannoli وstrudel وcantucci."
         },
         {
             id: "ita2p-2030",
@@ -1111,7 +1179,8 @@ export const bank: Bank = {
                 "aranciata"
             ],
             answer: 0,
-            explain: "في الفطور يشرب الإيطاليون الحليب أو القهوة أو الشاي مع البسكويت أو الكورنيتو. (ص٩٢)"
+            page: "92",
+            explain: "في الفطور يشرب الإيطاليون الحليب أو القهوة أو الشاي مع البسكويت أو الكورنيتو."
         },
         {
             id: "ita2p-2031",
@@ -1127,7 +1196,8 @@ export const bank: Bank = {
                 "solo la frutta"
             ],
             answer: 0,
-            explain: "يتناول الطلاب في الغداء طبقًا أول وثانيًا مع contorno، أي طبق جانبي من السلطة أو الخضار. (ص٩٢)"
+            page: "92",
+            explain: "يتناول الطلاب في الغداء طبقًا أول وثانيًا مع contorno، أي طبق جانبي من السلطة أو الخضار."
         },
         {
             id: "ita2p-2032",
@@ -1143,7 +1213,8 @@ export const bank: Bank = {
                 "una bevanda"
             ],
             answer: 0,
-            explain: "حسب ملاحظة أسفل صفحة الدرس، contorno هو السلطة أو الخضار التي تُقدَّم مع الطبق الثاني. (ص٩٢)"
+            page: "92",
+            explain: "حسب ملاحظة أسفل صفحة الدرس، contorno هو السلطة أو الخضار التي تُقدَّم مع الطبق الثاني."
         },
         {
             id: "ita2p-2033",
@@ -1159,7 +1230,8 @@ export const bank: Bank = {
                 "solo la colazione"
             ],
             answer: 0,
-            explain: "في المساء تتناول الأسرة الباستا أو الأرز ثم اللحم أو السمك، حسب نص الدرس. (ص٩٢)"
+            page: "92",
+            explain: "في المساء تتناول الأسرة الباستا أو الأرز ثم اللحم أو السمك، حسب نص الدرس."
         },
         {
             id: "ita2p-2034",
@@ -1175,7 +1247,8 @@ export const bank: Bank = {
                 "per fare una domanda sul tempo"
             ],
             answer: 0,
-            explain: "vorrei صيغة شرطية تُستخدم للتأدب عند الطلب أو الطلب في المطعم. (ص٩٥)"
+            page: "95",
+            explain: "vorrei صيغة شرطية تُستخدم للتأدب عند الطلب أو الطلب في المطعم."
         },
         {
             id: "ita2p-2035",
@@ -1191,7 +1264,8 @@ export const bank: Bank = {
                 "la negazione"
             ],
             answer: 0,
-            explain: "التركيب andare a + مصدر يعبر عن الغاية أو الهدف، مثل andiamo a mangiare la pizza. (ص٩٠)"
+            page: "90",
+            explain: "التركيب andare a + مصدر يعبر عن الغاية أو الهدف، مثل andiamo a mangiare la pizza."
         },
         {
             id: "ita2p-2036",
@@ -1207,7 +1281,8 @@ export const bank: Bank = {
                 "risotto alla milanese"
             ],
             answer: 0,
-            explain: "من الأطباق المصورة في الدرس pizza margherita إلى جانب penne وlasagna وrisotto. (ص٩١)"
+            page: "91",
+            explain: "من الأطباق المصورة في الدرس pizza margherita إلى جانب penne وlasagna وrisotto."
         },
         {
             id: "ita2p-3001",
@@ -1223,7 +1298,8 @@ export const bank: Bank = {
                 "gelato"
             ],
             answer: 0,
-            explain: "maglione من الملابس، وهو من أسماء الملابس في أهداف الوحدة مع pantaloni وmaglietta. (ص١٠٤)"
+            page: "104",
+            explain: "maglione من الملابس، وهو من أسماء الملابس في أهداف الوحدة مع pantaloni وmaglietta."
         },
         {
             id: "ita2p-3002",
@@ -1239,7 +1315,8 @@ export const bank: Bank = {
                 "un paio di scarpe"
             ],
             answer: 0,
-            explain: "a maniche lunghe تعني بأكمام طويلة، وهي من أوصاف الملابس في الدرس. (ص١٠٥)"
+            page: "105",
+            explain: "a maniche lunghe تعني بأكمام طويلة، وهي من أوصاف الملابس في الدرس."
         },
         {
             id: "ita2p-3003",
@@ -1255,7 +1332,8 @@ export const bank: Bank = {
                 "nero"
             ],
             answer: 0,
-            explain: "الصفة تتبع الاسم في الجنس والعدد: scarpe مؤنث جمع فتأخذ nere. (ص١٠٤)"
+            page: "104",
+            explain: "الصفة تتبع الاسم في الجنس والعدد: scarpe مؤنث جمع فتأخذ nere."
         },
         {
             id: "ita2p-3004",
@@ -1271,7 +1349,8 @@ export const bank: Bank = {
                 "rossa"
             ],
             answer: 0,
-            explain: "libri مذكر جمع، فتأخذ الصفة rossi كما في مثال الدرس. (ص١٠٤)"
+            page: "104",
+            explain: "libri مذكر جمع، فتأخذ الصفة rossi كما في مثال الدرس."
         },
         {
             id: "ita2p-3005",
@@ -1287,7 +1366,8 @@ export const bank: Bank = {
                 "quelle"
             ],
             answer: 0,
-            explain: "من أسماء الإشارة في الدرس: quello للمذكر المفرد وquella للمؤنث المفرد. (ص١٠٤)"
+            page: "104",
+            explain: "من أسماء الإشارة في الدرس: quello للمذكر المفرد وquella للمؤنث المفرد."
         },
         {
             id: "ita2p-3006",
@@ -1303,7 +1383,8 @@ export const bank: Bank = {
                 "quello"
             ],
             answer: 0,
-            explain: "quelli للمذكر الجمع وquelle للمؤنث الجمع، حسب ما ورد في الوحدة. (ص١٠٤)"
+            page: "104",
+            explain: "quelli للمذكر الجمع وquelle للمؤنث الجمع، حسب ما ورد في الوحدة."
         },
         {
             id: "ita2p-3007",
@@ -1319,7 +1400,8 @@ export const bank: Bank = {
                 "aggettivi"
             ],
             answer: 0,
-            explain: "mettersi وcambiarsi من الأفعال الانعكاسية (riflessivi) التي تُستخدم مع الملابس. (ص١٠٤)"
+            page: "104",
+            explain: "mettersi وcambiarsi من الأفعال الانعكاسية (riflessivi) التي تُستخدم مع الملابس."
         },
         {
             id: "ita2p-3008",
@@ -1335,7 +1417,8 @@ export const bank: Bank = {
                 "il meteo"
             ],
             answer: 0,
-            explain: "في متجر الملابس نسأل عن المقاس (taglia) والسعر، وهذا من أهداف الوحدة. (ص١٠٤)"
+            page: "104",
+            explain: "في متجر الملابس نسأل عن المقاس (taglia) والسعر، وهذا من أهداف الوحدة."
         },
         {
             id: "ita2p-3009",
@@ -1351,7 +1434,8 @@ export const bank: Bank = {
                 "il negozio"
             ],
             answer: 0,
-            explain: "taglia تعني المقاس، وفي الحوار ذُكرت taglia M للمقاس المتوسط. (ص١٠٦)"
+            page: "106",
+            explain: "taglia تعني المقاس، وفي الحوار ذُكرت taglia M للمقاس المتوسط."
         },
         {
             id: "ita2p-3010",
@@ -1367,7 +1451,8 @@ export const bank: Bank = {
                 "per chiedere l'ora"
             ],
             answer: 0,
-            explain: "Quanto costa؟ سؤال عن السعر، كما ورد في الدرس. (ص١١٢)"
+            page: "112",
+            explain: "Quanto costa؟ سؤال عن السعر، كما ورد في الدرس."
         },
         {
             id: "ita2p-3011",
@@ -1383,7 +1468,8 @@ export const bank: Bank = {
                 "felpa"
             ],
             answer: 0,
-            explain: "azzurro من الألوان في الدرس مع giallo وviola وblu وnero وverde. (ص١٠٧)"
+            page: "107",
+            explain: "azzurro من الألوان في الدرس مع giallo وviola وblu وnero وverde."
         },
         {
             id: "ita2p-3012",
@@ -1399,7 +1485,8 @@ export const bank: Bank = {
                 "Mi piaci"
             ],
             answer: 0,
-            explain: "مع الجمع نستخدم Mi piacciono، كما في مثال الدرس. (ص١٠٧)"
+            page: "107",
+            explain: "مع الجمع نستخدم Mi piacciono، كما في مثال الدرس."
         },
         {
             id: "ita2p-3013",
@@ -1415,7 +1502,8 @@ export const bank: Bank = {
                 "attrici"
             ],
             answer: 0,
-            explain: "مؤنث attore هو attrice، كما في قائمة المهن في الدرس. (ص١١٩)"
+            page: "119",
+            explain: "مؤنث attore هو attrice، كما في قائمة المهن في الدرس."
         },
         {
             id: "ita2p-3014",
@@ -1431,7 +1519,8 @@ export const bank: Bank = {
                 "dottori"
             ],
             answer: 0,
-            explain: "مؤنث dottore هو dottoressa، ووردت في قائمة المهن. (ص١١٩)"
+            page: "119",
+            explain: "مؤنث dottore هو dottoressa، ووردت في قائمة المهن."
         },
         {
             id: "ita2p-3015",
@@ -1447,7 +1536,8 @@ export const bank: Bank = {
                 "calciatori"
             ],
             answer: 0,
-            explain: "مؤنث calciatore هو calciatrice، ومعه في القائمة sportiva وcantante. (ص١١٩)"
+            page: "119",
+            explain: "مؤنث calciatore هو calciatrice، ومعه في القائمة sportiva وcantante."
         },
         {
             id: "ita2p-3016",
@@ -1463,7 +1553,8 @@ export const bank: Bank = {
                 "con gli avverbi"
             ],
             answer: 0,
-            explain: "نقول mi piace مع المفرد وmi piacciono مع الجمع: mi piace la pasta / mi piacciono gli spaghetti. (ص١١٨)"
+            page: "118",
+            explain: "نقول mi piace مع المفرد وmi piacciono مع الجمع: mi piace la pasta / mi piacciono gli spaghetti."
         },
         {
             id: "ita2p-3017",
@@ -1479,7 +1570,8 @@ export const bank: Bank = {
                 "a Napoli"
             ],
             answer: 0,
-            explain: "حسب نص الدرس نشأت الفرقة في مدينة بيرغامو في شمال إيطاليا. (ص١٢٣)"
+            page: "123",
+            explain: "حسب نص الدرس نشأت الفرقة في مدينة بيرغامو في شمال إيطاليا."
         },
         {
             id: "ita2p-3018",
@@ -1495,7 +1587,8 @@ export const bank: Bank = {
                 "Mahmood"
             ],
             answer: 0,
-            explain: "مغني الفرقة اسمه Riccardo، والفرقة تتكون من ستة أصدقاء. (ص١٢٣)"
+            page: "123",
+            explain: "مغني الفرقة اسمه Riccardo، والفرقة تتكون من ستة أصدقاء."
         },
         {
             id: "ita2p-3019",
@@ -1511,7 +1604,8 @@ export const bank: Bank = {
                 "La vita è bella"
             ],
             answer: 0,
-            explain: "من أشهر أغانيهم Ringo Starr حسب نص الدرس. (ص١٢٣)"
+            page: "123",
+            explain: "من أشهر أغانيهم Ringo Starr حسب نص الدرس."
         },
         {
             id: "ita2p-3020",
@@ -1527,7 +1621,8 @@ export const bank: Bank = {
                 "Jannik Sinner"
             ],
             answer: 0,
-            explain: "فاز محمود بمهرجان سان ريمو ٢٠١٩ بأغنية Soldi, soldi. (ص١٢٣)"
+            page: "123",
+            explain: "فاز محمود بمهرجان سان ريمو ٢٠١٩ بأغنية Soldi, soldi."
         },
         {
             id: "ita2p-3021",
@@ -1543,7 +1638,8 @@ export const bank: Bank = {
                 "spagnola"
             ],
             answer: 0,
-            explain: "والد محمود مصري، وهو ما ذكره نص الدرس عن أصوله. (ص١٢٣)"
+            page: "123",
+            explain: "والد محمود مصري، وهو ما ذكره نص الدرس عن أصوله."
         },
         {
             id: "ita2p-3022",
@@ -1559,7 +1655,8 @@ export const bank: Bank = {
                 "Sinner"
             ],
             answer: 0,
-            explain: "فازت جورجيا بمهرجان سان ريمو ١٩٩٥ بأغنية Come saprei. (ص١٢٣)"
+            page: "123",
+            explain: "فازت جورجيا بمهرجان سان ريمو ١٩٩٥ بأغنية Come saprei."
         },
         {
             id: "ita2p-3023",
@@ -1575,7 +1672,8 @@ export const bank: Bank = {
                 "cambiando la desinenza in -mente"
             ],
             answer: 0,
-            explain: "صيغة التفضيل المطلق تُكوَّن بإضافة -issimo أو -issima، مثل famosissimo وbellissima. (ص١٢٤)"
+            page: "124",
+            explain: "صيغة التفضيل المطلق تُكوَّن بإضافة -issimo أو -issima، مثل famosissimo وbellissima."
         },
         {
             id: "ita2p-3024",
@@ -1591,7 +1689,8 @@ export const bank: Bank = {
                 "pronomi"
             ],
             answer: 0,
-            explain: "anche وinvece من أدوات الربط (congiunzioni) في الوحدة الثامنة، وpoco وmolto ظرفا كمية. (ص١١٨)"
+            page: "118",
+            explain: "anche وinvece من أدوات الربط (congiunzioni) في الوحدة الثامنة، وpoco وmolto ظرفا كمية."
         }
     ]
 };

@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "halb acht"
             ],
             answer: 0,
-            explain: "الكتاب يعطي ٧:٠٤ Uhr بمعنى kurz nach sieben، أي بعد السابعة بقليل. (ص١٠)"
+            page: "10",
+            explain: "الكتاب يعطي ٧:٠٤ Uhr بمعنى kurz nach sieben، أي بعد السابعة بقليل."
         },
         {
             id: "de2s-1002",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "vierzehn Uhr fünfzehn"
             ],
             answer: 0,
-            explain: "الوقت الرسمي يُقرأ بالساعات والدقائق: vierzehn Uhr fünfundvierzig، أما Viertel vor drei فهي الصيغة غير الرسمية. (ص١٤)"
+            page: "14",
+            explain: "الوقت الرسمي يُقرأ بالساعات والدقائق: vierzehn Uhr fünfundvierzig، أما Viertel vor drei فهي الصيغة غير الرسمية."
         },
         {
             id: "de2s-1003",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "3:15"
             ],
             answer: 0,
-            explain: "في الألمانية halb drei تعني الثانية والنصف، أي ١٤:٣٠ Uhr في التوقيت الرسمي. (ص١٤)"
+            page: "14",
+            explain: "في الألمانية halb drei تعني الثانية والنصف، أي ١٤:٣٠ Uhr في التوقيت الرسمي."
         },
         {
             id: "de2s-1004",
@@ -71,7 +74,8 @@ export const bank: Bank = {
                 "räumen"
             ],
             answer: 0,
-            explain: "الفعل aufräumen فعل منفصل، ومع ich يصبح räume ويبقى auf في نهاية الجملة. (ص١١)"
+            page: "11",
+            explain: "الفعل aufräumen فعل منفصل، ومع ich يصبح räume ويبقى auf في نهاية الجملة."
         },
         {
             id: "de2s-1005",
@@ -87,7 +91,8 @@ export const bank: Bank = {
                 "stehen"
             ],
             answer: 0,
-            explain: "الفعل aufstehen منفصل: Anton steht früh auf، والجزء auf في آخر الجملة. (ص١١)"
+            page: "11",
+            explain: "الفعل aufstehen منفصل: Anton steht früh auf، والجزء auf في آخر الجملة."
         },
         {
             id: "de2s-1006",
@@ -103,7 +108,8 @@ export const bank: Bank = {
                 "aus"
             ],
             answer: 0,
-            explain: "الفعل einkaufen منفصل، فيأتي الجزء ein في نهاية الجملة: Timo kauft im Supermarkt ein. (ص١١)"
+            page: "11",
+            explain: "الفعل einkaufen منفصل، فيأتي الجزء ein في نهاية الجملة: Timo kauft im Supermarkt ein."
         },
         {
             id: "de2s-1007",
@@ -119,7 +125,8 @@ export const bank: Bank = {
                 "fernsehen"
             ],
             answer: 0,
-            explain: "الفعل fernsehen منفصل: مع er/sie يصبح sieht، ويأتي fern في النهاية. (ص١١)"
+            page: "11",
+            explain: "الفعل fernsehen منفصل: مع er/sie يصبح sieht، ويأتي fern في النهاية."
         },
         {
             id: "de2s-1008",
@@ -135,7 +142,8 @@ export const bank: Bank = {
                 "von"
             ],
             answer: 0,
-            explain: "مع الساعة نستخدم um: um acht Uhr، أما مع اليوم فـ am ومع الوقت الممتد von ... bis. (ص١٥)"
+            page: "15",
+            explain: "مع الساعة نستخدم um: um acht Uhr، أما مع اليوم فـ am ومع الوقت الممتد von ... bis."
         },
         {
             id: "de2s-1009",
@@ -151,7 +159,8 @@ export const bank: Bank = {
                 "an"
             ],
             answer: 0,
-            explain: "مع أوقات اليوم نستخدم am: am Morgen, am Abend، والاستثناء الوحيد in der Nacht. (ص١٥)"
+            page: "15",
+            explain: "مع أوقات اليوم نستخدم am: am Morgen, am Abend، والاستثناء الوحيد in der Nacht."
         },
         {
             id: "de2s-1010",
@@ -167,7 +176,8 @@ export const bank: Bank = {
                 "gehört"
             ],
             answer: 0,
-            explain: "عندما تبدأ الجملة بظرف الوقت يبقى الفعل في الموضع الثاني: Am Morgen hört Robert Musik. (ص١٣)"
+            page: "13",
+            explain: "عندما تبدأ الجملة بظرف الوقت يبقى الفعل في الموضع الثاني: Am Morgen hört Robert Musik."
         },
         {
             id: "de2s-1011",
@@ -183,7 +193,8 @@ export const bank: Bank = {
                 "arbeiten"
             ],
             answer: 0,
-            explain: "مع du يأخذ الفعل arbeiten الصيغة arbeitest لأنه ينتهي بـ t. (ص١٥)"
+            page: "15",
+            explain: "مع du يأخذ الفعل arbeiten الصيغة arbeitest لأنه ينتهي بـ t."
         },
         {
             id: "de2s-1012",
@@ -199,7 +210,8 @@ export const bank: Bank = {
                 "der Morgen"
             ],
             answer: 0,
-            explain: "ترتيب أوقات اليوم في الدرس: am Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend, in der Nacht. (ص١٣)"
+            page: "13",
+            explain: "ترتيب أوقات اليوم في الدرس: am Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend, in der Nacht."
         },
         {
             id: "de2s-1013",
@@ -215,7 +227,8 @@ export const bank: Bank = {
                 "vor"
             ],
             answer: 0,
-            explain: "للتعبير عن فترة زمنية نستخدم von ... bis: von Montag bis Freitag. (ص١٢)"
+            page: "12",
+            explain: "للتعبير عن فترة زمنية نستخدم von ... bis: von Montag bis Freitag."
         },
         {
             id: "de2s-1014",
@@ -231,7 +244,8 @@ export const bank: Bank = {
                 "Die Praxis ist am Samstag und Sonntag offen."
             ],
             answer: 0,
-            explain: "Öffnungszeiten تُقرأ من ... bis، أي من الثامنة والنصف صباحًا إلى الرابعة والنصف عصرًا. (ص١٤)"
+            page: "14",
+            explain: "Öffnungszeiten تُقرأ من ... bis، أي من الثامنة والنصف صباحًا إلى الرابعة والنصف عصرًا."
         },
         {
             id: "de2s-1015",
@@ -247,7 +261,8 @@ export const bank: Bank = {
                 "haben"
             ],
             answer: 0,
-            explain: "التعبير عن الدرجات في الدرس: Es sind ٢٥ Grad، أما الجملة الوصفية فهي Es ist warm. (ص٢٠)"
+            page: "20",
+            explain: "التعبير عن الدرجات في الدرس: Es sind ٢٥ Grad، أما الجملة الوصفية فهي Es ist warm."
         },
         {
             id: "de2s-1016",
@@ -263,7 +278,8 @@ export const bank: Bank = {
                 "ist"
             ],
             answer: 0,
-            explain: "وصف الطقس: Die Sonne scheint، وEs regnet، وEs schneit. (ص٢٠)"
+            page: "20",
+            explain: "وصف الطقس: Die Sonne scheint، وEs regnet، وEs schneit."
         },
         {
             id: "de2s-1017",
@@ -279,7 +295,8 @@ export const bank: Bank = {
                 "der Sommer"
             ],
             answer: 0,
-            explain: "ترتيب الفصول: der Frühling, der Sommer, der Herbst, der Winter. (ص٢٠)"
+            page: "20",
+            explain: "ترتيب الفصول: der Frühling, der Sommer, der Herbst, der Winter."
         },
         {
             id: "de2s-1018",
@@ -295,7 +312,8 @@ export const bank: Bank = {
                 "der Westen"
             ],
             answer: 0,
-            explain: "الجهات الأربع في الدرس: im Norden, im Süden, im Osten, im Westen. (ص٢٠)"
+            page: "20",
+            explain: "الجهات الأربع في الدرس: im Norden, im Süden, im Osten, im Westen."
         },
         {
             id: "de2s-1019",
@@ -311,7 +329,8 @@ export const bank: Bank = {
                 "einer"
             ],
             answer: 0,
-            explain: "Salat اسم مذكر، وفي حالة النصب يأخذ einen: Ich nehme einen Salat. (ص٢٥)"
+            page: "25",
+            explain: "Salat اسم مذكر، وفي حالة النصب يأخذ einen: Ich nehme einen Salat."
         },
         {
             id: "de2s-1020",
@@ -327,7 +346,8 @@ export const bank: Bank = {
                 "nicht"
             ],
             answer: 0,
-            explain: "نفي الاسم المذكر في حالة النصب يكون بـ keinen: Ich habe keinen Anzug. (ص٢٥)"
+            page: "25",
+            explain: "نفي الاسم المذكر في حالة النصب يكون بـ keinen: Ich habe keinen Anzug."
         },
         {
             id: "de2s-1021",
@@ -343,7 +363,8 @@ export const bank: Bank = {
                 "Nicht"
             ],
             answer: 0,
-            explain: "إذا كان السؤال منفيًا والإجابة إيجابية نستخدم doch، أما ja فمع السؤال غير المنفي. (ص٢٢)"
+            page: "22",
+            explain: "إذا كان السؤال منفيًا والإجابة إيجابية نستخدم doch، أما ja فمع السؤال غير المنفي."
         },
         {
             id: "de2s-1022",
@@ -359,7 +380,8 @@ export const bank: Bank = {
                 "Spiele"
             ],
             answer: 0,
-            explain: "السؤال بـ du: Spielst du gern Fußball؟ والإجابة Ich spiele gern Fußball. (ص٢٢)"
+            page: "22",
+            explain: "السؤال بـ du: Spielst du gern Fußball؟ والإجابة Ich spiele gern Fußball."
         },
         {
             id: "de2s-1023",
@@ -375,7 +397,8 @@ export const bank: Bank = {
                 "Möchtet"
             ],
             answer: 0,
-            explain: "مع صيغة الاحترام Sie يبقى الفعل möchten كما هو: Möchten Sie keine Cola؟ (ص٢٢)"
+            page: "22",
+            explain: "مع صيغة الاحترام Sie يبقى الفعل möchten كما هو: Möchten Sie keine Cola؟"
         },
         {
             id: "de2s-1024",
@@ -391,7 +414,8 @@ export const bank: Bank = {
                 "nehmen"
             ],
             answer: 0,
-            explain: "تصريف nehmen: ich nehme, du nimmst, er/sie nimmt. (ص٢٥)"
+            page: "25",
+            explain: "تصريف nehmen: ich nehme, du nimmst, er/sie nimmt."
         },
         {
             id: "de2s-1025",
@@ -407,7 +431,8 @@ export const bank: Bank = {
                 "schlafe"
             ],
             answer: 0,
-            explain: "تصريف schlafen: ich schlafe, du schläfst, er/sie schläft. (ص٢٥)"
+            page: "25",
+            explain: "تصريف schlafen: ich schlafe, du schläfst, er/sie schläft."
         },
         {
             id: "de2s-1026",
@@ -423,7 +448,8 @@ export const bank: Bank = {
                 "leset"
             ],
             answer: 0,
-            explain: "تصريف lesen: ich lese, du liest, ihr lest, sie lesen. (ص٢٥)"
+            page: "25",
+            explain: "تصريف lesen: ich lese, du liest, ihr lest, sie lesen."
         },
         {
             id: "de2s-1027",
@@ -439,7 +465,8 @@ export const bank: Bank = {
                 "Es ist bewölkt"
             ],
             answer: 0,
-            explain: "من تعبيرات الطقس المتقابلة: Es ist warm وEs ist kalt، ومعها Es ist bewölkt وEs ist windig. (ص٢٠)"
+            page: "20",
+            explain: "من تعبيرات الطقس المتقابلة: Es ist warm وEs ist kalt، ومعها Es ist bewölkt وEs ist windig."
         },
         {
             id: "de2s-1028",
@@ -455,7 +482,8 @@ export const bank: Bank = {
                 "hat"
             ],
             answer: 0,
-            explain: "السؤال عن الهوايات: Was sind deine Hobbys؟ والإجابة Meine Hobbys sind lesen und schwimmen. (ص٢٣)"
+            page: "23",
+            explain: "السؤال عن الهوايات: Was sind deine Hobbys؟ والإجابة Meine Hobbys sind lesen und schwimmen."
         },
         {
             id: "de2s-1029",
@@ -471,7 +499,8 @@ export const bank: Bank = {
                 "könnt"
             ],
             answer: 0,
-            explain: "تصريف können: ich kann, du kannst, er/sie kann، ويأتي الفعل الثاني في نهاية الجملة. (ص٣٠)"
+            page: "30",
+            explain: "تصريف können: ich kann, du kannst, er/sie kann، ويأتي الفعل الثاني في نهاية الجملة."
         },
         {
             id: "de2s-1030",
@@ -487,7 +516,8 @@ export const bank: Bank = {
                 "dürfen"
             ],
             answer: 0,
-            explain: "können تعبر عن القدرة: Sie können aber gut Gitarre spielen. أما wollen فللرغبة، مثل Ich will noch schlafen. (ص٣٠)"
+            page: "30",
+            explain: "können تعبر عن القدرة: Sie können aber gut Gitarre spielen. أما wollen فللرغبة، مثل Ich will noch schlafen."
         },
         {
             id: "de2s-1031",
@@ -503,7 +533,8 @@ export const bank: Bank = {
                 "wollt"
             ],
             answer: 0,
-            explain: "تصريف wollen: ich will, du willst, er/sie will، وتأتي في الموضع الثاني والفعل الأصلي في النهاية. (ص٣١)"
+            page: "31",
+            explain: "تصريف wollen: ich will, du willst, er/sie will، وتأتي في الموضع الثاني والفعل الأصلي في النهاية."
         },
         {
             id: "de2s-1032",
@@ -519,7 +550,8 @@ export const bank: Bank = {
                 "willst"
             ],
             answer: 0,
-            explain: "مع الضمير ihr تكون صيغة wollen هي wollt. (ص٣١)"
+            page: "31",
+            explain: "مع الضمير ihr تكون صيغة wollen هي wollt."
         },
         {
             id: "de2s-1033",
@@ -535,7 +567,8 @@ export const bank: Bank = {
                 "seid"
             ],
             answer: 0,
-            explain: "معظم الأفعال تكوّن الماضي التام مع haben: wir haben geschrieben. (ص٣٢)"
+            page: "32",
+            explain: "معظم الأفعال تكوّن الماضي التام مع haben: wir haben geschrieben."
         },
         {
             id: "de2s-1034",
@@ -551,7 +584,8 @@ export const bank: Bank = {
                 "ist"
             ],
             answer: 0,
-            explain: "الفعل lernen يكوّن الماضي التام مع haben: ich habe gelernt. (ص٣٥)"
+            page: "35",
+            explain: "الفعل lernen يكوّن الماضي التام مع haben: ich habe gelernt."
         },
         {
             id: "de2s-1035",
@@ -567,7 +601,8 @@ export const bank: Bank = {
                 "gesprochenen"
             ],
             answer: 0,
-            explain: "من جدول الدرس: sprechen – er spricht – er hat gesprochen. (ص٣٥)"
+            page: "35",
+            explain: "من جدول الدرس: sprechen – er spricht – er hat gesprochen."
         },
         {
             id: "de2s-1036",
@@ -583,7 +618,8 @@ export const bank: Bank = {
                 "gelest"
             ],
             answer: 0,
-            explain: "من جدول الدرس: lesen – er liest – er hat gelesen. (ص٣٥)"
+            page: "35",
+            explain: "من جدول الدرس: lesen – er liest – er hat gelesen."
         },
         {
             id: "de2s-1037",
@@ -599,7 +635,8 @@ export const bank: Bank = {
                 "arbeitet"
             ],
             answer: 0,
-            explain: "الأفعال المنتهية بـ t أو d تأخذ ge...et: arbeiten – er hat gearbeitet. (ص٣٥)"
+            page: "35",
+            explain: "الأفعال المنتهية بـ t أو d تأخذ ge...et: arbeiten – er hat gearbeitet."
         },
         {
             id: "de2s-1038",
@@ -615,7 +652,8 @@ export const bank: Bank = {
                 "haben"
             ],
             answer: 0,
-            explain: "أفعال الحركة مثل fahren وgehen وkommen تكوّن الماضي التام مع sein: sie ist gefahren. (ص٣٥)"
+            page: "35",
+            explain: "أفعال الحركة مثل fahren وgehen وkommen تكوّن الماضي التام مع sein: sie ist gefahren."
         },
         {
             id: "de2s-1039",
@@ -631,7 +669,8 @@ export const bank: Bank = {
                 "gegangt"
             ],
             answer: 0,
-            explain: "من جدول الدرس: gehen – er geht – er ist gegangen. (ص٣٥)"
+            page: "35",
+            explain: "من جدول الدرس: gehen – er geht – er ist gegangen."
         },
         {
             id: "de2s-1040",
@@ -647,7 +686,8 @@ export const bank: Bank = {
                 "arbeiten, spielen, sprechen"
             ],
             answer: 0,
-            explain: "أفعال الحركة مثل gehen وfahren وkommen تكوّن الماضي التام مع sein: er ist gegangen / gefahren / gekommen. (ص٣٥)"
+            page: "35",
+            explain: "أفعال الحركة مثل gehen وfahren وkommen تكوّن الماضي التام مع sein: er ist gegangen / gefahren / gekommen."
         },
         {
             id: "de2s-1041",
@@ -663,7 +703,8 @@ export const bank: Bank = {
                 "wird"
             ],
             answer: 0,
-            explain: "للتعبير عن أهمية شيء ما: Ich finde, Grammatik ist sehr wichtig، أو Ich finde sie nicht so wichtig. (ص٣٤)"
+            page: "34",
+            explain: "للتعبير عن أهمية شيء ما: Ich finde, Grammatik ist sehr wichtig، أو Ich finde sie nicht so wichtig."
         },
         {
             id: "de2s-1042",
@@ -679,7 +720,8 @@ export const bank: Bank = {
                 "die Lehrfrau"
             ],
             answer: 0,
-            explain: "لتحويل المهن إلى المؤنث نضيف اللاحقة -in: der Lehrer – die Lehrerin، والجمع die Lehrerinnen. (ص٤٥)"
+            page: "45",
+            explain: "لتحويل المهن إلى المؤنث نضيف اللاحقة -in: der Lehrer – die Lehrerin، والجمع die Lehrerinnen."
         },
         {
             id: "de2s-1043",
@@ -695,7 +737,8 @@ export const bank: Bank = {
                 "die Kauffraus"
             ],
             answer: 0,
-            explain: "الأسماء المنتهية بـ -mann تأخذ في المؤنث -frau: der Kaufmann – die Kauffrau. (ص٤٥)"
+            page: "45",
+            explain: "الأسماء المنتهية بـ -mann تأخذ في المؤنث -frau: der Kaufmann – die Kauffrau."
         },
         {
             id: "de2s-1044",
@@ -711,7 +754,8 @@ export const bank: Bank = {
                 "ware"
             ],
             answer: 0,
-            explain: "ماضي sein في الدرس: ich war, du warst, er/sie war, wir waren. (ص٤٢)"
+            page: "42",
+            explain: "ماضي sein في الدرس: ich war, du warst, er/sie war, wir waren."
         },
         {
             id: "de2s-1045",
@@ -727,7 +771,8 @@ export const bank: Bank = {
                 "hatten"
             ],
             answer: 0,
-            explain: "ماضي haben: ich hatte, du hattest, er/sie hatte، كما في قصة Jan Kästner. (ص٤٢)"
+            page: "42",
+            explain: "ماضي haben: ich hatte, du hattest, er/sie hatte، كما في قصة Jan Kästner."
         },
         {
             id: "de2s-1046",
@@ -743,7 +788,8 @@ export const bank: Bank = {
                 "wart"
             ],
             answer: 0,
-            explain: "مع wir يكون ماضي haben هو hatten: Wir hatten ٣٠ Grad. (ص٤٢)"
+            page: "42",
+            explain: "مع wir يكون ماضي haben هو hatten: Wir hatten ٣٠ Grad."
         },
         {
             id: "de2s-1047",
@@ -759,7 +805,8 @@ export const bank: Bank = {
                 "in"
             ],
             answer: 0,
-            explain: "vor + Dativ تعبر عن نقطة في الماضي: vor drei Jahren، أما seit فللمدة المستمرة حتى الآن. (ص٤١)"
+            page: "41",
+            explain: "vor + Dativ تعبر عن نقطة في الماضي: vor drei Jahren، أما seit فللمدة المستمرة حتى الآن."
         },
         {
             id: "de2s-1048",
@@ -775,7 +822,8 @@ export const bank: Bank = {
                 "um"
             ],
             answer: 0,
-            explain: "seit + Dativ تعبر عن مدة بدأت في الماضي وما زالت مستمرة: seit einem Monat. (ص٤٥)"
+            page: "45",
+            explain: "seit + Dativ تعبر عن مدة بدأت في الماضي وما زالت مستمرة: seit einem Monat."
         },
         {
             id: "de2s-1049",
@@ -791,7 +839,8 @@ export const bank: Bank = {
                 "um"
             ],
             answer: 0,
-            explain: "نقول Ich suche für ein Jahr ein Praktikum، فـ für تُستخدم لمدة الشيء المطلوب: für einen Monat, für ein Jahr, für eine Woche. (ص٤٣)"
+            page: "43",
+            explain: "نقول Ich suche für ein Jahr ein Praktikum، فـ für تُستخدم لمدة الشيء المطلوب: für einen Monat, für ein Jahr, für eine Woche."
         },
         {
             id: "de2s-1050",
@@ -807,7 +856,8 @@ export const bank: Bank = {
                 "Ich komme Student."
             ],
             answer: 0,
-            explain: "للإجابة عن المهنة: Ich bin ... von Beruf، أو Ich arbeite als ... (ص٤٠)"
+            page: "40",
+            explain: "للإجابة عن المهنة: Ich bin ... von Beruf، أو Ich arbeite als ..."
         },
         {
             id: "de2s-1051",
@@ -823,7 +873,8 @@ export const bank: Bank = {
                 "أنا في إجازة حاليًا"
             ],
             answer: 0,
-            explain: "arbeitslos تعني بلا عمل، ومن التعبيرات المجاورة: Ich bin angestellt وIch bin selbstständig. (ص٤٠)"
+            page: "40",
+            explain: "arbeitslos تعني بلا عمل، ومن التعبيرات المجاورة: Ich bin angestellt وIch bin selbstständig."
         },
         {
             id: "de2s-1052",
@@ -839,7 +890,8 @@ export const bank: Bank = {
                 "von"
             ],
             answer: 0,
-            explain: "نقول eine Ausbildung als ... أي التدريب على مهنة معينة: als Hotelfachfrau. (ص٤٠)"
+            page: "40",
+            explain: "نقول eine Ausbildung als ... أي التدريب على مهنة معينة: als Hotelfachfrau."
         },
         {
             id: "de2s-1053",
@@ -855,7 +907,8 @@ export const bank: Bank = {
                 "vierzehnhundertneunundneunzig"
             ],
             answer: 0,
-            explain: "السنوات تُقرأ بالمئات: 1994 تُكتب في الكتاب 19hundert94، أي neunzehnhundertvierundneunzig، و2004 هي 2tausend4، أي zweitausendvier. (ص٤١)"
+            page: "41",
+            explain: "السنوات تُقرأ بالمئات: 1994 تُكتب في الكتاب 19hundert94، أي neunzehnhundertvierundneunzig، و2004 هي 2tausend4، أي zweitausendvier."
         },
         {
             id: "de2s-1054",
@@ -871,7 +924,8 @@ export const bank: Bank = {
                 "die Schäferin"
             ],
             answer: 0,
-            explain: "من أسماء المهن في الدرس die Flugbegleiterin أي المضيفة الجوية، ومعها der Journalist وder Programmierer. (ص٤٠)"
+            page: "40",
+            explain: "من أسماء المهن في الدرس die Flugbegleiterin أي المضيفة الجوية، ومعها der Journalist وder Programmierer."
         },
         {
             id: "de2s-1055",
@@ -887,7 +941,8 @@ export const bank: Bank = {
                 "müsst"
             ],
             answer: 0,
-            explain: "تصريف müssen: ich muss, du musst, er/sie muss، والفعل الأصلي في نهاية الجملة. (ص٥٠)"
+            page: "50",
+            explain: "تصريف müssen: ich muss, du musst, er/sie muss، والفعل الأصلي في نهاية الجملة."
         },
         {
             id: "de2s-1056",
@@ -903,7 +958,8 @@ export const bank: Bank = {
                 "dürft"
             ],
             answer: 0,
-            explain: "مع man يأتي الفعل في صيغة er: man darf، وتُستخدم للتعبير عن المسموح والممنوع. (ص٥٢)"
+            page: "52",
+            explain: "مع man يأتي الفعل في صيغة er: man darf، وتُستخدم للتعبير عن المسموح والممنوع."
         },
         {
             id: "de2s-1057",
@@ -919,7 +975,8 @@ export const bank: Bank = {
                 "Dürfe"
             ],
             answer: 0,
-            explain: "سؤال الاستئذان مع wir: Dürfen wir fernsehen؟ (ص٥٢)"
+            page: "52",
+            explain: "سؤال الاستئذان مع wir: Dürfen wir fernsehen؟"
         },
         {
             id: "de2s-1058",
@@ -935,7 +992,8 @@ export const bank: Bank = {
                 "أنت وحدك"
             ],
             answer: 0,
-            explain: "man تعني الشخص عمومًا أو كل الناس: man = generell (alle, jede Person)، وهي ليست Mann أي الرجل. (ص٥٠)"
+            page: "50",
+            explain: "man تعني الشخص عمومًا أو كل الناس: man = generell (alle, jede Person)، وهي ليست Mann أي الرجل."
         },
         {
             id: "de2s-1059",
@@ -951,7 +1009,8 @@ export const bank: Bank = {
                 "Machen"
             ],
             answer: 0,
-            explain: "صيغة الأمر مع du من machen هي Mach: Mach das Fenster zu! (ص٥١)"
+            page: "51",
+            explain: "صيغة الأمر مع du من machen هي Mach: Mach das Fenster zu!"
         },
         {
             id: "de2s-1060",
@@ -967,7 +1026,8 @@ export const bank: Bank = {
                 "Sein"
             ],
             answer: 0,
-            explain: "فعل sein في الأمر: (du) Sei leise!, (ihr) Seid leise!, (Sie) Seien Sie leise! (ص٥١)"
+            page: "51",
+            explain: "فعل sein في الأمر: (du) Sei leise!, (ihr) Seid leise!, (Sie) Seien Sie leise!"
         },
         {
             id: "de2s-1061",
@@ -983,7 +1043,8 @@ export const bank: Bank = {
                 "Sind Sie"
             ],
             answer: 0,
-            explain: "صيغة الأمر الرسمية مع Sie: Seien Sie leise، وتأتي الفعل قبل الضمير. (ص٥١)"
+            page: "51",
+            explain: "صيغة الأمر الرسمية مع Sie: Seien Sie leise، وتأتي الفعل قبل الضمير."
         },
         {
             id: "de2s-1062",
@@ -999,7 +1060,8 @@ export const bank: Bank = {
                 "vor"
             ],
             answer: 0,
-            explain: "لتحديد موعد الإغلاق نستخدم von ... bis: Der Dom ist von ٦ bis ٢٢ Uhr geöffnet. (ص٥٣)"
+            page: "53",
+            explain: "لتحديد موعد الإغلاق نستخدم von ... bis: Der Dom ist von ٦ bis ٢٢ Uhr geöffnet."
         },
         {
             id: "de2s-1063",
@@ -1015,7 +1077,8 @@ export const bank: Bank = {
                 "nur Mittagessen"
             ],
             answer: 0,
-            explain: "Halbpension تعني فطورًا وعشاءً، أما Vollpension فتشمل الوجبات الثلاث. (ص٥٤)"
+            page: "54",
+            explain: "Halbpension تعني فطورًا وعشاءً، أما Vollpension فتشمل الوجبات الثلاث."
         },
         {
             id: "de2s-1064",
@@ -1031,7 +1094,8 @@ export const bank: Bank = {
                 "nur Abendessen"
             ],
             answer: 0,
-            explain: "Vollpension تعني الإقامة مع الفطور والغداء والعشاء، وHalbpension مع الفطور والعشاء فقط. (ص٥٤)"
+            page: "54",
+            explain: "Vollpension تعني الإقامة مع الفطور والغداء والعشاء، وHalbpension مع الفطور والعشاء فقط."
         },
         {
             id: "de2s-1065",
@@ -1047,7 +1111,8 @@ export const bank: Bank = {
                 "Wo ist der Bahnhof?"
             ],
             answer: 0,
-            explain: "عند عدم الفهم نقول Können Sie das bitte wiederholen؟ أو Können Sie das bitte erklären؟ (ص٥٤)"
+            page: "54",
+            explain: "عند عدم الفهم نقول Können Sie das bitte wiederholen؟ أو Können Sie das bitte erklären؟"
         },
         {
             id: "de2s-1066",
@@ -1063,7 +1128,8 @@ export const bank: Bank = {
                 "zu stempeln"
             ],
             answer: 0,
-            explain: "بعد müssen يأتي الفعل في صيغة المصدر في نهاية الجملة: Man muss die Fahrkarte stempeln. (ص٥٠)"
+            page: "50",
+            explain: "بعد müssen يأتي الفعل في صيغة المصدر في نهاية الجملة: Man muss die Fahrkarte stempeln."
         },
         {
             id: "de2s-1067",
@@ -1079,7 +1145,8 @@ export const bank: Bank = {
                 "37 Meter"
             ],
             answer: 0,
-            explain: "يذكر الدليل أن ارتفاع البرج الجنوبي ١٣٧ مترًا، ويصعد الزائر بالدرج إلى نحو ٧٠ مترًا. (ص٥٣)"
+            page: "53",
+            explain: "يذكر الدليل أن ارتفاع البرج الجنوبي ١٣٧ مترًا، ويصعد الزائر بالدرج إلى نحو ٧٠ مترًا."
         },
         {
             id: "de2s-1068",
@@ -1095,7 +1162,8 @@ export const bank: Bank = {
                 "etwa 90 Minuten"
             ],
             answer: 0,
-            explain: "مكتوب في الدليل: Domführungen (ganzjährig, Dauer: etwa ٣٠ Minuten). (ص٥٣)"
+            page: "53",
+            explain: "مكتوب في الدليل: Domführungen (ganzjährig, Dauer: etwa ٣٠ Minuten)."
         }
     ]
 };

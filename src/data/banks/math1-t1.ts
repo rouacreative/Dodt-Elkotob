@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "٢"
             ],
             answer: 0,
-            explain: "كلمة ثلاثة تكتب بالأرقام ٣. (ص٨)"
+            page: "8",
+            explain: "كلمة ثلاثة تكتب بالأرقام ٣."
         },
         {
             id: "math1-902",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "خمسة"
             ],
             answer: 2,
-            explain: "العدد ٤ نقرؤه أربعة. (ص٨)"
+            page: "8",
+            explain: "العدد ٤ نقرؤه أربعة."
         },
         {
             id: "math1-903",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "٢"
             ],
             answer: 1,
-            explain: "نعد واحد، اثنان، ثلاثة، أربعة، خمسة، فالعدد بعد ٤ هو ٥. (ص٨)"
+            page: "8",
+            explain: "نعد واحد، اثنان، ثلاثة، أربعة، خمسة، فالعدد بعد ٤ هو ٥."
         },
         {
             id: "math1-904",
@@ -71,7 +74,8 @@ export const bank: Bank = {
                 "ثلاثة"
             ],
             answer: 3,
-            explain: "آخر عدد ننطقه عند العد هو عدد الأشياء كلها. (ص١٠)"
+            page: "10",
+            explain: "آخر عدد ننطقه عند العد هو عدد الأشياء كلها."
         },
         {
             id: "math1-905",
@@ -87,7 +91,8 @@ export const bank: Bank = {
                 "خمسة"
             ],
             answer: 1,
-            explain: "ترتيب العد في الكتاب: واحد، اثنان، ثلاثة، أربعة، خمسة. (ص١٠)"
+            page: "10",
+            explain: "ترتيب العد في الكتاب: واحد، اثنان، ثلاثة، أربعة، خمسة."
         },
         {
             id: "math1-906",
@@ -103,7 +108,8 @@ export const bank: Bank = {
                 "٧"
             ],
             answer: 3,
-            explain: "كلمة سبعة تكتب بالأرقام ٧. (ص١٤)"
+            page: "14",
+            explain: "كلمة سبعة تكتب بالأرقام ٧."
         },
         {
             id: "math1-907",
@@ -119,7 +125,8 @@ export const bank: Bank = {
                 "سبعة"
             ],
             answer: 0,
-            explain: "العدد ٩ نقرؤه تسعة. (ص١٤)"
+            page: "14",
+            explain: "العدد ٩ نقرؤه تسعة."
         },
         {
             id: "math1-908",
@@ -135,7 +142,8 @@ export const bank: Bank = {
                 "١٠"
             ],
             answer: 3,
-            explain: "كلمة عشرة تكتب بالأرقام ١٠. (ص١٤)"
+            page: "14",
+            explain: "كلمة عشرة تكتب بالأرقام ١٠."
         },
         {
             id: "math1-909",
@@ -151,7 +159,8 @@ export const bank: Bank = {
                 "ستة"
             ],
             answer: 2,
-            explain: "آخر عدد ننطقه عند العد هو عدد الأشياء. (ص١٦)"
+            page: "16",
+            explain: "آخر عدد ننطقه عند العد هو عدد الأشياء."
         },
         {
             id: "math1-910",
@@ -167,7 +176,8 @@ export const bank: Bank = {
                 "عشرة"
             ],
             answer: 0,
-            explain: "ترتيب العد: ... ستة، سبعة، ثمانية، تسعة، عشرة. (ص١٦)"
+            page: "16",
+            explain: "ترتيب العد: ... ستة، سبعة، ثمانية، تسعة، عشرة."
         },
         {
             id: "math1-911",
@@ -183,7 +193,8 @@ export const bank: Bank = {
                 "٤ و ٤"
             ],
             answer: 2,
-            explain: "٤ + ١ = ٥، فهما يكوّنان العدد ٥. (ص١٢)"
+            page: "12",
+            explain: "٤ + ١ = ٥، فهما يكوّنان العدد ٥."
         },
         {
             id: "math1-912",
@@ -199,7 +210,8 @@ export const bank: Bank = {
                 "٤"
             ],
             answer: 1,
-            explain: "٣ + ٢ = ٥، فالعدد الناقص هو ٢. (ص١٢)"
+            page: "12",
+            explain: "٣ + ٢ = ٥، فالعدد الناقص هو ٢."
         },
         {
             id: "math1-913",
@@ -215,7 +227,8 @@ export const bank: Bank = {
                 "٥ و ٢"
             ],
             answer: 2,
-            explain: "٥ + ١ = ٦، فهما يكوّنان العدد ٦. (ص١٨)"
+            page: "18",
+            explain: "٥ + ١ = ٦، فهما يكوّنان العدد ٦."
         },
         {
             id: "math1-914",
@@ -231,7 +244,8 @@ export const bank: Bank = {
                 "١"
             ],
             answer: 1,
-            explain: "٣ + ٣ = ٦، فالعدد الناقص هو ٣. (ص١٨)"
+            page: "18",
+            explain: "٣ + ٣ = ٦، فالعدد الناقص هو ٣."
         },
         {
             id: "math1-915",
@@ -247,7 +261,8 @@ export const bank: Bank = {
                 "٦ و ١"
             ],
             answer: 3,
-            explain: "٦ + ١ = ٧، فهما يكوّنان العدد ٧. (ص٢٠)"
+            page: "20",
+            explain: "٦ + ١ = ٧، فهما يكوّنان العدد ٧."
         },
         {
             id: "math1-916",
@@ -263,7 +278,8 @@ export const bank: Bank = {
                 "٦"
             ],
             answer: 0,
-            explain: "٢ + ٥ = ٧، فالعدد الناقص هو ٥. (ص٢٠)"
+            page: "20",
+            explain: "٢ + ٥ = ٧، فالعدد الناقص هو ٥."
         },
         {
             id: "math1-917",
@@ -279,7 +295,8 @@ export const bank: Bank = {
                 "٧ و ٦"
             ],
             answer: 2,
-            explain: "٧ + ١ = ٨، فهما يكوّنان العدد ٨. (ص٢٢)"
+            page: "22",
+            explain: "٧ + ١ = ٨، فهما يكوّنان العدد ٨."
         },
         {
             id: "math1-918",
@@ -295,7 +312,8 @@ export const bank: Bank = {
                 "٧"
             ],
             answer: 2,
-            explain: "٢ + ٦ = ٨، فالعدد الناقص هو ٦. (ص٢٢)"
+            page: "22",
+            explain: "٢ + ٦ = ٨، فالعدد الناقص هو ٦."
         },
         {
             id: "math1-919",
@@ -311,7 +329,8 @@ export const bank: Bank = {
                 "٥ و ٤"
             ],
             answer: 3,
-            explain: "٥ + ٤ = ٩، فهما يكوّنان العدد ٩. (ص٢٤)"
+            page: "24",
+            explain: "٥ + ٤ = ٩، فهما يكوّنان العدد ٩."
         },
         {
             id: "math1-920",
@@ -327,7 +346,8 @@ export const bank: Bank = {
                 "١"
             ],
             answer: 3,
-            explain: "٨ + ١ = ٩، فالعدد الناقص هو ١. (ص٢٤)"
+            page: "24",
+            explain: "٨ + ١ = ٩، فالعدد الناقص هو ١."
         },
         {
             id: "math1-921",
@@ -343,7 +363,8 @@ export const bank: Bank = {
                 "٧ و ٥"
             ],
             answer: 0,
-            explain: "٥ + ٥ = ١٠، فهما يكوّنان العدد ١٠. (ص٢٦)"
+            page: "26",
+            explain: "٥ + ٥ = ١٠، فهما يكوّنان العدد ١٠."
         },
         {
             id: "math1-922",
@@ -359,7 +380,8 @@ export const bank: Bank = {
                 "٩"
             ],
             answer: 3,
-            explain: "١ + ٩ = ١٠، فالعدد الناقص هو ٩. (ص٢٦)"
+            page: "26",
+            explain: "١ + ٩ = ١٠، فالعدد الناقص هو ٩."
         },
         {
             id: "math1-923",
@@ -375,7 +397,8 @@ export const bank: Bank = {
                 "٨"
             ],
             answer: 2,
-            explain: "عند العد يأتي ٧ بعد ٦، فهو الأكبر. (ص٢٨)"
+            page: "28",
+            explain: "عند العد يأتي ٧ بعد ٦، فهو الأكبر."
         },
         {
             id: "math1-924",
@@ -391,7 +414,8 @@ export const bank: Bank = {
                 "٨"
             ],
             answer: 1,
-            explain: "٤ يأتي قبل ٨ عند العد، فهو الأصغر. (ص٢٨)"
+            page: "28",
+            explain: "٤ يأتي قبل ٨ عند العد، فهو الأصغر."
         },
         {
             id: "math1-925",
@@ -407,7 +431,8 @@ export const bank: Bank = {
                 "٥"
             ],
             answer: 0,
-            explain: "٩ يأتي بعد ٥ عند العد، فهو الأكبر. (ص٢٨)"
+            page: "28",
+            explain: "٩ يأتي بعد ٥ عند العد، فهو الأكبر."
         },
         {
             id: "math1-926",
@@ -423,7 +448,8 @@ export const bank: Bank = {
                 "صفر"
             ],
             answer: 3,
-            explain: "العدد ٠ يسمى صفراً. (ص٣٠)"
+            page: "30",
+            explain: "العدد ٠ يسمى صفراً."
         },
         {
             id: "math1-927",
@@ -439,7 +465,8 @@ export const bank: Bank = {
                 "توجد برتقالتان"
             ],
             answer: 2,
-            explain: "الصفر يعني أنه لا يوجد شيء، وهذا ما نكتبه إذا لم يوجد شيء نعده. (ص٣٠)"
+            page: "30",
+            explain: "الصفر يعني أنه لا يوجد شيء، وهذا ما نكتبه إذا لم يوجد شيء نعده."
         },
         {
             id: "math1-928",
@@ -455,7 +482,8 @@ export const bank: Bank = {
                 "٢"
             ],
             answer: 1,
-            explain: "الرابع من الأمام يسبقه ثلاثة أشخاص، لأننا نعد الأشخاص من الأمام واحداً واحداً. (ص٣٢)"
+            page: "32",
+            explain: "الرابع من الأمام يسبقه ثلاثة أشخاص، لأننا نعد الأشخاص من الأمام واحداً واحداً."
         },
         {
             id: "math1-929",
@@ -471,7 +499,8 @@ export const bank: Bank = {
                 "من أي مكان"
             ],
             answer: 0,
-            explain: "كلمة من الخلف تعني أن نبدأ العد من آخر الصف. (ص٣٢)"
+            page: "32",
+            explain: "كلمة من الخلف تعني أن نبدأ العد من آخر الصف."
         },
         {
             id: "math1-950",
@@ -487,7 +516,8 @@ export const bank: Bank = {
                 "١"
             ],
             answer: 2,
-            explain: "٣ + ٢ = ٥، ونقرؤها: ثلاثة زائد اثنان يساوي خمسة. (ص٣٦)"
+            page: "36",
+            explain: "٣ + ٢ = ٥، ونقرؤها: ثلاثة زائد اثنان يساوي خمسة."
         },
         {
             id: "math1-951",
@@ -503,7 +533,8 @@ export const bank: Bank = {
                 "−"
             ],
             answer: 1,
-            explain: "علامة الجمع هي + وعلامة يساوي هي =. (ص٣٦)"
+            page: "36",
+            explain: "علامة الجمع هي + وعلامة يساوي هي =."
         },
         {
             id: "math1-952",
@@ -519,7 +550,8 @@ export const bank: Bank = {
                 "٢ + ٤ = ٧"
             ],
             answer: 2,
-            explain: "نجمع ٢ و ٤ فيكون الناتج ٦. (ص٣٦)"
+            page: "36",
+            explain: "نجمع ٢ و ٤ فيكون الناتج ٦."
         },
         {
             id: "math1-953",
@@ -535,7 +567,8 @@ export const bank: Bank = {
                 "٨ + ٢ = ١٠"
             ],
             answer: 0,
-            explain: "١ + ٣ = ٤. (ص٣٦)"
+            page: "36",
+            explain: "١ + ٣ = ٤."
         },
         {
             id: "math1-954",
@@ -551,7 +584,8 @@ export const bank: Bank = {
                 "٩"
             ],
             answer: 3,
-            explain: "نسأل كم العدد الإجمالي فنستخدم الجمع: ٥ + ٤ = ٩. (ص٣٨)"
+            page: "38",
+            explain: "نسأل كم العدد الإجمالي فنستخدم الجمع: ٥ + ٤ = ٩."
         },
         {
             id: "math1-955",
@@ -567,7 +601,8 @@ export const bank: Bank = {
                 "٩"
             ],
             answer: 0,
-            explain: "٣ + ٥ = ٨ قطط. (ص٣٨)"
+            page: "38",
+            explain: "٣ + ٥ = ٨ قطط."
         },
         {
             id: "math1-956",
@@ -583,7 +618,8 @@ export const bank: Bank = {
                 "٨"
             ],
             answer: 3,
-            explain: "٥ + ٣ = ٨ أسماك. (ص٣٨)"
+            page: "38",
+            explain: "٥ + ٣ = ٨ أسماك."
         },
         {
             id: "math1-957",
@@ -599,7 +635,8 @@ export const bank: Bank = {
                 "١٠"
             ],
             answer: 3,
-            explain: "٤ + ٦ = ١٠ زجاجات. (ص٣٨)"
+            page: "38",
+            explain: "٤ + ٦ = ١٠ زجاجات."
         },
         {
             id: "math1-958",
@@ -615,7 +652,8 @@ export const bank: Bank = {
                 "ما الفرق؟"
             ],
             answer: 1,
-            explain: "نستخدم الجمع عندما نسأل: كم العدد الإجمالي؟ أو كم يصبح العدد بعد الإضافة؟ (ص٣٨)"
+            page: "38",
+            explain: "نستخدم الجمع عندما نسأل: كم العدد الإجمالي؟ أو كم يصبح العدد بعد الإضافة؟"
         },
         {
             id: "math1-959",
@@ -631,7 +669,8 @@ export const bank: Bank = {
                 "٤"
             ],
             answer: 0,
-            explain: "عندما نجمع الصفر مع عدد ما يبقى العدد كما هو. (ص٤٠)"
+            page: "40",
+            explain: "عندما نجمع الصفر مع عدد ما يبقى العدد كما هو."
         },
         {
             id: "math1-960",
@@ -647,7 +686,8 @@ export const bank: Bank = {
                 "٠"
             ],
             answer: 2,
-            explain: "جمع الصفر لا يغير العدد، فالناتج ٧. (ص٤٠)"
+            page: "40",
+            explain: "جمع الصفر لا يغير العدد، فالناتج ٧."
         },
         {
             id: "math1-961",
@@ -663,7 +703,8 @@ export const bank: Bank = {
                 "٤"
             ],
             answer: 1,
-            explain: "٠ + ٥ = ٥ كرات. (ص٤٠)"
+            page: "40",
+            explain: "٠ + ٥ = ٥ كرات."
         },
         {
             id: "math1-962",
@@ -679,7 +720,8 @@ export const bank: Bank = {
                 "٦"
             ],
             answer: 1,
-            explain: "٣ + ٠ = ٣ برتقالات. (ص٤٠)"
+            page: "40",
+            explain: "٣ + ٠ = ٣ برتقالات."
         },
         {
             id: "math1-963",
@@ -695,7 +737,8 @@ export const bank: Bank = {
                 "٣"
             ],
             answer: 0,
-            explain: "٥ − ٣ = ٢، ونقرؤها: خمسة ناقص ثلاثة يساوي اثنان. (ص٤٤)"
+            page: "44",
+            explain: "٥ − ٣ = ٢، ونقرؤها: خمسة ناقص ثلاثة يساوي اثنان."
         },
         {
             id: "math1-964",
@@ -711,7 +754,8 @@ export const bank: Bank = {
                 "−"
             ],
             answer: 3,
-            explain: "علامة الطرح هي −. (ص٤٤)"
+            page: "44",
+            explain: "علامة الطرح هي −."
         },
         {
             id: "math1-965",
@@ -727,7 +771,8 @@ export const bank: Bank = {
                 "٣ − ١ = ١"
             ],
             answer: 0,
-            explain: "نطرح ١ من ٣ فيتبقى ٢. (ص٤٤)"
+            page: "44",
+            explain: "نطرح ١ من ٣ فيتبقى ٢."
         },
         {
             id: "math1-966",
@@ -743,7 +788,8 @@ export const bank: Bank = {
                 "٥"
             ],
             answer: 2,
-            explain: "٥ − ٣ = ٢. (ص٤٤)"
+            page: "44",
+            explain: "٥ − ٣ = ٢."
         },
         {
             id: "math1-967",
@@ -759,7 +805,8 @@ export const bank: Bank = {
                 "١"
             ],
             answer: 0,
-            explain: "نسأل كم تبقى فنستخدم الطرح: ٥ − ٣ = ٢. (ص٤٦)"
+            page: "46",
+            explain: "نسأل كم تبقى فنستخدم الطرح: ٥ − ٣ = ٢."
         },
         {
             id: "math1-968",
@@ -775,7 +822,8 @@ export const bank: Bank = {
                 "٨"
             ],
             answer: 0,
-            explain: "٦ − ٢ = ٤ فراشات. (ص٤٦)"
+            page: "46",
+            explain: "٦ − ٢ = ٤ فراشات."
         },
         {
             id: "math1-969",
@@ -791,7 +839,8 @@ export const bank: Bank = {
                 "١١"
             ],
             answer: 1,
-            explain: "٧ − ٤ = ٣. (ص٤٦)"
+            page: "46",
+            explain: "٧ − ٤ = ٣."
         },
         {
             id: "math1-970",
@@ -807,7 +856,8 @@ export const bank: Bank = {
                 "١٢"
             ],
             answer: 0,
-            explain: "٩ − ٣ = ٦. (ص٤٦)"
+            page: "46",
+            explain: "٩ − ٣ = ٦."
         },
         {
             id: "math1-971",
@@ -823,7 +873,8 @@ export const bank: Bank = {
                 "٧"
             ],
             answer: 3,
-            explain: "١٠ − ٣ = ٧. (ص٤٦)"
+            page: "46",
+            explain: "١٠ − ٣ = ٧."
         },
         {
             id: "math1-972",
@@ -839,7 +890,8 @@ export const bank: Bank = {
                 "كم العدد الإجمالي؟"
             ],
             answer: 1,
-            explain: "نستخدم الطرح عندما نريد معرفة: كم تبقى؟ (ص٤٦)"
+            page: "46",
+            explain: "نستخدم الطرح عندما نريد معرفة: كم تبقى؟"
         },
         {
             id: "math1-973",
@@ -855,7 +907,8 @@ export const bank: Bank = {
                 "٨"
             ],
             answer: 0,
-            explain: "عندما نطرح الصفر من عدد ما يبقى العدد كما هو. (ص٤٨)"
+            page: "48",
+            explain: "عندما نطرح الصفر من عدد ما يبقى العدد كما هو."
         },
         {
             id: "math1-974",
@@ -871,7 +924,8 @@ export const bank: Bank = {
                 "٠"
             ],
             answer: 3,
-            explain: "عندما نطرح عدداً من نفسه تكون النتيجة صفراً. (ص٤٨)"
+            page: "48",
+            explain: "عندما نطرح عدداً من نفسه تكون النتيجة صفراً."
         },
         {
             id: "math1-975",
@@ -887,7 +941,8 @@ export const bank: Bank = {
                 "١"
             ],
             answer: 1,
-            explain: "أي عدد نطرحه من نفسه يكون الناتج ٠. (ص٤٨)"
+            page: "48",
+            explain: "أي عدد نطرحه من نفسه يكون الناتج ٠."
         },
         {
             id: "math1-976",
@@ -903,7 +958,8 @@ export const bank: Bank = {
                 "٢"
             ],
             answer: 0,
-            explain: "٣ − ٠ = ٣ برتقالات. (ص٤٨)"
+            page: "48",
+            explain: "٣ − ٠ = ٣ برتقالات."
         },
         {
             id: "math1-977",
@@ -919,7 +975,8 @@ export const bank: Bank = {
                 "٠"
             ],
             answer: 2,
-            explain: "٦ − ٠ = ٦، فلا يتغير العدد. (ص٤٨)"
+            page: "48",
+            explain: "٦ − ٠ = ٦، فلا يتغير العدد."
         },
         {
             id: "math1-978",
@@ -935,7 +992,8 @@ export const bank: Bank = {
                 "الضرب"
             ],
             answer: 2,
-            explain: "نستخدم الطرح: نطرح العدد الأصغر من العدد الأكبر. (ص٥٠)"
+            page: "50",
+            explain: "نستخدم الطرح: نطرح العدد الأصغر من العدد الأكبر."
         },
         {
             id: "math1-979",
@@ -951,7 +1009,8 @@ export const bank: Bank = {
                 "١"
             ],
             answer: 0,
-            explain: "نطرح الأصغر من الأكبر: ٥ − ٣ = ٢. (ص٥٠)"
+            page: "50",
+            explain: "نطرح الأصغر من الأكبر: ٥ − ٣ = ٢."
         },
         {
             id: "math1-980",
@@ -967,7 +1026,8 @@ export const bank: Bank = {
                 "١١"
             ],
             answer: 0,
-            explain: "٧ − ٤ = ٣. (ص٥٠)"
+            page: "50",
+            explain: "٧ − ٤ = ٣."
         },
         {
             id: "math1-981",
@@ -983,7 +1043,8 @@ export const bank: Bank = {
                 "٢"
             ],
             answer: 3,
-            explain: "٦ − ٤ = ٢. (ص٥٠)"
+            page: "50",
+            explain: "٦ − ٤ = ٢."
         },
         {
             id: "math1-982",
@@ -999,7 +1060,8 @@ export const bank: Bank = {
                 "١١"
             ],
             answer: 2,
-            explain: "٦ − ٥ = ١. (ص٥٠)"
+            page: "50",
+            explain: "٦ − ٥ = ١."
         },
         {
             id: "math1-1001",
@@ -1015,7 +1077,8 @@ export const bank: Bank = {
                 "نجعل لهما نفس البداية"
             ],
             answer: 3,
-            explain: "عند مقارنة الأطوال نقوم بمحاذاة أحد الطرفين، أي يكون لهما نفس البداية. (ص٥٤)"
+            page: "54",
+            explain: "عند مقارنة الأطوال نقوم بمحاذاة أحد الطرفين، أي يكون لهما نفس البداية."
         },
         {
             id: "math1-1002",
@@ -1031,7 +1094,8 @@ export const bank: Bank = {
                 "القلم الأخضر"
             ],
             answer: 3,
-            explain: "عند محاذاة البداية يكون الأطول هو الذي يمتد أبعد. (ص٥٤)"
+            page: "54",
+            explain: "عند محاذاة البداية يكون الأطول هو الذي يمتد أبعد."
         },
         {
             id: "math1-1003",
@@ -1047,7 +1111,8 @@ export const bank: Bank = {
                 "الساعة"
             ],
             answer: 1,
-            explain: "نستخدم أدوات مثل شريط القياس أو قلم الرصاص أو الأصبع أو اليد لقياس الطول. (ص٥٦)"
+            page: "56",
+            explain: "نستخدم أدوات مثل شريط القياس أو قلم الرصاص أو الأصبع أو اليد لقياس الطول."
         },
         {
             id: "math1-1004",
@@ -1063,7 +1128,8 @@ export const bank: Bank = {
                 "لا نقارنهما"
             ],
             answer: 1,
-            explain: "إذا لم نتمكن من محاذاة الطرفين يمكننا مقارنة الأطوال باستخدام أدوات قياس. (ص٥٦)"
+            page: "56",
+            explain: "إذا لم نتمكن من محاذاة الطرفين يمكننا مقارنة الأطوال باستخدام أدوات قياس."
         },
         {
             id: "math1-1005",
@@ -1079,7 +1145,8 @@ export const bank: Bank = {
                 "لا يمكن المعرفة"
             ],
             answer: 1,
-            explain: "٧ أكبر من ٥، فالقلم الرصاص أطول. (ص٥٨)"
+            page: "58",
+            explain: "٧ أكبر من ٥، فالقلم الرصاص أطول."
         },
         {
             id: "math1-1006",
@@ -1095,7 +1162,8 @@ export const bank: Bank = {
                 "القطار الأصفر"
             ],
             answer: 0,
-            explain: "٥ أكبر من ٤، فالقطار الأخضر هو الأطول. (ص٥٨)"
+            page: "58",
+            explain: "٥ أكبر من ٤، فالقطار الأخضر هو الأطول."
         },
         {
             id: "math1-1007",
@@ -1111,7 +1179,8 @@ export const bank: Bank = {
                 "فرشاة الأسنان"
             ],
             answer: 3,
-            explain: "٨ أكبر من ٦، فالفرشاة هي الأطول. (ص٥٨)"
+            page: "58",
+            explain: "٨ أكبر من ٦، فالفرشاة هي الأطول."
         },
         {
             id: "math1-1008",
@@ -1127,7 +1196,8 @@ export const bank: Bank = {
                 "ننظر إلى ألوانها"
             ],
             answer: 1,
-            explain: "يمكننا مقارنة الأطوال بعدّ عدد وحدات قياس كل شيء ثم مقارنة العددين. (ص٥٨)"
+            page: "58",
+            explain: "يمكننا مقارنة الأطوال بعدّ عدد وحدات قياس كل شيء ثم مقارنة العددين."
         },
         {
             id: "math1-1009",
@@ -1143,7 +1213,8 @@ export const bank: Bank = {
                 "نتركها مبعثرة"
             ],
             answer: 2,
-            explain: "عند تمثيل البيانات نضع الأشياء المبعثرة في صف ونرتبها فيسهل الفهم. (ص٦٠)"
+            page: "60",
+            explain: "عند تمثيل البيانات نضع الأشياء المبعثرة في صف ونرتبها فيسهل الفهم."
         },
         {
             id: "math1-1010",
@@ -1159,7 +1230,8 @@ export const bank: Bank = {
                 "من اليمين فقط"
             ],
             answer: 0,
-            explain: "نضع علامة على كل عنصر ونلوّن من الأسفل إلى الأعلى. (ص٦٠)"
+            page: "60",
+            explain: "نضع علامة على كل عنصر ونلوّن من الأسفل إلى الأعلى."
         },
         {
             id: "math1-1011",
@@ -1175,7 +1247,8 @@ export const bank: Bank = {
                 "أيها أكثر عدداً وأيها أقل عدداً"
             ],
             answer: 3,
-            explain: "يمكننا أن نرى أي العناصر أكثر عدداً وأيها أقل عدداً. (ص٦٤)"
+            page: "64",
+            explain: "يمكننا أن نرى أي العناصر أكثر عدداً وأيها أقل عدداً."
         },
         {
             id: "math1-1012",
@@ -1191,7 +1264,8 @@ export const bank: Bank = {
                 "متساويان"
             ],
             answer: 0,
-            explain: "٩ أكبر من ٤، فالفراولة هي الأكثر. (ص٦٤)"
+            page: "64",
+            explain: "٩ أكبر من ٤، فالفراولة هي الأكثر."
         },
         {
             id: "math1-1013",
@@ -1207,7 +1281,8 @@ export const bank: Bank = {
                 "لا يمكن المعرفة"
             ],
             answer: 0,
-            explain: "٨ أكبر من ٥، فالفصل الأول لديه عنب أكثر. (ص٦٨)"
+            page: "68",
+            explain: "٨ أكبر من ٥، فالفصل الأول لديه عنب أكثر."
         },
         {
             id: "math1-1014",
@@ -1223,7 +1298,8 @@ export const bank: Bank = {
                 "الفصل الأول"
             ],
             answer: 0,
-            explain: "٦ أكبر من ٥، فالفصل الثاني لديه بطيخ أكثر. (ص٦٨)"
+            page: "68",
+            explain: "٦ أكبر من ٥، فالفصل الثاني لديه بطيخ أكثر."
         },
         {
             id: "math1-1015",
@@ -1239,7 +1315,8 @@ export const bank: Bank = {
                 "له نفس العدد"
             ],
             answer: 3,
-            explain: "عدد البرتقال متساوٍ في الفصلين: ٢ لكل فصل. (ص٦٨)"
+            page: "68",
+            explain: "عدد البرتقال متساوٍ في الفصلين: ٢ لكل فصل."
         },
         {
             id: "math1-1016",
@@ -1255,7 +1332,8 @@ export const bank: Bank = {
                 "١٥"
             ],
             answer: 2,
-            explain: "العدد ١٣ يُقرأ ثلاثة عشر. (ص٧٢)"
+            page: "72",
+            explain: "العدد ١٣ يُقرأ ثلاثة عشر."
         },
         {
             id: "math1-1017",
@@ -1271,7 +1349,8 @@ export const bank: Bank = {
                 "١٩"
             ],
             answer: 1,
-            explain: "العدد ١٦ يُقرأ ستة عشر. (ص٧٢)"
+            page: "72",
+            explain: "العدد ١٦ يُقرأ ستة عشر."
         },
         {
             id: "math1-1018",
@@ -1287,7 +1366,8 @@ export const bank: Bank = {
                 "١٩"
             ],
             answer: 3,
-            explain: "العدد ١٩ يُقرأ تسعة عشر. (ص٧٢)"
+            page: "72",
+            explain: "العدد ١٩ يُقرأ تسعة عشر."
         },
         {
             id: "math1-1019",
@@ -1303,7 +1383,8 @@ export const bank: Bank = {
                 "١٢"
             ],
             answer: 1,
-            explain: "العدد ١١ يُقرأ أحد عشر. (ص٧٢)"
+            page: "72",
+            explain: "العدد ١١ يُقرأ أحد عشر."
         },
         {
             id: "math1-1020",
@@ -1319,7 +1400,8 @@ export const bank: Bank = {
                 "ثلاثون"
             ],
             answer: 0,
-            explain: "العدد ٢٠ يُقرأ عشرون. (ص٧٢)"
+            page: "72",
+            explain: "العدد ٢٠ يُقرأ عشرون."
         },
         {
             id: "math1-1021",
@@ -1335,7 +1417,8 @@ export const bank: Bank = {
                 "تسعة"
             ],
             answer: 0,
-            explain: "١٠ + ١ = ١١، ونقرؤه أحد عشر. (ص٧٢)"
+            page: "72",
+            explain: "١٠ + ١ = ١١، ونقرؤه أحد عشر."
         },
         {
             id: "math1-1022",
@@ -1351,7 +1434,8 @@ export const bank: Bank = {
                 "١٥"
             ],
             answer: 2,
-            explain: "١٠ + ٣ = ١٣. (ص٧٤)"
+            page: "74",
+            explain: "١٠ + ٣ = ١٣."
         },
         {
             id: "math1-1023",
@@ -1367,7 +1451,8 @@ export const bank: Bank = {
                 "١١"
             ],
             answer: 2,
-            explain: "١٠ + ٤ = ١٤. (ص٧٤)"
+            page: "74",
+            explain: "١٠ + ٤ = ١٤."
         },
         {
             id: "math1-1024",
@@ -1383,7 +1468,8 @@ export const bank: Bank = {
                 "٢٠"
             ],
             answer: 2,
-            explain: "١٠ + ٧ = ١٧. (ص٧٤)"
+            page: "74",
+            explain: "١٠ + ٧ = ١٧."
         },
         {
             id: "math1-1025",
@@ -1399,7 +1485,8 @@ export const bank: Bank = {
                 "١٩"
             ],
             answer: 3,
-            explain: "١٠ + ٩ = ١٩. (ص٧٤)"
+            page: "74",
+            explain: "١٠ + ٩ = ١٩."
         },
         {
             id: "math1-1026",
@@ -1415,7 +1502,8 @@ export const bank: Bank = {
                 "٥"
             ],
             answer: 2,
-            explain: "١٦ = ١٠ + ٦. (ص٧٤)"
+            page: "74",
+            explain: "١٦ = ١٠ + ٦."
         },
         {
             id: "math1-1027",
@@ -1431,7 +1519,8 @@ export const bank: Bank = {
                 "اليمين"
             ],
             answer: 3,
-            explain: "على خط الأعداد تزداد الأعداد كلما اتجهنا إلى اليمين. (ص٧٦)"
+            page: "76",
+            explain: "على خط الأعداد تزداد الأعداد كلما اتجهنا إلى اليمين."
         },
         {
             id: "math1-1028",
@@ -1447,7 +1536,8 @@ export const bank: Bank = {
                 "من ٢٠"
             ],
             answer: 1,
-            explain: "يبدأ خط الأعداد عند الصفر. (ص٧٦)"
+            page: "76",
+            explain: "يبدأ خط الأعداد عند الصفر."
         },
         {
             id: "math1-1029",
@@ -1463,7 +1553,8 @@ export const bank: Bank = {
                 "١٤"
             ],
             answer: 2,
-            explain: "١١ + ٤ = ١٥. (ص٧٦)"
+            page: "76",
+            explain: "١١ + ٤ = ١٥."
         },
         {
             id: "math1-1030",
@@ -1479,7 +1570,8 @@ export const bank: Bank = {
                 "١٢"
             ],
             answer: 0,
-            explain: "١٨ − ٧ = ١١. (ص٧٦)"
+            page: "76",
+            explain: "١٨ − ٧ = ١١."
         },
         {
             id: "math1-1031",
@@ -1495,7 +1587,8 @@ export const bank: Bank = {
                 "٨"
             ],
             answer: 0,
-            explain: "١٢ يقع على يمين ٨ على خط الأعداد فهو الأكبر. (ص٧٦)"
+            page: "76",
+            explain: "١٢ يقع على يمين ٨ على خط الأعداد فهو الأكبر."
         },
         {
             id: "math1-1032",
@@ -1511,7 +1604,8 @@ export const bank: Bank = {
                 "٧"
             ],
             answer: 2,
-            explain: "عندما نجمع ١٠ مع عدد من ١ إلى ٩ نحصل على عدد من ١١ إلى ١٩: ١٠ + ٣ = ١٣. (ص٨٠)"
+            page: "80",
+            explain: "عندما نجمع ١٠ مع عدد من ١ إلى ٩ نحصل على عدد من ١١ إلى ١٩: ١٠ + ٣ = ١٣."
         },
         {
             id: "math1-1033",
@@ -1527,7 +1621,8 @@ export const bank: Bank = {
                 "١١"
             ],
             answer: 1,
-            explain: "نطرح ٣ من ١٣ فنحصل على ١٠. (ص٨٠)"
+            page: "80",
+            explain: "نطرح ٣ من ١٣ فنحصل على ١٠."
         },
         {
             id: "math1-1034",
@@ -1543,7 +1638,8 @@ export const bank: Bank = {
                 "١١"
             ],
             answer: 2,
-            explain: "نستخدم الطرح: ١٤ − ٤ = ١٠. (ص٨٠)"
+            page: "80",
+            explain: "نستخدم الطرح: ١٤ − ٤ = ١٠."
         },
         {
             id: "math1-1035",
@@ -1559,7 +1655,8 @@ export const bank: Bank = {
                 "١٧"
             ],
             answer: 2,
-            explain: "١٠ + ٦ = ١٦ قطة. (ص٨٠)"
+            page: "80",
+            explain: "١٠ + ٦ = ١٦ قطة."
         },
         {
             id: "math1-1036",
@@ -1575,7 +1672,8 @@ export const bank: Bank = {
                 "١١"
             ],
             answer: 0,
-            explain: "١٧ − ٧ = ١٠ بالونات. (ص٨٠)"
+            page: "80",
+            explain: "١٧ − ٧ = ١٠ بالونات."
         },
         {
             id: "math1-1037",
@@ -1591,7 +1689,8 @@ export const bank: Bank = {
                 "١٦"
             ],
             answer: 0,
-            explain: "١١ + ٤ = ١٥. (ص٨٢)"
+            page: "82",
+            explain: "١١ + ٤ = ١٥."
         },
         {
             id: "math1-1038",
@@ -1607,7 +1706,8 @@ export const bank: Bank = {
                 "١١"
             ],
             answer: 3,
-            explain: "١٥ − ٤ = ١١. (ص٨٢)"
+            page: "82",
+            explain: "١٥ − ٤ = ١١."
         },
         {
             id: "math1-1039",
@@ -1623,7 +1723,8 @@ export const bank: Bank = {
                 "١٤"
             ],
             answer: 3,
-            explain: "١٧ − ٣ = ١٤ ثمرة. (ص٨٢)"
+            page: "82",
+            explain: "١٧ − ٣ = ١٤ ثمرة."
         },
         {
             id: "math1-1040",
@@ -1639,7 +1740,8 @@ export const bank: Bank = {
                 "١٧"
             ],
             answer: 2,
-            explain: "١٣ + ٥ = ١٨ طفلاً. (ص٨٢)"
+            page: "82",
+            explain: "١٣ + ٥ = ١٨ طفلاً."
         },
         {
             id: "math1-1041",
@@ -1655,7 +1757,8 @@ export const bank: Bank = {
                 "١٣"
             ],
             answer: 1,
-            explain: "١٨ − ٦ = ١٢ كراسة. (ص٨٢)"
+            page: "82",
+            explain: "١٨ − ٦ = ١٢ كراسة."
         },
         {
             id: "math1-1042",
@@ -1671,7 +1774,8 @@ export const bank: Bank = {
                 "٣١"
             ],
             answer: 1,
-            explain: "٢٠ و ١ يكوّنان ٢١، ونقرؤه واحد وعشرون. (ص٨٤)"
+            page: "84",
+            explain: "٢٠ و ١ يكوّنان ٢١، ونقرؤه واحد وعشرون."
         },
         {
             id: "math1-1043",
@@ -1687,7 +1791,8 @@ export const bank: Bank = {
                 "٣٣"
             ],
             answer: 2,
-            explain: "٣ مجموعات من ١٠ تساوي ٣٠، ونقرؤه ثلاثون. (ص٨٤)"
+            page: "84",
+            explain: "٣ مجموعات من ١٠ تساوي ٣٠، ونقرؤه ثلاثون."
         },
         {
             id: "math1-1044",
@@ -1703,7 +1808,8 @@ export const bank: Bank = {
                 "٢٢"
             ],
             answer: 2,
-            explain: "٣٠ و ٢ يكوّنان ٣٢، ونقرؤه اثنان وثلاثون. (ص٨٤)"
+            page: "84",
+            explain: "٣٠ و ٢ يكوّنان ٣٢، ونقرؤه اثنان وثلاثون."
         },
         {
             id: "math1-1045",
@@ -1719,7 +1825,8 @@ export const bank: Bank = {
                 "٢٦"
             ],
             answer: 3,
-            explain: "٢٠ و ٦ يكوّنان ٢٦. (ص٨٤)"
+            page: "84",
+            explain: "٢٠ و ٦ يكوّنان ٢٦."
         },
         {
             id: "math1-1046",
@@ -1735,7 +1842,8 @@ export const bank: Bank = {
                 "٣٧"
             ],
             answer: 1,
-            explain: "ثلاثون (٣٠) وثمانية (٨) تكوّنان ٣٨. (ص٨٤)"
+            page: "84",
+            explain: "ثلاثون (٣٠) وثمانية (٨) تكوّنان ٣٨."
         },
         {
             id: "math1-1047",
@@ -1751,7 +1859,8 @@ export const bank: Bank = {
                 "العقرب الطويل"
             ],
             answer: 2,
-            explain: "العقرب القصير يشير إلى الساعة، والعقرب الطويل يشير إلى الدقائق. (ص٨٦)"
+            page: "86",
+            explain: "العقرب القصير يشير إلى الساعة، والعقرب الطويل يشير إلى الدقائق."
         },
         {
             id: "math1-1048",
@@ -1767,7 +1876,8 @@ export const bank: Bank = {
                 "العقرب الطويل"
             ],
             answer: 3,
-            explain: "العقرب الطويل يشير إلى الدقائق. (ص٨٦)"
+            page: "86",
+            explain: "العقرب الطويل يشير إلى الدقائق."
         },
         {
             id: "math1-1049",
@@ -1783,7 +1893,8 @@ export const bank: Bank = {
                 "الساعة ١٢"
             ],
             answer: 2,
-            explain: "عندما يشير العقرب الطويل إلى ١٢ نقرأ الساعة تماماً: الساعة ٨. (ص٨٦)"
+            page: "86",
+            explain: "عندما يشير العقرب الطويل إلى ١٢ نقرأ الساعة تماماً: الساعة ٨."
         },
         {
             id: "math1-1050",
@@ -1799,7 +1910,8 @@ export const bank: Bank = {
                 "الساعة ٨"
             ],
             answer: 0,
-            explain: "عندما يشير العقرب الطويل إلى ٦ نقول: ونصف، والقصير بين ٨ و ٩ فهي ٨ ونصف. (ص٨٦)"
+            page: "86",
+            explain: "عندما يشير العقرب الطويل إلى ٦ نقول: ونصف، والقصير بين ٨ و ٩ فهي ٨ ونصف."
         },
         {
             id: "math1-1051",
@@ -1815,7 +1927,8 @@ export const bank: Bank = {
                 "الساعة ١٢"
             ],
             answer: 1,
-            explain: "العقرب القصير على ١ والطويل على ١٢، فالساعة ١. (ص٨٦)"
+            page: "86",
+            explain: "العقرب القصير على ١ والطويل على ١٢، فالساعة ١."
         },
         {
             id: "math1-1052",
@@ -1831,7 +1944,8 @@ export const bank: Bank = {
                 "الساعة ٥ ونصف"
             ],
             answer: 3,
-            explain: "العقرب الطويل على ٦ يعني ونصف، والقصير بين ٥ و ٦ فهي ٥ ونصف. (ص٨٦)"
+            page: "86",
+            explain: "العقرب الطويل على ٦ يعني ونصف، والقصير بين ٥ و ٦ فهي ٥ ونصف."
         },
         {
             id: "math1-1053",
@@ -1847,7 +1961,8 @@ export const bank: Bank = {
                 "من اليسار فقط"
             ],
             answer: 2,
-            explain: "لجمع ثلاثة أعداد نبدأ من اليمين إلى اليسار. (ص٨٨)"
+            page: "88",
+            explain: "لجمع ثلاثة أعداد نبدأ من اليمين إلى اليسار."
         },
         {
             id: "math1-1054",
@@ -1863,7 +1978,8 @@ export const bank: Bank = {
                 "٨"
             ],
             answer: 3,
-            explain: "٣ + ١ + ٤ = ٨. (ص٨٨)"
+            page: "88",
+            explain: "٣ + ١ + ٤ = ٨."
         },
         {
             id: "math1-1055",
@@ -1879,7 +1995,8 @@ export const bank: Bank = {
                 "١٦"
             ],
             answer: 2,
-            explain: "٥ + ٨ + ٢ = ١٥. (ص٨٨)"
+            page: "88",
+            explain: "٥ + ٨ + ٢ = ١٥."
         },
         {
             id: "math1-1056",
@@ -1895,7 +2012,8 @@ export const bank: Bank = {
                 "٩"
             ],
             answer: 3,
-            explain: "٣ + ٤ + ٢ = ٩. (ص٨٨)"
+            page: "88",
+            explain: "٣ + ٤ + ٢ = ٩."
         },
         {
             id: "math1-1057",
@@ -1911,7 +2029,8 @@ export const bank: Bank = {
                 "١٠"
             ],
             answer: 3,
-            explain: "٥ + ٢ + ٣ = ١٠. (ص٨٨)"
+            page: "88",
+            explain: "٥ + ٢ + ٣ = ١٠."
         },
         {
             id: "math1-1058",
@@ -1927,7 +2046,8 @@ export const bank: Bank = {
                 "٩"
             ],
             answer: 2,
-            explain: "٥ + ٣ + ٢ = ١٠ كلاب. (ص٨٨)"
+            page: "88",
+            explain: "٥ + ٣ + ٢ = ١٠ كلاب."
         },
         {
             id: "math1-1059",
@@ -1943,7 +2063,8 @@ export const bank: Bank = {
                 "١٢"
             ],
             answer: 0,
-            explain: "٦ + ٤ + ٣ = ١٣ شخصاً. (ص٨٨)"
+            page: "88",
+            explain: "٦ + ٤ + ٣ = ١٣ شخصاً."
         },
         {
             id: "math1-1060",
@@ -1959,7 +2080,8 @@ export const bank: Bank = {
                 "٧"
             ],
             answer: 1,
-            explain: "٨ − ١ = ٧ ثم ٧ − ٢ = ٥. (ص٩٠)"
+            page: "90",
+            explain: "٨ − ١ = ٧ ثم ٧ − ٢ = ٥."
         },
         {
             id: "math1-1061",
@@ -1975,7 +2097,8 @@ export const bank: Bank = {
                 "٢"
             ],
             answer: 3,
-            explain: "٦ − ١ = ٥ ثم ٥ − ٣ = ٢. (ص٩٠)"
+            page: "90",
+            explain: "٦ − ١ = ٥ ثم ٥ − ٣ = ٢."
         },
         {
             id: "math1-1062",
@@ -1991,7 +2114,8 @@ export const bank: Bank = {
                 "١"
             ],
             answer: 1,
-            explain: "٩ − ٣ − ٤ = ٢ قطعتان. (ص٩٠)"
+            page: "90",
+            explain: "٩ − ٣ − ٤ = ٢ قطعتان."
         },
         {
             id: "math1-1063",
@@ -2007,7 +2131,8 @@ export const bank: Bank = {
                 "٢"
             ],
             answer: 3,
-            explain: "١٠ − ٥ − ٣ = ٢. (ص٩٠)"
+            page: "90",
+            explain: "١٠ − ٥ − ٣ = ٢."
         },
         {
             id: "math1-1064",
@@ -2023,7 +2148,8 @@ export const bank: Bank = {
                 "٦"
             ],
             answer: 0,
-            explain: "٨ − ٣ = ٥ ثم ٥ + ٢ = ٧. (ص٩٢)"
+            page: "92",
+            explain: "٨ − ٣ = ٥ ثم ٥ + ٢ = ٧."
         },
         {
             id: "math1-1065",
@@ -2039,7 +2165,8 @@ export const bank: Bank = {
                 "١١"
             ],
             answer: 0,
-            explain: "٦ − ٢ = ٤ ثم ٤ + ٣ = ٧. (ص٩٢)"
+            page: "92",
+            explain: "٦ − ٢ = ٤ ثم ٤ + ٣ = ٧."
         },
         {
             id: "math1-1066",
@@ -2055,7 +2182,8 @@ export const bank: Bank = {
                 "١٢"
             ],
             answer: 1,
-            explain: "٧ + ٢ − ٣ = ٦ قطع. (ص٩٢)"
+            page: "92",
+            explain: "٧ + ٢ − ٣ = ٦ قطع."
         },
         {
             id: "math1-1067",
@@ -2071,7 +2199,8 @@ export const bank: Bank = {
                 "٧"
             ],
             answer: 2,
-            explain: "٧ − ٤ + ٣ = ٦ أشخاص. (ص٩٢)"
+            page: "92",
+            explain: "٧ − ٤ + ٣ = ٦ أشخاص."
         }
     ]
 };

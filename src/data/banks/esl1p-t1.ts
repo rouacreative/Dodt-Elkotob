@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "Mine"
             ],
             answer: 0,
-            explain: "نستخدم my مع الاسم للحديث عن النفس: My name is Ahmed. (ص٨)"
+            page: "8",
+            explain: "نستخدم my مع الاسم للحديث عن النفس: My name is Ahmed."
         },
         {
             id: "eng2p-1002",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "be"
             ],
             answer: 0,
-            explain: "مع I نستخدم am: I am from Egypt. (ص٨)"
+            page: "8",
+            explain: "مع I نستخدم am: I am from Egypt."
         },
         {
             id: "eng2p-1003",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "be"
             ],
             answer: 0,
-            explain: "مع الجمع students نستخدم are. (ص٨)"
+            page: "8",
+            explain: "مع الجمع students نستخدم are."
         },
         {
             id: "eng2p-1004",
@@ -87,7 +90,8 @@ export const bank: Bank = {
                 "be"
             ],
             answer: 0,
-            explain: "مع we نستخدم are: We are in the classroom. (ص٨)"
+            page: "8",
+            explain: "مع we نستخدم are: We are in the classroom."
         },
         {
             id: "eng2p-1006",
@@ -103,7 +107,8 @@ export const bank: Bank = {
                 "I am at school."
             ],
             answer: 0,
-            explain: "السؤال How old are you؟ عن العمر، والإجابة الصحيحة: I am thirteen years old. (ص٩)"
+            page: "9",
+            explain: "السؤال How old are you؟ عن العمر، والإجابة الصحيحة: I am thirteen years old."
         },
         {
             id: "eng2p-1007",
@@ -135,7 +140,8 @@ export const bank: Bank = {
                 "She"
             ],
             answer: 0,
-            explain: "نتحدث عن أنفسنا بـ I: I am fast. (ص١٤)"
+            page: "14",
+            explain: "نتحدث عن أنفسنا بـ I: I am fast."
         },
         {
             id: "eng2p-1009",
@@ -151,7 +157,8 @@ export const bank: Bank = {
                 "My"
             ],
             answer: 0,
-            explain: "نستخدم You عند الحديث مع شخص آخر: You are my friend. (ص١٤)"
+            page: "14",
+            explain: "نستخدم You عند الحديث مع شخص آخر: You are my friend."
         },
         {
             id: "eng2p-1010",
@@ -167,7 +174,8 @@ export const bank: Bank = {
                 "rain"
             ],
             answer: 0,
-            explain: "كلمة hat فيها صوت /æ/ القصير مثل man، أما tree وrain ففيهما أصوات طويلة. (ص١٠)"
+            page: "10",
+            explain: "كلمة hat فيها صوت /æ/ القصير مثل man، أما tree وrain ففيهما أصوات طويلة."
         },
         {
             id: "eng2p-1011",
@@ -183,7 +191,8 @@ export const bank: Bank = {
                 "bee"
             ],
             answer: 0,
-            explain: "كلمة sun فيها صوت /ʌ/ القصير مثل cup. (ص١٠)"
+            page: "10",
+            explain: "كلمة sun فيها صوت /ʌ/ القصير مثل cup."
         },
         {
             id: "eng2p-1012",
@@ -199,7 +208,8 @@ export const bank: Bank = {
                 "His brother"
             ],
             answer: 0,
-            explain: "النص يقول إن عليًا قابل رجلًا طيبًا عند الباب. (ص١٠)"
+            page: "10",
+            explain: "النص يقول إن عليًا قابل رجلًا طيبًا عند الباب."
         },
         {
             id: "eng2p-1013",
@@ -215,7 +225,8 @@ export const bank: Bank = {
                 "Soup and salad"
             ],
             answer: 0,
-            explain: "النص يذكر أن عليًا تناول الدجاج والأرز في الغداء. (ص١٠)"
+            page: "10",
+            explain: "النص يذكر أن عليًا تناول الدجاج والأرز في الغداء."
         },
         {
             id: "eng2p-1014",
@@ -231,7 +242,8 @@ export const bank: Bank = {
                 "A place for cooking"
             ],
             answer: 0,
-            explain: "كلمة playground تعني مكانًا للعب. (ص١٢)"
+            page: "12",
+            explain: "كلمة playground تعني مكانًا للعب."
         },
         {
             id: "eng2p-1015",
@@ -247,7 +259,8 @@ export const bank: Bank = {
                 "Very hungry"
             ],
             answer: 0,
-            explain: "كلمة active تعني مليئًا بالنشاط والطاقة. (ص١٢)"
+            page: "12",
+            explain: "كلمة active تعني مليئًا بالنشاط والطاقة."
         },
         {
             id: "eng2p-1016",
@@ -263,7 +276,8 @@ export const bank: Bank = {
                 "Yes, they are tired."
             ],
             answer: 0,
-            explain: "النص يقول إن ليلى وسيف سعيدان ويستمتعان بوقتهما. (ص١٢)"
+            page: "12",
+            explain: "النص يقول إن ليلى وسيف سعيدان ويستمتعان بوقتهما."
         },
         {
             id: "eng2p-1017",
@@ -279,7 +293,8 @@ export const bank: Bank = {
                 "Baby"
             ],
             answer: 0,
-            explain: "كلمة grandma تعني الجدة، أم الأب أو الأم. (ص٢٠)"
+            page: "20",
+            explain: "كلمة grandma تعني الجدة، أم الأب أو الأم."
         },
         {
             id: "eng2p-1018",
@@ -295,7 +310,8 @@ export const bank: Bank = {
                 "Brother"
             ],
             answer: 0,
-            explain: "كلمة aunt تعني العمة أو الخالة. (ص٢٠)"
+            page: "20",
+            explain: "كلمة aunt تعني العمة أو الخالة."
         },
         {
             id: "eng2p-1019",
@@ -311,7 +327,8 @@ export const bank: Bank = {
                 "be"
             ],
             answer: 0,
-            explain: "نستخدم This is للتعريف بشخص واحد: This is her mother. (ص٢٢)"
+            page: "22",
+            explain: "نستخدم This is للتعريف بشخص واحد: This is her mother."
         },
         {
             id: "eng2p-1020",
@@ -327,7 +344,8 @@ export const bank: Bank = {
                 "There"
             ],
             answer: 0,
-            explain: "للتعريف بشخص واحد نقول This is Sherine. (ص٢٢)"
+            page: "22",
+            explain: "للتعريف بشخص واحد نقول This is Sherine."
         },
         {
             id: "eng2p-1021",
@@ -343,7 +361,8 @@ export const bank: Bank = {
                 "you"
             ],
             answer: 0,
-            explain: "نستخدم his مع الولد، وher مع البنت. (ص٢٦)"
+            page: "26",
+            explain: "نستخدم his مع الولد، وher مع البنت."
         },
         {
             id: "eng2p-1022",
@@ -359,7 +378,8 @@ export const bank: Bank = {
                 "they"
             ],
             answer: 0,
-            explain: "نستخدم her مع البنت للدلالة على الملكية. (ص٢٦)"
+            page: "26",
+            explain: "نستخدم her مع البنت للدلالة على الملكية."
         },
         {
             id: "eng2p-1023",
@@ -375,7 +395,8 @@ export const bank: Bank = {
                 "ai"
             ],
             answer: 0,
-            explain: "الصوت sh صوت هادئ مثل shhh، أما ch فصوت قوي. (ص٢٤)"
+            page: "24",
+            explain: "الصوت sh صوت هادئ مثل shhh، أما ch فصوت قوي."
         },
         {
             id: "eng2p-1024",
@@ -391,7 +412,8 @@ export const bank: Bank = {
                 "ai"
             ],
             answer: 0,
-            explain: "الصوت ch قوي وواضح كما في chair وchild. (ص٣١)"
+            page: "31",
+            explain: "الصوت ch قوي وواضح كما في chair وchild."
         },
         {
             id: "eng2p-1025",
@@ -407,7 +429,8 @@ export const bank: Bank = {
                 "rain"
             ],
             answer: 0,
-            explain: "كلمة fish فيها صوت /sh/، أما chair ففيها /ch/. (ص٢٤)"
+            page: "24",
+            explain: "كلمة fish فيها صوت /sh/، أما chair ففيها /ch/."
         },
         {
             id: "eng2p-1026",
@@ -423,7 +446,8 @@ export const bank: Bank = {
                 "At home"
             ],
             answer: 0,
-            explain: "النص يقول إن شيرين في المتجر مع أمها. (ص٢٣)"
+            page: "23",
+            explain: "النص يقول إن شيرين في المتجر مع أمها."
         },
         {
             id: "eng2p-1027",
@@ -439,7 +463,8 @@ export const bank: Bank = {
                 "His brother"
             ],
             answer: 0,
-            explain: "النص يقول إن أم شادي تشارك الطعام. (ص٢٥)"
+            page: "25",
+            explain: "النص يقول إن أم شادي تشارك الطعام."
         },
         {
             id: "eng2p-1028",
@@ -455,7 +480,8 @@ export const bank: Bank = {
                 "A pen"
             ],
             answer: 0,
-            explain: "النص يذكر أن الأخ يلعب بكرة. (ص٢٥)"
+            page: "25",
+            explain: "النص يذكر أن الأخ يلعب بكرة."
         },
         {
             id: "eng2p-1029",
@@ -471,7 +497,8 @@ export const bank: Bank = {
                 "Chair"
             ],
             answer: 0,
-            explain: "كلمة teacher تعني المعلم الذي يساعدنا على التعلم. (ص٣٩)"
+            page: "39",
+            explain: "كلمة teacher تعني المعلم الذي يساعدنا على التعلم."
         },
         {
             id: "eng2p-1030",
@@ -487,7 +514,8 @@ export const bank: Bank = {
                 "In the rain"
             ],
             answer: 0,
-            explain: "كلمة desk تعني المكان الذي نضع عليه كتبنا. (ص٣٩)"
+            page: "39",
+            explain: "كلمة desk تعني المكان الذي نضع عليه كتبنا."
         },
         {
             id: "eng2p-1031",
@@ -503,7 +531,8 @@ export const bank: Bank = {
                 "be"
             ],
             answer: 0,
-            explain: "نستخدم there is مع المفرد: There is a teacher. (ص٣٦)"
+            page: "36",
+            explain: "نستخدم there is مع المفرد: There is a teacher."
         },
         {
             id: "eng2p-1032",
@@ -519,7 +548,8 @@ export const bank: Bank = {
                 "be"
             ],
             answer: 0,
-            explain: "نستخدم there are مع الجمع: There are desks and chairs. (ص٣٦)"
+            page: "36",
+            explain: "نستخدم there are مع الجمع: There are desks and chairs."
         },
         {
             id: "eng2p-1033",
@@ -535,7 +565,8 @@ export const bank: Bank = {
                 "cup"
             ],
             answer: 0,
-            explain: "كلمة tree فيها صوت /ee/ الطويل. (ص٣٨)"
+            page: "38",
+            explain: "كلمة tree فيها صوت /ee/ الطويل."
         },
         {
             id: "eng2p-1034",
@@ -551,7 +582,8 @@ export const bank: Bank = {
                 "desk"
             ],
             answer: 0,
-            explain: "كلمة rain فيها صوت /ai/. (ص٤٤)"
+            page: "44",
+            explain: "كلمة rain فيها صوت /ai/."
         },
         {
             id: "eng2p-1035",
@@ -567,7 +599,8 @@ export const bank: Bank = {
                 "On the floor"
             ],
             answer: 0,
-            explain: "النص يقول إن الأقلام في الحقيبة. (ص٣٥)"
+            page: "35",
+            explain: "النص يقول إن الأقلام في الحقيبة."
         },
         {
             id: "eng2p-1036",
@@ -583,7 +616,8 @@ export const bank: Bank = {
                 "Drawing a tree"
             ],
             answer: 0,
-            explain: "النص يقول إن المعلم واقف يشرح الدرس. (ص٣٩)"
+            page: "39",
+            explain: "النص يقول إن المعلم واقف يشرح الدرس."
         },
         {
             id: "eng2p-1037",
@@ -599,7 +633,8 @@ export const bank: Bank = {
                 "desk"
             ],
             answer: 0,
-            explain: "جمع desk هو desks بإضافة s. (ص٤١)"
+            page: "41",
+            explain: "جمع desk هو desks بإضافة s."
         },
         {
             id: "eng2p-1038",
@@ -615,7 +650,8 @@ export const bank: Bank = {
                 "This my classroom."
             ],
             answer: 0,
-            explain: "الجملة الصحيحة: This is my classroom، فنستخدم This is مع المفرد. (ص٣٥)"
+            page: "35",
+            explain: "الجملة الصحيحة: This is my classroom، فنستخدم This is مع المفرد."
         },
         {
             id: "esl1p-1039",

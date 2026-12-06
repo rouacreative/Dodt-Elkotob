@@ -1207,7 +1207,8 @@ export const bank: Bank = {
                 "البت bit"
             ],
             answer: 3,
-            explain: "الخانة الثنائية Binary Digit أو bit هي أصغر وحدة تعبر عن البيانات في الكمبيوتر. (ص١٢)"
+            page: "12",
+            explain: "الخانة الثنائية Binary Digit أو bit هي أصغر وحدة تعبر عن البيانات في الكمبيوتر."
         },
         {
             id: "ict3su1-977",
@@ -1223,7 +1224,8 @@ export const bank: Bank = {
                 "٤ بت"
             ],
             answer: 2,
-            explain: "كل حرف أو رقم أو علامة يتم تمثيله بـ Byte، ويتكون من ٨ بت. (ص١٢)"
+            page: "12",
+            explain: "كل حرف أو رقم أو علامة يتم تمثيله بـ Byte، ويتكون من ٨ بت."
         },
         {
             id: "ict3su1-978",
@@ -1239,7 +1241,8 @@ export const bank: Bank = {
                 "٤"
             ],
             answer: 1,
-            explain: "عدد الاحتمالات N = 2 أس n، وعند n = ٤ يكون 2^4 = ١٦ احتمالاً. (ص١٣)"
+            page: "13",
+            explain: "عدد الاحتمالات N = 2 أس n، وعند n = ٤ يكون 2^4 = ١٦ احتمالاً."
         },
         {
             id: "ict3su1-979",
@@ -1255,7 +1258,8 @@ export const bank: Bank = {
                 "٠، ١، ٢، ٣، ٤، ٥، ٦، ٧، ٨، ٩ فقط"
             ],
             answer: 0,
-            explain: "النظام السداسي عشر يتكون من ستة عشر رمزاً: الأرقام من ٠ إلى ٩ ثم الحروف A حتى F. (ص١٨)"
+            page: "18",
+            explain: "النظام السداسي عشر يتكون من ستة عشر رمزاً: الأرقام من ٠ إلى ٩ ثم الحروف A حتى F."
         },
         {
             id: "ict3su1-980",
@@ -1271,7 +1275,8 @@ export const bank: Bank = {
                 "LSB"
             ],
             answer: 3,
-            explain: "أول باقٍ يسمى Least Significant Bit (LSB)، وآخر باقٍ يسمى Most Significant Bit (MSB). (ص١٦)"
+            page: "16",
+            explain: "أول باقٍ يسمى Least Significant Bit (LSB)، وآخر باقٍ يسمى Most Significant Bit (MSB)."
         },
         {
             id: "ict3su1-981",
@@ -1287,7 +1292,8 @@ export const bank: Bank = {
                 "العدد Number"
             ],
             answer: 2,
-            explain: "الرقم رمز واحد يحتل خانة واحدة، أما العدد فمقدار يتكون من رقم واحد أو أكثر. (ص٧)"
+            page: "7",
+            explain: "الرقم رمز واحد يحتل خانة واحدة، أما العدد فمقدار يتكون من رقم واحد أو أكثر."
         },
         {
             id: "ict3su1-982",
@@ -1303,7 +1309,8 @@ export const bank: Bank = {
                 "٥٠٠"
             ],
             answer: 1,
-            explain: "الرقم ٥ في خانة العشرات، أي 5 × (10)^1 = ٥٠. (ص٨)"
+            page: "8",
+            explain: "الرقم ٥ في خانة العشرات، أي 5 × (10)^1 = ٥٠."
         },
         {
             id: "ict3su1-983",
@@ -1319,7 +1326,8 @@ export const bank: Bank = {
                 "(1001)2"
             ],
             answer: 0,
-            explain: "بقسمة ١٢ على ٢ المتكررة نحصل على البواقي ٠، ٠، ١، ١ ومنها (1100)2. (ص١٧)"
+            page: "17",
+            explain: "بقسمة ١٢ على ٢ المتكررة نحصل على البواقي ٠، ٠، ١، ١ ومنها (1100)2."
         },
         {
             id: "ict3su1-984",
@@ -1335,7 +1343,8 @@ export const bank: Bank = {
                 "(10001)2"
             ],
             answer: 3,
-            explain: "من مخطط ص١٦: ١٧ ÷ ٢ = ٨ والباقي ١، ثم ٨ ÷ ٢ = ٤ والباقي ٠... فيكون الناتج (10001)2. (ص١٦)"
+            page: "16",
+            explain: "من مخطط ص١٦: ١٧ ÷ ٢ = ٨ والباقي ١، ثم ٨ ÷ ٢ = ٤ والباقي ٠... فيكون الناتج (10001)2."
         },
         {
             id: "ict3su1-985",
@@ -1351,7 +1360,8 @@ export const bank: Bank = {
                 "٣"
             ],
             answer: 2,
-            explain: "1×4 + 0×2 + 1×1 = ٤ + ٠ + ١ = ٥. (ص١٤)"
+            page: "14",
+            explain: "1×4 + 0×2 + 1×1 = ٤ + ٠ + ١ = ٥."
         },
         {
             id: "ict3su1-986",
@@ -1367,7 +1377,8 @@ export const bank: Bank = {
                 "٢٥٦"
             ],
             answer: 1,
-            explain: "1×256 + 5×16 + 6×1 = 256 + 80 + 6 = 342. (ص١٩)"
+            page: "19",
+            explain: "1×256 + 5×16 + 6×1 = 256 + 80 + 6 = 342."
         },
         {
             id: "ict3su1-987",
@@ -1383,7 +1394,8 @@ export const bank: Bank = {
                 "٤١٢٣"
             ],
             answer: 0,
-            explain: "F = 15 و B = 11، إذن 15×256 + 9×16 + 11×1 = 3840 + 144 + 11 = 3995. (ص٢٠)"
+            page: "20",
+            explain: "F = 15 و B = 11، إذن 15×256 + 9×16 + 11×1 = 3840 + 144 + 11 = 3995."
         },
         {
             id: "ict3su1-988",
@@ -1399,7 +1411,8 @@ export const bank: Bank = {
                 "(52F)16"
             ],
             answer: 3,
-            explain: "بقسمة ١٣٢٧ على ١٦ المتكررة: البواقي F ثم ٢ ثم ٥، فيكون العدد (52F)16. (ص٢١)"
+            page: "21",
+            explain: "بقسمة ١٣٢٧ على ١٦ المتكررة: البواقي F ثم ٢ ثم ٥، فيكون العدد (52F)16."
         },
         {
             id: "ict3su1-989",
@@ -1415,7 +1428,8 @@ export const bank: Bank = {
                 "(1541)16"
             ],
             answer: 2,
-            explain: "من مخطط ص٢٢: البواقي ١، ٥، ٤، ١ ومنها (1451)16. (ص٢٢)"
+            page: "22",
+            explain: "من مخطط ص٢٢: البواقي ١، ٥، ٤، ١ ومنها (1451)16."
         },
         {
             id: "ict3su1-990",
@@ -1431,7 +1445,8 @@ export const bank: Bank = {
                 "(110101100)2"
             ],
             answer: 1,
-            explain: "كل رقم سداسي عشر يقابله أربع خانات ثنائية: 1 ← 0001 و 6 ← 0110 و C ← 1100. (ص٢٥)"
+            page: "25",
+            explain: "كل رقم سداسي عشر يقابله أربع خانات ثنائية: 1 ← 0001 و 6 ← 0110 و C ← 1100."
         },
         {
             id: "ict3su1-991",
@@ -1447,7 +1462,8 @@ export const bank: Bank = {
                 "(6AC)16"
             ],
             answer: 0,
-            explain: "نقسم العدد من اليمين إلى مجموعات من أربع خانات: 1010 و 0110 و 1100 وهي A و 6 و C. (ص٢٦)"
+            page: "26",
+            explain: "نقسم العدد من اليمين إلى مجموعات من أربع خانات: 1010 و 0110 و 1100 وهي A و 6 و C."
         },
         {
             id: "ict3su1-992",
@@ -1463,7 +1479,8 @@ export const bank: Bank = {
                 "ضبط خصائص عناصر التحكم"
             ],
             answer: 0,
-            explain: "الإجراءات العامة لتنفيذ المشروع: تصميم واجهة المستخدم GUI، ثم كتابة كود البرمجة، ثم تنفيذ المشروع والتأكد من صحته. (ص٢٨)"
+            page: "28",
+            explain: "الإجراءات العامة لتنفيذ المشروع: تصميم واجهة المستخدم GUI، ثم كتابة كود البرمجة، ثم تنفيذ المشروع والتأكد من صحته."
         },
         {
             id: "ict3su1-993",
@@ -1479,7 +1496,8 @@ export const bank: Bank = {
                 "أداة العنوان Label1"
             ],
             answer: 3,
-            explain: "أداة العنوان Label1 كائن يستخدم في عرض عنوان معين، ويمكن من خلاله إرشاد المستخدم برسالة توضيحية. (ص٢٩)"
+            page: "29",
+            explain: "أداة العنوان Label1 كائن يستخدم في عرض عنوان معين، ويمكن من خلاله إرشاد المستخدم برسالة توضيحية."
         },
         {
             id: "ict3su1-994",
@@ -1495,7 +1513,8 @@ export const bank: Bank = {
                 "TextBox"
             ],
             answer: 2,
-            explain: "أداة الاختيار RadioButton تستخدم في حالة اختيار عنصر أو تحديد اختيار واحد فقط من عدد من الاختيارات. (ص٢٩)"
+            page: "29",
+            explain: "أداة الاختيار RadioButton تستخدم في حالة اختيار عنصر أو تحديد اختيار واحد فقط من عدد من الاختيارات."
         },
         {
             id: "ict3su1-995",
@@ -1511,7 +1530,8 @@ export const bank: Bank = {
                 "AutoSize"
             ],
             answer: 1,
-            explain: "في جدول خصائص التحكم: Form1 ← الخاصية Text وقيمتها «التحويل بين النظم العددية». (ص٣١)"
+            page: "31",
+            explain: "في جدول خصائص التحكم: Form1 ← الخاصية Text وقيمتها «التحويل بين النظم العددية»."
         },
         {
             id: "ict3su1-996",
@@ -1527,7 +1547,8 @@ export const bank: Bank = {
                 "كتابة الكود بلغة البرمجة"
             ],
             answer: 0,
-            explain: "خطوات كتابة الكود تبدأ بتحديد الكائن/العنصر المسؤول عن تنفيذ الكود عند وقوع حدث معين. (ص٣٢)"
+            page: "32",
+            explain: "خطوات كتابة الكود تبدأ بتحديد الكائن/العنصر المسؤول عن تنفيذ الكود عند وقوع حدث معين."
         },
         {
             id: "ict3su1-997",
@@ -1543,7 +1564,8 @@ export const bank: Bank = {
                 "Convert.ToInt32"
             ],
             answer: 3,
-            explain: "fromBase = Convert.ToInt32(value, baseType) تحول القيمة النصية إلى صورة النظام العددي المحول منه. (ص٣٥)"
+            page: "35",
+            explain: "fromBase = Convert.ToInt32(value, baseType) تحول القيمة النصية إلى صورة النظام العددي المحول منه."
         },
         {
             id: "ict3su1-998",
@@ -1559,7 +1581,8 @@ export const bank: Bank = {
                 "٢"
             ],
             answer: 2,
-            explain: "شكل (١) يوضح GroupBox2 وفيها RadioButton4 وRadioButton5 وRadioButton6، أي ثلاثة أزرار. (ص٣٠)"
+            page: "30",
+            explain: "شكل (١) يوضح GroupBox2 وفيها RadioButton4 وRadioButton5 وRadioButton6، أي ثلاثة أزرار."
         },
         {
             id: "ict3su1-999",
@@ -1575,7 +1598,8 @@ export const bank: Bank = {
                 "ثنائي"
             ],
             answer: 1,
-            explain: "جدول خصائص التحكم: RadioButton1 ← Text ← عشري (النظام المحول منه). (ص٣١)"
+            page: "31",
+            explain: "جدول خصائص التحكم: RadioButton1 ← Text ← عشري (النظام المحول منه)."
         },
         {
             id: "ict3su1-1000",
@@ -1591,7 +1615,8 @@ export const bank: Bank = {
                 "تحويل"
             ],
             answer: 0,
-            explain: "جدول خصائص التحكم: RadioButton5 ← Text ← سداسي عشر (النظام المحول إليه). (ص٣١)"
+            page: "31",
+            explain: "جدول خصائص التحكم: RadioButton5 ← Text ← سداسي عشر (النظام المحول إليه)."
         },
         {
             id: "ict3su1-1001",
@@ -1607,7 +1632,8 @@ export const bank: Bank = {
                 "تحويل"
             ],
             answer: 3,
-            explain: "جدول خصائص التحكم: Button1 ← Text ← تحويل. (ص٣١)"
+            page: "31",
+            explain: "جدول خصائص التحكم: Button1 ← Text ← تحويل."
         },
         {
             id: "ict3su1-1002",
@@ -1623,7 +1649,8 @@ export const bank: Bank = {
                 "True"
             ],
             answer: 2,
-            explain: "جدول خصائص التحكم: Label1 ← BorderStyle ← FixedSingle، مع AutoSize ← False. (ص٣١)"
+            page: "31",
+            explain: "جدول خصائص التحكم: Label1 ← BorderStyle ← FixedSingle، مع AutoSize ← False."
         },
         {
             id: "ict3su1-1003",
@@ -1639,7 +1666,8 @@ export const bank: Bank = {
                 "دالة التحويل"
             ],
             answer: 1,
-            explain: "الجزء الأول هو «معالج الحدث» Event Handle: Private Sub Button1_Click(...) Handles Button1.Click. (ص٣٣)"
+            page: "33",
+            explain: "الجزء الأول هو «معالج الحدث» Event Handle: Private Sub Button1_Click(...) Handles Button1.Click."
         },
         {
             id: "ict3su1-1004",
@@ -1655,7 +1683,8 @@ export const bank: Bank = {
                 "fromBase"
             ],
             answer: 0,
-            explain: "Dim value As String = Me.TextBox1.Text — متغير حرفي يخصص له القيمة التي تم إدخالها في TextBox1. (ص٣٤)"
+            page: "34",
+            explain: "Dim value As String = Me.TextBox1.Text — متغير حرفي يخصص له القيمة التي تم إدخالها في TextBox1."
         },
         {
             id: "ict3su1-1005",
@@ -1671,7 +1700,8 @@ export const bank: Bank = {
                 "baseType"
             ],
             answer: 3,
-            explain: "baseType متغير عددي صحيح يستخدم في تحديد نوع النظام العددي المحول منه (١٠ عشري أو ١٦ سداسي عشر أو ٢ ثنائي). (ص٣٤)"
+            page: "34",
+            explain: "baseType متغير عددي صحيح يستخدم في تحديد نوع النظام العددي المحول منه (١٠ عشري أو ١٦ سداسي عشر أو ٢ ثنائي)."
         },
         {
             id: "ict3su1-1006",
@@ -1687,7 +1717,8 @@ export const bank: Bank = {
                 "١٠"
             ],
             answer: 2,
-            explain: "الجزء الثالث: If RadioButton1.Checked ثم baseType = 10، ElseIf RadioButton2 ثم 16، وإلا baseType = 2. (ص٣٤)"
+            page: "34",
+            explain: "الجزء الثالث: If RadioButton1.Checked ثم baseType = 10، ElseIf RadioButton2 ثم 16، وإلا baseType = 2."
         },
         {
             id: "ict3su1-1007",
@@ -1703,7 +1734,8 @@ export const bank: Bank = {
                 "baseType"
             ],
             answer: 1,
-            explain: "fromBase متغير عددي صحيح يخصص له ناتج تحويل العدد. (ص٣٥)"
+            page: "35",
+            explain: "fromBase متغير عددي صحيح يخصص له ناتج تحويل العدد."
         },
         {
             id: "ict3su1-1008",
@@ -1719,7 +1751,8 @@ export const bank: Bank = {
                 "Me.TextBox1.Text"
             ],
             answer: 0,
-            explain: "بعد إدراج عناصر التحكم وضبط خصائصها وكتابة الكود، ينبغي تنفيذ المشروع بالضغط على زر Start Debugging. (ص٣٦)"
+            page: "36",
+            explain: "بعد إدراج عناصر التحكم وضبط خصائصها وكتابة الكود، ينبغي تنفيذ المشروع بالضغط على زر Start Debugging."
         },
         {
             id: "ict3su1-1009",
@@ -1735,7 +1768,8 @@ export const bank: Bank = {
                 "تحديد طريقة نقل بيانات النموذج Form"
             ],
             answer: 0,
-            explain: "الكود <body dir='RTL'> يؤدي إلى تغيير اتجاه ظهور النصوص وعناصر التحكم على صفحة الويب من اليمين إلى اليسار. (ص٤٤)"
+            page: "44",
+            explain: "الكود <body dir='RTL'> يؤدي إلى تغيير اتجاه ظهور النصوص وعناصر التحكم على صفحة الويب من اليمين إلى اليسار."
         },
         {
             id: "ict3su1-1010",
@@ -1751,7 +1785,8 @@ export const bank: Bank = {
                 "<title>"
             ],
             answer: 3,
-            explain: "من أكواد الجزء الأول: كود Title يستخدم في وضع عنوان لصفحة الويب. (ص٤٤)"
+            page: "44",
+            explain: "من أكواد الجزء الأول: كود Title يستخدم في وضع عنوان لصفحة الويب."
         },
         {
             id: "ict3su1-1011",
@@ -1767,7 +1802,8 @@ export const bank: Bank = {
                 "PHP"
             ],
             answer: 2,
-            explain: "كود meta content='text/html; charset=utf-8' يضيفه برنامج Expression Web لضبط ظهور الحروف العربية على صفحة الويب بدلًا من ظهورها رموزًا غير مقروءة. (ص٤٤)"
+            page: "44",
+            explain: "كود meta content='text/html; charset=utf-8' يضيفه برنامج Expression Web لضبط ظهور الحروف العربية على صفحة الويب بدلًا من ظهورها رموزًا غير مقروءة."
         },
         {
             id: "ict3su1-1012",
@@ -1783,7 +1819,8 @@ export const bank: Bank = {
                 "اسم عنصر التحكم في النموذج"
             ],
             answer: 1,
-            explain: "للنموذج Form خاصيتان: الأولى method التي تخصص طريقة نقل بيانات الصفحة، والأخيرة Action التي تحدد الإجراء الواجب تنفيذه عند الضغط على زر Submit. (ص٤٥)"
+            page: "45",
+            explain: "للنموذج Form خاصيتان: الأولى method التي تخصص طريقة نقل بيانات الصفحة، والأخيرة Action التي تحدد الإجراء الواجب تنفيذه عند الضغط على زر Submit."
         },
         {
             id: "ict3su1-1013",
@@ -1799,7 +1836,8 @@ export const bank: Bank = {
                 "value"
             ],
             answer: 0,
-            explain: "الخاصية الأولى للنموذج Form هي method التي تخصص طريقة نقل بيانات الصفحة. (ص٤٥)"
+            page: "45",
+            explain: "الخاصية الأولى للنموذج Form هي method التي تخصص طريقة نقل بيانات الصفحة."
         },
         {
             id: "ict3su1-1014",
@@ -1815,7 +1853,8 @@ export const bank: Bank = {
                 "اختبار هل تم الضغط على زر «تحويل ثنائي» أم لا"
             ],
             answer: 3,
-            explain: "if(isset($_POST['Submit1'])) اختبار هل تم الضغط على زر «تحويل ثنائي» أي أن العدد المراد تحويله ثنائي وبالتالي ينفذ ما بداخل الأقواس. (ص٤٥)"
+            page: "45",
+            explain: "if(isset($_POST['Submit1'])) اختبار هل تم الضغط على زر «تحويل ثنائي» أي أن العدد المراد تحويله ثنائي وبالتالي ينفذ ما بداخل الأقواس."
         },
         {
             id: "ict3su1-1015",
@@ -1831,7 +1870,8 @@ export const bank: Bank = {
                 "ثلاثة متغيرات"
             ],
             answer: 2,
-            explain: "الجزء الثاني يعلن المتغيرات numberconvert و numberbin و numberdec و numberhex، أي أربعة متغيرات. (ص٤٥)"
+            page: "45",
+            explain: "الجزء الثاني يعلن المتغيرات numberconvert و numberbin و numberdec و numberhex، أي أربعة متغيرات."
         },
         {
             id: "ict3su1-1016",
@@ -1847,7 +1887,8 @@ export const bank: Bank = {
                 "dechex"
             ],
             answer: 1,
-            explain: "$numberdec=bindec($numberconvert); يستخدم الدالة bindec لتحويل العدد بالمتغير numberconvert من النظام الثنائي إلى العدد المكافئ له في النظام العشري. (ص٤٥)"
+            page: "45",
+            explain: "$numberdec=bindec($numberconvert); يستخدم الدالة bindec لتحويل العدد بالمتغير numberconvert من النظام الثنائي إلى العدد المكافئ له في النظام العشري."
         },
         {
             id: "ict3su1-1017",
@@ -1863,7 +1904,8 @@ export const bank: Bank = {
                 "أن التحويل يتم يدويًا داخل مربع النص"
             ],
             answer: 0,
-            explain: "$numberhex=dechex($numberdec); حيث لا يوجد دالة للتحويل المباشر من ثنائي إلى سداسي عشر. (ص٤٥)"
+            page: "45",
+            explain: "$numberhex=dechex($numberdec); حيث لا يوجد دالة للتحويل المباشر من ثنائي إلى سداسي عشر."
         },
         {
             id: "ict3su1-1018",
@@ -1879,7 +1921,8 @@ export const bank: Bank = {
                 "النظام الثنائي"
             ],
             answer: 3,
-            explain: "في معالجة Submit2: $numberbin=decbin($numberconvert); أي تحويل العدد المدخل (عشري) إلى النظام الثنائي. (ص٤٦)"
+            page: "46",
+            explain: "في معالجة Submit2: $numberbin=decbin($numberconvert); أي تحويل العدد المدخل (عشري) إلى النظام الثنائي."
         },
         {
             id: "ict3su1-1019",
@@ -1895,7 +1938,8 @@ export const bank: Bank = {
                 "dechex"
             ],
             answer: 2,
-            explain: "في معالجة Submit3: $numberdec=hexdec($numberconvert); أي تحويل العدد السداسي عشر إلى مكافئه العشري. (ص٤٦)"
+            page: "46",
+            explain: "في معالجة Submit3: $numberdec=hexdec($numberconvert); أي تحويل العدد السداسي عشر إلى مكافئه العشري."
         },
         {
             id: "ict3su1-1020",
@@ -1911,7 +1955,8 @@ export const bank: Bank = {
                 "أربعة أزرار"
             ],
             answer: 1,
-            explain: "تم ضبط ثلاث جمل خاصة بإدراج ثلاثة عناصر تحكم من نوع زر أمر submit: Submit1 و Submit2 و Submit3. (ص٤٧)"
+            page: "47",
+            explain: "تم ضبط ثلاث جمل خاصة بإدراج ثلاثة عناصر تحكم من نوع زر أمر submit: Submit1 و Submit2 و Submit3."
         },
         {
             id: "ict3su1-1021",
@@ -1927,7 +1972,8 @@ export const bank: Bank = {
                 "تحويل"
             ],
             answer: 0,
-            explain: "<input name='Submit3' type='submit' value='تحويل السداسي عشر'>. (ص٤٧)"
+            page: "47",
+            explain: "<input name='Submit3' type='submit' value='تحويل السداسي عشر'>."
         },
         {
             id: "ict3su1-1022",
@@ -1943,7 +1989,8 @@ export const bank: Bank = {
                 "&nbsp"
             ],
             answer: 3,
-            explain: "الكود &nbsp يستخدم لترك مسافة واحدة، وقد استخدم في نهاية الكود لترك بعض المسافات. (ص٤٧)"
+            page: "47",
+            explain: "الكود &nbsp يستخدم لترك مسافة واحدة، وقد استخدم في نهاية الكود لترك بعض المسافات."
         },
         {
             id: "ict3su1-1023",
@@ -1959,7 +2006,8 @@ export const bank: Bank = {
                 "اسم عنصر التحكم"
             ],
             answer: 2,
-            explain: "كود Input لإظهار عنصر تحكم من نوع مربع نص: type='text' لتحديد نوع عنصر التحكم، وهو من نوع مربع نص Text لإدخال العدد المراد تحويله. (ص٤٦)"
+            page: "46",
+            explain: "كود Input لإظهار عنصر تحكم من نوع مربع نص: type='text' لتحديد نوع عنصر التحكم، وهو من نوع مربع نص Text لإدخال العدد المراد تحويله."
         },
         {
             id: "ict3su1-1024",
@@ -1975,7 +2023,8 @@ export const bank: Bank = {
                 "تحديد نوع عنصر التحكم"
             ],
             answer: 1,
-            explain: "Value='<?php echo $numberconvert; ?>' خاصية إظهار قيمة أو محتوى عنصر التحكم، وقد تم عرض قيمة المتغير numberconvert ليظهر العدد المراد تحويله في كل مرة يتم تحديث صفحة الويب. (ص٤٧)"
+            page: "47",
+            explain: "Value='<?php echo $numberconvert; ?>' خاصية إظهار قيمة أو محتوى عنصر التحكم، وقد تم عرض قيمة المتغير numberconvert ليظهر العدد المراد تحويله في كل مرة يتم تحديث صفحة الويب."
         },
         {
             id: "ict3su1-1025",
@@ -1991,7 +2040,8 @@ export const bank: Bank = {
                 "مربع النص Text"
             ],
             answer: 0,
-            explain: "إدراج كائن Label يظهر فيه قيمة المتغير numberbin: <label id='Label1'> <?php echo $numberbin; ?> </label>. (ص٤٨)"
+            page: "48",
+            explain: "إدراج كائن Label يظهر فيه قيمة المتغير numberbin: <label id='Label1'> <?php echo $numberbin; ?> </label>."
         }
     ]
 };

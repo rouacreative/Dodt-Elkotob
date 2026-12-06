@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "Hasta luego."
             ],
             answer: 0,
-            explain: "تحية الصباح هي Buenos días، أما Buenas tardes فللظهيرة وBuenas noches للمساء. (ص١٨)"
+            page: "18",
+            explain: "تحية الصباح هي Buenos días، أما Buenas tardes فللظهيرة وBuenas noches للمساء."
         },
         {
             id: "es1s-1002",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "Hola, ¿qué tal?"
             ],
             answer: 0,
-            explain: "Buenas noches تُقال في المساء وعند النوم، كما في جدول التحيات في الدرس. (ص١٨)"
+            page: "18",
+            explain: "Buenas noches تُقال في المساء وعند النوم، كما في جدول التحيات في الدرس."
         },
         {
             id: "es1s-1003",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "le"
             ],
             answer: 0,
-            explain: "السؤال عن الاسم يكون ¿Cómo te llamas؟ والضمير te يعود على tú. (ص١١)"
+            page: "11",
+            explain: "السؤال عن الاسم يكون ¿Cómo te llamas؟ والضمير te يعود على tú."
         },
         {
             id: "es1s-1004",
@@ -71,7 +74,8 @@ export const bank: Bank = {
                 "nos llamamos"
             ],
             answer: 0,
-            explain: "للتعريف بالنفس نقول me llamo + الاسم، كما في الحوار: Yo me llamo Said. (ص١١)"
+            page: "11",
+            explain: "للتعريف بالنفس نقول me llamo + الاسم، كما في الحوار: Yo me llamo Said."
         },
         {
             id: "es1s-1005",
@@ -87,7 +91,8 @@ export const bank: Bank = {
                 "¿Dónde vives?"
             ],
             answer: 0,
-            explain: "السؤال عن الاسم بين الأصدقاء هو ¿Cómo te llamas؟ (ص١١)"
+            page: "11",
+            explain: "السؤال عن الاسم بين الأصدقاء هو ¿Cómo te llamas؟"
         },
         {
             id: "es1s-1006",
@@ -103,7 +108,8 @@ export const bank: Bank = {
                 "españolas"
             ],
             answer: 0,
-            explain: "من جدول البلدان والجنسيات: España → español / española. (ص١٥)"
+            page: "15",
+            explain: "من جدول البلدان والجنسيات: España → español / española."
         },
         {
             id: "es1s-1007",
@@ -119,7 +125,8 @@ export const bank: Bank = {
                 "egipcios"
             ],
             answer: 0,
-            explain: "مصر Egipto تُنسب إلى egipcio للمذكر وegipcia للمؤنث. (ص١٥)"
+            page: "15",
+            explain: "مصر Egipto تُنسب إلى egipcio للمذكر وegipcia للمؤنث."
         },
         {
             id: "es1s-1008",
@@ -135,7 +142,8 @@ export const bank: Bank = {
                 "franceses"
             ],
             answer: 0,
-            explain: "فرنسا Francia تُنسب إلى francés للمذكر، ومؤنثها francesa. (ص١٥)"
+            page: "15",
+            explain: "فرنسا Francia تُنسب إلى francés للمذكر، ومؤنثها francesa."
         },
         {
             id: "es1s-1009",
@@ -151,7 +159,8 @@ export const bank: Bank = {
                 "marroquía"
             ],
             answer: 0,
-            explain: "المغرب Marruecos تُنسب إلى marroquí للمذكر والمؤنث معًا. (ص١٥)"
+            page: "15",
+            explain: "المغرب Marruecos تُنسب إلى marroquí للمذكر والمؤنث معًا."
         },
         {
             id: "es1s-1010",
@@ -167,7 +176,8 @@ export const bank: Bank = {
                 "alemania"
             ],
             answer: 0,
-            explain: "ألمانيا Alemania تُنسب إلى alemán للمذكر وalemana للمؤنث. (ص١٥)"
+            page: "15",
+            explain: "ألمانيا Alemania تُنسب إلى alemán للمذكر وalemana للمؤنث."
         },
         {
             id: "es1s-1011",
@@ -183,7 +193,8 @@ export const bank: Bank = {
                 "un pronombre"
             ],
             answer: 0,
-            explain: "الفعل ser من الأفعال الشاذة (verbos irregulares) في الوحدة الأولى، ويُستخدم للتعريف بالأصل والهوية. (ص١٠)"
+            page: "10",
+            explain: "الفعل ser من الأفعال الشاذة (verbos irregulares) في الوحدة الأولى، ويُستخدم للتعريف بالأصل والهوية."
         },
         {
             id: "es1s-1012",
@@ -199,7 +210,8 @@ export const bank: Bank = {
                 "un y una"
             ],
             answer: 0,
-            explain: "من ضمائر الفاعل في الوحدة الأولى: yo وtú. (ص١٠)"
+            page: "10",
+            explain: "من ضمائر الفاعل في الوحدة الأولى: yo وtú."
         },
         {
             id: "es1s-1013",
@@ -215,7 +227,8 @@ export const bank: Bank = {
                 "quién"
             ],
             answer: 0,
-            explain: "dónde للسؤال عن المكان وcómo للسؤال عن الحال أو الطريقة، وهما من أدوات الاستفهام في الوحدة. (ص١٠)"
+            page: "10",
+            explain: "dónde للسؤال عن المكان وcómo للسؤال عن الحال أو الطريقة، وهما من أدوات الاستفهام في الوحدة."
         },
         {
             id: "es1s-1014",
@@ -231,7 +244,8 @@ export const bank: Bank = {
                 "El Cairo"
             ],
             answer: 0,
-            explain: "اسم الدولة هو Egipto، أما egipcio وegipcia فهما الجنسية. (ص١٥)"
+            page: "15",
+            explain: "اسم الدولة هو Egipto، أما egipcio وegipcia فهما الجنسية."
         },
         {
             id: "es1s-1015",
@@ -247,7 +261,8 @@ export const bank: Bank = {
                 "el libro"
             ],
             answer: 0,
-            explain: "borrador هو أداة المسح، وtiza هي الطباشير، وكلاهما من كلمات الفصل في الدرس. (ص٢٨)"
+            page: "28",
+            explain: "borrador هو أداة المسح، وtiza هي الطباشير، وكلاهما من كلمات الفصل في الدرس."
         },
         {
             id: "es1s-1016",
@@ -263,7 +278,8 @@ export const bank: Bank = {
                 "mapas y relojes"
             ],
             answer: 0,
-            explain: "يقول سعيد إن في الفصل طباشير وأداة مسح وكتبًا وكراسات: hay tizas, un borrador, libros, cuadernos. (ص٢٩)"
+            page: "29",
+            explain: "يقول سعيد إن في الفصل طباشير وأداة مسح وكتبًا وكراسات: hay tizas, un borrador, libros, cuadernos."
         },
         {
             id: "es1s-1017",
@@ -279,7 +295,8 @@ export const bank: Bank = {
                 "unas"
             ],
             answer: 0,
-            explain: "libro اسم مذكر مفرد فيأخذ un، ومن الأسماء المؤنثة una. (ص٣٤)"
+            page: "34",
+            explain: "libro اسم مذكر مفرد فيأخذ un، ومن الأسماء المؤنثة una."
         },
         {
             id: "es1s-1018",
@@ -295,7 +312,8 @@ export const bank: Bank = {
                 "un"
             ],
             answer: 0,
-            explain: "sillas جمع مؤنث فيأخذ unas، والجمع المذكر يأخذ unos. (ص٣٤)"
+            page: "34",
+            explain: "sillas جمع مؤنث فيأخذ unas، والجمع المذكر يأخذ unos."
         },
         {
             id: "es1s-1019",
@@ -311,7 +329,8 @@ export const bank: Bank = {
                 "unas"
             ],
             answer: 0,
-            explain: "mesa اسم مؤنث مفرد فيأخذ una. (ص٣٤)"
+            page: "34",
+            explain: "mesa اسم مؤنث مفرد فيأخذ una."
         },
         {
             id: "es1s-1020",
@@ -327,7 +346,8 @@ export const bank: Bank = {
                 "el libros"
             ],
             answer: 0,
-            explain: "الاسم المنتهي بحرف علة يضيف -s في الجمع كما في جدول «el plural de los nombres»: el libro → los libros. (ص٣٤)"
+            page: "34",
+            explain: "الاسم المنتهي بحرف علة يضيف -s في الجمع كما في جدول «el plural de los nombres»: el libro → los libros."
         },
         {
             id: "es1s-1021",
@@ -343,7 +363,8 @@ export const bank: Bank = {
                 "hablan"
             ],
             answer: 0,
-            explain: "الفعل المنتظم المنتهي بـ -ar يأخذ مع yo النهاية -o: yo hablo. (ص٣٤)"
+            page: "34",
+            explain: "الفعل المنتظم المنتهي بـ -ar يأخذ مع yo النهاية -o: yo hablo."
         },
         {
             id: "es1s-1022",
@@ -359,7 +380,8 @@ export const bank: Bank = {
                 "comemos"
             ],
             answer: 0,
-            explain: "الفعل المنتهي بـ -er يأخذ مع tú النهاية -es: tú comes. (ص٣٤)"
+            page: "34",
+            explain: "الفعل المنتهي بـ -er يأخذ مع tú النهاية -es: tú comes."
         },
         {
             id: "es1s-1023",
@@ -375,7 +397,8 @@ export const bank: Bank = {
                 "viven"
             ],
             answer: 0,
-            explain: "الفعل المنتهي بـ -ir يأخذ مع él النهاية -e: él vive. (ص٣٤)"
+            page: "34",
+            explain: "الفعل المنتهي بـ -ir يأخذ مع él النهاية -e: él vive."
         },
         {
             id: "es1s-1024",
@@ -391,7 +414,8 @@ export const bank: Bank = {
                 "cuatro"
             ],
             answer: 0,
-            explain: "الرقم خمسة هو cinco، وتُدرَّس الأرقام في قسم ¡A contar! من الدرس. (ص٣٠)"
+            page: "30",
+            explain: "الرقم خمسة هو cinco، وتُدرَّس الأرقام في قسم ¡A contar! من الدرس."
         },
         {
             id: "es1s-1025",
@@ -407,7 +431,8 @@ export const bank: Bank = {
                 "veinte"
             ],
             answer: 0,
-            explain: "الرقم عشرة هو diez، ومن الأرقام في الدرس uno وdos وtres. (ص٣٠)"
+            page: "30",
+            explain: "الرقم عشرة هو diez، ومن الأرقام في الدرس uno وdos وtres."
         },
         {
             id: "es1s-1026",
@@ -423,7 +448,8 @@ export const bank: Bank = {
                 "السؤال عن المكان"
             ],
             answer: 0,
-            explain: "¿Qué es esto؟ سؤال عن ماهية شيء ما، وهو من عبارات الفصل في الدرس. (ص٣٤)"
+            page: "34",
+            explain: "¿Qué es esto؟ سؤال عن ماهية شيء ما، وهو من عبارات الفصل في الدرس."
         },
         {
             id: "es1s-2001",
@@ -439,7 +465,8 @@ export const bank: Bank = {
                 "hablar y escuchar"
             ],
             answer: 0,
-            explain: "أفعال الوصف في الدرس هي ser وtener وllevar: أكون، أملك، أرتدي. (ص٤٤)"
+            page: "44",
+            explain: "أفعال الوصف في الدرس هي ser وtener وllevar: أكون، أملك، أرتدي."
         },
         {
             id: "es1s-2002",
@@ -455,7 +482,8 @@ export const bank: Bank = {
                 "somos"
             ],
             answer: 0,
-            explain: "تصريف ser: yo soy, tú eres, él/ella es. (ص٤٤)"
+            page: "44",
+            explain: "تصريف ser: yo soy, tú eres, él/ella es."
         },
         {
             id: "es1s-2003",
@@ -471,7 +499,8 @@ export const bank: Bank = {
                 "tenemos"
             ],
             answer: 0,
-            explain: "تصريف tener: yo tengo, tú tienes, él/ella tiene. (ص٤٤)"
+            page: "44",
+            explain: "تصريف tener: yo tengo, tú tienes, él/ella tiene."
         },
         {
             id: "es1s-2004",
@@ -487,7 +516,8 @@ export const bank: Bank = {
                 "llevan"
             ],
             answer: 0,
-            explain: "تصريف llevar: yo llevo, tú llevas, ella lleva، ويُستخدم لوصف الملابس. (ص٤٤)"
+            page: "44",
+            explain: "تصريف llevar: yo llevo, tú llevas, ella lleva، ويُستخدم لوصف الملابس."
         },
         {
             id: "es1s-2005",
@@ -503,7 +533,8 @@ export const bank: Bank = {
                 "rojo"
             ],
             answer: 0,
-            explain: "الألوان تتبع الاسم في الجنس والعدد: rojo, roja, rojos, rojas. (ص٣٩)"
+            page: "39",
+            explain: "الألوان تتبع الاسم في الجنس والعدد: rojo, roja, rojos, rojas."
         },
         {
             id: "es1s-2006",
@@ -519,7 +550,8 @@ export const bank: Bank = {
                 "roja"
             ],
             answer: 0,
-            explain: "المذكر الجمع من rojo هو rojos، والمؤنث الجمع rojas. (ص٣٩)"
+            page: "39",
+            explain: "المذكر الجمع من rojo هو rojos، والمؤنث الجمع rojas."
         },
         {
             id: "es1s-2007",
@@ -535,7 +567,8 @@ export const bank: Bank = {
                 "moreno"
             ],
             answer: 0,
-            explain: "simpático من صفات الشخصية (el carácter)، أما alto وdelgado وmoreno فمن صفات الجسم. (ص٤٣)"
+            page: "43",
+            explain: "simpático من صفات الشخصية (el carácter)، أما alto وdelgado وmoreno فمن صفات الجسم."
         },
         {
             id: "es1s-2008",
@@ -551,7 +584,8 @@ export const bank: Bank = {
                 "simpático"
             ],
             answer: 0,
-            explain: "alto من صفات الجسم (el físico)، أما alegre وtímido وsimpático فمن صفات الشخصية. (ص٤٣)"
+            page: "43",
+            explain: "alto من صفات الجسم (el físico)، أما alegre وtímido وsimpático فمن صفات الشخصية."
         },
         {
             id: "es1s-2009",
@@ -567,7 +601,8 @@ export const bank: Bank = {
                 "camisa"
             ],
             answer: 0,
-            explain: "este من أدوات الإشارة (los demostrativos) في الوحدة الثالثة. (ص٤٤)"
+            page: "44",
+            explain: "este من أدوات الإشارة (los demostrativos) في الوحدة الثالثة."
         },
         {
             id: "es1s-2010",
@@ -583,7 +618,8 @@ export const bank: Bank = {
                 "borrador"
             ],
             answer: 0,
-            explain: "camisa من الملابس في تمرين «Busca el intruso» مع falda وzapato وblusa. (ص٤٣)"
+            page: "43",
+            explain: "camisa من الملابس في تمرين «Busca el intruso» مع falda وzapato وblusa."
         },
         {
             id: "es1s-2011",
@@ -599,7 +635,8 @@ export const bank: Bank = {
                 "son"
             ],
             answer: 0,
-            explain: "مع él/ella يأخذ ser الصيغة es. (ص٤٤)"
+            page: "44",
+            explain: "مع él/ella يأخذ ser الصيغة es."
         },
         {
             id: "es1s-2012",
@@ -615,7 +652,8 @@ export const bank: Bank = {
                 "tenemos"
             ],
             answer: 0,
-            explain: "مع yo يأخذ tener الصيغة tengo. (ص٤٤)"
+            page: "44",
+            explain: "مع yo يأخذ tener الصيغة tengo."
         },
         {
             id: "es1s-2013",
@@ -631,7 +669,8 @@ export const bank: Bank = {
                 "venir"
             ],
             answer: 0,
-            explain: "الفعل gustar هو المستخدم للتعبير عن الإعجاب والاهتمامات، مثل Me gusta leer. (ص٥٨)"
+            page: "58",
+            explain: "الفعل gustar هو المستخدم للتعبير عن الإعجاب والاهتمامات، مثل Me gusta leer."
         },
         {
             id: "es1s-2014",
@@ -647,7 +686,8 @@ export const bank: Bank = {
                 "nos"
             ],
             answer: 0,
-            explain: "تصريف gustar: me gusta, te gusta, le gusta, nos gusta. (ص٥٨)"
+            page: "58",
+            explain: "تصريف gustar: me gusta, te gusta, le gusta, nos gusta."
         },
         {
             id: "es1s-2015",
@@ -663,7 +703,8 @@ export const bank: Bank = {
                 "les"
             ],
             answer: 0,
-            explain: "مع الضمير tú نستخدم te gustan، ونختار gustan لأن الاسم جمع. (ص٥٨)"
+            page: "58",
+            explain: "مع الضمير tú نستخدم te gustan، ونختار gustan لأن الاسم جمع."
         },
         {
             id: "es1s-2016",
@@ -679,7 +720,8 @@ export const bank: Bank = {
                 "me"
             ],
             answer: 0,
-            explain: "مع nosotros نستخدم nos gusta. (ص٥٨)"
+            page: "58",
+            explain: "مع nosotros نستخدم nos gusta."
         },
         {
             id: "es1s-2017",
@@ -695,7 +737,8 @@ export const bank: Bank = {
                 "preferimos"
             ],
             answer: 0,
-            explain: "تصريف preferir: yo prefiero, tú prefieres, él prefiere. (ص٥٨)"
+            page: "58",
+            explain: "تصريف preferir: yo prefiero, tú prefieres, él prefiere."
         },
         {
             id: "es1s-2018",
@@ -711,7 +754,8 @@ export const bank: Bank = {
                 "preferís"
             ],
             answer: 0,
-            explain: "مع tú يتغير حرف الجذر: tú prefieres. (ص٥٨)"
+            page: "58",
+            explain: "مع tú يتغير حرف الجذر: tú prefieres."
         },
         {
             id: "es1s-2019",
@@ -727,7 +771,8 @@ export const bank: Bank = {
                 "preferimos"
             ],
             answer: 0,
-            explain: "مع ellos/as تكون الصيغة prefieren. (ص٥٨)"
+            page: "58",
+            explain: "مع ellos/as تكون الصيغة prefieren."
         },
         {
             id: "es1s-2020",
@@ -743,7 +788,8 @@ export const bank: Bank = {
                 "para preguntar el lugar"
             ],
             answer: 0,
-            explain: "¿Por qué؟ تُستخدم للسؤال عن السبب، ويُجاب عنها بـ porque + جملة. (ص٥٣)"
+            page: "53",
+            explain: "¿Por qué؟ تُستخدم للسؤال عن السبب، ويُجاب عنها بـ porque + جملة."
         },
         {
             id: "es1s-2021",
@@ -759,7 +805,8 @@ export const bank: Bank = {
                 "dónde + frase"
             ],
             answer: 0,
-            explain: "الإجابة تكون بـ porque + جملة، مثل Porque tengo que estudiar. (ص٥٣)"
+            page: "53",
+            explain: "الإجابة تكون بـ porque + جملة، مثل Porque tengo que estudiar."
         },
         {
             id: "es1s-2022",
@@ -775,7 +822,8 @@ export const bank: Bank = {
                 "patio"
             ],
             answer: 0,
-            explain: "Historia من المواد الدراسية (asignaturas) في الوحدة الرابعة. (ص٥٨)"
+            page: "58",
+            explain: "Historia من المواد الدراسية (asignaturas) في الوحدة الرابعة."
         },
         {
             id: "es1s-2023",
@@ -791,7 +839,8 @@ export const bank: Bank = {
                 "el lugar de la escuela"
             ],
             answer: 0,
-            explain: "السؤال ¿A qué hora...؟ يطلب معرفة الوقت، ويُجاب عنه بالساعة مثل ٠٨:٠٠-٠٩:٣٠. (ص٥٢)"
+            page: "52",
+            explain: "السؤال ¿A qué hora...؟ يطلب معرفة الوقت، ويُجاب عنه بالساعة مثل ٠٨:٠٠-٠٩:٣٠."
         },
         {
             id: "es1s-2024",
@@ -807,7 +856,8 @@ export const bank: Bank = {
                 "primera vez"
             ],
             answer: 0,
-            explain: "الأعداد الترتيبية في الوحدة تبدأ بـ primero ثم segundo وtercero. (ص٥٨)"
+            page: "58",
+            explain: "الأعداد الترتيبية في الوحدة تبدأ بـ primero ثم segundo وtercero."
         },
         {
             id: "es1s-3001",
@@ -823,7 +873,8 @@ export const bank: Bank = {
                 "normalmente"
             ],
             answer: 0,
-            explain: "siempre تعني دائمًا وهي أعلى درجات التكرار، أما nunca فتعني أبدًا. (ص٦٣)"
+            page: "63",
+            explain: "siempre تعني دائمًا وهي أعلى درجات التكرار، أما nunca فتعني أبدًا."
         },
         {
             id: "es1s-3002",
@@ -839,7 +890,8 @@ export const bank: Bank = {
                 "normalmente"
             ],
             answer: 0,
-            explain: "nunca تعني أبدًا أي صفر تكرار، وتأتي في سلم التكرار بعد a veces. (ص٦٣)"
+            page: "63",
+            explain: "nunca تعني أبدًا أي صفر تكرار، وتأتي في سلم التكرار بعد a veces."
         },
         {
             id: "es1s-3003",
@@ -855,7 +907,8 @@ export const bank: Bank = {
                 "normalmente"
             ],
             answer: 0,
-            explain: "a veces تعني أحيانًا أي تكرار قليل، أما normalmente فتعني عادةً أي تكرار أعلى. (ص٦٣)"
+            page: "63",
+            explain: "a veces تعني أحيانًا أي تكرار قليل، أما normalmente فتعني عادةً أي تكرار أعلى."
         },
         {
             id: "es1s-3004",
@@ -871,7 +924,8 @@ export const bank: Bank = {
                 "jugáis"
             ],
             answer: 0,
-            explain: "الفعل jugar مع nosotros يصبح jugamos، كما في نص الدرس: Jugamos en el patio. (ص٦٣)"
+            page: "63",
+            explain: "الفعل jugar مع nosotros يصبح jugamos، كما في نص الدرس: Jugamos en el patio."
         },
         {
             id: "es1s-3005",
@@ -887,7 +941,8 @@ export const bank: Bank = {
                 "habláis"
             ],
             answer: 0,
-            explain: "الفعل المنتظم hablar مع nosotros يصبح hablamos. (ص٦٣)"
+            page: "63",
+            explain: "الفعل المنتظم hablar مع nosotros يصبح hablamos."
         },
         {
             id: "es1s-3006",
@@ -903,7 +958,8 @@ export const bank: Bank = {
                 "coméis"
             ],
             answer: 0,
-            explain: "الفعل comer مع nosotros يصبح comemos، كما ورد في نص الدرس. (ص٦٣)"
+            page: "63",
+            explain: "الفعل comer مع nosotros يصبح comemos، كما ورد في نص الدرس."
         },
         {
             id: "es1s-3007",
@@ -919,7 +975,8 @@ export const bank: Bank = {
                 "salís"
             ],
             answer: 0,
-            explain: "الفعل salir مع nosotros يصبح salimos، وفي النص: nosotros no salimos de la escuela. (ص٦٣)"
+            page: "63",
+            explain: "الفعل salir مع nosotros يصبح salimos، وفي النص: nosotros no salimos de la escuela."
         },
         {
             id: "es1s-3008",
@@ -935,7 +992,8 @@ export const bank: Bank = {
                 "vamos"
             ],
             answer: 0,
-            explain: "الفعل ir فعل شاذ (¡Fíjate!: Ir es un verbo muy irregular)، ومع yo يصبح voy كما في تمرين ٢.ب. (ص٦١)"
+            page: "61",
+            explain: "الفعل ir فعل شاذ (¡Fíjate!: Ir es un verbo muy irregular)، ومع yo يصبح voy كما في تمرين ٢.ب."
         },
         {
             id: "es1s-3009",
@@ -951,7 +1009,8 @@ export const bank: Bank = {
                 "escucháis"
             ],
             answer: 0,
-            explain: "مع tú يأخذ الفعل المنتظم escuchar النهاية -as: tú escuchas. (ص٦١)"
+            page: "61",
+            explain: "مع tú يأخذ الفعل المنتظم escuchar النهاية -as: tú escuchas."
         },
         {
             id: "es1s-3010",
@@ -967,7 +1026,8 @@ export const bank: Bank = {
                 "bocata"
             ],
             answer: 0,
-            explain: "fútbol رياضة من الوحدة الخامسة، ويظهر في الحوار: ¿Juegas al fútbol؟ (ص٦١)"
+            page: "61",
+            explain: "fútbol رياضة من الوحدة الخامسة، ويظهر في الحوار: ¿Juegas al fútbol؟"
         },
         {
             id: "es1s-3011",
@@ -983,7 +1043,8 @@ export const bank: Bank = {
                 "discutís"
             ],
             answer: 0,
-            explain: "الفعل discutir مع nosotros يصبح discutimos، كما في نص الدرس. (ص٦٣)"
+            page: "63",
+            explain: "الفعل discutir مع nosotros يصبح discutimos، كما في نص الدرس."
         },
         {
             id: "es1s-3012",
@@ -999,7 +1060,8 @@ export const bank: Bank = {
                 "en el comedor"
             ],
             answer: 0,
-            explain: "حسب نص الدرس يلعب الطلاب في فناء المدرسة: jugamos en el patio. (ص٦٣)"
+            page: "63",
+            explain: "حسب نص الدرس يلعب الطلاب في فناء المدرسة: jugamos en el patio."
         },
         {
             id: "es1s-3013",
@@ -1015,7 +1077,8 @@ export const bank: Bank = {
                 "Mis"
             ],
             answer: 0,
-            explain: "صفات الملكية: mi/mis مع yo، وtu/tus مع tú، وsu/sus مع él/ella. (ص٨٠)"
+            page: "80",
+            explain: "صفات الملكية: mi/mis مع yo، وtu/tus مع tú، وsu/sus مع él/ella."
         },
         {
             id: "es1s-3014",
@@ -1031,7 +1094,8 @@ export const bank: Bank = {
                 "Su"
             ],
             answer: 0,
-            explain: "مع الاسم الجمع نستخدم mis مع yo. (ص٨٠)"
+            page: "80",
+            explain: "مع الاسم الجمع نستخدم mis مع yo."
         },
         {
             id: "es1s-3015",
@@ -1047,7 +1111,8 @@ export const bank: Bank = {
                 "Tus"
             ],
             answer: 0,
-            explain: "مع tú والاسم المفرد نستخدم tu. (ص٨٠)"
+            page: "80",
+            explain: "مع tú والاسم المفرد نستخدم tu."
         },
         {
             id: "es1s-3016",
@@ -1063,7 +1128,8 @@ export const bank: Bank = {
                 "Sus"
             ],
             answer: 0,
-            explain: "مع tú والاسم الجمع نستخدم tus. (ص٨٠)"
+            page: "80",
+            explain: "مع tú والاسم الجمع نستخدم tus."
         },
         {
             id: "es1s-3017",
@@ -1079,7 +1145,8 @@ export const bank: Bank = {
                 "Sus"
             ],
             answer: 0,
-            explain: "مع él/ella نستخدم su مع المفرد وsus مع الجمع. (ص٨٠)"
+            page: "80",
+            explain: "مع él/ella نستخدم su مع المفرد وsus مع الجمع."
         },
         {
             id: "es1s-3018",
@@ -1095,7 +1162,8 @@ export const bank: Bank = {
                 "suegro"
             ],
             answer: 0,
-            explain: "والد الأم هو الجد abuelo، ووالدة الأم هي abuela. (ص٧٨)"
+            page: "78",
+            explain: "والد الأم هو الجد abuelo، ووالدة الأم هي abuela."
         },
         {
             id: "es1s-3019",
@@ -1111,7 +1179,8 @@ export const bank: Bank = {
                 "hija"
             ],
             answer: 0,
-            explain: "ابنة الأخ هي sobrina، وابن الأخ هو sobrino. (ص٧٨)"
+            page: "78",
+            explain: "ابنة الأخ هي sobrina، وابن الأخ هو sobrino."
         },
         {
             id: "es1s-3020",
@@ -1127,7 +1196,8 @@ export const bank: Bank = {
                 "cuñado"
             ],
             answer: 0,
-            explain: "أخ الأب هو العم tío، وزوجة العم هي tía. (ص٧٨)"
+            page: "78",
+            explain: "أخ الأب هو العم tío، وزوجة العم هي tía."
         },
         {
             id: "es1s-3021",
@@ -1143,7 +1213,8 @@ export const bank: Bank = {
                 "cuñada"
             ],
             answer: 0,
-            explain: "أخت الأم هي الخالة tía، كما أن زوجة العم tía أيضًا. (ص٧٨)"
+            page: "78",
+            explain: "أخت الأم هي الخالة tía، كما أن زوجة العم tía أيضًا."
         },
         {
             id: "es1s-3022",
@@ -1159,7 +1230,8 @@ export const bank: Bank = {
                 "primo"
             ],
             answer: 0,
-            explain: "الحالة الاجتماعية من مفردات الدرس: casado وsoltero وviudo وdivorciado. (ص٨٠)"
+            page: "80",
+            explain: "الحالة الاجتماعية من مفردات الدرس: casado وsoltero وviudo وdivorciado."
         },
         {
             id: "es1s-3023",
@@ -1175,7 +1247,8 @@ export const bank: Bank = {
                 "suegra"
             ],
             answer: 0,
-            explain: "médico من المهن، ويظهر في الدرس: (Mi hermano) es médico. (ص٧٧)"
+            page: "77",
+            explain: "médico من المهن، ويظهر في الدرس: (Mi hermano) es médico."
         },
         {
             id: "es1s-3024",
@@ -1191,7 +1264,8 @@ export const bank: Bank = {
                 "vivir"
             ],
             answer: 0,
-            explain: "levantarse من الأفعال الانعكاسية، والدرس يذكره مثالًا على verbos reflexivos. (ص٧٥)"
+            page: "75",
+            explain: "levantarse من الأفعال الانعكاسية، والدرس يذكره مثالًا على verbos reflexivos."
         }
     ]
 };

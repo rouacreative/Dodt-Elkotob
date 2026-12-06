@@ -12,6 +12,7 @@ export type Question = {
     options: string[];
     answer: number;
     explain: string;
+    page?: string;
 };
 
 export type Bank = {

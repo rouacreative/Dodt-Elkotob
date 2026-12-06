@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "gustas"
             ],
             answer: 0,
-            explain: "مع الاسم المفرد نستخدم gusta: me gusta la pintura، ومع الجمع gustan. (ص٢٢)"
+            page: "22",
+            explain: "مع الاسم المفرد نستخدم gusta: me gusta la pintura، ومع الجمع gustan."
         },
         {
             id: "es3s-1002",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "encantas"
             ],
             answer: 0,
-            explain: "encantar يعمل مثل gustar: مع المصدر أو الاسم المفرد encanta. (ص٢٣)"
+            page: "23",
+            explain: "encantar يعمل مثل gustar: مع المصدر أو الاسم المفرد encanta."
         },
         {
             id: "es3s-1003",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "interesas"
             ],
             answer: 0,
-            explain: "interesar يعمل مثل gustar، ومع الاسم المفرد نقول interesa. (ص٢٣)"
+            page: "23",
+            explain: "interesar يعمل مثل gustar، ومع الاسم المفرد نقول interesa."
         },
         {
             id: "es3s-1004",
@@ -71,7 +74,8 @@ export const bank: Bank = {
                 "Yo tampoco"
             ],
             answer: 0,
-            explain: "للتعبير عن مشاركة الرأي الإيجابي نقول A mí también، وللرأي السلبي A mí tampoco. (ص٢٢)"
+            page: "22",
+            explain: "للتعبير عن مشاركة الرأي الإيجابي نقول A mí también، وللرأي السلبي A mí tampoco."
         },
         {
             id: "es3s-1005",
@@ -87,7 +91,8 @@ export const bank: Bank = {
                 "Yo también"
             ],
             answer: 0,
-            explain: "المشاركة في النفي تكون بـ tampoco: A mí tampoco. (ص٢٢)"
+            page: "22",
+            explain: "المشاركة في النفي تكون بـ tampoco: A mí tampoco."
         },
         {
             id: "es3s-1006",
@@ -103,7 +108,8 @@ export const bank: Bank = {
                 "¡Qué aburrido!"
             ],
             answer: 0,
-            explain: "للتعبير عن الإعجاب نقول ¡Qué bien! أو ¡Qué mal! حسب الموقف. (ص٢٢)"
+            page: "22",
+            explain: "للتعبير عن الإعجاب نقول ¡Qué bien! أو ¡Qué mal! حسب الموقف."
         },
         {
             id: "es3s-1007",
@@ -119,7 +125,8 @@ export const bank: Bank = {
                 "también"
             ],
             answer: 0,
-            explain: "درجات الإعجاب: me gusta mucho / bastante / no me gusta nada. (ص٢٣)"
+            page: "23",
+            explain: "درجات الإعجاب: me gusta mucho / bastante / no me gusta nada."
         },
         {
             id: "es3s-1008",
@@ -135,7 +142,8 @@ export const bank: Bank = {
                 "ni"
             ],
             answer: 0,
-            explain: "من درجات التفضيل في الدرس: mucho وbastante، وللنفي nada. (ص٢٣)"
+            page: "23",
+            explain: "من درجات التفضيل في الدرس: mucho وbastante، وللنفي nada."
         },
         {
             id: "es3s-1009",
@@ -151,7 +159,8 @@ export const bank: Bank = {
                 "las"
             ],
             answer: 0,
-            explain: "الضمائر مع أفعال مثل gustar: me, te, le, nos, os, les. (ص٢٣)"
+            page: "23",
+            explain: "الضمائر مع أفعال مثل gustar: me, te, le, nos, os, les."
         },
         {
             id: "es3s-1010",
@@ -167,7 +176,8 @@ export const bank: Bank = {
                 "se"
             ],
             answer: 0,
-            explain: "نكرر الضمير للتأكيد على التقابل: A mí me gusta ... pero a él no. (ص٢٣)"
+            page: "23",
+            explain: "نكرر الضمير للتأكيد على التقابل: A mí me gusta ... pero a él no."
         },
         {
             id: "es3s-1011",
@@ -183,7 +193,8 @@ export const bank: Bank = {
                 "tampoco"
             ],
             answer: 0,
-            explain: "للمقارنة بين تفضيلين نسأل ¿Qué te gusta más ...؟ (ص٢٢)"
+            page: "22",
+            explain: "للمقارنة بين تفضيلين نسأل ¿Qué te gusta más ...؟"
         },
         {
             id: "es3s-1012",
@@ -199,7 +210,8 @@ export const bank: Bank = {
                 "para dar órdenes"
             ],
             answer: 0,
-            explain: "الماضي البسيط يأتي مع فترة منتهية: ayer, la semana pasada, el año pasado. (ص٣٢)"
+            page: "32",
+            explain: "الماضي البسيط يأتي مع فترة منتهية: ayer, la semana pasada, el año pasado."
         },
         {
             id: "es3s-1013",
@@ -215,7 +227,8 @@ export const bank: Bank = {
                 "solo con el verbo ser"
             ],
             answer: 0,
-            explain: "الماضي التام يأتي مع فترة لم تنتهِ: hoy, esta mañana, esta semana. (ص٣٢)"
+            page: "32",
+            explain: "الماضي التام يأتي مع فترة لم تنتهِ: hoy, esta mañana, esta semana."
         },
         {
             id: "es3s-1014",
@@ -231,7 +244,8 @@ export const bank: Bank = {
                 "Este año"
             ],
             answer: 0,
-            explain: "ayer فترة منتهية، لذا تأخذ الماضي البسيط: ayer fui. (ص٣٢)"
+            page: "32",
+            explain: "ayer فترة منتهية، لذا تأخذ الماضي البسيط: ayer fui."
         },
         {
             id: "es3s-1015",
@@ -247,7 +261,8 @@ export const bank: Bank = {
                 "El año pasado"
             ],
             answer: 0,
-            explain: "hoy فترة لم تنتهِ، لذا تأخذ الماضي التام: hoy he visto. (ص٣٢)"
+            page: "32",
+            explain: "hoy فترة لم تنتهِ، لذا تأخذ الماضي التام: hoy he visto."
         },
         {
             id: "es3s-1016",
@@ -263,7 +278,8 @@ export const bank: Bank = {
                 "esta mañana"
             ],
             answer: 0,
-            explain: "من تعبيرات الماضي البسيط: el año pasado, el mes pasado, hace unos días. (ص٣٢)"
+            page: "32",
+            explain: "من تعبيرات الماضي البسيط: el año pasado, el mes pasado, hace unos días."
         },
         {
             id: "es3s-1017",
@@ -279,7 +295,8 @@ export const bank: Bank = {
                 "en mil novecientos ochenta y tres"
             ],
             answer: 0,
-            explain: "من تعبيرات الماضي التام: esta semana, este mes, hoy. (ص٣٢)"
+            page: "32",
+            explain: "من تعبيرات الماضي التام: esta semana, este mes, hoy."
         },
         {
             id: "es3s-1018",
@@ -295,7 +312,8 @@ export const bank: Bank = {
                 "الليلة الماضية"
             ],
             answer: 0,
-            explain: "anteayer أي أول أمس، وهي من تعبيرات الماضي البسيط. (ص٣٢)"
+            page: "32",
+            explain: "anteayer أي أول أمس، وهي من تعبيرات الماضي البسيط."
         },
         {
             id: "es3s-1019",
@@ -311,7 +329,8 @@ export const bank: Bank = {
                 "de"
             ],
             answer: 0,
-            explain: "مع السنوات نستخدم en: en mil novecientos ochenta y cinco، ومع الأشهر en agosto. (ص٣٢)"
+            page: "32",
+            explain: "مع السنوات نستخدم en: en mil novecientos ochenta y cinco، ومع الأشهر en agosto."
         },
         {
             id: "es3s-1020",
@@ -327,7 +346,8 @@ export const bank: Bank = {
                 "las"
             ],
             answer: 0,
-            explain: "ضمير المفعول المباشر للمؤنث المفرد هو la: sí, la conozco. (ص٣٣)"
+            page: "33",
+            explain: "ضمير المفعول المباشر للمؤنث المفرد هو la: sí, la conozco."
         },
         {
             id: "es3s-1021",
@@ -343,7 +363,8 @@ export const bank: Bank = {
                 "Lo"
             ],
             answer: 0,
-            explain: "ضمير المفعول المباشر للمذكر الجمع هو los: los he dejado. (ص٣٣)"
+            page: "33",
+            explain: "ضمير المفعول المباشر للمذكر الجمع هو los: los he dejado."
         },
         {
             id: "es3s-1022",
@@ -359,7 +380,8 @@ export const bank: Bank = {
                 "Es famosa una cantante"
             ],
             answer: 0,
-            explain: "مع الوصف نستخدم ser + un/una + اسم + صفة: es una cantante muy famosa. (ص٣٣)"
+            page: "33",
+            explain: "مع الوصف نستخدم ser + un/una + اسم + صفة: es una cantante muy famosa."
         },
         {
             id: "es3s-1023",
@@ -375,7 +397,8 @@ export const bank: Bank = {
                 "es"
             ],
             answer: 0,
-            explain: "صيغ الأمر الشاذة مع usted: sea, haga, tenga, ponga, diga, vaya, venga, salga. (ص٤٤)"
+            page: "44",
+            explain: "صيغ الأمر الشاذة مع usted: sea, haga, tenga, ponga, diga, vaya, venga, salga."
         },
         {
             id: "es3s-1024",
@@ -391,7 +414,8 @@ export const bank: Bank = {
                 "hace"
             ],
             answer: 0,
-            explain: "hacer في الأمر مع usted هي haga، ومع tú haz. (ص٤٤)"
+            page: "44",
+            explain: "hacer في الأمر مع usted هي haga، ومع tú haz."
         },
         {
             id: "es3s-1025",
@@ -407,7 +431,8 @@ export const bank: Bank = {
                 "va"
             ],
             answer: 0,
-            explain: "ir في الأمر مع usted هي vaya، ومع tú ve. (ص٤٤)"
+            page: "44",
+            explain: "ir في الأمر مع usted هي vaya، ومع tú ve."
         },
         {
             id: "es3s-1026",
@@ -423,7 +448,8 @@ export const bank: Bank = {
                 "tiene"
             ],
             answer: 0,
-            explain: "tener في الأمر مع usted هي tenga، ومع tú ten. (ص٤٤)"
+            page: "44",
+            explain: "tener في الأمر مع usted هي tenga، ومع tú ten."
         },
         {
             id: "es3s-1027",
@@ -439,7 +465,8 @@ export const bank: Bank = {
                 "muy ... como"
             ],
             answer: 0,
-            explain: "للمساواة نستخدم tan + صفة + como: tan útil como. (ص٤٥)"
+            page: "45",
+            explain: "للمساواة نستخدم tan + صفة + como: tan útil como."
         },
         {
             id: "es3s-1028",
@@ -455,7 +482,8 @@ export const bank: Bank = {
                 "bien"
             ],
             answer: 0,
-            explain: "من الصيغ الخاصة: bueno – mejor، وmalo – peor. (ص٤٥)"
+            page: "45",
+            explain: "من الصيغ الخاصة: bueno – mejor، وmalo – peor."
         },
         {
             id: "es3s-1029",
@@ -471,7 +499,8 @@ export const bank: Bank = {
                 "malamente"
             ],
             answer: 0,
-            explain: "malo – peor، وتُستخدم للمقارنة بين شيئين. (ص٤٥)"
+            page: "45",
+            explain: "malo – peor، وتُستخدم للمقارنة بين شيئين."
         },
         {
             id: "es3s-1030",
@@ -487,7 +516,8 @@ export const bank: Bank = {
                 "alto y bajo"
             ],
             answer: 0,
-            explain: "لمقارنة العمر نستخدم mayor وmenor: Said tiene dieciséis años y Nura catorce. (ص٤٥)"
+            page: "45",
+            explain: "لمقارنة العمر نستخدم mayor وmenor: Said tiene dieciséis años y Nura catorce."
         },
         {
             id: "es3s-1031",
@@ -503,7 +533,8 @@ export const bank: Bank = {
                 "tanto"
             ],
             answer: 0,
-            explain: "للتفضيل نستخدم más + صفة + que: más práctico que. (ص٤٥)"
+            page: "45",
+            explain: "للتفضيل نستخدم más + صفة + que: más práctico que."
         },
         {
             id: "es3s-1032",
@@ -519,7 +550,8 @@ export const bank: Bank = {
                 "bajo"
             ],
             answer: 0,
-            explain: "لمقارنة العمر نقول menor que أي أصغر سنًّا، لا pequeño. (ص٤٥)"
+            page: "45",
+            explain: "لمقارنة العمر نقول menor que أي أصغر سنًّا، لا pequeño."
         },
         {
             id: "es3s-2001",
@@ -535,7 +567,8 @@ export const bank: Bank = {
                 "Me gustan"
             ],
             answer: 0,
-            explain: "me gustaría تعبر عن رغبة في المستقبل، أما me gusta فلتقييم شيء موجود. (ص٦١)"
+            page: "61",
+            explain: "me gustaría تعبر عن رغبة في المستقبل، أما me gusta فلتقييم شيء موجود."
         },
         {
             id: "es3s-2002",
@@ -551,7 +584,8 @@ export const bank: Bank = {
                 "quieres"
             ],
             answer: 0,
-            explain: "للتعبير عن الالتزام نستخدم tener que + مصدر: tienes que estudiar. (ص٦١)"
+            page: "61",
+            explain: "للتعبير عن الالتزام نستخدم tener que + مصدر: tienes que estudiar."
         },
         {
             id: "es3s-2003",
@@ -567,7 +601,8 @@ export const bank: Bank = {
                 "Me gustaría solo se usa con personas"
             ],
             answer: 0,
-            explain: "me gusta لتقييم أشخاص أو أشياء موجودة، وme gustaría لرغبة في المستقبل. (ص٦١)"
+            page: "61",
+            explain: "me gusta لتقييم أشخاص أو أشياء موجودة، وme gustaría لرغبة في المستقبل."
         },
         {
             id: "es3s-2004",
@@ -583,7 +618,8 @@ export const bank: Bank = {
                 "Quiere"
             ],
             answer: 0,
-            explain: "للتعبير عن الرغبة نستخدم querer + مصدر: quiero ser médico. (ص٦١)"
+            page: "61",
+            explain: "للتعبير عن الرغبة نستخدم querer + مصدر: quiero ser médico."
         },
         {
             id: "es3s-2005",
@@ -599,7 +635,8 @@ export const bank: Bank = {
                 "el imperativo"
             ],
             answer: 0,
-            explain: "الخطط المؤكدة تُقال في الحاضر: el año que viene voy a España. (ص٦١)"
+            page: "61",
+            explain: "الخطط المؤكدة تُقال في الحاضر: el año que viene voy a España."
         },
         {
             id: "es3s-2006",
@@ -615,7 +652,8 @@ export const bank: Bank = {
                 "viajaría"
             ],
             answer: 0,
-            explain: "الخطة المؤكدة في الحاضر: el año que viene viajo a España. (ص٦١)"
+            page: "61",
+            explain: "الخطة المؤكدة في الحاضر: el año que viene viajo a España."
         },
         {
             id: "es3s-2007",
@@ -631,7 +669,8 @@ export const bank: Bank = {
                 "Tengo que"
             ],
             answer: 0,
-            explain: "me gusta لتقييم نشاط موجود بالفعل، وme gustaría لرغبة مستقبلية. (ص٦١)"
+            page: "61",
+            explain: "me gusta لتقييم نشاط موجود بالفعل، وme gustaría لرغبة مستقبلية."
         },
         {
             id: "es3s-2008",
@@ -647,7 +686,8 @@ export const bank: Bank = {
                 "pasado"
             ],
             answer: 0,
-            explain: "tener que + مصدر تعبر عن الالتزام والضرورة: tienes que estudiar. (ص٦١)"
+            page: "61",
+            explain: "tener que + مصدر تعبر عن الالتزام والضرورة: tienes que estudiar."
         },
         {
             id: "es3s-2009",
@@ -663,7 +703,8 @@ export const bank: Bank = {
                 "en"
             ],
             answer: 0,
-            explain: "التركيب هو tener que + مصدر: tienes que estudiar. (ص٦١)"
+            page: "61",
+            explain: "التركيب هو tener que + مصدر: tienes que estudiar."
         },
         {
             id: "es3s-2010",
@@ -679,7 +720,8 @@ export const bank: Bank = {
                 "gusto"
             ],
             answer: 0,
-            explain: "الرغبة المستقبلية تكون بـ me gustaría + مصدر. (ص٦١)"
+            page: "61",
+            explain: "الرغبة المستقبلية تكون بـ me gustaría + مصدر."
         },
         {
             id: "es3s-2011",
@@ -695,7 +737,8 @@ export const bank: Bank = {
                 "Me gusta el cine"
             ],
             answer: 0,
-            explain: "للاقتراح نستخدم ¿Vamos ...؟ أو ¿Por qué no ...؟ أو ¿Qué tal si ...؟ (ص٧٣)"
+            page: "73",
+            explain: "للاقتراح نستخدم ¿Vamos ...؟ أو ¿Por qué no ...؟ أو ¿Qué tal si ...؟"
         },
         {
             id: "es3s-2012",
@@ -711,7 +754,8 @@ export const bank: Bank = {
                 "cuando"
             ],
             answer: 0,
-            explain: "من صيغ الاقتراح: ¿Qué tal si ...؟ أي ما رأيك لو. (ص٧٣)"
+            page: "73",
+            explain: "من صيغ الاقتراح: ¿Qué tal si ...؟ أي ما رأيك لو."
         },
         {
             id: "es3s-2013",
@@ -727,7 +771,8 @@ export const bank: Bank = {
                 "Quiero una pizza."
             ],
             answer: 0,
-            explain: "للدعوة نستخدم te invito a + اسم أو مصدر. (ص٧٣)"
+            page: "73",
+            explain: "للدعوة نستخدم te invito a + اسم أو مصدر."
         },
         {
             id: "es3s-2014",
@@ -743,7 +788,8 @@ export const bank: Bank = {
                 "No me gusta."
             ],
             answer: 0,
-            explain: "لقبول الدعوة نقول Sí, vale أو Sí, gracias، وللرفض lo siento, es que... (ص٧٣)"
+            page: "73",
+            explain: "لقبول الدعوة نقول Sí, vale أو Sí, gracias، وللرفض lo siento, es que..."
         },
         {
             id: "es3s-2015",
@@ -759,7 +805,8 @@ export const bank: Bank = {
                 "No voy."
             ],
             answer: 0,
-            explain: "الرفض المهذب يكون بـ Lo siento, es que... مع ذكر السبب. (ص٧٣)"
+            page: "73",
+            explain: "الرفض المهذب يكون بـ Lo siento, es que... مع ذكر السبب."
         },
         {
             id: "es3s-2016",
@@ -775,7 +822,8 @@ export const bank: Bank = {
                 "Quedan"
             ],
             answer: 0,
-            explain: "للاقتراح بصيغة nosotros: ¿Quedamos a las seis؟ أي هل نلتقي. (ص٧٣)"
+            page: "73",
+            explain: "للاقتراح بصيغة nosotros: ¿Quedamos a las seis؟ أي هل نلتقي."
         },
         {
             id: "es3s-2017",
@@ -791,7 +839,8 @@ export const bank: Bank = {
                 "tomado"
             ],
             answer: 0,
-            explain: "بعد ¿Por qué no نستخدم صيغة nosotros: ¿Por qué no tomamos un café؟ (ص٧٣)"
+            page: "73",
+            explain: "بعد ¿Por qué no نستخدم صيغة nosotros: ¿Por qué no tomamos un café؟"
         },
         {
             id: "es3s-2018",
@@ -807,7 +856,8 @@ export const bank: Bank = {
                 "Vienes a"
             ],
             answer: 0,
-            explain: "من صيغ الاقتراح: ¿Vienes con nosotros؟ أي هل تأتي معنا. (ص٧٣)"
+            page: "73",
+            explain: "من صيغ الاقتراح: ¿Vienes con nosotros؟ أي هل تأتي معنا."
         },
         {
             id: "es3s-2019",
@@ -823,7 +873,8 @@ export const bank: Bank = {
                 "أرفض دعوتك"
             ],
             answer: 0,
-            explain: "te invito أي أدعوك، والعُرف أن الداعي هو من يدفع. (ص٧٣)"
+            page: "73",
+            explain: "te invito أي أدعوك، والعُرف أن الداعي هو من يدفع."
         },
         {
             id: "es3s-2020",
@@ -839,7 +890,8 @@ export const bank: Bank = {
                 "en"
             ],
             answer: 0,
-            explain: "a + el = al: vamos al centro comercial، وهي صيغة اقتراح. (ص٧٣)"
+            page: "73",
+            explain: "a + el = al: vamos al centro comercial، وهي صيغة اقتراح."
         },
         {
             id: "es3s-2021",
@@ -855,7 +907,8 @@ export const bank: Bank = {
                 "Me gusta + infinitivo"
             ],
             answer: 0,
-            explain: "الالتزام العام يكون بـ hay que + مصدر، أما الالتزام الشخصي فبـ tener que. (ص٨٥)"
+            page: "85",
+            explain: "الالتزام العام يكون بـ hay que + مصدر، أما الالتزام الشخصي فبـ tener que."
         },
         {
             id: "es3s-2022",
@@ -871,7 +924,8 @@ export const bank: Bank = {
                 "está"
             ],
             answer: 0,
-            explain: "لنفي الالتزام نستخدم no hay que + مصدر: لا داعي للقلق. (ص٨٥)"
+            page: "85",
+            explain: "لنفي الالتزام نستخدم no hay que + مصدر: لا داعي للقلق."
         },
         {
             id: "es3s-2023",
@@ -887,7 +941,8 @@ export const bank: Bank = {
                 "todo"
             ],
             answer: 0,
-            explain: "من أدوات الكمية: nada للأشياء وnadie للأشخاص. (ص٨٤)"
+            page: "84",
+            explain: "من أدوات الكمية: nada للأشياء وnadie للأشخاص."
         },
         {
             id: "es3s-2024",
@@ -903,7 +958,8 @@ export const bank: Bank = {
                 "otra"
             ],
             answer: 0,
-            explain: "pirámides مؤنث جمع، فنستخدم otras أي أخرى. (ص٨٤)"
+            page: "84",
+            explain: "pirámides مؤنث جمع، فنستخدم otras أي أخرى."
         },
         {
             id: "es3s-2025",
@@ -919,7 +975,8 @@ export const bank: Bank = {
                 "muchas"
             ],
             answer: 0,
-            explain: "tráfico مذكر مفرد، فنستخدم mucho. (ص٨٤)"
+            page: "84",
+            explain: "tráfico مذكر مفرد، فنستخدم mucho."
         },
         {
             id: "es3s-2026",
@@ -935,7 +992,8 @@ export const bank: Bank = {
                 "poco"
             ],
             answer: 0,
-            explain: "من أدوات الكمية: todo أي كل، وpoco أي قليل، وdemasiado أي كثير جدًّا. (ص٨٥)"
+            page: "85",
+            explain: "من أدوات الكمية: todo أي كل، وpoco أي قليل، وdemasiado أي كثير جدًّا."
         },
         {
             id: "es3s-2027",
@@ -951,7 +1009,8 @@ export const bank: Bank = {
                 "Bueno, no sé"
             ],
             answer: 0,
-            explain: "للاتفاق نقول Estoy de acuerdo أو Sí, es verdad، وللاختلاف No estoy de acuerdo. (ص٨٥)"
+            page: "85",
+            explain: "للاتفاق نقول Estoy de acuerdo أو Sí, es verdad، وللاختلاف No estoy de acuerdo."
         },
         {
             id: "es3s-2028",
@@ -967,7 +1026,8 @@ export const bank: Bank = {
                 "Sí, claro"
             ],
             answer: 0,
-            explain: "للاعتراض نقول No estoy de acuerdo أو Sí, es verdad, pero... (ص٨٥)"
+            page: "85",
+            explain: "للاعتراض نقول No estoy de acuerdo أو Sí, es verdad, pero..."
         },
         {
             id: "es3s-2029",
@@ -983,7 +1043,8 @@ export const bank: Bank = {
                 "En"
             ],
             answer: 0,
-            explain: "لإبداء الرأي نستخدم Para mí... أو Yo creo que... (ص٨٥)"
+            page: "85",
+            explain: "لإبداء الرأي نستخدم Para mí... أو Yo creo que..."
         },
         {
             id: "es3s-2030",
@@ -999,7 +1060,8 @@ export const bank: Bank = {
                 "No sé."
             ],
             answer: 0,
-            explain: "من تعبيرات الإعجاب: ¡Qué bonito! و¡Es increíble! و¡Es impresionante! (ص٨٥)"
+            page: "85",
+            explain: "من تعبيرات الإعجاب: ¡Qué bonito! و¡Es increíble! و¡Es impresionante!"
         },
         {
             id: "es3s-3001",
@@ -1015,7 +1077,8 @@ export const bank: Bank = {
                 "viviré"
             ],
             answer: 0,
-            explain: "الماضي الناقص لأفعال -ir: vivía, vivías, vivía, vivíamos. (ص٩٥)"
+            page: "95",
+            explain: "الماضي الناقص لأفعال -ir: vivía, vivías, vivía, vivíamos."
         },
         {
             id: "es3s-3002",
@@ -1031,7 +1094,8 @@ export const bank: Bank = {
                 "llevaban a"
             ],
             answer: 0,
-            explain: "لأفعال -ar: llevaba, llevabas, llevaba, llevábamos, llevabais, llevaban. (ص٩٥)"
+            page: "95",
+            explain: "لأفعال -ar: llevaba, llevabas, llevaba, llevábamos, llevabais, llevaban."
         },
         {
             id: "es3s-3003",
@@ -1047,7 +1111,8 @@ export const bank: Bank = {
                 "haciamos"
             ],
             answer: 0,
-            explain: "hacer في الماضي الناقص: hacía, hacías, hacíamos، مع تشديد الياء. (ص٩٥)"
+            page: "95",
+            explain: "hacer في الماضي الناقص: hacía, hacías, hacíamos، مع تشديد الياء."
         },
         {
             id: "es3s-3004",
@@ -1063,7 +1128,8 @@ export const bank: Bank = {
                 "estaba"
             ],
             answer: 0,
-            explain: "ser شاذ في الماضي الناقص: era, eras, era, éramos, erais, eran. (ص٩٥)"
+            page: "95",
+            explain: "ser شاذ في الماضي الناقص: era, eras, era, éramos, erais, eran."
         },
         {
             id: "es3s-3005",
@@ -1079,7 +1145,8 @@ export const bank: Bank = {
                 "irás"
             ],
             answer: 0,
-            explain: "ir في الماضي الناقص: iba, ibas, iba, íbamos, ibais, iban. (ص٩٥)"
+            page: "95",
+            explain: "ir في الماضي الناقص: iba, ibas, iba, íbamos, ibais, iban."
         },
         {
             id: "es3s-3006",
@@ -1095,7 +1162,8 @@ export const bank: Bank = {
                 "verá"
             ],
             answer: 0,
-            explain: "ver في الماضي الناقص: veía, veías, veía, veíamos, veíais, veían. (ص٩٥)"
+            page: "95",
+            explain: "ver في الماضي الناقص: veía, veías, veía, veíamos, veíais, veían."
         },
         {
             id: "es3s-3007",
@@ -1111,7 +1179,8 @@ export const bank: Bank = {
                 "para saludar"
             ],
             answer: 0,
-            explain: "يُستخدم الماضي الناقص لوصف الماضي: الأشخاص والأماكن والعادات. (ص٩٥)"
+            page: "95",
+            explain: "يُستخدم الماضي الناقص لوصف الماضي: الأشخاص والأماكن والعادات."
         },
         {
             id: "es3s-3008",
@@ -1127,7 +1196,8 @@ export const bank: Bank = {
                 "serán"
             ],
             answer: 0,
-            explain: "مع ellos تكون صيغة ser في الماضي الناقص eran. (ص٩٥)"
+            page: "95",
+            explain: "مع ellos تكون صيغة ser في الماضي الناقص eran."
         },
         {
             id: "es3s-3009",
@@ -1143,7 +1213,8 @@ export const bank: Bank = {
                 "ibamos"
             ],
             answer: 0,
-            explain: "مع nosotros: íbamos، بعلامة الأكسنت على حرف i في الماضي الناقص. (ص٩٥)"
+            page: "95",
+            explain: "مع nosotros: íbamos، بعلامة الأكسنت على حرف i في الماضي الناقص."
         },
         {
             id: "es3s-3010",
@@ -1159,7 +1230,8 @@ export const bank: Bank = {
                 "veias"
             ],
             answer: 0,
-            explain: "مع tú: veías، من صيغ ver في الماضي الناقص. (ص٩٥)"
+            page: "95",
+            explain: "مع tú: veías، من صيغ ver في الماضي الناقص."
         },
         {
             id: "es3s-3011",
@@ -1175,7 +1247,8 @@ export const bank: Bank = {
                 "por"
             ],
             answer: 0,
-            explain: "لذكر المادة نستخدم es de + المادة: es de plástico, de madera, de metal. (ص١٠٨)"
+            page: "108",
+            explain: "لذكر المادة نستخدم es de + المادة: es de plástico, de madera, de metal."
         },
         {
             id: "es3s-3012",
@@ -1191,7 +1264,8 @@ export const bank: Bank = {
                 "Está para + infinitivo"
             ],
             answer: 0,
-            explain: "للتعبير عن الغرض: sirve para + مصدر، مثل sirve para escuchar música. (ص١٠٨)"
+            page: "108",
+            explain: "للتعبير عن الغرض: sirve para + مصدر، مثل sirve para escuchar música."
         },
         {
             id: "es3s-3013",
@@ -1207,7 +1281,8 @@ export const bank: Bank = {
                 "Te invito a..."
             ],
             answer: 0,
-            explain: "لإبداء الرأي: yo pienso que, yo creo que, para mí, según mi punto de vista. (ص١٠٨)"
+            page: "108",
+            explain: "لإبداء الرأي: yo pienso que, yo creo que, para mí, según mi punto de vista."
         },
         {
             id: "es3s-3014",
@@ -1223,7 +1298,8 @@ export const bank: Bank = {
                 "está"
             ],
             answer: 0,
-            explain: "الرأي عن اختراع سابق يُقال بالماضي التام: ha sido. (ص١٠٨)"
+            page: "108",
+            explain: "الرأي عن اختراع سابق يُقال بالماضي التام: ha sido."
         },
         {
             id: "es3s-3015",
@@ -1239,7 +1315,8 @@ export const bank: Bank = {
                 "madera"
             ],
             answer: 0,
-            explain: "لوصف الشيء: الحجم (grande/pequeño)، الشكل (redondo/cuadrado)، المادة، واللون. (ص١٠٨)"
+            page: "108",
+            explain: "لوصف الشيء: الحجم (grande/pequeño)، الشكل (redondo/cuadrado)، المادة، واللون."
         },
         {
             id: "es3s-3016",
@@ -1255,7 +1332,8 @@ export const bank: Bank = {
                 "metal"
             ],
             answer: 0,
-            explain: "redondo أي دائري، وهو من أوصاف الشكل، أما pequeño فمن الحجم. (ص١٠٨)"
+            page: "108",
+            explain: "redondo أي دائري، وهو من أوصاف الشكل، أما pequeño فمن الحجم."
         },
         {
             id: "es3s-3017",
@@ -1271,7 +1349,8 @@ export const bank: Bank = {
                 "con"
             ],
             answer: 0,
-            explain: "لذكر اللون نستخدم es de color + اللون: es de color rojo. (ص١٠٨)"
+            page: "108",
+            explain: "لذكر اللون نستخدم es de color + اللون: es de color rojo."
         },
         {
             id: "es3s-3018",
@@ -1287,7 +1366,8 @@ export const bank: Bank = {
                 "sus"
             ],
             answer: 0,
-            explain: "من ضمائر الملكية: mío, tuyo, suyo, nuestro, vuestro، وتطابق الاسم: el libro es suyo. (ص١٠٩)"
+            page: "109",
+            explain: "من ضمائر الملكية: mío, tuyo, suyo, nuestro, vuestro، وتطابق الاسم: el libro es suyo."
         },
         {
             id: "es3s-3019",
@@ -1303,7 +1383,8 @@ export const bank: Bank = {
                 "nuestras"
             ],
             answer: 0,
-            explain: "mochila مؤنث مفرد، فـ nousotros تأخذ nuestra. (ص١٠٩)"
+            page: "109",
+            explain: "mochila مؤنث مفرد، فـ nousotros تأخذ nuestra."
         },
         {
             id: "es3s-3020",
@@ -1319,7 +1400,8 @@ export const bank: Bank = {
                 "tuyas"
             ],
             answer: 0,
-            explain: "cuadernos مذكر جمع، فيأخذ tuyos من ضمائر الملكية. (ص١٠٩)"
+            page: "109",
+            explain: "cuadernos مذكر جمع، فيأخذ tuyos من ضمائر الملكية."
         },
         {
             id: "es3s-3021",
@@ -1335,7 +1417,8 @@ export const bank: Bank = {
                 "Estoy + gerundio"
             ],
             answer: 0,
-            explain: "acabar de + مصدر تعبر عن فعل انتهى للتوّ: acabo de salir. (ص١١٨)"
+            page: "118",
+            explain: "acabar de + مصدر تعبر عن فعل انتهى للتوّ: acabo de salir."
         },
         {
             id: "es3s-3022",
@@ -1351,7 +1434,8 @@ export const bank: Bank = {
                 "Acaban"
             ],
             answer: 0,
-            explain: "مع المتكلم: acabo de + مصدر، مثل Acabo de salir de clase. (ص١١٨)"
+            page: "118",
+            explain: "مع المتكلم: acabo de + مصدر، مثل Acabo de salir de clase."
         },
         {
             id: "es3s-3023",
@@ -1367,7 +1451,8 @@ export const bank: Bank = {
                 "una prohibición"
             ],
             answer: 0,
-            explain: "acabar de + مصدر تعني أن الفعل تم قبل قليل: Acaban de darme las notas. (ص١١٨)"
+            page: "118",
+            explain: "acabar de + مصدر تعني أن الفعل تم قبل قليل: Acaban de darme las notas."
         },
         {
             id: "es3s-3024",
@@ -1383,7 +1468,8 @@ export const bank: Bank = {
                 "come"
             ],
             answer: 0,
-            explain: "أمر الجمع لـ vosotros: comed، ولـ ustedes: coman. (ص١١٧)"
+            page: "117",
+            explain: "أمر الجمع لـ vosotros: comed، ولـ ustedes: coman."
         },
         {
             id: "es3s-3025",
@@ -1399,7 +1485,8 @@ export const bank: Bank = {
                 "habla"
             ],
             answer: 0,
-            explain: "أمر ustedes: hablen، وأمر vosotros: hablad. (ص١١٧)"
+            page: "117",
+            explain: "أمر ustedes: hablen، وأمر vosotros: hablad."
         },
         {
             id: "es3s-3026",
@@ -1415,7 +1502,8 @@ export const bank: Bank = {
                 "sois"
             ],
             answer: 0,
-            explain: "من صيغ الأمر الشاذة: (vosotros) sed، و(ustedes) sean. (ص١١٧)"
+            page: "117",
+            explain: "من صيغ الأمر الشاذة: (vosotros) sed، و(ustedes) sean."
         },
         {
             id: "es3s-3027",
@@ -1431,7 +1519,8 @@ export const bank: Bank = {
                 "van"
             ],
             answer: 0,
-            explain: "ir في الأمر: (vosotros) id، و(ustedes) vayan. (ص١١٧)"
+            page: "117",
+            explain: "ir في الأمر: (vosotros) id، و(ustedes) vayan."
         },
         {
             id: "es3s-3028",
@@ -1447,7 +1536,8 @@ export const bank: Bank = {
                 "haciendo"
             ],
             answer: 0,
-            explain: "بعد es necesario يأتي المصدر: es necesario hacer ejercicio. (ص١١٢)"
+            page: "112",
+            explain: "بعد es necesario يأتي المصدر: es necesario hacer ejercicio."
         },
         {
             id: "es3s-3029",
@@ -1463,7 +1553,8 @@ export const bank: Bank = {
                 "yendo"
             ],
             answer: 0,
-            explain: "بعد es conveniente يأتي المصدر: es conveniente ir a pie. (ص١١٢)"
+            page: "112",
+            explain: "بعد es conveniente يأتي المصدر: es conveniente ir a pie."
         },
         {
             id: "es3s-3030",
@@ -1479,7 +1570,8 @@ export const bank: Bank = {
                 "hay"
             ],
             answer: 0,
-            explain: "المصدر فاعل مفرد، فيأتي معه الفعل es: subir las escaleras es una buena manera. (ص١١٢)"
+            page: "112",
+            explain: "المصدر فاعل مفرد، فيأتي معه الفعل es: subir las escaleras es una buena manera."
         }
     ]
 };

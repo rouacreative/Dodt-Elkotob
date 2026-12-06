@@ -118,6 +118,11 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             <span>الإجابة والشرح من دودة الكتب</span>
                         </p>
                         : null}
+                    {mode !== 'paper' && q.page
+                        ? <p className="ex-src">
+                            <span className="ex-chip is-page">صفحة {ar(Number(q.page))} من كتاب الوزارة</span>
+                        </p>
+                        : null}
                     <section className="ex-paper">
                         {q.passage
                             ? <details className="bwq-passage">

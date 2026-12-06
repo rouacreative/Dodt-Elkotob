@@ -1810,6 +1810,7 @@ html, body, #root { min-height: 100%; }
 }
 .ex-chip.is-gov { background: #e7f2ea; color: #1c6b3c; }
 .ex-chip.is-ours { background: #fdf0cf; color: #7a5500; }
+.ex-chip.is-page { background: #eef1f7; color: #3d4a63; }
 
 /* ---------- ورقة السؤال ---------- */
 .ex-main {

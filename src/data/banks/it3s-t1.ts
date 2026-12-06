@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "mandrò"
             ],
             answer: 0,
-            explain: "أفعال -are في المستقبل: manderò, manderai, manderà, manderemo. (ص٨٤)"
+            page: "84",
+            explain: "أفعال -are في المستقبل: manderò, manderai, manderà, manderemo."
         },
         {
             id: "it3s-1002",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "sceglierete"
             ],
             answer: 0,
-            explain: "scegliere في المستقبل: sceglierò, sceglierai, sceglierà، مثل أفعال -are. (ص٨٤)"
+            page: "84",
+            explain: "scegliere في المستقبل: sceglierò, sceglierai, sceglierà، مثل أفعال -are."
         },
         {
             id: "it3s-1003",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "puliamo"
             ],
             answer: 0,
-            explain: "أفعال -ir في المستقبل: pulirò, pulirai, puliremo, pulirete. (ص٨٤)"
+            page: "84",
+            explain: "أفعال -ir في المستقبل: pulirò, pulirai, puliremo, pulirete."
         },
         {
             id: "it3s-1004",
@@ -71,7 +74,8 @@ export const bank: Bank = {
                 "mandano"
             ],
             answer: 0,
-            explain: "مع loro: manderanno، والنهاية -anno في كل التصريفات. (ص٨٤)"
+            page: "84",
+            explain: "مع loro: manderanno، والنهاية -anno في كل التصريفات."
         },
         {
             id: "it3s-1005",
@@ -87,7 +91,8 @@ export const bank: Bank = {
                 "sono"
             ],
             answer: 0,
-            explain: "من الأفعال الشاذة في المستقبل: essere – sarò، وavere – avrò، وfare – farò. (ص٨٤)"
+            page: "84",
+            explain: "من الأفعال الشاذة في المستقبل: essere – sarò، وavere – avrò، وfare – farò."
         },
         {
             id: "it3s-1006",
@@ -103,7 +108,8 @@ export const bank: Bank = {
                 "ho"
             ],
             answer: 0,
-            explain: "avere في المستقبل: avrò, avrai, avrà, avremo, avrete, avranno. (ص٨٤)"
+            page: "84",
+            explain: "avere في المستقبل: avrò, avrai, avrà, avremo, avrete, avranno."
         },
         {
             id: "it3s-1007",
@@ -119,7 +125,8 @@ export const bank: Bank = {
                 "faccio"
             ],
             answer: 0,
-            explain: "fare في المستقبل: farò, farai, farà، وهي صيغة شاذة يجب حفظها. (ص٨٤)"
+            page: "84",
+            explain: "fare في المستقبل: farò, farai, farà، وهي صيغة شاذة يجب حفظها."
         },
         {
             id: "it3s-1008",
@@ -135,7 +142,8 @@ export const bank: Bank = {
                 "vado"
             ],
             answer: 0,
-            explain: "andare في المستقبل: andrò، ومن الشاذة أيضًا venire – verrò وdovere – dovrò. (ص٨٤)"
+            page: "84",
+            explain: "andare في المستقبل: andrò، ومن الشاذة أيضًا venire – verrò وdovere – dovrò."
         },
         {
             id: "it3s-1009",
@@ -151,7 +159,8 @@ export const bank: Bank = {
                 "cerco"
             ],
             answer: 0,
-            explain: "أفعال -care تأخذ حرف h قبل النهاية: cercherò، وكذلك spiegare – spiegherò. (ص٨٤)"
+            page: "84",
+            explain: "أفعال -care تأخذ حرف h قبل النهاية: cercherò، وكذلك spiegare – spiegherò."
         },
         {
             id: "it3s-1010",
@@ -167,7 +176,8 @@ export const bank: Bank = {
                 "mangio"
             ],
             answer: 0,
-            explain: "أفعال -giare تفقد حرف i في المستقبل: mangerò، وكذلك cominciare – comincerò. (ص٨٤)"
+            page: "84",
+            explain: "أفعال -giare تفقد حرف i في المستقبل: mangerò، وكذلك cominciare – comincerò."
         },
         {
             id: "it3s-1011",
@@ -199,7 +209,8 @@ export const bank: Bank = {
                 "pioverebbe"
             ],
             answer: 0,
-            explain: "التوقع عن الطقس يكون بالمستقبل: domenica non pioverà. (ص٨٥)"
+            page: "85",
+            explain: "التوقع عن الطقس يكون بالمستقبل: domenica non pioverà."
         },
         {
             id: "it3s-1013",
@@ -215,7 +226,8 @@ export const bank: Bank = {
                 "stare + gerundio"
             ],
             answer: 0,
-            explain: "المستقبل المركب = essere أو avere في المستقبل + اسم المفعول. (ص٨٥)"
+            page: "85",
+            explain: "المستقبل المركب = essere أو avere في المستقبل + اسم المفعول."
         },
         {
             id: "it3s-1014",
@@ -231,7 +243,8 @@ export const bank: Bank = {
                 "sarebbe"
             ],
             answer: 0,
-            explain: "في المستقبل المركب نستخدم essere في المستقبل: sarà finito. (ص٨٥)"
+            page: "85",
+            explain: "في المستقبل المركب نستخدم essere في المستقبل: sarà finito."
         },
         {
             id: "it3s-1015",
@@ -247,7 +260,8 @@ export const bank: Bank = {
                 "avevate"
             ],
             answer: 0,
-            explain: "مع voi في المستقبل المركب: avrete finito. (ص٨٥)"
+            page: "85",
+            explain: "مع voi في المستقبل المركب: avrete finito."
         },
         {
             id: "it3s-1016",
@@ -263,7 +277,8 @@ export const bank: Bank = {
                 "prima, poi, infine"
             ],
             answer: 0,
-            explain: "يأتي المستقبل المركب بعد quando وdopo che وappena وnon appena. (ص٨٥)"
+            page: "85",
+            explain: "يأتي المستقبل المركب بعد quando وdopo che وappena وnon appena."
         },
         {
             id: "it3s-1017",
@@ -279,7 +294,8 @@ export const bank: Bank = {
                 "saremmo"
             ],
             answer: 0,
-            explain: "مع noi: saremo arrivati، أي فور وصولنا. (ص٨٥)"
+            page: "85",
+            explain: "مع noi: saremo arrivati، أي فور وصولنا."
         },
         {
             id: "it3s-1018",
@@ -295,7 +311,8 @@ export const bank: Bank = {
                 "un'azione abituale"
             ],
             answer: 0,
-            explain: "يعبر عن فعل مستقبلي يسبق فعلًا مستقبليًا آخر: dopo che avrò finito... (ص٨٥)"
+            page: "85",
+            explain: "يعبر عن فعل مستقبلي يسبق فعلًا مستقبليًا آخر: dopo che avrò finito..."
         },
         {
             id: "it3s-1019",
@@ -311,7 +328,8 @@ export const bank: Bank = {
                 "avevano"
             ],
             answer: 0,
-            explain: "المستقبل المركب يعبر أيضًا عن الشك: perché non avranno risposto؟ (ص٨٥)"
+            page: "85",
+            explain: "المستقبل المركب يعبر أيضًا عن الشك: perché non avranno risposto؟"
         },
         {
             id: "it3s-1020",
@@ -327,7 +345,8 @@ export const bank: Bank = {
                 "saremmo"
             ],
             answer: 0,
-            explain: "من حوار الدرس: quando il concorso sarà finito, saremo tutti delle stelle. (ص١٣)"
+            page: "13",
+            explain: "من حوار الدرس: quando il concorso sarà finito, saremo tutti delle stelle."
         },
         {
             id: "it3s-1021",
@@ -343,7 +362,8 @@ export const bank: Bank = {
                 "averemo"
             ],
             answer: 0,
-            explain: "avere في المستقبل مع noi: avremo. (ص٨٤)"
+            page: "84",
+            explain: "avere في المستقبل مع noi: avremo."
         },
         {
             id: "it3s-1022",
@@ -359,7 +379,8 @@ export const bank: Bank = {
                 "serete"
             ],
             answer: 0,
-            explain: "essere في المستقبل مع voi: sarete. (ص٨٤)"
+            page: "84",
+            explain: "essere في المستقبل مع voi: sarete."
         },
         {
             id: "it3s-1023",
@@ -375,7 +396,8 @@ export const bank: Bank = {
                 "solo i verbi"
             ],
             answer: 0,
-            explain: "الضمير المباشر يحل محل مفعول مباشر غير مسبوق بحرف جر: leggo il giornale = lo leggo. (ص٨٥)"
+            page: "85",
+            explain: "الضمير المباشر يحل محل مفعول مباشر غير مسبوق بحرف جر: leggo il giornale = lo leggo."
         },
         {
             id: "it3s-1024",
@@ -391,7 +413,8 @@ export const bank: Bank = {
                 "Le"
             ],
             answer: 0,
-            explain: "giornale مذكر مفرد، فيُستبدل بـ lo: lo leggo. (ص٨٥)"
+            page: "85",
+            explain: "giornale مذكر مفرد، فيُستبدل بـ lo: lo leggo."
         },
         {
             id: "it3s-1025",
@@ -407,7 +430,8 @@ export const bank: Bank = {
                 "Li"
             ],
             answer: 0,
-            explain: "canzone مؤنث مفرد، فيُستبدل بـ la: la canteremo. (ص٨٥)"
+            page: "85",
+            explain: "canzone مؤنث مفرد، فيُستبدل بـ la: la canteremo."
         },
         {
             id: "it3s-1026",
@@ -423,7 +447,8 @@ export const bank: Bank = {
                 "alla fine della frase"
             ],
             answer: 0,
-            explain: "الضمير الأتونو يأتي قبل الفعل: Carlo mi saluta، أما التونيكو فبعد الفعل. (ص٨٥)"
+            page: "85",
+            explain: "الضمير الأتونو يأتي قبل الفعل: Carlo mi saluta، أما التونيكو فبعد الفعل."
         },
         {
             id: "it3s-1027",
@@ -439,7 +464,8 @@ export const bank: Bank = {
                 "Ti"
             ],
             answer: 0,
-            explain: "في صيغة الاحترام نستخدم La للمفرد: Signora, La posso aiutare؟ (ص٨٦)"
+            page: "86",
+            explain: "في صيغة الاحترام نستخدم La للمفرد: Signora, La posso aiutare؟"
         },
         {
             id: "it3s-1028",
@@ -455,7 +481,8 @@ export const bank: Bank = {
                 "ci"
             ],
             answer: 0,
-            explain: "الضمير lo يمكن أن يحل محل جملة كاملة: non lo so أي لا أعرف ذلك. (ص٨٦)"
+            page: "86",
+            explain: "الضمير lo يمكن أن يحل محل جملة كاملة: non lo so أي لا أعرف ذلك."
         },
         {
             id: "it3s-1029",
@@ -471,7 +498,8 @@ export const bank: Bank = {
                 "ne"
             ],
             answer: 0,
-            explain: "lo تعود على الجملة كلها: non lo sapevo أي لم أكن أعرف ذلك. (ص٨٦)"
+            page: "86",
+            explain: "lo تعود على الجملة كلها: non lo sapevo أي لم أكن أعرف ذلك."
         },
         {
             id: "it3s-1030",
@@ -487,7 +515,8 @@ export const bank: Bank = {
                 "ne"
             ],
             answer: 0,
-            explain: "للتأكيد نذكر المفعول والضمير معًا: la canzone la canteremo. (ص٨٦)"
+            page: "86",
+            explain: "للتأكيد نذكر المفعول والضمير معًا: la canzone la canteremo."
         },
         {
             id: "it3s-1031",
@@ -503,7 +532,8 @@ export const bank: Bank = {
                 "ci e vi"
             ],
             answer: 0,
-            explain: "الضمائر المباشرة: mi, ti, lo, la, La, ci, vi, li, le. (ص٨٥)"
+            page: "85",
+            explain: "الضمائر المباشرة: mi, ti, lo, la, La, ci, vi, li, le."
         },
         {
             id: "it3s-1032",
@@ -519,7 +549,8 @@ export const bank: Bank = {
                 "mio"
             ],
             answer: 0,
-            explain: "الضمير التونيكو يأتي بعد الفعل: saluta me، أما الأتونو فقبل الفعل: mi saluta. (ص٨٦)"
+            page: "86",
+            explain: "الضمير التونيكو يأتي بعد الفعل: saluta me، أما الأتونو فقبل الفعل: mi saluta."
         },
         {
             id: "it3s-2001",
@@ -535,7 +566,8 @@ export const bank: Bank = {
                 "li"
             ],
             answer: 0,
-            explain: "lo قبل الفعل avere تفقد حرف o وتأخذ apostrofo: l'ho visto. (ص٨٦)"
+            page: "86",
+            explain: "lo قبل الفعل avere تفقد حرف o وتأخذ apostrofo: l'ho visto."
         },
         {
             id: "it3s-2002",
@@ -551,7 +583,8 @@ export const bank: Bank = {
                 "Le"
             ],
             answer: 0,
-            explain: "la مع avere تصبح l': l'ho comprata، ويتطابق اسم المفعول مع المؤنث. (ص٨٦)"
+            page: "86",
+            explain: "la مع avere تصبح l': l'ho comprata، ويتطابق اسم المفعول مع المؤنث."
         },
         {
             id: "it3s-2003",
@@ -567,7 +600,8 @@ export const bank: Bank = {
                 "lo"
             ],
             answer: 0,
-            explain: "مذكر جمع يُستبدل بـ li، ويتطابق اسم المفعول: li abbiamo incontrati. (ص٨٦)"
+            page: "86",
+            explain: "مذكر جمع يُستبدل بـ li، ويتطابق اسم المفعول: li abbiamo incontrati."
         },
         {
             id: "it3s-2004",
@@ -583,7 +617,8 @@ export const bank: Bank = {
                 "Lo"
             ],
             answer: 0,
-            explain: "مؤنث جمع يُستبدل بـ le: le ho messe، مع مطابقة اسم المفعول. (ص٨٦)"
+            page: "86",
+            explain: "مؤنث جمع يُستبدل بـ le: le ho messe، مع مطابقة اسم المفعول."
         },
         {
             id: "it3s-2005",
@@ -599,7 +634,8 @@ export const bank: Bank = {
                 "solo con le persone"
             ],
             answer: 0,
-            explain: "المطابقة إلزامية مع lo, la, li, le، واختيارية مع mi, ti, ci, vi. (ص٨٦)"
+            page: "86",
+            explain: "المطابقة إلزامية مع lo, la, li, le، واختيارية مع mi, ti, ci, vi."
         },
         {
             id: "it3s-2006",
@@ -615,7 +651,8 @@ export const bank: Bank = {
                 "ci"
             ],
             answer: 0,
-            explain: "الضمير الجزئي ne يعني «بعضًا منه»: ne ho bevuti due. (ص٨٦)"
+            page: "86",
+            explain: "الضمير الجزئي ne يعني «بعضًا منه»: ne ho bevuti due."
         },
         {
             id: "it3s-2007",
@@ -631,7 +668,8 @@ export const bank: Bank = {
                 "un luogo"
             ],
             answer: 0,
-            explain: "ne تدل على جزء من الكل، أما lo/la/li/le فتدل على الكل. (ص٨٦)"
+            page: "86",
+            explain: "ne تدل على جزء من الكل، أما lo/la/li/le فتدل على الكل."
         },
         {
             id: "it3s-2008",
@@ -647,7 +685,8 @@ export const bank: Bank = {
                 "li"
             ],
             answer: 0,
-            explain: "ne مع الكمية: ne ho mangiate due fette، ويتطابق اسم المفعول مع fette. (ص٨٦)"
+            page: "86",
+            explain: "ne مع الكمية: ne ho mangiate due fette، ويتطابق اسم المفعول مع fette."
         },
         {
             id: "it3s-2009",
@@ -663,7 +702,8 @@ export const bank: Bank = {
                 "ne"
             ],
             answer: 0,
-            explain: "مع الأفعال الناقصة يوضع الضمير قبل الفعل الناقص أو بعد المصدر: non la posso comprare = non posso comprarla. (ص٨٦)"
+            page: "86",
+            explain: "مع الأفعال الناقصة يوضع الضمير قبل الفعل الناقص أو بعد المصدر: non la posso comprare = non posso comprarla."
         },
         {
             id: "it3s-2010",
@@ -679,7 +719,8 @@ export const bank: Bank = {
                 "ne"
             ],
             answer: 0,
-            explain: "scarpe مؤنث جمع، فيأخذ le: non le posso comprare. (ص٨٦)"
+            page: "86",
+            explain: "scarpe مؤنث جمع، فيأخذ le: non le posso comprare."
         },
         {
             id: "it3s-2011",
@@ -695,7 +736,8 @@ export const bank: Bank = {
                 "ti alzi"
             ],
             answer: 0,
-            explain: "تصريف الأفعال الانعكاسية: mi alzo, ti alzi, si alza, ci alziamo. (ص٨٧)"
+            page: "87",
+            explain: "تصريف الأفعال الانعكاسية: mi alzo, ti alzi, si alza, ci alziamo."
         },
         {
             id: "it3s-2012",
@@ -711,7 +753,8 @@ export const bank: Bank = {
                 "ti diverte"
             ],
             answer: 0,
-            explain: "مع tu: ti diverti، ومع lui/lei: si diverte. (ص٨٧)"
+            page: "87",
+            explain: "مع tu: ti diverti، ومع lui/lei: si diverte."
         },
         {
             id: "it3s-2013",
@@ -727,7 +770,8 @@ export const bank: Bank = {
                 "vi vediamo"
             ],
             answer: 0,
-            explain: "مع noi: ci vediamo، والضمير الانعكاسي يتغير مع الشخص. (ص٨٧)"
+            page: "87",
+            explain: "مع noi: ci vediamo، والضمير الانعكاسي يتغير مع الشخص."
         },
         {
             id: "it3s-2014",
@@ -743,7 +787,8 @@ export const bank: Bank = {
                 "si alziamo"
             ],
             answer: 0,
-            explain: "مع loro: si alzano، لأن الضمير si للغائبين. (ص٨٧)"
+            page: "87",
+            explain: "مع loro: si alzano، لأن الضمير si للغائبين."
         },
         {
             id: "it3s-2015",
@@ -759,7 +804,8 @@ export const bank: Bank = {
                 "un'azione futura"
             ],
             answer: 0,
-            explain: "الفعل الانعكاسي يصف فعلًا يعود على الفاعل نفسه: Maria si lava. (ص٨٧)"
+            page: "87",
+            explain: "الفعل الانعكاسي يصف فعلًا يعود على الفاعل نفسه: Maria si lava."
         },
         {
             id: "it3s-2016",
@@ -775,7 +821,8 @@ export const bank: Bank = {
                 "un'azione impersonale"
             ],
             answer: 0,
-            explain: "الانعكاسي المتبادل يصف فعلًا بين شخصين أو أكثر: Andrea e Alessia si amano. (ص٨٧)"
+            page: "87",
+            explain: "الانعكاسي المتبادل يصف فعلًا بين شخصين أو أكثر: Andrea e Alessia si amano."
         },
         {
             id: "it3s-2017",
@@ -791,7 +838,8 @@ export const bank: Bank = {
                 "le"
             ],
             answer: 0,
-            explain: "مع الغائبين نستخدم si للفعل المتبادل: si amano. (ص٨٧)"
+            page: "87",
+            explain: "مع الغائبين نستخدم si للفعل المتبادل: si amano."
         },
         {
             id: "it3s-2018",
@@ -807,7 +855,8 @@ export const bank: Bank = {
                 "le"
             ],
             answer: 0,
-            explain: "الفاعل Maria غائب مفرد، فيأخذ si: Maria si lava. (ص٨٧)"
+            page: "87",
+            explain: "الفاعل Maria غائب مفرد، فيأخذ si: Maria si lava."
         },
         {
             id: "it3s-2019",
@@ -823,7 +872,8 @@ export const bank: Bank = {
                 "non si usa"
             ],
             answer: 0,
-            explain: "مع المصدر والأمر والgerundio يأتي الضمير بعد الفعل: alzarsi. (ص٨٧)"
+            page: "87",
+            explain: "مع المصدر والأمر والgerundio يأتي الضمير بعد الفعل: alzarsi."
         },
         {
             id: "it3s-2020",
@@ -839,7 +889,8 @@ export const bank: Bank = {
                 "la"
             ],
             answer: 0,
-            explain: "الفعل riflessivo مع الغائب المفرد: Giulia si guarda allo specchio. (ص٨٧)"
+            page: "87",
+            explain: "الفعل riflessivo مع الغائب المفرد: Giulia si guarda allo specchio."
         },
         {
             id: "it3s-2021",
@@ -855,7 +906,8 @@ export const bank: Bank = {
                 "fare"
             ],
             answer: 0,
-            explain: "الأفعال الانعكاسية تأخذ دائمًا essere في الأزمنة المركبة: si è alzato. (ص٨٧)"
+            page: "87",
+            explain: "الأفعال الانعكاسية تأخذ دائمًا essere في الأزمنة المركبة: si è alzato."
         },
         {
             id: "it3s-2022",
@@ -871,7 +923,8 @@ export const bank: Bank = {
                 "ha si"
             ],
             answer: 0,
-            explain: "التركيب: si + essere + اسم المفعول: si è alzato. (ص٨٧)"
+            page: "87",
+            explain: "التركيب: si + essere + اسم المفعول: si è alzato."
         },
         {
             id: "it3s-2023",
@@ -887,7 +940,8 @@ export const bank: Bank = {
                 "si era"
             ],
             answer: 0,
-            explain: "مع الجمع المؤنث: si sono divertite، مع مطابقة اسم المفعول. (ص٨٧)"
+            page: "87",
+            explain: "مع الجمع المؤنث: si sono divertite، مع مطابقة اسم المفعول."
         },
         {
             id: "it3s-2024",
@@ -903,7 +957,8 @@ export const bank: Bank = {
                 "eravamo"
             ],
             answer: 0,
-            explain: "الفعل الانعكاسي مع noi يأخذ essere: ci siamo visti. (ص٨٧)"
+            page: "87",
+            explain: "الفعل الانعكاسي مع noi يأخذ essere: ci siamo visti."
         },
         {
             id: "it3s-2025",
@@ -919,7 +974,8 @@ export const bank: Bank = {
                 "sia"
             ],
             answer: 0,
-            explain: "مع mi نستخدم essere: mi sono comprata، أي اشتريت لنفسي. (ص٨٧)"
+            page: "87",
+            explain: "مع mi نستخدم essere: mi sono comprata، أي اشتريت لنفسي."
         },
         {
             id: "it3s-2026",
@@ -935,7 +991,8 @@ export const bank: Bank = {
                 "sta sempre all'inizio della frase"
             ],
             answer: 0,
-            explain: "مع الأفعال الناقصة: mi devo alzare = devo alzarmi. (ص٨٧)"
+            page: "87",
+            explain: "مع الأفعال الناقصة: mi devo alzare = devo alzarmi."
         },
         {
             id: "it3s-2027",
@@ -951,7 +1008,8 @@ export const bank: Bank = {
                 "ti"
             ],
             answer: 0,
-            explain: "مع المتكلم: devo alzarmi أو mi devo alzare، والضمير mi. (ص٨٧)"
+            page: "87",
+            explain: "مع المتكلم: devo alzarmi أو mi devo alzare، والضمير mi."
         },
         {
             id: "it3s-2028",
@@ -967,7 +1025,8 @@ export const bank: Bank = {
                 "ci"
             ],
             answer: 0,
-            explain: "مع io: non posso fermarmi أو non mi posso fermare. (ص٨٧)"
+            page: "87",
+            explain: "مع io: non posso fermarmi أو non mi posso fermare."
         },
         {
             id: "it3s-2029",
@@ -983,7 +1042,8 @@ export const bank: Bank = {
                 "potete"
             ],
             answer: 0,
-            explain: "لتحديد موعد نقول: A che ora ci possiamo vedere? أي في أي ساعة نلتقي، والضمير ci مع noi. (ص٤٣)"
+            page: "43",
+            explain: "لتحديد موعد نقول: A che ora ci possiamo vedere? أي في أي ساعة نلتقي، والضمير ci مع noi."
         },
         {
             id: "it3s-2030",
@@ -999,7 +1059,8 @@ export const bank: Bank = {
                 "vedete"
             ],
             answer: 0,
-            explain: "الفعل المتبادل مع noi يأخذ ci: (noi) ci vediamo alle sei. (ص٨٧)"
+            page: "87",
+            explain: "الفعل المتبادل مع noi يأخذ ci: (noi) ci vediamo alle sei."
         },
         {
             id: "it3s-2031",
@@ -1015,7 +1076,8 @@ export const bank: Bank = {
                 "pulimmo"
             ],
             answer: 0,
-            explain: "أفعال -ire في المستقبل: pulirò, pulirai, puliremo، و pulire من المجموعة الثالثة. (ص٨٤)"
+            page: "84",
+            explain: "أفعال -ire في المستقبل: pulirò, pulirai, puliremo، و pulire من المجموعة الثالثة."
         },
         {
             id: "it3s-2032",
@@ -1031,7 +1093,8 @@ export const bank: Bank = {
                 "cercherò"
             ],
             answer: 3,
-            explain: "أفعال -care تأخذ h بين الجذر والنهاية حتى يبقى صوت الكاف صلبًا: cercherò, cercherai, cercherà. (ص٨٤)"
+            page: "84",
+            explain: "أفعال -care تأخذ h بين الجذر والنهاية حتى يبقى صوت الكاف صلبًا: cercherò, cercherai, cercherà."
         },
         {
             id: "it3s-2033",
@@ -1047,7 +1110,8 @@ export const bank: Bank = {
                 "mangierai"
             ],
             answer: 2,
-            explain: "أفعال -giare تفقد الـ i قبل النهاية: mangerò, mangerai, mangerà. (ص٨٤)"
+            page: "84",
+            explain: "أفعال -giare تفقد الـ i قبل النهاية: mangerò, mangerai, mangerà."
         },
         {
             id: "it3s-2034",
@@ -1063,7 +1127,8 @@ export const bank: Bank = {
                 "venivano"
             ],
             answer: 1,
-            explain: "venire شاذ في المستقبل: verrò, verrai, verrà, verremo, verrete, verranno. (ص٨٤)"
+            page: "84",
+            explain: "venire شاذ في المستقبل: verrò, verrai, verrà, verremo, verrete, verranno."
         },
         {
             id: "it3s-2035",
@@ -1079,7 +1144,8 @@ export const bank: Bank = {
                 "tenevo"
             ],
             answer: 0,
-            explain: "tenere شاذ: terrò, terrai, terrà، بجذر terr. (ص٨٤)"
+            page: "84",
+            explain: "tenere شاذ: terrò, terrai, terrà، بجذر terr."
         },
         {
             id: "it3s-2036",
@@ -1095,7 +1161,8 @@ export const bank: Bank = {
                 "una previsione"
             ],
             answer: 3,
-            explain: "من استخدامات المستقبل: التوقع (previsione)، ومثاله Domenica non pioverà. (ص٨٥)"
+            page: "85",
+            explain: "من استخدامات المستقبل: التوقع (previsione)، ومثاله Domenica non pioverà."
         },
         {
             id: "it3s-2037",
@@ -1111,7 +1178,8 @@ export const bank: Bank = {
                 "cantare in un concorso"
             ],
             answer: 2,
-            explain: "الأنشطة المذكورة في ص٧: دروس القيادة، الغناء في مسابقة، تنظيم معرض، حماية البيئة، التوأمة مع مدرسة أخرى، دروس الطبخ. (ص٧)"
+            page: "7",
+            explain: "الأنشطة المذكورة في ص٧: دروس القيادة، الغناء في مسابقة، تنظيم معرض، حماية البيئة، التوأمة مع مدرسة أخرى، دروس الطبخ."
         },
         {
             id: "it3s-2038",
@@ -1127,7 +1195,8 @@ export const bank: Bank = {
                 "seguire lezioni di guida"
             ],
             answer: 1,
-            explain: "الصورة والتعليق في ص٧ يربطان fare il gemellaggio بالتعاون مع مدرسة أخرى. (ص٧)"
+            page: "7",
+            explain: "الصورة والتعليق في ص٧ يربطان fare il gemellaggio بالتعاون مع مدرسة أخرى."
         },
         {
             id: "it3s-2039",
@@ -1143,7 +1212,8 @@ export const bank: Bank = {
                 "raccontare una gita al mare"
             ],
             answer: 0,
-            explain: "صفحة ٧ تقول: impariamo a fare progetti, previsioni, promesse e ipotesi, a parlare dei segni zodiacali. (ص٧)"
+            page: "7",
+            explain: "صفحة ٧ تقول: impariamo a fare progetti, previsioni, promesse e ipotesi, a parlare dei segni zodiacali."
         },
         {
             id: "it3s-2040",
@@ -1159,7 +1229,8 @@ export const bank: Bank = {
                 "dei progetti extracurricolari"
             ],
             answer: 3,
-            explain: "أول جملة للأستاذ في ص٨: «oggi, come prima lezione, parleremo dei progetti extracurricolari che organizzeremo quest'anno». (ص٨)"
+            page: "8",
+            explain: "أول جملة للأستاذ في ص٨: «oggi, come prima lezione, parleremo dei progetti extracurricolari che organizzeremo quest'anno»."
         },
         {
             id: "it3s-2041",
@@ -1175,7 +1246,8 @@ export const bank: Bank = {
                 "un campionato di calcio tra classi"
             ],
             answer: 2,
-            explain: "الأستاذ في ص٨: «quest'anno la nostra scuola parteciperà ai seguenti progetti: il gemellaggio con una scuola straniera...». (ص٨)"
+            page: "8",
+            explain: "الأستاذ في ص٨: «quest'anno la nostra scuola parteciperà ai seguenti progetti: il gemellaggio con una scuola straniera...»."
         },
         {
             id: "it3s-2042",
@@ -1191,7 +1263,8 @@ export const bank: Bank = {
                 "a giugno"
             ],
             answer: 1,
-            explain: "الأستاذ يقول: «Alla gara finale, a maggio, ogni gruppo canterà una canzone!» (ص٨)"
+            page: "8",
+            explain: "الأستاذ يقول: «Alla gara finale, a maggio, ogni gruppo canterà una canzone!»"
         },
         {
             id: "it3s-2043",
@@ -1207,7 +1280,8 @@ export const bank: Bank = {
                 "leggerà una poesia"
             ],
             answer: 0,
-            explain: "الأستاذ في ص٨: «Alla gara finale, a maggio, ogni gruppo canterà una canzone!» (ص٨)"
+            page: "8",
+            explain: "الأستاذ في ص٨: «Alla gara finale, a maggio, ogni gruppo canterà una canzone!»"
         },
         {
             id: "it3s-2044",
@@ -1223,7 +1297,8 @@ export const bank: Bank = {
                 "sarà il manager del gruppo"
             ],
             answer: 3,
-            explain: "دينو يقول: «io sarò il manager del gruppo quindi potete stare tranquilli: vinceremo noi!» (ص٨)"
+            page: "8",
+            explain: "دينو يقول: «io sarò il manager del gruppo quindi potete stare tranquilli: vinceremo noi!»"
         },
         {
             id: "it3s-2045",
@@ -1239,7 +1314,8 @@ export const bank: Bank = {
                 "organizzare una mostra di fotografia"
             ],
             answer: 2,
-            explain: "أحد الطلاب يقول عن مشروع التربية البيئية: «Potremo pulire un bosco! Magari quello vicino a casa mia». (ص٨)"
+            page: "8",
+            explain: "أحد الطلاب يقول عن مشروع التربية البيئية: «Potremo pulire un bosco! Magari quello vicino a casa mia»."
         },
         {
             id: "it3s-2046",
@@ -1255,7 +1331,8 @@ export const bank: Bank = {
                 "tra scuole di paesi diversi"
             ],
             answer: 1,
-            explain: "الأستاذ في ص٨ يتحدث عن «un concorso musicale tra le scuole della città». (ص٨)"
+            page: "8",
+            explain: "الأستاذ في ص٨ يتحدث عن «un concorso musicale tra le scuole della città»."
         },
         {
             id: "it3s-2047",
@@ -1271,7 +1348,8 @@ export const bank: Bank = {
                 "vivere sulla Luna"
             ],
             answer: 0,
-            explain: "التعليق رقم ٦ في ص١٢: «...non dover portare tanti libri» بجانب صورة التابلت. (ص١٢)"
+            page: "12",
+            explain: "التعليق رقم ٦ في ص١٢: «...non dover portare tanti libri» بجانب صورة التابلت."
         },
         {
             id: "it3s-2048",
@@ -1287,7 +1365,8 @@ export const bank: Bank = {
                 "solo il participio passato del verbo"
             ],
             answer: 0,
-            explain: "الفوتورو كومبوستو = مساعد essere أو avere في المستقبل البسيط + اسم المفعول (participio passato). (ص٨٥)"
+            page: "85",
+            explain: "الفوتورو كومبوستو = مساعد essere أو avere في المستقبل البسيط + اسم المفعول (participio passato)."
         },
         {
             id: "it3s-2049",
@@ -1303,7 +1382,8 @@ export const bank: Bank = {
                 "avrò finito"
             ],
             answer: 3,
-            explain: "الجملة في ص١٤: Dopo che avrò finito la scuola... farò un viaggio، والفعل finire يأخذ avere. (ص١٤)"
+            page: "14",
+            explain: "الجملة في ص١٤: Dopo che avrò finito la scuola... farò un viaggio، والفعل finire يأخذ avere."
         },
         {
             id: "it3s-2050",
@@ -1319,7 +1399,8 @@ export const bank: Bank = {
                 "arriveremo"
             ],
             answer: 2,
-            explain: "في جدول ص١٤: saremo/sarete/saranno arrivati/e، و arrivare يأخذ essere. (ص١٤)"
+            page: "14",
+            explain: "في جدول ص١٤: saremo/sarete/saranno arrivati/e، و arrivare يأخذ essere."
         },
         {
             id: "it3s-2051",
@@ -1335,7 +1416,8 @@ export const bank: Bank = {
                 "ero tornato"
             ],
             answer: 1,
-            explain: "في جدول ص١٤: sarò/sarai/sarà tornato/a، و tornare يأخذ essere. (ص١٤)"
+            page: "14",
+            explain: "في جدول ص١٤: sarò/sarai/sarà tornato/a، و tornare يأخذ essere."
         },
         {
             id: "it3s-2052",
@@ -1351,7 +1433,8 @@ export const bank: Bank = {
                 "saranno arrivato"
             ],
             answer: 0,
-            explain: "مع essere يتطابق اسم المفعول مع الفاعل: saremo/sarete/saranno arrivati/e، والفاعل مؤنث جمع. (ص١٤)"
+            page: "14",
+            explain: "مع essere يتطابق اسم المفعول مع الفاعل: saremo/sarete/saranno arrivati/e، والفاعل مؤنث جمع."
         },
         {
             id: "it3s-2053",
@@ -1367,7 +1450,8 @@ export const bank: Bank = {
                 "un'azione futura che accade prima di un'altra azione futura"
             ],
             answer: 3,
-            explain: "الفوتورو كومبوستو يعبّر عن حدث مستقبلي يقع قبل حدث مستقبلي آخر. (ص٨٥)"
+            page: "85",
+            explain: "الفوتورو كومبوستو يعبّر عن حدث مستقبلي يقع قبل حدث مستقبلي آخر."
         },
         {
             id: "it3s-2054",
@@ -1383,7 +1467,8 @@ export const bank: Bank = {
                 "Cappuccino"
             ],
             answer: 2,
-            explain: "أسماء الأبراج في ص١٥: Vergine, Toro, Gemelli, Leone, Scorpione, Ariete, Capricorno, Acquario, Sagittario, Bilancia, Pesci, Cancro. (ص١٥)"
+            page: "15",
+            explain: "أسماء الأبراج في ص١٥: Vergine, Toro, Gemelli, Leone, Scorpione, Ariete, Capricorno, Acquario, Sagittario, Bilancia, Pesci, Cancro."
         },
         {
             id: "it3s-2055",
@@ -1399,7 +1484,8 @@ export const bank: Bank = {
                 "Acuario"
             ],
             answer: 1,
-            explain: "الكتاب يكتب الاسم Acquario بالـ cqu. (ص١٥)"
+            page: "15",
+            explain: "الكتاب يكتب الاسم Acquario بالـ cqu."
         },
         {
             id: "it3s-2056",
@@ -1415,7 +1501,8 @@ export const bank: Bank = {
                 "paziente"
             ],
             answer: 0,
-            explain: "الوصف رقم ٧ في ص١٦: Sei creativo e hai una grande fantasia. (ص١٦)"
+            page: "16",
+            explain: "الوصف رقم ٧ في ص١٦: Sei creativo e hai una grande fantasia."
         },
         {
             id: "it3s-2057",
@@ -1431,7 +1518,8 @@ export const bank: Bank = {
                 "forte"
             ],
             answer: 3,
-            explain: "الوصف رقم ١٢ في ص١٦: Sei forte e sai risolvere problemi. (ص١٦)"
+            page: "16",
+            explain: "الوصف رقم ١٢ في ص١٦: Sei forte e sai risolvere problemi."
         },
         {
             id: "it3s-2058",
@@ -1447,7 +1535,8 @@ export const bank: Bank = {
                 "l'avventura"
             ],
             answer: 2,
-            explain: "الوصف رقم ٣ في ص١٦: Ti piace l'avventura. Sei ottimista, ma non ti piace quando gli altri ti dicono cosa fare. (ص١٦)"
+            page: "16",
+            explain: "الوصف رقم ٣ في ص١٦: Ti piace l'avventura. Sei ottimista, ma non ti piace quando gli altri ti dicono cosa fare."
         },
         {
             id: "it3s-2059",
@@ -1463,7 +1552,8 @@ export const bank: Bank = {
                 "Ti giuro..."
             ],
             answer: 1,
-            explain: "في ص١٧: chiedere conferma ← Ma veramente...? / Ma sul serio...? / È vero che...? / Davvero...? / Ma dai! (ص١٧)"
+            page: "17",
+            explain: "في ص١٧: chiedere conferma ← Ma veramente...? / Ma sul serio...? / È vero che...? / Davvero...? / Ma dai!"
         },
         {
             id: "it3s-2060",
@@ -1479,7 +1569,8 @@ export const bank: Bank = {
                 "Ma sul serio...?"
             ],
             answer: 0,
-            explain: "في ص١٧: confermare ← Ma certo che... / Scherzi? / Chiaro! / Ti giuro... / Dico sul serio... (ص١٧)"
+            page: "17",
+            explain: "في ص١٧: confermare ← Ma certo che... / Scherzi? / Chiaro! / Ti giuro... / Dico sul serio..."
         },
         {
             id: "it3s-2061",
@@ -1495,7 +1586,8 @@ export const bank: Bank = {
                 "Ma dai!"
             ],
             answer: 3,
-            explain: "Ma dai! مذكورة في ص١٧ ضمن عبارات طلب التأكيد (chiedere conferma)، لا ضمن عبارات التأكيد. (ص١٧)"
+            page: "17",
+            explain: "Ma dai! مذكورة في ص١٧ ضمن عبارات طلب التأكيد (chiedere conferma)، لا ضمن عبارات التأكيد."
         },
         {
             id: "it3s-2062",
@@ -1511,7 +1603,8 @@ export const bank: Bank = {
                 "la batteria"
             ],
             answer: 2,
-            explain: "في ص١٣ يقول أحدهم: «Giulia è brava con la chitarra». (ص١٣)"
+            page: "13",
+            explain: "في ص١٣ يقول أحدهم: «Giulia è brava con la chitarra»."
         },
         {
             id: "it3s-2063",
@@ -1527,7 +1620,8 @@ export const bank: Bank = {
                 "suonare la batteria"
             ],
             answer: 1,
-            explain: "في ص١٣: «la cosa più difficile è cantare bene». (ص١٣)"
+            page: "13",
+            explain: "في ص١٣: «la cosa più difficile è cantare bene»."
         },
         {
             id: "it3s-2064",
@@ -1543,7 +1637,8 @@ export const bank: Bank = {
                 "coro della chiesa"
             ],
             answer: 0,
-            explain: "في ص١٣: «prima di scegliere il calcio, ho fatto tre anni di conservatorio». (ص١٣)"
+            page: "13",
+            explain: "في ص١٣: «prima di scegliere il calcio, ho fatto tre anni di conservatorio»."
         },
         {
             id: "it3s-2065",
@@ -1559,7 +1654,8 @@ export const bank: Bank = {
                 "Li"
             ],
             answer: 0,
-            explain: "اسم مؤنث مفرد (Alessia) ← الضمير المباشر la. (ص٢٤)"
+            page: "24",
+            explain: "اسم مؤنث مفرد (Alessia) ← الضمير المباشر la."
         },
         {
             id: "it3s-2066",
@@ -1575,7 +1671,8 @@ export const bank: Bank = {
                 "Li"
             ],
             answer: 3,
-            explain: "مفعول به مذكر جمع (Paolo e Dino) ← li. (ص٢٤)"
+            page: "24",
+            explain: "مفعول به مذكر جمع (Paolo e Dino) ← li."
         },
         {
             id: "it3s-2067",
@@ -1591,7 +1688,8 @@ export const bank: Bank = {
                 "Li"
             ],
             answer: 2,
-            explain: "مفعول به مؤنث جمع (le amiche) ← le. (ص٢٤)"
+            page: "24",
+            explain: "مفعول به مؤنث جمع (le amiche) ← le."
         },
         {
             id: "it3s-2068",
@@ -1607,7 +1705,8 @@ export const bank: Bank = {
                 "li"
             ],
             answer: 1,
-            explain: "Carlo مذكر مفرد ← lo. (ص٢٤)"
+            page: "24",
+            explain: "Carlo مذكر مفرد ← lo."
         },
         {
             id: "it3s-2069",
@@ -1623,7 +1722,8 @@ export const bank: Bank = {
                 "Vi"
             ],
             answer: 0,
-            explain: "المتكلم يجيب المخاطب: ti sento male. (ص٢٤)"
+            page: "24",
+            explain: "المتكلم يجيب المخاطب: ti sento male."
         },
         {
             id: "it3s-2070",
@@ -1639,7 +1739,8 @@ export const bank: Bank = {
                 "lo sapevo"
             ],
             answer: 3,
-            explain: "للتعبير عن عدم معرفة شيء في الماضي نستخدم lo sapevo، وفي الحاضر lo so، وفي المستقبل lo saprò. (ص٢٤)"
+            page: "24",
+            explain: "للتعبير عن عدم معرفة شيء في الماضي نستخدم lo sapevo، وفي الحاضر lo so، وفي المستقبل lo saprò."
         },
         {
             id: "it3s-2071",
@@ -1655,7 +1756,8 @@ export const bank: Bank = {
                 "descrivere il proprio carattere"
             ],
             answer: 2,
-            explain: "صفحة ٢١: impariamo a esprimere gioia, rammarico o disappunto; a offrire, accettare e rifiutare collaborazione o aiuto. (ص٢١)"
+            page: "21",
+            explain: "صفحة ٢١: impariamo a esprimere gioia, rammarico o disappunto; a offrire, accettare e rifiutare collaborazione o aiuto."
         },
         {
             id: "it3s-2072",
@@ -1671,7 +1773,8 @@ export const bank: Bank = {
                 "perché il padre di Dino è un musicista famoso"
             ],
             answer: 1,
-            explain: "دينو في ص٢٢: «Possiamo andare alla casa che hanno i miei in campagna... e lì non daremo fastidio a nessuno». (ص٢٢)"
+            page: "22",
+            explain: "دينو في ص٢٢: «Possiamo andare alla casa che hanno i miei in campagna... e lì non daremo fastidio a nessuno»."
         },
         {
             id: "it3s-2073",
@@ -1687,7 +1790,8 @@ export const bank: Bank = {
                 "in montagna, sopra le nuvole"
             ],
             answer: 0,
-            explain: "دينو في ص٢٢: «La casa è vicino a Sesto Fiorentino, praticamente in mezzo al verde». (ص٢٢)"
+            page: "22",
+            explain: "دينو في ص٢٢: «La casa è vicino a Sesto Fiorentino, praticamente in mezzo al verde»."
         },
         {
             id: "it3s-2074",
@@ -1703,7 +1807,8 @@ export const bank: Bank = {
                 "il padre di Dino"
             ],
             answer: 3,
-            explain: "في ص٢٢: «Tuo padre suona la tastiera?» — «La suonava da giovane». (ص٢٢)"
+            page: "22",
+            explain: "في ص٢٢: «Tuo padre suona la tastiera?» — «La suonava da giovane»."
         },
         {
             id: "it3s-2075",
@@ -1719,7 +1824,8 @@ export const bank: Bank = {
                 "con il treno della scuola"
             ],
             answer: 2,
-            explain: "دينو في ص٢٢: «Forse ci può portare mio padre... Lo devo ancora convincere». (ص٢٢)"
+            page: "22",
+            explain: "دينو في ص٢٢: «Forse ci può portare mio padre... Lo devo ancora convincere»."
         },
         {
             id: "it3s-2076",
@@ -1735,7 +1841,8 @@ export const bank: Bank = {
                 "non avere voglia di quella cosa"
             ],
             answer: 1,
-            explain: "من تمارين ص٢٣: «ho capito che non era per niente portato per la pittura». (ص٢٣)"
+            page: "23",
+            explain: "من تمارين ص٢٣: «ho capito che non era per niente portato per la pittura»."
         },
         {
             id: "it3s-2077",
@@ -1751,7 +1858,8 @@ export const bank: Bank = {
                 "dà ragione"
             ],
             answer: 0,
-            explain: "من تمارين ص٢٣: dà fastidio a tutti، أي يضايق الجميع. (ص٢٣)"
+            page: "23",
+            explain: "من تمارين ص٢٣: dà fastidio a tutti، أي يضايق الجميع."
         },
         {
             id: "it3s-2078",
@@ -1767,7 +1875,8 @@ export const bank: Bank = {
                 "in mezzo a"
             ],
             answer: 3,
-            explain: "من تمارين ص٢٣: stare in mezzo a tanta gente، أي بين كثير من الناس. (ص٢٣)"
+            page: "23",
+            explain: "من تمارين ص٢٣: stare in mezzo a tanta gente، أي بين كثير من الناس."
         },
         {
             id: "it3s-2079",
@@ -1783,7 +1892,8 @@ export const bank: Bank = {
                 "Peccato!"
             ],
             answer: 2,
-            explain: "في ص٢٥، dentro «Esprimere gioia»: Che bella idea!, Che bella sorpresa!, Che fortuna! (ص٢٥)"
+            page: "25",
+            explain: "في ص٢٥، dentro «Esprimere gioia»: Che bella idea!, Che bella sorpresa!, Che fortuna!"
         },
         {
             id: "it3s-2080",
@@ -1799,7 +1909,8 @@ export const bank: Bank = {
                 "Che fortuna!"
             ],
             answer: 1,
-            explain: "في ص٢٥، dentro «Esprimere rammarico, disappunto»: Peccato!, Che brutta notizia! (ص٢٥)"
+            page: "25",
+            explain: "في ص٢٥، dentro «Esprimere rammarico, disappunto»: Peccato!, Che brutta notizia!"
         },
         {
             id: "it3s-2081",
@@ -1815,7 +1926,8 @@ export const bank: Bank = {
                 "l'uso della bici"
             ],
             answer: 0,
-            explain: "العوامل المذكورة في ص٢٦: riciclaggio, risparmio di acqua, energia eolica, lampadine led, protezione delle foreste, energia solare, uso dei mezzi pubblici, uso della bici, auto elettriche. (ص٢٦)"
+            page: "26",
+            explain: "العوامل المذكورة في ص٢٦: riciclaggio, risparmio di acqua, energia eolica, lampadine led, protezione delle foreste, energia solare, uso dei mezzi pubblici, uso della bici, auto elettriche."
         },
         {
             id: "it3s-2082",
@@ -1831,7 +1943,8 @@ export const bank: Bank = {
                 "li"
             ],
             answer: 0,
-            explain: "قبل ho يُختصر الضمير: l'ho vista، والمفعول مؤنث مفرد فيتطابق اسم المفعول (vista). (ص٢٨)"
+            page: "28",
+            explain: "قبل ho يُختصر الضمير: l'ho vista، والمفعول مؤنث مفرد فيتطابق اسم المفعول (vista)."
         },
         {
             id: "it3s-2083",
@@ -1847,7 +1960,8 @@ export const bank: Bank = {
                 "li"
             ],
             answer: 3,
-            explain: "مذكر جمع ← li، واسم المفعول يتطابق: incontrati. (ص٢٨)"
+            page: "28",
+            explain: "مذكر جمع ← li، واسم المفعول يتطابق: incontrati."
         },
         {
             id: "it3s-2084",
@@ -1863,7 +1977,8 @@ export const bank: Bank = {
                 "li"
             ],
             answer: 2,
-            explain: "مؤنث جمع ← le، واسم المفعول يتطابق: invitate. (ص٢٨)"
+            page: "28",
+            explain: "مؤنث جمع ← le، واسم المفعول يتطابق: invitate."
         },
         {
             id: "it3s-2085",
@@ -1879,7 +1994,8 @@ export const bank: Bank = {
                 "Li"
             ],
             answer: 1,
-            explain: "عند السؤال عن الكمية نستخدم الضمير الجزئي ne: Ne ricevo tanti. (ص٢٨)"
+            page: "28",
+            explain: "عند السؤال عن الكمية نستخدم الضمير الجزئي ne: Ne ricevo tanti."
         },
         {
             id: "it3s-2086",
@@ -1895,7 +2011,8 @@ export const bank: Bank = {
                 "comprarli"
             ],
             answer: 0,
-            explain: "مع الفعل المشروط (dovere) يلتحق ne بالمصدر: devo comprarne uno. (ص٢٩)"
+            page: "29",
+            explain: "مع الفعل المشروط (dovere) يلتحق ne بالمصدر: devo comprarne uno."
         },
         {
             id: "it3s-2087",
@@ -1911,7 +2028,8 @@ export const bank: Bank = {
                 "Ne"
             ],
             answer: 3,
-            explain: "من ص٢٩: Ne posso portare un paio io، والضمير ne يعوّض عن الكمية. (ص٢٩)"
+            page: "29",
+            explain: "من ص٢٩: Ne posso portare un paio io، والضمير ne يعوّض عن الكمية."
         },
         {
             id: "it3s-2088",
@@ -1927,7 +2045,8 @@ export const bank: Bank = {
                 "Che bella sorpresa!"
             ],
             answer: 2,
-            explain: "في ص٣٤: offrire aiuto ← Vuoi una mano? (ص٣٤)"
+            page: "34",
+            explain: "في ص٣٤: offrire aiuto ← Vuoi una mano?"
         },
         {
             id: "it3s-2089",
@@ -1943,7 +2062,8 @@ export const bank: Bank = {
                 "Mi dispiace, ne ho preso solo uno."
             ],
             answer: 1,
-            explain: "في ص٣٤: accettare collaborazione ← Volentieri! (ص٣٤)"
+            page: "34",
+            explain: "في ص٣٤: accettare collaborazione ← Volentieri!"
         },
         {
             id: "it3s-2090",
@@ -1959,7 +2079,8 @@ export const bank: Bank = {
                 "Purtroppo non puoi aiutarmi."
             ],
             answer: 0,
-            explain: "في ص٣٤: esprimere gioia ← Che bella sorpresa! (ص٣٤)"
+            page: "34",
+            explain: "في ص٣٤: esprimere gioia ← Che bella sorpresa!"
         },
         {
             id: "it3s-2091",
@@ -1975,7 +2096,8 @@ export const bank: Bank = {
                 "Questa volta arriverò in orario."
             ],
             answer: 3,
-            explain: "في ص٣٤: fare promesse ← Questa volta arriverò in orario. (ص٣٤)"
+            page: "34",
+            explain: "في ص٣٤: fare promesse ← Questa volta arriverò in orario."
         },
         {
             id: "it3s-2092",
@@ -1991,7 +2113,8 @@ export const bank: Bank = {
                 "Ti posso aiutare?"
             ],
             answer: 2,
-            explain: "في ص٢٩: La posso aiutare? مع صيغة الاحترام، و «Signorina, ha dei problemi?». (ص٢٩)"
+            page: "29",
+            explain: "في ص٢٩: La posso aiutare? مع صيغة الاحترام، و «Signorina, ha dei problemi?»."
         },
         {
             id: "it3s-2093",
@@ -2007,7 +2130,8 @@ export const bank: Bank = {
                 "Purtroppo non puoi aiutarmi."
             ],
             answer: 1,
-            explain: "من العبارات في ص٢٩: Grazie, molto gentile. (ص٢٩)"
+            page: "29",
+            explain: "من العبارات في ص٢٩: Grazie, molto gentile."
         },
         {
             id: "it3s-2094",
@@ -2023,7 +2147,8 @@ export const bank: Bank = {
                 "utile solo agli studenti"
             ],
             answer: 0,
-            explain: "أول جملة في ص٣٣: La bicicletta è ecologica, economica e fa bene alla salute! (ص٣٣)"
+            page: "33",
+            explain: "أول جملة في ص٣٣: La bicicletta è ecologica, economica e fa bene alla salute!"
         },
         {
             id: "it3s-2095",
@@ -2039,7 +2164,8 @@ export const bank: Bank = {
                 "circa il 30%"
             ],
             answer: 3,
-            explain: "في ص٣٣: circa il 30% degli italiani dai 14 anni in su la utilizza almeno 2-3 volte a settimana. (ص٣٣)"
+            page: "33",
+            explain: "في ص٣٣: circa il 30% degli italiani dai 14 anni in su la utilizza almeno 2-3 volte a settimana."
         },
         {
             id: "it3s-2096",
@@ -2055,7 +2181,8 @@ export const bank: Bank = {
                 "i sacchetti di plastica"
             ],
             answer: 2,
-            explain: "في ص٣٣: i rifiuti tecnologici sono considerati delle vere «bombe ecologiche». (ص٣٣)"
+            page: "33",
+            explain: "في ص٣٣: i rifiuti tecnologici sono considerati delle vere «bombe ecologiche»."
         },
         {
             id: "it3s-2097",
@@ -2071,7 +2198,8 @@ export const bank: Bank = {
                 "il secondo d'Italia"
             ],
             answer: 1,
-            explain: "في ص٣٢: Il Parco Nazionale dello Stelvio, sulle Alpi, è il più grande d'Italia. (ص٣٢)"
+            page: "32",
+            explain: "في ص٣٢: Il Parco Nazionale dello Stelvio, sulle Alpi, è il più grande d'Italia."
         },
         {
             id: "it3s-2098",
@@ -2087,7 +2215,8 @@ export const bank: Bank = {
                 "Croce Rossa"
             ],
             answer: 0,
-            explain: "في ص٣٢: le grandi associazioni ambientalistiche: Legambiente, Greenpeace Italia e WWF Italia. (ص٣٢)"
+            page: "32",
+            explain: "في ص٣٢: le grandi associazioni ambientalistiche: Legambiente, Greenpeace Italia e WWF Italia."
         },
         {
             id: "it3s-2099",
@@ -2103,7 +2232,8 @@ export const bank: Bank = {
                 "ci"
             ],
             answer: 0,
-            explain: "svegliarsi: mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano. (ص٣٨)"
+            page: "38",
+            explain: "svegliarsi: mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano."
         },
         {
             id: "it3s-2100",
@@ -2119,7 +2249,8 @@ export const bank: Bank = {
                 "vi"
             ],
             answer: 3,
-            explain: "ضمير الجمع المخاطب مع الفعل الانعكاسي: voi vi svegliate. (ص٣٨)"
+            page: "38",
+            explain: "ضمير الجمع المخاطب مع الفعل الانعكاسي: voi vi svegliate."
         },
         {
             id: "it3s-2101",
@@ -2135,7 +2266,8 @@ export const bank: Bank = {
                 "ci"
             ],
             answer: 2,
-            explain: "ضمير الجمع الغائب: loro si svegliano. (ص٣٨)"
+            page: "38",
+            explain: "ضمير الجمع الغائب: loro si svegliano."
         },
         {
             id: "it3s-2102",
@@ -2151,7 +2283,8 @@ export const bank: Bank = {
                 "vi vedete"
             ],
             answer: 1,
-            explain: "الفعل الانعكاسي المتبادل: (noi) Ci vediamo spesso. (ص٣٨)"
+            page: "38",
+            explain: "الفعل الانعكاسي المتبادل: (noi) Ci vediamo spesso."
         },
         {
             id: "it3s-2103",
@@ -2167,7 +2300,8 @@ export const bank: Bank = {
                 "vi guardate"
             ],
             answer: 0,
-            explain: "من جدول ص٣٨: Piero guarda Lisa, Lisa guarda Piero = Piero e Lisa si guardano. (ص٣٨)"
+            page: "38",
+            explain: "من جدول ص٣٨: Piero guarda Lisa, Lisa guarda Piero = Piero e Lisa si guardano."
         },
         {
             id: "it3s-2104",
@@ -2183,7 +2317,8 @@ export const bank: Bank = {
                 "mi addormento"
             ],
             answer: 3,
-            explain: "من تمرين ص٣٨: Quando sono molto stanca, mi addormento davanti alla tv! (ص٣٨)"
+            page: "38",
+            explain: "من تمرين ص٣٨: Quando sono molto stanca, mi addormento davanti alla tv!"
         },
         {
             id: "it3s-2105",
@@ -2199,7 +2334,8 @@ export const bank: Bank = {
                 "raccontare un viaggio e descrivere un paesaggio"
             ],
             answer: 2,
-            explain: "صفحة ٣٥: impariamo a parlare di spese e negozi, a chiedere ed esprimere un parere, a parlare di colori e abbigliamento, a fissare un appuntamento. (ص٣٥)"
+            page: "35",
+            explain: "صفحة ٣٥: impariamo a parlare di spese e negozi, a chiedere ed esprimere un parere, a parlare di colori e abbigliamento, a fissare un appuntamento."
         },
         {
             id: "it3s-2106",
@@ -2215,7 +2351,8 @@ export const bank: Bank = {
                 "in un negozio vicino alla scuola"
             ],
             answer: 1,
-            explain: "في ص٣٦: «Al nuovo centro commerciale, sai quello che si trova dietro il Duomo». (ص٣٦)"
+            page: "36",
+            explain: "في ص٣٦: «Al nuovo centro commerciale, sai quello che si trova dietro il Duomo»."
         },
         {
             id: "it3s-2107",
@@ -2231,7 +2368,8 @@ export const bank: Bank = {
                 "alle 12 e mezza"
             ],
             answer: 0,
-            explain: "في نهاية ص٣٦: «domani a che ora ci diamo appuntamento? Alle 11 e mezza?» — «Alle 10 e mezza!!!» (ص٣٦)"
+            page: "36",
+            explain: "في نهاية ص٣٦: «domani a che ora ci diamo appuntamento? Alle 11 e mezza?» — «Alle 10 e mezza!!!»"
         },
         {
             id: "it3s-2108",
@@ -2247,7 +2385,8 @@ export const bank: Bank = {
                 "un paio di scarpe"
             ],
             answer: 3,
-            explain: "في ص٣٦: «Veramente sì, un paio di scarpe. Poi giriamo, mangiamo, sai». (ص٣٦)"
+            page: "36",
+            explain: "في ص٣٦: «Veramente sì, un paio di scarpe. Poi giriamo, mangiamo, sai»."
         },
         {
             id: "it3s-2109",
@@ -2263,7 +2402,8 @@ export const bank: Bank = {
                 "perché il regolamento lo impone"
             ],
             answer: 2,
-            explain: "في ص٣٦: «perché non cerchiamo anche qualcosa per il concorso? non abbiamo detto che ci vestiamo tutti allo stesso modo?» (ص٣٦)"
+            page: "36",
+            explain: "في ص٣٦: «perché non cerchiamo anche qualcosa per il concorso? non abbiamo detto che ci vestiamo tutti allo stesso modo?»"
         },
         {
             id: "it3s-2110",
@@ -2279,7 +2419,8 @@ export const bank: Bank = {
                 "tutti di verde"
             ],
             answer: 1,
-            explain: "في ص٣٦: «siamo una rock band, possiamo vestirci tutti di nero, no?» (ص٣٦)"
+            page: "36",
+            explain: "في ص٣٦: «siamo una rock band, possiamo vestirci tutti di nero, no?»"
         },
         {
             id: "it3s-2111",
@@ -2295,7 +2436,8 @@ export const bank: Bank = {
                 "un colore diverso per ognuna"
             ],
             answer: 0,
-            explain: "في ص٣٦: «Magari jeans blu e magliette bianche... con sopra il nome del nostro gruppo!» — «È un'idea». (ص٣٦)"
+            page: "36",
+            explain: "في ص٣٦: «Magari jeans blu e magliette bianche... con sopra il nome del nostro gruppo!» — «È un'idea»."
         },
         {
             id: "it3s-2112",
@@ -2311,7 +2453,8 @@ export const bank: Bank = {
                 "girare e mangiare"
             ],
             answer: 3,
-            explain: "في ص٣٦: «Poi giriamo, mangiamo, sai». (ص٣٦)"
+            page: "36",
+            explain: "في ص٣٦: «Poi giriamo, mangiamo, sai»."
         },
         {
             id: "it3s-2113",
@@ -2327,7 +2470,8 @@ export const bank: Bank = {
                 "perché ha studiato tutta la notte"
             ],
             answer: 2,
-            explain: "في ص٣٦: «Io vorrei svegliarmi tardi domattina, mi sento un po' stanca». (ص٣٦)"
+            page: "36",
+            explain: "في ص٣٦: «Io vorrei svegliarmi tardi domattina, mi sento un po' stanca»."
         },
         {
             id: "it3s-2114",
@@ -2343,7 +2487,8 @@ export const bank: Bank = {
                 "Penso che sia..."
             ],
             answer: 1,
-            explain: "في ص٣٩: chiedere un parere ← che ne pensi? / che ...? / cosa ne pensi di...? (ص٣٩)"
+            page: "39",
+            explain: "في ص٣٩: chiedere un parere ← che ne pensi? / che ...? / cosa ne pensi di...?"
         },
         {
             id: "it3s-2115",
@@ -2359,7 +2504,8 @@ export const bank: Bank = {
                 "Che cosa ne dici di...?"
             ],
             answer: 0,
-            explain: "في ص٣٩: esprimere un parere ← la ... molto / secondo me, è... / penso che sia... / credo che sia... (ص٣٩)"
+            page: "39",
+            explain: "في ص٣٩: esprimere un parere ← la ... molto / secondo me, è... / penso che sia... / credo che sia..."
         },
         {
             id: "it3s-2116",
@@ -2375,7 +2521,8 @@ export const bank: Bank = {
                 "sono mi"
             ],
             answer: 0,
-            explain: "في الأزمنة المركبة الفعل الانعكاسي يأخذ essere: io mi sono preparato in tempo. (ص٤٢)"
+            page: "42",
+            explain: "في الأزمنة المركبة الفعل الانعكاسي يأخذ essere: io mi sono preparato in tempo."
         },
         {
             id: "it3s-2117",
@@ -2391,7 +2538,8 @@ export const bank: Bank = {
                 "si è"
             ],
             answer: 3,
-            explain: "Giorgia (مفرد غائب) ← si è sentita male. (ص٤٢)"
+            page: "42",
+            explain: "Giorgia (مفرد غائب) ← si è sentita male."
         },
         {
             id: "it3s-2118",
@@ -2407,7 +2555,8 @@ export const bank: Bank = {
                 "vi avete"
             ],
             answer: 2,
-            explain: "Voi ← vi siete fermati a Piazza Navona? (ص٤٢)"
+            page: "42",
+            explain: "Voi ← vi siete fermati a Piazza Navona?"
         },
         {
             id: "it3s-2119",
@@ -2423,7 +2572,8 @@ export const bank: Bank = {
                 "Mi devo fermarmi per un attimo."
             ],
             answer: 1,
-            explain: "مع الأفعال المودالية الضمير إما قبل الفعل المودالي أو في آخر المصدر: Mi devo fermare = Devo fermarmi. (ص٤٤)"
+            page: "44",
+            explain: "مع الأفعال المودالية الضمير إما قبل الفعل المودالي أو في آخر المصدر: Mi devo fermare = Devo fermarmi."
         },
         {
             id: "it3s-2120",
@@ -2439,7 +2589,8 @@ export const bank: Bank = {
                 "vedere ci"
             ],
             answer: 0,
-            explain: "Possiamo vederci stasera? — الضمير في آخر المصدر. (ص٤٤)"
+            page: "44",
+            explain: "Possiamo vederci stasera? — الضمير في آخر المصدر."
         },
         {
             id: "it3s-2121",
@@ -2455,7 +2606,8 @@ export const bank: Bank = {
                 "Ci siamo visti anche ieri."
             ],
             answer: 3,
-            explain: "من تمرين ص٤٢: Ci vediamo molto spesso. (anche ieri) ↔ Ci siamo visti anche ieri. (ص٤٢)"
+            page: "42",
+            explain: "من تمرين ص٤٢: Ci vediamo molto spesso. (anche ieri) ↔ Ci siamo visti anche ieri."
         },
         {
             id: "it3s-2122",
@@ -2471,7 +2623,8 @@ export const bank: Bank = {
                 "da Nike"
             ],
             answer: 2,
-            explain: "في ص٤١: «Da dove cominciamo?» — «Da GEOX. Andiamo». (ص٤١)"
+            page: "41",
+            explain: "في ص٤١: «Da dove cominciamo?» — «Da GEOX. Andiamo»."
         },
         {
             id: "it3s-2123",
@@ -2487,7 +2640,8 @@ export const bank: Bank = {
                 "79 euro"
             ],
             answer: 1,
-            explain: "في ص٤١: «Costano 59 euro, ma c'è un 15% di sconto». (ص٤١)"
+            page: "41",
+            explain: "في ص٤١: «Costano 59 euro, ma c'è un 15% di sconto»."
         },
         {
             id: "it3s-2124",
@@ -2503,7 +2657,8 @@ export const bank: Bank = {
                 "36 euro"
             ],
             answer: 0,
-            explain: "في ص٤١: «quindi... 50 e 19 centesimi... 50». (ص٤١)"
+            page: "41",
+            explain: "في ص٤١: «quindi... 50 e 19 centesimi... 50»."
         },
         {
             id: "it3s-2125",
@@ -2519,7 +2674,8 @@ export const bank: Bank = {
                 "il 36"
             ],
             answer: 3,
-            explain: "في ص٤١: «Certo, che numero porti?» — «Il 36». (ص٤١)"
+            page: "41",
+            explain: "في ص٤١: «Certo, che numero porti?» — «Il 36»."
         },
         {
             id: "it3s-2126",
@@ -2535,7 +2691,8 @@ export const bank: Bank = {
                 "solo in bianco"
             ],
             answer: 2,
-            explain: "في ص٤١: «Questa maglietta c'è anche in blu?» — «Sì, in nero, bianco e blu». (ص٤١)"
+            page: "41",
+            explain: "في ص٤١: «Questa maglietta c'è anche in blu?» — «Sì, in nero, bianco e blu»."
         },
         {
             id: "it3s-2127",
@@ -2551,7 +2708,8 @@ export const bank: Bank = {
                 "50 euro"
             ],
             answer: 1,
-            explain: "في ص٤١: «Pagate insieme?» — «Eh... sì, ecco a lei. 79 euro, no?» (ص٤١)"
+            page: "41",
+            explain: "في ص٤١: «Pagate insieme?» — «Eh... sì, ecco a lei. 79 euro, no?»"
         },
         {
             id: "it3s-2128",
@@ -2567,7 +2725,8 @@ export const bank: Bank = {
                 "la città dove si producono solo scarpe"
             ],
             answer: 0,
-            explain: "في ص٤٧: «Milano è considerata la capitale della moda». (ص٤٧)"
+            page: "47",
+            explain: "في ص٤٧: «Milano è considerata la capitale della moda»."
         },
         {
             id: "it3s-2129",
@@ -2583,7 +2742,8 @@ export const bank: Bank = {
                 "il 50%"
             ],
             answer: 3,
-            explain: "في ص٤٦: «i centri commerciali sono sempre più un punto d'incontro... il 50% ci va almeno 1 volta alla settimana». (ص٤٦)"
+            page: "46",
+            explain: "في ص٤٦: «i centri commerciali sono sempre più un punto d'incontro... il 50% ci va almeno 1 volta alla settimana»."
         },
         {
             id: "it3s-2130",
@@ -2599,7 +2759,8 @@ export const bank: Bank = {
                 "tutti vanno solo per fare acquisti"
             ],
             answer: 2,
-            explain: "في ص٤٦: «Solo la metà va al centro commerciale per fare acquisti, gli altri per girare, per vedere gente, per mangiare ecc.». (ص٤٦)"
+            page: "46",
+            explain: "في ص٤٦: «Solo la metà va al centro commerciale per fare acquisti, gli altri per girare, per vedere gente, per mangiare ecc.»."
         },
         {
             id: "it3s-2131",
@@ -2615,7 +2776,8 @@ export const bank: Bank = {
                 "Di che colore è?"
             ],
             answer: 1,
-            explain: "في ص٤٣: chiedere il prezzo ← quant'è? / quanto viene? / quanto costa? / c'è lo sconto? (ص٤٣)"
+            page: "43",
+            explain: "في ص٤٣: chiedere il prezzo ← quant'è? / quanto viene? / quanto costa? / c'è lo sconto?"
         },
         {
             id: "it3s-2132",
@@ -2631,7 +2793,8 @@ export const bank: Bank = {
                 "È di moda!"
             ],
             answer: 0,
-            explain: "في ص٤٣: parlare del numero/della taglia ← che numero porta? / che taglia è? / è un po' stretto! (ص٤٣)"
+            page: "43",
+            explain: "في ص٤٣: parlare del numero/della taglia ← che numero porta? / che taglia è? / è un po' stretto!"
         }
     ]
 };

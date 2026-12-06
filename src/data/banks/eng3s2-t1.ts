@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "Playing with friends"
             ],
             answer: 0,
-            explain: "النص يقول إن التعليم هو المفتاح لمستقبل مشرق ويساعدنا على الوصول إلى أحلامنا. (ص٨)"
+            page: "8",
+            explain: "النص يقول إن التعليم هو المفتاح لمستقبل مشرق ويساعدنا على الوصول إلى أحلامنا."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-2",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "It replaces homework."
             ],
             answer: 0,
-            explain: "الطموح يمنحك سببًا للعمل الجاد، كما ورد في النص. (ص٨)"
+            page: "8",
+            explain: "الطموح يمنحك سببًا للعمل الجاد، كما ورد في النص."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-3",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "Eat healthy food"
             ],
             answer: 0,
-            explain: "النص: على الطلاب أن يدرسوا بجد كل يوم ليتعلموا أشياء جديدة ويستعدوا لامتحاناتهم. (ص٨)"
+            page: "8",
+            explain: "النص: على الطلاب أن يدرسوا بجد كل يوم ليتعلموا أشياء جديدة ويستعدوا لامتحاناتهم."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-4",
@@ -71,7 +74,8 @@ export const bank: Bank = {
                 "A school trip"
             ],
             answer: 0,
-            explain: "من جدول المفردات في الدرس: homework هو العمل المدرسي الذي يُؤدى في المنزل. (ص٩)"
+            page: "9",
+            explain: "من جدول المفردات في الدرس: homework هو العمل المدرسي الذي يُؤدى في المنزل."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-5",
@@ -87,7 +91,8 @@ export const bank: Bank = {
                 "Something you want to achieve"
             ],
             answer: 0,
-            explain: "ambition أي الرغبة القوية في فعل شيء، أما goal فهو الهدف الذي تريد تحقيقه. (ص٩)"
+            page: "9",
+            explain: "ambition أي الرغبة القوية في فعل شيء، أما goal فهو الهدف الذي تريد تحقيقه."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-6",
@@ -103,7 +108,8 @@ export const bank: Bank = {
                 "It makes the teacher happy."
             ],
             answer: 0,
-            explain: "النص: الواجب المنزلي يساعدك على ممارسة ما تعلمته في الفصل وتحسين مهاراتك. (ص٨)"
+            page: "8",
+            explain: "النص: الواجب المنزلي يساعدك على ممارسة ما تعلمته في الفصل وتحسين مهاراتك."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-7",
@@ -119,7 +125,8 @@ export const bank: Bank = {
                 "wrote"
             ],
             answer: 0,
-            explain: "الفعل الجاري الآن يأخذ المضارع المستمر: is + verb-ing. (ص١٢)"
+            page: "12",
+            explain: "الفعل الجاري الآن يأخذ المضارع المستمر: is + verb-ing."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-8",
@@ -135,7 +142,8 @@ export const bank: Bank = {
                 "did"
             ],
             answer: 0,
-            explain: "مع I نستخدم am + الفعل مع ing، لأن الفعل يحدث في هذه اللحظة. (ص١٢)"
+            page: "12",
+            explain: "مع I نستخدم am + الفعل مع ing، لأن الفعل يحدث في هذه اللحظة."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-9",
@@ -151,7 +159,8 @@ export const bank: Bank = {
                 "studying"
             ],
             answer: 0,
-            explain: "مع we نستخدم are + studying في المضارع المستمر. (ص١٢)"
+            page: "12",
+            explain: "مع we نستخدم are + studying في المضارع المستمر."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-10",
@@ -167,7 +176,8 @@ export const bank: Bank = {
                 "am working"
             ],
             answer: 0,
-            explain: "مع he نستخدم is + working، لأن are وam للجمع والمتكلم. (ص١٢)"
+            page: "12",
+            explain: "مع he نستخدم is + working، لأن are وam للجمع والمتكلم."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-11",
@@ -183,7 +193,8 @@ export const bank: Bank = {
                 "She are reading a book about famous ambitions."
             ],
             answer: 0,
-            explain: "المضارع المستمر يحتاج is + verb-ing، لذا الصواب she is reading. (ص١٢)"
+            page: "12",
+            explain: "المضارع المستمر يحتاج is + verb-ing، لذا الصواب she is reading."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-12",
@@ -199,7 +210,8 @@ export const bank: Bank = {
                 "For future plans only"
             ],
             answer: 0,
-            explain: "نستخدم المضارع المستمر لوصف ما يحدث في هذه اللحظة بالضبط. (ص١٢)"
+            page: "12",
+            explain: "نستخدم المضارع المستمر لوصف ما يحدث في هذه اللحظة بالضبط."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-13",
@@ -215,7 +227,8 @@ export const bank: Bank = {
                 "Watching TV"
             ],
             answer: 0,
-            explain: "النص: وضع الأهداف هو الخطوة الأولى للنجاح في الحياة. (ص١٣)"
+            page: "13",
+            explain: "النص: وضع الأهداف هو الخطوة الأولى للنجاح في الحياة."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-14",
@@ -231,7 +244,8 @@ export const bank: Bank = {
                 "It helps them avoid exams."
             ],
             answer: 0,
-            explain: "العمل الجماعي يساعد الجميع على تبادل الأفكار وإنجاز المشاريع الكبيرة في وقتها. (ص١٣)"
+            page: "13",
+            explain: "العمل الجماعي يساعد الجميع على تبادل الأفكار وإنجاز المشاريع الكبيرة في وقتها."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-15",
@@ -247,7 +261,8 @@ export const bank: Bank = {
                 "They give up easily."
             ],
             answer: 0,
-            explain: "الدرس يؤكد أن الطلاب الناجحين يركزون على أهدافهم ولا يستسلمون. (ص١٤)"
+            page: "14",
+            explain: "الدرس يؤكد أن الطلاب الناجحين يركزون على أهدافهم ولا يستسلمون."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-16",
@@ -263,7 +278,8 @@ export const bank: Bank = {
                 "achieve"
             ],
             answer: 0,
-            explain: "من قاعدة النبر: fo-cus وpro-ject وhome-work نبرتها على المقطع الأول. (ص١٤)"
+            page: "14",
+            explain: "من قاعدة النبر: fo-cus وpro-ject وhome-work نبرتها على المقطع الأول."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-17",
@@ -279,7 +295,8 @@ export const bank: Bank = {
                 "teamwork"
             ],
             answer: 0,
-            explain: "ex-am وsuc-ceed نبرتها على المقطع الثاني. (ص١٤)"
+            page: "14",
+            explain: "ex-am وsuc-ceed نبرتها على المقطع الثاني."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-18",
@@ -295,7 +312,8 @@ export const bank: Bank = {
                 "All parts are the same."
             ],
             answer: 0,
-            explain: "الكلمات الثلاثية مثل am-bi-tion وa-chieve-ment نبرتها على المقطع الأوسط. (ص١٥)"
+            page: "15",
+            explain: "الكلمات الثلاثية مثل am-bi-tion وa-chieve-ment نبرتها على المقطع الأوسط."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-19",
@@ -311,7 +329,8 @@ export const bank: Bank = {
                 "To play football"
             ],
             answer: 0,
-            explain: "في التدوينة: هدفي الأساسي هذا العام هو تحسين لغتي الإنجليزية. (ص١٦)"
+            page: "16",
+            explain: "في التدوينة: هدفي الأساسي هذا العام هو تحسين لغتي الإنجليزية."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-20",
@@ -327,7 +346,8 @@ export const bank: Bank = {
                 "Buying new books"
             ],
             answer: 0,
-            explain: "الكاتب يقول إن العمل الجماعي مع زملائه يجعل التعلم أسهل وأكثر متعة. (ص١٦)"
+            page: "16",
+            explain: "الكاتب يقول إن العمل الجماعي مع زملائه يجعل التعلم أسهل وأكثر متعة."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-21",
@@ -343,7 +363,8 @@ export const bank: Bank = {
                 "studied"
             ],
             answer: 0,
-            explain: "من تمارين تقييم الوحدة: right now تدل على المضارع المستمر am studying. (ص١٨)"
+            page: "18",
+            explain: "من تمارين تقييم الوحدة: right now تدل على المضارع المستمر am studying."
         },
         {
             id: "eng3s2-t1-u1-eee72c40.json-22",
@@ -359,7 +380,8 @@ export const bank: Bank = {
                 "worked"
             ],
             answer: 0,
-            explain: "students جمع، لذا نستخدم are working في المضارع المستمر. (ص١٨)"
+            page: "18",
+            explain: "students جمع، لذا نستخدم are working في المضارع المستمر."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-1",
@@ -375,7 +397,8 @@ export const bank: Bank = {
                 "Only famous players"
             ],
             answer: 0,
-            explain: "النص يبدأ بأن الرياضة في المجتمع أكبر من مجرد الفوز بالمباريات. (ص٢٠)"
+            page: "20",
+            explain: "النص يبدأ بأن الرياضة في المجتمع أكبر من مجرد الفوز بالمباريات."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-2",
@@ -391,7 +414,8 @@ export const bank: Bank = {
                 "Volunteers must clean the centre."
             ],
             answer: 0,
-            explain: "المدرب يقول إن أن تكون شخصًا جيدًا لا يقل أهمية عن أن تكون لاعبًا جيدًا. (ص٢٠)"
+            page: "20",
+            explain: "المدرب يقول إن أن تكون شخصًا جيدًا لا يقل أهمية عن أن تكون لاعبًا جيدًا."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-3",
@@ -407,7 +431,8 @@ export const bank: Bank = {
                 "A person who works for free"
             ],
             answer: 0,
-            explain: "من جدول المفردات: coach هو من يعلّم الآخرين كيفية ممارسة الرياضة. (ص٢١)"
+            page: "21",
+            explain: "من جدول المفردات: coach هو من يعلّم الآخرين كيفية ممارسة الرياضة."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-4",
@@ -423,7 +448,8 @@ export const bank: Bank = {
                 "A famous champion"
             ],
             answer: 0,
-            explain: "volunteer هو من يعمل بلا مقابل لمساعدة الآخرين. (ص٢١)"
+            page: "21",
+            explain: "volunteer هو من يعمل بلا مقابل لمساعدة الآخرين."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-5",
@@ -439,7 +465,8 @@ export const bank: Bank = {
                 "They write the rules."
             ],
             answer: 0,
-            explain: "النص: متطوعون يخصصون وقتهم للمساعدة في إبقاء مركز الرياضة المحلي نظيفًا وآمنًا. (ص٢٠)"
+            page: "20",
+            explain: "النص: متطوعون يخصصون وقتهم للمساعدة في إبقاء مركز الرياضة المحلي نظيفًا وآمنًا."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-6",
@@ -455,7 +482,8 @@ export const bank: Bank = {
                 "A sports competition"
             ],
             answer: 0,
-            explain: "responsibility أي شيء من واجبك الاعتناء به، وكل لاعب في الفريق يتحمل مسؤولية كبيرة. (ص٢١)"
+            page: "21",
+            explain: "responsibility أي شيء من واجبك الاعتناء به، وكل لاعب في الفريق يتحمل مسؤولية كبيرة."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-7",
@@ -471,7 +499,8 @@ export const bank: Bank = {
                 "Winning a game"
             ],
             answer: 0,
-            explain: "respect أي تقدير الشخص ومعاملته معاملة حسنة، وهو من قيم الدرس. (ص٢١)"
+            page: "21",
+            explain: "respect أي تقدير الشخص ومعاملته معاملة حسنة، وهو من قيم الدرس."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-8",
@@ -487,7 +516,8 @@ export const bank: Bank = {
                 "the more expensive"
             ],
             answer: 0,
-            explain: "الصفات الطويلة تأخذ more في المقارنة: more expensive than. (ص٢٤)"
+            page: "24",
+            explain: "الصفات الطويلة تأخذ more في المقارنة: more expensive than."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-9",
@@ -503,7 +533,8 @@ export const bank: Bank = {
                 "expensive"
             ],
             answer: 0,
-            explain: "التفضيل مع الصفات الطويلة يكون the most + الصفة: the most expensive phone. (ص٢٤)"
+            page: "24",
+            explain: "التفضيل مع الصفات الطويلة يكون the most + الصفة: the most expensive phone."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-10",
@@ -519,7 +550,8 @@ export const bank: Bank = {
                 "Ali is more intelligent that Omar."
             ],
             answer: 0,
-            explain: "المقارنة بين شخصين: more + الصفة + than، ولا نستخدم most في المقارنة. (ص٢٤)"
+            page: "24",
+            explain: "المقارنة بين شخصين: more + الصفة + than، ولا نستخدم most في المقارنة."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-11",
@@ -535,7 +567,8 @@ export const bank: Bank = {
                 "Salah the most famous is player."
             ],
             answer: 0,
-            explain: "الترتيب الصحيح: الفاعل + is + the most + الصفة + الاسم: Salah is the most famous player. (ص٢٤)"
+            page: "24",
+            explain: "الترتيب الصحيح: الفاعل + is + the most + الصفة + الاسم: Salah is the most famous player."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-12",
@@ -551,7 +584,8 @@ export const bank: Bank = {
                 "the best"
             ],
             answer: 0,
-            explain: "من الصفات الشاذة: good – better – the best. (ص٢٤)"
+            page: "24",
+            explain: "من الصفات الشاذة: good – better – the best."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-13",
@@ -567,7 +601,8 @@ export const bank: Bank = {
                 "worse"
             ],
             answer: 0,
-            explain: "bad – worse – the worst، ولا نقول the baddest. (ص٣٠)"
+            page: "30",
+            explain: "bad – worse – the worst، ولا نقول the baddest."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-14",
@@ -583,7 +618,8 @@ export const bank: Bank = {
                 "Omar"
             ],
             answer: 0,
-            explain: "النص يصف محمد صلاح بأنه أنجح رياضي مصري ويحترم الجميع. (ص٢٥)"
+            page: "25",
+            explain: "النص يصف محمد صلاح بأنه أنجح رياضي مصري ويحترم الجميع."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-15",
@@ -599,7 +635,8 @@ export const bank: Bank = {
                 "A person who works for free"
             ],
             answer: 0,
-            explain: "champion هو من تغلب على جميع منافسيه في مسابقة. (ص٢٦)"
+            page: "26",
+            explain: "champion هو من تغلب على جميع منافسيه في مسابقة."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-16",
@@ -615,7 +652,8 @@ export const bank: Bank = {
                 "A sports centre in the town"
             ],
             answer: 0,
-            explain: "national team أي منتخب الدولة، ومعه في الدرس كلمات heroes وchampion وleader وproud. (ص٢٦)"
+            page: "26",
+            explain: "national team أي منتخب الدولة، ومعه في الدرس كلمات heroes وchampion وleader وproud."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-17",
@@ -631,7 +669,8 @@ export const bank: Bank = {
                 "app"
             ],
             answer: 0,
-            explain: "clean تُنطق بحرف علة طويل، ومثلها team، أما help فبصوت قصير. (ص٢٦)"
+            page: "26",
+            explain: "clean تُنطق بحرف علة طويل، ومثلها team، أما help فبصوت قصير."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-18",
@@ -647,7 +686,8 @@ export const bank: Bank = {
                 "help us separately"
             ],
             answer: 0,
-            explain: "في الكلام المتصل تندمج الكلمات: help us تُسمع hel-pus. (ص٢٦)"
+            page: "26",
+            explain: "في الكلام المتصل تندمج الكلمات: help us تُسمع hel-pus."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-19",
@@ -663,7 +703,8 @@ export const bank: Bank = {
                 "Travelling to other countries"
             ],
             answer: 0,
-            explain: "النص: civic engagement أي العمل معًا لمساعدة الآخرين وجعل المجتمع أفضل. (ص٢٨)"
+            page: "28",
+            explain: "النص: civic engagement أي العمل معًا لمساعدة الآخرين وجعل المجتمع أفضل."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-20",
@@ -679,7 +720,8 @@ export const bank: Bank = {
                 "They wrote a school report."
             ],
             answer: 0,
-            explain: "الطلاب تحولوا إلى متطوعين: بعضهم نظف الحديقة والبعض الآخر ساعد في المكتبة. (ص٢٨)"
+            page: "28",
+            explain: "الطلاب تحولوا إلى متطوعين: بعضهم نظف الحديقة والبعض الآخر ساعد في المكتبة."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-21",
@@ -695,7 +737,8 @@ export const bank: Bank = {
                 "People who win money"
             ],
             answer: 0,
-            explain: "heroes هم الأشخاص الذين يُعجب بهم الناس لشجاعتهم أو أعمالهم العظيمة. (ص٢٦)"
+            page: "26",
+            explain: "heroes هم الأشخاص الذين يُعجب بهم الناس لشجاعتهم أو أعمالهم العظيمة."
         },
         {
             id: "eng3s2-t1-u2-u2-u2-22",
@@ -711,7 +754,8 @@ export const bank: Bank = {
                 "the bigger"
             ],
             answer: 0,
-            explain: "الصفات القصيرة تأخذ er في المقارنة مع مضاعفة الحرف الأخير: bigger than. (ص٣٠)"
+            page: "30",
+            explain: "الصفات القصيرة تأخذ er في المقارنة مع مضاعفة الحرف الأخير: bigger than."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-1",
@@ -727,7 +771,8 @@ export const bank: Bank = {
                 "He is an engineer."
             ],
             answer: 0,
-            explain: "النص: أمير مبرمج شاب يعمل في مكتب صغير ويستخدم الحاسوب كل يوم. (ص٣٢)"
+            page: "32",
+            explain: "النص: أمير مبرمج شاب يعمل في مكتب صغير ويستخدم الحاسوب كل يوم."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-2",
@@ -743,7 +788,8 @@ export const bank: Bank = {
                 "In a park"
             ],
             answer: 0,
-            explain: "سانا طبيبة تعمل في مستشفى وتساعد المرضى كل يوم. (ص٣٢)"
+            page: "32",
+            explain: "سانا طبيبة تعمل في مستشفى وتساعد المرضى كل يوم."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-3",
@@ -759,7 +805,8 @@ export const bank: Bank = {
                 "He can drive a bus."
             ],
             answer: 0,
-            explain: "أمير يستطيع كتابة الكود وإنشاء تطبيقات بسيطة للناس. (ص٣٢)"
+            page: "32",
+            explain: "أمير يستطيع كتابة الكود وإنشاء تطبيقات بسيطة للناس."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-4",
@@ -775,7 +822,8 @@ export const bank: Bank = {
                 "Sana and Amir like food"
             ],
             answer: 0,
-            explain: "الفكرة الرئيسة أن الناس في وظائف مختلفة يستخدمون التكنولوجيا في عملهم. (ص٣٢)"
+            page: "32",
+            explain: "الفكرة الرئيسة أن الناس في وظائف مختلفة يستخدمون التكنولوجيا في عملهم."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-5",
@@ -791,7 +839,8 @@ export const bank: Bank = {
                 "To meet friends"
             ],
             answer: 0,
-            explain: "النص يقول إنهما يستخدمان التكنولوجيا للتواصل والعمل معًا لإنجاز وظيفتهما جيدًا. (ص٣٣)"
+            page: "33",
+            explain: "النص يقول إنهما يستخدمان التكنولوجيا للتواصل والعمل معًا لإنجاز وظيفتهما جيدًا."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-6",
@@ -807,7 +856,8 @@ export const bank: Bank = {
                 "She can to read English."
             ],
             answer: 0,
-            explain: "بعد can يأتي الفعل في المصدر بدون to وبدون إضافة s. (ص٣٦)"
+            page: "36",
+            explain: "بعد can يأتي الفعل في المصدر بدون to وبدون إضافة s."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-7",
@@ -823,7 +873,8 @@ export const bank: Bank = {
                 "She plays can tennis."
             ],
             answer: 0,
-            explain: "can يأتي بعدها الفعل في المصدر، فنحذف s من plays. (ص٣٦)"
+            page: "36",
+            explain: "can يأتي بعدها الفعل في المصدر، فنحذف s من plays."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-8",
@@ -839,7 +890,8 @@ export const bank: Bank = {
                 "You should eats healthy food."
             ],
             answer: 0,
-            explain: "بعد should يأتي الفعل في المصدر مباشرة بدون to. (ص٣٦)"
+            page: "36",
+            explain: "بعد should يأتي الفعل في المصدر مباشرة بدون to."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-9",
@@ -855,7 +907,8 @@ export const bank: Bank = {
                 "shouldn't to"
             ],
             answer: 0,
-            explain: "النفي: should not أو shouldn't ثم الفعل في المصدر. (ص٣٦)"
+            page: "36",
+            explain: "النفي: should not أو shouldn't ثم الفعل في المصدر."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-10",
@@ -871,7 +924,8 @@ export const bank: Bank = {
                 "I can swimming."
             ],
             answer: 0,
-            explain: "الترتيب: الفاعل + can + الفعل في المصدر: I can swim. (ص٣٦)"
+            page: "36",
+            explain: "الترتيب: الفاعل + can + الفعل في المصدر: I can swim."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-11",
@@ -887,7 +941,8 @@ export const bank: Bank = {
                 "To ask about a job"
             ],
             answer: 0,
-            explain: "should تُستخدم لإعطاء نصيحة، مثل: He should sleep early. (ص٣٦)"
+            page: "36",
+            explain: "should تُستخدم لإعطاء نصيحة، مثل: He should sleep early."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-12",
@@ -903,7 +958,8 @@ export const bank: Bank = {
                 "Because it saves money only."
             ],
             answer: 0,
-            explain: "النص: العمل الجماعي مهم لأن الناس يتبادلون الأفكار ويساعد بعضهم بعضًا. (ص٣٧)"
+            page: "37",
+            explain: "النص: العمل الجماعي مهم لأن الناس يتبادلون الأفكار ويساعد بعضهم بعضًا."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-13",
@@ -919,7 +975,8 @@ export const bank: Bank = {
                 "Drivers"
             ],
             answer: 0,
-            explain: "الطبيب يعمل مع الممرضين في المستشفى لمساعدة المرضى. (ص٣٧)"
+            page: "37",
+            explain: "الطبيب يعمل مع الممرضين في المستشفى لمساعدة المرضى."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-14",
@@ -935,7 +992,8 @@ export const bank: Bank = {
                 "more difficult"
             ],
             answer: 0,
-            explain: "النص: العمل الجماعي الجيد يجعل العمل أسهل وأسرع وأفضل للجميع. (ص٣٧)"
+            page: "37",
+            explain: "النص: العمل الجماعي الجيد يجعل العمل أسهل وأسرع وأفضل للجميع."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-15",
@@ -951,7 +1009,8 @@ export const bank: Bank = {
                 "They can cook food."
             ],
             answer: 0,
-            explain: "النص: التكنولوجيا تساعدهم على إرسال رسائل ومشاركة ملفات والتحدث معًا. (ص٣٧)"
+            page: "37",
+            explain: "النص: التكنولوجيا تساعدهم على إرسال رسائل ومشاركة ملفات والتحدث معًا."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-16",
@@ -967,7 +1026,8 @@ export const bank: Bank = {
                 "One"
             ],
             answer: 0,
-            explain: "pro-gram-mer ثلاثة مقاطع، والنبر على المقطع الثاني. (ص٣٩)"
+            page: "39",
+            explain: "pro-gram-mer ثلاثة مقاطع، والنبر على المقطع الثاني."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-17",
@@ -983,7 +1043,8 @@ export const bank: Bank = {
                 "No syllable is stressed"
             ],
             answer: 0,
-            explain: "comPUter: النبر على المقطع الثاني، وليس على الأول. (ص٣٩)"
+            page: "39",
+            explain: "comPUter: النبر على المقطع الثاني، وليس على الأول."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-18",
@@ -999,7 +1060,8 @@ export const bank: Bank = {
                 "To send games to friends"
             ],
             answer: 0,
-            explain: "الطبيب يستخدم الحاسوب لفحص المرضى وكتابة التقارير. (ص٤٠)"
+            page: "40",
+            explain: "الطبيب يستخدم الحاسوب لفحص المرضى وكتابة التقارير."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-19",
@@ -1015,7 +1077,8 @@ export const bank: Bank = {
                 "Quickly and carelessly"
             ],
             answer: 0,
-            explain: "المنشور يقول: يجب أن نستخدم التكنولوجيا بأمان ومسؤولية. (ص٤٠)"
+            page: "40",
+            explain: "المنشور يقول: يجب أن نستخدم التكنولوجيا بأمان ومسؤولية."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-20",
@@ -1031,7 +1094,8 @@ export const bank: Bank = {
                 "To drive to school"
             ],
             answer: 0,
-            explain: "المعلم يستخدم التكنولوجيا لإنشاء الدروس والفيديوهات. (ص٤٠)"
+            page: "40",
+            explain: "المعلم يستخدم التكنولوجيا لإنشاء الدروس والفيديوهات."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-21",
@@ -1047,7 +1111,8 @@ export const bank: Bank = {
                 "To write reports about patients"
             ],
             answer: 0,
-            explain: "المبرمج يستخدم الحاسوب لكتابة الكود وإنشاء التطبيقات. (ص٤٠)"
+            page: "40",
+            explain: "المبرمج يستخدم الحاسوب لكتابة الكود وإنشاء التطبيقات."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-22",
@@ -1063,7 +1128,8 @@ export const bank: Bank = {
                 "more expensive"
             ],
             answer: 0,
-            explain: "المنشور: التكنولوجيا تجعل أعمالنا أسهل وتساعدنا على تعلم أشياء جديدة كل يوم. (ص٤٠)"
+            page: "40",
+            explain: "المنشور: التكنولوجيا تجعل أعمالنا أسهل وتساعدنا على تعلم أشياء جديدة كل يوم."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-23",
@@ -1079,7 +1145,8 @@ export const bank: Bank = {
                 "fast"
             ],
             answer: 0,
-            explain: "patient هو المريض، أي الشخص الذي يحتاج إلى علاج. (ص٤٢)"
+            page: "42",
+            explain: "patient هو المريض، أي الشخص الذي يحتاج إلى علاج."
         },
         {
             id: "eng3s2-t1-u3-u3-u3-24",
@@ -1095,7 +1162,8 @@ export const bank: Bank = {
                 "should to"
             ],
             answer: 0,
-            explain: "نستخدم should لإعطاء نصيحة: We should be careful online. (ص٤٢)"
+            page: "42",
+            explain: "نستخدم should لإعطاء نصيحة: We should be careful online."
         }
     ]
 };
