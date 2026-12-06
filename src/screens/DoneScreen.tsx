@@ -315,17 +315,21 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
 }
 
 // نتيجة المذاكرة أو الامتحان على بنك أسئلة المنهج.
-export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry }: {
+export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry, timedOut }: {
     queue: QuizQ[];
     answers: Record<string, number>;
     examKey?: string;
     onHome: () => void;
     onBack: () => void;
     onRetry: () => void;
+    // الوقت خلص والطالب لسه في النص: الشاشة لازم تقول كده بدل ما تدّي انطباع إنه سلّم
+    timedOut?: boolean;
 }) {
     const right = queue.filter((q) => answers[q.id] === q.answer).length;
     const pct = queue.length > 0 ? Math.round((right / queue.length) * 100) : 0;
     const attempt = useAttempt(examKey, pct, right, queue.length, queue);
+    const missed = timedOut ? queue.filter((q) => answers[q.id] === undefined) : [];
+    const reached = queue.length - missed.length;
     return <PageShell>
         <div className="bwq-shell bwq-exam">
             <SiteHead onHome={onHome} />
@@ -334,10 +338,21 @@ export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry }:
                     <button type="button" className="bwq-back-sm" onClick={onBack}>رجوع</button>
                     <span className="ex-top-t">{ar(queue.length)} أسئلة</span>
                 </div>
+                {timedOut
+                    ? <section className="ex-timeup">
+                        <p className="ex-timeup-h">خلص وقت الامتحان</p>
+                        <p className="ex-timeup-b">
+                            {reached === 0
+                                ? `ماوصلتش ولا سؤال من ${ar(queue.length)}`
+                                : `وصلت لـ${ar(reached)} سؤال من ${ar(queue.length)}`}
+                            {missed.length > 0 ? '، والأسئلة اللي ماوصلتهاش محسوبة غلط.' : '، ووصلت لكل الأسئلة.'}
+                        </p>
+                    </section>
+                    : null}
                 <section className="ex-score">
                     <ScoreRing pct={pct} />
                     <div className="ex-score-txt">
-                        <p className="ex-score-label">خلّصت</p>
+                        <p className="ex-score-label">{timedOut ? 'درجتك على اللي جاوبته' : 'خلّصت'}</p>
                         <p className="ex-score-big">{ar(right)} <span>صح من {ar(queue.length)}</span></p>
                         <p className="ex-score-sub">راجع اللي غلطت فيه تحت، وارجع للمادة عشان تذاكر الدرس تاني.</p>
                     </div>

@@ -281,6 +281,7 @@ export function App() {
             queue={queue}
             answers={answers}
             examKey={mode === 'exam' ? `${bankId}|${lesson ?? 'all'}` : undefined}
+            timedOut={timedOut}
             onHome={goHome}
             onBack={() => go('subject')}
             onRetry={retrySameSet}
