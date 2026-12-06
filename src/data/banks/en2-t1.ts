@@ -1000,6 +1000,54 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "للجمع نستخدم There are: There are four chairs at the table."
+        },
+        {
+            id: "en2-932",
+            unit: "Unit 3: Classroom Actions and Routines",
+            lesson: "Unit 3: Classroom Actions and Routines",
+            topic: "Instructions",
+            level: "سهل",
+            text: "The teacher says, \"Stand up.\" What do you do?",
+            options: [
+                "I sit down.",
+                "I stand up.",
+                "I open my book.",
+                "I sing a song."
+            ],
+            answer: 1,
+            explain: "كلمة stand up معناها يقف، فإذا قال المعلم Stand up فإننا نقف."
+        },
+        {
+            id: "en2-933",
+            unit: "Unit 5: My Home",
+            lesson: "Unit 5: My Home",
+            topic: "Language in Use",
+            level: "متوسط",
+            text: "I help my mother ______.",
+            options: [
+                "clean",
+                "sleep",
+                "draw",
+                "sing"
+            ],
+            answer: 0,
+            explain: "من جمل الدرس: «I help my mother clean»، أي أساعد أمي في التنظيف."
+        },
+        {
+            id: "en2-934",
+            unit: "Unit 6: Rooms at Home",
+            lesson: "Unit 6: Rooms at Home",
+            topic: "Rooms",
+            level: "سهل",
+            text: "We watch TV with the family in the ______.",
+            options: [
+                "bathroom",
+                "kitchen",
+                "garden",
+                "living room"
+            ],
+            answer: 3,
+            explain: "غرفة المعيشة هي living room، وفيها نجلس مع الأسرة ونشاهد التلفاز."
         }
     ]
 };
