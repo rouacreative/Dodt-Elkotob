@@ -600,6 +600,374 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "حرف g يُنطق ناعمًا /dʒ/ إذا جاء بعده e أو i أو y، كما في giraffe. أما game وgoat وgarden ففيها g قوية."
+        },
+        {
+            id: "en3-301",
+            unit: "Unit 1: Let's Learn Together!",
+            lesson: "Classroom Rules — ص١٠",
+            topic: "قواعد الفصل",
+            level: "سهل",
+            text: "What should you do when the teacher talks?",
+            options: [
+                "Listen carefully",
+                "Shout loudly",
+                "Run in class",
+                "Close your book"
+            ],
+            answer: 0,
+            explain: "من قواعد الفصل المطبوعة ص١٠: Listen carefully، يعني استمع بتركيز لما المدرس يتكلم."
+        },
+        {
+            id: "en3-302",
+            unit: "Unit 1: Let's Learn Together!",
+            lesson: "Classroom Rules — ص١٠",
+            topic: "قواعد الفصل",
+            level: "سهل",
+            text: "If you want to answer the teacher, you should ...",
+            options: [
+                "raise your hand",
+                "stand on the chair",
+                "close your book",
+                "leave the class"
+            ],
+            answer: 0,
+            explain: "ص١٠: Raise your hand — ارفع إيدك لو عايز تجاوب."
+        },
+        {
+            id: "en3-303",
+            unit: "Unit 1: Let's Learn Together!",
+            lesson: "Classroom Rules — ص١٠",
+            topic: "قواعد الفصل",
+            level: "سهل",
+            text: "Which of these is one of the classroom rules in the lesson?",
+            options: [
+                "Don't shout",
+                "Open the window",
+                "Eat in class",
+                "Play football"
+            ],
+            answer: 0,
+            explain: "من القواعد المطبوعة ص١٠: Don't shout — ماتصرخش في الفصل."
+        },
+        {
+            id: "en3-304",
+            unit: "Unit 1: Let's Learn Together!",
+            lesson: "Classroom Rules — ص١٠",
+            topic: "قواعد الفصل",
+            level: "متوسط",
+            text: "If you need to use the bathroom during the lesson, what do you say?",
+            options: [
+                "May I go to the bathroom?",
+                "I am going home.",
+                "Open your book.",
+                "Be quiet."
+            ],
+            answer: 0,
+            explain: "العبارة المطبوعة ص١٠ هي May I go to the bathroom?"
+        },
+        {
+            id: "en3-305",
+            unit: "Unit 1: Let's Learn Together!",
+            lesson: "Daily Routines — ص١٩",
+            topic: "الروتين اليومي",
+            level: "سهل",
+            text: "Which of these is a daily routine from the lesson?",
+            options: [
+                "wake up",
+                "fly a kite",
+                "drive a bus",
+                "bake a cake"
+            ],
+            answer: 0,
+            explain: "ص١٩ فيها أفعال الروتين اليومي: wake up, brush my teeth, get dressed, make my bed."
+        },
+        {
+            id: "en3-306",
+            unit: "Unit 1: Let's Learn Together!",
+            lesson: "Daily Routines — ص١٩",
+            topic: "الروتين اليومي",
+            level: "سهل",
+            text: "What do you do first in the morning, according to the lesson?",
+            options: [
+                "I wake up",
+                "I do my homework",
+                "I go to school",
+                "I have dinner"
+            ],
+            answer: 0,
+            explain: "ترتيب ص١٩–٢٠ يبدأ بـ wake up ثم brush my teeth ثم get dressed ثم make my bed."
+        },
+        {
+            id: "en3-307",
+            unit: "Unit 1: Let's Learn Together!",
+            lesson: "Daily Routines — ص١٩",
+            topic: "الروتين اليومي",
+            level: "سهل",
+            text: "Complete: \"I ...... at 7 a.m.\"",
+            options: [
+                "wake up",
+                "go to bed",
+                "brush my hair",
+                "have breakfast"
+            ],
+            answer: 0,
+            explain: "الجملة المطبوعة ص٢٠: I wake up at 7 a.m."
+        },
+        {
+            id: "en3-308",
+            unit: "Unit 2: My Family and I",
+            lesson: "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            topic: "الصوتيات: صوت x",
+            level: "متوسط",
+            text: "In which word does the letter \"x\" make the /gz/ sound?",
+            options: [
+                "exam",
+                "box",
+                "six",
+                "next"
+            ],
+            answer: 0,
+            explain: "ص٣٥: exam وexit وexample وexamine وexist فيهم x بصوت /gz/."
+        },
+        {
+            id: "en3-309",
+            unit: "Unit 2: My Family and I",
+            lesson: "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            topic: "الصوتيات: صوت x",
+            level: "سهل",
+            text: "Which word from the lesson has the /gz/ sound?",
+            options: [
+                "exit",
+                "cat",
+                "dog",
+                "pen"
+            ],
+            answer: 0,
+            explain: "من كلمات الدرس ص٣٥: exam, exit, example, examine, exist — كلها بصوت /gz/."
+        },
+        {
+            id: "en3-310",
+            unit: "Unit 2: My Family and I",
+            lesson: "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            topic: "الصوتيات: ph",
+            level: "سهل",
+            text: "Which word has the digraph \"ph\" that makes the /f/ sound?",
+            options: [
+                "elephant",
+                "cat",
+                "dog",
+                "ball"
+            ],
+            answer: 0,
+            explain: "ص٣٨: phone, photo, elephant, graph, alphabet — كلها فيها ph بصوت /f/."
+        },
+        {
+            id: "en3-311",
+            unit: "Unit 2: My Family and I",
+            lesson: "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            topic: "الصوتيات: ph",
+            level: "سهل",
+            text: "Which letters complete the word \"ele__ant\"?",
+            options: [
+                "ph",
+                "ck",
+                "ss",
+                "wh"
+            ],
+            answer: 0,
+            explain: "ص٣٨: elephant بتتكتب بـ ph."
+        },
+        {
+            id: "en3-312",
+            unit: "Unit 3: New Adventures",
+            lesson: "Phonics: double consonant endings",
+            topic: "الصوتيات: الحرف المضاعف",
+            level: "متوسط",
+            text: "If a short word has a short vowel sound and ends with f, l, s, or z, what do we often do?",
+            options: [
+                "We write two of those letters",
+                "We add an e at the end",
+                "We change the vowel",
+                "We add ph"
+            ],
+            answer: 0,
+            explain: "القاعدة المطبوعة ص٤٩: بنكتب الحرف مرتين (double consonants) زي off وbell وgrass."
+        },
+        {
+            id: "en3-313",
+            unit: "Unit 3: New Adventures",
+            lesson: "Phonics: double consonant endings",
+            topic: "الصوتيات: الحرف المضاعف",
+            level: "سهل",
+            text: "Which word has a double consonant at the end?",
+            options: [
+                "grass",
+                "cat",
+                "dog",
+                "pen"
+            ],
+            answer: 0,
+            explain: "ص٤٩: grass فيها ss، ومعاها buzz وwell وless."
+        },
+        {
+            id: "en3-314",
+            unit: "Unit 3: New Adventures",
+            lesson: "Phonics: Digraph \"ck\" — ص٥٣",
+            topic: "الصوتيات: ck",
+            level: "سهل",
+            text: "What sound do the letters \"ck\" make together?",
+            options: [
+                "/k/",
+                "/f/",
+                "/gz/",
+                "/s/"
+            ],
+            answer: 0,
+            explain: "ص٥٣: ck بتطلع صوت /k/ واحد زي duck وsock."
+        },
+        {
+            id: "en3-315",
+            unit: "Unit 3: New Adventures",
+            lesson: "Phonics: Digraph \"ck\" — ص٥٣",
+            topic: "الصوتيات: ck",
+            level: "سهل",
+            text: "Which word has the \"ck\" sound?",
+            options: [
+                "duck",
+                "rain",
+                "dog",
+                "man"
+            ],
+            answer: 0,
+            explain: "ص٥٣: duck وsock وback وneck فيهم ck."
+        },
+        {
+            id: "en3-316",
+            unit: "Unit 4: Let's Tell Stories!",
+            lesson: "Linking Words — ص٧٠",
+            topic: "أدوات الربط",
+            level: "متوسط",
+            text: "In the story \"Adam and Omar in the Garden\", which word is a linking word?",
+            options: [
+                "Finally",
+                "cat",
+                "garden",
+                "fence"
+            ],
+            answer: 0,
+            explain: "ص٧٠: أدوات الربط في القصة هي First, Then, After that, Finally."
+        },
+        {
+            id: "en3-317",
+            unit: "Unit 4: Let's Tell Stories!",
+            lesson: "Linking Words — ص٧٠",
+            topic: "أدوات الربط",
+            level: "متوسط",
+            text: "What do linking words do in a story?",
+            options: [
+                "They make the story clear and easy to follow",
+                "They make the story shorter",
+                "They tell us who wrote the story",
+                "They change the ending"
+            ],
+            answer: 0,
+            explain: "الجملة المطبوعة ص٧٠ إن أدوات الربط بتخلي القصة واضحة وسهلة المتابعة."
+        },
+        {
+            id: "en3-318",
+            unit: "Unit 5: Together Is Better",
+            lesson: "Teamwork at School — ص٨٧",
+            topic: "قراءة: قصة",
+            level: "سهل",
+            text: "What did Omar find in the park?",
+            options: [
+                "A piece of wood",
+                "A big ball",
+                "A small cat",
+                "A red bike"
+            ],
+            answer: 0,
+            explain: "ص٨٧: عمر لقى قطعة خشب، ويوسف وزياد ساعدوه يعملوا منها كوبري."
+        },
+        {
+            id: "en3-319",
+            unit: "Unit 5: Together Is Better",
+            lesson: "Phonics: Hard \"g\" — ص٨٧",
+            topic: "الصوتيات: g القوية",
+            level: "متوسط",
+            text: "Which word has the hard /g/ sound?",
+            options: [
+                "game",
+                "giraffe",
+                "page",
+                "cage"
+            ],
+            answer: 0,
+            explain: "ص٨٧: g بتطلع صوت قوي لما تيجي قبل a أو o أو u أو في آخر الكلمة زي game وdog."
+        },
+        {
+            id: "en3-320",
+            unit: "Unit 5: Together Is Better",
+            lesson: "We Share, We Care — ص٨٨",
+            topic: "قراءة: قصة",
+            level: "متوسط",
+            text: "What was the problem in the story \"We Share, We Care\"?",
+            options: [
+                "Salma and Youssef could not agree on what to do",
+                "They lost their project",
+                "The teacher was angry",
+                "They forgot their books"
+            ],
+            answer: 0,
+            explain: "ص٨٨: في الأول مااتفقوش يعملوا إيه، وبعدين شاركوا الأفكار وقسموا الشغل."
+        },
+        {
+            id: "en3-321",
+            unit: "Unit 6: Dare to Dream",
+            lesson: "Punctuation and Capital Letters — ص١٠٥",
+            topic: "الكتابة: الترقيم",
+            level: "متوسط",
+            text: "Which sentence is written with correct capital letters and punctuation?",
+            options: [
+                "She is spraying water everywhere.",
+                "she is spraying water everywhere",
+                "She is spraying water everywhere",
+                "she is spraying water everywhere."
+            ],
+            answer: 0,
+            explain: "ص١٠٥: لازم حرف كبير في أول الجملة ونقطة في آخرها."
+        },
+        {
+            id: "en3-322",
+            unit: "Unit 6: Dare to Dream",
+            lesson: "Mona's Red Bike — ص١٠٦",
+            topic: "قراءة: قصة",
+            level: "سهل",
+            text: "What is Mona learning to do?",
+            options: [
+                "Ride her red bike",
+                "Draw a garden",
+                "Play football",
+                "Write a story"
+            ],
+            answer: 0,
+            explain: "ص١٠٦: منى بتتعلم تركب عجلتها الحمرا وبتتمرن كل يوم بعد المدرسة."
+        },
+        {
+            id: "en3-323",
+            unit: "Unit 6: Dare to Dream",
+            lesson: "Mona's Red Bike — ص١٠٦",
+            topic: "قراءة: قصة",
+            level: "سهل",
+            text: "According to the text, what does practice bring?",
+            options: [
+                "Success",
+                "Money",
+                "A bike",
+                "A garden"
+            ],
+            answer: 0,
+            explain: "آخر جملة في ص١٠٦: practice brings success."
         }
     ]
 };
