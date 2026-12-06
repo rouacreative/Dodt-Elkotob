@@ -1272,6 +1272,278 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "التعليق رقم ٦ في ص١٢: «...non dover portare tanti libri» بجانب صورة التابلت. (ص١٢)"
+        },
+        {
+            id: "it3s-2048",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Il futuro composto si forma con:",
+            options: [
+                "l'ausiliare essere o avere al futuro semplice + il participio passato",
+                "l'ausiliare essere o avere al presente + il participio passato",
+                "il participio passato + l'ausiliare al passato prossimo",
+                "solo il participio passato del verbo"
+            ],
+            answer: 0,
+            explain: "الفوتورو كومبوستو = مساعد essere أو avere في المستقبل البسيط + اسم المفعول (participio passato). (ص٨٥)"
+        },
+        {
+            id: "it3s-2049",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa al futuro composto: «Dopo che ___ (io-finire) i compiti, uscirò.»",
+            options: [
+                "avevo finito",
+                "finirò",
+                "avrei finito",
+                "avrò finito"
+            ],
+            answer: 3,
+            explain: "الجملة في ص١٤: Dopo che avrò finito la scuola... farò un viaggio، والفعل finire يأخذ avere. (ص١٤)"
+        },
+        {
+            id: "it3s-2050",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa al futuro composto: «Quando ___ (noi-arrivare) a scuola, ti chiamerò.»",
+            options: [
+                "eravamo arrivati",
+                "saremmo arrivati",
+                "saremo arrivati",
+                "arriveremo"
+            ],
+            answer: 2,
+            explain: "في جدول ص١٤: saremo/sarete/saranno arrivati/e، و arrivare يأخذ essere. (ص١٤)"
+        },
+        {
+            id: "it3s-2051",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa al futuro composto: «Ti scriverò non appena ___ (io-tornare) a casa.»",
+            options: [
+                "sarei tornato",
+                "sarò tornato",
+                "tornerò",
+                "ero tornato"
+            ],
+            answer: 1,
+            explain: "في جدول ص١٤: sarò/sarai/sarà tornato/a، و tornare يأخذ essere. (ص١٤)"
+        },
+        {
+            id: "it3s-2052",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Completa al futuro composto: «Giulia e Sara ___ (arrivare) prima di mezzanotte.»",
+            options: [
+                "saranno arrivate",
+                "sarà arrivato",
+                "arriveranno",
+                "saranno arrivato"
+            ],
+            answer: 0,
+            explain: "مع essere يتطابق اسم المفعول مع الفاعل: saremo/sarete/saranno arrivati/e، والفاعل مؤنث جمع. (ص١٤)"
+        },
+        {
+            id: "it3s-2053",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Il futuro composto indica:",
+            options: [
+                "un'azione passata che si ripete nel presente",
+                "un'azione che accade nello stesso momento di un'altra",
+                "un ordine dato nel presente",
+                "un'azione futura che accade prima di un'altra azione futura"
+            ],
+            answer: 3,
+            explain: "الفوتورو كومبوستو يعبّر عن حدث مستقبلي يقع قبل حدث مستقبلي آخر. (ص٨٥)"
+        },
+        {
+            id: "it3s-2054",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "سهل",
+            text: "Quale di queste parole è un segno zodiacale italiano?",
+            options: [
+                "Caporale",
+                "Capriccio",
+                "Capricorno",
+                "Cappuccino"
+            ],
+            answer: 2,
+            explain: "أسماء الأبراج في ص١٥: Vergine, Toro, Gemelli, Leone, Scorpione, Ariete, Capricorno, Acquario, Sagittario, Bilancia, Pesci, Cancro. (ص١٥)"
+        },
+        {
+            id: "it3s-2055",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Quale grafia è corretta per il segno zodiacale dell'acqua?",
+            options: [
+                "Acquaruio",
+                "Acquario",
+                "Aquario",
+                "Acuario"
+            ],
+            answer: 1,
+            explain: "الكتاب يكتب الاسم Acquario بالـ cqu. (ص١٥)"
+        },
+        {
+            id: "it3s-2056",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Secondo le descrizioni del carattere a pagina 16, chi «ha una grande fantasia» è:",
+            options: [
+                "creativo",
+                "timido",
+                "realista",
+                "paziente"
+            ],
+            answer: 0,
+            explain: "الوصف رقم ٧ في ص١٦: Sei creativo e hai una grande fantasia. (ص١٦)"
+        },
+        {
+            id: "it3s-2057",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Secondo le descrizioni del carattere a pagina 16, chi «sa risolvere problemi» è:",
+            options: [
+                "logico",
+                "romantico",
+                "ottimista",
+                "forte"
+            ],
+            answer: 3,
+            explain: "الوصف رقم ١٢ في ص١٦: Sei forte e sai risolvere problemi. (ص١٦)"
+        },
+        {
+            id: "it3s-2058",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Secondo la descrizione 3 di pagina 16, alla persona descritta non piace:",
+            options: [
+                "essere ottimista",
+                "fare progetti",
+                "quando gli altri le dicono cosa fare",
+                "l'avventura"
+            ],
+            answer: 2,
+            explain: "الوصف رقم ٣ في ص١٦: Ti piace l'avventura. Sei ottimista, ma non ti piace quando gli altri ti dicono cosa fare. (ص١٦)"
+        },
+        {
+            id: "it3s-2059",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "سهل",
+            text: "Per chiedere conferma in italiano si usa:",
+            options: [
+                "Dico sul serio...",
+                "È vero che...?",
+                "Ma certo che...",
+                "Ti giuro..."
+            ],
+            answer: 1,
+            explain: "في ص١٧: chiedere conferma ← Ma veramente...? / Ma sul serio...? / È vero che...? / Davvero...? / Ma dai! (ص١٧)"
+        },
+        {
+            id: "it3s-2060",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "سهل",
+            text: "Per confermare in italiano si usa:",
+            options: [
+                "Ma certo che...",
+                "Ma veramente...?",
+                "Davvero...?",
+                "Ma sul serio...?"
+            ],
+            answer: 0,
+            explain: "في ص١٧: confermare ← Ma certo che... / Scherzi? / Chiaro! / Ti giuro... / Dico sul serio... (ص١٧)"
+        },
+        {
+            id: "it3s-2061",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Quale di queste espressioni NON serve a confermare?",
+            options: [
+                "Chiaro!",
+                "Ti giuro...",
+                "Dico sul serio...",
+                "Ma dai!"
+            ],
+            answer: 3,
+            explain: "Ma dai! مذكورة في ص١٧ ضمن عبارات طلب التأكيد (chiedere conferma)، لا ضمن عبارات التأكيد. (ص١٧)"
+        },
+        {
+            id: "it3s-2062",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Nel dialogo, quale strumento suona Giulia?",
+            options: [
+                "il basso",
+                "il pianoforte",
+                "la chitarra",
+                "la batteria"
+            ],
+            answer: 2,
+            explain: "في ص١٣ يقول أحدهم: «Giulia è brava con la chitarra». (ص١٣)"
+        },
+        {
+            id: "it3s-2063",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Nel dialogo, secondo i ragazzi la cosa più difficile è:",
+            options: [
+                "leggere le note",
+                "cantare bene",
+                "suonare la chitarra",
+                "suonare la batteria"
+            ],
+            answer: 1,
+            explain: "في ص١٣: «la cosa più difficile è cantare bene». (ص١٣)"
+        },
+        {
+            id: "it3s-2064",
+            unit: "Unità 2: Saremo tutti delle stelle!",
+            lesson: "Unità 2: Saremo tutti delle stelle!",
+            topic: "Unità 2",
+            level: "متوسط",
+            text: "Nel dialogo, uno dei ragazzi racconta di aver fatto tre anni di:",
+            options: [
+                "conservatorio",
+                "scuola serale di musica",
+                "teatro",
+                "coro della chiesa"
+            ],
+            answer: 0,
+            explain: "في ص١٣: «prima di scegliere il calcio, ho fatto tre anni di conservatorio». (ص١٣)"
         }
     ]
 };
