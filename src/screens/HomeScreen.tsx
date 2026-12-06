@@ -1,7 +1,7 @@
 import { SiteLayout } from '../components/SiteLayout';
 import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
-import { VisitStats } from '../components/VisitCounter';
+import { VisitStat } from '../components/VisitCounter';
 import { ChevronEnd } from '../components/Icon';
 import { scrollToId } from '../lib/quiz';
 import { ar } from '../lib/text';
@@ -47,7 +47,7 @@ export function HomeScreen({ onStage, onBooks }: { onStage: (id: string) => void
                 <span className="bwq-stat-n">{ar(PAPERS.length)}</span>
                 <span className="bwq-stat-l">نموذج امتحان</span>
             </div>
-            <VisitStats />
+            <VisitStat />
         </div>
 
         <section id="stages" className="bwq-sec">

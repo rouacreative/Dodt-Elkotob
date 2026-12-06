@@ -1,24 +1,20 @@
 import { useEffect, useState } from 'react';
-import { visitCounts, type VisitCounts } from '../lib/visits';
+import { siteVisits } from '../lib/visits';
 import { ar } from '../lib/text';
+import { Eye } from './Icon';
 
-// خانات عداد الزوار جوه صف الإحصائيات. مفيش رقم سليم = مفيش خانات.
-export function VisitStats() {
-    const [c, setC] = useState<VisitCounts | null>(null);
+// خانة عدّاد الزوار جوه صف الإحصائيات، بنفس شكل الخانات اللي جنبها.
+// مفيش رقم سليم = مفيش خانة خالص.
+export function VisitStat() {
+    const [n, setN] = useState<number | null>(null);
     useEffect(() => {
         let live = true;
-        visitCounts().then(v => { if (live) setC(v); });
+        siteVisits().then(v => { if (live) setN(v); });
         return () => { live = false; };
     }, []);
-    if (!c) return null;
-    return <>
-        <div className="bwq-stat">
-            <span className="bwq-stat-n">{ar(c.total)}</span>
-            <span className="bwq-stat-l">زيارة للموقع</span>
-        </div>
-        {c.unique !== null ? <div className="bwq-stat">
-            <span className="bwq-stat-n">{ar(c.unique)}</span>
-            <span className="bwq-stat-l">زائر</span>
-        </div> : null}
-    </>;
+    if (!n) return null;
+    return <div className="bwq-stat">
+        <span className="bwq-stat-n">{ar(n)}</span>
+        <span className="bwq-stat-l bwq-stat-l-ico"><Eye /> زيارة للموقع</span>
+    </div>;
 }

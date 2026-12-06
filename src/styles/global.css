@@ -614,6 +614,16 @@ a { color: var(--navy-700); }
     color: var(--muted);
 }
 
+/* خانة الزوار: الأيقونة جنب النص في نفس السطر، بنفس مقاس باقي الخانات. */
+.bwq-stat-l-ico {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.bwq-stat-l-ico svg { flex: 0 0 auto; opacity: .8; }
+
 @media (min-width: 720px) {
     .bwq-stat { padding: 16px 10px; }
     .bwq-stat-n { font-size: 24px; }
