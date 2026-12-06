@@ -6,7 +6,7 @@ export const bank: Bank = {
     grade: "الصف الخامس الابتدائي",
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
-    unit: "Unit 1: Food, Nature, and Culture + Unit 2: My Healthy Body + Unit 5: Our World, Our Resources",
+    unit: "Unit 1: Food, Nature, and Culture + Unit 2: My Healthy Body + Unit 3: When Nature Changes + Unit 4: My Community + Unit 5: Our World, Our Resources",
     note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الخامس الابتدائي) — الترم الأول. الصفحات: ص٩–٣٣ و٧٩–٨٣ (PDF ٩–٣٣، ٧٩–٨٣؛ مقروءة من طبقة النص). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: الوحدات ٣ و٤ و٦: لم تُدرج في هذا الملف",
     questions: [
         {
@@ -504,6 +504,470 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "good من الصفات الشاذة، وصيغة المقارنة منها better than."
+        },
+        {
+            id: "en5-932",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            topic: "مفردات الطقس المتطرف",
+            level: "سهل",
+            text: "Which weather condition is a severe wind that carries sand and dust through the air and makes it hard to breathe?",
+            options: [
+                "A sandstorm",
+                "A flood",
+                "A drought",
+                "A heat wave"
+            ],
+            answer: 0,
+            explain: "الكتاب بيوصف العاصفة الرملية (sandstorm) إنها ريح شديدة بتشيل الرمل والتراب في الهوا وبتخلي التنفس صعب (ص٤٢)."
+        },
+        {
+            id: "en5-933",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            topic: "مفردات الطقس المتطرف",
+            level: "سهل",
+            text: "What happens during a drought?",
+            options: [
+                "There is no rain for a long time",
+                "The temperature is dangerously high for days",
+                "Too much water covers the dry land",
+                "Strong winds carry sand and dust"
+            ],
+            answer: 0,
+            explain: "الجفاف (drought) بيحصل لما مايكونش فيه مطر لفترة طويلة (ص٤٢)."
+        },
+        {
+            id: "en5-934",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            topic: "مفردات الطقس المتطرف",
+            level: "سهل",
+            text: "In a heat wave, ...",
+            options: [
+                "the temperature is dangerously high for days",
+                "the streets are covered with water",
+                "children are afraid of the lightning",
+                "there is no rain for a long time"
+            ],
+            answer: 0,
+            explain: "الموجة الحارة (heat wave) معناها إن درجة الحرارة بتكون عالية بشكل خطير لعدة أيام (ص٤٢)."
+        },
+        {
+            id: "en5-935",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            topic: "مفردات الطقس المتطرف",
+            level: "سهل",
+            text: "What does a wildfire do?",
+            options: [
+                "It burns through forests and homes",
+                "It carries sand and dust through the air",
+                "It covers dry land with water",
+                "It brings heavy rain"
+            ],
+            answer: 0,
+            explain: "حريق الغابة (wildfire) بيحرق الغابات والبيوت (ص٤٢)."
+        },
+        {
+            id: "en5-936",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            topic: "مفردات الطقس المتطرف",
+            level: "سهل",
+            text: "A flood is when ...",
+            options: [
+                "there is too much water covering dry land",
+                "there is no rain for a long time",
+                "the temperature is dangerously high for days",
+                "strong winds carry sand and dust"
+            ],
+            answer: 0,
+            explain: "الفيضان (flood) لما تكون فيه مياه أكتر من اللازم وبتغطي الأرض الجافة (ص٤٢)."
+        },
+        {
+            id: "en5-937",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 1: When Nature Strikes! — ص٤٣",
+            topic: "قراءة: الطقس المتطرف",
+            level: "سهل",
+            text: "In the dialog, what happened in Mazen and Dina's city last week?",
+            options: [
+                "There was a flood",
+                "There was a sandstorm",
+                "There was a heat wave",
+                "There was a drought"
+            ],
+            answer: 0,
+            explain: "مازن بيسأل دينا إذا سمعت عن الفيضان اللي حصل في مدينتهم الأسبوع اللي فات (ص٤٣)."
+        },
+        {
+            id: "en5-938",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 1: When Nature Strikes! — ص٤٣",
+            topic: "قراءة: الطقس المتطرف",
+            level: "متوسط",
+            text: "How did the flood affect Mazen's uncle?",
+            options: [
+                "His house was damaged and he stayed with Mazen's family for a few days",
+                "He moved to another city",
+                "He lost his car in the sandstorm",
+                "He could not find water for his animals"
+            ],
+            answer: 0,
+            explain: "بيت عم مازن اتضرر، والمياه غرقت الصالة فقعد عندهم كام يوم (ص٤٣)."
+        },
+        {
+            id: "en5-939",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 1: When Nature Strikes! — ص٤٣",
+            topic: "قراءة: الطقس المتطرف",
+            level: "متوسط",
+            text: "Why can't farmers grow crops in the drought Dina mentions?",
+            options: [
+                "Because there is no water",
+                "Because the winds are too strong",
+                "Because the land is covered with sand",
+                "Because the temperature is low"
+            ],
+            answer: 0,
+            explain: "الجفاف في الصين من غير مطر لشهور، فالمزارعين مايقدروش يزرعوا لعدم وجود مياه (ص٤٣)."
+        },
+        {
+            id: "en5-940",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 1: When Nature Strikes! — ص٤٣",
+            topic: "قراءة: الطقس المتطرف",
+            level: "متوسط",
+            text: "Why does the wildfire in the U.S.A. spread quickly?",
+            options: [
+                "Because it is dry there and the winds are strong",
+                "Because there is too much rain",
+                "Because the trees are wet",
+                "Because people light fires in the streets"
+            ],
+            answer: 0,
+            explain: "مازن بيقول إن الحريق بينتشر بسرعة عشان الجو جاف والرياح شديدة (ص٤٣)."
+        },
+        {
+            id: "en5-941",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 1: When Nature Strikes! — ص٤٤",
+            topic: "مفردات: كلمات في السياق",
+            level: "سهل",
+            text: "Complete the sentence: \"I was ...... in my car during the flood. I could not move.\"",
+            options: [
+                "stuck",
+                "spread",
+                "damaged",
+                "planet"
+            ],
+            answer: 0,
+            explain: "من تدريب ص٤٤: stuck معناها عالق، وهي الكلمة اللي بتوضح إنه ما قدرش يتحرك."
+        },
+        {
+            id: "en5-942",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 2: The Two Frogs — ص٤٩",
+            topic: "قراءة: قصة",
+            level: "سهل",
+            text: "Where did the two frogs live?",
+            options: [
+                "In a small pond near the edge of the village",
+                "In a deep well in the forest",
+                "In a river inside the city",
+                "In a lake behind the mountains"
+            ],
+            answer: 0,
+            explain: "القصة بتبدأ إن الضفدعين عايشين مع بعض في بركة صغيرة عند طرف القرية (ص٤٩)."
+        },
+        {
+            id: "en5-943",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 2: The Two Frogs — ص٤٩",
+            topic: "قراءة: قصة",
+            level: "متوسط",
+            text: "Why did the two frogs decide to leave the pond?",
+            options: [
+                "The weather became extremely hot and the pond started to dry up",
+                "The village children were catching them",
+                "A flood covered the pond",
+                "They wanted to live in a well"
+            ],
+            answer: 0,
+            explain: "الصيف بقى حر جدًا والبركة بدأت تنشف، فما بقاش فيه مياه كفاية ليهم (ص٤٩)."
+        },
+        {
+            id: "en5-944",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 2: The Two Frogs — ص٤٩",
+            topic: "قراءة: قصة",
+            level: "سهل",
+            text: "What did the two frogs find after leaping through fields and grass?",
+            options: [
+                "A deep well",
+                "A big river",
+                "A new pond in the village",
+                "A small lake"
+            ],
+            answer: 0,
+            explain: "بعد ما قفزوا في الحقول والزرع لقوا بير عميقة (ص٤٩)."
+        },
+        {
+            id: "en5-945",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 2: The Two Frogs — ص٤٩",
+            topic: "قراءة: قصة",
+            level: "متوسط",
+            text: "Why did the second frog refuse to live in the well?",
+            options: [
+                "The water might dry up one day and they would get stuck at the bottom",
+                "The water in the well was too cold",
+                "The well was too far from the village",
+                "Other animals were living in the well"
+            ],
+            answer: 0,
+            explain: "الضفدع التاني خاف إن المياه تنشف يوم من الأيام فيعلقوا في قاع البير وما يقدروش يطلعوا (ص٤٩)."
+        },
+        {
+            id: "en5-946",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 2: The Two Frogs — ص٥٠",
+            topic: "قراءة: قصة",
+            level: "متوسط",
+            text: "True or False: \"The two frogs had a lot of fun catching fish.\"",
+            options: [
+                "False — they had fun catching flies",
+                "True — they caught fish every day",
+                "False — they did not have any fun at all",
+                "True — they caught fish in the well"
+            ],
+            answer: 0,
+            explain: "النص بيقول إنهم كانوا بيصطادوا ذباب (flies) مش سمك، فالعبارة غلط (ص٤٩–٥٠)."
+        },
+        {
+            id: "en5-947",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 2: The Two Frogs — ص٥٠",
+            topic: "قراءة: قصة",
+            level: "متوسط",
+            text: "What does the story of the two frogs teach us?",
+            options: [
+                "We should think before we make a decision",
+                "We should always look for a new home",
+                "Wells are better than ponds",
+                "Frogs cannot live in ponds"
+            ],
+            answer: 0,
+            explain: "من أسئلة ص٥٠: القصة بتعلمنا نفكر قبل ما ناخد قرار."
+        },
+        {
+            id: "en5-948",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 3: Pronunciation — ص٥١",
+            topic: "الصوتيات: vowel digraph",
+            level: "سهل",
+            text: "What is a vowel digraph?",
+            options: [
+                "Two vowels that appear together and make just one sound",
+                "Two consonants that make two sounds",
+                "A vowel at the end of a word",
+                "A word with three syllables"
+            ],
+            answer: 0,
+            explain: "الكتاب بيقول إن الـ vowel digraph حرفين متحركين بييجوا مع بعض وبيعملوا صوت واحد بس (ص٥١)."
+        },
+        {
+            id: "en5-949",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 3: Pronunciation — ص٥١",
+            topic: "الصوتيات: vowel digraph",
+            level: "متوسط",
+            text: "In the word \"flood\", what sound does \"oo\" make?",
+            options: [
+                "A short \"u\" sound",
+                "A long \"e\" sound",
+                "A long \"o\" sound",
+                "A short \"a\" sound"
+            ],
+            answer: 0,
+            explain: "الكتاب بيقول إن \"oo\" في flood بتطلع صوت \"u\" قصير (ص٥١)."
+        },
+        {
+            id: "en5-950",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 3: Pronunciation — ص٥١",
+            topic: "الصوتيات: vowel digraph",
+            level: "متوسط",
+            text: "Which of these words has a vowel digraph?",
+            options: [
+                "book",
+                "hot",
+                "frog",
+                "cup"
+            ],
+            answer: 0,
+            explain: "book فيها \"oo\" (حرفين متحركين بيعملوا صوت واحد)، أما hot وfrog وcup فكل واحدة فيها حرف متحرك واحد (ص٥١)."
+        },
+        {
+            id: "en5-951",
+            unit: "Unit 3: When Nature Changes",
+            lesson: "Lesson 4: Writing — ص٥٢",
+            topic: "كتابة: القصة الخيالية",
+            level: "سهل",
+            text: "What is a fiction story?",
+            options: [
+                "A made-up story created from the imagination, not based on real things",
+                "A story about real people and real events",
+                "A report about the weather",
+                "A story that must be true"
+            ],
+            answer: 0,
+            explain: "الكتاب بيعرف الـ fiction story إنها قصة متألفة من الخيال ومش مبنية على حاجات حصلت فعلًا (ص٥٢)."
+        },
+        {
+            id: "en5-952",
+            unit: "Unit 4: My Community",
+            lesson: "Lesson 1: Places in Our Community — ص٦٢",
+            topic: "أماكن في المجتمع",
+            level: "سهل",
+            text: "Where can you go on rides?",
+            options: [
+                "A theme park",
+                "A bakery",
+                "A supermarket",
+                "A coffee shop"
+            ],
+            answer: 0,
+            explain: "من تدريب ص٦٢: بنروح الملاهي (theme park) عشان نركب الألعاب (rides)."
+        },
+        {
+            id: "en5-953",
+            unit: "Unit 4: My Community",
+            lesson: "Lesson 1: Places in Our Community — ص٦٢",
+            topic: "أماكن في المجتمع",
+            level: "سهل",
+            text: "Complete: \"You can buy bread and cakes at the ......\"",
+            options: [
+                "bakery",
+                "club",
+                "restaurant",
+                "supermarket"
+            ],
+            answer: 0,
+            explain: "المخبز (bakery) بنشتري منه العيش والكيك (ص٦٢)."
+        },
+        {
+            id: "en5-954",
+            unit: "Unit 4: My Community",
+            lesson: "Lesson 1: Places in Our Community — ص٦٢",
+            topic: "أماكن في المجتمع",
+            level: "سهل",
+            text: "Complete: \"If you want to buy groceries, go to the ......\"",
+            options: [
+                "supermarket",
+                "club",
+                "coffee shop",
+                "theme park"
+            ],
+            answer: 0,
+            explain: "السوبر ماركت بنشتري منه البقالة (groceries) (ص٦٢)."
+        },
+        {
+            id: "en5-955",
+            unit: "Unit 4: My Community",
+            lesson: "Lesson 1: Let's Go Out! — ص٦٣",
+            topic: "قراءة: حوار",
+            level: "سهل",
+            text: "What does Adel like to do at the club?",
+            options: [
+                "Play sports, play video games and hang out with his friends",
+                "Read books and study",
+                "Buy bread and cakes",
+                "Drink coffee with his family"
+            ],
+            answer: 0,
+            explain: "عادل بيقول إنه بيحب يروح النادي يلعب رياضة وألعاب فيديو ويقعد مع أصحابه (ص٦٣)."
+        },
+        {
+            id: "en5-956",
+            unit: "Unit 4: My Community",
+            lesson: "Lesson 1: Let's Go Out! — ص٦٣",
+            topic: "قراءة: حوار",
+            level: "سهل",
+            text: "What does Adel like to have at the coffee shop?",
+            options: [
+                "Coffee and cake",
+                "Bread and milk",
+                "Dinner with his family",
+                "Fruit and vegetables"
+            ],
+            answer: 0,
+            explain: "عادل بيقول إنه بيحب القهوة والكيك في الكوفي شوب (ص٦٣)."
+        },
+        {
+            id: "en5-957",
+            unit: "Unit 4: My Community",
+            lesson: "Lesson 1: Let's Go Out! — ص٦٣",
+            topic: "قراءة: حوار",
+            level: "متوسط",
+            text: "When do Tamer and Adel plan to visit the bakery?",
+            options: [
+                "This afternoon",
+                "Tomorrow morning",
+                "Next weekend",
+                "At night"
+            ],
+            answer: 0,
+            explain: "تامر بيقول \"Let's go this afternoon\" وعادل وافق على الفكرة (ص٦٣)."
+        },
+        {
+            id: "en5-958",
+            unit: "Unit 4: My Community",
+            lesson: "Lesson 3: Prepositions of Time — ص٦٧",
+            topic: "حروف الجر: الزمن",
+            level: "متوسط",
+            text: "We use \"on\" with ...",
+            options: [
+                "days and dates",
+                "clock times and mealtimes",
+                "months and seasons",
+                "years"
+            ],
+            answer: 0,
+            explain: "الكتاب بيقول إن on بتستخدم مع الأيام والتواريخ زي on Saturdays وon June 8th (ص٦٧)."
+        },
+        {
+            id: "en5-959",
+            unit: "Unit 4: My Community",
+            lesson: "Lesson 3: Prepositions of Time — ص٦٧",
+            topic: "حروف الجر: الزمن",
+            level: "سهل",
+            text: "Complete: \"I was born ...... March.\"",
+            options: [
+                "in",
+                "on",
+                "at",
+                "by"
+            ],
+            answer: 0,
+            explain: "مع الشهور بنستخدم in، زي in March (ص٦٧)."
+        },
+        {
+            id: "en5-960",
+            unit: "Unit 4: My Community",
+            lesson: "Lesson 3: Prepositions of Time — ص٦٧",
+            topic: "حروف الجر: الزمن",
+            level: "سهل",
+            text: "Complete: \"The party is ...... Friday.\"",
+            options: [
+                "on",
+                "in",
+                "at",
+                "of"
+            ],
+            answer: 0,
+            explain: "مع الأيام بنستخدم on، زي on Friday (ص٦٧)."
         }
     ]
 };
