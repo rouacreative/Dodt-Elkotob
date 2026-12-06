@@ -824,6 +824,150 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "اتفق مريم وزياد على تنظيف الحديقة وزراعة الأزهار في مشروع المدرسة (ص٩٠)."
+        },
+        {
+            id: "engp1-1052",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 2: Learning Challenges and Solutions",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "In the lesson, the word \"techniques\" means:",
+            options: [
+                "special methods or ways of doing something",
+                "looking at something again to remember it",
+                "doing something often at the same time",
+                "achieving what you wanted to do",
+            ],
+            answer: 0,
+            explain: "\"Techniques\" means special methods or ways of doing something, and the lesson matches it with that meaning in the words-and-meanings task. (p. 29)"
+        },
+        {
+            id: "engp1-1053",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 2: Learning Challenges and Solutions",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The word \"review\" means:",
+            options: [
+                "special methods of studying",
+                "looking at something again to remember it",
+                "doing something often at the same times",
+                "making something better",
+            ],
+            answer: 1,
+            explain: "\"Review\" means looking at something again to remember it, and \"regularly\" means doing something often at the same times. (p. 29)"
+        },
+        {
+            id: "engp1-1054",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 2: Learning Challenges and Solutions",
+            topic: "Listening",
+            level: "متوسط",
+            text: "According to the listening text about learning, which sentence is true?",
+            options: [
+                "All students have the same learning style.",
+                "Taking breaks is not helpful when studying is difficult.",
+                "Good learners ask questions and review regularly.",
+                "Only weak students try to improve their learning techniques.",
+            ],
+            answer: 2,
+            explain: "The listening text says good learners ask questions and review regularly, and that the most successful students try to improve their learning techniques, while not all students have the same learning style. (p. 29)"
+        },
+        {
+            id: "engp1-1055",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 2: Decisions and Consequences",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The word \"consequence\" means:",
+            options: [
+                "something you want to achieve",
+                "a way of being useful to someone",
+                "a choice between two things",
+                "the result or effect of an action",
+            ],
+            answer: 3,
+            explain: "\"Consequence\" means the result or effect of an action, while \"goal\" is something you want to achieve and \"benefit\" is to be useful to someone. (p. 61)"
+        },
+        {
+            id: "engp1-1056",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 2: Decisions and Consequences",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The word \"benefit\" means:",
+            options: [
+                "to be useful to someone",
+                "the result of an action",
+                "something you want to achieve",
+                "to make a difficult decision",
+            ],
+            answer: 0,
+            explain: "\"Benefit\" means to be useful to someone, as given in the words-and-meanings task of the lesson. (p. 61)"
+        },
+        {
+            id: "engp1-1057",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 2: Decisions and Consequences",
+            topic: "Listening",
+            level: "متوسط",
+            text: "Which sentence about choices is true according to the lesson?",
+            options: [
+                "Our decisions do not affect our future.",
+                "All choices have consequences.",
+                "Finishing homework before playing is not a good decision.",
+                "People never need advice before deciding.",
+            ],
+            answer: 1,
+            explain: "The lesson states that all choices have consequences and that our decisions affect our future, and finishing homework before playing is a good decision. (p. 61)"
+        },
+        {
+            id: "engp1-1058",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 2: Decisions and Consequences",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Complete: If I have a school trip, I ______ get up very early.",
+            options: [
+                "would",
+                "didn't",
+                "will",
+                "was",
+            ],
+            answer: 2,
+            explain: "In the first conditional we use the present simple after \"if\" and \"will\" + infinitive in the other clause, so the correct form is \"I will get up very early\". (p. 62)"
+        },
+        {
+            id: "engp1-1059",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 2: An Interview with a Scientist",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "In the lesson, the word \"talent\" means:",
+            options: [
+                "a dream you forget",
+                "a school subject",
+                "a place you visit",
+                "natural skill or ability",
+            ],
+            answer: 3,
+            explain: "\"Talent\" means natural skill or ability, as Malek's social media post in the lesson explains. (p. 75)"
+        },
+        {
+            id: "engp1-1060",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 2: An Interview with a Scientist",
+            topic: "Reading",
+            level: "متوسط",
+            text: "The lesson asks you to think about which is more important for reaching your goals:",
+            options: [
+                "talent or hard work",
+                "money or free time",
+                "luck or travel",
+                "school or friends",
+            ],
+            answer: 0,
+            explain: "Before you start in the lesson asks what you want to be in the future, what can help you reach your goals, and what you think is more important: talent or hard work. (p. 75)"
         }
     ]
 };
