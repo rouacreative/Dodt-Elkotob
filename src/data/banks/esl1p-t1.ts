@@ -616,6 +616,358 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "الجملة الصحيحة: This is my classroom، فنستخدم This is مع المفرد. (ص٣٥)"
+        },
+        {
+            id: "esl1p-1039",
+            unit: "Unit 1: About Me",
+            lesson: "Unit 1: About Me — ص١١",
+            topic: "تهجئة الكلمات",
+            level: "سهل",
+            text: "Reorder the letters \"d e r n i f\" to make a word.",
+            options: [
+                "friend",
+                "find",
+                "fried",
+                "frend"
+            ],
+            answer: 0,
+            explain: "من تدريب ص١١: d e r n i f ← friend."
+        },
+        {
+            id: "esl1p-1040",
+            unit: "Unit 1: About Me",
+            lesson: "Unit 1: About Me — ص١١",
+            topic: "الصوتيات: الحروف المتحركة القصيرة",
+            level: "متوسط",
+            text: "Which word is the odd one out: man – hat – sad – cup?",
+            options: [
+                "cup",
+                "man",
+                "hat",
+                "sad"
+            ],
+            answer: 0,
+            explain: "ص١١: man وhat وsad فيهم صوت /æ/، أما cup فصوتها /ʌ/ فهي المختلفة."
+        },
+        {
+            id: "esl1p-1041",
+            unit: "Unit 1: About Me",
+            lesson: "Unit 1: About Me — ص١١",
+            topic: "قراءة: إكمال جملة",
+            level: "سهل",
+            text: "Complete from the lesson: \"Ben is at a ______ stop.\"",
+            options: [
+                "bus",
+                "book",
+                "bag",
+                "desk"
+            ],
+            answer: 0,
+            explain: "من تدريب ص١١: Ben is at a bus stop. He sits with a friend."
+        },
+        {
+            id: "esl1p-1042",
+            unit: "Unit 1: About Me",
+            lesson: "Unit 1: About Me — ص١٧",
+            topic: "الصوتيات: m و s",
+            level: "سهل",
+            text: "Complete with m or s: \"___un\" (as in the phonics practice).",
+            options: [
+                "s",
+                "m",
+                "sh",
+                "ch"
+            ],
+            answer: 0,
+            explain: "ص١٧: sun تبدأ بـ s، وmeal تبدأ بـ m، وsit بـ s."
+        },
+        {
+            id: "esl1p-1043",
+            unit: "Unit 1: About Me",
+            lesson: "Unit 1: About Me — ص١٧",
+            topic: "تهجئة الكلمات",
+            level: "سهل",
+            text: "Reorder the letters \"loohcs\" to make a word.",
+            options: [
+                "school",
+                "shcool",
+                "sochol",
+                "schools"
+            ],
+            answer: 0,
+            explain: "من تدريب ص١٧: loohcs ← school."
+        },
+        {
+            id: "esl1p-1044",
+            unit: "Unit 1: About Me",
+            lesson: "Unit 1: About Me — ص١٧",
+            topic: "الصوتيات: صوت /s/",
+            level: "متوسط",
+            text: "Which word has the /s/ sound at the beginning?",
+            options: [
+                "sun",
+                "table",
+                "pen",
+                "Mona"
+            ],
+            answer: 0,
+            explain: "ص١٧: الكلمات اللي فيها صوت /s/ هي sit وMona وsun وSara وschool."
+        },
+        {
+            id: "esl1p-1045",
+            unit: "Unit 1: About Me",
+            lesson: "Unit 1: About Me — ص١٧",
+            topic: "كتابة: بطاقة التعريف",
+            level: "سهل",
+            text: "In the personal profile card model, what comes after \"My name is Ahmed.\"?",
+            options: [
+                "I am 13 years old.",
+                "I am a teacher.",
+                "This is my father.",
+                "There is a pen."
+            ],
+            answer: 0,
+            explain: "نموذج بطاقة التعريف ص١٧: My name is Ahmed. I am 13 years old."
+        },
+        {
+            id: "esl1p-1046",
+            unit: "Unit 2: My Family",
+            lesson: "Unit 2: My Family — ص٢١",
+            topic: "قراءة: أسرة شيرين",
+            level: "سهل",
+            text: "In the text about Sherine's family, who is kind?",
+            options: [
+                "Her mother",
+                "Her father",
+                "Her sister",
+                "Her baby brother"
+            ],
+            answer: 0,
+            explain: "ص٢١: This is her mother. She is kind."
+        },
+        {
+            id: "esl1p-1047",
+            unit: "Unit 2: My Family",
+            lesson: "Unit 2: My Family — ص٢١",
+            topic: "قراءة: أسرة شيرين",
+            level: "سهل",
+            text: "In the text about Sherine's family, who is busy?",
+            options: [
+                "Her father",
+                "Her mother",
+                "Her brother",
+                "Her sister"
+            ],
+            answer: 0,
+            explain: "ص٢١: This is her father. He is busy."
+        },
+        {
+            id: "esl1p-1048",
+            unit: "Unit 2: My Family",
+            lesson: "Unit 2: My Family — ص٢١",
+            topic: "قراءة: صح أو خطأ",
+            level: "متوسط",
+            text: "True or False: \"The baby is big.\"",
+            options: [
+                "False — the baby is small",
+                "True — the baby is big",
+                "False — there is no baby",
+                "True — the baby is tall"
+            ],
+            answer: 0,
+            explain: "ص٢١: This is her baby brother. He is small، فالعبارة غلط."
+        },
+        {
+            id: "esl1p-1049",
+            unit: "Unit 2: My Family",
+            lesson: "Unit 2: My Family — ص٢٣",
+            topic: "قراءة: في الدكان",
+            level: "سهل",
+            text: "What does Sherine see in the shop?",
+            options: [
+                "A fish and a brush",
+                "A book and a bag",
+                "A chair and a desk",
+                "A train and a tree"
+            ],
+            answer: 0,
+            explain: "ص٢٣: She sees a fish and a brush. The fish is small."
+        },
+        {
+            id: "esl1p-1050",
+            unit: "Unit 2: My Family",
+            lesson: "Unit 2: My Family — ص٢٣",
+            topic: "قراءة: في الدكان",
+            level: "سهل",
+            text: "Who is with Sherine in the shop?",
+            options: [
+                "Her mother",
+                "Her father",
+                "Her teacher",
+                "Her brother"
+            ],
+            answer: 0,
+            explain: "ص٢٣: She is with her mother."
+        },
+        {
+            id: "esl1p-1051",
+            unit: "Unit 2: My Family",
+            lesson: "Unit 2: My Family — ص٢٤",
+            topic: "الصوتيات: /sh/",
+            level: "متوسط",
+            text: "How do we make the /sh/ sound, according to the tip?",
+            options: [
+                "We put our lips forward and push air slowly",
+                "We stop the air then release it quickly",
+                "We open our mouth wide",
+                "We close our lips and hum"
+            ],
+            answer: 0,
+            explain: "ص٢٤: sh صوت ناعم — بنقدم الشفتين لقدام وبنطلع الهوا ببطء: shhhhh."
+        },
+        {
+            id: "esl1p-1052",
+            unit: "Unit 2: My Family",
+            lesson: "Unit 2: My Family — ص٢٦",
+            topic: "القيم: الأسرة",
+            level: "سهل",
+            text: "What do members of a happy family do?",
+            options: [
+                "They help and care for each other",
+                "They shout at each other",
+                "They live alone",
+                "They never share"
+            ],
+            answer: 0,
+            explain: "ص٢٦: Members of a happy family help and care for each other. We help and share in our family."
+        },
+        {
+            id: "esl1p-1053",
+            unit: "Unit 2: My Family",
+            lesson: "Unit 2: My Family — ص٣١",
+            topic: "الصوتيات: /ch/",
+            level: "متوسط",
+            text: "How is the /ch/ sound made?",
+            options: [
+                "We stop the air then release it",
+                "We push air slowly with the lips forward",
+                "We say the name of the letter A",
+                "We hum with a closed mouth"
+            ],
+            answer: 0,
+            explain: "ص٣١: ch صوت قوي — بنحبس الهوا وبعدين بنطلقه: ch! ch!"
+        },
+        {
+            id: "esl1p-1054",
+            unit: "Unit 3: In My Classroom",
+            lesson: "Unit 3: In My Classroom — ص٣٤",
+            topic: "مفردات: أدوات الفصل",
+            level: "سهل",
+            text: "Which word is NOT a classroom object from the lesson?",
+            options: [
+                "fish",
+                "pen",
+                "book",
+                "desk"
+            ],
+            answer: 0,
+            explain: "ص٣٤: كلمات الدرس هي pen, book, bag, desk, chair, teacher — fish مش منها."
+        },
+        {
+            id: "esl1p-1055",
+            unit: "Unit 3: In My Classroom",
+            lesson: "Unit 3: In My Classroom — ص٣٦",
+            topic: "ترتيب الجملة",
+            level: "متوسط",
+            text: "Put the words in order: \"on / desk / book / The / is\"",
+            options: [
+                "The book is on the desk.",
+                "The desk is on the book.",
+                "Book the is on desk the.",
+                "On the desk is book."
+            ],
+            answer: 0,
+            explain: "من تدريب الترتيب ص٣٦: The book is on the desk."
+        },
+        {
+            id: "esl1p-1056",
+            unit: "Unit 3: In My Classroom",
+            lesson: "Unit 3: In My Classroom — ص٤١",
+            topic: "القواعد: المفرد والجمع",
+            level: "متوسط",
+            text: "We use \"are\" when we talk about ...",
+            options: [
+                "two or more",
+                "one person or thing",
+                "only me",
+                "only you"
+            ],
+            answer: 0,
+            explain: "ص٤١: بنستخدم is مع المفرد وare مع الاتنين أو أكتر."
+        },
+        {
+            id: "esl1p-1057",
+            unit: "Unit 3: In My Classroom",
+            lesson: "Unit 3: In My Classroom — ص٤٤",
+            topic: "الصوتيات: /ai/",
+            level: "متوسط",
+            text: "The sound \"ai\" says ...",
+            options: [
+                "the name of the letter A",
+                "the name of the letter E",
+                "the name of the letter I",
+                "a short /a/ sound"
+            ],
+            answer: 0,
+            explain: "ص٤٤: ai بتنطق اسم حرف A، زي rain وtrain وtail."
+        },
+        {
+            id: "esl1p-1058",
+            unit: "Unit 3: In My Classroom",
+            lesson: "Unit 3: In My Classroom — ص٤٤",
+            topic: "الصوتيات: /ai/",
+            level: "سهل",
+            text: "In the phonics sentence, what goes by in the rain?",
+            options: [
+                "A train",
+                "A bus",
+                "A bee",
+                "A child"
+            ],
+            answer: 0,
+            explain: "ص٤٤: A child sees a bee in a tree while a train goes by in the rain."
+        },
+        {
+            id: "esl1p-1059",
+            unit: "Unit 3: In My Classroom",
+            lesson: "Unit 3: In My Classroom — ص٤٧",
+            topic: "مراجعة الوحدة",
+            level: "سهل",
+            text: "In the unit review text, where is the book?",
+            options: [
+                "On the desk",
+                "In the bag",
+                "On the chair",
+                "Under the table"
+            ],
+            answer: 0,
+            explain: "ص٤٧: My book is on the desk. There are many chairs."
+        },
+        {
+            id: "esl1p-1060",
+            unit: "Unit 1: About Me",
+            lesson: "Unit 1: About Me — ص٤٩",
+            topic: "مراجعة المفردات",
+            level: "سهل",
+            text: "\"Book\" belongs to which group?",
+            options: [
+                "School object",
+                "Greeting",
+                "Family word",
+                "Number"
+            ],
+            answer: 0,
+            explain: "ص٤٩: book من أدوات المدرسة، وhello تحية، وaunt كلمة أسرة."
         }
     ]
 };
