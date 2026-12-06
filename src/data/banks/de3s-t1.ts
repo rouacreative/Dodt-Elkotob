@@ -952,6 +952,54 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "لتهنئة الزفاف نقول Wir gratulieren zur Hochzeit، ولعيد الميلاد Herzlichen Glückwunsch. (ص٥٤)"
+        },
+        {
+            id: "de3s-1060",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10: Gesundheit (Modalverb sollen)",
+            level: "سهل",
+            text: "Der Arzt sagt: „Sie ___ eine Woche zu Hause bleiben.“ Welche Form passt?",
+            options: [
+                "sollen",
+                "sollst",
+                "soll",
+                "sollt"
+            ],
+            answer: 0,
+            explain: "مع Sie في المخاطبة الرسمية بنقول sollen، زي الجدول في الدرس: ich soll، du sollst، er/sie soll، wir sollen، ihr sollt، sie/Sie sollen (ص ١٢)."
+        },
+        {
+            id: "de3s-1061",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10: Gesundheit (Gesundheitstelefon)",
+            level: "متوسط",
+            text: "Herr Lex ruft beim Gesundheitstelefon an. Welchen Rat bekommt er?",
+            options: [
+                "viel trinken und spazieren gehen",
+                "im Bett bleiben und schlafen",
+                "Tabletten dreimal täglich nehmen",
+                "im Fitnessstudio Sport machen"
+            ],
+            answer: 0,
+            explain: "جدول المكالمات في الدرس مكتوب فيه إن Herr Lex تعبان (müde) والنصيحة ليه: viel trinken وspazieren gehen (ص ١٢)."
+        },
+        {
+            id: "de3s-1062",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10: Gesundheit (Eine Anfrage schreiben)",
+            level: "صعب",
+            text: "Frau Kerner schreibt an den Reiterhof Tilly. Was möchte sie wissen?",
+            options: [
+                "ob die Reittherapie gegen Schlafstörungen hilft, was eine Reitstunde kostet und wann der nächste Kurs beginnt",
+                "ob sie im Reiterhof übernachten kann",
+                "wie viele Pferde der Hof hat",
+                "ob sie ihren Termin absagen kann"
+            ],
+            answer: 0,
+            explain: "خطاب Frau Kerner فيه ثلاث أسئلة: Schlafstörungen، وسعر الـ Reitstunde، وميعاد الـ nächste Kurs (ص ١٣)."
         }
     ]
 };

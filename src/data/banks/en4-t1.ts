@@ -904,6 +904,214 @@ export const bank: Bank = {
             ],
             answer: 3,
             explain: "اتعلموا إن اللطف أهم من الهدوم الغالية، ووعدوا يتكلموا لو شافوا تنمر."
+        },
+        {
+            id: "en4-217",
+            unit: "Unit 1: The Five Senses",
+            lesson: "Healthy Habits",
+            topic: "Reading",
+            level: "سهل",
+            text: "Which of these is a healthy habit from the lesson?",
+            options: [
+                "Drinking orange juice for breakfast",
+                "Sleeping late every night",
+                "Eating sweets all day",
+                "Watching TV all evening"
+            ],
+            answer: 0,
+            explain: "الدرس بيقول إن الفطار الصحي فيه عصير برتقال [orange juice]، وده اللي بيساعد إن الواحد يحس إنه كويس (ص ١٢)."
+        },
+        {
+            id: "en4-218",
+            unit: "Unit 1: The Five Senses",
+            lesson: "Let's Talk About Our Senses",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Which body part do we use to smell flowers?",
+            options: [
+                "Our nose",
+                "Our eyes",
+                "Our ears",
+                "Our hands"
+            ],
+            answer: 0,
+            explain: "بنشم بأنفنا [nose]، والأنف واحد من الحواس الخمس [the five senses] اللي في الدرس (ص ٢١)."
+        },
+        {
+            id: "en4-219",
+            unit: "Unit 1: The Five Senses",
+            lesson: "Language in Use: Present Simple (Affirmative)",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct sentence.",
+            options: [
+                "He brush his teeth every day.",
+                "He brushes his teeth every day.",
+                "He brushing his teeth every day.",
+                "He brushs his teeth every day."
+            ],
+            answer: 1,
+            explain: "مع he وshe وit بنزوّد -s أو -es على الفعل [present simple]، فبنقول brushes مش brush (ص ١٣)."
+        },
+        {
+            id: "en4-220",
+            unit: "Unit 1: The Five Senses",
+            lesson: "Story Time: Goha's Great Meal",
+            topic: "Story",
+            level: "متوسط",
+            text: "Why did the restaurant owner ask Goha to pay?",
+            options: [
+                "Because Goha ate the soup.",
+                "Because Goha smelled the soup.",
+                "Because Goha broke a plate.",
+                "Because Goha sat at his table."
+            ],
+            answer: 1,
+            explain: "صاحب المطعم كان طمّاع [greedy] وقال لجوها إنه لازم يدفع تمن ريحة الشوربة [smell] اللي شمّها (ص ١٤)."
+        },
+        {
+            id: "en4-221",
+            unit: "Unit 1: The Five Senses",
+            lesson: "Writing: Sequence Words",
+            topic: "Writing",
+            level: "سهل",
+            text: "Which word shows the last step in a sequence?",
+            options: [
+                "First",
+                "Next",
+                "Finally",
+                "Then"
+            ],
+            answer: 2,
+            explain: "بنستخدم Finally في آخر خطوة، وقبلها First وNext وThen بالترتيب [sequence words] (ص ١٨)."
+        },
+        {
+            id: "en4-222",
+            unit: "Unit 2: My Community",
+            lesson: "Helping Hands",
+            topic: "Reading",
+            level: "سهل",
+            text: "What does Amira do to help her community?",
+            options: [
+                "She collects clothes and gives them to people who need them.",
+                "She plants trees in the park.",
+                "She feeds dogs and cats.",
+                "She cleans the trash every Saturday."
+            ],
+            answer: 0,
+            explain: "أميرة بتجمّع الهدوم [collect clothes] وتديها للناس اللي محتاجاها، وده اللي بيخلي المجتمع أحسن (ص ٢٥)."
+        },
+        {
+            id: "en4-223",
+            unit: "Unit 2: My Community",
+            lesson: "Community Problems and Solutions",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What is the solution for heavy traffic near schools in the morning?",
+            options: [
+                "Students take the school bus.",
+                "Families buy bigger cars.",
+                "People drive faster.",
+                "Schools open later in the day."
+            ],
+            answer: 0,
+            explain: "المشكلة إن الزحمة أشد الصبح جنب المدارس، والحل إن التلاميذ ياخدوا أتوبيس المدرسة [school bus] فتبقى العربيات أقل (ص ٢٧)."
+        },
+        {
+            id: "en4-224",
+            unit: "Unit 2: My Community",
+            lesson: "Egypt, My Culture",
+            topic: "Culture",
+            level: "سهل",
+            text: "Where is the Delta in Egypt?",
+            options: [
+                "In the north",
+                "In the south",
+                "In the west",
+                "In the east"
+            ],
+            answer: 0,
+            explain: "الدلتا في شمال مصر [the Delta] والصعيد في الجنوب، وكل منطقة ليها عاداتها وأكلها (ص ٣٠)."
+        },
+        {
+            id: "en4-225",
+            unit: "Unit 2: My Community",
+            lesson: "Prefixes: dis-, il-, ir-",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "Which word means 'not regular'?",
+            options: [
+                "unregular",
+                "inregular",
+                "irregular",
+                "disregular"
+            ],
+            answer: 2,
+            explain: "البادئة ir- بتتحط قبل الكلمة اللي بتبدأ بحرف r، فمن regular بنعمل irregular [irregular] (ص ٣٣)."
+        },
+        {
+            id: "en4-226",
+            unit: "Unit 2: My Community",
+            lesson: "Writing: A Diary Entry",
+            topic: "Writing",
+            level: "متوسط",
+            text: "What was in the place where the supermarket stands now?",
+            options: [
+                "An old market with wooden stalls",
+                "A big garden",
+                "A train station",
+                "An old school"
+            ],
+            answer: 0,
+            explain: "الجد حكى إن زمان كان فيه سوق قديم بأكشاك خشب [wooden stalls] في نفس مكان السوبر ماركت (ص ٣٤)."
+        },
+        {
+            id: "en4-227",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Language in Use: Comparative Adjectives",
+            topic: "Grammar",
+            level: "متوسط",
+            text: "Choose the correct form: Rabbits are ___ than other animals.",
+            options: [
+                "healthy",
+                "healthier",
+                "healthyer",
+                "more healthyer"
+            ],
+            answer: 1,
+            explain: "الصفة اللي بتخلص بـ y بنحوّل الـ y لـ i ونزوّد -er، فبنقول healthier [healthier] (ص ٤٥)."
+        },
+        {
+            id: "en4-228",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Story Time: The Old Lion and the Fox",
+            topic: "Story",
+            level: "متوسط",
+            text: "How did the fox know that the lion was tricking the animals?",
+            options: [
+                "He heard the lion roaring.",
+                "He saw footprints going into the cave but none coming out.",
+                "He saw the lion eating his food.",
+                "His friends told him about the lion."
+            ],
+            answer: 1,
+            explain: "الثعلب شاف آثار أقدام [footprints] داخلة الكهف ومفيش ولا أثر خارج، فعرف إنها خدعة ومشى (ص ٤٦)."
+        },
+        {
+            id: "en4-229",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Writing: A Research Report",
+            topic: "Writing",
+            level: "صعب",
+            text: "How many Arabian Leopards remain in the wild?",
+            options: [
+                "Fewer than two hundred",
+                "Fewer than two thousand",
+                "About five hundred",
+                "More than five thousand"
+            ],
+            answer: 0,
+            explain: "تقرير Endangered Animals بيقول إن أقل من ٢٠٠ فهد عربي [Arabian Leopard] باقيين في البرية (ص ٥٠)."
         }
     ]
 };
