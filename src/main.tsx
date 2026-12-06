@@ -2,6 +2,9 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
 import './styles/global.css';
+import { visitCounts } from './lib/visits';
+
+void visitCounts();
 
 const root = document.getElementById('root');
 if (root) {
