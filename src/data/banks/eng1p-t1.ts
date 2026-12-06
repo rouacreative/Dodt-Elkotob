@@ -17,12 +17,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "What does Tarek do first when he wakes up?",
             options: [
-                "He checks his phone.",
+                "He reads an ebook.",
                 "He does his homework.",
                 "He plays online games.",
-                "He reads an ebook."
+                "He checks his phone."
             ],
-            answer: 0,
+            answer: 3,
             explain: "في مدونة طارق أنه يبدأ يومه بتفقّد هاتفه ويجد ثلاث أو أربع رسائل (ص١٤)."
         },
         {
@@ -49,12 +49,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "How long does Tarek play online games with his friends?",
             options: [
-                "For one hour.",
+                "All the evening.",
                 "For two hours.",
                 "For half an hour.",
-                "All the evening."
+                "For one hour."
             ],
-            answer: 0,
+            answer: 3,
             explain: "يلعب طارق الألعاب الإلكترونية مع أصدقائه ساعة واحدة يوميًا ثم يتوقف (ص١٤)."
         },
         {
@@ -65,12 +65,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Choose the correct word: I ...... check my phone in the morning.",
             options: [
-                "always",
-                "yesterday",
                 "now",
+                "yesterday",
+                "always",
                 "tomorrow"
             ],
-            answer: 0,
+            answer: 2,
             explain: "always من ظروف التكرار التي تصف عادة يومية مع المضارع البسيط (ص١٦)."
         },
         {
@@ -97,12 +97,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a flat surface on which pictures or words are shown.",
             options: [
-                "screen",
+                "smartboard",
                 "laptop",
                 "website",
-                "smartboard"
+                "screen"
             ],
-            answer: 0,
+            answer: 3,
             explain: "screen هي السطح المستوي الذي تظهر عليه الصور أو الكلمات (ص١٥)."
         },
         {
@@ -113,12 +113,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is an electronic book that you can read on a screen instead of paper.",
             options: [
-                "ebook",
                 "website",
+                "ebook",
                 "smartboard",
                 "laptop"
             ],
-            answer: 0,
+            answer: 1,
             explain: "ebook هو الكتاب الإلكتروني الذي يُقرأ على الشاشة بدل الورق (ص١٥)."
         },
         {
@@ -129,12 +129,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a portable computer that you can carry with you.",
             options: [
-                "laptop",
-                "screen",
                 "website",
+                "screen",
+                "laptop",
                 "ebook"
             ],
-            answer: 0,
+            answer: 2,
             explain: "laptop هو الحاسوب المحمول الذي يمكن حمله واستخدامه في أي مكان (ص١٥)."
         },
         {
@@ -145,12 +145,12 @@ export const bank: Bank = {
             level: "صعب",
             text: "Which word is an adjective?",
             options: [
-                "digital",
                 "search",
+                "digital",
                 "website",
                 "screen"
             ],
-            answer: 0,
+            answer: 1,
             explain: "digital صفة تصف الاسم، أما search فعل و website و screen اسمان (ص١٥)."
         },
         {
@@ -177,12 +177,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Auditory learners like to ......",
             options: [
-                "listen to music while studying",
+                "do experiments",
                 "look at pictures and colours",
                 "build models",
-                "do experiments"
+                "listen to music while studying"
             ],
-            answer: 0,
+            answer: 3,
             explain: "المتعلم السمعي يتعلم بالاستماع والمناقشة والشرح الشفهي (ص٢٩)."
         },
         {
@@ -209,12 +209,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a diagram used to organize information.",
             options: [
-                "mind map",
-                "website",
                 "screen",
+                "website",
+                "mind map",
                 "poster"
             ],
-            answer: 0,
+            answer: 2,
             explain: "mind map رسم تخطيطي يُستخدم لتنظيم المعلومات (ص٢٩)."
         },
         {
@@ -225,12 +225,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Choose the correct verb: They ...... studying for the test now.",
             options: [
-                "are",
+                "be",
                 "is",
                 "am",
-                "be"
+                "are"
             ],
-            answer: 0,
+            answer: 3,
             explain: "المضارع المستمر مع they نستخدم are + الفعل + ing (ص٣١)."
         },
         {
@@ -257,12 +257,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The word ...... means to make something better.",
             options: [
-                "improve",
+                "repeat",
                 "review",
                 "organize",
-                "repeat"
+                "improve"
             ],
-            answer: 0,
+            answer: 3,
             explain: "improve تعني أن تجعل الشيء أفضل (ص٣٠)."
         },
         {
@@ -273,12 +273,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "According to the lesson, a good way to remember information is to ......",
             options: [
-                "review it regularly",
-                "study it once only",
                 "avoid taking breaks",
+                "study it once only",
+                "review it regularly",
                 "study in a noisy place"
             ],
-            answer: 0,
+            answer: 2,
             explain: "المراجعة المنتظمة تساعد على تذكّر المعلومات، والاستراحة القصيرة تحسّن التركيز (ص٣٠)."
         },
         {
@@ -305,12 +305,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "When was Dr. Samira Moussa born?",
             options: [
-                "In 1917",
                 "In 1952",
+                "In 1917",
                 "In 1937",
                 "In 1907"
             ],
-            answer: 0,
+            answer: 1,
             explain: "وُلدت الدكتورة سميرة موسى في مصر عام ١٩١٧ وأحبت العلم منذ صغرها (ص٤٢)."
         },
         {
@@ -321,12 +321,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "What was Dr. Samira Moussa the first Egyptian woman to get?",
             options: [
-                "A PhD in Atomic Radiation",
                 "A job as a teacher",
+                "A PhD in Atomic Radiation",
                 "A prize in literature",
                 "A degree in music"
             ],
-            answer: 0,
+            answer: 1,
             explain: "كانت أول امرأة مصرية تحصل على درجة الدكتوراه في الإشعاع الذري (ص٤٢)."
         },
         {
@@ -337,12 +337,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "What was Dr. Samira Moussa's wish?",
             options: [
-                "To make cancer treatment as cheap as aspirin.",
+                "To open a school.",
                 "To travel to Europe.",
                 "To become a famous writer.",
-                "To open a school."
+                "To make cancer treatment as cheap as aspirin."
             ],
-            answer: 0,
+            answer: 3,
             explain: "قالت إن أمنيتها أن يكون علاج السرطان رخيصًا مثل الأسبرين (ص٤٣)."
         },
         {
@@ -353,12 +353,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "How did Dr. Samira Moussa die?",
             options: [
-                "In a car accident",
                 "In a laboratory accident",
+                "In a car accident",
                 "After a long illness",
                 "On a ship"
             ],
-            answer: 0,
+            answer: 1,
             explain: "توفيت عام ١٩٥٢ في حادث سيارة، لكن علمها ما زال يُلهم الطلاب (ص٤٣)."
         },
         {
@@ -369,12 +369,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is someone you admire and try to be like.",
             options: [
-                "role model",
-                "scientist",
                 "teacher",
+                "scientist",
+                "role model",
                 "neighbour"
             ],
-            answer: 0,
+            answer: 2,
             explain: "role model هو من تُعجب به وتحاول أن تكون مثله (ص٤٤)."
         },
         {
@@ -385,12 +385,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The word ...... means not giving up easily.",
             options: [
-                "determined",
                 "careless",
+                "determined",
                 "unfair",
                 "silent"
             ],
-            answer: 0,
+            answer: 1,
             explain: "determined تعني أن يكون الشخص مصممًا ولا يستسلم بسهولة (ص٤٤)."
         },
         {
@@ -401,12 +401,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "The word ...... means friendly and caring.",
             options: [
-                "kind",
+                "strong",
                 "brave",
                 "famous",
-                "strong"
+                "kind"
             ],
-            answer: 0,
+            answer: 3,
             explain: "kind تعني ودودًا ويهتم بالآخرين (ص٤٤)."
         },
         {
@@ -417,12 +417,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Choose the correct verb: She ...... to the United States to continue her research.",
             options: [
-                "travelled",
+                "travels",
                 "travel",
                 "travelling",
-                "travels"
+                "travelled"
             ],
-            answer: 0,
+            answer: 3,
             explain: "في الماضي البسيط نضيف ed للفعل المنتظم، فنقول travelled (ص٤٥)."
         },
         {
@@ -433,12 +433,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Choose the correct verb: Dr. Samira ...... a great love for science when she was young.",
             options: [
-                "showed",
                 "shows",
+                "showed",
                 "is showing",
                 "will show"
             ],
-            answer: 0,
+            answer: 1,
             explain: "الحدث في الماضي، فنستخدم showed مع الماضي البسيط (ص٤٥)."
         },
         {
@@ -465,12 +465,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "What did Youssef finally decide to do?",
             options: [
-                "He explained politely that the party was for close friends.",
-                "He cancelled the party.",
                 "He invited the whole school.",
+                "He cancelled the party.",
+                "He explained politely that the party was for close friends.",
                 "He said nothing to anyone."
             ],
-            answer: 0,
+            answer: 2,
             explain: "قرر يوسف أن يشرح بأدب أن الحفلة لأصدقائه المقربين فقط (ص٦٠)."
         },
         {
@@ -481,12 +481,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "How did the two classmates react to Youssef's decision?",
             options: [
-                "They understood and respected it.",
-                "They were angry and left the school.",
                 "They complained to the teacher.",
+                "They were angry and left the school.",
+                "They understood and respected it.",
                 "They never spoke to him again."
             ],
-            answer: 0,
+            answer: 2,
             explain: "فهم الزميلان قراره واحترماه، ووعد أحدهما بأن يكون أكثر مسؤولية (ص٦٠)."
         },
         {
@@ -497,12 +497,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a choice you can make.",
             options: [
-                "decision",
+                "evaluation",
                 "consequence",
                 "benefit",
-                "evaluation"
+                "decision"
             ],
-            answer: 0,
+            answer: 3,
             explain: "decision تعني القرار أو الاختيار الذي تتخذه (ص٦١)."
         },
         {
@@ -513,12 +513,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "To ...... means to think carefully before deciding.",
             options: [
-                "evaluate",
-                "waste",
                 "protect",
+                "waste",
+                "evaluate",
                 "encourage"
             ],
-            answer: 0,
+            answer: 2,
             explain: "evaluate تعني أن تفكر بعناية قبل أن تقرر (ص٦١)."
         },
         {
@@ -529,12 +529,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The ...... of an action is its result or effect.",
             options: [
-                "consequence",
                 "goal",
+                "consequence",
                 "benefit",
                 "decision"
             ],
-            answer: 0,
+            answer: 1,
             explain: "consequence هي النتيجة أو الأثر المترتب على الفعل (ص٦٢)."
         },
         {
@@ -545,12 +545,12 @@ export const bank: Bank = {
             level: "صعب",
             text: "Choose the correct verb: If you think carefully, you ...... better decisions.",
             options: [
-                "will make",
+                "are making",
                 "made",
                 "make",
-                "are making"
+                "will make"
             ],
-            answer: 0,
+            answer: 3,
             explain: "في الشرط الأول نستخدم will + الفعل في جواب الشرط (ص٦٣)."
         },
         {
@@ -593,12 +593,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "According to the advertisement, what does the workshop help you do?",
             options: [
-                "Discover your passion and plan your future profession.",
                 "Find a cheap apartment.",
+                "Discover your passion and plan your future profession.",
                 "Pass the maths exam.",
                 "Meet famous athletes."
             ],
-            answer: 0,
+            answer: 1,
             explain: "الورشة تساعد على اكتشاف الشغف وتخطيط المهنة المستقبلية (ص٧٤)."
         },
         {
@@ -657,12 +657,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a person whose job is to design things.",
             options: [
-                "designer",
                 "scientist",
+                "designer",
                 "volunteer",
                 "citizen"
             ],
-            answer: 0,
+            answer: 1,
             explain: "designer هو المصمم الذي يقوم بتصميم الأشياء (ص٧٥)."
         },
         {
@@ -673,12 +673,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The word ...... means the ability to do something well.",
             options: [
-                "skill",
-                "effort",
                 "salary",
+                "effort",
+                "skill",
                 "talent"
             ],
-            answer: 0,
+            answer: 2,
             explain: "skill هي المهارة والقدرة المكتسبة على أداء عمل جيد (ص٧٥)."
         },
         {
@@ -689,12 +689,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Which sentence uses 'going to' correctly to talk about a future plan?",
             options: [
-                "She is going to join a career workshop.",
                 "She going to join a career workshop.",
+                "She is going to join a career workshop.",
                 "She is go to join a career workshop.",
                 "She goes to join a career workshop yesterday."
             ],
-            answer: 0,
+            answer: 1,
             explain: "الصيغة الصحيحة للخطط المستقبلية هي is going to + الفعل (ص٧٦)."
         },
         {
@@ -705,12 +705,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "According to the handbook, what must students do to protect the planet?",
             options: [
-                "Save water and electricity and not waste food.",
-                "Buy new school bags every month.",
                 "Travel by plane to school.",
+                "Buy new school bags every month.",
+                "Save water and electricity and not waste food.",
                 "Keep the lights on all day."
             ],
-            answer: 0,
+            answer: 2,
             explain: "تنص اللائحة على الحفاظ على الماء والكهرباء وعدم إهدار الطعام أو إلقاء القمامة (ص٨٨)."
         },
         {
@@ -721,12 +721,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "How should global citizens treat people from different cultures?",
             options: [
-                "With respect and fairness.",
                 "Only when they are famous.",
+                "With respect and fairness.",
                 "By ignoring their traditions.",
                 "By asking them to change."
             ],
-            answer: 0,
+            answer: 1,
             explain: "المواطن العالمي يحترم الثقافات واللغات والتقاليد المختلفة ويعامل الناس بعدل (ص٨٨)."
         },
         {
@@ -737,12 +737,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "What does the handbook say about small actions?",
             options: [
-                "They can make a big difference.",
                 "They are useless.",
+                "They can make a big difference.",
                 "They are only for teachers.",
                 "They cost a lot of money."
             ],
-            answer: 0,
+            answer: 1,
             explain: "تنص اللائحة على أن الأفعال الصغيرة يمكن أن تصنع فرقًا كبيرًا (ص٨٨)."
         },
         {
@@ -753,12 +753,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Choose the correct word: We ...... waste food or throw rubbish on the ground.",
             options: [
-                "mustn't",
-                "must",
                 "should",
+                "must",
+                "mustn't",
                 "can"
             ],
-            answer: 0,
+            answer: 2,
             explain: "mustn't تعني المنع، وهو المناسب هنا لأن إهدار الطعام ممنوع (ص٨٩)."
         },
         {
@@ -769,12 +769,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a person who gives time to help others without being paid.",
             options: [
-                "volunteer",
-                "designer",
                 "citizen",
+                "designer",
+                "volunteer",
                 "scientist"
             ],
-            answer: 0,
+            answer: 2,
             explain: "volunteer هو من يمنح وقته لمساعدة الآخرين دون مقابل (ص٩٠)."
         },
         {
@@ -801,12 +801,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The ...... is the world around us, like land, air and water.",
             options: [
-                "environment",
+                "culture",
                 "responsibility",
                 "community",
-                "culture"
+                "environment"
             ],
-            answer: 0,
+            answer: 3,
             explain: "environment هي البيئة من حولنا من أرض وهواء وماء (ص٩٠)."
         },
         {
@@ -817,12 +817,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "What are Mariam and Ziad planning to do for their school project?",
             options: [
-                "Clean the park and plant flowers.",
+                "Paint a classroom.",
                 "Visit a museum.",
                 "Collect old clothes.",
-                "Paint a classroom."
+                "Clean the park and plant flowers."
             ],
-            answer: 0,
+            answer: 3,
             explain: "اتفق مريم وزياد على تنظيف الحديقة وزراعة الأزهار في مشروع المدرسة (ص٩٠)."
         },
         {
@@ -836,7 +836,7 @@ export const bank: Bank = {
                 "special methods or ways of doing something",
                 "looking at something again to remember it",
                 "doing something often at the same time",
-                "achieving what you wanted to do",
+                "achieving what you wanted to do"
             ],
             answer: 0,
             explain: "\"Techniques\" means special methods or ways of doing something, and the lesson matches it with that meaning in the words-and-meanings task. (p. 29)"
@@ -850,11 +850,11 @@ export const bank: Bank = {
             text: "The word \"review\" means:",
             options: [
                 "special methods of studying",
-                "looking at something again to remember it",
-                "doing something often at the same times",
                 "making something better",
+                "doing something often at the same times",
+                "looking at something again to remember it"
             ],
-            answer: 1,
+            answer: 3,
             explain: "\"Review\" means looking at something again to remember it, and \"regularly\" means doing something often at the same times. (p. 29)"
         },
         {
@@ -866,11 +866,11 @@ export const bank: Bank = {
             text: "According to the listening text about learning, which sentence is true?",
             options: [
                 "All students have the same learning style.",
-                "Taking breaks is not helpful when studying is difficult.",
                 "Good learners ask questions and review regularly.",
-                "Only weak students try to improve their learning techniques.",
+                "Taking breaks is not helpful when studying is difficult.",
+                "Only weak students try to improve their learning techniques."
             ],
-            answer: 2,
+            answer: 1,
             explain: "The listening text says good learners ask questions and review regularly, and that the most successful students try to improve their learning techniques, while not all students have the same learning style. (p. 29)"
         },
         {
@@ -882,11 +882,11 @@ export const bank: Bank = {
             text: "The word \"consequence\" means:",
             options: [
                 "something you want to achieve",
-                "a way of being useful to someone",
-                "a choice between two things",
                 "the result or effect of an action",
+                "a choice between two things",
+                "a way of being useful to someone"
             ],
-            answer: 3,
+            answer: 1,
             explain: "\"Consequence\" means the result or effect of an action, while \"goal\" is something you want to achieve and \"benefit\" is to be useful to someone. (p. 61)"
         },
         {
@@ -897,12 +897,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The word \"benefit\" means:",
             options: [
-                "to be useful to someone",
-                "the result of an action",
                 "something you want to achieve",
-                "to make a difficult decision",
+                "the result of an action",
+                "to be useful to someone",
+                "to make a difficult decision"
             ],
-            answer: 0,
+            answer: 2,
             explain: "\"Benefit\" means to be useful to someone, as given in the words-and-meanings task of the lesson. (p. 61)"
         },
         {
@@ -914,11 +914,11 @@ export const bank: Bank = {
             text: "Which sentence about choices is true according to the lesson?",
             options: [
                 "Our decisions do not affect our future.",
-                "All choices have consequences.",
                 "Finishing homework before playing is not a good decision.",
-                "People never need advice before deciding.",
+                "All choices have consequences.",
+                "People never need advice before deciding."
             ],
-            answer: 1,
+            answer: 2,
             explain: "The lesson states that all choices have consequences and that our decisions affect our future, and finishing homework before playing is a good decision. (p. 61)"
         },
         {
@@ -931,10 +931,10 @@ export const bank: Bank = {
             options: [
                 "would",
                 "didn't",
-                "will",
                 "was",
+                "will"
             ],
-            answer: 2,
+            answer: 3,
             explain: "In the first conditional we use the present simple after \"if\" and \"will\" + infinitive in the other clause, so the correct form is \"I will get up very early\". (p. 62)"
         },
         {
@@ -947,10 +947,10 @@ export const bank: Bank = {
             options: [
                 "a dream you forget",
                 "a school subject",
-                "a place you visit",
                 "natural skill or ability",
+                "a place you visit"
             ],
-            answer: 3,
+            answer: 2,
             explain: "\"Talent\" means natural skill or ability, as Malek's social media post in the lesson explains. (p. 75)"
         },
         {
@@ -964,7 +964,7 @@ export const bank: Bank = {
                 "talent or hard work",
                 "money or free time",
                 "luck or travel",
-                "school or friends",
+                "school or friends"
             ],
             answer: 0,
             explain: "Before you start in the lesson asks what you want to be in the future, what can help you reach your goals, and what you think is more important: talent or hard work. (p. 75)"
