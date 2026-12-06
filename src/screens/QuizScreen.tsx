@@ -2,7 +2,7 @@ import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
 import { useEffect, useRef, useState } from 'react';
-import { fmt, ar } from '../lib/text';
+import { fmt, fmtMixed, mixedDir, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
 import { copyText } from '../lib/routes';
 import { loadDraft, saveDraft } from '../lib/drafts';
@@ -150,8 +150,8 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             {revealed
                                 ? <div className="ex-fb is-none">
                                     <p className="ex-fb-h"><span className="ex-fb-i" aria-hidden="true">!</span>الإجابة النموذجية</p>
-                                    <p className="ex-fb-e" dir={dirOf(q.modelAnswer || '')}>{fmt(q.modelAnswer || '')}</p>
-                                    {q.explain ? <p className="ex-fb-e">{fmt(q.explain)}</p> : null}
+                                    <p className="ex-fb-e" dir={mixedDir(q.modelAnswer || '')}>{fmtMixed(q.modelAnswer || '')}</p>
+                                    {q.explain ? (mode === 'paper' ? <p className="ex-fb-e" dir={mixedDir(q.explain)}>{fmtMixed(q.explain)}</p> : <p className="ex-fb-e">{fmt(q.explain)}</p>) : null}
                                     <p className="ex-fb-by">إجابة دودة الكتب</p>
                                 </div>
                                 : <button type="button" className="ex-next" onClick={() => setRevealed(true)}>شوف الإجابة النموذجية</button>}
@@ -191,7 +191,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                                         ? 'إجابة صح'
                                         : <>غلط · الصح: <span className="ex-fb-ok" dir={dirOf(q.options[q.answer] || '')}>{q.options[q.answer]}</span></>}
                             </p>
-                            {q.explain ? <p className="ex-fb-e">{fmt(q.explain)}</p> : null}
+                            {q.explain ? (mode === 'paper' ? <p className="ex-fb-e" dir={mixedDir(q.explain)}>{fmtMixed(q.explain)}</p> : <p className="ex-fb-e">{fmt(q.explain)}</p>) : null}
                             {mode === 'paper' ? <p className="ex-fb-by">إجابة دودة الكتب{q.scored === false ? ' · السؤال ده مش محسوب في الدرجة' : ''}</p> : null}
                         </div>
                         : null}

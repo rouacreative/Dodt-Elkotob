@@ -37,3 +37,28 @@ export function isArabic(text: string): boolean {
 export function ar(value: number): string {
     return value.toLocaleString('ar-EG');
 }
+
+// نص مكتوب بالعربي وفيه جمل لاتينية (إنجليزي/ألماني): كل جملة لاتينية بتتلف في عنصر معزول
+// اتجاهه ltr، فعلامات الترقيم والأقواس بتفضل في مكانها جوه الجملة بدل ما تقفز لطرف السطر.
+const L = 'A-Za-z\\u00C0-\\u024F';
+const LATIN_RUN = new RegExp(`[“"'‘(]*[${L}][${L}0-9'’"“”‘\\-.,;:?!()/& ]*[${L}0-9)"'’”]`, 'g');
+export function fmtMixed(text: string): React.ReactNode {
+    if (!ARABIC.test(text)) return text;
+    const parts: React.ReactNode[] = [];
+    let last = 0;
+    LATIN_RUN.lastIndex = 0;
+    let m = LATIN_RUN.exec(text);
+    while (m !== null) {
+        if (m.index > last) parts.push(text.slice(last, m.index));
+        parts.push(<bdi key={`l-${m.index}`} dir="ltr" className="bwq-ltr">{m[0]}</bdi>);
+        last = m.index + m[0].length;
+        m = LATIN_RUN.exec(text);
+    }
+    if (last < text.length) parts.push(text.slice(last));
+    return <>{parts}</>;
+}
+
+// اتجاه الفقرة: أي حرف عربي يخليها rtl، وغير كده ltr (نص إنجليزي أو ألماني كامل).
+export function mixedDir(text: string): 'rtl' | 'ltr' {
+    return /[\u0621-\u0652]/.test(text) ? 'rtl' : 'ltr';
+}

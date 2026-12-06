@@ -2115,3 +2115,12 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 .ex-write:focus{outline:none;border-color:#2b7a5b;box-shadow:0 0 0 3px rgba(43,122,91,.12)}
 .ex-write-note{margin:0 0 12px;font-size:13px;opacity:.75}
 .ex-why.is-mine{background:rgba(43,122,91,.07);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+
+.bwq-ltr { unicode-bidi: isolate; direction: ltr; }
+.ex-why-t { display: block; }
+.ex-secs { display: grid; gap: 4px; }
+.ex-secs-h { font-size: 12px; font-weight: 700; color: #7a8398; }
+.ex-secs ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.ex-secs li { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; font-size: 12px; line-height: 1.6; color: var(--k-ink); padding: 4px 0; border-top: 1px dashed var(--k-line); }
+.ex-secs-t { flex: 1 1 auto; font-weight: 600; text-align: start; }
+.ex-secs-m { flex: 0 0 auto; font-weight: 700; color: #4c5c7d; white-space: nowrap; }

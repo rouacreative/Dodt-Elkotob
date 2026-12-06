@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
-import { fmt, ar } from '../lib/text';
+import { fmt, fmtMixed, mixedDir, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
 import { paperMarks, paperMinutes, markingLoaded, paperPrintedTotal, paperOpenMarks } from '../lib/quiz';
 import type { ModelPaper } from '../data/types';
@@ -117,10 +117,10 @@ function ReviewItem({ q, chosen, n, sec }: { q: QuizQ; chosen: number | undefine
         {q.modelAnswer
             ? <>
                 <div className="ex-why is-mine"><span className="ex-why-l">إجابتك</span>{draft.trim() ? fmt(draft) : 'مكتبتش إجابة في السؤال ده'}</div>
-                <div className="ex-why"><span className="ex-why-l">الإجابة النموذجية</span>{fmt(q.modelAnswer)}</div>
+                <div className="ex-why"><span className="ex-why-l">الإجابة النموذجية</span><span className="ex-why-t" dir={mixedDir(q.modelAnswer)}>{fmtMixed(q.modelAnswer)}</span></div>
             </>
             : null}
-        {q.explain ? <p className="ex-why"><span className="ex-why-l">الشرح</span>{fmt(q.explain)}</p> : null}
+        {q.explain ? <p className="ex-why"><span className="ex-why-l">الشرح</span>{q.section ? <span className="ex-why-t" dir={mixedDir(q.explain)}>{fmtMixed(q.explain)}</span> : fmt(q.explain)}</p> : null}
         {q.paperKind
             ? <p className="ex-by">إجابة دودة الكتب{q.scored === false ? ' · السؤال ده مش محسوب في الدرجة' : ''}</p>
             : null}
@@ -238,11 +238,14 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                 <div className="ex-facts">
                     <p><span>الزمن</span><b>{declaredMinutes}</b><em>{minutesNote}</em></p>
                     {paper && paper.sections && paper.sections.length
-                        ? <p><span>{paper.sections.some((sec) => sec.marks) ? 'توزيع الدرجات' : 'أقسام الورقة'}</span><b>{paper.sections.map((sec) => {
-                            const secMarks = queue.filter((q) => q.section === sec.title).reduce((sum, q) => sum + (q.marks || 0), 0);
-                            const shown = secMarks > 0 ? secMarks : (sec.marks || 0);
-                            return shown > 0 ? `${sec.title} (${ar(shown)} درجة)` : sec.title;
-                        }).join(' · ')}</b></p>
+                        ? <div className="ex-secs">
+                            <span className="ex-secs-h">{paper.sections.some((sec) => sec.marks) ? 'توزيع الدرجات' : 'أقسام الورقة'}</span>
+                            <ul>{paper.sections.map((sec) => {
+                                const secMarks = queue.filter((q) => q.section === sec.title).reduce((sum, q) => sum + (q.marks || 0), 0);
+                                const shown = secMarks > 0 ? secMarks : (sec.marks || 0);
+                                return <li key={sec.title}><span className="ex-secs-t" dir={mixedDir(sec.title)}>{fmtMixed(sec.title)}</span>{shown > 0 ? <b className="ex-secs-m">{ar(shown)} درجة</b> : null}</li>;
+                            })}</ul>
+                        </div>
                         : null}
                     {openCount > 0
                         ? <p><span>إجمالي الورقة</span><b>{ar(printedTotal)} درجة</b><em>{ar(scoredList.length)} سؤال اختيار من متعدد ({ar(total)} درجة) + {ar(openCount)} سؤالًا مقاليًا ({ar(openMarks)} درجة)</em></p>
