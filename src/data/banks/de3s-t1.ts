@@ -1000,6 +1000,822 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "خطاب Frau Kerner فيه ثلاث أسئلة: Schlafstörungen، وسعر الـ Reitstunde، وميعاد الـ nächste Kurs (ص ١٣)."
+        },
+        {
+            id: "de3s-1063",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "سهل",
+            text: "Ergänze: «Meine Augen ___ weh.»",
+            options: [
+                "tun",
+                "tut",
+                "tust",
+                "tuhen"
+            ],
+            answer: 0,
+            explain: "مع الجمع (die Augen) نقول tun: Meine Augen tun weh، ومع المفرد Mein Kopf tut weh. (ص١٠)"
+        },
+        {
+            id: "de3s-1064",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "سهل",
+            text: "Ergänze: «Timo ist krank. ___ Kopf tut weh.»",
+            options: [
+                "Ihr",
+                "Dein",
+                "Unser",
+                "Sein"
+            ],
+            answer: 3,
+            explain: "Timo مذكر مفرد، فنستخدم possessivartikel «sein»: Sein Kopf tut weh. (ص١١)"
+        },
+        {
+            id: "de3s-1065",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Ergänze: «Corinna hat Halsschmerzen. ___ Hals tut weh.»",
+            options: [
+                "Ihre",
+                "Euer",
+                "Ihr",
+                "Sein"
+            ],
+            answer: 2,
+            explain: "Corinna مؤنث مفرد، فنستخدم «ihr» مع الاسم المذكر Hals: Ihr Hals tut weh. (ص١١)"
+        },
+        {
+            id: "de3s-1066",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Ergänze: «Das ist nicht dein Arm. Das ist ___ Fuß.» (du)",
+            options: [
+                "deiner",
+                "dein",
+                "deine",
+                "deinen"
+            ],
+            answer: 1,
+            explain: "مع الاسم المذكر Fuß ومع ضمير du نقول dein Fuß، ومع المؤنث deine Hand. (ص١٠)"
+        },
+        {
+            id: "de3s-1067",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Ergänze: «Oh, ___ Hand sieht ja schlimm aus.» (höfliche Anrede, Singular)",
+            options: [
+                "Ihre",
+                "Ihr",
+                "Deine",
+                "Eure"
+            ],
+            answer: 0,
+            explain: "في صيغة الأدب مع Sie نستخدم «Ihr» للمذكر و«Ihre» للمؤنث: Ihre Hand sieht ja schlimm aus. (ص١٠)"
+        },
+        {
+            id: "de3s-1068",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Ergänze: «___ Ohren tun sehr weh.» (wir)",
+            options: [
+                "Unser",
+                "Eure",
+                "Ihre",
+                "Unsere"
+            ],
+            answer: 3,
+            explain: "مع wir: unser للمفرد المذكر والمحايد وunsere للجمع: Unsere Ohren tun sehr weh. (ص١١)"
+        },
+        {
+            id: "de3s-1069",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "صعب",
+            text: "Ergänze: «___ Augen sind ganz rot.» (ihr = mehrere Personen, Plural)",
+            options: [
+                "Ihre",
+                "Unsere",
+                "Eure",
+                "Euer"
+            ],
+            answer: 2,
+            explain: "مع ضمير المخاطب الجمع ihr: euer للمذكر والمحايد وeure للمؤنث والجمع: Eure Augen sind ganz rot. (ص١١)"
+        },
+        {
+            id: "de3s-1070",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Ergänze: «Der Arzt sagt, du ___ drei Tabletten nehmen.»",
+            options: [
+                "sollt",
+                "sollst",
+                "soll",
+                "sollen"
+            ],
+            answer: 1,
+            explain: "تصريف sollen: ich soll، du sollst، er/sie soll، wir sollen، ihr sollt، sie/Sie sollen. (ص١٢)"
+        },
+        {
+            id: "de3s-1071",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Ergänze: «Der Arzt sagt, wir ___ viel trinken und spazieren gehen.»",
+            options: [
+                "sollen",
+                "sollt",
+                "sollst",
+                "soll"
+            ],
+            answer: 0,
+            explain: "مع wir يأتي الفعل sollen كما هو: wir sollen viel trinken. (ص١٢)"
+        },
+        {
+            id: "de3s-1072",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Ergänze: «Ich möchte den Termin bitte ___ .» (auf einen anderen Tag legen)",
+            options: [
+                "absagen",
+                "vereinbaren",
+                "vorbeikommen",
+                "verschieben"
+            ],
+            answer: 3,
+            explain: "من عبارات تحديد المواعيد: Ich möchte den Termin bitte verschieben، أي تأجيل الموعد إلى يوم آخر، أما absagen فهو إلغاء الموعد. (ص١٤)"
+        },
+        {
+            id: "de3s-1073",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "صعب",
+            text: "Welcher Satz ist richtig?",
+            options: [
+                "Sie eine Woche zu Hause bleiben sollen",
+                "Sollen Sie eine Woche zu Hause bleiben.",
+                "Sie sollen eine Woche zu Hause bleiben.",
+                "Sie sollen zu Hause eine Woche bleiben"
+            ],
+            answer: 2,
+            explain: "في الجملة مع الفعل المساعد sollen يأتي الفعل الأصلي bleiben في آخر الجملة: Sie sollen eine Woche zu Hause bleiben. (ص١٢)"
+        },
+        {
+            id: "de3s-1074",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "سهل",
+            text: "Das Gegenteil von «gesund» ist:",
+            options: [
+                "ruhig",
+                "krank",
+                "müde",
+                "sportlich"
+            ],
+            answer: 1,
+            explain: "في نص الوحدة: Timo ist krank، أي أن عكس gesund هو krank. (ص١١)"
+        },
+        {
+            id: "de3s-1075",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Ergänze: «Ich kann nicht schlafen. Ich habe ___ .»",
+            options: [
+                "Schlafstörungen",
+                "Halsschmerzen",
+                "Rückenschmerzen",
+                "Fieber"
+            ],
+            answer: 0,
+            explain: "في إعلان العلاج بالخيول: Ich habe Schlafstörungen. أي أن عدم القدرة على النوم هو Schlafstörungen. (ص٩)"
+        },
+        {
+            id: "de3s-1076",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "سهل",
+            text: "Der Teil des Briefes, in dem Name und Anschrift der schreibenden Person stehen, heißt:",
+            options: [
+                "der Empfänger",
+                "der Betreff",
+                "die Anrede",
+                "der Absender"
+            ],
+            answer: 3,
+            explain: "في أجزاء الخطاب: der Absender هو المرسل (Maria Berger وأسفلها العنوان)، وder Empfänger هو المستلم. (ص١٣)"
+        },
+        {
+            id: "de3s-1077",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Ergänze: «Sehr geehrte Damen und Herren,» ist die ___ des Briefes.",
+            options: [
+                "Betreff",
+                "Unterschrift",
+                "Anrede",
+                "Gruß"
+            ],
+            answer: 2,
+            explain: "عبارة Sehr geehrte Damen und Herren هي die Anrede أي التحية الافتتاحية في الخطاب الرسمي. (ص١٣)"
+        },
+        {
+            id: "de3s-1078",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Der Brief endet mit «Mit freundlichen Grüßen». Das ist der ___ .",
+            options: [
+                "Absender",
+                "Gruß",
+                "Betreff",
+                "Anrede"
+            ],
+            answer: 1,
+            explain: "في نهاية الخطاب يأتي der Gruß أي التحية الختامية: Mit freundlichen Grüßen، ثم die Unterschrift. (ص١٣)"
+        },
+        {
+            id: "de3s-1079",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 10: Gesundheit",
+            topic: "Lektion 10",
+            level: "متوسط",
+            text: "Ergänze: «___ : Reittherapie» steht über dem Brieftext und nennt das Thema des Briefes.",
+            options: [
+                "Betreff",
+                "Anrede",
+                "Datum",
+                "Gruß"
+            ],
+            answer: 0,
+            explain: "كلمة Reittherapie المكتوبة أعلى نص الخطاب هي der Betreff أي موضوع الخطاب. (ص١٣)"
+        },
+        {
+            id: "de3s-1080",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "سهل",
+            text: "Ergänze: «Ich fahre mit ___ Bus zur Schule.»",
+            options: [
+                "dem",
+                "der",
+                "den",
+                "des"
+            ],
+            answer: 0,
+            explain: "حرف الجر mit يأخذ الداتيف: mit dem Bus، mit der U-Bahn، mit dem Zug. (ص٢٠)"
+        },
+        {
+            id: "de3s-1081",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "سهل",
+            text: "Ergänze: «Sie fährt mit ___ U-Bahn in die Stadt.»",
+            options: [
+                "dem",
+                "den",
+                "die",
+                "der"
+            ],
+            answer: 3,
+            explain: "die U-Bahn مؤنث، فمع mit يأتي الداتيف der: mit der U-Bahn. (ص٢٥)"
+        },
+        {
+            id: "de3s-1082",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "متوسط",
+            text: "Ergänze: «Ich fahre mit ___ Kindern in den Park.»",
+            options: [
+                "der",
+                "die",
+                "den",
+                "dem"
+            ],
+            answer: 2,
+            explain: "في الجمع مع الداتيف تصبح أداة التعريف den: mit den Kindern. (ص٢٥)"
+        },
+        {
+            id: "de3s-1083",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "متوسط",
+            text: "Ergänze: «Wo ist Timo? – Er ist vor ___ Buchladen.»",
+            options: [
+                "die",
+                "dem",
+                "der",
+                "den"
+            ],
+            answer: 1,
+            explain: "السؤال بـ Wo? يجاب عنه بحرف جر + داتيف: vor dem Buchladen، vor der Bäckerei. (ص٢١)"
+        },
+        {
+            id: "de3s-1084",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "متوسط",
+            text: "Ergänze: «Hanna wartet vor ___ Bäckerei.»",
+            options: [
+                "der",
+                "dem",
+                "den",
+                "die"
+            ],
+            answer: 0,
+            explain: "die Bäckerei مؤنث، فمع حرف الجر vor في الداتيف تصبح der: vor der Bäckerei. (ص٢١)"
+        },
+        {
+            id: "de3s-1085",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "متوسط",
+            text: "Ergänze: «Die Kinder sind in ___ Schule.»",
+            options: [
+                "dem",
+                "den",
+                "die",
+                "der"
+            ],
+            answer: 3,
+            explain: "في الداتيف: in der Schule، أما in + dem فتصبح im مثل im Bus. (ص٢١)"
+        },
+        {
+            id: "de3s-1086",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "صعب",
+            text: "Ergänze: «Wir treffen uns ___ Bahnhof.» (an + dem)",
+            options: [
+                "beim",
+                "zum",
+                "am",
+                "im"
+            ],
+            answer: 2,
+            explain: "an + dem = am: Wir treffen uns am Bahnhof، وin + dem = im، وbei + dem = beim. (ص٢١)"
+        },
+        {
+            id: "de3s-1087",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "متوسط",
+            text: "Ergänze: «Ich gehe ___ Arzt.» (Wohin?)",
+            options: [
+                "im",
+                "zum",
+                "beim",
+                "am"
+            ],
+            answer: 1,
+            explain: "مع السؤال Wohin? نستخدم zu + داتيف: zu + dem = zum Arzt، وzu + der = zur Post. (ص٢٢)"
+        },
+        {
+            id: "de3s-1088",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "متوسط",
+            text: "Ergänze: «Sie geht ___ Post.» (zu + der)",
+            options: [
+                "zur",
+                "zum",
+                "beim",
+                "nach"
+            ],
+            answer: 0,
+            explain: "zu + der = zur: Sie geht zur Post، أما مع المذكر فنقول zum Buchladen. (ص٢٢)"
+        },
+        {
+            id: "de3s-1089",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "سهل",
+            text: "Ergänze: «Wir fahren ___ Berlin.» (Wohin? Stadt)",
+            options: [
+                "zu",
+                "in",
+                "bei",
+                "nach"
+            ],
+            answer: 3,
+            explain: "مع أسماء المدن والدول (بدون أداة) نستخدم nach: nach Berlin، nach Wien، nach Österreich. (ص٢٥)"
+        },
+        {
+            id: "de3s-1090",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "صعب",
+            text: "Ergänze: «Timo fährt ___ Schweiz.»",
+            options: [
+                "zum",
+                "zur",
+                "in die",
+                "nach"
+            ],
+            answer: 2,
+            explain: "بعض الدول مثل die Schweiz وdie Türkei تأخذ in + Akkusativ: in die Schweiz، in die Türkei. (ص٢٥)"
+        },
+        {
+            id: "de3s-1091",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "سهل",
+            text: "Ergänze: «Entschuldigung, wo ist die nächste U-Bahn-Station? – Da ___ .»",
+            options: [
+                "oben",
+                "vorne",
+                "drüben",
+                "hinten"
+            ],
+            answer: 1,
+            explain: "من عبارات تحديد المكان: da vorne أي في الأمام، وda drüben أي في الجهة الأخرى، وda hinten أي في الخلف. (ص٢٤)"
+        },
+        {
+            id: "de3s-1092",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "متوسط",
+            text: "Ergänze: «Auf welchem ___ fährt der Zug ab?»",
+            options: [
+                "Gleis",
+                "Kiosk",
+                "Schalter",
+                "Anschluss"
+            ],
+            answer: 0,
+            explain: "السؤال عن رصيف القطار: Auf welchem Gleis fährt der Zug ab? والجواب: Auf Gleis 17. (ص٢٤)"
+        },
+        {
+            id: "de3s-1093",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "متوسط",
+            text: "Ergänze: «Sie müssen in Stuttgart ___ .» (den Zug wechseln)",
+            options: [
+                "einsteigen",
+                "aussteigen",
+                "ankommen",
+                "umsteigen"
+            ],
+            answer: 3,
+            explain: "einsteigen الصعود إلى القطار، aussteigen النزول منه، وumsteigen تغيير القطار: Sie müssen in Stuttgart umsteigen. (ص٢٣)"
+        },
+        {
+            id: "de3s-1094",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "متوسط",
+            text: "Ergänze: «Wo kann ich eine ___ kaufen? – Am Fahrkartenautomat oder am Kiosk.»",
+            options: [
+                "Verspätung",
+                "Durchsage",
+                "Fahrkarte",
+                "Auskunft"
+            ],
+            answer: 2,
+            explain: "تذكرة السفر هي die Fahrkarte، وتُشترى من Fahrkartenautomat أو من الكiosk. (ص٢٤)"
+        },
+        {
+            id: "de3s-1095",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "متوسط",
+            text: "Ergänze: «Wann kommt der Zug in Ulm ___ ?»",
+            options: [
+                "ein",
+                "an",
+                "ab",
+                "aus"
+            ],
+            answer: 1,
+            explain: "الفعل ankommen فعل منفصل: Wann kommt der Zug an? أي متى يصل القطار. (ص٢٥)"
+        },
+        {
+            id: "de3s-1096",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 11: In der Stadt unterwegs",
+            topic: "Lektion 11",
+            level: "سهل",
+            text: "Ergänze: «Gehen Sie einfach hier ___ weiter und dann die erste Straße links.»",
+            options: [
+                "geradeaus",
+                "links",
+                "rechts",
+                "zurück"
+            ],
+            answer: 0,
+            explain: "في وصف الطريق: Gehen Sie einfach hier geradeaus weiter und dann die erste Straße links. (ص٢٠)"
+        },
+        {
+            id: "de3s-1097",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "سهل",
+            text: "Ergänze: «___ dem Frühstück können Sie schwimmen.»",
+            options: [
+                "Vor",
+                "Nach",
+                "Bei",
+                "In"
+            ],
+            answer: 0,
+            explain: "من برنامج الرحلة: Vor dem Frühstück können Sie schwimmen. وحروف vor/nach/bei تأخذ الداتيف. (ص٣٠)"
+        },
+        {
+            id: "de3s-1098",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze: «Das ist Frau Weber ___ der Arbeit.»",
+            options: [
+                "vor",
+                "nach",
+                "in",
+                "bei"
+            ],
+            answer: 3,
+            explain: "bei + Dativ: bei der Arbeit، أي أثناء العمل. (ص٣٠)"
+        },
+        {
+            id: "de3s-1099",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze: «___ Mittagessen sprechen wir über den Ausflug.» (bei + dem)",
+            options: [
+                "Im",
+                "Vom",
+                "Beim",
+                "Am"
+            ],
+            answer: 2,
+            explain: "bei + dem = beim: Beim Mittagessen sprechen wir über den Ausflug. (ص٣٠)"
+        },
+        {
+            id: "de3s-1100",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "صعب",
+            text: "Ergänze: «Ich repariere das Handy in ___ Stunde.»",
+            options: [
+                "eine",
+                "einer",
+                "einem",
+                "einen"
+            ],
+            answer: 1,
+            explain: "in + Dativ: in einer Stunde أي بعد ساعة، وin einem Tag، وin einem Jahr. (ص٣١)"
+        },
+        {
+            id: "de3s-1101",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze: «Ich brauche das Fahrrad in ___ Tag.»",
+            options: [
+                "einem",
+                "einer",
+                "einen",
+                "ein"
+            ],
+            answer: 0,
+            explain: "der Tag مذكر، فمع in في الداتيف نقول in einem Tag. (ص٣١)"
+        },
+        {
+            id: "de3s-1102",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze: «Wie lange hat das Geschäft geöffnet? – ___ acht Uhr.»",
+            options: [
+                "Ab",
+                "In",
+                "Vor",
+                "Bis"
+            ],
+            answer: 3,
+            explain: "السؤال بـ Wie lange? يُجاب عنه بـ bis: bis acht Uhr، أي حتى الثامنة. (ص٣١)"
+        },
+        {
+            id: "de3s-1103",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze: «Ab wann kann Timo die Brille abholen? – ___ acht Uhr.»",
+            options: [
+                "Nach",
+                "Bei",
+                "Ab",
+                "Bis"
+            ],
+            answer: 2,
+            explain: "السؤال بـ Ab wann? يُجاب عنه بـ ab: ab acht Uhr، أي من الثامنة. (ص٣١)"
+        },
+        {
+            id: "de3s-1104",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze höflich: «___ Sie bitte die Brille reparieren?»",
+            options: [
+                "Können",
+                "Könnten",
+                "Konnten",
+                "Kann"
+            ],
+            answer: 1,
+            explain: "صيغة الطلب المهذب مع Sie: Könnten Sie bitte ...? أو Würden Sie bitte ...? (ص٣٢)"
+        },
+        {
+            id: "de3s-1105",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "صعب",
+            text: "Ergänze höflich: «___ du bitte das Fenster aufmachen?»",
+            options: [
+                "Könntest",
+                "Könnten",
+                "Konntest",
+                "Kannst"
+            ],
+            answer: 0,
+            explain: "مع الضمير du: Könntest du bitte das Fenster aufmachen? أو Würdest du ...? (ص٣٢)"
+        },
+        {
+            id: "de3s-1106",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "سهل",
+            text: "Das Gegenteil von «das Licht anmachen» ist:",
+            options: [
+                "das Licht aufmachen",
+                "das Licht zumachen",
+                "das Licht anziehen",
+                "das Licht ausmachen"
+            ],
+            answer: 3,
+            explain: "من مفردات الغرفة: anmachen أي يُشعل، وعكسها ausmachen أي يُطفئ، أما aufmachen/zumachen فللفتح والإغلاق. (ص٣٢)"
+        },
+        {
+            id: "de3s-1107",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze: «Es ist dunkel. ___ Sie bitte das Licht anmachen?»",
+            options: [
+                "Wurden",
+                "Werden",
+                "Würden",
+                "Werdet"
+            ],
+            answer: 2,
+            explain: "الطلب المهذب في صيغة Konjunktiv II: Würden Sie bitte das Licht anmachen? (ص٣٢)"
+        },
+        {
+            id: "de3s-1108",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze: «Was kann ich für Sie tun? – Mein Handy ___ nicht mehr.»",
+            options: [
+                "braucht",
+                "funktioniert",
+                "funktionieren",
+                "repariert"
+            ],
+            answer: 1,
+            explain: "في حوار الخدمة: Mein Handy funktioniert nicht mehr، أي أن الهاتف لم يعد يعمل. (ص٣١)"
+        },
+        {
+            id: "de3s-1109",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze: «Wie lange ___ Sie für die Reparatur?»",
+            options: [
+                "brauchen",
+                "dauert",
+                "kostet",
+                "reparieren"
+            ],
+            answer: 0,
+            explain: "السؤال عن مدة الإصلاح: Wie lange brauchen Sie für die Reparatur? والجواب: Bis morgen. (ص٣١)"
+        },
+        {
+            id: "de3s-1110",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze: «Bis wann können Sie das Handy ___ ?»",
+            options: [
+                "funktionieren",
+                "abholen",
+                "bezahlen",
+                "reparieren"
+            ],
+            answer: 3,
+            explain: "من عبارات الخدمة: Bis wann können Sie das Handy reparieren? أي حتى متى يمكنكم إصلاح الهاتف. (ص٣١)"
+        },
+        {
+            id: "de3s-1111",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "سهل",
+            text: "Eine Nachricht auf dem Anrufbeantworter beginnt mit:",
+            options: [
+                "Mit freundlichen Grüßen",
+                "Betreff:",
+                "Hier spricht ...",
+                "Sehr geehrte Damen und Herren"
+            ],
+            answer: 2,
+            explain: "من عبارات الرسالة على جهاز الرد الآلي: Hier spricht ... أي أنا المتحدث. (ص٣٤)"
+        },
+        {
+            id: "de3s-1112",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "متوسط",
+            text: "Ergänze: «Bitte rufen Sie mich ___ der Nummer 0123 zurück.»",
+            options: [
+                "in",
+                "unter",
+                "bei",
+                "auf"
+            ],
+            answer: 1,
+            explain: "من عبارات الرسالة: Bitte rufen Sie mich zurück unter der Nummer ... أي على الرقم. (ص٣٤)"
+        },
+        {
+            id: "de3s-1113",
+            unit: "الفصل الدراسي الأول",
+            lesson: "Lektion 12: Der Kunde ist König",
+            topic: "Lektion 12",
+            level: "سهل",
+            text: "Beim «Call a Bike» ist das Fahrrad frei, wenn das Licht am Fahrradschloss ___ ist.",
+            options: [
+                "grün",
+                "rot",
+                "gelb",
+                "blau"
+            ],
+            answer: 0,
+            explain: "في نص Call a Bike: Am Fahrradschloss sehen Sie ein Licht. Ist das Licht grün, dann ist das Fahrrad frei. (ص٣٣)"
         }
     ]
 };
