@@ -125,6 +125,7 @@
     --shadow-2: 0 6px 18px rgba(4, 36, 92, 0.08);
     --shadow-3: 0 14px 34px rgba(4, 36, 92, 0.14);
     --head-h: 58px;
+    --tabs-h: 76px;
     --wrap: 1120px;
 }
 
@@ -138,6 +139,10 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: calc(var(--head-h) + 12px);
 }
+
+/* شريط تابات المادة بيلزق تحت الهيدر، فلما الصفحة تنط لعنوان لازم تحسب ارتفاعه كمان،
+   وإلا العنوان بيستخبى تحته. */
+html:has(.bwq-tabsbar) { scroll-padding-top: calc(var(--head-h) + var(--tabs-h) + 8px); }
 
 html,
 body,
