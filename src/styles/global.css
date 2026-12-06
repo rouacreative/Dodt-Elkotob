@@ -2156,5 +2156,6 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 }
 
 /* رقم النسبة جوه دايرة النتيجة: أكبر وأوضح، والعلامة أصغر */
-.ex-ring-t b { font-size: 26px; font-weight: 800; line-height: 1; }
-.ex-ring-t i { font-style: normal; font-size: 15px; font-weight: 700; margin-inline-start: 1px; }
+.ex-ring-t { white-space: nowrap; }
+.ex-ring-t b { font-size: clamp(18px, 2.6vh, 22px); font-weight: 800; line-height: 1; }
+.ex-ring-t i { font-style: normal; font-size: clamp(11px, 1.5vh, 13px); font-weight: 700; margin-inline-start: 1px; }
