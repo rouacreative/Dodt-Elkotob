@@ -41,7 +41,8 @@ export function ar(value: number): string {
 // نص مكتوب بالعربي وفيه جمل لاتينية (إنجليزي/ألماني): كل جملة لاتينية بتتلف في عنصر معزول
 // اتجاهه ltr، فعلامات الترقيم والأقواس بتفضل في مكانها جوه الجملة بدل ما تقفز لطرف السطر.
 const L = 'A-Za-z\\u00C0-\\u024F';
-const LATIN_RUN = new RegExp(`[“"'‘(]*[${L}][${L}0-9'’"“”‘\\-.,;:?!()/& ]*[${L}0-9)"'’”]`, 'g');
+const LATIN_RUN = new RegExp(`[«“"'‘(¿¡]*[${L}0-9][${L}0-9\\s'’\\-.,;:!?«»“”"()/&…%]*`, 'g');
+const TRAIL_OPEN = /[\s(«“"'‘¿¡-]+$/;
 export function fmtMixed(text: string): React.ReactNode {
     if (!ARABIC.test(text)) return text;
     const parts: React.ReactNode[] = [];
@@ -49,9 +50,11 @@ export function fmtMixed(text: string): React.ReactNode {
     LATIN_RUN.lastIndex = 0;
     let m = LATIN_RUN.exec(text);
     while (m !== null) {
+        const run = m[0].replace(TRAIL_OPEN, '');
         if (m.index > last) parts.push(text.slice(last, m.index));
-        parts.push(<bdi key={`l-${m.index}`} dir="ltr" className="bwq-ltr">{m[0]}</bdi>);
-        last = m.index + m[0].length;
+        parts.push(<bdi key={`l-${m.index}`} dir="ltr" className="bwq-ltr">{run}</bdi>);
+        last = m.index + run.length;
+        LATIN_RUN.lastIndex = last;
         m = LATIN_RUN.exec(text);
     }
     if (last < text.length) parts.push(text.slice(last));

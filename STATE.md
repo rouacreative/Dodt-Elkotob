@@ -924,3 +924,4 @@ Every boundary below was read off the paper's own page, not assumed:
 - prep-3 english spec paper 1 registered as p79 (not deployed)
 - top-ups from worker 2: en4 56->69, farm2p 58->62, christ1s 58->61, christ2s 59->62, de3s 59->62, ar2 59->62 (+29, 0 dropped)
 - fam4-t1 45->63 (+18 from worker 6, 0 dropped, lessons mapped to the bank's «الدرس N:» labels)
+- prep-3 french-2 spec paper 1 registered as p80 + subject «اللغة الفرنسية (لغة ثانية)» added to prep-3 (not deployed); fmtMixed now keeps punctuation inside Latin runs
