@@ -17,12 +17,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cómo se llama la vivienda de un edificio con muchos pisos?",
             options: [
-                "un bloque de pisos",
-                "una casa de campo",
                 "un chalé",
+                "una casa de campo",
+                "un bloque de pisos",
                 "una casa de pueblo"
             ],
-            answer: 0,
+            answer: 2,
             page: "10",
             explain: "من أنواع المساكن في الدرس: bloque de pisos أي عمارة سكنية، ومعها casa de pueblo وchalé وcasa de campo."
         },
@@ -34,12 +34,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «Yo ___ en un chalé.»",
             options: [
-                "vivo",
+                "vivimos",
                 "vives",
                 "vive",
-                "vivimos"
+                "vivo"
             ],
-            answer: 0,
+            answer: 3,
             page: "10",
             explain: "مع الضمير yo يكون الفعل vivir هو vivo: Yo vivo en un chalé."
         },
@@ -51,12 +51,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál es el contrario de «luminosa»?",
             options: [
-                "oscura",
-                "grande",
                 "nueva",
+                "grande",
+                "oscura",
                 "tranquila"
             ],
-            answer: 0,
+            answer: 2,
             page: "10",
             explain: "أضداد وصف المسكن في الدرس: luminosa/oscura وgrande/pequeña وantigua/nueva وbonita/fea."
         },
@@ -68,12 +68,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál es el contrario de «antigua»?",
             options: [
-                "nueva",
                 "fea",
+                "nueva",
                 "ruidosa",
                 "pequeña"
             ],
-            answer: 0,
+            answer: 1,
             page: "10",
             explain: "مضاد antigua أي قديمة هو nueva أي جديدة، ومن الأضداد también ruidosa/tranquila."
         },
@@ -119,12 +119,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «La nevera es ___ conservar la comida.»",
             options: [
-                "para",
+                "en",
                 "por",
                 "de",
-                "en"
+                "para"
             ],
-            answer: 0,
+            answer: 3,
             page: "13",
             explain: "للتعبير عن الغرض نستخدم para + مصدر: La nevera es para conservar la comida."
         },
@@ -136,12 +136,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «El libro está ___ lado del sofá.»",
             options: [
-                "al",
                 "del",
+                "al",
                 "el",
                 "a el"
             ],
-            answer: 0,
+            answer: 1,
             page: "14",
             explain: "حرف الجر a مع أداة التعريف el يندمجان في al: al lado del sofá."
         },
@@ -153,12 +153,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «El móvil está delante ___ libro.»",
             options: [
-                "del",
                 "al",
+                "del",
                 "de el",
                 "el"
             ],
-            answer: 0,
+            answer: 1,
             page: "14",
             explain: "حرف الجر de مع el يندمجان في del: delante del libro."
         },
@@ -170,12 +170,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «El dormitorio está ___ el baño y la cocina.»",
             options: [
-                "entre",
                 "encima",
+                "entre",
                 "detrás",
                 "debajo"
             ],
-            answer: 0,
+            answer: 1,
             page: "14",
             explain: "للوقوع بين شيئين نستخدم entre ... y: بين الحمام والمطبخ."
         },
@@ -187,12 +187,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Qué expresión significa «فوق» o «على»؟",
             options: [
-                "encima de",
-                "debajo de",
                 "detrás de",
+                "debajo de",
+                "encima de",
                 "al lado de"
             ],
-            answer: 0,
+            answer: 2,
             page: "15",
             explain: "من ظروف المكان: encima de أي فوق، وdebajo de أي تحت، وdetrás de أي خلف."
         },
@@ -204,12 +204,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Mi casa ___ en el centro.»",
             options: [
-                "está",
-                "es",
                 "tiene",
+                "es",
+                "está",
                 "hay"
             ],
-            answer: 0,
+            answer: 2,
             page: "18",
             explain: "لتحديد موقع البيت نستخدم estar: Mi casa está en el centro، أما الوصف فبـ ser."
         },
@@ -221,12 +221,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué verbo usamos con un adjetivo para describir la casa?",
             options: [
-                "ser",
+                "tener",
                 "estar",
                 "hay",
-                "tener"
+                "ser"
             ],
-            answer: 0,
+            answer: 3,
             page: "18",
             explain: "الوصف يكون بـ ser + صفة مثل Mi casa es grande، والموقع بـ estar + ظرف."
         },
@@ -238,12 +238,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «La lavadora sirve ___ lavar la ropa.»",
             options: [
-                "para",
+                "con",
                 "a",
                 "de",
-                "con"
+                "para"
             ],
-            answer: 0,
+            answer: 3,
             page: "18",
             explain: "للتعبير عن الغرض: sirve para + مصدر، أو es para + مصدر."
         },
@@ -255,12 +255,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «En El Cairo ___ muchos coches.»",
             options: [
-                "hay",
-                "está",
                 "están",
+                "está",
+                "hay",
                 "son"
             ],
-            answer: 0,
+            answer: 2,
             page: "34",
             explain: "للتعبير عن وجود شيء نستخدم hay: En El Cairo hay muchos coches."
         },
@@ -272,12 +272,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Dónde ___ la Ópera de El Cairo?»",
             options: [
-                "está",
                 "hay",
+                "está",
                 "es",
                 "son"
             ],
-            answer: 0,
+            answer: 1,
             page: "34",
             explain: "عند السؤال عن موقع مكان معروف نستخدم estar: ¿Dónde está la Ópera؟"
         },
@@ -289,12 +289,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cómo se dice «مستشفى» en español?",
             options: [
-                "el hospital",
                 "la farmacia",
+                "el hospital",
                 "la gasolinera",
                 "el quiosco"
             ],
-            answer: 0,
+            answer: 1,
             page: "32",
             explain: "من أماكن الحي في الدرس: el hospital وla farmacia وla gasolinera وel quiosco."
         },
@@ -323,12 +323,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Al final de mi calle ___ una gasolinera.»",
             options: [
-                "hay",
                 "está",
+                "hay",
                 "es",
                 "son"
             ],
-            answer: 0,
+            answer: 1,
             page: "32",
             explain: "عند ذكر وجود شيء غير محدد نستخدم hay: hay una gasolinera."
         },
@@ -340,12 +340,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué verbo tiene la primera persona irregular «salgo»?",
             options: [
-                "salir",
                 "conducir",
+                "salir",
                 "ver",
                 "dar"
             ],
-            answer: 0,
+            answer: 1,
             page: "41",
             explain: "أفعال تأخذ g في صيغة yo: salir – salgo، ومعها poner وhacer وtraer."
         },
@@ -357,12 +357,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Yo ___ la verdad.» (ver)",
             options: [
-                "veo",
-                "visto",
                 "ve",
+                "visto",
+                "veo",
                 "voy"
             ],
-            answer: 0,
+            answer: 2,
             page: "41",
             explain: "صيغة yo من ver هي veo، ومن dar هي doy ومن saber هي sé."
         },
@@ -408,12 +408,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Yo ___ el coche de mi padre.» (conducir)",
             options: [
-                "conduzco",
                 "conduco",
+                "conduzco",
                 "conducgo",
                 "conduzho"
             ],
-            answer: 0,
+            answer: 1,
             page: "41",
             explain: "الأفعال المنتهية بـ -cir تغير c إلى zc في صيغة yo: conducir – conduzco."
         },
@@ -476,12 +476,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «En el desierto casi nunca ___.»",
             options: [
-                "llueve",
-                "nieva",
                 "hace viento",
+                "nieva",
+                "llueve",
                 "llover"
             ],
-            answer: 0,
+            answer: 2,
             page: "49",
             explain: "من وصف الطقس: llueve أي تمطر، وnieva أي تثلج، وhace viento أي الجو عاصف."
         },
@@ -510,12 +510,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cuántas estaciones tiene el año?",
             options: [
-                "cuatro",
                 "tres",
+                "cuatro",
                 "cinco",
                 "dos"
             ],
-            answer: 0,
+            answer: 1,
             page: "49",
             explain: "السنة أربعة فصول: primavera وverano وotoño وinvierno."
         },
@@ -527,12 +527,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Voy ___ estudiar español.»",
             options: [
-                "a",
                 "de",
+                "a",
                 "para",
                 "que"
             ],
-            answer: 0,
+            answer: 1,
             page: "50",
             explain: "للتعبير عن خطة مؤكدة نستخدم ir a + مصدر: Voy a estudiar español."
         },
@@ -544,12 +544,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Qué ___ a hacer este fin de semana?» (ir)",
             options: [
-                "vas",
+                "voy",
                 "va",
                 "vais",
-                "voy"
+                "vas"
             ],
-            answer: 0,
+            answer: 3,
             page: "50",
             explain: "السؤال عن الخطة: ¿Qué vas a hacer؟ مع الضمير tú."
         },
@@ -561,12 +561,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Por qué no ___ a la playa?» (ir)",
             options: [
-                "vamos",
-                "vamos a",
                 "ir",
+                "vamos a",
+                "vamos",
                 "vais"
             ],
-            answer: 0,
+            answer: 2,
             page: "50",
             explain: "لاقتراح خطة نستخدم ¿Por qué no + فعل؟ مثل ¿Por qué no vamos a la playa؟"
         },
@@ -595,12 +595,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Nura y Hiba están ___ al lado del mar.» (hablar)",
             options: [
-                "hablando",
                 "hablan",
+                "hablando",
                 "hablado",
                 "hablar"
             ],
-            answer: 0,
+            answer: 1,
             page: "56",
             explain: "صيغة gerundio من hablar هي hablando، وتأتي مع estar للتعبير عن فعل جارٍ."
         },
@@ -646,12 +646,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué estructura expresa igualdad entre dos cosas?",
             options: [
-                "tan + adjetivo + como",
-                "más + adjetivo + que",
                 "menos + adjetivo + que",
+                "más + adjetivo + que",
+                "tan + adjetivo + como",
                 "muy + adjetivo"
             ],
-            answer: 0,
+            answer: 2,
             page: "52",
             explain: "المساواة تكون بـ tan + صفة + como، مثل tan alto como."
         },
@@ -663,12 +663,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «El viaje es ___ interesante y completo.» (valoración positiva)",
             options: [
-                "muy",
-                "mucho",
                 "más",
+                "mucho",
+                "muy",
                 "tan"
             ],
-            answer: 0,
+            answer: 2,
             page: "54",
             explain: "للتقييم نستخدم es + muy/bastante + صفة: El viaje es muy interesante."
         },
@@ -680,12 +680,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo decimos que un viaje está «ni bien ni mal»?",
             options: [
-                "Así, así o regular",
                 "Muy bien",
+                "Así, así o regular",
                 "Muy mal",
                 "Bastante bien"
             ],
-            answer: 0,
+            answer: 1,
             page: "54",
             explain: "للتقييم المتوسط نقول Así, así أو Regular، أما estar + bien/mal فللتقييم الواضح."
         },
@@ -697,12 +697,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «En verano en Luxor hace ___ y no llueve.»",
             options: [
-                "calor",
+                "nieve",
                 "frío",
                 "viento",
-                "nieve"
+                "calor"
             ],
-            answer: 0,
+            answer: 3,
             page: "49",
             explain: "في الصيف الحرارة شديدة: hace calor، وفي الشتاء hace frío."
         },
@@ -714,12 +714,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa el indefinido: «Yo ___ al cine la semana pasada.» (ir)",
             options: [
-                "fui",
-                "voy",
                 "iba",
+                "voy",
+                "fui",
                 "fue"
             ],
-            answer: 0,
+            answer: 2,
             page: "79",
             explain: "صيغة yo من ir في الماضي البسيط هي fui: Yo fui al cine."
         },
@@ -748,12 +748,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Nosotros ___ los deberes ayer.» (hacer)",
             options: [
-                "hicimos",
                 "hacemos",
+                "hicimos",
                 "hacimos",
                 "hicieron"
             ],
-            answer: 0,
+            answer: 1,
             page: "79",
             explain: "hacer شاذ في الماضي: hice, hiciste, hizo, hicimos, hicisteis, hicieron."
         },
@@ -765,12 +765,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ella ___ en Madrid la semana pasada.» (estar)",
             options: [
-                "estuvo",
+                "estuvieron",
                 "está",
                 "estaba",
-                "estuvieron"
+                "estuvo"
             ],
-            answer: 0,
+            answer: 3,
             page: "79",
             explain: "estar شاذ في الماضي: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron."
         },
@@ -799,12 +799,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Anoche me ___ tarde.» (acostarse)",
             options: [
-                "acosté",
-                "acuesto",
                 "acostó",
+                "acuesto",
+                "acosté",
                 "acostaba"
             ],
-            answer: 0,
+            answer: 2,
             page: "73",
             explain: "مع yo في الماضي: me acosté، من عبارات الدرس Anoche me acosté tarde."
         },
@@ -833,12 +833,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cómo se dice «أمس» en español?",
             options: [
-                "ayer",
+                "mañana",
                 "anoche",
                 "hoy",
-                "mañana"
+                "ayer"
             ],
-            answer: 0,
+            answer: 3,
             page: "79",
             explain: "ayer تعني أمس، وanoche تعني الليلة الماضية، وكلتاهما من تعبيرات الماضي."
         },
@@ -850,12 +850,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «El partido ___ una hora.» (durar)",
             options: [
-                "duró",
                 "dura",
+                "duró",
                 "duría",
                 "duraron"
             ],
-            answer: 0,
+            answer: 1,
             page: "74",
             explain: "للتعبير عن مدة شيء انتهى نستخدم durar في الماضي: El partido duró una hora."
         },
@@ -867,12 +867,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿___ fuiste de excursión?» — «A Alejandría.»",
             options: [
-                "Adónde",
-                "Cuándo",
                 "Cómo",
+                "Cuándo",
+                "Adónde",
                 "Quién"
             ],
-            answer: 0,
+            answer: 2,
             page: "79",
             explain: "السؤال عن الجهة يكون بـ ¿Adónde fuiste؟ والإجابة A Alejandría."
         },
@@ -884,12 +884,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Para mostrar interés en lo que nos cuenta otra persona decimos...",
             options: [
-                "¿Ah, sí?",
+                "Da igual.",
                 "¡Qué pena!",
                 "No me importa.",
-                "Da igual."
+                "¿Ah, sí?"
             ],
-            answer: 0,
+            answer: 3,
             page: "79",
             explain: "لإبداء الاهتمام نقول ¿Sí؟ أو ¿Ah, sí؟، وللتفاعل ¡Qué bien! و¡Qué mal!"
         },
@@ -918,12 +918,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Me ___ la cabeza.»",
             options: [
-                "duele",
                 "duelen",
+                "duele",
                 "duele de",
                 "doler"
             ],
-            answer: 0,
+            answer: 1,
             page: "92",
             explain: "عندما يكون العضو مفردًا نستخدم duele: Me duele la cabeza، ومع الجمع duelen."
         },
@@ -935,12 +935,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Me ___ las piernas.»",
             options: [
-                "duelen",
+                "duelos",
                 "duele",
                 "doler",
-                "duelos"
+                "duelen"
             ],
-            answer: 0,
+            answer: 3,
             page: "92",
             explain: "مع العضو في الجمع نستخدم duelen: Me duelen las piernas، على نمط gustar."
         },
@@ -952,12 +952,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Tengo ___ de cabeza.»",
             options: [
-                "dolor",
+                "doler",
                 "duele",
                 "dolores",
-                "doler"
+                "dolor"
             ],
-            answer: 0,
+            answer: 3,
             page: "92",
             explain: "من تعبيرات الشكوى: tener dolor de + عضو، مثل dolor de cabeza."
         },
@@ -986,12 +986,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Estoy muy ___ , necesito dormir.»",
             options: [
-                "cansado",
+                "enfermo",
                 "contento",
                 "triste",
-                "enfermo"
+                "cansado"
             ],
-            answer: 0,
+            answer: 3,
             page: "81",
             explain: "من حالات الجسم والنفس في الدرس: cansado أي متعب، ومعها contento وtriste وenfermo."
         },
@@ -1003,12 +1003,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Said tiene ___ ; el médico dice que es gripe.»",
             options: [
-                "fiebre",
+                "sueño",
                 "hambre",
                 "sed",
-                "sueño"
+                "fiebre"
             ],
-            answer: 0,
+            answer: 3,
             page: "81",
             explain: "من أعراض المرض: tener fiebre أي ارتفاع الحرارة، ومعها dolor وgripe."
         },
@@ -1054,12 +1054,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Imperativo de «subir» para usted:",
             options: [
-                "suba",
+                "subir",
                 "sube",
                 "subió",
-                "subir"
+                "suba"
             ],
-            answer: 0,
+            answer: 3,
             page: "93",
             explain: "صيغة الأمر مع usted للأفعال المنتهية بـ -ir هي -a: suba، ومع tú sube."
         },
@@ -1071,12 +1071,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cómo se dice «الرأس» en español?",
             options: [
-                "la cabeza",
+                "el estómago",
                 "la pierna",
                 "el brazo",
-                "el estómago"
+                "la cabeza"
             ],
-            answer: 0,
+            answer: 3,
             page: "92",
             explain: "من أجزاء الجسم في الدرس: la cabeza وla pierna وel brazo وel estómago."
         },
@@ -1088,12 +1088,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo preguntamos a alguien qué le pasa?",
             options: [
-                "¿Qué te pasa?",
                 "¿Cómo te llamas?",
+                "¿Qué te pasa?",
                 "¿Dónde vives?",
                 "¿Qué haces?"
             ],
-            answer: 0,
+            answer: 1,
             page: "92",
             explain: "للسؤال عن الحالة نستخدم ¿Qué te pasa؟ أو ¿Qué tal estás؟"
         },
@@ -1105,12 +1105,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Está Said?» — «¿De parte de ___?»",
             options: [
-                "quién",
                 "quien",
+                "quién",
                 "qué",
                 "dónde"
             ],
-            answer: 0,
+            answer: 1,
             page: "92",
             explain: "في المكالمات الهاتفية نسأل ¿De parte de quién؟ أي من المتحدث."
         },
@@ -1122,12 +1122,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¡Hola! ¿___ Said?» (المكالمة الهاتفية)",
             options: [
-                "Está",
                 "Es",
+                "Está",
                 "Hay",
                 "Tiene"
             ],
-            answer: 0,
+            answer: 1,
             page: "95",
             explain: "عند طلب شخص في الهاتف: ¿Está Said؟، والإجابة Soy Miguel."
         },
@@ -1139,12 +1139,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa el perfecto: «Yo ___ estudiado español.»",
             options: [
-                "he",
-                "has",
                 "ha",
+                "has",
+                "he",
                 "hemos"
             ],
-            answer: 0,
+            answer: 2,
             page: "96",
             explain: "الماضي التام يتكون من haber + participio: yo he estudiado."
         },
@@ -1173,12 +1173,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ellos ___ salido esta mañana.»",
             options: [
-                "han",
-                "hemos",
                 "habéis",
+                "hemos",
+                "han",
                 "ha"
             ],
-            answer: 0,
+            answer: 2,
             page: "96",
             explain: "مع ellos نستخدم han + participio: han salido."
         },
@@ -1190,12 +1190,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo se forma el pretérito perfecto?",
             options: [
-                "haber en presente + participio",
+                "ir a + infinitivo",
                 "ser + participio",
                 "estar + gerundio",
-                "ir a + infinitivo"
+                "haber en presente + participio"
             ],
-            answer: 0,
+            answer: 3,
             page: "96",
             explain: "الماضي التام = haber في الحاضر + participio، مثل he estudiado."
         },
@@ -1207,12 +1207,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál es el participio de «hacer»?",
             options: [
-                "hecho",
-                "hacido",
                 "hizo",
+                "hacido",
+                "hecho",
                 "haciendo"
             ],
-            answer: 0,
+            answer: 2,
             page: "97",
             explain: "من المشاركات الشاذة في الدرس: hacer – hecho، وdecir – dicho، وver – visto."
         },
@@ -1224,12 +1224,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál es el participio de «ver»?",
             options: [
-                "visto",
-                "vido",
                 "veído",
+                "vido",
+                "visto",
                 "vio"
             ],
-            answer: 0,
+            answer: 2,
             page: "97",
             explain: "ver – visto، ومعه poner – puesto وabrir – abierto وvolver – vuelto."
         },
@@ -1241,12 +1241,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Esta mañana ___ ido al parque.»",
             options: [
-                "he",
+                "estoy",
                 "ha",
                 "soy",
-                "estoy"
+                "he"
             ],
-            answer: 0,
+            answer: 3,
             page: "98",
             explain: "هذا الصباح فترة لم تنتهِ، فنستخدم الماضي التام: Esta mañana he ido al parque."
         },
@@ -1258,12 +1258,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Con qué expresiones se usa el pretérito perfecto?",
             options: [
-                "hoy, esta mañana, este año",
-                "ayer, anoche, la semana pasada",
                 "hace un mes",
+                "ayer, anoche, la semana pasada",
+                "hoy, esta mañana, este año",
                 "en el año pasado"
             ],
-            answer: 0,
+            answer: 2,
             page: "104",
             explain: "الماضي التام يأتي مع فترات لم تنتهِ: hoy, esta mañana, esta semana, este año."
         },
@@ -1275,12 +1275,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Qué tal lo ___ pasado en tu viaje?»",
             options: [
-                "has",
+                "estás",
                 "tienes",
                 "eres",
-                "estás"
+                "has"
             ],
-            answer: 0,
+            answer: 3,
             page: "103",
             explain: "السؤال بصيغة tú يكون ¿Qué tal lo has pasado؟ أي كيف قضيت وقتك."
         },
@@ -1292,12 +1292,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Todavía no ___ hecho los deberes.»",
             options: [
-                "he",
-                "soy",
                 "tengo",
+                "soy",
+                "he",
                 "estoy"
             ],
-            answer: 0,
+            answer: 2,
             page: "99",
             explain: "للتعبير عما لم يحدث بعد: todavía no he hecho، أو aún no he hecho."
         },
@@ -1309,12 +1309,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cómo se dice «هذا الأسبوع» en español?",
             options: [
-                "esta semana",
                 "la semana pasada",
+                "esta semana",
                 "el próximo mes",
                 "hoy"
             ],
-            answer: 0,
+            answer: 1,
             page: "98",
             explain: "esta semana أي هذا الأسبوع، وهي فترة لم تنتهِ تُستخدم مع الماضي التام."
         },
@@ -1326,12 +1326,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Qué habéis ___ hoy en la escuela?» (hacer)",
             options: [
-                "hecho",
+                "haciendo",
                 "hacido",
                 "hicisteis",
-                "haciendo"
+                "hecho"
             ],
-            answer: 0,
+            answer: 3,
             page: "97",
             explain: "من حوار الدرس: ¿Qué habéis hecho hoy en la escuela؟ والجواب hemos visto mucho vocabulario."
         }
