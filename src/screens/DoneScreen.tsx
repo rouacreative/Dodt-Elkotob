@@ -242,7 +242,7 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                         <ScoreRing pct={pct} />
                         <div className="ex-score-txt">
                             <p className="ex-score-label">{timedOut ? 'درجتك على الأسئلة اللي جاوبتها' : (openCount > 0 ? 'درجتك في الأسئلة المصححة آليًا' : 'درجتك')}</p>
-                            <p className="ex-score-big">{ar(earned)} <span>من {ar(total)}</span></p>
+                            <p className="ex-score-big">{earned === 0 ? 'صفر' : ar(earned)} <span>من {ar(total)}</span></p>
                             <p className="ex-score-sub">{right === 0
                                 ? `ما جاوبتش ولا سؤال صح من أصل ${ar(scoredList.length)} سؤال اختيار من متعدد`
                                 : `جاوبت ${ar(right)} صح من أصل ${ar(scoredList.length)} سؤال اختيار من متعدد`}</p>
