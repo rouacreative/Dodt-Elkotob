@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 import { fmt, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
 import { copyText } from '../lib/routes';
+import { loadDraft, saveDraft } from '../lib/drafts';
 
 // ساعة صغيرة في شريط الوقت، عشان الطالب يفرّق بين المؤقت والعداد.
 function ClockIcon() {
@@ -48,6 +49,13 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     const showResult = mode !== 'exam' && picked !== null;
     // سؤال إجابته مش منشورة (مش محسوب في الدرجة): مفيش «صح» نعرضه.
     const unscored = q.answer < 0;
+    // سؤال مقالي: مفيش اختيارات، وبيتصحح يدويًا، والإجابة النموذجية بتظهر لما الطالب يطلبها.
+    const isOpen = q.options.length === 0;
+    const [revealed, setRevealed] = useState(false);
+    useEffect(() => { setRevealed(false); }, [pos]);
+    // إجابة الطالب في السؤال المقالي: بتتحفظ على جهازه هو، ولو التخزين مش متاح بتفضل في الصفحة.
+    const [draft, setDraft] = useState('');
+    useEffect(() => { setDraft(isOpen ? loadDraft(q.id) : ''); }, [pos, isOpen, q.id]);
     const [left, setLeft] = useState(() => (deadline ? Math.max(0, Math.round((deadline - Date.now()) / 1000)) : -1));
     useEffect(() => {
         if (!deadline) return undefined;
@@ -106,6 +114,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             <span className={q.paperKind === 'ours' ? 'ex-chip is-ours' : 'ex-chip is-gov'}>
                                 {q.paperKind === 'ours' ? 'نموذج دودة الكتب' : 'نموذج الوزارة'}
                             </span>
+                            {q.marks ? <span className="ex-chip is-ours">{ar(q.marks)} درجة</span> : null}
                             <span>الإجابة والشرح من دودة الكتب</span>
                         </p>
                         : null}
@@ -126,7 +135,28 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             ? <p className="ex-q" dir={dirOf(q.text)}>{fmt(q.text)}</p>
                             : null}
                     </section>
-                    <div className="ex-opts">
+                    {isOpen
+                        ? <div className="ex-open">
+                            <p className="ex-open-h">سؤال مقالي · بيتصحح يدويًا{q.marks ? ` · ${ar(q.marks)} درجات` : ''}</p>
+                            <textarea
+                                className="ex-write"
+                                value={draft}
+                                onChange={(e) => { setDraft(e.target.value); saveDraft(q.id, e.target.value); }}
+                                placeholder="اكتب إجابتك هنا…"
+                                rows={6}
+                                dir="rtl"
+                            />
+                            <p className="ex-write-note">{draft.trim() ? 'إجابتك محفوظة على جهازك، وهتظهر جنب الإجابة النموذجية في آخر الورقة.' : 'اكتب إجابتك، وهتلاقيها جنب الإجابة النموذجية في آخر الورقة.'}</p>
+                            {revealed
+                                ? <div className="ex-fb is-none">
+                                    <p className="ex-fb-h"><span className="ex-fb-i" aria-hidden="true">!</span>الإجابة النموذجية</p>
+                                    <p className="ex-fb-e" dir={dirOf(q.modelAnswer || '')}>{fmt(q.modelAnswer || '')}</p>
+                                    {q.explain ? <p className="ex-fb-e">{fmt(q.explain)}</p> : null}
+                                    <p className="ex-fb-by">إجابة دودة الكتب</p>
+                                </div>
+                                : <button type="button" className="ex-next" onClick={() => setRevealed(true)}>شوف الإجابة النموذجية</button>}
+                        </div>
+                        : <div className="ex-opts">
                         {q.options.map((option, index) => {
                             const classes = ['ex-opt'];
                             const isChosen = chosen === index;
@@ -150,7 +180,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                                 {isWrong ? <span className="ex-opt-mark" aria-hidden="true">✕</span> : null}
                             </button>;
                         })}
-                    </div>
+                    </div>}
                     {showResult
                         ? <div ref={fbRef} className={`ex-fb${unscored ? ' is-none' : picked === q.answer ? ' is-right' : ' is-wrong'}`}>
                             <p className="ex-fb-h">
@@ -174,7 +204,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         <button
                             type="button"
                             className="ex-next"
-                            disabled={mode !== 'exam' && picked === null}
+                            disabled={mode !== 'exam' && !isOpen && picked === null}
                             onClick={onNext}
                         >{nextLabel}</button>
                     </div>

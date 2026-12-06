@@ -4,10 +4,11 @@ import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
 import { fmt, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
-import { paperMarks, paperMinutes, markingLoaded } from '../lib/quiz';
+import { paperMarks, paperMinutes, markingLoaded, paperPrintedTotal, paperOpenMarks } from '../lib/quiz';
 import type { ModelPaper } from '../data/types';
 import type { Attempt } from '../lib/attempts';
 import { fingerprint, loadAttempts, recordAttempt } from '../lib/attempts';
+import { loadDraft } from '../lib/drafts';
 
 type Status = 'right' | 'wrong' | 'empty' | 'none';
 
@@ -96,11 +97,13 @@ function ReviewItem({ q, chosen, n, sec }: { q: QuizQ; chosen: number | undefine
     const status = statusOf(q, chosen);
     const chosenText = chosen === undefined ? '' : q.options[chosen];
     const rightText = q.answer >= 0 ? q.options[q.answer] : '';
+    // إجابة الطالب في السؤال المقالي محفوظة على جهازه، وبتتعرض جنب الإجابة النموذجية.
+    const draft = q.modelAnswer ? loadDraft(q.id) : '';
     return <article className={`ex-ritem is-${status}`}>
         <header className="ex-ritem-h">
             <span className="ex-ritem-n">{ar(n)}</span>
             {sec ? <span className="ex-ritem-sec">{sec}</span> : null}
-            <span className={`ex-pill is-${status}`}>{STATUS_LABEL[status]}</span>
+            <span className={`ex-pill is-${status}`}>{q.modelAnswer ? 'مقالي' : STATUS_LABEL[status]}</span>
         </header>
         {q.image ? <ZoomFig src={q.image} small /> : null}
         {q.text ? <p className="ex-ritem-q" dir={dirOf(q.text)}>{fmt(q.text)}</p> : null}
@@ -110,7 +113,13 @@ function ReviewItem({ q, chosen, n, sec }: { q: QuizQ; chosen: number | undefine
             <AnswerLine kind="right" label="الصح" text={rightText} />
         </> : null}
         {status === 'empty' ? <AnswerLine kind="right" label="الصح" text={rightText} /> : null}
-        {status === 'none' ? <p className="ex-ans is-none"><span className="ex-ans-l">الإجابة مش منشورة عندنا</span></p> : null}
+        {status === 'none' && !q.modelAnswer ? <p className="ex-ans is-none"><span className="ex-ans-l">الإجابة مش منشورة عندنا</span></p> : null}
+        {q.modelAnswer
+            ? <>
+                <div className="ex-why is-mine"><span className="ex-why-l">إجابتك</span>{draft.trim() ? fmt(draft) : 'مكتبتش إجابة في السؤال ده'}</div>
+                <div className="ex-why"><span className="ex-why-l">الإجابة النموذجية</span>{fmt(q.modelAnswer)}</div>
+            </>
+            : null}
         {q.explain ? <p className="ex-why"><span className="ex-why-l">الشرح</span>{fmt(q.explain)}</p> : null}
         {q.paperKind
             ? <p className="ex-by">إجابة دودة الكتب{q.scored === false ? ' · السؤال ده مش محسوب في الدرجة' : ''}</p>
@@ -190,6 +199,10 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
     const declaredMinutes = paper && paper.minutes ? `${ar(paper.minutes)} دقيقة` : `${ar(minutes)} دقيقة`;
     const minutesNote = paper && paper.minutes ? 'من ترويسة الورقة' : 'مؤقت الموقع، الورقة مش مذكورة فيها مدة';
     const unscoredCount = queue.length - scoredList.length;
+    const openList = queue.filter((q) => q.scored === false);
+    const openCount = openList.length;
+    const openMarks = paper ? paperOpenMarks(paper) : openList.reduce((sum, q) => sum + (q.marks || 0), 0);
+    const printedTotal = paper ? paperPrintedTotal(paper) : total;
     const marking = paper ? markingLoaded(paper) : true;
     return <PageShell>
         <div className="bwq-shell bwq-exam">
@@ -203,9 +216,12 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                     ? <section className="ex-score">
                         <ScoreRing pct={pct} />
                         <div className="ex-score-txt">
-                            <p className="ex-score-label">درجتك</p>
+                            <p className="ex-score-label">{openCount > 0 ? 'درجتك في الأسئلة المصححة آليًا' : 'درجتك'}</p>
                             <p className="ex-score-big">{ar(earned)} <span>من {ar(total)}</span></p>
-                            <p className="ex-score-sub">جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال</p>
+                            <p className="ex-score-sub">جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال اختيار من متعدد</p>
+                            {openCount > 0
+                                ? <p className="ex-score-sub">وفيه {ar(openCount)} سؤالًا مقاليًا ({ar(openMarks)} درجة) بيتصحح يدويًا، وإجمالي الورقة {ar(printedTotal)} درجة</p>
+                                : null}
                         </div>
                     </section>
                     : <section className="ex-score is-unloaded">
@@ -222,10 +238,17 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                 <div className="ex-facts">
                     <p><span>الزمن</span><b>{declaredMinutes}</b><em>{minutesNote}</em></p>
                     {paper && paper.sections && paper.sections.length
-                        ? <p><span>{paper.sections.some((sec) => sec.marks) ? 'توزيع الدرجات' : 'أقسام الورقة'}</span><b>{paper.sections.map((sec) => sec.marks ? `${sec.title} (${ar(sec.marks)} لكل سؤال)` : sec.title).join(' · ')}</b></p>
+                        ? <p><span>{paper.sections.some((sec) => sec.marks) ? 'توزيع الدرجات' : 'أقسام الورقة'}</span><b>{paper.sections.map((sec) => {
+                            const secMarks = queue.filter((q) => q.section === sec.title).reduce((sum, q) => sum + (q.marks || 0), 0);
+                            const shown = secMarks > 0 ? secMarks : (sec.marks || 0);
+                            return shown > 0 ? `${sec.title} (${ar(shown)} درجة)` : sec.title;
+                        }).join(' · ')}</b></p>
+                        : null}
+                    {openCount > 0
+                        ? <p><span>إجمالي الورقة</span><b>{ar(printedTotal)} درجة</b><em>{ar(scoredList.length)} سؤال اختيار من متعدد ({ar(total)} درجة) + {ar(openCount)} سؤالًا مقاليًا ({ar(openMarks)} درجة)</em></p>
                         : null}
                     {unscoredCount > 0
-                        ? <p><span>مش محسوب</span><b>{ar(unscoredCount)} سؤال</b><em>إجابته مش منشورة، فمش داخل في الدرجة</em></p>
+                        ? <p><span>مش محسوب</span><b>{ar(unscoredCount)} سؤال</b><em>{openCount > 0 ? 'أسئلة مقالية بتتصحح يدويًا، والإجابة النموذجية معروضة لكل سؤال' : 'إجابته مش منشورة، فمش داخل في الدرجة'}</em></p>
                         : null}
                 </div>
                 {paper && paper.note

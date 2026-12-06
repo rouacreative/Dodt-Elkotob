@@ -2,7 +2,7 @@ import type { Bank, Question, ModelPaper } from '../data/types';
 import { PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
 
 // سؤال جاي من نموذج وزارة: نص السؤال للوزارة، والإجابة والشرح من دودة الكتب.
-export type QuizQ = Question & { passage?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours'; n?: number };
+export type QuizQ = Question & { passage?: string; passageId?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours'; n?: number; modelAnswer?: string };
 
 export const EXAM_SIZE = 10;
 // امتحان الدرس بياخد أسئلة الدرس كلها لحد ٢٠ سؤال، والوقت دقيقة لكل سؤال.
@@ -46,6 +46,12 @@ export function scrollToId(id: string) {
 }
 
 export function paperQuestions(paper: ModelPaper, images: Record<string, string>): QuizQ[] {
+    // القطعة بتتطبع مرة واحدة مع أول سؤال في مجموعتها، وباقي المجموعة بيحمل معرّفها بس،
+    // فبنجمع النصوص الأول عشان كل سؤال في المجموعة يلاقي قطعته.
+    const passageById: Record<string, string> = {};
+    paper.questions.forEach((q) => {
+        if (q.passageId && q.passage) passageById[q.passageId] = q.passage;
+    });
     // المعرّف بيتاخد من ترتيب السؤال في الورقة مش من رقمه المطبوع، لأن الأوراق المجمعة
     // بترقّم من جديد داخل كل مادة وده كان بيكرّر نفس المعرّف.
     return paper.questions.map((q, i) => ({
@@ -56,9 +62,11 @@ export function paperQuestions(paper: ModelPaper, images: Record<string, string>
         options: q.options,
         answer: q.answer === null ? -1 : q.answer,
         explain: q.why,
-        passage: q.passage || undefined,
+        passage: q.passage || (q.passageId ? passageById[q.passageId] : undefined) || undefined,
+        passageId: q.passageId || undefined,
         scored: q.scored,
-        marks: q.scored === false ? 0 : (q.marks === undefined ? 1 : q.marks),
+        modelAnswer: q.modelAnswer || undefined,
+        marks: q.marks === undefined ? (q.scored === false ? 0 : 1) : q.marks,
         paperKind: paper.kind || 'ministry',
         section: q.section,
         image: q.image ? images[q.image] : undefined,
@@ -77,6 +85,18 @@ export function markingLoaded(paper: ModelPaper): boolean {
     const hasTwoMarkSection = (paper.sections || []).some((sec) => (sec.marks || 0) > 1);
     if (!hasTwoMarkSection) return true;
     return paper.questions.every((q) => q.scored === false || typeof q.marks === 'number');
+}
+
+// إجمالي درجات الورقة المطبوع في ترويسة أقسامها (زي ٤٠ درجة).
+export function paperPrintedTotal(paper: ModelPaper): number {
+    const fromSections = (paper.sections || []).reduce((sum, sec) => sum + (sec.marks || 0), 0);
+    if (fromSections > 0) return fromSections;
+    return paper.questions.reduce((sum, q) => sum + (q.marks || 0), 0);
+}
+
+// درجات الأسئلة المقالية اللي بتتصحح يدويًا.
+export function paperOpenMarks(paper: ModelPaper): number {
+    return paper.questions.reduce((sum, q) => sum + (q.scored === false ? (q.marks || 0) : 0), 0);
 }
 
 export function paperMinutes(paper: ModelPaper): number {

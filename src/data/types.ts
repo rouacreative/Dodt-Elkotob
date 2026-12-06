@@ -32,6 +32,13 @@ export type ModelQuestion = {
     why: string;
     passage?: string | null;
     scored: boolean;
+    // نوع السؤال كما هو مطبوع في الورقة (اختيار من متعدد / مقالي)، ومستواه
+    type?: string | null;
+    level?: string | null;
+    // إجابة نموذجية للسؤال المقالي: بتتعرض للطالب ومابتتحسبش في الدرجة الآلية
+    modelAnswer?: string | null;
+    // معرّف القطعة اللي السؤال تابع لها: أول سؤال في المجموعة بيحمل النص، والباقي بيحمل المعرّف بس
+    passageId?: string | null;
     // درجة السؤال في الورقة، وبتتحسب من توزيع درجات القسم لما يكون مذكور
     marks?: number;
     section?: string;
