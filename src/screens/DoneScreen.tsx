@@ -228,15 +228,17 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                         <p className="ex-timeup-h">خلص وقت الورقة</p>
                         <p className="ex-timeup-b">
                             {reached === 0
-                                ? `ماوصلتش ولا سؤال من ${ar(queue.length)}`
-                                : `وصلت لـ${ar(reached)} سؤال من ${ar(queue.length)}`}
-                            {missed.length > 0
-                                ? (missedContiguous
-                                    ? (missedFrom === 1
-                                        ? <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش، من أول سؤال لسؤال {ar(missedTo)}.</>
-                                        : <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش، من سؤال {ar(missedFrom)} لسؤال {ar(missedTo)}.</>)
-                                    : <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش.</>)
-                                : <>، ووصلت لكل الأسئلة.</>}
+                                ? <>{`ماوصلتش ولا سؤال من ${ar(queue.length)}`}{missedContiguous && missedFrom === 1 ? `، من أول سؤال لسؤال ${ar(missedTo)}` : ''}.</>
+                                : <>
+                                    {`وصلت لـ${ar(reached)} سؤال من ${ar(queue.length)}`}
+                                    {missed.length > 0
+                                        ? (missedContiguous
+                                            ? (missedFrom === 1
+                                                ? <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش، من أول سؤال لسؤال {ar(missedTo)}.</>
+                                                : <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش، من سؤال {ar(missedFrom)} لسؤال {ar(missedTo)}.</>)
+                                            : <>، وفيه {ar(missed.length)} سؤال ماوصلتلهمش.</>)
+                                        : <>، ووصلت لكل الأسئلة.</>}
+                                </>}
                         </p>
                         <p className="ex-timeup-b">الأسئلة اللي ماوصلتهاش محسوبة صفر، فالدرجة اللي تحت درجة على اللي جاوبته — مش نتيجتك النهائية في الورقة.</p>
                     </section>
