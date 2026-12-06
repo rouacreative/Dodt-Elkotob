@@ -30,6 +30,8 @@ export function App() {
     const [bankId, setBankId] = useState('');
     const [lesson, setLesson] = useState<string | null>(null);
     const [deadline, setDeadline] = useState<number | undefined>(undefined);
+    // مدة المحاولة الحالية بالدقايق، عشان «حل تاني» يرجع نفس المدة بالظبط.
+    const [spanMin, setSpanMin] = useState(10);
     const [mode, setMode] = useState<Mode>('study');
     const [paperId, setPaperId] = useState('');
     const [queue, setQueue] = useState<QuizQ[]>([]);
@@ -92,10 +94,23 @@ export function App() {
         // امتحان الدرس مش أقل من ٥ دقايق، عشان درس بسؤال واحد ميبقاش دقيقة واحدة.
         const span = lessonExam ? Math.max(size || 0, LESSON_EXAM_MINUTES) : minutes;
         setQueue(prepare(pool, size));
+        setSpanMin(span);
         setDeadline(nextMode === 'exam' ? Date.now() + span * 60 * 1000 : undefined);
         setAnswers({});
         setPos(0);
         setPicked(null);
+        go('quiz');
+    };
+
+    // «حل تاني» بيعيد نفس المحاولة: نفس الأسئلة بنفس الترتيب ونفس ترتيب الاختيارات،
+    // عشان المقارنة في شاشة النتيجة تبقى مقارنة عادلة. مجموعة أسئلة مختلفة بتيجي
+    // من درس أو نموذج مختلف، مش من إعادة الحل.
+    const retrySameSet = () => {
+        if (!queue.length) return;
+        setAnswers({});
+        setPos(0);
+        setPicked(null);
+        setDeadline(mode === 'study' ? undefined : Date.now() + spanMin * 60 * 1000);
         go('quiz');
     };
 
@@ -107,6 +122,7 @@ export function App() {
         setPaperId(paper.id);
         setMode('paper');
         setQueue(paperQuestions(paper, MODEL_IMAGES));
+        setSpanMin(paperMinutes(paper));
         setDeadline(Date.now() + paperMinutes(paper) * 60 * 1000);
         setAnswers({});
         setPos(0);
@@ -250,7 +266,7 @@ export function App() {
             paper={paper}
             onHome={goHome}
             onBack={() => go('subject')}
-            onRetry={() => startPaper(paperId)}
+            onRetry={retrySameSet}
         />;
     }
 
@@ -261,7 +277,7 @@ export function App() {
             examKey={mode === 'exam' ? `${bankId}|${lesson ?? 'all'}` : undefined}
             onHome={goHome}
             onBack={() => go('subject')}
-            onRetry={() => start(mode === 'exam' ? 'exam' : 'study', bankId, lesson)}
+            onRetry={retrySameSet}
         />;
     }
 
