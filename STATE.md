@@ -928,3 +928,4 @@ Every boundary below was read off the paper's own page, not assumed:
 - soc1p-t1 45->77 (+32: l1 8, l2 8, l3 8, u2l1 8; 0 dropped, no mapping needed)
 - soc1p-t1 77->93 (+16: u3l1 8, u2l2 8; 0 dropped)
 - prep-3 islamic religion spec paper 1 registered as p81 (not deployed)
+- it3s-t1 62->79 (+17 unit 1 v2; 0 dropped)

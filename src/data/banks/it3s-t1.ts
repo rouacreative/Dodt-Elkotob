@@ -1000,6 +1000,278 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "الفعل المتبادل مع noi يأخذ ci: (noi) ci vediamo alle sei. (ص٨٧)"
+        },
+        {
+            id: "it3s-2031",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "سهل",
+            text: "Completa al futuro semplice: «Sabato noi ___ (pulire) il bosco vicino alla scuola.»",
+            options: [
+                "puliremo",
+                "puliremmo",
+                "pulivamo",
+                "pulimmo"
+            ],
+            answer: 0,
+            explain: "أفعال -ire في المستقبل: pulirò, pulirai, puliremo، و pulire من المجموعة الثالثة. (ص٨٤)"
+        },
+        {
+            id: "it3s-2032",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa al futuro semplice: «Io ___ (cercare) un altro gruppo musicale.»",
+            options: [
+                "cercerò",
+                "cercherei",
+                "cercavo",
+                "cercherò"
+            ],
+            answer: 3,
+            explain: "أفعال -care تأخذ h بين الجذر والنهاية حتى يبقى صوت الكاف صلبًا: cercherò, cercherai, cercherà. (ص٨٤)"
+        },
+        {
+            id: "it3s-2033",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa al futuro semplice: «Tu ___ (mangiare) solo cibi biologici.»",
+            options: [
+                "mangeresti",
+                "mangiavi",
+                "mangerai",
+                "mangierai"
+            ],
+            answer: 2,
+            explain: "أفعال -giare تفقد الـ i قبل النهاية: mangerò, mangerai, mangerà. (ص٨٤)"
+        },
+        {
+            id: "it3s-2034",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa al futuro semplice: «Loro ___ (venire) alla festa di fine anno.»",
+            options: [
+                "vennero",
+                "verranno",
+                "venirebbero",
+                "venivano"
+            ],
+            answer: 1,
+            explain: "venire شاذ في المستقبل: verrò, verrai, verrà, verremo, verrete, verranno. (ص٨٤)"
+        },
+        {
+            id: "it3s-2035",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Completa al futuro semplice: «Io ___ (tenere) il dizionario nello zaino.»",
+            options: [
+                "terrò",
+                "tenerò",
+                "terrei",
+                "tenevo"
+            ],
+            answer: 0,
+            explain: "tenere شاذ: terrò, terrai, terrà، بجذر terr. (ص٨٤)"
+        },
+        {
+            id: "it3s-2036",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "«Domenica non pioverà.» Questo uso del futuro esprime:",
+            options: [
+                "una promessa",
+                "un ordine",
+                "un periodo ipotetico",
+                "una previsione"
+            ],
+            answer: 3,
+            explain: "من استخدامات المستقبل: التوقع (previsione)، ومثاله Domenica non pioverà. (ص٨٥)"
+        },
+        {
+            id: "it3s-2037",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Tra le attività che, secondo pagina 7, si possono svolgere a scuola, quale di queste NON è elencata?",
+            options: [
+                "organizzare una mostra",
+                "fare lezioni di cucina",
+                "scrivere un libro",
+                "cantare in un concorso"
+            ],
+            answer: 2,
+            explain: "الأنشطة المذكورة في ص٧: دروس القيادة، الغناء في مسابقة، تنظيم معرض، حماية البيئة، التوأمة مع مدرسة أخرى، دروس الطبخ. (ص٧)"
+        },
+        {
+            id: "it3s-2038",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Nell'unità, «fare il gemellaggio con un'altra scuola» significa:",
+            options: [
+                "vendere i libri usati",
+                "collaborare con una scuola di un altro paese",
+                "preparare una mostra nella palestra",
+                "seguire lezioni di guida"
+            ],
+            answer: 1,
+            explain: "الصورة والتعليق في ص٧ يربطان fare il gemellaggio بالتعاون مع مدرسة أخرى. (ص٧)"
+        },
+        {
+            id: "it3s-2039",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Secondo la pagina «in questa unità», gli studenti imparano a:",
+            options: [
+                "fare progetti, previsioni, promesse e ipotesi",
+                "scrivere una lettera formale al preside",
+                "descrivere la propria famiglia",
+                "raccontare una gita al mare"
+            ],
+            answer: 0,
+            explain: "صفحة ٧ تقول: impariamo a fare progetti, previsioni, promesse e ipotesi, a parlare dei segni zodiacali. (ص٧)"
+        },
+        {
+            id: "it3s-2040",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Nel dialogo, di che cosa parla il prof come prima lezione dell'anno?",
+            options: [
+                "della gita di fine anno",
+                "degli esami di maggio",
+                "della biblioteca della scuola",
+                "dei progetti extracurricolari"
+            ],
+            answer: 3,
+            explain: "أول جملة للأستاذ في ص٨: «oggi, come prima lezione, parleremo dei progetti extracurricolari che organizzeremo quest'anno». (ص٨)"
+        },
+        {
+            id: "it3s-2041",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Nel dialogo, la scuola quest'anno parteciperà a:",
+            options: [
+                "un corso di cucina per genitori",
+                "una mostra di libri usati",
+                "un gemellaggio con una scuola straniera",
+                "un campionato di calcio tra classi"
+            ],
+            answer: 2,
+            explain: "الأستاذ في ص٨: «quest'anno la nostra scuola parteciperà ai seguenti progetti: il gemellaggio con una scuola straniera...». (ص٨)"
+        },
+        {
+            id: "it3s-2042",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "سهل",
+            text: "Nel dialogo, quando si terrà la gara finale del concorso musicale?",
+            options: [
+                "a dicembre",
+                "a maggio",
+                "a settembre",
+                "a giugno"
+            ],
+            answer: 1,
+            explain: "الأستاذ يقول: «Alla gara finale, a maggio, ogni gruppo canterà una canzone!» (ص٨)"
+        },
+        {
+            id: "it3s-2043",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Nel dialogo, che cosa farà ogni gruppo alla gara finale?",
+            options: [
+                "canterà una canzone",
+                "suonerà un brano classico",
+                "presenterà una mostra",
+                "leggerà una poesia"
+            ],
+            answer: 0,
+            explain: "الأستاذ في ص٨: «Alla gara finale, a maggio, ogni gruppo canterà una canzone!» (ص٨)"
+        },
+        {
+            id: "it3s-2044",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "سهل",
+            text: "Nel dialogo, che cosa farà Dino nel gruppo musicale?",
+            options: [
+                "canterà una canzone",
+                "suonerà la chitarra",
+                "sceglierà il gruppo",
+                "sarà il manager del gruppo"
+            ],
+            answer: 3,
+            explain: "دينو يقول: «io sarò il manager del gruppo quindi potete stare tranquilli: vinceremo noi!» (ص٨)"
+        },
+        {
+            id: "it3s-2045",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Nel dialogo, il progetto di educazione ambientale prevede di:",
+            options: [
+                "cantare in un concorso tra le scuole",
+                "fare lezioni di cucina a scuola",
+                "pulire un bosco vicino a casa di una studentessa",
+                "organizzare una mostra di fotografia"
+            ],
+            answer: 2,
+            explain: "أحد الطلاب يقول عن مشروع التربية البيئية: «Potremo pulire un bosco! Magari quello vicino a casa mia». (ص٨)"
+        },
+        {
+            id: "it3s-2046",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "Nel dialogo, il concorso musicale è organizzato:",
+            options: [
+                "tra i professori di musica",
+                "tra le scuole della città",
+                "tra le classi della stessa scuola",
+                "tra scuole di paesi diversi"
+            ],
+            answer: 1,
+            explain: "الأستاذ في ص٨ يتحدث عن «un concorso musicale tra le scuole della città». (ص٨)"
+        },
+        {
+            id: "it3s-2047",
+            unit: "Unità 1: Progetti... extrascolastici",
+            lesson: "Unità 1: Progetti... extrascolastici",
+            topic: "Unità 1",
+            level: "متوسط",
+            text: "A pagina 12, l'immagine del tablet con la rivista illustra:",
+            options: [
+                "non dover portare tanti libri",
+                "studiare in modo divertente",
+                "parlare una sola lingua",
+                "vivere sulla Luna"
+            ],
+            answer: 0,
+            explain: "التعليق رقم ٦ في ص١٢: «...non dover portare tanti libri» بجانب صورة التابلت. (ص١٢)"
         }
     ]
 };
