@@ -4,6 +4,8 @@ export type Question = {
     id: string;
     unit?: string;
     lesson: string;
+    // الاسم الرسمي للدرس كما هو مطبوع في كتاب الوزارة؛ الاسم اللي فوق بيفضل مفتاح الروابط
+    officialLesson?: string;
     topic?: string;
     level?: 'سهل' | 'متوسط' | 'صعب';
     text: string;
@@ -20,7 +22,16 @@ export type Bank = {
     term: string;
     unit: string;
     note: string;
+    // جدول أسماء الدروس الرسمية على مستوى البنك (بيمشي على الوحدة + اسم الدرس المخزن)
+    lessons?: BankLesson[];
     questions: Question[];
+};
+
+export type BankLesson = {
+    unit: string;
+    lesson: string;
+    official?: string;
+    page?: string;
 };
 
 export type ModelQuestion = {

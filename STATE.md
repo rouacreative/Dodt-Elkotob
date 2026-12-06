@@ -931,3 +931,5 @@ Every boundary below was read off the paper's own page, not assumed:
 - it3s-t1 62->79 (+17 unit 1 v2; 0 dropped)
 - it3s-t1 79->96 (+17 unit 2; 0 dropped)
 - it3s-t1 96->147 (+51: unita 3,4,5; 0 dropped)
+- soc1p-t1 93->144 (+51: u3l2 25, u3l3 26; 0 dropped)
+- soc1p-t1 144->203 (+59); ict3s-t1 74->107 (+33, 1 exact duplicate dropped: ict3su1-975); official lesson table added to soc1p-t1 + empty row for the missing book lesson

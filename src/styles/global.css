@@ -2124,3 +2124,13 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 .ex-secs li { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; font-size: 12px; line-height: 1.6; color: var(--k-ink); padding: 4px 0; border-top: 1px dashed var(--k-line); }
 .ex-secs-t { flex: 1 1 auto; font-weight: 600; text-align: start; }
 .ex-secs-m { flex: 0 0 auto; font-weight: 700; color: #4c5c7d; white-space: nowrap; }
+
+.bwq-lesson.is-empty {
+    background: transparent;
+    border-style: dashed;
+    box-shadow: none;
+}
+
+.bwq-lesson.is-empty .bwq-lesson-name {
+    color: #6b7280;
+}

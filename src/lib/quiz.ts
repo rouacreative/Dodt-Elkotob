@@ -106,7 +106,7 @@ export function paperMinutes(paper: ModelPaper): number {
 }
 
 // كل سؤال بينتمي لوحدة ودرس، والدرس هو أصغر وحدة يذاكرها الطفل.
-export type LessonItem = { key: string; lesson: string; count: number };
+export type LessonItem = { key: string; lesson: string; official?: string; page?: string; count: number };
 export type LessonGroup = { unit: string; lessons: LessonItem[] };
 
 export function lessonKey(q: Question): string {
@@ -116,6 +116,8 @@ export function lessonKey(q: Question): string {
 export function groupLessons(bank: Bank): LessonGroup[] {
     const groups: LessonGroup[] = [];
     const index: Record<string, LessonGroup> = {};
+    const table = bank.lessons || [];
+    const officialOf = (unit: string, lesson: string) => table.filter((l) => l.unit === unit && l.lesson === lesson)[0];
     bank.questions.forEach((q) => {
         const unit = q.unit || bank.unit;
         const key = lessonKey({ ...q, unit } as Question);
@@ -125,7 +127,23 @@ export function groupLessons(bank: Bank): LessonGroup[] {
         }
         const found = index[unit].lessons.filter((l) => l.key === key)[0];
         if (found) found.count += 1;
-        else index[unit].lessons.push({ key, lesson: q.lesson, count: 1 });
+        else {
+            const row = officialOf(unit, q.lesson);
+            index[unit].lessons.push({
+                key,
+                lesson: q.lesson,
+                official: q.officialLesson || (row && row.official) || undefined,
+                page: row && row.page,
+                count: 1,
+            });
+        }
+    });
+    // دروس موجودة في الكتاب ومفيش عليها أسئلة بعد: بتظهر بسطر فاضي بدل ما تختفي
+    table.forEach((row) => {
+        const key = `${row.unit}||${row.lesson}`;
+        const group = index[row.unit] || (index[row.unit] = { unit: row.unit, lessons: [] }, groups.push(index[row.unit]), index[row.unit]);
+        if (group.lessons.filter((l) => l.key === key).length) return;
+        group.lessons.push({ key, lesson: row.lesson, official: row.official, page: row.page, count: 0 });
     });
     return groups;
 }

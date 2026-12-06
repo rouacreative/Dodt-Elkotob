@@ -126,13 +126,17 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                             <span className="bwq-sec-n">{ar(group.lessons.length)} درس</span>
                         </div>
                         <div className="bwq-lessons">
-                            {group.lessons.map((item) => <div className="bwq-lesson" key={item.key}>
-                                <div className="bwq-lesson-name">{item.lesson}</div>
+                            {group.lessons.map((item) => <div className={`bwq-lesson${item.count ? '' : ' is-empty'}`} key={item.key}>
+                                <div className="bwq-lesson-name">{item.official || item.lesson}</div>
                                 <div className="bwq-lesson-row">
-                                    <span className="bwq-chipx is-solid">{ar(item.count)} سؤال</span>
-                                    <button type="button" className="bwq-mini" onClick={() => onStudy(item.key)}>ذاكر</button>
-                                    <button type="button" className="bwq-mini is-alt" onClick={() => onExam(item.key)}>امتحان {ar(Math.min(LESSON_EXAM_SIZE, item.count))}</button>
-                                    <button type="button" className="bwq-mini is-link" aria-label={`انسخ رابط ${item.lesson}`} onClick={() => copyLesson(item.key)}>رابط</button>
+                                    {item.count
+                                        ? <>
+                                            <span className="bwq-chipx is-solid">{ar(item.count)} سؤال</span>
+                                            <button type="button" className="bwq-mini" onClick={() => onStudy(item.key)}>ذاكر</button>
+                                            <button type="button" className="bwq-mini is-alt" onClick={() => onExam(item.key)}>امتحان {ar(Math.min(LESSON_EXAM_SIZE, item.count))}</button>
+                                            <button type="button" className="bwq-mini is-link" aria-label={`انسخ رابط ${item.lesson}`} onClick={() => copyLesson(item.key)}>رابط</button>
+                                        </>
+                                        : <span className="bwq-chipx">الأسئلة قريبًا</span>}
                                 </div>
                             </div>)}
                         </div>

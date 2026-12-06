@@ -2360,6 +2360,278 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "في ص٣٩: esprimere un parere ← la ... molto / secondo me, è... / penso che sia... / credo che sia... (ص٣٩)"
+        },
+        {
+            id: "it3s-2116",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa con l'ausiliare e il riflessivo: «Io ___ preparato in tempo.»",
+            options: [
+                "mi sono",
+                "si è",
+                "mi ho",
+                "sono mi"
+            ],
+            answer: 0,
+            explain: "في الأزمنة المركبة الفعل الانعكاسي يأخذ essere: io mi sono preparato in tempo. (ص٤٢)"
+        },
+        {
+            id: "it3s-2117",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Giorgia ___ sentita male.»",
+            options: [
+                "si ha",
+                "mi sono",
+                "si sono",
+                "si è"
+            ],
+            answer: 3,
+            explain: "Giorgia (مفرد غائب) ← si è sentita male. (ص٤٢)"
+        },
+        {
+            id: "it3s-2118",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Voi ___ fermati a Piazza Navona?»",
+            options: [
+                "si sono",
+                "ci siamo",
+                "vi siete",
+                "vi avete"
+            ],
+            answer: 2,
+            explain: "Voi ← vi siete fermati a Piazza Navona? (ص٤٢)"
+        },
+        {
+            id: "it3s-2119",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Trasforma come nel modello: «Mi devo fermare per un attimo» →",
+            options: [
+                "Fermarmi devo per un attimo.",
+                "Devo fermarmi per un attimo.",
+                "Devo mi fermare per un attimo.",
+                "Mi devo fermarmi per un attimo."
+            ],
+            answer: 1,
+            explain: "مع الأفعال المودالية الضمير إما قبل الفعل المودالي أو في آخر المصدر: Mi devo fermare = Devo fermarmi. (ص٤٤)"
+        },
+        {
+            id: "it3s-2120",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Completa: «Possiamo ___ stasera?» (vederci)",
+            options: [
+                "vederci",
+                "ci vedere",
+                "vederci noi",
+                "vedere ci"
+            ],
+            answer: 0,
+            explain: "Possiamo vederci stasera? — الضمير في آخر المصدر. (ص٤٤)"
+        },
+        {
+            id: "it3s-2121",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Trasforma al passato prossimo come nel modello: «Ci vediamo molto spesso. (anche ieri)» →",
+            options: [
+                "Ci abbiamo visto anche ieri.",
+                "Ci vediamo anche ieri.",
+                "Ci siamo veduti anche ieri spesso.",
+                "Ci siamo visti anche ieri."
+            ],
+            answer: 3,
+            explain: "من تمرين ص٤٢: Ci vediamo molto spesso. (anche ieri) ↔ Ci siamo visti anche ieri. (ص٤٢)"
+        },
+        {
+            id: "it3s-2122",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Nel dialogo, da quale negozio cominciano le ragazze?",
+            options: [
+                "da Stefanel",
+                "da Zara",
+                "da GEOX",
+                "da Nike"
+            ],
+            answer: 2,
+            explain: "في ص٤١: «Da dove cominciamo?» — «Da GEOX. Andiamo». (ص٤١)"
+        },
+        {
+            id: "it3s-2123",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Nel dialogo, quanto costano le scarpe prima dello sconto?",
+            options: [
+                "29 euro",
+                "59 euro",
+                "50 euro",
+                "79 euro"
+            ],
+            answer: 1,
+            explain: "في ص٤١: «Costano 59 euro, ma c'è un 15% di sconto». (ص٤١)"
+        },
+        {
+            id: "it3s-2124",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Nel dialogo, qual è il prezzo delle scarpe dopo lo sconto?",
+            options: [
+                "50 euro e 19 centesimi",
+                "59 euro e 15 centesimi",
+                "45 euro",
+                "36 euro"
+            ],
+            answer: 0,
+            explain: "في ص٤١: «quindi... 50 e 19 centesimi... 50». (ص٤١)"
+        },
+        {
+            id: "it3s-2125",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Nel dialogo, che numero di scarpe porta una delle ragazze?",
+            options: [
+                "il 38",
+                "il 39",
+                "il 35",
+                "il 36"
+            ],
+            answer: 3,
+            explain: "في ص٤١: «Certo, che numero porti?» — «Il 36». (ص٤١)"
+        },
+        {
+            id: "it3s-2126",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Nel dialogo, in quali colori c'è la maglietta?",
+            options: [
+                "in rosso e verde",
+                "in rosa e giallo",
+                "in nero, bianco e blu",
+                "solo in bianco"
+            ],
+            answer: 2,
+            explain: "في ص٤١: «Questa maglietta c'è anche in blu?» — «Sì, in nero, bianco e blu». (ص٤١)"
+        },
+        {
+            id: "it3s-2127",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Nel dialogo, quanto pagano le ragazze in totale?",
+            options: [
+                "88 euro",
+                "79 euro",
+                "59 euro",
+                "50 euro"
+            ],
+            answer: 1,
+            explain: "في ص٤١: «Pagate insieme?» — «Eh... sì, ecco a lei. 79 euro, no?» (ص٤١)"
+        },
+        {
+            id: "it3s-2128",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Nel testo «Moda e giovani», Milano è considerata:",
+            options: [
+                "la capitale della moda",
+                "la città più economica d'Italia",
+                "la capitale del cinema",
+                "la città dove si producono solo scarpe"
+            ],
+            answer: 0,
+            explain: "في ص٤٧: «Milano è considerata la capitale della moda». (ص٤٧)"
+        },
+        {
+            id: "it3s-2129",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Nel testo, quanti adolescenti italiani vanno al centro commerciale almeno una volta alla settimana?",
+            options: [
+                "il 15%",
+                "il 30%",
+                "il 70%",
+                "il 50%"
+            ],
+            answer: 3,
+            explain: "في ص٤٦: «i centri commerciali sono sempre più un punto d'incontro... il 50% ci va almeno 1 volta alla settimana». (ص٤٦)"
+        },
+        {
+            id: "it3s-2130",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "متوسط",
+            text: "Nel testo, che cosa fanno gli adolescenti al centro commerciale?",
+            options: [
+                "tutti vanno solo per mangiare",
+                "la maggior parte va per studiare",
+                "solo la metà va per fare acquisti, gli altri per girare, vedere gente, mangiare",
+                "tutti vanno solo per fare acquisti"
+            ],
+            answer: 2,
+            explain: "في ص٤٦: «Solo la metà va al centro commerciale per fare acquisti, gli altri per girare, per vedere gente, per mangiare ecc.». (ص٤٦)"
+        },
+        {
+            id: "it3s-2131",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "سهل",
+            text: "Per chiedere il prezzo in un negozio si dice:",
+            options: [
+                "Che numero porta?",
+                "Quant'è?",
+                "Che taglia è?",
+                "Di che colore è?"
+            ],
+            answer: 1,
+            explain: "في ص٤٣: chiedere il prezzo ← quant'è? / quanto viene? / quanto costa? / c'è lo sconto? (ص٤٣)"
+        },
+        {
+            id: "it3s-2132",
+            unit: "Unità 6: Che numero porti?",
+            lesson: "Unità 6: Che numero porti?",
+            topic: "Unità 6",
+            level: "سهل",
+            text: "Per parlare della taglia si dice:",
+            options: [
+                "Che taglia è?",
+                "Quant'è?",
+                "C'è anche in blu?",
+                "È di moda!"
+            ],
+            answer: 0,
+            explain: "في ص٤٣: parlare del numero/della taglia ← che numero porta? / che taglia è? / è un po' stretto! (ص٤٣)"
         }
     ]
 };
