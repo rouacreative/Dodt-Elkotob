@@ -1,3 +1,7 @@
+## تحديث 2026-12-07 00:53 — تكملة دفعة العمال الأولى
+- en4-t1: +٢٢ (١٣٣ ← ١٥٥)، mt4-t1: +٢٢ (١٩٢ ← ٢١٤). مفيش مكرر.
+- الإجمالي: ٣٠٧٦٠ سؤال في ١٤٥ بنك.
+
 ## تحديث 2026-12-07 00:52 — دفعة العمال الأولى (en4, ict4, mt4)
 - en4-t1: +٦٤ سؤال (٦٩ ← ١٣٣) — دفعتين من العامل ٥، صفحات ٨–١٥ و١٨–٣١، مفيش مكرر ولا معرّف مكرر. الدروس اللي اتغطت: Let's Talk About Our Senses، Healthy Habits، Language in Use: Present Simple (Affirmative/Negative)، Story Time: Goha's Great Meal، Community Problems and Solutions، Writing: Sequence Words، Egypt, My Culture، Helping Hands.
 - ict4-t1: +١٣ سؤال (٤٩ ← ٦٢) — العامل ٦، صفحات ٧، ١٥، ١٩، ٢٢، ٢٦. حقل page اتشال لأن البنك مش بيسجله.

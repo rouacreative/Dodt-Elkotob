@@ -2136,6 +2136,358 @@ export const bank: Bank = {
             ],
             answer: 1,
             explain: "ختم النص: «Egyptians are proud of their culture»."
+        },
+        {
+            id: "en4-294",
+            unit: "Unit 2: My Community",
+            lesson: "Prefixes: dis-, il-, ir-",
+            topic: "Definition",
+            level: "سهل",
+            text: "In the lesson, a prefix is:",
+            options: [
+                "a word added at the end of a sentence",
+                "a small group of letters added to the beginning of a word to change its meaning",
+                "a letter added to the middle of a word",
+                "a sign used between two sentences",
+            ],
+            answer: 1,
+            explain: "تعريف الكتاب: «A prefix is a small group of letters added to the beginning of a word to change its meaning»."
+        },
+        {
+            id: "en4-295",
+            unit: "Unit 2: My Community",
+            lesson: "Prefixes: dis-, il-, ir-",
+            topic: "Meaning",
+            level: "سهل",
+            text: "In this lesson, the prefix dis- means:",
+            options: [
+                "not or opposite",
+                "very big",
+                "again",
+                "before",
+            ],
+            answer: 0,
+            explain: "الجدول في الدرس يقول إن dis تعني not or opposite."
+        },
+        {
+            id: "en4-296",
+            unit: "Unit 2: My Community",
+            lesson: "Prefixes: dis-, il-, ir-",
+            topic: "Opposites",
+            level: "سهل",
+            text: "The opposite of appear is:",
+            options: [
+                "unappear",
+                "inappear",
+                "reappear",
+                "disappear",
+            ],
+            answer: 3,
+            explain: "في تمرين المطابقة: appear تقابلها disappear."
+        },
+        {
+            id: "en4-297",
+            unit: "Unit 2: My Community",
+            lesson: "Prefixes: dis-, il-, ir-",
+            topic: "Opposites",
+            level: "متوسط",
+            text: "The opposite of responsible is:",
+            options: [
+                "unresponsible",
+                "disresponsible",
+                "irresponsible",
+                "imresponsible",
+            ],
+            answer: 2,
+            explain: "في تمرين المطابقة: responsible تقابلها irresponsible."
+        },
+        {
+            id: "en4-298",
+            unit: "Unit 2: My Community",
+            lesson: "Prefixes: dis-, il-, ir-",
+            topic: "Opposites",
+            level: "متوسط",
+            text: "The opposite of logical is:",
+            options: [
+                "unlogical",
+                "illogical",
+                "dislogical",
+                "irlogical",
+            ],
+            answer: 1,
+            explain: "في تمرين المطابقة: logical تقابلها illogical."
+        },
+        {
+            id: "en4-299",
+            unit: "Unit 2: My Community",
+            lesson: "Prefixes: dis-, il-, ir-",
+            topic: "Opposites",
+            level: "متوسط",
+            text: "The opposite of relevant is:",
+            options: [
+                "irrelevant",
+                "unrelevant",
+                "disrelevant",
+                "ilrelevant",
+            ],
+            answer: 0,
+            explain: "في تمرين المطابقة: relevant تقابلها irrelevant."
+        },
+        {
+            id: "en4-300",
+            unit: "Unit 2: My Community",
+            lesson: "Prefixes: dis-, il-, ir-",
+            topic: "Opposites",
+            level: "متوسط",
+            text: "The opposite of honest is:",
+            options: [
+                "unhonest",
+                "inhonest",
+                "irhonest",
+                "dishonest",
+            ],
+            answer: 3,
+            explain: "في تمرين المطابقة: honest تقابلها dishonest."
+        },
+        {
+            id: "en4-301",
+            unit: "Unit 2: My Community",
+            lesson: "Writing: A Diary Entry",
+            topic: "Reading",
+            level: "سهل",
+            text: "What did the neighborhood look like fifty years ago?",
+            options: [
+                "Tall buildings and busy streets",
+                "Big shopping malls and lots of cars",
+                "Small houses with beautiful gardens",
+                "Quiet farms and lots of animals",
+            ],
+            answer: 2,
+            explain: "المذكرة تقول: «Instead, there were small houses with beautiful gardens»."
+        },
+        {
+            id: "en4-302",
+            unit: "Unit 2: My Community",
+            lesson: "Writing: A Diary Entry",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What did the community build together many years ago?",
+            options: [
+                "The supermarket",
+                "The school",
+                "The park",
+                "The library",
+            ],
+            answer: 1,
+            explain: "كتبت هنا: «people helped to build it together many years ago» عن المدرسة القديمة."
+        },
+        {
+            id: "en4-303",
+            unit: "Unit 2: My Community",
+            lesson: "Writing: A Diary Entry",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What did people sell in the old market every morning?",
+            options: [
+                "Fresh fruits and vegetables",
+                "Clothes and shoes",
+                "Books and pens",
+                "Bread and milk",
+            ],
+            answer: 0,
+            explain: "المذكرة تقول: «People sold fresh fruits and vegetables every morning»."
+        },
+        {
+            id: "en4-304",
+            unit: "Unit 2: My Community",
+            lesson: "Writing: A Diary Entry",
+            topic: "Reading",
+            level: "متوسط",
+            text: "What was in the place where the park is now?",
+            options: [
+                "A tall building",
+                "A big supermarket",
+                "An old school",
+                "A small train station",
+            ],
+            answer: 3,
+            explain: "المذكرة تقول: «There was even a small train station where our park is now»."
+        },
+        {
+            id: "en4-305",
+            unit: "Unit 2: My Community",
+            lesson: "Writing: A Diary Entry",
+            topic: "Format",
+            level: "سهل",
+            text: "Which greeting can you use to start a diary entry, as in the lesson?",
+            options: [
+                "Yours truly,",
+                "Best wishes,",
+                "Dear diary,",
+                "Once upon a time,",
+            ],
+            answer: 2,
+            explain: "نصيحة الدرس: التحية يمكن أن تكون «Dear diary,» أو «Hello diary,»."
+        },
+        {
+            id: "en4-306",
+            unit: "Unit 2: My Community",
+            lesson: "Writing: A Diary Entry",
+            topic: "Format",
+            level: "متوسط",
+            text: "According to the tip, the details in a diary entry are:",
+            options: [
+                "the date and your name",
+                "who you talked to, what you heard, and how you felt",
+                "the title and the pictures",
+                "the problem and the solution",
+            ],
+            answer: 1,
+            explain: "نصيحة الدرس: التفاصيل هي who you talked to, what you heard, and how you felt."
+        },
+        {
+            id: "en4-307",
+            unit: "Unit 2: My Community",
+            lesson: "Writing: A Diary Entry",
+            topic: "Reading",
+            level: "سهل",
+            text: "What did Grandpa show Hana?",
+            options: [
+                "Old photos",
+                "A new map",
+                "A big book",
+                "A small key",
+            ],
+            answer: 0,
+            explain: "المذكرة تقول: «Grandpa showed me old photos»."
+        },
+        {
+            id: "en4-308",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Let's Meet the Animals",
+            topic: "Description",
+            level: "سهل",
+            text: "Which animal has a spotted coat and eats leaves from tall trees?",
+            options: [
+                "The zebra",
+                "The bear",
+                "The monkey",
+                "The giraffe",
+            ],
+            answer: 3,
+            explain: "في تمرين المطابقة: الزرافة لها معطف منقط وتأكل أوراق الأشجار العالية."
+        },
+        {
+            id: "en4-309",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Let's Meet the Animals",
+            topic: "Description",
+            level: "سهل",
+            text: "Which animal has thick fur and sharp claws, and catches fish?",
+            options: [
+                "The lion",
+                "The zebra",
+                "The bear",
+                "The elephant",
+            ],
+            answer: 2,
+            explain: "في تمرين المطابقة: الدب له فراء سميك ومخالب حادة ويصطاد السمك."
+        },
+        {
+            id: "en4-310",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Let's Meet the Animals",
+            topic: "Description",
+            level: "متوسط",
+            text: "Which animal is small with a long tail and climbs trees?",
+            options: [
+                "The giraffe",
+                "The monkey",
+                "The elephant",
+                "The zebra",
+            ],
+            answer: 1,
+            explain: "في تمرين المطابقة: القرد صغير وله ذيل طويل ويتسلق الأشجار."
+        },
+        {
+            id: "en4-311",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Let's Meet the Animals",
+            topic: "Description",
+            level: "متوسط",
+            text: "Which animal has a striped coat and runs in groups?",
+            options: [
+                "The zebra",
+                "The bear",
+                "The lion",
+                "The giraffe",
+            ],
+            answer: 0,
+            explain: "في تمرين المطابقة: الحمار الوحشي له معطف مخطط ويجري في مجموعات."
+        },
+        {
+            id: "en4-312",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Let's Meet the Animals",
+            topic: "Description",
+            level: "متوسط",
+            text: "Which animal is big and gray and uses its trunk to spray water on its body?",
+            options: [
+                "The bear",
+                "The monkey",
+                "The lion",
+                "The elephant",
+            ],
+            answer: 3,
+            explain: "في تمرين المطابقة: الفيل كبير ورمادي ويستخدم خرطومه لرش الماء على جسمه."
+        },
+        {
+            id: "en4-313",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Let's Meet the Animals",
+            topic: "Riddles",
+            level: "متوسط",
+            text: "Solve the riddle: I'm the king of the jungle land; I often hunt at night. What am I?",
+            options: [
+                "A bear",
+                "A zebra",
+                "A lion",
+                "A monkey",
+            ],
+            answer: 2,
+            explain: "لغز الدرس الثاني: ملك الغابة الذي يصطاد ليلًا هو الأسد."
+        },
+        {
+            id: "en4-314",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Let's Meet the Animals",
+            topic: "Adjectives",
+            level: "متوسط",
+            text: "The monkey has a ______ tail.",
+            options: [
+                "heavy",
+                "long",
+                "thick",
+                "striped",
+            ],
+            answer: 1,
+            explain: "في تمرين الصفات: «The monkey has a long tail»."
+        },
+        {
+            id: "en4-315",
+            unit: "Unit 3: Animals in Our World",
+            lesson: "Let's Meet the Animals",
+            topic: "Adjectives",
+            level: "متوسط",
+            text: "The elephant has a ______ trunk.",
+            options: [
+                "heavy",
+                "long",
+                "thick",
+                "striped",
+            ],
+            answer: 0,
+            explain: "في تمرين الصفات: «The elephant has a heavy trunk»."
         }
     ]
 };
