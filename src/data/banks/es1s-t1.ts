@@ -34,12 +34,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cómo se saluda por la noche?",
             options: [
-                "Buenas noches.",
-                "Buenos días.",
                 "Buenas tardes.",
+                "Buenos días.",
+                "Buenas noches.",
                 "Hola, ¿qué tal?"
             ],
-            answer: 0,
+            answer: 2,
             page: "18",
             explain: "Buenas noches تُقال في المساء وعند النوم، كما في جدول التحيات في الدرس."
         },
@@ -51,12 +51,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «¿Cómo ___ llamas?»",
             options: [
-                "te",
                 "me",
+                "te",
                 "se",
                 "le"
             ],
-            answer: 0,
+            answer: 1,
             page: "11",
             explain: "السؤال عن الاسم يكون ¿Cómo te llamas؟ والضمير te يعود على tú."
         },
@@ -85,12 +85,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Qué pregunta se usa para preguntar el nombre a un compañero?",
             options: [
-                "¿Cómo te llamas?",
+                "¿Dónde vives?",
                 "¿De dónde eres?",
                 "¿Qué es esto?",
-                "¿Dónde vives?"
+                "¿Cómo te llamas?"
             ],
-            answer: 0,
+            answer: 3,
             page: "11",
             explain: "السؤال عن الاسم بين الأصدقاء هو ¿Cómo te llamas؟"
         },
@@ -102,12 +102,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál es la nacionalidad de España en femenino?",
             options: [
-                "española",
-                "español",
                 "españa",
+                "español",
+                "española",
                 "españolas"
             ],
-            answer: 0,
+            answer: 2,
             page: "15",
             explain: "من جدول البلدان والجنسيات: España → español / española."
         },
@@ -119,12 +119,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál es la nacionalidad de Egipto en masculino?",
             options: [
-                "egipcio",
-                "egipcia",
                 "egipto",
+                "egipcia",
+                "egipcio",
                 "egipcios"
             ],
-            answer: 0,
+            answer: 2,
             page: "15",
             explain: "مصر Egipto تُنسب إلى egipcio للمذكر وegipcia للمؤنث."
         },
@@ -136,12 +136,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál es la nacionalidad de Francia en masculino?",
             options: [
-                "francés",
-                "francésa",
                 "francia",
+                "francésa",
+                "francés",
                 "franceses"
             ],
-            answer: 0,
+            answer: 2,
             page: "15",
             explain: "فرنسا Francia تُنسب إلى francés للمذكر، ومؤنثها francesa."
         },
@@ -153,12 +153,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál es la nacionalidad de Marruecos?",
             options: [
-                "marroquí",
+                "marroquía",
                 "marroqués",
                 "marroco",
-                "marroquía"
+                "marroquí"
             ],
-            answer: 0,
+            answer: 3,
             page: "15",
             explain: "المغرب Marruecos تُنسب إلى marroquí للمذكر والمؤنث معًا."
         },
@@ -187,12 +187,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Según los contenidos de la unidad, el verbo «ser» es:",
             options: [
-                "irregular",
-                "regular de la primera conjugación",
                 "un sustantivo",
+                "regular de la primera conjugación",
+                "irregular",
                 "un pronombre"
             ],
-            answer: 0,
+            answer: 2,
             page: "10",
             explain: "الفعل ser من الأفعال الشاذة (verbos irregulares) في الوحدة الأولى، ويُستخدم للتعريف بالأصل والهوية."
         },
@@ -221,12 +221,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál es el interrogativo que se usa para preguntar por el lugar?",
             options: [
-                "dónde",
+                "quién",
                 "cómo",
                 "qué",
-                "quién"
+                "dónde"
             ],
-            answer: 0,
+            answer: 3,
             page: "10",
             explain: "dónde للسؤال عن المكان وcómo للسؤال عن الحال أو الطريقة، وهما من أدوات الاستفهام في الوحدة."
         },
@@ -238,12 +238,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo se dice «مصر» en español?",
             options: [
-                "Egipto",
-                "Egipcio",
                 "Egipcia",
+                "Egipcio",
+                "Egipto",
                 "El Cairo"
             ],
-            answer: 0,
+            answer: 2,
             page: "15",
             explain: "اسم الدولة هو Egipto، أما egipcio وegipcia فهما الجنسية."
         },
@@ -272,12 +272,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Según el diálogo de Said, ¿qué hay en el aula?",
             options: [
-                "tizas, un borrador, libros y cuadernos",
-                "solo sillas",
                 "mesas y ventanas",
+                "solo sillas",
+                "tizas, un borrador, libros y cuadernos",
                 "mapas y relojes"
             ],
-            answer: 0,
+            answer: 2,
             page: "29",
             explain: "يقول سعيد إن في الفصل طباشير وأداة مسح وكتبًا وكراسات: hay tizas, un borrador, libros, cuadernos."
         },
@@ -289,12 +289,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «___ libro»",
             options: [
-                "un",
-                "una",
                 "unos",
+                "una",
+                "un",
                 "unas"
             ],
-            answer: 0,
+            answer: 2,
             page: "34",
             explain: "libro اسم مذكر مفرد فيأخذ un، ومن الأسماء المؤنثة una."
         },
@@ -306,12 +306,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «___ sillas»",
             options: [
-                "unas",
-                "unos",
                 "una",
+                "unos",
+                "unas",
                 "un"
             ],
-            answer: 0,
+            answer: 2,
             page: "34",
             explain: "sillas جمع مؤنث فيأخذ unas، والجمع المذكر يأخذ unos."
         },
@@ -323,12 +323,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «___ mesa»",
             options: [
-                "una",
                 "un",
+                "una",
                 "unos",
                 "unas"
             ],
-            answer: 0,
+            answer: 1,
             page: "34",
             explain: "mesa اسم مؤنث مفرد فيأخذ una."
         },
@@ -340,12 +340,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál es el plural de «el libro»?",
             options: [
-                "los libros",
+                "el libros",
                 "las libros",
                 "los libro",
-                "el libros"
+                "los libros"
             ],
-            answer: 0,
+            answer: 3,
             page: "34",
             explain: "الاسم المنتهي بحرف علة يضيف -s في الجمع كما في جدول «el plural de los nombres»: el libro → los libros."
         },
@@ -357,12 +357,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa en presente: «Yo ___ español.» (verbo hablar)",
             options: [
-                "hablo",
-                "hablas",
                 "habla",
+                "hablas",
+                "hablo",
                 "hablan"
             ],
-            answer: 0,
+            answer: 2,
             page: "34",
             explain: "الفعل المنتظم المنتهي بـ -ar يأخذ مع yo النهاية -o: yo hablo."
         },
@@ -374,12 +374,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa en presente: «Tú ___ pan.» (verbo comer)",
             options: [
-                "comes",
-                "como",
                 "come",
+                "como",
+                "comes",
                 "comemos"
             ],
-            answer: 0,
+            answer: 2,
             page: "34",
             explain: "الفعل المنتهي بـ -er يأخذ مع tú النهاية -es: tú comes."
         },
@@ -391,12 +391,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa en presente: «Él ___ en El Cairo.» (verbo vivir)",
             options: [
-                "vive",
                 "vivo",
+                "vive",
                 "vives",
                 "viven"
             ],
-            answer: 0,
+            answer: 1,
             page: "34",
             explain: "الفعل المنتهي بـ -ir يأخذ مع él النهاية -e: él vive."
         },
@@ -408,12 +408,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cómo se escribe el número 5 en español?",
             options: [
-                "cinco",
+                "cuatro",
                 "quince",
                 "cincuenta",
-                "cuatro"
+                "cinco"
             ],
-            answer: 0,
+            answer: 3,
             page: "30",
             explain: "الرقم خمسة هو cinco، وتُدرَّس الأرقام في قسم ¡A contar! من الدرس."
         },
@@ -425,12 +425,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cómo se escribe el número 10 en español?",
             options: [
-                "diez",
+                "veinte",
                 "doce",
                 "dos",
-                "veinte"
+                "diez"
             ],
-            answer: 0,
+            answer: 3,
             page: "30",
             explain: "الرقم عشرة هو diez، ومن الأرقام في الدرس uno وdos وtres."
         },
@@ -442,12 +442,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué significa la pregunta «¿Qué es esto?»?",
             options: [
-                "السؤال عن شيء ما هو",
-                "السؤال عن الوقت",
                 "السؤال عن الاسم",
+                "السؤال عن الوقت",
+                "السؤال عن شيء ما هو",
                 "السؤال عن المكان"
             ],
-            answer: 0,
+            answer: 2,
             page: "34",
             explain: "¿Qué es esto؟ سؤال عن ماهية شيء ما، وهو من عبارات الفصل في الدرس."
         },
@@ -476,12 +476,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «Yo ___ alto.» (verbo ser)",
             options: [
-                "soy",
+                "somos",
                 "eres",
                 "es",
-                "somos"
+                "soy"
             ],
-            answer: 0,
+            answer: 3,
             page: "44",
             explain: "تصريف ser: yo soy, tú eres, él/ella es."
         },
@@ -493,12 +493,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Tú ___ el pelo negro.» (verbo tener)",
             options: [
-                "tienes",
+                "tenemos",
                 "tengo",
                 "tiene",
-                "tenemos"
+                "tienes"
             ],
-            answer: 0,
+            answer: 3,
             page: "44",
             explain: "تصريف tener: yo tengo, tú tienes, él/ella tiene."
         },
@@ -510,12 +510,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Ella ___ una camisa blanca.» (verbo llevar)",
             options: [
-                "lleva",
+                "llevan",
                 "llevo",
                 "llevas",
-                "llevan"
+                "lleva"
             ],
-            answer: 0,
+            answer: 3,
             page: "44",
             explain: "تصريف llevar: yo llevo, tú llevas, ella lleva، ويُستخدم لوصف الملابس."
         },
@@ -544,12 +544,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cuál es el masculino plural del color «rojo»?",
             options: [
-                "rojos",
-                "rojas",
                 "rojo",
+                "rojas",
+                "rojos",
                 "roja"
             ],
-            answer: 0,
+            answer: 2,
             page: "39",
             explain: "المذكر الجمع من rojo هو rojos، والمؤنث الجمع rojas."
         },
@@ -595,12 +595,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál de estas palabras es un demostrativo?",
             options: [
-                "este",
                 "mi",
+                "este",
                 "ser",
                 "camisa"
             ],
-            answer: 0,
+            answer: 1,
             page: "44",
             explain: "este من أدوات الإشارة (los demostrativos) في الوحدة الثالثة."
         },
@@ -612,12 +612,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cuál de estas palabras es una prenda de ropa?",
             options: [
-                "camisa",
                 "mesa",
+                "camisa",
                 "ventana",
                 "borrador"
             ],
-            answer: 0,
+            answer: 1,
             page: "43",
             explain: "camisa من الملابس في تمرين «Busca el intruso» مع falda وzapato وblusa."
         },
@@ -629,12 +629,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «Él ___ mi compañero.» (verbo ser)",
             options: [
-                "es",
                 "soy",
+                "es",
                 "eres",
                 "son"
             ],
-            answer: 0,
+            answer: 1,
             page: "44",
             explain: "مع él/ella يأخذ ser الصيغة es."
         },
@@ -646,12 +646,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «Yo ___ dos hermanos.» (verbo tener)",
             options: [
-                "tengo",
+                "tenemos",
                 "tiene",
                 "tienes",
-                "tenemos"
+                "tengo"
             ],
-            answer: 0,
+            answer: 3,
             page: "44",
             explain: "مع yo يأخذ tener الصيغة tengo."
         },
@@ -663,12 +663,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Qué verbo se usa para expresar gustos e intereses?",
             options: [
-                "gustar",
                 "llevar",
+                "gustar",
                 "tener",
                 "venir"
             ],
-            answer: 0,
+            answer: 1,
             page: "58",
             explain: "الفعل gustar هو المستخدم للتعبير عن الإعجاب والاهتمامات، مثل Me gusta leer."
         },
@@ -680,12 +680,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «(A mí) ___ gusta leer.»",
             options: [
-                "me",
+                "nos",
                 "te",
                 "le",
-                "nos"
+                "me"
             ],
-            answer: 0,
+            answer: 3,
             page: "58",
             explain: "تصريف gustar: me gusta, te gusta, le gusta, nos gusta."
         },
@@ -697,12 +697,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «(A ti) ___ gustan los libros.»",
             options: [
-                "te",
+                "les",
                 "me",
                 "le",
-                "les"
+                "te"
             ],
-            answer: 0,
+            answer: 3,
             page: "58",
             explain: "مع الضمير tú نستخدم te gustan، ونختار gustan لأن الاسم جمع."
         },
@@ -714,12 +714,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «(A nosotros) ___ gusta la escuela.»",
             options: [
-                "nos",
                 "os",
+                "nos",
                 "les",
                 "me"
             ],
-            answer: 0,
+            answer: 1,
             page: "58",
             explain: "مع nosotros نستخدم nos gusta."
         },
@@ -731,12 +731,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Yo ___ ir al cine.» (verbo preferir)",
             options: [
-                "prefiero",
-                "prefieres",
                 "prefiere",
+                "prefieres",
+                "prefiero",
                 "preferimos"
             ],
-            answer: 0,
+            answer: 2,
             page: "58",
             explain: "تصريف preferir: yo prefiero, tú prefieres, él prefiere."
         },
@@ -748,12 +748,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Tú ___ el fútbol.» (verbo preferir)",
             options: [
-                "prefieres",
                 "prefiero",
+                "prefieres",
                 "prefiere",
                 "preferís"
             ],
-            answer: 0,
+            answer: 1,
             page: "58",
             explain: "مع tú يتغير حرف الجذر: tú prefieres."
         },
@@ -799,12 +799,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cómo se responde a la pregunta «¿Por qué?»?",
             options: [
-                "porque + frase",
+                "dónde + frase",
                 "por qué + frase",
                 "qué + frase",
-                "dónde + frase"
+                "porque + frase"
             ],
-            answer: 0,
+            answer: 3,
             page: "53",
             explain: "الإجابة تكون بـ porque + جملة، مثل Porque tengo que estudiar."
         },
@@ -833,12 +833,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Qué información pedimos con «¿A qué hora es la clase?»?",
             options: [
-                "la hora de la clase",
                 "el nombre del profesor",
+                "la hora de la clase",
                 "la asignatura",
                 "el lugar de la escuela"
             ],
-            answer: 0,
+            answer: 1,
             page: "52",
             explain: "السؤال ¿A qué hora...؟ يطلب معرفة الوقت، ويُجاب عنه بالساعة مثل ٠٨:٠٠-٠٩:٣٠."
         },
@@ -867,12 +867,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cuál de estos adverbios indica la frecuencia máxima?",
             options: [
-                "siempre",
                 "nunca",
+                "siempre",
                 "a veces",
                 "normalmente"
             ],
-            answer: 0,
+            answer: 1,
             page: "63",
             explain: "siempre تعني دائمًا وهي أعلى درجات التكرار، أما nunca فتعني أبدًا."
         },
@@ -901,12 +901,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál adverbio indica una frecuencia baja pero no cero?",
             options: [
-                "a veces",
-                "siempre",
                 "nunca",
+                "siempre",
+                "a veces",
                 "normalmente"
             ],
-            answer: 0,
+            answer: 2,
             page: "63",
             explain: "a veces تعني أحيانًا أي تكرار قليل، أما normalmente فتعني عادةً أي تكرار أعلى."
         },
@@ -918,12 +918,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Nosotros ___ en el patio.» (verbo jugar)",
             options: [
-                "jugamos",
                 "juegan",
+                "jugamos",
                 "juego",
                 "jugáis"
             ],
-            answer: 0,
+            answer: 1,
             page: "63",
             explain: "الفعل jugar مع nosotros يصبح jugamos، كما في نص الدرس: Jugamos en el patio."
         },
@@ -952,12 +952,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Nosotros ___ el bocata.» (verbo comer)",
             options: [
-                "comemos",
+                "coméis",
                 "comen",
                 "como",
-                "coméis"
+                "comemos"
             ],
-            answer: 0,
+            answer: 3,
             page: "63",
             explain: "الفعل comer مع nosotros يصبح comemos، كما ورد في نص الدرس."
         },
@@ -969,12 +969,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Nosotros no ___ de la escuela.» (verbo salir)",
             options: [
-                "salimos",
+                "salís",
                 "salen",
                 "salgo",
-                "salís"
+                "salimos"
             ],
-            answer: 0,
+            answer: 3,
             page: "63",
             explain: "الفعل salir مع nosotros يصبح salimos، وفي النص: nosotros no salimos de la escuela."
         },
@@ -986,12 +986,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Yo ___ al patio.» (verbo ir)",
             options: [
-                "voy",
+                "vamos",
                 "vas",
                 "va",
-                "vamos"
+                "voy"
             ],
-            answer: 0,
+            answer: 3,
             page: "61",
             explain: "الفعل ir فعل شاذ (¡Fíjate!: Ir es un verbo muy irregular)، ومع yo يصبح voy كما في تمرين ٢.ب."
         },
@@ -1003,12 +1003,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Tú ___ música.» (verbo escuchar)",
             options: [
-                "escuchas",
                 "escucha",
+                "escuchas",
                 "escucho",
                 "escucháis"
             ],
-            answer: 0,
+            answer: 1,
             page: "61",
             explain: "مع tú يأخذ الفعل المنتظم escuchar النهاية -as: tú escuchas."
         },
@@ -1020,12 +1020,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cuál de estas palabras es un deporte?",
             options: [
-                "fútbol",
-                "recreo",
                 "patio",
+                "recreo",
+                "fútbol",
                 "bocata"
             ],
-            answer: 0,
+            answer: 2,
             page: "61",
             explain: "fútbol رياضة من الوحدة الخامسة، ويظهر في الحوار: ¿Juegas al fútbol؟"
         },
@@ -1037,12 +1037,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «Nosotros ___ de fútbol con otros cursos.» (verbo discutir)",
             options: [
-                "discutimos",
+                "discutís",
                 "discuten",
                 "discuto",
-                "discutís"
+                "discutimos"
             ],
-            answer: 0,
+            answer: 3,
             page: "63",
             explain: "الفعل discutir مع nosotros يصبح discutimos، كما في نص الدرس."
         },
@@ -1054,12 +1054,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Dónde juegan los chicos durante el recreo?",
             options: [
-                "en el patio",
                 "en la clase",
+                "en el patio",
                 "en la biblioteca",
                 "en el comedor"
             ],
-            answer: 0,
+            answer: 1,
             page: "63",
             explain: "حسب نص الدرس يلعب الطلاب في فناء المدرسة: jugamos en el patio."
         },
@@ -1071,12 +1071,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «___ padre es profesor.» (posesivo de yo)",
             options: [
-                "Mi",
-                "Tu",
                 "Su",
+                "Tu",
+                "Mi",
                 "Mis"
             ],
-            answer: 0,
+            answer: 2,
             page: "80",
             explain: "صفات الملكية: mi/mis مع yo، وtu/tus مع tú، وsu/sus مع él/ella."
         },
@@ -1105,12 +1105,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Completa: «___ madre es médica.» (posesivo de tú)",
             options: [
-                "Tu",
                 "Mi",
+                "Tu",
                 "Su",
                 "Tus"
             ],
-            answer: 0,
+            answer: 1,
             page: "80",
             explain: "مع tú والاسم المفرد نستخدم tu."
         },
@@ -1122,12 +1122,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ primos están en Alejandría.» (posesivo de tú)",
             options: [
-                "Tus",
                 "Tu",
+                "Tus",
                 "Mis",
                 "Sus"
             ],
-            answer: 0,
+            answer: 1,
             page: "80",
             explain: "مع tú والاسم الجمع نستخدم tus."
         },
@@ -1139,12 +1139,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Completa: «___ familia es grande.» (posesivo de él)",
             options: [
-                "Su",
                 "Mi",
+                "Su",
                 "Tu",
                 "Sus"
             ],
-            answer: 0,
+            answer: 1,
             page: "80",
             explain: "مع él/ella نستخدم su مع المفرد وsus مع الجمع."
         },
@@ -1156,12 +1156,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "El padre de mi madre es mi:",
             options: [
-                "abuelo",
+                "suegro",
                 "tío",
                 "primo",
-                "suegro"
+                "abuelo"
             ],
-            answer: 0,
+            answer: 3,
             page: "78",
             explain: "والد الأم هو الجد abuelo، ووالدة الأم هي abuela."
         },
@@ -1190,12 +1190,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "El hermano de mi padre es mi:",
             options: [
-                "tío",
-                "abuelo",
                 "primo",
+                "abuelo",
+                "tío",
                 "cuñado"
             ],
-            answer: 0,
+            answer: 2,
             page: "78",
             explain: "أخ الأب هو العم tío، وزوجة العم هي tía."
         },
@@ -1241,12 +1241,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "¿Cuál de estas palabras es una profesión?",
             options: [
-                "médico",
                 "casado",
+                "médico",
                 "sobrino",
                 "suegra"
             ],
-            answer: 0,
+            answer: 1,
             page: "77",
             explain: "médico من المهن، ويظهر في الدرس: (Mi hermano) es médico."
         },
@@ -1258,12 +1258,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "¿Cuál de estos verbos es reflexivo?",
             options: [
-                "levantarse",
                 "hablar",
+                "levantarse",
                 "comer",
                 "vivir"
             ],
-            answer: 0,
+            answer: 1,
             page: "75",
             explain: "levantarse من الأفعال الانعكاسية، والدرس يذكره مثالًا على verbos reflexivos."
         }
