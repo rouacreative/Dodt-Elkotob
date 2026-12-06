@@ -91,9 +91,14 @@ export function markingLoaded(paper: ModelPaper): boolean {
 
 // إجمالي درجات الورقة المطبوع في ترويسة أقسامها (زي ٤٠ درجة).
 export function paperPrintedTotal(paper: ModelPaper): number {
-    const fromSections = (paper.sections || []).reduce((sum, sec) => sum + (sec.marks || 0), 0);
-    if (fromSections > 0) return fromSections;
-    return paper.questions.reduce((sum, q) => sum + (q.marks || 0), 0);
+    // مجموع درجات الورقة من درجات أسئلتها نفسها. أقسام الورقة بتحمل درجة السؤال الواحد
+    // مش مجموع القسم، فجمعها بيدّي رقم غلط لما يكون القسم فيه أكتر من سؤال.
+    const fromQuestions = paper.questions.reduce(
+        (sum, q) => sum + (typeof q.marks === 'number' ? q.marks : q.scored === false ? 0 : 1),
+        0,
+    );
+    if (fromQuestions > 0) return fromQuestions;
+    return (paper.sections || []).reduce((sum, sec) => sum + (sec.marks || 0), 0);
 }
 
 // درجات الأسئلة المقالية اللي بتتصحح يدويًا.
