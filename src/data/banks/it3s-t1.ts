@@ -1544,6 +1544,822 @@ export const bank: Bank = {
             ],
             answer: 0,
             explain: "في ص١٣: «prima di scegliere il calcio, ho fatto tre anni di conservatorio». (ص١٣)"
+        },
+        {
+            id: "it3s-2065",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa con il pronome diretto: «Chi accompagna Alessia a casa? — ___ accompagna un amico.»",
+            options: [
+                "La",
+                "Lo",
+                "Le",
+                "Li"
+            ],
+            answer: 0,
+            explain: "اسم مؤنث مفرد (Alessia) ← الضمير المباشر la. (ص٢٤)"
+        },
+        {
+            id: "it3s-2066",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa con il pronome diretto: «Chi vedrà Paolo e Dino oggi? — ___ vedrò io.»",
+            options: [
+                "Le",
+                "Lo",
+                "La",
+                "Li"
+            ],
+            answer: 3,
+            explain: "مفعول به مذكر جمع (Paolo e Dino) ← li. (ص٢٤)"
+        },
+        {
+            id: "it3s-2067",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa con il pronome diretto: «Quando incontri le tue amiche? — ___ incontro oggi.»",
+            options: [
+                "La",
+                "Loro",
+                "Le",
+                "Li"
+            ],
+            answer: 2,
+            explain: "مفعول به مؤنث جمع (le amiche) ← le. (ص٢٤)"
+        },
+        {
+            id: "it3s-2068",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa con il pronome diretto: «Conosci anche tu Carlo? — Sì, ___ conosco bene.»",
+            options: [
+                "gli",
+                "lo",
+                "la",
+                "li"
+            ],
+            answer: 1,
+            explain: "Carlo مذكر مفرد ← lo. (ص٢٤)"
+        },
+        {
+            id: "it3s-2069",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa con il pronome diretto: «Pronto, mi senti? — ___ sento male.»",
+            options: [
+                "Ti",
+                "Mi",
+                "Ci",
+                "Vi"
+            ],
+            answer: 0,
+            explain: "المتكلم يجيب المخاطب: ti sento male. (ص٢٤)"
+        },
+        {
+            id: "it3s-2070",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Per anni suonavano il pianoforte. — Davvero? Non ___ .»",
+            options: [
+                "ne sapevo",
+                "lo saprò",
+                "lo so",
+                "lo sapevo"
+            ],
+            answer: 3,
+            explain: "للتعبير عن عدم معرفة شيء في الماضي نستخدم lo sapevo، وفي الحاضر lo so، وفي المستقبل lo saprò. (ص٢٤)"
+        },
+        {
+            id: "it3s-2071",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Secondo la pagina «in questa unità», gli studenti imparano a:",
+            options: [
+                "raccontare un viaggio",
+                "scrivere una ricetta",
+                "esprimere gioia, rammarico o disappunto",
+                "descrivere il proprio carattere"
+            ],
+            answer: 2,
+            explain: "صفحة ٢١: impariamo a esprimere gioia, rammarico o disappunto; a offrire, accettare e rifiutare collaborazione o aiuto. (ص٢١)"
+        },
+        {
+            id: "it3s-2072",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Nel dialogo, perché i ragazzi pensano di fare le prove nella casa in campagna di Dino?",
+            options: [
+                "perché la casa ha una sala di registrazione",
+                "perché lì non daranno fastidio a nessuno",
+                "perché la casa è più grande della scuola",
+                "perché il padre di Dino è un musicista famoso"
+            ],
+            answer: 1,
+            explain: "دينو في ص٢٢: «Possiamo andare alla casa che hanno i miei in campagna... e lì non daremo fastidio a nessuno». (ص٢٢)"
+        },
+        {
+            id: "it3s-2073",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Nel dialogo, dove si trova la casa in campagna?",
+            options: [
+                "vicino a Sesto Fiorentino, in mezzo al verde",
+                "in centro a Firenze",
+                "sulla costa, vicino al mare",
+                "in montagna, sopra le nuvole"
+            ],
+            answer: 0,
+            explain: "دينو في ص٢٢: «La casa è vicino a Sesto Fiorentino, praticamente in mezzo al verde». (ص٢٢)"
+        },
+        {
+            id: "it3s-2074",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Nel dialogo, chi suonava la tastiera da giovane?",
+            options: [
+                "la madre di Alessia",
+                "il professore di musica",
+                "la nonna di Giulia",
+                "il padre di Dino"
+            ],
+            answer: 3,
+            explain: "في ص٢٢: «Tuo padre suona la tastiera?» — «La suonava da giovane». (ص٢٢)"
+        },
+        {
+            id: "it3s-2075",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Nel dialogo, come pensano di arrivare alla casa in campagna?",
+            options: [
+                "con la macchina di Giulia",
+                "in bicicletta",
+                "con il padre di Dino, se riescono a convincerlo",
+                "con il treno della scuola"
+            ],
+            answer: 2,
+            explain: "دينو في ص٢٢: «Forse ci può portare mio padre... Lo devo ancora convincere». (ص٢٢)"
+        },
+        {
+            id: "it3s-2076",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Nel dialogo, «non essere portato per qualcosa» significa:",
+            options: [
+                "non avere paura di quella cosa",
+                "non avere attitudine per quella cosa",
+                "non avere tempo per quella cosa",
+                "non avere voglia di quella cosa"
+            ],
+            answer: 1,
+            explain: "من تمارين ص٢٣: «ho capito che non era per niente portato per la pittura». (ص٢٣)"
+        },
+        {
+            id: "it3s-2077",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Uno che sull'autobus parla ad alta voce probabilmente ___ a tutti.»",
+            options: [
+                "dà fastidio",
+                "dà una mano",
+                "fa fortuna",
+                "dà ragione"
+            ],
+            answer: 0,
+            explain: "من تمارين ص٢٣: dà fastidio a tutti، أي يضايق الجميع. (ص٢٣)"
+        },
+        {
+            id: "it3s-2078",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Completa: «Non amo le feste, non mi piace stare ___ tanta gente!»",
+            options: [
+                "in fondo a",
+                "al posto di",
+                "per conto di",
+                "in mezzo a"
+            ],
+            answer: 3,
+            explain: "من تمارين ص٢٣: stare in mezzo a tanta gente، أي بين كثير من الناس. (ص٢٣)"
+        },
+        {
+            id: "it3s-2079",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "سهل",
+            text: "Quale di queste espressioni esprime gioia?",
+            options: [
+                "Che brutta notizia!",
+                "Purtroppo no.",
+                "Che fortuna!",
+                "Peccato!"
+            ],
+            answer: 2,
+            explain: "في ص٢٥، dentro «Esprimere gioia»: Che bella idea!, Che bella sorpresa!, Che fortuna! (ص٢٥)"
+        },
+        {
+            id: "it3s-2080",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "سهل",
+            text: "Quale di queste espressioni esprime rammarico o disappunto?",
+            options: [
+                "Volentieri!",
+                "Peccato!",
+                "Che bella idea!",
+                "Che fortuna!"
+            ],
+            answer: 1,
+            explain: "في ص٢٥، dentro «Esprimere rammarico, disappunto»: Peccato!, Che brutta notizia! (ص٢٥)"
+        },
+        {
+            id: "it3s-2081",
+            unit: "Unità 3: Ambiente ed ecologia",
+            lesson: "Unità 3: Ambiente ed ecologia",
+            topic: "Unità 3",
+            level: "متوسط",
+            text: "Quale di questi fattori NON è elencato tra quelli positivi per il pianeta a pagina 26?",
+            options: [
+                "il taglio delle foreste",
+                "il riciclaggio",
+                "l'energia eolica",
+                "l'uso della bici"
+            ],
+            answer: 0,
+            explain: "العوامل المذكورة في ص٢٦: riciclaggio, risparmio di acqua, energia eolica, lampadine led, protezione delle foreste, energia solare, uso dei mezzi pubblici, uso della bici, auto elettriche. (ص٢٦)"
+        },
+        {
+            id: "it3s-2082",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa con il pronome diretto: «Quella ragazza ___ ho vista proprio ieri.»",
+            options: [
+                "l'",
+                "la",
+                "le",
+                "li"
+            ],
+            answer: 0,
+            explain: "قبل ho يُختصر الضمير: l'ho vista، والمفعول مؤنث مفرد فيتطابق اسم المفعول (vista). (ص٢٨)"
+        },
+        {
+            id: "it3s-2083",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa con il pronome diretto: «Quei ragazzi ___ ho incontrati la settimana scorsa.»",
+            options: [
+                "le",
+                "lo",
+                "l'",
+                "li"
+            ],
+            answer: 3,
+            explain: "مذكر جمع ← li، واسم المفعول يتطابق: incontrati. (ص٢٨)"
+        },
+        {
+            id: "it3s-2084",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa con il pronome diretto: «Quelle ragazze ___ ho invitate a casa mia.»",
+            options: [
+                "la",
+                "l'",
+                "le",
+                "li"
+            ],
+            answer: 2,
+            explain: "مؤنث جمع ← le، واسم المفعول يتطابق: invitate. (ص٢٨)"
+        },
+        {
+            id: "it3s-2085",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa con il partitivo: «Quanti sms ricevi al giorno? — ___ ricevo tanti.»",
+            options: [
+                "Ci",
+                "Ne",
+                "Lo",
+                "Li"
+            ],
+            answer: 1,
+            explain: "عند السؤال عن الكمية نستخدم الضمير الجزئي ne: Ne ricevo tanti. (ص٢٨)"
+        },
+        {
+            id: "it3s-2086",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Non ho il biglietto per il ritorno: devo ___ uno anche per il ritorno.»",
+            options: [
+                "comprarne",
+                "comprarlo",
+                "comprarci",
+                "comprarli"
+            ],
+            answer: 0,
+            explain: "مع الفعل المشروط (dovere) يلتحق ne بالمصدر: devo comprarne uno. (ص٢٩)"
+        },
+        {
+            id: "it3s-2087",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Completa: «Hai le borse pesanti? ___ posso portare un paio io.»",
+            options: [
+                "Le",
+                "Li",
+                "La",
+                "Ne"
+            ],
+            answer: 3,
+            explain: "من ص٢٩: Ne posso portare un paio io، والضمير ne يعوّض عن الكمية. (ص٢٩)"
+        },
+        {
+            id: "it3s-2088",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "سهل",
+            text: "Nell'autovalutazione, quale espressione corrisponde a «offrire aiuto»?",
+            options: [
+                "Peccato!",
+                "Questa volta arriverò in orario.",
+                "Vuoi una mano?",
+                "Che bella sorpresa!"
+            ],
+            answer: 2,
+            explain: "في ص٣٤: offrire aiuto ← Vuoi una mano? (ص٣٤)"
+        },
+        {
+            id: "it3s-2089",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "سهل",
+            text: "Nell'autovalutazione, quale espressione corrisponde a «accettare collaborazione»?",
+            options: [
+                "No, non lo so ancora.",
+                "Volentieri!",
+                "Peccato!",
+                "Mi dispiace, ne ho preso solo uno."
+            ],
+            answer: 1,
+            explain: "في ص٣٤: accettare collaborazione ← Volentieri! (ص٣٤)"
+        },
+        {
+            id: "it3s-2090",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Nell'autovalutazione, quale espressione corrisponde a «esprimere gioia»?",
+            options: [
+                "Che bella sorpresa!",
+                "Vuoi una mano?",
+                "Questa volta arriverò in orario.",
+                "Purtroppo non puoi aiutarmi."
+            ],
+            answer: 0,
+            explain: "في ص٣٤: esprimere gioia ← Che bella sorpresa! (ص٣٤)"
+        },
+        {
+            id: "it3s-2091",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Nell'autovalutazione, quale espressione corrisponde a «fare promesse»?",
+            options: [
+                "Che bella sorpresa!",
+                "Vuoi una mano?",
+                "Volentieri!",
+                "Questa volta arriverò in orario."
+            ],
+            answer: 3,
+            explain: "في ص٣٤: fare promesse ← Questa volta arriverò in orario. (ص٣٤)"
+        },
+        {
+            id: "it3s-2092",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Per offrire aiuto in modo formale si dice:",
+            options: [
+                "Posso fare qualcosa per te?",
+                "Vuoi una mano?",
+                "La posso aiutare?",
+                "Ti posso aiutare?"
+            ],
+            answer: 2,
+            explain: "في ص٢٩: La posso aiutare? مع صيغة الاحترام، و «Signorina, ha dei problemi?». (ص٢٩)"
+        },
+        {
+            id: "it3s-2093",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Per accettare un aiuto con gentilezza si dice:",
+            options: [
+                "Sono solo di cattivo umore.",
+                "Grazie, molto gentile.",
+                "No, grazie!",
+                "Purtroppo non puoi aiutarmi."
+            ],
+            answer: 1,
+            explain: "من العبارات في ص٢٩: Grazie, molto gentile. (ص٢٩)"
+        },
+        {
+            id: "it3s-2094",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Secondo «Tutti in bici!», la bicicletta è:",
+            options: [
+                "ecologica, economica e fa bene alla salute",
+                "veloce, rumorosa e costosa",
+                "comoda solo in montagna",
+                "utile solo agli studenti"
+            ],
+            answer: 0,
+            explain: "أول جملة في ص٣٣: La bicicletta è ecologica, economica e fa bene alla salute! (ص٣٣)"
+        },
+        {
+            id: "it3s-2095",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Secondo «Tutti in bici!», quanti italiani dai 14 anni in su usano la bici almeno 2-3 volte a settimana?",
+            options: [
+                "circa il 10%",
+                "circa il 50%",
+                "circa il 70%",
+                "circa il 30%"
+            ],
+            answer: 3,
+            explain: "في ص٣٣: circa il 30% degli italiani dai 14 anni in su la utilizza almeno 2-3 volte a settimana. (ص٣٣)"
+        },
+        {
+            id: "it3s-2096",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Nel testo di pagina 33, le «bombe ecologiche» sono:",
+            options: [
+                "le biciclette vecchie",
+                "i rifiuti delle fabbriche",
+                "i rifiuti tecnologici",
+                "i sacchetti di plastica"
+            ],
+            answer: 2,
+            explain: "في ص٣٣: i rifiuti tecnologici sono considerati delle vere «bombe ecologiche». (ص٣٣)"
+        },
+        {
+            id: "it3s-2097",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Secondo «Conosciamo l'Italia», il Parco Nazionale dello Stelvio è:",
+            options: [
+                "un parco solo per le bici",
+                "il più grande d'Italia",
+                "il più piccolo d'Europa",
+                "il secondo d'Italia"
+            ],
+            answer: 1,
+            explain: "في ص٣٢: Il Parco Nazionale dello Stelvio, sulle Alpi, è il più grande d'Italia. (ص٣٢)"
+        },
+        {
+            id: "it3s-2098",
+            unit: "Unità 4: L'ho sentita!",
+            lesson: "Unità 4: L'ho sentita!",
+            topic: "Unità 4",
+            level: "متوسط",
+            text: "Quale associazione ambientalista è citata a pagina 32?",
+            options: [
+                "Legambiente",
+                "Italia Nostra",
+                "Slow Food",
+                "Croce Rossa"
+            ],
+            answer: 0,
+            explain: "في ص٣٢: le grandi associazioni ambientalistiche: Legambiente, Greenpeace Italia e WWF Italia. (ص٣٢)"
+        },
+        {
+            id: "it3s-2099",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa con il riflessivo: «Io ___ sveglio molto presto.»",
+            options: [
+                "mi",
+                "ti",
+                "si",
+                "ci"
+            ],
+            answer: 0,
+            explain: "svegliarsi: mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano. (ص٣٨)"
+        },
+        {
+            id: "it3s-2100",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa con il riflessivo: «Voi ___ svegliate alle sette.»",
+            options: [
+                "ci",
+                "si",
+                "mi",
+                "vi"
+            ],
+            answer: 3,
+            explain: "ضمير الجمع المخاطب مع الفعل الانعكاسي: voi vi svegliate. (ص٣٨)"
+        },
+        {
+            id: "it3s-2101",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa con il riflessivo: «Loro ___ svegliano sempre alla stessa ora.»",
+            options: [
+                "vi",
+                "mi",
+                "si",
+                "ci"
+            ],
+            answer: 2,
+            explain: "ضمير الجمع الغائب: loro si svegliano. (ص٣٨)"
+        },
+        {
+            id: "it3s-2102",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Io ti vedo spesso, tu mi vedi spesso» = «Noi ___ spesso.»",
+            options: [
+                "ci vedono",
+                "ci vediamo",
+                "si vedono",
+                "vi vedete"
+            ],
+            answer: 1,
+            explain: "الفعل الانعكاسي المتبادل: (noi) Ci vediamo spesso. (ص٣٨)"
+        },
+        {
+            id: "it3s-2103",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Piero guarda Lisa, Lisa guarda Piero» = «Piero e Lisa ___ .»",
+            options: [
+                "si guardano",
+                "ci guardiamo",
+                "si guarda",
+                "vi guardate"
+            ],
+            answer: 0,
+            explain: "من جدول ص٣٨: Piero guarda Lisa, Lisa guarda Piero = Piero e Lisa si guardano. (ص٣٨)"
+        },
+        {
+            id: "it3s-2104",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Completa: «Quando sono molto stanca, ___ davanti alla tv.»",
+            options: [
+                "si addormenta",
+                "mi addormenta",
+                "ci addormentiamo",
+                "mi addormento"
+            ],
+            answer: 3,
+            explain: "من تمرين ص٣٨: Quando sono molto stanca, mi addormento davanti alla tv! (ص٣٨)"
+        },
+        {
+            id: "it3s-2105",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Secondo la pagina «in questa unità», gli studenti imparano a:",
+            options: [
+                "parlare della salute e dei rimedi naturali",
+                "descrivere la propria famiglia e i propri amici",
+                "parlare di spese e negozi e a chiedere ed esprimere un parere",
+                "raccontare un viaggio e descrivere un paesaggio"
+            ],
+            answer: 2,
+            explain: "صفحة ٣٥: impariamo a parlare di spese e negozi, a chiedere ed esprimere un parere, a parlare di colori e abbigliamento, a fissare un appuntamento. (ص٣٥)"
+        },
+        {
+            id: "it3s-2106",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Nel dialogo, dove pensano di andare a fare spese?",
+            options: [
+                "al centro commerciale fuori città",
+                "al nuovo centro commerciale dietro il Duomo",
+                "al mercato del paese",
+                "in un negozio vicino alla scuola"
+            ],
+            answer: 1,
+            explain: "في ص٣٦: «Al nuovo centro commerciale, sai quello che si trova dietro il Duomo». (ص٣٦)"
+        },
+        {
+            id: "it3s-2107",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Nel dialogo, a che ora si danno appuntamento alla fine?",
+            options: [
+                "alle 10 e mezza",
+                "alle 9 e mezza",
+                "alle 11 e mezza",
+                "alle 12 e mezza"
+            ],
+            answer: 0,
+            explain: "في نهاية ص٣٦: «domani a che ora ci diamo appuntamento? Alle 11 e mezza?» — «Alle 10 e mezza!!!» (ص٣٦)"
+        },
+        {
+            id: "it3s-2108",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Nel dialogo, una delle ragazze vuole comprare:",
+            options: [
+                "una borsa nuova",
+                "un vestito per il concorso",
+                "un paio di jeans",
+                "un paio di scarpe"
+            ],
+            answer: 3,
+            explain: "في ص٣٦: «Veramente sì, un paio di scarpe. Poi giriamo, mangiamo, sai». (ص٣٦)"
+        },
+        {
+            id: "it3s-2109",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Nel dialogo, perché le ragazze cercano qualcosa per il concorso?",
+            options: [
+                "perché hanno già comprato tutto",
+                "perché il professore glielo ha chiesto",
+                "perché vogliono vestirsi tutti allo stesso modo",
+                "perché il regolamento lo impone"
+            ],
+            answer: 2,
+            explain: "في ص٣٦: «perché non cerchiamo anche qualcosa per il concorso? non abbiamo detto che ci vestiamo tutti allo stesso modo?» (ص٣٦)"
+        },
+        {
+            id: "it3s-2110",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Nel dialogo, una delle proposte per il colore del gruppo è:",
+            options: [
+                "tutti di giallo",
+                "tutti di nero",
+                "tutti di rosso",
+                "tutti di verde"
+            ],
+            answer: 1,
+            explain: "في ص٣٦: «siamo una rock band, possiamo vestirci tutti di nero, no?» (ص٣٦)"
+        },
+        {
+            id: "it3s-2111",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Nel dialogo, quale idea mette d'accordo le ragazze?",
+            options: [
+                "jeans blu e magliette bianche con il nome del gruppo",
+                "tutti di nero con il nome del gruppo",
+                "tutti di bianco come la band della gelateria",
+                "un colore diverso per ognuna"
+            ],
+            answer: 0,
+            explain: "في ص٣٦: «Magari jeans blu e magliette bianche... con sopra il nome del nostro gruppo!» — «È un'idea». (ص٣٦)"
+        },
+        {
+            id: "it3s-2112",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Nel dialogo, che cosa vuole fare una delle ragazze oltre a comprare?",
+            options: [
+                "andare al cinema",
+                "tornare a casa presto",
+                "studiare in biblioteca",
+                "girare e mangiare"
+            ],
+            answer: 3,
+            explain: "في ص٣٦: «Poi giriamo, mangiamo, sai». (ص٣٦)"
+        },
+        {
+            id: "it3s-2113",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "متوسط",
+            text: "Nel dialogo, perché una delle ragazze vuole svegliarsi tardi?",
+            options: [
+                "perché il centro apre tardi",
+                "perché deve aspettare sua sorella",
+                "perché si sente un po' stanca",
+                "perché ha studiato tutta la notte"
+            ],
+            answer: 2,
+            explain: "في ص٣٦: «Io vorrei svegliarmi tardi domattina, mi sento un po' stanca». (ص٣٦)"
+        },
+        {
+            id: "it3s-2114",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "سهل",
+            text: "Per chiedere un parere si dice:",
+            options: [
+                "Credo che sia...",
+                "Che ne pensi?",
+                "Secondo me, è...",
+                "Penso che sia..."
+            ],
+            answer: 1,
+            explain: "في ص٣٩: chiedere un parere ← che ne pensi? / che ...? / cosa ne pensi di...? (ص٣٩)"
+        },
+        {
+            id: "it3s-2115",
+            unit: "Unità 5: Facciamo spese",
+            lesson: "Unità 5: Facciamo spese",
+            topic: "Unità 5",
+            level: "سهل",
+            text: "Per esprimere un parere si dice:",
+            options: [
+                "Secondo me, è...",
+                "Che ne pensi?",
+                "Cosa ne pensi di...?",
+                "Che cosa ne dici di...?"
+            ],
+            answer: 0,
+            explain: "في ص٣٩: esprimere un parere ← la ... molto / secondo me, è... / penso che sia... / credo che sia... (ص٣٩)"
         }
     ]
 };
