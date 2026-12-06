@@ -937,3 +937,4 @@ Every boundary below was read off the paper's own page, not assumed:
 - soc1p-t1 235->301 (+66: l1 21+12, l2 21+12; 0 dropped); scroll-padding now accounts for the sticky tabs bar
 - de3s-t1 63->114 (+51: Lektion 10/11/12; 0 dropped)
 - de3s-t1 114->147 (+34: Lektion 13/14; 0 dropped)
+- phy3s-t1 601->653 (+52: unit1 ch1 current/Ohm/Kirchhoff; 0 dropped)
