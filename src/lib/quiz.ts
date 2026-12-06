@@ -2,7 +2,7 @@ import type { Bank, Question, ModelPaper } from '../data/types';
 import { PAPER_MINUTES_FALLBACK } from '../data/papers/examInfo';
 
 // سؤال جاي من نموذج وزارة: نص السؤال للوزارة، والإجابة والشرح من دودة الكتب.
-export type QuizQ = Question & { passage?: string; passageId?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours'; n?: number; modelAnswer?: string };
+export type QuizQ = Question & { passage?: string; passageId?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours'; n?: number; modelAnswer?: string; hasMarks?: boolean };
 
 export const EXAM_SIZE = 10;
 // امتحان الدرس بياخد أسئلة الدرس كلها لحد ٢٠ سؤال، والوقت دقيقة لكل سؤال.
@@ -66,6 +66,8 @@ export function paperQuestions(paper: ModelPaper, images: Record<string, string>
         passageId: q.passageId || undefined,
         scored: q.scored,
         modelAnswer: q.modelAnswer || undefined,
+        // هل الورقة نفسها بتحمل درجات؟ الورقة اللي بلا درجات مايتعرضش فيها شارة درجة لكل سؤال.
+        hasMarks: Boolean((paper.sections || []).some((sec) => sec.marks)) || paper.questions.some((q) => typeof q.marks === 'number'),
         marks: q.marks === undefined ? (q.scored === false ? 0 : 1) : q.marks,
         paperKind: paper.kind || 'ministry',
         section: q.section,

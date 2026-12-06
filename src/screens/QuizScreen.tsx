@@ -114,7 +114,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             <span className={q.paperKind === 'ours' ? 'ex-chip is-ours' : 'ex-chip is-gov'}>
                                 {q.paperKind === 'ours' ? 'نموذج دودة الكتب' : 'نموذج الوزارة'}
                             </span>
-                            {q.marks ? <span className="ex-chip is-ours">{ar(q.marks)} درجة</span> : null}
+                            {q.hasMarks && q.marks ? <span className="ex-chip is-ours">{ar(q.marks)} درجة</span> : null}
                             <span>الإجابة والشرح من دودة الكتب</span>
                         </p>
                         : null}
