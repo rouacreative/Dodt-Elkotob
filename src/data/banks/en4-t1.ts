@@ -5336,6 +5336,758 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكاتب بيقول: After that, I do my homework and then play sports for one hour (ص ١٨)."
+        },
+        {
+            "id": "en4-494",
+            "unit": "My Community",
+            "lesson": "Helping Hands",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete from the lesson: We ______ to help in the park.",
+            "options": [
+                "collect",
+                "plant",
+                "volunteer",
+                "feed"
+            ],
+            "answer": 2,
+            "explain": "تمرين الدرس بيقول: We volunteer to help in the park - يعني بنتطوّع نساعد في الجنينة من غير مقابل (ص ٢٤)."
+        },
+        {
+            "id": "en4-495",
+            "unit": "My Community",
+            "lesson": "Helping Hands",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How does Adam feel when he gives food to the dogs and cats?",
+            "options": [
+                "He feels bored",
+                "He feels tired",
+                "He feels afraid",
+                "He feels very happy"
+            ],
+            "answer": 3,
+            "explain": "آدم بيقول: I feel so happy when I give them food - يعني بيحس بسعادة كبيرة لما بيديهم أكل (ص ٢٥)."
+        },
+        {
+            "id": "en4-496",
+            "unit": "My Community",
+            "lesson": "Helping Hands",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: Hana and Youssef ______ clothes from people.",
+            "options": [
+                "collecting",
+                "collects",
+                "is collect",
+                "collect"
+            ],
+            "answer": 3,
+            "explain": "Hana وYoussef اسمين لجمع، فالفعل يفضل في صورته الأساسية من غير -s: Hana and Youssef collect clothes (ص ٢٦)."
+        },
+        {
+            "id": "en4-497",
+            "unit": "My Community",
+            "lesson": "Helping Hands",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What are Amira and Adam talking about?",
+            "options": [
+                "What they eat for lunch",
+                "Their favourite school subjects",
+                "A trip to the sea",
+                "How they help their community"
+            ],
+            "answer": 3,
+            "explain": "الجملة اللي فوق الحوار بتقول إن أميرة وآدم بيتكلموا عن إزاي بيساعدوا مجتمعهم [how they help their community] (ص ٢٥)."
+        },
+        {
+            "id": "en4-498",
+            "unit": "My Community",
+            "lesson": "Helping Hands",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: He ______ the dogs in his street.",
+            "options": [
+                "to feed",
+                "feeds",
+                "feeding",
+                "feed"
+            ],
+            "answer": 1,
+            "explain": "مع he بنضيف -s للفعل في المضارع البسيط، فتبقى feeds (ص ٢٦)."
+        },
+        {
+            "id": "en4-499",
+            "unit": "My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who is talking with Ali about the problems in their community?",
+            "options": [
+                "Mona",
+                "Amira",
+                "Adam",
+                "Hana"
+            ],
+            "answer": 0,
+            "explain": "الحوار بين علي ومنى، واسمه «Ali and Mona Make a Difference» (ص ٢٧)."
+        },
+        {
+            "id": "en4-500",
+            "unit": "My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Mona say they should discuss besides the problems?",
+            "options": [
+                "The names of the streets",
+                "Who made the problems",
+                "Solutions to fix them",
+                "The price of new cars"
+            ],
+            "answer": 2,
+            "explain": "منى قالت: Let's also discuss solutions to fix them - يعني نتكلم كمان عن الحلول اللي تصلّح المشاكل (ص ٢٧)."
+        },
+        {
+            "id": "en4-501",
+            "unit": "My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "True or false: throwing trash on the ground makes the streets clean.",
+            "options": [
+                "False, because there are no bins",
+                "False, it makes the streets dirty",
+                "True, it keeps the streets clean",
+                "True, but only in the morning"
+            ],
+            "answer": 1,
+            "explain": "رمي الزبالة على الأرض بيخلي الشوارع وسخة [dirty]، وده اللي النص بيقوله، فالعبارة غلط (ص ٢٧-٢٨)."
+        },
+        {
+            "id": "en4-502",
+            "unit": "My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the morning, cars do not move quickly, especially near ______.",
+            "options": [
+                "schools",
+                "farms",
+                "hospitals",
+                "markets"
+            ],
+            "answer": 0,
+            "explain": "علي بيقول إن العربيات مش بتتحرك بسرعة الصبح وخصوصًا قرب المدارس [especially near schools] (ص ٢٧)."
+        },
+        {
+            "id": "en4-503",
+            "unit": "My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which two problems do Ali and Mona talk about?",
+            "options": [
+                "Traffic and trash",
+                "Weather and farms",
+                "Noise and water",
+                "Schools and hospitals"
+            ],
+            "answer": 0,
+            "explain": "علي بيقول إن المشكلة الأولى هي الزحمة traffic والتانية هي الزبالة trash (ص ٢٧)."
+        },
+        {
+            "id": "en4-504",
+            "unit": "My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete the negative sentence: The streets ______ look clean when people throw trash on the ground.",
+            "options": [
+                "aren't",
+                "doesn't",
+                "isn't",
+                "don't"
+            ],
+            "answer": 3,
+            "explain": "streets اسم جمع، فالنفي بيبقى بـdon't وبعده الفعل في صورته الأساسية: The streets don't look clean (ص ٢٩)."
+        },
+        {
+            "id": "en4-505",
+            "unit": "My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Correct the mistake: Does cars move quickly in the morning?",
+            "options": [
+                "Does cars moves quickly in the morning?",
+                "Do cars move quickly in the morning?",
+                "Is cars move quickly in the morning?",
+                "Do cars moves quickly in the morning?"
+            ],
+            "answer": 1,
+            "explain": "cars اسم جمع، فبنستخدم Do مش Does، والفعل يفضل زي ما هو: Do cars move quickly in the morning? (ص ٢٩)."
+        },
+        {
+            "id": "en4-506",
+            "unit": "My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete the question: ______ Ali take the school bus every morning?",
+            "options": [
+                "Do",
+                "Is",
+                "Does",
+                "Are"
+            ],
+            "answer": 2,
+            "explain": "Ali اسم مفرد، فالسؤال بيبدأ بـDoes وبعده الفعل في صورته الأساسية: Does Ali take the school bus? (ص ٢٩)."
+        },
+        {
+            "id": "en4-507",
+            "unit": "My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Which question is correct for this sentence: The students need help with their homework.",
+            "options": [
+                "Do the students needs help with their homework?",
+                "The students do need help with their homework?",
+                "Does the students need help with their homework?",
+                "Do the students need help with their homework?"
+            ],
+            "answer": 3,
+            "explain": "the students اسم جمع، فبنبدأ بـDo وبعده الفعل زي ما هو: Do the students need help with their homework? (ص ٢٩)."
+        },
+        {
+            "id": "en4-508",
+            "unit": "My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete the question: ______ your neighbours throw trash on the ground?",
+            "options": [
+                "Does",
+                "Is",
+                "Are",
+                "Do"
+            ],
+            "answer": 3,
+            "explain": "neighbours اسم جمع، فالسؤال بيبدأ بـDo: Do your neighbours throw trash on the ground? (ص ٢٧-٢٩)."
+        },
+        {
+            "id": "en4-509",
+            "unit": "My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How do people in the Delta decorate for the Spring Festival?",
+            "options": [
+                "With white curtains",
+                "With colorful decorations",
+                "With paper boats",
+                "With tall flags"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن أهل الدلتا بيحتفلوا بعيد الربيع [the Spring Festival] بزينة ملوّنة وأكلات خاصة (ص ٣٠)."
+        },
+        {
+            "id": "en4-510",
+            "unit": "My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do people in Upper Egypt make by hand?",
+            "options": [
+                "Cars and buses",
+                "Glass and paper",
+                "Bread and cheese",
+                "Pottery and colorful carpets"
+            ],
+            "answer": 3,
+            "explain": "في الصعيد الناس بتعمل فخار وبتنسج سجاد ملوّن بإيديهم [pottery and colorful carpets] (ص ٣٠)."
+        },
+        {
+            "id": "en4-511",
+            "unit": "My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do families in Upper Egypt do together?",
+            "options": [
+                "They watch football matches",
+                "They build new factories",
+                "They sing traditional songs and tell old stories",
+                "They grow rice and cotton"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن العائلات في الصعيد بتغني أغاني تراثية وبتقول حكايات قديمة [sing traditional songs and tell old stories] (ص ٣٠)."
+        },
+        {
+            "id": "en4-512",
+            "unit": "My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What do men in the Delta wear?",
+            "options": [
+                "Only turbans",
+                "Galabeyas or modern clothes like pants and shirts",
+                "Sports clothes all day",
+                "Long black coats"
+            ],
+            "answer": 1,
+            "explain": "في الدلتا الرجالة بيلبسوا جلابيب أو هدوم مودرن زي البنطلونات والقمصان [galabeyas or modern clothes] (ص ٣٠)."
+        },
+        {
+            "id": "en4-513",
+            "unit": "My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "صعب",
+            "text": "True or false: the sugar cane harvest is celebrated in the Delta.",
+            "options": [
+                "False, nobody celebrates the sugar cane harvest",
+                "True, and they also celebrate it in Nubia",
+                "True, it is the biggest festival in the Delta",
+                "False, the sugar cane harvest is celebrated in Upper Egypt"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن حصاد القصب [the sugar cane harvest] بيتحتفل بيه في الصعيد، أما الدلتا فبتحتفل بعيد الربيع (ص ٣٠)."
+        },
+        {
+            "id": "en4-514",
+            "unit": "My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "All of these words have a prefix except ______.",
+            "options": [
+                "dislike",
+                "illegal",
+                "irregular",
+                "honest"
+            ],
+            "answer": 3,
+            "explain": "dislike فيها dis- وillegal فيها il- وirregular فيها ir-، لكن honest كلمة عادية من غير أي prefix (ص ٣٣)."
+        },
+        {
+            "id": "en4-515",
+            "unit": "My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The prefixes il- and ir- both mean ______.",
+            "options": [
+                "very big",
+                "not",
+                "again",
+                "before"
+            ],
+            "answer": 1,
+            "explain": "الـ Tip بيقول إن il- معناها not وir- معناها not كمان، زي illegal وirregular (ص ٣٣)."
+        },
+        {
+            "id": "en4-516",
+            "unit": "My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the word disappear, what is the base word that the prefix is added to?",
+            "options": [
+                "dis",
+                "ear",
+                "pear",
+                "appear"
+            ],
+            "answer": 3,
+            "explain": "disappear = dis + appear، فالـ prefix هو dis- والكلمة الأصلية هي appear (ص ٣٣)."
+        },
+        {
+            "id": "en4-517",
+            "unit": "My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word is made of a base word plus the prefix ir-?",
+            "options": [
+                "irregular",
+                "illogical",
+                "dislike",
+                "dishonest"
+            ],
+            "answer": 0,
+            "explain": "irregular = ir + regular، أما illogical فبتبدأ بـil- والاتنين التانيين بـdis- (ص ٣٣)."
+        },
+        {
+            "id": "en4-518",
+            "unit": "My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Vocabulary",
+            "level": "صعب",
+            "text": "Which pair shows a word and its correct opposite?",
+            "options": [
+                "legal → unlegal",
+                "regular → disregular",
+                "responsible → irresponsible",
+                "appear → inappear"
+            ],
+            "answer": 2,
+            "explain": "الـ prefix الصح لـresponsible هو ir- فتبقى irresponsible، أما الصيغ التانية في الأزواج فمش موجودة في الدرس (ص ٣٣)."
+        },
+        {
+            "id": "en4-519",
+            "unit": "My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "How many steps does the Tip give for writing a diary entry?",
+            "options": [
+                "Six",
+                "Three",
+                "Four",
+                "Two"
+            ],
+            "answer": 2,
+            "explain": "الـ Tip فيه أربع خطوات: التاريخ، والتحية، والتفاصيل، والخاتمة (ص ٣٥)."
+        },
+        {
+            "id": "en4-520",
+            "unit": "My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who told Hana amazing stories about the community's history?",
+            "options": [
+                "Her Grandpa",
+                "Her brother",
+                "Her teacher",
+                "Her neighbour"
+            ],
+            "answer": 0,
+            "explain": "هانا كتبت في مذكراتها: Today, Grandpa told me amazing stories about our community's history (ص ٣٤)."
+        },
+        {
+            "id": "en4-521",
+            "unit": "My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete from Hana's diary: The tall buildings ______ here then.",
+            "options": [
+                "wasn't",
+                "weren't",
+                "isn't",
+                "don't"
+            ],
+            "answer": 1,
+            "explain": "هانا بتتكلم عن الماضي بصيغة الجمع buildings، فالصح weren't: The tall buildings weren't here then (ص ٣٤)."
+        },
+        {
+            "id": "en4-522",
+            "unit": "My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In the Tip, the greeting of a diary entry can be \"Dear diary,\" or ______.",
+            "options": [
+                "\"Best wishes,\"",
+                "\"Once upon a time,\"",
+                "\"Hello diary,\"",
+                "\"The end,\""
+            ],
+            "answer": 2,
+            "explain": "خطوة التحية في الـ Tip بتقول إنها ممكن تكون Dear diary أو Hello diary (ص ٣٥)."
+        },
+        {
+            "id": "en4-523",
+            "unit": "My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Hana says it makes her proud to know that her community has such a ______.",
+            "options": [
+                "long street",
+                "rich history",
+                "big supermarket",
+                "new park"
+            ],
+            "answer": 1,
+            "explain": "آخر جملة في مذكرات هانا: It makes me proud to know our community has such a rich history - تاريخ غني (ص ٣٤)."
+        },
+        {
+            "id": "en4-524",
+            "unit": "Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "The teacher says: circle the animal with the big ears. Which animal is it?",
+            "options": [
+                "The bear",
+                "The elephant",
+                "The zebra",
+                "The monkey"
+            ],
+            "answer": 1,
+            "explain": "الفيل هو اللي ودنيه كبيرة، والزرافة هي اللي رقبتها طويلة، فالإجابة الفيل (ص ٤٠)."
+        },
+        {
+            "id": "en4-525",
+            "unit": "Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Does Nadia always go with her dad to the forest park?",
+            "options": [
+                "Yes, but only at night",
+                "No, she never goes",
+                "Yes, every day",
+                "No, only sometimes"
+            ],
+            "answer": 3,
+            "explain": "عمر سألها: Do you usually go with him? وهي ردّت: Sometimes، يعني بتروح معاه أحيانًا مش دايمًا (ص ٤١)."
+        },
+        {
+            "id": "en4-526",
+            "unit": "Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What do visitors see the elephants doing at the forest park?",
+            "options": [
+                "Drinking water",
+                "Climbing trees",
+                "Running in groups",
+                "Catching fish"
+            ],
+            "answer": 0,
+            "explain": "ندى قالت إن الزوار بيشوفوا الفيلة بتشرب ميه [elephants drinking water] والقرود بتطلع الشجر (ص ٤١)."
+        },
+        {
+            "id": "en4-527",
+            "unit": "Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How does Omar know so much about animals?",
+            "options": [
+                "His father is a forest guide",
+                "He works at the zoo",
+                "He reads books about animals every night",
+                "He watches a TV programme about animals"
+            ],
+            "answer": 3,
+            "explain": "عمر قال: I watch a TV programme about animals، فمصدر معرفته برنامج تليفزيوني عن الحيوانات (ص ٤١)."
+        },
+        {
+            "id": "en4-528",
+            "unit": "Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "If an adjective ends in a consonant and -y, like healthy, we:",
+            "options": [
+                "change -y to -i and add -er",
+                "double the last letter",
+                "add -r only",
+                "add more before the adjective"
+            ],
+            "answer": 0,
+            "explain": "قاعدة الدرس: لو الصفة خلصت بحرف ساكن وبعدها y زي healthy، بنحوّل الـy لـi ونضيف -er فتبقى healthier (ص ٤٥)."
+        },
+        {
+            "id": "en4-529",
+            "unit": "Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "A zebra is ______ than a giraffe. (short)",
+            "options": [
+                "short",
+                "shorter",
+                "shortest",
+                "more short"
+            ],
+            "answer": 1,
+            "explain": "short صفة قصيرة، فبنضيف -er ونقول shorter than، وده نفس المثال اللي في الكتاب: A zebra is shorter than a giraffe (ص ٤٥)."
+        },
+        {
+            "id": "en4-530",
+            "unit": "Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Birds need ______ cages than other animals. (clean)",
+            "options": [
+                "clean",
+                "more clean",
+                "cleanest",
+                "cleaner"
+            ],
+            "answer": 3,
+            "explain": "clean صفة قصيرة، فالمقارنة بـ-er: cleaner cages than other animals (ص ٤٣ مع قاعدة ص ٤٥)."
+        },
+        {
+            "id": "en4-531",
+            "unit": "Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the story, footprints are:",
+            "options": [
+                "holes in a mountain",
+                "tracks made by cars",
+                "marks left by feet",
+                "animals that live in caves"
+            ],
+            "answer": 2,
+            "explain": "الدرس بيشرح إن الـ footprints هي العلامات اللي بتسيبها الأقدام [marks left by feet] (ص ٤٧)."
+        },
+        {
+            "id": "en4-532",
+            "unit": "Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "True or false: the fox went into the lion's cave.",
+            "options": [
+                "False, he stood at the entrance and ran away safely",
+                "True, and the lion caught him",
+                "True, but he came out quickly",
+                "False, because there was no cave in the story"
+            ],
+            "answer": 0,
+            "explain": "الثعلب وقف عند باب الكهف وشاف الآثار وبعدين جري بأمان، فعمره ما دخل (ص ٤٦-٤٧)."
+        },
+        {
+            "id": "en4-533",
+            "unit": "Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the story, the words lay down mean:",
+            "options": [
+                "run away very quickly",
+                "look for and catch animals for food",
+                "put yourself on a surface, like the ground or a bed",
+                "act like something was true when it was not"
+            ],
+            "answer": 2,
+            "explain": "تمرين المفردات في الدرس بيقول إن lay down معناها إنك تمدد على حاجة زي الأرض أو السرير (ص ٤٧)."
+        },
+        {
+            "id": "en4-534",
+            "unit": "Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Complete from the story: many animals entered the cave and ______.",
+            "options": [
+                "slept there all night",
+                "became the lion's friends",
+                "ran away safely",
+                "never returned"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول: Many animals entered and never returned، لأن الأسد كان بيمسكهم وياكلهم (ص ٤٦ و٤٨)."
+        },
+        {
+            "id": "en4-535",
+            "unit": "Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "A fox is a small, quick animal with a fluffy tail and ______ fur.",
+            "options": [
+                "red-brown",
+                "thick black",
+                "striped",
+                "spotted"
+            ],
+            "answer": 0,
+            "explain": "وصف الثعلب في الدرس: صغير وسريع وديله كثيف وفروه بنّي محمر [red-brown] (ص ٤٧)."
+        },
+        {
+            "id": "en4-536",
+            "unit": "Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the tip, a good report has a clear title, an introduction, facts and information, examples, solutions, and ______.",
+            "options": [
+                "a conclusion",
+                "a funny picture",
+                "a map of the city",
+                "a list of questions"
+            ],
+            "answer": 0,
+            "explain": "الـ Tip عدّد ستة أجزاء للتقرير الجيد، وآخرها الخاتمة [a conclusion] (ص ٥١)."
+        },
+        {
+            "id": "en4-537",
+            "unit": "Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where does the Arabian Leopard live?",
+            "options": [
+                "In Egypt and the Middle East",
+                "In the Red Sea",
+                "In the deserts of America",
+                "In the forests of Europe"
+            ],
+            "answer": 0,
+            "explain": "التقرير بيقول إن الفهد العربي [the Arabian Leopard] من أكثر الحيوانات المهددة في مصر والشرق الأوسط (ص ٥٠)."
+        },
+        {
+            "id": "en4-538",
+            "unit": "Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "The Red Sea Dugong is a ______ sea animal.",
+            "options": [
+                "gentle",
+                "dangerous",
+                "very small",
+                "very fast"
+            ],
+            "answer": 0,
+            "explain": "النص بيوصف الأطوم [the Red Sea Dugong] بأنه حيوان بحري لطيف [gentle] وبيتغذى على عشب البحر (ص ٥٠)."
+        },
+        {
+            "id": "en4-539",
+            "unit": "Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In the report, the sentence To help these animals, stop pollution is the:",
+            "options": [
+                "introduction",
+                "conclusion",
+                "title",
+                "solution"
+            ],
+            "answer": 3,
+            "explain": "تمرين الـ match في الدرس بيحط الجملة دي تحت solution، لأنها حل من الحلول اللي بنساعد بيها الحيوانات (ص ٥١)."
+        },
+        {
+            "id": "en4-540",
+            "unit": "Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In the report plan, the second paragraph asks you to write about ______.",
+            "options": [
+                "the places where the animal lives",
+                "why the animal is endangered",
+                "how we can help the animal",
+                "the food the animal eats"
+            ],
+            "answer": 2,
+            "explain": "صفحة الخطة بتقسم التقرير: الفقرة الأولى عن سبب الخطر، والفقرة التانية عن إزاي نساعد الحيوان (ص ٥٢)."
         }
     ]
 };
