@@ -16,7 +16,7 @@ export const paper: ModelPaper = {
             "title": "ثانيا – الأسئلة المقالية"
         }
     ],
-    "note": "ده **ملف الوزارة نفسه** (النموذج الاسترشادي الأول، لغة فرنسية أولى، ثالثة ثانوي) — منقول بالكامل: ٤٢ سؤالاً. **الملف ما فيهوش ترويسة درجات ولا زمن مطبوعين**، فـ totalMarks و minutes و marks لكل سؤال متروكين null ومش مخترعين. الأقسام زي ما هي مطبوعة: «أولاً – الأسئلة الموضوعية (الاختيار من متعدد)» = الأسئلة ١-٣٩ (I-A نص ١: ١-١٠، I-B نص ٢: ١١-٢٠، II: ٢١-٢٨، III: ٢٩-٣٩)، و«ثانياً – الأسئلة المقالية» = ٤٠-٤١ (رواية Le Comte de Monte Cristo) و٤٢ (تعبير ٨٠-١٠٠ كلمة). الترقيم في الأصل بيحط «VI» قبل «V» — سيبناه زي ما هو مطبوع ومذكور هنا. ملف الوزارة ما بينشرش نموذج إجابة، فكل الإجابات محسوبة عندنا ومعلّمة بكده في why. السؤال ١٥ معطوب في الأصل: البدائل الأربعة لا تطابق النص، فسيبناه بلا إجابة (answer: null، scored: false) بدل التخمين.",
+    "note": "ده **ملف الوزارة نفسه** (النموذج الاسترشادي الأول، لغة فرنسية أولى، ثالثة ثانوي) — منقول بالكامل: ٤٢ سؤالاً. **الملف ما فيهوش ترويسة درجات ولا زمن مطبوعين**، فـ totalMarks و minutes و marks لكل سؤال متروكين null ومش مخترعين. الأقسام زي ما هي مطبوعة: «أولاً – الأسئلة الموضوعية (الاختيار من متعدد)» = الأسئلة ١-٣٩ (I-A نص ١: ١-١٠، I-B نص ٢: ١١-٢٠، II: ٢١-٢٨، III: ٢٩-٣٩)، و«ثانياً – الأسئلة المقالية» = ٤٠-٤١ (رواية Le Comte de Monte Cristo) و٤٢ (تعبير ٨٠-١٠٠ كلمة). الترقيم في الأصل بيحط «VI» قبل «V» — سيبناه زي ما هو مطبوع ومذكور هنا. ملف الوزارة ما بينشرش نموذج إجابة، فكل الإجابات محسوبة عندنا ومعلّمة بكده في why. السؤال ١٥ معطوب في الأصل: البدائل الأربعة لا تطابق النص، فسيبناه بلا إجابة (answer: null، scored: false) بدل التخمين. | اتشال السؤال ١٥ من النموذج لأن مفيش إجابة سليمة في الأصل ومفيش مفتاح رسمي منشور.",
     "questions": [
         {
             "n": 1,
@@ -286,25 +286,6 @@ export const paper: ModelPaper = {
         },
         {
             "n": 15,
-            "text": "La réduction des émissions de gaz a pour but…………………………….",
-            "image": null,
-            "options": [
-                "de négliger le taux des changements climatiques.",
-                "d'augmenter le taux des changements climatiques.",
-                "d'élever le taux de la pollution atmosphérique.",
-                "de diminuer le taux des flux d'investissement."
-            ],
-            "why": "سؤال معطوب في ملف الوزارة: البدائل الأربعة كلها لا تطابق النص (النص يقول « pour faire face aux changements climatiques »)، فمفيش إجابة صحيحة. سيبناه بلا إجابة بدل ما نخمّن.",
-            "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
-            "scored": false,
-            "type": "mcq",
-            "modelAnswer": null,
-            "passageId": "sec3-fr1-t2",
-            "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)",
-            "answer": null
-        },
-        {
-            "n": 16,
             "text": "Parmi les tentatives de l'Égypte pour développer l'énergie renouvelable :",
             "image": null,
             "options": [
@@ -323,7 +304,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 17,
+            "n": 16,
             "text": "Choisissez le synonyme de ce mot : \"Investissement\"",
             "image": null,
             "options": [
@@ -342,7 +323,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 18,
+            "n": 17,
             "text": "Choisissez le synonyme de ce mot : \"Perspective\"",
             "image": null,
             "options": [
@@ -361,7 +342,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 19,
+            "n": 18,
             "text": "Choisissez l'antonyme de ce mot : « Renouvelable »",
             "image": null,
             "options": [
@@ -380,7 +361,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 20,
+            "n": 19,
             "text": "Choisissez l'antonyme de ce mot : « Ambitieux »",
             "image": null,
             "options": [
@@ -399,7 +380,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 21,
+            "n": 20,
             "text": "L'ensemble de mots, écrits ou gravés sur un mur ou un monument c'est ……",
             "image": null,
             "options": [
@@ -418,7 +399,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 22,
+            "n": 21,
             "text": "On dit que l'âge et la maladie ont rendu cet homme sédentaire, cela signifie ……",
             "image": null,
             "options": [
@@ -437,7 +418,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 23,
+            "n": 22,
             "text": "On souffre de la pollution de l'air, qui résulte de ----------------",
             "image": null,
             "options": [
@@ -456,7 +437,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 24,
+            "n": 23,
             "text": "Après la défaite de notre équipe au dernier match, les spectateurs sont restés bouche bée, cela signifie :",
             "image": null,
             "options": [
@@ -475,7 +456,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 25,
+            "n": 24,
             "text": "Quand on parle d'un ouragan, nous voulons dire : ………………",
             "image": null,
             "options": [
@@ -494,7 +475,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 26,
+            "n": 25,
             "text": "On compare ce qui avance lentement à ……….",
             "image": null,
             "options": [
@@ -513,7 +494,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 27,
+            "n": 26,
             "text": "Quelle est l'une des principales raisons pour lesquelles il est important d'apprendre une langue étrangère ?",
             "image": null,
             "options": [
@@ -532,7 +513,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 28,
+            "n": 27,
             "text": "Pour expliquer cette expression \" Ne vends pas la peau de l'ours avant de l'avoir tué \" on peut dire que ……………",
             "image": null,
             "options": [
@@ -551,7 +532,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 29,
+            "n": 28,
             "text": "Il minimise les efforts que cette victoire lui a ……………",
             "image": null,
             "options": [
@@ -570,7 +551,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 30,
+            "n": 29,
             "text": "Elle a terminé ses études …………… trente ans.",
             "image": null,
             "options": [
@@ -589,7 +570,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 31,
+            "n": 30,
             "text": "Chaque fois que je le vois sur son snowboard, …… ciel et terre, j'ai toujours peur qu'il se fasse mal.",
             "image": null,
             "options": [
@@ -608,7 +589,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 32,
+            "n": 31,
             "text": "Je suis désolé de constater que mon frère est l'enfant ……… sérieux de la famille.",
             "image": null,
             "options": [
@@ -627,7 +608,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 33,
+            "n": 32,
             "text": "Les étudiants étudient le jour ………… l'examen.",
             "image": null,
             "options": [
@@ -646,7 +627,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 34,
+            "n": 33,
             "text": "Ces statues sont magnifiques ; ………… sont des chefs-d'œuvre.",
             "image": null,
             "options": [
@@ -665,7 +646,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 35,
+            "n": 34,
             "text": "Vous m'enverrez un courriel si vous ……… des informations supplémentaires.",
             "image": null,
             "options": [
@@ -684,7 +665,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 36,
+            "n": 35,
             "text": "La décision de fermer l'usine ……… par le conseil d'administration hier pour des raisons économiques.",
             "image": null,
             "options": [
@@ -703,7 +684,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 37,
+            "n": 36,
             "text": "Il faudrait que vous ……… à l'hôpital pour passer une radiographie.",
             "image": null,
             "options": [
@@ -722,7 +703,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 38,
+            "n": 37,
             "text": "Le professeur a dit à ses élèves qu'ils --------- un contrôle le lendemain.",
             "image": null,
             "options": [
@@ -741,7 +722,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 39,
+            "n": 38,
             "text": "………… de ces 2 actrices choisirais-tu ?",
             "image": null,
             "options": [
@@ -760,7 +741,7 @@ export const paper: ModelPaper = {
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "n": 40,
+            "n": 39,
             "text": "Pourquoi Danglars, la première nuit en prison, se tranquillise et finit par s'endormir ?",
             "image": null,
             "options": [],
@@ -774,7 +755,7 @@ export const paper: ModelPaper = {
             "answer": null
         },
         {
-            "n": 41,
+            "n": 40,
             "text": "Que pensez-vous de la façon dont Dantès a utilisé pour se venger de Danglars ?",
             "image": null,
             "options": [],
@@ -788,7 +769,7 @@ export const paper: ModelPaper = {
             "answer": null
         },
         {
-            "n": 42,
+            "n": 41,
             "text": "La lecture développe la personnalité et la compréhension du monde. Développez. (de 80 à 100 mots)",
             "image": null,
             "options": [],
