@@ -5,6 +5,7 @@
     "type": "module",
     "description": "دودة الكتب — موقع أسئلة اختيار من متعدد على مناهج وزارة التربية والتعليم",
     "scripts": {
+        "check:banks": "node scripts/check-banks.mjs",
         "dev": "vite",
         "build": "node scripts/gen-bank-meta.mjs && node scripts/export-banks.mjs && node scripts/gen-seo.mjs && tsc --noEmit && vite build",
         "preview": "vite preview",
