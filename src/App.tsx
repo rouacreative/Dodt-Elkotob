@@ -168,8 +168,11 @@ export function App() {
         const st = stageOfYear(route.yearId);
         if (st) setStageId(st.id);
         setYearId(route.yearId);
-        setSubjectId(route.subjectId);
         const target = subjectOf(route.yearId, route.subjectId);
+        setSubjectId(target ? target.id : route.subjectId);
+        if (route.kind === 'subject' && target && target.id !== route.subjectId) {
+            window.history.replaceState({}, '', subjectPath(route.yearId, target.id, route.tab));
+        }
         if (route.kind === 'subject') {
             // تاب الامتحانات بيفضل مفتوح حتى لو المادة ملهاش نماذج، والصفحة بتقول إنها لسه فاضية.
             setSubjectTab(route.tab);

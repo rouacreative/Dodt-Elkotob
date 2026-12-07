@@ -41,7 +41,12 @@ export function yearOf(yearId: string) {
 export function subjectOf(yearId: string, subjectId: string) {
     const year = yearOf(yearId);
     if (!year) return undefined;
-    return year.subjects.filter((subject) => subject.id === subjectId)[0];
+    const direct = year.subjects.filter((subject) => subject.id === subjectId)[0];
+    if (direct) return direct;
+    // لينك جاي بالاسم بدل المعرّف (مسافة أو حروف مش لاتينية): بنطابقه بالاسم
+    // وبالشكل اللي المعرّف بيتكتب بيه، عشان الصفحة تفتح بالأسئلة مش «قريبًا».
+    const key = (v: string) => v.trim().replace(/\s+/g, '-').toLowerCase();
+    return year.subjects.filter((subject) => key(subject.id) === key(subjectId) || key(subject.name) === key(subjectId))[0];
 }
 
 export function subjectPapersOf(yearId: string, subjectId: string) {
