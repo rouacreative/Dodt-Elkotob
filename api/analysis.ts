@@ -53,7 +53,9 @@ const summarize = (topics: ReturnType<typeof bucketize>) => {
     };
 };
 
-const answersForToken = (run: any, token: string) => run<AnswerRow>(
+type Run = <R = Record<string, unknown>>(text: string, params?: unknown[]) => Promise<R[]>;
+
+const answersForToken = (run: Run, token: string) => run<AnswerRow>(
     `select an.question_id, q.type, q.topic, q.marks, coalesce(an.awarded_marks, an.auto_marks) as earned,
             a.student_name
      from attempts a

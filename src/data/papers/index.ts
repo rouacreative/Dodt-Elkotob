@@ -228,6 +228,10 @@ import { paper as p217 } from './sec-3--chemistry--spec-paper-1';
 import { paper as p218 } from './sec-3--history--spec-paper-1';
 import { paper as p219 } from './sec-3--statistics--spec-paper-1';
 import { paper as p220 } from './prep-3--french-1--spec-paper-1';
+import { paper as p222 } from './prep-3--christian-religion--spec-paper-1';
+import { paper as p223 } from './primary-4--arabic--spec-paper-1';
+import { paper as p224 } from './sec-2--chemistry--spec-paper-1';
+import { paper as p225 } from './sec-1--integrated-science--spec-paper-1';
 import { paper as p221, images as i221 } from './primary-1--arabic--spec-paper-1';
 
 const RAW: ModelPaper[] = [
@@ -448,6 +452,10 @@ const RAW: ModelPaper[] = [
     p218,
     p219,
     p220,
+    p225,
+    p224,
+    p223,
+    p222,
     p221,
 ];
 

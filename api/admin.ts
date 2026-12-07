@@ -5,8 +5,6 @@
 import { randomBytes } from 'node:crypto';
 import { bearer, fail, hashPassword, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
-type Row = Record<string, unknown>;
-
 // باسورد مؤقت مقروء: حروف وأرقام من غير ما يتلخبط (بدون 0/O و1/l/I).
 function tempPassword(length = 12) {
     const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';

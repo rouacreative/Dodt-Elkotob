@@ -101,7 +101,7 @@ export default async function handler(req: Req, res: Res) {
                 return { n };
             });
 
-            if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
+            if ('error' in out) return fail(res, Number(out.code) || 500, out.error || 'خطأ في السيرفر');
             return res.status(200).json({ ok: true, n: out.n });
         }
 
@@ -121,7 +121,7 @@ export default async function handler(req: Req, res: Res) {
                 );
                 return { exam: found[0], questions };
             });
-            if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
+            if ('error' in out) return fail(res, Number(out.code) || 500, out.error || 'خطأ في السيرفر');
             return res.status(200).json(out);
         }
 
@@ -150,7 +150,7 @@ export default async function handler(req: Req, res: Res) {
                 );
                 return { ok: true, link: `/e/${examId}`, code };
             });
-            if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
+            if ('error' in out) return fail(res, Number(out.code) || 500, out.error || 'خطأ في السيرفر');
             return res.status(200).json({ ok: true, link: out.link, code: out.code });
         }
 
