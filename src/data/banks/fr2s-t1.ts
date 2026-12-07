@@ -13496,6 +13496,438 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "السبب واضح ومعروف (الوقت بيتأخر)، فبنستخدم puisque، و« que » بتدغم مع il: « puisqu'il ». (ص٥١)"
+        },
+        {
+            "id": "fr2sgram-996",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
+            "topic": "Phrase négative",
+            "level": "سهل",
+            "text": "Complétez : « ... ne s'est passé pendant la réunion. »",
+            "options": [
+                "Rien",
+                "Personne",
+                "Aucun",
+                "Nulle part"
+            ],
+            "answer": 0,
+            "explain": "لما يكون الفاعل شيء غير عاقل منفي، بنستخدم « rien ne »: rien ne s'est passé. « personne ne » للفاعل العاقل. (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-997",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
+            "topic": "Phrase négative",
+            "level": "سهل",
+            "text": "Complétez : « Je n'ai vu ... dans la cour. »",
+            "options": [
+                "rien",
+                "aucun",
+                "nulle part",
+                "personne"
+            ],
+            "answer": 3,
+            "explain": "المفعول شخص عاقل منفي، فبنقول ne… personne: je n'ai vu personne. ne… rien للأشياء. (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-998",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
+            "topic": "Phrase négative",
+            "level": "متوسط",
+            "text": "Complétez : « Nous ne sommes allés ... cet été. »",
+            "options": [
+                "rien",
+                "aucun",
+                "nulle part",
+                "personne"
+            ],
+            "answer": 2,
+            "explain": "الظرف المنفي للمكان هو nulle part: nous ne sommes allés nulle part. وهو اللي بيعوّض « quelque part ». (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-999",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
+            "topic": "Phrase négative",
+            "level": "متوسط",
+            "text": "Complétez : « Il n'y a ... raison de s'inquiéter. » (aucun)",
+            "options": [
+                "rien",
+                "aucune",
+                "aucun",
+                "personne"
+            ],
+            "answer": 1,
+            "explain": "aucun صفة نكرة ذات معنى منفي، وبتتطابق مع الاسم: raison مؤنث مفرد ← aucune raison. (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1000",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
+            "topic": "Phrase négative",
+            "level": "متوسط",
+            "text": "Complétez : « Je n'ai ... idée de ce qui va se passer. » (aucun)",
+            "options": [
+                "aucune",
+                "aucun",
+                "pas",
+                "nulle"
+            ],
+            "answer": 0,
+            "explain": "idée مؤنث مفرد، فالصفة aucune. « aucun » للمذكر، و« pas » أداة نفي مش صفة تتبع الاسم. (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1001",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
+            "topic": "Phrase négative",
+            "level": "صعب",
+            "text": "Mettez à la forme négative au passé composé : « J'ai vu quelque chose. »",
+            "options": [
+                "Je n'ai vu rien.",
+                "Je n'ai rien voir.",
+                "Je n'ai pas vu rien.",
+                "Je n'ai rien vu."
+            ],
+            "answer": 3,
+            "explain": "في الماضي المركب الفعل المساعد بيتحط بين جزئي النفي: ne + auxiliaire + rien + participe. « je n'ai rien vu ». (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1002",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
+            "topic": "Phrase négative",
+            "level": "صعب",
+            "text": "Mettez à la forme négative : « J'ai vu quelqu'un. »",
+            "options": [
+                "Je n'ai vu quelqu'un.",
+                "Je n'ai pas vu personne.",
+                "Je n'ai vu personne.",
+                "Je n'ai personne vu."
+            ],
+            "answer": 2,
+            "explain": "quelqu'un في جملة منفية بيتحول لـpersonne، وبييجي بعد اسم المفعول: je n'ai vu personne. (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1003",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
+            "topic": "Phrase négative",
+            "level": "متوسط",
+            "text": "Mettez à la forme négative : « Elle est allée quelque part. »",
+            "options": [
+                "Elle n'a allé nulle part.",
+                "Elle n'est allée nulle part.",
+                "Elle n'est pas allée quelque part.",
+                "Elle n'est nulle part allée."
+            ],
+            "answer": 1,
+            "explain": "quelque part ← nulle part، والفعل aller بياخد être: elle n'est allée nulle part. (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1004",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
+            "topic": "Phrase négative",
+            "level": "صعب",
+            "text": "Dans « Personne n'est venu », sur quel élément de la phrase porte la négation ?",
+            "options": [
+                "Sur le sujet",
+                "Sur le complément d'objet",
+                "Sur une circonstance de lieu",
+                "Sur le verbe seulement"
+            ],
+            "answer": 0,
+            "explain": "جدول الدرس بيقسم النفي حسب العنصر: الفاعل (personne ne / rien ne)، المفعول، والظرف. هنا « personne » هي الفاعل. (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1005",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
+            "topic": "Voix passive",
+            "level": "متوسط",
+            "text": "Transformez à la voix passive : « Le directeur a signé le contrat. »",
+            "options": [
+                "Le contrat est signé par le directeur.",
+                "Le contrat a signé par le directeur.",
+                "Le contrat était signé du directeur.",
+                "Le contrat a été signé par le directeur."
+            ],
+            "answer": 3,
+            "explain": "المفعول المباشر بيبقى فاعل، والفاعل الأصلي بعد par، والزمن يفضل ماضي مركب: a été signé. (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1006",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
+            "topic": "Voix passive",
+            "level": "متوسط",
+            "text": "Transformez à la voix passive : « Les élèves préparent la fête. »",
+            "options": [
+                "La fête est préparé par les élèves.",
+                "La fête prépare par les élèves.",
+                "La fête est préparée par les élèves.",
+                "La fête a été préparée par les élèves."
+            ],
+            "answer": 2,
+            "explain": "المضارع في المبني للمجهول = être في المضارع + اسم المفعول، واسم المفعول بيتطابق مع الفاعل الجديد (la fête ← préparée). (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1007",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
+            "topic": "Voix passive",
+            "level": "صعب",
+            "text": "Transformez à la voix passive : « Le médecin recevra les patients. »",
+            "options": [
+                "Les patients recevront par le médecin.",
+                "Les patients seront reçus par le médecin.",
+                "Les patients seront reçu par le médecin.",
+                "Les patients sont reçus par le médecin."
+            ],
+            "answer": 1,
+            "explain": "المستقبل البسيط ← seront + اسم المفعول، والجمع بياخد s: seront reçus. « sont reçus » مضارع. (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1008",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
+            "topic": "Voix passive",
+            "level": "متوسط",
+            "text": "Transformez à la voix passive sans complément d'agent : « On répare la route. »",
+            "options": [
+                "La route est réparée.",
+                "La route est réparée par on.",
+                "La route a réparé.",
+                "La route se répare par on."
+            ],
+            "answer": 0,
+            "explain": "لما الفاعل « on » بنحذفه في المبني للمجهول لأن الكتاب بيقول إن المفعول به (complément d'agent) ممكن ميتقالش. (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1009",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
+            "topic": "Voix passive",
+            "level": "متوسط",
+            "text": "Transformez à la voix passive : « On a construit ce pont en 1900. »",
+            "options": [
+                "Ce pont est construit en 1900.",
+                "Ce pont a construit en 1900.",
+                "Ce pont était construit en 1900.",
+                "Ce pont a été construit en 1900."
+            ],
+            "answer": 3,
+            "explain": "on + ماضي مركب ← a été + اسم المفعول، بدون complément d'agent: « ce pont a été construit en 1900 ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1010",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
+            "topic": "Voix passive",
+            "level": "صعب",
+            "text": "Complétez : « Des bijoux ont été ... par un cambrioleur. » (voler)",
+            "options": [
+                "volées",
+                "voler",
+                "volés",
+                "volé"
+            ],
+            "answer": 2,
+            "explain": "مع être، اسم المفعول بيتطابق مع الفاعل: des bijoux مذكر جمع ← volés. (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1011",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
+            "topic": "Voix passive",
+            "level": "صعب",
+            "text": "Complétez : « La maison a été ... par la tempête. » (détruire)",
+            "options": [
+                "détruites",
+                "détruite",
+                "détruit",
+                "détruits"
+            ],
+            "answer": 1,
+            "explain": "la maison مؤنث مفرد، فاسم المفعول بياخد e: détruite. التطابق هنا مع فاعل الجملة المجهولة. (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1012",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
+            "topic": "Voix passive",
+            "level": "متوسط",
+            "text": "Complétez : « Ce roman a été ... par un jeune écrivain. » (écrire)",
+            "options": [
+                "écrit",
+                "écrite",
+                "écrits",
+                "écriré"
+            ],
+            "answer": 0,
+            "explain": "ce roman مذكر مفرد، فاسم المفعول écrit بدون إضافة. « écriré » صيغة غير موجودة. (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1013",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
+            "topic": "Voix passive",
+            "level": "صعب",
+            "text": "Transformez à la voix passive : « On vend des fruits au marché. »",
+            "options": [
+                "Des fruits sont vendu au marché.",
+                "Des fruits vendent au marché.",
+                "Des fruits ont vendus au marché.",
+                "Des fruits sont vendus au marché."
+            ],
+            "answer": 3,
+            "explain": "on + مضارع ← être في المضارع + اسم المفعول، والجمع بياخد s: sont vendus. والمفعول « des fruits » بيبقى الفاعل. (ص٨٢)"
+        },
+        {
+            "id": "fr2su5-1022",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "التعبير عن المفاجأة (ص٦٢)",
+            "topic": "Exprimer l'étonnement",
+            "level": "متوسط",
+            "text": "Quel temps emploie-t-on après « je croyais que » pour exprimer l'étonnement ?",
+            "options": [
+                "le subjonctif présent",
+                "le passé simple",
+                "l'imparfait",
+                "le futur simple"
+            ],
+            "answer": 2,
+            "explain": "الصيغة في الدرس: « je croyais qu'il en avait une ! » — الفعل بعد je croyais que بييجي في الماضي الناقص. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1023",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "التعبير عن المفاجأة (ص٦٢)",
+            "topic": "Exprimer l'étonnement",
+            "level": "متوسط",
+            "text": "Complétez : « Vous ne vendez pas de CD ? Je croyais que vous en ... » (vendre)",
+            "options": [
+                "vendriez",
+                "vendiez",
+                "vendez",
+                "vendrez"
+            ],
+            "answer": 1,
+            "explain": "بعد je croyais que بنستخدم الماضي الناقص، والضمير en بيعوّض « de CD »: je croyais que vous en vendiez. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1024",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "التعبير عن المفاجأة (ص٦٢)",
+            "topic": "Exprimer l'étonnement",
+            "level": "متوسط",
+            "text": "Complétez : « Ce magasin ne fait pas de promotions ? Je croyais qu'il en ... » (faire)",
+            "options": [
+                "faisait",
+                "fait",
+                "fera",
+                "ferait"
+            ],
+            "answer": 0,
+            "explain": "نفس النموذج: je croyais qu'il en faisait. الماضي الناقص + en اللي بتعوّض des promotions. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1025",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "التعبير عن المفاجأة (ص٦٢)",
+            "topic": "Exprimer l'étonnement",
+            "level": "متوسط",
+            "text": "Complétez : « Vous n'avez pas ces bijoux ? Je croyais que vous les ... » (avoir)",
+            "options": [
+                "avez",
+                "aurez",
+                "auriez",
+                "aviez"
+            ],
+            "answer": 3,
+            "explain": "« ces bijoux » مفعول مباشر محدد، فالتعويض بـles، والفعل في الماضي الناقص: vous les aviez. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1026",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "التعبير عن المفاجأة (ص٦٢)",
+            "topic": "Exprimer l'étonnement",
+            "level": "صعب",
+            "text": "Transformez en exprimant l'étonnement : « Vous ne voulez pas de pellicules ? »",
+            "options": [
+                "Je croyais que vous les vouliez.",
+                "Je croyais que vous en voudriez.",
+                "Je croyais que vous en vouliez.",
+                "Je croyais que vous en voulez."
+            ],
+            "answer": 2,
+            "explain": "الصيغة المطلوبة: je croyais que + ماضي ناقص + en اللي بتعوّض « des pellicules »: je croyais que vous en vouliez. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1027",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "التعبير عن المفاجأة (ص٦٢)",
+            "topic": "Exprimer l'étonnement",
+            "level": "صعب",
+            "text": "Dans « Je croyais qu'il en faisait », que remplace « en » ?",
+            "options": [
+                "« de ce magasin »",
+                "« des promotions »",
+                "« ce magasin »",
+                "« les promotions »"
+            ],
+            "answer": 1,
+            "explain": "en بتعوّض اسم غير محدد مسبوق بـde أو partitif: « il fait des promotions » ← « il en fait ». (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1028",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "التعبير عن المفاجأة (ص٦٢)",
+            "topic": "Exprimer l'étonnement",
+            "level": "صعب",
+            "text": "Dans « Je croyais que vous les aviez », que remplace « les » ?",
+            "options": [
+                "« ces bijoux »",
+                "« des bijoux »",
+                "« de bijoux »",
+                "« ce magasin »"
+            ],
+            "answer": 0,
+            "explain": "les بتعوّض مفعول مباشر محدد مذكور قبل كده: « ces bijoux ». لو كان غير محدد بـdes كنا استخدمنا en. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1029",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "التعبير عن المفاجأة (ص٦٢)",
+            "topic": "Exprimer l'étonnement",
+            "level": "صعب",
+            "text": "Pourquoi emploie-t-on « en » et non « les » dans « je croyais qu'il en faisait » ?",
+            "options": [
+                "Parce que le complément est une personne",
+                "Parce que la phrase est à la forme négative",
+                "Parce que le verbe est pronominal",
+                "Parce que le complément est introduit par un partitif : « des promotions »"
+            ],
+            "answer": 3,
+            "explain": "الكتاب بيقول إن en بتعوّض اسم شيء مسبوق بـpartitif أو بـde، أما les فللمفعول المباشر المحدد. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1030",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "التعبير عن المفاجأة (ص٦٢)",
+            "topic": "Exprimer l'étonnement",
+            "level": "متوسط",
+            "text": "Complétez : « On n'interdit pas ces techniques de promotion ? Je croyais qu'on les ... » (interdire)",
+            "options": [
+                "interdira",
+                "interdirait",
+                "interdisait",
+                "interdit"
+            ],
+            "answer": 2,
+            "explain": "les بتعوّض « ces techniques »، والفعل بعد je croyais que في الماضي الناقص: on les interdisait. (ص٦٢)"
         }
     ]
 };
