@@ -57,8 +57,12 @@ function runsOf(text: string, keyBase = ''): React.ReactNode[] {
     while (match !== null) {
         const core = match[0];
         if (match.index > last) parts.push(text.slice(last, match.index));
-        if (core.trim()) {
-            parts.push(<bdi key={`run-${keyBase}${match.index}`} dir="ltr" className="bwq-math">{mathNodes(core, `${keyBase}r${match.index}`)}</bdi>);
+        // المسافة في آخر المقطع بتفضل بره الـbdi. لو دخلت جواه، الـisolate-override
+        // بيحطها على يمين الرقم بدل شماله، فالنص يطلع «٢ميكروكولوم» بدل «٢ ميكروكولوم».
+        const coreBody = core.replace(/\s+$/, '');
+        if (coreBody) {
+            parts.push(<bdi key={`run-${keyBase}${match.index}`} dir="ltr" className="bwq-math">{mathNodes(coreBody, `${keyBase}r${match.index}`)}</bdi>);
+            if (coreBody.length < core.length) parts.push(core.slice(coreBody.length));
         } else {
             parts.push(core);
         }
