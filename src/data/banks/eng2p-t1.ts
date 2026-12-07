@@ -5288,6 +5288,454 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الجزء التاني من الـYour Task: تقدّم نصيحة للفصل وتحدد أفضل نصيحة. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-784",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "Overcoming Challenges",
+            "level": "متوسط",
+            "text": "In the passage, Soha's new challenge this year was ...",
+            "options": [
+                "Grammar lessons became very difficult",
+                "She could not find the classroom",
+                "Her teacher left the school",
+                "She had no English book"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن دروس القواعد بقت صعبة جدًا عليها السنة دي. (ص٤١)"
+        },
+        {
+            "id": "eng2p-785",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "Overcoming Challenges",
+            "level": "متوسط",
+            "text": "Which part of English did Soha especially struggle with?",
+            "options": [
+                "Listening to songs",
+                "The passive voice",
+                "Reading stories",
+                "Writing emails"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إنها كانت بتتعب خصوصًا مع الـpassive voice. (ص٤١)"
+        },
+        {
+            "id": "eng2p-786",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "Overcoming Challenges",
+            "level": "متوسط",
+            "text": "After failing a quiz, Soha felt ...",
+            "options": [
+                "Excited",
+                "Discouraged",
+                "Proud",
+                "Bored"
+            ],
+            "answer": 2,
+            "explain": "بعد ما رسبت في كويز حسّت إنها discouraged (اتحطمت). (ص٤١)"
+        },
+        {
+            "id": "eng2p-787",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "Overcoming Challenges",
+            "level": "متوسط",
+            "text": "The advice Soha's teacher gave her was to ...",
+            "options": [
+                "Stop studying English and rest",
+                "Take it step by step, focus on one rule at a time and ask for help",
+                "Copy the answers from a friend",
+                "Change to another subject"
+            ],
+            "answer": 3,
+            "explain": "المدرسة نصحت صفا تمشي خطوة بخطوة وتركز على قاعدة واحدة وما تخافش تطلب مساعدة. (ص٤١)"
+        },
+        {
+            "id": "eng2p-788",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "Overcoming Challenges",
+            "level": "متوسط",
+            "text": "Which actions show that Soha was determined?",
+            "options": [
+                "She watched videos, practised with a friend and made grammar posters",
+                "She gave up on English",
+                "She stopped doing her homework",
+                "She asked her parents to do the work"
+            ],
+            "answer": 0,
+            "explain": "صفا اتفرجت على فيديوهات واتدربت مع صاحبتها وعملت بوسترات للقواعد في أوضتها. (ص٤١)"
+        },
+        {
+            "id": "eng2p-789",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "Overcoming Challenges",
+            "level": "متوسط",
+            "text": "How did Soha feel after she passed her next quiz?",
+            "options": [
+                "Afraid of the next quiz",
+                "Proud of herself",
+                "Angry with her teacher",
+                "Sorry for her friend"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إنها نجحت في الكويز اللي بعده وحسّت بالفخر. (ص٤١)"
+        },
+        {
+            "id": "eng2p-790",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "Overcoming Challenges",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, which word means \"being brave when facing difficulties\"?",
+            "options": [
+                "obstacle",
+                "courage",
+                "challenge",
+                "determination"
+            ],
+            "answer": 2,
+            "explain": "من تدريب المفردات: courage = إنك تكون شجاع في مواجهة الصعاب. (ص٤٢)"
+        },
+        {
+            "id": "eng2p-791",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "Overcoming Challenges",
+            "level": "متوسط",
+            "text": "A thing that blocks your path is called a/an ...",
+            "options": [
+                "courage",
+                "obstacle",
+                "determination",
+                "challenge"
+            ],
+            "answer": 3,
+            "explain": "من تدريب المفردات: obstacle = حاجة بتسد طريقك. (ص٤٢)"
+        },
+        {
+            "id": "eng2p-792",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "Overcoming Challenges",
+            "level": "متوسط",
+            "text": "Which expression from the speaking box is used for suggesting a solution?",
+            "options": [
+                "How about ...?",
+                "The problem is ...",
+                "I have trouble with ...",
+                "It's difficult to ..."
+            ],
+            "answer": 0,
+            "explain": "صندوق Suggesting Solutions فيه How about...? و Maybe we should... و I suggest... أما الباقي فلتعبيرات المشاكل. (ص٤٢)"
+        },
+        {
+            "id": "eng2p-793",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "Past Simple and Past Continuous",
+            "level": "متوسط",
+            "text": "We use the Past Simple to talk about actions that ...",
+            "options": [
+                "happen every day",
+                "started and finished in the past",
+                "were in progress at a specific moment",
+                "will happen later"
+            ],
+            "answer": 1,
+            "explain": "قاعدة الدرس: الـPast Simple للأحداث اللي بدأت وخلصت في الماضي. (ص٤٤)"
+        },
+        {
+            "id": "eng2p-794",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "Past Simple and Past Continuous",
+            "level": "متوسط",
+            "text": "We use the Past Continuous to describe ...",
+            "options": [
+                "a habit in the present",
+                "an action that was in progress at a specific moment in the past",
+                "an action that finished long ago",
+                "a plan for the future"
+            ],
+            "answer": 2,
+            "explain": "قاعدة الدرس: الـPast Continuous لفعل كان شغّال في لحظة معينة في الماضي. (ص٤٤)"
+        },
+        {
+            "id": "eng2p-795",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "Past Simple and Past Continuous",
+            "level": "متوسط",
+            "text": "Choose the correct forms: \"While I ... to school, I ... my friend.\"",
+            "options": [
+                "walked / was seeing",
+                "was walking / saw",
+                "was walking / was seeing",
+                "walked / saw"
+            ],
+            "answer": 3,
+            "explain": "من تدريب الدرس: While I was walking to school, I saw my friend. (ص٤٤)"
+        },
+        {
+            "id": "eng2p-796",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "Past Simple and Past Continuous",
+            "level": "متوسط",
+            "text": "Choose the correct forms: \"We ... dinner when the phone ...\"",
+            "options": [
+                "were eating / rang",
+                "ate / was ringing",
+                "were eating / was ringing",
+                "ate / rang"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الدرس: We were eating dinner when the phone rang. (ص٤٤)"
+        },
+        {
+            "id": "eng2p-797",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "Past Simple and Past Continuous",
+            "level": "متوسط",
+            "text": "Choose the correct forms: \"My brother ... while I ... my homework.\"",
+            "options": [
+                "was arriving / was doing",
+                "arrived / was doing",
+                "was arriving / did",
+                "arrived / did"
+            ],
+            "answer": 1,
+            "explain": "من تدريب الدرس: My brother arrived while I was doing my homework. (ص٤٤)"
+        },
+        {
+            "id": "eng2p-798",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "Past Simple and Past Continuous",
+            "level": "متوسط",
+            "text": "Choose the correct forms: \"It ... when we ... the house.\"",
+            "options": [
+                "was raining / were leaving",
+                "was raining / left",
+                "rained / was leaving",
+                "rained / left"
+            ],
+            "answer": 2,
+            "explain": "من تدريب الدرس: It was raining when we left the house. (ص٤٤)"
+        },
+        {
+            "id": "eng2p-799",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "Past Simple and Past Continuous",
+            "level": "متوسط",
+            "text": "Complete with the correct tenses: \"I ... my arm while I ... my bike.\"",
+            "options": [
+                "was breaking / rode",
+                "broke / was riding",
+                "broke / rode",
+                "was breaking / was riding"
+            ],
+            "answer": 3,
+            "explain": "من تدريب الدرس: I broke my arm while I was riding my bike، الحدث اللي قطع الحدث المستمر بيبقى past simple. (ص٤٤)"
+        },
+        {
+            "id": "eng2p-800",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "Past Simple and Past Continuous",
+            "level": "متوسط",
+            "text": "Complete with the correct form of \"begin\": \"While I was walking to school, it ... to rain.\"",
+            "options": [
+                "began",
+                "was beginning",
+                "begins",
+                "beginning"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الدرس: While I was walking to school, it began to rain، والفعل اللي قطع الحدث في الماضي بيجي past simple. (ص٤٤)"
+        },
+        {
+            "id": "eng2p-801",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "Past Simple and Past Continuous",
+            "level": "متوسط",
+            "text": "Complete with the correct form of \"cook\": \"She ... dinner when the phone rang.\"",
+            "options": [
+                "were cooking",
+                "was cooking",
+                "cooked",
+                "cooks"
+            ],
+            "answer": 1,
+            "explain": "من تدريب الدرس: She was cooking dinner when the phone rang، الحدث المستمر في الماضي بيبقى past continuous. (ص٤٤)"
+        },
+        {
+            "id": "eng2p-802",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "Past Simple and Past Continuous",
+            "level": "متوسط",
+            "text": "Complete with the correct form of \"have\": \"He was driving to work when he ... a flat tire.\"",
+            "options": [
+                "has",
+                "had",
+                "was having",
+                "having"
+            ],
+            "answer": 2,
+            "explain": "من تدريب الدرس: He was driving to work when he had a flat tire. (ص٤٤)"
+        },
+        {
+            "id": "eng2p-803",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "Facing Traffic Challenges",
+            "level": "متوسط",
+            "text": "A direct result of the traffic jams in Cairo is ...",
+            "options": [
+                "Clean air",
+                "Pollution",
+                "Less travel",
+                "Empty streets"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن الزحمة بتسبب pollution وتخلي الهوا ملوّث. (ص٤٥)"
+        },
+        {
+            "id": "eng2p-804",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "Facing Traffic Challenges",
+            "level": "متوسط",
+            "text": "Which of the bridges mentioned in the text was built to help traffic move faster?",
+            "options": [
+                "Tahya Misr Bridge",
+                "Nile River Bridge",
+                "Peace Bridge",
+                "Freedom Bridge"
+            ],
+            "answer": 0,
+            "explain": "النص بيذكر Tahya Misr Bridge و6th of October Bridge كحلول للزحمة. (ص٤٥)"
+        },
+        {
+            "id": "eng2p-805",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "Facing Traffic Challenges",
+            "level": "متوسط",
+            "text": "What public transport projects are being built in Egypt now?",
+            "options": [
+                "Highway cameras",
+                "An electric train and a monorail",
+                "New airports",
+                "More taxis"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن مصر بتبني electric train وmonorail عشان تدّي الناس طرق تنقّل أكتر. (ص٤٥)"
+        },
+        {
+            "id": "eng2p-806",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "Facing Traffic Challenges",
+            "level": "متوسط",
+            "text": "Egypt is planning more roads, bridges and train lines so that Cairo will be ...",
+            "options": [
+                "quieter and smaller",
+                "cleaner and easier to move around",
+                "busier and more crowded",
+                "faster but more polluted"
+            ],
+            "answer": 2,
+            "explain": "الهدف إن القاهرة تبقى أنضف وأسهل في التنقل، يعني travel easier and cleaner. (ص٤٥)"
+        },
+        {
+            "id": "eng2p-807",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "Facing Traffic Challenges",
+            "level": "متوسط",
+            "text": "How do traffic jams affect people, according to the text?",
+            "options": [
+                "They make people happier",
+                "They make people feel stressed and tired from waiting",
+                "They help people sleep more",
+                "They make the air cleaner"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن الزحمة بتخلي الناس تحس بالتوتر والتعب من الانتظار. (ص٤٥)"
+        },
+        {
+            "id": "eng2p-808",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "Facing Traffic Challenges",
+            "level": "متوسط",
+            "text": "A road that passes over another road on a bridge is called a ...",
+            "options": [
+                "flyover",
+                "tunnel",
+                "monorail",
+                "traffic jam"
+            ],
+            "answer": 0,
+            "explain": "من تدريب المفردات: flyover = طريق بيعدّي فوق طريق تاني على كوبري. (ص٤٦)"
+        },
+        {
+            "id": "eng2p-809",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "Facing Traffic Challenges",
+            "level": "متوسط",
+            "text": "To travel under the ground or through a mountain, cars use a ...",
+            "options": [
+                "highway",
+                "tunnel",
+                "flyover",
+                "monorail"
+            ],
+            "answer": 1,
+            "explain": "من تدريب المفردات: tunnel = نفق تحت الأرض أو في الجبل. (ص٤٦)"
+        },
+        {
+            "id": "eng2p-810",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "Facing Traffic Challenges",
+            "level": "متوسط",
+            "text": "Which kind of train runs on a single rail, usually above the ground?",
+            "options": [
+                "A taxi",
+                "A monorail",
+                "A metro",
+                "A flyover"
+            ],
+            "answer": 2,
+            "explain": "من تدريب المفردات: monorail = قطار بيمشي على قضيب واحد وغالبًا فوق الأرض. (ص٤٦)"
+        },
+        {
+            "id": "eng2p-811",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "Facing Traffic Challenges",
+            "level": "متوسط",
+            "text": "Complete: \"I was late for school because we got stuck in a ...\"",
+            "options": [
+                "tunnel",
+                "traffic jam",
+                "flyover",
+                "monorail"
+            ],
+            "answer": 3,
+            "explain": "من تدريب المفردات: got stuck in a traffic jam، يعني اتزنقنا في الزحمة. (ص٤٦)"
         }
     ]
 };
