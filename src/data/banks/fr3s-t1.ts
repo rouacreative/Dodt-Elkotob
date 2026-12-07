@@ -3368,6 +3368,486 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "هي بتقول إنها ماعندهاش تكوين فني ولا تقني، وإنها autodidacte بالكامل في الخزف، اتعلمت من الطبيعة والتجربة."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-1",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
+            "topic": "Constructions relatives",
+            "level": "متوسط",
+            "text": "Complétez : « Le téléphone portable est un instrument ... je me sers beaucoup. »",
+            "options": [
+                "dont",
+                "que",
+                "auquel",
+                "où"
+            ],
+            "answer": 0,
+            "explain": "se servir de + شيء: الضمير النسبي اللي يعوّض de هو dont. que مفعول مباشر، وauquel لـà، وoù للمكان أو الزمان."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-2",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
+            "topic": "Constructions relatives",
+            "level": "صعب",
+            "text": "Complétez : « Le fauteuil ... j'aimais faire la sieste est cassé. »",
+            "options": [
+                "auquel",
+                "dont",
+                "que",
+                "dans lequel"
+            ],
+            "answer": 3,
+            "explain": "الضمير النسبي بيعوّض « dans ce fauteuil »، فبنستخدم préposition + lequel: dans lequel. auquel لـà، وdont لـde."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-3",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
+            "topic": "Constructions relatives",
+            "level": "صعب",
+            "text": "Complétez : « Voici le stylo ... j'ai écrit toutes mes lettres. »",
+            "options": [
+                "que",
+                "auquel",
+                "avec lequel",
+                "dont"
+            ],
+            "answer": 2,
+            "explain": "« écrire avec ce stylo » ← avec lequel، أي حرف الجر + lequel. dont تعوّض de، وque مفعول مباشر."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-4",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
+            "topic": "Constructions relatives",
+            "level": "متوسط",
+            "text": "Quel pronom relatif remplace un complément introduit par la préposition « de » ?",
+            "options": [
+                "auquel",
+                "dont",
+                "où",
+                "que"
+            ],
+            "answer": 1,
+            "explain": "dont بتعوّض de + اسم، زي « le livre dont je parle » (parler de). où للمكان والزمان، وauquel لـà."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-5",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
+            "topic": "Constructions relatives",
+            "level": "سهل",
+            "text": "Quel pronom relatif remplace un complément de lieu ou de temps ?",
+            "options": [
+                "où",
+                "qui",
+                "que",
+                "dont"
+            ],
+            "answer": 0,
+            "explain": "où بتعوّض المكان أو الزمان: « le restaurant où on peut voir des expositions »، « le jour où je suis né »."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-6",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Quels objets les enfants ont-ils placés dans le sarcophage de leur « objet témoin » ?",
+            "options": [
+                "Des livres, des cahiers et des photos de classe",
+                "Un ordinateur, un téléphone et une télévision",
+                "Des bijoux, des pièces de monnaie et des timbres",
+                "Un poster de l'équipe de France de football, un dossard du marathon de New York, une poupée Barbie et l'écharpe tricolore du maire"
+            ],
+            "answer": 3,
+            "explain": "المقال بيذكر بوستر منتخب فرنسا، ورقم سباق ماراثون نيويورك، ودمية باربي، والوشاح الثلاثي بتاع العمدة، كشهادات على عصرهم."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-7",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
+            "topic": "Compréhension du document",
+            "level": "سهل",
+            "text": "Quel livre est évoqué dans la lettre du document « Un objet témoin de votre époque » ?",
+            "options": [
+                "Espèces d'espaces",
+                "Vingt mille lieues sous les mers",
+                "Le Petit Prince",
+                "L'Avare"
+            ],
+            "answer": 2,
+            "explain": "الرسالة بتتكلم عن « Le Petit Prince » وتسأل عن عدد الأجيال اللي قرأته. باقي الكتب من صفحات تانية في الكتاب."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-8",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Qu'est-ce qu'un témoignage, au sens de ce document ?",
+            "options": [
+                "Un objet de valeur exposé dans un musée",
+                "Une trace d'un événement, un objet qui garde la mémoire d'une époque",
+                "Un discours prononcé devant un tribunal seulement",
+                "Une lettre administrative adressée à un maire"
+            ],
+            "answer": 1,
+            "explain": "الكتاب بيعرّف témoignage بأنه أثر لحدث، وده اللي بيخلي الأشياء المدفونة « شهود » على العصر اللي اتعملت فيه."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-9",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
+            "topic": "Constructions relatives",
+            "level": "صعب",
+            "text": "Complétez : « La personne ... je parle est la conservatrice du musée. »",
+            "options": [
+                "à qui",
+                "que",
+                "dont",
+                "laquelle"
+            ],
+            "answer": 0,
+            "explain": "parler à quelqu'un: مع الأشخاص بنستخدم à qui (أو auquel/à laquelle). que مفعول مباشر، وdont لـde."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-10",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
+            "topic": "Constructions relatives",
+            "level": "متوسط",
+            "text": "Dans « le dossard que portaient les coureurs », pourquoi emploie-t-on « que » ?",
+            "options": [
+                "Parce qu'il remplace le sujet du verbe",
+                "Parce qu'il remplace un complément de lieu",
+                "Parce qu'il remplace un complément introduit par « de »",
+                "Parce qu'il remplace le complément d'objet direct du verbe"
+            ],
+            "answer": 3,
+            "explain": "que بتيجي مفعول مباشر للفعل اللي بعدها: portaient quoi ? le dossard. qui هي اللي بتبقى فاعل، وoù للمكان، وdont لـde."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-11",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            "topic": "Participe présent",
+            "level": "متوسط",
+            "text": "Complétez : « ... la réponse, il a pu partir tranquillement. » (savoir)",
+            "options": [
+                "Su",
+                "Saura",
+                "Sachant",
+                "Savant"
+            ],
+            "answer": 2,
+            "explain": "savoir شاذة في participe présent: sachant (زي ayant وétant). « savant » اسم قديم مش participe، و« su » اسم المفعول."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-12",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            "topic": "Participe présent",
+            "level": "متوسط",
+            "text": "Complétez : « ... malade, il n'est pas venu au cours. » (être)",
+            "options": [
+                "Serant",
+                "Étant",
+                "Soyant",
+                "Été"
+            ],
+            "answer": 1,
+            "explain": "participe présent لـêtre هو étant، وبيستخدم في جملة الظرف: « étant malade ». « été » اسم المفعول."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-13",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            "topic": "Participe présent",
+            "level": "متوسط",
+            "text": "Complétez : « ... sa retraite en juin, Paul Pignon laisse son poste. » (prendre)",
+            "options": [
+                "Prenant",
+                "Prit",
+                "Prend",
+                "Prendra"
+            ],
+            "answer": 0,
+            "explain": "الـparticipe présent بيتكوّن من جذر « nous prenons » ← pren- + ant = prenant، وبيوصف اسم (Paul Pignon) وبيعبر عن ظرف."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-14",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            "topic": "Gérondif",
+            "level": "سهل",
+            "text": "Complétez : « C'est ... refusant de travailler sur ces articles que tu t'imposeras. »",
+            "options": [
+                "à",
+                "par",
+                "de",
+                "en"
+            ],
+            "answer": 3,
+            "explain": "الـgérondif = en + participe présent: en refusant. وهو اللي بيعبّر عن الوسيلة أو الظرف في الجملة."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-15",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            "topic": "Gérondif",
+            "level": "متوسط",
+            "text": "Quelle nuance apporte le gérondif dans « Il travaille en écoutant la radio » ?",
+            "options": [
+                "La conséquence de l'action principale",
+                "L'opposition entre deux actions",
+                "La simultanéité : les deux actions se passent en même temps",
+                "L'antériorité : une action finie avant l'autre"
+            ],
+            "answer": 2,
+            "explain": "الكتاب بيقول إن en + participe présent بيعبّر عن الظرف، وهنا معناه « في نفس الوقت » (en même temps)."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-16",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            "topic": "Gérondif",
+            "level": "صعب",
+            "text": "Quelle nuance apporte le gérondif dans « En allant travailler, j'ai rencontré Sylvie » ?",
+            "options": [
+                "La conséquence : donc je travaille",
+                "Le moment : quand j'allais travailler",
+                "La cause : parce que je travaillais",
+                "Le but : pour aller travailler"
+            ],
+            "answer": 1,
+            "explain": "هنا الـgérondif بيعبّر عن الزمن: « وقت ما كنت رايح الشغل ». مش سبب ولا هدف ولا نتيجة."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-17",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            "topic": "Participe présent",
+            "level": "صعب",
+            "text": "Le participe présent est-il variable ?",
+            "options": [
+                "Non, il est toujours invariable ; c'est l'adjectif verbal en -ant qui s'accorde",
+                "Oui, il s'accorde toujours avec le sujet",
+                "Oui, il s'accorde avec le complément d'objet",
+                "Non, et l'adjectif verbal est aussi invariable"
+            ],
+            "answer": 0,
+            "explain": "الكتاب بينبه على الفرق: participe présent ثابت دايمًا (en se passionnant)، أما الصفة اللي جاية من الفعل (-ant) فبتتطابق (des histoires passionnantes)."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-18",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            "topic": "Participe présent",
+            "level": "متوسط",
+            "text": "Complétez : « Elle raconte des histoires ... . » (passionner)",
+            "options": [
+                "passionnant",
+                "passionnée",
+                "passionné",
+                "passionnantes"
+            ],
+            "answer": 3,
+            "explain": "هنا الكلمة صفة بتوصف « histoires » المؤنث الجمع، فهي adjectif verbal وبتاخد es: passionnantes. لو كانت participe présent تفضل passionnant."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-19",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Quel sujet de thèse Marie Curie a-t-elle choisi en 1897 ?",
+            "options": [
+                "La génétique des plantes",
+                "La chimie des peintures",
+                "L'étude des éléments radioactifs",
+                "L'étude des champignons"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن ماري اختارت سنة ١٨٩٧ موضوع دراسة العناصر المشعّة كموضوع للرسالة، بعد ما بيكيريل اكتشف إشعاع اليورانيوم."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-20",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Pourquoi Marie Curie a-t-elle obtenu le prix Nobel de physique ?",
+            "options": [
+                "Pour avoir enseigné à la Sorbonne",
+                "Pour avoir isolé le radium, une découverte qui a révolutionné la science",
+                "Pour avoir épousé le scientifique Pierre Curie",
+                "Pour être née en Pologne"
+            ],
+            "answer": 1,
+            "explain": "النص بيربط الجايزة باكتشافها وعزلها للراديوم، العنصر اللي اشتغلت عليه خمس سنين، واللي غيّر علم القرن العشرين."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-21",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
+            "topic": "Préfixes et suffixes",
+            "level": "متوسط",
+            "text": "Quel nom de personne obtient-on à partir du verbe « observer » ?",
+            "options": [
+                "un observateur / une observatrice",
+                "un observatoire / une observatoire",
+                "un observation / une observation",
+                "un observant / une observante"
+            ],
+            "answer": 0,
+            "explain": "اللاحقة -teur/-trice بتعمل اسم الشخص من الفعل: observer ← observateur/observatrice. observatoire هو المكان (المرصد)."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-22",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
+            "topic": "Préfixes et suffixes",
+            "level": "متوسط",
+            "text": "Complétez : « Il travaille dans un restaurant comme ... . » (la cuisine)",
+            "options": [
+                "cuisiniste",
+                "cuisinateur",
+                "cuisinage",
+                "cuisinier"
+            ],
+            "answer": 3,
+            "explain": "من النشاط (la cuisine) بنعمل اسم الشخص باللاحقة -ier/-ière: cuisinier/cuisinière."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-23",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
+            "topic": "Préfixes et suffixes",
+            "level": "سهل",
+            "text": "Complétez : « Elle joue du violon ; c'est une ... . » (la musique)",
+            "options": [
+                "musicale",
+                "musicage",
+                "musicienne",
+                "musiciste"
+            ],
+            "answer": 2,
+            "explain": "اللاحقة -ien/-enne: musique ← musicien/musicienne، وهنا مؤنث مفرد فبنتقول musicienne."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-24",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
+            "topic": "Préfixes et suffixes",
+            "level": "متوسط",
+            "text": "Complétez : « Ce travail est très soigné : la ... est parfaite. » (finir)",
+            "options": [
+                "finitione",
+                "finition",
+                "finissure",
+                "finissement"
+            ],
+            "answer": 1,
+            "explain": "اسم الفعل من finir هو la finition باللاحقة -ition، زي permission من permettre."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-25",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
+            "topic": "Préfixes et suffixes",
+            "level": "متوسط",
+            "text": "Complétez : « Il a demandé la ... de sortir plus tôt. » (permettre)",
+            "options": [
+                "permission",
+                "permittation",
+                "permetment",
+                "permition"
+            ],
+            "answer": 0,
+            "explain": "permission باللاحقة -sion، وهي من الأسماء المؤنثة اللي بتعملها -(i)tion/-sion."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-26",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
+            "topic": "Préfixes et suffixes",
+            "level": "متوسط",
+            "text": "Complétez : « Le ... de la réunion est prévu à neuf heures. » (commencer)",
+            "options": [
+                "commençation",
+                "commençage",
+                "commençure",
+                "commencement"
+            ],
+            "answer": 3,
+            "explain": "اللاحقة -ement بتعمل أسماء مذكرة: commencer ← le commencement، زي changement من changer."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-27",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
+            "topic": "Préfixes et suffixes",
+            "level": "سهل",
+            "text": "Complétez : « Leur ... a eu lieu au mois de juin. » (se marier)",
+            "options": [
+                "mariement",
+                "mariure",
+                "mariage",
+                "mariation"
+            ],
+            "answer": 2,
+            "explain": "اللاحقة -age بتعمل أسماء مذكرة: se marier ← le mariage، وهي من اللواحق اللي ذكرها الكتاب مع -ement."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-28",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
+            "topic": "Compréhension du document",
+            "level": "سهل",
+            "text": "De la classe de 6e à la 3e, quel établissement fréquente-t-on en France ?",
+            "options": [
+                "L'université",
+                "Le collège",
+                "L'école maternelle",
+                "Le lycée professionnel"
+            ],
+            "answer": 1,
+            "explain": "في النظام الفرنسي، من السادسة (6e) للثالثة (3e) التلميذ في الـcollège، وبعدها الـlycée. والمدرسة الابتدائية قبل كده."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-29",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Complétez : « Un ... est une personne qui fait un travail manuel. »",
+            "options": [
+                "artisan",
+                "cadre",
+                "fonctionnaire",
+                "technicien"
+            ],
+            "answer": 0,
+            "explain": "artisan هو صاحب الحرفة اليدوية. cadre مسؤول إداري، وfonctionnaire موظف دولة، وtechnicien متخصص في تقنية معينة."
+        },
+        {
+            "id": "fr3s-t1-u3-52c2c25a.json-30",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Quelle école française forme des ingénieurs de très haut niveau et fait partie des « Grandes Écoles » ?",
+            "options": [
+                "Le collège de France",
+                "L'école maternelle",
+                "Le lycée professionnel",
+                "L'École polytechnique"
+            ],
+            "answer": 3,
+            "explain": "الكتاب بيقول إن École polytechnique من المدارس العليا اللي بتخرّج مهندسين على أعلى مستوى، وهي من الـGrandes Écoles."
         }
     ]
 };
