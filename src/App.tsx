@@ -126,7 +126,8 @@ export function App() {
         go('quiz');
     };
 
-    const subjectPapers = year ? PAPERS.filter((p) => p.subject === (subject ? subject.name : '') && p.year === year.id) : [];
+    // مادة من «مواد أخرى» مالهاش كائن في المنهج، فبنطابق باسمها اللي جاي في المسار.
+    const subjectPapers = year ? PAPERS.filter((p) => p.subject === (subject ? subject.name : subjectId) && p.year === year.id) : [];
 
     const startPaper = (id: string) => {
         const paper = PAPERS.filter((p) => p.id === id)[0];

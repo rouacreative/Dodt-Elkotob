@@ -131,7 +131,7 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
                         key={`other-${item.name}`}
                         type="button"
                         className="bwq-card"
-                        onClick={() => onSubject(item.name)}
+                        onClick={() => onExams(item.name)}
                     >
                         <span className="bwq-card-body">
                             <span className="bwq-card-title">{item.name}</span>
