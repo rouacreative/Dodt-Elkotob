@@ -3,20 +3,17 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     "id": "sec-3--french-1--official-model-1",
     "title": "Français (langue étrangère première) - 3ème année secondaire - Modèle ministériel officiel n° 1 (2025-2026)",
-    "subject": "اللغة الفرنسية-لغة أجنبية أولى",
+    "subject": "اللغة الفرنسية",
     "year": "sec-3",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/Guidance_models_2025_2026/French_1_3_Secondar_1.pdf",
-    "minutes": null,
-    "kind": "official",
+    "kind": "ministry",
     "skipped": null,
     "sections": [
         {
-            "title": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)",
-            "marks": null
+            "title": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
-            "title": "ثانيا – الأسئلة المقالية",
-            "marks": null
+            "title": "ثانيا – الأسئلة المقالية"
         }
     ],
     "note": "ده **ملف الوزارة نفسه** (النموذج الاسترشادي الأول، لغة فرنسية أولى، ثالثة ثانوي) — منقول بالكامل: ٤٢ سؤالاً. **الملف ما فيهوش ترويسة درجات ولا زمن مطبوعين**، فـ totalMarks و minutes و marks لكل سؤال متروكين null ومش مخترعين. الأقسام زي ما هي مطبوعة: «أولاً – الأسئلة الموضوعية (الاختيار من متعدد)» = الأسئلة ١-٣٩ (I-A نص ١: ١-١٠، I-B نص ٢: ١١-٢٠، II: ٢١-٢٨، III: ٢٩-٣٩)، و«ثانياً – الأسئلة المقالية» = ٤٠-٤١ (رواية Le Comte de Monte Cristo) و٤٢ (تعبير ٨٠-١٠٠ كلمة). الترقيم في الأصل بيحط «VI» قبل «V» — سيبناه زي ما هو مطبوع ومذكور هنا. ملف الوزارة ما بينشرش نموذج إجابة، فكل الإجابات محسوبة عندنا ومعلّمة بكده في why. السؤال ١٥ معطوب في الأصل: البدائل الأربعة لا تطابق النص، فسيبناه بلا إجابة (answer: null، scored: false) بدل التخمين.",
@@ -36,10 +33,8 @@ export const paper: ModelPaper = {
             "passage": "La Francophonie : un pilier de la diversité culturelle et de la coopération internationale\nLa Francophonie représente bien plus qu’une simple communauté linguistique. Elle constitue un espace stratégique qui réunit 88 états et gouvernements, répartis sur cinq continents, partageant non seulement l’usage de la langue française, mais aussi des valeurs communes telles que le respect de la diversité culturelle, le développement durable et les droits de l’homme. Depuis sa création en 1970, l’Organisation Internationale de la Francophonie (OIF) s’est imposée comme un acteur majeur sur la scène internationale.\nParmi ses missions principales figurent la promotion de l’éducation en français, le soutien aux économies des pays francophones et la protection des cultures locales face aux menaces de la mondialisation. En effet, l’OIF joue un rôle clé dans le renforcement des systèmes éducatifs, en particulier dans les pays où le français est une langue minoritaire, mais également en facilitant le dialogue interculturel.\nCependant, la Francophonie doit faire face à plusieurs défis. Le déclin de l’usage du français dans certains pays, notamment en raison de la montée en puissance de l’anglais comme langue internationale, constitue une menace importante pour son rayonnement. Par ailleurs, les inégalités économiques entre les États membres rendent difficile la mise en œuvre de projets collectifs ambitieux.\nMalgré ces obstacles, la Francophonie reste un espace de coopération innovant et un levier de solidarité. En soutenant des initiatives locales, en encourageant l’entrepreneuriat et en promouvant une gouvernance inclusive, l’OIF contribue activement à la construction d’un monde plus équilibré et respectueux des différences.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t1",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -57,10 +52,8 @@ export const paper: ModelPaper = {
             "passage": "La Francophonie : un pilier de la diversité culturelle et de la coopération internationale\nLa Francophonie représente bien plus qu’une simple communauté linguistique. Elle constitue un espace stratégique qui réunit 88 états et gouvernements, répartis sur cinq continents, partageant non seulement l’usage de la langue française, mais aussi des valeurs communes telles que le respect de la diversité culturelle, le développement durable et les droits de l’homme. Depuis sa création en 1970, l’Organisation Internationale de la Francophonie (OIF) s’est imposée comme un acteur majeur sur la scène internationale.\nParmi ses missions principales figurent la promotion de l’éducation en français, le soutien aux économies des pays francophones et la protection des cultures locales face aux menaces de la mondialisation. En effet, l’OIF joue un rôle clé dans le renforcement des systèmes éducatifs, en particulier dans les pays où le français est une langue minoritaire, mais également en facilitant le dialogue interculturel.\nCependant, la Francophonie doit faire face à plusieurs défis. Le déclin de l’usage du français dans certains pays, notamment en raison de la montée en puissance de l’anglais comme langue internationale, constitue une menace importante pour son rayonnement. Par ailleurs, les inégalités économiques entre les États membres rendent difficile la mise en œuvre de projets collectifs ambitieux.\nMalgré ces obstacles, la Francophonie reste un espace de coopération innovant et un levier de solidarité. En soutenant des initiatives locales, en encourageant l’entrepreneuriat et en promouvant une gouvernance inclusive, l’OIF contribue activement à la construction d’un monde plus équilibré et respectueux des différences.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t1",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -78,10 +71,8 @@ export const paper: ModelPaper = {
             "passage": "La Francophonie : un pilier de la diversité culturelle et de la coopération internationale\nLa Francophonie représente bien plus qu’une simple communauté linguistique. Elle constitue un espace stratégique qui réunit 88 états et gouvernements, répartis sur cinq continents, partageant non seulement l’usage de la langue française, mais aussi des valeurs communes telles que le respect de la diversité culturelle, le développement durable et les droits de l’homme. Depuis sa création en 1970, l’Organisation Internationale de la Francophonie (OIF) s’est imposée comme un acteur majeur sur la scène internationale.\nParmi ses missions principales figurent la promotion de l’éducation en français, le soutien aux économies des pays francophones et la protection des cultures locales face aux menaces de la mondialisation. En effet, l’OIF joue un rôle clé dans le renforcement des systèmes éducatifs, en particulier dans les pays où le français est une langue minoritaire, mais également en facilitant le dialogue interculturel.\nCependant, la Francophonie doit faire face à plusieurs défis. Le déclin de l’usage du français dans certains pays, notamment en raison de la montée en puissance de l’anglais comme langue internationale, constitue une menace importante pour son rayonnement. Par ailleurs, les inégalités économiques entre les États membres rendent difficile la mise en œuvre de projets collectifs ambitieux.\nMalgré ces obstacles, la Francophonie reste un espace de coopération innovant et un levier de solidarité. En soutenant des initiatives locales, en encourageant l’entrepreneuriat et en promouvant une gouvernance inclusive, l’OIF contribue activement à la construction d’un monde plus équilibré et respectueux des différences.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t1",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -99,10 +90,8 @@ export const paper: ModelPaper = {
             "passage": "La Francophonie : un pilier de la diversité culturelle et de la coopération internationale\nLa Francophonie représente bien plus qu’une simple communauté linguistique. Elle constitue un espace stratégique qui réunit 88 états et gouvernements, répartis sur cinq continents, partageant non seulement l’usage de la langue française, mais aussi des valeurs communes telles que le respect de la diversité culturelle, le développement durable et les droits de l’homme. Depuis sa création en 1970, l’Organisation Internationale de la Francophonie (OIF) s’est imposée comme un acteur majeur sur la scène internationale.\nParmi ses missions principales figurent la promotion de l’éducation en français, le soutien aux économies des pays francophones et la protection des cultures locales face aux menaces de la mondialisation. En effet, l’OIF joue un rôle clé dans le renforcement des systèmes éducatifs, en particulier dans les pays où le français est une langue minoritaire, mais également en facilitant le dialogue interculturel.\nCependant, la Francophonie doit faire face à plusieurs défis. Le déclin de l’usage du français dans certains pays, notamment en raison de la montée en puissance de l’anglais comme langue internationale, constitue une menace importante pour son rayonnement. Par ailleurs, les inégalités économiques entre les États membres rendent difficile la mise en œuvre de projets collectifs ambitieux.\nMalgré ces obstacles, la Francophonie reste un espace de coopération innovant et un levier de solidarité. En soutenant des initiatives locales, en encourageant l’entrepreneuriat et en promouvant une gouvernance inclusive, l’OIF contribue activement à la construction d’un monde plus équilibré et respectueux des différences.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t1",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -120,10 +109,8 @@ export const paper: ModelPaper = {
             "passage": "La Francophonie : un pilier de la diversité culturelle et de la coopération internationale\nLa Francophonie représente bien plus qu’une simple communauté linguistique. Elle constitue un espace stratégique qui réunit 88 états et gouvernements, répartis sur cinq continents, partageant non seulement l’usage de la langue française, mais aussi des valeurs communes telles que le respect de la diversité culturelle, le développement durable et les droits de l’homme. Depuis sa création en 1970, l’Organisation Internationale de la Francophonie (OIF) s’est imposée comme un acteur majeur sur la scène internationale.\nParmi ses missions principales figurent la promotion de l’éducation en français, le soutien aux économies des pays francophones et la protection des cultures locales face aux menaces de la mondialisation. En effet, l’OIF joue un rôle clé dans le renforcement des systèmes éducatifs, en particulier dans les pays où le français est une langue minoritaire, mais également en facilitant le dialogue interculturel.\nCependant, la Francophonie doit faire face à plusieurs défis. Le déclin de l’usage du français dans certains pays, notamment en raison de la montée en puissance de l’anglais comme langue internationale, constitue une menace importante pour son rayonnement. Par ailleurs, les inégalités économiques entre les États membres rendent difficile la mise en œuvre de projets collectifs ambitieux.\nMalgré ces obstacles, la Francophonie reste un espace de coopération innovant et un levier de solidarité. En soutenant des initiatives locales, en encourageant l’entrepreneuriat et en promouvant une gouvernance inclusive, l’OIF contribue activement à la construction d’un monde plus équilibré et respectueux des différences.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t1",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -141,10 +128,8 @@ export const paper: ModelPaper = {
             "passage": "La Francophonie : un pilier de la diversité culturelle et de la coopération internationale\nLa Francophonie représente bien plus qu’une simple communauté linguistique. Elle constitue un espace stratégique qui réunit 88 états et gouvernements, répartis sur cinq continents, partageant non seulement l’usage de la langue française, mais aussi des valeurs communes telles que le respect de la diversité culturelle, le développement durable et les droits de l’homme. Depuis sa création en 1970, l’Organisation Internationale de la Francophonie (OIF) s’est imposée comme un acteur majeur sur la scène internationale.\nParmi ses missions principales figurent la promotion de l’éducation en français, le soutien aux économies des pays francophones et la protection des cultures locales face aux menaces de la mondialisation. En effet, l’OIF joue un rôle clé dans le renforcement des systèmes éducatifs, en particulier dans les pays où le français est une langue minoritaire, mais également en facilitant le dialogue interculturel.\nCependant, la Francophonie doit faire face à plusieurs défis. Le déclin de l’usage du français dans certains pays, notamment en raison de la montée en puissance de l’anglais comme langue internationale, constitue une menace importante pour son rayonnement. Par ailleurs, les inégalités économiques entre les États membres rendent difficile la mise en œuvre de projets collectifs ambitieux.\nMalgré ces obstacles, la Francophonie reste un espace de coopération innovant et un levier de solidarité. En soutenant des initiatives locales, en encourageant l’entrepreneuriat et en promouvant une gouvernance inclusive, l’OIF contribue activement à la construction d’un monde plus équilibré et respectueux des différences.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t1",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -162,10 +147,8 @@ export const paper: ModelPaper = {
             "passage": "La Francophonie : un pilier de la diversité culturelle et de la coopération internationale\nLa Francophonie représente bien plus qu’une simple communauté linguistique. Elle constitue un espace stratégique qui réunit 88 états et gouvernements, répartis sur cinq continents, partageant non seulement l’usage de la langue française, mais aussi des valeurs communes telles que le respect de la diversité culturelle, le développement durable et les droits de l’homme. Depuis sa création en 1970, l’Organisation Internationale de la Francophonie (OIF) s’est imposée comme un acteur majeur sur la scène internationale.\nParmi ses missions principales figurent la promotion de l’éducation en français, le soutien aux économies des pays francophones et la protection des cultures locales face aux menaces de la mondialisation. En effet, l’OIF joue un rôle clé dans le renforcement des systèmes éducatifs, en particulier dans les pays où le français est une langue minoritaire, mais également en facilitant le dialogue interculturel.\nCependant, la Francophonie doit faire face à plusieurs défis. Le déclin de l’usage du français dans certains pays, notamment en raison de la montée en puissance de l’anglais comme langue internationale, constitue une menace importante pour son rayonnement. Par ailleurs, les inégalités économiques entre les États membres rendent difficile la mise en œuvre de projets collectifs ambitieux.\nMalgré ces obstacles, la Francophonie reste un espace de coopération innovant et un levier de solidarité. En soutenant des initiatives locales, en encourageant l’entrepreneuriat et en promouvant une gouvernance inclusive, l’OIF contribue activement à la construction d’un monde plus équilibré et respectueux des différences.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t1",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -183,10 +166,8 @@ export const paper: ModelPaper = {
             "passage": "La Francophonie : un pilier de la diversité culturelle et de la coopération internationale\nLa Francophonie représente bien plus qu’une simple communauté linguistique. Elle constitue un espace stratégique qui réunit 88 états et gouvernements, répartis sur cinq continents, partageant non seulement l’usage de la langue française, mais aussi des valeurs communes telles que le respect de la diversité culturelle, le développement durable et les droits de l’homme. Depuis sa création en 1970, l’Organisation Internationale de la Francophonie (OIF) s’est imposée comme un acteur majeur sur la scène internationale.\nParmi ses missions principales figurent la promotion de l’éducation en français, le soutien aux économies des pays francophones et la protection des cultures locales face aux menaces de la mondialisation. En effet, l’OIF joue un rôle clé dans le renforcement des systèmes éducatifs, en particulier dans les pays où le français est une langue minoritaire, mais également en facilitant le dialogue interculturel.\nCependant, la Francophonie doit faire face à plusieurs défis. Le déclin de l’usage du français dans certains pays, notamment en raison de la montée en puissance de l’anglais comme langue internationale, constitue une menace importante pour son rayonnement. Par ailleurs, les inégalités économiques entre les États membres rendent difficile la mise en œuvre de projets collectifs ambitieux.\nMalgré ces obstacles, la Francophonie reste un espace de coopération innovant et un levier de solidarité. En soutenant des initiatives locales, en encourageant l’entrepreneuriat et en promouvant une gouvernance inclusive, l’OIF contribue activement à la construction d’un monde plus équilibré et respectueux des différences.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t1",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -204,10 +185,8 @@ export const paper: ModelPaper = {
             "passage": "La Francophonie : un pilier de la diversité culturelle et de la coopération internationale\nLa Francophonie représente bien plus qu’une simple communauté linguistique. Elle constitue un espace stratégique qui réunit 88 états et gouvernements, répartis sur cinq continents, partageant non seulement l’usage de la langue française, mais aussi des valeurs communes telles que le respect de la diversité culturelle, le développement durable et les droits de l’homme. Depuis sa création en 1970, l’Organisation Internationale de la Francophonie (OIF) s’est imposée comme un acteur majeur sur la scène internationale.\nParmi ses missions principales figurent la promotion de l’éducation en français, le soutien aux économies des pays francophones et la protection des cultures locales face aux menaces de la mondialisation. En effet, l’OIF joue un rôle clé dans le renforcement des systèmes éducatifs, en particulier dans les pays où le français est une langue minoritaire, mais également en facilitant le dialogue interculturel.\nCependant, la Francophonie doit faire face à plusieurs défis. Le déclin de l’usage du français dans certains pays, notamment en raison de la montée en puissance de l’anglais comme langue internationale, constitue une menace importante pour son rayonnement. Par ailleurs, les inégalités économiques entre les États membres rendent difficile la mise en œuvre de projets collectifs ambitieux.\nMalgré ces obstacles, la Francophonie reste un espace de coopération innovant et un levier de solidarité. En soutenant des initiatives locales, en encourageant l’entrepreneuriat et en promouvant une gouvernance inclusive, l’OIF contribue activement à la construction d’un monde plus équilibré et respectueux des différences.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t1",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -225,10 +204,8 @@ export const paper: ModelPaper = {
             "passage": "La Francophonie : un pilier de la diversité culturelle et de la coopération internationale\nLa Francophonie représente bien plus qu’une simple communauté linguistique. Elle constitue un espace stratégique qui réunit 88 états et gouvernements, répartis sur cinq continents, partageant non seulement l’usage de la langue française, mais aussi des valeurs communes telles que le respect de la diversité culturelle, le développement durable et les droits de l’homme. Depuis sa création en 1970, l’Organisation Internationale de la Francophonie (OIF) s’est imposée comme un acteur majeur sur la scène internationale.\nParmi ses missions principales figurent la promotion de l’éducation en français, le soutien aux économies des pays francophones et la protection des cultures locales face aux menaces de la mondialisation. En effet, l’OIF joue un rôle clé dans le renforcement des systèmes éducatifs, en particulier dans les pays où le français est une langue minoritaire, mais également en facilitant le dialogue interculturel.\nCependant, la Francophonie doit faire face à plusieurs défis. Le déclin de l’usage du français dans certains pays, notamment en raison de la montée en puissance de l’anglais comme langue internationale, constitue une menace importante pour son rayonnement. Par ailleurs, les inégalités économiques entre les États membres rendent difficile la mise en œuvre de projets collectifs ambitieux.\nMalgré ces obstacles, la Francophonie reste un espace de coopération innovant et un levier de solidarité. En soutenant des initiatives locales, en encourageant l’entrepreneuriat et en promouvant une gouvernance inclusive, l’OIF contribue activement à la construction d’un monde plus équilibré et respectueux des différences.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t1",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -246,10 +223,8 @@ export const paper: ModelPaper = {
             "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t2",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -267,10 +242,8 @@ export const paper: ModelPaper = {
             "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t2",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -288,10 +261,8 @@ export const paper: ModelPaper = {
             "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t2",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -309,10 +280,8 @@ export const paper: ModelPaper = {
             "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t2",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -325,16 +294,14 @@ export const paper: ModelPaper = {
                 "d'élever le taux de la pollution atmosphérique.",
                 "de diminuer le taux des flux d'investissement."
             ],
-            "answer": null,
             "why": "سؤال معطوب في ملف الوزارة: البدائل الأربعة كلها لا تطابق النص (النص يقول « pour faire face aux changements climatiques »)، فمفيش إجابة صحيحة. سيبناه بلا إجابة بدل ما نخمّن.",
             "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
             "scored": false,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t2",
-            "marks": null,
-            "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
+            "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)",
+            "answer": null
         },
         {
             "n": 16,
@@ -351,10 +318,8 @@ export const paper: ModelPaper = {
             "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t2",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -372,10 +337,8 @@ export const paper: ModelPaper = {
             "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t2",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -393,10 +356,8 @@ export const paper: ModelPaper = {
             "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t2",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -414,10 +375,8 @@ export const paper: ModelPaper = {
             "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t2",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -435,10 +394,8 @@ export const paper: ModelPaper = {
             "passage": "Des projets qui dépassent les frontières\nDans le cadre de la stratégie de développement de l’énergie renouvelable, l’Organisation Arabe pour l’Industrialisation (OAI) vient de construire une centrale solaire en Ouganda qui fonctionnera avec des cellules photovoltaïques et sera d’une capacité de 4 mégawatts.\nCe projet vise à améliorer la dépendance de pays vis à vis des ressources renouvelables et diminuera la demande sur le pétrole. Déjà, l’organisation disposait d’un plan ambitieux pour répondre aux besoins des marchés locaux et africains en matière de production d’électricité à partir de l’énergie solaire.\nCes projets d’énergie renouvelable viennent en fait dans le cadre de l’initiative égyptienne pour le développement dans les pays du bassin du Nil.\nDès 2017, l’Égypte a établi de nouveaux records dans l’énergie solaire, elle lance d’autres centrales solaires, elle vient d’être placée au 20ème rang sur la liste des pays africains au niveau du monde.\nCe classement améliore par conséquent les perspectives de l’économie égyptienne. En plus, il envoie aux investisseurs un signal fort que le projet national de l’Égypte de devenir un super énergétique est sur le bon chemin. En outre, il renforce notre tendance à réduire les émissions de gaz à effet de serre, pour faire face aux changements climatiques.\nLa construction des centrales, les industries qui les alimentent et les moyens de les transporter inciteront sans doute beaucoup de pays à être confiants en injectant plus d’investissements dans le réseau d’interconnexion en cours entre l’Égypte et l’Arabie Saoudite et le projet de réseau égyptien avec la Grèce.\nOn attend les flux d’investissements dans les domaines de la construction des projets, tells des usines de batteries ou de fils ce qui aide à créer une économie verte basée sur la transformation de l’exportation de produits agricoles en produits énergétiques.",
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-fr1-t2",
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -456,10 +413,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -477,10 +432,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -498,10 +451,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -519,10 +470,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -540,10 +489,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -561,10 +508,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -582,10 +527,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -603,10 +546,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -624,10 +565,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -645,10 +584,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -666,10 +603,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -687,10 +622,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -708,10 +641,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -729,10 +660,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -750,10 +679,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -771,10 +698,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -792,10 +717,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -813,10 +736,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -834,10 +755,8 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
-            "level": null,
             "modelAnswer": null,
             "passageId": null,
-            "marks": null,
             "section": "أولا – الأسئلة الموضوعية (الاختيار من متعدد)"
         },
         {
@@ -845,48 +764,42 @@ export const paper: ModelPaper = {
             "text": "Pourquoi Danglars, la première nuit en prison, se tranquillise et finit par s'endormir ?",
             "image": null,
             "options": [],
-            "answer": null,
             "why": "سؤال مقالي على رواية « Le Comte de Monte Cristo ». ملف الوزارة ما بينشرش إجابة نموذجية، والإجابة دي صياغتنا من أحداث الرواية.",
             "passage": "\" Danglars est prisonnier. Il observe la cellule. Il n'y a qu'un lit. Il s'étend sur le lit et se met à réfléchir. \"",
             "scored": false,
             "type": "open",
-            "level": null,
             "modelAnswer": "Parce qu'il est sûr que sa fortune le sauvera : il croit qu'il pourra payer ce qu'on lui demande et sortir de sa cellule, alors il se calme et s'endort.",
             "passageId": "sec3-fr1-monte",
-            "marks": null,
-            "section": "ثانيا – الأسئلة المقالية"
+            "section": "ثانيا – الأسئلة المقالية",
+            "answer": null
         },
         {
             "n": 41,
             "text": "Que pensez-vous de la façon dont Dantès a utilisé pour se venger de Danglars ?",
             "image": null,
             "options": [],
-            "answer": null,
             "why": "سؤال رأي مفتوح. الإجابة النموذجية صياغتنا، وأي إجابة معقولة تُقبل.",
             "passage": "\" Danglars est prisonnier. Il observe la cellule. Il n'y a qu'un lit. Il s'étend sur le lit et se met à réfléchir. \"",
             "scored": false,
             "type": "open",
-            "level": null,
             "modelAnswer": "Réponse libre. Exemple : Dantès ne tue pas Danglars ; il le laisse souffrir de la faim et de la peur jusqu'à ce qu'il avoue ses fautes. C'est une vengeance calculée, plus psychologique que physique : Danglars comprend enfin le mal qu'il a fait.",
             "passageId": "sec3-fr1-monte",
-            "marks": null,
-            "section": "ثانيا – الأسئلة المقالية"
+            "section": "ثانيا – الأسئلة المقالية",
+            "answer": null
         },
         {
             "n": 42,
             "text": "La lecture développe la personnalité et la compréhension du monde. Développez. (de 80 à 100 mots)",
             "image": null,
             "options": [],
-            "answer": null,
             "why": "سؤال تعبير. الطول المطلوب مطبوع في الورقة: من ٨٠ إلى ١٠٠ كلمة.",
             "passage": null,
             "scored": false,
             "type": "open",
-            "level": null,
             "modelAnswer": "Réponse libre. Exemple : La lecture est une fenêtre ouverte sur le monde. En lisant, je découvre d'autres pays, d'autres cultures et d'autres façons de vivre, ce qui élargit ma vision et me rend plus tolérant. Les personnages des romans m'apprennent à comprendre les sentiments des autres et à mieux me connaître moi-même. Lire régulièrement enrichit aussi mon vocabulaire et m'aide à m'exprimer avec plus de précision. Pour moi, un jeune qui lit devient plus autonome, plus critique et mieux préparé à comprendre le monde qui l'entoure.",
             "passageId": null,
-            "marks": null,
-            "section": "ثانيا – الأسئلة المقالية"
+            "section": "ثانيا – الأسئلة المقالية",
+            "answer": null
         }
     ]
 };
