@@ -4648,6 +4648,326 @@ export const bank: Bank = {
             "answer": 3,
             "explain": "نشاط ٦ ص٥٥: Trace the numbers (1 - 5). (ص٥٥)",
             "page": "55"
+        },
+        {
+            "id": "en1-1191",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 1: Head to Toe",
+            "level": "سهل",
+            "text": "In the vocabulary of Lesson 1, which word names the part we hear with?",
+            "options": [
+                "ear",
+                "eye",
+                "nose",
+                "tongue"
+            ],
+            "answer": 0,
+            "explain": "مفردات ص٦٦ فيها ear، وهي الأذن التي نسمع بها. (ص٦٦)",
+            "page": "66"
+        },
+        {
+            "id": "en1-1192",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 1: Head to Toe",
+            "level": "سهل",
+            "text": "In activity 1 you circle: I have 5 ___. Which word completes it?",
+            "options": [
+                "eyes",
+                "ears",
+                "legs",
+                "toes"
+            ],
+            "answer": 3,
+            "explain": "نشاط ١ ص٦٧ فيه: I have 5 toes، أي أصابع القدم الخمسة. (ص٦٧)",
+            "page": "67"
+        },
+        {
+            "id": "en1-1193",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 1: Head to Toe",
+            "level": "سهل",
+            "text": "In activity 2, how many arms do you have?",
+            "options": [
+                "5",
+                "10",
+                "2",
+                "1"
+            ],
+            "answer": 2,
+            "explain": "نشاط ٢ ص٦٧ يختار العدد المناسب: I have 2 arms، أي ذراعان. (ص٦٧)",
+            "page": "67"
+        },
+        {
+            "id": "en1-1194",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 1: Head to Toe",
+            "level": "سهل",
+            "text": "Activity 3 asks you to match four parts. Which one is used for tasting?",
+            "options": [
+                "eye",
+                "tongue",
+                "hand",
+                "ear"
+            ],
+            "answer": 1,
+            "explain": "نشاط ٣ ص٦٨ يطابق eyes وears وtongue وhand، واللسان هو عضو التذوق. (ص٦٨)",
+            "page": "68"
+        },
+        {
+            "id": "en1-1195",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 1: Head to Toe",
+            "level": "سهل",
+            "text": "Activity 5 on page 69 asks the pupils to draw what?",
+            "options": [
+                "the missing parts of the face",
+                "the missing legs",
+                "a farm animal",
+                "the numbers 1 to 5"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٥ ص٦٩: Draw the missing parts of the face، أي ارسم أجزاء الوجه الناقصة. (ص٦٩)",
+            "page": "69"
+        },
+        {
+            "id": "en1-1196",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "level": "سهل",
+            "text": "In the dialog, who says: I can smell it with my nose?",
+            "options": [
+                "Omar",
+                "Sara",
+                "the teacher",
+                "Aly"
+            ],
+            "answer": 3,
+            "explain": "في الحوار ص٧٥ يقول علي: I can smell it with my nose. (ص٧٥)",
+            "page": "75"
+        },
+        {
+            "id": "en1-1197",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "level": "سهل",
+            "text": "With which body part does Omar hear the teacher?",
+            "options": [
+                "his nose",
+                "his tongue",
+                "his ears",
+                "his eyes"
+            ],
+            "answer": 2,
+            "explain": "يقول عمر: I can hear the teacher with my ears، أي بأذنيه. (ص٧٥)",
+            "page": "75"
+        },
+        {
+            "id": "en1-1198",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "level": "سهل",
+            "text": "Which sense do we use with our tongue?",
+            "options": [
+                "touch",
+                "taste",
+                "smell",
+                "hear"
+            ],
+            "answer": 1,
+            "explain": "ص٧٦ فيها: I can taste with my tongue، أي نتذوق باللسان. (ص٧٦)",
+            "page": "76"
+        },
+        {
+            "id": "en1-1199",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "level": "سهل",
+            "text": "Complete from activity 3: I can ___ with my eyes.",
+            "options": [
+                "see",
+                "taste",
+                "touch",
+                "hear"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٣ ص٧٧: I can see with my eyes، أي نرى بعيوننا. (ص٧٧)",
+            "page": "77"
+        },
+        {
+            "id": "en1-1200",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "level": "سهل",
+            "text": "How many senses does the lesson talk about?",
+            "options": [
+                "four",
+                "three",
+                "six",
+                "five"
+            ],
+            "answer": 3,
+            "explain": "عنوان الدرس My 5 senses وفيه: see, hear, smell, taste, touch، أي خمس حواس. (ص٧٦)",
+            "page": "76"
+        },
+        {
+            "id": "en1-1201",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 1: Welcome to the Farm",
+            "level": "سهل",
+            "text": "In the dialog, who says the duck is small?",
+            "options": [
+                "Sara",
+                "Tamer",
+                "Ziad",
+                "Noor"
+            ],
+            "answer": 2,
+            "explain": "في حوار ص٨٥ يقول زياد: The duck is small، أي البطة صغيرة. (ص٨٥)",
+            "page": "85"
+        },
+        {
+            "id": "en1-1202",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 1: Welcome to the Farm",
+            "level": "سهل",
+            "text": "Complete from page 86: The cow is ___.",
+            "options": [
+                "red",
+                "big",
+                "small",
+                "fast"
+            ],
+            "answer": 1,
+            "explain": "ص٨٦ فيها: The cow is big، أي البقرة كبيرة. (ص٨٦)",
+            "page": "86"
+        },
+        {
+            "id": "en1-1203",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 1: Welcome to the Farm",
+            "level": "سهل",
+            "text": "In activity 3, which animal belongs on the farm?",
+            "options": [
+                "cow",
+                "lion",
+                "tiger",
+                "monkey"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٣ ص٨٧ يطلب تأشير حيوانات المزرعة، والبقرة cow من حيوانات المزرعة، أما الأسد والنمر والقرد فمن الغابة. (ص٨٧)",
+            "page": "87"
+        },
+        {
+            "id": "en1-1204",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 1: Welcome to the Farm",
+            "level": "سهل",
+            "text": "Activity 5 on page 88 asks you to write a mark next to which four words?",
+            "options": [
+                "book, desk, bag, chair",
+                "father, mother, sister, brother",
+                "green, blue, red, yellow",
+                "cow, horse, duck, chicken"
+            ],
+            "answer": 3,
+            "explain": "نشاط ٥ ص٨٨ يعرض كلمات حيوانات المزرعة: cow, horse, duck, chicken. (ص٨٨)",
+            "page": "88"
+        },
+        {
+            "id": "en1-1205",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 1: Welcome to the Farm",
+            "level": "سهل",
+            "text": "How many farm animals are named in the dialog?",
+            "options": [
+                "5",
+                "6",
+                "4",
+                "3"
+            ],
+            "answer": 2,
+            "explain": "حيوانات الحوار أربعة: cow, duck, horse, chicken. (ص٨٥)",
+            "page": "85"
+        },
+        {
+            "id": "en1-1206",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "level": "سهل",
+            "text": "In the dialog, who says: I can see 7 horses?",
+            "options": [
+                "Ziad",
+                "Tamer",
+                "Sara",
+                "Noor"
+            ],
+            "answer": 1,
+            "explain": "يقول تامر: I can see 7 horses، أي سبعة أحصنة. (ص٩٤)",
+            "page": "94"
+        },
+        {
+            "id": "en1-1207",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "level": "سهل",
+            "text": "How many ducks do they count in the dialog?",
+            "options": [
+                "9",
+                "7",
+                "8",
+                "10"
+            ],
+            "answer": 0,
+            "explain": "يعدّان البط من ١ إلى ٩، وتقول سارة: There are 9 ducks. (ص٩٤)",
+            "page": "94"
+        },
+        {
+            "id": "en1-1208",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "level": "سهل",
+            "text": "In activity 4 on page 96, how many stars can you see?",
+            "options": [
+                "7",
+                "8",
+                "6",
+                "10"
+            ],
+            "answer": 3,
+            "explain": "نشاط ٤ ص٩٦ فيه: I can see 10 stars، أي عشر نجوم. (ص٩٦)",
+            "page": "96"
+        },
+        {
+            "id": "en1-1209",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "level": "سهل",
+            "text": "Activity 4: complete I can see 7 ___.",
+            "options": [
+                "stars",
+                "pens",
+                "birds",
+                "ducks"
+            ],
+            "answer": 2,
+            "explain": "نشاط ٤ ص٩٦ فيه: I can see 7 birds، أي سبعة عصافير. (ص٩٦)",
+            "page": "96"
+        },
+        {
+            "id": "en1-1210",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "level": "سهل",
+            "text": "Activity 3 on page 95 shows numbers to colour and trace. Which number comes first?",
+            "options": [
+                "5",
+                "6",
+                "7",
+                "10"
+            ],
+            "answer": 1,
+            "explain": "نشاط ٣ ص٩٥ يبدأ بالعدد ٦ ثم ٧ ثم ٨ ثم ٩ ثم ١٠. (ص٩٥)",
+            "page": "95"
         }
     ]
 };
