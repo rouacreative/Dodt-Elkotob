@@ -1877,7 +1877,13 @@ export const STAGES: Stage[] = [
                     {
                         "id": "الفلسفة-والمنطق",
                         "name": "الفلسفة والمنطق",
-                        "resources": []
+                        "resources": [
+                            {
+                                "label": "الفلسفة والمنطق",
+                                "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/content/sec/semester1/Grade2/pdf/Philosophy_2sec.pdf",
+                                "kind": "book"
+                            }
+                        ]
                     },
                     {
                         "id": "تكنولوجيا-المعلومات-والاتصالات",
