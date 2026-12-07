@@ -10,7 +10,11 @@ fs.writeFileSync(tmp, esbuild.transformSync(src,{loader:'ts',format:'esm'}).code
 const mod = await import('file://'+tmp); fs.unlinkSync(tmp);
 const bank = mod.bank;
 const before = bank.questions.length;
-const del = new Set((fix.delete||[]).map(String));
+const removeList = [
+    ...(fix.delete||[]),
+    ...(fix.remove||[]).map((item) => (item && typeof item === 'object' ? item.id : item)),
+];
+const del = new Set(removeList.map(String));
 
 // page-fix: تحديث حقل الصفحة لأسئلة موجودة بس، من غير إضافة أو حذف.
 // بنحترم نوع الحقل في البنك (نص أو رقم)، ولو صفحات البنك مكتوبة بـ«ص» بنضيفها.
