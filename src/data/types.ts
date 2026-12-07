@@ -13,6 +13,9 @@ export type Question = {
     answer: number;
     explain: string;
     page?: string;
+    // صورة السؤال (خريطة أو رسم مقصوص من صفحة الكتاب). المسار بيتحط في مجلد
+    // public/figs، والعارض بيوريها فوق الاختيارات وبتتكبر بالضغط عليها.
+    image?: string;
 };
 
 export type Bank = {
@@ -34,6 +37,9 @@ export type BankUnit = {
     unit: string;
     official: string;
     page?: string;
+    // صورة السؤال (خريطة أو رسم مقصوص من صفحة الكتاب). المسار بيتحط في مجلد
+    // public/figs، والعارض بيوريها فوق الاختيارات وبتتكبر بالضغط عليها.
+    image?: string;
 };
 
 export type BankLesson = {
@@ -41,6 +47,9 @@ export type BankLesson = {
     lesson: string;
     official?: string;
     page?: string;
+    // صورة السؤال (خريطة أو رسم مقصوص من صفحة الكتاب). المسار بيتحط في مجلد
+    // public/figs، والعارض بيوريها فوق الاختيارات وبتتكبر بالضغط عليها.
+    image?: string;
 };
 
 export type ModelQuestion = {
