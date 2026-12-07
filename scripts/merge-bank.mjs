@@ -68,6 +68,11 @@ const argv = process.argv.slice(2);
 // --fill N: مايتضافش سؤال لدرس وصل N أسئلة (سد النقص بس)
 const fillIdx = argv.indexOf('--fill');
 const fillCap = fillIdx >= 0 ? parseInt(argv[fillIdx + 1], 10) : null;
+const runStrip = () => {
+    const r = spawnSync(process.execPath, [path.join(root, 'scripts', 'strip-page-suffix.mjs'), '--apply'], { stdio: 'inherit' });
+    if (r.status !== 0) console.log('تحذير: تنضيف أسماء الدروس فشل');
+};
+
 const runExport = () => {
     try {
         const r = spawnSync(process.execPath, [path.join(root, 'scripts', 'export-banks.mjs')], { stdio: 'inherit' });
@@ -167,7 +172,10 @@ for (const f of files) {
 }
 
 for (const [id, bank] of cache) writeBank(bank);
-if (cache.size) runExport();
+if (cache.size) {
+    runStrip();
+    runExport();
+}
 
 for (const r of report) {
     if (r.error) {

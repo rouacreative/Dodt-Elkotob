@@ -8802,6 +8802,601 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "Their mother smiles and says: 'Good job, team!' (p. 85)",
             "page": "p. 85"
+        },
+        {
+            "id": "en3-875",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the unit, what does the word 'goal' mean?",
+            "options": [
+                "Something you want to achieve",
+                "A game you play at school",
+                "A place you visit in summer",
+                "A book you read at night"
+            ],
+            "answer": 0,
+            "explain": "A goal is something you want to achieve, like Karim's goal to be a doctor. (p. 100)",
+            "page": "p. 100"
+        },
+        {
+            "id": "en3-876",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word from the lesson means 'to make an effort to do something'?",
+            "options": [
+                "plan",
+                "try",
+                "reach",
+                "celebrate"
+            ],
+            "answer": 1,
+            "explain": "'Try' means to make an effort to do something. (p. 100)",
+            "page": "p. 100"
+        },
+        {
+            "id": "en3-877",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The lesson says: 'Nour tries hard to be a great swimmer.' What is Nour's goal?",
+            "options": [
+                "To pass the math exam",
+                "To play football well",
+                "To be a great swimmer",
+                "To be a doctor"
+            ],
+            "answer": 2,
+            "explain": "Nour tries hard because her goal is to be a great swimmer. (p. 100)",
+            "page": "p. 100"
+        },
+        {
+            "id": "en3-878",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the story 'Samer's Goal', what did Samer do every day to get better at football?",
+            "options": [
+                "He watched TV all day",
+                "He slept every afternoon",
+                "He stayed at home",
+                "He trained every day"
+            ],
+            "answer": 3,
+            "explain": "Samer trains every day to get better at football. (p. 102)",
+            "page": "p. 102"
+        },
+        {
+            "id": "en3-879",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which sentence shows an action happening now?",
+            "options": [
+                "Samer is scoring a goal.",
+                "Samer scores a goal.",
+                "Samer scored a goal.",
+                "Samer will score a goal."
+            ],
+            "answer": 0,
+            "explain": "The present continuous is 'verb to be + verb+ing': Samer is scoring. (p. 103)",
+            "page": "p. 103"
+        },
+        {
+            "id": "en3-880",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "We use the present continuous to talk about actions that ...",
+            "options": [
+                "do not exist",
+                "are happening now",
+                "happened last year",
+                "will never happen"
+            ],
+            "answer": 1,
+            "explain": "The present continuous describes actions happening now or around now. (p. 103)",
+            "page": "p. 103"
+        },
+        {
+            "id": "en3-881",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct word: The boys ___ celebrating.",
+            "options": [
+                "am",
+                "be",
+                "are",
+                "is"
+            ],
+            "answer": 2,
+            "explain": "With 'the boys' we use 'are': The boys are celebrating. (p. 103)",
+            "page": "p. 103"
+        },
+        {
+            "id": "en3-882",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "How do we write the verb 'try' in the present continuous with 'he'?",
+            "options": [
+                "He is try",
+                "He trying is",
+                "He are trying",
+                "He is trying"
+            ],
+            "answer": 3,
+            "explain": "He is trying: verb to be + verb+ing. (p. 103)",
+            "page": "p. 103"
+        },
+        {
+            "id": "en3-883",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the story 'I Did It!', what did Tamer study hard for?",
+            "options": [
+                "His math exam",
+                "His English exam",
+                "A football match",
+                "A school trip"
+            ],
+            "answer": 0,
+            "explain": "Tamer studied hard every day for his math exam. (p. 108)",
+            "page": "p. 108"
+        },
+        {
+            "id": "en3-884",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Before he answered the questions, how did Tamer feel?",
+            "options": [
+                "Sleepy",
+                "Nervous",
+                "Bored",
+                "Angry"
+            ],
+            "answer": 1,
+            "explain": "On the exam day, Tamer felt nervous. (p. 108)",
+            "page": "p. 108"
+        },
+        {
+            "id": "en3-885",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What news did Tamer's teacher give him after the exam?",
+            "options": [
+                "He must study again",
+                "He was late for class",
+                "He got full marks",
+                "He failed the exam"
+            ],
+            "answer": 2,
+            "explain": "The teacher told him that he got full marks. (p. 108)",
+            "page": "p. 108"
+        },
+        {
+            "id": "en3-886",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who did Tamer celebrate with at home?",
+            "options": [
+                "His teacher",
+                "His coach",
+                "His classmates",
+                "His family"
+            ],
+            "answer": 3,
+            "explain": "Tamer celebrated with his family at home. (p. 108)",
+            "page": "p. 108"
+        },
+        {
+            "id": "en3-887",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Tamer's family say to him?",
+            "options": [
+                "Well done!",
+                "Try again!",
+                "Be quiet!",
+                "Come late!"
+            ],
+            "answer": 0,
+            "explain": "They clapped and said: 'Well done!' (p. 108)",
+            "page": "p. 108"
+        },
+        {
+            "id": "en3-888",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where does Yara practice running every day?",
+            "options": [
+                "On the roof",
+                "At the school field",
+                "In the library",
+                "At the market"
+            ],
+            "answer": 1,
+            "explain": "Yara practices every day at the school field. (p. 110)",
+            "page": "p. 110"
+        },
+        {
+            "id": "en3-889",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who needed help getting ready for a race?",
+            "options": [
+                "Yara's brother",
+                "Yara's mother",
+                "Yara's friend",
+                "Yara's teacher"
+            ],
+            "answer": 2,
+            "explain": "One day, her friend needed help getting ready for a race. (p. 110)",
+            "page": "p. 110"
+        },
+        {
+            "id": "en3-890",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Yara teach her friend to do?",
+            "options": [
+                "How to read a book",
+                "How to draw a picture",
+                "How to cook a meal",
+                "How to run and practice"
+            ],
+            "answer": 3,
+            "explain": "Yara showed her friend how to run and practice. (p. 110)",
+            "page": "p. 110"
+        },
+        {
+            "id": "en3-891",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How did Yara feel when her friend ran well on race day?",
+            "options": [
+                "Happy",
+                "Sad",
+                "Afraid",
+                "Angry"
+            ],
+            "answer": 0,
+            "explain": "Her friend ran well and smiled, and Yara felt happy. (p. 110)",
+            "page": "p. 110"
+        },
+        {
+            "id": "en3-892",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Yara and her friend do to celebrate their success?",
+            "options": [
+                "With a quiet walk",
+                "With big cheers",
+                "With a long sleep",
+                "With a math test"
+            ],
+            "answer": 1,
+            "explain": "They both celebrated their success with big cheers. (p. 110)",
+            "page": "p. 110"
+        },
+        {
+            "id": "en3-893",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the story 'A Day To Remember', in which season does Laila play outside?",
+            "options": [
+                "Autumn",
+                "Summer",
+                "Spring",
+                "Winter"
+            ],
+            "answer": 2,
+            "explain": "The story starts in spring, when Laila is playing outside. (p. 104)",
+            "page": "p. 104"
+        },
+        {
+            "id": "en3-894",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What is Laila spraying outside?",
+            "options": [
+                "Paint",
+                "Sand",
+                "Milk",
+                "Water"
+            ],
+            "answer": 3,
+            "explain": "Laila is spraying water, and it makes a big splash. (p. 104)",
+            "page": "p. 104"
+        },
+        {
+            "id": "en3-895",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What happens to Laila's toy car when it bumps into a rock?",
+            "options": [
+                "It bounces back",
+                "It breaks into pieces",
+                "It stops for ever",
+                "It flies into the sky"
+            ],
+            "answer": 0,
+            "explain": "The car bumps into a rock but does not split; it just bounces back. (p. 104)",
+            "page": "p. 104"
+        },
+        {
+            "id": "en3-896",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where does Laila run with her toy car?",
+            "options": [
+                "In the street",
+                "In the garden",
+                "In the classroom",
+                "In the kitchen"
+            ],
+            "answer": 1,
+            "explain": "She runs in the garden with her toy car. (p. 104)",
+            "page": "p. 104"
+        },
+        {
+            "id": "en3-897",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Laila watch on the screen?",
+            "options": [
+                "The news",
+                "A long lesson",
+                "A funny cartoon",
+                "A football match"
+            ],
+            "answer": 2,
+            "explain": "She sits down and watches a funny cartoon on the screen. (p. 104)",
+            "page": "p. 104"
+        },
+        {
+            "id": "en3-898",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which sentence has the correct capital letters and punctuation?",
+            "options": [
+                "she is spraying water everywhere",
+                "She is spraying water everywhere",
+                "she is spraying water everywhere.",
+                "She is spraying water everywhere."
+            ],
+            "answer": 3,
+            "explain": "A sentence starts with a capital letter and ends with a full stop. (p. 105)",
+            "page": "p. 105"
+        },
+        {
+            "id": "en3-899",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Choose the correct way to write this sentence.",
+            "options": [
+                "The car spins fast.",
+                "the car spins fast.",
+                "The car spins fast",
+                "the Car spins fast."
+            ],
+            "answer": 0,
+            "explain": "It starts with a capital T and ends with a full stop. (p. 105)",
+            "page": "p. 105"
+        },
+        {
+            "id": "en3-900",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which sentence about Yara is punctuated correctly?",
+            "options": [
+                "Yara is a fast runner",
+                "Yara is a fast runner.",
+                "yara is a fast runner",
+                "yara is a fast runner."
+            ],
+            "answer": 1,
+            "explain": "The name Yara takes a capital letter, and the sentence ends with a full stop. (p. 111)",
+            "page": "p. 111"
+        },
+        {
+            "id": "en3-901",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What must every sentence begin with?",
+            "options": [
+                "A number",
+                "A question mark",
+                "A capital letter",
+                "A small letter"
+            ],
+            "answer": 2,
+            "explain": "Every sentence begins with a capital letter. (p. 105)",
+            "page": "p. 105"
+        },
+        {
+            "id": "en3-902",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which mark goes at the end of 'Where is Laila playing'?",
+            "options": [
+                "A full stop (.)",
+                "A comma (,)",
+                "A capital letter",
+                "A question mark (?)"
+            ],
+            "answer": 3,
+            "explain": "It is a question, so it ends with a question mark: Where is Laila playing? (p. 104)",
+            "page": "p. 104"
+        },
+        {
+            "id": "en3-903",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What colour is Mona's bike?",
+            "options": [
+                "Red",
+                "Blue",
+                "Green",
+                "Black"
+            ],
+            "answer": 0,
+            "explain": "Mona is learning how to ride her red bike. (p. 106)",
+            "page": "p. 106"
+        },
+        {
+            "id": "en3-904",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How often does Mona practice riding her bike?",
+            "options": [
+                "Only on Friday in the street",
+                "Every day in the garden after school",
+                "Once a month at the club",
+                "Every morning at school"
+            ],
+            "answer": 1,
+            "explain": "She is practicing every day in the garden after school. (p. 106)",
+            "page": "p. 106"
+        },
+        {
+            "id": "en3-905",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Mona do first?",
+            "options": [
+                "She pushes her feet on the pedals",
+                "She shows the bike to her friend",
+                "She holds the bike and walks with it",
+                "She rides around the garden path"
+            ],
+            "answer": 2,
+            "explain": "First, she is holding the bike and walking with it. (p. 106)",
+            "page": "p. 106"
+        },
+        {
+            "id": "en3-906",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What lesson does Mona's story teach us?",
+            "options": [
+                "Bikes are hard to buy",
+                "Gardens are very big",
+                "School is boring",
+                "Practice brings success"
+            ],
+            "answer": 3,
+            "explain": "Mona is showing that practice brings success. (p. 106)",
+            "page": "p. 106"
+        },
+        {
+            "id": "en3-907",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word begins with the cluster 'spr-'?",
+            "options": [
+                "spring",
+                "street",
+                "splash",
+                "screen"
+            ],
+            "answer": 0,
+            "explain": "'spring' begins with spr-. (p. 105)",
+            "page": "p. 105"
+        },
+        {
+            "id": "en3-908",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Complete the word with the right cluster: ___ash",
+            "options": [
+                "scr",
+                "spl",
+                "spr",
+                "str"
+            ],
+            "answer": 1,
+            "explain": "spl + ash = splash. (p. 105)",
+            "page": "p. 105"
+        },
+        {
+            "id": "en3-909",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word begins with three consonants together?",
+            "options": [
+                "tree",
+                "sun",
+                "street",
+                "eat"
+            ],
+            "answer": 2,
+            "explain": "'street' starts with s-t-r, three consonants together. (p. 105)",
+            "page": "p. 105"
         }
     ]
 };
