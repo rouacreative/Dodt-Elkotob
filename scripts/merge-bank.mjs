@@ -140,6 +140,7 @@ for (const f of files) {
         lessonCount.set(k, (lessonCount.get(k) || 0) + 1);
     }
     let added = 0;
+    let renumbered = 0;
     const dup = [];
     const bad = [];
     for (const raw of incoming) {
@@ -160,6 +161,7 @@ for (const f of files) {
         if (!q.id || ids.has(q.id)) {
             maxNum += 1;
             q.id = bankId + '-' + maxNum;
+            renumbered += 1;
         }
         ids.add(q.id);
         seen.add(k);
@@ -168,13 +170,31 @@ for (const f of files) {
         added += 1;
     }
     cache.set(bankId, bank);
-    report.push({ file: p, bankId, before, added, after: bank.questions.length, duplicates: dup, rejected: bad });
+    report.push({ file: p, bankId, before, added, after: bank.questions.length, duplicates: dup, rejected: bad, incoming: incoming.length, renumbered });
 }
 
 for (const [id, bank] of cache) writeBank(bank);
 if (cache.size) {
     runStrip();
     runExport();
+}
+
+// سطر إجمالي واضح لكل بنك: قبل/بعد، دخل، اتخطى وليه، واترقّم جديد
+const byBank = new Map();
+for (const r of report) {
+    if (r.error) continue;
+    const cur = byBank.get(r.bankId) || { files: 0, before: r.before, after: r.after, incoming: 0, added: 0, dup: 0, rejected: 0, renumbered: 0 };
+    cur.files += 1;
+    cur.after = r.after;
+    cur.incoming += r.incoming || 0;
+    cur.added += r.added;
+    cur.dup += r.duplicates.length;
+    cur.rejected += r.rejected.length;
+    cur.renumbered += r.renumbered || 0;
+    byBank.set(r.bankId, cur);
+}
+for (const [bankId, t] of byBank) {
+    console.log('📊 إجمالي ' + bankId + ': البنك قبل ' + t.before + ' ← بعد ' + t.after + ' | وصل ' + t.incoming + ' من ' + t.files + ' ملف | دخل ' + t.added + ' | اتخطى ' + t.dup + ' (تكرار محتوى) | اترقّم جديد ' + t.renumbered + ' | مرفوض ' + t.rejected);
 }
 
 for (const r of report) {
