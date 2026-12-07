@@ -1300,6 +1300,244 @@ export const bank: Bank = {
             "answer": 3,
             "explain": "الدرس يوضح أن Ciao و Ci vediamo تحيات غير رسمية، بينما Arrivederci تحية الوداع الرسمية. (ص٢٤)",
             "page": "٢٤"
+        },
+        {
+            "id": "it1s-2044",
+            "unit": "Unità 4: Di dove sei?",
+            "lesson": "Unità 4: Di dove sei?",
+            "topic": "تصريف الأفعال",
+            "level": "متوسط",
+            "text": "أكمل تصريف المضارع: «io ___» (preferire)",
+            "options": [
+                "preferisco",
+                "preferisci",
+                "preferisce",
+                "preferiamo"
+            ],
+            "answer": 0,
+            "explain": "الدرس يقسم أفعال المجموعة الثالثة -ire إلى نوعين: tipo dormire (dormo) ونوع preferire (preferisco، preferisci، preferisce، preferiamo، preferite، preferiscono). (ص٢٦)",
+            "page": "٢٦"
+        },
+        {
+            "id": "it1s-2045",
+            "unit": "Unità 4: Di dove sei?",
+            "lesson": "Unità 4: Di dove sei?",
+            "topic": "تصريف الأفعال",
+            "level": "صعب",
+            "text": "أي فعل يُصرَّف مثل «preferire» (preferisco) كما ورد في الدرس؟",
+            "options": [
+                "dormire",
+                "capire",
+                "partire",
+                "sentire"
+            ],
+            "answer": 1,
+            "explain": "الدرس يذكر أن أفعالًا مثل finire و capire و spedire و pulire تُصرَّف مثل preferire، بينما aprire و offrire و partire و sentire تُصرَّف مثل dormire. (ص٢٦)",
+            "page": "٢٦"
+        },
+        {
+            "id": "it1s-2046",
+            "unit": "Unità 4: Di dove sei?",
+            "lesson": "Unità 4: Di dove sei?",
+            "topic": "الحوار الصفي",
+            "level": "متوسط",
+            "text": "كيف تسأل أستاذًا عن المادة التي يدرّسها بصيغة الاحترام كما ورد في الدرس؟",
+            "options": [
+                "‏Quale materia insegni?",
+                "‏Che materia insegno?",
+                "‏Quale materia insegna?",
+                "‏Quale materia insegnare?"
+            ],
+            "answer": 2,
+            "explain": "في حوار الدرس تسأل كيارا الأستاذ بصيغة الاحترام: «E quale materia insegna?»، ويجيب: «Insegno matematica». (ص٢٧)",
+            "page": "٢٧"
+        },
+        {
+            "id": "it1s-2047",
+            "unit": "Unità 4: Di dove sei?",
+            "lesson": "Unità 4: Di dove sei?",
+            "topic": "الصفات",
+            "level": "متوسط",
+            "text": "كيف يتغير صيغة الجمع للصفة «interessante» كما ورد في الدرس؟",
+            "options": [
+                "تصبح interessanto للمذكر",
+                "تصبح interessanta للمؤنث",
+                "تصبح interessanti للمذكر وinteressante للمؤنث",
+                "تبقى interessanti للمذكر والمؤنث"
+            ],
+            "answer": 3,
+            "explain": "الدرس يوضح أن الصفات المنتهية بـ -e مثل interessante تأخذ في الجمع -i للمذكر والمؤنث معًا: ragazzi interessanti / ragazze interessanti. (ص٢٨)",
+            "page": "٢٨"
+        },
+        {
+            "id": "it1s-2048",
+            "unit": "Unità 4: Di dove sei?",
+            "lesson": "Unità 4: Di dove sei?",
+            "topic": "الصفات",
+            "level": "سهل",
+            "text": "ما عكس صفة «gentile» كما ورد في الدرس؟",
+            "options": [
+                "scortese",
+                "allegro",
+                "antipatico",
+                "triste"
+            ],
+            "answer": 0,
+            "explain": "الدرس يقابل بين gentile و scortese، وبين allegro و triste، وبين simpatico و antipatico. (ص٢٨)",
+            "page": "٢٨"
+        },
+        {
+            "id": "it1s-2049",
+            "unit": "Unità 5: Dove andate di solito?",
+            "lesson": "Unità 5: Dove andate di solito?",
+            "topic": "تصريف الأفعال",
+            "level": "سهل",
+            "text": "أكمل تصريف المضارع: «loro ___ tante cose» (fare)",
+            "options": [
+                "fate",
+                "fanno",
+                "facciamo",
+                "fa"
+            ],
+            "answer": 1,
+            "explain": "جدول فعل fare في الدرس: io faccio، tu fai، lui/lei fa، noi facciamo، voi fate، loro fanno. (ص٣٦)",
+            "page": "٣٦"
+        },
+        {
+            "id": "it1s-2050",
+            "unit": "Unità 5: Dove andate di solito?",
+            "lesson": "Unità 5: Dove andate di solito?",
+            "topic": "تصريف الأفعال",
+            "level": "متوسط",
+            "text": "أكمل تصريف المضارع: «io ___ da scuola» (uscire)",
+            "options": [
+                "esci",
+                "esce",
+                "esco",
+                "usciamo"
+            ],
+            "answer": 2,
+            "explain": "جدول فعل uscire في الدرس: io esco، tu esci، lui/lei esce، noi usciamo، voi uscite، loro escono. (ص٣٦)",
+            "page": "٣٦"
+        },
+        {
+            "id": "it1s-2051",
+            "unit": "Unità 5: Dove andate di solito?",
+            "lesson": "Unità 5: Dove andate di solito?",
+            "topic": "تصريف الأفعال",
+            "level": "سهل",
+            "text": "أكمل تصريف المضارع: «voi ___ al cinema» (andare)",
+            "options": [
+                "vai",
+                "andiamo",
+                "vanno",
+                "andate"
+            ],
+            "answer": 3,
+            "explain": "جدول فعل andare في الدرس: io vado، tu vai، lui/lei va، noi andiamo، voi andate، loro vanno. (ص٣٦)",
+            "page": "٣٦"
+        },
+        {
+            "id": "it1s-2052",
+            "unit": "Unità 5: Dove andate di solito?",
+            "lesson": "Unità 5: Dove andate di solito?",
+            "topic": "تصريف الأفعال",
+            "level": "سهل",
+            "text": "أكمل تصريف المضارع: «voi ___ a casa» (venire)",
+            "options": [
+                "venite",
+                "vengono",
+                "veniamo",
+                "vieni"
+            ],
+            "answer": 0,
+            "explain": "جدول فعل venire في الدرس: io vengo، tu vieni، lui/lei viene، noi veniamo، voi venite، loro vengono. (ص٣٦)",
+            "page": "٣٦"
+        },
+        {
+            "id": "it1s-2053",
+            "unit": "Unità 5: Dove andate di solito?",
+            "lesson": "Unità 5: Dove andate di solito?",
+            "topic": "أيام الأسبوع",
+            "level": "سهل",
+            "text": "ما أول أيام الأسبوع في الإيطالية كما ورد في الدرس؟",
+            "options": [
+                "domenica",
+                "lunedì",
+                "sabato",
+                "martedì"
+            ],
+            "answer": 1,
+            "explain": "الدرس يعرض أيام الأسبوع بهذا الترتيب: lunedì، martedì، mercoledì، giovedì، venerdì، sabato، domenica. (ص٣٧)",
+            "page": "٣٧"
+        },
+        {
+            "id": "it1s-2054",
+            "unit": "Unità 6: Perché non venite a casa mia?",
+            "lesson": "Unità 6: Perché non venite a casa mia?",
+            "topic": "الأفعال الناقصة",
+            "level": "متوسط",
+            "text": "أكمل تصريف المضارع: «noi ___ tornare a casa» (dovere)",
+            "options": [
+                "dovete",
+                "devono",
+                "dobbiamo",
+                "deve"
+            ],
+            "answer": 2,
+            "explain": "جدول الأفعال الناقصة في الدرس: dovere (devo، devi، deve، dobbiamo، dovete، devono) وpotere وvolere، وتأتي هذه الأفعال متبوعة بمصدر. (ص٤٠)",
+            "page": "٤٠"
+        },
+        {
+            "id": "it1s-2055",
+            "unit": "Unità 6: Perché non venite a casa mia?",
+            "lesson": "Unità 6: Perché non venite a casa mia?",
+            "topic": "الساعة",
+            "level": "متوسط",
+            "text": "كيف تُقال الساعة 20:30 بالإيطالية كما ورد في الدرس؟",
+            "options": [
+                "‏Sono le ventidue meno trenta",
+                "‏Sono le otto e mezzo",
+                "‏È mezzanotte e mezzo",
+                "‏Sono le venti e trenta"
+            ],
+            "answer": 3,
+            "explain": "الدرس يعرض صيغ الوقت ومنها «Sono le venti e trenta» و«È mezzanotte e mezzo/a (trenta)». (ص٤٣)",
+            "page": "٤٣"
+        },
+        {
+            "id": "it1s-2056",
+            "unit": "Unità 6: Perché non venite a casa mia?",
+            "lesson": "Unità 6: Perché non venite a casa mia?",
+            "topic": "حروف الجر",
+            "level": "متوسط",
+            "text": "أكمل بحرف الجر الصحيح: «Vado a scuola ___ piedi»",
+            "options": [
+                "a",
+                "in",
+                "da",
+                "per"
+            ],
+            "answer": 0,
+            "explain": "جدول حروف الجر في الدرس: a مع a piedi وa casa وa teatro، وin مع in autobus وin macchina، وda مع da un amico، وper مع per Firenze. (ص٤٢)",
+            "page": "٤٢"
+        },
+        {
+            "id": "it1s-2057",
+            "unit": "Unità 6: Perché non venite a casa mia?",
+            "lesson": "Unità 6: Perché non venite a casa mia?",
+            "topic": "الأعداد الترتيبية",
+            "level": "صعب",
+            "text": "بماذا تنتهي الأعداد الترتيبية من ١١ فصاعدًا كما ورد في الدرس؟",
+            "options": [
+                "‏-imo",
+                "‏-esimo",
+                "‏-esima",
+                "‏-ino"
+            ],
+            "answer": 1,
+            "explain": "الدرس يذكر ملاحظة أن الأعداد الترتيبية من 11 فصاعدًا تنتهي كلها بـ -esimo، مثل undicesimo. (ص٤١)",
+            "page": "٤١"
         }
     ]
 };
