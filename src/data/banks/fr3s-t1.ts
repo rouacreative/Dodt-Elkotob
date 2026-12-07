@@ -2408,6 +2408,486 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "braconnage هي الصيد غير القانوني، وده اللي قلّل وحيد القرن في النص. التربية élevage، والحماية protection، والعدّ comptage."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-1",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 7 : La voix passive",
+            "topic": "Voix passive",
+            "level": "متوسط",
+            "text": "Transformez à la voix passive : « On a élu François Mitterrand président de la République. »",
+            "options": [
+                "François Mitterrand a été élu président de la République.",
+                "François Mitterrand est élu président de la République.",
+                "François Mitterrand a élu président de la République.",
+                "François Mitterrand était élu président de la République."
+            ],
+            "answer": 0,
+            "explain": "المبني للمجهول بيتكوّن من être في نفس زمن الفعل الأصلي + اسم المفعول: الماضي المركب يبقى « a été élu ». « est élu » مضارع، و« a élu » مبني للمعلوم."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-2",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 7 : La voix passive",
+            "topic": "Voix passive",
+            "level": "متوسط",
+            "text": "Transformez à la voix passive : « Une foule a renversé le mur de Berlin. »",
+            "options": [
+                "Le mur de Berlin a renversé une foule.",
+                "Le mur de Berlin est renversé par une foule.",
+                "Le mur de Berlin était renversé d'une foule.",
+                "Le mur de Berlin a été renversé par une foule."
+            ],
+            "answer": 3,
+            "explain": "المفعول المباشر (le mur) بيبقى فاعل الجملة المجهولة، والفاعل الأصلي بييجي بعد par، والزمن يفضل ماضي مركب: a été renversé."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-3",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 7 : La voix passive",
+            "topic": "Voix passive",
+            "level": "صعب",
+            "text": "Transformez à la voix passive : « Le jury annoncera les résultats demain. »",
+            "options": [
+                "Les résultats sont annoncés demain par le jury.",
+                "Les résultats annonceront demain par le jury.",
+                "Les résultats seront annoncés demain par le jury.",
+                "Les résultats seront annoncés demain du jury."
+            ],
+            "answer": 2,
+            "explain": "المستقبل البسيط في المبني للمجهول بيبقى seront + اسم المفعول. « sont annoncés » مضارع، و« annonceront » مبني للمعلوم."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-4",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 7 : La voix passive",
+            "topic": "Voix passive",
+            "level": "متوسط",
+            "text": "Quand peut-on employer « de » au lieu de « par » dans une phrase passive ?",
+            "options": [
+                "Quand le sujet est un nom propre",
+                "Quand la personne ou la chose qui fait l'action n'est pas vraiment active",
+                "Quand le verbe est pronominal",
+                "Quand la phrase est au futur"
+            ],
+            "answer": 1,
+            "explain": "الكتاب بيقول إننا نستخدم de بدل par لما اللي بيعمل الفعل مش فاعل حقيقي: « Le président était accompagné du ministre »."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-5",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 7 : La voix passive",
+            "topic": "Voix passive",
+            "level": "متوسط",
+            "text": "Complétez : « Le président était accompagné ... ministre de la Culture. »",
+            "options": [
+                "du",
+                "par le",
+                "au",
+                "de le"
+            ],
+            "answer": 0,
+            "explain": "accompagné de + الشخص، وde + le بتدغم وتبقى du. « de le » صيغة غير صحيحة في الفرنسية، وpar le مش مستخدمة هنا لأن الفاعل مش فاعل حقيقي."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-6",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 7 : La voix passive",
+            "topic": "Voix passive",
+            "level": "صعب",
+            "text": "Complétez : « J'ai été étonné ... l'absence du maire. »",
+            "options": [
+                "par",
+                "à",
+                "pour",
+                "de"
+            ],
+            "answer": 3,
+            "explain": "être étonné de + مصدر أو اسم هو التعبير الثابت، والكتاب بيذكر « étonné de » كحالة تستخدم فيها de بدل par."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-7",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 7 : La voix passive",
+            "topic": "Accord du participe passé",
+            "level": "صعب",
+            "text": "Complétez : « Marie et Christine ont été ... à la fête. » (inviter)",
+            "options": [
+                "invité",
+                "inviter",
+                "invitées",
+                "invités"
+            ],
+            "answer": 2,
+            "explain": "مع être في المبني للمجهول، اسم المفعول بيتطابق مع الفاعل: Marie et Christine مؤنث جمع، فنضيف es."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-8",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 7 : La voix passive",
+            "topic": "Lexique",
+            "level": "سهل",
+            "text": "Un vote par lequel les citoyens acceptent ou refusent une proposition du gouvernement s'appelle ...",
+            "options": [
+                "un témoignage",
+                "un référendum",
+                "une élection",
+                "un accord"
+            ],
+            "answer": 1,
+            "explain": "الاستفتاء اسمه référendum. الانتخابات élection بتحصل لاختيار أشخاص، والاتفاق accord بين دولتين أو طرفين."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-9",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 7 : La voix passive",
+            "topic": "Lexique",
+            "level": "سهل",
+            "text": "Complétez : « Un ... est une personne qui a assisté à un événement et peut assurer qu'il est vrai. »",
+            "options": [
+                "témoin",
+                "archéologue",
+                "prospecteur",
+                "spécialiste"
+            ],
+            "answer": 0,
+            "explain": "الشاهد témoin هو اللي كان حاضر الحدث ويقدر يشهد بيه. archéologue عالم آثار، وprospecteur منقّب عن الثروات، وspécialiste متخصص."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-10",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 7 : La voix passive",
+            "topic": "Accord du participe passé",
+            "level": "صعب",
+            "text": "Dans « Il les a invités hier », pourquoi le participe passé s'accorde-t-il au masculin pluriel ?",
+            "options": [
+                "Parce que le sujet « il » est masculin singulier",
+                "Parce que le verbe est pronominal",
+                "Parce que la phrase est au passé composé",
+                "Parce que le complément d'objet direct « les » est placé avant le verbe"
+            ],
+            "answer": 3,
+            "explain": "مع avoir، اسم المفعول بيتطابق مع المفعول المباشر لو كان قبله: les ← invités. التطابق مش مع الفاعل هنا."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-11",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            "topic": "Pronoms démonstratifs",
+            "level": "متوسط",
+            "text": "Complétez : « ... m'étonne, c'est qu'il n'a aucun souvenir de ce film. »",
+            "options": [
+                "Celui qui",
+                "Celle que",
+                "Ce qui",
+                "Ce que"
+            ],
+            "answer": 2,
+            "explain": "ce qui بيبقى فاعل الفعل اللي بعده (m'étonne). ce que بيبقى مفعول مباشر، وcelui/celle بيرجعوا لاسم مذكور قبله."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-12",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            "topic": "Pronoms démonstratifs",
+            "level": "متوسط",
+            "text": "Complétez : « Pour dimanche, on fait ... tu veux. »",
+            "options": [
+                "ce dont",
+                "ce que",
+                "ce qui",
+                "celui que"
+            ],
+            "answer": 1,
+            "explain": "ce que بتبقى مفعول مباشر لفعل (tu veux) وبترجع لفكرة أو شيء غير محدد. ce qui للفاعل، وcelui que لازم اسم مذكور."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-13",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            "topic": "Pronoms démonstratifs",
+            "level": "متوسط",
+            "text": "Complétez : « J'adore ses couleurs ; elles iraient bien avec ... du salon. »",
+            "options": [
+                "celles",
+                "ceux",
+                "celle",
+                "celui"
+            ],
+            "answer": 0,
+            "explain": "الاسم المعوّض عنه « les couleurs » مؤنث جمع، فنستخدم celles. ceux للمذكر الجمع، وcelle/celui للمفرد."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-14",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Qui a découvert les tablettes de Glozel, et quand ?",
+            "options": [
+                "Un archéologue, en 2000",
+                "Un professeur, en 1924",
+                "Un journaliste, en 1980",
+                "Un agriculteur, en 1924"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن طابلات Glozel اكتشفها فلاح سنة ١٩٢٤ في شمال شرق الكتلة المركزية، وسنة ٢٠٠٠ قبل الميلاد هي تاريخ محتمل للكتابة."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-15",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            "topic": "Compréhension du document",
+            "level": "صعب",
+            "text": "Pourquoi les tablettes de Glozel restent-elles une énigme pour les archéologues ?",
+            "options": [
+                "Parce qu'elles sont écrites en latin et en grec",
+                "Parce que personne n'a jamais pu les voir",
+                "Parce que les uns y voient une écriture inconnue et les autres un faux",
+                "Parce qu'elles ont été détruites avant d'être étudiées"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن فيه رأيين: كتابة مجهولة ترجع لسنة ٢٠٠٠ ق.م، أو تزوير عمله عالم آثار هواية نباتات. الخلاف ده هو سبب الغموض."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-16",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Que dit le professeur de l'institut d'archéologie au sujet des découvertes de Glozel ?",
+            "options": [
+                "Qu'elles viennent d'être vendues à un musée",
+                "Qu'il est possible que ce soient des faux ou une plaisanterie",
+                "Qu'il est certain que ce sont des objets authentiques",
+                "Qu'il ne les a jamais étudiées"
+            ],
+            "answer": 1,
+            "explain": "الأستاذ بيشك: « il est possible que les découvertes soient des faux »، وبيضيف إنها ممكن تكون مزحة حد عملها للدكتور دو مارلي."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-17",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            "topic": "Formes impersonnelles",
+            "level": "متوسط",
+            "text": "Quelle expression impersonnelle introduit un doute ?",
+            "options": [
+                "Il est possible que…",
+                "Il est certain que…",
+                "Il est évident que…",
+                "Il est sûr que…"
+            ],
+            "answer": 0,
+            "explain": "« il est possible que » بتعبّر عن الاحتمال واللي بعدها بياخد الشرط (subjonctif). الباقي كله تعبير عن اليقين."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-18",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Que signifie « se moquer de quelqu'un » ?",
+            "options": [
+                "L'aider à finir son travail",
+                "Lui poser beaucoup de questions",
+                "Lui faire confiance",
+                "Rire de lui, s'amuser à ses dépens"
+            ],
+            "answer": 3,
+            "explain": "se moquer de معناه يسخر من حد أو يضحك عليه، وده اللي الأستاذ خاف إن يكون حصل مع عالم الآثار."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-19",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Qu'est-ce qu'un chantier de fouilles ?",
+            "options": [
+                "Une usine qui fabrique des objets d'art",
+                "Un magasin qui vend des objets anciens",
+                "Un lieu où des travaux permettent de mettre à jour des objets anciens",
+                "Un musée où l'on expose des tablettes"
+            ],
+            "answer": 2,
+            "explain": "الـchantier مكان الشغل، والـfouilles حفريات بتطلّع حاجات قديمة مدفونة. الاتنين مع بعض = موقع حفريات أثري زي Chavigny."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-20",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
+            "topic": "Compréhension du document",
+            "level": "سهل",
+            "text": "Qui est Claire Mazelier dans le dialogue « Coup de cœur » ?",
+            "options": [
+                "La femme de Franck",
+                "Une jeune artiste peintre qui a dessiné le nouveau timbre de 1 euro",
+                "La marchande de tableaux du 6e arrondissement",
+                "Une actrice qui joue dans un film corse"
+            ],
+            "answer": 1,
+            "explain": "البياعة عرّفتها بأنها فنانة شابة صاعدة، وهي اللي رسمت طابع اليورو الجديد. البياعة شخص تاني خالص."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-21",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 9 : Exprimer la cause",
+            "topic": "Expression de la cause",
+            "level": "متوسط",
+            "text": "Complétez : « Heureusement, l'entreprise n'a pas fermé ... l'aide des banques. »",
+            "options": [
+                "grâce à",
+                "à cause de",
+                "en raison de",
+                "parce que"
+            ],
+            "answer": 0,
+            "explain": "grâce à بتعبّر عن سبب إيجابي ونتيجة حسنة، وده اللي مناسب هنا. à cause de وen raison de للسبب السلبي، وparce que لازم بعدها جملة كاملة."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-22",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 9 : Exprimer la cause",
+            "topic": "Expression de la cause",
+            "level": "صعب",
+            "text": "Complétez : « Comment veux-tu qu'il vienne travailler ... il est malade ? »",
+            "options": [
+                "comme",
+                "à cause d'",
+                "grâce à",
+                "puisqu'"
+            ],
+            "answer": 3,
+            "explain": "puisque بتقدم سبب واضح ومعروف للمستمع، وده اللي يناسب السؤال الاستنكاري. comme بتقدم السبب قبل النتيجة في جملة خبرية، وà cause de وgrâce à بياخدوا اسم مش جملة."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-23",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 9 : Exprimer la cause",
+            "topic": "Expression de la cause",
+            "level": "متوسط",
+            "text": "Quelle conjonction sert surtout à exprimer la cause à l'écrit ?",
+            "options": [
+                "pourtant",
+                "ainsi",
+                "car",
+                "donc"
+            ],
+            "answer": 2,
+            "explain": "car من أدوات السبب وبتيجي أكتر في الكتابة، أما donc وainsi فللنتيجة، وpourtant للتعارض."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-24",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 9 : Exprimer la cause",
+            "topic": "Expression de la cause",
+            "level": "صعب",
+            "text": "Complétez : « Les difficultés de l'entreprise s'expliquent ... la concurrence. »",
+            "options": [
+                "pour",
+                "par",
+                "à",
+                "de"
+            ],
+            "answer": 1,
+            "explain": "s'expliquer par معناه يتفسر بـ، وهي من صيغ التعبير عن السبب اللي ذكرها الكتاب مع être dû à وêtre causé par."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-25",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 9 : Exprimer la cause",
+            "topic": "Expression de la cause",
+            "level": "متوسط",
+            "text": "Complétez : « À quoi est due son absence ? — Elle est due ... une grippe. »",
+            "options": [
+                "à",
+                "par",
+                "de",
+                "pour"
+            ],
+            "answer": 0,
+            "explain": "être dû à + اسم هو التعبير الصح: « est due à une grippe ». par بتستخدم مع être causé، مش مع être dû."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-26",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 9 : Exprimer la cause",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Pourquoi Oscar Levi-Strauss a-t-il fabriqué un pantalon en toile de bâche ?",
+            "options": [
+                "Parce que les cow-boys lui avaient commandé cent pantalons",
+                "Parce qu'il voulait vendre du tissu acheté à Nîmes",
+                "Parce que l'armée américaine lui avait passé commande",
+                "Parce qu'un prospecteur avait besoin d'un pantalon résistant à l'érosion par l'eau"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن الحكاية بدأت سنة ١٨٤٨ مع حمى الذهب، ومنقّب كان محتاج بنطلون يقاوم التآكل بالمياه، فقطعه ليفي شتراوس من قماش الشراع اللي اشتراه من نيم."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-27",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 9 : Exprimer la cause",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "D'où vient le nom « blue-jean » ?",
+            "options": [
+                "Du nom de la ville de Nîmes",
+                "De la crise de 1929",
+                "De la couleur bleue du tissu et du pantalon des marins génois",
+                "Du nom du tailleur Jacob Davis"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن « blue » جاية من اللون الجديد، و« jean » من البنطلون اللي كان بيلبسه بحارة جنوة في القرن السادس عشر. Jacob Davis شريك في التطوير مش مصدر الاسم."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-28",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 9 : Exprimer la cause",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Selon Nicolas, quelle est la vraie cause des problèmes de l'entreprise Optiris ?",
+            "options": [
+                "Le manque de stylistes dans la région",
+                "Le refus de son père de délocaliser la production",
+                "La concurrence des pays d'Asie seulement",
+                "Le départ de Sabine aux États-Unis"
+            ],
+            "answer": 1,
+            "explain": "نيكولا بيقول بصراحة إن السبب الحقيقي هو إن أبوه رافض ينقل الإنتاج لمكان تاني، وهو خايف يكون ورا خطة تسريح عمال."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-29",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 9 : Exprimer la cause",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Que signifie « délocaliser » la production ?",
+            "options": [
+                "Changer le lieu de production, souvent pour produire à l'étranger",
+                "Augmenter la production dans la même usine",
+                "Arrêter complètement la production",
+                "Vendre la production à une autre entreprise"
+            ],
+            "answer": 0,
+            "explain": "délocaliser معناه نقل مكان الإنتاج، وغالبًا لبلد تكلفته أقل. وقف الإنتاج حاجة تانية خالص."
+        },
+        {
+            "id": "fr3s-t1-u2-1775d94c.json-30",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 9 : Exprimer la cause",
+            "topic": "Lexique",
+            "level": "سهل",
+            "text": "Complétez : « La mise à la porte d'un employé par son entreprise s'appelle un ... »",
+            "options": [
+                "recrutement",
+                "entretien",
+                "stage",
+                "licenciement"
+            ],
+            "answer": 3,
+            "explain": "الفصل من الشغل اسمه licenciement. recrutement توظيف، وentretien مقابلة أو صيانة، وstage تدريب."
         }
     ]
 };
