@@ -14488,6 +14488,454 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "pendant + مدة بيعبّر عن مدة محددة خلصت في الماضي، وده اللي يناسب « deux heures hier soir ». (ص٨٥)"
+        },
+        {
+            "id": "fr2su3-996",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            "topic": "الشهادات",
+            "level": "متوسط",
+            "text": "Que savez-vous de la famille de Yann à propos de la conduite ?",
+            "options": [
+                "Son père n'avait pas le permis et sa mère n'avait pas de voiture",
+                "Ses parents avaient chacun leur voiture",
+                "Sa mère n'avait pas le permis mais conduisait quand même",
+                "Ses parents lui ont interdit de passer le permis"
+            ],
+            "answer": 0,
+            "explain": "يقول يان: « Chez nous, c'est une tradition, on ne conduit pas. Mon père n'avait pas son permis. Ma mère si, mais elle n'avait pas de voiture. » (ص٣٥)"
+        },
+        {
+            "id": "fr2su3-997",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            "topic": "الشهادات",
+            "level": "متوسط",
+            "text": "Combien de temps Yann a-t-il conduit après avoir obtenu son permis ?",
+            "options": [
+                "une dizaine d'années",
+                "deux ans",
+                "il n'a jamais conduit",
+                "quelques mois seulement"
+            ],
+            "answer": 3,
+            "explain": "« je l'ai passé à 18 ans mais j'ai eu un accident quelques mois plus tard alors je n'ai plus jamais conduit ». (ص٣٥)"
+        },
+        {
+            "id": "fr2su3-998",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            "topic": "الشهادات",
+            "level": "سهل",
+            "text": "Quel moyen de transport Jean utilise-t-il aussi, même à Paris ?",
+            "options": [
+                "la moto",
+                "le bateau",
+                "l'auto-stop",
+                "le vélo"
+            ],
+            "answer": 2,
+            "explain": "يقول جان: « Je fais aussi de l'auto-stop. Même dans Paris, ça marche ! » (ص٣٥)"
+        },
+        {
+            "id": "fr2su3-999",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            "topic": "الشهادات",
+            "level": "صعب",
+            "text": "Jusqu'à quand Jean a-t-il eu une mobylette ?",
+            "options": [
+                "jusqu'à l'obtention de son permis",
+                "jusqu'en 1985",
+                "jusqu'en 1995",
+                "jusqu'à la naissance de son fils"
+            ],
+            "answer": 1,
+            "explain": "« Jusqu'en 1985, j'ai eu une mobylette mais je l'ai vendue quand mon fils a eu 7 ans ». (ص٣٥)"
+        },
+        {
+            "id": "fr2su3-1000",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            "topic": "الشهادات",
+            "level": "متوسط",
+            "text": "Depuis combien de temps Michèle a-t-elle son permis de conduire ?",
+            "options": [
+                "vingt ans",
+                "cinq ans",
+                "neuf ans",
+                "deux ans"
+            ],
+            "answer": 0,
+            "explain": "تقول ميشيل: « Bien sûr, j'ai mon permis, ça fait vingt ans que je l'ai, mais on n'a pas de voiture. » (ص٣٥)"
+        },
+        {
+            "id": "fr2su3-1001",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            "topic": "الشهادات",
+            "level": "متوسط",
+            "text": "Pourquoi la famille de Michèle se passe-t-elle de voiture le reste de l'année ?",
+            "options": [
+                "parce que la voiture est en réparation",
+                "parce qu'aucun d'eux n'a le permis",
+                "parce qu'ils habitent à la campagne",
+                "parce qu'ils vivent à Lyon et n'en ont pas besoin"
+            ],
+            "answer": 3,
+            "explain": "« Dans l'année, on vit à Lyon alors on n'en a pas besoin… on se débrouille très bien sans voiture ! » (ص٣٥)"
+        },
+        {
+            "id": "fr2su3-1002",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
+            "topic": "الشهادات",
+            "level": "متوسط",
+            "text": "Quand Marie a-t-elle passé son permis de conduire ?",
+            "options": [
+                "après la naissance de ses enfants",
+                "pendant les grandes vacances",
+                "dès qu'elle a eu son bac",
+                "à dix-huit ans, avant le bac"
+            ],
+            "answer": 2,
+            "explain": "« mon permis, je l'ai passé dès que j'ai eu mon bac : c'était le cadeau de mes parents ! » (ص٣٥)"
+        },
+        {
+            "id": "fr2su3-1003",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Complétez : « Si j'avais eu une voiture, … »",
+            "options": [
+                "je serai allé vous chercher.",
+                "je serais allé vous chercher.",
+                "j'irais vous chercher.",
+                "j'allais vous chercher."
+            ],
+            "answer": 1,
+            "explain": "بعد si + plus-que-parfait (avais eu) يأتي الجواب في الشرطية الماضية: je serais allé. أما « j'irais » فمع imparfait في الشرط، و« je serai allé » مستقبل تام. (ص٣٦)"
+        },
+        {
+            "id": "fr2su3-1004",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Le policier n'a pas relevé le numéro du véhicule ; on n'a pas pu l'arrêter. Qu'aurait-on pu lui dire ?",
+            "options": [
+                "Si vous aviez relevé le numéro, on aurait pu l'arrêter.",
+                "Si vous releviez le numéro, on pourrait l'arrêter.",
+                "Si vous avez relevé le numéro, on a pu l'arrêter.",
+                "Si vous auriez relevé le numéro, on aurait pu l'arrêter."
+            ],
+            "answer": 0,
+            "explain": "تمرين (b): si + plus-que-parfait (aviez relevé) والجواب بالشرطية الماضية (aurait pu)، والشرطية لا تأتي بعد si. (ص٣٦)"
+        },
+        {
+            "id": "fr2su3-1005",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Complétez : « … , vous auriez eu son nom. » (le policier n'a pas vérifié les papiers)",
+            "options": [
+                "Si vous vérifiiez les papiers du conducteur",
+                "Si vous avez vérifié les papiers du conducteur",
+                "Si vous auriez vérifié les papiers du conducteur",
+                "Si vous aviez vérifié les papiers du conducteur"
+            ],
+            "answer": 3,
+            "explain": "نفس القاعدة: الشرط الماضي غير المحقق يُصاغ بـ si + plus-que-parfait، والجواب هنا شرطية ماضية (auriez eu). (ص٣٦)"
+        },
+        {
+            "id": "fr2su3-1006",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Vous ne m'avez pas écouté : vous n'avez pas gagné. Exprimez la condition non réalisée :",
+            "options": [
+                "Si vous m'avez écouté, vous avez gagné.",
+                "Si vous m'auriez écouté, vous auriez gagné.",
+                "Si vous m'aviez écouté, vous auriez gagné.",
+                "Si vous m'écoutiez, vous gagneriez."
+            ],
+            "answer": 2,
+            "explain": "تمرين (e): si + plus-que-parfait (aviez écouté) ثم الشرطية الماضية (auriez gagné). (ص٣٧)"
+        },
+        {
+            "id": "fr2su3-1007",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
+            "topic": "الشرط",
+            "level": "صعب",
+            "text": "Transformez selon le modèle : « Ils n'ont pas regardé le match ; ils se sont ennuyés. »",
+            "options": [
+                "S'ils ont regardé le match, ils ne se sont pas ennuyés.",
+                "S'ils avaient regardé le match, ils ne se seraient pas ennuyés.",
+                "S'ils regardaient le match, ils ne s'ennuieraient pas.",
+                "S'ils avaient regardé le match, ils ne s'ennuyaient pas."
+            ],
+            "answer": 1,
+            "explain": "الماضي التام بعد si (avaient regardé) والشرطية الماضية في الجواب (ne se seraient pas ennuyés). (ص٣٧)"
+        },
+        {
+            "id": "fr2su3-1008",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
+            "topic": "الشرط",
+            "level": "صعب",
+            "text": "Tu ne portais pas une tenue fantaisiste ; tu n'as pas obtenu le rôle. Mettez la phrase au conditionnel passé :",
+            "options": [
+                "Si tu avais porté une tenue fantaisiste, tu aurais obtenu le rôle.",
+                "Si tu portais une tenue fantaisiste, tu obtiendrais le rôle.",
+                "Si tu avais porté une tenue fantaisiste, tu as obtenu le rôle.",
+                "Si tu aurais porté une tenue fantaisiste, tu aurais obtenu le rôle."
+            ],
+            "answer": 0,
+            "explain": "« portais » تتحول إلى plus-que-parfait (avais porté) و« as obtenu » إلى شرطية ماضية (aurais obtenu). (ص٣٧)"
+        },
+        {
+            "id": "fr2su3-1009",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Quelle est la valeur de « Il fallait relever le numéro ! » ?",
+            "options": [
+                "un ordre à exécuter plus tard",
+                "une hypothèse sur l'avenir",
+                "une permission accordée",
+                "un reproche à propos d'un fait passé"
+            ],
+            "answer": 3,
+            "explain": "قسم « LE REPROCHE »: « il fallait + infinitif » توبيخ على أمر كان يجب فعله في الماضي. (ص٣٦)"
+        },
+        {
+            "id": "fr2su3-1010",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Quelle forme verbale trouve-t-on dans « Vous auriez dû faire vérifier votre pot d'échappement » ?",
+            "options": [
+                "l'imparfait de « devoir » suivi d'un subjonctif",
+                "le présent de « devoir » suivi d'un infinitif",
+                "le conditionnel passé de « devoir » suivi d'un infinitif",
+                "le futur simple de « devoir » suivi d'un participe"
+            ],
+            "answer": 2,
+            "explain": "التوبيخ يُصاغ أيضًا بـ « vous auriez dû + infinitif »، أي شرطية « devoir » الماضية ثم مصدر. (ص٣٦)"
+        },
+        {
+            "id": "fr2su3-1011",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Quelle question sert à faire un reproche selon la leçon ?",
+            "options": [
+                "Faut-il vérifier le pot d'échappement ?",
+                "Pourquoi n'avez-vous pas fait vérifier votre pot d'échappement ?",
+                "Est-ce que vous ferez vérifier votre pot d'échappement ?",
+                "Voulez-vous vérifier votre pot d'échappement ?"
+            ],
+            "answer": 1,
+            "explain": "الصيغة الثالثة للتوبيخ هي السؤال المستنكر « Pourquoi n'avez-vous pas … ? » (ص٣٦)"
+        },
+        {
+            "id": "fr2su3-1012",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Tu regardes la télévision toute la soirée ! Exprimez un reproche atténué :",
+            "options": [
+                "Tu ne devrais pas regarder la télévision toute la soirée.",
+                "Tu ne dois pas regarder la télévision toute la soirée.",
+                "Tu n'aurais pas regardé la télévision toute la soirée.",
+                "Tu ne regarderais pas la télévision toute la soirée."
+            ],
+            "answer": 0,
+            "explain": "تمرين (b): « tu ne devrais pas + infinitif » توبيخ مخفف، أما « tu ne dois pas » فمنع قاطع. (ص٣٧)"
+        },
+        {
+            "id": "fr2su3-1013",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Il ne sort jamais le chien ! Exprimez un reproche atténué avec « il » :",
+            "options": [
+                "Il devra sortir le chien.",
+                "Il faut qu'il sort le chien.",
+                "Il sortirait le chien.",
+                "Il devrait sortir le chien."
+            ],
+            "answer": 3,
+            "explain": "نستعمل شرطية « devoir »: « il devrait + infinitif »، أما « il faut que » فتتبعها صيغة subjonctif (qu'il sorte). (ص٣٧)"
+        },
+        {
+            "id": "fr2su3-1014",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Ils ne dînent jamais avec leurs enfants ! Transformez avec « il faudrait que » :",
+            "options": [
+                "Il faudrait qu'ils dîneraient avec leurs enfants.",
+                "Il faudrait qu'ils ne dînent pas avec leurs enfants.",
+                "Il faudrait qu'ils dînent avec leurs enfants.",
+                "Il faudrait qu'ils dîneront avec leurs enfants."
+            ],
+            "answer": 2,
+            "explain": "بعد « il faudrait que » يلزم الـ subjonctif: « qu'ils dînent ». والنفي يصبح « qu'ils ne dînent pas ». (ص٣٧)"
+        },
+        {
+            "id": "fr2su3-1015",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Quelle phrase est équivalente à « Il fallait réserver plus tôt » ?",
+            "options": [
+                "Il faudra réserver plus tôt.",
+                "Vous auriez dû réserver plus tôt.",
+                "Vous devriez réserver plus tôt.",
+                "Vous devez réserver plus tôt."
+            ],
+            "answer": 1,
+            "explain": "« il fallait + infinitif » و« vous auriez dû + infinitif » صيغتان لنفس التوبيخ على ماضٍ، أما « vous devriez » فتفيد النصيحة في الحاضر. (ص٣٦)"
+        },
+        {
+            "id": "fr2su3-1016",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que dit Marie de ses débuts dans son poste ?",
+            "options": [
+                "il y avait tout à faire",
+                "tout était déjà en place",
+                "les habitants l'ont aidée dès le premier jour",
+                "elle a renoncé au bout d'un an"
+            ],
+            "answer": 0,
+            "explain": "تقول ماري: « Quand j'ai commencé ce travail, il y avait tout à faire. Heureusement, je n'étais pas seule ! » (ص٣٨)"
+        },
+        {
+            "id": "fr2su3-1017",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Quel a été l'effet des panneaux installés pour interdire la cueillette des fleurs ?",
+            "options": [
+                "les habitants ont cessé de cueillir des fleurs",
+                "la mairie les a fait retirer",
+                "ils ont valu une amende à la ville",
+                "les gens n'en tiennent pas compte"
+            ],
+            "answer": 3,
+            "explain": "« Nous avons fait mettre dans l'île des panneaux pour interdire la cueillette des fleurs mais les gens n'en tiennent pas compte. » (ص٣٨)"
+        },
+        {
+            "id": "fr2su3-1018",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            "topic": "النص",
+            "level": "صعب",
+            "text": "Que serait-il arrivé si ces plantes n'avaient pas été protégées ?",
+            "options": [
+                "les oiseaux les auraient mangées",
+                "rien n'aurait changé",
+                "certaines auraient déjà disparu",
+                "elles auraient poussé partout sur l'île"
+            ],
+            "answer": 2,
+            "explain": "« si on n'avait pas protégé ces plantes, certaines auraient déjà disparu aujourd'hui »: شرط ماضٍ غير محقق بجواب في الشرطية الماضية. (ص٣٨)"
+        },
+        {
+            "id": "fr2su3-1019",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que peut faire Marie face aux personnes qui ne respectent pas les règles ?",
+            "options": [
+                "elle peut fermer l'île",
+                "elle peut donner des amendes",
+                "elle peut arrêter les visiteurs",
+                "elle peut confisquer les bateaux"
+            ],
+            "answer": 1,
+            "explain": "« J'ai le droit de donner des amendes et je suis parfois obligée de le faire. » (ص٣٨)"
+        },
+        {
+            "id": "fr2su3-1020",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que dit Véronique de son rapport au travail en bureau ?",
+            "options": [
+                "elle n'aurait jamais pu travailler dans un bureau",
+                "elle a travaillé dix ans dans un bureau",
+                "elle préfère travailler dans un bureau l'hiver",
+                "elle a refusé un poste de bureau à Paris"
+            ],
+            "answer": 0,
+            "explain": "« J'ai grandi sur cette île et je n'aurais jamais pu travailler dans un bureau. » (ص٣٨)"
+        },
+        {
+            "id": "fr2su3-1021",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "De quoi Véronique rêvait-elle quand elle était enfant ?",
+            "options": [
+                "de devenir institutrice",
+                "de quitter son île",
+                "de travailler dans un bureau",
+                "d'avoir un métier dans l'environnement"
+            ],
+            "answer": 3,
+            "explain": "« Enfant, déjà, je rêvais d'avoir un métier dans l'environnement. » وقد صارت مدرّسة بعد ذلك، لكن حلمها الأول كان البيئة. (ص٣٨)"
+        },
+        {
+            "id": "fr2su3-1022",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "Que signifie « les habitants de l'île ont fini par m'adopter » ?",
+            "options": [
+                "ils l'ont élue à la mairie",
+                "ils l'ont obligée à partir",
+                "ils ont fini par l'accepter",
+                "ils l'ont prise pour leur fille"
+            ],
+            "answer": 2,
+            "explain": "قاموس ص٣٩: « Adopter: ici, accepter ». (ص٣٩)"
+        },
+        {
+            "id": "fr2su3-1023",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "Parmi ces mots du texte, lequel signifie « garder en bon état » ?",
+            "options": [
+                "protéger",
+                "entretenir",
+                "transmettre",
+                "adopter"
+            ],
+            "answer": 1,
+            "explain": "قاموس ص٣٩: « Entretenir: garder en bon état »، ومنه « Entretenir l'île » في شهادة ماري. (ص٣٩)"
         }
     ]
 };
