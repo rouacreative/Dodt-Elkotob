@@ -2888,6 +2888,486 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الفصل من الشغل اسمه licenciement. recrutement توظيف، وentretien مقابلة أو صيانة، وstage تدريب."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-1",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            "topic": "Expression de la conséquence",
+            "level": "متوسط",
+            "text": "Reliez les deux phrases avec « de sorte que » : « Les gens travaillent moins. Ils voyagent plus. »",
+            "options": [
+                "Les gens travaillent moins, de sorte qu'ils voyagent plus.",
+                "Les gens travaillent de sorte que moins, ils voyagent plus.",
+                "Les gens travaillent moins de sorte que, ils voyagent plus.",
+                "De sorte que les gens travaillent moins, ils voyagent plus."
+            ],
+            "answer": 0,
+            "explain": "de sorte que بتربط النتيجة بالجملة اللي قبلها: السبب الأول (الشغل أقل) وبعده النتيجة (سفر أكتر). الترتيب لازم يفضل طبيعي."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-2",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            "topic": "Expression de la conséquence",
+            "level": "سهل",
+            "text": "Quelle expression introduit une conséquence après une décision ou un constat ?",
+            "options": [
+                "Pourtant",
+                "D'une part",
+                "Or",
+                "C'est pourquoi"
+            ],
+            "answer": 3,
+            "explain": "« c'est pourquoi » و« donc » و« en conséquence » أدوات نتيجة. pourtant للتعارض، وd'une part للعرض، وor للتعارض داخل الاستدلال."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-3",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            "topic": "Expression de la conséquence",
+            "level": "متوسط",
+            "text": "Lequel de ces verbes exprime seulement une conséquence négative ?",
+            "options": [
+                "créer",
+                "entraîner",
+                "causer",
+                "permettre"
+            ],
+            "answer": 2,
+            "explain": "الكتاب بيحدد causer للنتيجة السلبية (a causé des dégâts)، وpermettre للإيجابية، أما créer وentraîner فبيستخدموا في الحالتين."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-4",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            "topic": "Enchaîner les idées",
+            "level": "سهل",
+            "text": "Quelle expression sert à ajouter une idée qui va dans le même sens ?",
+            "options": [
+                "D'un autre côté",
+                "De plus",
+                "En revanche",
+                "Pourtant"
+            ],
+            "answer": 1,
+            "explain": "de plus وpar ailleurs وd'abord/ensuite/enfin لإضافة أفكار في نفس الاتجاه. en revanche وpourtant وd'un autre côté للتعارض."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-5",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            "topic": "Enchaîner les idées",
+            "level": "متوسط",
+            "text": "Complétez : « Aujourd'hui il pleut. ... demain, il doit faire beau. »",
+            "options": [
+                "En revanche",
+                "De plus",
+                "D'abord",
+                "C'est pourquoi"
+            ],
+            "answer": 0,
+            "explain": "en revanche بتقابل بين حاجتين متعارضتين (النهارده مطر / بكرة صحو). de plus إضافة، وc'est pourquoi نتيجة."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-6",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            "topic": "Enchaîner les idées",
+            "level": "صعب",
+            "text": "Quel mot sert à introduire une opposition à l'intérieur d'une démonstration qui aboutit à une conclusion ?",
+            "options": [
+                "car",
+                "donc",
+                "enfin",
+                "or"
+            ],
+            "answer": 3,
+            "explain": "or بتيجي في وسط الاستدلال: « Hugo veut conduire la voiture de son père. Or, il n'a pas le permis. » وبعدها النتيجة. car سبب، وdonc نتيجة، وenfin خاتمة."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-7",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Qu'est-ce qui transformera l'homme du XXIe siècle en nomade, d'après le document sur les innovations ?",
+            "options": [
+                "Le stockage de l'information sur Internet",
+                "La diminution de la durée du travail",
+                "Les transports de plus en plus rapides : TGV, voitures puissantes, avions géants",
+                "La multiplication des robots dans les usines"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن وسائل النقل (TGV وعربيات أقوى وطائرات عملاقة) هتخلينا نروح أسرع وأبعد، فالإنسان هيبقى أقل ارتباطًا ببيته ومكان شغله، يعني nomade."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-8",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Quelle sera la conséquence de la multiplication des robots, d'après le même document ?",
+            "options": [
+                "La fin du réseau Internet",
+                "Une nouvelle diminution de la durée du travail",
+                "La disparition des usines",
+                "Une augmentation du nombre de nomades"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن انتشار الروبوتات هيكون من نتايجه تقليل جديد في ساعات العمل، بعد ما حسّنت ظروف الشغل في المصانع والمطابخ."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-9",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "D'après les spécialistes cités dans l'article sur les accidents, à quoi est dû un accident de la route ?",
+            "options": [
+                "À de multiples facteurs : conducteur, vitesse, état de la route, météo, etc.",
+                "Uniquement aux fautes de conduite des automobilistes",
+                "Uniquement à l'état des routes",
+                "À la puissance des voitures seulement"
+            ],
+            "answer": 0,
+            "explain": "المقال بيقول إن الحوادث بترجع لعوامل متعددة: خبرة السواق وحالته، نوع الطريق، السرعة، الجو، وجود عائق… مش سبب واحد."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-10",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
+            "topic": "Compréhension du document",
+            "level": "صعب",
+            "text": "Pourquoi accuse-t-on seulement l'automobiliste, selon l'article ?",
+            "options": [
+                "Parce que les automobilistes sont les seuls responsables",
+                "Parce que les routes sont en très bon état",
+                "Parce que les spécialistes n'ont pas d'opinion",
+                "Parce que cela permet de cacher des vérités embarrassantes pour les services publics et les constructeurs"
+            ],
+            "answer": 3,
+            "explain": "المقال بيشرح إن تحميل السواق المسؤولية لوحده بيخلّي أسباب سلوكه في الظل، وبيخفي حقيقة إن الطرق والعربيات مسؤولة كمان، ودي حقيقة محرجة للجهات الرسمية والشركات."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-11",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 11 : Exprimer le but",
+            "topic": "Expression du but",
+            "level": "سهل",
+            "text": "Complétez : « La semaine du goût a pour ... de sensibiliser les gens à l'importance de l'alimentation. »",
+            "options": [
+                "conséquence",
+                "opinion",
+                "but",
+                "cause"
+            ],
+            "answer": 2,
+            "explain": "avoir pour but de = هدفه إنه…، وهي من صيغ التعبير عن الهدف بالاسم زي « le but de cette journée est de… »."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-12",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 11 : Exprimer le but",
+            "topic": "Expression du but",
+            "level": "متوسط",
+            "text": "Complétez : « Nous projetons ... une campagne de sensibilisation. » (organiser)",
+            "options": [
+                "qu'organiser",
+                "d'organiser",
+                "à organiser",
+                "organiser"
+            ],
+            "answer": 1,
+            "explain": "projeter وenvisager بياخدوا de + مصدر لما الفاعل واحد: nous projetons d'organiser. حرف الجر à مش مستخدم مع projeter هنا."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-13",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 11 : Exprimer le but",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Où et quand la première « journée sans achat » a-t-elle été lancée ?",
+            "options": [
+                "Au Canada, en 1992, par un ancien publicitaire",
+                "En France, en 2000, par une association de consommateurs",
+                "Aux États-Unis, en 1999, par le gouvernement",
+                "En Belgique, en 2001, par des commerçants"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن اليوم ده بدأ في كندا سنة ١٩٩٢ على يد واحد كان شغال في الإعلانات، وبيتنظم دايمًا تاني يوم Thanksgiving."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-14",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 11 : Exprimer le but",
+            "topic": "Compréhension du document",
+            "level": "صعب",
+            "text": "Pourquoi la « journée sans achat » est-elle organisée le lendemain de Thanksgiving ?",
+            "options": [
+                "Parce que les magasins sont fermés ce jour-là",
+                "Parce que c'est la date de sa création au Canada",
+                "Parce que Thanksgiving est une fête écologique",
+                "Parce que c'est une période de très fort shopping (le rush) aux États-Unis"
+            ],
+            "answer": 3,
+            "explain": "النص بيربط التوقيت بفترة التسوق الكثيف (le rush) بعد Thanksgiving، فاليوم بييجي كاحتجاج على مجتمع الاستهلاك في عزّ الشراء."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-15",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 11 : Exprimer le but",
+            "topic": "Compréhension du document",
+            "level": "سهل",
+            "text": "Que dénoncent les associations qui organisent la « journée sans achat » ?",
+            "options": [
+                "Le prix trop élevé des voitures",
+                "La publicité pour les marques étrangères",
+                "Une société de consommation devenue « hors de contrôle » dans les pays riches",
+                "La fermeture des petits commerces de quartier"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن النداء موجّه ضد مجتمع استهلاكي خرج عن السيطرة في الدول الغنية، وضد نتايجه البيئية. باقي الاختيارات مش في النص."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-16",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 11 : Exprimer le but",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Que signifie « un boycott » ?",
+            "options": [
+                "Une loi qui limite les importations",
+                "Le refus d'acheter certains produits ou d'avoir des relations avec une entreprise ou un pays",
+                "Une réduction accordée aux clients fidèles",
+                "Une campagne de publicité pour un produit"
+            ],
+            "answer": 1,
+            "explain": "boycott هو مقاطعة: رفض الشراء أو التعامل، والنص بيقول إن « journée sans achat » هي يوم مقاطعة للاستهلاك."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-17",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 11 : Exprimer le but",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Que signifie « sensibiliser » le public ?",
+            "options": [
+                "Lui faire prendre conscience d'un problème",
+                "Lui vendre un produit",
+                "Lui interdire une activité",
+                "Le féliciter publiquement"
+            ],
+            "answer": 0,
+            "explain": "sensibiliser معناه توصيل المعلومة وتخلي الناس تدرك خطورة الموضوع، وده هدف يوم بدون شراء وأسبوع الذوق."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-18",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 11 : Exprimer le but",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Que signifie « l'éclairage » dans le budget d'un ménage ?",
+            "options": [
+                "Le chauffage de la maison",
+                "Le nettoyage des vitres",
+                "La réparation des appareils",
+                "La manière de produire la lumière artificielle"
+            ],
+            "answer": 3,
+            "explain": "éclairage هو الإضاءة وطريقة إنتاج النور الصناعي، وده بند من بنود ميزانية الأسرة زي التدفئة chauffage."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-19",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 11 : Exprimer le but",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Dans un budget, à quoi correspond « un entretien » ?",
+            "options": [
+                "À un examen d'embauche",
+                "À une réparation gratuite",
+                "Aux soins qu'on donne à une chose pour qu'elle reste en bon état",
+                "À une réunion de travail"
+            ],
+            "answer": 2,
+            "explain": "في الميزانية، entretien معناه مصاريف صيانة ورعاية الحاجات لتبقى في حالة كويسة، زي صيانة البيت أو العربية."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-20",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 11 : Exprimer le but",
+            "topic": "Expression du but",
+            "level": "سهل",
+            "text": "Complétez : « Cette journée est consacrée ... la protection de l'environnement. »",
+            "options": [
+                "par",
+                "à",
+                "de",
+                "pour"
+            ],
+            "answer": 1,
+            "explain": "être consacré à = مخصص لـ، وده التعبير اللي ذكره الكتاب في صيغ التعبير عن الهدف: « elle est consacrée à… »."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-21",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            "topic": "Subjonctif après négation",
+            "level": "متوسط",
+            "text": "Complétez : « Je ne crois pas que le travail chez soi ... une bonne chose. » (être)",
+            "options": [
+                "soit",
+                "est",
+                "sera",
+                "était"
+            ],
+            "answer": 0,
+            "explain": "لما الرأي ييجي منفي (je ne crois pas que)، بنستخدم الشرط: qu'il soit. مع الإثبات je crois qu'il est بنستخدم المؤشر."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-22",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            "topic": "Subjonctif après négation",
+            "level": "متوسط",
+            "text": "Complétez : « Il n'est pas certain que ce ... une bonne idée. » (être)",
+            "options": [
+                "est",
+                "sera",
+                "serait",
+                "soit"
+            ],
+            "answer": 3,
+            "explain": "« il n'est pas certain que » بتعبّر عن الشك، فبعدها شرط: que ce soit. اليقين (il est certain que) بياخد مؤشر."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-23",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            "topic": "La lettre de réclamation",
+            "level": "متوسط",
+            "text": "Quelle formule sert à terminer une lettre administrative ?",
+            "options": [
+                "« Je vous serais très reconnaissante s'il m'était possible de consulter ces ouvrages. »",
+                "« Suite à votre annonce parue dans le magazine… »",
+                "« Veuillez agréer, Madame, l'expression de mes salutations distinguées. »",
+                "« Je vous prie de bien vouloir me l'envoyer. »"
+            ],
+            "answer": 2,
+            "explain": "صيغة الختام المجاملة هي « veuillez agréer… salutations distinguées ». الباقي: طلب شيء، طلب إذن، وبداية إشارة إلى إعلان."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-24",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            "topic": "Lexique de la correspondance",
+            "level": "متوسط",
+            "text": "Que signifie le verbe « solliciter » ?",
+            "options": [
+                "Raconter un problème personnel",
+                "Demander quelque chose avec respect",
+                "Refuser une demande",
+                "Remercier une administration"
+            ],
+            "answer": 1,
+            "explain": "solliciter معناه يطلب بأدب واحترام، وده اللي بيحصل في خطاب الطلب أو الترشح لوظيفة."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-25",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            "topic": "Lexique de la correspondance",
+            "level": "سهل",
+            "text": "Qu'est-ce qu'une pièce d'identité ?",
+            "options": [
+                "Un document qui donne des informations sur l'état civil d'une personne",
+                "Une pièce de monnaie ancienne",
+                "Un papier qui prouve qu'on a payé",
+                "Une lettre de recommandation"
+            ],
+            "answer": 0,
+            "explain": "وثيقة الهوية (بطاقة أو جواز) بتدوّر بيانات الحالة المدنية: الاسم والتاريخ ومكان الميلاد، وهي اللي بيتطلب من المترشحين يجيبوها معاهم."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-26",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            "topic": "Compréhension du document",
+            "level": "صعب",
+            "text": "D'après la convocation lue en classe, de quoi les candidats doivent-ils être munis ?",
+            "options": [
+                "D'une lettre de réclamation",
+                "D'un relevé bancaire",
+                "D'une autorisation de leurs parents",
+                "D'une pièce d'identité"
+            ],
+            "answer": 3,
+            "explain": "الإعلان بيطلب من المترشحين يكونوا معاهم وثيقة هوية، وده معنى « être muni de ». الـrelevé bancaire بيرتبط بالمطالبة باسترداد الفلوس مش بالامتحان."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-27",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            "topic": "Lexique de la correspondance",
+            "level": "سهل",
+            "text": "Complétez : « J'ai payé deux fois la même facture ; j'ai demandé un ... à l'entreprise. »",
+            "options": [
+                "relevé",
+                "concours",
+                "remboursement",
+                "recrutement"
+            ],
+            "answer": 2,
+            "explain": "إرجاع المبلغ المدفوع اسمه remboursement، وده الطلب الأساسي في lettre de réclamation. relevé كشف حساب، وconcours امتحان توظيف."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-28",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            "topic": "Compréhension du document",
+            "level": "صعب",
+            "text": "Selon Robert Rochefort, pourquoi le travail « sans bureau » fait-il peur en France ?",
+            "options": [
+                "Parce que la loi française l'interdit",
+                "Parce qu'il existe un consensus fort pour garder une organisation traditionnelle",
+                "Parce que les salariés français n'ont pas d'ordinateur",
+                "Parce que les start-up refusent ce modèle"
+            ],
+            "answer": 1,
+            "explain": "روشفور بيقول إن فيه توافق قوي بين رجال الأعمال والنقابات والمنتخبين على الحفاظ على التنظيم التقليدي، وإن النموذج ده بيخوّف الكل ما عدا الشركات الناشئة."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-29",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Quel inconvénient le travail sans bureau présente-t-il pour le salarié ?",
+            "options": [
+                "Il est entièrement responsable de son travail et peut décrocher, avec moins de protections sociales",
+                "Il gagne beaucoup moins d'argent qu'au bureau",
+                "Il doit travailler tous les jours de la semaine",
+                "Il ne peut plus utiliser Internet"
+            ],
+            "answer": 0,
+            "explain": "المقال بيوضح إن الشغل من غير مكتب بيحمّل الموظف المسؤولية الكاملة، وممكن يفوّت ويبعد عن الشغل، وكمان بيترافق مع تقليل الحماية الاجتماعية."
+        },
+        {
+            "id": "fr3s-t1-u2-a93267a3.json-30",
+            "unit": "Unité 2 : Leçons 7 à 12",
+            "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
+            "topic": "Compréhension du document",
+            "level": "سهل",
+            "text": "Comment Claire de Lavallée a-t-elle appris la céramique ?",
+            "options": [
+                "À l'école des Beaux-Arts",
+                "Avec un maître céramiste au Japon",
+                "En travaillant dans une usine de terre cuite",
+                "Toute seule : elle est entièrement autodidacte"
+            ],
+            "answer": 3,
+            "explain": "هي بتقول إنها ماعندهاش تكوين فني ولا تقني، وإنها autodidacte بالكامل في الخزف، اتعلمت من الطبيعة والتجربة."
         }
     ]
 };
