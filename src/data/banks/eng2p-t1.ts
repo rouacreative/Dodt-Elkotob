@@ -7848,6 +7848,150 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في المغرب زارت جامع الكتبية، وهو مبنى طويل وجميل في وسط المدينة. (ص٧٢)"
+        },
+        {
+            "id": "eng2p-944",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "Comparatives and Superlatives",
+            "level": "متوسط",
+            "text": "We use \"adj + er + than\" or \"more + adj + than\" to ...",
+            "options": [
+                "compare two things",
+                "show something is the best among three or more",
+                "talk about the future",
+                "give a command"
+            ],
+            "answer": 0,
+            "explain": "من صندوق القاعدة: المقارنة بين حاجتين بتيجي بـ adj+er+than أو more+adj+than. (ص٧٥)"
+        },
+        {
+            "id": "eng2p-945",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "Comparatives and Superlatives",
+            "level": "متوسط",
+            "text": "We use \"the adj + est\" or \"the most\" to show that something is ...",
+            "options": [
+                "always the cheapest",
+                "the best or least among three or more",
+                "better than one other thing",
+                "the same as another thing"
+            ],
+            "answer": 1,
+            "explain": "من صندوق القاعدة: التفضيل (superlative) بيوضح إن حاجة الأفضل أو الأقل بين ثلاثة أو أكتر. (ص٧٥)"
+        },
+        {
+            "id": "eng2p-946",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "Comparatives and Superlatives",
+            "level": "متوسط",
+            "text": "Choose the correct form: \"The population in Marrakech is ... than Tokyo's.\"",
+            "options": [
+                "more small",
+                "smaller",
+                "the smallest",
+                "smallest"
+            ],
+            "answer": 2,
+            "explain": "من تدريب الدرس: بنقارن بين مدينتين فبنستخدم المقارنة: smaller than. (ص٧٥)"
+        },
+        {
+            "id": "eng2p-947",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "Comparatives and Superlatives",
+            "level": "متوسط",
+            "text": "Complete with the correct form: \"That was ... (expensive) meal I've ever had on a trip!\"",
+            "options": [
+                "more expensive",
+                "the most expensive",
+                "the more expensive",
+                "expensivest"
+            ],
+            "answer": 3,
+            "explain": "من تدريب الدرس: expensive صفة طويلة، والتفضيل بيجي the most expensive. (ص٧٥)"
+        },
+        {
+            "id": "eng2p-948",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "Comparatives and Superlatives",
+            "level": "متوسط",
+            "text": "Choose the correct form: \"Cairo is ... city in Egypt.\"",
+            "options": [
+                "the biggest",
+                "bigger",
+                "the bigger",
+                "more big"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الدرس: Cairo is the biggest city in Egypt، تفضيل بين مدن كتير. (ص٧٥)"
+        },
+        {
+            "id": "eng2p-949",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "Comparatives and Superlatives",
+            "level": "متوسط",
+            "text": "Complete with the correct form: \"My hometown is ... (quiet) than Cairo.\"",
+            "options": [
+                "quietest",
+                "quieter",
+                "the quietest",
+                "more quiet"
+            ],
+            "answer": 1,
+            "explain": "من تدريب الدرس: quiet صفة قصيرة، فالمقارنة بـ quieter than. (ص٧٥)"
+        },
+        {
+            "id": "eng2p-950",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "Comparatives and Superlatives",
+            "level": "متوسط",
+            "text": "Complete with the correct form: \"This museum is much ... (interesting) than the one we visited last week.\"",
+            "options": [
+                "interestinger",
+                "more interesting",
+                "the most interesting",
+                "most interesting"
+            ],
+            "answer": 2,
+            "explain": "من تدريب الدرس: interesting صفة طويلة، فالمقارنة بـ more interesting than. (ص٧٥)"
+        },
+        {
+            "id": "eng2p-951",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "Comparatives and Superlatives",
+            "level": "متوسط",
+            "text": "Complete with the correct form: \"July is usually ... (hot) month of the year in Egypt.\"",
+            "options": [
+                "hotter",
+                "the hottest",
+                "the hotter",
+                "more hot"
+            ],
+            "answer": 3,
+            "explain": "من تدريب الدرس: hot صفة قصيرة، فالتفضيل بـ the hottest. (ص٧٥)"
+        },
+        {
+            "id": "eng2p-952",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "Comparatives and Superlatives",
+            "level": "متوسط",
+            "text": "Complete with the correct form: \"I think travelling by train is ... (comfortable) than flying.\"",
+            "options": [
+                "more comfortable",
+                "the most comfortable",
+                "comfortabler",
+                "most comfortable"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الدرس: comfortable صفة طويلة، فالمقارنة بـ more comfortable than. (ص٧٥)"
         }
     ]
 };
