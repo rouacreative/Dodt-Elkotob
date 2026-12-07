@@ -10,6 +10,19 @@ const RUN = /[-−(]?(?=[A-Za-z0-9\u0660-\u0669\u00B9\u00B2\u00B3\u2070-\u2079])
 // الأس والأس السفلي: ١٠^٨ تبقى ١٠ وأسها ٨ فوقها، وبتترسم جوه مقطع ltr عشان الترتيب مايتقلبش.
 // بيدعم ^{...} و_{...} والرمز اللي بعد العلامة مباشرة (رقم أو حرف).
 const EXP_TOKEN = /^[0-9\u0660-\u0669\u00B9\u00B2\u00B3\u2070-\u2079]+|^[A-Za-z\u0621-\u064A]/;
+// الأس من المصدر بييجي أحيانًا كحرف يونيكود (٩×١٠⁹)، والخط مش مضمون إنه يرسمه فوق السطر
+// فبيطلع «١٠٩» كأنه رقم عادي. بنحوّله لعنصر sup حقيقي.
+const SUP_MAP: Record<string, string> = {
+    '\u2070': '\u0660', '\u00B9': '\u0661', '\u00B2': '\u0662', '\u00B3': '\u0663', '\u2074': '\u0664',
+    '\u2075': '\u0665', '\u2076': '\u0666', '\u2077': '\u0667', '\u2078': '\u0668', '\u2079': '\u0669',
+    '\u207A': '+', '\u207B': '\u2212', '\u207C': '=',
+};
+const SUB_MAP: Record<string, string> = {
+    '\u2080': '\u0660', '\u2081': '\u0661', '\u2082': '\u0662', '\u2083': '\u0663', '\u2084': '\u0664',
+    '\u2085': '\u0665', '\u2086': '\u0666', '\u2087': '\u0667', '\u2088': '\u0668', '\u2089': '\u0669',
+};
+const HAS_SUPSUB = /[\u2070-\u2079\u00B9\u00B2\u00B3\u2080-\u2089\u207A-\u207C]/;
+
 function mathNodes(text: string, base: string): React.ReactNode {
     const out: React.ReactNode[] = [];
     let buf = '';
@@ -18,6 +31,17 @@ function mathNodes(text: string, base: string): React.ReactNode {
     const flush = () => { if (buf) { out.push(buf); buf = ''; } };
     while (i < text.length) {
         const ch = text[i];
+        if (SUP_MAP[ch] || SUB_MAP[ch]) {
+            const isSup = Boolean(SUP_MAP[ch]);
+            const map = isSup ? SUP_MAP : SUB_MAP;
+            let glyphs = '';
+            while (i < text.length && map[text[i]]) { glyphs += map[text[i]]; i += 1; }
+            flush();
+            out.push(isSup
+                ? <sup key={`${base}-usup-${k++}`}>{glyphs}</sup>
+                : <sub key={`${base}-usub-${k++}`}>{glyphs}</sub>);
+            continue;
+        }
         if (ch === '^' || ch === '_') {
             let exp = '';
             let j = i + 1;
@@ -80,7 +104,7 @@ function runsOf(text: string, keyBase = ''): React.ReactNode[] {
 const POW = /([\^_])(\{[^}]*\}|[0-9\u0660-\u0669\u00B9\u00B2\u00B3\u2070-\u2079]+|[A-Za-z\u0621-\u064A])/g;
 
 function fmtInner(text: string): React.ReactNode {
-    if (!ARABIC.test(text) && !/[\^_]/.test(text)) return text;
+    if (!ARABIC.test(text) && !/[\^_]/.test(text) && !HAS_SUPSUB.test(text)) return text;
     const parts: React.ReactNode[] = [];
     let last = 0;
     POW.lastIndex = 0;
