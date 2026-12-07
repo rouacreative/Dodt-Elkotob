@@ -5,6 +5,7 @@
 import { useEffect, useState } from 'react';
 import { auth, type ExamUser } from '../exams/auth';
 import { examsApi, gradeApi, type AttemptRow, type DraftQuestion, type NewQuestion, type PaperItem, type TeacherExam } from '../exams/api';
+import { ResultsTable } from './ResultsTable';
 import { CONTACT_LINE, CONTACT_URL } from '../exams/contact';
 import '../styles/staff-chat.css';
 import { Alert, Card, CheckIcon, ClockIcon, Empty, ExamPage, Field, NoticeText, PageHead, PageLoading, Spinner, StateMark } from '../components/exam-ui';
@@ -36,6 +37,9 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
     const [question, setQuestion] = useState<NewQuestion>(emptyQuestion());
     const [notice, setNotice] = useState('');
     const [attempts, setAttempts] = useState<AttemptRow[]>([]);
+    // اسم الامتحان اللي النتائج بتاعته معروضة دلوقتي، وكود اتنسخ من شوية.
+    const [attemptsTitle, setAttemptsTitle] = useState('');
+    const [copiedCode, setCopiedCode] = useState('');
     const [paperOf, setPaperOf] = useState<{ id: string; name: string } | null>(null);
     const [items, setItems] = useState<PaperItem[]>([]);
     const [draftMarks, setDraftMarks] = useState<Record<string, string>>({});
@@ -238,12 +242,40 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
         }
     };
 
+    // كود الطلبة بيتنسخ بضغطة، والدرجة تتخفي/تظهر من نفس المكان.
+    const copyCode = async (code: string) => {
+        try {
+            await navigator.clipboard.writeText(code);
+            setCopiedCode(code);
+            window.setTimeout(() => setCopiedCode(''), 2000);
+        } catch {
+            setCopiedCode('');
+        }
+    };
+
+    const toggleHideScore = async (exam: TeacherExam) => {
+        setBusy(true);
+        setError('');
+        try {
+            const data = await examsApi.options(exam.id, !exam.hide_score);
+            setExams((prev) => prev.map((row) => (row.id === exam.id ? { ...row, hide_score: data.hideScore } : row)));
+            setNotice(data.hideScore
+                ? 'الدرجة بقت مخفية: الطالب بيشوف إنه سلّم بس مش بيشوف درجته.'
+                : 'الدرجة بقت ظاهرة للطالب بعد التسليم.');
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر تغيير الإعداد');
+        } finally {
+            setBusy(false);
+        }
+    };
+
     const publish = async (examId: string) => {
         setBusy(true);
         setError('');
         try {
             const data = await examsApi.publish(examId);
-            setNotice(`الامتحان اتنشر. لينك الطلبة: ${data.link}`);
+            setNotice(`الامتحان اتنشر. كود الطلبة: ${data.code} — واللينك: ${data.link}`);
+            setExams((prev) => prev.map((row) => (row.id === examId ? { ...row, status: 'published', code: data.code } : row)));
             await loadExams();
             await loadPaper(examId);
         } catch (err) {
@@ -259,6 +291,7 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
         try {
             const data = await gradeApi.attempts(examId);
             setAttempts(data.attempts);
+            setAttemptsTitle(data.exam.title);
             setPaperOf(null);
             setItems([]);
             if (!data.attempts.length) setNotice('مفيش محاولات مسلّمة على الامتحان ده لسه.');
@@ -463,6 +496,16 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                                     {exam.status === 'draft' && exam.questions > 0
                                         ? <button type="button" className="staff-btn is-primary is-sm" onClick={() => publish(exam.id)} disabled={busy}>انشر</button>
                                         : null}
+                                    {exam.code
+                                        ? <button type="button" className="staff-chip is-code" onClick={() => copyCode(exam.code || '')} title="انسخ كود الطلبة">
+                                            {copiedCode === exam.code ? 'اتنسخ' : `كود: ${exam.code}`}
+                                        </button>
+                                        : null}
+                                    {exam.status !== 'draft'
+                                        ? <button type="button" className="staff-chipbtn" onClick={() => toggleHideScore(exam)} disabled={busy}>
+                                            {exam.hide_score ? 'الدرجة مخفية' : 'الدرجة ظاهرة'}
+                                        </button>
+                                        : null}
                                 </div>
                             </li>
                         ))}
@@ -521,23 +564,11 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                     ))}
                 </div>
                 {attempts.length ? (
-                    <ul className="staff-list">
-                        {attempts.map((attempt) => (
-                            <li key={attempt.id} className={`staff-row${paperOf && paperOf.id === attempt.id ? ' is-on' : ''}`}>
-                                <button type="button" className="staff-row-main" onClick={() => openAttempt(attempt)} disabled={busy}>
-                                    <span className="staff-row-title">{attempt.student_name}</span>
-                                    <span className="staff-row-meta">
-                                        {attempt.score === null ? 'من غير درجة' : `${Number(attempt.score)} من ${Number(attempt.max_score)}`}
-                                    </span>
-                                </button>
-                                <div className="staff-row-foot">
-                                    <span className={`staff-chip ${attempt.pending ? 'is-pending' : 'is-live'}`}>
-                                        {attempt.pending ? `فاضل ${attempt.pending} مقالي` : 'مكتمل'}
-                                    </span>
-                                </div>
-                            </li>
-                        ))}
-                    </ul>
+                    <ResultsTable
+                        rows={attempts}
+                        examTitle={attemptsTitle}
+                        onOpen={(row) => { void openAttempt(row); }}
+                    />
                 ) : null}
                 {paperOf ? (
                     <div className="staff-grading">

@@ -1,7 +1,17 @@
 // إدارة الامتحانات من ناحية المدرس: إنشاء، إضافة أسئلة، نشر، حذف.
 // كل إجراء بيتأكد إن المستخدم مدرس وإن الامتحان بتاعه هو.
 
+import { randomBytes } from 'node:crypto';
 import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+
+// كود دخول قصير: حروف وأرقام من غير اللي بيتلخبط في الكتابة (0/O، 1/I).
+const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+const makeCode = () => {
+    const bytes = randomBytes(6);
+    let out = '';
+    for (let index = 0; index < 6; index += 1) out += CODE_ALPHABET[bytes[index] % CODE_ALPHABET.length];
+    return out;
+};
 
 type Question = { type?: string; text?: string; options?: string[]; answer?: number; marks?: number; modelAnswer?: string };
 
@@ -19,7 +29,7 @@ export default async function handler(req: Req, res: Res) {
         if (action === 'list') {
             const exams = await withTx((run) =>
                 run(
-                    `select e.id, e.title, e.subject, e.grade, e.minutes, e.status, e.created_at,
+                    `select e.id, e.title, e.subject, e.grade, e.minutes, e.status, e.code, e.hide_score, e.created_at,
                             (select count(*)::int from questions q where q.exam_id = e.id) as questions
                      from exams e where e.teacher_id = $1 order by e.created_at desc`,
                     [user.id],
@@ -116,15 +126,44 @@ export default async function handler(req: Req, res: Res) {
         if (action === 'publish') {
             const examId = String(body.examId || '');
             const out = await withTx(async (run) => {
-                const exams = await run('select id from exams where id = $1 and teacher_id = $2', [examId, user.id]);
+                const exams = await run<{ id: string; code: string | null }>(
+                    'select id, code from exams where id = $1 and teacher_id = $2',
+                    [examId, user.id],
+                );
                 if (!exams[0]) return { error: 'الامتحان مش موجود', code: 404 };
                 const count = await run<{ c: number }>('select count(*)::int as c from questions where exam_id = $1', [examId]);
                 if (!Number(count[0]?.c)) return { error: 'مفيش أسئلة في الامتحان', code: 400 };
-                await run("update exams set status = 'published', published_at = now() where id = $1", [examId]);
-                return { ok: true, link: `/e/${examId}` };
+                let code = exams[0].code;
+                if (!code) {
+                    for (let attempt = 0; attempt < 6 && !code; attempt += 1) {
+                        const candidate = makeCode();
+                        const clash = await run('select 1 from exams where upper(code) = $1', [candidate]);
+                        if (!clash[0]) code = candidate;
+                    }
+                    if (!code) return { error: 'مش قادرين نطلع كود دخول، جرب تاني', code: 500 };
+                }
+                await run(
+                    "update exams set status = 'published', published_at = coalesce(published_at, now()), code = $2 where id = $1",
+                    [examId, code],
+                );
+                return { ok: true, link: `/e/${examId}`, code };
             });
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
-            return res.status(200).json({ ok: true, link: out.link });
+            return res.status(200).json({ ok: true, link: out.link, code: out.code });
+        }
+
+        // خيارات المدرس على الامتحان: إخفاء الدرجة عن الطالب بعد التسليم.
+        if (action === 'options') {
+            const examId = String(body.examId || '');
+            const hideScore = body.hideScore === true;
+            const rows = await withTx((run) =>
+                run<{ id: string; hide_score: boolean }>(
+                    'update exams set hide_score = $3 where id = $1 and teacher_id = $2 returning id, hide_score',
+                    [examId, user.id, hideScore],
+                ),
+            );
+            if (!rows[0]) return fail(res, 404, 'الامتحان مش موجود');
+            return res.status(200).json({ ok: true, hideScore: rows[0].hide_score === true });
         }
 
         if (action === 'remove') {

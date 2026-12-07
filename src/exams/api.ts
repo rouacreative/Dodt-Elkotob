@@ -27,6 +27,10 @@ export type TeacherExam = {
     status: 'draft' | 'published' | 'closed';
     questions: number;
     created_at: string;
+    // كود دخول الطلبة، بيتطلع أول مرة مع النشر.
+    code: string | null;
+    // المدرس يقدر يخفي الدرجة عن الطالب بعد التسليم.
+    hide_score: boolean;
 };
 
 export type NewQuestion = {
@@ -57,7 +61,10 @@ export const examsApi = {
         call<{ exam: TeacherExam }>('/api/exams', { action: 'create', exam }),
     addQuestion: (examId: string, question: NewQuestion) =>
         call<{ ok: true }>('/api/exams', { action: 'addQuestion', examId, question }),
-    publish: (examId: string) => call<{ ok: true; link: string }>('/api/exams', { action: 'publish', examId }),
+    publish: (examId: string) => call<{ ok: true; link: string; code: string }>('/api/exams', { action: 'publish', examId }),
+    // خيارات المدرس على الامتحان: إخفاء الدرجة عن الطالب أو إظهارها.
+    options: (examId: string, hideScore: boolean) =>
+        call<{ ok: true; hideScore: boolean }>('/api/exams', { action: 'options', examId, hideScore }),
     remove: (examId: string) => call<{ ok: true }>('/api/exams', { action: 'remove', examId }),
     // أسئلة امتحان واحد بترتيبها، للمعاينة قبل النشر وللمساعد.
     questions: (examId: string) => call<{ exam: { id: string; title: string; status: string; minutes: number | null }; questions: DraftQuestion[] }>('/api/exams', { action: 'questions', examId }),
@@ -102,7 +109,31 @@ export const adminApi = {
     attempts: (examId: string) => call<{ attempts: AdminAttempt[] }>('/api/admin', { action: 'attempts', examId }),
 };
 
-export type AttemptRow = { id: string; student_name: string; status: string; score: string | null; max_score: string | null; submitted_at: string | null; pending: number };
+export type AttemptRow = {
+    id: string;
+    student_name: string;
+    status: string;
+    score: string | null;
+    max_score: string | null;
+    started_at: string | null;
+    submitted_at: string | null;
+    // سلّم بعد ما وقت الامتحان خلص (بيتسجّل من السيرفر).
+    late?: boolean;
+    pending: number;
+};
+
+// نتيجة الطالب: السيرفر بيرجّع الدرجة إلا لو المدرس مخفيها.
+export type AttemptResult = {
+    attempt: { id: string; studentName: string; status: string; submittedAt: string | null; late: boolean };
+    exam: { title: string };
+    hideScore: boolean;
+    score?: string | number | null;
+    maxScore?: string | number | null;
+};
+
+export const attemptApi = {
+    result: (token: string) => call<AttemptResult>('/api/attempt', { action: 'result', token }),
+};
 
 export type PaperItem = {
     question_id: string;

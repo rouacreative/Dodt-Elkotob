@@ -10,7 +10,12 @@ import { banks } from '../data/banks';
 import { PAPERS } from '../data/papers';
 import logo from '../assets/photos/logo.jpg';
 
-export function HomeScreen({ onStage, onBooks }: { onStage: (id: string) => void; onBooks: () => void }) {
+export function HomeScreen({ onStage, onBooks, onJoin }: {
+    onStage: (id: string) => void;
+    onBooks: () => void;
+    // الطالب اللي عنده كود امتحان بيدخل بيه على طول من غير ما يدور على صفه.
+    onJoin: () => void;
+}) {
     // أرقام الصفحة الرئيسية بتتحسب من نفس البيانات، فمش محتاجة تحديث يدوي.
     const subjects = STAGES.reduce((sum, stage) => sum + stage.years.reduce((n, year) => n + year.subjects.length, 0), 0);
     const questions = banks.reduce((sum, bank) => sum + bank.questions.length, 0);
@@ -27,6 +32,7 @@ export function HomeScreen({ onStage, onBooks }: { onStage: (id: string) => void
                 <div className="bwq-hero-cta">
                     <a className="bwq-cta" href="#stages" onClick={(e) => { e.preventDefault(); scrollToId('stages'); }}>اختار صفك</a>
                     <button type="button" className="bwq-cta is-ghost" onClick={onBooks}>كتب المنهج</button>
+                    <button type="button" className="bwq-cta is-ghost" onClick={onJoin}>عندك كود امتحان؟</button>
                 </div>
             </div>
             <div className="bwq-hero-art">

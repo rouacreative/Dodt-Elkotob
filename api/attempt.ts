@@ -1,12 +1,16 @@
-// محاولة الطالب: بدء بمحاولة بلينك، تسليم، وتصحيح آلي.
+// محاولة الطالب: بدء بكود الامتحان أو باللينك، تسليم، ونتيجة.
 // الطالب مابيشوفش مفاتيح الإجابة في أي رد، والتصحيح بيحصل هنا على السيرفر.
+// الوقت بيتحسب من السيرفر: التسليم بعد وقت الامتحان بيتسجّل late، والمدرس بيشوفه.
 
 import { randomBytes } from 'node:crypto';
 import { fail, readBody, withTx, type Req, type Res } from './_lib.js';
 
 type QuestionRow = { id: string; n: number; type: string; text: string; options: string[]; marks: string | number };
+type ExamRow = { id: string; title: string; minutes: number | null; status: string; hide_score: boolean };
 
 const newToken = () => randomBytes(24).toString('hex');
+// مهلة صغيرة بعد آخر الوقت عشان النت البطيء مايضيّعش إجابة الطالب.
+const GRACE_MS = 2 * 60 * 1000;
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
@@ -16,35 +20,42 @@ export default async function handler(req: Req, res: Res) {
     try {
         if (action === 'start') {
             const examId = String(body.examId || '');
+            const code = String(body.code || '').trim().toUpperCase();
             const name = String(body.name || '').trim();
-            if (!examId) return fail(res, 400, 'الامتحان مش محدد');
+            if (!examId && !code) return fail(res, 400, 'اكتب كود الامتحان');
             if (name.length < 2) return fail(res, 400, 'اكتب اسمك الأول');
 
             const out = await withTx(async (run) => {
-                const exams = await run<{ id: string; title: string; minutes: number | null; status: string }>(
-                    'select id, title, minutes, status from exams where id = $1',
-                    [examId],
-                );
+                const exams = examId
+                    ? await run<ExamRow>('select id, title, minutes, status, hide_score from exams where id = $1', [examId])
+                    : await run<ExamRow>('select id, title, minutes, status, hide_score from exams where upper(code) = $1', [code]);
                 const exam = exams[0];
-                if (!exam) return { error: 'الامتحان مش موجود', code: 404 };
+                if (!exam) return { error: code ? 'مفيش امتحان بالكود ده' : 'الامتحان مش موجود', code: 404 };
                 if (exam.status !== 'published') return { error: 'الامتحان ده مش مفتوح', code: 403 };
 
                 const questions = await run<QuestionRow>(
                     'select id, n, type, text, options, marks from questions where exam_id = $1 order by n asc',
-                    [examId],
+                    [exam.id],
                 );
                 if (!questions.length) return { error: 'الامتحان ملهوش أسئلة', code: 409 };
 
                 const attempts = await run<{ id: string; token: string; started_at: string }>(
                     'insert into attempts (exam_id, student_name, token) values ($1, $2, $3) returning id, token, started_at',
-                    [examId, name, newToken()],
+                    [exam.id, name, newToken()],
                 );
                 const attempt = attempts[0];
                 const maxScore = questions.reduce((sum, question) => sum + Number(question.marks || 0), 0);
+                const deadline = exam.minutes
+                    ? await run<{ deadline_at: string }>(
+                        "select ($1::timestamptz + ($2 || ' minutes')::interval) as deadline_at",
+                        [attempt.started_at, exam.minutes],
+                    )
+                    : [];
 
                 return {
                     attempt: { id: attempt.id, token: attempt.token, startedAt: attempt.started_at },
-                    exam: { title: exam.title, minutes: exam.minutes, maxScore },
+                    exam: { title: exam.title, minutes: exam.minutes, maxScore, hideScore: exam.hide_score === true },
+                    deadlineAt: deadline[0] ? deadline[0].deadline_at : null,
                     questions: questions.map((question) => ({
                         id: question.id,
                         n: question.n,
@@ -66,13 +77,19 @@ export default async function handler(req: Req, res: Res) {
             const answers = (body.answers || []) as { questionId?: string; chosen?: number | null; text?: string }[];
 
             const out = await withTx(async (run) => {
-                const attempts = await run<{ id: string; exam_id: string; status: string }>(
-                    'select id, exam_id, status from attempts where token = $1',
+                const attempts = await run<{ id: string; exam_id: string; status: string; started_at: string; minutes: number | null }>(
+                    `select a.id, a.exam_id, a.status, a.started_at, e.minutes
+                     from attempts a join exams e on e.id = a.exam_id
+                     where a.token = $1`,
                     [raw],
                 );
                 const attempt = attempts[0];
                 if (!attempt) return { error: 'المحاولة مش موجودة', code: 404 };
                 if (attempt.status !== 'in_progress') return { error: 'المحاولة دي اتسلّمت قبل كده', code: 409 };
+
+                const late = attempt.minutes
+                    ? Date.now() > new Date(attempt.started_at).getTime() + attempt.minutes * 60_000 + GRACE_MS
+                    : false;
 
                 const questions = await run<QuestionRow>(
                     'select id, n, type, options, marks from questions where exam_id = $1 order by n asc',
@@ -112,14 +129,15 @@ export default async function handler(req: Req, res: Res) {
                 }
 
                 await run(
-                    "update attempts set status = 'submitted', submitted_at = now(), score = $2, max_score = $3 where id = $1",
-                    [attempt.id, score, maxScore],
+                    "update attempts set status = 'submitted', submitted_at = now(), score = $2, max_score = $3, late = $4 where id = $1",
+                    [attempt.id, score, maxScore, late],
                 );
 
                 return {
                     score,
                     maxScore,
                     hasOpen: questions.some((question) => question.type === 'open'),
+                    late,
                     perQuestion,
                 };
             });
@@ -132,13 +150,31 @@ export default async function handler(req: Req, res: Res) {
             const raw = String(body.token || '');
             if (!raw) return fail(res, 400, 'المحاولة مش محددة');
             const rows = await withTx((run) =>
-                run(
-                    'select id, score, max_score, status, submitted_at from attempts where token = $1',
+                run<{
+                    id: string; student_name: string; score: string | null; max_score: string | null;
+                    status: string; submitted_at: string | null; late: boolean; hide_score: boolean; title: string;
+                }>(
+                    `select a.id, a.student_name, a.score, a.max_score, a.status, a.submitted_at, a.late, e.hide_score, e.title
+                     from attempts a join exams e on e.id = a.exam_id
+                     where a.token = $1`,
                     [raw],
                 ),
             );
-            if (!rows[0]) return fail(res, 404, 'المحاولة مش موجودة');
-            return res.status(200).json({ attempt: rows[0] });
+            const row = rows[0];
+            if (!row) return fail(res, 404, 'المحاولة مش موجودة');
+            const hideScore = row.hide_score === true;
+            return res.status(200).json({
+                attempt: {
+                    id: row.id,
+                    studentName: row.student_name,
+                    status: row.status,
+                    submittedAt: row.submitted_at,
+                    late: row.late === true,
+                },
+                exam: { title: row.title },
+                hideScore,
+                ...(hideScore ? {} : { score: row.score, maxScore: row.max_score }),
+            });
         }
 
         return fail(res, 400, 'إجراء غير معروف');

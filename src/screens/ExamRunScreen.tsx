@@ -1,14 +1,18 @@
-// شاشة الطالب: بيفتح لينك الامتحان، يكتب اسمه، يحل في الوقت اللي حدده المدرس، ويشوف درجته.
+// شاشة الطالب: بيدخل بكود الامتحان أو بلينكه، يكتب اسمه، يحل في الوقت اللي حدده المدرس،
+// وبعد التسليم بيروح لصفحة نتيجته بلينك منفصل.
 // كل حاجة بتمر على السيرفر، ومفاتيح الإجابة عمرها ما بتوصل للجهاز.
-// التصميم عرض بس: نفس الحالة والمنطق زي ما هما.
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { SiteHead } from '../components/SiteHead';
-import { Alert, Card, CheckIcon, ExamPage, Field, PageHead, Spinner, StateMark } from '../components/exam-ui';
+import { Alert, Card, ExamPage, Field, PageHead, Spinner } from '../components/exam-ui';
 
 type Question = { id: string; n: number; type: string; text: string; options: string[]; marks: number };
-type Started = { attempt: { id: string; token: string }; exam: { title: string; minutes: number | null; maxScore: number }; questions: Question[] };
-type Result = { score: number; maxScore: number; hasOpen: boolean };
+type Started = {
+    attempt: { id: string; token: string; startedAt: string };
+    exam: { title: string; minutes: number | null; maxScore: number; hideScore: boolean };
+    deadlineAt: string | null;
+    questions: Question[];
+};
 
 async function post<T>(body: unknown): Promise<T> {
     const res = await fetch('/api/attempt', {
@@ -23,14 +27,21 @@ async function post<T>(body: unknown): Promise<T> {
 
 const ar = (value: number) => value.toLocaleString('ar-EG');
 
-export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () => void }) {
+export function ExamRunScreen({ examId, code, onHome, onResult }: {
+    examId?: string;
+    // وضع الكود: الطالب بيكتب كود الامتحان بنفسه بدل ما يفتح لينك.
+    code?: string;
+    onHome: () => void;
+    onResult: (token: string) => void;
+}) {
+    const byCode = !examId;
+    const [codeInput, setCodeInput] = useState(code || '');
     const [name, setName] = useState('');
     const [started, setStarted] = useState<Started | null>(null);
     const [answers, setAnswers] = useState<Record<string, number>>({});
     // إجابات الأسئلة المقالية نص حر، بتتبعت للسيرفر زي ما هي وتتصحح عند المدرس.
     const [texts, setTexts] = useState<Record<string, string>>({});
     const [pos, setPos] = useState(0);
-    const [result, setResult] = useState<Result | null>(null);
     const [error, setError] = useState('');
     const [busy, setBusy] = useState(false);
     const [left, setLeft] = useState<number | null>(null);
@@ -39,11 +50,17 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
     const total = started?.questions.length || 0;
     const current = started ? started.questions[pos] : undefined;
 
+    // الوقت بيتحسب من دقيقة البدء اللي رجّعها السيرفر، مش من ساعة الجهاز.
     useEffect(() => {
-        if (!started?.exam.minutes) return;
-        const deadline = Date.now() + started.exam.minutes * 60_000;
+        if (!started) return;
+        const endsAt = started.deadlineAt
+            ? new Date(started.deadlineAt).getTime()
+            : started.exam.minutes
+                ? new Date(started.attempt.startedAt).getTime() + started.exam.minutes * 60_000
+                : null;
+        if (!endsAt) return;
         const tick = window.setInterval(() => {
-            const remaining = Math.max(0, deadline - Date.now());
+            const remaining = Math.max(0, endsAt - Date.now());
             setLeft(remaining);
             if (remaining === 0) window.clearInterval(tick);
         }, 1000);
@@ -56,7 +73,7 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
         setBusy(true);
         setError('');
         try {
-            const data = await post<Result>({
+            await post({
                 action: 'submit',
                 token: started.attempt.token,
                 answers: (started.questions || []).reduce<{ questionId: string; chosen?: number; text?: string }[]>((list, question) => {
@@ -69,7 +86,7 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
                     return list;
                 }, []),
             });
-            setResult(data);
+            onResult(started.attempt.token);
         } catch (err) {
             submitted.current = false;
             setError(err instanceof Error ? err.message : 'تعذّر التسليم');
@@ -80,7 +97,7 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
 
     // خلص الوقت: بنسلّم اللي اتجاوب لوحده، من غير ما نستنى الطالب.
     useEffect(() => {
-        if (left === 0 && started && !result) void submit();
+        if (left === 0 && started) void submit();
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [left]);
 
@@ -95,7 +112,11 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
         setBusy(true);
         setError('');
         try {
-            const data = await post<Started>({ action: 'start', examId, name: name.trim() });
+            const data = await post<Started>({
+                action: 'start',
+                ...(byCode ? { code: codeInput.trim().toUpperCase() } : { examId }),
+                name: name.trim(),
+            });
             setStarted(data);
         } catch (err) {
             setError(err instanceof Error ? err.message : 'تعذّر فتح الامتحان');
@@ -104,37 +125,35 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
         }
     };
 
-    // ---------- شاشة الدرجة بعد التسليم ----------
-    if (result) {
-        return (
-            <ExamPage onHome={onHome}>
-                <PageHead eyebrow="امتحان أونلاين" title="تم التسليم" />
-                <Card className="is-auth is-state">
-                    <StateMark tone="ok"><CheckIcon /></StateMark>
-                    <p className="staff-score">
-                        <b>{ar(result.score)}</b>
-                        <span>من {ar(result.maxScore)}</span>
-                    </p>
-                    {result.hasOpen ? <Alert tone="info">فيه أسئلة مقالية بتتصحح يدويًا، ودرجتها هتتضاف بعد المراجعة.</Alert> : null}
-                    <div className="staff-actions">
-                        <button type="button" className="staff-btn is-primary" onClick={onHome}>الرئيسية</button>
-                    </div>
-                </Card>
-            </ExamPage>
-        );
-    }
-
-    // ---------- شاشة البدء: اسم الطالب ----------
+    // ---------- شاشة البدء: كود الامتحان (لو داخل بالكود) واسم الطالب ----------
     if (!started) {
+        const ready = name.trim().length >= 2 && (!byCode || codeInput.trim().length >= 4);
         return (
             <ExamPage onHome={onHome}>
                 <PageHead
                     eyebrow="امتحان أونلاين"
-                    title="ابدأ امتحانك"
-                    lede="اكتب اسمك عشان المدرس يعرف مين سلّم، وبعدها الامتحان يبدأ."
+                    title={byCode ? 'ادخل الامتحان بالكود' : 'ابدأ امتحانك'}
+                    lede={byCode
+                        ? 'اكتب الكود اللي خدته من المدرس واسمك، والامتحان يبدأ على طول.'
+                        : 'اكتب اسمك عشان المدرس يعرف مين سلّم، وبعدها الامتحان يبدأ.'}
                 />
                 <Card className="is-auth">
                     {error ? <Alert>{error}</Alert> : null}
+                    {byCode
+                        ? <Field id="exam-code" label="كود الامتحان">
+                            <input
+                                id="exam-code"
+                                className="staff-input is-code"
+                                value={codeInput}
+                                onChange={(event) => setCodeInput(event.target.value.toUpperCase())}
+                                placeholder="ABC123"
+                                autoComplete="off"
+                                autoCapitalize="characters"
+                                dir="ltr"
+                                maxLength={12}
+                            />
+                        </Field>
+                        : null}
                     <Field id="student-name" label="اسمك">
                         <input
                             id="student-name"
@@ -149,7 +168,7 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
                         type="button"
                         className="staff-btn is-primary"
                         onClick={begin}
-                        disabled={busy || name.trim().length < 2}
+                        disabled={busy || !ready}
                     >
                         {busy ? <><Spinner />بنجهّز…</> : 'ابدأ الامتحان'}
                     </button>
@@ -160,11 +179,9 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
     }
 
     // ---------- شاشة الحل ----------
-    const answered = started
-        ? started.questions.filter((question) => (question.type === 'open'
-            ? (texts[question.id] || '').trim().length > 0
-            : typeof answers[question.id] === 'number')).length
-        : 0;
+    const answered = started.questions.filter((question) => (question.type === 'open'
+        ? (texts[question.id] || '').trim().length > 0
+        : typeof answers[question.id] === 'number')).length;
     const progress = total ? Math.round(((pos + 1) / total) * 100) : 0;
 
     return (

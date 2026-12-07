@@ -14,6 +14,7 @@ import { TeacherScreen } from './screens/TeacherScreen';
 import { TeacherRegisterScreen } from './screens/TeacherRegisterScreen';
 import { AdminScreen } from './screens/AdminScreen';
 import { ExamRunScreen } from './screens/ExamRunScreen';
+import { ResultScreen } from './screens/ResultScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
 import {
@@ -23,10 +24,12 @@ import {
     registerPath,
     adminPath,
     takePath,
+    joinPath,
+    resultPath,
 } from './lib/routes';
 import type { Route } from './lib/routes';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'register' | 'admin' | 'take';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'register' | 'admin' | 'take' | 'join' | 'result';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -45,6 +48,8 @@ export function App() {
     const [mode, setMode] = useState<Mode>('study');
     const [paperId, setPaperId] = useState('');
     const [takeExamId, setTakeExamId] = useState('');
+    // كود جلسة الطالب اللي بيفتح بيه صفحة نتيجته.
+    const [resultToken, setResultToken] = useState('');
     const [queue, setQueue] = useState<QuizQ[]>([]);
     const [answers, setAnswers] = useState<Record<string, number>>({});
     const [pos, setPos] = useState(0);
@@ -188,6 +193,15 @@ export function App() {
             go('take');
             return;
         }
+        if (route.kind === 'join') {
+            go('join');
+            return;
+        }
+        if (route.kind === 'result') {
+            setResultToken(route.token);
+            go('result');
+            return;
+        }
         if (route.kind === 'paper') {
             startPaper(route.paperId);
             return;
@@ -229,6 +243,8 @@ export function App() {
         if (screen === 'register') return registerPath();
         if (screen === 'admin') return adminPath();
         if (screen === 'take') return takePath(takeExamId);
+        if (screen === 'join') return joinPath();
+        if (screen === 'result') return resultPath(resultToken);
         if (screen === 'subject') return subjectPath(yearId, subjectId, subjectTab);
         if (mode === 'paper') return paperPath(paperId);
         if (lesson) return lessonPath(yearId, subjectId, lesson, mode === 'exam');
@@ -275,7 +291,30 @@ export function App() {
     }
 
     if (screen === 'take') {
-        return <ExamRunScreen examId={takeExamId} onHome={goHome} />;
+        return <ExamRunScreen
+            examId={takeExamId}
+            onHome={goHome}
+            onResult={(token) => {
+                setResultToken(token);
+                window.history.replaceState({}, '', resultPath(token));
+                go('result');
+            }}
+        />;
+    }
+
+    if (screen === 'join') {
+        return <ExamRunScreen
+            onHome={goHome}
+            onResult={(token) => {
+                setResultToken(token);
+                window.history.replaceState({}, '', resultPath(token));
+                go('result');
+            }}
+        />;
+    }
+
+    if (screen === 'result') {
+        return <ResultScreen token={resultToken} onHome={goHome} />;
     }
 
     if (screen === 'books') {
@@ -283,7 +322,11 @@ export function App() {
     }
 
     if (screen === 'home') {
-        return <HomeScreen onStage={openStage} onBooks={() => { setYearId(''); go('books'); }} />;
+        return <HomeScreen
+            onStage={openStage}
+            onBooks={() => { setYearId(''); go('books'); }}
+            onJoin={() => { window.history.replaceState({}, '', joinPath()); go('join'); }}
+        />;
     }
 
     if (screen === 'stage') {

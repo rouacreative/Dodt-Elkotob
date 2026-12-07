@@ -28,7 +28,7 @@ export default async function handler(req: Req, res: Res) {
                 const exam = await ownedExam(run, examId, user.id);
                 if (!exam) return { error: 'الامتحان مش موجود', code: 404 };
                 const rows = await run(
-                    `select a.id, a.student_name, a.status, a.score, a.max_score, a.submitted_at,
+                    `select a.id, a.student_name, a.status, a.score, a.max_score, a.started_at, a.submitted_at, a.late,
                             (select count(*)::int from answers an
                               join questions q on q.id = an.question_id
                              where an.attempt_id = a.id and q.type = 'open' and an.awarded_marks is null) as pending
