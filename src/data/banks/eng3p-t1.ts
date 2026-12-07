@@ -6322,6 +6322,1026 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "connection تعني الرابط القوي بين الناس، وهي من قائمة المفردات المستهدفة للفقرة (ص٣٨).",
             "page": "38"
+        },
+        {
+            "id": "eng3pu3-61",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 1: Artificial Intelligence",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which statement is correct according to the text?",
+            "options": [
+                "Not all AI is in robots, and not all robots are smart.",
+                "Every robot in the world is smart.",
+                "All AI must be inside a robot.",
+                "All robots can understand emotions."
+            ],
+            "answer": 0,
+            "explain": "النص يختم بأنه من المهم معرفة أن ليس كل الذكاء الاصطناعي داخل روبوتات، وليس كل روبوت ذكيًا (ص٤٢).",
+            "page": "42"
+        },
+        {
+            "id": "eng3pu3-62",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 1: Artificial Intelligence",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In schools, what can robots help students do?",
+            "options": [
+                "choose their friends",
+                "correct the teacher's mistakes",
+                "write the school timetable",
+                "learn new languages or solve maths problems"
+            ],
+            "answer": 3,
+            "explain": "النص يذكر أن الروبوتات في المدارس تساعد الطلاب على تعلم لغات جديدة أو حل مسائل الرياضيات (ص٤٢).",
+            "page": "42"
+        },
+        {
+            "id": "eng3pu3-63",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 1: Artificial Intelligence",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What can a robot do without AI?",
+            "options": [
+                "make its own decisions",
+                "learn from its actions",
+                "only follow basic orders",
+                "understand feelings"
+            ],
+            "answer": 2,
+            "explain": "النص يقول إن الروبوت بدون ذكاء اصطناعي لا يستطيع إلا اتباع الأوامر الأساسية (ص٤٢).",
+            "page": "42"
+        },
+        {
+            "id": "eng3pu3-64",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 1: Artificial Intelligence",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (humans) means:",
+            "options": [
+                "very modern tools",
+                "people; men, women and children",
+                "machines that move",
+                "special computer programs"
+            ],
+            "answer": 1,
+            "explain": "humans تعني البشر: الرجال والنساء والأطفال، وهي من مفردات الدرس (ص٤٣).",
+            "page": "43"
+        },
+        {
+            "id": "eng3pu3-65",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 1: Artificial Intelligence",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the text say about making smart robots?",
+            "options": [
+                "it can be very expensive",
+                "it is always cheap",
+                "it takes one day",
+                "it needs no programs"
+            ],
+            "answer": 0,
+            "explain": "من حدود الروبوتات أن صناعة الروبوتات الذكية قد تكون مكلفة جدًا (ص٤٢).",
+            "page": "42"
+        },
+        {
+            "id": "eng3pu3-66",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Language: Future Simple Passive",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Choose the correct sentence built from these words: room / be cleaned / my sister.",
+            "options": [
+                "The room will cleaned by my sister.",
+                "The room will be clean by my sister.",
+                "The room will cleaning by my sister.",
+                "The room will be cleaned by my sister."
+            ],
+            "answer": 3,
+            "explain": "الصيغة الصحيحة: will be + التصريف الثالث، أي will be cleaned (ص٤٥).",
+            "page": "45"
+        },
+        {
+            "id": "eng3pu3-67",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Language: Future Simple Passive",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "What is wrong in the sentence: The report will be preparing by the manager?",
+            "options": [
+                "will should be would",
+                "by should be with",
+                "preparing should be prepared",
+                "be should be deleted"
+            ],
+            "answer": 2,
+            "explain": "الفعل في المبني للمجهول يأتي بالتصريف الثالث، فالصواب will be prepared (ص٤٥).",
+            "page": "45"
+        },
+        {
+            "id": "eng3pu3-68",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Language: Future Simple Passive",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the listening activity, the word (compose) means:",
+            "options": [
+                "repeat a lesson",
+                "create or produce",
+                "write down a rule",
+                "repair a machine"
+            ],
+            "answer": 1,
+            "explain": "من جدول المفردات: compose تعني ينشئ أو ينتج (ص٤٤).",
+            "page": "44"
+        },
+        {
+            "id": "eng3pu3-69",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Language: Future Simple Passive",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the audio activity, one benefit of AI is that it:",
+            "options": [
+                "reduces human errors",
+                "gets tired quickly",
+                "works only at night",
+                "replaces students at school"
+            ],
+            "answer": 0,
+            "explain": "من نشاط الاستماع: من فوائد الذكاء الاصطناعي أنه يقلل الأخطاء البشرية (ص٤٤).",
+            "page": "44"
+        },
+        {
+            "id": "eng3pu3-70",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Language: Future Simple Passive",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to the audio activity, where is AI used today?",
+            "options": [
+                "in schools only",
+                "in games only",
+                "in factories only",
+                "in many fields like medicine, transportation and education"
+            ],
+            "answer": 3,
+            "explain": "النشاط يذكر أن الذكاء الاصطناعي يُستخدم اليوم في مجالات كثيرة مثل الطب والنقل والتعليم (ص٤٤).",
+            "page": "44"
+        },
+        {
+            "id": "eng3pu3-71",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 3: A Robot Teacher",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What was the weather like on the morning the story began?",
+            "options": [
+                "very hot",
+                "windy",
+                "rainy",
+                "snowy"
+            ],
+            "answer": 2,
+            "explain": "بدأت القصة في صباح ممطر عندما دخلت سارة فصلها (ص٤٦).",
+            "page": "46"
+        },
+        {
+            "id": "eng3pu3-72",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 3: A Robot Teacher",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "For how long did the robot say it would be the students' AI teacher?",
+            "options": [
+                "for the whole year",
+                "for a week",
+                "for one day",
+                "for a month"
+            ],
+            "answer": 1,
+            "explain": "الروبوت قال: سأكون معلمكم بالذكاء الاصطناعي هذا الأسبوع (ص٤٦).",
+            "page": "46"
+        },
+        {
+            "id": "eng3pu3-73",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 3: A Robot Teacher",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What happened by the time the human teacher returned?",
+            "options": [
+                "everyone had improved",
+                "the students had forgotten the lessons",
+                "the robot had left the school",
+                "the class had stopped studying"
+            ],
+            "answer": 0,
+            "explain": "عندما عادت المعلمة الحقيقية كان الجميع قد تحسنوا، لكنهم تعلموا أيضًا درسًا مهمًا (ص٤٦).",
+            "page": "46"
+        },
+        {
+            "id": "eng3pu3-74",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 3: A Robot Teacher",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the text say about the future of AI in classrooms?",
+            "options": [
+                "it will replace all teachers",
+                "it will be stopped in schools",
+                "it will only teach maths",
+                "it will be used in many classrooms but will not replace real teachers completely"
+            ],
+            "answer": 3,
+            "explain": "النص يقول إن الذكاء الاصطناعي سيُستخدم في كثير من الفصول لكنه لن يحل محل المعلمين الحقيقيين تمامًا (ص٤٦).",
+            "page": "46"
+        },
+        {
+            "id": "eng3pu3-75",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 3: A Robot Teacher",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (connection) means:",
+            "options": [
+                "a short lesson",
+                "a loud sound",
+                "a link between people, things or ideas",
+                "a kind of robot"
+            ],
+            "answer": 2,
+            "explain": "connection تعني رابطًا بين الناس أو الأشياء أو الأفكار، ومنها ارتباط المعلم الحقيقي بطلابه (ص٤٧).",
+            "page": "47"
+        },
+        {
+            "id": "eng3pu3-76",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Story Time: The School Garden Project - Chapter Three",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Zeina show that the donations would be used well?",
+            "options": [
+                "she spent it on new clothes",
+                "she was always honest about how the money would be used",
+                "she kept the money at home",
+                "she gave the money to Amal"
+            ],
+            "answer": 1,
+            "explain": "زينة كانت دائمًا صادقة في توضيح الطريقة التي سيُستخدم بها المال (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3pu3-77",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Story Time: The School Garden Project - Chapter Three",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Zeina tell Amal when Amal wanted to quit?",
+            "options": [
+                "that they were doing something good for the school and could not stop",
+                "that the garden was a waste of time",
+                "that someone else would finish the work",
+                "that they should wait for the rain"
+            ],
+            "answer": 0,
+            "explain": "زينة قالت إنها تفهم إحباطها، لكنهم يفعلون شيئًا جيدًا للمدرسة ولا يمكنهم التوقف (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3pu3-78",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Story Time: The School Garden Project - Chapter Three",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did the team decide to change?",
+            "options": [
+                "their school",
+                "their team members",
+                "their classroom",
+                "their plan"
+            ],
+            "answer": 3,
+            "explain": "الفريق قرر تغيير خطتهم بعد موت النباتات (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3pu3-79",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Story Time: The School Garden Project - Chapter Three",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Besides a better watering system, what else did the team learn?",
+            "options": [
+                "how to build a greenhouse",
+                "how to draw the garden",
+                "how to care for different kinds of plants",
+                "how to sell vegetables"
+            ],
+            "answer": 2,
+            "explain": "الفريق بنى نظام ري أفضل وتعلم كيفية العناية بأنواع مختلفة من النباتات (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3pu3-80",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Story Time: The School Garden Project - Chapter Three",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How did the team feel at the end of the chapter?",
+            "options": [
+                "afraid of the rain",
+                "proud because they had solved the problems together",
+                "angry with the school",
+                "sorry for starting the project"
+            ],
+            "answer": 1,
+            "explain": "في النهاية شعر الفريق بالفخر لأنهم حلوا المشكلات معًا (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3pu3-81",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 5: Let's Talk - Talking About AI",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Eman hope people will always remember?",
+            "options": [
+                "to use AI carefully and not forget its limits",
+                "to buy robots for every home",
+                "to stop using computers",
+                "to let robots make all decisions"
+            ],
+            "answer": 0,
+            "explain": "إيمان تقول إنها تتمنى أن يتذكر الناس دائمًا استخدام الذكاء الاصطناعي بحذر وألا ينسوا حدوده (ص٥٠).",
+            "page": "50"
+        },
+        {
+            "id": "eng3pu3-82",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 5: Let's Talk - Talking About AI",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Eman say at the end of the conversation?",
+            "options": [
+                "she wants to stop talking about AI",
+                "she thinks robots are useless",
+                "she will buy a robot tomorrow",
+                "she can't wait to see what kind of robots will be created next"
+            ],
+            "answer": 3,
+            "explain": "إيمان تقول في نهاية الحوار إنها لا تستطيع الانتظار لترى نوع الروبوتات التي ستُصنع بعد ذلك (ص٥٠).",
+            "page": "50"
+        },
+        {
+            "id": "eng3pu3-83",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 5: Let's Talk - Talking About AI",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "In the role-play, complete: AI ______ (be) more advanced soon.",
+            "options": [
+                "be will",
+                "is will",
+                "will be",
+                "will is"
+            ],
+            "answer": 2,
+            "explain": "من الحوار: AI will be more advanced soon (ص٥١).",
+            "page": "51"
+        },
+        {
+            "id": "eng3pu3-84",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 5: Let's Talk - Talking About AI",
+            "topic": "Speaking",
+            "level": "متوسط",
+            "text": "According to the Real-Talk-Tip, accuracy means focusing on:",
+            "options": [
+                "changing the topic",
+                "correct grammar, vocabulary and sentence structure",
+                "speaking very fast",
+                "using long words"
+            ],
+            "answer": 1,
+            "explain": "التلميح يفرق بين الطلاقة (Fluency) والدقة (Accuracy)، والدقة تركيز على صحة القواعد والمفردات وبنية الجملة (ص٥١).",
+            "page": "51"
+        },
+        {
+            "id": "eng3pu3-85",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 5: Let's Talk - Talking About AI",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What risk does the speaker in the picture mention about AI?",
+            "options": [
+                "AI making decisions instead of humans",
+                "AI learning too slowly",
+                "AI costing too much money",
+                "AI refusing to work in schools"
+            ],
+            "answer": 0,
+            "explain": "أحد المتحدثين في الصورة يسأل عن مخاطر أن يتخذ الذكاء الاصطناعي قرارات بدلًا من البشر (ص٥١).",
+            "page": "51"
+        },
+        {
+            "id": "eng3pu3-86",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 6: Smart Robots - Writing an Email",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In Nader's email, what will protect information?",
+            "options": [
+                "teacher robots",
+                "the government",
+                "drones",
+                "special programs"
+            ],
+            "answer": 3,
+            "explain": "الإيميل يقول إن المعلومات ستُحمى ببرامج خاصة (special programs) (ص٥٢).",
+            "page": "52"
+        },
+        {
+            "id": "eng3pu3-87",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 6: Smart Robots - Writing an Email",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to the email, why will rules be created?",
+            "options": [
+                "so drones fly faster",
+                "so computers cost less",
+                "so AI is used safely",
+                "so robots can go to school"
+            ],
+            "answer": 2,
+            "explain": "الإيميل يقول إن القواعد ستُنشأ حتى يُستخدم الذكاء الاصطناعي بأمان (ص٥٢).",
+            "page": "52"
+        },
+        {
+            "id": "eng3pu3-88",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 6: Smart Robots - Writing an Email",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who is Nader writing his email to?",
+            "options": [
+                "Ms. Hoda",
+                "Sandy",
+                "Zeina",
+                "Sara"
+            ],
+            "answer": 1,
+            "explain": "خانة To في الإيميل النموذجي مكتوب فيها Sandy (ص٥٢).",
+            "page": "52"
+        },
+        {
+            "id": "eng3pu3-89",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 6: Smart Robots - Writing an Email",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the email, what will cars be driven by in the future?",
+            "options": [
+                "computers",
+                "robots on foot",
+                "students",
+                "drones"
+            ],
+            "answer": 0,
+            "explain": "الإيميل يقول إن السيارات ستُقاد بواسطة الحواسيب (cars will be driven by computers) (ص٥٢).",
+            "page": "52"
+        },
+        {
+            "id": "eng3pu3-90",
+            "unit": "Unit 3: Artificial Intelligence",
+            "lesson": "Lesson 6: Smart Robots - Writing an Email",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What are some people worried about according to the email?",
+            "options": [
+                "that robots will stop working",
+                "that drones will be too slow",
+                "that schools will close",
+                "that mistakes will be made if humans are not involved"
+            ],
+            "answer": 3,
+            "explain": "الإيميل يذكر أن بعض الناس قلقون من حدوث أخطاء إذا لم يكن البشر مشاركين (ص٥٢).",
+            "page": "52"
+        },
+        {
+            "id": "eng3pu4-61",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 1: Screen Time",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which of these is NOT listed in the text as a screen?",
+            "options": [
+                "a radio",
+                "a phone",
+                "a tablet",
+                "a TV"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر الهواتف والحواسيب والأجهزة اللوحية وأجهزة التلفاز، وليس الراديو (ص٦٠).",
+            "page": "60"
+        },
+        {
+            "id": "eng3pu4-62",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 1: Screen Time",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What do teenagers do on social media according to the text?",
+            "options": [
+                "they sell their homework",
+                "they write long letters",
+                "they watch the news only",
+                "they scroll through social media"
+            ],
+            "answer": 3,
+            "explain": "النص يقول إن المراهقين يتصفحون (scroll) وسائل التواصل الاجتماعي (ص٦٠).",
+            "page": "60"
+        },
+        {
+            "id": "eng3pu4-63",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 1: Screen Time",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What do families do at the weekend according to the text?",
+            "options": [
+                "they buy new tablets",
+                "they do their homework",
+                "they watch movies on the weekend",
+                "they go to the library"
+            ],
+            "answer": 2,
+            "explain": "النص يذكر أن الأسر تشاهد الأفلام في عطلة نهاية الأسبوع (ص٦٠).",
+            "page": "60"
+        },
+        {
+            "id": "eng3pu4-64",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 1: Screen Time",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Besides health problems, what else can too much screen time do?",
+            "options": [
+                "make you more active",
+                "make it harder to focus and make you stressed",
+                "make you taller",
+                "improve your sleep"
+            ],
+            "answer": 1,
+            "explain": "النص يقول إن الإفراط في وقت الشاشة قد يجعل التركيز أصعب وقد يسبب التوتر (ص٦٠).",
+            "page": "60"
+        },
+        {
+            "id": "eng3pu4-65",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 1: Screen Time",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (useful) means:",
+            "options": [
+                "helpful for learning or work",
+                "very expensive",
+                "hard to understand",
+                "full of noise"
+            ],
+            "answer": 0,
+            "explain": "useful تعني مفيدًا للتعلم أو العمل، وهي من مفردات الدرس (ص٦١).",
+            "page": "61"
+        },
+        {
+            "id": "eng3pu4-66",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Language: Modal Verbs and Connectors",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete: She ______ use her laptop at school.",
+            "options": [
+                "mustn't",
+                "shouldn't",
+                "can't",
+                "can"
+            ],
+            "answer": 3,
+            "explain": "السماح يُعبَّر عنه بـ can: يمكنها استخدام حاسوبها في المدرسة (ص٦٣).",
+            "page": "63"
+        },
+        {
+            "id": "eng3pu4-67",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Language: Modal Verbs and Connectors",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete: We ______ help elderly people.",
+            "options": [
+                "can't",
+                "shouldn't",
+                "should",
+                "mustn't"
+            ],
+            "answer": 2,
+            "explain": "النصيحة تُعبَّر عنها بـ should: ينبغي أن نساعد كبار السن (ص٦٣).",
+            "page": "63"
+        },
+        {
+            "id": "eng3pu4-68",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Language: Modal Verbs and Connectors",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete: ______, technology helps us. On the other hand, it causes distractions.",
+            "options": [
+                "Although",
+                "On one hand",
+                "Even though",
+                "While"
+            ],
+            "answer": 1,
+            "explain": "التوازن بين الجانبين يكون بـ On one hand ... on the other hand (ص٦٣).",
+            "page": "63"
+        },
+        {
+            "id": "eng3pu4-69",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Language: Modal Verbs and Connectors",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete: ______ it is useful, it sometimes has lots of disadvantages.",
+            "options": [
+                "Although",
+                "So",
+                "Because",
+                "On one hand"
+            ],
+            "answer": 0,
+            "explain": "التناقض يُعبَّر عنه بـ Although: على الرغم من أنه مفيد، إلا أن له عيوبًا كثيرة (ص٦٣).",
+            "page": "63"
+        },
+        {
+            "id": "eng3pu4-70",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Language: Modal Verbs and Connectors",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Make a sentence with (even though): he / tired / finished / his homework.",
+            "options": [
+                "Even though he was tired, but he finished his homework.",
+                "He was tired even though finished his homework.",
+                "Even though he tired, he finished his homework.",
+                "Even though he was tired, he finished his homework."
+            ],
+            "answer": 3,
+            "explain": "even though تأتي مع جملة كاملة: Even though he was tired, he finished his homework (ص٦٣).",
+            "page": "63"
+        },
+        {
+            "id": "eng3pu4-71",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 3: Balancing Screen Time",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the screen time report, what had the writer not realized?",
+            "options": [
+                "how long the battery lasted",
+                "how many apps they had",
+                "how often they picked up the phone",
+                "how expensive the phone was"
+            ],
+            "answer": 2,
+            "explain": "الكاتب يقول إنه لم يدرك كم مرة كان يلتقط هاتفه (ص٦٤).",
+            "page": "64"
+        },
+        {
+            "id": "eng3pu4-72",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 3: Balancing Screen Time",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (realize) means:",
+            "options": [
+                "to plan a holiday",
+                "to become aware of something",
+                "to forget something quickly",
+                "to turn something off"
+            ],
+            "answer": 1,
+            "explain": "realize تعني أن تدرك أو تصبح واعيًا بشيء، وقد أدرك الكاتب حجم استخدامه للهاتف (ص٦٤).",
+            "page": "64"
+        },
+        {
+            "id": "eng3pu4-73",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 3: Balancing Screen Time",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does the writer want to feel more in control of?",
+            "options": [
+                "their time",
+                "their money",
+                "their school marks",
+                "their friends"
+            ],
+            "answer": 0,
+            "explain": "الكاتب يريد أن يشعر بمزيد من التحكم في وقته (ص٦٤).",
+            "page": "64"
+        },
+        {
+            "id": "eng3pu4-74",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 3: Balancing Screen Time",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the writer believe about improving?",
+            "options": [
+                "they will never improve",
+                "improvement needs no plan",
+                "only experts can improve",
+                "little by little, they can improve"
+            ],
+            "answer": 3,
+            "explain": "الكاتب يقول: شيئًا فشيئًا أعتقد أنني أستطيع أن أتحسن (ص٦٤).",
+            "page": "64"
+        },
+        {
+            "id": "eng3pu4-75",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 3: Balancing Screen Time",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Besides spending more time outside, what will the writer do?",
+            "options": [
+                "stop reading books",
+                "study at night",
+                "meet friends in person",
+                "buy a new phone"
+            ],
+            "answer": 2,
+            "explain": "الخطة تشمل قضاء وقت أكثر في الخارج ومقابلة الأصدقاء وجهًا لوجه (ص٦٤).",
+            "page": "64"
+        },
+        {
+            "id": "eng3pu4-76",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Story Time: The School Garden Project - Chapter Four",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which vegetables does the text mention growing in the garden?",
+            "options": [
+                "rice and wheat",
+                "fresh tomatoes and lettuce",
+                "potatoes and onions",
+                "carrots and beans"
+            ],
+            "answer": 1,
+            "explain": "النص يذكر الطماطم الطازجة والخس والزهور الملونة (ص٦٥).",
+            "page": "65"
+        },
+        {
+            "id": "eng3pu4-77",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Story Time: The School Garden Project - Chapter Four",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the students use instead of harmful chemicals?",
+            "options": [
+                "natural fertilizers",
+                "sea water",
+                "plastic bags",
+                "new tools"
+            ],
+            "answer": 0,
+            "explain": "الطلاب استخدموا طرقًا صديقة للبيئة: لا مواد كيميائية ضارة، بل أسمدة طبيعية فقط (ص٦٥).",
+            "page": "65"
+        },
+        {
+            "id": "eng3pu4-78",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Story Time: The School Garden Project - Chapter Four",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the eco-friendly methods help with?",
+            "options": [
+                "they made the garden bigger",
+                "they brought more money",
+                "they made the plants grow faster than usual",
+                "they helped the soil and reduced trash"
+            ],
+            "answer": 3,
+            "explain": "الطرق الصديقة للبيئة ساعدت التربة وقللت النفايات (ص٦٥).",
+            "page": "65"
+        },
+        {
+            "id": "eng3pu4-79",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Story Time: The School Garden Project - Chapter Four",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (natural fertilizers) means:",
+            "options": [
+                "chemicals that harm the soil",
+                "tools for cutting plants",
+                "materials used to help plants grow",
+                "machines that water the garden"
+            ],
+            "answer": 2,
+            "explain": "natural fertilizers هي مواد تُستخدم لمساعدة النباتات على النمو، وهي من مفردات الفصل (ص٦٦).",
+            "page": "66"
+        },
+        {
+            "id": "eng3pu4-80",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Story Time: The School Garden Project - Chapter Four",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did the garden change the students?",
+            "options": [
+                "they started competing with each other",
+                "they were no longer just classmates but a team with a shared purpose",
+                "they stopped going to school",
+                "they became gardeners only"
+            ],
+            "answer": 1,
+            "explain": "النص يقول إنهم لم يعودوا مجرد زملاء في الفصل بل فريقًا له هدف مشترك (ص٦٥).",
+            "page": "65"
+        },
+        {
+            "id": "eng3pu4-81",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 5: Let's Talk - Talking About Screen Time",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the mother say screens can be if you are not careful?",
+            "options": [
+                "a big distraction",
+                "the best teacher",
+                "a cheap hobby",
+                "a kind of exercise"
+            ],
+            "answer": 0,
+            "explain": "الأم تقول إن الشاشات قد تكون تشتيتًا كبيرًا إذا لم تكن حريصًا (ص٦٧).",
+            "page": "67"
+        },
+        {
+            "id": "eng3pu4-82",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 5: Let's Talk - Talking About Screen Time",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does the mother suggest the son set?",
+            "options": [
+                "a new password",
+                "a bigger screen",
+                "a weekly plan for games only",
+                "specific times for studying and breaks"
+            ],
+            "answer": 3,
+            "explain": "الأم تقترح تحديد أوقات محددة للدراسة والراحة (ص٦٧).",
+            "page": "67"
+        },
+        {
+            "id": "eng3pu4-83",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 5: Let's Talk - Talking About Screen Time",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the mother, what will the son enjoy more if he follows the advice?",
+            "options": [
+                "his meals",
+                "his sleep only",
+                "his entertainment time, without feeling tired or distracted",
+                "his homework"
+            ],
+            "answer": 2,
+            "explain": "الأم تقول إنه سيستمتع بوقت الترفيه أكثر دون الشعور بالتعب أو التشتت (ص٦٧).",
+            "page": "67"
+        },
+        {
+            "id": "eng3pu4-84",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 5: Let's Talk - Talking About Screen Time",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete: My mobile distracts me, ______ I can't control my time on it.",
+            "options": [
+                "although",
+                "so",
+                "because",
+                "but"
+            ],
+            "answer": 1,
+            "explain": "النتيجة تُعبَّر عنها بـ so: الهاتف يشتتني، لذلك لا أستطيع التحكم في وقتي (ص٦٨).",
+            "page": "68"
+        },
+        {
+            "id": "eng3pu4-85",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 5: Let's Talk - Talking About Screen Time",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete: I bought a good jacket. I picked it ______ from a famous website.",
+            "options": [
+                "up",
+                "off",
+                "away",
+                "on"
+            ],
+            "answer": 0,
+            "explain": "picked it up تعني حصلت عليه أو اشتريته من الموقع (ص٦٨).",
+            "page": "68"
+        },
+        {
+            "id": "eng3pu4-86",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 6: Small Change - Writing a Blog Post",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What does the writing task ask you to write about?",
+            "options": [
+                "how to build a school garden",
+                "the life of an Egyptian king",
+                "why games are better than books",
+                "how you can improve your screen time habits"
+            ],
+            "answer": 3,
+            "explain": "المهمة تطلب تدوينة عن: How can you improve your screen time habits? (ص٦٩).",
+            "page": "69"
+        },
+        {
+            "id": "eng3pu4-87",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 6: Small Change - Writing a Blog Post",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "According to your task, the blog post should be about:",
+            "options": [
+                "250 words",
+                "500 words",
+                "110 words",
+                "40 words"
+            ],
+            "answer": 2,
+            "explain": "المهمة تطلب تدوينة من ١١٠ كلمات تقريبًا (ص٦٩).",
+            "page": "69"
+        },
+        {
+            "id": "eng3pu4-88",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 6: Small Change - Writing a Blog Post",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the model blog post, which museum did the writer learn about?",
+            "options": [
+                "the Nubian Museum",
+                "the Grand Egyptian Museum",
+                "the British Museum",
+                "the Luxor Museum"
+            ],
+            "answer": 1,
+            "explain": "التدوينة النموذجية تبدأ بالحديث عن المتحف المصري الكبير (ص٦٩).",
+            "page": "69"
+        },
+        {
+            "id": "eng3pu4-89",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 6: Small Change - Writing a Blog Post",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the writer's new goal in the model blog post?",
+            "options": [
+                "to reduce screen time and use some of it to explore Egyptian history",
+                "to buy a bigger tablet",
+                "to stop reading about history",
+                "to visit museums every week"
+            ],
+            "answer": 0,
+            "explain": "الهدف الجديد هو تقليل وقت الشاشة واستخدام جزء منه لاستكشاف التاريخ المصري والمتاحف (ص٦٩).",
+            "page": "69"
+        },
+        {
+            "id": "eng3pu4-90",
+            "unit": "Unit 4: Screen Time",
+            "lesson": "Lesson 6: Small Change - Writing a Blog Post",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the writer say learning about the past can make young people feel?",
+            "options": [
+                "more tired at school",
+                "less interested in museums",
+                "more worried about the future",
+                "more connected to their country"
+            ],
+            "answer": 3,
+            "explain": "الكاتب يقول إن معرفة الماضي تساعد الشباب على الشعور بمزيد من الارتباط ببلدهم (ص٦٩).",
+            "page": "69"
         }
     ]
 };
