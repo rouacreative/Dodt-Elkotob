@@ -8,6 +8,7 @@ import { examsApi, gradeApi, statementApi, type AttemptRow, type DraftQuestion, 
 import { ResultsTable } from './ResultsTable';
 import { StudentAnalysis } from './StudentAnalysis';
 import { banks, loadBank } from '../data/banks';
+import { TeacherDashboard, type SectionId, type ShellStats } from '../components/TeacherDashboard';
 
 // مطابقة نص السؤال مع بنك الأسئلة عشان نحط المحور/الدرس تلقائيًا.
 const norm = (value: string) => value
@@ -73,10 +74,11 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
     const [attempts, setAttempts] = useState<AttemptRow[]>([]);
     // نظرة عامة على شغل المدرس: كل الأرقام دي محسوبة من الـAPI بتاعه هو (امتحاناته ومحاولات طلابه)، مفيش رقم ثابت في الواجهة.
     const [overview, setOverview] = useState<{
-        exams: number; published: number; attempts: number; graded: number;
+        exams: number; published: number; attempts: number; weekAttempts: number; graded: number;
         avg: number | null; recent: { id: string; student: string; exam: string; score: number | null; max: number | null; at: string | null; late: boolean }[];
     } | null>(null);
     const [overviewBusy, setOverviewBusy] = useState(false);
+    const [section, setSection] = useState<SectionId>('overview');
     // اسم الامتحان اللي النتائج بتاعته معروضة دلوقتي، وكود اتنسخ من شوية.
     const [attemptsTitle, setAttemptsTitle] = useState('');
     const [copiedCode, setCopiedCode] = useState('');
@@ -135,6 +137,8 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
             }));
             let attempts = 0;
             let graded = 0;
+            let weekAttempts = 0;
+            const weekAgo = Date.now() - 7 * 24 * 60 * 60 * 1000;
             const percents: number[] = [];
             const recent: { id: string; student: string; exam: string; score: number | null; max: number | null; at: string | null; late: boolean }[] = [];
             for (const page of pages) {
@@ -143,6 +147,8 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                     const score = row.score === null || row.score === '' ? null : Number(row.score);
                     const max = row.max_score === null || row.max_score === '' ? null : Number(row.max_score);
                     if (score !== null && max) { graded += 1; percents.push((score / max) * 100); }
+                    const when = row.submitted_at || row.started_at;
+                    if (when && new Date(when).getTime() >= weekAgo) weekAttempts += 1;
                     recent.push({
                         id: row.id,
                         student: row.student_name || 'طالب',
@@ -158,6 +164,7 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                 exams: list.length,
                 published: list.filter((exam) => exam.status === 'published').length,
                 attempts,
+                weekAttempts,
                 graded,
                 avg: percents.length ? percents.reduce((sum, value) => sum + value, 0) / percents.length : null,
                 recent: recent.slice(0, 6),
@@ -576,88 +583,41 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
     const initial = (user.name || user.email || 'م').trim().charAt(0);
 
     // ---------- لوحة المدرس ----------
+    const stats: ShellStats = {
+        exams: exams.length,
+        published: overview ? overview.published : exams.filter((exam) => exam.status === 'published').length,
+        drafts: exams.filter((exam) => exam.status === 'draft').length,
+        attempts: overview ? overview.attempts : 0,
+        weekAttempts: overview ? overview.weekAttempts : 0,
+        graded: overview ? overview.graded : 0,
+        avg: overview ? overview.avg : null,
+        pending: overview ? Math.max(overview.attempts - overview.graded, 0) : 0,
+    };
+    const recent = exams.slice(0, 5).map((exam) => ({
+        id: exam.id,
+        title: exam.title,
+        meta: [exam.subject, exam.grade, exam.minutes ? `${ar(exam.minutes)} دقيقة` : ''].filter(Boolean).join(' · '),
+        status: exam.status,
+    }));
+
     return (
         <ExamPage onHome={onHome} wide>
-            <header className="staff-dash-head">
-                <div className="staff-dash-title">
-                    <span className="staff-eyebrow">منصة الامتحانات</span>
-                    <h1 className="staff-title">لوحة المدرس</h1>
-                </div>
-                <div className="staff-top-actions">
-                    {user.admin ? <a className="staff-top-btn" href="/admin">لوحة الإدارة</a> : null}
-                    <button type="button" className="staff-top-btn" onClick={() => { void auth.signOut(); setUser(null); }}>خروج</button>
-                </div>
-            </header>
-
-            <div className="staff-user">
-                <span className="staff-avatar" aria-hidden="true">{initial}</span>
-                <span className="staff-user-body">
-                    <span className="staff-user-name">{user.name || 'مدرس'}</span>
-                    <span className="staff-user-mail" dir="ltr">{user.email}</span>
-                </span>
-            </div>
-
-            {notice ? <Alert tone="ok"><NoticeText text={notice} /></Alert> : null}
-            {error ? <Alert>{error}</Alert> : null}
-
-            <Card title="نظرة عامة" note={overviewBusy ? 'بيتحسب…' : 'أرقام حقيقية من امتحاناتك ومحاولات طلابك'}>
-                {overview === null ? <Empty>مفيش بيانات لسه — أول امتحان تنشره هتلاقي أرقامه هنا.</Empty> : (
-                    <>
-                        <div className="staff-kpis">
-                            <div className="staff-kpi">
-                                <span className="staff-kpi-label">امتحاناتي</span>
-                                <span className="staff-kpi-value">{ar(overview.exams)}</span>
-                                <span className="staff-kpi-hint">{ar(overview.published)} منشور</span>
-                            </div>
-                            <div className="staff-kpi">
-                                <span className="staff-kpi-label">محاولات الطلاب</span>
-                                <span className="staff-kpi-value">{ar(overview.attempts)}</span>
-                                <span className="staff-kpi-hint">{ar(overview.graded)} منها اتصحح</span>
-                            </div>
-                            <div className="staff-kpi">
-                                <span className="staff-kpi-label">متوسط الدرجات</span>
-                                <span className="staff-kpi-value">{overview.avg === null ? '—' : `${ar(Math.round(overview.avg))}٪`}</span>
-                                <span className="staff-kpi-hint">من المحاولات المصححة</span>
-                            </div>
-                            <div className="staff-kpi">
-                                <span className="staff-kpi-label">محتاج تصحيح</span>
-                                <span className="staff-kpi-value">{ar(Math.max(overview.attempts - overview.graded, 0))}</span>
-                                <span className="staff-kpi-hint">محاولة مستنية</span>
-                            </div>
-                        </div>
-                        {overview.recent.length ? (
-                            <ul className="staff-list staff-recent">
-                                {overview.recent.map((row) => (
-                                    <li key={row.id} className="staff-row">
-                                        <span className="staff-row-main">
-                                            <span className="staff-row-title">{row.student}</span>
-                                            <span className="staff-row-meta">
-                                                {row.exam}
-                                                {row.at ? ` · ${new Date(row.at).toLocaleDateString('ar-EG', { day: 'numeric', month: 'short' })}` : ''}
-                                                {row.late ? ' · سلّم بعد الوقت' : ''}
-                                            </span>
-                                        </span>
-                                        <span className="staff-row-foot">
-                                            <span className="staff-chip is-live">
-                                                {row.score === null || row.max === null ? 'مستني تصحيح' : `${ar(row.score)} / ${ar(row.max)}`}
-                                            </span>
-                                        </span>
-                                    </li>
-                                ))}
-                            </ul>
-                        ) : null}
-                    </>
-                )}
-            </Card>
-
-            <nav className="staff-jump" aria-label="أقسام اللوحة">
-                <button type="button" onClick={() => document.getElementById('exams')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>امتحاناتي</button>
-                <button type="button" onClick={() => document.getElementById('new-exam')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>امتحان جديد</button>
-                <button type="button" onClick={() => document.getElementById('new-question')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>سؤال جديد</button>
-                <button type="button" onClick={() => document.getElementById('grading')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>تصحيح المقالي</button>
-            </nav>
-
-            <Card id="exams" title="امتحاناتي" note={exams.length ? `${exams.length} امتحان` : undefined}>
+            <TeacherDashboard
+                name={user.name || 'مدرس'}
+                email={user.email}
+                initial={initial}
+                admin={user.admin}
+                section={section}
+                onSection={setSection}
+                stats={stats}
+                recent={recent}
+                onSignOut={() => { void auth.signOut(); setUser(null); }}
+                onHome={() => { window.location.href = '/admin'; }}
+            >
+                {notice ? <Alert tone="ok"><NoticeText text={notice} /></Alert> : null}
+                {error ? <Alert>{error}</Alert> : null}
+                {overviewBusy ? <Alert tone="info">بنحدّث الأرقام…</Alert> : null}
+<Card id="exams" title="امتحاناتي" note={exams.length ? `${exams.length} امتحان` : undefined}>
                 {exams.length === 0 ? <Empty>مفيش امتحانات لسه. ابدأ من «امتحان جديد».</Empty> : (
                     <ul className="staff-list">
                         {exams.map((exam) => (
@@ -1069,6 +1029,7 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                 </div>
                 )}
             </Card>
+                    </TeacherDashboard>
         </ExamPage>
     );
 }
