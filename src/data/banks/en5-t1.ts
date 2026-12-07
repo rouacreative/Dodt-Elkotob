@@ -2136,6 +2136,678 @@ export const bank: Bank = {
             "explain": "الفيضانات (floods) خلت النباتات ضعيفة (weak) (ص٥١).",
             "page": "",
             "id": "en5-t1-1033"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "level": "سهل",
+            "text": "Complete: \"I go to the ...... to eat dinner.\"",
+            "options": [
+                "restaurant",
+                "bakery",
+                "club",
+                "supermarket"
+            ],
+            "answer": 0,
+            "explain": "المطعم هو المكان اللي بنروحه نتعشى فيه (ص٦٢).",
+            "page": "",
+            "id": "en5-t1-1034"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "level": "سهل",
+            "text": "Complete: \"The ...... is a fun place to play sports.\"",
+            "options": [
+                "club",
+                "bakery",
+                "coffee shop",
+                "theme park"
+            ],
+            "answer": 0,
+            "explain": "النادي (club) مكان ممتع للرياضة (ص٦٢).",
+            "page": "",
+            "id": "en5-t1-1035"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "level": "سهل",
+            "text": "Complete: \"People relax and drink coffee at the ......\"",
+            "options": [
+                "coffee shop",
+                "club",
+                "restaurant",
+                "supermarket"
+            ],
+            "answer": 0,
+            "explain": "الناس بترتاح وتشرب قهوة في الكوفي شوب (ص٦٢).",
+            "page": "",
+            "id": "en5-t1-1036"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "level": "متوسط",
+            "text": "Which places are \"Places for Food and Drink\"?",
+            "options": [
+                "Theme park and club",
+                "Restaurant and coffee shop",
+                "Supermarket and bakery",
+                "Club and restaurant"
+            ],
+            "answer": 1,
+            "explain": "تمرين التصنيف بيحط المطعم والكوفي شوب تحت الأكل والشرب (ص٦٤).",
+            "page": "",
+            "id": "en5-t1-1037"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "level": "متوسط",
+            "text": "Which places are \"Places for Play\"?",
+            "options": [
+                "Bakery and supermarket",
+                "Restaurant and coffee shop",
+                "Theme park and club",
+                "Coffee shop and club"
+            ],
+            "answer": 2,
+            "explain": "تمرين التصنيف بيحط مدينة الملاهي والنادي تحت أماكن اللعب (ص٦٤).",
+            "page": "",
+            "id": "en5-t1-1038"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "level": "سهل",
+            "text": "Complete: \"I train at the ...... every weekend.\"",
+            "options": [
+                "club",
+                "bakery",
+                "theme park",
+                "coffee shop"
+            ],
+            "answer": 0,
+            "explain": "بنتمرن في النادي، وده اللي بيقولته الجملة (ص٦٤).",
+            "page": "",
+            "id": "en5-t1-1039"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "level": "متوسط",
+            "text": "Complete: \"The waiter brought us a healthy meal at the ......\"",
+            "options": [
+                "restaurant",
+                "supermarket",
+                "club",
+                "theme park"
+            ],
+            "answer": 0,
+            "explain": "الويتر بيقدم الأكل في المطعم (ص٦٤).",
+            "page": "",
+            "id": "en5-t1-1040"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "level": "سهل",
+            "text": "Where does Tamer usually go with his family to pick out groceries?",
+            "options": [
+                "The club",
+                "The supermarket",
+                "The bakery",
+                "The coffee shop"
+            ],
+            "answer": 1,
+            "explain": "تامر بيقول إنه بيروح السوبر ماركت مع أسرته يختاروا المشتريات (ص٦٣).",
+            "page": "",
+            "id": "en5-t1-1041"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "level": "سهل",
+            "text": "Where does Tamer's family often go for dinner?",
+            "options": [
+                "The bakery",
+                "Restaurants",
+                "The club",
+                "The theme park"
+            ],
+            "answer": 1,
+            "explain": "تامر بيقول إنهم غالبًا بيروحوا مطاعم للعشاء (ص٦٣).",
+            "page": "",
+            "id": "en5-t1-1042"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "level": "سهل",
+            "text": "What does Tamer want to get from the bakery?",
+            "options": [
+                "Cakes",
+                "Fresh bread",
+                "Coffee",
+                "Groceries"
+            ],
+            "answer": 1,
+            "explain": "تامر عايز يجيب عيش طازج من الفرن (ص٦٣).",
+            "page": "",
+            "id": "en5-t1-1043"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "level": "متوسط",
+            "text": "Where is the bakery that Tamer mentions?",
+            "options": [
+                "Near the club",
+                "Near the park",
+                "Next to the school",
+                "In the main square"
+            ],
+            "answer": 1,
+            "explain": "تامر قال إن الفرن قريب من الحديقة (ص٦٣).",
+            "page": "",
+            "id": "en5-t1-1044"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "level": "متوسط",
+            "text": "What does Tamer's family like to do every weekend?",
+            "options": [
+                "Go to the club",
+                "Try different restaurants",
+                "Visit the bakery",
+                "Stay at home"
+            ],
+            "answer": 1,
+            "explain": "تامر بيقول إن أسرته بتحب تجرب أماكن مختلفة كل ويك إند (ص٦٣).",
+            "page": "",
+            "id": "en5-t1-1045"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "level": "متوسط",
+            "text": "Why does Adel like going to the coffee shop?",
+            "options": [
+                "Because the coffee is cheap",
+                "Because it is near his house",
+                "Because it is relaxing",
+                "Because he meets Tamer there"
+            ],
+            "answer": 2,
+            "explain": "عادل بيقول إنه بيحب الكوفي شوب لأنه مريح (ص٦٣).",
+            "page": "",
+            "id": "en5-t1-1046"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "level": "سهل",
+            "text": "What does Adel say about the bakery's bread?",
+            "options": [
+                "It is too expensive",
+                "It is the best",
+                "It is always cold",
+                "It is hard to find"
+            ],
+            "answer": 1,
+            "explain": "عادل بيقول إن عيش الفرن ده أحسن عيش (ص٦٣).",
+            "page": "",
+            "id": "en5-t1-1047"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "level": "متوسط",
+            "text": "We use \"at\" with ...",
+            "options": [
+                "days and dates",
+                "clock times, mealtimes, and some time phrases",
+                "months, seasons, and years",
+                "parts of the day only"
+            ],
+            "answer": 1,
+            "explain": "قاعدة الدرس: at مع الساعات والوجبات وبعض التعبيرات الزمنية زي at night (ص٦٧).",
+            "page": "",
+            "id": "en5-t1-1048"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "level": "متوسط",
+            "text": "We use \"in\" with ...",
+            "options": [
+                "days and dates",
+                "clock times and mealtimes",
+                "parts of the day, months, seasons, and years",
+                "dates only"
+            ],
+            "answer": 2,
+            "explain": "قاعدة الدرس: in مع أجزاء اليوم والشهور والفصول والسنين (ص٦٧).",
+            "page": "",
+            "id": "en5-t1-1049"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "level": "سهل",
+            "text": "Complete: \"Let's meet ...... 3 p.m.\"",
+            "options": [
+                "in",
+                "on",
+                "at",
+                "of"
+            ],
+            "answer": 2,
+            "explain": "مع الساعة بنستخدم at، زي at 3 p.m. (ص٦٧).",
+            "page": "",
+            "id": "en5-t1-1050"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "level": "متوسط",
+            "text": "Complete: \"I like to relax ...... the evening.\"",
+            "options": [
+                "on",
+                "at",
+                "in",
+                "by"
+            ],
+            "answer": 2,
+            "explain": "مع أجزاء اليوم بنستخدم in، زي in the evening (ص٦٧).",
+            "page": "",
+            "id": "en5-t1-1051"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "level": "متوسط",
+            "text": "Complete: \"On Fridays, I have breakfast with my family ...... the morning.\"",
+            "options": [
+                "at",
+                "on",
+                "in",
+                "by"
+            ],
+            "answer": 2,
+            "explain": "in the morning هي التعبير الصحيح مع جزء اليوم (ص٦٧).",
+            "page": "",
+            "id": "en5-t1-1052"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "level": "سهل",
+            "text": "Complete: \"We usually play football ...... 5 p.m.\"",
+            "options": [
+                "in",
+                "on",
+                "at",
+                "for"
+            ],
+            "answer": 2,
+            "explain": "مع الوقت المحدد بالساعة بنستخدم at (ص٦٧).",
+            "page": "",
+            "id": "en5-t1-1053"
+        },
+        {
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "level": "صعب",
+            "text": "Complete: \"I go to the beach ...... July and celebrate my birthday ...... August 14th.\"",
+            "options": [
+                "on — in",
+                "in — on",
+                "at — in",
+                "in — at"
+            ],
+            "answer": 1,
+            "explain": "الشهر بياخد in (in July)، والتاريخ بياخد on (on August 14th) (ص٦٧).",
+            "page": "",
+            "id": "en5-t1-1054"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs",
+            "level": "سهل",
+            "text": "What were the two frogs to each other?",
+            "options": [
+                "Brothers",
+                "Best friends",
+                "Neighbours",
+                "Cousins"
+            ],
+            "answer": 1,
+            "explain": "القصة بتقول إن الضفدعين كانوا صاحبين أعزّاء (ص٤٩).",
+            "page": "",
+            "id": "en5-t1-1055"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs",
+            "level": "سهل",
+            "text": "What did the two frogs do under the warm sun?",
+            "options": [
+                "They slept in the well",
+                "They rested",
+                "They looked for food in the fields",
+                "They swam in the river"
+            ],
+            "answer": 1,
+            "explain": "القصة بتقول إنهم كانوا بيصطادوا الذباب ويعوموا ويستريحوا تحت الشمس الدافية (ص٤٩).",
+            "page": "",
+            "id": "en5-t1-1056"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs",
+            "level": "متوسط",
+            "text": "What happened to the pond one summer?",
+            "options": [
+                "It became deeper",
+                "It started to dry up",
+                "It filled with fish",
+                "It turned cold"
+            ],
+            "answer": 1,
+            "explain": "في صيف واحد الجو بقى حر جدًا والبركة بدأت تنشف (ص٤٩).",
+            "page": "",
+            "id": "en5-t1-1057"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs",
+            "level": "متوسط",
+            "text": "What did the first frog like about the well?",
+            "options": [
+                "It was near the village",
+                "The water was cool and deep, so they could swim all day",
+                "It had a lot of flies",
+                "It was easy to leave"
+            ],
+            "answer": 1,
+            "explain": "الضفدع الأول قال إن مية البئر باردة وعميقة ويقدروا يعوموا طول اليوم (ص٤٩).",
+            "page": "",
+            "id": "en5-t1-1058"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs",
+            "level": "متوسط",
+            "text": "What did the first frog do after hearing his friend's opinion?",
+            "options": [
+                "He jumped into the well",
+                "He got angry",
+                "He agreed with him",
+                "He left without him"
+            ],
+            "answer": 2,
+            "explain": "الضفدع الأول فكر في كلام صاحبه ووافق عليه (ص٤٩).",
+            "page": "",
+            "id": "en5-t1-1059"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs",
+            "level": "سهل",
+            "text": "How did the two frogs move through the fields and grass?",
+            "options": [
+                "They walked slowly",
+                "They leaped",
+                "They flew",
+                "They swam"
+            ],
+            "answer": 1,
+            "explain": "القصة بتقول إنهم كانوا بيتنططوا (leaped) في الحقول والعشب (ص٤٩).",
+            "page": "",
+            "id": "en5-t1-1060"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "level": "سهل",
+            "text": "What are natural resources?",
+            "options": [
+                "Things made in factories",
+                "Things from nature that help us live",
+                "Only water and trees",
+                "Only gold and iron"
+            ],
+            "answer": 1,
+            "explain": "الدرس بيعرف الموارد الطبيعية إنها حاجات من الطبيعة بتساعدنا نعيش (ص٧٨–٧٩).",
+            "page": "",
+            "id": "en5-t1-1061"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "level": "متوسط",
+            "text": "What does the word \"fertile\" mean?",
+            "options": [
+                "Land that is dry and hot",
+                "Land with rich soil to grow food",
+                "A place full of rocks",
+                "A kind of mineral"
+            ],
+            "answer": 1,
+            "explain": "fertile معناها أرض فيها تربة خصبة تصلح لزراعة الطعام (ص٧٨).",
+            "page": "",
+            "id": "en5-t1-1062"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "level": "سهل",
+            "text": "What does the Nile provide, according to Mona?",
+            "options": [
+                "Oil and natural gas",
+                "Water for drinking and farming",
+                "Gold and iron",
+                "Cotton and wheat only"
+            ],
+            "answer": 1,
+            "explain": "منى قالت إن النيل بيوفر مياه للشرب والزراعة (ص٧٩).",
+            "page": "",
+            "id": "en5-t1-1063"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "level": "متوسط",
+            "text": "Which crops does Egypt grow, according to Mona?",
+            "options": [
+                "Rice, tea, and coffee",
+                "Cotton, wheat, and many kinds of fruit",
+                "Gold, iron, and copper",
+                "Oil and natural gas"
+            ],
+            "answer": 1,
+            "explain": "منى ذكرت القطن والقمح وأنواع كتير من الفواكه (ص٧٩).",
+            "page": "",
+            "id": "en5-t1-1064"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "level": "متوسط",
+            "text": "Where can we find gold in Egypt?",
+            "options": [
+                "In the Nile River",
+                "In the Delta region",
+                "In Egypt's deserts",
+                "On the beaches"
+            ],
+            "answer": 2,
+            "explain": "الأستاذ قال إن صحاري مصر فيها ذهب وحديد ومعادن تانية (ص٧٩).",
+            "page": "",
+            "id": "en5-t1-1065"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "level": "متوسط",
+            "text": "What are minerals used for, according to Mona?",
+            "options": [
+                "To make food and drinks",
+                "To make jewelry, make buildings, and help the country grow",
+                "To make fuel and electricity",
+                "To grow cotton and wheat"
+            ],
+            "answer": 1,
+            "explain": "منى قالت إن المعادن بتستخدم في المجوهرات والمباني وبمساعدة البلد على النمو (ص٧٩).",
+            "page": "",
+            "id": "en5-t1-1066"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "level": "متوسط",
+            "text": "What are minerals?",
+            "options": [
+                "Soft white plants",
+                "Crystals and metals, like gold and copper",
+                "The energy used to power homes",
+                "Things found only in rivers"
+            ],
+            "answer": 1,
+            "explain": "تعريف الدرس: المعادن هي بلورات وفلزات زي الذهب والنحاس (ص٧٨).",
+            "page": "",
+            "id": "en5-t1-1067"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "level": "سهل",
+            "text": "Complete: \"Natural resources like minerals help our country ......\"",
+            "options": [
+                "sleep",
+                "play",
+                "grow",
+                "write"
+            ],
+            "answer": 2,
+            "explain": "تمرين الكتاب بيقول إن الموارد الطبيعية زي المعادن بتساعد بلدنا على النمو (ص٨٠).",
+            "page": "",
+            "id": "en5-t1-1068"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "level": "متوسط",
+            "text": "How do we form the comparative of short adjectives?",
+            "options": [
+                "Add -est + \"than\"",
+                "Add -er + \"than\"",
+                "Use \"more\" before the adjective",
+                "Use \"less\" after the adjective"
+            ],
+            "answer": 1,
+            "explain": "قاعدة الدرس: الصفات القصيرة بنضيف لها er وبعدها than (ص٨٣).",
+            "page": "",
+            "id": "en5-t1-1069"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "level": "متوسط",
+            "text": "What do we do with adjectives ending in -y?",
+            "options": [
+                "Add -er only",
+                "Change the y to i and add -er + \"than\"",
+                "Use \"more\" before the adjective",
+                "Double the last letter"
+            ],
+            "answer": 1,
+            "explain": "الصفات اللي بتخلص بـ y بنحولها لـ i ونضيف er وبعدها than، زي happier than (ص٨٣).",
+            "page": "",
+            "id": "en5-t1-1070"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "level": "صعب",
+            "text": "What do we do with most long adjectives?",
+            "options": [
+                "Add -er + \"than\"",
+                "Use \"more\" or \"less\" before the adjective and \"than\" after",
+                "Add -est + \"than\"",
+                "Change the last letter"
+            ],
+            "answer": 1,
+            "explain": "الصفات الطويلة بنستخدم قبلها more أو less وبعدها than (ص٨٣).",
+            "page": "",
+            "id": "en5-t1-1071"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "level": "متوسط",
+            "text": "What is the comparative form of \"bad\"?",
+            "options": [
+                "badder than",
+                "worse than",
+                "more bad than",
+                "badest than"
+            ],
+            "answer": 1,
+            "explain": "bad من الصفات الشاذة، ومقارنتها worse than (ص٨٣).",
+            "page": "",
+            "id": "en5-t1-1072"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "level": "سهل",
+            "text": "Complete: \"The orange tree is ...... (tall) than the apple tree.\"",
+            "options": [
+                "taller than",
+                "more tall than",
+                "tallest than",
+                "tall than"
+            ],
+            "answer": 0,
+            "explain": "tall صفة قصيرة، فبنضيف er ونضيف than: taller than (ص٨٣).",
+            "page": "",
+            "id": "en5-t1-1073"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "level": "متوسط",
+            "text": "Make a sentence: winter - summer (cold)",
+            "options": [
+                "Winter is more cold than summer",
+                "Winter is colder than summer",
+                "Winter is coldest than summer",
+                "Winter colder summer"
+            ],
+            "answer": 1,
+            "explain": "cold صفة قصيرة، فالمقارنة colder than، والجملة: Winter is colder than summer (ص٨٣).",
+            "page": "",
+            "id": "en5-t1-1074"
+        },
+        {
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "level": "صعب",
+            "text": "Make a sentence: copper - gold (useful)",
+            "options": [
+                "Copper is usefuler than gold",
+                "Copper is more useful than gold",
+                "Copper is most useful than gold",
+                "Copper useful than gold"
+            ],
+            "answer": 1,
+            "explain": "useful صفة طويلة، فبنستخدم more قبلها وthan بعدها (ص٨٣).",
+            "page": "",
+            "id": "en5-t1-1075"
         }
     ]
 };
