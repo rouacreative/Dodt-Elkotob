@@ -4488,6 +4488,166 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "نشاط ٢ ص٣٥ فيه أربع جمل: The sky is blue / The grass is green / The sun is yellow / The flower is red. (ص٣٥)",
             "page": "35"
+        },
+        {
+            "id": "en1-1181",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "level": "سهل",
+            "text": "In the dialog, who does Sara show in the picture first?",
+            "options": [
+                "her father",
+                "her mother",
+                "her brother",
+                "her grandmother"
+            ],
+            "answer": 0,
+            "explain": "تقول سارة: This is my father، ثم This is my mother، فالأب أولًا. (ص٤٣)",
+            "page": "43"
+        },
+        {
+            "id": "en1-1182",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "level": "سهل",
+            "text": "How many brothers does Sara say she has?",
+            "options": [
+                "2",
+                "3",
+                "4",
+                "1"
+            ],
+            "answer": 3,
+            "explain": "في الحوار: I have 1 brother، أي أخ واحد. (ص٤٣)",
+            "page": "43"
+        },
+        {
+            "id": "en1-1183",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "level": "سهل",
+            "text": "In the dialog, what does Sara ask Maya to show her?",
+            "options": [
+                "her toys",
+                "her classroom",
+                "pictures of her family",
+                "her school books"
+            ],
+            "answer": 2,
+            "explain": "تقول سارة: Can you show me their pictures? فتوافق مايا وتعرض صور عائلتها كلها. (ص٤٣)",
+            "page": "43"
+        },
+        {
+            "id": "en1-1184",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "level": "سهل",
+            "text": "Which word in the vocabulary box names the father and the mother together?",
+            "options": [
+                "sisters",
+                "parents",
+                "grandfather",
+                "brothers"
+            ],
+            "answer": 1,
+            "explain": "صندوق المفردات ص٤٤ فيه parents، وهي كلمة تجمع الأب والأم. (ص٤٤)",
+            "page": "44"
+        },
+        {
+            "id": "en1-1185",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "level": "سهل",
+            "text": "In activity 4 on page 45, the picture shows a girl. Which word do you circle: sister or brother?",
+            "options": [
+                "sister",
+                "brother",
+                "mother",
+                "father"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٤ ص٤٥ يقارن (sister - brother)، والصورة التي تظهر بنتًا نختار لها sister. (ص٤٥)",
+            "page": "45"
+        },
+        {
+            "id": "en1-1186",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "level": "سهل",
+            "text": "In the dialog, what does Omar point to on the wall?",
+            "options": [
+                "a picture of birds",
+                "a clock",
+                "a map",
+                "a picture of flowers"
+            ],
+            "answer": 3,
+            "explain": "في الحوار يشير عمر إلى صورة على الحائط فيها زهور ويطلب من علي عدّها. (ص٥٢)",
+            "page": "52"
+        },
+        {
+            "id": "en1-1187",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "level": "سهل",
+            "text": "How many flowers does Aly count?",
+            "options": [
+                "5",
+                "1",
+                "4",
+                "3"
+            ],
+            "answer": 2,
+            "explain": "يقول علي: 1, 2, 3, 4. There are 4 flowers، أي أربع زهرات. (ص٥٢)",
+            "page": "52"
+        },
+        {
+            "id": "en1-1188",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "level": "سهل",
+            "text": "How many apples does Omar say he has?",
+            "options": [
+                "2",
+                "5",
+                "4",
+                "3"
+            ],
+            "answer": 1,
+            "explain": "يقول عمر: I have 5 apples، أي خمس تفاحات. (ص٥٢)",
+            "page": "52"
+        },
+        {
+            "id": "en1-1189",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "level": "سهل",
+            "text": "In the counting example on page 53, how many butterflies are there?",
+            "options": [
+                "1",
+                "2",
+                "4",
+                "5"
+            ],
+            "answer": 0,
+            "explain": "ص٥٣ فيها: There is 1 butterfly، أي فراشة واحدة. (ص٥٣)",
+            "page": "53"
+        },
+        {
+            "id": "en1-1190",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "level": "سهل",
+            "text": "Activity 6 on page 55 asks the pupils to trace which numbers?",
+            "options": [
+                "6 to 10",
+                "1 to 10",
+                "5 to 10",
+                "1 to 5"
+            ],
+            "answer": 3,
+            "explain": "نشاط ٦ ص٥٥: Trace the numbers (1 - 5). (ص٥٥)",
+            "page": "55"
         }
     ]
 };
