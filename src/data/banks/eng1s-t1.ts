@@ -5438,6 +5438,516 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "مهمة الكتابة بتطلب إيميل غير رسمي من ١٢٠ لـ ١٥٠ كلمة. (ص٧٩)",
             "page": "ص٧٩"
+        },
+        {
+            "id": "eng1s-551",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 1: The Modern Job Hunt",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which traditional methods of finding a job are mentioned in the article?",
+            "options": [
+                "Reading a newspaper or walking into offices with a resume in hand",
+                "Sending emails to companies only",
+                "Using LinkedIn and personal websites",
+                "Attending industry events only"
+            ],
+            "answer": 0,
+            "explain": "المقال بيقول إن الطرق القديمة زي قراية الجريدة أو دخول المكاتب بالـ resume بقت أقل، وحلّت محلها المنصات الرقمية والتشبيك. (ص٨١)",
+            "page": "ص٨١"
+        },
+        {
+            "id": "eng1s-552",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 1: The Modern Job Hunt",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does maintaining a professional online presence include?",
+            "options": [
+                "Only a printed resume",
+                "An updated LinkedIn profile, a polished resume and sometimes a personal website",
+                "A newspaper advertisement",
+                "A phone call to the employer"
+            ],
+            "answer": 1,
+            "explain": "الحضور المهني على الإنترنت يعني بروفايل LinkedIn محدّث وresume مرتب وأحيانًا موقع شخصي بيعرض مهاراتك. (ص٨١)",
+            "page": "ص٨١"
+        },
+        {
+            "id": "eng1s-553",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 1: The Modern Job Hunt",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What can employers do before making contact with a candidate?",
+            "options": [
+                "Ask the candidate to visit the office first",
+                "Send the candidate a contract",
+                "Screen the candidate online",
+                "Call the candidate's family"
+            ],
+            "answer": 2,
+            "explain": "أصحاب العمل بيفحصوا المرشحين على الإنترنت قبل ما يتواصلوا معاهم، وعشان كده الـ digital footprint مهم. (ص٨١)",
+            "page": "ص٨١"
+        },
+        {
+            "id": "eng1s-554",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 1: The Modern Job Hunt",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which networking activities does the article mention?",
+            "options": [
+                "Sending the same resume to many companies",
+                "Waiting for public job postings only",
+                "Reading newspapers every day",
+                "Attending industry events, joining professional associations and keeping relationships with former colleagues"
+            ],
+            "answer": 3,
+            "explain": "المقال بيذكر حضور الفعاليات المهنية والانضمام للجمعيات المهنية والحفاظ على علاقات مع زمايل الشغل القديمين. (ص٨١)",
+            "page": "ص٨١"
+        },
+        {
+            "id": "eng1s-555",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 1: The Modern Job Hunt",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word generic means ___.",
+            "options": [
+                "general or plain; not special or specific",
+                "made to look smooth and professional",
+                "the mark something leaves behind",
+                "a group of people with a common purpose"
+            ],
+            "answer": 0,
+            "explain": "من تمرين الكلمات: generic يعني عام أو عادي، مش مخصص لحاجة معينة. (ص٨٣)",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "eng1s-556",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 1: The Modern Job Hunt",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do successful job hunters borrow from the job description?",
+            "options": [
+                "The company's address",
+                "Keywords",
+                "The manager's name",
+                "The salary figure"
+            ],
+            "answer": 1,
+            "explain": "المقال بيقول إنهم بيستخدموا كلمات مفتاحية من وصف الوظيفة عشان يلفتوا الانتباه. (ص٨١)",
+            "page": "ص٨١"
+        },
+        {
+            "id": "eng1s-557",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 1: The Modern Job Hunt",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word approach means ___.",
+            "options": [
+                "a type of interview",
+                "a list of skills",
+                "a way of dealing with something; a method or strategy",
+                "a printed document"
+            ],
+            "answer": 2,
+            "explain": "من تمرين الكلمات: approach معناها طريقة التعامل مع حاجة أو استراتيجية. (ص٨٣)",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "eng1s-558",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 3: Career Decisions",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "When do we use \"an\"?",
+            "options": [
+                "Before any plural noun",
+                "Before uncountable nouns only",
+                "Before a noun mentioned for the second time",
+                "Before a singular countable noun starting with a vowel sound"
+            ],
+            "answer": 3,
+            "explain": "بنستخدم an قبل الاسم المفرد المعدود اللي بيبدأ بصوت متحرك زي an egg وan honest woman. (ص٨٦)",
+            "page": "ص٨٦"
+        },
+        {
+            "id": "eng1s-559",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 3: Career Decisions",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which is correct: \"a university\" or \"an university\"?",
+            "options": [
+                "a university",
+                "an university",
+                "the university only",
+                "university with no article"
+            ],
+            "answer": 0,
+            "explain": "كلمة university بتبدأ بصوت ساكن (/juː/)، فبنستخدم a مش an. (ص٨٦)",
+            "page": "ص٨٦"
+        },
+        {
+            "id": "eng1s-560",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 3: Career Decisions",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Why do we say \"the United States\" and \"the Arab Republic of Egypt\"?",
+            "options": [
+                "Because the is used with all country names",
+                "Because the is used with country names preceded by Republic, Kingdom or States",
+                "Because these countries are plural only",
+                "Because the is used with cities"
+            ],
+            "answer": 1,
+            "explain": "القاعدة: the بتتستخدم قبل أسماء الدول اللي قبلها Republic أو Kingdom أو States. (ص٨٦)",
+            "page": "ص٨٦"
+        },
+        {
+            "id": "eng1s-561",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 3: Career Decisions",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "When is \"the\" used, according to the lesson?",
+            "options": [
+                "Only with uncountable nouns",
+                "Only before people's names",
+                "When there is only one of something, or for the second mention of something",
+                "Only before adjectives"
+            ],
+            "answer": 2,
+            "explain": "the بنستخدمها لما يكون فيه حاجة واحدة بس زي the world، أو لما نذكر الحاجة للمرة التانية زي the cake. (ص٨٦)",
+            "page": "ص٨٦"
+        },
+        {
+            "id": "eng1s-562",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 3: Career Decisions",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "She speaks ___ French and ___ Spanish.",
+            "options": [
+                "the / the",
+                "a / a",
+                "an / an",
+                "no article / no article"
+            ],
+            "answer": 3,
+            "explain": "أسماء اللغات مبتاخدش أداة، فبنقول: She speaks French and Spanish. (ص٨٦)",
+            "page": "ص٨٦"
+        },
+        {
+            "id": "eng1s-563",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 3: Career Decisions",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Before which nouns is \"the\" used according to the note in the lesson?",
+            "options": [
+                "Musical instruments, mountains and superlatives",
+                "Days of the week only",
+                "People's first names",
+                "Uncountable nouns only"
+            ],
+            "answer": 0,
+            "explain": "الملاحظة في الدرس: the بتتستخدم قبل الآلات الموسيقية والجبال وصيغة التفضيل. (ص٨٦)",
+            "page": "ص٨٦"
+        },
+        {
+            "id": "eng1s-564",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 3: Career Decisions",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "___ Mount Everest is ___ highest mountain in the world.",
+            "options": [
+                "The / the",
+                "no article / the",
+                "A / a",
+                "The / a"
+            ],
+            "answer": 1,
+            "explain": "أسماء الجبال المفردة زي Mount Everest مبتاخدش the، لكن صيغة التفضيل highest بتاخد the. (ص٨٦)",
+            "page": "ص٨٦"
+        },
+        {
+            "id": "eng1s-565",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 4: My Resume",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which position is Sami Adel seeking, according to his professional summary?",
+            "options": [
+                "A software developer position",
+                "A teacher position",
+                "A marketing coordinator position",
+                "An accountant position"
+            ],
+            "answer": 2,
+            "explain": "في الملخص المهني بيقول إنه بيدور على وظيفة marketing coordinator في مجال تحدي. (ص٨٨)",
+            "page": "ص٨٨"
+        },
+        {
+            "id": "eng1s-566",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 4: My Resume",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How does the resume organize the responsibilities in each job?",
+            "options": [
+                "As a long paragraph with no details",
+                "As a list of dates only",
+                "As a table of salaries",
+                "As bullet points listing key responsibilities and achievements"
+            ],
+            "answer": 3,
+            "explain": "كل وظيفة مكتوبة عناوين نقطية (bullet points) فيها أهم المسؤوليات والإنجازات. (ص٨٨)",
+            "page": "ص٨٨"
+        },
+        {
+            "id": "eng1s-567",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 4: My Resume",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which platforms are listed under Sami Adel's social media management skills?",
+            "options": [
+                "Facebook, Instagram, Twitter and LinkedIn",
+                "Only Facebook",
+                "TikTok and Snapchat only",
+                "YouTube and WhatsApp only"
+            ],
+            "answer": 0,
+            "explain": "في قسم المهارات مكتوب: إدارة السوشيال ميديا (فيسبوك، إنستجرام، تويتر، لينكدإن). (ص٨٩)",
+            "page": "ص٨٩"
+        },
+        {
+            "id": "eng1s-568",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 4: My Resume",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which design software does the resume mention?",
+            "options": [
+                "Only Microsoft Word",
+                "Adobe software such as Photoshop and Illustrator",
+                "Only Google Sheets",
+                "Only Canva"
+            ],
+            "answer": 1,
+            "explain": "من المهارات المذكورة: برامج أدوبي زي Photoshop وIllustrator. (ص٨٩)",
+            "page": "ص٨٩"
+        },
+        {
+            "id": "eng1s-569",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 4: My Resume",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word promotional means ___.",
+            "options": [
+                "related to studying something in detail",
+                "related to managing money",
+                "related to advertising or promoting something to increase sales or public awareness",
+                "related to writing computer programs"
+            ],
+            "answer": 2,
+            "explain": "من تمرين الكلمات: promotional معناها متعلق بالإعلان أو الترويج لحاجة لزيادة المبيعات أو الوعي. (ص٨٩)",
+            "page": "ص٨٩"
+        },
+        {
+            "id": "eng1s-570",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 4: My Resume",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where does Sami Adel live, according to the contact section?",
+            "options": [
+                "Alexandria",
+                "Giza",
+                "Mansoura",
+                "Abdin, Cairo"
+            ],
+            "answer": 3,
+            "explain": "في بيانات الاتصال مكتوب العنوان: Abdin, Cairo. (ص٨٨)",
+            "page": "ص٨٨"
+        },
+        {
+            "id": "eng1s-571",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 5: Curriculum Vitae (CV)",
+            "topic": "CV writing",
+            "level": "سهل",
+            "text": "What does the personal statement section of a CV contain?",
+            "options": [
+                "A short paragraph of 2-3 sentences describing who you are and what you want to achieve",
+                "A list of all your school grades",
+                "The names of your references",
+                "A full copy of your certificates"
+            ],
+            "answer": 0,
+            "explain": "البيان الشخصي (personal statement) فقرة قصيرة من ٢-٣ جمل بتوصف نفسك وإنت عايز توصل لإيه. (ص٩٠)",
+            "page": "ص٩٠"
+        },
+        {
+            "id": "eng1s-572",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 5: Curriculum Vitae (CV)",
+            "topic": "CV writing",
+            "level": "متوسط",
+            "text": "Which items belong in the personal information section of a CV?",
+            "options": [
+                "Your hobbies and your favourite food",
+                "Full name, phone number, email address, city and country and an optional LinkedIn profile",
+                "Your parents' jobs",
+                "Your school teachers' names"
+            ],
+            "answer": 1,
+            "explain": "قسم البيانات الشخصية فيه الاسم الكامل ورقم التليفون والإيميل والمدينة والبلد وبروفايل LinkedIn اختياري. (ص٩٠)",
+            "page": "ص٩٠"
+        },
+        {
+            "id": "eng1s-573",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 5: Curriculum Vitae (CV)",
+            "topic": "CV writing",
+            "level": "متوسط",
+            "text": "How should work experience be formatted in a CV?",
+            "options": [
+                "Only the company name",
+                "Only the salary you received",
+                "Dates, job title, company name and key responsibilities and achievements",
+                "A photo of the workplace"
+            ],
+            "answer": 2,
+            "explain": "قسم خبرة العمل بيتكتب فيه التواريخ والمسمى الوظيفي واسم الشركة وأهم المسؤوليات والإنجازات. (ص٩٠)",
+            "page": "ص٩٠"
+        },
+        {
+            "id": "eng1s-574",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 5: Curriculum Vitae (CV)",
+            "topic": "CV writing",
+            "level": "متوسط",
+            "text": "What three kinds of skills does the skills section include?",
+            "options": [
+                "Only technical skills",
+                "Only language skills",
+                "Only computer skills",
+                "Technical, soft and language skills"
+            ],
+            "answer": 3,
+            "explain": "قسم المهارات فيه مهارات تقنية (برامج ولغات برمجة) ومهارات شخصية (تواصل وفريق) ومهارات لغوية بمستوى الإتقان. (ص٩٠)",
+            "page": "ص٩٠"
+        },
+        {
+            "id": "eng1s-575",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 5: Curriculum Vitae (CV)",
+            "topic": "CV writing",
+            "level": "متوسط",
+            "text": "Which of these is listed as an additional CV section if relevant?",
+            "options": [
+                "Certifications, projects, interests or references",
+                "A list of your friends",
+                "Your daily schedule",
+                "Your exam results in primary school"
+            ],
+            "answer": 0,
+            "explain": "الأقسام الإضافية الاختيارية: الشهادات والمشاريع والاهتمامات والمراجع. (ص٩٠)",
+            "page": "ص٩٠"
+        },
+        {
+            "id": "eng1s-576",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 5: Curriculum Vitae (CV)",
+            "topic": "CV writing",
+            "level": "سهل",
+            "text": "What kind of language should a CV use?",
+            "options": [
+                "Long poetic sentences",
+                "Clear, simple language with only relevant information",
+                "Very technical language only",
+                "Slang and short forms"
+            ],
+            "answer": 1,
+            "explain": "نصيحة الدرس: استخدم لغة واضحة وبسيطة، وحط المعلومات المهمة بس، وخلي الـ CV سهل القراية. (ص٩٠)",
+            "page": "ص٩٠"
+        },
+        {
+            "id": "eng1s-577",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 5: Curriculum Vitae (CV)",
+            "topic": "CV writing",
+            "level": "متوسط",
+            "text": "Why does a CV need to make a good impression?",
+            "options": [
+                "Because it is the longest document you write",
+                "Because it replaces the job interview",
+                "Because it is usually the first thing an employer sees about you",
+                "Because it is sent only to friends"
+            ],
+            "answer": 2,
+            "explain": "الـ CV غالبًا أول حاجة صاحب العمل بيشوفها عنك، فعشان كده لازم يسيّب انطباع كويس. (ص٩٠)",
+            "page": "ص٩٠"
+        },
+        {
+            "id": "eng1s-578",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 5: Curriculum Vitae (CV)",
+            "topic": "CV writing",
+            "level": "متوسط",
+            "text": "I ___ with the marketing team to create a new campaign.",
+            "options": [
+                "managed",
+                "organized",
+                "assisted",
+                "collaborated"
+            ],
+            "answer": 3,
+            "explain": "من تمرين أفعال العمل: collaborated معناها اشتغلت مع الفريق بشكل مشترك. (ص٩١)",
+            "page": "ص٩١"
+        },
+        {
+            "id": "eng1s-579",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 5: Curriculum Vitae (CV)",
+            "topic": "CV writing",
+            "level": "متوسط",
+            "text": "They ___ the budget for the entire project.",
+            "options": [
+                "analyzed",
+                "assisted",
+                "collaborated",
+                "organized"
+            ],
+            "answer": 0,
+            "explain": "من نفس التمرين: analyzed معناها حلّل الميزانية ودرسها. (ص٩١)",
+            "page": "ص٩١"
+        },
+        {
+            "id": "eng1s-580",
+            "unit": "Unit 6: Job Hunting",
+            "lesson": "Lesson 5: Curriculum Vitae (CV)",
+            "topic": "CV writing",
+            "level": "سهل",
+            "text": "What does the checklist say about personal information in a CV?",
+            "options": [
+                "Include every detail of your life",
+                "Include no unnecessary details",
+                "Leave it out completely",
+                "Write it at the end of the CV"
+            ],
+            "answer": 1,
+            "explain": "قائمة المراجعة بتقول إن البيانات الشخصية تكون من غير تفاصيل زيادة عن اللزوم. (ص٩١)",
+            "page": "ص٩١"
         }
     ]
 };
