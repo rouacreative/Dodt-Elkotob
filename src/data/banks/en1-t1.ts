@@ -4168,6 +4168,326 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٩: ocket ← rocket (ص١٢٥)."
+        },
+        {
+            "id": "en1-1161",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 1: Greetings",
+            "level": "سهل",
+            "text": "In the Lesson 1 dialog, who asks: \"Do you want to shake hands?\"",
+            "options": [
+                "Maya",
+                "Hana",
+                "the teacher",
+                "Omar"
+            ],
+            "answer": 0,
+            "explain": "في الحوار تسأل مايا: Do you want to shake hands? أي: هل تريدان أن تتصافحا؟ (ص٨)",
+            "page": "8"
+        },
+        {
+            "id": "en1-1162",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 1: Greetings",
+            "level": "سهل",
+            "text": "Activity 3 on page 10 asks the pupils to do what with the lines?",
+            "options": [
+                "Colour them",
+                "Count them",
+                "Cut them",
+                "Trace them"
+            ],
+            "answer": 3,
+            "explain": "نشاط ٣ ص١٠: Trace the following lines، أي تتبّع الخطوط بالقلم. (ص١٠)",
+            "page": "10"
+        },
+        {
+            "id": "en1-1163",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 1: Greetings",
+            "level": "سهل",
+            "text": "In activity 5 on page 11 the pupils put ✔ or ✘. How many words are in that activity?",
+            "options": [
+                "6",
+                "3",
+                "5",
+                "4"
+            ],
+            "answer": 2,
+            "explain": "كلمات نشاط ٥ ص١١ خمس: friends, goodbye, play, shake hands, hello. (ص١١)",
+            "page": "11"
+        },
+        {
+            "id": "en1-1164",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 1: Greetings",
+            "level": "سهل",
+            "text": "How many times does Hana say \"Hello\" in the Lesson 1 dialog?",
+            "options": [
+                "She never says it",
+                "Once",
+                "Twice",
+                "Three times"
+            ],
+            "answer": 1,
+            "explain": "في الحوار تقول هنا Hello! مرة واحدة، ثم تسأل: What's your name? (ص٨)",
+            "page": "8"
+        },
+        {
+            "id": "en1-1165",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 1: Greetings",
+            "level": "سهل",
+            "text": "Which sentence in the Lesson 1 vocabulary box does Hana use to give her name?",
+            "options": [
+                "My name is Hana.",
+                "I can see a bird.",
+                "This is a circle.",
+                "The sky is blue."
+            ],
+            "answer": 0,
+            "explain": "صندوق المفردات ص٩ فيه: My name is Hana. وهي الجملة التي تعرّف بها هنا بنفسها. (ص٩)",
+            "page": "9"
+        },
+        {
+            "id": "en1-1166",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 3: Around My Classroom",
+            "level": "سهل",
+            "text": "How many classroom words are in the vocabulary list of Lesson 3 on page 17?",
+            "options": [
+                "5",
+                "6",
+                "8",
+                "7"
+            ],
+            "answer": 3,
+            "explain": "مفردات الدرس ص١٧ سبع كلمات: book, teacher, bag, pencil, chair, desk, board. (ص١٧)",
+            "page": "17"
+        },
+        {
+            "id": "en1-1167",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 3: Around My Classroom",
+            "level": "سهل",
+            "text": "What does the teacher say when the pupils must stop standing?",
+            "options": [
+                "open your books",
+                "shake hands",
+                "sit down",
+                "stand up"
+            ],
+            "answer": 2,
+            "explain": "التعليمة المقابلة لـ stand up هي sit down، أي اجلسوا. (ص١٨)",
+            "page": "18"
+        },
+        {
+            "id": "en1-1168",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 3: Around My Classroom",
+            "level": "سهل",
+            "text": "In activity 4 on page 19, which instruction goes with a picture of pupils holding their books open?",
+            "options": [
+                "desk",
+                "open your books",
+                "sit down",
+                "stand up"
+            ],
+            "answer": 1,
+            "explain": "نشاط ٤ ص١٩ يميّز بين التعليمة والصورة، والتعليمة open your books معناها افتحوا كتبكم. (ص١٩)",
+            "page": "19"
+        },
+        {
+            "id": "en1-1169",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 3: Around My Classroom",
+            "level": "سهل",
+            "text": "Lesson 3 vocabulary has one word for the thing pupils carry their books in. What is it?",
+            "options": [
+                "bag",
+                "board",
+                "chair",
+                "desk"
+            ],
+            "answer": 0,
+            "explain": "من مفردات ص١٧ كلمة bag، وهي الحقيبة التي يحمل فيها التلميذ كتبه. (ص١٧)",
+            "page": "17"
+        },
+        {
+            "id": "en1-1170",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 3: Around My Classroom",
+            "level": "سهل",
+            "text": "In activity 5 on page 20, which object would you point to when you hear \"something you write with\"?",
+            "options": [
+                "chair",
+                "desk",
+                "board",
+                "pencil"
+            ],
+            "answer": 3,
+            "explain": "نشاط ٥ ص٢٠ يطلب التأشير على الصورة المطابقة، والقلم pencil هو ما نكتب به. (ص٢٠)",
+            "page": "20"
+        },
+        {
+            "id": "en1-1171",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 1: In the Garden",
+            "level": "سهل",
+            "text": "In the Lesson 1 dialog, who says: \"Look! The grass is green.\"?",
+            "options": [
+                "the teacher",
+                "Sara",
+                "Maya",
+                "Hana"
+            ],
+            "answer": 2,
+            "explain": "في حوار ص٢٦ تبدأ مايا: Look! The grass is green. (ص٢٦)",
+            "page": "26"
+        },
+        {
+            "id": "en1-1172",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 1: In the Garden",
+            "level": "سهل",
+            "text": "Where does Hana see a little bird?",
+            "options": [
+                "on the flower",
+                "in the tree",
+                "on the grass",
+                "in the sky"
+            ],
+            "answer": 1,
+            "explain": "في نهاية الحوار تقول هنا: I see a little bird in the tree. (ص٢٦)",
+            "page": "26"
+        },
+        {
+            "id": "en1-1173",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 1: In the Garden",
+            "level": "سهل",
+            "text": "What is the butterfly doing in the garden?",
+            "options": [
+                "It is flying near the tree.",
+                "It is eating the flower.",
+                "It is sitting on the grass.",
+                "It is in the sky."
+            ],
+            "answer": 0,
+            "explain": "ص٢٧ فيها: The butterfly is flying، وفي الحوار: flying near the tree. (ص٢٧)",
+            "page": "27"
+        },
+        {
+            "id": "en1-1174",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 1: In the Garden",
+            "level": "سهل",
+            "text": "In the \"Find and Circle\" activity, which one can you NOT find in the garden?",
+            "options": [
+                "tree",
+                "flower",
+                "butterfly",
+                "desk"
+            ],
+            "answer": 3,
+            "explain": "الحديقة فيها grass, tree, butterfly, flower, bird, sky، أما desk فمن أدوات الفصل. (ص٢٨)",
+            "page": "28"
+        },
+        {
+            "id": "en1-1175",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 1: In the Garden",
+            "level": "سهل",
+            "text": "Which lesson word names the place where grass and flowers grow?",
+            "options": [
+                "school bag",
+                "board",
+                "garden",
+                "classroom"
+            ],
+            "answer": 2,
+            "explain": "عنوان الدرس In the Garden، والحديقة هي المكان الذي ينمو فيه العشب والزهور. (ص٢٧)",
+            "page": "27"
+        },
+        {
+            "id": "en1-1176",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 3: Shapes and Colors",
+            "level": "سهل",
+            "text": "Which colour is NOT taught in Lesson 3?",
+            "options": [
+                "red",
+                "black",
+                "green",
+                "blue"
+            ],
+            "answer": 1,
+            "explain": "ألوان الدرس ص٣٤ أربعة: green, blue, yellow, red، والأسود ليس منها. (ص٣٤)",
+            "page": "34"
+        },
+        {
+            "id": "en1-1177",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 3: Shapes and Colors",
+            "level": "سهل",
+            "text": "Activity 1 on page 35 asks the pupils to circle objects in how many colour groups?",
+            "options": [
+                "4",
+                "2",
+                "3",
+                "5"
+            ],
+            "answer": 0,
+            "explain": "نشاط ١ ص٣٥ يطلب التأشير على الأشياء الصفراء ثم الخضراء ثم الزرقاء ثم الحمراء، أي أربع مجموعات. (ص٣٥)",
+            "page": "35"
+        },
+        {
+            "id": "en1-1178",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 3: Shapes and Colors",
+            "level": "سهل",
+            "text": "What question does the lesson ask about the square?",
+            "options": [
+                "How many sides does the circle have?",
+                "Where is the square?",
+                "Who has the square?",
+                "What color is the square?"
+            ],
+            "answer": 3,
+            "explain": "ص٣٦ فيها: What color is the square? والجواب: The square is blue. (ص٣٦)",
+            "page": "36"
+        },
+        {
+            "id": "en1-1179",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 3: Shapes and Colors",
+            "level": "سهل",
+            "text": "In activity 4 on page 37, which four words do the pupils check?",
+            "options": [
+                "book, bag, desk, chair",
+                "green, blue, red, yellow",
+                "square, rectangle, triangle, circle",
+                "grass, tree, flower, sky"
+            ],
+            "answer": 2,
+            "explain": "نشاط ٤ ص٣٧ يعرض الكلمات: square, rectangle, triangle, circle مع الصور. (ص٣٧)",
+            "page": "37"
+        },
+        {
+            "id": "en1-1180",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 3: Shapes and Colors",
+            "level": "سهل",
+            "text": "Activity 2 on page 35 asks the pupils to listen, point and circle. How many sentences are there?",
+            "options": [
+                "2",
+                "4",
+                "3",
+                "5"
+            ],
+            "answer": 1,
+            "explain": "نشاط ٢ ص٣٥ فيه أربع جمل: The sky is blue / The grass is green / The sun is yellow / The flower is red. (ص٣٥)",
+            "page": "35"
         }
     ]
 };
