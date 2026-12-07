@@ -3,8 +3,8 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     "id": "primary-6--arabic--spec-paper-1",
     "kind": "ours",
-    "year": "primary-3",
-    "subject": "arabic",
+    "year": "primary-6",
+    "subject": "اللغة العربية",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Arabic_1_2_3_4_5_6.pdf",
     "title": "اللغة العربية - الصف السادس الابتدائي - الفصل الدراسي الأول - ورقة نموذجية على مواصفات الوزارة",
     "minutes": 150,

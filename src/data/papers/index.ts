@@ -245,6 +245,10 @@ import { paper as p235 } from './primary-6--ict--spec-paper-1';
 import { paper as p236 } from './primary-5--ict--spec-paper-1';
 import { paper as p237 } from './primary-4--ict--spec-paper-1';
 import { paper as p238 } from './sec-2--geography--spec-paper-1';
+import { paper as p239 } from './prep-2--french-1--spec-paper-1';
+import { paper as p240 } from './prep-2--french-2--spec-paper-1';
+import { paper as p241 } from './prep-2--german-2--spec-paper-1';
+import { paper as p242 } from './prep-2--spanish-2--spec-paper-1';
 import { paper as p221, images as i221 } from './primary-1--arabic--spec-paper-1';
 
 const RAW: ModelPaper[] = [
@@ -474,6 +478,10 @@ const RAW: ModelPaper[] = [
     p236,
     p237,
     p238,
+    p239,
+    p240,
+    p241,
+    p242,
     p229,
     p228,
     p227,
