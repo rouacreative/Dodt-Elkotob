@@ -8152,6 +8152,342 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن اللون الأزرق كانوا بيعتقدوا إنه بيجيب السلام والسعادة. (ص٧٦)"
+        },
+        {
+            "id": "eng2p-963",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "When they reached the Hidden Island, they found strange plants, colourful birds and mysterious ...",
+            "options": [
+                "caves",
+                "houses",
+                "cars",
+                "schools"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة القصة: لقوا نباتات غريبة وطيور ملوّنة وكهوف غامضة (mysterious caves). (ص٧٩)"
+        },
+        {
+            "id": "eng2p-964",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Hany suggested they split into pairs to explore, but told them to stay close and ...",
+            "options": [
+                "noisy",
+                "safe",
+                "quiet",
+                "fast"
+            ],
+            "answer": 1,
+            "explain": "هاني اقترح إنهم يتقسموا مجموعات بس يفضلوا قريبين وآمنين. (ص٧٩)"
+        },
+        {
+            "id": "eng2p-965",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Malik used his creativity to ... maps of the island.",
+            "options": [
+                "tear",
+                "draw",
+                "buy",
+                "read"
+            ],
+            "answer": 2,
+            "explain": "مالك استخدم إبداعه في رسم خرائط للجزيرة. (ص٧٩)"
+        },
+        {
+            "id": "eng2p-966",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Sami said he felt free to ... when they sat by the water and shared stories.",
+            "options": [
+                "leave",
+                "be himself",
+                "argue",
+                "eat more"
+            ],
+            "answer": 3,
+            "explain": "سامي قال إنه حسّ إنه حر يكون نفسه وهو مع أصحابه. (ص٧٩)"
+        },
+        {
+            "id": "eng2p-967",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "What did the friends discover on the island?",
+            "options": [
+                "Beautiful shells, shiny stones and even a waterfall",
+                "A small village and a school",
+                "Cars and houses",
+                "A big city and a market"
+            ],
+            "answer": 0,
+            "explain": "القصة بتقول إنهم اكتشفوا أصداف جميلة وأحجار لامعة وشلال كمان. (ص٧٨)"
+        },
+        {
+            "id": "eng2p-968",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Who led his group carefully, making sure no one got hurt?",
+            "options": [
+                "Sami",
+                "Faris",
+                "Hany",
+                "Malik"
+            ],
+            "answer": 1,
+            "explain": "فارس هو اللي قاد مجموعته بحرص واتأكد إن محدش يتأذى. (ص٧٨)"
+        },
+        {
+            "id": "eng2p-969",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Which discovery did Sami share with the others?",
+            "options": [
+                "A new song",
+                "His discovery of a hidden cave",
+                "A map of the sea",
+                "His food and water"
+            ],
+            "answer": 2,
+            "explain": "سامي شارك اكتشافه لكهف مخفي. (ص٧٨)"
+        },
+        {
+            "id": "eng2p-970",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "What did the friends do when they felt tired?",
+            "options": [
+                "They sailed back home",
+                "They sat by the water and shared stories",
+                "They stopped exploring for ever",
+                "They slept in the caves"
+            ],
+            "answer": 3,
+            "explain": "لما تعبوا قعدوا جنب المية وشاركوا حكايات. (ص٧٨)"
+        },
+        {
+            "id": "eng2p-971",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "According to the story, freedom is about ...",
+            "options": [
+                "respecting one another, listening and working together",
+                "doing anything you want",
+                "going anywhere alone",
+                "having no rules at all"
+            ],
+            "answer": 0,
+            "explain": "القصة بتخلص إن الحرية مش إنك تعمل اللي يعجبك، لكن إنك تحترم الآخر وتسمع له وتشتغل معاه. (ص٧٨)"
+        },
+        {
+            "id": "eng2p-972",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "What is the name of Chapter Two of the story?",
+            "options": [
+                "Inspiring Success",
+                "Freedom and Friendship",
+                "Different, but connected",
+                "Never Stop Trying"
+            ],
+            "answer": 1,
+            "explain": "عنوان الفصل التاني هو Freedom and Friendship. (ص٧٨)"
+        },
+        {
+            "id": "eng2p-973",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "Where has Noura travelled?",
+            "options": [
+                "To Africa; she visited Morocco",
+                "To Europe; she visited Italy",
+                "To Asia; she visited Japan",
+                "To America; she visited New York"
+            ],
+            "answer": 2,
+            "explain": "نورا قالت إنها سافرت أوروبا وزارت إيطاليا الصيف اللي فات. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-974",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "Which landmark impressed Noura most?",
+            "options": [
+                "Big Ben",
+                "The Colosseum",
+                "The Eiffel Tower",
+                "The Pyramids"
+            ],
+            "answer": 3,
+            "explain": "نورا قالت إنها زارت الكولوسيوم، وهو أكتر معلم أثر فيها. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-975",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "Noura says the Colosseum is one of ... she has ever seen.",
+            "options": [
+                "the oldest landmarks",
+                "the newest buildings",
+                "the smallest places",
+                "the busiest markets"
+            ],
+            "answer": 0,
+            "explain": "نورا وصفت الكولوسيوم بأنه من أقدم المعالم اللي شافتها في حياتها. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-976",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "What did Nada say she had always wanted to do?",
+            "options": [
+                "To learn Italian",
+                "To see the Colosseum",
+                "To travel to Italy by train",
+                "To buy an Italian necklace"
+            ],
+            "answer": 1,
+            "explain": "ندى قالت إنها دايمًا كانت عايزة تشوف الكولوسيوم وسمعت إن الاحتفالات التاريخية هناك مذهلة. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-977",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "Which city has Nada visited?",
+            "options": [
+                "Marrakech",
+                "London",
+                "Rome",
+                "Tokyo"
+            ],
+            "answer": 2,
+            "explain": "ندى قالت إنها زارت لندن. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-978",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "Nada thinks Big Ben is ... the Colosseum.",
+            "options": [
+                "less impressive than",
+                "even more impressive than",
+                "the same as",
+                "older than"
+            ],
+            "answer": 3,
+            "explain": "ندى قالت إنها شايفة بيج بن أكتر إثارة للإعجاب من الكولوسيوم. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-979",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "Nada bought ... as a souvenir from London.",
+            "options": [
+                "A necklace",
+                "A mask",
+                "A small statue",
+                "A map"
+            ],
+            "answer": 0,
+            "explain": "ندى اشترت عقد (necklace) كتذكار من لندن. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-980",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "Nada describes her necklace as ...",
+            "options": [
+                "a present for Noura",
+                "the most beautiful souvenir she has ever had",
+                "the cheapest thing she bought",
+                "the oldest thing she owns"
+            ],
+            "answer": 1,
+            "explain": "ندى قالت إن العقد أجمل تذكار حصلت عليه. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-981",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "What does Nada think travelling is?",
+            "options": [
+                "Only for famous people",
+                "One of the best ways to learn about the world",
+                "A waste of money",
+                "A way to buy souvenirs"
+            ],
+            "answer": 2,
+            "explain": "ندى قالت إن السفر من أفضل الطرق للتعلم عن العالم. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-982",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "According to the Conversation Tip, which forms help make the conversation more descriptive and fun?",
+            "options": [
+                "The past simple only",
+                "Comparatives and superlatives",
+                "Short yes/no answers",
+                "Long lists of numbers"
+            ],
+            "answer": 3,
+            "explain": "نصيحة المحادثة: استخدم المقارنة والتفضيل عشان وصف الأماكن والتجارب يبقى أمتع. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-983",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "Around the World",
+            "level": "متوسط",
+            "text": "Since when haven't Nada and Noura seen each other?",
+            "options": [
+                "Since Prep 1",
+                "Since last summer",
+                "Since primary school",
+                "Since last week"
+            ],
+            "answer": 0,
+            "explain": "ندى بدأت الكلام: I haven't seen you since we were in Prep 1. (ص٨٠)"
         }
     ]
 };
