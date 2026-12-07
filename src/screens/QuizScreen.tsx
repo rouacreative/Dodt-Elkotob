@@ -187,7 +187,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         : <div className="ex-opts">
                         {q.options.map((option, index) => {
                             const classes = ['ex-opt'];
-                            const isChosen = chosen === index;
+                            const isChosen = isMrq ? (((chosen || 0) >> index) & 1) === 1 : chosen === index;
                             const isRight = showResult && !unscored && (mrqAnswers ? mrqAnswers.indexOf(index) >= 0 : index === q.answer);
                             const isWrong = showResult && !unscored && isChosen && (mrqAnswers ? mrqAnswers.indexOf(index) < 0 : index !== q.answer);
                             if (isChosen) classes.push('is-chosen');

@@ -38,7 +38,7 @@ export const paper: ModelPaper = {
     "questions": [
         {
             "n": 1,
-            "text": "Choose the TWO correct answers out of the FIVE options given. Choose the two words closest in meaning to \"gateway\": a) entrance  b) barrier  c) access  d) obstacle  e) refusal",
+            "text": "Choose the TWO correct answers out of the FIVE options given. Choose the two words closest in meaning to \"gateway\":",
             "image": null,
             "options": [
                 "entrance",
@@ -60,7 +60,7 @@ export const paper: ModelPaper = {
         },
         {
             "n": 2,
-            "text": "Choose the TWO correct answers out of the FIVE options given. Choose the two words opposite in meaning to \"reliable\": a) trustworthy  b) unreliable  c) dependable  d) doubtful  e) accurate",
+            "text": "Choose the TWO correct answers out of the FIVE options given. Choose the two words opposite in meaning to \"reliable\":",
             "image": null,
             "options": [
                 "trustworthy",
