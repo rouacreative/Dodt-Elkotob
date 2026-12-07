@@ -6488,6 +6488,310 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من النصائح الإضافية: اقرأ اللي كتبته تاني عشان تتأكد إنه مفهوم. (ص٥١)"
+        },
+        {
+            "id": "eng2p-859",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "A Journey Through Art",
+            "level": "متوسط",
+            "text": "An artwork is anything an artist makes to ...",
+            "options": [
+                "express their ideas and emotions",
+                "sell to a museum",
+                "copy from a book",
+                "decorate a classroom"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن العمل الفني أي حاجة الفنان بيعملها عشان يعبّر عن أفكاره ومشاعره. (ص٥٨)"
+        },
+        {
+            "id": "eng2p-860",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "A Journey Through Art",
+            "level": "متوسط",
+            "text": "Which of the following best describes the main goal of an artwork?",
+            "options": [
+                "To copy other famous artists' works",
+                "To express personal thoughts and feelings",
+                "To match the colours in a room",
+                "To follow artistic traditions and styles"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة النص: الهدف الأساسي للعمل الفني إنه يعبّر عن أفكار ومشاعر صاحبه. (ص٥٨)"
+        },
+        {
+            "id": "eng2p-861",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "A Journey Through Art",
+            "level": "متوسط",
+            "text": "What message does the passage suggest every artwork carries?",
+            "options": [
+                "Instructions on how to make artwork",
+                "A hidden story or emotional meaning",
+                "A copy of the artist's previous work",
+                "A historical fact or date"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن كل عمل فني فيه رسالة خاصة، زي قصة مخفية أو إحساس قوي. (ص٥٨)"
+        },
+        {
+            "id": "eng2p-862",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "A Journey Through Art",
+            "level": "متوسط",
+            "text": "Creativity matters outside art because it helps us ...",
+            "options": [
+                "copy the work of famous artists",
+                "solve problems, think in new and original ways and express ourselves",
+                "buy expensive materials for galleries",
+                "follow old artistic traditions only"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن الإبداع بيساعدنا نحل مشاكل ونفكر بطرق جديدة ونعبّر عن نفسنا، وده بيخليه مهارة حياتية مهمة. (ص٥٨)"
+        },
+        {
+            "id": "eng2p-863",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "A Journey Through Art",
+            "level": "متوسط",
+            "text": "What can you discover when you look closely at a piece of art?",
+            "options": [
+                "What the artist wants to tell us",
+                "The price of the artwork",
+                "The name of the museum guard",
+                "The artist's phone number"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إنك لو بصّيت قريب هتكتشف اللي الفنان عايز يقوله. (ص٥٨)"
+        },
+        {
+            "id": "eng2p-864",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "A Journey Through Art",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, an \"artwork\" is ...",
+            "options": [
+                "worth a lot of money",
+                "a piece of creative work",
+                "objects made by shaping stone or wood",
+                "the first copy of its kind"
+            ],
+            "answer": 1,
+            "explain": "من تدريب المفردات: artwork = عمل إبداعي/قطعة فنية. (ص٥٩)"
+        },
+        {
+            "id": "eng2p-865",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "A Journey Through Art",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, which word means \"objects made by shaping materials like stone or wood\"?",
+            "options": [
+                "galleries",
+                "sculptures",
+                "artworks",
+                "materials"
+            ],
+            "answer": 2,
+            "explain": "من تدريب المفردات: sculpture = حاجة معمولة من تشكيل مواد زي الحجر والخشب. (ص٥٩)"
+        },
+        {
+            "id": "eng2p-866",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "A Journey Through Art",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, which word means \"worth a lot of money\"?",
+            "options": [
+                "original",
+                "valuable",
+                "special",
+                "amazing"
+            ],
+            "answer": 3,
+            "explain": "من تدريب المفردات: valuable = ليه قيمة كبيرة/غالي. (ص٥٩)"
+        },
+        {
+            "id": "eng2p-867",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "A Journey Through Art",
+            "level": "متوسط",
+            "text": "Complete with a word from the box: \"We went to the art ... to see the new paintings.\"",
+            "options": [
+                "gallery",
+                "materials",
+                "imagination",
+                "amazing"
+            ],
+            "answer": 0,
+            "explain": "من تدريب المفردات: بنروح الـgallery (صالة العرض) عشان نشوف اللوحات الجديدة. (ص٥٩)"
+        },
+        {
+            "id": "eng2p-868",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "Connectors",
+            "level": "متوسط",
+            "text": "Which connector is used to show a cause?",
+            "options": [
+                "although",
+                "because",
+                "so",
+                "but"
+            ],
+            "answer": 1,
+            "explain": "من صندوق Tip: السبب (Cause) بيتبني بكلمة because. (ص٦١)"
+        },
+        {
+            "id": "eng2p-869",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "Connectors",
+            "level": "متوسط",
+            "text": "In the sentence \"I worked hard, so I improved my skills\", the connector \"so\" introduces ...",
+            "options": [
+                "a contrast",
+                "a result",
+                "a cause",
+                "an example"
+            ],
+            "answer": 2,
+            "explain": "صندوق Tip بيقول إن so بتوضح النتيجة: اجتهدت فالنتيجة إن مهاراتي اتحسنت. (ص٦١)"
+        },
+        {
+            "id": "eng2p-870",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "Connectors",
+            "level": "متوسط",
+            "text": "Which connectors are used to show contrast?",
+            "options": [
+                "because and so",
+                "although and but",
+                "so and although",
+                "because and but"
+            ],
+            "answer": 3,
+            "explain": "من صندوق Tip: التناقض (Contrast) بيتبني بـ although / but. (ص٦١)"
+        },
+        {
+            "id": "eng2p-871",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "Connectors",
+            "level": "متوسط",
+            "text": "Which connector fits the gap? \"She got high marks ... the exam was difficult.\"",
+            "options": [
+                "although",
+                "so",
+                "because",
+                "or"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الدرس: She got high marks although the exam was difficult، الامتحان كان صعب ورغم كده جابت درجات عالية. (ص٦١)"
+        },
+        {
+            "id": "eng2p-872",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "Connectors",
+            "level": "متوسط",
+            "text": "Which connector fits the gap? \"Omar didn't study, ... he failed the test.\"",
+            "options": [
+                "or",
+                "so",
+                "although",
+                "but"
+            ],
+            "answer": 1,
+            "explain": "من تدريب الدرس: Omar didn't study, so he failed the test، النتيجة ظهرت بـ so. (ص٦١)"
+        },
+        {
+            "id": "eng2p-873",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "Connectors",
+            "level": "متوسط",
+            "text": "Join the two ideas with \"but\": \"They were nervous. They behaved quietly.\"",
+            "options": [
+                "But they were nervous they behaved quietly",
+                "They were nervous, but they behaved quietly",
+                "They were nervous, but they behaved quietly although",
+                "They were nervous but although quiet"
+            ],
+            "answer": 2,
+            "explain": "من تدريب الدرس: They were nervous, but they behaved quietly. (ص٦١)"
+        },
+        {
+            "id": "eng2p-874",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "Connectors",
+            "level": "متوسط",
+            "text": "Join the two ideas with \"so\": \"I was hungry. I made a sandwich.\"",
+            "options": [
+                "I was hungry so made a sandwich",
+                "I was hungry, so I made a sandwich",
+                "So I was hungry, I made a sandwich",
+                "I was hungry, so I making a sandwich"
+            ],
+            "answer": 3,
+            "explain": "من تدريب الدرس: I was hungry, so I made a sandwich. (ص٦١)"
+        },
+        {
+            "id": "eng2p-875",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "Connectors",
+            "level": "متوسط",
+            "text": "Join the two ideas with \"Although\": \"Basem felt sick. He went to school.\"",
+            "options": [
+                "Although Basem felt sick, he went to school",
+                "Basem felt sick although he went to school",
+                "Although Basem felt sick he went to school although",
+                "Basem although felt sick, he went to school"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الدرس: Although Basem felt sick, he went to school. (ص٦١)"
+        },
+        {
+            "id": "eng2p-876",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "Connectors",
+            "level": "متوسط",
+            "text": "Join the two ideas with \"because\": \"Rodayna stayed home. She was unwell.\"",
+            "options": [
+                "Rodayna stayed home, because of she was unwell",
+                "Rodayna stayed home because she was unwell",
+                "Rodayna stayed home because unwell she was",
+                "Because Rodayna stayed home, she was unwell"
+            ],
+            "answer": 1,
+            "explain": "من تدريب الدرس: Rodayna stayed home because she was unwell. (ص٦١)"
+        },
+        {
+            "id": "eng2p-877",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "Connectors",
+            "level": "متوسط",
+            "text": "In \"I didn't give up because I believed in myself\", the word \"because\" introduces ...",
+            "options": [
+                "a contrast with not giving up",
+                "the reason for not giving up",
+                "the result of not giving up",
+                "an example of not giving up"
+            ],
+            "answer": 2,
+            "explain": "because بتيجي قبل السبب، وهنا السبب إنه كان واثق في نفسه. (ص٦١)"
         }
     ]
 };
