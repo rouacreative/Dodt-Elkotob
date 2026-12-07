@@ -15384,6 +15384,374 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصفحة تحدد: تُستعمل بعد أفعال عدم المعرفة و« (se) demander » و« dire »، وتأتي في صيغة الإخبار بلا قلب للفاعل. (ص٨٤)"
+        },
+        {
+            "id": "fr2seval-1052",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
+            "topic": "تطابق الأزمنة",
+            "level": "متوسط",
+            "text": "« Elle m'a dit : « J'ai fini mon travail. » » Rapportez ses paroles :",
+            "options": [
+                "Elle m'a dit qu'elle avait fini son travail.",
+                "Elle m'a dit qu'elle a fini son travail.",
+                "Elle m'a dit qu'elle aurait fini son travail.",
+                "Elle m'a dit qu'elle finissait son travail."
+            ],
+            "answer": 0,
+            "explain": "في الكلام غير المباشر بعد فعل في الماضي: الماضي المركب يصبح plus-que-parfait (avait fini)، كما في جدول تطابق الأزمنة. (ص١٣)"
+        },
+        {
+            "id": "fr2seval-1053",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
+            "topic": "تطابق الأزمنة",
+            "level": "صعب",
+            "text": "« Il m'a annoncé : « Je partirai demain. » » Rapportez ses paroles :",
+            "options": [
+                "Il m'a annoncé qu'il partira le lendemain.",
+                "Il m'a annoncé qu'il partait le lendemain.",
+                "Il m'a annoncé qu'il était parti le lendemain.",
+                "Il m'a annoncé qu'il partirait le lendemain."
+            ],
+            "answer": 3,
+            "explain": "المستقبل يصبح شرطية حاضرة (partirait)، و« demain » يصبح « le lendemain » في الكلام غير المباشر. (ص١٣)"
+        },
+        {
+            "id": "fr2seval-1054",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
+            "topic": "تطابق الأزمنة",
+            "level": "متوسط",
+            "text": "Que devient l'imparfait du discours direct quand le verbe introducteur est au passé ?",
+            "options": [
+                "il devient plus-que-parfait",
+                "il devient futur simple",
+                "il reste à l'imparfait",
+                "il devient conditionnel présent"
+            ],
+            "answer": 2,
+            "explain": "جدول تطابق الأزمنة: imparfait يبقى imparfait، وprésent يصبح imparfait، وfutur يصبح conditionnel، وpassé composé يصبح plus-que-parfait. (ص١٣)"
+        },
+        {
+            "id": "fr2seval-1055",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
+            "topic": "تطابق الأزمنة",
+            "level": "متوسط",
+            "text": "« Elle m'a dit : « J'étais malade. » » Rapportez ses paroles :",
+            "options": [
+                "Elle m'a dit qu'elle est malade.",
+                "Elle m'a dit qu'elle était malade.",
+                "Elle m'a dit qu'elle avait été malade.",
+                "Elle m'a dit qu'elle serait malade."
+            ],
+            "answer": 1,
+            "explain": "الـ imparfait في الكلام المباشر يبقى imparfait في غير المباشر عندما يكون فعل القول في الماضي. (ص١٣)"
+        },
+        {
+            "id": "fr2seval-1056",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
+            "topic": "الزمن",
+            "level": "صعب",
+            "text": "Quelle phrase contient une erreur de temps ?",
+            "options": [
+                "Je partirai il y a trois jours.",
+                "Je suis parti il y a trois jours.",
+                "Je partirai dans trois jours.",
+                "Je travaille ici depuis trois ans."
+            ],
+            "answer": 0,
+            "explain": "« il y a » + مدة تدل على الماضي، فلا تصح مع المستقبل « je partirai »؛ الصواب « je suis parti il y a trois jours » أو « je partirai dans trois jours ». (ص١٢٠)"
+        },
+        {
+            "id": "fr2seval-1057",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
+            "topic": "الزمن",
+            "level": "متوسط",
+            "text": "Quelle expression est équivalente à « Il y a deux ans qu'il travaille ici » ?",
+            "options": [
+                "Il a travaillé ici il y a deux ans.",
+                "Il travaillera ici dans deux ans.",
+                "Il travaillait ici pendant deux ans.",
+                "Il travaille ici depuis deux ans."
+            ],
+            "answer": 3,
+            "explain": "« il y a … que » و« ça fait … que » و« depuis » تعبّر كلها عن استمرار يصل إلى لحظة الكلام، مع المضارع. (ص١٢٠)"
+        },
+        {
+            "id": "fr2seval-1058",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
+            "topic": "الزمن",
+            "level": "سهل",
+            "text": "Complétez : « Il est arrivé ___ une heure. »",
+            "options": [
+                "depuis",
+                "pendant",
+                "il y a",
+                "dans"
+            ],
+            "answer": 2,
+            "explain": "« il y a » + مدة تفيد أن الحدث وقع قبل مقدار من الزمن، وغالبًا مع الماضي المركب. (ص١٢٠)"
+        },
+        {
+            "id": "fr2seval-1059",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
+            "topic": "الزمن",
+            "level": "سهل",
+            "text": "Complétez : « Le train part ___ dix minutes. »",
+            "options": [
+                "pendant",
+                "dans",
+                "il y a",
+                "depuis"
+            ],
+            "answer": 1,
+            "explain": "« dans » + مدة تفيد موعدًا في المستقبل: « dans dix minutes » أي بعد عشر دقائق. (ص١٢٠)"
+        },
+        {
+            "id": "fr2seval-1060",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
+            "topic": "الزمن",
+            "level": "متوسط",
+            "text": "Complétez : « Elle a dormi ___ huit heures. »",
+            "options": [
+                "pendant",
+                "depuis",
+                "dans",
+                "il y a"
+            ],
+            "answer": 0,
+            "explain": "« pendant » تفيد مدة كاملة منتهية، وهنا مع الماضي المركب. (ص١٢٠)"
+        },
+        {
+            "id": "fr2seval-1061",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
+            "topic": "الزمن",
+            "level": "متوسط",
+            "text": "Que marque « dans » dans « Dans un an et demi, il obtiendra son diplôme » ?",
+            "options": [
+                "un moment situé avant le moment où l'on parle",
+                "une durée complète et terminée",
+                "une action qui continue depuis le passé",
+                "un moment situé après le moment où l'on parle"
+            ],
+            "answer": 3,
+            "explain": "« dans » تشير إلى المستقبل (postériorité)، و« il y a » إلى الماضي، و« pendant » إلى مدة منتهية. (ص١٢٠)"
+        },
+        {
+            "id": "fr2seval-1062",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
+            "topic": "الزمن",
+            "level": "متوسط",
+            "text": "Quelle préposition exprime une durée limitée et achevée ?",
+            "options": [
+                "dans",
+                "il y a",
+                "pendant",
+                "depuis"
+            ],
+            "answer": 2,
+            "explain": "« pendant » تحدد مدة منتهية، بينما « depuis » مدة مستمرة حتى الآن، و« dans » موعد مستقبلي. (ص١٢٠)"
+        },
+        {
+            "id": "fr2su1-996",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
+            "topic": "تطابق الأزمنة",
+            "level": "متوسط",
+            "text": "Choisissez la phrase correcte : « Il a dit : « Je suis prêt. » »",
+            "options": [
+                "Il a dit qu'il avait été prêt.",
+                "Il a dit qu'il était prêt.",
+                "Il a dit qu'il est prêt.",
+                "Il a dit qu'il serait prêt."
+            ],
+            "answer": 1,
+            "explain": "présent في الكلام المباشر ← imparfait بعد فعل قول في الماضي. (ص١٣)"
+        },
+        {
+            "id": "fr2su1-997",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
+            "topic": "تطابق الأزمنة",
+            "level": "متوسط",
+            "text": "« Elle a déclaré : « J'ai vu ce film. » » Rapportez ses paroles :",
+            "options": [
+                "Elle a déclaré qu'elle avait vu ce film.",
+                "Elle a déclaré qu'elle a vu ce film.",
+                "Elle a déclaré qu'elle voyait ce film.",
+                "Elle a déclaré qu'elle verrait ce film."
+            ],
+            "answer": 0,
+            "explain": "الماضي المركب بعد فعل قول في الماضي يصبح plus-que-parfait: « qu'elle avait vu ». (ص١٣)"
+        },
+        {
+            "id": "fr2su1-998",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
+            "topic": "تطابق الأزمنة",
+            "level": "متوسط",
+            "text": "Quand le verbe introducteur est au présent, que devient le temps de la complétive ?",
+            "options": [
+                "il passe toujours au conditionnel",
+                "il passe toujours à l'imparfait",
+                "il passe au subjonctif",
+                "il garde le temps du discours direct"
+            ],
+            "answer": 3,
+            "explain": "إذا كان فعل القول في المضارع لا يتغير الزمن: « Il dit qu'il cherche du travail ». (ص١٢)"
+        },
+        {
+            "id": "fr2su1-999",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
+            "topic": "تطابق الأزمنة",
+            "level": "متوسط",
+            "text": "Complétez : « Il a promis qu'il ___ le lendemain. » (venir)",
+            "options": [
+                "venait",
+                "était venu",
+                "viendrait",
+                "viendra"
+            ],
+            "answer": 2,
+            "explain": "المستقبل في الكلام المباشر يصبح شرطية حاضرة بعد فعل قول في الماضي: « il viendrait ». (ص١٣)"
+        },
+        {
+            "id": "fr2su1-1000",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
+            "topic": "تطابق الأزمنة",
+            "level": "صعب",
+            "text": "Complétez : « Elle m'a répondu qu'elle ___ son travail avant mon arrivée. » (finir)",
+            "options": [
+                "finirait",
+                "avait fini",
+                "a fini",
+                "finissait"
+            ],
+            "answer": 1,
+            "explain": "حدث سابق لحدث ماضٍ آخر يُصاغ بـ plus-que-parfait: « elle avait fini … avant mon arrivée ». (ص١٣)"
+        },
+        {
+            "id": "fr2su1-1001",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
+            "topic": "تطابق الأزمنة",
+            "level": "سهل",
+            "text": "« Ils disent qu'ils sont contents. » Mettez le verbe introducteur au passé :",
+            "options": [
+                "Ils ont dit qu'ils étaient contents.",
+                "Ils ont dit qu'ils sont contents.",
+                "Ils ont dit qu'ils seraient contents.",
+                "Ils ont dit qu'ils avaient été contents."
+            ],
+            "answer": 0,
+            "explain": "présent ← imparfait عندما ينتقل فعل القول إلى الماضي، ولا يتغير معنى الحال. (ص١٣)"
+        },
+        {
+            "id": "fr2su1-1002",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
+            "topic": "تطابق الأزمنة",
+            "level": "صعب",
+            "text": "Quel temps emploie-t-on dans la complétive quand l'action rapportée est antérieure à un verbe introducteur au passé composé ?",
+            "options": [
+                "le futur simple",
+                "le présent",
+                "le conditionnel présent",
+                "le plus-que-parfait"
+            ],
+            "answer": 3,
+            "explain": "الأسبقية بالنسبة لفعل قول ماضٍ تُعبَّر عنها بالـ plus-que-parfait، أما ما يأتي بعده فيأخذ الشرطية. (ص١٣)"
+        },
+        {
+            "id": "fr2su1-1003",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
+            "topic": "الزمن",
+            "level": "صعب",
+            "text": "Complétez : « Elle n'est plus femme au foyer ___ trois ans. »",
+            "options": [
+                "dans",
+                "il y a",
+                "depuis",
+                "pendant"
+            ],
+            "answer": 2,
+            "explain": "مع « ne … plus » و« depuis » يُستعمل المضارع عادةً: « elle n'est plus femme au foyer depuis trois ans ». (ص١٧)"
+        },
+        {
+            "id": "fr2su1-1004",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
+            "topic": "الزمن",
+            "level": "صعب",
+            "text": "Complétez : « Elle n'a pas changé de travail ___ trois ans. »",
+            "options": [
+                "pour",
+                "depuis",
+                "pendant",
+                "dans"
+            ],
+            "answer": 1,
+            "explain": "في الجملة المنفية مع « depuis » يُستعمل الماضي عادةً: « elle n'a pas changé … depuis trois ans ». (ص١٧)"
+        },
+        {
+            "id": "fr2su1-1005",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
+            "topic": "الزمن",
+            "level": "متوسط",
+            "text": "Quelle est la forme équivalente de « Il y a trois ans qu'elle travaille » avec « ça fait » ?",
+            "options": [
+                "Ça fait trois ans qu'elle travaille.",
+                "Ça fait trois ans qu'elle travaillait.",
+                "Ça fait trois ans qu'elle travaillera.",
+                "Ça fait trois ans qu'elle a travaillé."
+            ],
+            "answer": 0,
+            "explain": "« il y a … que » و« ça fait … que » صيغتان لنفس المعنى، ويبقى الفعل في المضارع لأن العمل مستمر. (ص١٧)"
+        },
+        {
+            "id": "fr2su1-1006",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
+            "topic": "الزمن",
+            "level": "متوسط",
+            "text": "Complétez : « Il y a trois ans qu'elle ___ dans cette usine. » (travailler)",
+            "options": [
+                "travaillait",
+                "travaillera",
+                "a travaillé",
+                "travaille"
+            ],
+            "answer": 3,
+            "explain": "« il y a … que » + مضارع للتعبير عن استمرار يصل إلى لحظة الكلام. (ص١٧)"
+        },
+        {
+            "id": "fr2su1-1007",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
+            "topic": "الزمن",
+            "level": "متوسط",
+            "text": "Complétez : « Elle ne ___ de parler. » (verbe à l'imparfait, pour marquer la continuité)",
+            "options": [
+                "cessera",
+                "cesserait",
+                "cessait",
+                "cesse"
+            ],
+            "answer": 2,
+            "explain": "للتعبير عن استمرار أو تكرار في الماضي نستعمل « ne pas arrêter de » أو « ne cesser de » في الـ imparfait: « elle ne cessait de parler ». (ص١٧)"
         }
     ]
 };
