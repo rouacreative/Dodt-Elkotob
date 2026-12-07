@@ -4872,6 +4872,422 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المثال في نصيحة المحادثة: I believe we should always check our privacy settings. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-758",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "In the Role-Play, Student A says that he does not worry much about ...",
+            "options": [
+                "his digital footprint",
+                "his school marks",
+                "his password",
+                "his phone"
+            ],
+            "answer": 0,
+            "explain": "الطالب A بيقول إنه ما بيقلقش كتير من الـdigital footprint بتاعه، وكل همه إنه يستمتع أونلاين. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-759",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "What does Student B think about having fun online?",
+            "options": [
+                "Data online can never be traced",
+                "We can have fun, but we should all take care because our data can be traced",
+                "Having fun online is dangerous, so we should stop",
+                "Only children need to take care"
+            ],
+            "answer": 1,
+            "explain": "الطالب B بيوافق إننا نستمتع، بس بيضيف إن لازم كلنا ناخد بالنا لأن بياناتنا ممكن تتعقّب وتُستخدم. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-760",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Student A says he only uses a few simple passwords. What does Student B advise him to do?",
+            "options": [
+                "Use the same password for years",
+                "Make them strong and always check his privacy settings",
+                "Write them on a piece of paper",
+                "Share them with a friend"
+            ],
+            "answer": 2,
+            "explain": "الطالب B بينصحه إنه يخلي الباسوردات قوية ويراجع الـprivacy settings على طول. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-761",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "In the Target Vocabulary dialogue, Rody says people can see his social media ... and what he posts.",
+            "options": [
+                "password",
+                "account",
+                "privacy",
+                "trace"
+            ],
+            "answer": 3,
+            "explain": "رودي بيقول إن اللي بيبان عنه أونلاين هو الـaccount بتاعه على السوشيال ميديا واللي بينشره. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-762",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Rody says: \"That sounds a bit ... , sir.\"",
+            "options": [
+                "scary",
+                "secure",
+                "trusted",
+                "forever"
+            ],
+            "answer": 0,
+            "explain": "رودي رد على الأستاذ بأن الموضوع بيخوّف شوية: That sounds a bit scary. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-763",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Rody asks Mr. Aziz: \"You mean like trying to ... into my account?\"",
+            "options": [
+                "collect",
+                "hack",
+                "trace",
+                "share"
+            ],
+            "answer": 1,
+            "explain": "رودي بيسأل إذا كان المقصود إن حد يحاول يعمل hack على حسابه. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-764",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Mr. Aziz says: \"... to use strong, special passwords and not share them with anyone.\"",
+            "options": [
+                "It is scary",
+                "It is important",
+                "I believe",
+                "It is easy"
+            ],
+            "answer": 2,
+            "explain": "الأستاذ بيقول إنه مهم جدًا نستخدم باسوردات قوية ومميزة وما نشاركهاش مع حد. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-765",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Rody usually uses his name and birth year as his ...",
+            "options": [
+                "account",
+                "password",
+                "setting",
+                "footprint"
+            ],
+            "answer": 3,
+            "explain": "رودي بيقول إنه بيستخدم اسمه وسنة ميلاده كباسورد، والأستاذ رد إن ده سهل التخمين. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-766",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Mr. Aziz tells Rody to try something more complex to keep his account ...",
+            "options": [
+                "secure",
+                "scary",
+                "public",
+                "simple"
+            ],
+            "answer": 0,
+            "explain": "الأستاذ بيقول له يختار حاجة أصعب شوية عشان يخلي حسابه secure. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-767",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Mr. Aziz also says: \"Always check your account's ... settings.\"",
+            "options": [
+                "writing",
+                "privacy",
+                "password",
+                "updates"
+            ],
+            "answer": 1,
+            "explain": "الأستاذ بينصح رودي إنه يراجع الـprivacy settings بتاعة حسابه. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-768",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Rody ends the dialogue with: \"..., we should think twice before posting or clicking anything online.\"",
+            "options": [
+                "It is scary",
+                "I believe",
+                "It is important",
+                "I collect"
+            ],
+            "answer": 2,
+            "explain": "رودي ختم الحوار بـ I believe we should think twice before posting or clicking anything online. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-769",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "According to Mr. Aziz, your online identity can shape ...",
+            "options": [
+                "how fast your phone works",
+                "how others see you",
+                "how many passwords you have",
+                "how long you sleep"
+            ],
+            "answer": 3,
+            "explain": "الأستاذ بيقول إن هويتك الأونلاين بتأثر في نظرة الناس ليك، وممكن تسيب أثر دائم. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-770",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "In the Target Vocabulary box, the word \"trace\" is used to talk about data that can be ...",
+            "options": [
+                "found and followed by others",
+                "deleted for ever",
+                "hidden from everyone",
+                "written on paper"
+            ],
+            "answer": 0,
+            "explain": "في الحوار البيانات بتتعقّب وتُستخدم: Our data can be traced and used by others. (ص٣٦)"
+        },
+        {
+            "id": "eng2p-771",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "What is the main writing task in \"Digital Detectives\"?",
+            "options": [
+                "To describe your school",
+                "To write 5-7 tips to protect your online privacy",
+                "To write a story about a detective",
+                "To send an email to a friend"
+            ],
+            "answer": 1,
+            "explain": "الـYour Task بيطلب إنك تكتب من ٥ لـ٧ نصائح لحماية الخصوصية أونلاين. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-772",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "The sentence \"Passwords should be changed often\" is an example of ...",
+            "options": [
+                "the imperative",
+                "the modal passive",
+                "the present continuous",
+                "the comparative"
+            ],
+            "answer": 2,
+            "explain": "من صندوق Target Language: Passwords should be changed often، ودي صيغة modal passive. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-773",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "In \"My homework is done every evening by using the computer\", the verb form is ...",
+            "options": [
+                "is + verb-ing",
+                "is + past participle",
+                "should + be + past participle",
+                "has + past participle"
+            ],
+            "answer": 3,
+            "explain": "الجملة مبنية للمجهول في المضارع البسيط: is + p.p. (done). (ص٣٧)"
+        },
+        {
+            "id": "eng2p-774",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "What does the sentence \"Passwords should be changed often\" tell us to do?",
+            "options": [
+                "To change our passwords regularly",
+                "To keep the same password",
+                "To share our passwords",
+                "To write our passwords down"
+            ],
+            "answer": 0,
+            "explain": "الجملة بتنصح بتغيير الباسوردات بشكل متكرر للحماية. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-775",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "The first writing tip in the lesson is ...",
+            "options": [
+                "use as many words as you can",
+                "know your purpose of writing",
+                "use long sentences",
+                "write without a plan"
+            ],
+            "answer": 1,
+            "explain": "أول نصيحة في Writing Tips هي إنك تعرف هدفك من الكتابة. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-776",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "According to the writing tips, before you write you should ...",
+            "options": [
+                "ask a friend to write",
+                "plan",
+                "delete your first idea",
+                "read a story"
+            ],
+            "answer": 2,
+            "explain": "النصيحة التانية: خطط قبل ما تكتب. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-777",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "The writing tips say your tips should be ...",
+            "options": [
+                "long and detailed",
+                "simple and clear",
+                "difficult to read",
+                "full of new words"
+            ],
+            "answer": 3,
+            "explain": "من النصائح: خلي نصائحك بسيطة وواضحة. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-778",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "Which writing tip helps the reader understand your ideas better?",
+            "options": [
+                "Give examples",
+                "Write very fast",
+                "Use no punctuation",
+                "Skip the planning step"
+            ],
+            "answer": 0,
+            "explain": "النصيحة الرابعة في الدرس: اضرب أمثلة. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-779",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "What should you check at the end of your writing, according to the tips?",
+            "options": [
+                "The number of pages",
+                "Your grammar and spelling",
+                "Your handwriting size",
+                "The colour of the paper"
+            ],
+            "answer": 1,
+            "explain": "آخر نصيحة: راجع القواعد والإملاء. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-780",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "In the dangers and tips table, the example given for \"Sharing personal information\" is ...",
+            "options": [
+                "\"Post your photos every day\"",
+                "\"Full name, address or school shouldn't be shared online\"",
+                "\"Use the same password everywhere\"",
+                "\"Tell everyone your password\""
+            ],
+            "answer": 2,
+            "explain": "الجدول بيحط مثال: الاسم الكامل والعنوان والمدرسة ما لازمش تتشارك أونلاين. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-781",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "How many of the target vocabulary words should you try to use in your writing?",
+            "options": [
+                "At least 20",
+                "At least 6",
+                "Only one",
+                "None of them"
+            ],
+            "answer": 3,
+            "explain": "تعليمات صندوق Target Vocabulary: حاول تستخدم ٦ كلمات على الأقل. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-782",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "The table in the writing lesson has two columns. They are ...",
+            "options": [
+                "Dangers and Tips to stay safe",
+                "Words and Meanings",
+                "Active and Passive",
+                "Before and After"
+            ],
+            "answer": 0,
+            "explain": "الجدول في درس الكتابة فيه عمودين: Dangers و Tips to stay safe. (ص٣٧)"
+        },
+        {
+            "id": "eng2p-783",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "Digital Detectives",
+            "level": "متوسط",
+            "text": "After writing the tips, the second part of your task is to ...",
+            "options": [
+                "read your tips to your family only",
+                "present one tip from the list to the class and identify the best tip",
+                "translate the tips into Arabic",
+                "copy the list from a website"
+            ],
+            "answer": 1,
+            "explain": "الجزء التاني من الـYour Task: تقدّم نصيحة للفصل وتحدد أفضل نصيحة. (ص٣٧)"
         }
     ]
 };
