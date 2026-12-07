@@ -1028,3 +1028,36 @@
     .bk-sheet { box-shadow: none; border-radius: 0; max-width: none; padding: 0; }
     @page { margin: 16mm; }
 }
+
+/* أرقام الأسئلة في الملزمة (markers المتصفح بتتشال في الريسِت العام) */
+.bk-questions {
+    list-style: none;
+    counter-reset: bk-q;
+}
+
+.bk-question {
+    counter-increment: bk-q;
+    position: relative;
+    padding-inline-start: 34px;
+}
+
+.bk-question::before {
+    content: counter(bk-q) ".";
+    position: absolute;
+    inset-inline-start: 0;
+    top: 0;
+    font-weight: 800;
+    color: #14263c;
+    min-width: 26px;
+}
+
+/* أزرار صف الملزمة بحجمها الطبيعي */
+.tsh-booklet-actions .tsh-btn {
+    flex: 0 0 auto;
+}
+
+@media print {
+    .bk-question::before {
+        color: #000;
+    }
+}
