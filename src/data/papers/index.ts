@@ -109,6 +109,16 @@ import { paper as p104 } from './sec-2-german-2-spec-1';
 import { paper as p105 } from './sec-3-statistics-spec-1';
 import { paper as p106 } from './sec-3-physics-spec-1';
 import { paper as p107 } from './sec-2-french-2-spec-1';
+import { paper as p108 } from './sec-2-applied-math-spec-1';
+import { paper as p109 } from './sec-2-arabic-spec-1';
+import { paper as p110 } from './sec-2-christian-education-spec-1';
+import { paper as p111 } from './sec-2-citizenship-spec-1';
+import { paper as p112 } from './sec-2-geography-spec-1';
+import { paper as p113 } from './sec-2-history-spec-1';
+import { paper as p114 } from './sec-2-islamic-education-spec-1';
+import { paper as p115 } from './sec-2-physics-spec-1';
+import { paper as p116 } from './sec-2-psychology-spec-1';
+import { paper as p117 } from './sec-2-pure-math-spec-1';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -219,6 +229,16 @@ const RAW: ModelPaper[] = [
     p105,
     p106,
     p107,
+    p108,
+    p109,
+    p110,
+    p111,
+    p112,
+    p113,
+    p114,
+    p115,
+    p116,
+    p117,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {

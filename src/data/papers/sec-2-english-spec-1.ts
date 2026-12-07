@@ -37,24 +37,14 @@ export const paper: ModelPaper = {
     "questions": [
         {
             "n": 1,
-            "text": "Choose the TWO correct answers out of the FIVE options given. Choose the two words closest in meaning to \"gateway\":",
+            "text": "Choose the TWO correct answers out of the FIVE options given. Choose the two words closest in meaning to \"gateway\": a) entrance  b) barrier  c) access  d) obstacle  e) refusal",
             "image": null,
-            "options": [
-                "entrance",
-                "barrier",
-                "access",
-                "obstacle",
-                "refusal"
-            ],
+            "options": [],
             "answer": null,
-            "answers": [
-                0,
-                2
-            ],
             "why": "Vocabulary 'gateway' = 'a point of entry or access to something larger', book p.9 (Match the words to their meanings).",
             "passage": null,
             "passageId": null,
-            "scored": true,
+            "scored": false,
             "type": "mrq",
             "level": null,
             "modelAnswer": "a and c (entrance, access).",
@@ -63,24 +53,14 @@ export const paper: ModelPaper = {
         },
         {
             "n": 2,
-            "text": "Choose the TWO correct answers out of the FIVE options given. Choose the two words opposite in meaning to \"reliable\":",
+            "text": "Choose the TWO correct answers out of the FIVE options given. Choose the two words opposite in meaning to \"reliable\": a) trustworthy  b) unreliable  c) dependable  d) doubtful  e) accurate",
             "image": null,
-            "options": [
-                "trustworthy",
-                "unreliable",
-                "dependable",
-                "doubtful",
-                "accurate"
-            ],
+            "options": [],
             "answer": null,
-            "answers": [
-                1,
-                3
-            ],
             "why": "Vocabulary 'reliable sources' / unreliable, Unit 5, book p.62; the pair reliable / unreliable is the unit's key contrast.",
             "passage": null,
             "passageId": null,
-            "scored": true,
+            "scored": false,
             "type": "mrq",
             "level": null,
             "modelAnswer": "b and d (unreliable, doubtful).",
