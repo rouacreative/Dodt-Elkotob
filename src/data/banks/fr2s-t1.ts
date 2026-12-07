@@ -14936,6 +14936,454 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "قاموس ص٣٩: « Entretenir: garder en bon état »، ومنه « Entretenir l'île » في شهادة ماري. (ص٣٩)"
+        },
+        {
+            "id": "fr2sgram-1033",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Complétez : « Tu as parlé à tes parents ? — Oui, je ___ ai parlé. »",
+            "options": [
+                "leur",
+                "leurs",
+                "les",
+                "eux"
+            ],
+            "answer": 0,
+            "explain": "المفعول غير المباشر للجمع الغائب هو « leur » بلا s، ويوضع قبل الفعل المساعد: « je leur ai parlé ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1034",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Remplacez le complément par un pronom : « Il va à la piscine tous les mardis. »",
+            "options": [
+                "Il en va tous les mardis.",
+                "Il la va tous les mardis.",
+                "Il lui va tous les mardis.",
+                "Il y va tous les mardis."
+            ],
+            "answer": 3,
+            "explain": "« y » يعوّض مكانًا يُذهب إليه: « Il y va ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1035",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Remplacez le complément par un pronom : « Elle revient de Paris demain. »",
+            "options": [
+                "Elle le revient demain.",
+                "Elle lui revient demain.",
+                "Elle en revient demain.",
+                "Elle y revient demain."
+            ],
+            "answer": 2,
+            "explain": "« en » يعوّض اسم شيء مسبوقًا بـ de، ومنه المكان الذي نعود منه: « Elle en revient ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1036",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Quel pronom remplace « à Julien » dans « J'ai écrit à Julien » ?",
+            "options": [
+                "en",
+                "lui",
+                "le",
+                "y"
+            ],
+            "answer": 1,
+            "explain": "الاسم الشخصي المسبوق بـ à يُعوَّض بـ lui (أو leur في الجمع) ويوضع قبل الفعل: « Je lui ai écrit ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1037",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
+            "topic": "الضمائر",
+            "level": "سهل",
+            "text": "Complétez : « Ces photos, je ___ regarde souvent. »",
+            "options": [
+                "les",
+                "leur",
+                "lui",
+                "l'"
+            ],
+            "answer": 0,
+            "explain": "« photos » جمع مؤنث مفعول مباشر ← « les »، ويوضع قبل الفعل: « je les regarde ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1038",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
+            "topic": "الضمائر",
+            "level": "صعب",
+            "text": "Transformez avec deux pronoms : « Vous avez montré les photos à Marie ? — Oui, je … »",
+            "options": [
+                "lui les ai montrées",
+                "les lui ai montré",
+                "lui les ai montré",
+                "les lui ai montrées"
+            ],
+            "answer": 3,
+            "explain": "في الغائب يُقدَّم المفعول المباشر على غير المباشر: « je les lui ai montrées »، واسم المفعول يطابق المفعول المباشر المتقدم « les photos » فيأخذ -es. (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1039",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
+            "topic": "المفردات",
+            "level": "صعب",
+            "text": "Comment remplace-t-on « quelques fruits » dans « Nous avons mangé quelques fruits » ?",
+            "options": [
+                "Nous les avons mangés quelques.",
+                "Nous avons mangé quelques d'eux.",
+                "Nous en avons mangé quelques-uns.",
+                "Nous en avons mangé quelques."
+            ],
+            "answer": 2,
+            "explain": "ضمير الكمية يُصاغ من en مع الصيغة الضميرية للصفة: « quelques » تصبح « quelques-uns ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1040",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
+            "topic": "المفردات",
+            "level": "صعب",
+            "text": "Quelle phrase correspond à « Nous en avons mangé un peu » ?",
+            "options": [
+                "Nous avons mangé tous les fruits.",
+                "Nous avons mangé un peu de pain.",
+                "Nous avons mangé quelques fruits.",
+                "Nous avons mangé beaucoup de fruits."
+            ],
+            "answer": 1,
+            "explain": "ضمير الكمية « en + un peu » يعود على اسم غير معدود مسبوق بـ un peu de، كما في: « Nous avons mangé un peu de pain / Nous en avons mangé un peu ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1041",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "Complétez : « Nous faisons ___ sport tous les matins. »",
+            "options": [
+                "du",
+                "de la",
+                "de l'",
+                "des"
+            ],
+            "answer": 0,
+            "explain": "« sport » اسم مذكر غير معدود ← أداة التجزئة « du ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1042",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "Complétez : « Il boit ___ eau après le match. »",
+            "options": [
+                "du",
+                "de la",
+                "des",
+                "de l'"
+            ],
+            "answer": 3,
+            "explain": "أداة التجزئة أمام اسم مذكر يبدأ بحرف متحرك تصبح « de l' »، وأمام المؤنث « de la ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1043",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "Complétez : « Elle mange ___ soupe le soir. »",
+            "options": [
+                "de l'",
+                "des",
+                "de la",
+                "du"
+            ],
+            "answer": 2,
+            "explain": "« soupe » اسم مؤنث غير معدود ← « de la ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1044",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "Quelle phrase est correcte ?",
+            "options": [
+                "Vous devriez faire un peu de sports différents.",
+                "Vous devriez faire un peu de sport.",
+                "Vous devriez faire un peu d'exercices.",
+                "Vous devriez faire un peu des exercices."
+            ],
+            "answer": 1,
+            "explain": "« un peu de » لا يُستعمل إلا مع الأسماء غير المعدودة مثل « sport »، أما المعدودة فمعها « quelques »: « quelques exercices ». (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1045",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "Complétez : « Vous avez mangé du pain ? — Oui, nous ___ avons mangé. »",
+            "options": [
+                "en",
+                "le",
+                "y",
+                "les"
+            ],
+            "answer": 0,
+            "explain": "الاسم المسبوق بأداة تجزئة (du pain) يُعوَّض بـ en، أما « le » فللاسم المعرف بأداة التعريف. (ص٨٢)"
+        },
+        {
+            "id": "fr2sgram-1046",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Remplacez « ta voiture » : « Ma voiture est en panne. Et ___ ? »",
+            "options": [
+                "la tient",
+                "le tien",
+                "la votre",
+                "la tienne"
+            ],
+            "answer": 3,
+            "explain": "ضمير الملكية للشخص الثاني المفرد مع اسم مؤنث هو « la tienne »، ويتكون من أداة التعريف + صيغة الملكية. (ص٨٣)"
+        },
+        {
+            "id": "fr2sgram-1047",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Comment dit-on « les affaires d'eux » avec un pronom possessif ?",
+            "options": [
+                "les nôtres",
+                "les leur",
+                "les leurs",
+                "les siens"
+            ],
+            "answer": 2,
+            "explain": "ضمير الغائب الجمع: « le leur / la leur / les leurs »، ولا تُحذف الـ s في الجمع. (ص٨٣)"
+        },
+        {
+            "id": "fr2sgram-1048",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
+            "topic": "الضمائر",
+            "level": "سهل",
+            "text": "Quel pronom démonstratif désigne un objet lointain au masculin singulier ?",
+            "options": [
+                "ceux-là",
+                "celui-là",
+                "celui-ci",
+                "celle-là"
+            ],
+            "answer": 1,
+            "explain": "الإشارية: celui-ci للقريب، celui-là للبعيد، masculine مفرد. (ص٨٣)"
+        },
+        {
+            "id": "fr2sgram-1049",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Complétez : « Vous aimez la robe de Marie ? Vous aimez ___ de Marie ? »",
+            "options": [
+                "celle",
+                "celui",
+                "ceux",
+                "celles"
+            ],
+            "answer": 0,
+            "explain": "« celle de » تعوّض اسمًا مؤنثًا مفردًا مقترنًا بمضاف إليه، والضمير يطابق الاسم المُعوَّض في الجنس والعدد. (ص٨٣)"
+        },
+        {
+            "id": "fr2sgram-1050",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Complétez : « ___ j'aime, ce sont les films d'aventure. »",
+            "options": [
+                "Ce qui",
+                "Ce dont",
+                "Ce où",
+                "Ce que"
+            ],
+            "answer": 3,
+            "explain": "الصيغة المحايدة « ce que » تعوّض مفعولًا مباشرًا: « Ce que j'aime… »، و« ce qui » للفاعل. (ص٨٣)"
+        },
+        {
+            "id": "fr2sgram-1051",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
+            "topic": "الضمائر",
+            "level": "صعب",
+            "text": "De quoi se marque le pronom possessif ?",
+            "options": [
+                "du temps du verbe seulement",
+                "du nombre du possesseur seulement",
+                "du genre et du nombre de l'objet possédé, et de la personne du possesseur",
+                "du genre du possesseur seulement"
+            ],
+            "answer": 2,
+            "explain": "الصفحة توضح أن ضمير الملكية يحمل علامة جنس الشيء المُملوك وعدده، وعلامة شخص المالك: « la mienne » مقابل « le mien ». (ص٨٣)"
+        },
+        {
+            "id": "fr2sgram-1052",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
+            "topic": "الضمائر",
+            "level": "سهل",
+            "text": "Complétez : « C'est la personne ___ a téléphoné. »",
+            "options": [
+                "où",
+                "qui",
+                "que",
+                "dont"
+            ],
+            "answer": 1,
+            "explain": "« qui » يعوّض فاعل الجملة الموصولة: « la personne qui a téléphoné ». (ص٨٣)"
+        },
+        {
+            "id": "fr2sgram-1053",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Le médecin a dit : « Ce ne sera pas difficile à soigner. » Rapportez ses paroles au passé :",
+            "options": [
+                "Le médecin a dit que ce ne serait pas difficile à soigner.",
+                "Le médecin a dit que ce ne sera pas difficile à soigner.",
+                "Le médecin a dit que ce n'était pas difficile à soigner.",
+                "Le médecin a dit qu'il ne serait pas difficile à soigner."
+            ],
+            "answer": 0,
+            "explain": "جدول تطابق الأزمنة: مستقبل في الكلام المباشر ← شرطية حاضرة في الكلام غير المباشر بعد فعل في الماضي. (ص٨٤)"
+        },
+        {
+            "id": "fr2sgram-1054",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Complétez : « Il vaudrait mieux que vous ___ de travailler. »",
+            "options": [
+                "arrêtez",
+                "arrêterez",
+                "arrêteriez",
+                "arrêtiez"
+            ],
+            "answer": 3,
+            "explain": "بعد « il vaudrait mieux que » يلزم الـ subjonctif، وللأفعال المنتهية بـ -er تأخذ صيغة المخاطب الجمع -iez: « que vous arrêtiez ». (ص٨٤)"
+        },
+        {
+            "id": "fr2sgram-1055",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Il vaut mieux ___ quand on est fatigué. »",
+            "options": [
+                "ne conduisez pas",
+                "que l'on ne conduit pas",
+                "ne pas conduire",
+                "que vous ne conduisez pas"
+            ],
+            "answer": 2,
+            "explain": "مع الأفعال غير الشخصية (il vaut mieux) وبدون ذكر الفاعل يُستعمل المصدر: « Il vaut mieux ne pas conduire ». (ص٨٤)"
+        },
+        {
+            "id": "fr2sgram-1056",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Complétez : « Je voudrais savoir ___ vous demandez. »",
+            "options": [
+                "que",
+                "qui",
+                "qu'est-ce que",
+                "est-ce que qui"
+            ],
+            "answer": 1,
+            "explain": "في الاستفهام غير المباشر يبقى « qui » ولا قلب للفاعل: « qui vous demandez » بدل « Qui demandez-vous ? ». (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1057",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Je me demande ___ se passe. »",
+            "options": [
+                "ce qui",
+                "ce que",
+                "qu'est-ce qui",
+                "qui"
+            ],
+            "answer": 0,
+            "explain": "« Qu'est-ce qui se passe ? » تصبح في غير المباشر « ce qui se passe »، لأن « ce qui » تعوّض الفاعل. (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1058",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Je ne sais pas ___ ça coûte. »",
+            "options": [
+                "combien est-ce que",
+                "est-ce que combien",
+                "que combien",
+                "combien"
+            ],
+            "answer": 3,
+            "explain": "« Combien est-ce que ça coûte ? » تصبح « combien ça coûte » بعد حذف « est-ce que » في غير المباشر. (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1059",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Quelle est la forme indirecte correcte de « Où allez-vous ? »",
+            "options": [
+                "Je voudrais savoir où est-ce que vous allez.",
+                "Je voudrais savoir où que vous allez.",
+                "Je voudrais savoir où vous allez.",
+                "Je voudrais savoir où allez-vous."
+            ],
+            "answer": 2,
+            "explain": "في الاستفهام غير المباشر تبقى « où » في الصدارة، ويختفي قلب الفاعل و« est-ce que »: « où vous allez ». (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1060",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Après quels verbes emploie-t-on l'interrogation indirecte ?",
+            "options": [
+                "après les verbes exprimant un sentiment seulement",
+                "après « ne pas savoir », « (se) demander » et « dire »",
+                "après tous les verbes d'action",
+                "après les verbes impersonnels seulement"
+            ],
+            "answer": 1,
+            "explain": "الصفحة تحدد: تُستعمل بعد أفعال عدم المعرفة و« (se) demander » و« dire »، وتأتي في صيغة الإخبار بلا قلب للفاعل. (ص٨٤)"
         }
     ]
 };
