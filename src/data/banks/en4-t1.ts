@@ -1,4269 +1,4477 @@
 import type { Bank } from '../types';
 
 export const bank: Bank = {
-    id: "en4-t1",
-    stage: "المرحلة الابتدائية",
-    grade: "الصف الرابع الابتدائي",
-    subject: "اللغة الإنجليزية",
-    term: "الترم الأول",
-    unit: "Unit 1: The Five Senses + Unit 2: My Community + Unit 3: Animals in Our World + Unit 4: Egypt, My Homeland + Unit 5: A Day at Work + Unit 6: The Hundred Dresses",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الرابع الابتدائي) — الترم الأول. الصفحات: PDF ٨–٣٨ (الوحدتان الأولى والثانية)، الكتاب صور بدون طبقة نص، قرأته بالتعرف الضوئي وراجعته + PDF ٣٩–٧٨ (الوحدتان الثالثة والرابعة)، الكتاب صور بدون طبقة نص، قرأته بالتعرف الضوئي وراجعته + PDF ٧٩–١١٣ (الوحدتان الخامسة والسادسة)، الكتاب صور بدون طبقة نص، قرأته بالتعرف الضوئي وراجعته. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص٣٢ تدريب النطق: يعتمد على صوت مسموع | أسئلة الكتابة والتحدث: مفتوحة | أسئلة الاستماع المعتمدة على الصوت: لا يمكن اختبارها نصاً | أسئلة الكتابة والتحدث: مفتوحة | أسئلة الاستماع المعتمدة على الصوت: لا يمكن اختبارها نصاً | أسئلة الكتابة والتحدث والكلمات المتقاطعة: مفتوحة",
-    questions: [
+    "id": "en4-t1",
+    "stage": "المرحلة الابتدائية",
+    "grade": "الصف الرابع الابتدائي",
+    "subject": "اللغة الإنجليزية",
+    "term": "الترم الأول",
+    "unit": "Unit 1: The Five Senses + Unit 2: My Community + Unit 3: Animals in Our World + Unit 4: Egypt, My Homeland + Unit 5: A Day at Work + Unit 6: The Hundred Dresses",
+    "note": "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الرابع الابتدائي) — الترم الأول. الصفحات: PDF ٨–٣٨ (الوحدتان الأولى والثانية)، الكتاب صور بدون طبقة نص، قرأته بالتعرف الضوئي وراجعته + PDF ٣٩–٧٨ (الوحدتان الثالثة والرابعة)، الكتاب صور بدون طبقة نص، قرأته بالتعرف الضوئي وراجعته + PDF ٧٩–١١٣ (الوحدتان الخامسة والسادسة)، الكتاب صور بدون طبقة نص، قرأته بالتعرف الضوئي وراجعته. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: ص٣٢ تدريب النطق: يعتمد على صوت مسموع | أسئلة الكتابة والتحدث: مفتوحة | أسئلة الاستماع المعتمدة على الصوت: لا يمكن اختبارها نصاً | أسئلة الكتابة والتحدث: مفتوحة | أسئلة الاستماع المعتمدة على الصوت: لا يمكن اختبارها نصاً | أسئلة الكتابة والتحدث والكلمات المتقاطعة: مفتوحة",
+    "questions": [
         {
-            id: "en4-1",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Let's Talk About Our Senses",
-            topic: "senses and safety",
-            level: "سهل",
-            text: "Ms. Mona says our senses help us stay safe. If we smell smoke, we know there is a ___.",
-            options: [
+            "id": "en4-1",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "senses and safety",
+            "level": "سهل",
+            "text": "Ms. Mona says our senses help us stay safe. If we smell smoke, we know there is a ___.",
+            "options": [
                 "fire",
                 "flower",
                 "butterfly",
                 "bird"
             ],
-            answer: 0,
-            explain: "المس منى قالت إن حاسة الشم تنبهنا لما نشم دخان، فنعرف إن فيه حريق (fire)."
+            "answer": 0,
+            "explain": "المس منى قالت إن حاسة الشم تنبهنا لما نشم دخان، فنعرف إن فيه حريق (fire)."
         },
         {
-            id: "en4-2",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Let's Talk About Our Senses",
-            topic: "the five senses",
-            level: "سهل",
-            text: "Which sense do we use to see colorful butterflies?",
-            options: [
+            "id": "en4-2",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "the five senses",
+            "level": "سهل",
+            "text": "Which sense do we use to see colorful butterflies?",
+            "options": [
                 "taste",
                 "smell",
                 "hearing",
                 "sight"
             ],
-            answer: 3,
-            explain: "بنشوف الفراشات بحاسة البصر (sight)."
+            "answer": 3,
+            "explain": "بنشوف الفراشات بحاسة البصر (sight)."
         },
         {
-            id: "en4-3",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Healthy Habits",
-            topic: "My Healthy Day",
-            level: "سهل",
-            text: "What time does Sarah wake up?",
-            options: [
+            "id": "en4-3",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "My Healthy Day",
+            "level": "سهل",
+            "text": "What time does Sarah wake up?",
+            "options": [
                 "At eight thirty in the evening",
                 "At nine in the morning",
                 "At six o'clock in the morning",
                 "At noon"
             ],
-            answer: 2,
-            explain: "النص بيقول إن سارة بتصحى بدري الساعة ٦ الصبح."
+            "answer": 2,
+            "explain": "النص بيقول إن سارة بتصحى بدري الساعة ٦ الصبح."
         },
         {
-            id: "en4-4",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Healthy Habits",
-            topic: "My Healthy Day",
-            level: "سهل",
-            text: "What does Sarah drink for breakfast?",
-            options: [
+            "id": "en4-4",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "My Healthy Day",
+            "level": "سهل",
+            "text": "What does Sarah drink for breakfast?",
+            "options": [
                 "Tea",
                 "Orange juice",
                 "Coffee",
                 "Milk"
             ],
-            answer: 1,
-            explain: "في الفطار سارة بتشرب عصير برتقال وبتاكل بيض وعيش بني."
+            "answer": 1,
+            "explain": "في الفطار سارة بتشرب عصير برتقال وبتاكل بيض وعيش بني."
         },
         {
-            id: "en4-5",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Healthy Habits",
-            topic: "My Healthy Day",
-            level: "متوسط",
-            text: "How long does Sarah sleep every night?",
-            options: [
+            "id": "en4-5",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "My Healthy Day",
+            "level": "متوسط",
+            "text": "How long does Sarah sleep every night?",
+            "options": [
                 "Nine hours",
                 "Five hours",
                 "Twelve hours",
                 "Six hours"
             ],
-            answer: 0,
-            explain: "النص بيقول إنها بتنام ٩ ساعات كل ليلة وده بيخلي جسمها وعقلها بصحة."
+            "answer": 0,
+            "explain": "النص بيقول إنها بتنام ٩ ساعات كل ليلة وده بيخلي جسمها وعقلها بصحة."
         },
         {
-            id: "en4-6",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Language in Use: Present Simple (Affirmative)",
-            topic: "Present Simple with he/she",
-            level: "سهل",
-            text: "Choose the correct sentence.",
-            options: [
+            "id": "en4-6",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Present Simple with he/she",
+            "level": "سهل",
+            "text": "Choose the correct sentence.",
+            "options": [
                 "He playing football every day.",
                 "He play football every day.",
                 "He are playing football every day.",
                 "He plays football every day."
             ],
-            answer: 3,
-            explain: "مع he نضيف s للفعل في المضارع البسيط، يعني plays."
+            "answer": 3,
+            "explain": "مع he نضيف s للفعل في المضارع البسيط، يعني plays."
         },
         {
-            id: "en4-7",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Language in Use: Present Simple (Affirmative)",
-            topic: "Present Simple with he/she",
-            level: "متوسط",
-            text: "She ___ her backpack every day. (carry)",
-            options: [
+            "id": "en4-7",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Present Simple with he/she",
+            "level": "متوسط",
+            "text": "She ___ her backpack every day. (carry)",
+            "options": [
                 "carry",
                 "carrys",
                 "carries",
                 "carryes"
             ],
-            answer: 2,
-            explain: "الفعل اللي ينتهي بحرف ساكن ثم y بنغير y لـ i ونضيف es فتبقى carries."
+            "answer": 2,
+            "explain": "الفعل اللي ينتهي بحرف ساكن ثم y بنغير y لـ i ونضيف es فتبقى carries."
         },
         {
-            id: "en4-8",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Story Time: Goha's Great Meal",
-            topic: "Goha's Great Meal",
-            level: "متوسط",
-            text: "What did Goha give the restaurant owner for the smell of his soup?",
-            options: [
+            "id": "en4-8",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Goha's Great Meal",
+            "level": "متوسط",
+            "text": "What did Goha give the restaurant owner for the smell of his soup?",
+            "options": [
                 "A gift",
                 "The sound of his coins",
                 "A bowl of soup",
                 "A lot of money"
             ],
-            answer: 1,
-            explain: "جحا هز العملات فسمع صاحب المطعم صوتها، وقال له ده مقابل ريحة شوربتك."
+            "answer": 1,
+            "explain": "جحا هز العملات فسمع صاحب المطعم صوتها، وقال له ده مقابل ريحة شوربتك."
         },
         {
-            id: "en4-9",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Story Time: Goha's Great Meal",
-            topic: "vocabulary: greedy",
-            level: "متوسط",
-            text: "In the story, the owner was greedy. Greedy means:",
-            options: [
+            "id": "en4-9",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "vocabulary: greedy",
+            "level": "متوسط",
+            "text": "In the story, the owner was greedy. Greedy means:",
+            "options": [
                 "always wanting more than what is needed",
                 "very tired",
                 "very kind",
                 "wanting to share"
             ],
-            answer: 0,
-            explain: "greedy يعني طماع، بيحب ياخد أكتر من اللي محتاجه."
+            "answer": 0,
+            "explain": "greedy يعني طماع، بيحب ياخد أكتر من اللي محتاجه."
         },
         {
-            id: "en4-10",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Writing: Sequence Words",
-            topic: "Sequence words",
-            level: "سهل",
-            text: "Which sequence word shows the last action in a routine?",
-            options: [
+            "id": "en4-10",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Sequence words",
+            "level": "سهل",
+            "text": "Which sequence word shows the last action in a routine?",
+            "options": [
                 "Next",
                 "First",
                 "Then",
                 "Finally"
             ],
-            answer: 3,
-            explain: "الترتيب: First ثم Next ثم Then ثم After that، وآخرها Finally."
+            "answer": 3,
+            "explain": "الترتيب: First ثم Next ثم Then ثم After that، وآخرها Finally."
         },
         {
-            id: "en4-11",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Writing: Sequence Words",
-            topic: "Sequence words",
-            level: "سهل",
-            text: "What do sequence words help us show?",
-            options: [
+            "id": "en4-11",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Sequence words",
+            "level": "سهل",
+            "text": "What do sequence words help us show?",
+            "options": [
                 "The size of things",
                 "The color of things",
                 "The order of actions or events",
                 "The place of things"
             ],
-            answer: 2,
-            explain: "كلمات الترتيب بتوضح ترتيب الأحداث: أولاً وبعد كده وآخراً."
+            "answer": 2,
+            "explain": "كلمات الترتيب بتوضح ترتيب الأحداث: أولاً وبعد كده وآخراً."
         },
         {
-            id: "en4-12",
-            unit: "Unit 2: My Community",
-            lesson: "Helping Hands",
-            topic: "Helping Hands",
-            level: "سهل",
-            text: "What does Adam do every Saturday?",
-            options: [
+            "id": "en4-12",
+            "unit": "Unit 2: My Community",
+            "lesson": "Helping Hands",
+            "topic": "Helping Hands",
+            "level": "سهل",
+            "text": "What does Adam do every Saturday?",
+            "options": [
                 "He feeds the neighbors",
                 "He cleans trash from the streets with his friends",
                 "He plants trees in school",
                 "He collects clothes"
             ],
-            answer: 1,
-            explain: "آدم بينضف الشوارع من القمامة مع أصحابه كل سبت."
+            "answer": 1,
+            "explain": "آدم بينضف الشوارع من القمامة مع أصحابه كل سبت."
         },
         {
-            id: "en4-13",
-            unit: "Unit 2: My Community",
-            lesson: "Helping Hands",
-            topic: "Helping Hands",
-            level: "متوسط",
-            text: "What does Amira do with clothes?",
-            options: [
+            "id": "en4-13",
+            "unit": "Unit 2: My Community",
+            "lesson": "Helping Hands",
+            "topic": "Helping Hands",
+            "level": "متوسط",
+            "text": "What does Amira do with clothes?",
+            "options": [
                 "She collects them and gives them to people who need them",
                 "She sells them",
                 "She throws them away",
                 "She washes them for her sister"
             ],
-            answer: 0,
-            explain: "أميرة بتجمع الهدوم وبتدّيها للناس المحتاجة."
+            "answer": 0,
+            "explain": "أميرة بتجمع الهدوم وبتدّيها للناس المحتاجة."
         },
         {
-            id: "en4-14",
-            unit: "Unit 2: My Community",
-            lesson: "Community Problems and Solutions",
-            topic: "Solutions to problems",
-            level: "متوسط",
-            text: "What do the neighbors do to keep the street clean?",
-            options: [
+            "id": "en4-14",
+            "unit": "Unit 2: My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Solutions to problems",
+            "level": "متوسط",
+            "text": "What do the neighbors do to keep the street clean?",
+            "options": [
                 "They close the street",
                 "They leave trash on the ground",
                 "They stop using bins",
                 "They put new bins everywhere"
             ],
-            answer: 3,
-            explain: "الجيران حطوا صناديق قمامة في كل مكان فبقى الشارع نضيف."
+            "answer": 3,
+            "explain": "الجيران حطوا صناديق قمامة في كل مكان فبقى الشارع نضيف."
         },
         {
-            id: "en4-15",
-            unit: "Unit 2: My Community",
-            lesson: "Language in Use: Present Simple (Negative and Question)",
-            topic: "Present Simple negative",
-            level: "متوسط",
-            text: "She ___ need to use cars every day.",
-            options: [
+            "id": "en4-15",
+            "unit": "Unit 2: My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Present Simple negative",
+            "level": "متوسط",
+            "text": "She ___ need to use cars every day.",
+            "options": [
                 "don't",
                 "aren't",
                 "doesn't",
                 "isn't"
             ],
-            answer: 2,
-            explain: "مع she بنستخدم doesn't في النفي."
+            "answer": 2,
+            "explain": "مع she بنستخدم doesn't في النفي."
         },
         {
-            id: "en4-16",
-            unit: "Unit 2: My Community",
-            lesson: "Language in Use: Present Simple (Negative and Question)",
-            topic: "Present Simple questions",
-            level: "سهل",
-            text: "___ you know how to solve this problem?",
-            options: [
+            "id": "en4-16",
+            "unit": "Unit 2: My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Present Simple questions",
+            "level": "سهل",
+            "text": "___ you know how to solve this problem?",
+            "options": [
                 "Are",
                 "Do",
                 "Does",
                 "Is"
             ],
-            answer: 1,
-            explain: "مع you بنستخدم Do في السؤال."
+            "answer": 1,
+            "explain": "مع you بنستخدم Do في السؤال."
         },
         {
-            id: "en4-17",
-            unit: "Unit 2: My Community",
-            lesson: "Language in Use: Present Simple (Negative and Question)",
-            topic: "Present Simple questions",
-            level: "متوسط",
-            text: "___ your street have this problem?",
-            options: [
+            "id": "en4-17",
+            "unit": "Unit 2: My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Present Simple questions",
+            "level": "متوسط",
+            "text": "___ your street have this problem?",
+            "options": [
                 "Does",
                 "Do",
                 "Are",
                 "Is"
             ],
-            answer: 0,
-            explain: "your street مفرد غائب، فنستخدم Does."
+            "answer": 0,
+            "explain": "your street مفرد غائب، فنستخدم Does."
         },
         {
-            id: "en4-18",
-            unit: "Unit 2: My Community",
-            lesson: "Egypt, My Culture",
-            topic: "Egypt, My Culture",
-            level: "سهل",
-            text: "The two regions of Egypt in the lesson are:",
-            options: [
+            "id": "en4-18",
+            "unit": "Unit 2: My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Egypt, My Culture",
+            "level": "سهل",
+            "text": "The two regions of Egypt in the lesson are:",
+            "options": [
                 "Cairo and Alexandria",
                 "The Red Sea and the Mediterranean Sea",
                 "The desert and the Nile",
                 "Upper Egypt and the Delta"
             ],
-            answer: 3,
-            explain: "الدرس بيتكلم عن منطقتين: الصعيد والدلتا."
+            "answer": 3,
+            "explain": "الدرس بيتكلم عن منطقتين: الصعيد والدلتا."
         },
         {
-            id: "en4-19",
-            unit: "Unit 2: My Community",
-            lesson: "Prefixes: dis-, il-, ir-",
-            topic: "prefixes",
-            level: "متوسط",
-            text: "Which word means the opposite of legal?",
-            options: [
+            "id": "en4-19",
+            "unit": "Unit 2: My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "prefixes",
+            "level": "متوسط",
+            "text": "Which word means the opposite of legal?",
+            "options": [
                 "irlegal",
                 "unlegal",
                 "illegal",
                 "dislegal"
             ],
-            answer: 2,
-            explain: "البادئة il بتعني ليس، فـ legal تبقى illegal."
+            "answer": 2,
+            "explain": "البادئة il بتعني ليس، فـ legal تبقى illegal."
         },
         {
-            id: "en4-20",
-            unit: "Unit 2: My Community",
-            lesson: "Prefixes: dis-, il-, ir-",
-            topic: "prefixes",
-            level: "متوسط",
-            text: "Add a prefix to the word like to make its opposite.",
-            options: [
+            "id": "en4-20",
+            "unit": "Unit 2: My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "prefixes",
+            "level": "متوسط",
+            "text": "Add a prefix to the word like to make its opposite.",
+            "options": [
                 "imlike",
                 "dislike",
                 "irlike",
                 "illike"
             ],
-            answer: 1,
-            explain: "البادئة dis بتعني ليس أو عكس، فـ like تبقى dislike."
+            "answer": 1,
+            "explain": "البادئة dis بتعني ليس أو عكس، فـ like تبقى dislike."
         },
         {
-            id: "en4-21",
-            unit: "Unit 2: My Community",
-            lesson: "Writing: A Diary Entry",
-            topic: "Diary entry",
-            level: "سهل",
-            text: "What do we write at the top of a diary entry?",
-            options: [
+            "id": "en4-21",
+            "unit": "Unit 2: My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Diary entry",
+            "level": "سهل",
+            "text": "What do we write at the top of a diary entry?",
+            "options": [
                 "The date",
                 "A list of facts",
                 "The closing",
                 "The writer's name only"
             ],
-            answer: 0,
-            explain: "أول خطوة في اليوميات هي كتابة التاريخ، وبعدها التحية."
+            "answer": 0,
+            "explain": "أول خطوة في اليوميات هي كتابة التاريخ، وبعدها التحية."
         },
         {
-            id: "en4-22",
-            unit: "Unit 2: My Community",
-            lesson: "Writing: A Diary Entry",
-            topic: "Diary entry",
-            level: "متوسط",
-            text: "How can we finish a diary entry, as in the lesson?",
-            options: [
+            "id": "en4-22",
+            "unit": "Unit 2: My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Diary entry",
+            "level": "متوسط",
+            "text": "How can we finish a diary entry, as in the lesson?",
+            "options": [
                 "Dear diary",
                 "The end of the world",
                 "First, next, then",
                 "Yours truly, and your name"
             ],
-            answer: 3,
-            explain: "الدرس بيقول نختم بعبارة Yours truly واسمك."
+            "answer": 3,
+            "explain": "الدرس بيقول نختم بعبارة Yours truly واسمك."
         },
         {
-            id: "en4-101",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "A Day at the Forest Park",
-            level: "سهل",
-            text: "What does Nadia's dad do at the forest park?",
-            options: [
+            "id": "en4-101",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "A Day at the Forest Park",
+            "level": "سهل",
+            "text": "What does Nadia's dad do at the forest park?",
+            "options": [
                 "He is a teacher",
                 "He works as a forest guide",
                 "He is a farmer",
                 "He is a doctor"
             ],
-            answer: 1,
-            explain: "باباها بيشتغل مرشد في المحمية وبيعرّف الزوار على الحيوانات."
+            "answer": 1,
+            "explain": "باباها بيشتغل مرشد في المحمية وبيعرّف الزوار على الحيوانات."
         },
         {
-            id: "en4-102",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "A Day at the Forest Park",
-            level: "متوسط",
-            text: "When do lions often hunt?",
-            options: [
+            "id": "en4-102",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "A Day at the Forest Park",
+            "level": "متوسط",
+            "text": "When do lions often hunt?",
+            "options": [
                 "At night",
                 "In the afternoon",
                 "In the morning",
                 "At noon"
             ],
-            answer: 0,
-            explain: "الحوار بيقول إن الأسود غالباً بتصطاد بالليل وبتنام بالنهار."
+            "answer": 0,
+            "explain": "الحوار بيقول إن الأسود غالباً بتصطاد بالليل وبتنام بالنهار."
         },
         {
-            id: "en4-103",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "A Day at the Forest Park",
-            level: "سهل",
-            text: "What do giraffes eat?",
-            options: [
+            "id": "en4-103",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "A Day at the Forest Park",
+            "level": "سهل",
+            "text": "What do giraffes eat?",
+            "options": [
                 "Fish from the river",
                 "Plastic bottles",
                 "Meat",
                 "Leaves from tall trees"
             ],
-            answer: 3,
-            explain: "الزراف بياكل أوراق الأشجار العالية."
+            "answer": 3,
+            "explain": "الزراف بياكل أوراق الأشجار العالية."
         },
         {
-            id: "en4-104",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Comparative adjectives",
-            level: "متوسط",
-            text: "Elephants are ___ than monkeys. (big)",
-            options: [
+            "id": "en4-104",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Comparative adjectives",
+            "level": "متوسط",
+            "text": "Elephants are ___ than monkeys. (big)",
+            "options": [
                 "biger",
                 "biggest",
                 "bigger",
                 "more big"
             ],
-            answer: 2,
-            explain: "big ينتهي بحرف ساكن بعد حرف علة، فنضاعف الحرف ونضيف er فتبقى bigger."
+            "answer": 2,
+            "explain": "big ينتهي بحرف ساكن بعد حرف علة، فنضاعف الحرف ونضيف er فتبقى bigger."
         },
         {
-            id: "en4-105",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Comparative adjectives",
-            level: "متوسط",
-            text: "Which sentence is correct?",
-            options: [
+            "id": "en4-105",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Comparative adjectives",
+            "level": "متوسط",
+            "text": "Which sentence is correct?",
+            "options": [
                 "Rabbits are more healthier than other animals.",
                 "Rabbits are healthier than other animals.",
                 "Rabbits are healthiest than other animals.",
                 "Rabbits are healthyer than other animals."
             ],
-            answer: 1,
-            explain: "healthy ينتهي بحرف ساكن ثم y، فنغير y لـ i ونضيف er فتبقى healthier."
+            "answer": 1,
+            "explain": "healthy ينتهي بحرف ساكن ثم y، فنغير y لـ i ونضيف er فتبقى healthier."
         },
         {
-            id: "en4-106",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Comparative adjectives",
-            level: "متوسط",
-            text: "Cats are ___ than lions. (safe)",
-            options: [
+            "id": "en4-106",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Comparative adjectives",
+            "level": "متوسط",
+            "text": "Cats are ___ than lions. (safe)",
+            "options": [
                 "safer",
                 "safest",
                 "safeer",
                 "safe"
             ],
-            answer: 0,
-            explain: "الكلمة اللي بتنتهي بـ e بنضيف لها r فقط فتبقى safer."
+            "answer": 0,
+            "explain": "الكلمة اللي بتنتهي بـ e بنضيف لها r فقط فتبقى safer."
         },
         {
-            id: "en4-107",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Story Time: The Old Lion and the Fox",
-            topic: "The Old Lion and the Fox",
-            level: "سهل",
-            text: "What did the lion do to trick the animals?",
-            options: [
+            "id": "en4-107",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "The Old Lion and the Fox",
+            "level": "سهل",
+            "text": "What did the lion do to trick the animals?",
+            "options": [
                 "He ran away",
                 "He invited them to eat",
                 "He slept outside",
                 "He pretended to be sick"
             ],
-            answer: 3,
-            explain: "الأسد تظاهر بالمرض علشان يخلي الحيوانات تزوره وياكلها."
+            "answer": 3,
+            "explain": "الأسد تظاهر بالمرض علشان يخلي الحيوانات تزوره وياكلها."
         },
         {
-            id: "en4-108",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Story Time: The Old Lion and the Fox",
-            topic: "The Old Lion and the Fox",
-            level: "متوسط",
-            text: "Why did the fox not go into the cave?",
-            options: [
+            "id": "en4-108",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "The Old Lion and the Fox",
+            "level": "متوسط",
+            "text": "Why did the fox not go into the cave?",
+            "options": [
                 "He was not hungry",
                 "He was sick",
                 "He saw footprints going in but none coming out",
                 "He did not like the lion's voice"
             ],
-            answer: 2,
-            explain: "الثعلب شاف آثار أقدام داخلة الكهف وماحدش خارج، فاتعلم من أخطاء غيره."
+            "answer": 2,
+            "explain": "الثعلب شاف آثار أقدام داخلة الكهف وماحدش خارج، فاتعلم من أخطاء غيره."
         },
         {
-            id: "en4-109",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Writing: A Research Report",
-            topic: "A good report",
-            level: "متوسط",
-            text: "What should the conclusion of a report about an endangered animal say?",
-            options: [
+            "id": "en4-109",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "A good report",
+            "level": "متوسط",
+            "text": "What should the conclusion of a report about an endangered animal say?",
+            "options": [
                 "A funny joke",
                 "What will happen if we don't save it",
                 "The name of the writer only",
                 "A recipe"
             ],
-            answer: 1,
-            explain: "الخاتمة بتكتب فيها إيه اللي هيحصل لو ماحميناش الحيوان ده."
+            "answer": 1,
+            "explain": "الخاتمة بتكتب فيها إيه اللي هيحصل لو ماحميناش الحيوان ده."
         },
         {
-            id: "en4-110",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Exploring Egypt with Ali",
-            level: "سهل",
-            text: "Who is Ali in the dialogue?",
-            options: [
+            "id": "en4-110",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Exploring Egypt with Ali",
+            "level": "سهل",
+            "text": "Who is Ali in the dialogue?",
+            "options": [
                 "A tour guide in Egypt",
                 "A museum owner",
                 "A tourist",
                 "A doctor"
             ],
-            answer: 0,
-            explain: "علي بيقول إنه بيشتغل مرشد سياحي في مصر."
+            "answer": 0,
+            "explain": "علي بيقول إنه بيشتغل مرشد سياحي في مصر."
         },
         {
-            id: "en4-111",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Exploring Egypt with Ali",
-            level: "سهل",
-            text: "What will Ali and John visit after the Pyramids?",
-            options: [
+            "id": "en4-111",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Exploring Egypt with Ali",
+            "level": "سهل",
+            "text": "What will Ali and John visit after the Pyramids?",
+            "options": [
                 "The Nile",
                 "Khan Al-Khalili",
                 "Cairo Tower",
                 "The Egyptian Museum"
             ],
-            answer: 3,
-            explain: "بعد الأهرامات هيزوروا المتحف المصري، وبعده خان الخليلي."
+            "answer": 3,
+            "explain": "بعد الأهرامات هيزوروا المتحف المصري، وبعده خان الخليلي."
         },
         {
-            id: "en4-112",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Exploring Egypt with Ali",
-            level: "سهل",
-            text: "Where can they go to buy gifts?",
-            options: [
+            "id": "en4-112",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Exploring Egypt with Ali",
+            "level": "سهل",
+            "text": "Where can they go to buy gifts?",
+            "options": [
                 "The Red Sea",
                 "The Pyramids",
                 "Khan Al-Khalili",
                 "The Egyptian Museum"
             ],
-            answer: 2,
-            explain: "علي قال إنهم يقدروا يروحوا خان الخليلي يشتروا هدايا."
+            "answer": 2,
+            "explain": "علي قال إنهم يقدروا يروحوا خان الخليلي يشتروا هدايا."
         },
         {
-            id: "en4-113",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Language in Use: Prepositions of Place",
-            topic: "Prepositions of place",
-            level: "سهل",
-            text: "Which preposition shows that something is in the middle of two things?",
-            options: [
+            "id": "en4-113",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Prepositions of place",
+            "level": "سهل",
+            "text": "Which preposition shows that something is in the middle of two things?",
+            "options": [
                 "on",
                 "between",
                 "in",
                 "behind"
             ],
-            answer: 1,
-            explain: "between معناها بين شيئين."
+            "answer": 1,
+            "explain": "between معناها بين شيئين."
         },
         {
-            id: "en4-114",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Language in Use: Prepositions of Place",
-            topic: "Prepositions of place",
-            level: "متوسط",
-            text: "The cat is ___ the box, close beside it.",
-            options: [
+            "id": "en4-114",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Prepositions of place",
+            "level": "متوسط",
+            "text": "The cat is ___ the box, close beside it.",
+            "options": [
                 "next to",
                 "behind",
                 "between",
                 "in front of"
             ],
-            answer: 0,
-            explain: "next to معناها بجانب."
+            "answer": 0,
+            "explain": "next to معناها بجانب."
         },
         {
-            id: "en4-115",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "A Blog",
-            level: "سهل",
-            text: "Where is St. Catherine Mountain, according to Tarek's blog?",
-            options: [
+            "id": "en4-115",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "A Blog",
+            "level": "سهل",
+            "text": "Where is St. Catherine Mountain, according to Tarek's blog?",
+            "options": [
                 "In Alexandria",
                 "In North Egypt",
                 "In Cairo",
                 "In South Sinai, Egypt"
             ],
-            answer: 3,
-            explain: "المدونة بتقول إن جبل سانت كاترين في جنوب سيناء."
+            "answer": 3,
+            "explain": "المدونة بتقول إن جبل سانت كاترين في جنوب سيناء."
         },
         {
-            id: "en4-116",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "A Blog",
-            level: "متوسط",
-            text: "Why do tourists wear warm clothes when they climb St. Catherine Mountain?",
-            options: [
+            "id": "en4-116",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "A Blog",
+            "level": "متوسط",
+            "text": "Why do tourists wear warm clothes when they climb St. Catherine Mountain?",
+            "options": [
                 "Because they take pictures",
                 "Because it is hot",
                 "Because it is cold",
                 "Because it is rainy"
             ],
-            answer: 2,
-            explain: "طارق كتب إنهم بيلبسوا هدوم تقيلة علشان الجو بارد."
+            "answer": 2,
+            "explain": "طارق كتب إنهم بيلبسوا هدوم تقيلة علشان الجو بارد."
         },
         {
-            id: "en4-117",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "A Blog",
-            level: "سهل",
-            text: "Which part of a blog shows who wrote it?",
-            options: [
+            "id": "en4-117",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "A Blog",
+            "level": "سهل",
+            "text": "Which part of a blog shows who wrote it?",
+            "options": [
                 "The date",
                 "The writer's name",
                 "The title",
                 "The picture"
             ],
-            answer: 1,
-            explain: "اسم الكاتب هو اللي بيوضح مين كتب المدونة."
+            "answer": 1,
+            "explain": "اسم الكاتب هو اللي بيوضح مين كتب المدونة."
         },
         {
-            id: "en4-118",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "A Blog",
-            level: "متوسط",
-            text: "What do descriptive words help readers do?",
-            options: [
+            "id": "en4-118",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "A Blog",
+            "level": "متوسط",
+            "text": "What do descriptive words help readers do?",
+            "options": [
                 "Imagine and picture what you are writing about",
                 "Count the pictures",
                 "Know the title",
                 "Find the date"
             ],
-            answer: 0,
-            explain: "الكلمات الوصفية بتخلي القارئ يتخيل اللي بتكتب عنه."
+            "answer": 0,
+            "explain": "الكلمات الوصفية بتخلي القارئ يتخيل اللي بتكتب عنه."
         },
         {
-            id: "en4-201",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "jobs and uniforms",
-            level: "سهل",
-            text: "In the dialogue, what does the engineer wear?",
-            options: [
+            "id": "en4-201",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "jobs and uniforms",
+            "level": "سهل",
+            "text": "In the dialogue, what does the engineer wear?",
+            "options": [
                 "A blue uniform",
                 "A red cap",
                 "A yellow helmet",
                 "A white coat"
             ],
-            answer: 2,
-            explain: "المهندس قال إنه بيلبس خوذة صفراء وبيصمم مباني جديدة."
+            "answer": 2,
+            "explain": "المهندس قال إنه بيلبس خوذة صفراء وبيصمم مباني جديدة."
         },
         {
-            id: "en4-202",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "jobs",
-            level: "سهل",
-            text: "What does a firefighter do?",
-            options: [
+            "id": "en4-202",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "jobs",
+            "level": "سهل",
+            "text": "What does a firefighter do?",
+            "options": [
                 "He builds houses",
                 "He stops fires and saves people",
                 "He checks people's health",
                 "He designs new buildings"
             ],
-            answer: 1,
-            explain: "رجل الإطفاء بيطفي الحرائق وبينقذ الناس."
+            "answer": 1,
+            "explain": "رجل الإطفاء بيطفي الحرائق وبينقذ الناس."
         },
         {
-            id: "en4-203",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "jobs",
-            level: "متوسط",
-            text: "What does a nurse do, according to Talia?",
-            options: [
+            "id": "en4-203",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "jobs",
+            "level": "متوسط",
+            "text": "What does a nurse do, according to Talia?",
+            "options": [
                 "She helps the doctors and cares for the patients",
                 "She teaches students",
                 "She stops fires",
                 "She designs buildings"
             ],
-            answer: 0,
-            explain: "الممرضة بتساعد الأطباء وبترعى المرضى."
+            "answer": 0,
+            "explain": "الممرضة بتساعد الأطباء وبترعى المرضى."
         },
         {
-            id: "en4-204",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "superlative adjectives",
-            level: "متوسط",
-            text: "This tree is the ___ tree in the park. (tall)",
-            options: [
+            "id": "en4-204",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "superlative adjectives",
+            "level": "متوسط",
+            "text": "This tree is the ___ tree in the park. (tall)",
+            "options": [
                 "tall",
                 "taller",
                 "most tall",
                 "tallest"
             ],
-            answer: 3,
-            explain: "الصفة القصيرة بنضيف لها est في صيغة التفضيل العليا فتبقى tallest."
+            "answer": 3,
+            "explain": "الصفة القصيرة بنضيف لها est في صيغة التفضيل العليا فتبقى tallest."
         },
         {
-            id: "en4-205",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "superlative adjectives",
-            level: "متوسط",
-            text: "I find the ___ lions. (big)",
-            options: [
+            "id": "en4-205",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "superlative adjectives",
+            "level": "متوسط",
+            "text": "I find the ___ lions. (big)",
+            "options": [
                 "biger",
                 "bigest",
                 "biggest",
                 "more big"
             ],
-            answer: 2,
-            explain: "big بنضاعف الحرف الأخير ونضيف est فتبقى biggest."
+            "answer": 2,
+            "explain": "big بنضاعف الحرف الأخير ونضيف est فتبقى biggest."
         },
         {
-            id: "en4-206",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "superlative adjectives",
-            level: "متوسط",
-            text: "Nora is the ___ girl in the class. (happy)",
-            options: [
+            "id": "en4-206",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "superlative adjectives",
+            "level": "متوسط",
+            "text": "Nora is the ___ girl in the class. (happy)",
+            "options": [
                 "happier",
                 "happiest",
                 "happyest",
                 "most happy"
             ],
-            answer: 1,
-            explain: "happy بنغير y لـ i ونضيف est فتبقى happiest."
+            "answer": 1,
+            "explain": "happy بنغير y لـ i ونضيف est فتبقى happiest."
         },
         {
-            id: "en4-207",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "The Last House",
-            level: "سهل",
-            text: "What was Sami's job?",
-            options: [
+            "id": "en4-207",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "The Last House",
+            "level": "سهل",
+            "text": "What was Sami's job?",
+            "options": [
                 "He was a skilled carpenter",
                 "He was a farmer",
                 "He was a teacher",
                 "He was a king"
             ],
-            answer: 0,
-            explain: "سامي كان نجاراً ماهراً بيبني بيوت وأثاث."
+            "answer": 0,
+            "explain": "سامي كان نجاراً ماهراً بيبني بيوت وأثاث."
         },
         {
-            id: "en4-208",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "The Last House",
-            level: "متوسط",
-            text: "What did the king ask Sami to do?",
-            options: [
+            "id": "en4-208",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "The Last House",
+            "level": "متوسط",
+            "text": "What did the king ask Sami to do?",
+            "options": [
                 "Repair the old house",
                 "Sell his furniture",
                 "Teach children",
                 "Build one last house"
             ],
-            answer: 3,
-            explain: "الملك طلب منه يبني بيتاً أخيراً كهدية للقرية."
+            "answer": 3,
+            "explain": "الملك طلب منه يبني بيتاً أخيراً كهدية للقرية."
         },
         {
-            id: "en4-209",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "The Last House",
-            level: "متوسط",
-            text: "What did Sami learn from the story?",
-            options: [
+            "id": "en4-209",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "The Last House",
+            "level": "متوسط",
+            "text": "What did Sami learn from the story?",
+            "options": [
                 "To rest all the time",
                 "To use weak wood",
                 "To always give his best",
                 "To avoid the king"
             ],
-            answer: 2,
-            explain: "سامي اتعلم إنه يقدم أحسن ما عنده دايماً مهما كان تعبان."
+            "answer": 2,
+            "explain": "سامي اتعلم إنه يقدم أحسن ما عنده دايماً مهما كان تعبان."
         },
         {
-            id: "en4-210",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Pronunciation: Long Vowels with Silent e",
-            topic: "long vowels",
-            level: "متوسط",
-            text: "When a silent e comes at the end of a word after one consonant, the vowel before it becomes:",
-            options: [
+            "id": "en4-210",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "long vowels",
+            "level": "متوسط",
+            "text": "When a silent e comes at the end of a word after one consonant, the vowel before it becomes:",
+            "options": [
                 "a silent vowel",
                 "a long vowel",
                 "a short vowel",
                 "a consonant"
             ],
-            answer: 1,
-            explain: "الـe الصامتة في آخر الكلمة بتخلي حرف العلة اللي قبلها طويل زي rope وslide."
+            "answer": 1,
+            "explain": "الـe الصامتة في آخر الكلمة بتخلي حرف العلة اللي قبلها طويل زي rope وslide."
         },
         {
-            id: "en4-211",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Writing: Non-Fiction",
-            topic: "non-fiction",
-            level: "سهل",
-            text: "What must be true in a non-fiction text?",
-            options: [
+            "id": "en4-211",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "non-fiction",
+            "level": "سهل",
+            "text": "What must be true in a non-fiction text?",
+            "options": [
                 "All the information",
                 "The ending only",
                 "The title only",
                 "The characters"
             ],
-            answer: 0,
-            explain: "النص غير الخيالي كل معلوماته لازم تكون حقيقية."
+            "answer": 0,
+            "explain": "النص غير الخيالي كل معلوماته لازم تكون حقيقية."
         },
         {
-            id: "en4-212",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "The Hundred Dresses",
-            level: "سهل",
-            text: "What did Wanda always wear to school?",
-            options: [
+            "id": "en4-212",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "The Hundred Dresses",
+            "level": "سهل",
+            "text": "What did Wanda always wear to school?",
+            "options": [
                 "A new red dress",
                 "A school uniform with stripes",
                 "A white coat",
                 "The same faded blue dress"
             ],
-            answer: 3,
-            explain: "واندا كانت بتلبس نفس الفستان الأزرق الباهت كل يوم."
+            "answer": 3,
+            "explain": "واندا كانت بتلبس نفس الفستان الأزرق الباهت كل يوم."
         },
         {
-            id: "en4-213",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "The Hundred Dresses",
-            level: "متوسط",
-            text: "What did Wanda tell everyone she had at home?",
-            options: [
+            "id": "en4-213",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "The Hundred Dresses",
+            "level": "متوسط",
+            "text": "What did Wanda tell everyone she had at home?",
+            "options": [
                 "A hundred toys",
                 "A hundred medals",
                 "A hundred beautiful dresses",
                 "A hundred books"
             ],
-            answer: 2,
-            explain: "واندا قالت إن عندها مية فستان جميل في دولابها."
+            "answer": 2,
+            "explain": "واندا قالت إن عندها مية فستان جميل في دولابها."
         },
         {
-            id: "en4-214",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "The Hundred Dresses",
-            level: "متوسط",
-            text: "What did Wanda really mean by her hundred dresses?",
-            options: [
+            "id": "en4-214",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "The Hundred Dresses",
+            "level": "متوسط",
+            "text": "What did Wanda really mean by her hundred dresses?",
+            "options": [
                 "Dresses from Peggy",
                 "Her drawings of dresses",
                 "Real dresses in her closet",
                 "Dresses she bought"
             ],
-            answer: 1,
-            explain: "اتضح إنها كانت تقصد رسوماتها، أحلامها على الورق."
+            "answer": 1,
+            "explain": "اتضح إنها كانت تقصد رسوماتها، أحلامها على الورق."
         },
         {
-            id: "en4-215",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "The Hundred Dresses",
-            level: "متوسط",
-            text: "Why did Wanda's family move to the big city?",
-            options: [
+            "id": "en4-215",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "The Hundred Dresses",
+            "level": "متوسط",
+            "text": "Why did Wanda's family move to the big city?",
+            "options": [
                 "So they would not face unkindness",
                 "To start a competition",
                 "To find a bigger house",
                 "To meet Miss Mason"
             ],
-            answer: 0,
-            explain: "أبوها كتب إنهم انتقلوا للمدينة الكبيرة علشان ما يتعرضوش للقسوة."
+            "answer": 0,
+            "explain": "أبوها كتب إنهم انتقلوا للمدينة الكبيرة علشان ما يتعرضوش للقسوة."
         },
         {
-            id: "en4-216",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "The Hundred Dresses",
-            level: "متوسط",
-            text: "What did Peggy and Maddie learn at the end?",
-            options: [
+            "id": "en4-216",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "The Hundred Dresses",
+            "level": "متوسط",
+            "text": "What did Peggy and Maddie learn at the end?",
+            "options": [
                 "Drawings are not important",
                 "Quiet girls are boring",
                 "Expensive clothes matter most",
                 "Kindness matters more than expensive clothes"
             ],
-            answer: 3,
-            explain: "اتعلموا إن اللطف أهم من الهدوم الغالية، ووعدوا يتكلموا لو شافوا تنمر."
+            "answer": 3,
+            "explain": "اتعلموا إن اللطف أهم من الهدوم الغالية، ووعدوا يتكلموا لو شافوا تنمر."
         },
         {
-            id: "en4-217",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Healthy Habits",
-            topic: "Reading",
-            level: "سهل",
-            text: "Which of these is a healthy habit from the lesson?",
-            options: [
+            "id": "en4-217",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which of these is a healthy habit from the lesson?",
+            "options": [
                 "Drinking orange juice for breakfast",
                 "Sleeping late every night",
                 "Eating sweets all day",
                 "Watching TV all evening"
             ],
-            answer: 0,
-            explain: "الدرس بيقول إن الفطار الصحي فيه عصير برتقال [orange juice]، وده اللي بيساعد إن الواحد يحس إنه كويس (ص ١٢)."
+            "answer": 0,
+            "explain": "الدرس بيقول إن الفطار الصحي فيه عصير برتقال [orange juice]، وده اللي بيساعد إن الواحد يحس إنه كويس (ص ١٢)."
         },
         {
-            id: "en4-218",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Let's Talk About Our Senses",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which body part do we use to smell flowers?",
-            options: [
+            "id": "en4-218",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which body part do we use to smell flowers?",
+            "options": [
                 "Our nose",
                 "Our eyes",
                 "Our ears",
                 "Our hands"
             ],
-            answer: 0,
-            explain: "بنشم بأنفنا [nose]، والأنف واحد من الحواس الخمس [the five senses] اللي في الدرس (ص ٢١)."
+            "answer": 0,
+            "explain": "بنشم بأنفنا [nose]، والأنف واحد من الحواس الخمس [the five senses] اللي في الدرس (ص ٢١)."
         },
         {
-            id: "en4-219",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Language in Use: Present Simple (Affirmative)",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Choose the correct sentence.",
-            options: [
+            "id": "en4-219",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct sentence.",
+            "options": [
                 "He brush his teeth every day.",
                 "He brushes his teeth every day.",
                 "He brushing his teeth every day.",
                 "He brushs his teeth every day."
             ],
-            answer: 1,
-            explain: "مع he وshe وit بنزوّد -s أو -es على الفعل [present simple]، فبنقول brushes مش brush (ص ١٣)."
+            "answer": 1,
+            "explain": "مع he وshe وit بنزوّد -s أو -es على الفعل [present simple]، فبنقول brushes مش brush (ص ١٣)."
         },
         {
-            id: "en4-220",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Story Time: Goha's Great Meal",
-            topic: "Story",
-            level: "متوسط",
-            text: "Why did the restaurant owner ask Goha to pay?",
-            options: [
+            "id": "en4-220",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Story",
+            "level": "متوسط",
+            "text": "Why did the restaurant owner ask Goha to pay?",
+            "options": [
                 "Because Goha ate the soup.",
                 "Because Goha smelled the soup.",
                 "Because Goha broke a plate.",
                 "Because Goha sat at his table."
             ],
-            answer: 1,
-            explain: "صاحب المطعم كان طمّاع [greedy] وقال لجوها إنه لازم يدفع تمن ريحة الشوربة [smell] اللي شمّها (ص ١٤)."
+            "answer": 1,
+            "explain": "صاحب المطعم كان طمّاع [greedy] وقال لجوها إنه لازم يدفع تمن ريحة الشوربة [smell] اللي شمّها (ص ١٤)."
         },
         {
-            id: "en4-221",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Writing: Sequence Words",
-            topic: "Writing",
-            level: "سهل",
-            text: "Which word shows the last step in a sequence?",
-            options: [
+            "id": "en4-221",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which word shows the last step in a sequence?",
+            "options": [
                 "First",
                 "Next",
                 "Finally",
                 "Then"
             ],
-            answer: 2,
-            explain: "بنستخدم Finally في آخر خطوة، وقبلها First وNext وThen بالترتيب [sequence words] (ص ١٨)."
+            "answer": 2,
+            "explain": "بنستخدم Finally في آخر خطوة، وقبلها First وNext وThen بالترتيب [sequence words] (ص ١٨)."
         },
         {
-            id: "en4-222",
-            unit: "Unit 2: My Community",
-            lesson: "Helping Hands",
-            topic: "Reading",
-            level: "سهل",
-            text: "What does Amira do to help her community?",
-            options: [
+            "id": "en4-222",
+            "unit": "Unit 2: My Community",
+            "lesson": "Helping Hands",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does Amira do to help her community?",
+            "options": [
                 "She collects clothes and gives them to people who need them.",
                 "She plants trees in the park.",
                 "She feeds dogs and cats.",
                 "She cleans the trash every Saturday."
             ],
-            answer: 0,
-            explain: "أميرة بتجمّع الهدوم [collect clothes] وتديها للناس اللي محتاجاها، وده اللي بيخلي المجتمع أحسن (ص ٢٥)."
+            "answer": 0,
+            "explain": "أميرة بتجمّع الهدوم [collect clothes] وتديها للناس اللي محتاجاها، وده اللي بيخلي المجتمع أحسن (ص ٢٥)."
         },
         {
-            id: "en4-223",
-            unit: "Unit 2: My Community",
-            lesson: "Community Problems and Solutions",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the solution for heavy traffic near schools in the morning?",
-            options: [
+            "id": "en4-223",
+            "unit": "Unit 2: My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the solution for heavy traffic near schools in the morning?",
+            "options": [
                 "Students take the school bus.",
                 "Families buy bigger cars.",
                 "People drive faster.",
                 "Schools open later in the day."
             ],
-            answer: 0,
-            explain: "المشكلة إن الزحمة أشد الصبح جنب المدارس، والحل إن التلاميذ ياخدوا أتوبيس المدرسة [school bus] فتبقى العربيات أقل (ص ٢٧)."
+            "answer": 0,
+            "explain": "المشكلة إن الزحمة أشد الصبح جنب المدارس، والحل إن التلاميذ ياخدوا أتوبيس المدرسة [school bus] فتبقى العربيات أقل (ص ٢٧)."
         },
         {
-            id: "en4-224",
-            unit: "Unit 2: My Community",
-            lesson: "Egypt, My Culture",
-            topic: "Culture",
-            level: "سهل",
-            text: "Where is the Delta in Egypt?",
-            options: [
+            "id": "en4-224",
+            "unit": "Unit 2: My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Culture",
+            "level": "سهل",
+            "text": "Where is the Delta in Egypt?",
+            "options": [
                 "In the north",
                 "In the south",
                 "In the west",
                 "In the east"
             ],
-            answer: 0,
-            explain: "الدلتا في شمال مصر [the Delta] والصعيد في الجنوب، وكل منطقة ليها عاداتها وأكلها (ص ٣٠)."
+            "answer": 0,
+            "explain": "الدلتا في شمال مصر [the Delta] والصعيد في الجنوب، وكل منطقة ليها عاداتها وأكلها (ص ٣٠)."
         },
         {
-            id: "en4-225",
-            unit: "Unit 2: My Community",
-            lesson: "Prefixes: dis-, il-, ir-",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Which word means 'not regular'?",
-            options: [
+            "id": "en4-225",
+            "unit": "Unit 2: My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means 'not regular'?",
+            "options": [
                 "unregular",
                 "inregular",
                 "irregular",
                 "disregular"
             ],
-            answer: 2,
-            explain: "البادئة ir- بتتحط قبل الكلمة اللي بتبدأ بحرف r، فمن regular بنعمل irregular [irregular] (ص ٣٣)."
+            "answer": 2,
+            "explain": "البادئة ir- بتتحط قبل الكلمة اللي بتبدأ بحرف r، فمن regular بنعمل irregular [irregular] (ص ٣٣)."
         },
         {
-            id: "en4-226",
-            unit: "Unit 2: My Community",
-            lesson: "Writing: A Diary Entry",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What was in the place where the supermarket stands now?",
-            options: [
+            "id": "en4-226",
+            "unit": "Unit 2: My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What was in the place where the supermarket stands now?",
+            "options": [
                 "An old market with wooden stalls",
                 "A big garden",
                 "A train station",
                 "An old school"
             ],
-            answer: 0,
-            explain: "الجد حكى إن زمان كان فيه سوق قديم بأكشاك خشب [wooden stalls] في نفس مكان السوبر ماركت (ص ٣٤)."
+            "answer": 0,
+            "explain": "الجد حكى إن زمان كان فيه سوق قديم بأكشاك خشب [wooden stalls] في نفس مكان السوبر ماركت (ص ٣٤)."
         },
         {
-            id: "en4-227",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Choose the correct form: Rabbits are ___ than other animals.",
-            options: [
+            "id": "en4-227",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct form: Rabbits are ___ than other animals.",
+            "options": [
                 "healthy",
                 "healthier",
                 "healthyer",
                 "more healthyer"
             ],
-            answer: 1,
-            explain: "الصفة اللي بتخلص بـ y بنحوّل الـ y لـ i ونزوّد -er، فبنقول healthier [healthier] (ص ٤٥)."
+            "answer": 1,
+            "explain": "الصفة اللي بتخلص بـ y بنحوّل الـ y لـ i ونزوّد -er، فبنقول healthier [healthier] (ص ٤٥)."
         },
         {
-            id: "en4-228",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Story Time: The Old Lion and the Fox",
-            topic: "Story",
-            level: "متوسط",
-            text: "How did the fox know that the lion was tricking the animals?",
-            options: [
+            "id": "en4-228",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Story",
+            "level": "متوسط",
+            "text": "How did the fox know that the lion was tricking the animals?",
+            "options": [
                 "He heard the lion roaring.",
                 "He saw footprints going into the cave but none coming out.",
                 "He saw the lion eating his food.",
                 "His friends told him about the lion."
             ],
-            answer: 1,
-            explain: "الثعلب شاف آثار أقدام [footprints] داخلة الكهف ومفيش ولا أثر خارج، فعرف إنها خدعة ومشى (ص ٤٦)."
+            "answer": 1,
+            "explain": "الثعلب شاف آثار أقدام [footprints] داخلة الكهف ومفيش ولا أثر خارج، فعرف إنها خدعة ومشى (ص ٤٦)."
         },
         {
-            id: "en4-229",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Writing: A Research Report",
-            topic: "Writing",
-            level: "صعب",
-            text: "How many Arabian Leopards remain in the wild?",
-            options: [
+            "id": "en4-229",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Writing",
+            "level": "صعب",
+            "text": "How many Arabian Leopards remain in the wild?",
+            "options": [
                 "Fewer than two hundred",
                 "Fewer than two thousand",
                 "About five hundred",
                 "More than five thousand"
             ],
-            answer: 0,
-            explain: "تقرير Endangered Animals بيقول إن أقل من ٢٠٠ فهد عربي [Arabian Leopard] باقيين في البرية (ص ٥٠)."
+            "answer": 0,
+            "explain": "تقرير Endangered Animals بيقول إن أقل من ٢٠٠ فهد عربي [Arabian Leopard] باقيين في البرية (ص ٥٠)."
         },
         {
-            id: "en4-230",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Let's Talk About Our Senses",
-            topic: "Senses",
-            level: "سهل",
-            text: "Which sense do we use with our tongue?",
-            options: [
+            "id": "en4-230",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Senses",
+            "level": "سهل",
+            "text": "Which sense do we use with our tongue?",
+            "options": [
                 "smell",
                 "taste",
                 "see",
-                "hear",
+                "hear"
             ],
-            answer: 1,
-            explain: "في الكتاب: «I taste delicious food with my tongue»، أي نتذوق الطعام بلساننا."
+            "answer": 1,
+            "explain": "في الكتاب: «I taste delicious food with my tongue»، أي نتذوق الطعام بلساننا."
         },
         {
-            id: "en4-231",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Let's Talk About Our Senses",
-            topic: "Senses",
-            level: "سهل",
-            text: "Which sense do we use with our ears?",
-            options: [
+            "id": "en4-231",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Senses",
+            "level": "سهل",
+            "text": "Which sense do we use with our ears?",
+            "options": [
                 "hear",
                 "touch",
                 "smell",
-                "taste",
+                "taste"
             ],
-            answer: 0,
-            explain: "في الكتاب: «I hear music and voices with my ears»، أي نسمع بآذاننا."
+            "answer": 0,
+            "explain": "في الكتاب: «I hear music and voices with my ears»، أي نسمع بآذاننا."
         },
         {
-            id: "en4-232",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Let's Talk About Our Senses",
-            topic: "Matching",
-            level: "متوسط",
-            text: "Complete the sentence: I touch soft and hard things with my ______.",
-            options: [
+            "id": "en4-232",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Matching",
+            "level": "متوسط",
+            "text": "Complete the sentence: I touch soft and hard things with my ______.",
+            "options": [
                 "eyes",
                 "ears",
                 "nose",
-                "hands",
+                "hands"
             ],
-            answer: 3,
-            explain: "في الكتاب: «I touch soft and hard things with my hands»، فاللمس يكون بالأيدي."
+            "answer": 3,
+            "explain": "في الكتاب: «I touch soft and hard things with my hands»، فاللمس يكون بالأيدي."
         },
         {
-            id: "en4-233",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Let's Talk About Our Senses",
-            topic: "Situations",
-            level: "متوسط",
-            text: "There is a loud noise. Which sense do you use?",
-            options: [
+            "id": "en4-233",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Situations",
+            "level": "متوسط",
+            "text": "There is a loud noise. Which sense do you use?",
+            "options": [
                 "smell",
                 "touch",
                 "hearing",
-                "taste",
+                "taste"
             ],
-            answer: 2,
-            explain: "الصوت العالي نعرفه بحاسة السمع hearing."
+            "answer": 2,
+            "explain": "الصوت العالي نعرفه بحاسة السمع hearing."
         },
         {
-            id: "en4-234",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Let's Talk About Our Senses",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "Where are Ms. Mona and the students?",
-            options: [
+            "id": "en4-234",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "Where are Ms. Mona and the students?",
+            "options": [
                 "In the library",
                 "In the school garden",
                 "At the market",
-                "In the kitchen",
+                "In the kitchen"
             ],
-            answer: 1,
-            explain: "في الحوار تقول المعلمة: «What a beautiful day in the school garden»."
+            "answer": 1,
+            "explain": "في الحوار تقول المعلمة: «What a beautiful day in the school garden»."
         },
         {
-            id: "en4-235",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Let's Talk About Our Senses",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "What can Sami hear?",
-            options: [
+            "id": "en4-235",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "What can Sami hear?",
+            "options": [
                 "Birds singing",
                 "Music",
                 "A loud car",
-                "Rain",
+                "Rain"
             ],
-            answer: 0,
-            explain: "قال سامي في الحوار: «I can hear birds singing»."
+            "answer": 0,
+            "explain": "قال سامي في الحوار: «I can hear birds singing»."
         },
         {
-            id: "en4-236",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Let's Talk About Our Senses",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Ms. Mona says senses help us ______ the world around us.",
-            options: [
+            "id": "en4-236",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Ms. Mona says senses help us ______ the world around us.",
+            "options": [
                 "break",
                 "forget",
                 "paint",
-                "understand",
+                "understand"
             ],
-            answer: 3,
-            explain: "قالت المعلمة: «Senses help us understand the world around us»، وكلمة understand معناها نفهم."
+            "answer": 3,
+            "explain": "قالت المعلمة: «Senses help us understand the world around us»، وكلمة understand معناها نفهم."
         },
         {
-            id: "en4-237",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Healthy Habits",
-            topic: "Reading",
-            level: "سهل",
-            text: "Where does Sarah do her exercises?",
-            options: [
+            "id": "en4-237",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where does Sarah do her exercises?",
+            "options": [
                 "In the library",
                 "In the kitchen",
                 "In the garden",
-                "At school",
+                "At school"
             ],
-            answer: 2,
-            explain: "النص يقول: «she does some simple exercises in the garden»."
+            "answer": 2,
+            "explain": "النص يقول: «she does some simple exercises in the garden»."
         },
         {
-            id: "en4-238",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Healthy Habits",
-            topic: "Reading",
-            level: "سهل",
-            text: "What does Sarah eat for breakfast with her orange juice?",
-            options: [
+            "id": "en4-238",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does Sarah eat for breakfast with her orange juice?",
+            "options": [
                 "Rice and fish",
                 "Eggs and brown bread",
                 "Sweets and cake",
-                "Pizza and chips",
+                "Pizza and chips"
             ],
-            answer: 1,
-            explain: "النص يقول: «She drinks orange juice and eats eggs and brown bread»."
+            "answer": 1,
+            "explain": "النص يقول: «She drinks orange juice and eats eggs and brown bread»."
         },
         {
-            id: "en4-239",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Healthy Habits",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does Sarah do first in the afternoon?",
-            options: [
+            "id": "en4-239",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Sarah do first in the afternoon?",
+            "options": [
                 "She does her homework",
                 "She plays video games",
                 "She goes to sleep",
-                "She watches TV",
+                "She watches TV"
             ],
-            answer: 0,
-            explain: "النص يقول: «In the afternoon, Sarah does her homework first»."
+            "answer": 0,
+            "explain": "النص يقول: «In the afternoon, Sarah does her homework first»."
         },
         {
-            id: "en4-240",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Healthy Habits",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What time does Sarah go to bed?",
-            options: [
+            "id": "en4-240",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What time does Sarah go to bed?",
+            "options": [
                 "At 6:00 p.m.",
                 "At 10:00 p.m.",
                 "At 7:00 a.m.",
-                "At 8:30 p.m.",
+                "At 8:30 p.m."
             ],
-            answer: 3,
-            explain: "النص يقول: «She goes to bed early» في الساعة ٨:٣٠ مساءً."
+            "answer": 3,
+            "explain": "النص يقول: «She goes to bed early» في الساعة ٨:٣٠ مساءً."
         },
         {
-            id: "en4-241",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Healthy Habits",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why does Sarah eat lots of vegetables and fruits for dinner?",
-            options: [
+            "id": "en4-241",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why does Sarah eat lots of vegetables and fruits for dinner?",
+            "options": [
                 "They are sweet candy",
                 "They make her sleepy",
                 "They give her important vitamins",
-                "They are her favorite toys",
+                "They are her favorite toys"
             ],
-            answer: 2,
-            explain: "النص يقول: «These give her important vitamins»."
+            "answer": 2,
+            "explain": "النص يقول: «These give her important vitamins»."
         },
         {
-            id: "en4-242",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Healthy Habits",
-            topic: "Vocabulary",
-            level: "صعب",
-            text: "Getting enough sleep helps Sarah's body stay healthy and her mind stay ______.",
-            options: [
+            "id": "en4-242",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Vocabulary",
+            "level": "صعب",
+            "text": "Getting enough sleep helps Sarah's body stay healthy and her mind stay ______.",
+            "options": [
                 "slow",
                 "sharp",
                 "loud",
-                "empty",
+                "empty"
             ],
-            answer: 1,
-            explain: "النص يقول: «helps her body stay healthy and her mind stay sharp»."
+            "answer": 1,
+            "explain": "النص يقول: «helps her body stay healthy and her mind stay sharp»."
         },
         {
-            id: "en4-243",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Language in Use: Present Simple (Affirmative)",
-            topic: "Present simple",
-            level: "سهل",
-            text: "Some children ______ sports after school.",
-            options: [
+            "id": "en4-243",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Present simple",
+            "level": "سهل",
+            "text": "Some children ______ sports after school.",
+            "options": [
                 "play",
                 "plays",
                 "playing",
-                "played",
+                "played"
             ],
-            answer: 0,
-            explain: "مع الجمع children نستخدم الفعل بدون s، كما في مثال الكتاب: «Some children play sports after school»."
+            "answer": 0,
+            "explain": "مع الجمع children نستخدم الفعل بدون s، كما في مثال الكتاب: «Some children play sports after school»."
         },
         {
-            id: "en4-244",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Language in Use: Present Simple (Affirmative)",
-            topic: "Present simple",
-            level: "متوسط",
-            text: "My sister ______ English every day. (study)",
-            options: [
+            "id": "en4-244",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Present simple",
+            "level": "متوسط",
+            "text": "My sister ______ English every day. (study)",
+            "options": [
                 "study",
                 "studys",
                 "studying",
-                "studies",
+                "studies"
             ],
-            answer: 3,
-            explain: "مع she أو الفاعل المفرد نضيف s أو es، والفعل الذي ينتهي بحرف متحرك قبله y يصير ies: studies."
+            "answer": 3,
+            "explain": "مع she أو الفاعل المفرد نضيف s أو es، والفعل الذي ينتهي بحرف متحرك قبله y يصير ies: studies."
         },
         {
-            id: "en4-245",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Language in Use: Present Simple (Affirmative)",
-            topic: "Present simple",
-            level: "سهل",
-            text: "She ______ vitamins every morning. (take)",
-            options: [
+            "id": "en4-245",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Present simple",
+            "level": "سهل",
+            "text": "She ______ vitamins every morning. (take)",
+            "options": [
                 "take",
                 "taking",
                 "takes",
-                "took",
+                "took"
             ],
-            answer: 2,
-            explain: "مع she نضيف s إلى الفعل: takes."
+            "answer": 2,
+            "explain": "مع she نضيف s إلى الفعل: takes."
         },
         {
-            id: "en4-246",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Language in Use: Present Simple (Affirmative)",
-            topic: "Present simple",
-            level: "سهل",
-            text: "The nurse ______ sick people. (help)",
-            options: [
+            "id": "en4-246",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Present simple",
+            "level": "سهل",
+            "text": "The nurse ______ sick people. (help)",
+            "options": [
                 "help",
                 "helps",
                 "helping",
-                "helped",
+                "helped"
             ],
-            answer: 1,
-            explain: "الممرضة فاعل مفرد، فنضيف s إلى الفعل: helps."
+            "answer": 1,
+            "explain": "الممرضة فاعل مفرد، فنضيف s إلى الفعل: helps."
         },
         {
-            id: "en4-247",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Language in Use: Present Simple (Affirmative)",
-            topic: "Rule",
-            level: "متوسط",
-            text: "We use the present simple to talk about:",
-            options: [
+            "id": "en4-247",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Rule",
+            "level": "متوسط",
+            "text": "We use the present simple to talk about:",
+            "options": [
                 "daily habits and routines",
                 "things happening right now",
                 "what we did yesterday",
-                "things we will do next year",
+                "things we will do next year"
             ],
-            answer: 0,
-            explain: "قاعدة الكتاب: نستخدم المضارع البسيط للحديث عن العادات والروتين اليومي."
+            "answer": 0,
+            "explain": "قاعدة الكتاب: نستخدم المضارع البسيط للحديث عن العادات والروتين اليومي."
         },
         {
-            id: "en4-248",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Language in Use: Present Simple (Affirmative)",
-            topic: "Rule",
-            level: "متوسط",
-            text: "With he, she, or it, we add ______ to the verb.",
-            options: [
+            "id": "en4-248",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Rule",
+            "level": "متوسط",
+            "text": "With he, she, or it, we add ______ to the verb.",
+            "options": [
                 "-ing",
                 "-ed",
                 "nothing",
-                "-s, -es, or -ies",
+                "-s, -es, or -ies"
             ],
-            answer: 3,
-            explain: "قاعدة الكتاب: مع he وshe وit نضيف s أو es أو ies إلى الفعل."
+            "answer": 3,
+            "explain": "قاعدة الكتاب: مع he وshe وit نضيف s أو es أو ies إلى الفعل."
         },
         {
-            id: "en4-249",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Language in Use: Present Simple (Affirmative)",
-            topic: "Present simple",
-            level: "متوسط",
-            text: "My brother and I ______ TV in the evening. (watch)",
-            options: [
+            "id": "en4-249",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Present simple",
+            "level": "متوسط",
+            "text": "My brother and I ______ TV in the evening. (watch)",
+            "options": [
                 "watches",
                 "watching",
                 "watch",
-                "watched",
+                "watched"
             ],
-            answer: 2,
-            explain: "My brother and I تساوي we، فنستخدم الفعل بدون s: watch."
+            "answer": 2,
+            "explain": "My brother and I تساوي we، فنستخدم الفعل بدون s: watch."
         },
         {
-            id: "en4-250",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Story Time: Goha's Great Meal",
-            topic: "Story",
-            level: "سهل",
-            text: "Where was Goha walking when he smelled something wonderful?",
-            options: [
+            "id": "en4-250",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Story",
+            "level": "سهل",
+            "text": "Where was Goha walking when he smelled something wonderful?",
+            "options": [
                 "In a garden",
                 "Through the market",
                 "At school",
-                "Along the river",
+                "Along the river"
             ],
-            answer: 1,
-            explain: "القصة تبدأ: «Goha was walking through the market»."
+            "answer": 1,
+            "explain": "القصة تبدأ: «Goha was walking through the market»."
         },
         {
-            id: "en4-251",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Story Time: Goha's Great Meal",
-            topic: "Story",
-            level: "سهل",
-            text: "Why could Goha not buy food?",
-            options: [
+            "id": "en4-251",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Story",
+            "level": "سهل",
+            "text": "Why could Goha not buy food?",
+            "options": [
                 "He did not have enough money",
                 "The market was closed",
                 "He was not hungry",
-                "He forgot his bag",
+                "He forgot his bag"
             ],
-            answer: 0,
-            explain: "القصة تقول إنه كان جائعًا لكن لم يكن معه مال كافٍ."
+            "answer": 0,
+            "explain": "القصة تقول إنه كان جائعًا لكن لم يكن معه مال كافٍ."
         },
         {
-            id: "en4-252",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Story Time: Goha's Great Meal",
-            topic: "Story",
-            level: "متوسط",
-            text: "What sound did Goha's coins make?",
-            options: [
+            "id": "en4-252",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Story",
+            "level": "متوسط",
+            "text": "What sound did Goha's coins make?",
+            "options": [
                 "A loud crash",
                 "A soft song",
                 "No sound",
-                "A jingling sound",
+                "A jingling sound"
             ],
-            answer: 3,
-            explain: "القصة تقول: «they made a jingling sound»."
+            "answer": 3,
+            "explain": "القصة تقول: «they made a jingling sound»."
         },
         {
-            id: "en4-253",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Story Time: Goha's Great Meal",
-            topic: "Story",
-            level: "متوسط",
-            text: "How did the story end?",
-            options: [
+            "id": "en4-253",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Story",
+            "level": "متوسط",
+            "text": "How did the story end?",
+            "options": [
                 "Goha paid with all his money",
                 "Goha ran away",
                 "The owner laughed and shared the soup with Goha",
-                "The owner called the police",
+                "The owner called the police"
             ],
-            answer: 2,
-            explain: "في النهاية ضحك صاحب المطعم وقال: «Let's share this soup»."
+            "answer": 2,
+            "explain": "في النهاية ضحك صاحب المطعم وقال: «Let's share this soup»."
         },
         {
-            id: "en4-254",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Story Time: Goha's Great Meal",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "In the story, hungry means:",
-            options: [
+            "id": "en4-254",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the story, hungry means:",
+            "options": [
                 "always wanting more",
                 "wanting to eat",
                 "a light, ringing sound",
-                "someone who has something",
+                "someone who has something"
             ],
-            answer: 1,
-            explain: "في تمرين المفردات: hungry معناها wanting to eat."
+            "answer": 1,
+            "explain": "في تمرين المفردات: hungry معناها wanting to eat."
         },
         {
-            id: "en4-255",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Story Time: Goha's Great Meal",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "In the story, owner means:",
-            options: [
+            "id": "en4-255",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the story, owner means:",
+            "options": [
                 "someone who has something",
                 "to give some to others",
                 "wanting to eat",
-                "a light, ringing sound",
+                "a light, ringing sound"
             ],
-            answer: 0,
-            explain: "في تمرين المفردات: owner معناها someone who has something."
+            "answer": 0,
+            "explain": "في تمرين المفردات: owner معناها someone who has something."
         },
         {
-            id: "en4-256",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Story Time: Goha's Great Meal",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "In the story, share means:",
-            options: [
+            "id": "en4-256",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the story, share means:",
+            "options": [
                 "to keep everything",
                 "to sell food",
                 "to cook soup",
-                "to give some of what you have to others",
+                "to give some of what you have to others"
             ],
-            answer: 3,
-            explain: "في تمرين المفردات: share معناها to give some of what you have to others."
+            "answer": 3,
+            "explain": "في تمرين المفردات: share معناها to give some of what you have to others."
         },
         {
-            id: "en4-257",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Writing: Sequence Words",
-            topic: "Text",
-            level: "سهل",
-            text: "In \"My Healthy Life\", what does the writer do first?",
-            options: [
+            "id": "en4-257",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Text",
+            "level": "سهل",
+            "text": "In \"My Healthy Life\", what does the writer do first?",
+            "options": [
                 "Goes to school",
                 "Wakes up early and brushes his teeth",
                 "Does his homework",
-                "Takes a shower",
+                "Takes a shower"
             ],
-            answer: 1,
-            explain: "النص يقول: «First, I wake up early ... and brush my teeth»، فهذا أول شيء في الروتين."
+            "answer": 1,
+            "explain": "النص يقول: «First, I wake up early ... and brush my teeth»، فهذا أول شيء في الروتين."
         },
         {
-            id: "en4-258",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Writing: Sequence Words",
-            topic: "Sequence",
-            level: "سهل",
-            text: "Which sequence word comes before \"I have a healthy breakfast\"?",
-            options: [
+            "id": "en4-258",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Sequence",
+            "level": "سهل",
+            "text": "Which sequence word comes before \"I have a healthy breakfast\"?",
+            "options": [
                 "Next",
                 "Finally",
                 "After school",
-                "After that",
+                "After that"
             ],
-            answer: 0,
-            explain: "في النص: «Next, I have a healthy breakfast, including milk and fruit»."
+            "answer": 0,
+            "explain": "في النص: «Next, I have a healthy breakfast, including milk and fruit»."
         },
         {
-            id: "en4-259",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Writing: Sequence Words",
-            topic: "Text",
-            level: "متوسط",
-            text: "What does the writer do after school?",
-            options: [
+            "id": "en4-259",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Text",
+            "level": "متوسط",
+            "text": "What does the writer do after school?",
+            "options": [
                 "Goes to bed",
                 "Wakes up",
                 "Takes a shower",
-                "Has lunch with his family",
+                "Has lunch with his family"
             ],
-            answer: 3,
-            explain: "النص يقول: «After school, I have lunch with my family»."
+            "answer": 3,
+            "explain": "النص يقول: «After school, I have lunch with my family»."
         },
         {
-            id: "en4-260",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Writing: Sequence Words",
-            topic: "Sequence",
-            level: "متوسط",
-            text: "Complete: ______, I go to school, where I study and play with my friends.",
-            options: [
+            "id": "en4-260",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Sequence",
+            "level": "متوسط",
+            "text": "Complete: ______, I go to school, where I study and play with my friends.",
+            "options": [
                 "Finally",
                 "First",
                 "Then",
-                "Next",
+                "Next"
             ],
-            answer: 2,
-            explain: "في ترتيب الأحداث بالكتاب تأتي كلمة Then قبل الذهاب إلى المدرسة."
+            "answer": 2,
+            "explain": "في ترتيب الأحداث بالكتاب تأتي كلمة Then قبل الذهاب إلى المدرسة."
         },
         {
-            id: "en4-261",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Writing: Sequence Words",
-            topic: "Text",
-            level: "متوسط",
-            text: "What does the writer do after that?",
-            options: [
+            "id": "en4-261",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Text",
+            "level": "متوسط",
+            "text": "What does the writer do after that?",
+            "options": [
                 "Goes to bed at once",
                 "Does his homework and plays sports for one hour",
                 "Has breakfast",
-                "Brushes his teeth",
+                "Brushes his teeth"
             ],
-            answer: 1,
-            explain: "النص يقول: «After that, I do my homework and then play sports for one hour»."
+            "answer": 1,
+            "explain": "النص يقول: «After that, I do my homework and then play sports for one hour»."
         },
         {
-            id: "en4-262",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Writing: Sequence Words",
-            topic: "Text",
-            level: "متوسط",
-            text: "Why does the writer go to bed early?",
-            options: [
+            "id": "en4-262",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Text",
+            "level": "متوسط",
+            "text": "Why does the writer go to bed early?",
+            "options": [
                 "Because sleeping early keeps him healthy",
                 "Because he is bored",
                 "Because he has no homework",
-                "Because he is hungry",
+                "Because he is hungry"
             ],
-            answer: 0,
-            explain: "النص يقول: «I go to bed ... because sleeping early keeps me healthy»."
+            "answer": 0,
+            "explain": "النص يقول: «I go to bed ... because sleeping early keeps me healthy»."
         },
         {
-            id: "en4-263",
-            unit: "Unit 1: The Five Senses",
-            lesson: "Writing: Sequence Words",
-            topic: "Sequence",
-            level: "سهل",
-            text: "Which word is NOT a sequence word from the lesson?",
-            options: [
+            "id": "en4-263",
+            "unit": "Unit 1: The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Sequence",
+            "level": "سهل",
+            "text": "Which word is NOT a sequence word from the lesson?",
+            "options": [
                 "First",
                 "Next",
                 "Finally",
-                "Because",
+                "Because"
             ],
-            answer: 3,
-            explain: "كلمات الترتيب في الدرس: First وNext وThen وAfter that وFinally، أما Because فليست منها."
+            "answer": 3,
+            "explain": "كلمات الترتيب في الدرس: First وNext وThen وAfter that وFinally، أما Because فليست منها."
         },
         {
-            id: "en4-264",
-            unit: "Unit 2: My Community",
-            lesson: "Helping Hands",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "What does Adam plant in the park?",
-            options: [
+            "id": "en4-264",
+            "unit": "Unit 2: My Community",
+            "lesson": "Helping Hands",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "What does Adam plant in the park?",
+            "options": [
                 "Rice",
                 "Cotton",
                 "Trees",
-                "Carpets",
+                "Carpets"
             ],
-            answer: 2,
-            explain: "قال آدم: «I plant trees in the park»."
+            "answer": 2,
+            "explain": "قال آدم: «I plant trees in the park»."
         },
         {
-            id: "en4-265",
-            unit: "Unit 2: My Community",
-            lesson: "Helping Hands",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "What does Adam do for the dogs and cats?",
-            options: [
+            "id": "en4-265",
+            "unit": "Unit 2: My Community",
+            "lesson": "Helping Hands",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "What does Adam do for the dogs and cats?",
+            "options": [
                 "He sells them",
                 "He feeds them",
                 "He draws them",
-                "He washes them",
+                "He washes them"
             ],
-            answer: 1,
-            explain: "قال آدم: «I feed the dogs and cats»."
+            "answer": 1,
+            "explain": "قال آدم: «I feed the dogs and cats»."
         },
         {
-            id: "en4-266",
-            unit: "Unit 2: My Community",
-            lesson: "Helping Hands",
-            topic: "Dialogue",
-            level: "متوسط",
-            text: "Where does Adam's sister volunteer?",
-            options: [
+            "id": "en4-266",
+            "unit": "Unit 2: My Community",
+            "lesson": "Helping Hands",
+            "topic": "Dialogue",
+            "level": "متوسط",
+            "text": "Where does Adam's sister volunteer?",
+            "options": [
                 "At the community park",
                 "At the school",
                 "At the market",
-                "At the museum",
+                "At the museum"
             ],
-            answer: 0,
-            explain: "قال آدم إن أخته تتطوع في «the community park»."
+            "answer": 0,
+            "explain": "قال آدم إن أخته تتطوع في «the community park»."
         },
         {
-            id: "en4-267",
-            unit: "Unit 2: My Community",
-            lesson: "Helping Hands",
-            topic: "Dialogue",
-            level: "متوسط",
-            text: "What happens when we all help?",
-            options: [
+            "id": "en4-267",
+            "unit": "Unit 2: My Community",
+            "lesson": "Helping Hands",
+            "topic": "Dialogue",
+            "level": "متوسط",
+            "text": "What happens when we all help?",
+            "options": [
                 "We lose our friends",
                 "We stop the park",
                 "We forget the streets",
-                "We make our community great",
+                "We make our community great"
             ],
-            answer: 3,
-            explain: "ختم آدم الحوار: «When we all help, we make our community great»."
+            "answer": 3,
+            "explain": "ختم آدم الحوار: «When we all help, we make our community great»."
         },
         {
-            id: "en4-268",
-            unit: "Unit 2: My Community",
-            lesson: "Helping Hands",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "We ______ flowers and trees in the park.",
-            options: [
+            "id": "en4-268",
+            "unit": "Unit 2: My Community",
+            "lesson": "Helping Hands",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "We ______ flowers and trees in the park.",
+            "options": [
                 "feed",
                 "collect",
                 "plant",
-                "volunteer",
+                "volunteer"
             ],
-            answer: 2,
-            explain: "الكلمة المناسبة هي plant أي نزرع، فنحن نزرع الزهور والأشجار."
+            "answer": 2,
+            "explain": "الكلمة المناسبة هي plant أي نزرع، فنحن نزرع الزهور والأشجار."
         },
         {
-            id: "en4-269",
-            unit: "Unit 2: My Community",
-            lesson: "Helping Hands",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "We ______ the streets and collect bottles.",
-            options: [
+            "id": "en4-269",
+            "unit": "Unit 2: My Community",
+            "lesson": "Helping Hands",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "We ______ the streets and collect bottles.",
+            "options": [
                 "plant",
                 "clean",
                 "feed",
-                "help",
+                "help"
             ],
-            answer: 1,
-            explain: "في الكتاب: «We clean the streets and collect bottles»."
+            "answer": 1,
+            "explain": "في الكتاب: «We clean the streets and collect bottles»."
         },
         {
-            id: "en4-270",
-            unit: "Unit 2: My Community",
-            lesson: "Helping Hands",
-            topic: "Dialogue",
-            level: "متوسط",
-            text: "Who does Adam's sister help?",
-            options: [
+            "id": "en4-270",
+            "unit": "Unit 2: My Community",
+            "lesson": "Helping Hands",
+            "topic": "Dialogue",
+            "level": "متوسط",
+            "text": "Who does Adam's sister help?",
+            "options": [
                 "Their neighbors",
                 "Her teachers",
                 "The doctors",
-                "The farmers",
+                "The farmers"
             ],
-            answer: 0,
-            explain: "قال آدم: «She helps our neighbors»."
+            "answer": 0,
+            "explain": "قال آدم: «She helps our neighbors»."
         },
         {
-            id: "en4-271",
-            unit: "Unit 2: My Community",
-            lesson: "Community Problems and Solutions",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "What is the first problem Ali talks about?",
-            options: [
+            "id": "en4-271",
+            "unit": "Unit 2: My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "What is the first problem Ali talks about?",
+            "options": [
                 "Trash",
                 "Noise",
                 "Weather",
-                "Traffic",
+                "Traffic"
             ],
-            answer: 3,
-            explain: "قال علي: «The first problem is traffic»."
+            "answer": 3,
+            "explain": "قال علي: «The first problem is traffic»."
         },
         {
-            id: "en4-272",
-            unit: "Unit 2: My Community",
-            lesson: "Community Problems and Solutions",
-            topic: "Dialogue",
-            level: "متوسط",
-            text: "When do cars not move quickly near schools?",
-            options: [
+            "id": "en4-272",
+            "unit": "Unit 2: My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Dialogue",
+            "level": "متوسط",
+            "text": "When do cars not move quickly near schools?",
+            "options": [
                 "At night",
                 "On Friday only",
                 "In the morning",
-                "In the afternoon",
+                "In the afternoon"
             ],
-            answer: 2,
-            explain: "قال علي: «Cars don't move quickly in the morning, especially near schools»."
+            "answer": 2,
+            "explain": "قال علي: «Cars don't move quickly in the morning, especially near schools»."
         },
         {
-            id: "en4-273",
-            unit: "Unit 2: My Community",
-            lesson: "Community Problems and Solutions",
-            topic: "Dialogue",
-            level: "متوسط",
-            text: "Why do the streets look dirty?",
-            options: [
+            "id": "en4-273",
+            "unit": "Unit 2: My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Dialogue",
+            "level": "متوسط",
+            "text": "Why do the streets look dirty?",
+            "options": [
                 "There are too many bins",
                 "Some people do not put trash in bins",
                 "It rains every day",
-                "The streets are too long",
+                "The streets are too long"
             ],
-            answer: 1,
-            explain: "قالت منى: «Some people don't put trash in bins, so the streets look dirty»."
+            "answer": 1,
+            "explain": "قالت منى: «Some people don't put trash in bins, so the streets look dirty»."
         },
         {
-            id: "en4-274",
-            unit: "Unit 2: My Community",
-            lesson: "Community Problems and Solutions",
-            topic: "Dialogue",
-            level: "متوسط",
-            text: "What does Ali say there will be on the road if we take the school bus?",
-            options: [
+            "id": "en4-274",
+            "unit": "Unit 2: My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Dialogue",
+            "level": "متوسط",
+            "text": "What does Ali say there will be on the road if we take the school bus?",
+            "options": [
                 "Fewer cars",
                 "More cars",
                 "More trash",
-                "More schools",
+                "More schools"
             ],
-            answer: 0,
-            explain: "قال علي: «There will be fewer cars on the road»."
+            "answer": 0,
+            "explain": "قال علي: «There will be fewer cars on the road»."
         },
         {
-            id: "en4-275",
-            unit: "Unit 2: My Community",
-            lesson: "Community Problems and Solutions",
-            topic: "Reading",
-            level: "سهل",
-            text: "What is the best way to reduce traffic?",
-            options: [
+            "id": "en4-275",
+            "unit": "Unit 2: My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What is the best way to reduce traffic?",
+            "options": [
                 "Leave the car engines running",
                 "Buy a car for each family member",
                 "Drive to school every day",
-                "Walk or cycle for short distances",
+                "Walk or cycle for short distances"
             ],
-            answer: 3,
-            explain: "في أول نشاط بالدرس الإجابة الصحيحة هي السير أو ركوب الدراجة للمسافات القصيرة."
+            "answer": 3,
+            "explain": "في أول نشاط بالدرس الإجابة الصحيحة هي السير أو ركوب الدراجة للمسافات القصيرة."
         },
         {
-            id: "en4-276",
-            unit: "Unit 2: My Community",
-            lesson: "Community Problems and Solutions",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "In the lesson, solutions are:",
-            options: [
+            "id": "en4-276",
+            "unit": "Unit 2: My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the lesson, solutions are:",
+            "options": [
                 "things that cause problems",
                 "places in the community",
                 "ways to fix problems",
-                "kinds of trash",
+                "kinds of trash"
             ],
-            answer: 2,
-            explain: "قالت منى: «Let's also discuss solutions to fix them»، فالحلول هي طرق لإصلاح المشكلات."
+            "answer": 2,
+            "explain": "قالت منى: «Let's also discuss solutions to fix them»، فالحلول هي طرق لإصلاح المشكلات."
         },
         {
-            id: "en4-277",
-            unit: "Unit 2: My Community",
-            lesson: "Community Problems and Solutions",
-            topic: "Dialogue",
-            level: "متوسط",
-            text: "How is Ali's street now?",
-            options: [
+            "id": "en4-277",
+            "unit": "Unit 2: My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Dialogue",
+            "level": "متوسط",
+            "text": "How is Ali's street now?",
+            "options": [
                 "Very dirty",
                 "Very clean",
                 "Very noisy",
-                "Very crowded",
+                "Very crowded"
             ],
-            answer: 1,
-            explain: "قال علي: «Everyone uses them, and now our street is very clean»."
+            "answer": 1,
+            "explain": "قال علي: «Everyone uses them, and now our street is very clean»."
         },
         {
-            id: "en4-278",
-            unit: "Unit 2: My Community",
-            lesson: "Community Problems and Solutions",
-            topic: "Matching",
-            level: "متوسط",
-            text: "Which solution matches the problem \"Trash is thrown on the ground\"?",
-            options: [
+            "id": "en4-278",
+            "unit": "Unit 2: My Community",
+            "lesson": "Community Problems and Solutions",
+            "topic": "Matching",
+            "level": "متوسط",
+            "text": "Which solution matches the problem \"Trash is thrown on the ground\"?",
+            "options": [
                 "Put bins everywhere",
                 "Use the school bus",
                 "Leave the engines on",
-                "Plant more trees",
+                "Plant more trees"
             ],
-            answer: 0,
-            explain: "في تمرين المطابقة: مشكلة رمي القمامة حلها «Put bins everywhere»."
+            "answer": 0,
+            "explain": "في تمرين المطابقة: مشكلة رمي القمامة حلها «Put bins everywhere»."
         },
         {
-            id: "en4-279",
-            unit: "Unit 2: My Community",
-            lesson: "Language in Use: Present Simple (Negative and Question)",
-            topic: "Negative",
-            level: "سهل",
-            text: "Cars ______ move quickly in the morning.",
-            options: [
+            "id": "en4-279",
+            "unit": "Unit 2: My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Negative",
+            "level": "سهل",
+            "text": "Cars ______ move quickly in the morning.",
+            "options": [
                 "doesn't",
                 "isn't",
                 "not",
-                "don't",
+                "don't"
             ],
-            answer: 3,
-            explain: "مع الجمع Cars نستخدم don't، كما في مثال الكتاب."
+            "answer": 3,
+            "explain": "مع الجمع Cars نستخدم don't، كما في مثال الكتاب."
         },
         {
-            id: "en4-280",
-            unit: "Unit 2: My Community",
-            lesson: "Language in Use: Present Simple (Negative and Question)",
-            topic: "Rule",
-            level: "متوسط",
-            text: "In the negative, we use ______ with he, she, it, or a singular noun.",
-            options: [
+            "id": "en4-280",
+            "unit": "Unit 2: My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Rule",
+            "level": "متوسط",
+            "text": "In the negative, we use ______ with he, she, it, or a singular noun.",
+            "options": [
                 "don't",
                 "do",
                 "doesn't",
-                "does",
+                "does"
             ],
-            answer: 2,
-            explain: "قاعدة الكتاب: مع he وshe وit والاسم المفرد نستخدم doesn't في النفي."
+            "answer": 2,
+            "explain": "قاعدة الكتاب: مع he وshe وit والاسم المفرد نستخدم doesn't في النفي."
         },
         {
-            id: "en4-281",
-            unit: "Unit 2: My Community",
-            lesson: "Language in Use: Present Simple (Negative and Question)",
-            topic: "Correction",
-            level: "متوسط",
-            text: "Which negative sentence is correct?",
-            options: [
+            "id": "en4-281",
+            "unit": "Unit 2: My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Correction",
+            "level": "متوسط",
+            "text": "Which negative sentence is correct?",
+            "options": [
                 "She don't like pollution.",
                 "She doesn't like pollution.",
                 "She doesn't likes pollution.",
-                "She not like pollution.",
+                "She not like pollution."
             ],
-            answer: 1,
-            explain: "مع she نستخدم doesn't ثم الفعل بدون s: She doesn't like pollution."
+            "answer": 1,
+            "explain": "مع she نستخدم doesn't ثم الفعل بدون s: She doesn't like pollution."
         },
         {
-            id: "en4-282",
-            unit: "Unit 2: My Community",
-            lesson: "Language in Use: Present Simple (Negative and Question)",
-            topic: "Correction",
-            level: "متوسط",
-            text: "Which negative sentence about trash bins is correct?",
-            options: [
+            "id": "en4-282",
+            "unit": "Unit 2: My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Correction",
+            "level": "متوسط",
+            "text": "Which negative sentence about trash bins is correct?",
+            "options": [
                 "They don't use trash bins.",
                 "They doesn't use trash bins.",
                 "They don't uses trash bins.",
-                "They not use trash bins.",
+                "They not use trash bins."
             ],
-            answer: 0,
-            explain: "مع they نستخدم don't ثم الفعل في صورته الأولى."
+            "answer": 0,
+            "explain": "مع they نستخدم don't ثم الفعل في صورته الأولى."
         },
         {
-            id: "en4-283",
-            unit: "Unit 2: My Community",
-            lesson: "Language in Use: Present Simple (Negative and Question)",
-            topic: "Question",
-            level: "متوسط",
-            text: "Which question is correct?",
-            options: [
+            "id": "en4-283",
+            "unit": "Unit 2: My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Question",
+            "level": "متوسط",
+            "text": "Which question is correct?",
+            "options": [
                 "Does they take the bus to school?",
                 "Do he take the bus to school?",
                 "They do take the bus to school?",
-                "Do they take the bus to school?",
+                "Do they take the bus to school?"
             ],
-            answer: 3,
-            explain: "مع they نستخدم Do في بداية السؤال ثم الفعل في صورته الأولى."
+            "answer": 3,
+            "explain": "مع they نستخدم Do في بداية السؤال ثم الفعل في صورته الأولى."
         },
         {
-            id: "en4-284",
-            unit: "Unit 2: My Community",
-            lesson: "Language in Use: Present Simple (Negative and Question)",
-            topic: "Negative",
-            level: "صعب",
-            text: "Make the sentence negative: We need to use cars every day.",
-            options: [
+            "id": "en4-284",
+            "unit": "Unit 2: My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Negative",
+            "level": "صعب",
+            "text": "Make the sentence negative: We need to use cars every day.",
+            "options": [
                 "We doesn't need to use cars every day.",
                 "We don't needs to use cars every day.",
                 "We don't need to use cars every day.",
-                "We not need to use cars every day.",
+                "We not need to use cars every day."
             ],
-            answer: 2,
-            explain: "نضع don't بعد we ثم نترك الفعل need بدون تغيير."
+            "answer": 2,
+            "explain": "نضع don't بعد we ثم نترك الفعل need بدون تغيير."
         },
         {
-            id: "en4-285",
-            unit: "Unit 2: My Community",
-            lesson: "Language in Use: Present Simple (Negative and Question)",
-            topic: "Rule",
-            level: "متوسط",
-            text: "We use ______ to form questions with I, you, we, they, or a plural noun.",
-            options: [
+            "id": "en4-285",
+            "unit": "Unit 2: My Community",
+            "lesson": "Language in Use: Present Simple (Negative and Question)",
+            "topic": "Rule",
+            "level": "متوسط",
+            "text": "We use ______ to form questions with I, you, we, they, or a plural noun.",
+            "options": [
                 "does",
                 "do",
                 "doesn't",
-                "is",
+                "is"
             ],
-            answer: 1,
-            explain: "قاعدة الكتاب: نستخدم do مع I وyou وwe وthey والاسم الجمع في السؤال."
+            "answer": 1,
+            "explain": "قاعدة الكتاب: نستخدم do مع I وyou وwe وthey والاسم الجمع في السؤال."
         },
         {
-            id: "en4-286",
-            unit: "Unit 2: My Community",
-            lesson: "Egypt, My Culture",
-            topic: "Reading",
-            level: "سهل",
-            text: "Upper Egypt is in the ______ of Egypt.",
-            options: [
+            "id": "en4-286",
+            "unit": "Unit 2: My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Upper Egypt is in the ______ of Egypt.",
+            "options": [
                 "south",
                 "north",
                 "east",
-                "west",
+                "west"
             ],
-            answer: 0,
-            explain: "النص يقول: «the Delta in the north and Upper Egypt in the south»."
+            "answer": 0,
+            "explain": "النص يقول: «the Delta in the north and Upper Egypt in the south»."
         },
         {
-            id: "en4-287",
-            unit: "Unit 2: My Community",
-            lesson: "Egypt, My Culture",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What do people in Upper Egypt celebrate with big festivals?",
-            options: [
+            "id": "en4-287",
+            "unit": "Unit 2: My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do people in Upper Egypt celebrate with big festivals?",
+            "options": [
                 "The Spring Festival",
                 "The cotton harvest",
                 "The rice festival",
-                "The sugar cane harvest",
+                "The sugar cane harvest"
             ],
-            answer: 3,
-            explain: "النص يقول: «People celebrate the sugar cane harvest with big festivals»."
+            "answer": 3,
+            "explain": "النص يقول: «People celebrate the sugar cane harvest with big festivals»."
         },
         {
-            id: "en4-288",
-            unit: "Unit 2: My Community",
-            lesson: "Egypt, My Culture",
-            topic: "Reading",
-            level: "متوسط",
-            text: "The houses in Nubia ______.",
-            options: [
+            "id": "en4-288",
+            "unit": "Unit 2: My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The houses in Nubia ______.",
+            "options": [
                 "are made of glass",
                 "are very tall",
                 "have special designs",
-                "are built underwater",
+                "are built underwater"
             ],
-            answer: 2,
-            explain: "النص يقول إن البيوت في النوبة مطلية بألوان زاهية وفيها تصميمات خاصة."
+            "answer": 2,
+            "explain": "النص يقول إن البيوت في النوبة مطلية بألوان زاهية وفيها تصميمات خاصة."
         },
         {
-            id: "en4-289",
-            unit: "Unit 2: My Community",
-            lesson: "Egypt, My Culture",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What do farmers in the Delta grow?",
-            options: [
+            "id": "en4-289",
+            "unit": "Unit 2: My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do farmers in the Delta grow?",
+            "options": [
                 "Sugar cane",
                 "Rice and cotton",
                 "Dates",
-                "Carpets",
+                "Carpets"
             ],
-            answer: 1,
-            explain: "النص يقول: «Farmers grow rice and cotton» في منطقة الدلتا."
+            "answer": 1,
+            "explain": "النص يقول: «Farmers grow rice and cotton» في منطقة الدلتا."
         },
         {
-            id: "en4-290",
-            unit: "Unit 2: My Community",
-            lesson: "Egypt, My Culture",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which festival do people celebrate in the Delta?",
-            options: [
+            "id": "en4-290",
+            "unit": "Unit 2: My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which festival do people celebrate in the Delta?",
+            "options": [
                 "The Spring Festival",
                 "The sugar cane harvest",
                 "The Nubian festival",
-                "The rice harvest",
+                "The rice harvest"
             ],
-            answer: 0,
-            explain: "النص يقول: «In the Delta region, they celebrate the Spring Festival»."
+            "answer": 0,
+            "explain": "النص يقول: «In the Delta region, they celebrate the Spring Festival»."
         },
         {
-            id: "en4-291",
-            unit: "Unit 2: My Community",
-            lesson: "Egypt, My Culture",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What are women in the Delta known for?",
-            options: [
+            "id": "en4-291",
+            "unit": "Unit 2: My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What are women in the Delta known for?",
+            "options": [
                 "Making pottery",
                 "Growing rice",
                 "Weaving carpets",
-                "Making clothes",
+                "Making clothes"
             ],
-            answer: 3,
-            explain: "النص يقول: «Women are known for making clothes»."
+            "answer": 3,
+            "explain": "النص يقول: «Women are known for making clothes»."
         },
         {
-            id: "en4-292",
-            unit: "Unit 2: My Community",
-            lesson: "Egypt, My Culture",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What do men in Upper Egypt sometimes wear on their heads?",
-            options: [
+            "id": "en4-292",
+            "unit": "Unit 2: My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do men in Upper Egypt sometimes wear on their heads?",
+            "options": [
                 "Hats",
                 "Masks",
                 "Turbans",
-                "Scarves",
+                "Scarves"
             ],
-            answer: 2,
-            explain: "النص يقول: «men also wear galabeyas and sometimes turbans»."
+            "answer": 2,
+            "explain": "النص يقول: «men also wear galabeyas and sometimes turbans»."
         },
         {
-            id: "en4-293",
-            unit: "Unit 2: My Community",
-            lesson: "Egypt, My Culture",
-            topic: "Reading",
-            level: "سهل",
-            text: "Egyptians are proud of their ______.",
-            options: [
+            "id": "en4-293",
+            "unit": "Unit 2: My Community",
+            "lesson": "Egypt, My Culture",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Egyptians are proud of their ______.",
+            "options": [
                 "factories",
                 "culture",
                 "carpets",
-                "songs",
+                "songs"
             ],
-            answer: 1,
-            explain: "ختم النص: «Egyptians are proud of their culture»."
+            "answer": 1,
+            "explain": "ختم النص: «Egyptians are proud of their culture»."
         },
         {
-            id: "en4-294",
-            unit: "Unit 2: My Community",
-            lesson: "Prefixes: dis-, il-, ir-",
-            topic: "Definition",
-            level: "سهل",
-            text: "In the lesson, a prefix is:",
-            options: [
+            "id": "en4-294",
+            "unit": "Unit 2: My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Definition",
+            "level": "سهل",
+            "text": "In the lesson, a prefix is:",
+            "options": [
                 "a word added at the end of a sentence",
                 "a small group of letters added to the beginning of a word to change its meaning",
                 "a letter added to the middle of a word",
-                "a sign used between two sentences",
+                "a sign used between two sentences"
             ],
-            answer: 1,
-            explain: "تعريف الكتاب: «A prefix is a small group of letters added to the beginning of a word to change its meaning»."
+            "answer": 1,
+            "explain": "تعريف الكتاب: «A prefix is a small group of letters added to the beginning of a word to change its meaning»."
         },
         {
-            id: "en4-295",
-            unit: "Unit 2: My Community",
-            lesson: "Prefixes: dis-, il-, ir-",
-            topic: "Meaning",
-            level: "سهل",
-            text: "In this lesson, the prefix dis- means:",
-            options: [
+            "id": "en4-295",
+            "unit": "Unit 2: My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Meaning",
+            "level": "سهل",
+            "text": "In this lesson, the prefix dis- means:",
+            "options": [
                 "not or opposite",
                 "very big",
                 "again",
-                "before",
+                "before"
             ],
-            answer: 0,
-            explain: "الجدول في الدرس يقول إن dis تعني not or opposite."
+            "answer": 0,
+            "explain": "الجدول في الدرس يقول إن dis تعني not or opposite."
         },
         {
-            id: "en4-296",
-            unit: "Unit 2: My Community",
-            lesson: "Prefixes: dis-, il-, ir-",
-            topic: "Opposites",
-            level: "سهل",
-            text: "The opposite of appear is:",
-            options: [
+            "id": "en4-296",
+            "unit": "Unit 2: My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Opposites",
+            "level": "سهل",
+            "text": "The opposite of appear is:",
+            "options": [
                 "unappear",
                 "inappear",
                 "reappear",
-                "disappear",
+                "disappear"
             ],
-            answer: 3,
-            explain: "في تمرين المطابقة: appear تقابلها disappear."
+            "answer": 3,
+            "explain": "في تمرين المطابقة: appear تقابلها disappear."
         },
         {
-            id: "en4-297",
-            unit: "Unit 2: My Community",
-            lesson: "Prefixes: dis-, il-, ir-",
-            topic: "Opposites",
-            level: "متوسط",
-            text: "The opposite of responsible is:",
-            options: [
+            "id": "en4-297",
+            "unit": "Unit 2: My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Opposites",
+            "level": "متوسط",
+            "text": "The opposite of responsible is:",
+            "options": [
                 "unresponsible",
                 "disresponsible",
                 "irresponsible",
-                "imresponsible",
+                "imresponsible"
             ],
-            answer: 2,
-            explain: "في تمرين المطابقة: responsible تقابلها irresponsible."
+            "answer": 2,
+            "explain": "في تمرين المطابقة: responsible تقابلها irresponsible."
         },
         {
-            id: "en4-298",
-            unit: "Unit 2: My Community",
-            lesson: "Prefixes: dis-, il-, ir-",
-            topic: "Opposites",
-            level: "متوسط",
-            text: "The opposite of logical is:",
-            options: [
+            "id": "en4-298",
+            "unit": "Unit 2: My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Opposites",
+            "level": "متوسط",
+            "text": "The opposite of logical is:",
+            "options": [
                 "unlogical",
                 "illogical",
                 "dislogical",
-                "irlogical",
+                "irlogical"
             ],
-            answer: 1,
-            explain: "في تمرين المطابقة: logical تقابلها illogical."
+            "answer": 1,
+            "explain": "في تمرين المطابقة: logical تقابلها illogical."
         },
         {
-            id: "en4-299",
-            unit: "Unit 2: My Community",
-            lesson: "Prefixes: dis-, il-, ir-",
-            topic: "Opposites",
-            level: "متوسط",
-            text: "The opposite of relevant is:",
-            options: [
+            "id": "en4-299",
+            "unit": "Unit 2: My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Opposites",
+            "level": "متوسط",
+            "text": "The opposite of relevant is:",
+            "options": [
                 "irrelevant",
                 "unrelevant",
                 "disrelevant",
-                "ilrelevant",
+                "ilrelevant"
             ],
-            answer: 0,
-            explain: "في تمرين المطابقة: relevant تقابلها irrelevant."
+            "answer": 0,
+            "explain": "في تمرين المطابقة: relevant تقابلها irrelevant."
         },
         {
-            id: "en4-300",
-            unit: "Unit 2: My Community",
-            lesson: "Prefixes: dis-, il-, ir-",
-            topic: "Opposites",
-            level: "متوسط",
-            text: "The opposite of honest is:",
-            options: [
+            "id": "en4-300",
+            "unit": "Unit 2: My Community",
+            "lesson": "Prefixes: dis-, il-, ir-",
+            "topic": "Opposites",
+            "level": "متوسط",
+            "text": "The opposite of honest is:",
+            "options": [
                 "unhonest",
                 "inhonest",
                 "irhonest",
-                "dishonest",
+                "dishonest"
             ],
-            answer: 3,
-            explain: "في تمرين المطابقة: honest تقابلها dishonest."
+            "answer": 3,
+            "explain": "في تمرين المطابقة: honest تقابلها dishonest."
         },
         {
-            id: "en4-301",
-            unit: "Unit 2: My Community",
-            lesson: "Writing: A Diary Entry",
-            topic: "Reading",
-            level: "سهل",
-            text: "What did the neighborhood look like fifty years ago?",
-            options: [
+            "id": "en4-301",
+            "unit": "Unit 2: My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did the neighborhood look like fifty years ago?",
+            "options": [
                 "Tall buildings and busy streets",
                 "Big shopping malls and lots of cars",
                 "Small houses with beautiful gardens",
-                "Quiet farms and lots of animals",
+                "Quiet farms and lots of animals"
             ],
-            answer: 2,
-            explain: "المذكرة تقول: «Instead, there were small houses with beautiful gardens»."
+            "answer": 2,
+            "explain": "المذكرة تقول: «Instead, there were small houses with beautiful gardens»."
         },
         {
-            id: "en4-302",
-            unit: "Unit 2: My Community",
-            lesson: "Writing: A Diary Entry",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did the community build together many years ago?",
-            options: [
+            "id": "en4-302",
+            "unit": "Unit 2: My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the community build together many years ago?",
+            "options": [
                 "The supermarket",
                 "The school",
                 "The park",
-                "The library",
+                "The library"
             ],
-            answer: 1,
-            explain: "كتبت هنا: «people helped to build it together many years ago» عن المدرسة القديمة."
+            "answer": 1,
+            "explain": "كتبت هنا: «people helped to build it together many years ago» عن المدرسة القديمة."
         },
         {
-            id: "en4-303",
-            unit: "Unit 2: My Community",
-            lesson: "Writing: A Diary Entry",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did people sell in the old market every morning?",
-            options: [
+            "id": "en4-303",
+            "unit": "Unit 2: My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did people sell in the old market every morning?",
+            "options": [
                 "Fresh fruits and vegetables",
                 "Clothes and shoes",
                 "Books and pens",
-                "Bread and milk",
+                "Bread and milk"
             ],
-            answer: 0,
-            explain: "المذكرة تقول: «People sold fresh fruits and vegetables every morning»."
+            "answer": 0,
+            "explain": "المذكرة تقول: «People sold fresh fruits and vegetables every morning»."
         },
         {
-            id: "en4-304",
-            unit: "Unit 2: My Community",
-            lesson: "Writing: A Diary Entry",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What was in the place where the park is now?",
-            options: [
+            "id": "en4-304",
+            "unit": "Unit 2: My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was in the place where the park is now?",
+            "options": [
                 "A tall building",
                 "A big supermarket",
                 "An old school",
-                "A small train station",
+                "A small train station"
             ],
-            answer: 3,
-            explain: "المذكرة تقول: «There was even a small train station where our park is now»."
+            "answer": 3,
+            "explain": "المذكرة تقول: «There was even a small train station where our park is now»."
         },
         {
-            id: "en4-305",
-            unit: "Unit 2: My Community",
-            lesson: "Writing: A Diary Entry",
-            topic: "Format",
-            level: "سهل",
-            text: "Which greeting can you use to start a diary entry, as in the lesson?",
-            options: [
+            "id": "en4-305",
+            "unit": "Unit 2: My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Format",
+            "level": "سهل",
+            "text": "Which greeting can you use to start a diary entry, as in the lesson?",
+            "options": [
                 "Yours truly,",
                 "Best wishes,",
                 "Dear diary,",
-                "Once upon a time,",
+                "Once upon a time,"
             ],
-            answer: 2,
-            explain: "نصيحة الدرس: التحية يمكن أن تكون «Dear diary,» أو «Hello diary,»."
+            "answer": 2,
+            "explain": "نصيحة الدرس: التحية يمكن أن تكون «Dear diary,» أو «Hello diary,»."
         },
         {
-            id: "en4-306",
-            unit: "Unit 2: My Community",
-            lesson: "Writing: A Diary Entry",
-            topic: "Format",
-            level: "متوسط",
-            text: "According to the tip, the details in a diary entry are:",
-            options: [
+            "id": "en4-306",
+            "unit": "Unit 2: My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Format",
+            "level": "متوسط",
+            "text": "According to the tip, the details in a diary entry are:",
+            "options": [
                 "the date and your name",
                 "who you talked to, what you heard, and how you felt",
                 "the title and the pictures",
-                "the problem and the solution",
+                "the problem and the solution"
             ],
-            answer: 1,
-            explain: "نصيحة الدرس: التفاصيل هي who you talked to, what you heard, and how you felt."
+            "answer": 1,
+            "explain": "نصيحة الدرس: التفاصيل هي who you talked to, what you heard, and how you felt."
         },
         {
-            id: "en4-307",
-            unit: "Unit 2: My Community",
-            lesson: "Writing: A Diary Entry",
-            topic: "Reading",
-            level: "سهل",
-            text: "What did Grandpa show Hana?",
-            options: [
+            "id": "en4-307",
+            "unit": "Unit 2: My Community",
+            "lesson": "Writing: A Diary Entry",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Grandpa show Hana?",
+            "options": [
                 "Old photos",
                 "A new map",
                 "A big book",
-                "A small key",
+                "A small key"
             ],
-            answer: 0,
-            explain: "المذكرة تقول: «Grandpa showed me old photos»."
+            "answer": 0,
+            "explain": "المذكرة تقول: «Grandpa showed me old photos»."
         },
         {
-            id: "en4-308",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "Description",
-            level: "سهل",
-            text: "Which animal has a spotted coat and eats leaves from tall trees?",
-            options: [
+            "id": "en4-308",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Description",
+            "level": "سهل",
+            "text": "Which animal has a spotted coat and eats leaves from tall trees?",
+            "options": [
                 "The zebra",
                 "The bear",
                 "The monkey",
-                "The giraffe",
+                "The giraffe"
             ],
-            answer: 3,
-            explain: "في تمرين المطابقة: الزرافة لها معطف منقط وتأكل أوراق الأشجار العالية."
+            "answer": 3,
+            "explain": "في تمرين المطابقة: الزرافة لها معطف منقط وتأكل أوراق الأشجار العالية."
         },
         {
-            id: "en4-309",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "Description",
-            level: "سهل",
-            text: "Which animal has thick fur and sharp claws, and catches fish?",
-            options: [
+            "id": "en4-309",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Description",
+            "level": "سهل",
+            "text": "Which animal has thick fur and sharp claws, and catches fish?",
+            "options": [
                 "The lion",
                 "The zebra",
                 "The bear",
-                "The elephant",
+                "The elephant"
             ],
-            answer: 2,
-            explain: "في تمرين المطابقة: الدب له فراء سميك ومخالب حادة ويصطاد السمك."
+            "answer": 2,
+            "explain": "في تمرين المطابقة: الدب له فراء سميك ومخالب حادة ويصطاد السمك."
         },
         {
-            id: "en4-310",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "Description",
-            level: "متوسط",
-            text: "Which animal is small with a long tail and climbs trees?",
-            options: [
+            "id": "en4-310",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Description",
+            "level": "متوسط",
+            "text": "Which animal is small with a long tail and climbs trees?",
+            "options": [
                 "The giraffe",
                 "The monkey",
                 "The elephant",
-                "The zebra",
+                "The zebra"
             ],
-            answer: 1,
-            explain: "في تمرين المطابقة: القرد صغير وله ذيل طويل ويتسلق الأشجار."
+            "answer": 1,
+            "explain": "في تمرين المطابقة: القرد صغير وله ذيل طويل ويتسلق الأشجار."
         },
         {
-            id: "en4-311",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "Description",
-            level: "متوسط",
-            text: "Which animal has a striped coat and runs in groups?",
-            options: [
+            "id": "en4-311",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Description",
+            "level": "متوسط",
+            "text": "Which animal has a striped coat and runs in groups?",
+            "options": [
                 "The zebra",
                 "The bear",
                 "The lion",
-                "The giraffe",
+                "The giraffe"
             ],
-            answer: 0,
-            explain: "في تمرين المطابقة: الحمار الوحشي له معطف مخطط ويجري في مجموعات."
+            "answer": 0,
+            "explain": "في تمرين المطابقة: الحمار الوحشي له معطف مخطط ويجري في مجموعات."
         },
         {
-            id: "en4-312",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "Description",
-            level: "متوسط",
-            text: "Which animal is big and gray and uses its trunk to spray water on its body?",
-            options: [
+            "id": "en4-312",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Description",
+            "level": "متوسط",
+            "text": "Which animal is big and gray and uses its trunk to spray water on its body?",
+            "options": [
                 "The bear",
                 "The monkey",
                 "The lion",
-                "The elephant",
+                "The elephant"
             ],
-            answer: 3,
-            explain: "في تمرين المطابقة: الفيل كبير ورمادي ويستخدم خرطومه لرش الماء على جسمه."
+            "answer": 3,
+            "explain": "في تمرين المطابقة: الفيل كبير ورمادي ويستخدم خرطومه لرش الماء على جسمه."
         },
         {
-            id: "en4-313",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "Riddles",
-            level: "متوسط",
-            text: "Solve the riddle: I'm the king of the jungle land; I often hunt at night. What am I?",
-            options: [
+            "id": "en4-313",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Riddles",
+            "level": "متوسط",
+            "text": "Solve the riddle: I'm the king of the jungle land; I often hunt at night. What am I?",
+            "options": [
                 "A bear",
                 "A zebra",
                 "A lion",
-                "A monkey",
+                "A monkey"
             ],
-            answer: 2,
-            explain: "لغز الدرس الثاني: ملك الغابة الذي يصطاد ليلًا هو الأسد."
+            "answer": 2,
+            "explain": "لغز الدرس الثاني: ملك الغابة الذي يصطاد ليلًا هو الأسد."
         },
         {
-            id: "en4-314",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "Adjectives",
-            level: "متوسط",
-            text: "The monkey has a ______ tail.",
-            options: [
+            "id": "en4-314",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Adjectives",
+            "level": "متوسط",
+            "text": "The monkey has a ______ tail.",
+            "options": [
                 "heavy",
                 "long",
                 "thick",
-                "striped",
+                "striped"
             ],
-            answer: 1,
-            explain: "في تمرين الصفات: «The monkey has a long tail»."
+            "answer": 1,
+            "explain": "في تمرين الصفات: «The monkey has a long tail»."
         },
         {
-            id: "en4-315",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Let's Meet the Animals",
-            topic: "Adjectives",
-            level: "متوسط",
-            text: "The elephant has a ______ trunk.",
-            options: [
+            "id": "en4-315",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Let's Meet the Animals",
+            "topic": "Adjectives",
+            "level": "متوسط",
+            "text": "The elephant has a ______ trunk.",
+            "options": [
                 "heavy",
                 "long",
                 "thick",
-                "striped",
+                "striped"
             ],
-            answer: 0,
-            explain: "في تمرين الصفات: «The elephant has a heavy trunk»."
+            "answer": 0,
+            "explain": "في تمرين الصفات: «The elephant has a heavy trunk»."
         },
         {
-            id: "en4-316",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Use",
-            level: "سهل",
-            text: "We use comparative adjectives to compare:",
-            options: [
+            "id": "en4-316",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Use",
+            "level": "سهل",
+            "text": "We use comparative adjectives to compare:",
+            "options": [
                 "more than three things",
                 "two people, things, or animals",
                 "only animals",
-                "only places",
+                "only places"
             ],
-            answer: 1,
-            explain: "الدرس يقول: نستخدم صفات المقارنة لمقارنة شيئين أو شخصين أو حيوانين."
+            "answer": 1,
+            "explain": "الدرس يقول: نستخدم صفات المقارنة لمقارنة شيئين أو شخصين أو حيوانين."
         },
         {
-            id: "en4-317",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Form",
-            level: "سهل",
-            text: "The weather today is ______ than yesterday. (cold)",
-            options: [
+            "id": "en4-317",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Form",
+            "level": "سهل",
+            "text": "The weather today is ______ than yesterday. (cold)",
+            "options": [
                 "colder",
                 "coldest",
                 "more cold",
-                "cold",
+                "cold"
             ],
-            answer: 0,
-            explain: "الصفة القصيرة نضيف لها er: cold تصبح colder."
+            "answer": 0,
+            "explain": "الصفة القصيرة نضيف لها er: cold تصبح colder."
         },
         {
-            id: "en4-318",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Form",
-            level: "سهل",
-            text: "He is ______ than his brother. (tall)",
-            options: [
+            "id": "en4-318",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Form",
+            "level": "سهل",
+            "text": "He is ______ than his brother. (tall)",
+            "options": [
                 "tallest",
                 "more tall",
                 "tall",
-                "taller",
+                "taller"
             ],
-            answer: 3,
-            explain: "من تمرين الدرس: tall تصبح taller."
+            "answer": 3,
+            "explain": "من تمرين الدرس: tall تصبح taller."
         },
         {
-            id: "en4-319",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Form",
-            level: "متوسط",
-            text: "Marwa is ______ than her sister. (lazy)",
-            options: [
+            "id": "en4-319",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Form",
+            "level": "متوسط",
+            "text": "Marwa is ______ than her sister. (lazy)",
+            "options": [
                 "lazyest",
                 "more lazy",
                 "lazier",
-                "lazyer",
+                "lazyer"
             ],
-            answer: 2,
-            explain: "الصفة المنتهية بحرف ساكن ثم y نحوّل الـ y إلى i ونضيف er: lazy تصبح lazier."
+            "answer": 2,
+            "explain": "الصفة المنتهية بحرف ساكن ثم y نحوّل الـ y إلى i ونضيف er: lazy تصبح lazier."
         },
         {
-            id: "en4-320",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Spelling rules",
-            level: "متوسط",
-            text: "If an adjective ends in -e, like safe, we:",
-            options: [
+            "id": "en4-320",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Spelling rules",
+            "level": "متوسط",
+            "text": "If an adjective ends in -e, like safe, we:",
+            "options": [
                 "double the last letter",
                 "add -r to the end",
                 "change -e to -i",
-                "add more before the adjective",
+                "add more before the adjective"
             ],
-            answer: 1,
-            explain: "قاعدة الدرس: الصفة المنتهية بـ e نضيف لها r فقط: safe تصبح safer."
+            "answer": 1,
+            "explain": "قاعدة الدرس: الصفة المنتهية بـ e نضيف لها r فقط: safe تصبح safer."
         },
         {
-            id: "en4-321",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Spelling rules",
-            level: "متوسط",
-            text: "If an adjective ends in a vowel and a consonant, like big, we:",
-            options: [
+            "id": "en4-321",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Spelling rules",
+            "level": "متوسط",
+            "text": "If an adjective ends in a vowel and a consonant, like big, we:",
+            "options": [
                 "double the consonant before adding -er",
                 "drop the last letter",
                 "add -r only",
-                "change the vowel",
+                "change the vowel"
             ],
-            answer: 0,
-            explain: "قاعدة الدرس: نضاعف الحرف الساكن قبل er: big تصبح bigger."
+            "answer": 0,
+            "explain": "قاعدة الدرس: نضاعف الحرف الساكن قبل er: big تصبح bigger."
         },
         {
-            id: "en4-322",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Giraffes need ______ trees to reach their food. (tall)",
-            options: [
+            "id": "en4-322",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Giraffes need ______ trees to reach their food. (tall)",
+            "options": [
                 "tall",
                 "tallest",
                 "more tall",
-                "taller",
+                "taller"
             ],
-            answer: 3,
-            explain: "نص الدرس: «Giraffes need taller trees to reach their food»."
+            "answer": 3,
+            "explain": "نص الدرس: «Giraffes need taller trees to reach their food»."
         },
         {
-            id: "en4-323",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Language in Use: Comparative Adjectives",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Lions eat a lot of food to stay ______ than other animals. (strong)",
-            options: [
+            "id": "en4-323",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Language in Use: Comparative Adjectives",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Lions eat a lot of food to stay ______ than other animals. (strong)",
+            "options": [
                 "strong",
                 "strongest",
                 "stronger",
-                "more strong",
+                "more strong"
             ],
-            answer: 2,
-            explain: "نص الدرس: «Lions eat a lot of food to stay stronger than other animals»."
+            "answer": 2,
+            "explain": "نص الدرس: «Lions eat a lot of food to stay stronger than other animals»."
         },
         {
-            id: "en4-324",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Story Time: The Old Lion and the Fox",
-            topic: "Story",
-            level: "سهل",
-            text: "Why couldn't the old lion hunt anymore?",
-            options: [
+            "id": "en4-324",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Story",
+            "level": "سهل",
+            "text": "Why couldn't the old lion hunt anymore?",
+            "options": [
                 "He was too young",
                 "He was too weak",
                 "He was too small",
-                "He lived in a zoo",
+                "He lived in a zoo"
             ],
-            answer: 1,
-            explain: "القصة تقول: كان أسدًا عجوزًا ضعيفًا جدًا ولا يستطيع الصيد."
+            "answer": 1,
+            "explain": "القصة تقول: كان أسدًا عجوزًا ضعيفًا جدًا ولا يستطيع الصيد."
         },
         {
-            id: "en4-325",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Story Time: The Old Lion and the Fox",
-            topic: "Story",
-            level: "سهل",
-            text: "What did the lion ask the animals to do?",
-            options: [
+            "id": "en4-325",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Story",
+            "level": "سهل",
+            "text": "What did the lion ask the animals to do?",
+            "options": [
                 "To visit him before he died",
                 "To bring him food every day",
                 "To build him a new cave",
-                "To take him to a doctor",
+                "To take him to a doctor"
             ],
-            answer: 0,
-            explain: "القصة: نادى على الحيوانات وطلب منها أن تزوره قبل أن يموت."
+            "answer": 0,
+            "explain": "القصة: نادى على الحيوانات وطلب منها أن تزوره قبل أن يموت."
         },
         {
-            id: "en4-326",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Story Time: The Old Lion and the Fox",
-            topic: "Story",
-            level: "متوسط",
-            text: "What happened to the animals that went into the cave?",
-            options: [
+            "id": "en4-326",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Story",
+            "level": "متوسط",
+            "text": "What happened to the animals that went into the cave?",
+            "options": [
                 "They ran away safely",
                 "They became the lion's friends",
                 "They slept in the cave",
-                "The lion caught and ate them",
+                "The lion caught and ate them"
             ],
-            answer: 3,
-            explain: "القصة تقول: «But none of them came out! The lion was catching and eating each visitor»."
+            "answer": 3,
+            "explain": "القصة تقول: «But none of them came out! The lion was catching and eating each visitor»."
         },
         {
-            id: "en4-327",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Story Time: The Old Lion and the Fox",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "In the story, the word pretended means:",
-            options: [
+            "id": "en4-327",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the story, the word pretended means:",
+            "options": [
                 "looked for and caught animals for food",
                 "put yourself on the ground or a bed",
                 "acted like something was true when it wasn't",
-                "ran away very quickly",
+                "ran away very quickly"
             ],
-            answer: 2,
-            explain: "في تمرين المطابقة: pretended تعني acted like something was true when it wasn't."
+            "answer": 2,
+            "explain": "في تمرين المطابقة: pretended تعني acted like something was true when it wasn't."
         },
         {
-            id: "en4-328",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Story Time: The Old Lion and the Fox",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What is a cave?",
-            options: [
+            "id": "en4-328",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What is a cave?",
+            "options": [
                 "A small house for farm animals",
                 "A large hole in a mountain where animals can live",
                 "A place where animals drink water",
-                "A mark left by feet",
+                "A mark left by feet"
             ],
-            answer: 1,
-            explain: "في تمرين الدرس: cave هي حفرة كبيرة في الجبل تعيش فيها الحيوانات."
+            "answer": 1,
+            "explain": "في تمرين الدرس: cave هي حفرة كبيرة في الجبل تعيش فيها الحيوانات."
         },
         {
-            id: "en4-329",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Story Time: The Old Lion and the Fox",
-            topic: "Moral",
-            level: "متوسط",
-            text: "The lesson says a moral is:",
-            options: [
+            "id": "en4-329",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Moral",
+            "level": "متوسط",
+            "text": "The lesson says a moral is:",
+            "options": [
                 "the lesson a story teaches us",
                 "the funniest part of a story",
                 "the name of the hero",
-                "the place where the story happens",
+                "the place where the story happens"
             ],
-            answer: 0,
-            explain: "نصيحة الدرس: «The moral is the lesson a story teaches us»."
+            "answer": 0,
+            "explain": "نصيحة الدرس: «The moral is the lesson a story teaches us»."
         },
         {
-            id: "en4-330",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Story Time: The Old Lion and the Fox",
-            topic: "Story",
-            level: "متوسط",
-            text: "What did the fox say before he ran away?",
-            options: [
+            "id": "en4-330",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Story Time: The Old Lion and the Fox",
+            "topic": "Story",
+            "level": "متوسط",
+            "text": "What did the fox say before he ran away?",
+            "options": [
                 "Please come and visit me",
                 "I am very sick today",
                 "I will catch you tomorrow",
-                "I learn from the mistakes of others",
+                "I learn from the mistakes of others"
             ],
-            answer: 3,
-            explain: "القصة: قال الثعلب إنه يتعلم من أخطاء الآخرين ثم هرب بأمان."
+            "answer": 3,
+            "explain": "القصة: قال الثعلب إنه يتعلم من أخطاء الآخرين ثم هرب بأمان."
         },
         {
-            id: "en4-331",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Writing: A Research Report",
-            topic: "Content",
-            level: "سهل",
-            text: "What are endangered species?",
-            options: [
+            "id": "en4-331",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Content",
+            "level": "سهل",
+            "text": "What are endangered species?",
+            "options": [
                 "Animals that live in zoos",
                 "Animals that live in the sea only",
                 "Animals in danger of disappearing forever",
-                "Animals that eat only plants",
+                "Animals that eat only plants"
             ],
-            answer: 2,
-            explain: "التقرير يقول: «Many animals around the world are in danger of disappearing forever. These animals are called endangered species»."
+            "answer": 2,
+            "explain": "التقرير يقول: «Many animals around the world are in danger of disappearing forever. These animals are called endangered species»."
         },
         {
-            id: "en4-332",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Writing: A Research Report",
-            topic: "Content",
-            level: "متوسط",
-            text: "Why is the Arabian Leopard in danger?",
-            options: [
+            "id": "en4-332",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Content",
+            "level": "متوسط",
+            "text": "Why is the Arabian Leopard in danger?",
+            "options": [
                 "They have no food to eat",
                 "People build houses in their habitats",
                 "The weather is too cold",
-                "They cannot run fast",
+                "They cannot run fast"
             ],
-            answer: 1,
-            explain: "التقرير: «they are in danger because people build houses in their habitats»."
+            "answer": 1,
+            "explain": "التقرير: «they are in danger because people build houses in their habitats»."
         },
         {
-            id: "en4-333",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Writing: A Research Report",
-            topic: "Content",
-            level: "سهل",
-            text: "What do Red Sea Dugongs eat?",
-            options: [
+            "id": "en4-333",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Content",
+            "level": "سهل",
+            "text": "What do Red Sea Dugongs eat?",
+            "options": [
                 "Sea grass",
                 "Fish and small animals",
                 "Leaves from tall trees",
-                "Fresh fruits",
+                "Fresh fruits"
             ],
-            answer: 0,
-            explain: "التقرير: «These gentle sea animals eat sea grass»."
+            "answer": 0,
+            "explain": "التقرير: «These gentle sea animals eat sea grass»."
         },
         {
-            id: "en4-334",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Writing: A Research Report",
-            topic: "Content",
-            level: "متوسط",
-            text: "Why are the Red Sea Dugongs in danger?",
-            options: [
+            "id": "en4-334",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Content",
+            "level": "متوسط",
+            "text": "Why are the Red Sea Dugongs in danger?",
+            "options": [
                 "Because of big storms",
                 "Because of forest fires",
                 "Because of other sea animals",
-                "Because of pollution and fishing nets",
+                "Because of pollution and fishing nets"
             ],
-            answer: 3,
-            explain: "التقرير: «They are in danger because of pollution and fishing nets»."
+            "answer": 3,
+            "explain": "التقرير: «They are in danger because of pollution and fishing nets»."
         },
         {
-            id: "en4-335",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Writing: A Research Report",
-            topic: "Content",
-            level: "متوسط",
-            text: "According to the report, one way to help these animals is to:",
-            options: [
+            "id": "en4-335",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Content",
+            "level": "متوسط",
+            "text": "According to the report, one way to help these animals is to:",
+            "options": [
                 "build more houses",
                 "cut down the trees",
                 "create safe areas",
-                "keep them in small cages",
+                "keep them in small cages"
             ],
-            answer: 2,
-            explain: "قائمة التقرير: protect their homes, stop pollution, create safe areas, teach people about them."
+            "answer": 2,
+            "explain": "قائمة التقرير: protect their homes, stop pollution, create safe areas, teach people about them."
         },
         {
-            id: "en4-336",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Writing: A Research Report",
-            topic: "Report parts",
-            level: "متوسط",
-            text: "According to the tip, one part of a good report is:",
-            options: [
+            "id": "en4-336",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Report parts",
+            "level": "متوسط",
+            "text": "According to the tip, one part of a good report is:",
+            "options": [
                 "A funny picture",
                 "Facts and information",
                 "A list of questions",
-                "A map of the city",
+                "A map of the city"
             ],
-            answer: 1,
-            explain: "نصيحة الدرس: «A Good Report Has: Clear Title, Introduction, Facts and Information, Examples, Solutions, Conclusion»."
+            "answer": 1,
+            "explain": "نصيحة الدرس: «A Good Report Has: Clear Title, Introduction, Facts and Information, Examples, Solutions, Conclusion»."
         },
         {
-            id: "en4-337",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Writing: A Research Report",
-            topic: "Report parts",
-            level: "متوسط",
-            text: "In the report on Endangered Animals, the part titled «Endangered Animals» is the:",
-            options: [
+            "id": "en4-337",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Report parts",
+            "level": "متوسط",
+            "text": "In the report on Endangered Animals, the part titled «Endangered Animals» is the:",
+            "options": [
                 "title",
                 "example",
                 "solution",
-                "conclusion",
+                "conclusion"
             ],
-            answer: 0,
-            explain: "في تمرين المطابقة: «Endangered Animals» هي العنوان title."
+            "answer": 0,
+            "explain": "في تمرين المطابقة: «Endangered Animals» هي العنوان title."
         },
         {
-            id: "en4-338",
-            unit: "Unit 3: Animals in Our World",
-            lesson: "Writing: A Research Report",
-            topic: "Report parts",
-            level: "متوسط",
-            text: "«Many animals are in danger of disappearing» is the:",
-            options: [
+            "id": "en4-338",
+            "unit": "Unit 3: Animals in Our World",
+            "lesson": "Writing: A Research Report",
+            "topic": "Report parts",
+            "level": "متوسط",
+            "text": "«Many animals are in danger of disappearing» is the:",
+            "options": [
                 "title",
                 "example",
                 "solution",
-                "introduction",
+                "introduction"
             ],
-            answer: 3,
-            explain: "في تمرين المطابقة: الجملة العامة في بداية التقرير هي المقدمة introduction."
+            "answer": 3,
+            "explain": "في تمرين المطابقة: الجملة العامة في بداية التقرير هي المقدمة introduction."
         },
         {
-            id: "en4-339",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "The Siwa ______ has lots of trees and water.",
-            options: [
+            "id": "en4-339",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The Siwa ______ has lots of trees and water.",
+            "options": [
                 "Tower",
                 "Oasis",
                 "Museum",
-                "Bazaar",
+                "Bazaar"
             ],
-            answer: 1,
-            explain: "من تمرين الدرس: «The Siwa Oasis has lots of trees and water»."
+            "answer": 1,
+            "explain": "من تمرين الدرس: «The Siwa Oasis has lots of trees and water»."
         },
         {
-            id: "en4-340",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "The Cairo ______ is very tall, and we can see Cairo from the top.",
-            options: [
+            "id": "en4-340",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The Cairo ______ is very tall, and we can see Cairo from the top.",
+            "options": [
                 "Tower",
                 "Oasis",
                 "Pyramids",
-                "Museum",
+                "Museum"
             ],
-            answer: 0,
-            explain: "من تمرين الدرس: «The Cairo Tower is very tall. We can see Cairo from the top»."
+            "answer": 0,
+            "explain": "من تمرين الدرس: «The Cairo Tower is very tall. We can see Cairo from the top»."
         },
         {
-            id: "en4-341",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "People used giant stones to build the ______.",
-            options: [
+            "id": "en4-341",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "People used giant stones to build the ______.",
+            "options": [
                 "Nile",
                 "Bazaar",
                 "Tower",
-                "Pyramids",
+                "Pyramids"
             ],
-            answer: 3,
-            explain: "من تمرين الدرس: «People used giant stones to build the Pyramids»."
+            "answer": 3,
+            "explain": "من تمرين الدرس: «People used giant stones to build the Pyramids»."
         },
         {
-            id: "en4-342",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which place in Egypt is a very long river?",
-            options: [
+            "id": "en4-342",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which place in Egypt is a very long river?",
+            "options": [
                 "The Siwa Oasis",
                 "The Cairo Tower",
                 "The Nile River",
-                "The Egyptian Museum",
+                "The Egyptian Museum"
             ],
-            answer: 2,
-            explain: "من تمرين الدرس: «The Nile River is a very long river in Egypt»."
+            "answer": 2,
+            "explain": "من تمرين الدرس: «The Nile River is a very long river in Egypt»."
         },
         {
-            id: "en4-343",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "According to Ali, what do tourists do at the Pyramids?",
-            options: [
+            "id": "en4-343",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "According to Ali, what do tourists do at the Pyramids?",
+            "options": [
                 "They ride boats on the Nile",
                 "They take many pictures",
                 "They buy gifts",
-                "They sleep in the desert",
+                "They sleep in the desert"
             ],
-            answer: 1,
-            explain: "قال علي: «The Pyramids are very nice. Tourists take many pictures here»."
+            "answer": 1,
+            "explain": "قال علي: «The Pyramids are very nice. Tourists take many pictures here»."
         },
         {
-            id: "en4-344",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Dialogue",
-            level: "متوسط",
-            text: "What does Ali tell John about riding camels near the Pyramids?",
-            options: [
+            "id": "en4-344",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Dialogue",
+            "level": "متوسط",
+            "text": "What does Ali tell John about riding camels near the Pyramids?",
+            "options": [
                 "Many people ride camels there and it is fun",
                 "Camels are not allowed there",
                 "Only children can ride camels",
-                "You must bring your own camel",
+                "You must bring your own camel"
             ],
-            answer: 0,
-            explain: "قال علي: «Many people ride camels near the Pyramids. It's fun!»."
+            "answer": 0,
+            "explain": "قال علي: «Many people ride camels near the Pyramids. It's fun!»."
         },
         {
-            id: "en4-345",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Dialogue",
-            level: "متوسط",
-            text: "What does Ali say about the Egyptian Museum?",
-            options: [
+            "id": "en4-345",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Dialogue",
+            "level": "متوسط",
+            "text": "What does Ali say about the Egyptian Museum?",
+            "options": [
                 "It is closed on Fridays",
                 "It is next to the Nile",
                 "It is a busy market",
-                "It has many treasures to see and history too",
+                "It has many treasures to see and history too"
             ],
-            answer: 3,
-            explain: "قال علي: «It has many treasures to see, and history too!»."
+            "answer": 3,
+            "explain": "قال علي: «It has many treasures to see, and history too!»."
         },
         {
-            id: "en4-346",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Exploring Egypt with Ali",
-            topic: "Dialogue",
-            level: "متوسط",
-            text: "Why does John want to visit the Egyptian Museum?",
-            options: [
+            "id": "en4-346",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Dialogue",
+            "level": "متوسط",
+            "text": "Why does John want to visit the Egyptian Museum?",
+            "options": [
                 "Because he wants to buy gifts",
                 "Because he wants to ride a camel",
                 "Because he loves history",
-                "Because he is hungry",
+                "Because he is hungry"
             ],
-            answer: 2,
-            explain: "قال جون: «I love history!» قبل أن يقترح علي المتحف."
+            "answer": 2,
+            "explain": "قال جون: «I love history!» قبل أن يقترح علي المتحف."
         },
         {
-            id: "en4-347",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Language in Use: Prepositions of Place",
-            topic: "Use",
-            level: "سهل",
-            text: "Prepositions of place show us:",
-            options: [
+            "id": "en4-347",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Use",
+            "level": "سهل",
+            "text": "Prepositions of place show us:",
+            "options": [
                 "when things happen",
                 "where things are",
                 "who does the action",
-                "how many things there are",
+                "how many things there are"
             ],
-            answer: 1,
-            explain: "الدرس يقول: «Prepositions of place show where things are»."
+            "answer": 1,
+            "explain": "الدرس يقول: «Prepositions of place show where things are»."
         },
         {
-            id: "en4-348",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Language in Use: Prepositions of Place",
-            topic: "Use",
-            level: "سهل",
-            text: "My family picture is ______ the wall.",
-            options: [
+            "id": "en4-348",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Use",
+            "level": "سهل",
+            "text": "My family picture is ______ the wall.",
+            "options": [
                 "on",
                 "in",
                 "behind",
-                "between",
+                "between"
             ],
-            answer: 0,
-            explain: "من تمرين الدرس: الصورة معلقة «on the wall»."
+            "answer": 0,
+            "explain": "من تمرين الدرس: الصورة معلقة «on the wall»."
         },
         {
-            id: "en4-349",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Language in Use: Prepositions of Place",
-            topic: "Meaning",
-            level: "متوسط",
-            text: "Which preposition means that something is at the back of something else?",
-            options: [
+            "id": "en4-349",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Meaning",
+            "level": "متوسط",
+            "text": "Which preposition means that something is at the back of something else?",
+            "options": [
                 "in front of",
                 "next to",
                 "between",
-                "behind",
+                "behind"
             ],
-            answer: 3,
-            explain: "الصورة في الدرس: القطة خلف الصندوق، أي behind."
+            "answer": 3,
+            "explain": "الصورة في الدرس: القطة خلف الصندوق، أي behind."
         },
         {
-            id: "en4-350",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Language in Use: Prepositions of Place",
-            topic: "Meaning",
-            level: "متوسط",
-            text: "Which preposition means that something is at the front, facing you?",
-            options: [
+            "id": "en4-350",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Meaning",
+            "level": "متوسط",
+            "text": "Which preposition means that something is at the front, facing you?",
+            "options": [
                 "behind",
                 "on",
                 "in front of",
-                "in",
+                "in"
             ],
-            answer: 2,
-            explain: "الصورة في الدرس: القطة أمام الصندوق، أي in front of."
+            "answer": 2,
+            "explain": "الصورة في الدرس: القطة أمام الصندوق، أي in front of."
         },
         {
-            id: "en4-351",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Language in Use: Prepositions of Place",
-            topic: "Use",
-            level: "متوسط",
-            text: "I couldn't see the cat because it was ______ the boxes.",
-            options: [
+            "id": "en4-351",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Use",
+            "level": "متوسط",
+            "text": "I couldn't see the cat because it was ______ the boxes.",
+            "options": [
                 "on",
                 "between",
                 "in",
-                "next to",
+                "next to"
             ],
-            answer: 1,
-            explain: "من تمرين الدرس: القطة بين الصندوقين، أي between."
+            "answer": 1,
+            "explain": "من تمرين الدرس: القطة بين الصندوقين، أي between."
         },
         {
-            id: "en4-352",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Language in Use: Prepositions of Place",
-            topic: "Use",
-            level: "متوسط",
-            text: "The keys are ______ my bag.",
-            options: [
+            "id": "en4-352",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Use",
+            "level": "متوسط",
+            "text": "The keys are ______ my bag.",
+            "options": [
                 "in",
                 "on",
                 "behind",
-                "between",
+                "between"
             ],
-            answer: 0,
-            explain: "نستخدم in مع الشيء الموجود داخل شيء آخر مثل الحقيبة."
+            "answer": 0,
+            "explain": "نستخدم in مع الشيء الموجود داخل شيء آخر مثل الحقيبة."
         },
         {
-            id: "en4-353",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Language in Use: Prepositions of Place",
-            topic: "Word class",
-            level: "سهل",
-            text: "Which of these words is a preposition of place?",
-            options: [
+            "id": "en4-353",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Word class",
+            "level": "سهل",
+            "text": "Which of these words is a preposition of place?",
+            "options": [
                 "borrow",
                 "treasure",
                 "climb",
-                "behind",
+                "behind"
             ],
-            answer: 3,
-            explain: "كلمات الدرس: in, on, in front of, behind, next to, between كلها حروف جر للمكان."
+            "answer": 3,
+            "explain": "كلمات الدرس: in, on, in front of, behind, next to, between كلها حروف جر للمكان."
         },
         {
-            id: "en4-354",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "Reading",
-            level: "سهل",
-            text: "What do tourists see along the way up St. Catherine Mountain?",
-            options: [
+            "id": "en4-354",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What do tourists see along the way up St. Catherine Mountain?",
+            "options": [
                 "Big cities and tall towers",
                 "Boats on the river",
                 "Colorful rocks and small plants",
-                "Old shops and markets",
+                "Old shops and markets"
             ],
-            answer: 2,
-            explain: "المدونة تقول: «Along the way, they see colorful rocks and small plants»."
+            "answer": 2,
+            "explain": "المدونة تقول: «Along the way, they see colorful rocks and small plants»."
         },
         {
-            id: "en4-355",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "Reading",
-            level: "سهل",
-            text: "What do some tourists do along the way?",
-            options: [
+            "id": "en4-355",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What do some tourists do along the way?",
+            "options": [
                 "They sleep in tents",
                 "They take pictures",
                 "They buy gifts",
-                "They ride camels",
+                "They ride camels"
             ],
-            answer: 1,
-            explain: "المدونة تقول: «some take pictures»."
+            "answer": 1,
+            "explain": "المدونة تقول: «some take pictures»."
         },
         {
-            id: "en4-356",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "Reading",
-            level: "سهل",
-            text: "What do tourists visit at the top of the mountain?",
-            options: [
+            "id": "en4-356",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What do tourists visit at the top of the mountain?",
+            "options": [
                 "The old monastery",
                 "The Egyptian Museum",
                 "A big market",
-                "A tall tower",
+                "A tall tower"
             ],
-            answer: 0,
-            explain: "المدونة تقول: «At the top, they visit the old monastery»."
+            "answer": 0,
+            "explain": "المدونة تقول: «At the top, they visit the old monastery»."
         },
         {
-            id: "en4-357",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What can people do at the old monastery?",
-            options: [
+            "id": "en4-357",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What can people do at the old monastery?",
+            "options": [
                 "Ride camels",
                 "Buy gifts",
                 "Swim in the river",
-                "Learn about its history",
+                "Learn about its history"
             ],
-            answer: 3,
-            explain: "المدونة تقول: «visit the old monastery and learn about its history»."
+            "answer": 3,
+            "explain": "المدونة تقول: «visit the old monastery and learn about its history»."
         },
         {
-            id: "en4-358",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "Reading",
-            level: "متوسط",
-            text: "St. Catherine is a popular place for:",
-            options: [
+            "id": "en4-358",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "St. Catherine is a popular place for:",
+            "options": [
                 "shopping and eating",
                 "swimming and fishing",
                 "nature, adventure, and fun with friends and family",
-                "building and farming",
+                "building and farming"
             ],
-            answer: 2,
-            explain: "المدونة تقول إن المكان مشهور بـ nature, adventure, and fun مع الأصدقاء والعائلة."
+            "answer": 2,
+            "explain": "المدونة تقول إن المكان مشهور بـ nature, adventure, and fun مع الأصدقاء والعائلة."
         },
         {
-            id: "en4-359",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "Blog parts",
-            level: "متوسط",
-            text: "According to the tip, the title of a blog post:",
-            options: [
+            "id": "en4-359",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Blog parts",
+            "level": "متوسط",
+            "text": "According to the tip, the title of a blog post:",
+            "options": [
                 "shows who wrote it",
                 "tells readers what the blog post is about",
                 "shows when it was written",
-                "shows where the writer lives",
+                "shows where the writer lives"
             ],
-            answer: 1,
-            explain: "من تمرين الدرس: «The title tells readers what the blog post is about»."
+            "answer": 1,
+            "explain": "من تمرين الدرس: «The title tells readers what the blog post is about»."
         },
         {
-            id: "en4-360",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "Blog parts",
-            level: "متوسط",
-            text: "According to the tip, the date of a blog post:",
-            options: [
+            "id": "en4-360",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Blog parts",
+            "level": "متوسط",
+            "text": "According to the tip, the date of a blog post:",
+            "options": [
                 "shows when the blog post was written",
                 "shows who wrote it",
                 "tells what it is about",
-                "describes the place",
+                "describes the place"
             ],
-            answer: 0,
-            explain: "من تمرين الدرس: «The date shows when the blog post was written»."
+            "answer": 0,
+            "explain": "من تمرين الدرس: «The date shows when the blog post was written»."
         },
         {
-            id: "en4-361",
-            unit: "Unit 4: Egypt, My Homeland",
-            lesson: "Writing: A Blog",
-            topic: "Blog parts",
-            level: "متوسط",
-            text: "Who wrote the blog post about St. Catherine Mountain?",
-            options: [
+            "id": "en4-361",
+            "unit": "Unit 4: Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Blog parts",
+            "level": "متوسط",
+            "text": "Who wrote the blog post about St. Catherine Mountain?",
+            "options": [
                 "Ali",
                 "John",
                 "Hana",
-                "Tarek",
+                "Tarek"
             ],
-            answer: 3,
-            explain: "المدونة تبدأ بـ «By Tarek»."
+            "answer": 3,
+            "explain": "المدونة تبدأ بـ «By Tarek»."
         },
         {
-            id: "en4-362",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "What does a doctor wear at work?",
-            options: [
+            "id": "en4-362",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What does a doctor wear at work?",
+            "options": [
                 "a yellow helmet",
                 "a white coat",
                 "a blue uniform and a red helmet",
-                "a white uniform and a cap",
+                "a white uniform and a cap"
             ],
-            answer: 1,
-            explain: "من تمرين الدرس: «A doctor wears a white coat»."
+            "answer": 1,
+            "explain": "من تمرين الدرس: «A doctor wears a white coat»."
         },
         {
-            id: "en4-363",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "In the dialogue, what does Sara do at her job?",
-            options: [
+            "id": "en4-363",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "In the dialogue, what does Sara do at her job?",
+            "options": [
                 "She helps sick people and checks their health",
                 "She designs new buildings",
                 "She stops fires and saves people",
-                "She protects the people",
+                "She protects the people"
             ],
-            answer: 0,
-            explain: "قالت سارة: «I help sick people and check their health»."
+            "answer": 0,
+            "explain": "قالت سارة: «I help sick people and check their health»."
         },
         {
-            id: "en4-364",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "What does Ali the engineer do at his job?",
-            options: [
+            "id": "en4-364",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "What does Ali the engineer do at his job?",
+            "options": [
                 "He checks the health of sick people",
                 "He cares for the patients",
                 "He saves people from fires",
-                "He designs new buildings",
+                "He designs new buildings"
             ],
-            answer: 3,
-            explain: "قال علي: «I design new buildings»."
+            "answer": 3,
+            "explain": "قال علي: «I design new buildings»."
         },
         {
-            id: "en4-365",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does a police officer do?",
-            options: [
+            "id": "en4-365",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does a police officer do?",
+            "options": [
                 "He designs new buildings",
                 "He helps the doctors and patients",
                 "He protects the people",
-                "He checks the health of sick people",
+                "He checks the health of sick people"
             ],
-            answer: 2,
-            explain: "من تمرين المطابقة في الدرس: «A police officer protects the people»."
+            "answer": 2,
+            "explain": "من تمرين المطابقة في الدرس: «A police officer protects the people»."
         },
         {
-            id: "en4-366",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "What colour uniform does Talia the nurse wear?",
-            options: [
+            "id": "en4-366",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "What colour uniform does Talia the nurse wear?",
+            "options": [
                 "red",
                 "blue",
                 "white",
-                "yellow",
+                "yellow"
             ],
-            answer: 1,
-            explain: "قالت تاليا: «I'm a nurse. I wear a blue uniform»."
+            "answer": 1,
+            "explain": "قالت تاليا: «I'm a nurse. I wear a blue uniform»."
         },
         {
-            id: "en4-367",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "Comprehension",
-            level: "متوسط",
-            text: "Ms. Hala tells the students that all their jobs are:",
-            options: [
+            "id": "en4-367",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Comprehension",
+            "level": "متوسط",
+            "text": "Ms. Hala tells the students that all their jobs are:",
+            "options": [
                 "really important",
                 "very easy",
                 "the same",
-                "only for men",
+                "only for men"
             ],
-            answer: 0,
-            explain: "قالت المعلمة في نهاية الحوار: «All your jobs are really important. Well done!»."
+            "answer": 0,
+            "explain": "قالت المعلمة في نهاية الحوار: «All your jobs are really important. Well done!»."
         },
         {
-            id: "en4-368",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Which worker wears a blue uniform and a red helmet?",
-            options: [
+            "id": "en4-368",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which worker wears a blue uniform and a red helmet?",
+            "options": [
                 "a doctor",
                 "a teacher",
                 "a nurse",
-                "a firefighter",
+                "a firefighter"
             ],
-            answer: 3,
-            explain: "من تمرين الدرس: «A firefighter wears a blue uniform and a red helmet»."
+            "answer": 3,
+            "explain": "من تمرين الدرس: «A firefighter wears a blue uniform and a red helmet»."
         },
         {
-            id: "en4-369",
-            unit: "Unit 5: A Day at Work",
-            lesson: "When I Grow Up",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Which worker wears a white uniform and a cap?",
-            options: [
+            "id": "en4-369",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which worker wears a white uniform and a cap?",
+            "options": [
                 "an engineer",
                 "a firefighter",
                 "a police officer",
-                "a nurse",
+                "a nurse"
             ],
-            answer: 2,
-            explain: "من تمرين الدرس: «A police officer wears a white uniform and a cap»."
+            "answer": 2,
+            "explain": "من تمرين الدرس: «A police officer wears a white uniform and a cap»."
         },
         {
-            id: "en4-370",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "Use",
-            level: "سهل",
-            text: "My grandpa is the ______ person I know.",
-            options: [
+            "id": "en4-370",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Use",
+            "level": "سهل",
+            "text": "My grandpa is the ______ person I know.",
+            "options": [
                 "wiser",
                 "wisest",
                 "wiser than",
-                "wise",
+                "wise"
             ],
-            answer: 1,
-            explain: "من تمرين الدرس: «My grandpa is the wisest person I know»."
+            "answer": 1,
+            "explain": "من تمرين الدرس: «My grandpa is the wisest person I know»."
         },
         {
-            id: "en4-371",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "Use",
-            level: "سهل",
-            text: "Ahmed told us the ______ story at the party.",
-            options: [
+            "id": "en4-371",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Use",
+            "level": "سهل",
+            "text": "Ahmed told us the ______ story at the party.",
+            "options": [
                 "funniest",
                 "funny",
                 "funnier",
-                "fun",
+                "fun"
             ],
-            answer: 0,
-            explain: "من تمرين الدرس: «Ahmed told us the funniest story at the party»."
+            "answer": 0,
+            "explain": "من تمرين الدرس: «Ahmed told us the funniest story at the party»."
         },
         {
-            id: "en4-372",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "Use",
-            level: "سهل",
-            text: "August is the ______ month of the year.",
-            options: [
+            "id": "en4-372",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Use",
+            "level": "سهل",
+            "text": "August is the ______ month of the year.",
+            "options": [
                 "hot",
                 "hotter than",
                 "hotter",
-                "hottest",
+                "hottest"
             ],
-            answer: 3,
-            explain: "من تمرين الدرس: «August is the hottest month of the year»."
+            "answer": 3,
+            "explain": "من تمرين الدرس: «August is the hottest month of the year»."
         },
         {
-            id: "en4-373",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "Form",
-            level: "سهل",
-            text: "She is the ______ (kind) mentor.",
-            options: [
+            "id": "en4-373",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Form",
+            "level": "سهل",
+            "text": "She is the ______ (kind) mentor.",
+            "options": [
                 "kinder",
                 "kindly",
                 "kindest",
-                "kind",
+                "kind"
             ],
-            answer: 2,
-            explain: "من تمرين الدرس: نضيف est إلى kind فتصبح kindest."
+            "answer": 2,
+            "explain": "من تمرين الدرس: نضيف est إلى kind فتصبح kindest."
         },
         {
-            id: "en4-374",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "Form",
-            level: "متوسط",
-            text: "Omar takes the ______ (great) photos.",
-            options: [
+            "id": "en4-374",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Form",
+            "level": "متوسط",
+            "text": "Omar takes the ______ (great) photos.",
+            "options": [
                 "greater",
                 "greatest",
                 "great",
-                "greatly",
+                "greatly"
             ],
-            answer: 1,
-            explain: "من تمرين الدرس: نضيف est إلى great فتصبح greatest."
+            "answer": 1,
+            "explain": "من تمرين الدرس: نضيف est إلى great فتصبح greatest."
         },
         {
-            id: "en4-375",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "Form",
-            level: "متوسط",
-            text: "My bag is the ______ (heavy) bag.",
-            options: [
+            "id": "en4-375",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Form",
+            "level": "متوسط",
+            "text": "My bag is the ______ (heavy) bag.",
+            "options": [
                 "heaviest",
                 "heavier",
                 "heavyest",
-                "heavy",
+                "heavy"
             ],
-            answer: 0,
-            explain: "الدرس يقول إن الصفة المنتهية بحرف ساكن ثم y نحوّل الـ y إلى i ونضيف est: heavy تصبح heaviest."
+            "answer": 0,
+            "explain": "الدرس يقول إن الصفة المنتهية بحرف ساكن ثم y نحوّل الـ y إلى i ونضيف est: heavy تصبح heaviest."
         },
         {
-            id: "en4-376",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "Rule",
-            level: "متوسط",
-            text: "To make the superlative of an adjective that ends in -e, like nice, we:",
-            options: [
+            "id": "en4-376",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Rule",
+            "level": "متوسط",
+            "text": "To make the superlative of an adjective that ends in -e, like nice, we:",
+            "options": [
                 "add -est to the end",
                 "double the last consonant and add -est",
                 "change y to i and add -est",
-                "add -st to the end",
+                "add -st to the end"
             ],
-            answer: 3,
-            explain: "الدرس يقول: «When an adjective ends in -e, we add -st to the end» مثل nice تصبح nicest."
+            "answer": 3,
+            "explain": "الدرس يقول: «When an adjective ends in -e, we add -st to the end» مثل nice تصبح nicest."
         },
         {
-            id: "en4-377",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Language in Use: Superlative Adjectives",
-            topic: "Meaning",
-            level: "سهل",
-            text: "Superlative adjectives are used to show:",
-            options: [
+            "id": "en4-377",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Meaning",
+            "level": "سهل",
+            "text": "Superlative adjectives are used to show:",
+            "options": [
                 "that two things are equal",
                 "the order of events in a story",
                 "the greatest degree of something",
-                "who does the action",
+                "who does the action"
             ],
-            answer: 2,
-            explain: "الدرس يقول: «Use superlative adjectives to show the greatest degree of something»."
+            "answer": 2,
+            "explain": "الدرس يقول: «Use superlative adjectives to show the greatest degree of something»."
         },
         {
-            id: "en4-378",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "Reading",
-            level: "سهل",
-            text: "Why did Sami decide to stop building?",
-            options: [
+            "id": "en4-378",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Why did Sami decide to stop building?",
+            "options": [
                 "He wanted to travel to another village",
                 "He was tired after a lifetime of hard work",
                 "He had no wood left",
-                "The king told him to stop for ever",
+                "The king told him to stop for ever"
             ],
-            answer: 1,
-            explain: "القصة تقول: «After a lifetime of hard work, Sami grew tired. He decided it was time to rest and stop building»."
+            "answer": 1,
+            "explain": "القصة تقول: «After a lifetime of hard work, Sami grew tired. He decided it was time to rest and stop building»."
         },
         {
-            id: "en4-379",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "Reading",
-            level: "سهل",
-            text: "What did Sami use to build the last house?",
-            options: [
+            "id": "en4-379",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Sami use to build the last house?",
+            "options": [
                 "weak wood",
                 "strong wood",
                 "giant stones",
-                "bright bricks",
+                "bright bricks"
             ],
-            answer: 0,
-            explain: "القصة تقول: «He used weak wood»."
+            "answer": 0,
+            "explain": "القصة تقول: «He used weak wood»."
         },
         {
-            id: "en4-380",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What was wrong with the last house?",
-            options: [
+            "id": "en4-380",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was wrong with the last house?",
+            "options": [
                 "It had no roof at all",
                 "It was too small for a family",
                 "It had no windows at all",
-                "The windows didn't fit and the doors were crooked",
+                "The windows didn't fit and the doors were crooked"
             ],
-            answer: 3,
-            explain: "القصة تقول: «The windows didn't fit. The doors were crooked»."
+            "answer": 3,
+            "explain": "القصة تقول: «The windows didn't fit. The doors were crooked»."
         },
         {
-            id: "en4-381",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "Reading",
-            level: "سهل",
-            text: "Who did the last house turn out to be for?",
-            options: [
+            "id": "en4-381",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who did the last house turn out to be for?",
+            "options": [
                 "the king",
                 "a rich man from far away",
                 "Sami himself",
-                "Sami's son",
+                "Sami's son"
             ],
-            answer: 2,
-            explain: "قال الملك: «This house is for you, Sami»."
+            "answer": 2,
+            "explain": "قال الملك: «This house is for you, Sami»."
         },
         {
-            id: "en4-382",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How did Sami feel when he knew the house was his?",
-            options: [
+            "id": "en4-382",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Sami feel when he knew the house was his?",
+            "options": [
                 "happy and proud",
                 "shocked, and his face turned red with regret",
                 "angry with the king",
-                "tired and sleepy",
+                "tired and sleepy"
             ],
-            answer: 1,
-            explain: "القصة تقول: «Sami stood in shock. His face turned red with regret»."
+            "answer": 1,
+            "explain": "القصة تقول: «Sami stood in shock. His face turned red with regret»."
         },
         {
-            id: "en4-383",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did Sami promise from that day on?",
-            options: [
+            "id": "en4-383",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Sami promise from that day on?",
+            "options": [
                 "to always give his best, no matter how tired or busy he felt",
                 "to build only big houses",
                 "to work only for the king",
-                "to stop building houses for ever",
+                "to stop building houses for ever"
             ],
-            answer: 0,
-            explain: "القصة تقول: «Sami promised to always give his best, no matter how tired or busy he felt»."
+            "answer": 0,
+            "explain": "القصة تقول: «Sami promised to always give his best, no matter how tired or busy he felt»."
         },
         {
-            id: "en4-384",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "In the story, the word fit means:",
-            options: [
+            "id": "en4-384",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the story, the word fit means:",
+            "options": [
                 "to be made of wood",
                 "to be very good at something",
                 "to be broken",
-                "to be the right size",
+                "to be the right size"
             ],
-            answer: 3,
-            explain: "من تمرين الدرس: «Fit means to be the right size»."
+            "answer": 3,
+            "explain": "من تمرين الدرس: «Fit means to be the right size»."
         },
         {
-            id: "en4-385",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Story Time: The Last House",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "In the story, the word skilled means:",
-            options: [
+            "id": "en4-385",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the story, the word skilled means:",
+            "options": [
                 "made of wood",
                 "tired and old",
                 "very good at doing something",
-                "the right size",
+                "the right size"
             ],
-            answer: 2,
-            explain: "من تمرين الدرس: «Skilled means very good at doing something»."
+            "answer": 2,
+            "explain": "من تمرين الدرس: «Skilled means very good at doing something»."
         },
         {
-            id: "en4-386",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Pronunciation: Long Vowels with Silent e",
-            topic: "Sound",
-            level: "سهل",
-            text: "Which of these words has a silent e at the end?",
-            options: [
+            "id": "en4-386",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Sound",
+            "level": "سهل",
+            "text": "Which of these words has a silent e at the end?",
+            "options": [
                 "flag",
                 "flute",
                 "frog",
-                "fish",
+                "fish"
             ],
-            answer: 1,
-            explain: "كلمات الدرس كلها بحرف e صامت في النهاية: cube, face, slide, rope, stone, flute, gate, nine."
+            "answer": 1,
+            "explain": "كلمات الدرس كلها بحرف e صامت في النهاية: cube, face, slide, rope, stone, flute, gate, nine."
         },
         {
-            id: "en4-387",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Pronunciation: Long Vowels with Silent e",
-            topic: "Use",
-            level: "سهل",
-            text: "I play on the ______ in the park.",
-            options: [
+            "id": "en4-387",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Use",
+            "level": "سهل",
+            "text": "I play on the ______ in the park.",
+            "options": [
                 "slide",
                 "stone",
                 "cube",
-                "gate",
+                "gate"
             ],
-            answer: 0,
-            explain: "من تمرين الدرس: «I play on the slide in the park»."
+            "answer": 0,
+            "explain": "من تمرين الدرس: «I play on the slide in the park»."
         },
         {
-            id: "en4-388",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Pronunciation: Long Vowels with Silent e",
-            topic: "Use",
-            level: "سهل",
-            text: "My house has a very big ______.",
-            options: [
+            "id": "en4-388",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Use",
+            "level": "سهل",
+            "text": "My house has a very big ______.",
+            "options": [
                 "flute",
                 "nine",
                 "face",
-                "gate",
+                "gate"
             ],
-            answer: 3,
-            explain: "من تمرين الدرس: «My house has a very big gate»."
+            "answer": 3,
+            "explain": "من تمرين الدرس: «My house has a very big gate»."
         },
         {
-            id: "en4-389",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Pronunciation: Long Vowels with Silent e",
-            topic: "Use",
-            level: "سهل",
-            text: "My sister can play the ______.",
-            options: [
+            "id": "en4-389",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Use",
+            "level": "سهل",
+            "text": "My sister can play the ______.",
+            "options": [
                 "gate",
                 "cube",
                 "flute",
-                "slide",
+                "slide"
             ],
-            answer: 2,
-            explain: "من تمرين الدرس: «My sister can play the flute»."
+            "answer": 2,
+            "explain": "من تمرين الدرس: «My sister can play the flute»."
         },
         {
-            id: "en4-390",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Pronunciation: Long Vowels with Silent e",
-            topic: "Sound",
-            level: "متوسط",
-            text: "Which word has the same long o sound as rope?",
-            options: [
+            "id": "en4-390",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Sound",
+            "level": "متوسط",
+            "text": "Which word has the same long o sound as rope?",
+            "options": [
                 "shop",
                 "stone",
                 "sock",
-                "stop",
+                "stop"
             ],
-            answer: 1,
-            explain: "الدرس يقول إن حرف e الصامت يجعل حرف العلة قبله طويلًا، و rope و stone لهما نفس الصوت الطويل."
+            "answer": 1,
+            "explain": "الدرس يقول إن حرف e الصامت يجعل حرف العلة قبله طويلًا، و rope و stone لهما نفس الصوت الطويل."
         },
         {
-            id: "en4-391",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Pronunciation: Long Vowels with Silent e",
-            topic: "Sound",
-            level: "متوسط",
-            text: "Which word has the same long a sound as face?",
-            options: [
+            "id": "en4-391",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Sound",
+            "level": "متوسط",
+            "text": "Which word has the same long a sound as face?",
+            "options": [
                 "gate",
                 "fat",
                 "fan",
-                "flat",
+                "flat"
             ],
-            answer: 0,
-            explain: "حرف e الصامت في face يجعل الـ a طويلة، وكذلك في gate."
+            "answer": 0,
+            "explain": "حرف e الصامت في face يجعل الـ a طويلة، وكذلك في gate."
         },
         {
-            id: "en4-392",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Writing: Non-Fiction",
-            topic: "Reading",
-            level: "سهل",
-            text: "Where does Omar work?",
-            options: [
+            "id": "en4-392",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where does Omar work?",
+            "options": [
                 "at a big hospital",
                 "at a small school",
                 "in a quiet village",
-                "at the local fire station",
+                "at the local fire station"
             ],
-            answer: 3,
-            explain: "النص يقول: «My neighbor, Omar, is a firefighter at our local fire station»."
+            "answer": 3,
+            "explain": "النص يقول: «My neighbor, Omar, is a firefighter at our local fire station»."
         },
         {
-            id: "en4-393",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Writing: Non-Fiction",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does Omar wear to keep him safe?",
-            options: [
+            "id": "en4-393",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Omar wear to keep him safe?",
+            "options": [
                 "a white coat and a cap",
                 "a blue shirt and thin gloves",
                 "a thick protective uniform with bright yellow stripes and a heavy helmet",
-                "a light jacket and a small hat",
+                "a light jacket and a small hat"
             ],
-            answer: 2,
-            explain: "النص يقول: «He wears a thick protective uniform with bright yellow stripes and a heavy helmet to keep him safe»."
+            "answer": 2,
+            "explain": "النص يقول: «He wears a thick protective uniform with bright yellow stripes and a heavy helmet to keep him safe»."
         },
         {
-            id: "en4-394",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Writing: Non-Fiction",
-            topic: "Reading",
-            level: "سهل",
-            text: "What does Omar do every day at the station?",
-            options: [
+            "id": "en4-394",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does Omar do every day at the station?",
+            "options": [
                 "He washes the streets of the village",
                 "He checks his equipment and keeps the big red fire truck ready",
                 "He teaches children at school",
-                "He sells hoses and ladders",
+                "He sells hoses and ladders"
             ],
-            answer: 1,
-            explain: "النص يقول: «Every day at the station, he checks his equipment and keeps the big red fire truck ready»."
+            "answer": 1,
+            "explain": "النص يقول: «Every day at the station, he checks his equipment and keeps the big red fire truck ready»."
         },
         {
-            id: "en4-395",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Writing: Non-Fiction",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does Omar do when the alarm rings?",
-            options: [
+            "id": "en4-395",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Omar do when the alarm rings?",
+            "options": [
                 "He quickly puts on his equipment and rides the truck with his team",
                 "He calls the police and waits",
                 "He goes home to rest",
-                "He waits for the king to come",
+                "He waits for the king to come"
             ],
-            answer: 0,
-            explain: "النص يقول: «When the alarm rings, he quickly puts on his equipment and rides the truck with his team»."
+            "answer": 0,
+            "explain": "النص يقول: «When the alarm rings, he quickly puts on his equipment and rides the truck with his team»."
         },
         {
-            id: "en4-396",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Writing: Non-Fiction",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which special tools does Omar use to fight fires?",
-            options: [
+            "id": "en4-396",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which special tools does Omar use to fight fires?",
+            "options": [
                 "puppets, markers, and glue",
                 "cameras, lenses, and tripods",
                 "pens, paper, and rulers",
-                "water hoses, ladders, and oxygen tanks",
+                "water hoses, ladders, and oxygen tanks"
             ],
-            answer: 3,
-            explain: "النص يقول: «He uses special tools like water hoses, ladders, and oxygen tanks to fight fires»."
+            "answer": 3,
+            "explain": "النص يقول: «He uses special tools like water hoses, ladders, and oxygen tanks to fight fires»."
         },
         {
-            id: "en4-397",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Writing: Non-Fiction",
-            topic: "Reading",
-            level: "سهل",
-            text: "What part of his job does Omar like most?",
-            options: [
+            "id": "en4-397",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What part of his job does Omar like most?",
+            "options": [
                 "driving the truck fast",
                 "wearing a uniform",
                 "saving lives and protecting the community",
-                "the money he earns",
+                "the money he earns"
             ],
-            answer: 2,
-            explain: "النص يقول: «the part he likes most about his job is saving lives and protecting our community»."
+            "answer": 2,
+            "explain": "النص يقول: «the part he likes most about his job is saving lives and protecting our community»."
         },
         {
-            id: "en4-398",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Writing: Non-Fiction",
-            topic: "Writing tip",
-            level: "متوسط",
-            text: "According to the tip, a non-fiction text should include:",
-            options: [
+            "id": "en4-398",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Writing tip",
+            "level": "متوسط",
+            "text": "According to the tip, a non-fiction text should include:",
+            "options": [
                 "a title, a date, and the writer's name",
                 "an introductory sentence, true details, adjectives, and a closing sentence",
                 "characters, a problem, and a solution",
-                "a beginning, a middle, and a moral",
+                "a beginning, a middle, and a moral"
             ],
-            answer: 1,
-            explain: "الدرس يعدد: introductory sentence, details that are all true, adjectives, closing sentence."
+            "answer": 1,
+            "explain": "الدرس يعدد: introductory sentence, details that are all true, adjectives, closing sentence."
         },
         {
-            id: "en4-399",
-            unit: "Unit 5: A Day at Work",
-            lesson: "Writing: Non-Fiction",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why is Omar proud to be a firefighter?",
-            options: [
+            "id": "en4-399",
+            "unit": "Unit 5: A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why is Omar proud to be a firefighter?",
+            "options": [
                 "Because he likes helping others and making a difference",
                 "Because he likes the red fire truck",
                 "Because the work is easy",
-                "Because he works alone",
+                "Because he works alone"
             ],
-            answer: 0,
-            explain: "النص يقول إنه proud لأنه «likes helping others and making a difference»."
+            "answer": 0,
+            "explain": "النص يقول إنه proud لأنه «likes helping others and making a difference»."
         },
         {
-            id: "en4-400",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "In the story, the word faded means:",
-            options: [
+            "id": "en4-400",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the story, the word faded means:",
+            "options": [
                 "bright and new",
                 "light in color because it is old or used",
                 "made of silk",
-                "very expensive",
+                "very expensive"
             ],
-            answer: 1,
-            explain: "من جدول التعريفات في الدرس: «faded: light in color because it is old or used»."
+            "answer": 1,
+            "explain": "من جدول التعريفات في الدرس: «faded: light in color because it is old or used»."
         },
         {
-            id: "en4-401",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "In the story, the word popular means:",
-            options: [
+            "id": "en4-401",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the story, the word popular means:",
+            "options": [
                 "known by many people",
                 "kind to everybody",
                 "very quiet",
-                "always absent",
+                "always absent"
             ],
-            answer: 0,
-            explain: "من جدول التعريفات في الدرس: «popular: known by many people»."
+            "answer": 0,
+            "explain": "من جدول التعريفات في الدرس: «popular: known by many people»."
         },
         {
-            id: "en4-402",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "In the story, the word absent means:",
-            options: [
+            "id": "en4-402",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the story, the word absent means:",
+            "options": [
                 "very happy",
                 "well known",
                 "expensive",
-                "not in a place",
+                "not in a place"
             ],
-            answer: 3,
-            explain: "من جدول التعريفات في الدرس: «absent: not in a place»."
+            "answer": 3,
+            "explain": "من جدول التعريفات في الدرس: «absent: not in a place»."
         },
         {
-            id: "en4-403",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "In the story, the word behavior means:",
-            options: [
+            "id": "en4-403",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the story, the word behavior means:",
+            "options": [
                 "the way someone dresses",
                 "the place where someone lives",
                 "the way someone acts",
-                "the words in a letter",
+                "the words in a letter"
             ],
-            answer: 2,
-            explain: "من جدول التعريفات في الدرس: «behavior: the way someone acts»."
+            "answer": 2,
+            "explain": "من جدول التعريفات في الدرس: «behavior: the way someone acts»."
         },
         {
-            id: "en4-404",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "In the story, the word bullying means:",
-            options: [
+            "id": "en4-404",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the story, the word bullying means:",
+            "options": [
                 "helping other people",
                 "hurting or scaring other people",
                 "laughing at a funny story",
-                "drawing pictures of dresses",
+                "drawing pictures of dresses"
             ],
-            answer: 1,
-            explain: "من جدول التعريفات في الدرس: «bullying: hurting or scaring other people»."
+            "answer": 1,
+            "explain": "من جدول التعريفات في الدرس: «bullying: hurting or scaring other people»."
         },
         {
-            id: "en4-405",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "What does it mean to apologize?",
-            options: [
+            "id": "en4-405",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What does it mean to apologize?",
+            "options": [
                 "to say \"I'm sorry\" when you do something wrong",
                 "to shout at someone",
                 "to write a long letter",
-                "to win a competition",
+                "to win a competition"
             ],
-            answer: 0,
-            explain: "من جدول التعريفات في الدرس: «apologize: to say I'm sorry when you do something wrong»."
+            "answer": 0,
+            "explain": "من جدول التعريفات في الدرس: «apologize: to say I'm sorry when you do something wrong»."
         },
         {
-            id: "en4-406",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "In the story, the word notice means:",
-            options: [
+            "id": "en4-406",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the story, the word notice means:",
+            "options": [
                 "to write something down",
                 "to forget something",
                 "to buy something new",
-                "to see or hear something",
+                "to see or hear something"
             ],
-            answer: 3,
-            explain: "من جدول التعريفات في الدرس: «notice: to see or hear something»."
+            "answer": 3,
+            "explain": "من جدول التعريفات في الدرس: «notice: to see or hear something»."
         },
         {
-            id: "en4-407",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "سهل",
-            text: "Where did Wanda sit in the classroom?",
-            options: [
+            "id": "en4-407",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where did Wanda sit in the classroom?",
+            "options": [
                 "next to the teacher's desk",
                 "in the front row",
                 "in the back of the classroom",
-                "outside the classroom",
+                "outside the classroom"
             ],
-            answer: 2,
-            explain: "القصة تقول: «She was a quiet girl who sat in the back of the classroom»."
+            "answer": 2,
+            "explain": "القصة تقول: «She was a quiet girl who sat in the back of the classroom»."
         },
         {
-            id: "en4-408",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "سهل",
-            text: "According to what Wanda told everyone, where were her hundred dresses kept?",
-            options: [
+            "id": "en4-408",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to what Wanda told everyone, where were her hundred dresses kept?",
+            "options": [
                 "in the playground",
                 "in her closet",
                 "at school",
-                "in a big shop",
+                "in a big shop"
             ],
-            answer: 1,
-            explain: "القصة تقول: «she had a hundred beautiful dresses at home, all lined up in her closet»."
+            "answer": 1,
+            "explain": "القصة تقول: «she had a hundred beautiful dresses at home, all lined up in her closet»."
         },
         {
-            id: "en4-409",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "سهل",
-            text: "What did Peggy ask Wanda to do in the playground?",
-            options: [
+            "id": "en4-409",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Peggy ask Wanda to do in the playground?",
+            "options": [
                 "to tell them about her hundred dresses",
                 "to show them her drawings",
                 "to give them her medal",
-                "to write them a letter",
+                "to write them a letter"
             ],
-            answer: 0,
-            explain: "القصة تقول إن بيجي قالت: «Hey, Wanda, tell us about your hundred dresses!»."
+            "answer": 0,
+            "explain": "القصة تقول إن بيجي قالت: «Hey, Wanda, tell us about your hundred dresses!»."
         },
         {
-            id: "en4-410",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why did Maddie stay quiet when Peggy annoyed Wanda?",
-            options: [
+            "id": "en4-410",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why did Maddie stay quiet when Peggy annoyed Wanda?",
+            "options": [
                 "She did not hear what Peggy said",
                 "She agreed with Peggy",
                 "She was absent that day",
-                "She was afraid of losing Peggy's friendship",
+                "She was afraid of losing Peggy's friendship"
             ],
-            answer: 3,
-            explain: "القصة تقول: «Maddie was afraid of losing Peggy's friendship»."
+            "answer": 3,
+            "explain": "القصة تقول: «Maddie was afraid of losing Peggy's friendship»."
         },
         {
-            id: "en4-411",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "سهل",
-            text: "Who was the teacher in the story?",
-            options: [
+            "id": "en4-411",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who was the teacher in the story?",
+            "options": [
                 "Miss Hala",
                 "Miss Wanda",
                 "Miss Mason",
-                "Miss Maddie",
+                "Miss Maddie"
             ],
-            answer: 2,
-            explain: "القصة تقول: «Miss Mason, the teacher, announced...»."
+            "answer": 2,
+            "explain": "القصة تقول: «Miss Mason, the teacher, announced...»."
         },
         {
-            id: "en4-412",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "سهل",
-            text: "What did Miss Mason announce one day?",
-            options: [
+            "id": "en4-412",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Miss Mason announce one day?",
+            "options": [
                 "that Wanda would leave the school",
                 "that it was time for the annual drawing competition",
                 "that there would be no lessons",
-                "that she would buy new dresses",
+                "that she would buy new dresses"
             ],
-            answer: 1,
-            explain: "القصة تقول: «Miss Mason, the teacher, announced that it was time for the annual drawing competition»."
+            "answer": 1,
+            "explain": "القصة تقول: «Miss Mason, the teacher, announced that it was time for the annual drawing competition»."
         },
         {
-            id: "en4-413",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How many winners did Miss Mason say she would choose?",
-            options: [
+            "id": "en4-413",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How many winners did Miss Mason say she would choose?",
+            "options": [
                 "one boy and one girl",
                 "two girls",
                 "one girl only",
-                "three boys and three girls",
+                "three boys and three girls"
             ],
-            answer: 0,
-            explain: "قالت المعلمة: «I will choose one boy and one girl as winners»."
+            "answer": 0,
+            "explain": "قالت المعلمة: «I will choose one boy and one girl as winners»."
         },
         {
-            id: "en4-414",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What covered the walls when it was time to announce the winners?",
-            options: [
+            "id": "en4-414",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What covered the walls when it was time to announce the winners?",
+            "options": [
                 "a hundred medals",
                 "a hundred letters",
                 "photos of the whole class",
-                "a hundred drawings of dresses",
+                "a hundred drawings of dresses"
             ],
-            answer: 3,
-            explain: "القصة تقول: «the walls were covered with a hundred beautiful drawings of dresses of all colors and designs»."
+            "answer": 3,
+            "explain": "القصة تقول: «the walls were covered with a hundred beautiful drawings of dresses of all colors and designs»."
         },
         {
-            id: "en4-415",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did Wanda do to all of her drawings?",
-            options: [
+            "id": "en4-415",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Wanda do to all of her drawings?",
+            "options": [
                 "She sold them to Peggy",
                 "She gave them to Miss Mason",
                 "She drew and signed them",
-                "She hid them in her closet",
+                "She hid them in her closet"
             ],
-            answer: 2,
-            explain: "القصة تقول: «Wanda drew and signed all the drawings»."
+            "answer": 2,
+            "explain": "القصة تقول: «Wanda drew and signed all the drawings»."
         },
         {
-            id: "en4-416",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "سهل",
-            text: "Why was Wanda absent from school for several days?",
-            options: [
+            "id": "en4-416",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Why was Wanda absent from school for several days?",
+            "options": [
                 "She was ill at home",
                 "Her family moved to the big city",
                 "She went on a trip with her class",
-                "She was angry with Peggy",
+                "She was angry with Peggy"
             ],
-            answer: 1,
-            explain: "القصة تقول إن المعلمة قرأت رسالة من والد وندا تقول إن العائلة انتقلت إلى المدينة الكبيرة."
+            "answer": 1,
+            "explain": "القصة تقول إن المعلمة قرأت رسالة من والد وندا تقول إن العائلة انتقلت إلى المدينة الكبيرة."
         },
         {
-            id: "en4-417",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Who wrote the letter that Miss Mason read to the class?",
-            options: [
+            "id": "en4-417",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who wrote the letter that Miss Mason read to the class?",
+            "options": [
                 "Wanda's dad",
                 "Wanda's mom",
                 "Wanda herself",
-                "Peggy",
+                "Peggy"
             ],
-            answer: 0,
-            explain: "القصة تقول: «Miss Mason read a letter from Wanda's dad»."
+            "answer": 0,
+            "explain": "القصة تقول: «Miss Mason read a letter from Wanda's dad»."
         },
         {
-            id: "en4-418",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did that letter say about Wanda's family?",
-            options: [
+            "id": "en4-418",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did that letter say about Wanda's family?",
+            "options": [
                 "that they would come back next year",
                 "that Wanda had won a medal",
                 "that Wanda wanted new dresses",
-                "that they moved to the big city, where they wouldn't face unkindness",
+                "that they moved to the big city, where they wouldn't face unkindness"
             ],
-            answer: 3,
-            explain: "الرسالة قالت إن العائلة انتقلت إلى المدينة الكبيرة «where they wouldn't face unkindness»."
+            "answer": 3,
+            "explain": "الرسالة قالت إن العائلة انتقلت إلى المدينة الكبيرة «where they wouldn't face unkindness»."
         },
         {
-            id: "en4-419",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "سهل",
-            text: "What did Peggy and Maddie do to apologize to Wanda?",
-            options: [
+            "id": "en4-419",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Peggy and Maddie do to apologize to Wanda?",
+            "options": [
                 "They visited her house",
                 "They gave her a medal",
                 "They wrote her a letter",
-                "They drew pictures for her",
+                "They drew pictures for her"
             ],
-            answer: 2,
-            explain: "القصة تقول: «We need to write to Wanda and apologize». ثم كتبتا الرسالة فعلًا."
+            "answer": 2,
+            "explain": "القصة تقول: «We need to write to Wanda and apologize». ثم كتبتا الرسالة فعلًا."
         },
         {
-            id: "en4-420",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did Wanda write back to Peggy and Maddie?",
-            options: [
+            "id": "en4-420",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Wanda write back to Peggy and Maddie?",
+            "options": [
                 "\"Please send me my drawings back.\"",
                 "\"Thank you for your letter. I'm happy at my new school, and I want you to keep my drawings.\"",
                 "\"I will never speak to you again.\"",
-                "\"Come and visit me in the big city.\"",
+                "\"Come and visit me in the big city.\""
             ],
-            answer: 1,
-            explain: "رسالة وندا قالت: «Thank you for your letter. I'm happy at my new school, and I want you to keep my drawings»."
+            "answer": 1,
+            "explain": "رسالة وندا قالت: «Thank you for your letter. I'm happy at my new school, and I want you to keep my drawings»."
         },
         {
-            id: "en4-421",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did Peggy and Maddie promise at the end of the story?",
-            options: [
+            "id": "en4-421",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Peggy and Maddie promise at the end of the story?",
+            "options": [
                 "to always speak up if there was bullying",
                 "to draw a hundred dresses",
                 "to be quiet in class",
-                "to give their medals to Wanda",
+                "to give their medals to Wanda"
             ],
-            answer: 0,
-            explain: "القصة تقول: «They promised to always speak up if there was bullying»."
+            "answer": 0,
+            "explain": "القصة تقول: «They promised to always speak up if there was bullying»."
         },
         {
-            id: "en4-422",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Story elements",
-            level: "سهل",
-            text: "In the story elements chart, \"The school\" is the:",
-            options: [
+            "id": "en4-422",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Story elements",
+            "level": "سهل",
+            "text": "In the story elements chart, \"The school\" is the:",
+            "options": [
                 "character",
                 "moral",
                 "problem",
-                "setting",
+                "setting"
             ],
-            answer: 3,
-            explain: "من تمرين الدرس: عناصر القصة هي Setting و Characters و Moral، والمدرسة هي المكان أي setting."
+            "answer": 3,
+            "explain": "من تمرين الدرس: عناصر القصة هي Setting و Characters و Moral، والمدرسة هي المكان أي setting."
         },
         {
-            id: "en4-423",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Story elements",
-            level: "متوسط",
-            text: "The moral of the story, according to the chart, is:",
-            options: [
+            "id": "en4-423",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Story elements",
+            "level": "متوسط",
+            "text": "The moral of the story, according to the chart, is:",
+            "options": [
                 "Always win every competition",
                 "Letters are better than drawings",
                 "We shouldn't judge others by their appearance",
-                "Work hard to get a medal",
+                "Work hard to get a medal"
             ],
-            answer: 2,
-            explain: "من تمرين الدرس: «Moral: We shouldn't judge others by their appearance»."
+            "answer": 2,
+            "explain": "من تمرين الدرس: «Moral: We shouldn't judge others by their appearance»."
         },
         {
-            id: "en4-424",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Story elements",
-            level: "متوسط",
-            text: "Who said: \"We need to write to Wanda and apologize\"?",
-            options: [
+            "id": "en4-424",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Story elements",
+            "level": "متوسط",
+            "text": "Who said: \"We need to write to Wanda and apologize\"?",
+            "options": [
                 "Peggy",
                 "Maddie",
                 "Miss Mason",
-                "Wanda",
+                "Wanda"
             ],
-            answer: 1,
-            explain: "القصة تقول: «Maddie said to Peggy, We need to write to Wanda and apologize»."
+            "answer": 1,
+            "explain": "القصة تقول: «Maddie said to Peggy, We need to write to Wanda and apologize»."
         },
         {
-            id: "en4-425",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Story elements",
-            level: "متوسط",
-            text: "Which of these events happened first in the story?",
-            options: [
+            "id": "en4-425",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Story elements",
+            "level": "متوسط",
+            "text": "Which of these events happened first in the story?",
+            "options": [
                 "Wanda told everyone about her hundred dresses",
                 "Wanda won the drawing competition",
                 "Peggy and Maddie wrote a letter to Wanda",
-                "Miss Mason read a letter from Wanda's dad",
+                "Miss Mason read a letter from Wanda's dad"
             ],
-            answer: 0,
-            explain: "من تمرين الدرس: ترتيب الأحداث يبدأ بـ «Wanda told everyone about her one hundred dresses»."
+            "answer": 0,
+            "explain": "من تمرين الدرس: ترتيب الأحداث يبدأ بـ «Wanda told everyone about her one hundred dresses»."
         },
         {
-            id: "en4-426",
-            unit: "Unit 6: The Hundred Dresses",
-            lesson: "The Hundred Dresses",
-            topic: "Story elements",
-            level: "متوسط",
-            text: "Which of these events happened last in the story?",
-            options: [
+            "id": "en4-426",
+            "unit": "Unit 6: The Hundred Dresses",
+            "lesson": "The Hundred Dresses",
+            "topic": "Story elements",
+            "level": "متوسط",
+            "text": "Which of these events happened last in the story?",
+            "options": [
                 "Peggy and Maddie annoyed Wanda in the playground",
                 "Wanda won the drawing competition",
                 "Peggy and Maddie wrote a letter to Wanda",
-                "Peggy and Maddie promised to always speak up if there was bullying",
+                "Peggy and Maddie promised to always speak up if there was bullying"
             ],
-            answer: 3,
-            explain: "من تمرين الدرس: آخر حدث هو «Peggy and Maddie promised to always speak up if there was bullying»."
+            "answer": 3,
+            "explain": "من تمرين الدرس: آخر حدث هو «Peggy and Maddie promised to always speak up if there was bullying»."
+        },
+        {
+            "id": "en4-427",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which place in Egypt does the lesson describe as a busy market?",
+            "options": [
+                "Khan Al-Khalili Bazaar",
+                "The Siwa Oasis",
+                "The Cairo Tower",
+                "The Egyptian Museum"
+            ],
+            "answer": 0,
+            "explain": "الدرس بيقول إن خان الخليلي [Khan Al-Khalili Bazaar] سوق مزدحم بنروحه نشتري هدايا [gifts] (ص ٦٤)."
+        },
+        {
+            "id": "en4-428",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to the lesson, where do boats sail in Egypt?",
+            "options": [
+                "On the Nile River",
+                "On the Siwa Oasis",
+                "Around the Cairo Tower",
+                "Inside the Egyptian Museum"
+            ],
+            "answer": 0,
+            "explain": "تمرين «Read and complete» في الدرس بيقول «Boats sail on the Nile River» — المراكب بتبحر في نهر النيل [the Nile River] (ص ٦٤)."
+        },
+        {
+            "id": "en4-429",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "John says, \"This is my first time in Egypt.\" What does this tell us about John?",
+            "options": [
+                "He has never visited Egypt before",
+                "He lives in Egypt",
+                "He works as a tour guide",
+                "He visited Egypt last year"
+            ],
+            "answer": 0,
+            "explain": "لما جون قال إنها أول مرة ليه في مصر [my first time in Egypt]، يبقى هو ما زارهاش قبل كده، وعشان كده علي بيرحب بيه ويعرفه الأماكن (ص ٦٣)."
+        },
+        {
+            "id": "en4-430",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Exploring Egypt with Ali",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which of these places is NOT mentioned in the lesson about places in Egypt?",
+            "options": [
+                "The Eiffel Tower",
+                "The Pyramids",
+                "The Siwa Oasis",
+                "The Cairo Tower"
+            ],
+            "answer": 0,
+            "explain": "الأماكن اللي في الدرس هي الأهرامات [Pyramids] ونهر النيل [Nile River] وبرج القاهرة [Cairo Tower] وواحة سيوة [Siwa Oasis] والمتحف المصري وخان الخليلي، وبرج إيفل [the Eiffel Tower] مش منهم (ص ٦٢)."
+        },
+        {
+            "id": "en4-431",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to the text \"The Places We Go in Our City\", where is the post office?",
+            "options": [
+                "Next to the hospital",
+                "Inside the school",
+                "Behind the museum",
+                "In front of the library"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول «Next to the hospital is the post office» — مكتب البريد [post office] جنب المستشفى (ص ٦٥)."
+        },
+        {
+            "id": "en4-432",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the text, what is behind the shopping mall?",
+            "options": [
+                "A museum",
+                "A hospital",
+                "A library",
+                "A school"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول «Behind it is a museum» — ورا المول [shopping mall] فيه متحف [museum] فيه كنوز بتعلمنا عن تاريخنا (ص ٦٥)."
+        },
+        {
+            "id": "en4-433",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Where can people go to borrow books?",
+            "options": [
+                "To the library",
+                "To the post office",
+                "To the hospital",
+                "To the shopping mall"
+            ],
+            "answer": 0,
+            "explain": "المكتبة [library] فيها كتب كتير للقراية أو الاستعارة [borrow]، وسؤال «Where can we go to borrow a book?» إجابته المكتبة (ص ٦٥-٦٦)."
+        },
+        {
+            "id": "en4-434",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What do people send from the post office?",
+            "options": [
+                "Letters and packages",
+                "Books and treasures",
+                "Food and drinks",
+                "Medicine and clothes"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن الناس بتبعت من مكتب البريد جوابات [letters] وطرود [packages] عشان تفضل متواصلة مع بعض (ص ٦٥)."
+        },
+        {
+            "id": "en4-435",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Why do students go to school, according to the text?",
+            "options": [
+                "To learn and meet friends",
+                "To borrow books and send letters",
+                "To buy things and eat",
+                "To see doctors and nurses"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن الطلبة بيروحوا المدرسة عشان يتعلموا ويقابلوا أصحابهم [learn and meet friends] (ص ٦٥)."
+        },
+        {
+            "id": "en4-436",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Language in Use: Prepositions of Place",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "If a cat is sitting on top of a box, which sentence from the lesson describes it?",
+            "options": [
+                "The cat is on the box.",
+                "The cat is in the box.",
+                "The cat is behind the box.",
+                "The cat is between the boxes."
+            ],
+            "answer": 0,
+            "explain": "حروف المكان [prepositions of place] بتقول المكان اللي فيه الحاجة: القطة فوق الصندوق [on the box]، ولو كانت جواه نستخدم in (ص ٦٧)."
+        },
+        {
+            "id": "en4-437",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What is the title of Tarek's blog post?",
+            "options": [
+                "A Visit to St. Catherine Mountain",
+                "South Sinai, Egypt",
+                "A Trip to the Pyramids",
+                "The Old Monastery"
+            ],
+            "answer": 0,
+            "explain": "عنوان تدوينة طارق [blog post] مكتوب فوق: «A Visit to St. Catherine Mountain» (ص ٧٠)."
+        },
+        {
+            "id": "en4-438",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which of these is NOT one of the things that the Tip says a good blog has?",
+            "options": [
+                "A long moral at the end",
+                "A clear title",
+                "A writer's name",
+                "A date"
+            ],
+            "answer": 0,
+            "explain": "الـ Tip بيعدد ستة حاجات للتدوينة الكويسة: عنوان واضح، واسم الكاتب، والتاريخ، وصور، وتفاصيل مهمة، وكلمات وصفية — ومنهم مش الحكمة أو العبرة في الآخر (ص ٧١)."
+        },
+        {
+            "id": "en4-439",
+            "unit": "Egypt, My Homeland",
+            "lesson": "Writing: A Blog",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the \"Remember\" tip, good descriptive writing uses ______ words.",
+            "options": [
+                "sense",
+                "number",
+                "question",
+                "command"
+            ],
+            "answer": 0,
+            "explain": "الـ Tip بيقول إن الكتابة الوصفية الكويسة بتستخدم كلمات الحواس [sense words]، فالقارئ يقدر يتخيل شكل المكان وصوته وريحته وإحساسه (ص ٧٣)."
         }
     ]
 };
