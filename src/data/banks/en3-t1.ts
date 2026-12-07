@@ -6337,6 +6337,499 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "الجملة تعارض بين إصابة سارة ومساعدة صديقتها لها، فناسبها but. (p. 75)",
             "page": "p. 75"
+        },
+        {
+            "id": "en3-730",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Punctuation",
+            "level": "سهل",
+            "text": "Which mark do we put at the end of a sentence that tells us something?",
+            "options": [
+                "a period",
+                "a question mark",
+                "a capital letter",
+                "a double consonant"
+            ],
+            "answer": 0,
+            "explain": "نضع النقطة period في نهاية الجملة الخبرية التي تخبرنا بشيء. (p. 54)",
+            "page": "p. 54"
+        },
+        {
+            "id": "en3-731",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Punctuation",
+            "level": "متوسط",
+            "text": "Which sentence is punctuated correctly?",
+            "options": [
+                "The Nile River is the longest river in the world,",
+                "The Nile River is the longest river in the world.",
+                "the Nile River is the longest river in the world.",
+                "The Nile River is the longest river in the world?"
+            ],
+            "answer": 1,
+            "explain": "الجملة الخبرية تبدأ بحرف كبير وتنتهي بنقطة، وهذا ما ورد في المثال. (p. 54)",
+            "page": "p. 54"
+        },
+        {
+            "id": "en3-732",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Punctuation",
+            "level": "متوسط",
+            "text": "Why does the sentence \"When was the Grand Egyptian Museum built?\" end with a question mark?",
+            "options": [
+                "Because it tells us something",
+                "Because it starts with When",
+                "Because it asks a question",
+                "Because it is a long sentence"
+            ],
+            "answer": 2,
+            "explain": "علامة الاستفهام توضع في نهاية الجملة التي تسأل عن شيء. (p. 54)",
+            "page": "p. 54"
+        },
+        {
+            "id": "en3-733",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Punctuation",
+            "level": "متوسط",
+            "text": "Which sentence has a mistake in its capital letters?",
+            "options": [
+                "Cairo Tower is very tall.",
+                "We visited the Cairo Tower.",
+                "The Pyramids of Giza are very old.",
+                "cairo tower is very tall."
+            ],
+            "answer": 3,
+            "explain": "الجملة cairo tower is very tall تبدأ بحرف صغير، والصحيح أن تبدأ بحرف كبير Cairo. (p. 54)",
+            "page": "p. 54"
+        },
+        {
+            "id": "en3-734",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Where does the digraph \"ck\" usually come in a word?",
+            "options": [
+                "at the end of the word",
+                "at the beginning of the word",
+                "in the middle only",
+                "after a vowel at the start"
+            ],
+            "answer": 0,
+            "explain": "ورد في الدرس أن ck تأتي عادة في نهاية الكلمة لتعطي صوت /k/. (p. 53)",
+            "page": "p. 53"
+        },
+        {
+            "id": "en3-735",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "How many example words with \"ck\" are listed in the lesson?",
+            "options": [
+                "six",
+                "five",
+                "three",
+                "four"
+            ],
+            "answer": 1,
+            "explain": "كلمات الأمثلة في الدرس خمس: duck, sock, back, neck, truck. (p. 53)",
+            "page": "p. 53"
+        },
+        {
+            "id": "en3-736",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which two words both have the digraph \"ck\"?",
+            "options": [
+                "dog, man",
+                "line, log",
+                "sock, neck",
+                "rain, pen"
+            ],
+            "answer": 2,
+            "explain": "sock وneck كلتاهما فيهما ck، أما بقية الكلمات فلا. (p. 53)",
+            "page": "p. 53"
+        },
+        {
+            "id": "en3-737",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "The lesson is called \"Egypt's Landmarks\". Which landmark completes the list: the Cairo Tower, the Alexandria Library and ____?",
+            "options": [
+                "the museum",
+                "the train station",
+                "the park",
+                "the Pyramids of Giza"
+            ],
+            "answer": 3,
+            "explain": "المعالم الثلاثة في الدرس هي Cairo Tower وAlexandria Library وPyramids of Giza. (p. 50)",
+            "page": "p. 50"
+        },
+        {
+            "id": "en3-738",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which of these is NOT one of the three landmarks in the lesson?",
+            "options": [
+                "the museum",
+                "the Cairo Tower",
+                "the Alexandria Library",
+                "the Pyramids of Giza"
+            ],
+            "answer": 0,
+            "explain": "المتحف من الأماكن التي درسناها، لكنه ليس من المعالم الثلاثة في درس Egypt's Landmarks. (p. 50)",
+            "page": "p. 50"
+        },
+        {
+            "id": "en3-739",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where did Laila travel after she explored the Pyramids of Giza?",
+            "options": [
+                "to the supermarket",
+                "to Alexandria",
+                "to Cairo Tower",
+                "to the museum"
+            ],
+            "answer": 1,
+            "explain": "بعد الأهرامات سافرت ليلى إلى الإسكندرية Alexandria. (p. 51)",
+            "page": "p. 51"
+        },
+        {
+            "id": "en3-740",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In what order did Laila visit the places in her holiday?",
+            "options": [
+                "Alexandria, the Cairo Tower, then the Pyramids of Giza",
+                "the Cairo Tower, Alexandria, then the Pyramids of Giza",
+                "the Cairo Tower, the Pyramids of Giza, then Alexandria",
+                "the Pyramids of Giza, the Cairo Tower, then Alexandria"
+            ],
+            "answer": 2,
+            "explain": "ترتيب الرحلة في القصة: Cairo Tower ثم Pyramids of Giza ثم Alexandria. (p. 51)",
+            "page": "p. 51"
+        },
+        {
+            "id": "en3-741",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which letter is doubled in the word \"grass\"?",
+            "options": [
+                "r",
+                "g",
+                "a",
+                "s"
+            ],
+            "answer": 3,
+            "explain": "كلمة grass فيها حرف s مكرر. (p. 49)",
+            "page": "p. 49"
+        },
+        {
+            "id": "en3-742",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "How many letters make the digraph \"wh\"?",
+            "options": [
+                "two",
+                "three",
+                "one",
+                "four"
+            ],
+            "answer": 0,
+            "explain": "الدايجراف wh يتكون من حرفين هما w وh يعطيان صوتا واحدا. (p. 12)",
+            "page": "p. 12"
+        },
+        {
+            "id": "en3-743",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which \"wh\" word means the part of a car or a bike that turns?",
+            "options": [
+                "when",
+                "wheel",
+                "whale",
+                "white"
+            ],
+            "answer": 1,
+            "explain": "كلمة wheel تعني العجلة التي تدور. (p. 12)",
+            "page": "p. 12"
+        },
+        {
+            "id": "en3-744",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which pair of words both begin with the digraph \"wh\"?",
+            "options": [
+                "where, here",
+                "white, write",
+                "when, why",
+                "what, that"
+            ],
+            "answer": 2,
+            "explain": "when وwhy تبدأ كلتاهما بالدايجراف wh. (p. 12)",
+            "page": "p. 12"
+        },
+        {
+            "id": "en3-745",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Usage",
+            "level": "متوسط",
+            "text": "In the \"Let's act it out\" activity, what does the second student do?",
+            "options": [
+                "shows the classroom action",
+                "writes the rule on the board",
+                "reads the lesson aloud",
+                "says the correct classroom rule"
+            ],
+            "answer": 3,
+            "explain": "في النشاط يمثل طالب الفعل، ويقول الطالب الآخر قاعدة الفصل المناسبة. (p. 10)",
+            "page": "p. 10"
+        },
+        {
+            "id": "en3-746",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Usage",
+            "level": "متوسط",
+            "text": "How many classroom phrases are listed in the lesson?",
+            "options": [
+                "seven",
+                "five",
+                "six",
+                "eight"
+            ],
+            "answer": 0,
+            "explain": "العبارات في الدرس سبع: Raise your hand / Listen carefully / Sit down / Be kind / Keep your classroom clean / Don't shout / May I go to the bathroom? (p. 10)",
+            "page": "p. 10"
+        },
+        {
+            "id": "en3-747",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Usage",
+            "level": "متوسط",
+            "text": "In the self-check table, what does \"Sometimes\" mean?",
+            "options": [
+                "You do not know the rule",
+                "You follow the rule only some of the time",
+                "You follow the rule all the time",
+                "You never follow the rule"
+            ],
+            "answer": 1,
+            "explain": "كلمة Sometimes تعني أنك تتبع القاعدة في بعض الأوقات فقط، أما Always فتعني دائما. (p. 11)",
+            "page": "p. 11"
+        },
+        {
+            "id": "en3-748",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to Nour, what do her family members do for her?",
+            "options": [
+                "They help her grow",
+                "They help her sleep",
+                "They help her cook",
+                "They help her clean"
+            ],
+            "answer": 0,
+            "explain": "قالت نور في نهاية النص إن عائلتها تساعدها على النمو They help me grow. (p. 37)",
+            "page": "p. 37"
+        },
+        {
+            "id": "en3-749",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Complete: My father takes me to ____.",
+            "options": [
+                "the library",
+                "school",
+                "the park",
+                "the museum"
+            ],
+            "answer": 1,
+            "explain": "ورد في الدرس أن الأب يأخذ الابن إلى المدرسة My father takes me to school. (p. 36)",
+            "page": "p. 36"
+        },
+        {
+            "id": "en3-750",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Complete: My grandmother ____ me a story.",
+            "options": [
+                "takes",
+                "helps",
+                "reads",
+                "cooks"
+            ],
+            "answer": 2,
+            "explain": "ورد في الدرس أن الجدة تقرأ القصة My grandmother reads me a story. (p. 36)",
+            "page": "p. 36"
+        },
+        {
+            "id": "en3-751",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the lesson, what does my brother help me do?",
+            "options": [
+                "cook the food",
+                "read a story",
+                "go to school",
+                "do my homework"
+            ],
+            "answer": 3,
+            "explain": "ورد في الدرس أن الأخ يساعد في عمل الواجب My brother helps me do my homework. (p. 36)",
+            "page": "p. 36"
+        },
+        {
+            "id": "en3-752",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word does NOT have the /gz/ sound?",
+            "options": [
+                "box",
+                "exam",
+                "example",
+                "exist"
+            ],
+            "answer": 0,
+            "explain": "حرف x في box يُنطق /ks/، أما exam وexample وexist ففيها الصوت /gz/. (p. 35)",
+            "page": "p. 35"
+        },
+        {
+            "id": "en3-753",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "How many words with the /gz/ sound are in the lesson's \"Listen and say\" list?",
+            "options": [
+                "six",
+                "five",
+                "three",
+                "four"
+            ],
+            "answer": 1,
+            "explain": "كلمات القائمة خمس: exam, exit, example, examine, exist. (p. 35)",
+            "page": "p. 35"
+        },
+        {
+            "id": "en3-754",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word: This is an ____ of how to write a sentence.",
+            "options": [
+                "exit",
+                "exist",
+                "example",
+                "exam"
+            ],
+            "answer": 2,
+            "explain": "كلمة example تعني مثالا، وهي من كلمات الدرس. (p. 35)",
+            "page": "p. 35"
+        },
+        {
+            "id": "en3-755",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does the lesson ask you to discuss with your teacher?",
+            "options": [
+                "your favorite food",
+                "your favorite book",
+                "your favorite game",
+                "your favorite celebration"
+            ],
+            "answer": 3,
+            "explain": "أول نشاط في الدرس يطلب منك أن تناقش مع معلمك عيدك أو مناسبتك المفضلة. (p. 32)",
+            "page": "p. 32"
+        },
+        {
+            "id": "en3-756",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which of these is NOT one of the celebrations in the lesson?",
+            "options": [
+                "New Year's Day",
+                "Mother's Day",
+                "Sham El-Nessim",
+                "Eid Al-Fitr"
+            ],
+            "answer": 0,
+            "explain": "المناسبات الأربع في الدرس هي Mother's Day وSham El-Nessim وEid Al-Fitr و6th of October. (p. 34)",
+            "page": "p. 34"
+        },
+        {
+            "id": "en3-757",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word: gra____",
+            "options": [
+                "wh",
+                "ph",
+                "ff",
+                "ck"
+            ],
+            "answer": 1,
+            "explain": "كلمة graph فيها الدايجراف ph الذي يُنطق /f/. (p. 38)",
+            "page": "p. 38"
+        },
+        {
+            "id": "en3-758",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "How many words are in the lesson's \"Listen and say\" list for \"ph\"?",
+            "options": [
+                "six",
+                "three",
+                "five",
+                "four"
+            ],
+            "answer": 2,
+            "explain": "كلمات القائمة خمس: phone, photo, elephant, graph, alphabet. (p. 38)",
+            "page": "p. 38"
         }
     ]
 };
