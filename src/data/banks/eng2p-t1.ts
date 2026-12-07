@@ -7496,6 +7496,358 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "العمل وصف بأنه original لأنه مبني على خيال وإبداع، مش نسخ لأعمال تانية. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-922",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "What is the subject of Ayman's email?",
+            "options": [
+                "Does Art Only Mean Painting?",
+                "My Favourite Museum",
+                "A Trip to Paris",
+                "How to Draw a Portrait"
+            ],
+            "answer": 0,
+            "explain": "الـSubject في الإيميل مكتوب: Does Art Only Mean Painting? (ص٦٨)"
+        },
+        {
+            "id": "eng2p-923",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "Who is Ayman writing the email to?",
+            "options": [
+                "Youssef",
+                "Eyad",
+                "Omar",
+                "Amina"
+            ],
+            "answer": 1,
+            "explain": "الإيميل مكتوب To: Eyad وبيبدأ بـ Hi Eyad. (ص٦٨)"
+        },
+        {
+            "id": "eng2p-924",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "Complete the email: \"... can be a painter, a musician, a writer, or even an actor.\"",
+            "options": [
+                "A star",
+                "An artist",
+                "An actress",
+                "A symbol"
+            ],
+            "answer": 2,
+            "explain": "من تدريب الإيميل: An artist ممكن يكون رسام أو موسيقي أو كاتب أو حتى ممثل. (ص٦٨)"
+        },
+        {
+            "id": "eng2p-925",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "Complete the email: \"He was known all over the world and acted in many ... movies.\"",
+            "options": [
+                "original",
+                "amazing",
+                "symbol",
+                "imagination"
+            ],
+            "answer": 3,
+            "explain": "من تدريب الإيميل: amazing movies، يعني أفلام مذهلة. (ص٦٨)"
+        },
+        {
+            "id": "eng2p-926",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "Complete the email: \"Another great star is Amina Rizk, a famous Egyptian ...\"",
+            "options": [
+                "actress",
+                "artist",
+                "symbol",
+                "star"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الإيميل: أمينة رزق ممثلة مصرية مشهورة، فالكلمة actress. (ص٦٨)"
+        },
+        {
+            "id": "eng2p-927",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "Who was Omar Sharif, according to the email?",
+            "options": [
+                "A museum guide",
+                "A famous Egyptian movie star known all over the world",
+                "A painter who lived in Paris",
+                "The writer of the article"
+            ],
+            "answer": 1,
+            "explain": "الإيميل بيقول إن عمر الشريف ممثل مصري معروف في كل العالم ومثل في أفلام كتير. (ص٦٨)"
+        },
+        {
+            "id": "eng2p-928",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "Amina Rizk was known for ...",
+            "options": [
+                "her sculptures in Cairo",
+                "her strong roles in theatre and movies",
+                "her paintings of the Nile",
+                "her books about art"
+            ],
+            "answer": 2,
+            "explain": "الإيميل بيقول إنها معروفة بأدوارها القوية في المسرح والأفلام. (ص٦٨)"
+        },
+        {
+            "id": "eng2p-929",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "According to the email, art is much more than just ...",
+            "options": [
+                "writing",
+                "painting",
+                "music",
+                "acting"
+            ],
+            "answer": 3,
+            "explain": "أيمن بيقول في الإيميل إن الفن أكتر بكتير من مجرد الرسم. (ص٦٨)"
+        },
+        {
+            "id": "eng2p-930",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "According to the Helpful Hints, how should you start your email?",
+            "options": [
+                "With \"Hi [friend's name]\"",
+                "With \"Dear Sir or Madam\"",
+                "With a long description of yourself",
+                "With the date"
+            ],
+            "answer": 0,
+            "explain": "من Helpful Hints: ابدأ إيميلك بـ Hi [اسم صاحبك]. (ص٦٨)"
+        },
+        {
+            "id": "eng2p-931",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "What should you say early in your email, according to the Helpful Hints?",
+            "options": [
+                "What your school is like",
+                "Why you are writing",
+                "How old you are",
+                "Where you live"
+            ],
+            "answer": 1,
+            "explain": "من Helpful Hints: قول ليه بتبعت الإيميل (سبب الكتابة). (ص٦٨)"
+        },
+        {
+            "id": "eng2p-932",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "Which closing phrases does the Helpful Hints box suggest?",
+            "options": [
+                "\"Goodbye for ever\"",
+                "\"Write back soon!\" or \"Talk to you later!\"",
+                "\"Yours faithfully\" only",
+                "\"The end of my email\""
+            ],
+            "answer": 2,
+            "explain": "من Helpful Hints: اختم بجملة زي Write back soon! أو Talk to you later! (ص٦٨)"
+        },
+        {
+            "id": "eng2p-933",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "In the Target Language example \"It's too hot, but I'll spend the day out\", the word \"but\" shows ...",
+            "options": [
+                "a result",
+                "contrast",
+                "a reason",
+                "an addition of the same idea"
+            ],
+            "answer": 3,
+            "explain": "من صندوق Target Language: but بتربط فكرتين متضادتين، فالعلاقة تناقض. (ص٦٨)"
+        },
+        {
+            "id": "eng2p-934",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "An Email about Art",
+            "level": "متوسط",
+            "text": "In this lesson you are asked to write an email of 90-100 words about ...",
+            "options": [
+                "a kind of art you like most",
+                "your favourite school subject",
+                "a place you visited last year",
+                "your best friend"
+            ],
+            "answer": 0,
+            "explain": "الـYour Task بيطلب إيميل من ٩٠ لـ١٠٠ كلمة عن نوع الفن اللي بتحبه أكتر. (ص٦٨)"
+        },
+        {
+            "id": "eng2p-935",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "A Blogger's Journey",
+            "level": "متوسط",
+            "text": "Rokaya's blog post is about her visits to ...",
+            "options": [
+                "Japan and Morocco",
+                "Japan and China",
+                "Morocco and Egypt",
+                "Turkey and Japan"
+            ],
+            "answer": 0,
+            "explain": "روكايا زارت اليابان والمغرب، وكل واحدة في قارة مختلفة. (ص٧٢)"
+        },
+        {
+            "id": "eng2p-936",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "A Blogger's Journey",
+            "level": "متوسط",
+            "text": "Japan and Morocco are in the continents of ...",
+            "options": [
+                "Asia and Australia",
+                "Asia and Africa",
+                "Europe and Asia",
+                "Africa and America"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إنها سافرت في قارتين مختلفتين: آسيا (اليابان) وأفريقيا (المغرب). (ص٧٢)"
+        },
+        {
+            "id": "eng2p-937",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "A Blogger's Journey",
+            "level": "متوسط",
+            "text": "How does Rokaya describe Tokyo?",
+            "options": [
+                "It is smaller than Marrakech",
+                "It is one of the most organized places she has ever seen",
+                "It is the noisiest city in the world",
+                "It has no traditions"
+            ],
+            "answer": 2,
+            "explain": "روكايا وصفت طوكيو بأنها من أكتر الأماكن المنظمة اللي شافتها. (ص٧٢)"
+        },
+        {
+            "id": "eng2p-938",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "A Blogger's Journey",
+            "level": "متوسط",
+            "text": "Rokaya said the people of Tokyo are ...",
+            "options": [
+                "noisy and impolite",
+                "polite and respectful",
+                "lazy",
+                "unfriendly"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة النص: الناس في طوكيو مؤدبين ويحترمون الآخرين. (ص٧٣)"
+        },
+        {
+            "id": "eng2p-939",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "A Blogger's Journey",
+            "level": "متوسط",
+            "text": "Which beautiful Japanese tradition did Rokaya join?",
+            "options": [
+                "A tea ceremony",
+                "A wedding ceremony",
+                "A festival of lights",
+                "A cooking class"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إنها حضرت tea ceremony، وهي تقليد بيوضح الهدوء واللطف. (ص٧٢)"
+        },
+        {
+            "id": "eng2p-940",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "A Blogger's Journey",
+            "level": "متوسط",
+            "text": "In Marrakech, Rokaya tasted a traditional dish called ...",
+            "options": [
+                "Pizza",
+                "Tagine",
+                "Sushi",
+                "Ramen"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة النص: أكلت أكلة تقليدية اسمها tagine. (ص٧٣)"
+        },
+        {
+            "id": "eng2p-941",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "A Blogger's Journey",
+            "level": "متوسط",
+            "text": "Which city has the larger population?",
+            "options": [
+                "They are the same",
+                "Tokyo",
+                "Marrakech",
+                "The text does not say"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن سكان مراكش أقل من سكان طوكيو، يعني طوكيو أكبر في عدد السكان. (ص٧٢)"
+        },
+        {
+            "id": "eng2p-942",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "A Blogger's Journey",
+            "level": "متوسط",
+            "text": "Rokaya describes Mount Fuji as ...",
+            "options": [
+                "It is the smallest mountain in Japan",
+                "It is quiet, powerful and more impressive than any mountain she has visited",
+                "It is difficult to see",
+                "It is near Marrakech"
+            ],
+            "answer": 3,
+            "explain": "روكايا وصفت جبل فوجي بأنه هادي وقوي وأكتر إثارة للإعجاب من أي جبل زارته. (ص٧٢)"
+        },
+        {
+            "id": "eng2p-943",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "A Blogger's Journey",
+            "level": "متوسط",
+            "text": "Which landmark did Rokaya visit in Morocco?",
+            "options": [
+                "The Koutoubia Mosque",
+                "Mount Fuji",
+                "The Grand Egyptian Museum",
+                "The Tokyo Tower"
+            ],
+            "answer": 0,
+            "explain": "في المغرب زارت جامع الكتبية، وهو مبنى طويل وجميل في وسط المدينة. (ص٧٢)"
         }
     ]
 };
