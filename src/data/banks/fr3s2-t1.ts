@@ -2168,6 +2168,278 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الرفض المهذب يكون بـ Non, merci ثم سبب، كما في حوار الكتاب (ص١٥)."
+        },
+        {
+            "id": "fr3s2-t1-18",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "متوسط",
+            "text": "Dans le lexique, quel sport va avec « un joueur de ... » ?",
+            "options": [
+                "le volley",
+                "la gymnastique",
+                "l'escalade",
+                "l'équitation"
+            ],
+            "answer": 0,
+            "explain": "من تمارين coin du lexique: un joueur de volley، أما gymnastique فلا تُلعب بفريق من اللاعبين بهذا التركيب (ص١٨)."
+        },
+        {
+            "id": "fr3s2-t1-19",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Complète selon le lexique : « un arbitre de ... »",
+            "options": [
+                "randonnée",
+                "hand",
+                "ski",
+                "natation"
+            ],
+            "answer": 1,
+            "explain": "التركيب الصحيح في الكتاب هو un arbitre de hand، لأن كرة اليد لعبة فريق لها حكم (ص١٨)."
+        },
+        {
+            "id": "fr3s2-t1-20",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Complète : « un gardien de ... »",
+            "options": [
+                "cyclisme",
+                "équitation",
+                "foot",
+                "natation"
+            ],
+            "answer": 2,
+            "explain": "حارس المرمى gardien de foot كما في تمارين coin du lexique (ص١٨)."
+        },
+        {
+            "id": "fr3s2-t1-21",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Quel mot complète correctement « un terrain de ... » ?",
+            "options": [
+                "natation",
+                "ski",
+                "randonnée",
+                "foot"
+            ],
+            "answer": 3,
+            "explain": "نقول un terrain de foot، أي ملعب كرة القدم، وهو المكان المخصص لهذه الرياضة (ص١٨)."
+        },
+        {
+            "id": "fr3s2-t1-22",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Complète : « un match de ... »",
+            "options": [
+                "tennis",
+                "natation",
+                "équitation",
+                "randonnée"
+            ],
+            "answer": 0,
+            "explain": "من lexique الوحدة: un match de tennis (ص١٨)."
+        },
+        {
+            "id": "fr3s2-t1-23",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "متوسط",
+            "text": "Complète : « une compétition de ... »",
+            "options": [
+                "piscine",
+                "judo",
+                "randonnée",
+                "campagne"
+            ],
+            "answer": 1,
+            "explain": "من lexique الوحدة: une compétition de judo (ص١٨)."
+        },
+        {
+            "id": "fr3s2-t1-24",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Quel équipement correspond à la natation ?",
+            "options": [
+                "le ballon",
+                "le vélo",
+                "le maillot de bain",
+                "la corde"
+            ],
+            "answer": 2,
+            "explain": "مثال الكتاب يربط la natation بـ la piscine وle maillot de bain (ص١٨)."
+        },
+        {
+            "id": "fr3s2-t1-25",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "À quel sport associe-t-on le cheval ?",
+            "options": [
+                "le cyclisme",
+                "le tennis",
+                "le basket",
+                "l'équitation"
+            ],
+            "answer": 3,
+            "explain": "الـ équitation رياضة الفروسية، وترتبط بالحصان le cheval والريف la campagne (ص١٨)."
+        },
+        {
+            "id": "fr3s2-t1-26",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "متوسط",
+            "text": "Quels adjectifs possessifs utilise-t-on devant un nom féminin singulier qui commence par une voyelle ?",
+            "options": [
+                "mon, ton, son",
+                "ma, ta, sa",
+                "mes, tes, ses",
+                "notre, votre, leur"
+            ],
+            "answer": 0,
+            "explain": "قاعدة الكتاب: ma / ta / sa تصبح mon / ton / son أمام حرف متحرك أو h muet، مثل mon équipe وton entraîneuse (ص١٢)."
+        },
+        {
+            "id": "fr3s2-t1-27",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Complète : « Ce ballon appartient à toi et à Marie. C'est ...... ballon. »",
+            "options": [
+                "notre",
+                "votre",
+                "ton",
+                "leur"
+            ],
+            "answer": 1,
+            "explain": "« à toi et à Marie » يعني المخاطب الجمع vous، فنستخدم votre ballon (ص١٢)."
+        },
+        {
+            "id": "fr3s2-t1-28",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "متوسط",
+            "text": "Complète : « Ce sont les affaires de Léa. Ce sont ...... affaires. »",
+            "options": [
+                "leur",
+                "vos",
+                "ses",
+                "sa"
+            ],
+            "answer": 2,
+            "explain": "المالك مفرد غائب (Léa) والاسم جمع، فنستخدم ses affaires (ص١٢)."
+        },
+        {
+            "id": "fr3s2-t1-29",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "صعب",
+            "text": "Transforme à la forme négative : « Tu regardes la télé. »",
+            "options": [
+                "Ne regarde pas la télé !",
+                "Ne le regarde pas !",
+                "Ne la regardes pas !",
+                "Ne la regarde pas !"
+            ],
+            "answer": 3,
+            "explain": "في الأمر المنفي يوضع الضمير COD قبل الفعل: ne la regarde pas، والفعل في الأمر بدون s مع er (ص١٧)."
+        },
+        {
+            "id": "fr3s2-t1-30",
+            "unit": "Unité 1 : Le Club des sportifs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "صعب",
+            "text": "Transforme à la forme négative : « Vous téléphonez à Thomas. »",
+            "options": [
+                "Ne lui téléphonez pas !",
+                "Ne téléphonez pas à lui !",
+                "Ne leur téléphonez pas !",
+                "Ne le téléphonez pas !"
+            ],
+            "answer": 0,
+            "explain": "à Thomas = COI مفرد، فيُستبدل بـ lui ويوضع قبل الفعل: ne lui téléphonez pas (ص١٧)."
+        },
+        {
+            "id": "fr3s2-t1-31",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 1 : Parler des aliments et des boissons",
+            "topic": "Leçon 1 : Parler des aliments et des boissons",
+            "level": "متوسط",
+            "text": "Complète avec l'article partitif : « Il boit ...... eau à chaque repas. »",
+            "options": [
+                "des",
+                "de l'",
+                "du",
+                "de la"
+            ],
+            "answer": 1,
+            "explain": "قاعدة الكتاب: de l' قبل الاسم المفرد الذي يبدأ بحرف متحرك أو h muet، مثل de l'eau (ص٢٥)."
+        },
+        {
+            "id": "fr3s2-t1-32",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 1 : Parler des aliments et des boissons",
+            "topic": "Leçon 1 : Parler des aliments et des boissons",
+            "level": "متوسط",
+            "text": "Mets à la forme négative : « Elle achète de la confiture. »",
+            "options": [
+                "Elle n'achète pas des confitures.",
+                "Elle ne achète pas de confiture.",
+                "Elle n'achète pas de confiture.",
+                "Elle n'achète pas de la confiture."
+            ],
+            "answer": 2,
+            "explain": "في النفي يتحول du / de la / des إلى de (أو d' أمام حرف متحرك): elle n'achète pas de confiture (ص٢٥)."
+        },
+        {
+            "id": "fr3s2-t1-33",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 1 : Parler des aliments et des boissons",
+            "topic": "Leçon 1 : Parler des aliments et des boissons",
+            "level": "سهل",
+            "text": "Conjugue le verbe boire : « Nous ...... du thé le matin. »",
+            "options": [
+                "boivons",
+                "buvez",
+                "boivent",
+                "buvons"
+            ],
+            "answer": 3,
+            "explain": "تصريف boire في المضارع: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent (ص٢٥)."
+        },
+        {
+            "id": "fr3s2-t1-34",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 1 : Parler des aliments et des boissons",
+            "topic": "Leçon 1 : Parler des aliments et des boissons",
+            "level": "سهل",
+            "text": "Conjugue le verbe manger : « Nous ...... des pâtes aujourd'hui. »",
+            "options": [
+                "mangeons",
+                "mangons",
+                "mangez",
+                "mangent"
+            ],
+            "answer": 0,
+            "explain": "مع nous نحتفظ بحرف e في manger: nous mangeons (ص٢٥)."
         }
     ]
 };
