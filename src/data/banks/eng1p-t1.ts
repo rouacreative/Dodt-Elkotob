@@ -2285,6 +2285,176 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "تنص القاعدة على أن can يأتي بعدها الفعل في المصدر بدون to للتعبير عن القدرة (ص٣١).",
             "page": "ص٣١"
+        },
+        {
+            "id": "engp1-1141",
+            "unit": "Unit 3: Role Models",
+            "lesson": "Lesson 1: An Egyptian Hero",
+            "topic": "الفهم والتحليل",
+            "level": "سهل",
+            "text": "What did Samira Moussa study at university?",
+            "options": [
+                "Physics",
+                "Medicine",
+                "Chemistry",
+                "Mathematics"
+            ],
+            "answer": 0,
+            "explain": "ذكر النص أنها عزمت على دراسة الفيزياء ثم حصلت على الدكتوراه في الإشعاع الذري (ص٤٢).",
+            "page": "ص٤٢"
+        },
+        {
+            "id": "engp1-1142",
+            "unit": "Unit 3: Role Models",
+            "lesson": "Lesson 1: An Egyptian Hero",
+            "topic": "الفهم والتحليل",
+            "level": "متوسط",
+            "text": "According to the text, what does Dr. Samira Moussa's story teach us?",
+            "options": [
+                "To travel abroad to study",
+                "To be brave, caring, and determined in helping our community",
+                "To work only in a laboratory",
+                "To become famous scientists"
+            ],
+            "answer": 1,
+            "explain": "يختم النص بأن قصتها تعلّمنا الشجاعة والاهتمام والعزيمة في خدمة مجتمعنا (ص٤٢).",
+            "page": "ص٤٢"
+        },
+        {
+            "id": "engp1-1143",
+            "unit": "Unit 3: Role Models",
+            "lesson": "Lesson 1: An Egyptian Hero",
+            "topic": "الفهم والتحليل",
+            "level": "متوسط",
+            "text": "Why did Samira Moussa become a symbol of hope for many Egyptian girls?",
+            "options": [
+                "Because she travelled to many countries",
+                "Because her achievement in science and her moving spirit inspired them",
+                "Because she taught at a school for girls",
+                "Because she wrote books about science"
+            ],
+            "answer": 1,
+            "explain": "يربط النص بين إنجازها العلمي وروحها المؤثرة وبين كونها رمزًا للأمل للفتيات المصريات (ص٤٢).",
+            "page": "ص٤٢"
+        },
+        {
+            "id": "engp1-1144",
+            "unit": "Unit 3: Role Models",
+            "lesson": "Lesson 1: An Egyptian Hero",
+            "topic": "الفهم والتحليل",
+            "level": "سهل",
+            "text": "According to the text, Samira Moussa always wanted to help ......",
+            "options": [
+                "her community",
+                "her school only",
+                "scientists in America",
+                "her family only"
+            ],
+            "answer": 0,
+            "explain": "ذكر النص أنها كانت طيبة وتريد دائمًا مساعدة مجتمعها (ص٤٢).",
+            "page": "ص٤٢"
+        },
+        {
+            "id": "engp1-1145",
+            "unit": "Unit 3: Role Models",
+            "lesson": "Lesson 1: An Egyptian Hero",
+            "topic": "الفهم والتحليل",
+            "level": "متوسط",
+            "text": "The text says that Samira Moussa's work still inspires ...... around the world.",
+            "options": [
+                "students",
+                "farmers",
+                "scientists",
+                "teachers"
+            ],
+            "answer": 2,
+            "explain": "أشار النص إلى أن عملها ما زال يُلهم العلماء حول العالم حتى بعد وفاتها (ص٤٢).",
+            "page": "ص٤٢"
+        },
+        {
+            "id": "engp1-1146",
+            "unit": "Unit 3: Role Models",
+            "lesson": "Lesson 2: Heroes and Role Models",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "How are irregular verbs formed in the past simple?",
+            "options": [
+                "By adding -ed to the infinitive",
+                "They are not formed by adding -ed to the infinitive",
+                "By adding -ing to the verb",
+                "By adding will before the verb"
+            ],
+            "answer": 1,
+            "explain": "تنص القاعدة على أن الأفعال الشاذة لا تُكوَّن بإضافة ed، بل لها صيغ خاصة مثل bought وwas (ص٤٥).",
+            "page": "ص٤٥"
+        },
+        {
+            "id": "engp1-1147",
+            "unit": "Unit 3: Role Models",
+            "lesson": "Lesson 2: Heroes and Role Models",
+            "topic": "قواعد",
+            "level": "سهل",
+            "text": "Complete with the past simple of the verb 'be': They ...... at the park last week.",
+            "options": [
+                "was",
+                "were",
+                "are",
+                "been"
+            ],
+            "answer": 1,
+            "explain": "مع we وyou وthey نستخدم were في الماضي، بينما I وhe وshe وit تأخذ was (ص٤٥).",
+            "page": "ص٤٥"
+        },
+        {
+            "id": "engp1-1148",
+            "unit": "Unit 3: Role Models",
+            "lesson": "Lesson 2: Heroes and Role Models",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Correct the mistake: 'I help my mom in the kitchen yesterday.'",
+            "options": [
+                "I helped my mom in the kitchen yesterday.",
+                "I helping my mom in the kitchen yesterday.",
+                "I was help my mom in the kitchen yesterday.",
+                "I helps my mom in the kitchen yesterday."
+            ],
+            "answer": 0,
+            "explain": "وجود yesterday يدل على الماضي، فالفعل المنتظم help يأخذ ed ليصبح helped (ص٤٥).",
+            "page": "ص٤٥"
+        },
+        {
+            "id": "engp1-1149",
+            "unit": "Unit 3: Role Models",
+            "lesson": "Lesson 2: Heroes and Role Models",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Correct the mistake: 'They don't go on a trip last week.'",
+            "options": [
+                "They didn't go on a trip last week.",
+                "They don't went on a trip last week.",
+                "They not go on a trip last week.",
+                "They doesn't go on a trip last week."
+            ],
+            "answer": 0,
+            "explain": "في النفي بالماضي نستخدم didn't ويأتي الفعل بعده في المصدر، وليس don't (ص٤٥).",
+            "page": "ص٤٥"
+        },
+        {
+            "id": "engp1-1150",
+            "unit": "Unit 3: Role Models",
+            "lesson": "Lesson 2: Heroes and Role Models",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Rewrite in the past simple: 'When does your dad travel for work?'",
+            "options": [
+                "When did your dad travel for work?",
+                "When does your dad travelled for work?",
+                "When was your dad travel for work?",
+                "When do your dad travel for work?"
+            ],
+            "answer": 0,
+            "explain": "في السؤال الماضي نستخدم did ثم الفعل في المصدر بدلًا من does (ص٤٥).",
+            "page": "ص٤٥"
         }
     ]
 };
