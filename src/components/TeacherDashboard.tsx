@@ -2,6 +2,8 @@
 // مفيش رقم ثابت هنا: كل اللي بيظهر جاي من props محسوبة من API المدرس، والأقسام اللي لسه ما اتبنتش بتفتح «قريب».
 import React from 'react';
 import { ar } from '../lib/text';
+import { studentAccountApi, type TeacherStudentRow } from '../exams/api';
+import { copyText } from '../lib/routes';
 
 export type SectionId = 'overview' | 'exams' | 'bank' | 'booklets' | 'books' | 'students' | 'reports' | 'billing' | 'settings';
 
@@ -208,6 +210,8 @@ export function TeacherDashboard({
                     </>
                 ) : section === 'exams' ? (
                     children
+                ) : section === 'students' ? (
+                    <StudentsPanel />
                 ) : (
                     <section className="tsh-block tsh-soon">
                         <h2 className="tsh-block-title">{SECTIONS.filter((s) => s.id === section)[0]?.label}</h2>
@@ -217,5 +221,80 @@ export function TeacherDashboard({
                 )}
             </div>
         </div>
+    );
+}
+
+
+// «الطلاب والمجموعات»: كود المدرس اللي التلميذ بيكتبه، وقايمة اللي اتربطوا بيه فعلاً.
+// الأرقام كلها من جدول المحاولات — مفيش رقم ثابت هنا.
+function StudentsPanel() {
+    const [code, setCode] = React.useState('');
+    const [rows, setRows] = React.useState<TeacherStudentRow[] | null>(null);
+    const [error, setError] = React.useState('');
+    const [copied, setCopied] = React.useState(false);
+
+    React.useEffect(() => {
+        let alive = true;
+        void studentAccountApi.list()
+            .then((data) => {
+                if (!alive) return;
+                setCode(data.code);
+                setRows(data.students);
+            })
+            .catch((err: unknown) => {
+                if (alive) setError(err instanceof Error ? err.message : 'مقدرناش نجيب طلبتك');
+            });
+        return () => { alive = false; };
+    }, []);
+
+    const copy = async () => {
+        const ok = await copyText(code);
+        setCopied(ok);
+        window.setTimeout(() => setCopied(false), 2000);
+    };
+
+    const day = (value: string | null) => {
+        if (!value) return '—';
+        const date = new Date(value);
+        if (Number.isNaN(date.getTime())) return '—';
+        return date.toLocaleDateString('ar-EG', { day: 'numeric', month: 'short' });
+    };
+
+    return (
+        <>
+            <section className="tsh-block">
+                <h2 className="tsh-block-title">كود مدرسك</h2>
+                <p className="tsh-soon-text">اكتب الكود ده للتلاميذ. اللي يكتبه في «حسابي» بيظهر هنا على طول، ويقدر يفكّ الربط وقت ما يحب.</p>
+                {error ? <p className="tsh-soon-text">{error}</p> : null}
+                <div className="tsh-code-row">
+                    <span className="tsh-code" dir="ltr">{code || '••••••'}</span>
+                    <button type="button" className="tsh-btn" onClick={() => { void copy(); }} disabled={!code}>
+                        {copied ? 'اتنسخ ✓' : 'انسخ الكود'}
+                    </button>
+                </div>
+            </section>
+
+            <section className="tsh-block">
+                <h2 className="tsh-block-title">طلبتي</h2>
+                <p className="tsh-soon-text">
+                    {rows === null ? 'بنحمّل…' : rows.length ? `${ar(rows.length)} تلميذ مربوط بيك` : 'لسه مفيش تلميذ مربوط. ابعت الكود لطلبك.'}
+                </p>
+                {rows && rows.length ? (
+                    <ul className="tsh-students">
+                        {rows.map((row) => (
+                            <li key={row.id} className="tsh-student">
+                                <span className="tsh-student-name">{row.name || 'تلميذ'}</span>
+                                <span className="tsh-student-phone" dir="ltr">{row.phone}</span>
+                                <span className="tsh-student-meta">
+                                    {ar(row.attempts)} محاولة
+                                    {row.avg ? ` · متوسط ${ar(Number(row.avg))}%` : ''}
+                                    {row.last_at ? ` · آخر نشاط ${day(row.last_at)}` : ''}
+                                </span>
+                            </li>
+                        ))}
+                    </ul>
+                ) : null}
+            </section>
+        </>
     );
 }

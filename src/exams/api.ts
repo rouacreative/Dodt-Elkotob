@@ -195,3 +195,45 @@ export const analysisApi = {
         call<Analysis>('/api/analysis', { action: 'attempt', ...input }),
     multi: (tokens: string[]) => call<Analysis>('/api/analysis', { action: 'multi', tokens }),
 };
+
+// ===== حساب التلميذ =====
+export type MyAttempt = {
+    token: string;
+    title: string;
+    status: string;
+    submittedAt: string | null;
+    startedAt: string;
+    late: boolean;
+    hideScore: boolean;
+    score: string | number | null;
+    maxScore: string | number | null;
+};
+
+export type StudentAccount = {
+    id: string;
+    name: string;
+    phone: string;
+    joinedAt: string | null;
+    teacher: { id: string; name: string; code: string } | null;
+    attempts: number;
+    submitted: number;
+};
+
+export type TeacherStudentRow = {
+    id: string;
+    name: string;
+    phone: string;
+    attempts: number;
+    submitted: number;
+    last_at: string | null;
+    avg: string | null;
+};
+
+export const studentAttemptsApi = {
+    mine: () => call<{ attempts: MyAttempt[] }>('/api/attempt', { action: 'mine' }),
+};
+
+export const studentAccountApi = {
+    me: () => call<{ account: StudentAccount }>('/api/students', { action: 'me' }),
+    list: () => call<{ code: string; students: TeacherStudentRow[] }>('/api/students', { action: 'list' }),
+};

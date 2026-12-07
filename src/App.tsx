@@ -12,6 +12,7 @@ import type { SubjectTab } from './screens/SubjectScreen';
 import { BooksScreen } from './screens/BooksScreen';
 import { TeacherScreen } from './screens/TeacherScreen';
 import { StudentScreen } from './screens/StudentScreen';
+import { StudentAuthScreen } from './screens/StudentAuthScreen';
 import { TeacherRegisterScreen } from './screens/TeacherRegisterScreen';
 import { AdminScreen } from './screens/AdminScreen';
 import { ExamRunScreen } from './screens/ExamRunScreen';
@@ -24,6 +25,8 @@ import {
     studyPath, subjectOf, subjectPath, yearPath, booksPath,
     teacherPath,
     studentPath,
+    studentLoginPath,
+    studentRegisterPath,
     registerPath,
     adminPath,
     takePath,
@@ -34,7 +37,7 @@ import {
 import type { Route } from './lib/routes';
 import type { Bank } from './data/types';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -215,6 +218,14 @@ export function App() {
             go('teacher');
             return;
         }
+        if (route.kind === 'student-login') {
+            go('student-login');
+            return;
+        }
+        if (route.kind === 'student-register') {
+            go('student-register');
+            return;
+        }
         if (route.kind === 'student') {
             go('student');
             return;
@@ -289,6 +300,8 @@ export function App() {
         if (screen === 'books') return booksPath(yearId || undefined);
         if (screen === 'teacher') return teacherPath();
         if (screen === 'student') return studentPath();
+        if (screen === 'student-login') return studentLoginPath();
+        if (screen === 'student-register') return studentRegisterPath();
         if (screen === 'register') return registerPath();
         if (screen === 'admin') return adminPath();
         if (screen === 'take') return takePath(takeExamId);
@@ -338,6 +351,14 @@ export function App() {
 
     if (screen === 'teacher') {
         return <TeacherScreen onHome={goHome} />;
+    }
+
+    if (screen === 'student-login') {
+        return <StudentAuthScreen mode="login" onHome={goHome} onDone={() => go('student')} />;
+    }
+
+    if (screen === 'student-register') {
+        return <StudentAuthScreen mode="register" onHome={goHome} onDone={() => go('student')} />;
     }
 
     if (screen === 'student') {

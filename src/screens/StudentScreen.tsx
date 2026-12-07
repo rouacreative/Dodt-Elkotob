@@ -1,12 +1,14 @@
-// صفحة التلميذ: ٤ أقسام — امتحاناتي، نتايجي، تحليلي (مدفوع)، دروسي.
-// مفيش حساب تلميذ على المنصة لسه، فالمحاولات بتتقرأ من اللي محفوظ على جهاز التلميذ نفسه
-// (نفس التوكنات اللي صفحة النتيجة بتخزّنها)، والأرقام كلها من السيرفر مش ثابتة في الواجهة.
+// صفحة التلميذ: امتحاناتي، نتايجي، تحليلي (مدفوع)، دروسي، وحسابي.
+// لو التلميذ داخل بحساب: المحاولات بتتقرأ من حسابه على السيرفر وبتفضل معاه على أي جهاز.
+// لو مش داخل: بتتقرأ من اللي محفوظ على الجهاز نفسه، وبانر بيعرض عليه يعمل حساب.
 import { useEffect, useState } from 'react';
 import { ar } from '../lib/text';
 import { Card, Empty, ExamPage, PageHead } from '../components/exam-ui';
-import { attemptApi, type AttemptResult } from '../exams/api';
+import { attemptApi, studentAttemptsApi, type AttemptResult } from '../exams/api';
+import { auth, studentAuth } from '../exams/auth';
+import { StudentAccountPanel } from './StudentAccountPanel';
 import { STAGES } from '../data/curriculum';
-import { joinPath, resultPath, yearPath } from '../lib/routes';
+import { joinPath, resultPath, studentLoginPath, studentRegisterPath, yearPath } from '../lib/routes';
 import '../styles/staff-chat.css';
 
 const STORE = 'dodt:attempts';
@@ -28,14 +30,16 @@ const storedTokens = (): string[] => {
     }
 };
 
-const TABS = [
+type TabId = 'exams' | 'results' | 'analysis' | 'lessons' | 'account';
+
+// «حسابي» بتظهر بس لما يكون فيه حساب مسجّل على الجهاز.
+const tabsFor = (signedIn: boolean): { id: TabId; label: string }[] => [
     { id: 'exams', label: 'امتحاناتي' },
     { id: 'results', label: 'نتايجي' },
     { id: 'analysis', label: 'تحليلي' },
     { id: 'lessons', label: 'دروسي' },
-] as const;
-
-type TabId = (typeof TABS)[number]['id'];
+    ...(signedIn ? [{ id: 'account' as TabId, label: 'حسابي' }] : []),
+];
 
 const day = (value: string | null) => {
     if (!value) return '';
@@ -45,9 +49,10 @@ const day = (value: string | null) => {
 };
 
 export function StudentScreen({ onHome }: { onHome: () => void }) {
+    const [session, setSession] = useState(() => auth.stored());
     const [tab, setTab] = useState<TabId>(() => {
         const wanted = BOOT.get('tab');
-        return wanted === 'results' || wanted === 'analysis' || wanted === 'lessons' ? wanted : 'exams';
+        return wanted === 'results' || wanted === 'analysis' || wanted === 'lessons' || wanted === 'account' ? wanted : 'exams';
     });
     const [rows, setRows] = useState<Row[] | null>(null);
     const [note, setNote] = useState('');
@@ -62,25 +67,61 @@ export function StudentScreen({ onHome }: { onHome: () => void }) {
         }
     };
 
+    // المحاولات: من الحساب لو التلميذ داخل، وإلا من التوكنات المحفوظة على الجهاز.
     useEffect(() => {
         let alive = true;
         const tokens = storedTokens().slice(-12).reverse();
-        if (!tokens.length) {
-            setRows([]);
-            return;
-        }
-        void Promise.all(tokens.map(async (token) => {
-            try {
-                const data = await attemptApi.result(token);
-                return { token, data } as Row;
-            } catch {
-                return null;
+
+        const fromDevice = async () => {
+            if (!tokens.length) {
+                if (alive) setRows([]);
+                return;
             }
-        })).then((list) => {
+            const list = await Promise.all(tokens.map(async (token) => {
+                try {
+                    const data = await attemptApi.result(token);
+                    return { token, data } as Row;
+                } catch {
+                    return null;
+                }
+            }));
             if (alive) setRows(list.filter((row): row is Row => row !== null));
-        });
+        };
+
+        const fromAccount = async () => {
+            try {
+                // أول ما يدخل بحساب: محاولات الجهاز بتتنقل على حسابه، وبعدها بنقرا من الحساب.
+                await studentAuth.claim(tokens);
+            } catch {
+                // لو النقل فشل، الحساب لسه بيفتح والمحاولات القديمة على الجهاز.
+            }
+            try {
+                const data = await studentAttemptsApi.mine();
+                if (!alive) return;
+                setRows(data.attempts.map((item) => ({
+                    token: item.token,
+                    data: {
+                        attempt: {
+                            id: item.token,
+                            studentName: '',
+                            status: item.status,
+                            submittedAt: item.submittedAt,
+                            late: item.late,
+                        },
+                        exam: { title: item.title },
+                        hideScore: item.hideScore,
+                        score: item.score,
+                        maxScore: item.maxScore,
+                    } as AttemptResult,
+                })));
+            } catch {
+                if (alive) await fromDevice();
+            }
+        };
+
+        void (session ? fromAccount() : fromDevice());
         return () => { alive = false; };
-    }, []);
+    }, [session]);
 
     const list = rows || [];
     const score = (row: Row) => {
@@ -100,7 +141,7 @@ export function StudentScreen({ onHome }: { onHome: () => void }) {
             />
 
             <nav className="stu-tabs" aria-label="أقسام صفحة التلميذ">
-                {TABS.map((item) => (
+                {tabsFor(Boolean(session)).map((item) => (
                     <button
                         key={item.id}
                         type="button"
@@ -114,6 +155,19 @@ export function StudentScreen({ onHome }: { onHome: () => void }) {
             </nav>
 
             {note ? <p className="stu-note">{note}</p> : null}
+
+            {session ? null : (
+                <div className="stu-guest">
+                    <div className="stu-guest-text">
+                        <strong>امتحاناتك على الجهاز ده بس.</strong>
+                        <span>اعمل حساب بالموبايل عشان نتايجك وتحليلك يفضلوا معاك على أي جهاز.</span>
+                    </div>
+                    <div className="staff-actions">
+                        <a className="staff-btn is-primary" href={studentRegisterPath()}>اعمل حساب</a>
+                        <a className="staff-btn is-quiet" href={studentLoginPath()}>عندي حساب — دخول</a>
+                    </div>
+                </div>
+            )}
 
             {tab === 'exams' ? (
                 <Card title="امتحاناتي" note={rows === null ? 'بنحمّل…' : `${ar(list.length)} محاولة على الجهاز ده`}>
@@ -203,6 +257,10 @@ export function StudentScreen({ onHome }: { onHome: () => void }) {
                         </div>
                     </div>
                 </Card>
+            ) : null}
+
+            {tab === 'account' && session ? (
+                <StudentAccountPanel onSignedOut={() => { setSession(null); setTab('exams'); }} />
             ) : null}
 
             {tab === 'lessons' ? (

@@ -3,7 +3,7 @@
 // الوقت بيتحسب من السيرفر: التسليم بعد وقت الامتحان بيتسجّل late، والمدرس بيشوفه.
 
 import { randomBytes } from 'node:crypto';
-import { fail, readBody, withTx, type Req, type Res } from './_lib.js';
+import { bearer, fail, q, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 type QuestionRow = { id: string; n: number; type: string; text: string; options: string[]; marks: string | number };
 type ExamRow = { id: string; title: string; minutes: number | null; status: string; hide_score: boolean };
@@ -39,9 +39,12 @@ export default async function handler(req: Req, res: Res) {
                 );
                 if (!questions.length) return { error: 'الامتحان ملهوش أسئلة', code: 409 };
 
+                // لو التلميذ داخل بحساب، المحاولة بتتسجل على حسابه وبتفضل متاحة على أي جهاز.
+                const student = await userFromToken(bearer(req));
+                const studentId = student && student.role === 'student' ? student.id : null;
                 const attempts = await run<{ id: string; token: string; started_at: string }>(
-                    'insert into attempts (exam_id, student_name, token) values ($1, $2, $3) returning id, token, started_at',
-                    [exam.id, name, newToken()],
+                    'insert into attempts (exam_id, student_name, student_id, token) values ($1, $2, $3, $4) returning id, token, started_at',
+                    [exam.id, name, studentId, newToken()],
                 );
                 const attempt = attempts[0];
                 const maxScore = questions.reduce((sum, question) => sum + Number(question.marks || 0), 0);
@@ -174,6 +177,38 @@ export default async function handler(req: Req, res: Res) {
                 exam: { title: row.title },
                 hideScore,
                 ...(hideScore ? {} : { score: row.score, maxScore: row.max_score }),
+            });
+        }
+
+        // محاولات التلميذ المسجّل: بتتقرأ من الحساب مش من الجهاز.
+        if (action === 'mine') {
+            const user = await userFromToken(bearer(req));
+            if (!user) return fail(res, 401, 'الجلسة باطلة');
+            if (user.role !== 'student') return fail(res, 403, 'ده مش حساب تلميذ');
+            const rows = await q<{
+                token: string; title: string; status: string; score: string | null;
+                max_score: string | null; submitted_at: string | null; started_at: string;
+                late: boolean; hide_score: boolean;
+            }>(
+                `select a.token, e.title, a.status, a.score, a.max_score, a.submitted_at, a.started_at, a.late, e.hide_score
+                 from attempts a join exams e on e.id = a.exam_id
+                 where a.student_id = $1
+                 order by coalesce(a.submitted_at, a.started_at) desc
+                 limit 50`,
+                [user.id],
+            );
+            return res.status(200).json({
+                attempts: rows.map((row) => ({
+                    token: row.token,
+                    title: row.title,
+                    status: row.status,
+                    submittedAt: row.submitted_at,
+                    startedAt: row.started_at,
+                    late: row.late === true,
+                    hideScore: row.hide_score === true,
+                    score: row.score,
+                    maxScore: row.max_score,
+                })),
             });
         }
 

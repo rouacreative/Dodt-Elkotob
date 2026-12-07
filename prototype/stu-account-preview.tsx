@@ -1,0 +1,95 @@
+// معاينة شاشات حساب التلميذ بالكومبوننت الحقيقي، مع ردود API وهمية عشان الشكل بس.
+// الاستخدام: /prototype/stu-account-preview.html?screen=login|register|account|teacher
+import { createRoot } from 'react-dom/client';
+import '../src/styles/global.css';
+import '../src/styles/staff-chat.css';
+import { StudentAuthScreen } from '../src/screens/StudentAuthScreen';
+import { StudentAccountPanel } from '../src/screens/StudentAccountPanel';
+import { StudentScreen } from '../src/screens/StudentScreen';
+import { TeacherDashboard } from '../src/components/TeacherDashboard';
+
+const screen = new URLSearchParams(window.location.search).get('screen') || 'login';
+
+const json = (body: unknown) => Promise.resolve(new Response(JSON.stringify(body), {
+    status: 200,
+    headers: { 'content-type': 'application/json' },
+}));
+
+// جلسة تلميذ وهمية عشان «حسابي» تفتح بالشكل النهائي.
+const demoUser = { id: 'stu-1', email: '', role: 'student', name: 'أحمد محمود', status: 'approved', admin: false, phone: '01012345678', teacherId: 't-1' };
+if (screen === 'account' || screen === 'teacher' || screen === 'student') {
+    window.localStorage.removeItem('dodt.exams.session');
+    window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-token', user: screen === 'teacher' ? { ...demoUser, role: 'teacher', name: 'أ. محمد عبد الرحمن' } : demoUser }));
+}
+
+window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
+    const url = String(typeof input === 'string' ? input : input instanceof URL ? input.href : input.url);
+    const body = init?.body ? JSON.parse(String(init.body)) : {};
+    if (url.includes('/api/students')) {
+        if (body.action === 'me') {
+            return json({
+                account: {
+                    id: 'stu-1',
+                    name: 'أحمد محمود',
+                    phone: '01012345678',
+                    joinedAt: new Date().toISOString(),
+                    teacher: { id: 't-1', name: 'أ. محمد عبد الرحمن', code: 'K7M2QP' },
+                    attempts: 7,
+                    submitted: 6,
+                },
+            });
+        }
+        return json({
+            code: 'K7M2QP',
+            students: [
+                { id: '1', name: 'أحمد محمود', phone: '01012345678', attempts: 7, submitted: 6, last_at: new Date().toISOString(), avg: '82' },
+                { id: '2', name: 'مريم سيد', phone: '01198765432', attempts: 4, submitted: 4, last_at: new Date(Date.now() - 86400000).toISOString(), avg: '74' },
+                { id: '3', name: 'يوسف إبراهيم', phone: '01234567890', attempts: 2, submitted: 1, last_at: new Date(Date.now() - 3 * 86400000).toISOString(), avg: '61' },
+            ],
+        });
+    }
+    if (url.includes('/api/attempt')) {
+        return json({
+            attempts: [
+                { token: 'demo-1', title: 'امتحان الوحدة الأولى — علوم', status: 'submitted', submittedAt: new Date().toISOString(), startedAt: new Date().toISOString(), late: false, hideScore: false, score: '16', maxScore: '20' },
+                { token: 'demo-2', title: 'مراجعة النحو — لغة عربية', status: 'submitted', submittedAt: new Date(Date.now() - 86400000).toISOString(), startedAt: new Date(Date.now() - 86400000).toISOString(), late: false, hideScore: false, score: '22', maxScore: '25' },
+            ],
+        });
+    }
+    return json({ ok: true });
+}) as typeof window.fetch;
+
+const root = createRoot(document.getElementById('root')!);
+
+if (screen === 'teacher') {
+    root.render(
+        <TeacherDashboard
+            name="أ. محمد عبد الرحمن"
+            email="teacher@example.com"
+            initial="م"
+            admin={false}
+            section="students"
+            onSection={() => {}}
+            stats={{ exams: 9, published: 7, drafts: 2, attempts: 313, weekAttempts: 48, graded: 290, avg: 78, pending: 23 }}
+            recent={[]}
+            onSignOut={() => {}}
+            onHome={() => {}}
+        />,
+    );
+} else if (screen === 'student' || screen === 'guest') {
+    root.render(<StudentScreen onHome={() => {}} />);
+} else if (screen === 'account') {
+    root.render(
+        <main className="staff-chat" style={{ padding: 16, maxWidth: 720, margin: '0 auto' }}>
+            <StudentAccountPanel onSignedOut={() => {}} />
+        </main>,
+    );
+} else {
+    root.render(
+        <StudentAuthScreen
+            mode={screen === 'register' ? 'register' : 'login'}
+            onHome={() => {}}
+            onDone={() => {}}
+        />,
+    );
+}

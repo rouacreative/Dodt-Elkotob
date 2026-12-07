@@ -14,6 +14,9 @@ export type ExamUser = {
     name: string;
     status: ApprovalStatus;
     admin: boolean;
+    // التلميذ بيدخل بالموبايل، وممكن يكون مربوط بمدرس بكود.
+    phone?: string;
+    teacherId?: string | null;
 };
 
 export type Session = {
@@ -110,5 +113,63 @@ export const auth: AuthProvider = {
     async signOut() {
         memory = null;
         write(null);
+    },
+};
+
+// ===== حساب التلميذ =====
+// نفس التخزين ونفس الجلسة، بس الدخول برقم الموبايل، والتأسيس بيعمل جلسة على طول.
+export const studentAuth = {
+    async signIn(phone: string, password: string): Promise<Session> {
+        const data = await post('/api/auth', { action: 'student_login', phone, password });
+        const session: Session = { token: data.token as string, user: data.user as ExamUser };
+        memory = session;
+        write(session);
+        window.dispatchEvent(new Event('dodt:auth'));
+        return session;
+    },
+    async signUp(input: { name: string; phone: string; password: string; code?: string }): Promise<Session> {
+        const data = await post('/api/auth', {
+            action: 'student_register',
+            name: input.name,
+            phone: input.phone,
+            password: input.password,
+            code: input.code || '',
+        });
+        const session: Session = { token: data.token as string, user: data.user as ExamUser };
+        memory = session;
+        write(session);
+        window.dispatchEvent(new Event('dodt:auth'));
+        return session;
+    },
+    async linkTeacher(code: string): Promise<{ id: string; name: string }> {
+        const token = auth.token();
+        const data = await post('/api/auth', { action: 'link_teacher', code }, token || undefined);
+        const teacher = (data?.teacher || {}) as { id: string; name: string };
+        const current = auth.stored();
+        if (current) {
+            const session: Session = { token: current.token, user: { ...current.user, teacherId: teacher.id } };
+            memory = session;
+            write(session);
+            window.dispatchEvent(new Event('dodt:auth'));
+        }
+        return teacher;
+    },
+    async unlinkTeacher(): Promise<void> {
+        const token = auth.token();
+        await post('/api/auth', { action: 'unlink_teacher' }, token || undefined);
+        const current = auth.stored();
+        if (current) {
+            const session: Session = { token: current.token, user: { ...current.user, teacherId: null } };
+            memory = session;
+            write(session);
+            window.dispatchEvent(new Event('dodt:auth'));
+        }
+    },
+    // محاولات الجهاز بتتنقل على الحساب أول ما التلميذ يسجّل.
+    async claim(tokens: string[]): Promise<number> {
+        const token = auth.token();
+        if (!token || !tokens.length) return 0;
+        const data = await post('/api/auth', { action: 'claim_attempts', tokens }, token);
+        return Number(data?.claimed || 0);
     },
 };

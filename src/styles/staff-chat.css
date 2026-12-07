@@ -590,3 +590,149 @@
     .tsh-start { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .tsh-cols { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ===== حساب التلميذ ===== */
+.stu-auth-form,
+.stu-link-form {
+    display: grid;
+    gap: 12px;
+}
+
+.stu-auth-back {
+    margin: 16px 0 0;
+    text-align: center;
+}
+
+.stu-auth-back a {
+    color: #1f4e8c;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.stu-help-text {
+    margin: 0;
+    color: #4a5b70;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.stu-guest {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0 0 14px;
+    padding: 14px 16px;
+    border: 1px solid #e4d6a8;
+    border-radius: 14px;
+    background: #fffdf3;
+}
+
+.stu-guest-text {
+    display: grid;
+    gap: 4px;
+    font-size: 14px;
+    color: #4a5b70;
+}
+
+.stu-guest-text strong {
+    color: #14263c;
+    font-size: 15px;
+}
+
+.stu-account-list .staff-row {
+    align-items: center;
+}
+
+.stu-link-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.stu-link-row .staff-input {
+    flex: 1 1 auto;
+    text-align: center;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+@media (max-width: 560px) {
+    .stu-guest {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .stu-link-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+/* ===== كود المدرس وطلبته ===== */
+.tsh-code-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.tsh-code {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 6px;
+    color: #14263c;
+    background: #fffdf3;
+    border: 1px dashed #d8c179;
+    border-radius: 12px;
+    padding: 8px 16px;
+}
+
+.tsh-btn {
+    border: 1px solid #d7dee8;
+    background: #fff;
+    color: #14263c;
+    border-radius: 10px;
+    padding: 8px 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.tsh-btn:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.tsh-students {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+}
+
+.tsh-student {
+    display: grid;
+    gap: 2px;
+    padding: 10px 14px;
+    border: 1px solid #e7ecf3;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.tsh-student-name {
+    font-weight: 700;
+    color: #14263c;
+}
+
+.tsh-student-phone {
+    font-size: 13px;
+    color: #5b6b80;
+}
+
+.tsh-student-meta {
+    font-size: 13px;
+    color: #5b6b80;
+}
