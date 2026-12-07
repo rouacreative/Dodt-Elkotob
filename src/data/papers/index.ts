@@ -194,6 +194,7 @@ import { paper as p182 } from './primary-3--math--spec-paper-1';
 import { paper as p183 } from './primary-3--islamic-education--spec-paper-1';
 import { paper as p184 } from './primary-3--christian-education--spec-paper-1';
 import { paper as p185 } from './primary-2--math--spec-paper-1';
+import { paper as p186, images as i186 } from './primary-1--english--spec-paper-1';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -379,6 +380,7 @@ const RAW: ModelPaper[] = [
     p183,
     p184,
     p185,
+    p186,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
@@ -405,6 +407,7 @@ export const MODEL_IMAGES: Record<string, string> = {
     ...i20,
     ...i175,
     ...i176,
+    ...i186,
 };
 
 // الزمن وتوزيع الدرجات من ترويسة كل ورقة، بتتضاف على الورقة وقت التحميل.

@@ -4145,6 +4145,22 @@ export const bank: Bank = {
             "explain": "نهاية القصة: from that day on, she never judged anyone by how they looked again (ص٤٣).",
             "page": "",
             "id": "en6-t1-1163"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "level": "سهل",
+            "text": "A ________ helps people who are hurt or ill and takes them to hospital in an ambulance.",
+            "options": [
+                "paramedic",
+                "mechanic",
+                "traffic officer",
+                "street cleaner"
+            ],
+            "answer": 0,
+            "explain": "من صور الدرس، الـ paramedic هو اللي بيساعد المصابين وينقلهم في الإسعاف (ص٣٧).",
+            "page": "",
+            "id": "en6-t1-1164"
         }
     ]
 };
