@@ -295,7 +295,10 @@ export function App() {
     const chosen = answers[q.id];
 
     const answer = (index: number) => {
-        if (mode !== 'exam' && picked !== null) return;
+        // سؤال mrq بياخد اختيارين، فبنسمح باختيار تاني قبل ما يتقفل السؤال.
+        const mrqQ = Array.isArray((q as unknown as { answers?: number[] }).answers)
+            && ((q as unknown as { answers?: number[] }).answers || []).length > 1;
+        if (mode !== 'exam' && picked !== null && !mrqQ) return;
         setAnswers({ ...answers, [q.id]: index });
         if (mode !== 'exam') setPicked(index);
     };
