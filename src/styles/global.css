@@ -3121,3 +3121,39 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 @media (max-width: 600px) {
     .bwq-head-cta.is-books { display: none; }
 }
+
+/* الهيدر على الموبايل الضيق: المداخل بتنزل سطر لوحدها بدل ما تداخل مع اسم الموقع. */
+.bwq-who {
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #fff;
+}
+
+button.bwq-login {
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    background: transparent;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    padding: 6px 10px;
+}
+
+@media (max-width: 430px) {
+    .bwq-head-in { flex-wrap: wrap; row-gap: 8px; }
+    .bwq-head-logins { flex: 1 1 100%; justify-content: flex-start; }
+    .bwq-head-logins .bwq-login { flex: 1 1 0; text-align: center; }
+    .bwq-head-logins.is-in { justify-content: space-between; }
+}
+
+/* لازم الهيدر يطول مع السطر التاني، وإلا الأزرار تتداخل مع الهيرو. */
+@media (max-width: 430px) {
+    .bwq-head { height: auto; min-height: 0; }
+    .bwq-head-in { height: auto; min-height: 0; padding-top: 8px; padding-bottom: 8px; }
+}
