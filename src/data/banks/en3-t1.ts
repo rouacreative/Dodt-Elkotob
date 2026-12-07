@@ -7663,6 +7663,516 @@ export const bank: Bank = {
             "answer": 3,
             "explain": "The lesson says the aunt works as a doctor and she helps patients. (p. 40)",
             "page": "p. 40"
+        },
+        {
+            "id": "en3-808",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which of these landmarks is in Alexandria according to the lesson?",
+            "options": [
+                "The Alexandria Library",
+                "The Cairo Tower",
+                "The Pyramids of Giza",
+                "The train station"
+            ],
+            "answer": 0,
+            "explain": "The lesson names three landmarks: Cairo Tower, Alexandria Library and the Pyramids of Giza. (p. 50)",
+            "page": "p. 50"
+        },
+        {
+            "id": "en3-809",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which landmark does the lesson give as a place where people read books?",
+            "options": [
+                "The museum",
+                "The Alexandria Library",
+                "The Cairo Tower",
+                "The Pyramids of Giza"
+            ],
+            "answer": 1,
+            "explain": "The practice sentence in the lesson is: 'I read books at the Alexandria Library.' (p. 50)",
+            "page": "p. 50"
+        },
+        {
+            "id": "en3-810",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: 'We visited the ___ of Giza.'",
+            "options": [
+                "Libraries",
+                "Museums",
+                "Pyramids",
+                "Towers"
+            ],
+            "answer": 2,
+            "explain": "The Pyramids of Giza are one of the landmarks in the lesson. (p. 50)",
+            "page": "p. 50"
+        },
+        {
+            "id": "en3-811",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which sentence about a landmark is written correctly?",
+            "options": [
+                "we visited the pyramids of giza.",
+                "We visited the pyramids of Giza",
+                "we Visited The Pyramids of giza.",
+                "We visited the Pyramids of Giza."
+            ],
+            "answer": 3,
+            "explain": "A sentence starts with a capital letter and ends with a period. (p. 50)",
+            "page": "p. 50"
+        },
+        {
+            "id": "en3-812",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which very old landmark in Egypt is named in the lesson?",
+            "options": [
+                "The Pyramids of Giza",
+                "The Cairo Tower",
+                "The Alexandria Library",
+                "The Grand Egyptian Museum"
+            ],
+            "answer": 0,
+            "explain": "The Pyramids of Giza are named in the lesson with the Cairo Tower and the Alexandria Library. (p. 50)",
+            "page": "p. 50"
+        },
+        {
+            "id": "en3-813",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which place did Laila visit first on her holiday?",
+            "options": [
+                "The museum",
+                "The Cairo Tower",
+                "The Pyramids",
+                "The Alexandria Library"
+            ],
+            "answer": 1,
+            "explain": "The text starts: 'Laila visited the Cairo Tower with her family.' (p. 51)",
+            "page": "p. 52"
+        },
+        {
+            "id": "en3-814",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who travelled with Laila on her holiday?",
+            "options": [
+                "Her friends",
+                "Her cousin",
+                "Her family",
+                "Her teacher"
+            ],
+            "answer": 2,
+            "explain": "Laila visited the Cairo Tower with her family. (p. 51)",
+            "page": "p. 52"
+        },
+        {
+            "id": "en3-815",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which animals did Laila love at the Pyramids?",
+            "options": [
+                "The horses",
+                "The cars",
+                "The boats",
+                "The camels"
+            ],
+            "answer": 3,
+            "explain": "The text says: 'Laila loved the camels!' (p. 51)",
+            "page": "p. 52"
+        },
+        {
+            "id": "en3-816",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Laila do at the Alexandria Library?",
+            "options": [
+                "She read fun books.",
+                "She wrote a story.",
+                "She drew pictures.",
+                "She took a train."
+            ],
+            "answer": 0,
+            "explain": "The text says: 'At the Alexandria Library, she read fun books.' (p. 51)",
+            "page": "p. 52"
+        },
+        {
+            "id": "en3-817",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Laila say about her holiday at the end of the text?",
+            "options": [
+                "It was very tiring.",
+                "It was the best holiday she ever had.",
+                "It was boring.",
+                "It was too long."
+            ],
+            "answer": 1,
+            "explain": "The text ends: 'It was the best holiday she ever had!' (p. 51)",
+            "page": "p. 51"
+        },
+        {
+            "id": "en3-818",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where did the toy car roll in the story of Samy?",
+            "options": [
+                "Behind the door",
+                "On the table",
+                "Under the couch",
+                "Under the bed"
+            ],
+            "answer": 2,
+            "explain": "The story begins: his toy car rolled under the couch. (p. 56)",
+            "page": "p. 56"
+        },
+        {
+            "id": "en3-819",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where did Samy look for the car besides behind the curtain?",
+            "options": [
+                "Under the table",
+                "Between the chairs",
+                "On the shelf",
+                "In front of the TV"
+            ],
+            "answer": 3,
+            "explain": "He looked for it behind the curtain and in front of the TV. (p. 56)",
+            "page": "p. 56"
+        },
+        {
+            "id": "en3-820",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who came to help Samy get the toy car out?",
+            "options": [
+                "His sister",
+                "His brother",
+                "His mother",
+                "His friend"
+            ],
+            "answer": 0,
+            "explain": "His sister came to help him. (p. 56)",
+            "page": "p. 56"
+        },
+        {
+            "id": "en3-821",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Samy's sister use to get the car out?",
+            "options": [
+                "A chair",
+                "A stick",
+                "A spoon",
+                "A rope"
+            ],
+            "answer": 1,
+            "explain": "She used a stick to pull it out from under the couch. (p. 56)",
+            "page": "p. 56"
+        },
+        {
+            "id": "en3-822",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which word from the story is a preposition of place?",
+            "options": [
+                "happy",
+                "found",
+                "between",
+                "smiled"
+            ],
+            "answer": 2,
+            "explain": "Prepositions of place tell you where something is: on, under, behind, between, in front of and in. (p. 55)",
+            "page": "p. 55"
+        },
+        {
+            "id": "en3-823",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word has a double consonant ending?",
+            "options": [
+                "tree",
+                "house",
+                "book",
+                "grass"
+            ],
+            "answer": 3,
+            "explain": "In grass the letter s is doubled at the end: ss. (p. 49)",
+            "page": "p. 49"
+        },
+        {
+            "id": "en3-824",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which letters are doubled in the word 'buzz'?",
+            "options": [
+                "zz",
+                "ss",
+                "ll",
+                "ff"
+            ],
+            "answer": 0,
+            "explain": "Buzz ends with a double z: zz. (p. 49)",
+            "page": "p. 49"
+        },
+        {
+            "id": "en3-825",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word ends with the double letters 'll'?",
+            "options": [
+                "jazz",
+                "tell",
+                "off",
+                "miss"
+            ],
+            "answer": 1,
+            "explain": "Words like bell, pull and tell end with ll. (p. 49)",
+            "page": "p. 49"
+        },
+        {
+            "id": "en3-826",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "When do we often write two of the same letter at the end of a short word?",
+            "options": [
+                "When the word has two syllables",
+                "When the word starts with b",
+                "When the word ends with f, l, s or z and has a short vowel sound",
+                "When the word ends with a vowel"
+            ],
+            "answer": 2,
+            "explain": "If a short word has a short vowel sound and ends with f, l, s or z, we often write two of those letters. (p. 49)",
+            "page": "p. 49"
+        },
+        {
+            "id": "en3-827",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word is spelled correctly with a double s at the end?",
+            "options": [
+                "mis",
+                "misse",
+                "mies",
+                "miss"
+            ],
+            "answer": 3,
+            "explain": "Miss ends with a double s. (p. 49)",
+            "page": "p. 49"
+        },
+        {
+            "id": "en3-828",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word has the /k/ sound spelled with the letters ck?",
+            "options": [
+                "duck",
+                "rain",
+                "pen",
+                "sing"
+            ],
+            "answer": 0,
+            "explain": "Examples in the lesson are duck, sock, back, neck and truck. (p. 53)",
+            "page": "p. 53"
+        },
+        {
+            "id": "en3-829",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Where do we usually find the letters ck in a word?",
+            "options": [
+                "Nowhere in English words",
+                "At the end of the word",
+                "At the beginning of the word",
+                "Only in the middle of the word"
+            ],
+            "answer": 1,
+            "explain": "The lesson says ck is a spelling for the /k/ sound, especially at the end of words. (p. 53)",
+            "page": "p. 53"
+        },
+        {
+            "id": "en3-830",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word means something you wear on your foot?",
+            "options": [
+                "truck",
+                "neck",
+                "sock",
+                "duck"
+            ],
+            "answer": 2,
+            "explain": "A sock is one of the ck words in the lesson. (p. 53)",
+            "page": "p. 53"
+        },
+        {
+            "id": "en3-831",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "How many sounds do the letters ck make together?",
+            "options": [
+                "Two sounds",
+                "Three sounds",
+                "No sound at all",
+                "One sound"
+            ],
+            "answer": 3,
+            "explain": "The letters ck together make one /k/ sound. (p. 53)",
+            "page": "p. 53"
+        },
+        {
+            "id": "en3-832",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word is spelled correctly with ck?",
+            "options": [
+                "truck",
+                "truk",
+                "trukk",
+                "truc"
+            ],
+            "answer": 0,
+            "explain": "The word in the lesson is truck. (p. 53)",
+            "page": "p. 53"
+        },
+        {
+            "id": "en3-833",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which mark do we put at the end of a question?",
+            "options": [
+                "A comma",
+                "A question mark",
+                "A period",
+                "A capital letter"
+            ],
+            "answer": 1,
+            "explain": "We use question marks at the end of questions. (p. 54)",
+            "page": "p. 54"
+        },
+        {
+            "id": "en3-834",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which mark do we put at the end of a statement that is not a question?",
+            "options": [
+                "An exclamation mark",
+                "A comma",
+                "A period",
+                "A question mark"
+            ],
+            "answer": 2,
+            "explain": "We use periods at the end of sentences. (p. 54)",
+            "page": "p. 54"
+        },
+        {
+            "id": "en3-835",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which letter do we use at the beginning of a sentence?",
+            "options": [
+                "A period",
+                "A question mark",
+                "A small letter",
+                "A capital letter"
+            ],
+            "answer": 3,
+            "explain": "We use capital letters at the beginning of the sentence. (p. 54)",
+            "page": "p. 54"
+        },
+        {
+            "id": "en3-836",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which question is punctuated correctly?",
+            "options": [
+                "Where is the nearest hospital?",
+                "Where is the nearest hospital.",
+                "where is the nearest hospital?",
+                "Where is the nearest hospital"
+            ],
+            "answer": 0,
+            "explain": "A question starts with a capital letter and ends with a question mark. (p. 54)",
+            "page": "p. 54"
+        },
+        {
+            "id": "en3-837",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which sentence has a capital letter and the correct end mark?",
+            "options": [
+                "i Saw The Pyramids With My Family.",
+                "I saw the Pyramids with my family.",
+                "i saw the Pyramids with my family.",
+                "I saw the pyramids with my family"
+            ],
+            "answer": 1,
+            "explain": "The sentence must start with a capital letter and end with a period. (p. 54)",
+            "page": "p. 54"
         }
     ]
 };
