@@ -16,7 +16,7 @@ export const paper: ModelPaper = {
     "questions": [
         {
             "n": 1,
-            "text": "Listen and write the missing letter(s): ____ale (the sound /w/)",
+            "text": "Write the missing letter(s) to complete the word: ____ale (the sound /w/)",
             "image": null,
             "options": [],
             "answer": null,
@@ -32,7 +32,7 @@ export const paper: ModelPaper = {
         },
         {
             "n": 2,
-            "text": "Listen and write the missing letter(s): ____ne (the sound /f/)",
+            "text": "Write the missing letter(s) to complete the word: ____ne (the sound /f/)",
             "image": null,
             "options": [],
             "answer": null,
@@ -48,7 +48,7 @@ export const paper: ModelPaper = {
         },
         {
             "n": 3,
-            "text": "Listen and write the missing letter(s): du____ (the sound /k/)",
+            "text": "Write the missing letter(s) to complete the word: du____ (the sound /k/)",
             "image": null,
             "options": [],
             "answer": null,
@@ -64,7 +64,7 @@ export const paper: ModelPaper = {
         },
         {
             "n": 4,
-            "text": "Listen and write the missing letter(s): ele____ant (the sound /f/)",
+            "text": "Write the missing letter(s) to complete the word: ele____ant (the sound /f/)",
             "image": null,
             "options": [],
             "answer": null,

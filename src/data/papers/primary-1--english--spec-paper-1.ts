@@ -23,7 +23,7 @@ export const paper: ModelPaper = {
     "questions": [
         {
             "n": 1,
-            "text": "Look at the picture. Circle the word you hear.",
+            "text": "Look at the picture. Choose the correct word.",
             "image": "prim1en-fig-cat",
             "options": [
                 "cat",
@@ -42,7 +42,7 @@ export const paper: ModelPaper = {
         },
         {
             "n": 2,
-            "text": "Look at the picture. Circle the word you hear.",
+            "text": "Look at the picture. Choose the correct word.",
             "image": "prim1en-fig-pen",
             "options": [
                 "pen",
@@ -61,7 +61,7 @@ export const paper: ModelPaper = {
         },
         {
             "n": 3,
-            "text": "Look at the picture. Circle the word you hear.",
+            "text": "Look at the picture. Choose the correct word.",
             "image": "prim1en-fig-bag",
             "options": [
                 "bag",
