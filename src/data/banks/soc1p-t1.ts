@@ -849,6 +849,7 @@ export const bank: Bank = {
         },
         {
             id: "socp1-1049",
+            image: "/figs/soc1p-p10-map1.png",
             unit: "الوحدة الأولى: الملامح الطبيعية لقارة إفريقيا",
             lesson: "موقع إفريقيا والمناخ",
             officialLesson: "قارة إفريقيا (الموقع والكشف الجغرافي)",

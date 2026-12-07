@@ -1,11 +1,11 @@
 import { useState } from 'react';
 
 // سؤال محفوظ كصورة من صفحة الوزارة: الضغط عليه بيفتحه بالحجم الكامل عشان يبان على الموبايل.
-export function ZoomFig({ src, small }: { src: string; small?: boolean }) {
+export function ZoomFig({ src, small, full }: { src: string; small?: boolean; full?: boolean }) {
     const [open, setOpen] = useState(false);
     return <>
         <img
-            className={'bwq-fig' + (small ? ' bwq-fig-sm' : '')}
+            className={'bwq-fig' + (small ? ' bwq-fig-sm' : '') + (full ? ' bwq-fig-full' : '')}
             src={src}
             alt="نص السؤال من ملف الوزارة"
             onClick={() => setOpen(true)}

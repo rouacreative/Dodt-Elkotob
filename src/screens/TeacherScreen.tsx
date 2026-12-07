@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react';
 import { auth, type ExamUser } from '../exams/auth';
 import { examsApi, type NewQuestion, type TeacherExam } from '../exams/api';
 import { SiteHead } from '../components/SiteHead';
+import { CONTACT_LINE, CONTACT_URL } from '../exams/contact';
 
 const emptyQuestion = (): NewQuestion => ({ text: '', options: ['', '', '', ''], answer: 0, marks: 1 });
 
@@ -145,6 +146,9 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                     {user.status === 'rejected'
                         ? 'طلب حساب المدرس اترفض. لو في حاجة اتغيّرت، كلّمنا.'
                         : 'استلمنا طلبك، ولسه محتاج موافقة الإدارة. مش هتقدر تنشر امتحان قبل الموافقة.'}
+                </p>
+                <p className="tch-sub">
+                    لو محتاج حاجة، <a href={CONTACT_URL}>{CONTACT_LINE}</a>
                 </p>
                 <button type="button" className="tch-link" onClick={() => { void auth.signOut(); setUser(null); }}>خروج</button>
                 <button type="button" className="tch-link" onClick={onHome}>رجوع للرئيسية</button>

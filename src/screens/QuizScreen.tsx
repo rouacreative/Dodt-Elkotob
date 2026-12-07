@@ -159,7 +159,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             : null}
                         {q.image
                             ? <>
-                                <ZoomFig src={q.image} />
+                                <ZoomFig src={q.image} full={!q.paperKind} />
                                 <p className="bwq-fig-hint">اضغط على الصورة تكبّرها</p>
                             </>
                             : null}

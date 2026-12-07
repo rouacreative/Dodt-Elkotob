@@ -2228,3 +2228,6 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 
 /* صف ثابت في قايمة الإدارة */
 .tch-item.is-static { cursor: default; }
+
+/* صورة سؤال من البنك: بعرض كامل ومش محدودة بارتفاع ورقة الوزارة */
+.ex-paper .bwq-fig-full { width: 100%; max-width: 100%; max-height: none; margin-inline: 0; }
