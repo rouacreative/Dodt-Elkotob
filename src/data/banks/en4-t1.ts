@@ -4472,6 +4472,870 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الـ Tip بيقول إن الكتابة الوصفية الكويسة بتستخدم كلمات الحواس [sense words]، فالقارئ يقدر يتخيل شكل المكان وصوته وريحته وإحساسه (ص ٧٣)."
+        },
+        {
+            "id": "en4-440",
+            "unit": "A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What are Ms. Hala and her students talking about in the dialogue?",
+            "options": [
+                "What they want to be when they grow up",
+                "Their favourite food at school",
+                "The homework for the weekend",
+                "A trip to the Pyramids"
+            ],
+            "answer": 0,
+            "explain": "الحوار اسمه «When I grow up...» والمس هالة بتتكلم مع الطلبة عن الأزياء بتاعتهم وعن الوظايف اللي عايزين يبقوا عليها لما يكبروا [what they want to be when they grow up] (ص ٨١)."
+        },
+        {
+            "id": "en4-441",
+            "unit": "A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete from the lesson: A doctor ______ the health of sick people.",
+            "options": [
+                "checks",
+                "designs",
+                "stops",
+                "protects"
+            ],
+            "answer": 0,
+            "explain": "الدرس بيقول إن الدكتور بيساعد المرضى وبيكشف على صحتهم [checks the health of sick people] (ص ٨١-٨٢)."
+        },
+        {
+            "id": "en4-442",
+            "unit": "A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which of these is NOT one of the six jobs shown in the lesson?",
+            "options": [
+                "farmer",
+                "nurse",
+                "engineer",
+                "police officer"
+            ],
+            "answer": 0,
+            "explain": "الوظايف الستة في الدرس هي الدكتور والممرضة والمدرس والمهندس ورجل الإطفاء وضابط الشرطة، والمزارع [farmer] مش منهم (ص ٨٠)."
+        },
+        {
+            "id": "en4-443",
+            "unit": "A Day at Work",
+            "lesson": "When I Grow Up",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the dialogue, after each student says what they wear, Ms. Hala asks them ______.",
+            "options": [
+                "what they do at their job",
+                "where they live",
+                "how old they are",
+                "what they eat for lunch"
+            ],
+            "answer": 0,
+            "explain": "كل طالب بيقول هيلبس إيه، والمس هالة بتسأله بعدها «What do you do at your job?» يعني بيشتغل إيه في وظيفته (ص ٨١)."
+        },
+        {
+            "id": "en4-444",
+            "unit": "A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "If an adjective ends in a vowel and a consonant, like big, what do we do before adding -est?",
+            "options": [
+                "We double the last consonant",
+                "We add -st only",
+                "We change y to i",
+                "We add the word most"
+            ],
+            "answer": 0,
+            "explain": "قاعدة الدرس: لو الصفة بقت بآخر حرف متحرك + ساكن زي big، بنضاعف الساكن [double the consonant] وبعدين نضيف -est فتبقى biggest (ص ٨٥)."
+        },
+        {
+            "id": "en4-445",
+            "unit": "A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "If an adjective ends in a consonant and -y, like happy, how do we make the superlative?",
+            "options": [
+                "We change -y to -i and add -est",
+                "We double the y and add -est",
+                "We add -st to the end",
+                "We keep the y and add -est"
+            ],
+            "answer": 0,
+            "explain": "قاعدة الدرس: لو الصفة بقت بآخر حرف ساكن + y، بنحول الـy لـi ونضيف -est، فـhappy تبقى happiest (ص ٨٥)."
+        },
+        {
+            "id": "en4-446",
+            "unit": "A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In \"Four Amazing Jobs\", who helps shy students become brave?",
+            "options": [
+                "Noha, the mentor",
+                "Salma, the puppeteer",
+                "Amr, the photographer",
+                "Adel, the voice-over actor"
+            ],
+            "answer": 0,
+            "explain": "نها مربية [mentor] وبتساعد الطلبة الخجولين إنهم يبقوا شجعان، وبتفرح لما درجاتهم تبقى حلوة (ص ٨٣)."
+        },
+        {
+            "id": "en4-447",
+            "unit": "A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does Amr do in his job?",
+            "options": [
+                "He takes pictures of wild animals",
+                "He makes voices for cartoons",
+                "He uses puppets to tell stories",
+                "He helps students get good marks"
+            ],
+            "answer": 0,
+            "explain": "عمرو مصور حياة برية [wildlife photographer] وبيصور الحيوانات المتوحشة، وبيقول إنه بيدور على أكبر الأسود وأصغر الطيور (ص ٨٣)."
+        },
+        {
+            "id": "en4-448",
+            "unit": "A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Salma use to tell stories?",
+            "options": [
+                "puppets",
+                "cameras",
+                "pictures",
+                "microphones"
+            ],
+            "answer": 0,
+            "explain": "سلمى بتشتغل بالعرايس [puppets] وبتعمل عروض للأطفال، وبتقول إنها بتحب تشوف ضحكهم وسماع صوتهم (ص ٨٣)."
+        },
+        {
+            "id": "en4-449",
+            "unit": "A Day at Work",
+            "lesson": "Language in Use: Superlative Adjectives",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What kind of job does Adel have?",
+            "options": [
+                "He makes voices for cartoons",
+                "He takes photos in faraway places",
+                "He designs new buildings",
+                "He checks the health of sick people"
+            ],
+            "answer": 0,
+            "explain": "عادل مؤدي أصوات [voice-over actor] وبيعمل أصوات الكرتون، وبيسرع ويتأخر في الكلام ويعمل أصوات صغيرة للشخصيات الصغيرة (ص ٨٣)."
+        },
+        {
+            "id": "en4-450",
+            "unit": "A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Sami build for many years in the village?",
+            "options": [
+                "Strong houses and beautiful furniture",
+                "Boats and fishing nets",
+                "Schools and hospitals",
+                "Roads and bridges"
+            ],
+            "answer": 0,
+            "explain": "سامي كان نجار شاطر [skilled carpenter] وبنى لسنين بيوت قوية وأثاث جميل [strong houses and beautiful furniture] (ص ٨٦)."
+        },
+        {
+            "id": "en4-451",
+            "unit": "A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the story, the word \"wooden\" means:",
+            "options": [
+                "made of wood",
+                "the right size",
+                "very good at doing something",
+                "broken and old"
+            ],
+            "answer": 0,
+            "explain": "تمرين الكلمات في الدرس بيقول إن wooden معناها مصنوع من الخشب [made of wood]، زي الكراسي الخشبية اللي سامي كان بيعملها (ص ٨٧)."
+        },
+        {
+            "id": "en4-452",
+            "unit": "A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why did the king say the last house was for Sami?",
+            "options": [
+                "It was a gift for all his wonderful work over the years",
+                "Sami paid for it with his money",
+                "The king did not like the house",
+                "Sami had no house to live in"
+            ],
+            "answer": 0,
+            "explain": "الملك قال لسامي: «This house is for you. It's a gift for all your wonderful work over the years» — يعني هدية على شغله الحلو طول السنين (ص ٨٦)."
+        },
+        {
+            "id": "en4-453",
+            "unit": "A Day at Work",
+            "lesson": "Story Time: The Last House",
+            "topic": "Reading",
+            "level": "صعب",
+            "text": "How did Sami repair the house after he promised to always give his best?",
+            "options": [
+                "Slowly, board by board",
+                "In one day with his team",
+                "With weak wood again",
+                "He asked the king to repair it"
+            ],
+            "answer": 0,
+            "explain": "بعد ما وعد إنه يدّي أحسن ما عنده، صلّح البيت بالراحة لوح ورا لوح [board by board] لحد ما رجع قوي وجميل تاني (ص ٨٦)."
+        },
+        {
+            "id": "en4-454",
+            "unit": "A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "In the word \"gate\", which letter is silent?",
+            "options": [
+                "e",
+                "a",
+                "g",
+                "t"
+            ],
+            "answer": 0,
+            "explain": "حرف الـe في آخر الكلمة مش بيتنطق (silent e)، وهو اللي بيخلي حرف الـa اللي قبله طويل، فـgate فيها صوت a طويل (ص ٨٩)."
+        },
+        {
+            "id": "en4-455",
+            "unit": "A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "The word \"face\" has a long ______ sound.",
+            "options": [
+                "a",
+                "i",
+                "o",
+                "u"
+            ],
+            "answer": 0,
+            "explain": "الـe الصامتة في آخر face بتخلي حرف الـa اللي قبلها صوت طويل [long a]، زي ما الكتاب بيقول (ص ٨٩)."
+        },
+        {
+            "id": "en4-456",
+            "unit": "A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "The word \"slide\" has a long ______ sound.",
+            "options": [
+                "i",
+                "a",
+                "e",
+                "o"
+            ],
+            "answer": 0,
+            "explain": "في slide الـe في الآخر صامتة، فحرف الـi اللي قبلها بيبقى صوت طويل [long i] (ص ٨٩)."
+        },
+        {
+            "id": "en4-457",
+            "unit": "A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "The word \"stone\" has a long ______ sound.",
+            "options": [
+                "o",
+                "a",
+                "u",
+                "i"
+            ],
+            "answer": 0,
+            "explain": "في stone الـe صامتة، فحرف الـo اللي قبلها بيبقى صوت طويل [long o] (ص ٨٩)."
+        },
+        {
+            "id": "en4-458",
+            "unit": "A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "The word \"flute\" has a long ______ sound.",
+            "options": [
+                "u",
+                "e",
+                "o",
+                "a"
+            ],
+            "answer": 0,
+            "explain": "flute فيها صوت u طويل [long u] بسبب الـe الصامتة في الآخر (ص ٨٩)."
+        },
+        {
+            "id": "en4-459",
+            "unit": "A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which of these words does NOT have a silent e at the end?",
+            "options": [
+                "rock",
+                "cube",
+                "stone",
+                "rope"
+            ],
+            "answer": 0,
+            "explain": "cube وstone وrope كلهم بآخرهم e صامتة بتخلي الحرف اللي قبلها طويل، لكن rock مفيهاش e في الآخر (ص ٨٩)."
+        },
+        {
+            "id": "en4-460",
+            "unit": "A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which word from the lesson has a long i sound?",
+            "options": [
+                "nine",
+                "gate",
+                "stone",
+                "cube"
+            ],
+            "answer": 0,
+            "explain": "nine فيها صوت i طويل [long i] لأن الـe في آخرها صامتة، والباقي أصوات طويلة تانية: a وo وu (ص ٨٩)."
+        },
+        {
+            "id": "en4-461",
+            "unit": "A Day at Work",
+            "lesson": "Pronunciation: Long Vowels with Silent e",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which word from the lesson has a long u sound?",
+            "options": [
+                "cube",
+                "face",
+                "rope",
+                "gate"
+            ],
+            "answer": 0,
+            "explain": "cube فيها صوت u طويل [long u] والـe صامتة، والباقي فيهم أصوات a وo طويلة (ص ٨٩)."
+        },
+        {
+            "id": "en4-462",
+            "unit": "A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What is the title of the non-fiction text about Omar?",
+            "options": [
+                "Heroes Who Fight Fires",
+                "My Neighbour Omar",
+                "A Day at the Fire Station",
+                "Protective Uniforms"
+            ],
+            "answer": 0,
+            "explain": "عنوان النص غير الخيالي [non-fiction text] مكتوب فوق: «Heroes Who Fight Fires» (ص ٩٠)."
+        },
+        {
+            "id": "en4-463",
+            "unit": "A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Omar make sure everything at the station is?",
+            "options": [
+                "clean and in the right place",
+                "big and red",
+                "new and expensive",
+                "quiet and empty"
+            ],
+            "answer": 0,
+            "explain": "كل يوم في المحطة عمر بيتأكد إن كل حاجة نظيفة وفي مكانها الصح [clean and in the right place]، وإن عربية الإطفاء جاهزة (ص ٩٠)."
+        },
+        {
+            "id": "en4-464",
+            "unit": "A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Why does Omar wear a heavy helmet?",
+            "options": [
+                "To keep him safe",
+                "To look like a soldier",
+                "To carry his tools",
+                "To hide his face"
+            ],
+            "answer": 0,
+            "explain": "عمر بيلبس يونيفورم واقي سميك فيه شرايط صفرا وخوذة تقيلة [a heavy helmet] عشان تحميه [to keep him safe] (ص ٩٠)."
+        },
+        {
+            "id": "en4-465",
+            "unit": "A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the Tip, what two questions should you ask yourself when you write a non-fiction text?",
+            "options": [
+                "Is the information true? Did I make anything up?",
+                "Is the story funny? Is it long enough?",
+                "Who are the characters? What is the moral?",
+                "Is the title short? Are there pictures?"
+            ],
+            "answer": 0,
+            "explain": "الـ Tip بيقول اسأل نفسك: هل المعلومات حقيقية؟ [Is the information true?] وهل ألفت حاجة من عندك؟ [Did I make anything up?] (ص ٩١)."
+        },
+        {
+            "id": "en4-466",
+            "unit": "A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In the Tip, the words \"thick\", \"special\", and \"big red\" are examples of ______.",
+            "options": [
+                "adjectives",
+                "verbs",
+                "prepositions",
+                "pronouns"
+            ],
+            "answer": 0,
+            "explain": "الـ Tip بيقول إن النص غير الخيالي لازم يكون فيه صفات [adjectives] زي thick وspecial tools وbig red fire truck (ص ٩١)."
+        },
+        {
+            "id": "en4-467",
+            "unit": "A Day at Work",
+            "lesson": "Writing: Non-Fiction",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which of these is NOT one of the tools Omar uses to fight fires?",
+            "options": [
+                "A camera",
+                "Water hoses",
+                "Ladders",
+                "Oxygen tanks"
+            ],
+            "answer": 0,
+            "explain": "أدوات عمر في النص هي خراطيم المياه والسلالم وأنابيب الأكسجين [water hoses, ladders, oxygen tanks]، والكاميرا مش منهم (ص ٩٠)."
+        },
+        {
+            "id": "en4-468",
+            "unit": "The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How many senses do we have?",
+            "options": [
+                "Five",
+                "Three",
+                "Four",
+                "Six"
+            ],
+            "answer": 0,
+            "explain": "درس الحواس الخمس بيقول إن عندنا خمس حواس [five senses]: السمع والبصر والتذوق والشم واللمس (ص ٨)."
+        },
+        {
+            "id": "en4-469",
+            "unit": "The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Ms. Mona says that, as well as helping us understand the world, our senses help us stay ______.",
+            "options": [
+                "safe",
+                "quiet",
+                "busy",
+                "hungry"
+            ],
+            "answer": 0,
+            "explain": "المس منى قالت إن الحواس بتساعدنا نفهم اللي حوالينا، وكمان بتساعدنا نفضل في أمان [stay safe]، زي ما نعرف إن في حريقة لما نشم دخان (ص ٩)."
+        },
+        {
+            "id": "en4-470",
+            "unit": "The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete the sentence from the lesson: I ______ with my eyes.",
+            "options": [
+                "see",
+                "hear",
+                "taste",
+                "smell"
+            ],
+            "answer": 0,
+            "explain": "تمرين الدرس بيقول: I see with my eyes — يعني بنشوف بعنينا (ص ٨)."
+        },
+        {
+            "id": "en4-471",
+            "unit": "The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "You are standing in front of a huge tree. Which sense do you use to know how big it is?",
+            "options": [
+                "sight",
+                "hearing",
+                "smell",
+                "taste"
+            ],
+            "answer": 0,
+            "explain": "تمرين الدرس بيسأل عن الموقف ده وإجابته sight، لأننا بنشوف الشجرة وحجمها بعنينا (ص ١٠)."
+        },
+        {
+            "id": "en4-472",
+            "unit": "The Five Senses",
+            "lesson": "Let's Talk About Our Senses",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "You are trying to find something inside your bag. Which sense helps you most?",
+            "options": [
+                "touch",
+                "taste",
+                "hearing",
+                "sight"
+            ],
+            "answer": 0,
+            "explain": "تمرين الدرس بيقول إننا لما بندور على حاجة جوه الشنطة بنستخدم حاسة اللمس [touch]، لأن إيدينا هي اللي بتلاقيها (ص ١٠)."
+        },
+        {
+            "id": "en4-473",
+            "unit": "The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How old is Sarah?",
+            "options": [
+                "Ten years old",
+                "Eight years old",
+                "Twelve years old",
+                "Six years old"
+            ],
+            "answer": 0,
+            "explain": "النص بيبدأ بإن سارة بنت سليمة وصحتها كويسة وعندها عشر سنين [a healthy girl]، وبتتبع عادات كويسة كل يوم (ص ١١)."
+        },
+        {
+            "id": "en4-474",
+            "unit": "The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Sarah drink plenty of at school between classes?",
+            "options": [
+                "water",
+                "orange juice",
+                "milk",
+                "tea"
+            ],
+            "answer": 0,
+            "explain": "في المدرسة سارة بتشرب مياه كتير بين الحصص [plenty of water] (ص ١١)."
+        },
+        {
+            "id": "en4-475",
+            "unit": "The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who does Sarah help in the afternoon?",
+            "options": [
+                "her mother",
+                "her teacher",
+                "her brother",
+                "her friend"
+            ],
+            "answer": 0,
+            "explain": "بعد ما تخلص الواجب، سارة بتساعد مامتها في الجنينة [she helps her mother in the garden] (ص ١١-١٢)."
+        },
+        {
+            "id": "en4-476",
+            "unit": "The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do Sarah and her mother grow together in the garden?",
+            "options": [
+                "fresh vegetables",
+                "beautiful flowers",
+                "tall trees",
+                "green grass"
+            ],
+            "answer": 0,
+            "explain": "سارة ومامتها بيربّوا خضار طازة [fresh vegetables] مع بعض في الجنينة (ص ١١)."
+        },
+        {
+            "id": "en4-477",
+            "unit": "The Five Senses",
+            "lesson": "Healthy Habits",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Sarah's healthy habits help her ______.",
+            "options": [
+                "feel good and do well at school",
+                "eat a lot of sweets",
+                "sleep late every night",
+                "stay at home all day"
+            ],
+            "answer": 0,
+            "explain": "آخر سطر في النص بيقول إن عادات سارة الصحية بتخليها تحس إنها كويسة وتنجح في المدرسة [feel good and do well at school] (ص ١١)."
+        },
+        {
+            "id": "en4-478",
+            "unit": "The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "With I, you, we, they, or a plural noun, the present simple verb comes in ______.",
+            "options": [
+                "the infinitive form",
+                "the -ing form",
+                "the -s form",
+                "the past form"
+            ],
+            "answer": 0,
+            "explain": "قاعدة الدرس: مع I وyou وwe وthey والاسم الجمع بنستخدم الفعل في صورته الأساسية [the infinitive form] من غير أي إضافة (ص ١٣)."
+        },
+        {
+            "id": "en4-479",
+            "unit": "The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "He ______ TV every evening. Which form of \"watch\" completes the sentence?",
+            "options": [
+                "watches",
+                "watch",
+                "watching",
+                "watched"
+            ],
+            "answer": 0,
+            "explain": "مع he بنضيف -es للفعل اللي بآخره -ch، فالفعل watch بيبقى watches (ص ١٣)."
+        },
+        {
+            "id": "en4-480",
+            "unit": "The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which sentence is correct for the picture (He / read / the morning)?",
+            "options": [
+                "He reads in the morning.",
+                "He read in the morning.",
+                "He reading in the morning.",
+                "He reades in the morning."
+            ],
+            "answer": 0,
+            "explain": "مع he لازم الفعل ياخد -s، فالجملة الصح: He reads in the morning (ص ١٣)."
+        },
+        {
+            "id": "en4-481",
+            "unit": "The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence is correct for the picture (The girls / TV / every day)?",
+            "options": [
+                "The girls watch TV every day.",
+                "The girls watches TV every day.",
+                "The girls watching TV every day.",
+                "The girls watchs TV every day."
+            ],
+            "answer": 0,
+            "explain": "The girls اسم جمع، فالفعل يفضل زي ما هو من غير -s: The girls watch TV every day (ص ١٣)."
+        },
+        {
+            "id": "en4-482",
+            "unit": "The Five Senses",
+            "lesson": "Language in Use: Present Simple (Affirmative)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Correct the underlined mistake: Ali eat healthy food every day.",
+            "options": [
+                "Ali eats healthy food every day.",
+                "Ali eat healthy food every days.",
+                "Ali is eat healthy food every day.",
+                "Ali eating healthy food every day."
+            ],
+            "answer": 0,
+            "explain": "Ali اسم مفرد، فلازم نضيف -s للفعل: Ali eats healthy food every day (ص ٢١، مراجعة الوحدة)."
+        },
+        {
+            "id": "en4-483",
+            "unit": "The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the story, the word jingling means:",
+            "options": [
+                "a light, ringing sound",
+                "always wanting more than what is needed",
+                "wanting to eat",
+                "someone who has something"
+            ],
+            "answer": 0,
+            "explain": "تمرين الكلمات في الدرس بيقول إن jingling معناها صوت خفيف بيرن [a light, ringing sound]، وهو صوت العملات في إيد جحا (ص ١٥)."
+        },
+        {
+            "id": "en4-484",
+            "unit": "The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Why did Goha sit outside the restaurant?",
+            "options": [
+                "To enjoy the smell of the delicious soup",
+                "To sell his coins to the owner",
+                "To eat a big meal",
+                "To meet his friends"
+            ],
+            "answer": 0,
+            "explain": "جحا كان جعان ومعاهوش فلوس، فقعد بره المطعم وقفل عينيه وخد نفس عميق عشان يستمتع بريحة الشوربة الحلوة (ص ١٤-١٦)."
+        },
+        {
+            "id": "en4-485",
+            "unit": "The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How was Goha clever in solving his problem with the owner?",
+            "options": [
+                "He paid for the smell with the sound of his coins",
+                "He ran away without paying",
+                "He gave the owner all his money",
+                "He cooked soup for the owner"
+            ],
+            "answer": 0,
+            "explain": "المطعم صاحب المطعم طلب فلوس مقابل الريحة، فجحا خضّ العملات في إيده وقاله: خد صوت عملاتي مقابل ريحة شوربتك (ص ١٤)."
+        },
+        {
+            "id": "en4-486",
+            "unit": "The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the Tip, the three story elements are characters, setting, and ______.",
+            "options": [
+                "plot",
+                "coins",
+                "soup",
+                "money"
+            ],
+            "answer": 0,
+            "explain": "الـ Tip بيقول إن عناصر القصة [story elements] هي الشخصيات characters والمكان والزمان setting والحدوتة plot (ص ١٥)."
+        },
+        {
+            "id": "en4-487",
+            "unit": "The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In a story, the setting is:",
+            "options": [
+                "the time and place of the story",
+                "the people and animals in the story",
+                "the problem in the story",
+                "the lesson we learn from the story"
+            ],
+            "answer": 0,
+            "explain": "الـ Tip بيشرح الـ setting إنها الزمان والمكان بتاع الحدوتة [the time and place of a story]، زي السوق والمطعم في قصة جحا (ص ١٥)."
+        },
+        {
+            "id": "en4-488",
+            "unit": "The Five Senses",
+            "lesson": "Story Time: Goha's Great Meal",
+            "topic": "Reading",
+            "level": "صعب",
+            "text": "What lesson do we learn from Goha's story?",
+            "options": [
+                "Good food tastes better when it is shared with others",
+                "Never walk through the market when you are hungry",
+                "You must always pay for everything you smell",
+                "Coins are more important than soup"
+            ],
+            "answer": 0,
+            "explain": "آخر جملة في القصة بيقولها صاحب المطعم: «Good food tastes better when shared with others» — الأكل بيبقى أحلى لما يتقسم مع الناس (ص ١٤)."
+        },
+        {
+            "id": "en4-489",
+            "unit": "The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the Tip, sequence words tell us what happens at the ______.",
+            "options": [
+                "beginning, in the middle, and at the end",
+                "top, bottom, and side of the page",
+                "morning, noon, and night",
+                "school, home, and garden"
+            ],
+            "answer": 0,
+            "explain": "الـ Tip بيقول إن كلمات الترتيب [sequence words] بتورينا اللي بيحصل في الأول وفي النص وفي الآخر (ص ١٩)."
+        },
+        {
+            "id": "en4-490",
+            "unit": "The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In \"My Healthy Life\", what time does the writer wake up?",
+            "options": [
+                "At six o’clock in the morning",
+                "At half past eight in the evening",
+                "At nine o’clock in the morning",
+                "At seven o’clock in the morning"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن أول حاجة بيعملها الكاتب إنه بيصحى بدري الساعة ستة الصبح [wake up early]، وبعدين يفرش سنانه (ص ١٨)."
+        },
+        {
+            "id": "en4-491",
+            "unit": "The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the writer have for a healthy breakfast?",
+            "options": [
+                "milk and fruit",
+                "eggs and bread",
+                "tea and cake",
+                "juice and cheese"
+            ],
+            "answer": 0,
+            "explain": "الكاتب بيقول: Next, I have a healthy breakfast, including milk and fruit — يعني لبن وفاكهة (ص ١٨)."
+        },
+        {
+            "id": "en4-492",
+            "unit": "The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the writer do during break time?",
+            "options": [
+                "He eats a healthy snack and drinks water",
+                "He plays sports for one hour",
+                "He does his homework",
+                "He takes a shower"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول: During break time, I eat a healthy snack and drink water (ص ١٨)."
+        },
+        {
+            "id": "en4-493",
+            "unit": "The Five Senses",
+            "lesson": "Writing: Sequence Words",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How long does the writer play sports after doing his homework?",
+            "options": [
+                "For one hour",
+                "For two hours",
+                "For half an hour",
+                "For three hours"
+            ],
+            "answer": 0,
+            "explain": "الكاتب بيقول: After that, I do my homework and then play sports for one hour (ص ١٨)."
         }
     ]
 };

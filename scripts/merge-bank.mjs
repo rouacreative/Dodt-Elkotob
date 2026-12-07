@@ -37,6 +37,11 @@ function normalize(q) {
     out.text = String(out.text ?? '').trim();
     if (typeof out.answer !== 'number') out.answer = Number(out.answer);
     if (!out.explain) out.explain = '';
+    // مستوى الصعوبة لازم يكون بالعربي: سهل / متوسط / صعب
+    if (out.level) {
+        const lv = { easy: 'سهل', medium: 'متوسط', hard: 'صعب' };
+        out.level = lv[String(out.level).trim().toLowerCase()] || out.level;
+    }
     return out;
 }
 
@@ -58,7 +63,11 @@ function lessonStats(bank) {
     return rows;
 }
 
-const files = process.argv.slice(2);
+const argv = process.argv.slice(2);
+// --fill N: مايتضافش سؤال لدرس وصل N أسئلة (سد النقص بس)
+const fillIdx = argv.indexOf('--fill');
+const fillCap = fillIdx >= 0 ? parseInt(argv[fillIdx + 1], 10) : null;
+const files = fillIdx >= 0 ? argv.filter((a, i) => i !== fillIdx && i !== fillIdx + 1) : argv;
 if (!files.length) {
     console.error('استخدام: node scripts/merge-bank.mjs <ملف-إضافات.json> [...]');
     process.exit(1);
@@ -103,6 +112,11 @@ for (const f of files) {
         const m = String(id).match(/(\d+)$/);
         if (m) maxNum = Math.max(maxNum, parseInt(m[1], 10));
     }
+    const lessonCount = new Map();
+    for (const q of bank.questions) {
+        const k = q.lesson || '';
+        lessonCount.set(k, (lessonCount.get(k) || 0) + 1);
+    }
     let added = 0;
     const dup = [];
     const bad = [];
@@ -111,6 +125,10 @@ for (const f of files) {
         if (!q.text || q.options.length < 2 || Number.isNaN(q.answer)) {
             bad.push(raw.id || q.text.slice(0, 40));
             continue;
+        }
+        if (fillCap !== null) {
+            const cur = lessonCount.get(q.lesson || '') || 0;
+            if (cur >= fillCap) continue;
         }
         const k = key(q);
         if (seen.has(k)) {
@@ -124,6 +142,7 @@ for (const f of files) {
         ids.add(q.id);
         seen.add(k);
         bank.questions.push(q);
+        lessonCount.set(q.lesson || '', (lessonCount.get(q.lesson || '') || 0) + 1);
         added += 1;
     }
     cache.set(bankId, bank);
