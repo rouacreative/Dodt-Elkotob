@@ -2024,6 +2024,102 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص بيقول: I like watching films at the cinema with my family. (ص٢١)"
+        },
+        {
+            "id": "eng2nd2s-127",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "directions",
+            "level": "سهل",
+            "text": "What does turn left mean?",
+            "options": [
+                "Move to the left side",
+                "Move to the right side",
+                "Move forward without turning",
+                "Pass by something while walking"
+            ],
+            "answer": 0,
+            "explain": "من جدول الكلمات في الدرس: turn left يعني تتحرك ناحية الشمال. (ص٢٤)"
+        },
+        {
+            "id": "eng2nd2s-128",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "directions",
+            "level": "سهل",
+            "text": "What does turn right mean?",
+            "options": [
+                "Move to the left side",
+                "Move to the right side",
+                "Move forward without turning",
+                "Stop and wait"
+            ],
+            "answer": 1,
+            "explain": "من جدول الكلمات في الدرس: turn right يعني تتحرك ناحية اليمين. (ص٢٤)"
+        },
+        {
+            "id": "eng2nd2s-129",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "directions",
+            "level": "متوسط",
+            "text": "The word directions means:",
+            "options": [
+                "A place where buses stop",
+                "A long street in the town",
+                "Information about how to go to a place",
+                "A kind of map for cars only"
+            ],
+            "answer": 2,
+            "explain": "directions معناها المعلومات اللي بتقولك إزاي توصل لمكان، زي ما في جدول الكلمات بالدرس. (ص٢٤)"
+        },
+        {
+            "id": "eng2nd2s-130",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "comparative and superlative",
+            "level": "متوسط",
+            "text": "Choose the correct answer: The bus is ……… than the car.",
+            "options": [
+                "slowest",
+                "more slow",
+                "the slowest",
+                "slower"
+            ],
+            "answer": 3,
+            "explain": "بنقارن بين حاجتين فبنستخدم الصيغة المقارنة: slow + er + than = slower than. (ص٢٥)"
+        },
+        {
+            "id": "eng2nd2s-131",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "comparative and superlative",
+            "level": "متوسط",
+            "text": "Choose the correct answer: This is ……… shop in the city.",
+            "options": [
+                "the smallest",
+                "smaller",
+                "small",
+                "more small"
+            ],
+            "answer": 0,
+            "explain": "بنقارن بين أكتر من حاجتين فبنستخدم التفضيل: the + small + est = the smallest. (ص٢٥)"
+        },
+        {
+            "id": "eng2nd2s-132",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "comparative and superlative",
+            "level": "صعب",
+            "text": "Find the mistake: This is the most small shop.",
+            "options": [
+                "This should be These",
+                "most small should be smallest",
+                "is should be are",
+                "shop should be shops"
+            ],
+            "answer": 1,
+            "explain": "الصفة القصيرة small بتاخد est مش most، فالصح: This is the smallest shop، وده من تمرين تصحيح الخطأ. (ص٢٦)"
         }
     ]
 };
