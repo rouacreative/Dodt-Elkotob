@@ -2175,3 +2175,49 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 /* القطعة الأجنبية في سؤال عربي: بلوك ltr لوحده، والتعليمات العربية سطر مستقل */
 .bwq-ltrblock { display: block; direction: ltr; unicode-bidi: isolate; text-align: left; white-space: pre-wrap; margin: 0.45em 0; }
 .bwq-arblock { display: block; unicode-bidi: isolate; }
+
+/* ---------- لوحة المدرس ---------- */
+.tch-page { max-width: 720px; margin: 0 auto; padding: 16px 16px 60px; }
+.tch-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tch-page h1 { font-size: 22px; margin: 12px 0 4px; }
+.tch-page h2 { font-size: 17px; margin: 0 0 10px; }
+.tch-sub { color: #5a6b7d; font-size: 14px; margin: 0 0 12px; }
+.tch-card { background: #fff; border: 1px solid #e6e2d8; border-radius: 14px; padding: 14px; margin: 14px 0; }
+.tch-page label { display: block; font-size: 14px; margin: 8px 0; color: #33475b; }
+.tch-page input, .tch-page textarea { width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid #d8d2c4; border-radius: 10px; font: inherit; background: #fdfcf8; }
+.tch-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.tch-row label { flex: 1 1 140px; }
+.tch-primary { background: #f4b81c; color: #1b2b3a; border: 0; border-radius: 10px; padding: 11px 18px; font: inherit; font-weight: 700; cursor: pointer; }
+.tch-primary:disabled { opacity: .55; cursor: default; }
+.tch-link { background: none; border: 0; color: #3d6ea8; font: inherit; cursor: pointer; padding: 6px 0; }
+.tch-list { list-style: none; margin: 0; padding: 0; }
+.tch-list li { display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #efece3; padding: 8px 0; }
+.tch-list li:last-child { border-bottom: 0; }
+.tch-list li.is-on { background: #fdf7e4; }
+.tch-item { flex: 1; text-align: right; background: none; border: 0; font: inherit; cursor: pointer; display: flex; flex-direction: column; gap: 2px; }
+.tch-item span { color: #6b7a89; font-size: 13px; }
+.tch-opt { display: flex; align-items: center; gap: 8px; }
+.tch-opt input[type="radio"] { width: auto; margin: 0; }
+.tch-err { color: #b3261e; font-size: 14px; }
+.tch-ok { color: #1f6b3a; font-size: 14px; }
+
+/* ---------- امتحان الطالب ---------- */
+.exr-page { max-width: 720px; margin: 0 auto; padding: 16px 16px 90px; }
+.exr-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 700; }
+.exr-clock { background: #1b2b3a; color: #fff; border-radius: 999px; padding: 6px 14px; font-variant-numeric: tabular-nums; }
+.exr-prog { color: #5a6b7d; font-size: 14px; margin: 10px 0; }
+.exr-card { background: #fff; border: 1px solid #e6e2d8; border-radius: 14px; padding: 16px; }
+.exr-q { font-size: 17px; line-height: 1.8; margin: 0 0 12px; }
+.exr-opts { display: flex; flex-direction: column; gap: 10px; }
+.exr-opts button { display: flex; align-items: center; gap: 10px; text-align: right; background: #fdfcf8; border: 1px solid #e2ddcf; border-radius: 12px; padding: 12px; font: inherit; cursor: pointer; }
+.exr-opts button.is-on { border-color: #2f6f4f; background: #eef7f1; }
+.exr-num { width: 26px; height: 26px; border-radius: 50%; background: #eee9dc; display: grid; place-items: center; font-size: 13px; flex: none; }
+.exr-foot { display: flex; gap: 10px; justify-content: space-between; margin-top: 16px; }
+.exr-foot button { border: 1px solid #d8d2c4; background: #fff; border-radius: 10px; padding: 11px 18px; font: inherit; cursor: pointer; }
+.exr-foot .exr-primary { background: #f4b81c; border-color: #f4b81c; font-weight: 700; }
+.exr-primary { background: #f4b81c; color: #1b2b3a; border: 0; border-radius: 10px; padding: 11px 18px; font: inherit; font-weight: 700; cursor: pointer; }
+.exr-page label { display: block; font-size: 14px; margin: 8px 0; }
+.exr-page input { width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid #d8d2c4; border-radius: 10px; font: inherit; }
+.exr-score { font-size: 40px; font-weight: 800; margin: 12px 0; }
+.exr-sub { color: #5a6b7d; font-size: 14px; }
+.exr-err { color: #b3261e; font-size: 14px; }

@@ -11,16 +11,18 @@ import { SubjectScreen } from './screens/SubjectScreen';
 import type { SubjectTab } from './screens/SubjectScreen';
 import { BooksScreen } from './screens/BooksScreen';
 import { TeacherScreen } from './screens/TeacherScreen';
+import { ExamRunScreen } from './screens/ExamRunScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
 import {
     examAllPath, homePath, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
     studyPath, subjectOf, subjectPath, yearPath, booksPath,
     teacherPath,
+    takePath,
 } from './lib/routes';
 import type { Route } from './lib/routes';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'take';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -38,6 +40,7 @@ export function App() {
     const [spanMin, setSpanMin] = useState(10);
     const [mode, setMode] = useState<Mode>('study');
     const [paperId, setPaperId] = useState('');
+    const [takeExamId, setTakeExamId] = useState('');
     const [queue, setQueue] = useState<QuizQ[]>([]);
     const [answers, setAnswers] = useState<Record<string, number>>({});
     const [pos, setPos] = useState(0);
@@ -167,6 +170,11 @@ export function App() {
             go('teacher');
             return;
         }
+        if (route.kind === 'take') {
+            setTakeExamId(route.examId);
+            go('take');
+            return;
+        }
         if (route.kind === 'paper') {
             startPaper(route.paperId);
             return;
@@ -205,6 +213,7 @@ export function App() {
         if (screen === 'year') return yearPath(yearId);
         if (screen === 'books') return booksPath(yearId || undefined);
         if (screen === 'teacher') return teacherPath();
+        if (screen === 'take') return takePath(takeExamId);
         if (screen === 'subject') return subjectPath(yearId, subjectId, subjectTab);
         if (mode === 'paper') return paperPath(paperId);
         if (lesson) return lessonPath(yearId, subjectId, lesson, mode === 'exam');
@@ -240,6 +249,10 @@ export function App() {
 
     if (screen === 'teacher') {
         return <TeacherScreen onHome={goHome} />;
+    }
+
+    if (screen === 'take') {
+        return <ExamRunScreen examId={takeExamId} onHome={goHome} />;
     }
 
     if (screen === 'books') {
