@@ -29,10 +29,26 @@ async function loadBank(bankId) {
 
 const ALLOWED = ['id', 'unit', 'lesson', 'officialLesson', 'topic', 'level', 'text', 'options', 'answer', 'explain', 'page', 'image'];
 
+// LEVEL_FIX: المستويات المسموحة بس «سهل/متوسط/صعب»، وأي كلمة تانية (زي «متقدم») بتتحول «صعب».
+const LEVELS = ['سهل', 'متوسط', 'صعب'];
+const fixLevel = (value) => {
+    if (value === undefined || value === null) return undefined;
+    const text = String(value).trim();
+    if (!text) return undefined;
+    if (LEVELS.includes(text)) return text;
+    if (/متقدم|صعب|hard|advanced/i.test(text)) return 'صعب';
+    if (/سهل|easy|beginner/i.test(text)) return 'سهل';
+    return 'متوسط';
+};
+
 function normalize(q) {
     const out = {};
     for (const k of ALLOWED) if (q[k] !== undefined && q[k] !== null) out[k] = q[k];
     if (q.explanation !== undefined && out.explain === undefined) out.explain = q.explanation;
+    if (out.level !== undefined) {
+        const level = fixLevel(out.level);
+        if (level) out.level = level; else delete out.level;
+    }
     if (!Array.isArray(out.options)) out.options = [];
     out.options = out.options.map((o) => (o === null || o === undefined ? '' : String(o)));
     out.text = String(out.text ?? '').trim();
