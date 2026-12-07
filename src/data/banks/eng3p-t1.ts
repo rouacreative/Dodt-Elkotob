@@ -7342,6 +7342,1026 @@ export const bank: Bank = {
             "answer": 3,
             "explain": "الكاتب يقول إن معرفة الماضي تساعد الشباب على الشعور بمزيد من الارتباط ببلدهم (ص٦٩).",
             "page": "69"
+        },
+        {
+            "id": "eng3pu5-61",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 1: Think Like a Designer",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What kinds of things do designers create according to the text?",
+            "options": [
+                "things that are useful, easy to understand and fun to use",
+                "things that are expensive and rare",
+                "things that are hard to use",
+                "things that are only for schools"
+            ],
+            "answer": 0,
+            "explain": "النص يقول إن المصممين يبتكرون أشياء مفيدة وسهلة الفهم وممتعة في الاستخدام (ص٧٣).",
+            "page": "73"
+        },
+        {
+            "id": "eng3pu5-62",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 1: Think Like a Designer",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does design thinking mean?",
+            "options": [
+                "drawing pictures of buildings only",
+                "selling products quickly",
+                "copying famous designs",
+                "caring about people and imagining better solutions"
+            ],
+            "answer": 3,
+            "explain": "التفكير التصميمي يعني الاهتمام بالناس وتخيّل حلول أفضل (ص٧٣).",
+            "page": "73"
+        },
+        {
+            "id": "eng3pu5-63",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 1: Think Like a Designer",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the text, who can be a designer?",
+            "options": [
+                "only engineers and architects",
+                "only adults with experience",
+                "anyone with a creative mind and a need to improve the world",
+                "only people who study art"
+            ],
+            "answer": 2,
+            "explain": "النص يقول إن أي شخص يمكن أن يكون مصممًا إذا كان لديه عقل مبدع ورغبة في تحسين العالم من حوله (ص٧٣).",
+            "page": "73"
+        },
+        {
+            "id": "eng3pu5-64",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 1: Think Like a Designer",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: I value a strong ______ with my family.",
+            "options": [
+                "comfort",
+                "relationship",
+                "schedule",
+                "prototype"
+            ],
+            "answer": 1,
+            "explain": "relationship تعني علاقة قوية، وهي من مفردات الدرس (ص٧٤).",
+            "page": "74"
+        },
+        {
+            "id": "eng3pu5-65",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 1: Think Like a Designer",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: The old chair offered surprising ______.",
+            "options": [
+                "comfort",
+                "solution",
+                "creativity",
+                "style"
+            ],
+            "answer": 0,
+            "explain": "comfort تعني الراحة، والكرسي القديم وفّر راحة مفاجئة (ص٧٤).",
+            "page": "74"
+        },
+        {
+            "id": "eng3pu5-66",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Language: Sequence Adverbs and Imperatives",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "We use (Never) instead of (Don't) to mean:",
+            "options": [
+                "a polite request",
+                "a piece of advice",
+                "an obligation",
+                "a powerful form of prohibition"
+            ],
+            "answer": 3,
+            "explain": "التلميح (Tip 2) يقول إن Never تُستخدم بدل Don't للتعبير عن نهي قوي (ص٧٦).",
+            "page": "76"
+        },
+        {
+            "id": "eng3pu5-67",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Language: Sequence Adverbs and Imperatives",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Find the mistake: (In end, hard work leads to true success.)",
+            "options": [
+                "At end, hard work leads to true success.",
+                "On end, hard work leads to true success.",
+                "In the end, hard work leads to true success.",
+                "In the ending, hard work leads to true success."
+            ],
+            "answer": 2,
+            "explain": "الصيغة الصحيحة للعبارة هي In the end وليس In end (ص٧٦).",
+            "page": "76"
+        },
+        {
+            "id": "eng3pu5-68",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Language: Sequence Adverbs and Imperatives",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Find the mistake: (Didn't explore ideas from only one person or point of view.)",
+            "options": [
+                "Don't exploring ideas from only one person.",
+                "Don't explore ideas from only one person or point of view.",
+                "Didn't explored ideas from only one person.",
+                "Not explore ideas from only one person."
+            ],
+            "answer": 1,
+            "explain": "النهي الصحيح يبدأ بـ Don't مع الفعل في المصدر (ص٧٦).",
+            "page": "76"
+        },
+        {
+            "id": "eng3pu5-69",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Language: Sequence Adverbs and Imperatives",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "The sequence adverbs (Finally / Lastly / In conclusion) are used to:",
+            "options": [
+                "end a process",
+                "begin a process",
+                "give a warning",
+                "ask a question"
+            ],
+            "answer": 0,
+            "explain": "التلميح (Tip 1) يوضح أن Finally وLastly وIn conclusion تُستخدم لإنهاء العملية (ص٧٥).",
+            "page": "75"
+        },
+        {
+            "id": "eng3pu5-70",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Language: Sequence Adverbs and Imperatives",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Which step comes last in the design thinking steps?",
+            "options": [
+                "identify the problem by talking to users",
+                "brainstorm many different solutions",
+                "build a simple prototype",
+                "test the prototype with real users"
+            ],
+            "answer": 3,
+            "explain": "الخطوات مرتبة: تحديد المشكلة، توليد الحلول، تعريف المشكلة، بناء النموذج، ثم اختبار النموذج مع المستخدمين (ص٧٦).",
+            "page": "76"
+        },
+        {
+            "id": "eng3pu5-71",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 3: See through Their Eyes",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the teacher tell Omar to do first?",
+            "options": [
+                "to ask the head teacher for money",
+                "to write a report about the school",
+                "to see through the new students' eyes and understand how they feel",
+                "to draw a map of the school"
+            ],
+            "answer": 2,
+            "explain": "المعلمة قالت له أولًا: انظر من خلال أعينهم، افهم كيف يشعرون (ص٧٧).",
+            "page": "77"
+        },
+        {
+            "id": "eng3pu5-72",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 3: See through Their Eyes",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What happened when Omar and his group tested their idea?",
+            "options": [
+                "nothing changed at school",
+                "the new students smiled and felt more relaxed",
+                "the new students refused the map",
+                "the teachers cancelled the break"
+            ],
+            "answer": 1,
+            "explain": "عندما اختبروا الفكرة، ابتسم الطلاب الجدد وشعروا بمزيد من الاسترخاء (ص٧٧).",
+            "page": "77"
+        },
+        {
+            "id": "eng3pu5-73",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 3: See through Their Eyes",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What helped Omar understand how Karim felt?",
+            "options": [
+                "he remembered how hard it was when he was new",
+                "he asked his teacher for a book",
+                "he read a story about a fox",
+                "he watched a film about schools"
+            ],
+            "answer": 0,
+            "explain": "عمر تذكّر كم كان الأمر صعبًا عندما كان هو جديدًا (ص٧٧).",
+            "page": "77"
+        },
+        {
+            "id": "eng3pu5-74",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 3: See through Their Eyes",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Omar loved:",
+            "options": [
+                "playing football",
+                "writing poems",
+                "cooking food",
+                "designing things"
+            ],
+            "answer": 3,
+            "explain": "النص يبدأ بقول: كان عمر يحب تصميم الأشياء (ص٧٧).",
+            "page": "77"
+        },
+        {
+            "id": "eng3pu5-75",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 3: See through Their Eyes",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which of the group's three creations is a plan to help newcomers?",
+            "options": [
+                "the break-time corner",
+                "the homework chart",
+                "the Welcome Buddy plan",
+                "the school map"
+            ],
+            "answer": 2,
+            "explain": "من أفكارهم الثلاث: خطة Welcome Buddy، وخريطة للمدرسة، وركن للراحة (ص٧٧).",
+            "page": "77"
+        },
+        {
+            "id": "eng3pu5-76",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Story Time: The School Garden Project - Chapter Five",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Noha's signs and drawings do?",
+            "options": [
+                "they stopped students throwing trash",
+                "they made the garden beautiful and inspired others to add art around the school",
+                "they helped the plants grow faster",
+                "they brought money to the school"
+            ],
+            "answer": 1,
+            "explain": "لوحات نوهة ورسمها جمّلت الحديقة وألهمت الآخرين لإضافة فن حول المدرسة (ص٧٨).",
+            "page": "78"
+        },
+        {
+            "id": "eng3pu5-77",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Story Time: The School Garden Project - Chapter Five",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Zeina always talk about that made her a better leader?",
+            "options": [
+                "her limits, and she did not pretend to be perfect",
+                "her marks in science",
+                "her plans to leave the school",
+                "her friends in the council"
+            ],
+            "answer": 0,
+            "explain": "زينة كانت تتحدث دائمًا عن حدودها ولم تدّعِ الكمال، وهذا جعلها قائدة أفضل (ص٧٨).",
+            "page": "78"
+        },
+        {
+            "id": "eng3pu5-78",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Story Time: The School Garden Project - Chapter Five",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What is the title of chapter five of the story?",
+            "options": [
+                "Growing Success",
+                "The New Team",
+                "A Garden of Ideas",
+                "The Impact of Growth"
+            ],
+            "answer": 3,
+            "explain": "عنوان الفصل الخامس هو The Impact of Growth (ص٧٨).",
+            "page": "78"
+        },
+        {
+            "id": "eng3pu5-79",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Story Time: The School Garden Project - Chapter Five",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What had Amal almost done before she became one of the most dedicated gardeners?",
+            "options": [
+                "changed school",
+                "stopped eating vegetables",
+                "quit",
+                "travelled abroad"
+            ],
+            "answer": 2,
+            "explain": "أمل كانت قد كادت تنسحب (quit) ثم أصبحت من أكثر البستانيين تفانيًا (ص٧٨).",
+            "page": "78"
+        },
+        {
+            "id": "eng3pu5-80",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Story Time: The School Garden Project - Chapter Five",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which statement about the end of the school year is correct?",
+            "options": [
+                "Nothing had changed since the beginning",
+                "The biggest change was in the students, not in the garden",
+                "The garden was the only thing that changed",
+                "The students stopped caring about the school"
+            ],
+            "answer": 1,
+            "explain": "النص يقول إن أكبر تغيير لم يكن في الحديقة بل في الطلاب أنفسهم (ص٧٨).",
+            "page": "78"
+        },
+        {
+            "id": "eng3pu5-81",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 5: Let's Talk - Learning About Design Thinking",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who explains design thinking to Magdy in the dialogue?",
+            "options": [
+                "Amir",
+                "Magdy's teacher",
+                "Zeina",
+                "Omar"
+            ],
+            "answer": 0,
+            "explain": "الحوار بين أمير وماجي، وأمير هو من يشرح التفكير التصميمي (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3pu5-82",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 5: Let's Talk - Learning About Design Thinking",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the Conversation Tip, asking questions like (What's next?) shows:",
+            "options": [
+                "that you are bored",
+                "that you know everything",
+                "that you want to end the talk",
+                "that you are interested and helps you understand better"
+            ],
+            "answer": 3,
+            "explain": "تلميح الحوار يقول إن الأسئلة مثل What's next? تُظهر الاهتمام وتساعد على الفهم (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3pu5-83",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 5: Let's Talk - Learning About Design Thinking",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Amir say you should keep the prototype?",
+            "options": [
+                "secret and private",
+                "new and perfect",
+                "practical and useful",
+                "large and expensive"
+            ],
+            "answer": 2,
+            "explain": "أمير يقول: أصلحه واجعله أفضل، وابقِه عمليًا ومفيدًا (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3pu5-84",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 5: Let's Talk - Learning About Design Thinking",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Amir tell Magdy not to worry about while thinking of ideas?",
+            "options": [
+                "asking questions",
+                "being perfect",
+                "being late",
+                "being wrong about the steps"
+            ],
+            "answer": 1,
+            "explain": "أمير يقول: كن مبدعًا ولا تقلق بشأن أن تكون مثاليًا (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3pu5-85",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 5: Let's Talk - Learning About Design Thinking",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to Amir, if you follow these steps you might make something really:",
+            "options": [
+                "great",
+                "cheap",
+                "famous",
+                "easy"
+            ],
+            "answer": 0,
+            "explain": "أمير يختم: إذا فعلت ذلك فقد تصنع شيئًا عظيمًا حقًا (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3pu5-86",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the model review, what is the group's solution to students forgetting their homework?",
+            "options": [
+                "a weekly meeting with parents",
+                "a new homework notebook for teachers",
+                "a school radio message every morning",
+                "a colourful homework reminder chart kept in the students' desks"
+            ],
+            "answer": 3,
+            "explain": "الحل في النموذج: جدول ملوّن لتذكير الواجب يحتفظ به الطلاب في مقاعدهم (ص٨٢).",
+            "page": "82"
+        },
+        {
+            "id": "eng3pu5-87",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How will the group test the homework chart?",
+            "options": [
+                "they will give it to the teachers only",
+                "they will put it on the school wall",
+                "they will give it to a group of students to use for one week",
+                "they will sell it to parents"
+            ],
+            "answer": 2,
+            "explain": "الاختبار: إعطاء الجدول لمجموعة من الطلاب لاستخدامه لمدة أسبوع (ص٨٢).",
+            "page": "82"
+        },
+        {
+            "id": "eng3pu5-88",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the writing tip, how do you describe improving your idea?",
+            "options": [
+                "Only teachers can improve the idea.",
+                "If students like it, we will ... / If they don't like it, we can change ...",
+                "We will never change our idea.",
+                "The idea will be perfect from the start."
+            ],
+            "answer": 1,
+            "explain": "التلميح يقترح صيغة: If students like it, we will ... وإن لم يعجبهم يمكننا تغيير ... (ص٨٢).",
+            "page": "82"
+        },
+        {
+            "id": "eng3pu5-89",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "The task asks you to write a review of about:",
+            "options": [
+                "110 words",
+                "60 words",
+                "200 words",
+                "350 words"
+            ],
+            "answer": 0,
+            "explain": "المهمة تطلب مراجعة من نحو ١١٠ كلمات تصف مشروع مجموعتك (ص٨٢).",
+            "page": "82"
+        },
+        {
+            "id": "eng3pu5-90",
+            "unit": "Unit 5: Design Thinking",
+            "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What does the model review say the group will do if students like the chart?",
+            "options": [
+                "stop the project",
+                "change the design",
+                "ask parents for notes",
+                "print more charts"
+            ],
+            "answer": 3,
+            "explain": "النموذج يقول: إذا أعجب الطلاب بالجدول سنطبع المزيد منه (ص٨٢).",
+            "page": "82"
+        },
+        {
+            "id": "eng3pu6-61",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 1: The Power of Stories",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which types of problems does the text say stories let us explore?",
+            "options": [
+                "emotional, social or moral problems",
+                "only maths problems",
+                "problems in other countries only",
+                "problems of famous people"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر أن القصص تتيح لنا استكشاف مشكلات متنوعة: عاطفية أو اجتماعية أو أخلاقية (ص٨٦).",
+            "page": "86"
+        },
+        {
+            "id": "eng3pu6-62",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 1: The Power of Stories",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the text, reading stories helps us become:",
+            "options": [
+                "richer and more famous",
+                "quieter and less social",
+                "faster at reading only",
+                "wiser and more aware of the world"
+            ],
+            "answer": 3,
+            "explain": "النص يختم بأن القراءة ليست مجرد متعة بل وسيلة قوية لتصبح أكثر حكمة ووعيًا بالعالم (ص٨٦).",
+            "page": "86"
+        },
+        {
+            "id": "eng3pu6-63",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 1: The Power of Stories",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (critically) means:",
+            "options": [
+                "in an angry way",
+                "only by teachers",
+                "in a careful and thoughtful way, not just accepting things as they are",
+                "very quickly and without thinking"
+            ],
+            "answer": 2,
+            "explain": "الدرس يعرّف critically بأنها التفكير بعناية وتمعن وعدم قبول الأمور كما هي (ص٨٧).",
+            "page": "87"
+        },
+        {
+            "id": "eng3pu6-64",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 1: The Power of Stories",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Stories help us grow:",
+            "options": [
+                "only in exams",
+                "mentally and emotionally",
+                "only physically",
+                "only in reading speed"
+            ],
+            "answer": 1,
+            "explain": "النص يقول إن القصص تساعدنا على النمو ذهنيًا وعاطفيًا (ص٨٦).",
+            "page": "86"
+        },
+        {
+            "id": "eng3pu6-65",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 1: The Power of Stories",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Besides points of view, what do stories introduce us to?",
+            "options": [
+                "different cultures and lifestyles",
+                "new school subjects",
+                "famous football teams",
+                "expensive hobbies"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر أن القصص تقدّم لنا وجهات نظر وثقافات وأنماط حياة مختلفة (ص٨٦).",
+            "page": "86"
+        },
+        {
+            "id": "eng3pu6-66",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Language: Reported Speech",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "In reported speech, the time expression (today) changes to:",
+            "options": [
+                "the day before",
+                "the following day",
+                "then",
+                "that day"
+            ],
+            "answer": 3,
+            "explain": "التلميح يوضح أن today تتحول إلى that day في الكلام المنقول (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3pu6-67",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Language: Reported Speech",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "In reported speech, the word (here) changes to:",
+            "options": [
+                "that",
+                "these",
+                "there",
+                "then"
+            ],
+            "answer": 2,
+            "explain": "التلميح يوضح أن here تتحول إلى there (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3pu6-68",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Language: Reported Speech",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Choose: Sama ______ Rody helped her understand the lessons.",
+            "options": [
+                "asks",
+                "told",
+                "said",
+                "says"
+            ],
+            "answer": 1,
+            "explain": "مع وجود المفعول (Rody) نستخدم told وليس said (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3pu6-69",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Language: Reported Speech",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Find the mistake: (The students said they will go on a journey to Dahab in Sinai.)",
+            "options": [
+                "The students said they would go on a journey to Dahab in Sinai.",
+                "The students said they will going on a journey.",
+                "The students say they would go on a journey.",
+                "The students told they would go on a journey."
+            ],
+            "answer": 0,
+            "explain": "في الكلام المنقول يتحول will إلى would (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3pu6-70",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Language: Reported Speech",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Choose: Abdulrahman said his father would buy a bike for ______.",
+            "options": [
+                "he",
+                "his",
+                "himself",
+                "him"
+            ],
+            "answer": 3,
+            "explain": "الضمير بعد for يكون في حالة المفعول: him (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3pu6-71",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 3: Elements of a Story - The Clever Fox",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Non-fiction means:",
+            "options": [
+                "short tales with talking animals",
+                "funny stories full of humour",
+                "true stories based on real events and characters",
+                "stories with imaginary characters"
+            ],
+            "answer": 2,
+            "explain": "التلميح يعرّف Non-fiction بأنها قصص حقيقية مبنية على أحداث وشخصيات واقعية (ص٩٠).",
+            "page": "90"
+        },
+        {
+            "id": "eng3pu6-72",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 3: Elements of a Story - The Clever Fox",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Adventure stories are:",
+            "options": [
+                "stories that teach a moral",
+                "exciting journeys by brave characters",
+                "traditional stories with lessons",
+                "true stories from the past"
+            ],
+            "answer": 1,
+            "explain": "التلميح يعرّف قصص المغامرة بأنها رحلات مثيرة لأبطال شجعان (ص٩٠).",
+            "page": "90"
+        },
+        {
+            "id": "eng3pu6-73",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 3: Elements of a Story - The Clever Fox",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Historical stories are:",
+            "options": [
+                "based on real events from the past",
+                "made up with imaginary characters",
+                "short tales with talking animals",
+                "funny stories full of humour"
+            ],
+            "answer": 0,
+            "explain": "التلميح يعرّف القصص التاريخية بأنها مبنية على أحداث حقيقية من الماضي (ص٩٠).",
+            "page": "90"
+        },
+        {
+            "id": "eng3pu6-74",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 3: Elements of a Story - The Clever Fox",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where does (The Clever Fox) take place?",
+            "options": [
+                "in a big city",
+                "on a farm near the sea",
+                "in a school garden",
+                "in a far away forest"
+            ],
+            "answer": 3,
+            "explain": "القصة تبدأ بـ Once upon a time in a far away forest، وهذا هو المكان (ص٩٠).",
+            "page": "90"
+        },
+        {
+            "id": "eng3pu6-75",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 3: Elements of a Story - The Clever Fox",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "The characters in a story are:",
+            "options": [
+                "the problem in it",
+                "the lesson it teaches",
+                "the people or animals in it",
+                "the place and time of it"
+            ],
+            "answer": 2,
+            "explain": "التلميح (Tip 2) يعرّف الشخصيات بأنها الناس أو الحيوانات في القصة (ص٩١).",
+            "page": "91"
+        },
+        {
+            "id": "eng3pu6-76",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Story Time: The School Garden Project - Chapter Six",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Zeina tell new students about people?",
+            "options": [
+                "gardens need no help",
+                "everyone has something special to offer",
+                "only leaders can make changes",
+                "marks are the most important thing"
+            ],
+            "answer": 1,
+            "explain": "زينة قالت للطلاب الجدد: كل شخص لديه شيء مميز يقدمه (ص٩٢).",
+            "page": "92"
+        },
+        {
+            "id": "eng3pu6-77",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Story Time: The School Garden Project - Chapter Six",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to Zeina, what do we need to solve any problem?",
+            "options": [
+                "working together with respect and determination",
+                "working alone and quickly",
+                "more money for the school",
+                "a bigger garden"
+            ],
+            "answer": 0,
+            "explain": "زينة تقول: عندما نعمل معًا باحترام وتصميم نستطيع حل أي مشكلة (ص٩٢).",
+            "page": "92"
+        },
+        {
+            "id": "eng3pu6-78",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Story Time: The School Garden Project - Chapter Six",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Besides plants, where else does growth happen according to Zeina?",
+            "options": [
+                "in buildings",
+                "in books",
+                "in the weather",
+                "in people"
+            ],
+            "answer": 3,
+            "explain": "زينة تعلمت أن النمو لا يحدث في النباتات فقط بل في الناس أيضًا (ص٩٢).",
+            "page": "92"
+        },
+        {
+            "id": "eng3pu6-79",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Story Time: The School Garden Project - Chapter Six",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do people show when things go wrong?",
+            "options": [
+                "a wish to leave",
+                "nothing at all",
+                "strength",
+                "fear only"
+            ],
+            "answer": 2,
+            "explain": "النص يقول إن الناس يُظهرون القوة (strength) عندما تسوء الأمور (ص٩٢).",
+            "page": "92"
+        },
+        {
+            "id": "eng3pu6-80",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Story Time: The School Garden Project - Chapter Six",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Zeina say small ideas can do?",
+            "options": [
+                "need a lot of money",
+                "lead to big changes when people believe in them",
+                "stay small forever",
+                "only work in gardens"
+            ],
+            "answer": 1,
+            "explain": "زينة تعلمت أن الأفكار الصغيرة قد تؤدي إلى تغييرات كبيرة عندما يؤمن بها الناس (ص٩٢).",
+            "page": "92"
+        },
+        {
+            "id": "eng3pu6-81",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 5: Let's Talk - The Power of Stories",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which game does the lesson use to practise retelling stories?",
+            "options": [
+                "Pass the Microphone",
+                "The Clever Fox Quiz",
+                "Story Map Race",
+                "Guess the Moral"
+            ],
+            "answer": 0,
+            "explain": "الدرس يعرض لعبة Pass the Microphone (ص٩٥).",
+            "page": "95"
+        },
+        {
+            "id": "eng3pu6-82",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 5: Let's Talk - The Power of Stories",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the game, what example question does the teacher ask?",
+            "options": [
+                "write the moral of the story",
+                "draw the setting of the story",
+                "change the title of the story",
+                "retell the story using two other animals"
+            ],
+            "answer": 3,
+            "explain": "مثال السؤال في اللعبة: أعد سرد القصة باستخدام حيوانين آخرين (ص٩٥).",
+            "page": "95"
+        },
+        {
+            "id": "eng3pu6-83",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 5: Let's Talk - The Power of Stories",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the teacher, what can even fun or fictional stories carry?",
+            "options": [
+                "long lists of facts",
+                "the same ending",
+                "deep messages",
+                "no meaning at all"
+            ],
+            "answer": 2,
+            "explain": "الأم تقول إن القصص الممتعة أو الخيالية قد تحمل رسائل عميقة (ص٩٤).",
+            "page": "94"
+        },
+        {
+            "id": "eng3pu6-84",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 5: Let's Talk - The Power of Stories",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why does Sarah's teacher say stories are powerful?",
+            "options": [
+                "because they cost nothing",
+                "because they stay with us and help us grow",
+                "because they are short and easy",
+                "because they are all true"
+            ],
+            "answer": 1,
+            "explain": "المعلمة تشرح أن القصص قوية لأنها تبقى معنا وتساعدنا على النمو (ص٩٤).",
+            "page": "94"
+        },
+        {
+            "id": "eng3pu6-85",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 5: Let's Talk - The Power of Stories",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How does the Pass the Microphone game work?",
+            "options": [
+                "each student answers in turn and passes the turn to another student",
+                "each student writes the answer in a notebook",
+                "the teacher answers all the questions",
+                "students answer in pairs only"
+            ],
+            "answer": 0,
+            "explain": "اللعبة: كل طالب يأخذ دوره في الإجابة ثم يمرر الدور لطالب آخر (ص٩٥).",
+            "page": "95"
+        },
+        {
+            "id": "eng3pu6-86",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 6: My Own Story - Writing a Narrative",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In (The Dog and his Shadow), where was the dog walking?",
+            "options": [
+                "through a dark forest",
+                "along a busy street",
+                "inside a school garden",
+                "across a wooden bridge over a stream"
+            ],
+            "answer": 3,
+            "explain": "الكلب كان يسير على جسر خشبي فوق جدول ماء (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3pu6-87",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 6: My Own Story - Writing a Narrative",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why did the dog want the other bone in the water?",
+            "options": [
+                "his own bone was too heavy",
+                "he wanted to share it",
+                "the bone seemed bigger, and he was greedy",
+                "the other dog offered it to him"
+            ],
+            "answer": 2,
+            "explain": "النص يقول إن الخبز (العظمة) بدا أكبر، وكان الكلب جشعًا (greedy) (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3pu6-88",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 6: My Own Story - Writing a Narrative",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What made the dog's own bone fall into the stream?",
+            "options": [
+                "the other dog took it",
+                "he barked to frighten the other dog",
+                "he jumped into the water",
+                "he dropped it on the bridge"
+            ],
+            "answer": 1,
+            "explain": "الكلب نبح (barked) ليخيف الكلب الآخر فسقطت عظمته في الجدول (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3pu6-89",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 6: My Own Story - Writing a Narrative",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did the dog discover at the end of the story?",
+            "options": [
+                "it was himself, not another dog",
+                "the stream was very deep",
+                "the other dog was friendly",
+                "the bone was made of stone"
+            ],
+            "answer": 0,
+            "explain": "في النهاية اكتشف أن ما رآه كان نفسه وليس كلبًا آخر (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3pu6-90",
+            "unit": "Unit 6: Why Do We Like Stories?",
+            "lesson": "Lesson 6: My Own Story - Writing a Narrative",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the writing tip, what should you add to your story besides a clear ending?",
+            "options": [
+                "a list of characters' ages",
+                "long difficult words",
+                "a photo of the place",
+                "a lesson or message"
+            ],
+            "answer": 3,
+            "explain": "التلميح يقول: أضف درسًا أو رسالة، فالقصص الجيدة غالبًا تعلّم شيئًا (ص٩٦).",
+            "page": "96"
         }
     ]
 };
