@@ -17608,6 +17608,230 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "« Cela ressemble à une salle de gym pour langues vivantes. Il est 20 heures. » (ص٧٣)"
+        },
+        {
+            "id": "fr2su1-1017",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "Que signifie « prévenir » selon le vocabulaire de la leçon ?",
+            "options": [
+                "informer, annoncer sur un ton de menace",
+                "empêcher quelqu'un de faire quelque chose",
+                "prévoir une dépense",
+                "prévenir un danger en appelant les secours"
+            ],
+            "answer": 0,
+            "explain": "القاموس: « Prévenir : informer, annoncer sur un ton de menace ». (ص٩)"
+        },
+        {
+            "id": "fr2su1-1018",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que fait la femme de M. Dubois depuis qu'elle a cessé de travailler ?",
+            "options": [
+                "elle cherche un travail dans une entreprise",
+                "elle fait des études de musique",
+                "elle travaille comme caissière",
+                "elle est détendue, elle voit ses amis, elle fait de la musique et se consacre à sa famille"
+            ],
+            "answer": 3,
+            "explain": "يقول: « depuis que ma femme a cessé de travailler, ça va beaucoup mieux. Elle est détendue, épanouie, elle voit ses amis, elle fait de la musique. Et puis, elle se consacre à sa famille. » (ص٨)"
+        },
+        {
+            "id": "fr2su1-1019",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Comment M. Petit juge-t-il la situation de l'emploi en ce moment ?",
+            "options": [
+                "les salaires ont beaucoup augmenté",
+                "il ne dit rien sur ce sujet",
+                "ce n'est pas facile dans les entreprises",
+                "les entreprises cherchent beaucoup de personnel"
+            ],
+            "answer": 2,
+            "explain": "يقول: « Vous savez, en ce moment, dans les entreprises, ce n'est pas facile. » (ص٨)"
+        },
+        {
+            "id": "fr2su1-1020",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "Que signifie « faire le ménage » ?",
+            "options": [
+                "ranger seulement sa chambre",
+                "faire le travail de la maison",
+                "faire les courses de la semaine",
+                "payer les clients d'un magasin"
+            ],
+            "answer": 1,
+            "explain": "القاموس: « Faire le ménage : faire le travail de la maison ». (ص٩)"
+        },
+        {
+            "id": "fr2su1-1021",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Complétez : « On ne peut pas dire que ce ___ bien ! » (être, au subjonctif)",
+            "options": [
+                "soit",
+                "est",
+                "sera",
+                "serait"
+            ],
+            "answer": 0,
+            "explain": "بعد « on ne peut pas dire que » يلزم الـ subjonctif في هذا التعبير: « On ne peut pas dire que ce soit bien ! ». (ص١٠)"
+        },
+        {
+            "id": "fr2su1-1022",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            "topic": "القواعد",
+            "level": "سهل",
+            "text": "Complétez : « Franchement, je ne suis pas ___ avec ce que tu fais. »",
+            "options": [
+                "content",
+                "sûr",
+                "capable",
+                "d'accord"
+            ],
+            "answer": 3,
+            "explain": "التعبير عن الاستنكار: « Franchement, je ne suis pas d'accord avec ce que tu fais. » (ص١٠)"
+        },
+        {
+            "id": "fr2su1-1023",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « ___ , tu ne devrais pas faire le ménage comme ça ! »",
+            "options": [
+                "Afin que",
+                "Bien que",
+                "Quand même",
+                "Parce que"
+            ],
+            "answer": 2,
+            "explain": "« Quand même » و« Tout de même » تفتتحان عبارة استنكار مع نصيحة: « Quand même, tu ne devrais pas faire le ménage comme ça ! ». (ص١٠)"
+        },
+        {
+            "id": "fr2su2-1013",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            "topic": "الضمائر",
+            "level": "صعب",
+            "text": "Quel est l'ordre des pronoms quand le complément indirect est à la première ou à la deuxième personne ?",
+            "options": [
+                "l'ordre ne change jamais",
+                "le pronom indirect passe avant le pronom direct",
+                "le pronom direct passe avant le pronom indirect",
+                "les deux pronoms se placent après le verbe"
+            ],
+            "answer": 1,
+            "explain": "في الغائب: « je le lui ai donné »، أما مع المتكلم أو المخاطب فينقلب الترتيب: « il me l'a donné ». (ص٨٢)"
+        },
+        {
+            "id": "fr2su2-1014",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Complétez : « Il m'a donné le billet. — Il ___ a donné. »",
+            "options": [
+                "me l'",
+                "le m'",
+                "lui l'",
+                "le lui"
+            ],
+            "answer": 0,
+            "explain": "المفعول غير المباشر للشخص الأول « me » يتقدم المفعول المباشر « l' »: « Il me l'a donné ». (ص٨٢)"
+        },
+        {
+            "id": "fr2su2-1015",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Où se placent les deux pronoms compléments par rapport au verbe conjugué ?",
+            "options": [
+                "après le verbe",
+                "de part et d'autre du verbe",
+                "en fin de phrase",
+                "avant le verbe"
+            ],
+            "answer": 3,
+            "explain": "الضميران يتقدمان الفعل: « je le lui ai donné »، وفي النفي يُحيط « ne … pas » بهما مع الفعل المساعد. (ص٨٢)"
+        },
+        {
+            "id": "fr2su2-1016",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            "topic": "الضمائر",
+            "level": "صعب",
+            "text": "Réécrivez avec des pronoms : « La vendeuse a expliqué la promotion aux clients. »",
+            "options": [
+                "Elle la leur a expliqué.",
+                "Elle leur l'a expliquée.",
+                "Elle la leur a expliquée.",
+                "Elle leur la a expliquée."
+            ],
+            "answer": 2,
+            "explain": "المفعول المباشر « la » (la promotion) يتقدم غير المباشر « leur » (aux clients)، واسم المفعول يطابق « la » ← « expliquée ». (ص٨٢)"
+        },
+        {
+            "id": "fr2su2-1017",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Mettez à la forme négative : « Il me l'a donné. »",
+            "options": [
+                "Il n'a pas me le donné.",
+                "Il ne me l'a pas donné.",
+                "Il ne m'a pas le donné.",
+                "Il me l'a ne pas donné."
+            ],
+            "answer": 1,
+            "explain": "في النفي يُحيط « ne … pas » بالضميرين والفعل المساعد معًا: « Il ne me l'a pas donné ». (ص٨٢)"
+        },
+        {
+            "id": "fr2su3-1024",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Je ___ votre opinion. »",
+            "options": [
+                "partage",
+                "participe",
+                "prends",
+                "donne"
+            ],
+            "answer": 0,
+            "explain": "من عبارات التأييد في الصفحة: « Je partage votre opinion. » (ص٣٤)"
+        },
+        {
+            "id": "fr2su3-1025",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
+            "topic": "القواعد",
+            "level": "سهل",
+            "text": "Complétez : « Je vous ___ raison. »",
+            "options": [
+                "dis",
+                "fais",
+                "prends",
+                "donne"
+            ],
+            "answer": 3,
+            "explain": "من عبارات التأييد: « Je vous donne raison. » (ص٣٤)"
         }
     ]
 };
