@@ -5736,6 +5736,758 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "من تدريب المفردات: got stuck in a traffic jam، يعني اتزنقنا في الزحمة. (ص٤٦)"
+        },
+        {
+            "id": "eng2p-812",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "On the day of the fair, when Amal presented her robot, the robot ...",
+            "options": [
+                "spoke",
+                "sang a song",
+                "made a noise",
+                "fell over"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة القصة: الروبوت اتكلم وقال Be yourself. Never give up! (ص٤٨)"
+        },
+        {
+            "id": "eng2p-813",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "The children who once laughed at Amal now ... her hard work and creativity.",
+            "options": [
+                "criticized",
+                "admired",
+                "ignored",
+                "questioned"
+            ],
+            "answer": 1,
+            "explain": "الأطفال اللي كانوا بيضحكوا عليها بقوا admired مجهودها وإبداعها. (ص٤٨)"
+        },
+        {
+            "id": "eng2p-814",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "According to the teacher, Amal showed both determination and ...",
+            "options": [
+                "sadness",
+                "honesty",
+                "a bad attitude",
+                "great humor"
+            ],
+            "answer": 2,
+            "explain": "المدرسة قالت لأمل إنها أظهرت determination و honesty. (ص٤٨)"
+        },
+        {
+            "id": "eng2p-815",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Amal felt proud because she had expressed herself honestly, used digital tools responsibly and showed ... to others.",
+            "options": [
+                "anger",
+                "empathy",
+                "indifference",
+                "fear"
+            ],
+            "answer": 3,
+            "explain": "أمل حسّت بالفخر لأنها عبّرت عن نفسها بصدق واستخدمت الأدوات الرقمية بمسؤولية وأظهرت empathy للناس. (ص٤٨)"
+        },
+        {
+            "id": "eng2p-816",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "At the fair, the robot's words to the audience were ...",
+            "options": [
+                "\"Be yourself. Never give up!\"",
+                "\"Buy my robot now!\"",
+                "\"I am the best robot.\"",
+                "\"Goodbye, everyone!\""
+            ],
+            "answer": 0,
+            "explain": "الروبوت قال: Be yourself. Never give up! (ص٤٧)"
+        },
+        {
+            "id": "eng2p-817",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Amal's pride at the end of the fair came from ...",
+            "options": [
+                "the new robot her teacher bought",
+                "expressing herself honestly and using digital tools responsibly, not winning a prize",
+                "winning the first prize at the fair",
+                "the children who laughed at her"
+            ],
+            "answer": 1,
+            "explain": "القصة بتقول إنها ما افتخرتش بجائزة، لكن لأنها عبّرت عن نفسها بصدق واستخدمت أدواتها الرقمية بمسؤولية. (ص٤٧)"
+        },
+        {
+            "id": "eng2p-818",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "The teacher said Amal worked hard without giving up and stayed true to ...",
+            "options": [
+                "the other children",
+                "who she is",
+                "her teacher",
+                "her prize"
+            ],
+            "answer": 2,
+            "explain": "المدرسة قالت إن أمل اشتغلت بجد من غير ما تستسلم وفضلت أمينة على نفسها. (ص٤٧)"
+        },
+        {
+            "id": "eng2p-819",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "From that day on, Amal ... others to follow their dreams.",
+            "options": [
+                "ordered",
+                "inspired",
+                "asked",
+                "forced"
+            ],
+            "answer": 3,
+            "explain": "من يومها أمل ألهمت غيرها إنهم يتبعوا أحلامهم ويعبّروا عن نفسهم ويساعدوا بعض. (ص٤٧)"
+        },
+        {
+            "id": "eng2p-820",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, which word means \"coming up with new and original ideas\"?",
+            "options": [
+                "creativity",
+                "determination",
+                "honesty",
+                "display"
+            ],
+            "answer": 0,
+            "explain": "من تدريب المفردات: creativity = إنك تجيب أفكار جديدة وأصلية. (ص٤٨)"
+        },
+        {
+            "id": "eng2p-821",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Which word means \"to be a role model for others in doing good things\"?",
+            "options": [
+                "express",
+                "inspire",
+                "display",
+                "admire"
+            ],
+            "answer": 1,
+            "explain": "من تدريب المفردات: inspire = تكون قدوة للناس في عمل الخير. (ص٤٨)"
+        },
+        {
+            "id": "eng2p-822",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "What did Hany do at school that made him happy?",
+            "options": [
+                "He got a new phone",
+                "He gave a short speech to his class about facing problems",
+                "He won a football match",
+                "He travelled with his family"
+            ],
+            "answer": 2,
+            "explain": "هاني قال إنه قدّم كلمة قصيرة لفصله عن مواجهة المشاكل وإنه مبسوط إنه عملها. (ص٤٩)"
+        },
+        {
+            "id": "eng2p-823",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "How did Hany feel at the beginning of his speech?",
+            "options": [
+                "Very bored",
+                "Very nervous",
+                "Very angry",
+                "Very sleepy"
+            ],
+            "answer": 3,
+            "explain": "هاني قال إنه كان متوتر جدًا في الأول. (ص٤٩)"
+        },
+        {
+            "id": "eng2p-824",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "Hany's discouragement during the speech was caused by ...",
+            "options": [
+                "Because he made a mistake while he was speaking",
+                "Because nobody listened to him",
+                "Because the class laughed at him",
+                "Because he forgot his name"
+            ],
+            "answer": 0,
+            "explain": "هاني حسّ إنه اتحطم لأنه غلط وهو بيتكلم. (ص٤٩)"
+        },
+        {
+            "id": "eng2p-825",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "How did Hany keep going during his speech?",
+            "options": [
+                "He read from a paper",
+                "He told himself to stay calm and was sure he could do it",
+                "He left the classroom",
+                "He asked Samy to finish the speech"
+            ],
+            "answer": 1,
+            "explain": "هاني قال لنفسه يفضل هادي وكان متأكد إنه يقدر يعملها. (ص٤٩)"
+        },
+        {
+            "id": "eng2p-826",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "Hany was asked a question he could not answer with certainty. How did he deal with it?",
+            "options": [
+                "He changed the subject",
+                "He said honestly that he was not sure and would do more research",
+                "He guessed an answer",
+                "He said he did not hear the question"
+            ],
+            "answer": 2,
+            "explain": "هاني قال بصراحة إنه مش متأكد من الإجابة وإنه هيعمل بحث أكتر. (ص٤٩)"
+        },
+        {
+            "id": "eng2p-827",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "What did Samy think about Hany's answer to the difficult question?",
+            "options": [
+                "That it was a silly answer",
+                "That it was very brave and took a lot of courage",
+                "That he should have guessed",
+                "That the teacher would be angry"
+            ],
+            "answer": 3,
+            "explain": "سامي قال إن ده شجاع جدًا وإنه محتاج courage عشان تقول كده. (ص٤٩)"
+        },
+        {
+            "id": "eng2p-828",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "Complete Hany's words: \"Sometimes, an obstacle can surprise you, but with honesty and determination, you can ...\"",
+            "options": [
+                "get through it",
+                "give it up",
+                "forget about it",
+                "hide from it"
+            ],
+            "answer": 0,
+            "explain": "هاني ختم: بالصدق والإصرار تقدر تعدّي المشكلة (get through it). (ص٤٩)"
+        },
+        {
+            "id": "eng2p-829",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "Samy agrees with Hany that facing challenges helps us ...",
+            "options": [
+                "travel",
+                "grow",
+                "rest",
+                "sleep"
+            ],
+            "answer": 1,
+            "explain": "سامي وافق: مواجهة التحديات بتساعدنا نكبر ونتطور. (ص٤٩)"
+        },
+        {
+            "id": "eng2p-830",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "According to the Conversation Tip, connectors like because, so and although are used to ...",
+            "options": [
+                "ask questions",
+                "explain ideas clearly",
+                "make sentences longer",
+                "change the subject"
+            ],
+            "answer": 2,
+            "explain": "نصيحة المحادثة: استخدم because و so و although عشان توضّح أفكارك بوضوح. (ص٤٩)"
+        },
+        {
+            "id": "eng2p-831",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "In the Conversation Tip example, the connector that gives a reason is ...",
+            "options": [
+                "although",
+                "because",
+                "so",
+                "then"
+            ],
+            "answer": 3,
+            "explain": "المثال: I felt discouraged because I made a mistake، وكلمة because بتوضح السبب. (ص٤٩)"
+        },
+        {
+            "id": "eng2p-832",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "When Things Get Hard",
+            "level": "متوسط",
+            "text": "Why did Samy say that Hany looked really happy that day?",
+            "options": [
+                "Because Hany was glad he had faced the challenge of giving a speech",
+                "Because Hany had a new book",
+                "Because Hany did not go to school",
+                "Because Hany won a competition"
+            ],
+            "answer": 0,
+            "explain": "سامي لاحظ إن هاني مبسوط، وهاني فسّر ده إنه كان مبسوط إنه قدّم الكلمة رغم إنها كانت تحدي كبير. (ص٤٩)"
+        },
+        {
+            "id": "eng2p-833",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "In the Role-Play, Student A's big challenge happened ...",
+            "options": [
+                "at a football match",
+                "during the end of year school party",
+                "during a maths exam",
+                "in the school library"
+            ],
+            "answer": 1,
+            "explain": "الطالب A بيقول إنه واجه تحدي كبير الأسبوع اللي فات في حفلة آخر السنة. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-834",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "What did Student A forget during the school party?",
+            "options": [
+                "His books",
+                "What to say",
+                "His friend's name",
+                "The way to school"
+            ],
+            "answer": 2,
+            "explain": "الطالب A قال بصراحة إنه نسي يقول إيه. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-835",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Even though he forgot what to say, Student A was determined to ...",
+            "options": [
+                "leave the party",
+                "keep going",
+                "ask for a new part",
+                "stop speaking for ever"
+            ],
+            "answer": 3,
+            "explain": "الطالب A كان مصمم يكمّل رغم إنه نسي. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-836",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Student B says it takes courage to ...",
+            "options": [
+                "stay calm like that",
+                "forget your part",
+                "leave the party",
+                "speak very fast"
+            ],
+            "answer": 0,
+            "explain": "الطالب B قال إنه محتاج شجاعة إنك تفضل هادي بالشكل ده. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-837",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Student A says: \"I didn't expect that to happen because ...\"",
+            "options": [
+                "his teacher was absent",
+                "he knew his part very well",
+                "he never practised",
+                "the party was cancelled"
+            ],
+            "answer": 1,
+            "explain": "الطالب A قال إنه ما كانش متوقع ده يحصل لأنه كان عارف دوره كويس جدًا. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-838",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "With determination, Student A was able to finish his part even though ...",
+            "options": [
+                "nobody was listening",
+                "there were many obstacles",
+                "the party ended early",
+                "he lost his notes"
+            ],
+            "answer": 2,
+            "explain": "بالإصرار قدر يخلص دوره رغم إن فيه عقبات كتير. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-839",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "According to the Real Talk Tip, which phrases make a personal story feel real?",
+            "options": [
+                "\"In my opinion ...\" and \"Furthermore ...\"",
+                "\"To be honest ...\" and \"I didn't expect that, but ...\"",
+                "\"First ...\" and \"Finally ...\"",
+                "\"However ...\" and \"Therefore ...\""
+            ],
+            "answer": 3,
+            "explain": "نصيحة Real Talk بتقول استخدم تعبيرات زي To be honest و I didn't expect that, but عشان قصتك تبان حقيقية. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-840",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "In the Target Vocabulary dialogue, Fatma begins with: \"... , Dad. I have to stand in front of the whole class tomorrow.\"",
+            "options": [
+                "To be honest",
+                "Really",
+                "I agree",
+                "I don't expect that"
+            ],
+            "answer": 0,
+            "explain": "فاتن بدأت بـ To be honest، يعني بصراحة يا بابا. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-841",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Mr. Shaker answers Fatma's worry with: \"...? Just take a deep breath and try to relax.\"",
+            "options": [
+                "I don't expect that",
+                "Really",
+                "To be honest",
+                "I agree"
+            ],
+            "answer": 1,
+            "explain": "الأب رد بـ Really? يعني بجد؟ وبعدها نصحها تاخد نفس عميق وتهدى. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-842",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "When Fatma asks what happens if she makes a mistake, Mr. Shaker says: \"... . But anyway, the important thing is not to be scared.\"",
+            "options": [
+                "Really",
+                "I don't expect that",
+                "To be honest",
+                "I agree"
+            ],
+            "answer": 2,
+            "explain": "الأب قال I don't expect that، وبعدها أكد إن المهم إنها ما تخافش. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-843",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Fatma ends the dialogue with: \"... , that's not easy. But I'm proud of how you're handling everything.\"",
+            "options": [
+                "Really",
+                "I agree",
+                "To be honest",
+                "I don't expect that"
+            ],
+            "answer": 3,
+            "explain": "فاتن وافقت بكلمة I agree إن الموضوع مش سهل. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-844",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Why is Fatma upset at the beginning of the dialogue?",
+            "options": [
+                "She has to stand in front of the whole class tomorrow and she is nervous",
+                "She lost her science project",
+                "She had a fight with her friend",
+                "She forgot her homework"
+            ],
+            "answer": 0,
+            "explain": "فاتن قالت إنها مضطرة تقف قدام الفصل كله بكرة وإنها متوترة جدًا. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-845",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Mr. Shaker advises Fatma to ...",
+            "options": [
+                "ask a friend to present instead",
+                "take a deep breath, relax and not be scared",
+                "cancel her presentation",
+                "study all night"
+            ],
+            "answer": 1,
+            "explain": "نصيحة الأب: تاخد نفس عميق وتحاول تهدى، والمهم إنها ما تخافش. (ص٥٠)"
+        },
+        {
+            "id": "eng2p-846",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "In the model paragraph, the topic sentence is ...",
+            "options": [
+                "\"Facing challenges helps us grow stronger and more confident.\"",
+                "\"When we deal with problems, we learn new skills.\"",
+                "\"In the end, facing challenges makes us better prepared for the future.\"",
+                "\"Each challenge also teaches us something useful about ourselves.\""
+            ],
+            "answer": 0,
+            "explain": "الجملة الأولى هي الـtopic sentence لأنها بتقول للقارئ الموضوع العام للفقرة. (ص٥١)"
+        },
+        {
+            "id": "eng2p-847",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "Which sentence is the concluding sentence of the model paragraph?",
+            "options": [
+                "\"Even when it feels hard, not giving up makes us braver.\"",
+                "\"In the end, facing challenges makes us better prepared for the future.\"",
+                "\"Facing challenges helps us grow stronger and more confident.\"",
+                "\"When we deal with problems, we learn new skills.\""
+            ],
+            "answer": 1,
+            "explain": "الجملة الأخيرة بتلخص الفكرة، فهي الـconcluding sentence. (ص٥١)"
+        },
+        {
+            "id": "eng2p-848",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "According to the writing tip, how many supporting sentences should a paragraph have?",
+            "options": [
+                "At least ten",
+                "Two to four",
+                "Exactly one",
+                "None"
+            ],
+            "answer": 2,
+            "explain": "نصيحة الكتابة بتقول ضيف ٢ إلى ٤ جمل داعمة بمعلومات وتفاصيل وأمثلة. (ص٥١)"
+        },
+        {
+            "id": "eng2p-849",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "What is the job of the topic sentence?",
+            "options": [
+                "To give examples only",
+                "To tell the reader what the paragraph is about",
+                "To end the paragraph",
+                "To correct the spelling"
+            ],
+            "answer": 3,
+            "explain": "الـtopic sentence جملة واضحة بتقول للقارئ الفقرة عن إيه. (ص٥١)"
+        },
+        {
+            "id": "eng2p-850",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "A concluding sentence is used to ...",
+            "options": [
+                "To summarize the idea or share the writer's opinion or feeling",
+                "To introduce a new topic",
+                "To list the vocabulary words",
+                "To ask the reader a question"
+            ],
+            "answer": 0,
+            "explain": "الـconcluding sentence بتلخص الفكرة أو بتعبّر عن رأي الكاتب أو إحساسه. (ص٥١)"
+        },
+        {
+            "id": "eng2p-851",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "Which linking words does the writing tip suggest for supporting sentences?",
+            "options": [
+                "and, but and or",
+                "because, for example, then and also",
+                "however, therefore and moreover",
+                "firstly and lastly only"
+            ],
+            "answer": 1,
+            "explain": "نصيحة الكتابة بتقترح روابط زي because و for example و then و also. (ص٥١)"
+        },
+        {
+            "id": "eng2p-852",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "Your writing task is to write a paragraph of 90-100 words about ...",
+            "options": [
+                "\"A trip to Alexandria\"",
+                "\"A challenge you faced and overcame\"",
+                "\"My favourite hobby\"",
+                "\"My school day\""
+            ],
+            "answer": 2,
+            "explain": "الـYour Task بيطلب فقرة من ٩٠ لـ١٠٠ كلمة عن تحدي واجهته وتغلبت عليه. (ص٥١)"
+        },
+        {
+            "id": "eng2p-853",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "How many words from the Target Vocabulary should you try to include?",
+            "options": [
+                "At least 60",
+                "At least 6",
+                "Only 2",
+                "None"
+            ],
+            "answer": 3,
+            "explain": "تعليمات صندوق المفردات: حاول تستخدم ٦ كلمات على الأقل من كلمات الوحدة. (ص٥١)"
+        },
+        {
+            "id": "eng2p-854",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "The sentence \"Samir bought a bicycle yesterday\" is an example of ...",
+            "options": [
+                "the past simple",
+                "the past continuous",
+                "the present perfect",
+                "the future"
+            ],
+            "answer": 0,
+            "explain": "من صندوق Target Language: Samir bought a bicycle yesterday، وده past simple. (ص٥١)"
+        },
+        {
+            "id": "eng2p-855",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "The sentence \"Basma was watching TV at 6 yesterday\" is an example of ...",
+            "options": [
+                "the imperative",
+                "the past continuous",
+                "the past simple",
+                "the present simple"
+            ],
+            "answer": 1,
+            "explain": "Basma was watching TV at 6 yesterday بتوصف حدث كان مستمر في وقت معين في الماضي، يعني past continuous. (ص٥١)"
+        },
+        {
+            "id": "eng2p-856",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "In \"While they were playing online games, the lights went out\", the past continuous verb is ...",
+            "options": [
+                "playing online",
+                "were playing",
+                "went out",
+                "the lights"
+            ],
+            "answer": 2,
+            "explain": "الحدث المستمر هو were playing، أما went out فهو الحدث اللي قطعه في الماضي البسيط. (ص٥١)"
+        },
+        {
+            "id": "eng2p-857",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "One of the Extra Tips for writing a paragraph is to stick to ...",
+            "options": [
+                "as many ideas as possible",
+                "one main idea in each paragraph",
+                "long, complicated sentences",
+                "the same word in every sentence"
+            ],
+            "answer": 3,
+            "explain": "من النصائح الإضافية: التزم بفكرة رئيسية واحدة في كل فقرة. (ص٥١)"
+        },
+        {
+            "id": "eng2p-858",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "The Power of Facing Challenges",
+            "level": "متوسط",
+            "text": "The Extra Tips advise you to ... at the end.",
+            "options": [
+                "reread your paragraph to make sure it makes sense",
+                "add more pages",
+                "change the topic",
+                "translate it into Arabic"
+            ],
+            "answer": 0,
+            "explain": "من النصائح الإضافية: اقرأ اللي كتبته تاني عشان تتأكد إنه مفهوم. (ص٥١)"
         }
     ]
 };
