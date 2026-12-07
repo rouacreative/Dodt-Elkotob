@@ -7482,6 +7482,686 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "الملاحظة في مهمة Role-Play: استخدام الأزمنة المضارعة للمعلومات الخلفية عن حالة المريض (ص١٧).",
             "page": "17"
+        },
+        {
+            "id": "eng3sr1-1",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Choose the synonym of the underlined word: (She found the work rewarding because she could see the positive impact she was making.)",
+            "options": [
+                "fulfilling",
+                "hateful",
+                "wasteful",
+                "unpleasant"
+            ],
+            "answer": 0,
+            "explain": "rewarding تعني مُرضية ومُشبعة، ومرادفها fulfilling، أما hateful وwasteful وunpleasant فمعانيها سلبية (ص٤٧).",
+            "page": "47"
+        },
+        {
+            "id": "eng3sr1-2",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Choose the synonym of the underlined word: (Engineers are working to improve the efficiency of solar panels.)",
+            "options": [
+                "toughness",
+                "electricity",
+                "ease",
+                "effectiveness"
+            ],
+            "answer": 3,
+            "explain": "efficiency تعني الكفاءة والفاعلية، ومرادفها effectiveness (ص٤٧).",
+            "page": "47"
+        },
+        {
+            "id": "eng3sr1-3",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Choose the synonym of the underlined word: (The museum featured a sophisticated security system.)",
+            "options": [
+                "humble",
+                "tolerant",
+                "advanced",
+                "simple"
+            ],
+            "answer": 2,
+            "explain": "sophisticated تعني متقدمًا ومعقدًا تقنيًّا، ومرادفها advanced (ص٤٧).",
+            "page": "47"
+        },
+        {
+            "id": "eng3sr1-4",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Choose the synonym of the underlined word: (Planting trees can help mitigate the effects of air pollution.)",
+            "options": [
+                "endanger",
+                "lessen",
+                "increase",
+                "finish"
+            ],
+            "answer": 1,
+            "explain": "mitigate تعني التخفيف من حدة الشيء، ومرادفها lessen (ص٤٧).",
+            "page": "47"
+        },
+        {
+            "id": "eng3sr1-5",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word (automated) in (She preferred handmade tools over an automated system) is the antonym of:",
+            "options": [
+                "manual",
+                "mechanical",
+                "robotic",
+                "digital"
+            ],
+            "answer": 0,
+            "explain": "automated تعني آليًّا، ومضادها manual أي يدوي، وهو ما يدل عليه handmade في الجملة (ص٤٧).",
+            "page": "47"
+        },
+        {
+            "id": "eng3sr1-6",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (The school year always ...... with an opening ceremony.)",
+            "options": [
+                "kicks at",
+                "collapses",
+                "clutches",
+                "kicks off"
+            ],
+            "answer": 3,
+            "explain": "kick off تعني يبدأ، وهي التعبير الصحيح لبداية العام الدراسي (ص٤٧).",
+            "page": "47"
+        },
+        {
+            "id": "eng3sr1-7",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Nurses usually work in an 8-hour ...... .)",
+            "options": [
+                "scope",
+                "household",
+                "shift",
+                "buzz"
+            ],
+            "answer": 2,
+            "explain": "shift هي الوردية أو فترة العمل، وهي ٨ ساعات للممرضين (ص٤٧).",
+            "page": "47"
+        },
+        {
+            "id": "eng3sr1-8",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (The atmosphere in the office had a positive ...... after the big announcement.)",
+            "options": [
+                "chaos",
+                "buzz",
+                "equity",
+                "urgency"
+            ],
+            "answer": 1,
+            "explain": "buzz تعني ضجيج النشاط والحيوية، وهو الأثر الإيجابي للإعلان الكبير (ص٤٧).",
+            "page": "47"
+        },
+        {
+            "id": "eng3sr1-9",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Paramedics are trained to ...... first aid quickly.)",
+            "options": [
+                "administer",
+                "moan",
+                "collapse",
+                "migrate"
+            ],
+            "answer": 0,
+            "explain": "administer تعني تقديم العلاج أو الإسعاف، وهو ما يتدرب عليه المسعفون (ص٤٧).",
+            "page": "47"
+        },
+        {
+            "id": "eng3sr1-10",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Pay close ...... to the teacher's instructions.)",
+            "options": [
+                "migration",
+                "lever",
+                "urgency",
+                "attention"
+            ],
+            "answer": 3,
+            "explain": "التعبير الصحيح pay close attention to أي أنتبه جيدًا للتعليمات (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3sr1-11",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (The fire caused complete ...... in the market.)",
+            "options": [
+                "equity",
+                "migration",
+                "chaos",
+                "scope"
+            ],
+            "answer": 2,
+            "explain": "chaos تعني الفوضى التامة، وهو ما يسببه الحريق في السوق (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3sr1-12",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (If someone stops breathing, you might need to perform ...... .)",
+            "options": [
+                "urgency",
+                "CPR",
+                "chores",
+                "equity"
+            ],
+            "answer": 1,
+            "explain": "CPR هو الإنعاش القلبي الرئوي الذي يُجرى لمن توقف تنفسه (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3sr1-13",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (She lost ...... during the surgery but regained it later.)",
+            "options": [
+                "consciousness",
+                "phenomenon",
+                "infrastructure",
+                "automation"
+            ],
+            "answer": 0,
+            "explain": "consciousness هي الوعي، وقد فقدته أثناء الجراحة ثم استعادته (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3sr1-14",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Roads and bridges are part of a country's ...... .)",
+            "options": [
+                "chaos",
+                "consciousness",
+                "equity",
+                "infrastructure"
+            ],
+            "answer": 3,
+            "explain": "infrastructure هي البنية الأساسية من طرق وكباري ومرافق (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3sr1-15",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Choose the correct answer: (He said he ...... call me the next day.)",
+            "options": [
+                "can",
+                "may",
+                "would",
+                "will"
+            ],
+            "answer": 2,
+            "explain": "في الكلام غير المباشر تتحول will إلى would بعد said (ص٤٨).",
+            "page": "48"
+        },
+        {
+            "id": "eng3sr1-16",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Language",
+            "level": "صعب",
+            "text": "Rewrite: (\"I am studying English now,\" she said.)",
+            "options": [
+                "She said that she studied English then",
+                "She said that she was studying English then",
+                "She said that she is studying English now",
+                "She said that she was studying English now"
+            ],
+            "answer": 1,
+            "explain": "المضارع المستمر يتحول إلى الماضي المستمر، وnow إلى then في الكلام غير المباشر (ص٤٩).",
+            "page": "49"
+        },
+        {
+            "id": "eng3sr1-17",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Rewrite: (\"We live in Cairo,\" they told me.)",
+            "options": [
+                "They told me that they lived in Cairo",
+                "They told me that we live in Cairo",
+                "They told me that they live in Cairo",
+                "They told me if they lived in Cairo"
+            ],
+            "answer": 0,
+            "explain": "الضمير we يتحول إلى they، والمضارع البسيط إلى الماضي البسيط: lived (ص٤٩).",
+            "page": "49"
+        },
+        {
+            "id": "eng3sr1-18",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Which sentence correctly reports a prohibition (a negative command)?",
+            "options": [
+                "He said to not to be late.",
+                "He said to not be late.",
+                "He told to not be late.",
+                "He told me not to be late."
+            ],
+            "answer": 3,
+            "explain": "الصيغة الصحيحة لنقل النهي: told + مفعول + not to + مصدر، أي He told me not to be late (ص٤٩).",
+            "page": "49"
+        },
+        {
+            "id": "eng3sr1-19",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Which sentence uses the modal (might) correctly?",
+            "options": [
+                "She might knows the answer.",
+                "She might to know the answer.",
+                "She might know the answer.",
+                "She might be know the answer."
+            ],
+            "answer": 2,
+            "explain": "بعد might يأتي المصدر المجرد بلا to وبلا إضافة s: might know (ص٤٩).",
+            "page": "49"
+        },
+        {
+            "id": "eng3sr1-20",
+            "unit": "Review 1",
+            "lesson": "Review 1: Units 1-3",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to the reading passage, in the writer's point of view, true friends have become:",
+            "options": [
+                "common",
+                "rare",
+                "widely spread",
+                "available"
+            ],
+            "answer": 1,
+            "explain": "المقال يقول إن الصداقة الحقيقية أصبحت قيمة نادرة rare في زمن الانشغال (ص٥١).",
+            "page": "51"
+        },
+        {
+            "id": "eng3sr2-1",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The antonym of the underlined word in (Her face looked pale after hearing the shocking news) is:",
+            "options": [
+                "bright",
+                "strong",
+                "weak",
+                "faded"
+            ],
+            "answer": 0,
+            "explain": "pale تعني شاحبًا، ومضادها bright أي مشرق اللون (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3sr2-2",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The synonym of the underlined word in (The child was fragile about the strange noise) is:",
+            "options": [
+                "obvious",
+                "cowardly",
+                "silly",
+                "delicate"
+            ],
+            "answer": 3,
+            "explain": "fragile تعني هشًّا أو سريع التأثر، ومرادفها delicate (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3sr2-3",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The antonym of the underlined word in (The new hospital is still under construction) is:",
+            "options": [
+                "building",
+                "process",
+                "destruction",
+                "structure"
+            ],
+            "answer": 2,
+            "explain": "construction تعني البناء، ومضادها destruction أي الهدم والتدمير (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3sr2-4",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The antonym of the underlined word in (The job was so repetitive that he performed the same task hundreds of times) is:",
+            "options": [
+                "frequent",
+                "varied",
+                "boring",
+                "monotonous"
+            ],
+            "answer": 1,
+            "explain": "repetitive تعني متكررًا، ومضادها varied أي متنوع (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3sr2-5",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The synonym of the underlined word in (she was simply ignorant of the local customs) is:",
+            "options": [
+                "unaware",
+                "known",
+                "respected",
+                "informed"
+            ],
+            "answer": 0,
+            "explain": "ignorant تعني جاهلًا بالشيء، ومرادفها unaware (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3sr2-6",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (The view from the mountain was so ...... that everyone stopped to take photos.)",
+            "options": [
+                "mortifying",
+                "repetitive",
+                "innovation",
+                "breathtaking"
+            ],
+            "answer": 3,
+            "explain": "breathtaking تعني خلابًا يخطف الأنفاس، وهو ما يجعل الناس يتوقفون للتصوير (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3sr2-7",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (Cairo is known for its ...... nightlife, with music and dancing everywhere.)",
+            "options": [
+                "workshops",
+                "dedicated",
+                "vibrant",
+                "weeknight"
+            ],
+            "answer": 2,
+            "explain": "vibrant تعني نابضًا بالحياة، وهو وصف مناسب لحياة ليلية مليئة بالموسيقى والرقص (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3sr2-8",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Our city is very ...... , with people from many cultures living together.)",
+            "options": [
+                "disaster",
+                "diverse",
+                "curious",
+                "thrive"
+            ],
+            "answer": 1,
+            "explain": "diverse تعني متنوعًا، وهو ما توضحه الجملة بوجود ثقافات متعددة (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3sr2-9",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Before the exam, students should ...... revision to prepare well.)",
+            "options": [
+                "do",
+                "sing",
+                "jump",
+                "walk"
+            ],
+            "answer": 0,
+            "explain": "التعبير الصحيح هو do revision أي يُراجع دروسه (ص٩٦).",
+            "page": "96"
+        },
+        {
+            "id": "eng3sr2-10",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Don't ...... her abilities; she is very talented.)",
+            "options": [
+                "struggle",
+                "flexibility",
+                "clumsiness",
+                "underestimate"
+            ],
+            "answer": 3,
+            "explain": "underestimate تعني يقلل من قدر الشيء، والجملة تنهى عن التقليل من قدراتها (ص٩٧).",
+            "page": "97"
+        },
+        {
+            "id": "eng3sr2-11",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (Coastal ...... is destroying the beaches year by year.)",
+            "options": [
+                "overestimate",
+                "overrate",
+                "erosion",
+                "flexibility"
+            ],
+            "answer": 2,
+            "explain": "erosion تعني التآكل، وهو ما يدمر الشواطئ تدريجيًّا (ص٩٧).",
+            "page": "97"
+        },
+        {
+            "id": "eng3sr2-12",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Plants will ...... if they get enough sunlight and water.)",
+            "options": [
+                "collaborate",
+                "thrive",
+                "struggle",
+                "shake"
+            ],
+            "answer": 1,
+            "explain": "thrive تعني تنمو جيدًا وتزدهر، وهو ما يحدث للنبات مع الماء والشمس (ص٩٧).",
+            "page": "97"
+        },
+        {
+            "id": "eng3sr2-13",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (The melody was so ...... that it stayed in my mind for days.)",
+            "options": [
+                "haunting",
+                "vibrant",
+                "curious",
+                "capture"
+            ],
+            "answer": 0,
+            "explain": "haunting تعني ما يظل عالقًا في الذهن، وهو أثر اللحن الذي بقي أيامًا (ص٩٧).",
+            "page": "97"
+        },
+        {
+            "id": "eng3sr2-14",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (An ultrasound is a ...... medical test.)",
+            "options": [
+                "cruelly",
+                "tragically",
+                "weeknight",
+                "non-invasive"
+            ],
+            "answer": 3,
+            "explain": "non-invasive تعني غير تداخلي لا يتضمن cuts أو أدوات تدخل الجسم، وهو وصف الأشعة التلفزيونية (ص٩٧).",
+            "page": "97"
+        },
+        {
+            "id": "eng3sr2-15",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (He explained the joke ...... , word for word.)",
+            "options": [
+                "vividly",
+                "figuratively",
+                "literally",
+                "fragilely"
+            ],
+            "answer": 2,
+            "explain": "literally تعني حرفيًّا، وهو ما تؤكده عبارة word for word (ص٩٧).",
+            "page": "97"
+        },
+        {
+            "id": "eng3sr2-16",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Language",
+            "level": "سهل",
+            "text": "Complete: (The journey took ten hours. It was a ...... journey.)",
+            "options": [
+                "ten hour",
+                "ten-hour",
+                "ten-hours",
+                "ten-hours-long"
+            ],
+            "answer": 1,
+            "explain": "في التركيب Number + Noun يبقى الاسم مفردًا وتُستخدم الشرطة الواصلة: ten-hour (ص٩٨).",
+            "page": "98"
+        },
+        {
+            "id": "eng3sr2-17",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete with the correct compound adjective: (He is ...... boy.) [eight / year / old]",
+            "options": [
+                "an eight-year-old",
+                "a eight-year-old",
+                "an eight-years-old",
+                "a eight year old"
+            ],
+            "answer": 0,
+            "explain": "الصيغة الصحيحة: an eight-year-old boy، فالاسم يبقى مفردًا ونستخدم an قبل الصوت المتحرك (ص٩٩).",
+            "page": "99"
+        },
+        {
+            "id": "eng3sr2-18",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Rewrite using the causative: (A hairdresser cut my hair this morning.) (I got...)",
+            "options": [
+                "I got my hair cutting this morning",
+                "I got cut my hair this morning",
+                "I got my hair to cut this morning",
+                "I got my hair cut this morning"
+            ],
+            "answer": 3,
+            "explain": "الصيغة السببية: get + object + past participle → I got my hair cut (ص١٠٠).",
+            "page": "100"
+        },
+        {
+            "id": "eng3sr2-19",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Language",
+            "level": "صعب",
+            "text": "Report the question: (\"Where do you live?\" the teacher asked me.)",
+            "options": [
+                "The teacher asked me where do you live",
+                "The teacher asked me if where I lived",
+                "The teacher asked me where I lived",
+                "The teacher asked me where did I live"
+            ],
+            "answer": 2,
+            "explain": "في السؤال المنقول نعيد ترتيب الكلمات ونحوّل المضارع إلى ماضٍ: where I lived (ص١٠٠).",
+            "page": "100"
+        },
+        {
+            "id": "eng3sr2-20",
+            "unit": "Review 2",
+            "lesson": "Review 2: Units 4-6",
+            "topic": "Language",
+            "level": "صعب",
+            "text": "Report the question: (\"Did you watch the match yesterday?\" he asked.)",
+            "options": [
+                "He asked that if I had watched the match the day before",
+                "He asked if I had watched the match the day before",
+                "He asked if I watched the match yesterday",
+                "He asked did I watch the match yesterday"
+            ],
+            "answer": 1,
+            "explain": "السؤال المغلق يُنقل بـ if، والماضي البسيط يتحول إلى الماضي التام، وyesterday إلى the day before (ص١٠٠).",
+            "page": "100"
         }
     ]
 };
