@@ -126,6 +126,7 @@ import { paper as p121 } from './sec-1-islamic-education-spec-1';
 import { paper as p122 } from './sec-1-programming-ai-spec-1';
 import { paper as p123 } from './sec-1-pure-math-spec-1';
 import { paper as p124 } from './sec-1-philosophy-logic-spec-1';
+import { paper as p125 } from './sec-2-philosophy-logic-book-index-1';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -253,6 +254,7 @@ const RAW: ModelPaper[] = [
     p122,
     p123,
     p124,
+    p125,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
