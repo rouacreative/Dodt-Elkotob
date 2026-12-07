@@ -24,6 +24,12 @@ export function PaperTeacherScreen({ paper, onHome }: { paper?: ModelPaper; onHo
         return () => { alive = false; };
     }, []);
 
+    // أي حد مش مدرس معتمد بيرجع للرئيسية: الصفحة دي مالهاش وجود من ناحية الطالب.
+    const approvedNow = !!user && user.role === 'teacher' && user.status === 'approved';
+    useEffect(() => {
+        if (!checking && !approvedNow) onHome();
+    }, [checking, approvedNow, onHome]);
+
     const shell = (body: React.ReactNode) => (
         <PageShell>
             <div className="bwq-shell bwq-exam">
@@ -50,16 +56,7 @@ export function PaperTeacherScreen({ paper, onHome }: { paper?: ModelPaper; onHo
     }
 
     if (!approved) {
-        return shell(<>
-            <div className="ex-top">
-                <button type="button" className="bwq-back-sm" onClick={onHome}>رجوع</button>
-                <span className="ex-top-t">نسخة المعلم</span>
-            </div>
-            <section className="ex-note">
-                <p>الصفحة دي للمدرسين بس. ادخل بحساب مدرس معتمد الأول.</p>
-                <p><a className="staff-btn is-primary" href="/teacher">دخول المدرس</a></p>
-            </section>
-        </>);
+        return shell(<p className="ex-note-line">الصفحة دي للمدرسين بس. بنرجعك للرئيسية…</p>);
     }
 
     const minutes = paperTime(paper).minutes;
