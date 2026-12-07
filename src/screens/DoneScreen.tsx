@@ -224,7 +224,11 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
     const pct = total > 0 ? Math.round((earned / total) * 100) : 0;
     const attempt = useAttempt(paper ? `paper:${paper.id}` : undefined, pct, earned, total, queue);
     const declaredMinutes = minutes < 1 ? 'أقل من دقيقة' : `${ar(minutes)} دقيقة`;
-    const minutesNote = paperClock && paperClock.source === 'paper' ? 'من ترويسة الورقة' : 'مدة تقديرية على عدد الأسئلة، الورقة مش مذكورة فيها مدة';
+    const minutesNote = paperClock && paperClock.source === 'paper'
+        ? 'من ترويسة الورقة'
+        : (paperClock && paperClock.source === 'none' ? 'الورقة مش مذكورة فيها مدة' : 'مدة تقديرية على عدد الأسئلة');
+    // ورقة من غير درجات معلنة: بنعرض عدد الإجابات الصح بدل أي درجة.
+    const noMarks = !paper || !(paper.questions || []).some((q) => typeof q.marks === 'number');
     const unscoredCount = queue.length - scoredList.length;
     const openList = queue.filter((q) => q.scored === false);
     const openCount = openList.length;
@@ -237,7 +241,7 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
     const missedFrom = missedNums.length ? missedNums[0] : 0;
     const missedTo = missedNums.length ? missedNums[missedNums.length - 1] : 0;
     const missedContiguous = missedNums.every((n, i) => i === 0 || n === missedNums[i - 1] + 1);
-    const marking = paper ? markingLoaded(paper) : true;
+    const marking = paper ? (markingLoaded(paper) && !noMarks) : true;
     return <PageShell>
         <div className="bwq-shell bwq-exam">
             <SiteHead onHome={onHome} />
@@ -282,15 +286,17 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                     </section>
                     : <section className="ex-score is-unloaded">
                         <div className="ex-score-txt">
-                            <p className="ex-score-label">درجات الورقة مش محمّلة</p>
-                            <p className="ex-score-sub">الورقة فيها قسم بدرجتين للسؤال، ودرجات الأسئلة لسه مش متسجّلة، فمش بنحسب درجة عشان ماتطلعش ناقصة. جاوبت {ar(right)} صح من {ar(scoredList.length)} سؤال.</p>
+                            <p className="ex-score-label">{noMarks ? 'إجاباتك الصح' : 'درجات الورقة مش محمّلة'}</p>
+                            <p className="ex-score-sub">{noMarks
+                                ? `${ar(right)} من ${ar(scoredList.length)} سؤال. الورقة الرسمية مش منشورة فيها درجات، فمفيش درجة إجمالية.`
+                                : `الورقة فيها قسم بدرجتين للسؤال، ودرجات الأسئلة لسه مش متسجّلة، فمش بنحسب درجة عشان ماتطلعش ناقصة. جاوبت ${ar(right)} صح من ${ar(scoredList.length)} سؤال.`}</p>
                         </div>
                     </section>}
                 <AttemptStrip prev={attempt.prev} cur={attempt.cur} />
-                <p className="ex-disclaimer">
+                {noMarks ? null : <p className="ex-disclaimer">
                     <span aria-hidden="true">i</span>
                     الدرجة دي محسوبة على الأسئلة المنشورة عندنا، مش الدرجة الرسمية للورقة.
-                </p>
+                </p>}
                 <div className="ex-facts">
                     <p><span>الزمن</span><b>{declaredMinutes}</b><em>{minutesNote}</em></p>
                     {paper && paper.sections && paper.sections.length
@@ -303,7 +309,7 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
                             })}</ul>
                         </div>
                         : null}
-                    {openCount > 0
+                    {openCount > 0 && !noMarks
                         ? <p><span>إجمالي الورقة</span><b>{ar(printedTotal)} درجة</b><em>{ar(scoredList.length)} سؤال اختيار من متعدد ({ar(total)} درجة) + {ar(openCount)} سؤالًا مقاليًا ({ar(openMarks)} درجة)</em></p>
                         : null}
                     {unscoredCount > 0

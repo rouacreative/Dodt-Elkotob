@@ -127,7 +127,7 @@ export function App() {
         setQueue(paperQuestions(paper, MODEL_IMAGES));
         const paperClock = paperTime(paper);
         setSpanMin(paperClock.minutes);
-        setDeadline(Date.now() + paperClock.minutes * 60 * 1000);
+        setDeadline(paperClock.minutes > 0 ? Date.now() + paperClock.minutes * 60 * 1000 : 0);
         setTimedOut(false);
         setAnswers({});
         setPos(0);

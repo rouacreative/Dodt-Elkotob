@@ -45,7 +45,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     deadline?: number;
     onTimeUp?: () => void;
     // مصدر مدة الورقة: من الورقة نفسها، ولا تقدير من عدد الأسئلة
-    timeSource?: 'paper' | 'estimate';
+    timeSource?: 'paper' | 'estimate' | 'none';
     documentText?: string;
 }) {
     const q = queue[pos];
@@ -127,7 +127,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         : null}
                 </div>
                 {timeSource === 'estimate'
-                    ? <p className="ex-time-note">المدة دي تقديرية على عدد الأسئلة — الورقة نفسها مش مذكورة فيها مدة.</p>
+                    ? <p className="ex-time-note">الورقة مش مذكورة فيها مدة، فمفيش مؤقت.</p>
                     : null}
                 <main className="ex-main">
                     {mode === 'paper'

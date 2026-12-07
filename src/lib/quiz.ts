@@ -121,9 +121,10 @@ export function paperEstimateMinutes(paper: ModelPaper): number {
 }
 
 // مدة الورقة ومصدرها: من ترويسة الورقة نفسها، أو تقدير من عدد الأسئلة.
-export function paperTime(paper: ModelPaper): { minutes: number; source: 'paper' | 'estimate' } {
+export function paperTime(paper: ModelPaper): { minutes: number; source: 'paper' | 'estimate' | 'none' } {
+    // الورقة اللي مش مذكور فيها زمن مالهاش مؤقت خالص، مش تقدير.
     if (paper.minutes) return { minutes: paper.minutes, source: 'paper' };
-    return { minutes: paperEstimateMinutes(paper), source: 'estimate' };
+    return { minutes: 0, source: 'none' };
 }
 
 export function paperMinutes(paper: ModelPaper): number {
