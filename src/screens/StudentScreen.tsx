@@ -10,6 +10,8 @@ import { joinPath, resultPath, yearPath } from '../lib/routes';
 import '../styles/staff-chat.css';
 
 const STORE = 'dodt:attempts';
+// القسم اللي الصفحة بتفتح عليه: /student?tab=results مثلاً، بيتقرأ قبل ما الراوتر يشيل الكويري.
+const BOOT = new URLSearchParams(window.location.search);
 // رقم إنستاباي اللي التلميذ بيحوّل عليه، وواتساب على نفس الرقم لصورة التحويل.
 const INSTAPAY = '01111011288';
 const WA_LINK = 'https://wa.me/201111011288';
@@ -43,7 +45,10 @@ const day = (value: string | null) => {
 };
 
 export function StudentScreen({ onHome }: { onHome: () => void }) {
-    const [tab, setTab] = useState<TabId>('exams');
+    const [tab, setTab] = useState<TabId>(() => {
+        const wanted = BOOT.get('tab');
+        return wanted === 'results' || wanted === 'analysis' || wanted === 'lessons' ? wanted : 'exams';
+    });
     const [rows, setRows] = useState<Row[] | null>(null);
     const [note, setNote] = useState('');
     const [copied, setCopied] = useState(false);
