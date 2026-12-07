@@ -1868,6 +1868,11 @@ export const STAGES: Stage[] = [
                     "bankId": "christ2s-t1",
                         "resources": [
                             {
+                        "id": "الفلسفة-والمنطق",
+                        "name": "الفلسفة والمنطق",
+                        "resources": []
+                    },
+                    {
                                 "label": "التربية الدينية المسيحية",
                                 "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Christian_religion_Sec2_Tr1.pdf",
                                 "kind": "book"
