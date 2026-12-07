@@ -2625,6 +2625,176 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "بعد will يأتي الفعل في المصدر be، وليس being، في جواب الشرط الأول (ص٦٣).",
             "page": "ص٦٣"
+        },
+        {
+            "id": "engp1-1161",
+            "unit": "Unit 5: Future Dreams",
+            "lesson": "Lesson 1: Discover Your Future!",
+            "topic": "الفهم العام",
+            "level": "متوسط",
+            "text": "What is the purpose of the advertisement?",
+            "options": [
+                "To give information about job history",
+                "To tell a story about a famous worker",
+                "To encourage readers to join a career workshop",
+                "To sell computers and robots"
+            ],
+            "answer": 2,
+            "explain": "الإعلان يدعو القارئ للانضمام إلى ورشة Future Career Path والاتصال به فورًا (ص٧٤-٧٥).",
+            "page": "ص٧٥"
+        },
+        {
+            "id": "engp1-1162",
+            "unit": "Unit 5: Future Dreams",
+            "lesson": "Lesson 1: Discover Your Future!",
+            "topic": "الفهم والتحليل",
+            "level": "متوسط",
+            "text": "According to the text, how does Future Career Path help you?",
+            "options": [
+                "By finding you a job immediately",
+                "By helping you find your ambition and develop every skill you need",
+                "By teaching you only computer skills",
+                "By giving you money to start a project"
+            ],
+            "answer": 1,
+            "explain": "ذكر الإعلان أنهم يساعدونك على اكتشاف طموحك وتنمية كل مهارة تحتاجها للنجاح (ص٧٤).",
+            "page": "ص٧٤"
+        },
+        {
+            "id": "engp1-1163",
+            "unit": "Unit 5: Future Dreams",
+            "lesson": "Lesson 1: Discover Your Future!",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "Complete with the correct word: We need to ...... our next steps carefully.",
+            "options": [
+                "plan",
+                "design",
+                "dream",
+                "travel"
+            ],
+            "answer": 0,
+            "explain": "plan هنا فعل بمعنى يخطط، وهو المناسب للحديث عن الخطوات القادمة (ص٧٥).",
+            "page": "ص٧٥"
+        },
+        {
+            "id": "engp1-1164",
+            "unit": "Unit 5: Future Dreams",
+            "lesson": "Lesson 1: Discover Your Future!",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "Complete with the correct word: He has the ...... to travel abroad one day.",
+            "options": [
+                "designer",
+                "job",
+                "dream",
+                "plan"
+            ],
+            "answer": 2,
+            "explain": "dream تعني حلمًا أو أمنية، وهي المناسبة للحديث عن السفر إلى الخارج يومًا ما (ص٧٥).",
+            "page": "ص٧٥"
+        },
+        {
+            "id": "engp1-1165",
+            "unit": "Unit 5: Future Dreams",
+            "lesson": "Lesson 1: Discover Your Future!",
+            "topic": "الفهم والتحليل",
+            "level": "متوسط",
+            "text": "According to the advertisement, your dream profession will become your reality if you ......",
+            "options": [
+                "start planning today",
+                "wait for an opportunity",
+                "copy other people's plans",
+                "finish school first"
+            ],
+            "answer": 0,
+            "explain": "تقول الفقرة الأخيرة إن مهنتك الحلم ستتحقق إذا بدأت التخطيط من اليوم (ص٧٤).",
+            "page": "ص٧٤"
+        },
+        {
+            "id": "engp1-1166",
+            "unit": "Unit 5: Future Dreams",
+            "lesson": "Lesson 2: An Interview with a Scientist",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Which three uses of (be) + going to does the lesson tip mention?",
+            "options": [
+                "Future plans, future intentions and prediction with evidence",
+                "Past habits, advice and requests",
+                "Present facts, routines and timetables",
+                "Comparisons, opinions and preferences"
+            ],
+            "answer": 0,
+            "explain": "تذكر القاعدة ثلاثة استخدامات: الخطط المستقبلية والنوايا المستقبلية والتوقع بدليل مثل Look at the clouds (ص٧٧).",
+            "page": "ص٧٧"
+        },
+        {
+            "id": "engp1-1167",
+            "unit": "Unit 5: Future Dreams",
+            "lesson": "Lesson 2: An Interview with a Scientist",
+            "topic": "قواعد",
+            "level": "سهل",
+            "text": "Complete with (be) going to: I ...... my uncle this weekend. (visit)",
+            "options": [
+                "am going to visit",
+                "is going to visit",
+                "are going to visit",
+                "going to visit"
+            ],
+            "answer": 0,
+            "explain": "مع I نستخدم am ثم going to ثم الفعل في المصدر (ص٧٧).",
+            "page": "ص٧٧"
+        },
+        {
+            "id": "engp1-1168",
+            "unit": "Unit 5: Future Dreams",
+            "lesson": "Lesson 2: An Interview with a Scientist",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Complete with (be) going to: Hana ...... to Paris next month. (travel)",
+            "options": [
+                "are going to travel",
+                "is going to travel",
+                "am going to travel",
+                "is going travel"
+            ],
+            "answer": 1,
+            "explain": "Hana مفرد غائب، فنستخدم is going to ثم المصدر travel (ص٧٧).",
+            "page": "ص٧٧"
+        },
+        {
+            "id": "engp1-1169",
+            "unit": "Unit 5: Future Dreams",
+            "lesson": "Lesson 2: An Interview with a Scientist",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Correct the mistake: 'They not going to do their homework.'",
+            "options": [
+                "They are not going to do their homework.",
+                "They not are going to do their homework.",
+                "They don't going to do their homework.",
+                "They isn't going to do their homework."
+            ],
+            "answer": 0,
+            "explain": "لا بد من فعل be قبل النفي: are not going to، لأن الفاعل They (ص٧٧).",
+            "page": "ص٧٧"
+        },
+        {
+            "id": "engp1-1170",
+            "unit": "Unit 5: Future Dreams",
+            "lesson": "Lesson 2: An Interview with a Scientist",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Rewrite in the future with 'going to': 'I'm visiting my grandmother.'",
+            "options": [
+                "I'm going to visit my grandmother.",
+                "I'm going to visiting my grandmother.",
+                "I going to visit my grandmother.",
+                "I'm go to visit my grandmother."
+            ],
+            "answer": 0,
+            "explain": "نحوّل المضارع المستمر إلى going to ثم المصدر visit للدلالة على خطة مستقبلية (ص٧٧).",
+            "page": "ص٧٧"
         }
     ]
 };
