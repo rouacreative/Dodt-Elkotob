@@ -2136,6 +2136,246 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الصفة bavard تأخذ e في المؤنث فتصبح bavarde، كما في وصف Céline بأنها sympathique et bavarde (ص١٥)."
+        },
+        {
+            "id": "fr2nd1s-926",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 1 : Identifier et décrire des objets",
+            "topic": "Leçon 1 : Identifier et décrire des objets",
+            "level": "سهل",
+            "text": "Complète avec un article défini : « ...... ordinateur est sur la table. »",
+            "options": [
+                "L'",
+                "Le",
+                "La",
+                "Les"
+            ],
+            "answer": 0,
+            "explain": "الاسم ordinateur مذكر مفرد يبدأ بحرف متحرك، فيأخذ l' في المفرد: l'ordinateur (ص٢٤)."
+        },
+        {
+            "id": "fr2nd1s-927",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "topic": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "level": "سهل",
+            "text": "Quel mois vient juste après juin ?",
+            "options": [
+                "septembre",
+                "juillet",
+                "août",
+                "mai"
+            ],
+            "answer": 1,
+            "explain": "ترتيب الشهور في الدرس: 6 juin، 7 juillet، 8 août (ص٢٦)."
+        },
+        {
+            "id": "fr2nd1s-928",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "topic": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "level": "متوسط",
+            "text": "À quel nombre correspond « quatre-vingt-dix » ?",
+            "options": [
+                "99",
+                "19",
+                "90",
+                "80"
+            ],
+            "answer": 2,
+            "explain": "جدول الأعداد: quatre-vingt-dix = 90، وquatre-vingts = 80، وquatre-vingt-un = 81 (ص٢٦)."
+        },
+        {
+            "id": "fr2nd1s-929",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "topic": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "level": "متوسط",
+            "text": "Quel nombre vient juste après « soixante-neuf » ?",
+            "options": [
+                "soixante",
+                "soixante et onze",
+                "quatre-vingts",
+                "soixante-dix"
+            ],
+            "answer": 3,
+            "explain": "جدول الأعداد: soixante-dix = 70، وsoixante et onze = 71، وsoixante = 60 (ص٢٦)."
+        },
+        {
+            "id": "fr2nd1s-930",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "topic": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "level": "سهل",
+            "text": "Conjugue le verbe avoir : « Ils ...... seize ans. »",
+            "options": [
+                "ont",
+                "ont pas",
+                "avez",
+                "a"
+            ],
+            "answer": 0,
+            "explain": "تصريف avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont (ص٢٧)."
+        },
+        {
+            "id": "fr2nd1s-931",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "topic": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "level": "سهل",
+            "text": "Complète avec le verbe être : « Tu ...... né quand ? »",
+            "options": [
+                "êtes",
+                "es",
+                "est",
+                "as"
+            ],
+            "answer": 1,
+            "explain": "السؤال عن تاريخ الميلاد يستخدم être: tu es né quand ? (ص٢٧)."
+        },
+        {
+            "id": "fr2nd1s-932",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "topic": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "level": "سهل",
+            "text": "Comment demande-t-on son âge à un camarade ?",
+            "options": [
+                "Tu es né quand ?",
+                "Qu'est-ce que c'est ?",
+                "Quel âge tu as ?",
+                "Quel âge tu es ?"
+            ],
+            "answer": 2,
+            "explain": "السؤال عن العمر يكون بالفعل avoir: Quel âge tu as ? والجواب J'ai 15 ans (ص٢٧)."
+        },
+        {
+            "id": "fr2nd1s-933",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "topic": "Leçon 2 : Demander et dire l'âge et la date d'anniversaire",
+            "level": "سهل",
+            "text": "Complète avec avoir : « ...... 15 ans. » (je)",
+            "options": [
+                "Je ai",
+                "J'as",
+                "Je suis",
+                "J'ai"
+            ],
+            "answer": 3,
+            "explain": "مع je وحرف متحرك تصبح ne/je + voyelle = j'، فنقول J'ai 15 ans (ص٢٧)."
+        },
+        {
+            "id": "fr2nd1s-934",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 3 : Exprimer ses goûts",
+            "topic": "Leçon 3 : Exprimer ses goûts",
+            "level": "سهل",
+            "text": "Quelle est la terminaison du verbe aimer avec le pronom « nous » ?",
+            "options": [
+                "-ons",
+                "-ez",
+                "-ent",
+                "-e"
+            ],
+            "answer": 0,
+            "explain": "تصريف أفعال المجموعة الأولى مع nous ينتهي بـ -ons: nous aimons (ص٢٨)."
+        },
+        {
+            "id": "fr2nd1s-935",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 3 : Exprimer ses goûts",
+            "topic": "Leçon 3 : Exprimer ses goûts",
+            "level": "سهل",
+            "text": "Quelle est la forme correcte du verbe détester avec « ils » ?",
+            "options": [
+                "détestons",
+                "détestent",
+                "déteste",
+                "détestes"
+            ],
+            "answer": 1,
+            "explain": "مع ils تنتهي أفعال المجموعة الأولى بـ -ent: ils détestent (ص٢٨)."
+        },
+        {
+            "id": "fr2nd1s-936",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 3 : Exprimer ses goûts",
+            "topic": "Leçon 3 : Exprimer ses goûts",
+            "level": "متوسط",
+            "text": "Mets à la forme négative : « J'aime la peinture. »",
+            "options": [
+                "Je n'aime la peinture pas.",
+                "Je ne aime la peinture pas.",
+                "Je n'aime pas la peinture.",
+                "Je ne aime pas la peinture."
+            ],
+            "answer": 2,
+            "explain": "في النفي ne + فعل + pas، ومع حرف متحرك تصبح ne = n': je n'aime pas la peinture (ص٢٨)."
+        },
+        {
+            "id": "fr2nd1s-937",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 3 : Exprimer ses goûts",
+            "topic": "Leçon 3 : Exprimer ses goûts",
+            "level": "سهل",
+            "text": "Mets à la forme négative : « Vous chantez. »",
+            "options": [
+                "Vous n'chantez pas.",
+                "Vous chantez ne pas.",
+                "Vous ne chantez pas du tout.",
+                "Vous ne chantez pas."
+            ],
+            "answer": 3,
+            "explain": "النفي: ne + الفعل + pas، ومع chantez الذي يبدأ بحرف ساكن تبقى ne: vous ne chantez pas (ص٢٨)."
+        },
+        {
+            "id": "fr2nd1s-938",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 3 : Exprimer ses goûts",
+            "topic": "Leçon 3 : Exprimer ses goûts",
+            "level": "متوسط",
+            "text": "Mets à la forme négative : « Alex aime le chocolat. »",
+            "options": [
+                "Alex n'aime pas le chocolat.",
+                "Alex ne aime pas le chocolat.",
+                "Alex n'aime le chocolat pas.",
+                "Alex aime ne pas le chocolat."
+            ],
+            "answer": 0,
+            "explain": "مع aime يبدأ الفعل بحرف متحرك فتصبح ne = n': Alex n'aime pas le chocolat (ص٢٨)."
+        },
+        {
+            "id": "fr2nd1s-939",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 3 : Exprimer ses goûts",
+            "topic": "Leçon 3 : Exprimer ses goûts",
+            "level": "متوسط",
+            "text": "Devant quel type de mot utilise-t-on « n' » au lieu de « ne » ?",
+            "options": [
+                "devant un adjectif seulement",
+                "devant un mot qui commence par une voyelle ou un h muet",
+                "devant un mot qui commence par une consonne",
+                "devant un nom propre seulement"
+            ],
+            "answer": 1,
+            "explain": "ملاحظة الدرس: ne + voyelle / h muet ➞ n'، مثل je n'aime pas وtu n'es pas timide (ص٢٨)."
+        },
+        {
+            "id": "fr2nd1s-940",
+            "unit": "Unité 2 : Le Club des artistes",
+            "lesson": "Leçon 3 : Exprimer ses goûts",
+            "topic": "Leçon 3 : Exprimer ses goûts",
+            "level": "سهل",
+            "text": "Lequel de ces verbes exprime le goût le plus fort ?",
+            "options": [
+                "détester",
+                "regarder",
+                "adorer",
+                "aimer"
+            ],
+            "answer": 2,
+            "explain": "الدرس يقدم سلم الأذواق: adorer أقوى من aimer، وdétester يعبر عن الكراهية (ص٢٨)."
         }
     ]
 };
