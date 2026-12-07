@@ -1,0 +1,53 @@
+/* شات المساعد في لوحة المدرس: عرض بس، بنفس ألوان المنصة. */
+
+.staff-chat {
+    display: grid;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.staff-chat-log {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 12px;
+    max-height: 320px;
+    overflow-y: auto;
+    list-style: none;
+    background: #fbf7ec;
+    border: 1px solid #eadfc6;
+    border-radius: 14px;
+}
+
+.staff-chat-line {
+    max-width: 88%;
+    padding: 9px 12px;
+    border-radius: 14px;
+    font-size: 14px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.staff-chat-line.is-bot {
+    justify-self: start;
+    background: #fff;
+    border: 1px solid #e6dcc4;
+    color: var(--navy, #1b2a4a);
+}
+
+.staff-chat-line.is-teacher {
+    justify-self: end;
+    background: var(--navy, #1b2a4a);
+    color: #fdf9ef;
+}
+
+.staff-chat-input {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.staff-chat-input .staff-input {
+    flex: 1 1 auto;
+}

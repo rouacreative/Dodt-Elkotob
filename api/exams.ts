@@ -93,6 +93,26 @@ export default async function handler(req: Req, res: Res) {
             return res.status(200).json({ ok: true, n: out.n });
         }
 
+        if (action === 'questions') {
+            const examId = String(body.examId || '');
+            const out = await withTx(async (run) => {
+                const found = await run<{ id: string; title: string; status: string; minutes: number | null }>(
+                    'select id, title, status, minutes from exams where id = $1 and teacher_id = $2',
+                    [examId, user.id],
+                );
+                if (!found[0]) return { error: 'الامتحان مش موجود', code: 404 };
+                const questions = await run(
+                    `select q.id, q.n, q.type, q.text, q.options, q.marks, k.answers, k.model_answer
+                     from questions q left join question_keys k on k.question_id = q.id
+                     where q.exam_id = $1 order by q.n asc`,
+                    [examId],
+                );
+                return { exam: found[0], questions };
+            });
+            if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
+            return res.status(200).json(out);
+        }
+
         if (action === 'publish') {
             const examId = String(body.examId || '');
             const out = await withTx(async (run) => {

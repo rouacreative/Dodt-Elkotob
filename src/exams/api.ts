@@ -39,6 +39,18 @@ export type NewQuestion = {
     modelAnswer?: string;
 };
 
+// سؤال كما هو محفوظ في الامتحان (للمعاينة والتصحيح قبل النشر).
+export type DraftQuestion = {
+    id: string;
+    n: number;
+    type: 'mcq' | 'open';
+    text: string;
+    options: string[];
+    marks: string | number;
+    answers: number[] | null;
+    model_answer: string | null;
+};
+
 export const examsApi = {
     list: () => call<{ exams: TeacherExam[] }>('/api/exams', { action: 'list' }),
     create: (exam: { title: string; subject: string; grade: string; minutes: number | null }) =>
@@ -47,6 +59,8 @@ export const examsApi = {
         call<{ ok: true }>('/api/exams', { action: 'addQuestion', examId, question }),
     publish: (examId: string) => call<{ ok: true; link: string }>('/api/exams', { action: 'publish', examId }),
     remove: (examId: string) => call<{ ok: true }>('/api/exams', { action: 'remove', examId }),
+    // أسئلة امتحان واحد بترتيبها، للمعاينة قبل النشر وللمساعد.
+    questions: (examId: string) => call<{ exam: { id: string; title: string; status: string; minutes: number | null }; questions: DraftQuestion[] }>('/api/exams', { action: 'questions', examId }),
 };
 
 

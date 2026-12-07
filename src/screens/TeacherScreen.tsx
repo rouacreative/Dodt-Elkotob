@@ -4,9 +4,14 @@
 
 import { useEffect, useState } from 'react';
 import { auth, type ExamUser } from '../exams/auth';
-import { examsApi, gradeApi, type AttemptRow, type NewQuestion, type PaperItem, type TeacherExam } from '../exams/api';
+import { examsApi, gradeApi, type AttemptRow, type DraftQuestion, type NewQuestion, type PaperItem, type TeacherExam } from '../exams/api';
 import { CONTACT_LINE, CONTACT_URL } from '../exams/contact';
+import '../styles/staff-chat.css';
 import { Alert, Card, CheckIcon, ClockIcon, Empty, ExamPage, Field, NoticeText, PageHead, PageLoading, Spinner, StateMark } from '../components/exam-ui';
+
+// أرقام عربية في العرض، وقراءة الأرقام العربية اللي المدرس بيكتبها في الشات.
+const ar = (value: number | string) => String(value).replace(/[0-9]/g, (digit) => '٠١٢٣٤٥٦٧٨٩'[Number(digit)]);
+const latinDigits = (value: string) => value.replace(/[٠-٩]/g, (digit) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit)));
 
 const emptyQuestion = (): NewQuestion => ({ type: 'mcq', text: '', options: ['', '', '', ''], answer: 0, marks: 1, modelAnswer: '' });
 
@@ -34,6 +39,15 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
     const [paperOf, setPaperOf] = useState<{ id: string; name: string } | null>(null);
     const [items, setItems] = useState<PaperItem[]>([]);
     const [draftMarks, setDraftMarks] = useState<Record<string, string>>({});
+    // معاينة الورقة قبل النشر، والوضع اليدوي/المساعد في إضافة الأسئلة.
+    const [paperQs, setPaperQs] = useState<DraftQuestion[]>([]);
+    const [qMode, setQMode] = useState<'manual' | 'assistant'>('manual');
+    const [chatLog, setChatLog] = useState<{ who: 'bot' | 'teacher'; text: string }[]>([]);
+    const [chatStep, setChatStep] = useState<'type' | 'text' | 'options' | 'answer' | 'model' | 'marks'>('type');
+    const [chatInput, setChatInput] = useState('');
+    const [chatDraft, setChatDraft] = useState<{ type: 'mcq' | 'open'; text: string; options: string[]; answer: number; modelAnswer: string }>({
+        type: 'mcq', text: '', options: [], answer: 0, modelAnswer: '',
+    });
 
     useEffect(() => {
         let alive = true;
@@ -54,6 +68,20 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
             setError(err instanceof Error ? err.message : 'تعذّر تحميل الامتحانات');
         }
     };
+
+    const loadPaper = async (examId: string) => {
+        if (!examId) { setPaperQs([]); return; }
+        try {
+            const data = await examsApi.questions(examId);
+            setPaperQs(data.questions || []);
+        } catch {
+            setPaperQs([]);
+        }
+    };
+
+    useEffect(() => {
+        if (selected) void loadPaper(selected);
+    }, [selected]);
 
     useEffect(() => {
         if (user?.role === 'teacher') void loadExams();
@@ -107,10 +135,106 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
             setQuestion(emptyQuestion());
             setNotice('السؤال اتضاف.');
             await loadExams();
+            await loadPaper(selected);
         } catch (err) {
             setError(err instanceof Error ? err.message : 'تعذّر إضافة السؤال');
         } finally {
             setBusy(false);
+        }
+    };
+
+    const botSay = (text: string) => setChatLog((log) => [...log, { who: 'bot', text }]);
+
+    const resetChat = () => {
+        setChatStep('type');
+        setChatDraft({ type: 'mcq', text: '', options: [], answer: 0, modelAnswer: '' });
+        setChatInput('');
+        setChatLog([{ who: 'bot', text: 'نبدأ سؤال جديد. نوع السؤال إيه؟ اكتب «اختيار» لسؤال اختيار من متعدد أو «مقالي».' }]);
+    };
+
+    const chatSend = async () => {
+        const value = chatInput.trim();
+        if (!value) return;
+        setChatLog((log) => [...log, { who: 'teacher', text: value }]);
+        setChatInput('');
+
+        if (chatStep === 'type') {
+            const type: 'mcq' | 'open' = /مقال|open|2/.test(value) ? 'open' : 'mcq';
+            setChatDraft({ ...chatDraft, type });
+            setChatStep('text');
+            botSay('اكتب نص السؤال.');
+            return;
+        }
+        if (chatStep === 'text') {
+            setChatDraft({ ...chatDraft, text: value });
+            if (chatDraft.type === 'open') {
+                setChatStep('model');
+                botSay('اكتب الإجابة النموذجية اللي بتتصحح عليها.');
+            } else {
+                setChatStep('options');
+                botSay('اكتب الاختيارات مفصولة بفاصلة، اختيارين على الأقل.');
+            }
+            return;
+        }
+        if (chatStep === 'options') {
+            const options = value.split(/[,،]/).map((option) => option.trim()).filter(Boolean);
+            if (options.length < 2) {
+                botSay('محتاج اختيارين على الأقل، افصل بينهم بفاصلة.');
+                return;
+            }
+            setChatDraft({ ...chatDraft, options });
+            setChatStep('answer');
+            botSay(`اكتب رقم الإجابة الصح من ١ إلى ${ar(options.length)}.`);
+            return;
+        }
+        if (chatStep === 'answer') {
+            const chosen = Number(latinDigits(value));
+            if (!Number.isInteger(chosen) || chosen < 1 || chosen > chatDraft.options.length) {
+                botSay('الرقم ده مش من ضمن الاختيارات، اكتبه تاني.');
+                return;
+            }
+            setChatDraft({ ...chatDraft, answer: chosen - 1 });
+            setChatStep('marks');
+            botSay('اكتب درجة السؤال.');
+            return;
+        }
+        if (chatStep === 'model') {
+            setChatDraft({ ...chatDraft, modelAnswer: value });
+            setChatStep('marks');
+            botSay('اكتب درجة السؤال.');
+            return;
+        }
+        if (chatStep === 'marks') {
+            const marks = Number(latinDigits(value));
+            if (!(marks > 0)) {
+                botSay('الدرجة لازم تكون رقم أكبر من صفر.');
+                return;
+            }
+            if (!selected) {
+                botSay('اختار امتحان الأول من «امتحاناتي»، وبعدها نكمل.');
+                return;
+            }
+            setBusy(true);
+            try {
+                await examsApi.addQuestion(selected, {
+                    type: chatDraft.type,
+                    text: chatDraft.text,
+                    options: chatDraft.type === 'open' ? [] : chatDraft.options,
+                    answer: chatDraft.answer,
+                    marks,
+                    modelAnswer: chatDraft.modelAnswer,
+                });
+                const total = paperQs.length + 1;
+                botSay(`اتضاف كسؤال رقم ${ar(total)}. الأسئلة في الورقة بقت ${ar(total)}. اكتب نوع السؤال اللي بعده (اختيار / مقالي)، أو راجع «معاينة الورقة» وانشر.`);
+                setChatStep('type');
+                setChatDraft({ type: 'mcq', text: '', options: [], answer: 0, modelAnswer: '' });
+                await loadExams();
+                await loadPaper(selected);
+            } catch (err) {
+                botSay(err instanceof Error ? err.message : 'تعذّر إضافة السؤال');
+            } finally {
+                setBusy(false);
+            }
         }
     };
 
@@ -121,6 +245,7 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
             const data = await examsApi.publish(examId);
             setNotice(`الامتحان اتنشر. لينك الطلبة: ${data.link}`);
             await loadExams();
+            await loadPaper(examId);
         } catch (err) {
             setError(err instanceof Error ? err.message : 'تعذّر النشر');
         } finally {
@@ -448,7 +573,57 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                 ) : null}
             </Card>
 
+            <Card id="preview" title="معاينة الورقة" note={paperQs.length ? `${paperQs.length} سؤال` : undefined}>
+                {paperQs.length === 0 ? <Empty>لسه مفيش أسئلة في الامتحان المختار.</Empty> : (
+                    <>
+                        <p className="staff-row-meta">
+                            عدد الأسئلة {ar(paperQs.length)} · مجموع الدرجات {ar(paperQs.reduce((sum, item) => sum + Number(item.marks || 0), 0))}
+                        </p>
+                        <ul className="staff-list">
+                            {paperQs.map((item) => (
+                                <li key={item.id} className="staff-row">
+                                    <div className="staff-row-main">
+                                        <span className="staff-row-title">{ar(item.n)}. {item.text}</span>
+                                        <span className="staff-row-meta">
+                                            {item.type === 'open' ? 'مقالي' : 'اختيار من متعدد'} · {ar(item.marks)} درجة
+                                        </span>
+                                        {item.type === 'mcq'
+                                            ? <span className="staff-row-meta">{item.options.map((option, index) => `${ar(index + 1)}) ${option}`).join(' · ')}</span>
+                                            : null}
+                                        {item.type === 'mcq' && item.answers && item.answers.length
+                                            ? <span className="staff-chip is-live">الإجابة الصح: {item.answers.map((index) => ar(index + 1)).join('، ')}</span>
+                                            : null}
+                                        {item.type === 'open' && item.model_answer
+                                            ? <span className="staff-row-meta">الإجابة النموذجية: {item.model_answer}</span>
+                                            : null}
+                                    </div>
+                                </li>
+                            ))}
+                        </ul>
+                    </>
+                )}
+            </Card>
+
             <Card id="new-question" title="سؤال جديد" note={exams.filter((exam) => exam.id === selected)[0]?.title || 'مفيش امتحان مختار'}>
+                <div className="staff-fields-row" role="group" aria-label="طريقة إضافة السؤال">
+                    <button
+                        type="button"
+                        className={`staff-btn is-sm ${qMode === 'manual' ? 'is-primary' : 'is-ghost'}`}
+                        aria-pressed={qMode === 'manual'}
+                        onClick={() => setQMode('manual')}
+                    >
+                        كتابة يدوية
+                    </button>
+                    <button
+                        type="button"
+                        className={`staff-btn is-sm ${qMode === 'assistant' ? 'is-primary' : 'is-ghost'}`}
+                        aria-pressed={qMode === 'assistant'}
+                        onClick={() => { setQMode('assistant'); if (!chatLog.length) resetChat(); }}
+                    >
+                        مساعد خطوة خطوة
+                    </button>
+                </div>
+                {qMode === 'manual' ? (<>
                 <div className="staff-fields-row" role="group" aria-label="نوع السؤال">
                     <button
                         type="button"
@@ -530,6 +705,29 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                 >
                     {busy ? <><Spinner />بنحفظ…</> : 'ضيف السؤال'}
                 </button>
+                </>) : (
+                <div className="staff-chat">
+                    <ul className="staff-chat-log" aria-live="polite">
+                        {chatLog.map((line, index) => (
+                            <li key={index} className={`staff-chat-line is-${line.who}`}>{line.text}</li>
+                        ))}
+                    </ul>
+                    <div className="staff-chat-input">
+                        <input
+                            className="staff-input"
+                            value={chatInput}
+                            onChange={(e) => setChatInput(e.target.value)}
+                            onKeyDown={(e) => { if (e.key === 'Enter') void chatSend(); }}
+                            placeholder="اكتب هنا"
+                            aria-label="ردك على المساعد"
+                        />
+                        <button type="button" className="staff-btn is-primary is-sm" onClick={() => void chatSend()} disabled={busy || !chatInput.trim()}>
+                            ابعت
+                        </button>
+                    </div>
+                    <button type="button" className="staff-btn is-ghost is-sm" onClick={resetChat}>ابدأ سؤال جديد</button>
+                </div>
+                )}
             </Card>
         </ExamPage>
     );
