@@ -41,6 +41,20 @@ for (const update of updates) {
     q.page = value;
     pagePatched += 1;
 }
+// answer-fix: بيغيّر مؤشر الإجابة بس (رقم صحيح جوه نطاق الاختيارات)، وبيبلّغ باللي اتغير واللي اترفض.
+let answerPatched = 0;
+const answerMiss = [];
+const answerBad = [];
+for (const update of (Array.isArray(fix.updates) && fix.kind === 'answer-fix' ? fix.updates : [])) {
+    const q = bank.questions.find((item) => String(item.id) === String(update.id));
+    if (!q) { answerMiss.push(update.id); continue; }
+    const options = Array.isArray(q.options) ? q.options : [];
+    const value = Number(update.answer);
+    if (!Number.isInteger(value) || value < 0 || value >= options.length) { answerBad.push(update.id); continue; }
+    if (Number(q.answer) === value) continue;
+    q.answer = value;
+    answerPatched += 1;
+}
 // lesson-fix: بيغيّر اسم الدرس بس لسؤال موجود.
 let lessonPatched = 0;
 const lessonMiss = [];
@@ -75,6 +89,8 @@ const head = src.slice(0, src.indexOf('export const bank'));
 fs.writeFileSync(p, head + 'export const bank: Bank = ' + JSON.stringify(bank,null,4) + ';\n');
 console.log('deleted', before-bank.questions.length, 'patched', patched, 'page-patched', pagePatched,
     'page-miss', pageMiss.length ? pageMiss.join(',') : '0',
+    'answer-patched', answerPatched, 'answer-miss', answerMiss.length ? answerMiss.join(',') : '0',
+    'answer-bad', answerBad.length ? answerBad.join(',') : '0',
     'lesson-patched', lessonPatched, 'lesson-miss', lessonMiss.length ? lessonMiss.join(',') : '0',
     'explain-patched', explainPatched, 'explain-miss', explainMiss.length ? explainMiss.join(',') : '0',
     'total', bank.questions.length);
