@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>فحص موبايل صفحات الإدارة</title>
+<script type="module">
+  import '/src/styles/global.css';
+  import '/src/styles/staff-chat.css';
+</script>
+<style>body{background:#f7f3e8;margin:0;padding:12px;font-family:system-ui,'Segoe UI',Tahoma,sans-serif}</style>
+</head>
+<body>
+<header class="staff-dash-head">
+  <div class="staff-dash-title">
+    <span class="staff-eyebrow">منصة الامتحانات</span>
+    <h1 class="staff-title">لوحة المدرس</h1>
+  </div>
+  <div class="staff-top-actions">
+    <button type="button" class="staff-top-btn">لوحة الإدارة</button>
+    <button type="button" class="staff-top-btn">خروج</button>
+  </div>
+</header>
+<div class="staff-user">
+  <span class="staff-avatar">م</span>
+  <span class="staff-user-body">
+    <span class="staff-user-name">أ. محمد عبد الرحمن</span>
+    <span class="staff-user-mail" dir="ltr">teacher@example.com</span>
+  </span>
+</div>
+<nav class="staff-jump" aria-label="أقسام اللوحة">
+  <button type="button">امتحاناتي</button>
+  <button type="button">امتحان جديد</button>
+  <button type="button">سؤال جديد</button>
+  <button type="button">تصحيح المقالي</button>
+</nav>
+<section class="staff-card">
+  <div class="staff-card-head">
+    <h2 class="staff-card-title">نظرة عامة</h2>
+    <span class="staff-card-note">أرقام تجريبية للشكل</span>
+  </div>
+  <div class="staff-kpis">
+    <div class="staff-kpi"><span class="staff-kpi-label">امتحاناتي</span><span class="staff-kpi-value">٧</span><span class="staff-kpi-hint">٥ منشور</span></div>
+    <div class="staff-kpi"><span class="staff-kpi-label">محاولات الطلاب</span><span class="staff-kpi-value">٤٢</span><span class="staff-kpi-hint">٣٨ منها اتصحح</span></div>
+    <div class="staff-kpi"><span class="staff-kpi-label">متوسط الدرجات</span><span class="staff-kpi-value">٧٤٪</span><span class="staff-kpi-hint">من المصححة</span></div>
+    <div class="staff-kpi"><span class="staff-kpi-label">محتاج تصحيح</span><span class="staff-kpi-value">٤</span><span class="staff-kpi-hint">محاولة</span></div>
+  </div>
+</section>
+<section class="staff-card">
+  <div class="staff-card-head">
+    <h2 class="staff-card-title">امتحاناتي</h2>
+    <span class="staff-card-note">٧ امتحان</span>
+  </div>
+  <ul class="staff-list">
+    <li class="staff-row"><span class="staff-row-main"><span class="staff-row-title">امتحان الوحدة الأولى</span><span class="staff-row-meta">كيمياء · ٢٠ سؤال · منشور</span></span><span class="staff-row-foot"><span class="staff-chip is-live">منشور</span></span></li>
+    <li class="staff-row"><span class="staff-row-main"><span class="staff-row-title">امتحان الوحدة الثانية</span><span class="staff-row-meta">كيمياء · ١٨ سؤال · مسودة</span></span><span class="staff-row-foot"><span class="staff-chip is-draft">مسودة</span></span></li>
+  </ul>
+</section>
+<section class="staff-card">
+  <div class="staff-card-head">
+    <h2 class="staff-card-title">تصحيح المقالي</h2>
+    <span class="staff-card-note">الدرجة النهائية بموافقتك</span>
+  </div>
+  <ul class="staff-list">
+    <li class="staff-row"><span class="staff-row-main"><span class="staff-row-title">مريم أحمد</span><span class="staff-row-meta">امتحان الوحدة الأولى · سؤال ٤</span></span><span class="staff-row-foot"><span class="staff-chip is-live">مستني</span></span></li>
+  </ul>
+</section>
+</body>
+</html>

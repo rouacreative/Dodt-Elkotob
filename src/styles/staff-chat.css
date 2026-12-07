@@ -251,3 +251,91 @@
     line-height: 1.7;
     color: #3c4557;
 }
+
+/* الموبايل: شريط أقسام ثابت فوق + مسافات منتظمة بين الأقسام، بدل ما الصفحة تبقى كتلة واحدة سايحة. */
+@media (max-width: 760px) {
+    .staff-jump {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        padding: 10px 4px;
+        margin: 0 -4px 14px;
+        background: #f7f3e8;
+        box-shadow: 0 8px 12px -10px rgba(27, 42, 74, 0.45);
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .staff-jump::-webkit-scrollbar { display: none; }
+
+    .staff-jump > * {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        font-size: 13px;
+        font-weight: 700;
+        padding: 8px 13px;
+        border: 1px solid #e6dcc4;
+        border-radius: 999px;
+        background: #fffdf8;
+        color: #1b2a4a;
+        text-decoration: none;
+    }
+
+    .staff-card {
+        padding: 14px;
+        scroll-margin-top: 62px;
+    }
+
+    .staff-card + .staff-card { margin-top: 14px; }
+
+    .staff-card-head {
+        flex-wrap: wrap;
+        gap: 4px;
+        margin-bottom: 10px;
+    }
+
+    .staff-card-title { font-size: 17px; }
+
+    .staff-dash-head {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .staff-top-actions { width: 100%; justify-content: flex-start; }
+}
+
+/* تثبيت الشريط على الموبايل — بخصوصية أعلى عشان تكسب قواعد global.css (شبكة ٢×٢). */
+@media (max-width: 760px) {
+    .staff-jump.staff-jump {
+        display: flex;
+        grid-template-columns: none;
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        gap: 8px;
+        overflow-x: auto;
+        padding: 10px 4px;
+        margin: 0 -4px 14px;
+        background: #f7f3e8;
+        box-shadow: 0 8px 12px -10px rgba(27, 42, 74, 0.45);
+        scrollbar-width: none;
+    }
+
+    .staff-jump.staff-jump::-webkit-scrollbar { display: none; }
+
+    .staff-jump.staff-jump > button,
+    .staff-jump.staff-jump > a {
+        flex: 0 0 auto;
+        width: auto;
+        min-height: 36px;
+        padding: 6px 13px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 700;
+        white-space: nowrap;
+        background: #fffdf8;
+    }
+}
