@@ -11,8 +11,32 @@ const mod = await import('file://'+tmp); fs.unlinkSync(tmp);
 const bank = mod.bank;
 const before = bank.questions.length;
 const del = new Set((fix.delete||[]).map(String));
+
+// page-fix: تحديث حقل الصفحة لأسئلة موجودة بس، من غير إضافة أو حذف.
+// بنحترم نوع الحقل في البنك (نص أو رقم)، ولو صفحات البنك مكتوبة بـ«ص» بنضيفها.
+const pages = bank.questions.map((q) => q.page).filter((v) => v !== undefined && v !== null && String(v).trim() !== '');
+const pageIsNumber = pages.length > 0 && pages.every((v) => typeof v === 'number');
+const pageHasSad = pages.length > 0 && pages.every((v) => typeof v === 'string' && String(v).trim().startsWith('ص'));
+const coercePage = (value) => {
+    const raw = String(value ?? '').trim();
+    if (!raw) return pageIsNumber ? undefined : '';
+    const withSad = pageHasSad && !raw.startsWith('ص') ? 'ص' + raw : raw;
+    return pageIsNumber ? Number(withSad.replace(/[^\d٠-٩]/g, '').replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))) : withSad;
+};
 bank.questions = bank.questions.filter(q => !del.has(String(q.id)));
 let patched = 0;
+const updates = Array.isArray(fix.updates) ? fix.updates : [];
+let pagePatched = 0;
+const pageMiss = [];
+for (const update of updates) {
+    const q = bank.questions.find((item) => String(item.id) === String(update.id));
+    if (!q) { pageMiss.push(update.id); continue; }
+    const value = coercePage(update.page);
+    if (value === undefined) { pageMiss.push(update.id); continue; }
+    if (String(q.page ?? '') === String(value)) continue;
+    q.page = value;
+    pagePatched += 1;
+}
 for (const pt of (fix.patch||[])) {
   const q = bank.questions.find(q => String(q.id) === String(pt.id));
   if (!q) { console.log('PATCH MISS', pt.id); continue; }
@@ -21,4 +45,5 @@ for (const pt of (fix.patch||[])) {
 }
 const head = src.slice(0, src.indexOf('export const bank'));
 fs.writeFileSync(p, head + 'export const bank: Bank = ' + JSON.stringify(bank,null,4) + ';\n');
-console.log('deleted', before-bank.questions.length, 'patched', patched, 'total', bank.questions.length);
+console.log('deleted', before-bank.questions.length, 'patched', patched, 'page-patched', pagePatched,
+    'page-miss', pageMiss.length ? pageMiss.join(',') : '0', 'total', bank.questions.length);
