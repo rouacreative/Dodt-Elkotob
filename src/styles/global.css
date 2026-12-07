@@ -3086,3 +3086,38 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 .analyze-focus ol { margin: 0; padding-inline-start: 18px; display: grid; gap: 4px; font-size: 13px; color: var(--ink); }
 .analyze-good { margin: 0; font-size: 13px; color: #2f6b3f; }
 @media (max-width: 640px) { .analyze-row { grid-template-columns: 1fr 60px 44px; } }
+
+/* مداخل الدخول فوق في الهيدر على كل المقاسات (كانت مخفية على الموبايل وبتظهر في الفوتر بس). */
+.bwq-head-logins {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex: 0 0 auto;
+}
+
+.bwq-login {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    padding: 6px 10px;
+    white-space: nowrap;
+}
+
+.bwq-login.is-student {
+    background: var(--gold, #f5c24b);
+    border-color: transparent;
+    color: var(--navy, #04245c);
+}
+
+@media (min-width: 900px) {
+    .bwq-head-logins { gap: 8px; }
+    .bwq-login { font-size: 14px; padding: 8px 14px; }
+}
+
+/* على الموبايل الهيدر بيبقى زحمة: بنسيب العلامة ومداخل الدخول، وزرار كتب المنهج موجود جوه الصفحة. */
+@media (max-width: 600px) {
+    .bwq-head-cta.is-books { display: none; }
+}
