@@ -14,6 +14,7 @@ import { TeacherScreen } from './screens/TeacherScreen';
 import { StudentScreen } from './screens/StudentScreen';
 import { StudentAuthScreen } from './screens/StudentAuthScreen';
 import { BookletPrintScreen } from './screens/BookletPrintScreen';
+import { BookPrintScreen } from './screens/BookPrintScreen';
 import { TeacherRegisterScreen } from './screens/TeacherRegisterScreen';
 import { AdminScreen } from './screens/AdminScreen';
 import { ExamRunScreen } from './screens/ExamRunScreen';
@@ -35,11 +36,12 @@ import {
     resultPath,
     statementPath,
     bookletPrintPath,
+    bookPrintPath,
 } from './lib/routes';
 import type { Route } from './lib/routes';
 import type { Bank } from './data/types';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -65,6 +67,7 @@ export function App() {
     // سلَج بيان الأوائل المفتوح دلوقتي.
     const [statementSlug, setStatementSlug] = useState('');
     const [bookletId, setBookletId] = useState('');
+    const [bookId, setBookId] = useState('');
     const [queue, setQueue] = useState<QuizQ[]>([]);
     const [answers, setAnswers] = useState<Record<string, number>>({});
     const [pos, setPos] = useState(0);
@@ -257,6 +260,11 @@ export function App() {
             go('booklet-print');
             return;
         }
+        if (route.kind === 'book-print') {
+            setBookId(route.bookId);
+            go('book-print');
+            return;
+        }
         if (route.kind === 'paper') {
             startPaper(route.paperId);
             return;
@@ -317,6 +325,7 @@ export function App() {
         if (screen === 'result') return resultPath(resultToken);
         if (screen === 'statement') return statementPath(statementSlug);
         if (screen === 'booklet-print') return bookletPrintPath(bookletId);
+        if (screen === 'book-print') return bookPrintPath(bookId);
         if (screen === 'subject') return subjectPath(yearId, subjectId, subjectTab);
         if (mode === 'paper') return paperPath(paperId);
         if (lesson) return lessonPath(yearId, subjectId, lesson, mode === 'exam');
@@ -364,6 +373,10 @@ export function App() {
 
     if (screen === 'booklet-print') {
         return <BookletPrintScreen id={bookletId} onHome={goHome} />;
+    }
+
+    if (screen === 'book-print') {
+        return <BookPrintScreen id={bookId} onHome={goHome} />;
     }
 
     if (screen === 'student-login') {

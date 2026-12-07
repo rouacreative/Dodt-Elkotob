@@ -321,3 +321,36 @@ export const bookletsApi = {
     remove: (id: string) => call<{ ok: boolean }>('/api/booklets', { action: 'delete', id }),
     get: (id: string) => call<{ booklet: BookletFull }>('/api/booklets', { action: 'get', id }),
 };
+
+// ===== الكتب =====
+export type BookRow = {
+    id: string;
+    title: string;
+    subject: string;
+    grade: string;
+    status: 'draft' | 'published';
+    created_at: string;
+    chapters: number;
+    questions: number;
+};
+
+export type BookFull = {
+    id: string;
+    title: string;
+    subject: string;
+    grade: string;
+    status: string;
+    created_at: string;
+    teacher_name: string | null;
+    items: { title: string; questions: { text: string; options: string[]; answer: number }[] }[];
+};
+
+export const booksApi = {
+    list: () => call<{ books: BookRow[] }>('/api/books', { action: 'list' }),
+    create: (input: { title: string; subject?: string; grade?: string; bookletIds: string[] }) =>
+        call<{ book: BookRow }>('/api/books', { action: 'create', ...input }),
+    setStatus: (id: string, published: boolean) =>
+        call<{ book: { id: string; status: string } }>('/api/books', { action: 'setStatus', id, published }),
+    remove: (id: string) => call<{ ok: boolean }>('/api/books', { action: 'delete', id }),
+    get: (id: string) => call<{ book: BookFull }>('/api/books', { action: 'get', id }),
+};

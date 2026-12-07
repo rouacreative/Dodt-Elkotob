@@ -5,6 +5,7 @@ import { ar } from '../lib/text';
 import { studentAccountApi, type StudentGroup, type TeacherStudentRow } from '../exams/api';
 import { copyText } from '../lib/routes';
 import { BookletsPanel } from './BookletsPanel';
+import { BooksPanel } from './BooksPanel';
 
 export type SectionId = 'overview' | 'exams' | 'bank' | 'booklets' | 'books' | 'students' | 'reports' | 'billing' | 'settings';
 
@@ -215,6 +216,8 @@ export function TeacherDashboard({
                     <StudentsPanel />
                 ) : section === 'booklets' ? (
                     <BookletsPanel />
+                ) : section === 'books' ? (
+                    <BooksPanel />
                 ) : (
                     <section className="tsh-block tsh-soon">
                         <h2 className="tsh-block-title">{SECTIONS.filter((s) => s.id === section)[0]?.label}</h2>

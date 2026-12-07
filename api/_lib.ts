@@ -234,6 +234,18 @@ export function ensureStudentSchema(): Promise<void> {
                 created_at timestamptz not null default now()
             )`);
             await q('create index if not exists booklets_teacher_idx on booklets (teacher_id, created_at desc)');
+            // الكتب: تجميع ملازم في كتاب واحد بفهرس وغلاف.
+            await q(`create table if not exists books (
+                id uuid primary key default gen_random_uuid(),
+                teacher_id uuid not null references profiles(id) on delete cascade,
+                title text not null,
+                subject text not null default '',
+                grade text not null default '',
+                status text not null default 'draft',
+                items jsonb not null default '[]'::jsonb,
+                created_at timestamptz not null default now()
+            )`);
+            await q('create index if not exists books_teacher_idx on books (teacher_id, created_at desc)');
             await q(`create table if not exists student_group_members (
                 group_id uuid not null references student_groups(id) on delete cascade,
                 student_id uuid not null references profiles(id) on delete cascade,

@@ -8,6 +8,7 @@ import { StudentAccountPanel } from '../src/screens/StudentAccountPanel';
 import { StudentScreen } from '../src/screens/StudentScreen';
 import { AdminScreen } from '../src/screens/AdminScreen';
 import { BookletPrintScreen } from '../src/screens/BookletPrintScreen';
+import { BookPrintScreen } from '../src/screens/BookPrintScreen';
 import { TeacherDashboard } from '../src/components/TeacherDashboard';
 
 const screen = new URLSearchParams(window.location.search).get('screen') || 'login';
@@ -22,7 +23,7 @@ const demoUser = { id: 'stu-1', email: '', role: 'student', name: 'أحمد مح
 if (screen === 'admin') {
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-admin', user: { id: 'a-1', email: 'admin@dodt', role: 'teacher', name: 'الإدارة', status: 'approved', admin: true } }));
 }
-if (screen === 'account' || screen === 'teacher' || screen === 'student' || screen === 'booklets' || screen === 'print') {
+if (['account','teacher','student','booklets','print','books','bookprint'].includes(screen)) {
     window.localStorage.removeItem('dodt.exams.session');
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-token', user: screen === 'teacher' ? { ...demoUser, role: 'teacher', name: 'أ. محمد عبد الرحمن' } : demoUser }));
 }
@@ -81,6 +82,34 @@ window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
         }
         return json({ ok: true });
     }
+    if (url.includes('/api/books')) {
+        if (body.action === 'list') {
+            return json({
+                books: [
+                    { id: 'bk1', title: 'مراجعة العلوم — الترم الأول', subject: 'العلوم', grade: 'الصف الخامس الابتدائي', status: 'draft', created_at: new Date().toISOString(), chapters: 2, questions: 36 },
+                ],
+            });
+        }
+        if (body.action === 'get') {
+            const q = (text, options, answer) => ({ text, options, answer });
+            return json({
+                book: {
+                    id: 'bk1', title: 'مراجعة العلوم — الترم الأول', subject: 'العلوم', grade: 'الصف الخامس الابتدائي',
+                    status: 'draft', created_at: new Date().toISOString(), teacher_name: 'أ. محمد عبد الرحمن',
+                    items: [
+                        { title: 'الوحدة الأولى — مراجعة شاملة', questions: [
+                            q('الوحدة التي تُقاس بها القوة هي:', ['النيوتن', 'الجول', 'المتر', 'الثانية'], 0),
+                            q('عندما تزداد كتلة الجسم مع ثبات الحجم فإن الكثافة:', ['تقل', 'تزيد', 'تظل ثابتة', 'تساوي صفرًا'], 1),
+                        ] },
+                        { title: 'قواعد النحو — ملزمة قصيرة', questions: [
+                            q('الفاعل في جملة «كتبَ التلميذُ الدرسَ» هو:', ['كتب', 'التلميذ', 'الدرس', 'لا يوجد'], 1),
+                        ] },
+                    ],
+                },
+            });
+        }
+        return json({ ok: true });
+    }
     if (url.includes('/api/booklets')) {
         if (body.action === 'list') {
             return json({
@@ -126,6 +155,23 @@ if (screen === 'teacher') {
             initial="م"
             admin={false}
             section="students"
+            onSection={() => {}}
+            stats={{ exams: 9, published: 7, drafts: 2, attempts: 313, weekAttempts: 48, graded: 290, avg: 78, pending: 23 }}
+            recent={[]}
+            onSignOut={() => {}}
+            onHome={() => {}}
+        />,
+    );
+} else if (screen === 'bookprint') {
+    root.render(<BookPrintScreen id="bk1" onHome={() => {}} />);
+} else if (screen === 'books') {
+    root.render(
+        <TeacherDashboard
+            name="أ. محمد عبد الرحمن"
+            email="teacher@example.com"
+            initial="م"
+            admin={false}
+            section="books"
             onSection={() => {}}
             stats={{ exams: 9, published: 7, drafts: 2, attempts: 313, weekAttempts: 48, graded: 290, avg: 78, pending: 23 }}
             recent={[]}

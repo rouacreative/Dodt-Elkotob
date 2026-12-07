@@ -1061,3 +1061,102 @@
         color: #000;
     }
 }
+
+/* ===== الكتب: الاختيار والغلاف والفصول ===== */
+.tsh-pick {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 6px;
+}
+
+.tsh-pick-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border: 1px solid #e7ecf3;
+    border-radius: 10px;
+    padding: 8px 12px;
+    background: #fff;
+}
+
+.tsh-pick-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: #14263c;
+    cursor: pointer;
+}
+
+.tsh-pick-meta {
+    font-size: 13px;
+    color: #5b6b80;
+}
+
+.bk-cover {
+    text-align: center;
+    padding: 40px 0 26px;
+    border-bottom: 2px solid #14263c;
+    margin-bottom: 18px;
+}
+
+.bk-cover-title {
+    margin: 10px 0;
+    font-size: 30px;
+    color: #14263c;
+}
+
+.bk-index {
+    margin-bottom: 22px;
+}
+
+.bk-index-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 4px;
+}
+
+.bk-index-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 14px;
+    border-bottom: 1px dotted #d7dee8;
+    padding-bottom: 4px;
+}
+
+.bk-index-name { color: #16202b; }
+.bk-index-meta { color: #6b7a8c; }
+
+.bk-chapter {
+    margin-top: 20px;
+    break-before: page;
+}
+
+.bk-chapter-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+    color: #14263c;
+    border-bottom: 1px solid #14263c;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+}
+
+.bk-chapter-n {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #14263c;
+    color: #fff;
+    font-size: 13px;
+}

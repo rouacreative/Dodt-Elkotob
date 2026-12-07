@@ -27,7 +27,8 @@ export type Route =
     | { kind: 'join' }
     | { kind: 'result'; token: string }
     | { kind: 'statement'; slug: string }
-    | { kind: 'booklet-print'; bookletId: string };
+    | { kind: 'booklet-print'; bookletId: string }
+    | { kind: 'book-print'; bookId: string };
 
 export const enc = (part: string) => encodeURIComponent(part);
 
@@ -120,6 +121,8 @@ export const joinPath = () => '/join';
 export const statementPath = (slug: string) => `/h/${enc(slug)}`;
 // طباعة ملزمة: صفحة نضيفة بتفتح في تاب جديد.
 export const bookletPrintPath = (id: string) => `/booklets/${enc(id)}/print`;
+// طباعة كتاب كامل: غلاف + فهرس + فصول.
+export const bookPrintPath = (id: string) => `/books/${enc(id)}/print`;
 // صفحة نتيجة الطالب بلينك منفصل، الكود اللي فيها هو كود جلسته.
 export const resultPath = (token: string) => `/r/${enc(token)}`;
 export const lessonPath = (yearId: string, subjectId: string, key: string, exam = false) =>
@@ -155,6 +158,7 @@ export function parsePath(pathname: string): Route {
     }
     if (head === 'join') return { kind: 'join' };
     if (head === 'booklets' && a && b === 'print') return { kind: 'booklet-print', bookletId: a };
+    if (head === 'books' && a && b === 'print') return { kind: 'book-print', bookId: a };
     if (head === 'h' && a) return { kind: 'statement', slug: a };
     if (head === 'r' && a) return { kind: 'result', token: a };
     if (head === 'teacher' && a === 'register') {
@@ -242,6 +246,7 @@ export function routePath(route: Route): string {
         case 'join': return joinPath();
         case 'statement': return statementPath(route.slug);
         case 'booklet-print': return bookletPrintPath(route.bookletId);
+        case 'book-print': return bookPrintPath(route.bookId);
         case 'result': return resultPath(route.token);
         case 'teacher': return teacherPath();
         case 'student': return studentPath();
