@@ -5512,6 +5512,550 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "لو لم تعرف اسم القارئ تستخدم Yours faithfully، أما Yours sincerely فمع الاسم. (ص٢٨)"
+        },
+        {
+            "id": "en2su4-935",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « meteorologists » in the text means:",
+            "options": [
+                "scientists who study and predict the weather",
+                "workers who build strong houses",
+                "doctors who treat storm injuries",
+                "pilots who fly over storms"
+            ],
+            "answer": 0,
+            "explain": "meteorologists هم العلماء الذين يدرسون الطقس ويتوقعونه. (ص٥١)"
+        },
+        {
+            "id": "en2su4-936",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « track » in « track storms » means:",
+            "options": [
+                "to stop something from moving",
+                "to measure the temperature only",
+                "to follow or watch the movement of something",
+                "to record sounds from the sky"
+            ],
+            "answer": 2,
+            "explain": "track تعني يتابع أو يراقب حركة الشيء، مثل متابعة العواصف. (ص٥١)"
+        },
+        {
+            "id": "en2su4-937",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « intensity » in the text means:",
+            "options": [
+                "how long something lasts",
+                "how strong or powerful something is",
+                "how far away something happens",
+                "how often something repeats"
+            ],
+            "answer": 1,
+            "explain": "intensity تعني شدة الشيء أو قوته. (ص٥١)"
+        },
+        {
+            "id": "en2su4-938",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Vocabulary",
+            "level": "صعب",
+            "text": "The word « pose » in « still pose major challenges » means:",
+            "options": [
+                "to solve something completely",
+                "to avoid something carefully",
+                "to describe something in detail",
+                "to cause or present something"
+            ],
+            "answer": 3,
+            "explain": "pose تعني يُشكّل أو يُثير، مثل: pose challenges أي يشكل تحديات. (ص٥١)"
+        },
+        {
+            "id": "en2su4-939",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the text say about regions like parts of the Middle East and North Africa ?",
+            "options": [
+                "They never experience earthquakes.",
+                "They can predict earthquakes weeks in advance.",
+                "They are at higher risk of earthquakes, but the exact time cannot be known.",
+                "They have no tectonic plates under them."
+            ],
+            "answer": 2,
+            "explain": "العلماء يحددون مناطق أعلى خطرًا للزلازل مثل أجزاء من الشرق الأوسط وشمال أفريقيا، لكنهم لا يستطيعون تحديد وقت حدوثها. (ص٥٠)"
+        },
+        {
+            "id": "en2su4-940",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "According to Sami Naguib, families should prepare for disasters ----------.",
+            "options": [
+                "before the disaster",
+                "during the disaster",
+                "after the disaster",
+                "only when a fire chief tells them"
+            ],
+            "answer": 0,
+            "explain": "الاستعداد يكون قبل وقوع الكارثة لا أثناءها أو بعدها. (ص٥٣)"
+        },
+        {
+            "id": "en2su4-941",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "What role does Sami Naguib have ?",
+            "options": [
+                "host",
+                "fire chief",
+                "broadcaster",
+                "emergency preparedness expert"
+            ],
+            "answer": 3,
+            "explain": "سامي نجيب خبير في الاستعداد للطوارئ. (ص٥٣)"
+        },
+        {
+            "id": "en2su4-942",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "The radio show mentioned in the lesson is called:",
+            "options": [
+                "Ready Together",
+                "Stay Safe",
+                "Emergency Hour",
+                "Family First"
+            ],
+            "answer": 1,
+            "explain": "اسم البرنامج الإذاعي في الدرس هو Stay Safe. (ص٥٢)"
+        },
+        {
+            "id": "en2su4-943",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the correct form: This earthquake was ---------- (deadly) than the last one.",
+            "options": [
+                "deadlier",
+                "deadliest",
+                "more deadly than",
+                "most deadly"
+            ],
+            "answer": 0,
+            "explain": "صفة قصيرة تنتهي بـ y تتحول إلى deadlier في المقارنة بين شيئين. (ص٥٤)"
+        },
+        {
+            "id": "en2su4-944",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the correct form: Japan has some of the ---------- (advanced) warning systems.",
+            "options": [
+                "more advanced",
+                "advancedest",
+                "most advanced",
+                "advanced more"
+            ],
+            "answer": 2,
+            "explain": "صفة طويلة تأخذ the most في التفضيل: the most advanced. (ص٥٤)"
+        },
+        {
+            "id": "en2su4-945",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the correct form: Hurricanes are usually ---------- (predictable) than earthquakes.",
+            "options": [
+                "most predictable",
+                "more predictable",
+                "predictabler",
+                "predictable more"
+            ],
+            "answer": 1,
+            "explain": "المقارنة بين نوعين من الكوارث تستخدم more مع الصفة الطويلة: more predictable. (ص٥٤)"
+        },
+        {
+            "id": "en2su4-946",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the correct form: The 2011 earthquake was one of the ---------- (powerful) disasters in history.",
+            "options": [
+                "more powerful",
+                "powerfulest",
+                "powerfully",
+                "most powerful"
+            ],
+            "answer": 3,
+            "explain": "one of the + أعلى درجة، فالصفة الطويلة تأخذ most: the most powerful. (ص٥٤)"
+        },
+        {
+            "id": "en2su4-947",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct answer: This is ---------- phone I've ever had.",
+            "options": [
+                "better",
+                "good",
+                "the best",
+                "as good"
+            ],
+            "answer": 2,
+            "explain": "good صفة شاذة: التفضيل منها the best، ومع ever نستخدم أعلى درجة. (ص٥٤)"
+        },
+        {
+            "id": "en2su4-948",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Choose the correct answer: This hotel is very ----------. The rooms are clean and the staff are friendly.",
+            "options": [
+                "comfortable",
+                "the most comfortable",
+                "more comfortable",
+                "as comfortable"
+            ],
+            "answer": 0,
+            "explain": "بعد very نستخدم الصفة كما هي دون مقارنة أو تفضيل: comfortable. (ص٥٤)"
+        },
+        {
+            "id": "en2su4-949",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "A superlative adjective compares:",
+            "options": [
+                "exactly two things",
+                "a thing with itself",
+                "two actions in the past",
+                "three or more things or people"
+            ],
+            "answer": 3,
+            "explain": "التفضيل (superlative) يُستخدم للمقارنة بين ثلاثة أشياء أو أكثر، مثل: the strongest athlete in Egypt. (ص٥٤)"
+        },
+        {
+            "id": "en2su4-950",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « strike » in « natural disasters can strike at any time » means:",
+            "options": [
+                "to stop completely",
+                "to happen suddenly",
+                "to be predicted early",
+                "to cause damage slowly"
+            ],
+            "answer": 1,
+            "explain": "strike هنا تعني تحدث فجأة أو تضرب. (ص٥٥)"
+        },
+        {
+            "id": "en2su4-951",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « blocked » in « roads were blocked for days » means:",
+            "options": [
+                "closed or impossible to pass through",
+                "repaired quickly",
+                "widened for traffic",
+                "covered with sand only"
+            ],
+            "answer": 0,
+            "explain": "blocked تعني مسدودة أو مغلقة أمام المرور. (ص٥٥)"
+        },
+        {
+            "id": "en2su4-952",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « evacuated » in the passage means:",
+            "options": [
+                "brought people back to their homes",
+                "rebuilt the destroyed houses",
+                "moved people away from a dangerous place",
+                "counted the people in the town"
+            ],
+            "answer": 2,
+            "explain": "evacuated تعني إخلاء الناس من مكان خطير إلى مكان آمن. (ص٥٥)"
+        },
+        {
+            "id": "en2su4-953",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « trapped » in the passage means:",
+            "options": [
+                "given help quickly",
+                "unable to escape from a place",
+                "moved to another city",
+                "prepared in advance"
+            ],
+            "answer": 1,
+            "explain": "trapped تعني محاصر أو غير قادر على الهروب. (ص٥٥)"
+        },
+        {
+            "id": "en2su4-954",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The phrase « in advance » in the passage means:",
+            "options": [
+                "at the last moment",
+                "during the disaster",
+                "after everything is finished",
+                "before something happens"
+            ],
+            "answer": 3,
+            "explain": "in advance تعني مقدمًا، أي قبل حدوث الشيء. (ص٥٥)"
+        },
+        {
+            "id": "en2su4-955",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What was blocked for days after the storm hit the coastal town ?",
+            "options": [
+                "the schools",
+                "the hospitals",
+                "the roads",
+                "the airports"
+            ],
+            "answer": 2,
+            "explain": "بعد العاصفة دُمّرت منازل كثيرة وظلت الطرق مسدودة لأيام. (ص٥٥)"
+        },
+        {
+            "id": "en2su4-956",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Reading",
+            "level": "صعب",
+            "text": "According to the text, the phrase « should have listened » shows that people ----------.",
+            "options": [
+                "made a mistake in the past",
+                "listened carefully",
+                "were unsure about the news",
+                "made the right decision"
+            ],
+            "answer": 0,
+            "explain": "should have + التصريف الثالث يعبّر عن ندم على خطأ وقع في الماضي. (ص٥٦)"
+        },
+        {
+            "id": "en2su4-957",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the text, what might have helped the town reduce the damage ?",
+            "options": [
+                "waiting until the storm arrived",
+                "ignoring the warnings",
+                "building more schools",
+                "having emergency kits ready"
+            ],
+            "answer": 3,
+            "explain": "النص يذكر أن تجهيز حقيبة الطوارئ مقدمًا كان يمكن أن يقلل الخسائر. (ص٥٦)"
+        },
+        {
+            "id": "en2su4-958",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the text, disaster preparedness includes all of these EXCEPT:",
+            "options": [
+                "making a plan",
+                "waiting for help",
+                "staying informed",
+                "taking early action"
+            ],
+            "answer": 1,
+            "explain": "الاستعداد للكوارث يشمل التخطيط والوعي والتحرك المبكر، وليس انتظار المساعدة. (ص٥٦)"
+        },
+        {
+            "id": "en2su4-959",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Who wrote the model formal report ?",
+            "options": [
+                "Yara Hassan from the Safety Volunteer Team",
+                "Sami Naguib the broadcaster",
+                "the Local Government Office",
+                "Mr. Thompson the project coordinator"
+            ],
+            "answer": 0,
+            "explain": "التقرير موقّع باسم Yara Hassan من فريق المتطوعين للسلامة. (ص٥٨)"
+        },
+        {
+            "id": "en2su4-960",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "To which office is the model report addressed ?",
+            "options": [
+                "The Ministry of Health",
+                "The Safety Volunteer Team",
+                "The Local Government Office",
+                "The City Park Office"
+            ],
+            "answer": 2,
+            "explain": "التقرير موجه إلى مكتب الحكومة المحلية (The Local Government Office). (ص٥٨)"
+        },
+        {
+            "id": "en2su4-961",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What is the title of the model report ?",
+            "options": [
+                "The Impact of Remote Work",
+                "How Ready Are Families for Emergencies?",
+                "Reporting Disasters",
+                "Emergency Preparedness in Schools"
+            ],
+            "answer": 1,
+            "explain": "عنوان التقرير النموذجي هو: How Ready Are Families for Emergencies? (ص٥٨)"
+        },
+        {
+            "id": "en2su4-962",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "The phrase « We recommend the following » introduces:",
+            "options": [
+                "the title of the report",
+                "the sender’s contact details",
+                "the introduction",
+                "the recommendations section"
+            ],
+            "answer": 3,
+            "explain": "عبارة We recommend the following تبدأ قسم التوصيات في التقرير. (ص٥٨)"
+        },
+        {
+            "id": "en2su4-963",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the report, why is choosing a contact person in another city important ?",
+            "options": [
+                "because long-distance calls are cheaper",
+                "because the person can bring food and water",
+                "because local phone lines often stop working",
+                "because the government requires it"
+            ],
+            "answer": 2,
+            "explain": "التقرير يوضح أن خطوط الهاتف المحلية تتوقف غالبًا، فمن المفيد وجود شخص للتواصل في مدينة أخرى. (ص٥٨)"
+        },
+        {
+            "id": "en2su4-964",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase is used in the conclusion of a formal report ?",
+            "options": [
+                "To summarize,",
+                "Furthermore,",
+                "In addition,",
+                "The purpose of this report is to..."
+            ],
+            "answer": 0,
+            "explain": "عبارات الخاتمة في التقرير الرسمي مثل: In conclusion وTo summarize. (ص٥٧)"
+        },
+        {
+            "id": "en2su4-965",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase is a main-body linking phrase in a formal report ?",
+            "options": [
+                "To summarize,",
+                "Dear Sir/Madam,",
+                "Yours faithfully,",
+                "Furthermore,"
+            ],
+            "answer": 3,
+            "explain": "عبارات الربط في متن التقرير مثل: Furthermore وIn addition وHowever. (ص٥٧)"
+        },
+        {
+            "id": "en2su4-966",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the report, many families in the city do not have ----------.",
+            "options": [
+                "any children",
+                "emergency plans",
+                "a place to live",
+                "schools near their homes"
+            ],
+            "answer": 1,
+            "explain": "التقرير يقول إن كثيرًا من الأسر ليس لديها خطط للطوارئ ولا حقيبة إسعاف. (ص٥٨)"
+        },
+        {
+            "id": "en2su4-967",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "صعب",
+            "text": "According to the tip box, a formal report should include a title, an introduction, and ----------.",
+            "options": [
+                "recommendations",
+                "a personal story",
+                "a poem",
+                "a list of jokes"
+            ],
+            "answer": 0,
+            "explain": "صندوق النصائح يذكر أن التقرير الرسمي يتضمن عنوانًا ومقدمة وتوصيات. (ص٥٧)"
+        },
+        {
+            "id": "en2su4-968",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What is the date written on the model report ?",
+            "options": [
+                "March 5, 2023",
+                "April 15, 2024",
+                "April 5, 2025",
+                "May 5, 2025"
+            ],
+            "answer": 2,
+            "explain": "تاريخ التقرير النموذجي هو April 5, 2025. (ص٥٨)"
         }
     ]
 };
