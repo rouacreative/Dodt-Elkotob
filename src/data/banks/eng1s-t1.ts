@@ -4418,6 +4418,1026 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الأمنية (Wish) هي اقتراح لحاجة ممكن تتحسن، زي وضوح الأطروحة أو تصحيح خطأ إملائي. (ص٤٧)",
             "page": "ص٤٧"
+        },
+        {
+            "id": "eng1s-491",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 1: Go Green",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to the passage, what has the large-scale production of machines and automobiles mainly caused?",
+            "options": [
+                "Air and water pollution and the overuse of natural resources",
+                "More recycling and less waste",
+                "A rise in renewable energy use",
+                "Cleaner rivers and seas"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن الإنتاج الكبير للماكينات والعربيات أضر بالبيئة بطريقتين: تلوث الهوا والمية، والإفراط في استخدام الموارد الطبيعية. (ص٥٨)",
+            "page": "ص٥٨"
+        },
+        {
+            "id": "eng1s-492",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 1: Go Green",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does green manufacturing aim to preserve?",
+            "options": [
+                "Profits for factories only",
+                "Natural resources for future generations",
+                "The colour of factory walls",
+                "Old machines and tools"
+            ],
+            "answer": 1,
+            "explain": "التصنيع الأخضر بيهدف ينتج من غير ما يضر البيئة ويحافظ على الموارد الطبيعية للأجيال الجاية. (ص٥٨)",
+            "page": "ص٥٨"
+        },
+        {
+            "id": "eng1s-493",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 1: Go Green",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How does making the manufacturing process itself greener help the environment?",
+            "options": [
+                "It increases the amount of waste in landfills",
+                "It makes factories use more water",
+                "It slows the depletion of natural resources and reduces waste going into landfills",
+                "It stops recycling completely"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن ده يقلل استهلاك الموارد وكمية المخلفات اللي بتروح للمدافن. (ص٥٨)",
+            "page": "ص٥٨"
+        },
+        {
+            "id": "eng1s-494",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 1: Go Green",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which two groups play a role in the fight against climate change?",
+            "options": [
+                "Students and tourists only",
+                "Farmers and doctors only",
+                "Governments only",
+                "Manufacturers and consumers"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن المصنعين والمستهلكين الاتنين ليهم دور في مواجهة تغير المناخ. (ص٥٨)",
+            "page": "ص٥٨"
+        },
+        {
+            "id": "eng1s-495",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 1: Go Green",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word eco-friendly means ___.",
+            "options": [
+                "not harmful to the environment",
+                "expensive and rare",
+                "made from plastic only",
+                "hard to recycle"
+            ],
+            "answer": 0,
+            "explain": "من جدول الكلمات في الدرس: eco-friendly يعني غير ضار بالبيئة. (ص٦٠)",
+            "page": "ص٦٠"
+        },
+        {
+            "id": "eng1s-496",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 1: Go Green",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why are many manufacturers now transforming their factories into eco-friendly production plants?",
+            "options": [
+                "Because green factories need no workers",
+                "Because global warming has become a major topic in international forums and on social media",
+                "Because they want to use more natural resources",
+                "Because consumers stopped buying their products"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن الاحتباس الحراري بقى موضوع كبير في المحافل الدولية والسوشيال ميديا، وعشان كده مصانع كتير بتحول لمصانع صديقة للبيئة. (ص٥٩)",
+            "page": "ص٥٩"
+        },
+        {
+            "id": "eng1s-497",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 1: Go Green",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do green products use, according to the passage?",
+            "options": [
+                "Coal and oil only",
+                "The oldest machines available",
+                "Renewable energy and clean technologies",
+                "More natural resources than before"
+            ],
+            "answer": 2,
+            "explain": "المنتجات الصديقة للبيئة بتتعمل باستخدام طاقة متجددة وتقنيات نظيفة. (ص٥٨)",
+            "page": "ص٥٨"
+        },
+        {
+            "id": "eng1s-498",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 3: Small Actions Can Make a Difference",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which sentence uses the correct form after the verb enjoy?",
+            "options": [
+                "She enjoys to listen to music.",
+                "She enjoys listen to music.",
+                "She enjoys to listening music.",
+                "She enjoys listening to music."
+            ],
+            "answer": 3,
+            "explain": "الفعل enjoy بيتعبه الفعل بـ -ing، فالصح: enjoys listening. (ص٦٣)",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "eng1s-499",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 3: Small Actions Can Make a Difference",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "They avoid ___ junk food.",
+            "options": [
+                "eating",
+                "to eat",
+                "eat",
+                "to eating"
+            ],
+            "answer": 0,
+            "explain": "الفعل avoid بيتعبه الفعل بـ -ing، فالصح: avoid eating. (ص٦٣)",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "eng1s-500",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 3: Small Actions Can Make a Difference",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "He stopped ___ a coffee break.",
+            "options": [
+                "taking",
+                "to take",
+                "take",
+                "to taking"
+            ],
+            "answer": 1,
+            "explain": "stop + to + infinitive معناها إنه وقف عشان ياخد بريك، أما stop + -ing فمعناها إنه بطل الحاجة نفسها. (ص٦٤)",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "eng1s-501",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 3: Small Actions Can Make a Difference",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "I'll never forget ___ the Eiffel Tower for the first time.",
+            "options": [
+                "to see",
+                "see",
+                "seeing",
+                "to seeing"
+            ],
+            "answer": 2,
+            "explain": "forget + -ing عن ذكرى حصلت فعلًا، فهو مش هينسى إنه شاف البرج أول مرة. (ص٦٤)",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "eng1s-502",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 3: Small Actions Can Make a Difference",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which group of verbs is followed by to + infinitive in the sorting exercise?",
+            "options": [
+                "enjoy, finish, avoid, consider",
+                "enjoy, want, finish, refuse",
+                "avoid, plan, consider, hope",
+                "want, plan, hope, promise, refuse"
+            ],
+            "answer": 3,
+            "explain": "في تمرين التقسيم: want وplan وhope وpromise وrefuse بيتعبهم to + infinitive، أما enjoy وfinish وavoid وconsider فبيتعبهم -ing. (ص٦٤)",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "eng1s-503",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 3: Small Actions Can Make a Difference",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which of these verbs is followed by a gerund (-ing form)?",
+            "options": [
+                "avoid",
+                "want",
+                "hope",
+                "promise"
+            ],
+            "answer": 0,
+            "explain": "avoid من الأفعال اللي بتتعبها صيغة -ing زي avoid eating junk food. (ص٦٤)",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "eng1s-504",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 3: Small Actions Can Make a Difference",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "What is the difference between \"He stopped to take a coffee break\" and \"He stopped taking coffee breaks\"?",
+            "options": [
+                "Both sentences have exactly the same meaning",
+                "The first means he paused in order to take a break; the second means he gave up the habit",
+                "The first is about the future and the second about the past",
+                "The second means he took more breaks than before"
+            ],
+            "answer": 1,
+            "explain": "مع stop الفرق في المعنى: to + infinitive = وقف عشان يعمل حاجة، و-ing = بطل الحاجة نفسها. (ص٦٤)",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "eng1s-505",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 4: Helping our community",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which water sources did the Water Team survey?",
+            "options": [
+                "Only the school kitchen",
+                "The swimming pool and the garden",
+                "Bathroom taps, science lab sinks and playground water fountains",
+                "Rainwater tanks on the roof"
+            ],
+            "answer": 2,
+            "explain": "مهمة الفريق كانت مسح مصادر المية في المدرسة: حنفيات الحمامات وأحواض معمل العلوم ونوافير اللعب. (ص٦٥)",
+            "page": "ص٦٥"
+        },
+        {
+            "id": "eng1s-506",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 4: Helping our community",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the teacher suggest the students do?",
+            "options": [
+                "Write a test about water",
+                "Close the school for a week",
+                "Buy new water fountains",
+                "Form special teams, each with a unique mission"
+            ],
+            "answer": 3,
+            "explain": "المدرس اقترح إنهم يكوّنوا فرق مخصوصة، وكل فريق ليه مهمة مختلفة. (ص٦٥)",
+            "page": "ص٦٥"
+        },
+        {
+            "id": "eng1s-507",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 4: Helping our community",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which ideas for saving water did the team share at the assembly?",
+            "options": [
+                "Turning off taps completely and using water bottles instead of paper cups",
+                "Using more paper cups every day",
+                "Leaving taps running to keep them clean",
+                "Closing all the bathrooms"
+            ],
+            "answer": 0,
+            "explain": "الفريق عرض صور ورسومات وأفكار لتوفير المية، زي قفل الحنفية تمامًا واستخدام زجاجات مية بدل الأكواب الورقية. (ص٦٥)",
+            "page": "ص٦٥"
+        },
+        {
+            "id": "eng1s-508",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 4: Helping our community",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word mission in the text means ___.",
+            "options": [
+                "a short holiday from school",
+                "an important job or purpose that someone is given",
+                "a type of water fountain",
+                "a school subject"
+            ],
+            "answer": 1,
+            "explain": "من تمرين الكلمات: mission معناها مهمة أو هدف مهم بيتكلف بيه الشخص. (ص٦٦)",
+            "page": "ص٦٦"
+        },
+        {
+            "id": "eng1s-509",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 4: Helping our community",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word survey in the text means ___.",
+            "options": [
+                "to build something new",
+                "to sell something quickly",
+                "to look at and check something carefully",
+                "to draw a picture of something"
+            ],
+            "answer": 2,
+            "explain": "الفريق عمل مسح (survey) لمصادر المية، يعني فحصها ومراجعتها بدقة. (ص٦٦)",
+            "page": "ص٦٦"
+        },
+        {
+            "id": "eng1s-510",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 4: Helping our community",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was the Energy Team's mission in the speaking task?",
+            "options": [
+                "To replace all the lights in the school",
+                "To sell the old computers",
+                "To measure the school's water use",
+                "To count and map all energy-using devices in the classroom and school common areas"
+            ],
+            "answer": 3,
+            "explain": "مهمة فريق الطاقة كانت يحصوا ويرصدوا كل الأجهزة اللي بتستخدم كهرباء زي اللمبات والمراوح والكمبيوترات والبروجكتورات. (ص٦٧)",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "eng1s-511",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 5: Formal Email",
+            "topic": "Formal email",
+            "level": "سهل",
+            "text": "What should the subject line of a formal email be?",
+            "options": [
+                "Clear and professional",
+                "Funny and very long",
+                "Empty",
+                "Written in slang"
+            ],
+            "answer": 0,
+            "explain": "قالب الإيميل الرسمي بيطلب سطر موضوع واضح ومهني. (ص٦٨)",
+            "page": "ص٦٨"
+        },
+        {
+            "id": "eng1s-512",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 5: Formal Email",
+            "topic": "Formal email",
+            "level": "سهل",
+            "text": "How should you greet a man whose name you know in a formal email?",
+            "options": [
+                "Hey Ali!",
+                "Dear Mr. Ali,",
+                "Hi buddy,",
+                "Yo Ali,"
+            ],
+            "answer": 1,
+            "explain": "التحية الرسمية بتكون Dear + اللقب واسم العائلة، زي Dear Mr. Ali. (ص٦٨)",
+            "page": "ص٦٨"
+        },
+        {
+            "id": "eng1s-513",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 5: Formal Email",
+            "topic": "Formal email",
+            "level": "متوسط",
+            "text": "What must the first sentence of the body state?",
+            "options": [
+                "The writer's age",
+                "The weather that day",
+                "The purpose of writing",
+                "A joke"
+            ],
+            "answer": 2,
+            "explain": "أول جملة في الإيميل الرسمي بتوضح سبب الكتابة بوضوح. (ص٦٨)",
+            "page": "ص٦٨"
+        },
+        {
+            "id": "eng1s-514",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 5: Formal Email",
+            "topic": "Formal email",
+            "level": "متوسط",
+            "text": "How should the details in a formal email be written?",
+            "options": [
+                "In very short slang messages",
+                "In bullet points only",
+                "In a poem",
+                "In full sentences, politely and professionally"
+            ],
+            "answer": 3,
+            "explain": "اللغة في الإيميل الرسمي لازم تكون مؤدبة وبجمل كاملة ومن غير عامية. (ص٦٨)",
+            "page": "ص٦٨"
+        },
+        {
+            "id": "eng1s-515",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 5: Formal Email",
+            "topic": "Formal email",
+            "level": "متوسط",
+            "text": "Which closing is listed in the formal email guide?",
+            "options": [
+                "Kind regards,",
+                "Bye bye!",
+                "See ya,",
+                "Later,"
+            ],
+            "answer": 0,
+            "explain": "من الخواتم الرسمية اللي ذكرها الدرس: Yours sincerely وKind regards. (ص٦٨)",
+            "page": "ص٦٨"
+        },
+        {
+            "id": "eng1s-516",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 5: Formal Email",
+            "topic": "Formal email",
+            "level": "متوسط",
+            "text": "Which purposes are listed for a formal email?",
+            "options": [
+                "Chatting with friends",
+                "A job application, a complaint or an official request",
+                "Sending a birthday greeting",
+                "Sharing funny photos"
+            ],
+            "answer": 1,
+            "explain": "الغرض من الإيميل الرسمي ممكن يكون تقديم على وظيفة أو شكوى أو طلب رسمي. (ص٦٨)",
+            "page": "ص٦٨"
+        },
+        {
+            "id": "eng1s-517",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 5: Formal Email",
+            "topic": "Formal email",
+            "level": "متوسط",
+            "text": "Which of these should NOT appear in a formal email?",
+            "options": [
+                "Complete sentences",
+                "A clear subject line",
+                "Slang and short forms like \"wanna\" and \"u\"",
+                "A polite greeting"
+            ],
+            "answer": 2,
+            "explain": "الإيميل الرسمي ممنوع فيه العامية والاختصارات زي wanna وu، ولازم جمل كاملة. (ص٦٨)",
+            "page": "ص٦٨"
+        },
+        {
+            "id": "eng1s-518",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 5: Formal Email",
+            "topic": "Formal email",
+            "level": "متوسط",
+            "text": "How should the greeting \"Hey Rody\" be rewritten in a formal email?",
+            "options": [
+                "Hi Rody!",
+                "Hello there Rody",
+                "Rody,",
+                "Dear Mr. Rody,"
+            ],
+            "answer": 3,
+            "explain": "التحية غير الرسمية Hey بتتحول لتحية رسمية فيها اللقب: Dear Mr. Rody. (ص٦٨)",
+            "page": "ص٦٨"
+        },
+        {
+            "id": "eng1s-519",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 5: Formal Email",
+            "topic": "Formal email",
+            "level": "صعب",
+            "text": "How should \"I wanna apply for the job\" be written in formal English?",
+            "options": [
+                "I would like to apply for the job.",
+                "I wanna apply for the job.",
+                "I want apply for the job.",
+                "I am wanting apply for the job."
+            ],
+            "answer": 0,
+            "explain": "في الرسمي بنستبدل wanna بـ would like to، والفعل بعدها بيكون في المصدر. (ص٦٨)",
+            "page": "ص٦٨"
+        },
+        {
+            "id": "eng1s-520",
+            "unit": "Unit 4: Save and Shine",
+            "lesson": "Lesson 5: Formal Email",
+            "topic": "Formal email",
+            "level": "سهل",
+            "text": "How many words should the formal email apologizing to the teacher be?",
+            "options": [
+                "30 to 40 words",
+                "120 to 150 words",
+                "300 to 350 words",
+                "10 to 20 words"
+            ],
+            "answer": 1,
+            "explain": "مهمة الكتابة بتطلب إيميل رسمي من ١٢٠ لـ ١٥٠ كلمة. (ص٦٨)",
+            "page": "ص٦٨"
+        },
+        {
+            "id": "eng1s-521",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does learning a foreign language promote, according to the passage?",
+            "options": [
+                "Respect, tolerance and a broader worldview",
+                "Competition between countries",
+                "A weaker connection to your own culture",
+                "Less interest in travelling"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن فهم الثقافات التانية بيعزز الاحترام والتسامح ونظرة أوسع للعالم. (ص٧٠)",
+            "page": "ص٧٠"
+        },
+        {
+            "id": "eng1s-522",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which real-life experiences do language programs encourage students to join?",
+            "options": [
+                "Only reading foreign books at home",
+                "Travelling, exchange programs, international competitions and digital communication",
+                "Only writing tests in class",
+                "Watching TV without sound"
+            ],
+            "answer": 1,
+            "explain": "النص بيذكر السفر وبرامج التبادل والمسابقات الدولية والتواصل الرقمي مع الأقران. (ص٧٠)",
+            "page": "ص٧٠"
+        },
+        {
+            "id": "eng1s-523",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why do some students hesitate to learn another language?",
+            "options": [
+                "They think it is against the rules",
+                "They have no interest in other cultures",
+                "They feel it is too difficult or time-consuming",
+                "They are not allowed to study it"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن بعض الطلاب بيترددوا لأنهم حاسين إن اللغة صعبة أو بتاخد وقت كبير. (ص٧٠)",
+            "page": "ص٧٠"
+        },
+        {
+            "id": "eng1s-524",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word expanding means ___.",
+            "options": [
+                "making something smaller",
+                "writing something down",
+                "forgetting something completely",
+                "making something larger or wider"
+            ],
+            "answer": 3,
+            "explain": "من جدول الكلمات: expanding معناها توسيع حاجة أو تكبيرها. (ص٧١)",
+            "page": "ص٧١"
+        },
+        {
+            "id": "eng1s-525",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the passage, learning a foreign language is not just about grammar and vocabulary. What is it?",
+            "options": [
+                "A key to becoming a global citizen and expanding personal horizons",
+                "A way to pass exams only",
+                "A hobby for travellers only",
+                "A rule for international companies"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن تعلم لغة أجنبية مفتاح لإنك تبقى مواطن عالمي وتوسّع آفاقك وتساهم في عالم متصل. (ص٧١)",
+            "page": "ص٧١"
+        },
+        {
+            "id": "eng1s-526",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "If students spoke multiple languages, where would they have more opportunities?",
+            "options": [
+                "In local shops only",
+                "In higher education and careers in international companies",
+                "In sports competitions only",
+                "In their own village only"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن اللي بيتكلم أكتر من لغة بيلاقي فرص أكتر في التعليم العالي والشغل في شركات عالمية. (ص٧١)",
+            "page": "ص٧١"
+        },
+        {
+            "id": "eng1s-527",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
+            "topic": "Reading",
+            "level": "صعب",
+            "text": "According to the passage, what would students improve if they practiced speaking regularly?",
+            "options": [
+                "Only their grammar rules",
+                "Their handwriting",
+                "Their confidence, fluency and ability to express themselves clearly",
+                "Their memory of numbers"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن الممارسة المنتظمة للكلام بتحسّن الثقة والطلاقة والقدرة على التعبير بوضوح. (ص٧٠)",
+            "page": "ص٧٠"
+        },
+        {
+            "id": "eng1s-528",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which quantifiers are used with uncountable nouns?",
+            "options": [
+                "many, a few, few",
+                "a, an",
+                "one, two, three",
+                "much, little, a little"
+            ],
+            "answer": 3,
+            "explain": "القاعدة في الكتاب: مع الأسماء غير المعدودة بنستخدم much وlittle وa little وsome وany. (ص٧٥)",
+            "page": "ص٧٥"
+        },
+        {
+            "id": "eng1s-529",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which quantifiers are used with countable nouns?",
+            "options": [
+                "many, a few, few",
+                "much, little, a little",
+                "the only",
+                "much, a little"
+            ],
+            "answer": 0,
+            "explain": "مع الأسماء المعدودة بنستخدم many وa few وfew، وكذلك a/an وsome وany. (ص٧٥)",
+            "page": "ص٧٥"
+        },
+        {
+            "id": "eng1s-530",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which noun in this list cannot be used in the plural form?",
+            "options": [
+                "bags",
+                "information",
+                "friends",
+                "apples"
+            ],
+            "answer": 1,
+            "explain": "information اسم غير معدود، فمينفعش نقول an information ولا informations. (ص٧٥)",
+            "page": "ص٧٥"
+        },
+        {
+            "id": "eng1s-531",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Correct the mistake in this sentence: \"I have a news for you.\"",
+            "options": [
+                "I have a news for you.",
+                "I have many news for you.",
+                "I have some news for you.",
+                "I have two news for you."
+            ],
+            "answer": 2,
+            "explain": "news اسم غير معدود، فبنستخدم معاه some مش a. (ص٧٥)",
+            "page": "ص٧٥"
+        },
+        {
+            "id": "eng1s-532",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "There are ___ cars on the street, around a thousand.",
+            "options": [
+                "much",
+                "a little",
+                "any",
+                "many"
+            ],
+            "answer": 3,
+            "explain": "cars اسم معدود، فبنستخدم many، خصوصًا مع عدد كبير زي ألف عربية. (ص٧٦)",
+            "page": "ص٧٦"
+        },
+        {
+            "id": "eng1s-533",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "My brother has ___ close friends; only two.",
+            "options": [
+                "a few",
+                "a little",
+                "much",
+                "any"
+            ],
+            "answer": 0,
+            "explain": "friends معدود وعددهم قليل (اتنين)، فبنستخدم a few. (ص٧٦)",
+            "page": "ص٧٦"
+        },
+        {
+            "id": "eng1s-534",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "How ___ milk is in the fridge?",
+            "options": [
+                "many",
+                "much",
+                "few",
+                "a few"
+            ],
+            "answer": 1,
+            "explain": "milk غير معدود، فالسؤال عن الكمية بيكون بـ how much. (ص٧٦)",
+            "page": "ص٧٦"
+        },
+        {
+            "id": "eng1s-535",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 4: Ramy's Journey with English",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Why did Ramy fly to Liverpool?",
+            "options": [
+                "He was sent by his school",
+                "He wanted to study English there",
+                "He had always dreamed of travelling abroad",
+                "He was visiting his family"
+            ],
+            "answer": 2,
+            "explain": "رضوان كان دايمًا بيحلم يسافر بره، وفي صيف سافر ليفربول في إنجلترا. (ص٧٧)",
+            "page": "ص٧٧"
+        },
+        {
+            "id": "eng1s-536",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 4: Ramy's Journey with English",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What happened when Ramy tried to buy a bus ticket?",
+            "options": [
+                "The driver refused to sell him a ticket",
+                "He bought the wrong ticket by mistake",
+                "He found the ticket office closed",
+                "He couldn't explain himself and the people behind him grew impatient"
+            ],
+            "answer": 3,
+            "explain": "لما حاول يشتري تذكرة أتوبيس معرفش يوضح اللي عايزه، والناس اللي وراه اتنرفزوا. (ص٧٧)",
+            "page": "ص٧٧"
+        },
+        {
+            "id": "eng1s-537",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 4: Ramy's Journey with English",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Ramy accidentally receive at the restaurant?",
+            "options": [
+                "Fish instead of chicken",
+                "Soup instead of salad",
+                "Tea instead of coffee",
+                "Bread instead of rice"
+            ],
+            "answer": 0,
+            "explain": "في المطعم طلب فراخ وجاله سمك بالغلط. (ص٧٧)",
+            "page": "ص٧٧"
+        },
+        {
+            "id": "eng1s-538",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 4: Ramy's Journey with English",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Ramy do the night he decided to learn English?",
+            "options": [
+                "He joined a university class",
+                "He downloaded a language app, practised basic phrases and wrote down useful words",
+                "He bought an English dictionary only",
+                "He asked a friend to translate for him"
+            ],
+            "answer": 1,
+            "explain": "قرر يتعلم إنجليزي، فنزّل تطبيق لغة واتمرن على عبارات أساسية وكتب كلمات مفيدة. (ص٧٧)",
+            "page": "ص٧٧"
+        },
+        {
+            "id": "eng1s-539",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 4: Ramy's Journey with English",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Ramy's journey change by the end of the trip?",
+            "options": [
+                "It became more difficult every day",
+                "It ended earlier than planned",
+                "It turned from a struggle into an enriching adventure",
+                "It stayed exactly the same"
+            ],
+            "answer": 2,
+            "explain": "بنهاية الرحلة أدرك إن تعلم الإنجليزي حوّل رحلته من معاناة لمغامرة مثرية. (ص٧٧)",
+            "page": "ص٧٧"
+        },
+        {
+            "id": "eng1s-540",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 4: Ramy's Journey with English",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word enriching means ___.",
+            "options": [
+                "making you feel worried and nervous",
+                "difficult to understand or deal with",
+                "feeling sure of yourself",
+                "making your life better or more meaningful by giving you new knowledge or joy"
+            ],
+            "answer": 3,
+            "explain": "من جدول الكلمات: enriching يعني إن التجربة بتغني حياتك بمعرفة وخبرة جديدة. (ص٧٧)",
+            "page": "ص٧٧"
+        },
+        {
+            "id": "eng1s-541",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 5: Informal Email",
+            "topic": "Informal email",
+            "level": "سهل",
+            "text": "Which greeting is friendly and casual?",
+            "options": [
+                "Hello John,",
+                "Dear Sir or Madam,",
+                "Dear Mr. Ali,",
+                "To whom it may concern,"
+            ],
+            "answer": 0,
+            "explain": "التحيات غير الرسمية بتكون ودودة وبسيطة زي Hi Sara أو Hello John. (ص٧٩)",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "eng1s-542",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 5: Informal Email",
+            "topic": "Informal email",
+            "level": "سهل",
+            "text": "Which closing is listed for an informal email?",
+            "options": [
+                "Yours sincerely,",
+                "Best wishes,",
+                "Kind regards,",
+                "Dear Sir,"
+            ],
+            "answer": 1,
+            "explain": "من خواتم الإيميل غير الرسمي: Best wishes وSee you soon وLove. (ص٧٩)",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "eng1s-543",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 5: Informal Email",
+            "topic": "Informal email",
+            "level": "متوسط",
+            "text": "What tone should the details in an informal email have?",
+            "options": [
+                "A very official tone",
+                "A rude and short tone",
+                "A relaxed, friendly tone",
+                "A scientific report tone"
+            ],
+            "answer": 2,
+            "explain": "قالب الإيميل غير الرسمي بيطلب تفاصيل بنبرة مرتاحة وودودة. (ص٧٩)",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "eng1s-544",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 5: Informal Email",
+            "topic": "Informal email",
+            "level": "سهل",
+            "text": "What should the subject line of an informal email be like?",
+            "options": [
+                "A long official title",
+                "Left empty",
+                "Written in capital letters only",
+                "A friendly subject line"
+            ],
+            "answer": 3,
+            "explain": "قالب الإيميل غير الرسمي بيبدأ بسطر موضوع ودود (friendly subject line). (ص٧٩)",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "eng1s-545",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 5: Informal Email",
+            "topic": "Informal email",
+            "level": "متوسط",
+            "text": "\"See you soon\" is an example of ___.",
+            "options": [
+                "an informal closing",
+                "a formal greeting",
+                "a formal closing",
+                "an official request"
+            ],
+            "answer": 0,
+            "explain": "See you soon خاتمة غير رسمية، عكس Yours sincerely الرسمية. (ص٧٩)",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "eng1s-546",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 5: Informal Email",
+            "topic": "Informal email",
+            "level": "متوسط",
+            "text": "\"Kind regards\" is an example of ___.",
+            "options": [
+                "an informal greeting",
+                "a formal closing",
+                "an informal closing",
+                "a subject line"
+            ],
+            "answer": 1,
+            "explain": "Kind regards خاتمة رسمية، زي Yours sincerely. (ص٧٩)",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "eng1s-547",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 5: Informal Email",
+            "topic": "Informal email",
+            "level": "سهل",
+            "text": "\"Hi Rokaya,\" is ___.",
+            "options": [
+                "a formal greeting",
+                "a formal closing",
+                "an informal greeting",
+                "a subject line"
+            ],
+            "answer": 2,
+            "explain": "Hi Rokaya تحية ودودة غير رسمية، عكس Dear Mr. Ashraf الرسمية. (ص٧٩)",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "eng1s-548",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 5: Informal Email",
+            "topic": "Informal email",
+            "level": "متوسط",
+            "text": "What should follow \"How are you?\" in an informal email?",
+            "options": [
+                "A full official complaint",
+                "Your home address",
+                "A list of references",
+                "A casual statement of purpose, such as \"I just wanted to invite you...\""
+            ],
+            "answer": 3,
+            "explain": "بعد السؤال عن الحال بنكتب سبب الرسالة بشكل بسيط، زي إنك عايز تعزم صاحبك. (ص٧٩)",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "eng1s-549",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 5: Informal Email",
+            "topic": "Informal email",
+            "level": "متوسط",
+            "text": "Which sentence is written in an informal style?",
+            "options": [
+                "I'll be there at seven, can't wait!",
+                "I am writing to inform you of my arrival at seven o'clock.",
+                "I would be grateful for further information.",
+                "Please find attached the requested documents."
+            ],
+            "answer": 0,
+            "explain": "الأسلوب غير الرسمي بيستخدم الاختصارات (I'll وcan't) ولهجة ودودة. (ص٧٩)",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "eng1s-550",
+            "unit": "Unit 5: Using Technology at Schools",
+            "lesson": "Lesson 5: Informal Email",
+            "topic": "Informal email",
+            "level": "سهل",
+            "text": "How many words should the informal email inviting a friend be?",
+            "options": [
+                "25 to 35 words",
+                "120 to 150 words",
+                "250 to 300 words",
+                "5 to 10 words"
+            ],
+            "answer": 1,
+            "explain": "مهمة الكتابة بتطلب إيميل غير رسمي من ١٢٠ لـ ١٥٠ كلمة. (ص٧٩)",
+            "page": "ص٧٩"
         }
     ]
 };
