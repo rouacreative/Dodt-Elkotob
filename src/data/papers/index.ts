@@ -257,6 +257,7 @@ import { paper as p247 } from './sec-3--english-1--official-model-1';
 import { paper as p248 } from './sec-3--english-1--official-model-2';
 import { paper as p249 } from './sec-3--physics--spec-paper-2';
 import { paper as p250 } from './sec-3--german-2--official-model-1';
+import { paper as p251 } from './sec-3--german-2--official-model-2';
 import { paper as p221, images as i221 } from './primary-1--arabic--spec-paper-1';
 
 const RAW: ModelPaper[] = [
@@ -498,6 +499,7 @@ const RAW: ModelPaper[] = [
     p248,
     p249,
     p250,
+    p251,
     p229,
     p228,
     p227,
