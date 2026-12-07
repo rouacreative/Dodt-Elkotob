@@ -1,1437 +1,1549 @@
 import type { Bank } from '../types';
 
 export const bank: Bank = {
-    id: "esl2s-t1",
-    stage: "المرحلة الثانوية",
-    grade: "الصف الثاني الثانوي",
-    subject: "اللغة الإنجليزية (لغة ثانية)",
-    term: "الترم الأول",
-    unit: "Unit 1: People & Friends + Unit 2: Places & Directions in My Town + Unit 3: Daily Routine & Technology Use",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (لغة ثانية) (الصف الثاني الثانوي) — الترم الأول. الصفحات: PDF ٧–١٩ (Unit 1: People & Friends) + PDF ٢٠–٣٢ (Unit 2: Places & Directions in My Town) + PDF ٣٣–٤٧ (Unit 3: Daily Routine & Technology Use). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the grammar and vocabulary parts of the lesson are covered instead | Pronunciation tasks (word stress and vowel sounds) depend on hearing the words and are not suitable for written multiple-choice items | Free writing tasks (paragraphs about your friend or about people around me) have no single correct answer, so the writing tips are tested instead | The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the direction vocabulary and the comparative and superlative grammar of that lesson are covered instead | Pronunciation tasks on consonant clusters depend on hearing the words, so only the definition and one word-spotting item were used | Free writing tasks (a paragraph about my home and an email telling a friend the way to my house) have no single correct answer, so the grammar behind them is tested instead | The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the adverbs of frequency, present simple and conjunction work of that lesson is covered instead | Pronunciation tasks (sentence stress and the sounds of word endings) depend on hearing the words, so no questions were built on them | Free writing tasks (a paragraph about how you use your phone) have no single correct answer, so the grammar and vocabulary behind them are tested instead",
-    questions: [
+    "id": "esl2s-t1",
+    "stage": "المرحلة الثانوية",
+    "grade": "الصف الثاني الثانوي",
+    "subject": "اللغة الإنجليزية (لغة ثانية)",
+    "term": "الترم الأول",
+    "unit": "Unit 1: People & Friends + Unit 2: Places & Directions in My Town + Unit 3: Daily Routine & Technology Use",
+    "note": "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (لغة ثانية) (الصف الثاني الثانوي) — الترم الأول. الصفحات: PDF ٧–١٩ (Unit 1: People & Friends) + PDF ٢٠–٣٢ (Unit 2: Places & Directions in My Town) + PDF ٣٣–٤٧ (Unit 3: Daily Routine & Technology Use). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the grammar and vocabulary parts of the lesson are covered instead | Pronunciation tasks (word stress and vowel sounds) depend on hearing the words and are not suitable for written multiple-choice items | Free writing tasks (paragraphs about your friend or about people around me) have no single correct answer, so the writing tips are tested instead | The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the direction vocabulary and the comparative and superlative grammar of that lesson are covered instead | Pronunciation tasks on consonant clusters depend on hearing the words, so only the definition and one word-spotting item were used | Free writing tasks (a paragraph about my home and an email telling a friend the way to my house) have no single correct answer, so the grammar behind them is tested instead | The listening tasks in Lesson 2 have no printed script for students, so no questions were built on the listening text itself; the adverbs of frequency, present simple and conjunction work of that lesson is covered instead | Pronunciation tasks (sentence stress and the sounds of word endings) depend on hearing the words, so no questions were built on them | Free writing tasks (a paragraph about how you use your phone) have no single correct answer, so the grammar and vocabulary behind them are tested instead",
+    "questions": [
         {
-            id: "eng2nd2s-1",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 1: My Friend",
-            topic: "reading",
-            level: "سهل",
-            text: "Who is Ali?",
-            options: [
+            "id": "eng2nd2s-1",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "Who is Ali?",
+            "options": [
                 "The writer's neighbor",
                 "The writer's brother",
                 "The writer's teacher",
                 "The writer's best friend"
             ],
-            answer: 3,
-            explain: "النص بيقول إن علي أفضل صديق للكاتب (my best friend)."
+            "answer": 3,
+            "explain": "النص بيقول إن علي أفضل صديق للكاتب (my best friend)."
         },
         {
-            id: "eng2nd2s-2",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 1: My Friend",
-            topic: "reading",
-            level: "سهل",
-            text: "How is Ali described in the text?",
-            options: [
+            "id": "eng2nd2s-2",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "How is Ali described in the text?",
+            "options": [
                 "Lazy and slow",
                 "Angry and tired",
                 "Kind, funny and polite",
                 "Rude and quiet"
             ],
-            answer: 2,
-            explain: "النص بيوصف علي بأنه kind, funny, and polite، عكس rude and quiet."
+            "answer": 2,
+            "explain": "النص بيوصف علي بأنه kind, funny, and polite، عكس rude and quiet."
         },
         {
-            id: "eng2nd2s-3",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 1: My Friend",
-            topic: "reading",
-            level: "متوسط",
-            text: "What is Ali doing in the classroom?",
-            options: [
+            "id": "eng2nd2s-3",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What is Ali doing in the classroom?",
+            "options": [
                 "Writing on the board",
                 "Talking and sending a message on his phone",
                 "Sleeping at his desk",
                 "Playing football"
             ],
-            answer: 1,
-            explain: "النص بيقول إنه بيتكلم وبيبعت رسالة على تليفونه وهو قاعد في الفصل."
+            "answer": 1,
+            "explain": "النص بيقول إنه بيتكلم وبيبعت رسالة على تليفونه وهو قاعد في الفصل."
         },
         {
-            id: "eng2nd2s-4",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 1: My Friend",
-            topic: "reading",
-            level: "متوسط",
-            text: "How is Ali feeling?",
-            options: [
+            "id": "eng2nd2s-4",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "How is Ali feeling?",
+            "options": [
                 "Happy and excited",
                 "Afraid and worried",
                 "Sad and bored",
                 "Angry and tired"
             ],
-            answer: 0,
-            explain: "النص بيقول إن علي happy and excited، يعني مبسوط ومتحمس."
+            "answer": 0,
+            "explain": "النص بيقول إن علي happy and excited، يعني مبسوط ومتحمس."
         },
         {
-            id: "eng2nd2s-5",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 1: My Friend",
-            topic: "reading",
-            level: "متوسط",
-            text: "Who is Ali helping?",
-            options: [
+            "id": "eng2nd2s-5",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "Who is Ali helping?",
+            "options": [
                 "His teacher with the lesson",
                 "His classmate with sport",
                 "His brother at home",
                 "A neighbor with homework"
             ],
-            answer: 3,
-            explain: "النص بيقول إنه بيساعد جار (a neighbor) في الواجب."
+            "answer": 3,
+            "explain": "النص بيقول إنه بيساعد جار (a neighbor) في الواجب."
         },
         {
-            id: "eng2nd2s-6",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 1: My Friend",
-            topic: "present continuous",
-            level: "سهل",
-            text: "Complete: Today, he ……… in the classroom with his classmate.",
-            options: [
+            "id": "eng2nd2s-6",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "present continuous",
+            "level": "سهل",
+            "text": "Complete: Today, he ……… in the classroom with his classmate.",
+            "options": [
                 "sitting",
                 "sits",
                 "is sitting",
                 "sit"
             ],
-            answer: 2,
-            explain: "الجملة في المضارع المستمر، فبنستخدم is + الفعل + ing، يعني is sitting."
+            "answer": 2,
+            "explain": "الجملة في المضارع المستمر، فبنستخدم is + الفعل + ing، يعني is sitting."
         },
         {
-            id: "eng2nd2s-7",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 1: My Friend",
-            topic: "vocabulary",
-            level: "سهل",
-            text: "Which word means a person in your class?",
-            options: [
+            "id": "eng2nd2s-7",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Which word means a person in your class?",
+            "options": [
                 "neighbor",
                 "classmate",
                 "cousin",
                 "teacher"
             ],
-            answer: 1,
-            explain: "الـ classmate هو زميلك في الفصل، أما الـ neighbor فهو الجار."
+            "answer": 1,
+            "explain": "الـ classmate هو زميلك في الفصل، أما الـ neighbor فهو الجار."
         },
         {
-            id: "eng2nd2s-8",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 1: My Friend",
-            topic: "vocabulary",
-            level: "متوسط",
-            text: "What does the word kind mean?",
-            options: [
+            "id": "eng2nd2s-8",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "What does the word kind mean?",
+            "options": [
                 "Nice and helpful to others",
                 "Feeling very happy and full of energy",
                 "Making you laugh",
                 "Using good manners"
             ],
-            answer: 0,
-            explain: "كلمة kind معناها طيب ومساعد للناس، أما polite فمعناها مؤدب."
+            "answer": 0,
+            "explain": "كلمة kind معناها طيب ومساعد للناس، أما polite فمعناها مؤدب."
         },
         {
-            id: "eng2nd2s-9",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 2: Friends in Action (Present Continuous)",
-            topic: "present continuous",
-            level: "سهل",
-            text: "Which sentence is in the present continuous?",
-            options: [
+            "id": "eng2nd2s-9",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "سهل",
+            "text": "Which sentence is in the present continuous?",
+            "options": [
                 "They will work together as a team.",
                 "They work together as a team.",
                 "They worked together as a team.",
                 "They are working together as a team."
             ],
-            answer: 3,
-            explain: "المضارع المستمر بيتكوّن من am / is / are + الفعل + ing، زي are working."
+            "answer": 3,
+            "explain": "المضارع المستمر بيتكوّن من am / is / are + الفعل + ing، زي are working."
         },
         {
-            id: "eng2nd2s-10",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 2: Friends in Action (Present Continuous)",
-            topic: "present continuous",
-            level: "سهل",
-            text: "Complete: Salma ……… to her friends now.",
-            options: [
+            "id": "eng2nd2s-10",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "سهل",
+            "text": "Complete: Salma ……… to her friends now.",
+            "options": [
                 "talked",
                 "talk",
                 "is talking",
                 "talks"
             ],
-            answer: 2,
-            explain: "كلمة now بتدل على المضارع المستمر، فبنقول is talking."
+            "answer": 2,
+            "explain": "كلمة now بتدل على المضارع المستمر، فبنقول is talking."
         },
         {
-            id: "eng2nd2s-11",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 2: Friends in Action (Present Continuous)",
-            topic: "present continuous",
-            level: "متوسط",
-            text: "What is the correct negative form of: She is talking?",
-            options: [
+            "id": "eng2nd2s-11",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "متوسط",
+            "text": "What is the correct negative form of: She is talking?",
+            "options": [
                 "She isn't talk.",
                 "She is not talking.",
                 "She not is talking.",
                 "She doesn't talking."
             ],
-            answer: 1,
-            explain: "النفي في المضارع المستمر بنحط not بعد is / are / am: She is not talking."
+            "answer": 1,
+            "explain": "النفي في المضارع المستمر بنحط not بعد is / are / am: She is not talking."
         },
         {
-            id: "eng2nd2s-12",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 2: Friends in Action (Present Continuous)",
-            topic: "present continuous",
-            level: "متوسط",
-            text: "What is the correct question form of: She is talking?",
-            options: [
+            "id": "eng2nd2s-12",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "متوسط",
+            "text": "What is the correct question form of: She is talking?",
+            "options": [
                 "Is she talking?",
                 "Is she talk?",
                 "She is talking?",
                 "Does she talking?"
             ],
-            answer: 0,
-            explain: "السؤال في المضارع المستمر بنبدأ بـ is / are / am وبعدها الفاعل وبعدها الفعل + ing."
+            "answer": 0,
+            "explain": "السؤال في المضارع المستمر بنبدأ بـ is / are / am وبعدها الفاعل وبعدها الفعل + ing."
         },
         {
-            id: "eng2nd2s-13",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 2: Friends in Action (Present Continuous)",
-            topic: "present continuous",
-            level: "متوسط",
-            text: "Complete: They are studying English ………",
-            options: [
+            "id": "eng2nd2s-13",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "متوسط",
+            "text": "Complete: They are studying English ………",
+            "options": [
                 "every day",
                 "last year",
                 "usually",
                 "at the moment"
             ],
-            answer: 3,
-            explain: "المضارع المستمر بيتناسب مع at the moment و now، أما every day و usually فللمضارع البسيط."
+            "answer": 3,
+            "explain": "المضارع المستمر بيتناسب مع at the moment و now، أما every day و usually فللمضارع البسيط."
         },
         {
-            id: "eng2nd2s-14",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 2: Friends in Action (Present Continuous)",
-            topic: "present continuous",
-            level: "متوسط",
-            text: "Choose the correct order: is / She / talking / now",
-            options: [
+            "id": "eng2nd2s-14",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "متوسط",
+            "text": "Choose the correct order: is / She / talking / now",
+            "options": [
                 "She talking is now.",
                 "She is talk now.",
                 "She is talking now.",
                 "Now she talking is."
             ],
-            answer: 2,
-            explain: "الترتيب الصح: الفاعل + is + الفعل + ing + now."
+            "answer": 2,
+            "explain": "الترتيب الصح: الفاعل + is + الفعل + ing + now."
         },
         {
-            id: "eng2nd2s-15",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 2: Friends in Action (Present Continuous)",
-            topic: "grammar form",
-            level: "سهل",
-            text: "How do we form the present continuous?",
-            options: [
+            "id": "eng2nd2s-15",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "grammar form",
+            "level": "سهل",
+            "text": "How do we form the present continuous?",
+            "options": [
                 "have / has + verb",
                 "am / is / are + verb + ing",
                 "am / is / are + verb",
                 "do / does + verb"
             ],
-            answer: 1,
-            explain: "القاعدة في الكتاب: am / is / are + verb + ing، زي I am studying."
+            "answer": 1,
+            "explain": "القاعدة في الكتاب: am / is / are + verb + ing، زي I am studying."
         },
         {
-            id: "eng2nd2s-16",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 2: Friends in Action (Present Continuous)",
-            topic: "present continuous",
-            level: "متوسط",
-            text: "Complete: Hana ……… (talk) to her friends now.",
-            options: [
+            "id": "eng2nd2s-16",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "متوسط",
+            "text": "Complete: Hana ……… (talk) to her friends now.",
+            "options": [
                 "is talking",
                 "are talking",
                 "talks",
                 "is talk"
             ],
-            answer: 0,
-            explain: "الفاعل Hana مفرد، فبنستخدم is + talking."
+            "answer": 0,
+            "explain": "الفاعل Hana مفرد، فبنستخدم is + talking."
         },
         {
-            id: "eng2nd2s-17",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 3: People and Friendship",
-            topic: "reading",
-            level: "سهل",
-            text: "Where is Huda now?",
-            options: [
+            "id": "eng2nd2s-17",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "Where is Huda now?",
+            "options": [
                 "Inside her house",
                 "In a car",
                 "At school",
                 "Outside her house"
             ],
-            answer: 3,
-            explain: "النص بيقول إن هدى بره بيتها (outside her house) مع جيرانها."
+            "answer": 3,
+            "explain": "النص بيقول إن هدى بره بيتها (outside her house) مع جيرانها."
         },
         {
-            id: "eng2nd2s-18",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 3: People and Friendship",
-            topic: "reading",
-            level: "متوسط",
-            text: "What is Huda doing?",
-            options: [
+            "id": "eng2nd2s-18",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What is Huda doing?",
+            "options": [
                 "She is cooking dinner",
                 "She is watching television",
                 "She is asking her neighbor about her day",
                 "She is studying for a test"
             ],
-            answer: 2,
-            explain: "النص بيقول إنها بتسأل جارتها عن يومها، وده من أسئلة الفهم في الدرس."
+            "answer": 2,
+            "explain": "النص بيقول إنها بتسأل جارتها عن يومها، وده من أسئلة الفهم في الدرس."
         },
         {
-            id: "eng2nd2s-19",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 3: People and Friendship",
-            topic: "reading",
-            level: "متوسط",
-            text: "What is one neighbor doing?",
-            options: [
+            "id": "eng2nd2s-19",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What is one neighbor doing?",
+            "options": [
                 "Reading",
                 "Laughing",
                 "Sleeping",
                 "Running"
             ],
-            answer: 1,
-            explain: "النص بيقول إن جار بيضحك (laughing) وجار تاني بيشرب شاي."
+            "answer": 1,
+            "explain": "النص بيقول إن جار بيضحك (laughing) وجار تاني بيشرب شاي."
         },
         {
-            id: "eng2nd2s-20",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 3: People and Friendship",
-            topic: "reading",
-            level: "سهل",
-            text: "How are the people feeling?",
-            options: [
+            "id": "eng2nd2s-20",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "How are the people feeling?",
+            "options": [
                 "Happy",
                 "Tired",
                 "Sad",
                 "Angry"
             ],
-            answer: 0,
-            explain: "النص بيقول إن الكل بيبتسم وحاسس بالسعادة (happy)."
+            "answer": 0,
+            "explain": "النص بيقول إن الكل بيبتسم وحاسس بالسعادة (happy)."
         },
         {
-            id: "eng2nd2s-21",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 3: People and Friendship",
-            topic: "vocabulary",
-            level: "سهل",
-            text: "What does friendly mean?",
-            options: [
+            "id": "eng2nd2s-21",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "What does friendly mean?",
+            "options": [
                 "Helping other people",
                 "Give something or ideas to others",
                 "Speaking to someone",
                 "Kind and nice to people"
             ],
-            answer: 3,
-            explain: "friendly معناها ودود وطيب مع الناس، أما helpful فمعناها بيساعد الآخرين."
+            "answer": 3,
+            "explain": "friendly معناها ودود وطيب مع الناس، أما helpful فمعناها بيساعد الآخرين."
         },
         {
-            id: "eng2nd2s-22",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 3: People and Friendship",
-            topic: "vocabulary",
-            level: "متوسط",
-            text: "What does the verb share mean?",
-            options: [
+            "id": "eng2nd2s-22",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "What does the verb share mean?",
+            "options": [
                 "Speak to someone",
                 "Live near someone",
                 "Give something or ideas to others",
                 "Show that you are happy"
             ],
-            answer: 2,
-            explain: "share معناها يشارك، يعني يعطي حاجة أو أفكار للآخرين."
+            "answer": 2,
+            "explain": "share معناها يشارك، يعني يعطي حاجة أو أفكار للآخرين."
         },
         {
-            id: "eng2nd2s-23",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 3: People and Friendship",
-            topic: "vocabulary",
-            level: "سهل",
-            text: "What does smiling show?",
-            options: [
+            "id": "eng2nd2s-23",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "What does smiling show?",
+            "options": [
                 "Helping with homework",
                 "Showing you are happy",
                 "Being angry with people",
                 "Living near someone"
             ],
-            answer: 1,
-            explain: "smiling بتبين إنك مبسوط، وده تعريفها في تمرين المفردات."
+            "answer": 1,
+            "explain": "smiling بتبين إنك مبسوط، وده تعريفها في تمرين المفردات."
         },
         {
-            id: "eng2nd2s-24",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 4: Friendship and Good Behavior",
-            topic: "reading",
-            level: "متوسط",
-            text: "Why is being a good friend important?",
-            options: [
+            "id": "eng2nd2s-24",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "Why is being a good friend important?",
+            "options": [
                 "Because it helps people feel happy, safe and comfortable in their community",
                 "Because it makes people work harder",
                 "Because it helps you get more money",
                 "Because it keeps people busy"
             ],
-            answer: 0,
-            explain: "النص بيقول إن الصداقة الحسنة بتخلي الناس حاسة بالسعادة والأمان والراحة في مجتمعهم."
+            "answer": 0,
+            "explain": "النص بيقول إن الصداقة الحسنة بتخلي الناس حاسة بالسعادة والأمان والراحة في مجتمعهم."
         },
         {
-            id: "eng2nd2s-25",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 4: Friendship and Good Behavior",
-            topic: "reading",
-            level: "متوسط",
-            text: "What do good friends do when they have problems?",
-            options: [
+            "id": "eng2nd2s-25",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What do good friends do when they have problems?",
+            "options": [
                 "They ask other people to solve them",
                 "They blame each other",
                 "They stop talking to each other",
                 "They support each other and solve problems together"
             ],
-            answer: 3,
-            explain: "النص بيقول إن الأصدقاء الحقيقيين بيدعموا بعض ويحلوا المشاكل مع بعض."
+            "answer": 3,
+            "explain": "النص بيقول إن الأصدقاء الحقيقيين بيدعموا بعض ويحلوا المشاكل مع بعض."
         },
         {
-            id: "eng2nd2s-26",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 4: Friendship and Good Behavior",
-            topic: "reading",
-            level: "سهل",
-            text: "What do good friends NOT do?",
-            options: [
+            "id": "eng2nd2s-26",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "What do good friends NOT do?",
+            "options": [
                 "Share ideas",
                 "Respect others",
                 "Hurt others or say bad words",
                 "Listen carefully"
             ],
-            answer: 2,
-            explain: "النص بيقول إن الأصدقاء الحقيقيين ما بيجرحوش حد وما بيقولوش كلام وحش."
+            "answer": 2,
+            "explain": "النص بيقول إن الأصدقاء الحقيقيين ما بيجرحوش حد وما بيقولوش كلام وحش."
         },
         {
-            id: "eng2nd2s-27",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 4: Friendship and Good Behavior",
-            topic: "writing",
-            level: "متوسط",
-            text: "According to the writing tip, what should a paragraph start with?",
-            options: [
+            "id": "eng2nd2s-27",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "writing",
+            "level": "متوسط",
+            "text": "According to the writing tip, what should a paragraph start with?",
+            "options": [
                 "A list of words",
                 "A topic sentence",
                 "A question",
                 "A closing sentence"
             ],
-            answer: 1,
-            explain: "نصيحة الكتابة في الدرس بتقول ابدأ بجملة موضوع (topic sentence) بتوضح عن مين بتكتب."
+            "answer": 1,
+            "explain": "نصيحة الكتابة في الدرس بتقول ابدأ بجملة موضوع (topic sentence) بتوضح عن مين بتكتب."
         },
         {
-            id: "eng2nd2s-28",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 4: Friendship and Good Behavior",
-            topic: "writing",
-            level: "متوسط",
-            text: "How many sentences should your paragraph about your friend have?",
-            options: [
+            "id": "eng2nd2s-28",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "writing",
+            "level": "متوسط",
+            "text": "How many sentences should your paragraph about your friend have?",
+            "options": [
                 "Five to seven sentences",
                 "Twenty sentences",
                 "Ten to twelve sentences",
                 "One or two sentences"
             ],
-            answer: 0,
-            explain: "المطلوب في التدريب فقرة من خمس لسبع جمل عن صديقك."
+            "answer": 0,
+            "explain": "المطلوب في التدريب فقرة من خمس لسبع جمل عن صديقك."
         },
         {
-            id: "eng2nd2s-29",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 4: Friendship and Good Behavior",
-            topic: "writing",
-            level: "متوسط",
-            text: "Which grammar should you use in the paragraph about your friend?",
-            options: [
+            "id": "eng2nd2s-29",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "writing",
+            "level": "متوسط",
+            "text": "Which grammar should you use in the paragraph about your friend?",
+            "options": [
                 "Future with will",
                 "Past simple only",
                 "No verbs",
                 "Present continuous (is / are + verb + ing)"
             ],
-            answer: 3,
-            explain: "النصيحة بتقول استخدم المضارع المستمر زي He is helping me."
+            "answer": 3,
+            "explain": "النصيحة بتقول استخدم المضارع المستمر زي He is helping me."
         },
         {
-            id: "eng2nd2s-30",
-            unit: "Unit 1: People & Friends",
-            lesson: "Lesson 4: Friendship and Good Behavior",
-            topic: "vocabulary",
-            level: "سهل",
-            text: "Complete: We should ……… others and be polite.",
-            options: [
+            "id": "eng2nd2s-30",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: We should ……… others and be polite.",
+            "options": [
                 "forget",
                 "ignore",
                 "respect",
                 "hurt"
             ],
-            answer: 2,
-            explain: "respect معناها يحترم، والنص بيقول لازم نحترم الآخرين ونكون مؤدبين."
+            "answer": 2,
+            "explain": "respect معناها يحترم، والنص بيقول لازم نحترم الآخرين ونكون مؤدبين."
         },
         {
-            id: "eng2nd2s-31",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 1: Places In My Town",
-            topic: "reading",
-            level: "سهل",
-            text: "What is near Adam's house?",
-            options: [
+            "id": "eng2nd2s-31",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "What is near Adam's house?",
+            "options": [
                 "A hospital",
                 "A cinema",
                 "A library",
                 "A bank"
             ],
-            answer: 3,
-            explain: "النص بيقول إن فيه بنك قريب من بيت آدم (There is a bank near my house)."
+            "answer": 3,
+            "explain": "النص بيقول إن فيه بنك قريب من بيت آدم (There is a bank near my house)."
         },
         {
-            id: "eng2nd2s-32",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 1: Places In My Town",
-            topic: "reading",
-            level: "سهل",
-            text: "Where does Adam's mother buy food?",
-            options: [
+            "id": "eng2nd2s-32",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "Where does Adam's mother buy food?",
+            "options": [
                 "From the park",
                 "From the library",
                 "From the supermarket",
                 "From the bank"
             ],
-            answer: 2,
-            explain: "أم آدم بتشتري الأكل من السوبر ماركت (the supermarket) كل أسبوع."
+            "answer": 2,
+            "explain": "أم آدم بتشتري الأكل من السوبر ماركت (the supermarket) كل أسبوع."
         },
         {
-            id: "eng2nd2s-33",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 1: Places In My Town",
-            topic: "reading",
-            level: "متوسط",
-            text: "Where is the hospital?",
-            options: [
+            "id": "eng2nd2s-33",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "Where is the hospital?",
+            "options": [
                 "Next to the bank",
                 "Next to the school",
                 "Opposite the cinema",
                 "Behind the park"
             ],
-            answer: 1,
-            explain: "النص بيقول إن المستشفى جنب المدرسة (next to the school)."
+            "answer": 1,
+            "explain": "النص بيقول إن المستشفى جنب المدرسة (next to the school)."
         },
         {
-            id: "eng2nd2s-34",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 1: Places In My Town",
-            topic: "reading",
-            level: "سهل",
-            text: "Where does Adam wait for the bus every morning?",
-            options: [
+            "id": "eng2nd2s-34",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "Where does Adam wait for the bus every morning?",
+            "options": [
                 "At the bus stop",
                 "At the supermarket",
                 "At the library",
                 "At the cinema"
             ],
-            answer: 0,
-            explain: "النص بيقول إنهم بيستنوا الأتوبيس في موقف الأتوبيس (the bus stop) كل صباح."
+            "answer": 0,
+            "explain": "النص بيقول إنهم بيستنوا الأتوبيس في موقف الأتوبيس (the bus stop) كل صباح."
         },
         {
-            id: "eng2nd2s-35",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 1: Places In My Town",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does Adam do in the park on Friday?",
-            options: [
+            "id": "eng2nd2s-35",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does Adam do in the park on Friday?",
+            "options": [
                 "He buys food",
                 "He watches films",
                 "He reads books",
                 "He plays football with his friends"
             ],
-            answer: 3,
-            explain: "النص بيقول إنه بيلعب كورة في الجنينة (the park) مع أصحابه يوم الجمعة."
+            "answer": 3,
+            "explain": "النص بيقول إنه بيلعب كورة في الجنينة (the park) مع أصحابه يوم الجمعة."
         },
         {
-            id: "eng2nd2s-36",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 1: Places In My Town",
-            topic: "vocabulary",
-            level: "سهل",
-            text: "Where do you borrow books from?",
-            options: [
+            "id": "eng2nd2s-36",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Where do you borrow books from?",
+            "options": [
                 "The bank",
                 "The cinema",
                 "The library",
                 "The bus stop"
             ],
-            answer: 2,
-            explain: "المكتبة (the library) هي المكان اللي بنستعير منه كتب."
+            "answer": 2,
+            "explain": "المكتبة (the library) هي المكان اللي بنستعير منه كتب."
         },
         {
-            id: "eng2nd2s-37",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 1: Places In My Town",
-            topic: "vocabulary",
-            level: "سهل",
-            text: "Where do you watch films with your family?",
-            options: [
+            "id": "eng2nd2s-37",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Where do you watch films with your family?",
+            "options": [
                 "At the park",
                 "At the cinema",
                 "At the library",
                 "At the hospital"
             ],
-            answer: 1,
-            explain: "السينما (the cinema) هي مكان مشاهدة الأفلام."
+            "answer": 1,
+            "explain": "السينما (the cinema) هي مكان مشاهدة الأفلام."
         },
         {
-            id: "eng2nd2s-38",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 1: Places In My Town",
-            topic: "vocabulary",
-            level: "متوسط",
-            text: "Which place is for doctors to help sick people?",
-            options: [
+            "id": "eng2nd2s-38",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "Which place is for doctors to help sick people?",
+            "options": [
                 "The hospital",
                 "The park",
                 "The school",
                 "The bank"
             ],
-            answer: 0,
-            explain: "المستشفى (the hospital) هو المكان اللي الدكاترة بيساعدوا فيه المرضى."
+            "answer": 0,
+            "explain": "المستشفى (the hospital) هو المكان اللي الدكاترة بيساعدوا فيه المرضى."
         },
         {
-            id: "eng2nd2s-39",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 2: Directions Around Town (comparative and superlative)",
-            topic: "comparative and superlative",
-            level: "سهل",
-            text: "What is the correct comparative form of the adjective big?",
-            options: [
+            "id": "eng2nd2s-39",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "comparative and superlative",
+            "level": "سهل",
+            "text": "What is the correct comparative form of the adjective big?",
+            "options": [
                 "big than",
                 "the biggest",
                 "more big",
                 "bigger than"
             ],
-            answer: 3,
-            explain: "الصفة القصيرة بنضيف لها er وبعدها than، فبنقول bigger than."
+            "answer": 3,
+            "explain": "الصفة القصيرة بنضيف لها er وبعدها than، فبنقول bigger than."
         },
         {
-            id: "eng2nd2s-40",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 2: Directions Around Town (comparative and superlative)",
-            topic: "comparative and superlative",
-            level: "سهل",
-            text: "What is the correct superlative form of the adjective long?",
-            options: [
+            "id": "eng2nd2s-40",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "comparative and superlative",
+            "level": "سهل",
+            "text": "What is the correct superlative form of the adjective long?",
+            "options": [
                 "the longer",
                 "more long",
                 "the longest",
                 "longer"
             ],
-            answer: 2,
-            explain: "التفضيل على ثلاثة أو أكثر بنحط the + الصفة + est، فبنقول the longest."
+            "answer": 2,
+            "explain": "التفضيل على ثلاثة أو أكثر بنحط the + الصفة + est، فبنقول the longest."
         },
         {
-            id: "eng2nd2s-41",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 2: Directions Around Town (comparative and superlative)",
-            topic: "comparative and superlative",
-            level: "متوسط",
-            text: "Complete: My house is ……… than your house.",
-            options: [
+            "id": "eng2nd2s-41",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "comparative and superlative",
+            "level": "متوسط",
+            "text": "Complete: My house is ……… than your house.",
+            "options": [
                 "near",
                 "nearer",
                 "nearest",
                 "the nearest"
             ],
-            answer: 1,
-            explain: "لما نقارن بين اتنين بنستخدم صيغة المقارنة nearer + than."
+            "answer": 1,
+            "explain": "لما نقارن بين اتنين بنستخدم صيغة المقارنة nearer + than."
         },
         {
-            id: "eng2nd2s-42",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 2: Directions Around Town (comparative and superlative)",
-            topic: "comparative and superlative",
-            level: "متوسط",
-            text: "Complete: The park is ……… place in my town.",
-            options: [
+            "id": "eng2nd2s-42",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "comparative and superlative",
+            "level": "متوسط",
+            "text": "Complete: The park is ……… place in my town.",
+            "options": [
                 "the biggest",
                 "more big",
                 "bigger",
                 "big"
             ],
-            answer: 0,
-            explain: "بنقارن بين أكثر من مكان فبنستخدم التفضيل the biggest."
+            "answer": 0,
+            "explain": "بنقارن بين أكثر من مكان فبنستخدم التفضيل the biggest."
         },
         {
-            id: "eng2nd2s-43",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 2: Directions Around Town (comparative and superlative)",
-            topic: "directions",
-            level: "سهل",
-            text: "What does go straight mean?",
-            options: [
+            "id": "eng2nd2s-43",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "directions",
+            "level": "سهل",
+            "text": "What does go straight mean?",
+            "options": [
                 "Move to the left side",
                 "Move to the right side",
                 "Pass by something",
                 "Move forward without turning"
             ],
-            answer: 3,
-            explain: "go straight معناها امشي على طول من غير ما تلف."
+            "answer": 3,
+            "explain": "go straight معناها امشي على طول من غير ما تلف."
         },
         {
-            id: "eng2nd2s-44",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 2: Directions Around Town (comparative and superlative)",
-            topic: "directions",
-            level: "متوسط",
-            text: "What does walk past mean?",
-            options: [
+            "id": "eng2nd2s-44",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "directions",
+            "level": "متوسط",
+            "text": "What does walk past mean?",
+            "options": [
                 "Turn left at something",
                 "Stop in front of something",
                 "Pass by something while walking",
                 "Enter a building"
             ],
-            answer: 2,
-            explain: "walk past معناها تعدي على المكان وانت ماشي من غيره."
+            "answer": 2,
+            "explain": "walk past معناها تعدي على المكان وانت ماشي من غيره."
         },
         {
-            id: "eng2nd2s-45",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 2: Directions Around Town (comparative and superlative)",
-            topic: "comparative and superlative",
-            level: "متوسط",
-            text: "Find the mistake: This street is long than that street.",
-            options: [
+            "id": "eng2nd2s-45",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "comparative and superlative",
+            "level": "متوسط",
+            "text": "Find the mistake: This street is long than that street.",
+            "options": [
                 "is should be are",
                 "long should be longer",
                 "street should be streets",
                 "than should be that"
             ],
-            answer: 1,
-            explain: "المقارنة بين شارعين بتحتاج صيغة المقارنة، فالصح longer than."
+            "answer": 1,
+            "explain": "المقارنة بين شارعين بتحتاج صيغة المقارنة، فالصح longer than."
         },
         {
-            id: "eng2nd2s-46",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 2: Directions Around Town (comparative and superlative)",
-            topic: "comparative and superlative",
-            level: "متوسط",
-            text: "Find the mistake: Ali is tallest boy in the class.",
-            options: [
+            "id": "eng2nd2s-46",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "comparative and superlative",
+            "level": "متوسط",
+            "text": "Find the mistake: Ali is tallest boy in the class.",
+            "options": [
                 "tallest should be the tallest",
                 "boy should be boys",
                 "in should be at",
                 "is should be are"
             ],
-            answer: 0,
-            explain: "التفضيل لازم يسبقه the، فالصح Ali is the tallest boy in the class."
+            "answer": 0,
+            "explain": "التفضيل لازم يسبقه the، فالصح Ali is the tallest boy in the class."
         },
         {
-            id: "eng2nd2s-47",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 2: Directions Around Town (comparative and superlative)",
-            topic: "comparative and superlative",
-            level: "صعب",
-            text: "Find the mistake: He is the taller in the group.",
-            options: [
+            "id": "eng2nd2s-47",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 2: Directions Around Town (comparative and superlative)",
+            "topic": "comparative and superlative",
+            "level": "صعب",
+            "text": "Find the mistake: He is the taller in the group.",
+            "options": [
                 "in should be of",
                 "He should be Him",
                 "is should be are",
                 "the taller should be the tallest"
             ],
-            answer: 3,
-            explain: "لما بنقارن بين مجموعة بنستخدم التفضيل the tallest، مش المقارنة the taller."
+            "answer": 3,
+            "explain": "لما بنقارن بين مجموعة بنستخدم التفضيل the tallest، مش المقارنة the taller."
         },
         {
-            id: "eng2nd2s-48",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 3: People In My Town",
-            topic: "reading",
-            level: "سهل",
-            text: "Where does a shop assistant work?",
-            options: [
+            "id": "eng2nd2s-48",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "Where does a shop assistant work?",
+            "options": [
                 "In a clinic",
                 "In a street",
                 "In a store",
                 "In a library"
             ],
-            answer: 2,
-            explain: "النص بيقول إن البائع (a shop assistant) بيشتغل في محل (a store) وبيساعد الناس يشتروا."
+            "answer": 2,
+            "explain": "النص بيقول إن البائع (a shop assistant) بيشتغل في محل (a store) وبيساعد الناس يشتروا."
         },
         {
-            id: "eng2nd2s-49",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 3: People In My Town",
-            topic: "reading",
-            level: "سهل",
-            text: "Who gives books to students?",
-            options: [
+            "id": "eng2nd2s-49",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "Who gives books to students?",
+            "options": [
                 "A traffic officer",
                 "A librarian",
                 "A volunteer",
                 "A dentist"
             ],
-            answer: 1,
-            explain: "أمين المكتبة (a librarian) هو اللي بيدي الكتب للطلاب."
+            "answer": 1,
+            "explain": "أمين المكتبة (a librarian) هو اللي بيدي الكتب للطلاب."
         },
         {
-            id: "eng2nd2s-50",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 3: People In My Town",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does a dentist help people take care of?",
-            options: [
+            "id": "eng2nd2s-50",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does a dentist help people take care of?",
+            "options": [
                 "Their teeth",
                 "Their cars",
                 "Their books",
                 "Their money"
             ],
-            answer: 0,
-            explain: "دكتور الأسنان (a dentist) بيساعد الناس يعتنوا بأسنانهم."
+            "answer": 0,
+            "explain": "دكتور الأسنان (a dentist) بيساعد الناس يعتنوا بأسنانهم."
         },
         {
-            id: "eng2nd2s-51",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 3: People In My Town",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does a traffic officer do?",
-            options: [
+            "id": "eng2nd2s-51",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does a traffic officer do?",
+            "options": [
                 "He gives books to students",
                 "He teaches students in a school",
                 "He sells food in a store",
                 "He controls the cars and keeps people safe in the street"
             ],
-            answer: 3,
-            explain: "ضابط المرور (a traffic officer) بينظم العربيات ويحافظ على أمان الناس في الشارع."
+            "answer": 3,
+            "explain": "ضابط المرور (a traffic officer) بينظم العربيات ويحافظ على أمان الناس في الشارع."
         },
         {
-            id: "eng2nd2s-52",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 3: People In My Town",
-            topic: "vocabulary",
-            level: "متوسط",
-            text: "What is a volunteer?",
-            options: [
+            "id": "eng2nd2s-52",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "What is a volunteer?",
+            "options": [
                 "A person who sells cars",
                 "A person who studies teeth",
                 "A person who helps others for free",
                 "A person who works for money"
             ],
-            answer: 2,
-            explain: "المتطوع (a volunteer) هو اللي بيساعد الناس من غير مقابل، يعني for free."
+            "answer": 2,
+            "explain": "المتطوع (a volunteer) هو اللي بيساعد الناس من غير مقابل، يعني for free."
         },
         {
-            id: "eng2nd2s-53",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 3: People In My Town",
-            topic: "pronunciation",
-            level: "متوسط",
-            text: "What is a consonant cluster?",
-            options: [
+            "id": "eng2nd2s-53",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "pronunciation",
+            "level": "متوسط",
+            "text": "What is a consonant cluster?",
+            "options": [
                 "Two vowels coming together",
                 "Two consonants coming together",
                 "A long word",
                 "A word with a silent letter"
             ],
-            answer: 1,
-            explain: "الـ consonant cluster هو اجتماع حرفين ساكنين مع بعض زي bl في blue و tr في train."
+            "answer": 1,
+            "explain": "الـ consonant cluster هو اجتماع حرفين ساكنين مع بعض زي bl في blue و tr في train."
         },
         {
-            id: "eng2nd2s-54",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 3: People In My Town",
-            topic: "pronunciation",
-            level: "سهل",
-            text: "Which word has the consonant cluster tr?",
-            options: [
+            "id": "eng2nd2s-54",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "pronunciation",
+            "level": "سهل",
+            "text": "Which word has the consonant cluster tr?",
+            "options": [
                 "train",
                 "dress",
                 "blue",
                 "drink"
             ],
-            answer: 0,
-            explain: "كلمة train بتبدأ بـ tr، أما blue ففيها bl، وdrink و dress فيهم dr."
+            "answer": 0,
+            "explain": "كلمة train بتبدأ بـ tr، أما blue ففيها bl، وdrink و dress فيهم dr."
         },
         {
-            id: "eng2nd2s-55",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 4: My Town and Technology",
-            topic: "reading",
-            level: "سهل",
-            text: "Where is the computer center?",
-            options: [
+            "id": "eng2nd2s-55",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "Where is the computer center?",
+            "options": [
                 "Next to the bank",
                 "Inside the hospital",
                 "In the park",
                 "Near the school"
             ],
-            answer: 3,
-            explain: "النص بيقول إن فيه مركز كمبيوتر جنب المدرسة (near the school)."
+            "answer": 3,
+            "explain": "النص بيقول إن فيه مركز كمبيوتر جنب المدرسة (near the school)."
         },
         {
-            id: "eng2nd2s-56",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 4: My Town and Technology",
-            topic: "reading",
-            level: "سهل",
-            text: "What do students use at the computer center?",
-            options: [
+            "id": "eng2nd2s-56",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "What do students use at the computer center?",
+            "options": [
                 "Books and pens only",
                 "Televisions and radios",
                 "Computers and tablets",
                 "Cars and buses"
             ],
-            answer: 2,
-            explain: "الطلاب بيستخدموا أجهزة زي الكمبيوتر والتابلت (computers and tablets)."
+            "answer": 2,
+            "explain": "الطلاب بيستخدموا أجهزة زي الكمبيوتر والتابلت (computers and tablets)."
         },
         {
-            id: "eng2nd2s-57",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 4: My Town and Technology",
-            topic: "reading",
-            level: "متوسط",
-            text: "What do people use their phones for?",
-            options: [
+            "id": "eng2nd2s-57",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What do people use their phones for?",
+            "options": [
                 "To drive cars",
                 "To send messages and talk to friends",
                 "To build houses",
                 "To cook food"
             ],
-            answer: 1,
-            explain: "الناس بتستخدم التليفونات لبعث الرسائل والكلام مع الأصحاب."
+            "answer": 1,
+            "explain": "الناس بتستخدم التليفونات لبعث الرسائل والكلام مع الأصحاب."
         },
         {
-            id: "eng2nd2s-58",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 4: My Town and Technology",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does the text say about using technology?",
-            options: [
+            "id": "eng2nd2s-58",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does the text say about using technology?",
+            "options": [
                 "It is important to use it in a safe way",
                 "It is dangerous in every case",
                 "It is not useful at all",
                 "It should be used only at school"
             ],
-            answer: 0,
-            explain: "النص بيأكد إن مهم نستخدم التكنولوجيا بطريقة آمنة."
+            "answer": 0,
+            "explain": "النص بيأكد إن مهم نستخدم التكنولوجيا بطريقة آمنة."
         },
         {
-            id: "eng2nd2s-59",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 4: My Town and Technology",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does the internet help people do?",
-            options: [
+            "id": "eng2nd2s-59",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does the internet help people do?",
+            "options": [
                 "Learn without any device",
                 "Grow food in farms",
                 "Travel without cars",
                 "Find information quickly"
             ],
-            answer: 3,
-            explain: "النص بيقول إن الإنترنت بيساعد الناس يلاقوا المعلومات بسرعة."
+            "answer": 3,
+            "explain": "النص بيقول إن الإنترنت بيساعد الناس يلاقوا المعلومات بسرعة."
         },
         {
-            id: "eng2nd2s-60",
-            unit: "Unit 2: Places & Directions in My Town",
-            lesson: "Lesson 4: My Town and Technology",
-            topic: "vocabulary",
-            level: "سهل",
-            text: "Complete: In my town, there is a learning ……… where students go after school.",
-            options: [
+            "id": "eng2nd2s-60",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: In my town, there is a learning ……… where students go after school.",
+            "options": [
                 "park",
                 "cinema",
                 "center",
                 "bank"
             ],
-            answer: 2,
-            explain: "الكلمة المناسبة هي center، يعني مركز تعليمي بيروحه الطلاب بعد المدرسة."
+            "answer": 2,
+            "explain": "الكلمة المناسبة هي center، يعني مركز تعليمي بيروحه الطلاب بعد المدرسة."
         },
         {
-            id: "eng2nd2s-61",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 1: A Day in the Life of a Teenager",
-            topic: "reading",
-            level: "سهل",
-            text: "How old is Omar?",
-            options: [
+            "id": "eng2nd2s-61",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "How old is Omar?",
+            "options": [
                 "He is nineteen years old",
                 "He is seventeen years old",
                 "He is twenty years old",
                 "He is thirteen years old"
             ],
-            answer: 1,
-            explain: "النص بيقول إن عمر عنده سبعتاشر سنة (seventeen years old)."
+            "answer": 1,
+            "explain": "النص بيقول إن عمر عنده سبعتاشر سنة (seventeen years old)."
         },
         {
-            id: "eng2nd2s-62",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 1: A Day in the Life of a Teenager",
-            topic: "reading",
-            level: "سهل",
-            text: "What does Omar do first in the morning?",
-            options: [
+            "id": "eng2nd2s-62",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "What does Omar do first in the morning?",
+            "options": [
                 "He wakes up and checks his phone",
                 "He has breakfast and goes to school",
                 "He chats with his friends",
                 "He searches for information"
             ],
-            answer: 0,
-            explain: "أول حاجة بيعملها عمر إنه يصحى ويشوف تليفونه (wakes up and checks his phone)."
+            "answer": 0,
+            "explain": "أول حاجة بيعملها عمر إنه يصحى ويشوف تليفونه (wakes up and checks his phone)."
         },
         {
-            id: "eng2nd2s-63",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 1: A Day in the Life of a Teenager",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does Omar download before breakfast?",
-            options: [
+            "id": "eng2nd2s-63",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does Omar download before breakfast?",
+            "options": [
                 "A book",
                 "A song",
                 "A long film",
                 "A short video"
             ],
-            answer: 3,
-            explain: "النص بيقول إنه بينزل فيديو قصير قبل الفطار (downloads a short video before breakfast)."
+            "answer": 3,
+            "explain": "النص بيقول إنه بينزل فيديو قصير قبل الفطار (downloads a short video before breakfast)."
         },
         {
-            id: "eng2nd2s-64",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 1: A Day in the Life of a Teenager",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does Omar sometimes use at school?",
-            options: [
+            "id": "eng2nd2s-64",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does Omar sometimes use at school?",
+            "options": [
                 "A tablet in the library",
                 "A laptop in the park",
                 "A computer in class",
                 "A phone in the street"
             ],
-            answer: 2,
-            explain: "النص بيقول إنه أحيانًا بيستخدم كمبيوتر في الفصل (sometimes uses a computer in class)."
+            "answer": 2,
+            "explain": "النص بيقول إنه أحيانًا بيستخدم كمبيوتر في الفصل (sometimes uses a computer in class)."
         },
         {
-            id: "eng2nd2s-65",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 1: A Day in the Life of a Teenager",
-            topic: "reading",
-            level: "سهل",
-            text: "When does Omar have lunch?",
-            options: [
+            "id": "eng2nd2s-65",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "When does Omar have lunch?",
+            "options": [
                 "In the evening",
                 "After school",
                 "At school",
                 "Before breakfast"
             ],
-            answer: 1,
-            explain: "النص بيقول إنه بعد المدرسة بيروح البيت ويتغدى (has lunch)."
+            "answer": 1,
+            "explain": "النص بيقول إنه بعد المدرسة بيروح البيت ويتغدى (has lunch)."
         },
         {
-            id: "eng2nd2s-66",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 1: A Day in the Life of a Teenager",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does Omar do in the evening?",
-            options: [
+            "id": "eng2nd2s-66",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does Omar do in the evening?",
+            "options": [
                 "He chats with his friends on social media",
                 "He plays football in the park",
                 "He goes to the library",
                 "He downloads a video before breakfast"
             ],
-            answer: 0,
-            explain: "في المسا بيكلم أصحابه على السوشيال ميديا (chats with his friends on social media)."
+            "answer": 0,
+            "explain": "في المسا بيكلم أصحابه على السوشيال ميديا (chats with his friends on social media)."
         },
         {
-            id: "eng2nd2s-67",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 1: A Day in the Life of a Teenager",
-            topic: "reading",
-            level: "متوسط",
-            text: "What time does Omar go to bed?",
-            options: [
+            "id": "eng2nd2s-67",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What time does Omar go to bed?",
+            "options": [
                 "At half past seven",
                 "At eleven o'clock",
                 "At nine o'clock",
                 "At half past ten"
             ],
-            answer: 3,
-            explain: "النص بيقول إنه بينام الساعة عشرة وتلت (half past ten)."
+            "answer": 3,
+            "explain": "النص بيقول إنه بينام الساعة عشرة وتلت (half past ten)."
         },
         {
-            id: "eng2nd2s-68",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 1: A Day in the Life of a Teenager",
-            topic: "vocabulary",
-            level: "سهل",
-            text: "What is a teenager?",
-            options: [
+            "id": "eng2nd2s-68",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "What is a teenager?",
+            "options": [
                 "A person who is over forty",
                 "A person who is a baby",
                 "A person who is thirteen to nineteen years old",
                 "A person who is a teacher"
             ],
-            answer: 2,
-            explain: "الـ teenager هو الشخص اللي عمره من تلتاشر لتسعتاشر سنة، وده تعريفه في تمرين المفردات."
+            "answer": 2,
+            "explain": "الـ teenager هو الشخص اللي عمره من تلتاشر لتسعتاشر سنة، وده تعريفه في تمرين المفردات."
         },
         {
-            id: "eng2nd2s-69",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
-            topic: "adverbs of frequency",
-            level: "سهل",
-            text: "What do adverbs of frequency tell us?",
-            options: [
+            "id": "eng2nd2s-69",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "adverbs of frequency",
+            "level": "سهل",
+            "text": "What do adverbs of frequency tell us?",
+            "options": [
                 "Where we do something",
                 "How often we do something",
                 "Why we do something",
                 "Who does something"
             ],
-            answer: 1,
-            explain: "ظروف التكرار (adverbs of frequency) بتقول لنا بنعمل الحاجة كام مرة، يعني how often."
+            "answer": 1,
+            "explain": "ظروف التكرار (adverbs of frequency) بتقول لنا بنعمل الحاجة كام مرة، يعني how often."
         },
         {
-            id: "eng2nd2s-70",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
-            topic: "adverbs of frequency",
-            level: "سهل",
-            text: "Which adverb of frequency means not at all?",
-            options: [
+            "id": "eng2nd2s-70",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "adverbs of frequency",
+            "level": "سهل",
+            "text": "Which adverb of frequency means not at all?",
+            "options": [
                 "never",
                 "usually",
                 "sometimes",
                 "always"
             ],
-            answer: 0,
-            explain: "never معناها أبدًا، يعني مش بنعمل الحاجة خالص."
+            "answer": 0,
+            "explain": "never معناها أبدًا، يعني مش بنعمل الحاجة خالص."
         },
         {
-            id: "eng2nd2s-71",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
-            topic: "adverbs of frequency",
-            level: "متوسط",
-            text: "Choose the correct order: always / I / school / go / to",
-            options: [
+            "id": "eng2nd2s-71",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "adverbs of frequency",
+            "level": "متوسط",
+            "text": "Choose the correct order: always / I / school / go / to",
+            "options": [
                 "Always I go to school.",
                 "I go always to school.",
                 "I go to always school.",
                 "I always go to school."
             ],
-            answer: 3,
-            explain: "ظرف التكرار بييجي قبل الفعل الرئيسي، فبنقول I always go to school."
+            "answer": 3,
+            "explain": "ظرف التكرار بييجي قبل الفعل الرئيسي، فبنقول I always go to school."
         },
         {
-            id: "eng2nd2s-72",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
-            topic: "present simple",
-            level: "متوسط",
-            text: "Complete: Sara sometimes ……… videos.",
-            options: [
+            "id": "eng2nd2s-72",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "present simple",
+            "level": "متوسط",
+            "text": "Complete: Sara sometimes ……… videos.",
+            "options": [
                 "download",
                 "downloaded",
                 "downloads",
                 "downloading"
             ],
-            answer: 2,
-            explain: "مع الفاعل المفرد الغائب (Sara) بنضيف s للفعل في المضارع البسيط: downloads."
+            "answer": 2,
+            "explain": "مع الفاعل المفرد الغائب (Sara) بنضيف s للفعل في المضارع البسيط: downloads."
         },
         {
-            id: "eng2nd2s-73",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
-            topic: "conjunctions",
-            level: "متوسط",
-            text: "Complete: I was tired, ……… I went to bed.",
-            options: [
+            "id": "eng2nd2s-73",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "conjunctions",
+            "level": "متوسط",
+            "text": "Complete: I was tired, ……… I went to bed.",
+            "options": [
                 "because",
                 "so",
                 "but",
                 "and"
             ],
-            answer: 1,
-            explain: "so بتربط النتيجة بالسبب، فالنتيجة إنه راح ينام بعد ما تعب."
+            "answer": 1,
+            "explain": "so بتربط النتيجة بالسبب، فالنتيجة إنه راح ينام بعد ما تعب."
         },
         {
-            id: "eng2nd2s-74",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
-            topic: "conjunctions",
-            level: "متوسط",
-            text: "Complete: She is happy ……… she got a gift.",
-            options: [
+            "id": "eng2nd2s-74",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "conjunctions",
+            "level": "متوسط",
+            "text": "Complete: She is happy ……… she got a gift.",
+            "options": [
                 "because",
                 "then",
                 "so",
                 "but"
             ],
-            answer: 0,
-            explain: "because بتوضح السبب، فهي مبسوطة بسبب الهدية."
+            "answer": 0,
+            "explain": "because بتوضح السبب، فهي مبسوطة بسبب الهدية."
         },
         {
-            id: "eng2nd2s-75",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
-            topic: "conjunctions",
-            level: "متوسط",
-            text: "Complete: I wanted to go out, ……… it was raining.",
-            options: [
+            "id": "eng2nd2s-75",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "conjunctions",
+            "level": "متوسط",
+            "text": "Complete: I wanted to go out, ……… it was raining.",
+            "options": [
                 "and",
                 "because",
                 "so",
                 "but"
             ],
-            answer: 3,
-            explain: "but بتستخدم للتناقض: كان عايز يخرج لكن الدنيا كانت بتمطر."
+            "answer": 3,
+            "explain": "but بتستخدم للتناقض: كان عايز يخرج لكن الدنيا كانت بتمطر."
         },
         {
-            id: "eng2nd2s-76",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
-            topic: "present simple",
-            level: "صعب",
-            text: "Complete: I ……… early every day.",
-            options: [
+            "id": "eng2nd2s-76",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "present simple",
+            "level": "صعب",
+            "text": "Complete: I ……… early every day.",
+            "options": [
                 "am always wake up",
                 "wake up always",
                 "always wake up",
                 "always wakes up"
             ],
-            answer: 2,
-            explain: "مع I الفعل بيبقى wake up من غير s، وظرف التكرار بييجي قبله: I always wake up early."
+            "answer": 2,
+            "explain": "مع I الفعل بيبقى wake up من غير s، وظرف التكرار بييجي قبله: I always wake up early."
         },
         {
-            id: "eng2nd2s-77",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 3: Healthy Technology Use",
-            topic: "reading",
-            level: "سهل",
-            text: "What does Hassan use every day?",
-            options: [
+            "id": "eng2nd2s-77",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "What does Hassan use every day?",
+            "options": [
                 "His television and radio",
                 "His phone and computer",
                 "His bike and phone",
                 "His books and computer"
             ],
-            answer: 1,
-            explain: "النص بيقول إن حسن بيستخدم تليفونه والكمبيوتر كل يوم."
+            "answer": 1,
+            "explain": "النص بيقول إن حسن بيستخدم تليفونه والكمبيوتر كل يوم."
         },
         {
-            id: "eng2nd2s-78",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 3: Healthy Technology Use",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does Hassan always do first?",
-            options: [
+            "id": "eng2nd2s-78",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does Hassan always do first?",
+            "options": [
                 "He studies",
                 "He sleeps",
                 "He plays games",
                 "He watches videos"
             ],
-            answer: 0,
-            explain: "النص بيقول إنه دايمًا بيدرس الأول (always studies first) وبعدين يستخدم تليفونه."
+            "answer": 0,
+            "explain": "النص بيقول إنه دايمًا بيدرس الأول (always studies first) وبعدين يستخدم تليفونه."
         },
         {
-            id: "eng2nd2s-79",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 3: Healthy Technology Use",
-            topic: "reading",
-            level: "سهل",
-            text: "What does Hassan use his phone for?",
-            options: [
+            "id": "eng2nd2s-79",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "What does Hassan use his phone for?",
+            "options": [
                 "Cooking and cleaning",
                 "Reading only",
                 "Sport and travel",
                 "Games or videos"
             ],
-            answer: 3,
-            explain: "بيستخدم تليفونه للألعاب أو الفيديوهات (games or videos)."
+            "answer": 3,
+            "explain": "بيستخدم تليفونه للألعاب أو الفيديوهات (games or videos)."
         },
         {
-            id: "eng2nd2s-80",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 3: Healthy Technology Use",
-            topic: "reading",
-            level: "متوسط",
-            text: "Too much screen time is bad for his ………",
-            options: [
+            "id": "eng2nd2s-80",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "Too much screen time is bad for his ………",
+            "options": [
                 "books and school",
                 "hands and feet",
                 "eyes and sleep",
                 "friends and family"
             ],
-            answer: 2,
-            explain: "النص بيقول إن كثرة الوقت على الشاشة بتضر العينين والنوم (eyes and sleep)."
+            "answer": 2,
+            "explain": "النص بيقول إن كثرة الوقت على الشاشة بتضر العينين والنوم (eyes and sleep)."
         },
         {
-            id: "eng2nd2s-81",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 3: Healthy Technology Use",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does Hassan try to do with his time?",
-            options: [
+            "id": "eng2nd2s-81",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does Hassan try to do with his time?",
+            "options": [
                 "Forget it",
                 "Balance it well",
                 "Lose it",
                 "Waste it"
             ],
-            answer: 1,
-            explain: "النص بيقول إنه بيحاول يوازن وقته (tries to balance his time well)."
+            "answer": 1,
+            "explain": "النص بيقول إنه بيحاول يوازن وقته (tries to balance his time well)."
         },
         {
-            id: "eng2nd2s-82",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 3: Healthy Technology Use",
-            topic: "reading",
-            level: "متوسط",
-            text: "Why does Hassan not use his phone all day?",
-            options: [
+            "id": "eng2nd2s-82",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "Why does Hassan not use his phone all day?",
+            "options": [
                 "Because too much screen time is not healthy",
                 "Because his phone is broken",
                 "Because he has no internet",
                 "Because he studies at night only"
             ],
-            answer: 0,
-            explain: "النص بيقول إنه ما بيستخدمش تليفونه طول اليوم لأن ده مش صحي."
+            "answer": 0,
+            "explain": "النص بيقول إنه ما بيستخدمش تليفونه طول اليوم لأن ده مش صحي."
         },
         {
-            id: "eng2nd2s-83",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 3: Healthy Technology Use",
-            topic: "vocabulary",
-            level: "سهل",
-            text: "What does screen time mean?",
-            options: [
+            "id": "eng2nd2s-83",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "What does screen time mean?",
+            "options": [
                 "Time spent sleeping",
                 "Time spent at school",
                 "Time spent with family",
                 "Time spent using devices"
             ],
-            answer: 3,
-            explain: "الـ screen time هو الوقت اللي بنقضيه على الأجهزة زي التليفون والكمبيوتر."
+            "answer": 3,
+            "explain": "الـ screen time هو الوقت اللي بنقضيه على الأجهزة زي التليفون والكمبيوتر."
         },
         {
-            id: "eng2nd2s-84",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 4: Online Safety & Responsibility",
-            topic: "reading",
-            level: "سهل",
-            text: "What should students not share online?",
-            options: [
+            "id": "eng2nd2s-84",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "What should students not share online?",
+            "options": [
                 "Their favourite food",
                 "Books they read",
                 "Personal information",
                 "School subjects"
             ],
-            answer: 2,
-            explain: "النص بيقول إن الطلاب ما لازمش يشاركوا معلوماتهم الشخصية على الإنترنت."
+            "answer": 2,
+            "explain": "النص بيقول إن الطلاب ما لازمش يشاركوا معلوماتهم الشخصية على الإنترنت."
         },
         {
-            id: "eng2nd2s-85",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 4: Online Safety & Responsibility",
-            topic: "reading",
-            level: "متوسط",
-            text: "Why should students not share personal information online?",
-            options: [
+            "id": "eng2nd2s-85",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "Why should students not share personal information online?",
+            "options": [
                 "Because it takes a long time",
                 "Because it is dangerous",
                 "Because it is boring",
                 "Because it is expensive"
             ],
-            answer: 1,
-            explain: "النص بيقول إن مشاركة المعلومات الشخصية خطر (because it is dangerous)."
+            "answer": 1,
+            "explain": "النص بيقول إن مشاركة المعلومات الشخصية خطر (because it is dangerous)."
         },
         {
-            id: "eng2nd2s-86",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 4: Online Safety & Responsibility",
-            topic: "reading",
-            level: "متوسط",
-            text: "What should we do about our screen time?",
-            options: [
+            "id": "eng2nd2s-86",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What should we do about our screen time?",
+            "options": [
                 "Limit it and take breaks",
                 "Never use devices",
                 "Increase it every day",
                 "Use devices all the time"
             ],
-            answer: 0,
-            explain: "النص بينصح إننا نقلل وقت الشاشة وناخد فترات راحة (limit our screen time and take breaks)."
+            "answer": 0,
+            "explain": "النص بينصح إننا نقلل وقت الشاشة وناخد فترات راحة (limit our screen time and take breaks)."
         },
         {
-            id: "eng2nd2s-87",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 4: Online Safety & Responsibility",
-            topic: "reading",
-            level: "متوسط",
-            text: "How should we behave on social media?",
-            options: [
+            "id": "eng2nd2s-87",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "How should we behave on social media?",
+            "options": [
                 "Share other people's secrets",
                 "Ignore everyone",
                 "Argue with everyone",
                 "Respect others and be kind"
             ],
-            answer: 3,
-            explain: "النص بيقول إن المهم نحترم الآخرين ونكون طيبين على السوشيال ميديا."
+            "answer": 3,
+            "explain": "النص بيقول إن المهم نحترم الآخرين ونكون طيبين على السوشيال ميديا."
         },
         {
-            id: "eng2nd2s-88",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 4: Online Safety & Responsibility",
-            topic: "reading",
-            level: "متوسط",
-            text: "What does good online behavior help us do?",
-            options: [
+            "id": "eng2nd2s-88",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What does good online behavior help us do?",
+            "options": [
                 "Meet strangers every day",
                 "Use devices without any limits",
                 "Stay safe and enjoy technology in a positive way",
                 "Forget our studies"
             ],
-            answer: 2,
-            explain: "السلوك الجيد على الإنترنت بيساعدنا نفضل آمنين ونستمتع بالتكنولوجيا بشكل إيجابي."
+            "answer": 2,
+            "explain": "السلوك الجيد على الإنترنت بيساعدنا نفضل آمنين ونستمتع بالتكنولوجيا بشكل إيجابي."
         },
         {
-            id: "eng2nd2s-89",
-            unit: "Unit 3: Daily Routine & Technology Use",
-            lesson: "Lesson 4: Online Safety & Responsibility",
-            topic: "reading",
-            level: "سهل",
-            text: "What do students use phones and computers for according to the text?",
-            options: [
+            "id": "eng2nd2s-89",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "What do students use phones and computers for according to the text?",
+            "options": [
                 "To build and fix houses",
                 "To learn, play and talk to friends",
                 "To drive and travel",
                 "To cook and clean"
             ],
-            answer: 1,
-            explain: "النص بيقول إن الطلاب بيستخدموا الأجهزة للتعلم واللعب والكلام مع الأصحاب."
+            "answer": 1,
+            "explain": "النص بيقول إن الطلاب بيستخدموا الأجهزة للتعلم واللعب والكلام مع الأصحاب."
+        },
+        {
+            "id": "eng2nd2s-90",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Which word means feeling very happy and full of energy?",
+            "options": [
+                "excited",
+                "polite",
+                "kind",
+                "funny"
+            ],
+            "answer": 0,
+            "explain": "كلمة excited معناها إن الشخص مبسوط ومتحمس جدًا، زي ما النص وصف علي بأنه happy and excited. (ص٩)"
+        },
+        {
+            "id": "eng2nd2s-91",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Which word means a person who lives near you?",
+            "options": [
+                "classmate",
+                "neighbor",
+                "friend",
+                "post"
+            ],
+            "answer": 1,
+            "explain": "neighbor هو الجار، يعني الشخص اللي ساكن قريب منك، وده معناه في جدول الكلمات بالدرس. (ص٩)"
+        },
+        {
+            "id": "eng2nd2s-92",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "Which word means using good manners?",
+            "options": [
+                "excited",
+                "funny",
+                "polite",
+                "kind"
+            ],
+            "answer": 2,
+            "explain": "polite يعني مؤدب، أي بستخدم آداب وأسلوب كويس في الكلام والتعامل، وده تعريفه في الدرس. (ص٩)"
+        },
+        {
+            "id": "eng2nd2s-93",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "According to the text, what are the writer and Ali doing together now?",
+            "options": [
+                "They are playing football in the playground",
+                "They are cleaning the classroom",
+                "They are listening to music at home",
+                "They are studying together and learning and writing a short post about their day"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول: Now, we are studying together. We are learning and writing a short post about our day. (ص٨)"
+        },
+        {
+            "id": "eng2nd2s-94",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "present continuous",
+            "level": "متوسط",
+            "text": "Complete: Now, we ……… studying together.",
+            "options": [
+                "are",
+                "is",
+                "am",
+                "be"
+            ],
+            "answer": 0,
+            "explain": "الفاعل we بياخد are في المضارع المستمر: we are studying. (ص٨)"
+        },
+        {
+            "id": "eng2nd2s-95",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "present continuous",
+            "level": "متوسط",
+            "text": "Complete: Mariam is my close friend. Today, she is ……… a friend with homework.",
+            "options": [
+                "helps",
+                "helping",
+                "help",
+                "helped"
+            ],
+            "answer": 1,
+            "explain": "بعد is بنستخدم الفعل + ing، فالصح is helping، زي الجملة في تمرين الدرس. (ص٩)"
+        },
+        {
+            "id": "eng2nd2s-96",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 1: My Friend",
+            "topic": "present continuous",
+            "level": "صعب",
+            "text": "Complete: ……… you helping your classmate? — Yes, I am.",
+            "options": [
+                "Do",
+                "Is",
+                "Are",
+                "Does"
+            ],
+            "answer": 2,
+            "explain": "السؤال في المضارع المستمر بيبدأ بـ Are مع you: Are you helping your classmate? (ص١٠)"
         }
     ]
 };
