@@ -15752,6 +15752,742 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "للتعبير عن استمرار أو تكرار في الماضي نستعمل « ne pas arrêter de » أو « ne cesser de » في الـ imparfait: « elle ne cessait de parler ». (ص١٧)"
+        },
+        {
+            "id": "fr2seval-1063",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Dans « En suivant un régime, vous arriverez à maigrir », quelle valeur a le gérondif ?",
+            "options": [
+                "la condition",
+                "le but",
+                "la conséquence",
+                "l'opposition"
+            ],
+            "answer": 0,
+            "explain": "الصفحة تعطي هذا المثال ضمن قيمة الشرط: « En suivant un régime, vous arriverez à maigrir » أي إذا اتبعت نظامًا. (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1064",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
+            "topic": "القواعد",
+            "level": "سهل",
+            "text": "Le gérondif se forme avec la préposition ___ suivie du participe présent.",
+            "options": [
+                "à",
+                "de",
+                "par",
+                "en"
+            ],
+            "answer": 3,
+            "explain": "الـ gérondif = « en » + اسم الفاعل: « en regardant », « en mangeant ». (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1065",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Ne buvez pas ___ . » (manger)",
+            "options": [
+                "en mangez",
+                "en mangé",
+                "en mangeant",
+                "mangeant"
+            ],
+            "answer": 2,
+            "explain": "« Ne buvez pas en mangeant »: الـ gérondif يعبّر هنا عن التزامن (الزمن). (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1066",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « ___ la télévision, on peut apprendre beaucoup de choses. » (regarder)",
+            "options": [
+                "En regarder",
+                "En regardant",
+                "Regardant",
+                "En regardé"
+            ],
+            "answer": 1,
+            "explain": "الـ gérondif يعبّر عن وسيلة أو سبب: « En regardant la télévision, on peut apprendre… ». (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1067",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Qu'exprime généralement le participe présent ?",
+            "options": [
+                "la cause",
+                "le but",
+                "la conséquence",
+                "l'opposition"
+            ],
+            "answer": 0,
+            "explain": "« Le participe présent ou la proposition participiale expriment généralement la cause ». (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1068",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Pourquoi emploie-t-on une proposition participiale dans « Le médecin n'étant pas ici, j'ai attendu deux heures » ?",
+            "options": [
+                "parce que le verbe est au passif",
+                "parce que la phrase est négative",
+                "parce qu'il n'y a pas de verbe conjugué",
+                "parce que les deux sujets sont différents"
+            ],
+            "answer": 3,
+            "explain": "عندما يختلف الفاعلان نستعمل proposition participiale (« le médecin n'étant pas ici »)، وعندما يتحدان نستعمل participe présent. (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1069",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Transformez avec un participe présent : « Comme elle ne voulait pas déranger, elle est partie sans bruit. »",
+            "options": [
+                "Ne voulu pas déranger, elle est partie sans bruit.",
+                "Ne vouloir pas déranger, elle est partie sans bruit.",
+                "Ne voulant pas déranger, elle est partie sans bruit.",
+                "En ne voulant pas déranger, elle est partie sans bruit."
+            ],
+            "answer": 2,
+            "explain": "نفس الفاعل ← participe présent (« ne voulant pas »)، والـ gérondif « en voulant » يفيد الوسيلة لا السبب هنا. (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1070",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Transformez avec un gérondif : « Il a appris le français et il écoutait des chansons. »",
+            "options": [
+                "Il a appris le français en écouter des chansons.",
+                "Il a appris le français en écoutant des chansons.",
+                "Il a appris le français écoutant des chansons.",
+                "Il a appris le français en écouté des chansons."
+            ],
+            "answer": 1,
+            "explain": "الـ gérondif « en écoutant » يعبّر عن الوسيلة أو التزامن مع الفعل الرئيسي. (ص٨٦)"
+        },
+        {
+            "id": "fr2su2-981",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "« Votre chien s'ennuie ? Il faut ___ plus souvent. » (sortir, avec un pronom)",
+            "options": [
+                "le sortir",
+                "lui sortir",
+                "sortir-le",
+                "le sortir lui"
+            ],
+            "answer": 0,
+            "explain": "« chien » مفعول مباشر ← الضمير « le » يتقدم الفعل « sortir »: « il faut le sortir plus souvent ». (ص٢٤)"
+        },
+        {
+            "id": "fr2su2-982",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "« Votre chien s'ennuie ? Il faut ___ un peu de liberté. » (laisser, avec un pronom)",
+            "options": [
+                "le laisser",
+                "la lui laisser",
+                "laisser lui",
+                "lui laisser"
+            ],
+            "answer": 3,
+            "explain": "« laisser un peu de liberté à son chien » ← المفعول غير المباشر يُعوَّض بـ lui ويتقدم الفعل: « il faut lui laisser un peu de liberté ». (ص٢٤)"
+        },
+        {
+            "id": "fr2su2-983",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez à la forme négative : « Il ne faut pas ___ seul trop souvent. » (laisser, avec un pronom)",
+            "options": [
+                "laisser le",
+                "le laisse",
+                "le laisser",
+                "lui laisser"
+            ],
+            "answer": 2,
+            "explain": "« laisser le chien seul » ← « il ne faut pas le laisser seul trop souvent »، والضمير قبل الفعل « laisser ». (ص٢٤)"
+        },
+        {
+            "id": "fr2su2-984",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Quelle différence y a-t-il entre « faire » et « laisser » devant un infinitif ?",
+            "options": [
+                "les deux expriment la permission",
+                "« faire » exprime l'obligation, « laisser » exprime la permission",
+                "« faire » exprime la permission, « laisser » exprime l'obligation",
+                "les deux expriment l'obligation"
+            ],
+            "answer": 1,
+            "explain": "« Il faut les faire travailler mais il faut aussi les laisser jouer »: faire = يُلزم، laisser = يسمح. (ص٢٤)"
+        },
+        {
+            "id": "fr2su2-985",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Vos enfants, il faut ___ travailler mais il faut aussi ___ jouer. »",
+            "options": [
+                "les faire / les laisser",
+                "leur faire / leur laisser",
+                "faire les / laisser les",
+                "les faire / les laisse"
+            ],
+            "answer": 0,
+            "explain": "المفعول المباشر « les » يتقدم الفعلين « faire » و« laisser »: « il faut les faire travailler … les laisser jouer ». (ص٢٤)"
+        },
+        {
+            "id": "fr2su2-986",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            "topic": "القواعد",
+            "level": "سهل",
+            "text": "Complétez : « Le professeur ___ les élèves sortir. » (laisser, au présent)",
+            "options": [
+                "laisse faire",
+                "fait laisser",
+                "laisse à",
+                "laisse"
+            ],
+            "answer": 3,
+            "explain": "« laisser + nom + infinitif »: « le professeur laisse les élèves sortir » أي يسمح لهم بالخروج. (ص٢٤)"
+        },
+        {
+            "id": "fr2su2-987",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Il faut ___ travailler votre fils. » (faire)",
+            "options": [
+                "le",
+                "lui",
+                "faire",
+                "laisser"
+            ],
+            "answer": 2,
+            "explain": "« faire + infinitif + nom »: « il faut faire travailler votre fils »، والفاعل « votre fils » يأتي بعد الفعل « faire ». (ص٢٤)"
+        },
+        {
+            "id": "fr2su1-1008",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "Comment la mère qualifie-t-elle le mari de sa fille à la fin de la conversation ?",
+            "options": [
+                "un mari malade",
+                "un mari parfait",
+                "un mari paresseux",
+                "un mari absent"
+            ],
+            "answer": 1,
+            "explain": "تقول الأم: « Alors écoute, ma chérie, tu as un mari parfait. » بعد أن عددت الفتاة ما يفعله زوجها. (ص١١)"
+        },
+        {
+            "id": "fr2su1-1009",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que dit la mère de son propre mari ?",
+            "options": [
+                "il ne faisait rien avant d'être à la retraite",
+                "il faisait tout le ménage",
+                "il faisait la cuisine tous les jours",
+                "il s'occupait beaucoup des enfants"
+            ],
+            "answer": 0,
+            "explain": "تقول: « Tu sais, ton père ne faisait rien avant d'être à la retraite ! » (ص١١)"
+        },
+        {
+            "id": "fr2su1-1010",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Quel reproche la fille fait-elle à son mari à la fin du dialogue ?",
+            "options": [
+                "il ne fait jamais les courses",
+                "il ne promène jamais le chien",
+                "il ne fait jamais la cuisine",
+                "il pourrait s'occuper plus souvent des enfants"
+            ],
+            "answer": 3,
+            "explain": "تقول الفتاة: « Je trouve simplement qu'il pourrait s'occuper plus souvent des enfants. » (ص١١)"
+        },
+        {
+            "id": "fr2su1-1011",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Qui fait le repassage dans ce couple ?",
+            "options": [
+                "la mère",
+                "les enfants",
+                "le mari",
+                "la femme"
+            ],
+            "answer": 2,
+            "explain": "الفتاة تقول: « c'est moi » للملابس (lessives)، لكن « il fait très souvent le repassage » أي الزوج. (ص١١)"
+        },
+        {
+            "id": "fr2su5-1038",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que croyait la deuxième lectrice en voyant les affiches du supermarché ?",
+            "options": [
+                "que le magasin fermait bientôt",
+                "qu'un commerçant était obligé de vendre tout ce qui était affiché",
+                "que les prix allaient augmenter le lendemain",
+                "que les promotions duraient un mois"
+            ],
+            "answer": 1,
+            "explain": "تقول: « Je croyais qu'un commerçant était obligé de vendre tout ce qui était affiché. » (ص٦٣)"
+        },
+        {
+            "id": "fr2su5-1039",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Pourquoi la deuxième lectrice est-elle allée au supermarché ?",
+            "options": [
+                "afin de bénéficier des bonnes affaires annoncées dans la publicité",
+                "pour faire ses courses de la semaine",
+                "pour se plaindre au directeur",
+                "pour acheter du café seulement"
+            ],
+            "answer": 0,
+            "explain": "تقول: « Ayant reçu une publicité du supermarché de mon quartier, j'y suis allée afin de bénéficier des bonnes affaires annoncées. » (ص٦٣)"
+        },
+        {
+            "id": "fr2su5-1040",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
+            "topic": "النص",
+            "level": "صعب",
+            "text": "Que croit-on souvent, selon la réponse faite au premier lecteur ?",
+            "options": [
+                "que la vente dans une foire est toujours définitive",
+                "qu'il faut payer la totalité avant de sortir",
+                "que le vendeur peut annuler la vente quand il veut",
+                "qu'il existe un délai pour annuler une vente effectuée dans une foire"
+            ],
+            "answer": 3,
+            "explain": "« contrairement à ce qu'on croit souvent, il n'y a pas de délai pour annuler une vente effectuée dans une foire; la vente est donc définitive ». (ص٦٣)"
+        },
+        {
+            "id": "fr2seval-1071",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Dans « Vous avez parlé de ce film ? — Oui, j'en ai parlé », que remplace « en » ?",
+            "options": [
+                "de ce film",
+                "ce film",
+                "à ce film",
+                "sur ce film"
+            ],
+            "answer": 0,
+            "explain": "« en » يعوّض اسم شيء مسبوقًا بـ de: « parler de ce film » ← « en parler ». (ص٨٢)"
+        },
+        {
+            "id": "fr2seval-1072",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
+            "topic": "الضمائر",
+            "level": "صعب",
+            "text": "Dans « Je la leur ai offerte », pourquoi « offerte » prend-il un e ?",
+            "options": [
+                "parce que le sujet est féminin",
+                "parce qu'il suit le verbe « avoir »",
+                "parce que « leur » est féminin",
+                "parce que le participe passé s'accorde avec le complément direct « la » placé avant"
+            ],
+            "answer": 3,
+            "explain": "اسم المفعول مع avoir يطابق المفعول المباشر إذا تقدم عليه: « la » تعود على « une place » ← « offerte ». (ص٨٢)"
+        },
+        {
+            "id": "fr2seval-1073",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Dans « Nous les y retrouverons », que remplace « y » ?",
+            "options": [
+                "une quantité",
+                "une cause",
+                "le lieu (au restaurant)",
+                "les personnes (nos amis)"
+            ],
+            "answer": 2,
+            "explain": "« y » يعوّض المكان أو الشيء المسبوق بـ à، و« les » يعوّض الأشخاص. (ص٨٢)"
+        },
+        {
+            "id": "fr2seval-1074",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Complétez : « Tu as besoin de ce livre ? — Oui, j'___ ai besoin. »",
+            "options": [
+                "lui",
+                "en",
+                "y",
+                "le"
+            ],
+            "answer": 1,
+            "explain": "« avoir besoin de » ← يُعوَّض المتمم بـ en: « j'en ai besoin ». (ص٨٢)"
+        },
+        {
+            "id": "fr2seval-1075",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Complétez : « Elle pense à son examen ? — Oui, elle ___ pense. »",
+            "options": [
+                "y",
+                "en",
+                "le",
+                "la"
+            ],
+            "answer": 0,
+            "explain": "« penser à quelque chose » ← « y »: « elle y pense ». (ص٨٢)"
+        },
+        {
+            "id": "fr2seval-1076",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
+            "topic": "الضمائر",
+            "level": "صعب",
+            "text": "Mettez à la forme négative : « Je le lui ai donné. »",
+            "options": [
+                "Je ne lui le ai pas donné.",
+                "Je le lui n'ai pas donné.",
+                "Je n'ai pas le lui donné.",
+                "Je ne le lui ai pas donné."
+            ],
+            "answer": 3,
+            "explain": "في النفي يُحيط « ne … pas » الضميرين والفعل المساعد معًا، ويبقى ترتيب « le lui ». (ص٨٢)"
+        },
+        {
+            "id": "fr2seval-1077",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
+            "topic": "الضمائر",
+            "level": "متوسط",
+            "text": "Complétez : « Vous avez répondu aux questions ? — Oui, nous ___ avons répondu. »",
+            "options": [
+                "les",
+                "leur",
+                "y",
+                "en"
+            ],
+            "answer": 2,
+            "explain": "« répondre à quelque chose » ← « y »: « nous y avons répondu ». (ص٨٢)"
+        },
+        {
+            "id": "fr2seval-1078",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
+            "topic": "الروابط",
+            "level": "متوسط",
+            "text": "Complétez : « ___ il fait trop chaud, nous allons arrêter de travailler. »",
+            "options": [
+                "Grâce à",
+                "Puisqu'",
+                "Pourtant",
+                "Afin qu'"
+            ],
+            "answer": 1,
+            "explain": "« puisque » تُقدّم سببًا واضحًا وتوضع عادةً قبل الجملة الرئيسية: « Puisqu'il fait trop chaud, nous allons arrêter de travailler ». (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1079",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
+            "topic": "الروابط",
+            "level": "متوسط",
+            "text": "Complétez : « Nous n'avons pas vu le cambrioleur, ___ il faisait nuit. »",
+            "options": [
+                "car",
+                "donc",
+                "pour que",
+                "si bien que"
+            ],
+            "answer": 0,
+            "explain": "« car » أداة تنسيق تفيد السبب وتأتي بعد الجملة الرئيسية: « …, car il faisait nuit ». (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1080",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
+            "topic": "الروابط",
+            "level": "سهل",
+            "text": "Quelle est la différence entre « grâce à » et « à cause de » ?",
+            "options": [
+                "« grâce à » exprime une conséquence, « à cause de » une cause",
+                "les deux expriment le but",
+                "les deux s'emploient seulement avec des personnes",
+                "« grâce à » exprime une cause positive, « à cause de » une cause négative"
+            ],
+            "answer": 3,
+            "explain": "« grâce à » تفيد سببًا إيجابيًا (« Il a réussi grâce à son courage »)، و« à cause de » سببًا سلبيًا (« Il est parti à cause de la pollution »). (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1081",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
+            "topic": "الروابط",
+            "level": "متوسط",
+            "text": "Quel mode emploie-t-on après « pour que » et « afin que » ?",
+            "options": [
+                "le conditionnel",
+                "l'infinitif",
+                "le subjonctif",
+                "l'indicatif"
+            ],
+            "answer": 2,
+            "explain": "« pour que » و« afin que » يتبعهما subjonctif: « pour que la recherche progresse ». وإذا اتحد الفاعلان نستعمل « pour + infinitif ». (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1082",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
+            "topic": "الروابط",
+            "level": "متوسط",
+            "text": "Complétez : « Nous avons créé le Téléthon ___ la recherche progresse. »",
+            "options": [
+                "si bien que",
+                "pour que",
+                "pour",
+                "parce que"
+            ],
+            "answer": 1,
+            "explain": "الغرض بفاعلين مختلفين يُصاغ بـ « pour que » + subjonctif: « pour que la recherche progresse ». (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1083",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
+            "topic": "الروابط",
+            "level": "متوسط",
+            "text": "Complétez : « Il fait beau, ___ je ne sortirai pas. »",
+            "options": [
+                "pourtant",
+                "puisque",
+                "si bien que",
+                "grâce à"
+            ],
+            "answer": 0,
+            "explain": "« pourtant » و« cependant » تعبّران عن التنازل بالتنسيق: « Il fait beau, pourtant je ne sortirai pas ». (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1084",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
+            "topic": "الروابط",
+            "level": "صعب",
+            "text": "Quelle conjonction de concession est suivie du subjonctif ?",
+            "options": [
+                "même si",
+                "pourtant",
+                "puisque",
+                "bien que"
+            ],
+            "answer": 3,
+            "explain": "« bien que » يتبعها subjonctif: « Bien qu'il fasse beau, je ne sortirai pas »، أما « même si » فيتبعها indicatif. (ص٨٦)"
+        },
+        {
+            "id": "fr2seval-1085",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "Quel mot du texte sur le cancer signifie « la recherche d'une maladie » ?",
+            "options": [
+                "le comportement",
+                "l'enjeu",
+                "le dépistage",
+                "la prévention"
+            ],
+            "answer": 2,
+            "explain": "القاموس يحدد: « le dépistage : la recherche d'une maladie ». (ص١١٣)"
+        },
+        {
+            "id": "fr2seval-1086",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "« précoce » veut dire :",
+            "options": [
+                "qui touche les personnes âgées",
+                "dont le développement est très rapide",
+                "qui guérit facilement",
+                "qui revient chaque année"
+            ],
+            "answer": 1,
+            "explain": "القاموس: « précoce : dont le développement est très rapide ». (ص١١٣)"
+        },
+        {
+            "id": "fr2seval-1087",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
+            "topic": "المفردات",
+            "level": "صعب",
+            "text": "Quel nom désigne « ce que l'on peut gagner ou perdre » ?",
+            "options": [
+                "un enjeu",
+                "une prévention",
+                "une équivalence",
+                "une sentence"
+            ],
+            "answer": 0,
+            "explain": "القاموس: « un enjeu : ce que l'on peut gagner ou perdre ». (ص١١٣)"
+        },
+        {
+            "id": "fr2seval-1088",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "« peaufiner » signifie :",
+            "options": [
+                "abandonner un projet",
+                "répéter un examen",
+                "choisir un pays",
+                "améliorer, perfectionner"
+            ],
+            "answer": 3,
+            "explain": "القاموس: « peaufiner : améliorer, perfectionner ». (ص١١٦)"
+        },
+        {
+            "id": "fr2seval-1089",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
+            "topic": "المفردات",
+            "level": "صعب",
+            "text": "Quel verbe signifie « préférer » ?",
+            "options": [
+                "octroyer",
+                "reléguer",
+                "plébisciter",
+                "se corser"
+            ],
+            "answer": 2,
+            "explain": "القاموس: « plébisciter : préférer ». (ص١١٦)"
+        },
+        {
+            "id": "fr2seval-1090",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "Dans « le juge a fait grâce au condamné », « faire grâce » signifie :",
+            "options": [
+                "libérer un prisonnier contre une somme",
+                "pardonner un condamné",
+                "condamner un accusé",
+                "accuser un témoin"
+            ],
+            "answer": 1,
+            "explain": "في مفردات « La Tulipe Noire »: « faire grâce : pardonner un condamné ». (ص١١٩)"
+        },
+        {
+            "id": "fr2seval-1091",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
+            "topic": "المفردات",
+            "level": "صعب",
+            "text": "Quel adjectif signifie « qui ne laisse pas voir ses sentiments » ?",
+            "options": [
+                "impassible",
+                "avare",
+                "hideux",
+                "précoce"
+            ],
+            "answer": 0,
+            "explain": "مفردات « La Tulipe Noire »: « impassible : qui ne laisse pas voir ses sentiments ». (ص١١٩)"
+        },
+        {
+            "id": "fr2su4-1024",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que demande l'animateur aux auditeurs à la fin de l'émission ?",
+            "options": [
+                "de venir au studio raconter leur histoire",
+                "d'écrire une lettre au journal",
+                "de payer un abonnement à la radio",
+                "d'appeler pour partager leurs expériences de non-fumeurs"
+            ],
+            "answer": 3,
+            "explain": "يقول: « Chers auditeurs, appelez-nous sur Radio-Santé pour nous faire partager vos expériences de non-fumeurs ». (ص٥٠)"
+        },
+        {
+            "id": "fr2su4-1025",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "Comment M. Prévôt se sent-il aujourd'hui ?",
+            "options": [
+                "plus nerveux qu'avant",
+                "il ne le dit pas",
+                "beaucoup mieux",
+                "toujours fatigué"
+            ],
+            "answer": 2,
+            "explain": "يقول: « En fait, je me sens beaucoup mieux aujourd'hui. » (ص٥٠)"
+        },
+        {
+            "id": "fr2su4-1026",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que dit M. Prévôt de la course à pied qu'il a commencée ?",
+            "options": [
+                "il court seulement le week-end",
+                "très vite, c'est devenu moins fatigant",
+                "il a dû arrêter au bout d'un mois",
+                "elle l'a empêché de dormir"
+            ],
+            "answer": 1,
+            "explain": "يقول: « je me suis mis à courir tous les matins. Très vite, c'est devenu moins fatigant. » (ص٥٠)"
         }
     ]
 };
