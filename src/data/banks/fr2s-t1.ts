@@ -17832,6 +17832,182 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "من عبارات التأييد: « Je vous donne raison. » (ص٣٤)"
+        },
+        {
+            "id": "fr2su4-1038",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que demande la consigne de la partie « Parler » de la page ?",
+            "options": [
+                "se mettre en colère contre un proche qui a envie d'une cigarette et lui donner des conseils pour l'encourager",
+                "écrire une lettre au journal Anticlop",
+                "raconter ses vacances à Nice",
+                "téléphoner à une association contre le tabac"
+            ],
+            "answer": 0,
+            "explain": "التعليمة: « Vous connaissez sûrement quelqu'un dans votre entourage, ami ou parent, qui a arrêté de fumer depuis quelques semaines. Mais ce soir, il a envie d'une cigarette. Mettez-vous en colère puis donnez-lui des conseils pour l'encourager dans ses efforts. » (ص٥٧)"
+        },
+        {
+            "id": "fr2su4-1039",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Complétez d'après la lettre : « je me suis ___ à fumer »",
+            "options": [
+                "remis",
+                "remettre",
+                "remise à",
+                "remise"
+            ],
+            "answer": 3,
+            "explain": "تكتب سيسيل: « je me suis remise à fumer » — الفعل « se remettre à » يعني العودة إلى شيء بعد تركه، واسم المفعول يطابق المؤنث. (ص٥٧)"
+        },
+        {
+            "id": "fr2su4-1040",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "Que signifie « se remettre à fumer » ?",
+            "options": [
+                "fumer moins qu'avant",
+                "se mettre en colère contre les fumeurs",
+                "recommencer à fumer",
+                "arrêter de fumer pour toujours"
+            ],
+            "answer": 2,
+            "explain": "« se remettre à + infinitif » تعني العودة إلى عادة بعد التوقف عنها: « je me suis remise à fumer » أي عدت للتدخين. (ص٥٧)"
+        },
+        {
+            "id": "fr2su4-1041",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            "topic": "القواعد",
+            "level": "سهل",
+            "text": "Complétez : « Ma cousine ___ fait aussi partie de votre association a réussi à s'arrêter. »",
+            "options": [
+                "où",
+                "qui",
+                "que",
+                "dont"
+            ],
+            "answer": 1,
+            "explain": "« qui » تعوّض فاعل الجملة الموصولة: « Ma cousine qui fait aussi partie de votre association… ». (ص٥٧)"
+        },
+        {
+            "id": "fr2su4-1042",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Quelle phrase de la lettre montre que Cécile n'est pas heureuse ?",
+            "options": [
+                "« je ne suis pas très heureuse »",
+                "« ça ne marche pas »",
+                "« j'essaie »",
+                "« qu'est-ce que je peux faire ? »"
+            ],
+            "answer": 0,
+            "explain": "تكتب: « ma vie de famille n'est pas simple et je ne suis pas très heureuse… ». (ص٥٧)"
+        },
+        {
+            "id": "fr2su4-1043",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            "topic": "القواعد",
+            "level": "سهل",
+            "text": "Complétez : « J'essaie, ___ malheureusement, ça ne marche pas. »",
+            "options": [
+                "donc",
+                "car",
+                "pour que",
+                "mais"
+            ],
+            "answer": 3,
+            "explain": "الاستدراك في الرسالة: « Moi j'essaie, mais malheureusement, ça ne marche pas. » (ص٥٧)"
+        },
+        {
+            "id": "fr2su4-1044",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "À qui Cécile adresse-t-elle sa lettre ?",
+            "options": [
+                "à sa cousine",
+                "au médecin de famille",
+                "à l'association contre le tabac dont elle faisait partie",
+                "au directeur de son lycée"
+            ],
+            "answer": 2,
+            "explain": "تكتب: « je ne peux plus faire partie de votre association » — أي أنها تخاطب الجمعية المناهضة للتدخين التي نشرت الرسالة في مجلة Anticlop. (ص٥٧)"
+        },
+        {
+            "id": "fr2su3-1026",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez d'après le panneau : « Il est interdit de ___ peur aux animaux de l'île. »",
+            "options": [
+                "fasse",
+                "faire",
+                "fais",
+                "faites"
+            ],
+            "answer": 1,
+            "explain": "لوحة المنع في الصفحة تنص على منع إخافة حيوانات الجزيرة: « Il est interdit de faire peur aux animaux de l'île ». (ص٤١)"
+        },
+        {
+            "id": "fr2su3-1027",
+            "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
+            "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Quels arguments « pour » sont donnés en faveur de l'interdiction de la circulation dans les villes ?",
+            "options": [
+                "moins de pollution, un air plus pur, une vie plus agréable et plus de transports en commun",
+                "des voitures plus rapides et moins chères",
+                "moins de transports en commun mais plus de parkings",
+                "plus de routes et moins de piétons"
+            ],
+            "answer": 0,
+            "explain": "جدول « Pour ou contre »: « Oui : moins de pollution - souffrir moins - vie plus agréable - air plus pur - augmenter les transports en commun ». (ص٤١)"
+        },
+        {
+            "id": "fr2su4-1045",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Ça te dérangerait que je ___ la fenêtre ? » (ouvrir)",
+            "options": [
+                "ouvre pas",
+                "ouvrirai",
+                "ouvrirais",
+                "ouvre"
+            ],
+            "answer": 3,
+            "explain": "بعد « ça te dérangerait que » يلزم الـ subjonctif: « que j'ouvre la fenêtre » (نفس صيغة المضارع للأفعال المنتهية بـ -er). (ص٥٢)"
+        },
+        {
+            "id": "fr2su4-1046",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Quelle formule exprime qu'on ne supporte pas une chose ?",
+            "options": [
+                "Il est normal de…",
+                "Je ne trouve pas normal de…",
+                "Je ne supporte pas que…",
+                "Je trouve normal que…"
+            ],
+            "answer": 2,
+            "explain": "من عبارات الشعور في الصفحة: « Je ne supporte pas que… »، ويتبعها subjonctif. (ص٥٢)"
         }
     ]
 };
