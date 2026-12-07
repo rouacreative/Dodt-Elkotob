@@ -8904,6 +8904,150 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "البوست بيقول إنه اشترى التذكارات من سوق خان الخليلي. (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1010",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "Making Your Ideas Happen",
+            "level": "متوسط",
+            "text": "Before inventors can solve anything, they must first ...",
+            "options": [
+                "find a problem",
+                "build a model",
+                "make a plan",
+                "show it to other people"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن أول خطوة إنك تلاقي مشكلة، وبعدها تفكر في طرق لحلها. (ص٨٧)"
+        },
+        {
+            "id": "eng2p-1011",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "Making Your Ideas Happen",
+            "level": "متوسط",
+            "text": "Why do inventors build a model of their idea?",
+            "options": [
+                "To draw a picture of the invention",
+                "To test if the idea works",
+                "To sell the invention quickly",
+                "To find a problem to solve"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة النص: الموديل بيتبني عشان تختبر إذا كانت الفكرة شغالة. (ص٨٨)"
+        },
+        {
+            "id": "eng2p-1012",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "Making Your Ideas Happen",
+            "level": "متوسط",
+            "text": "After the invention works well, the text says you might ...",
+            "options": [
+                "test the model again",
+                "show it to other people, build a real version or try to sell it",
+                "start looking for a new problem",
+                "make a plan for the first time"
+            ],
+            "answer": 2,
+            "explain": "آخر خطوة في النص هي إنك تعرض الاختراع على الناس أو تحاول تبيعه. (ص٨٨)"
+        },
+        {
+            "id": "eng2p-1013",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "Making Your Ideas Happen",
+            "level": "متوسط",
+            "text": "In the last paragraph, the writer says what matters most is ...",
+            "options": [
+                "how big and complex it is",
+                "the impact: how the invention helps people or solves a problem",
+                "how much it costs to build",
+                "who the inventor is"
+            ],
+            "answer": 3,
+            "explain": "النص بيأكد إن المهم مش حجم الاختراع، لكن أثره في الناس وحلّه للمشكلة. (ص٨٨)"
+        },
+        {
+            "id": "eng2p-1014",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "Making Your Ideas Happen",
+            "level": "متوسط",
+            "text": "How do inventors start to think of ways to solve a problem?",
+            "options": [
+                "They look at the world, ask what could be better and then think of solutions",
+                "They copy an old invention",
+                "They buy a ready model",
+                "They ask people to solve it for them"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن المخترعين بيبصوا على العالم ويسألوا \"إيه اللي ممكن يبقى أحسن؟\" وبعدها يفكروا في الحلول. (ص٨٨)"
+        },
+        {
+            "id": "eng2p-1015",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "Making Your Ideas Happen",
+            "level": "متوسط",
+            "text": "Why is it important to test your model?",
+            "options": [
+                "To make it look more complex",
+                "To see if it does what you want, is safe and can be better, then change it if needed",
+                "To sell it quickly",
+                "To show it before it works"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إنك بعد ما تبني الموديل بتسأل: هل بيعمل اللي أنا عايزه؟ هل آمن؟ هل أقدر أحسّنه؟ ولو مش شغال بتغيّره وتختبره تاني. (ص٨٨)"
+        },
+        {
+            "id": "eng2p-1016",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "Making Your Ideas Happen",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, which word means \"something that has many parts and may be difficult to understand\"?",
+            "options": [
+                "step",
+                "complex",
+                "impact",
+                "version"
+            ],
+            "answer": 2,
+            "explain": "من تدريب المفردات: complex يعني حاجة ليها أجزاء كتير وصعب فهمها. (ص٨٨)"
+        },
+        {
+            "id": "eng2p-1017",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "Making Your Ideas Happen",
+            "level": "متوسط",
+            "text": "A strong effect that something has on someone or something is called its ...",
+            "options": [
+                "version",
+                "impact",
+                "thought",
+                "step"
+            ],
+            "answer": 3,
+            "explain": "من تدريب المفردات: impact هو التأثير القوي لحاجة على حاجة تانية. (ص٨٨)"
+        },
+        {
+            "id": "eng2p-1018",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "Making Your Ideas Happen",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, which word means \"a particular form of something that is different from others of the same type\"?",
+            "options": [
+                "version",
+                "step",
+                "thought",
+                "impact"
+            ],
+            "answer": 0,
+            "explain": "من تدريب المفردات: version هي صورة معينة من حاجة مختلفة عن غيرها من نفس النوع. (ص٨٨)"
         }
     ]
 };
