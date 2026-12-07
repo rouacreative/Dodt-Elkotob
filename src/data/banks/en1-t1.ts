@@ -4968,6 +4968,326 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "نشاط ٣ ص٩٥ يبدأ بالعدد ٦ ثم ٧ ثم ٨ ثم ٩ ثم ١٠. (ص٩٥)",
             "page": "95"
+        },
+        {
+            "id": "en1-1211",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 1: Welcome to the Jungle",
+            "level": "سهل",
+            "text": "In the dialog, which animal does Omar see first?",
+            "options": [
+                "a lion",
+                "a tiger",
+                "a monkey",
+                "an elephant"
+            ],
+            "answer": 0,
+            "explain": "يبدأ الحوار بـ: Look! What's this? وتجيب ليلى: It's a lion، فأول حيوان هو الأسد. (ص١٠٤)",
+            "page": "104"
+        },
+        {
+            "id": "en1-1212",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 1: Welcome to the Jungle",
+            "level": "سهل",
+            "text": "What does Leila say about the snake at the end of the dialog?",
+            "options": [
+                "It is in the tree.",
+                "It is under the table.",
+                "It is in the cage.",
+                "It is on the ground."
+            ],
+            "answer": 3,
+            "explain": "في نهاية الحوار تقول ليلى: There is a snake on the ground، أي الثعبان على الأرض. (ص١٠٤)",
+            "page": "104"
+        },
+        {
+            "id": "en1-1213",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 1: Welcome to the Jungle",
+            "level": "سهل",
+            "text": "Which two animals does Omar see at the end of the dialog?",
+            "options": [
+                "a monkey and a snake",
+                "a duck and a chicken",
+                "an elephant and a giraffe",
+                "a lion and a tiger"
+            ],
+            "answer": 2,
+            "explain": "يقول عمر: I see an elephant and a giraffe too، أي فيلًا وزرافة. (ص١٠٤)",
+            "page": "104"
+        },
+        {
+            "id": "en1-1214",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 1: Welcome to the Jungle",
+            "level": "سهل",
+            "text": "In activity 4 on page 106, which word is checked against a picture of a snake?",
+            "options": [
+                "elephant",
+                "snake",
+                "tiger",
+                "giraffe"
+            ],
+            "answer": 1,
+            "explain": "نشاط ٤ ص١٠٦ يعرض كلمات: snake, tiger, giraffe, elephant مع صورها. (ص١٠٦)",
+            "page": "106"
+        },
+        {
+            "id": "en1-1215",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 1: Welcome to the Jungle",
+            "level": "سهل",
+            "text": "How many animals are in the Lesson 1 vocabulary box?",
+            "options": [
+                "6",
+                "5",
+                "7",
+                "4"
+            ],
+            "answer": 0,
+            "explain": "مفردات ص١٠٥ ستة: lion, tiger, monkey, elephant, giraffe, snake. (ص١٠٥)",
+            "page": "105"
+        },
+        {
+            "id": "en1-1216",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 3: My Pets",
+            "level": "سهل",
+            "text": "In the dialog, who says I love pets?",
+            "options": [
+                "Ali",
+                "the teacher",
+                "Omar",
+                "Hana"
+            ],
+            "answer": 3,
+            "explain": "في نهاية الحوار تقول هنا: I love pets، أي أنا أحب الحيوانات الأليفة. (ص١١٣)",
+            "page": "113"
+        },
+        {
+            "id": "en1-1217",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 3: My Pets",
+            "level": "سهل",
+            "text": "Which pet is in the cage?",
+            "options": [
+                "the dog",
+                "the turtle",
+                "the bird",
+                "the cat"
+            ],
+            "answer": 2,
+            "explain": "يقول علي: The bird is in the cage، أي العصفور داخل القفص. (ص١١٣)",
+            "page": "113"
+        },
+        {
+            "id": "en1-1218",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 3: My Pets",
+            "level": "سهل",
+            "text": "Which pet is under the table?",
+            "options": [
+                "the bird",
+                "the turtle",
+                "the dog",
+                "the cat"
+            ],
+            "answer": 1,
+            "explain": "في نهاية الحوار: The turtle is under the table، أي السلحفاة تحت الطاولة. (ص١١٣)",
+            "page": "113"
+        },
+        {
+            "id": "en1-1219",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 3: My Pets",
+            "level": "سهل",
+            "text": "Which word from the vocabulary box tells that the bird is inside the cage?",
+            "options": [
+                "in",
+                "on",
+                "under",
+                "where"
+            ],
+            "answer": 0,
+            "explain": "مفردات ص١١٤ فيها in وon وunder، والكلمة التي تدل على الداخل هي in. (ص١١٤)",
+            "page": "114"
+        },
+        {
+            "id": "en1-1220",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 3: My Pets",
+            "level": "سهل",
+            "text": "Activity 6 asks you to circle the pictures that belong to which group?",
+            "options": [
+                "jungle animals",
+                "farm animals",
+                "classroom objects",
+                "pets"
+            ],
+            "answer": 3,
+            "explain": "نشاط ٦ ص١١٦: Circle the pictures that belong to the pet category، أي الحيوانات الأليفة. (ص١١٦)",
+            "page": "116"
+        },
+        {
+            "id": "en1-1221",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "level": "سهل",
+            "text": "In activity 2, the sentence The grass is green. gets which mark?",
+            "options": [
+                "العلامتان",
+                "لا شيء",
+                "صح",
+                "خطأ"
+            ],
+            "answer": 2,
+            "explain": "العشب أخضر فعلًا كما في الدرس The grass is green، فالجملة صحيحة وتأخذ علامة الصح (ص٣٤ و٦٢). (ص٦٢)",
+            "page": "62"
+        },
+        {
+            "id": "en1-1222",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "level": "سهل",
+            "text": "In activity 6, a picture of an insect belongs under which letter?",
+            "options": [
+                "Aa",
+                "Ii",
+                "Tt",
+                "Pp"
+            ],
+            "answer": 1,
+            "explain": "insect تبدأ بحرف Ii من درس الحروف ص٢١، وهي من صور نشاط ٦ ص٦٣. (ص٦٣)",
+            "page": "63"
+        },
+        {
+            "id": "en1-1223",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "level": "سهل",
+            "text": "In activity 1, which word is a greeting?",
+            "options": [
+                "hello",
+                "pencil",
+                "desk",
+                "book"
+            ],
+            "answer": 0,
+            "explain": "نشاط ١ ص٦١ فيه كلمات: pencil, play, hello, book, shake hands, desk، والتحية هي hello. (ص٦١)",
+            "page": "61"
+        },
+        {
+            "id": "en1-1224",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "level": "سهل",
+            "text": "In activity 4 you match the picture with the shape. Which shape has 3 sides?",
+            "options": [
+                "square",
+                "circle",
+                "rectangle",
+                "triangle"
+            ],
+            "answer": 3,
+            "explain": "المثلث هو الشكل الذي له ثلاثة أضلاع كما في درس الأشكال ص٣٦، ونشاط ٤ ص٦٢ يطابق الصورة بالشكل. (ص٦٢)",
+            "page": "62"
+        },
+        {
+            "id": "en1-1225",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "level": "سهل",
+            "text": "In activity 9 you colour the items you can see in a garden. Which one would you NOT colour?",
+            "options": [
+                "flower",
+                "butterfly",
+                "desk",
+                "tree"
+            ],
+            "answer": 2,
+            "explain": "الحديقة فيها tree وflower وbutterfly، أما desk فمن أدوات الفصل (ص١٧ و٦٤). (ص٦٤)",
+            "page": "64"
+        },
+        {
+            "id": "en1-1226",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "level": "سهل",
+            "text": "In activity 4, what colour is used for a pet's square?",
+            "options": [
+                "yellow",
+                "green",
+                "red",
+                "blue"
+            ],
+            "answer": 1,
+            "explain": "نشاط ٤ ص١٢٣: أحمر لحيوانات الغابة وأخضر للحيوانات الأليفة. (ص١٢٣)",
+            "page": "123"
+        },
+        {
+            "id": "en1-1227",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "level": "سهل",
+            "text": "Which numbers appear in activity 6?",
+            "options": [
+                "8, 6, 10, 7",
+                "1, 2, 3, 4",
+                "5, 6, 7, 8",
+                "9, 10, 1, 2"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٦ ص١٢٤ فيه الأعداد: 8, 6, 10, 7. (ص١٢٤)",
+            "page": "124"
+        },
+        {
+            "id": "en1-1228",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "level": "سهل",
+            "text": "Activity 8 gives which beginning letters?",
+            "options": [
+                "Bb, Ll, Uu, Jj, Oo, Ff",
+                "Ss, Tt, Pp, Hh, Nn, Dd",
+                "Ee, Ii, Aa, Oo, Uu, Ff",
+                "Aa, Cc, Kk, Gg, Rr, Mm"
+            ],
+            "answer": 3,
+            "explain": "نشاط ٨ ص١٢٥ يعرض الحروف: Aa, Cc, Kk, Gg, Rr, Mm. (ص١٢٥)",
+            "page": "125"
+        },
+        {
+            "id": "en1-1229",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "level": "سهل",
+            "text": "In activity 9, the letters gg complete which word?",
+            "options": [
+                "cake",
+                "ring",
+                "egg",
+                "oat"
+            ],
+            "answer": 2,
+            "explain": "نشاط ٩ ص١٢٥ يعطي نهايات كلمات، والحرفان gg يكملان كلمة egg. (ص١٢٥)",
+            "page": "125"
+        },
+        {
+            "id": "en1-1230",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "level": "سهل",
+            "text": "In activity 2, what beginning letter would you write for a picture of a ball?",
+            "options": [
+                "Jj",
+                "Bb",
+                "Ll",
+                "Uu"
+            ],
+            "answer": 1,
+            "explain": "ball تبدأ بحرف Bb من درس الحروف ص١٠٨، ونشاط ٢ ص١٢٢ يطلب كتابة الحرف الأول للصورة. (ص١٢٢)",
+            "page": "122"
         }
     ]
 };
