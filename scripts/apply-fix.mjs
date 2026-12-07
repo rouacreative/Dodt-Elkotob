@@ -42,18 +42,29 @@ for (const update of updates) {
     pagePatched += 1;
 }
 // options-fix: بيغيّر الاختيارات ومؤشر الإجابة مع بعض (لما يكون المطلوب اختيار مش موجود أصلاً).
+// لو أي تحديث غلط (اختيارات مش ٤ أو مؤشر بره النطاق أو id مش موجود) بنفشل بصوت عالي قبل أي كتابة.
 let optionsPatched = 0;
-const optionsMiss = [];
-const optionsBad = [];
-for (const update of (Array.isArray(fix.updates) && fix.kind === 'options-fix' ? fix.updates : [])) {
-    const q = bank.questions.find((item) => String(item.id) === String(update.id));
-    if (!q) { optionsMiss.push(update.id); continue; }
-    const options = Array.isArray(update.options) ? update.options.map((option) => String(option)) : [];
-    const answer = Number(update.answer);
-    if (options.length < 2 || !Number.isInteger(answer) || answer < 0 || answer >= options.length) {
-        optionsBad.push(update.id);
-        continue;
+const optionsUpdates = Array.isArray(fix.updates) && fix.kind === 'options-fix' ? fix.updates : [];
+if (fix.kind === 'options-fix') {
+    const problems = [];
+    for (const update of optionsUpdates) {
+        const q = bank.questions.find((item) => String(item.id) === String(update.id));
+        const options = Array.isArray(update.options) ? update.options : [];
+        const answer = Number(update.answer);
+        if (!q) problems.push(`${update.id}: id مش موجود`);
+        else if (options.length !== 4 || options.some((option) => String(option ?? '').trim() === '')) problems.push(`${update.id}: الاختيارات لازم ٤ ومش فاضية (${options.length})`);
+        else if (!Number.isInteger(answer) || answer < 0 || answer > 3) problems.push(`${update.id}: مؤشر الإجابة ${update.answer} بره النطاق 0..3`);
     }
+    if (problems.length) {
+        console.error('OPTIONS-FIX REJECTED — مفيش أي كتابة:');
+        for (const problem of problems) console.error('  - ' + problem);
+        process.exit(1);
+    }
+}
+for (const update of optionsUpdates) {
+    const q = bank.questions.find((item) => String(item.id) === String(update.id));
+    const options = update.options.map((option) => String(option));
+    const answer = Number(update.answer);
     const sameOptions = JSON.stringify(q.options || []) === JSON.stringify(options);
     if (sameOptions && Number(q.answer) === answer) continue;
     q.options = options;
@@ -120,8 +131,7 @@ const head = src.slice(0, src.indexOf('export const bank'));
 fs.writeFileSync(p, head + 'export const bank: Bank = ' + JSON.stringify(bank,null,4) + ';\n');
 console.log('deleted', before-bank.questions.length, 'patched', patched, 'page-patched', pagePatched,
     'page-miss', pageMiss.length ? pageMiss.join(',') : '0',
-    'options-patched', optionsPatched, 'options-miss', optionsMiss.length ? optionsMiss.join(',') : '0',
-    'options-bad', optionsBad.length ? optionsBad.join(',') : '0',
+    'options-patched', optionsPatched,
     'unit-patched', unitPatched, 'unit-miss', unitMiss.length ? unitMiss.join(',') : '0',
     'answer-patched', answerPatched, 'answer-miss', answerMiss.length ? answerMiss.join(',') : '0',
     'answer-bad', answerBad.length ? answerBad.join(',') : '0',
