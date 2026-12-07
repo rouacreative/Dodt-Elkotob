@@ -1928,6 +1928,486 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "« j'ai horreur de » أقوى تعبير عن الكراهية. j'apprécie وj'aime bien تعبير عن الإعجاب، وje préfère للمقارنة بين حاجتين."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-1",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "D'après l'article sur le bar à oxygène de Bangkok, combien coûte une dose de 20 minutes d'oxygène parfumé avec une boisson fraîche ?",
+            "options": [
+                "180 bahts, soit environ 4 dollars",
+                "20 dollars, soit environ 180 bahts",
+                "4 bahts, soit environ 20 dollars",
+                "Un dollar, comme dans les distributeurs américains"
+            ],
+            "answer": 0,
+            "explain": "المقال بيقول إن الجلسة ٢٠ دقيقة أوكسجين مع مشروب بارد بـ١٨٠ بات، يعني حوالي ٤ دولارات. الدولار الواحد كان في ماكينات الأوكسجين الأمريكية في الحوار التاني."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-2",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            "topic": "Compréhension du document",
+            "level": "سهل",
+            "text": "Dans quels pays la tradition du bar à oxygène existait-elle déjà avant l'ouverture de celui de Bangkok ?",
+            "options": [
+                "Aux États-Unis et au Canada",
+                "En France et en Italie",
+                "En Australie et en Thaïlande",
+                "À Hong Kong et au Japon"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن البار ده أول واحد في تايلاند، لكن التقنية دي موجودة أصلاً في هونج كونج واليابان."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-3",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            "topic": "Compréhension du document",
+            "level": "سهل",
+            "text": "Quels parfums d'oxygène les clients du bar peuvent-ils choisir ?",
+            "options": [
+                "Citron, café, thé et jasmin",
+                "Lavande, rose, musc et santal",
+                "Citron, eucalyptus, géranium et lavande",
+                "Menthe, vanille, fraise et cannelle"
+            ],
+            "answer": 2,
+            "explain": "المقال ذكر أربع روائح: الليمون والأوكاليبتوس والجيرانيوم واللافندر."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-4",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            "topic": "Compréhension du dialogue",
+            "level": "متوسط",
+            "text": "Où se trouve la cabine téléphonique dont parle le second ami ?",
+            "options": [
+                "Dans une rue de Bangkok, devant un bar à oxygène",
+                "Au bord d'une route qui traverse le désert du Nevada, loin de tout",
+                "Dans une gare de Tokyo, à côté des distributeurs d'oxygène",
+                "Sur une plage des Philippines, au bord de la mer"
+            ],
+            "answer": 1,
+            "explain": "الحوار بيحكي عن كابينة تليفون في صحراء نيفادا على جانب طريق بيقطع الصحرا، بعيدة عن أي حاجة، والتليفون فيها بيرن دايمًا."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-5",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            "topic": "Situer dans le temps",
+            "level": "متوسط",
+            "text": "Quelle phrase situe précisément l'époque où une histoire s'est passée ?",
+            "options": [
+                "Ça s'est passé le 25 avril 2001.",
+                "Figurez-vous que c'est incroyable !",
+                "Au fait, vous connaissez cette histoire ?",
+                "Attendez... vous allez voir."
+            ],
+            "answer": 0,
+            "explain": "لتحديد الزمن بنستخدم se passer / avoir lieu مع تاريخ أو سنة: « ça s'est passé le 25 avril 2001 ». الباقي عبارات لجذب الانتباه مش لتحديد الوقت."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-6",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            "topic": "Prendre la parole",
+            "level": "متوسط",
+            "text": "Quelle expression sert à prendre la parole pour introduire un nouveau sujet ?",
+            "options": [
+                "Figurez-vous qu'il y a des distributeurs d'oxygène aux États-Unis.",
+                "Ça s'est passé le 25 avril 2001.",
+                "Il faut qu'on agisse tout de suite.",
+                "Au fait, vous avez entendu parler des cafés philosophiques ?"
+            ],
+            "answer": 3,
+            "explain": "« Au fait » و« à propos » عبارات لجذب الانتباه وفتح موضوع جديد. « figurez-vous » للحفاظ على الانتباه، والتاريخ لتحديد الزمن، و« il faut que » للتعبير عن الإلزام."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-7",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            "topic": "Prendre la parole",
+            "level": "متوسط",
+            "text": "Pour introduire une anecdote qui fait penser à un autre sujet, on dit :",
+            "options": [
+                "Le 25 avril, à Bangkok.",
+                "Cela a lieu au printemps.",
+                "Ça me fait penser à…",
+                "Ça s'est produit en 2001."
+            ],
+            "answer": 2,
+            "explain": "عبارة « ça me fait penser à… » أو « ça me rappelle… » بتربط الحكاية بموضوع تاني، وهي من طرق أخذ الكلمة في الحوار."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-8",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "D'après les témoignages du Gymnase de Nancy, pourquoi Jean vient-il au club ?",
+            "options": [
+                "Pour préparer des compétitions de gymnastique",
+                "Pour éviter d'avoir des problèmes de dos et se tenir en forme toute l'année",
+                "Pour se défouler après son travail",
+                "Pour le contact humain et la remise des formes"
+            ],
+            "answer": 1,
+            "explain": "Jean قال إنه بيجي عشان يتجنب مشاكل الضهر لما بيشتغل في البيت، وبيفضل يتحرك على طول السنة. الدفْوَلَة دي كلام هيلين، والتواصل الإنساني كلام ماري."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-9",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            "topic": "Lexique",
+            "level": "سهل",
+            "text": "Que signifie le verbe « bricoler » ?",
+            "options": [
+                "Faire de petits travaux manuels",
+                "Faire du sport en compétition",
+                "Parler de choses sans importance",
+                "Réparer une voiture au garage"
+            ],
+            "answer": 0,
+            "explain": "bricoler معناه يعمل شغل يدوي صغير في البيت، وده اللي جان قصده لما قال إنه بيشتغل في البيت يوم الأحد."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-10",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Que signifie « s'entretenir » dans la phrase « il faut s'entretenir à tous âges » ?",
+            "options": [
+                "Discuter longuement avec quelqu'un",
+                "Réparer soi-même ses vêtements",
+                "Éviter tout effort physique",
+                "Prendre soin de son corps et se maintenir en forme"
+            ],
+            "answer": 3,
+            "explain": "في سياق النادي الرياضي، s'entretenir معناه يحافظ على لياقته وصحته. المعنى التاني للفعل هو « يتحدث » لكنه مش المقصود هنا."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-11",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            "topic": "Subjonctif présent",
+            "level": "متوسط",
+            "text": "Complétez : « Il faut qu'il la ... » (maintenir)",
+            "options": [
+                "maintiendra",
+                "maintenait",
+                "maintienne",
+                "maintient"
+            ],
+            "answer": 2,
+            "explain": "بعد « il faut que » لازم صيغة الشرط (subjonctif): qu'il maintienne. maintient مضارع إخباري، وmaintiendra مستقبل، وmaintenait ماضي ناقص."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-12",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            "topic": "Subjonctif présent",
+            "level": "متوسط",
+            "text": "Complétez : « Tu voudrais qu'il ... des centaines de camions sur nos routes ? » (y avoir)",
+            "options": [
+                "y aurait",
+                "y ait",
+                "y a",
+                "y aura"
+            ],
+            "answer": 1,
+            "explain": "vouloir que بياخد شرط: qu'il y ait. « y a » مضارع إخباري، و« y aura » مستقبل، والاتنين مش ينفعوا بعد vouloir que."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-13",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            "topic": "Subjonctif présent",
+            "level": "متوسط",
+            "text": "Après quelles expressions emploie-t-on le subjonctif ?",
+            "options": [
+                "Après les verbes de volonté, d'obligation, de sentiment et de doute",
+                "Après les verbes de certitude et d'information",
+                "Après si + imparfait",
+                "Après tous les verbes au futur"
+            ],
+            "answer": 0,
+            "explain": "الكتاب بيعدد: الإرادة والإلزام والمشاعر والشك والتقدير والهدف. أفعال اليقين والخبر بتاخد الماضي الناقص (indicatif) مش الشرط."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-14",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            "topic": "Subjonctif présent",
+            "level": "صعب",
+            "text": "Complétez : « Il faut que nous ... la vérité. » (dire)",
+            "options": [
+                "disons",
+                "dirons",
+                "dîmes",
+                "disions"
+            ],
+            "answer": 3,
+            "explain": "بعد il faut que نستخدم الشرط: que nous disions. disons مضارع إخباري، وdirons مستقبل، وdîmes ماضي بسيط."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-15",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            "topic": "Subjonctif présent",
+            "level": "صعب",
+            "text": "Complétez : « Il faut que je ... la réponse. » (savoir)",
+            "options": [
+                "saurai",
+                "sus",
+                "sache",
+                "sais"
+            ],
+            "answer": 2,
+            "explain": "savoir في الشرط بتبقى que je sache (شاذة). sais مضارع، وsaurai مستقبل، وsus ماضي بسيط."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-16",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            "topic": "Subjonctif présent",
+            "level": "صعب",
+            "text": "Complétez : « Je veux que tu ... venir avec nous. » (pouvoir)",
+            "options": [
+                "pouvais",
+                "puisses",
+                "peux",
+                "pourras"
+            ],
+            "answer": 1,
+            "explain": "pouvoir في الشرط: que je puisse، que tu puisses. peux مضارع، وpourras مستقبل، وpouvais ماضي ناقص."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-17",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Pourquoi la SNCF veut-elle supprimer la ligne qui relie Alès à Clermont-Ferrand ?",
+            "options": [
+                "Parce qu'elle coûte trop cher et n'est pas rentable",
+                "Parce que les trains sont trop vieux",
+                "Parce que les voyageurs sont trop nombreux",
+                "Parce que la ligne traverse des villes trop grandes"
+            ],
+            "answer": 0,
+            "explain": "المقال بيقول إن الخط اتبنى سنة ١٨٧٠ وبيكلف كتير ومش مربح، وده سبب التفكير في إلغائه. أندريه بيقول إن مش مربح، وريمي بيردّ إنه مفيد."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-18",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Que propose Rémi pour défendre la ligne menacée ?",
+            "options": [
+                "Écrire une lettre au journal local",
+                "Organiser une manifestation devant la gare",
+                "Payer une partie du coût de la ligne",
+                "Faire une pétition et aller voir le préfet"
+            ],
+            "answer": 3,
+            "explain": "ريمي اقترح إنهم يعملوا عريضة (pétition) ويروحوا للمحافظ (le préfet)، وأندريه فهم قصده من الأول."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-19",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            "topic": "Lexique de l'environnement",
+            "level": "متوسط",
+            "text": "Quel est le contraire du verbe « polluer » ?",
+            "options": [
+                "abîmer",
+                "détruire",
+                "purifier",
+                "salir"
+            ],
+            "answer": 2,
+            "explain": "الكتاب بيقابل polluer بـpurifier (ينقّي)، وفي نفس السلسلة: salir/nettoyer/laver. abîmer وdétruire من مجموعة التخريب مش عكس التلويث."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-20",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
+            "topic": "Lexique de l'environnement",
+            "level": "سهل",
+            "text": "Quel nom correspond au verbe « disparaître » ?",
+            "options": [
+                "une protection",
+                "une disparition",
+                "une dégradation",
+                "une augmentation"
+            ],
+            "answer": 1,
+            "explain": "disparaître ← une disparition، وعكسها réapparaître ← une réapparition. dégradation من se dégrader، وaugmentation من augmenter."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-21",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "À combien d'animaux la population de rhinocéros est-elle tombée à cause du braconnage dans les années quatre-vingt ?",
+            "options": [
+                "De 3 000 à 800",
+                "De 800 à 3 000",
+                "De 5 % à 0,75 %",
+                "De 5724 à un million"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن الصيد غير القانوني قلّل عدد وحيد القرن من ٣٠٠٠ لـ٨٠٠ في التمانينات. النسب والأرقام التانية بتاعة المشروع مش أعداد الحيوانات."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-22",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Quel pourcentage d'éléphants le programme « Feu de Camp » autorise-t-il à tuer chaque année ?",
+            "options": [
+                "5 %",
+                "12 à 15 %",
+                "1 %",
+                "0,75 %"
+            ],
+            "answer": 3,
+            "explain": "المشروع بيسمح بقتل ٠٫٧٥٪ من الأفيال سنويًا، والـ٥٪ هي نسبة نمو النوع في السنة، و١٢-١٥ هو عدد العمال لكل عميل."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-23",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            "topic": "Compréhension du document",
+            "level": "صعب",
+            "text": "Pourquoi Stephen Kasere dit-il que le chiffre de 0,75 % est faible ?",
+            "options": [
+                "Parce que les chasseurs refusent de payer",
+                "Parce que le comptage est impossible à faire",
+                "Parce que l'espèce croît en moyenne de 5 % par an",
+                "Parce que les éléphants sont trop vieux"
+            ],
+            "answer": 2,
+            "explain": "مدير البرنامج شرح إن النسبة قليلة لأن الأفيال بتزيد في المتوسط ٥٪ كل سنة، فالعدد المقتول أقل من النمو الطبيعي."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-24",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Qu'a-t-on construit en 1999 grâce aux recettes du projet ?",
+            "options": [
+                "Des routes et des tracteurs pour l'armée",
+                "Quatre classes pour une école et une clinique",
+                "Un hôtel et un restaurant pour les chasseurs",
+                "Un musée et une réserve fermée"
+            ],
+            "answer": 1,
+            "explain": "بفلوس المشروع اتبنت في ١٩٩٩ أربع فصول دراسية ومستوصف، واشتروا تراكتورات. مفيش ذكر لفندق ولا متحف."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-25",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            "topic": "Pronoms en et y",
+            "level": "صعب",
+            "text": "Complétez : « Tu as choisi un restaurant ? — Oui, j'... ai choisi un. »",
+            "options": [
+                "en",
+                "y",
+                "le",
+                "lui"
+            ],
+            "answer": 0,
+            "explain": "لما نعوّض عن كمية مع عدَد (« un restaurant » ← واحد)، بنستخدم en: j'en ai choisi un. y للمكان أو à، وle لمفعول محدد معروف."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-26",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            "topic": "Pronoms en et y",
+            "level": "متوسط",
+            "text": "Complétez : « Vous réfléchirez aux conséquences de la tempête ? — J'... réfléchirai. »",
+            "options": [
+                "en",
+                "les",
+                "leur",
+                "y"
+            ],
+            "answer": 3,
+            "explain": "réfléchir à + شيء بيتعوّض بـy: j'y réfléchirai. en لـde، وles مفعول مباشر، وleur مفعول غير مباشر للأشخاص."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-27",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            "topic": "Pronoms en et y",
+            "level": "صعب",
+            "text": "Complétez : « Vous venez d'Alsace ? — J'... viens. »",
+            "options": [
+                "la",
+                "lui",
+                "en",
+                "y"
+            ],
+            "answer": 2,
+            "explain": "فعل venir + de (المصدر/الأصل) بيتعوّض بـen: j'en viens. y للتعويض عن مكان فيه حركة ناحية، مش عن المصدر."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-28",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            "topic": "Pronoms en et y",
+            "level": "متوسط",
+            "text": "Complétez : « À Paris, les troncs d'arbres bloquaient les rues ? — Oui, ils ... bloquaient. »",
+            "options": [
+                "leur",
+                "les",
+                "en",
+                "y"
+            ],
+            "answer": 1,
+            "explain": "« les rues » مفعول مباشر جمع محدد، فالتعويض بـles. en للكمية، وy للمكان أو à، وleur للمفعول غير المباشر."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-29",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "À quelle vitesse ont soufflé certaines rafales pendant la tempête du 26 décembre 1999 ?",
+            "options": [
+                "Plus de 215 km/h",
+                "172 km/h exactement",
+                "Environ 30 km/h",
+                "Plus de 500 km/h"
+            ],
+            "answer": 0,
+            "explain": "الرياح وصلت ١٧٢ كم/س، وبعض الهبّات (rafales) عدّت ٢١٥ كم/س لدرجة إن أجهزة القياس ما استحملتش. الـ٣٠ رقم الوفيات مش السرعة."
+        },
+        {
+            "id": "fr3s-t1-u1-d238eb70.json-30",
+            "unit": "Unité 1 : Leçons 1 à 6",
+            "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
+            "topic": "Lexique",
+            "level": "سهل",
+            "text": "Que signifie « le braconnage » ?",
+            "options": [
+                "L'élevage des animaux domestiques",
+                "La protection des réserves naturelles",
+                "Le comptage des animaux sauvages",
+                "La chasse illégale"
+            ],
+            "answer": 3,
+            "explain": "braconnage هي الصيد غير القانوني، وده اللي قلّل وحيد القرن في النص. التربية élevage، والحماية protection، والعدّ comptage."
         }
     ]
 };
