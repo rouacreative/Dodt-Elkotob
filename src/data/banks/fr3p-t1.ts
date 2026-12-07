@@ -988,6 +988,601 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Le tableau associe « entendre » au sens de l’ouïe (page ١١١)."
+        },
+        {
+            "id": "fr3p-1071",
+            "unit": "الترم الأول",
+            "lesson": "Révisions",
+            "topic": "L’heure",
+            "level": "متوسط",
+            "text": "Il est huit heures quarante-cinq. On dit aussi :",
+            "options": [
+                "Il est huit heures moins le quart.",
+                "Il est huit heures et quart.",
+                "Il est neuf heures et demie.",
+                "Il est neuf heures moins le quart."
+            ],
+            "answer": 3,
+            "explain": "Pour dire 8 h 45, on dit « Il est neuf heures moins le quart » ou « huit heures quarante-cinq ». (page ١٤)",
+            "page": "١٤"
+        },
+        {
+            "id": "fr3p-1072",
+            "unit": "الترم الأول",
+            "lesson": "Révisions",
+            "topic": "Les prépositions de lieu",
+            "level": "سهل",
+            "text": "Je vais … Égypte.",
+            "options": [
+                "au",
+                "à",
+                "aux",
+                "en"
+            ],
+            "answer": 3,
+            "explain": "Avec les noms de pays féminins comme l’Égypte ou la France, on utilise « en » : en Égypte, en France. (page ١٦)",
+            "page": "١٦"
+        },
+        {
+            "id": "fr3p-1073",
+            "unit": "الترم الأول",
+            "lesson": "Révisions",
+            "topic": "Les prépositions de lieu",
+            "level": "صعب",
+            "text": "Je viens … Caire.",
+            "options": [
+                "du",
+                "au",
+                "de",
+                "des"
+            ],
+            "answer": 0,
+            "explain": "Avec un nom masculin comme Le Caire, on dit « du Caire » : Je viens du Caire. (page ١٦)",
+            "page": "١٦"
+        },
+        {
+            "id": "fr3p-1074",
+            "unit": "الترم الأول",
+            "lesson": "Révisions",
+            "topic": "Les transports",
+            "level": "سهل",
+            "text": "Je vais à l’école … vélo.",
+            "options": [
+                "en",
+                "à",
+                "dans",
+                "au"
+            ],
+            "answer": 1,
+            "explain": "Pour les transports on dit « à vélo », « à moto », « à cheval », « à pied », mais « en voiture », « en train », « en avion ». (page ١٦)",
+            "page": "١٦"
+        },
+        {
+            "id": "fr3p-1075",
+            "unit": "الترم الأول",
+            "lesson": "Révisions",
+            "topic": "Situer dans l’espace",
+            "level": "سهل",
+            "text": "Le chat est … la boîte.",
+            "options": [
+                "sous",
+                "devant",
+                "sur",
+                "dans"
+            ],
+            "answer": 3,
+            "explain": "Pour dire qu’une chose est à l’intérieur, on utilise « dans » : Le chat est dans la boîte. (page ١٨)",
+            "page": "١٨"
+        },
+        {
+            "id": "fr3p-1076",
+            "unit": "الترم الأول",
+            "lesson": "Mes activités de loisir",
+            "topic": "Jouer / faire",
+            "level": "سهل",
+            "text": "Je … au basket le samedi.",
+            "options": [
+                "joues",
+                "fais",
+                "joue",
+                "fait"
+            ],
+            "answer": 2,
+            "explain": "Avec les sports collectifs on utilise « jouer à » : Je joue au basket, au foot. (page ٢٧)",
+            "page": "٢٧"
+        },
+        {
+            "id": "fr3p-1077",
+            "unit": "الترم الأول",
+            "lesson": "Mes activités de loisir",
+            "topic": "Jouer / faire",
+            "level": "متوسط",
+            "text": "Nous … de la natation.",
+            "options": [
+                "font",
+                "jouons",
+                "faisons",
+                "faites"
+            ],
+            "answer": 2,
+            "explain": "Avec « faire de » on dit : Nous faisons de la natation, de la boxe. (page ٢٧)",
+            "page": "٢٧"
+        },
+        {
+            "id": "fr3p-1078",
+            "unit": "الترم الأول",
+            "lesson": "Mes activités de loisir",
+            "topic": "Jouer / faire",
+            "level": "متوسط",
+            "text": "Tu … aux échecs ?",
+            "options": [
+                "fais",
+                "faisons",
+                "joues",
+                "jouent"
+            ],
+            "answer": 2,
+            "explain": "« Jouer aux échecs, aux dominos » : avec « tu » le verbe s’écrit « tu joues ». (page ٢٧)",
+            "page": "٢٧"
+        },
+        {
+            "id": "fr3p-1079",
+            "unit": "الترم الأول",
+            "lesson": "Mes activités de loisir",
+            "topic": "Jouer / faire",
+            "level": "صعب",
+            "text": "Ils … du ski l’hiver.",
+            "options": [
+                "font",
+                "faites",
+                "faisons",
+                "jouent"
+            ],
+            "answer": 0,
+            "explain": "Avec « faire du ski » et le sujet « ils », on dit : Ils font du ski l’hiver. (page ٢٧)",
+            "page": "٢٧"
+        },
+        {
+            "id": "fr3p-1080",
+            "unit": "الترم الأول",
+            "lesson": "Mes activités de loisir",
+            "topic": "Jouer / faire",
+            "level": "متوسط",
+            "text": "Je … de la boxe deux fois par semaine.",
+            "options": [
+                "fais",
+                "joue",
+                "faisons",
+                "fait"
+            ],
+            "answer": 0,
+            "explain": "Pour la boxe, la natation et les mathématiques on utilise « faire de » : Je fais de la boxe. (page ٢٧)",
+            "page": "٢٧"
+        },
+        {
+            "id": "fr3p-1081",
+            "unit": "الترم الأول",
+            "lesson": "Tu veux aller à la fête de la Musique ?",
+            "topic": "Le futur proche",
+            "level": "سهل",
+            "text": "Le futur proche se forme avec :",
+            "options": [
+                "le verbe aller au présent + infinitif",
+                "le verbe venir au présent + infinitif",
+                "le verbe être au présent + adjectif",
+                "le verbe avoir au présent + participe passé"
+            ],
+            "answer": 0,
+            "explain": "On utilise le futur proche : verbe aller au présent + infinitif, par exemple « Je vais fêter mon anniversaire samedi ». (page ٤٠)",
+            "page": "٤٠"
+        },
+        {
+            "id": "fr3p-1082",
+            "unit": "الترم الأول",
+            "lesson": "Tu veux aller à la fête de la Musique ?",
+            "topic": "Le futur proche",
+            "level": "متوسط",
+            "text": "Le week-end prochain, je … du jogging avec ma mère.",
+            "options": [
+                "vais faire",
+                "vas faire",
+                "va faire",
+                "allons faire"
+            ],
+            "answer": 0,
+            "explain": "Avec « je » on dit : je vais faire du jogging. Le futur proche = aller au présent + infinitif. (page ٤٠)",
+            "page": "٤٠"
+        },
+        {
+            "id": "fr3p-1083",
+            "unit": "الترم الأول",
+            "lesson": "Tu veux aller à la fête de la Musique ?",
+            "topic": "La forme négative",
+            "level": "متوسط",
+            "text": "On va manger au restaurant. À la forme négative :",
+            "options": [
+                "On ne va manger pas au restaurant.",
+                "On ne va pas manger au restaurant.",
+                "On va ne pas manger au restaurant.",
+                "On n’va pas manger au restaurant."
+            ],
+            "answer": 1,
+            "explain": "À la forme négative, « ne … pas » entoure le verbe aller : On ne va pas manger au restaurant. (page ٤٠)",
+            "page": "٤٠"
+        },
+        {
+            "id": "fr3p-1084",
+            "unit": "الترم الأول",
+            "lesson": "Tu veux aller à la fête de la Musique ?",
+            "topic": "Les verbes pouvoir / vouloir / devoir",
+            "level": "متوسط",
+            "text": "Le verbe « pouvoir » avec « ils » devient :",
+            "options": [
+                "ils pouvoient",
+                "ils pouvent",
+                "ils peuvent",
+                "ils peuvent pas"
+            ],
+            "answer": 2,
+            "explain": "La forme correcte est « ils peuvent » : Ils peuvent rester au collège. (page ٤٥)",
+            "page": "٤٥"
+        },
+        {
+            "id": "fr3p-1085",
+            "unit": "الترم الأول",
+            "lesson": "Tu veux aller à la fête de la Musique ?",
+            "topic": "Les verbes pouvoir / vouloir / devoir",
+            "level": "صعب",
+            "text": "Pour exprimer l’obligation, le verbe « devoir » avec « nous » devient :",
+            "options": [
+                "nous devez",
+                "nous devont",
+                "nous devons",
+                "nous doivent"
+            ],
+            "answer": 2,
+            "explain": "« Devoir » avec « nous » donne « nous devons », comme dans « Nous devons rester au collège ». (page ٤٥)",
+            "page": "٤٥"
+        },
+        {
+            "id": "fr3p-1086",
+            "unit": "الترم الأول",
+            "lesson": "Je vais au restaurant",
+            "topic": "Parler des plats",
+            "level": "سهل",
+            "text": "C’est trop salé ! Le contraire est :",
+            "options": [
+                "Ce n’est pas assez sucré.",
+                "C’est trop cuit.",
+                "Ce n’est pas assez salé.",
+                "C’est très salé."
+            ],
+            "answer": 2,
+            "explain": "On oppose « C’est trop salé » à « Ce n’est pas assez salé », comme « trop chaud » et « pas assez chaud ». (page ٦١)",
+            "page": "٦١"
+        },
+        {
+            "id": "fr3p-1087",
+            "unit": "الترم الأول",
+            "lesson": "Je vais au restaurant",
+            "topic": "Parler des plats",
+            "level": "سهل",
+            "text": "Pour dire qu’un plat est très bon, on dit :",
+            "options": [
+                "C’est trop cuit.",
+                "C’est mauvais.",
+                "C’est délicieux.",
+                "C’est horrible."
+            ],
+            "answer": 2,
+            "explain": "« C’est délicieux » et « C’est excellent » expriment un avis très positif sur un plat. (page ٦١)",
+            "page": "٦١"
+        },
+        {
+            "id": "fr3p-1088",
+            "unit": "الترم الأول",
+            "lesson": "Je vais au restaurant",
+            "topic": "Parler des plats",
+            "level": "متوسط",
+            "text": "Le contraire de « J’adore » est :",
+            "options": [
+                "Je n’aime pas du tout.",
+                "Je n’aime pas.",
+                "J’aime beaucoup.",
+                "Je déteste."
+            ],
+            "answer": 3,
+            "explain": "« J’adore » est le degré le plus fort de l’opinion positive, son contraire est « Je déteste ». (page ٦١)",
+            "page": "٦١"
+        },
+        {
+            "id": "fr3p-1089",
+            "unit": "الترم الأول",
+            "lesson": "Je vais au restaurant",
+            "topic": "Au restaurant",
+            "level": "متوسط",
+            "text": "À la fin du repas, pour payer on dit :",
+            "options": [
+                "L’addition, s’il vous plaît !",
+                "Un verre, s’il vous plaît !",
+                "Le menu, s’il vous plaît !",
+                "La carte, s’il vous plaît !"
+            ],
+            "answer": 0,
+            "explain": "Pour demander à payer on dit : « Je voudrais l’addition s’il vous plaît » ou « L’addition, s’il vous plaît ! ». (page ٦٥)",
+            "page": "٦٥"
+        },
+        {
+            "id": "fr3p-1090",
+            "unit": "الترم الأول",
+            "lesson": "Je vais au restaurant",
+            "topic": "Au restaurant",
+            "level": "صعب",
+            "text": "« Je paie en espèces » signifie :",
+            "options": [
+                "Je paie par carte bancaire.",
+                "Je paie avec de l’argent liquide.",
+                "Je ne paie pas.",
+                "Je paie par chèque."
+            ],
+            "answer": 1,
+            "explain": "« Payer en espèces » veut dire payer avec de l’argent liquide, par opposition à « payer par carte bancaire ». (page ٦٥)",
+            "page": "٦٥"
+        },
+        {
+            "id": "fr3p-1091",
+            "unit": "الترم الأول",
+            "lesson": "Faire une recette de cuisine",
+            "topic": "L’impératif",
+            "level": "سهل",
+            "text": "Si tu veux aller au marché, … l’autobus. (prendre)",
+            "options": [
+                "Prenez",
+                "Prenons",
+                "Prendre",
+                "Prends"
+            ],
+            "answer": 3,
+            "explain": "À l’impératif avec « tu », « prendre » devient « Prends » : Prends l’autobus. (page ٧٨)",
+            "page": "٧٨"
+        },
+        {
+            "id": "fr3p-1092",
+            "unit": "الترم الأول",
+            "lesson": "Faire une recette de cuisine",
+            "topic": "L’impératif",
+            "level": "متوسط",
+            "text": "… 250 grammes de sucre dans ton gâteau. (mettre)",
+            "options": [
+                "Mettons",
+                "Mettez",
+                "Mettre",
+                "Mets"
+            ],
+            "answer": 3,
+            "explain": "À l’impératif avec « tu », « mettre » devient « Mets ». (page ٧٨)",
+            "page": "٧٨"
+        },
+        {
+            "id": "fr3p-1093",
+            "unit": "الترم الأول",
+            "lesson": "Faire une recette de cuisine",
+            "topic": "L’impératif",
+            "level": "متوسط",
+            "text": "Monsieur, pour aller à la gare, … à droite. (tourner)",
+            "options": [
+                "Tourne",
+                "Tourner",
+                "Tournons",
+                "Tournez"
+            ],
+            "answer": 3,
+            "explain": "On utilise l’impératif de politesse avec « vous » : Tournez à droite, monsieur. (page ٧٨)",
+            "page": "٧٨"
+        },
+        {
+            "id": "fr3p-1094",
+            "unit": "الترم الأول",
+            "lesson": "Faire une recette de cuisine",
+            "topic": "L’impératif",
+            "level": "صعب",
+            "text": "Un conseil à tous nos lecteurs : … 2 litres d’eau par jour ! (boire)",
+            "options": [
+                "Bois",
+                "Buvez",
+                "Boire",
+                "Buvons"
+            ],
+            "answer": 1,
+            "explain": "Avec plusieurs personnes, l’impératif de « boire » est « Buvez » : Buvez 2 litres d’eau par jour. (page ٧٨)",
+            "page": "٧٨"
+        },
+        {
+            "id": "fr3p-1095",
+            "unit": "الترم الأول",
+            "lesson": "Faire une recette de cuisine",
+            "topic": "L’impératif",
+            "level": "متوسط",
+            "text": "L’impératif de « faire » pour plusieurs personnes est :",
+            "options": [
+                "Faisez",
+                "Faire",
+                "Faites",
+                "Fais"
+            ],
+            "answer": 2,
+            "explain": "À l’impératif, « faire » donne « Fais » pour une personne et « Faites » pour plusieurs personnes. (page ٧٨)",
+            "page": "٧٨"
+        },
+        {
+            "id": "fr3p-1096",
+            "unit": "الترم الأول",
+            "lesson": "Demain, il va faire beau !",
+            "topic": "La météo",
+            "level": "سهل",
+            "text": "Pour parler du vent, on dit :",
+            "options": [
+                "Il fait du vent.",
+                "Il y a du vent.",
+                "Il a du vent.",
+                "Il est du vent."
+            ],
+            "answer": 1,
+            "explain": "On utilise « Il y a » avec du soleil, de la pluie, de la neige, du vent, des nuages, et « Il fait » avec beau, mauvais, chaud, froid. (page ٩٠)",
+            "page": "٩٠"
+        },
+        {
+            "id": "fr3p-1097",
+            "unit": "الترم الأول",
+            "lesson": "Demain, il va faire beau !",
+            "topic": "La météo",
+            "level": "سهل",
+            "text": "Quand la neige tombe, on dit :",
+            "options": [
+                "Il neige.",
+                "Il fait neige.",
+                "Il est neige.",
+                "Il y a neiger."
+            ],
+            "answer": 0,
+            "explain": "Pour la pluie et la neige on dit simplement « Il pleut » et « Il neige ». (page ٩٠)",
+            "page": "٩٠"
+        },
+        {
+            "id": "fr3p-1098",
+            "unit": "الترم الأول",
+            "lesson": "Demain, il va faire beau !",
+            "topic": "Le futur proche",
+            "level": "متوسط",
+            "text": "Demain, nous … un film. (regarder)",
+            "options": [
+                "vont regarder",
+                "allons regarder",
+                "allez regarder",
+                "va regarder"
+            ],
+            "answer": 1,
+            "explain": "Avec « nous », le futur proche se forme avec « allons » + infinitif : nous allons regarder. (page ٩٣)",
+            "page": "٩٣"
+        },
+        {
+            "id": "fr3p-1099",
+            "unit": "الترم الأول",
+            "lesson": "Demain, il va faire beau !",
+            "topic": "Les indicateurs temporels",
+            "level": "متوسط",
+            "text": "Quel indicateur de temps exprime un projet dans sept jours ?",
+            "options": [
+                "La semaine prochaine",
+                "Avant-hier",
+                "D’habitude",
+                "Hier"
+            ],
+            "answer": 0,
+            "explain": "Les indicateurs du futur proche sont : demain, après-demain, la semaine prochaine, le mois prochain, dans quelques jours… (page ٩٤)",
+            "page": "٩٤"
+        },
+        {
+            "id": "fr3p-1100",
+            "unit": "الترم الأول",
+            "lesson": "Demain, il va faire beau !",
+            "topic": "Les saisons",
+            "level": "سهل",
+            "text": "Le printemps commence en :",
+            "options": [
+                "décembre",
+                "mars",
+                "septembre",
+                "juin"
+            ],
+            "answer": 1,
+            "explain": "Le printemps commence en mars et finit en juin, comme l’indique le tableau des saisons. (page ٩٤)",
+            "page": "٩٤"
+        },
+        {
+            "id": "fr3p-1101",
+            "unit": "الترم الأول",
+            "lesson": "C’est mon ami, il est très sympa !",
+            "topic": "Décrire le caractère",
+            "level": "سهل",
+            "text": "Quelle phrase est correcte ?",
+            "options": [
+                "Elle est une courageuse.",
+                "Elle a courageuse.",
+                "Elle a l’air courageuse de.",
+                "Elle est courageuse."
+            ],
+            "answer": 3,
+            "explain": "On utilise « Il / Elle est + adjectif » : Elle est courageuse. On n’ajoute pas d’article devant l’adjectif. (page ١٠٧)",
+            "page": "١٠٧"
+        },
+        {
+            "id": "fr3p-1102",
+            "unit": "الترم الأول",
+            "lesson": "C’est mon ami, il est très sympa !",
+            "topic": "Décrire le caractère",
+            "level": "متوسط",
+            "text": "Il … l’air triste aujourd’hui.",
+            "options": [
+                "est",
+                "fait",
+                "a",
+                "va"
+            ],
+            "answer": 2,
+            "explain": "L’expression est « avoir l’air + adjectif » : Il a l’air triste. (page ١٠٧)",
+            "page": "١٠٧"
+        },
+        {
+            "id": "fr3p-1103",
+            "unit": "الترم الأول",
+            "lesson": "C’est mon ami, il est très sympa !",
+            "topic": "Les professions",
+            "level": "متوسط",
+            "text": "Pour parler de la profession d’une personne, on dit :",
+            "options": [
+                "Il est le médecin.",
+                "Il est médecin.",
+                "Il a médecin.",
+                "Il est un médecin."
+            ],
+            "answer": 1,
+            "explain": "Avec une profession ou une nationalité, on n’utilise pas d’article : Il est médecin, Il est égyptien. (page ١٠٧)",
+            "page": "١٠٧"
+        },
+        {
+            "id": "fr3p-1104",
+            "unit": "الترم الأول",
+            "lesson": "C’est mon ami, il est très sympa !",
+            "topic": "Décrire le caractère",
+            "level": "صعب",
+            "text": "Vous … l’air heureux ce matin.",
+            "options": [
+                "avez",
+                "êtes",
+                "ont",
+                "a"
+            ],
+            "answer": 0,
+            "explain": "Avec « vous », « avoir l’air » devient « vous avez l’air » : Vous avez l’air heureux. (page ١٠٧)",
+            "page": "١٠٧"
+        },
+        {
+            "id": "fr3p-1105",
+            "unit": "الترم الأول",
+            "lesson": "C’est mon ami, il est très sympa !",
+            "topic": "Les nationalités",
+            "level": "سهل",
+            "text": "La forme correcte au féminin est :",
+            "options": [
+                "Elle est une égyptienne.",
+                "Elle a égyptienne.",
+                "Elle est égyptien.",
+                "Elle est égyptienne."
+            ],
+            "answer": 3,
+            "explain": "La nationalité s’accorde : il est égyptien, elle est égyptienne, sans article. (page ١٠٧)",
+            "page": "١٠٧"
         }
     ]
 };
