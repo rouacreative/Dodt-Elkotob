@@ -71,6 +71,12 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
     const [question, setQuestion] = useState<NewQuestion>(emptyQuestion());
     const [notice, setNotice] = useState('');
     const [attempts, setAttempts] = useState<AttemptRow[]>([]);
+    // نظرة عامة على شغل المدرس: كل الأرقام دي محسوبة من الـAPI بتاعه هو (امتحاناته ومحاولات طلابه)، مفيش رقم ثابت في الواجهة.
+    const [overview, setOverview] = useState<{
+        exams: number; published: number; attempts: number; graded: number;
+        avg: number | null; recent: { id: string; student: string; exam: string; score: number | null; max: number | null; at: string | null; late: boolean }[];
+    } | null>(null);
+    const [overviewBusy, setOverviewBusy] = useState(false);
     // اسم الامتحان اللي النتائج بتاعته معروضة دلوقتي، وكود اتنسخ من شوية.
     const [attemptsTitle, setAttemptsTitle] = useState('');
     const [copiedCode, setCopiedCode] = useState('');
@@ -107,8 +113,57 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
             const data = await examsApi.list();
             setExams(data.exams);
             if (!selected && data.exams[0]) setSelected(data.exams[0].id);
+            void loadOverview(data.exams);
         } catch (err) {
             setError(err instanceof Error ? err.message : 'تعذّر تحميل الامتحانات');
+        }
+    };
+
+    // بنجمع محاولات كل امتحان من السيرفر ونحسب المتوسط الحقيقي. لو في امتحان كتير بنقف عند أول ٢٠ امتحان
+    // عشان الصفحة تفضل سريعة، والعدد الظاهر بيقول الحقيقة زي ما هي.
+    const loadOverview = async (list: TeacherExam[]) => {
+        const targets = list.filter((exam) => exam.status !== 'draft').slice(0, 20);
+        setOverviewBusy(true);
+        try {
+            const pages = await Promise.all(targets.map(async (exam) => {
+                try {
+                    const data = await gradeApi.attempts(exam.id);
+                    return { exam, rows: data.attempts || [] };
+                } catch {
+                    return { exam, rows: [] as AttemptRow[] };
+                }
+            }));
+            let attempts = 0;
+            let graded = 0;
+            const percents: number[] = [];
+            const recent: { id: string; student: string; exam: string; score: number | null; max: number | null; at: string | null; late: boolean }[] = [];
+            for (const page of pages) {
+                attempts += page.rows.length;
+                for (const row of page.rows) {
+                    const score = row.score === null || row.score === '' ? null : Number(row.score);
+                    const max = row.max_score === null || row.max_score === '' ? null : Number(row.max_score);
+                    if (score !== null && max) { graded += 1; percents.push((score / max) * 100); }
+                    recent.push({
+                        id: row.id,
+                        student: row.student_name || 'طالب',
+                        exam: page.exam.title,
+                        score, max,
+                        at: row.submitted_at || row.started_at || null,
+                        late: !!row.late,
+                    });
+                }
+            }
+            recent.sort((a, b) => String(b.at || '').localeCompare(String(a.at || '')));
+            setOverview({
+                exams: list.length,
+                published: list.filter((exam) => exam.status === 'published').length,
+                attempts,
+                graded,
+                avg: percents.length ? percents.reduce((sum, value) => sum + value, 0) / percents.length : null,
+                recent: recent.slice(0, 6),
+            });
+        } finally {
+            setOverviewBusy(false);
         }
     };
 
@@ -544,6 +599,56 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
 
             {notice ? <Alert tone="ok"><NoticeText text={notice} /></Alert> : null}
             {error ? <Alert>{error}</Alert> : null}
+
+            <Card title="نظرة عامة" note={overviewBusy ? 'بيتحسب…' : 'أرقام حقيقية من امتحاناتك ومحاولات طلابك'}>
+                {overview === null ? <Empty>مفيش بيانات لسه — أول امتحان تنشره هتلاقي أرقامه هنا.</Empty> : (
+                    <>
+                        <div className="staff-kpis">
+                            <div className="staff-kpi">
+                                <span className="staff-kpi-label">امتحاناتي</span>
+                                <span className="staff-kpi-value">{ar(overview.exams)}</span>
+                                <span className="staff-kpi-hint">{ar(overview.published)} منشور</span>
+                            </div>
+                            <div className="staff-kpi">
+                                <span className="staff-kpi-label">محاولات الطلاب</span>
+                                <span className="staff-kpi-value">{ar(overview.attempts)}</span>
+                                <span className="staff-kpi-hint">{ar(overview.graded)} منها اتصحح</span>
+                            </div>
+                            <div className="staff-kpi">
+                                <span className="staff-kpi-label">متوسط الدرجات</span>
+                                <span className="staff-kpi-value">{overview.avg === null ? '—' : `${ar(Math.round(overview.avg))}٪`}</span>
+                                <span className="staff-kpi-hint">من المحاولات المصححة</span>
+                            </div>
+                            <div className="staff-kpi">
+                                <span className="staff-kpi-label">محتاج تصحيح</span>
+                                <span className="staff-kpi-value">{ar(Math.max(overview.attempts - overview.graded, 0))}</span>
+                                <span className="staff-kpi-hint">محاولة مستنية</span>
+                            </div>
+                        </div>
+                        {overview.recent.length ? (
+                            <ul className="staff-list staff-recent">
+                                {overview.recent.map((row) => (
+                                    <li key={row.id} className="staff-row">
+                                        <span className="staff-row-main">
+                                            <span className="staff-row-title">{row.student}</span>
+                                            <span className="staff-row-meta">
+                                                {row.exam}
+                                                {row.at ? ` · ${new Date(row.at).toLocaleDateString('ar-EG', { day: 'numeric', month: 'short' })}` : ''}
+                                                {row.late ? ' · سلّم بعد الوقت' : ''}
+                                            </span>
+                                        </span>
+                                        <span className="staff-row-foot">
+                                            <span className="staff-chip is-live">
+                                                {row.score === null || row.max === null ? 'مستني تصحيح' : `${ar(row.score)} / ${ar(row.max)}`}
+                                            </span>
+                                        </span>
+                                    </li>
+                                ))}
+                            </ul>
+                        ) : null}
+                    </>
+                )}
+            </Card>
 
             <nav className="staff-jump" aria-label="أقسام اللوحة">
                 <button type="button" onClick={() => document.getElementById('exams')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>امتحاناتي</button>

@@ -51,3 +51,49 @@
 .staff-chat-input .staff-input {
     flex: 1 1 auto;
 }
+
+/* نظرة عامة في لوحة المدرس: أرقام حقيقية من امتحانات المدرس ومحاولات طلابه. */
+.staff-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.staff-kpi {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: #fffdf8;
+    border: 1px solid #e6dcc4;
+    border-radius: 14px;
+    padding: 12px 14px;
+}
+
+.staff-kpi-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #6b7791;
+}
+
+.staff-kpi-value {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1b2a4a;
+    line-height: 1.2;
+}
+
+.staff-kpi-hint {
+    font-size: 11px;
+    color: #8d93a6;
+}
+
+.staff-recent {
+    margin-top: 6px;
+}
+
+@media (max-width: 760px) {
+    .staff-kpis {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
