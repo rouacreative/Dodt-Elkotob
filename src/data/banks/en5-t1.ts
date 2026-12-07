@@ -3369,6 +3369,669 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "Floods completes the sentence, and its oo makes the short u sound.",
             "page": "ص٥١"
+        },
+        {
+            "id": "en5-994",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "topic": "thunderstorm",
+            "level": "متوسط",
+            "text": "In a thunderstorm, children are often afraid of",
+            "options": [
+                "the high temperature",
+                "the lightning",
+                "the dry land",
+                "the sand and dust"
+            ],
+            "answer": 1,
+            "explain": "In a thunderstorm there is lightning, and children are often afraid of it.",
+            "page": "ص٤٢"
+        },
+        {
+            "id": "en5-995",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "topic": "storm with lightning",
+            "level": "سهل",
+            "text": "Which extreme weather condition includes thunder and lightning?",
+            "options": [
+                "A sandstorm",
+                "A thunderstorm",
+                "A drought",
+                "A heat wave"
+            ],
+            "answer": 1,
+            "explain": "A thunderstorm is the storm that brings thunder and lightning with it.",
+            "page": "ص٤٢"
+        },
+        {
+            "id": "en5-996",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "topic": "extreme weather words",
+            "level": "متوسط",
+            "text": "Which word from the lesson describes a long period with no rain at all?",
+            "options": [
+                "Drought",
+                "Flood",
+                "Thunderstorm",
+                "Wildfire"
+            ],
+            "answer": 0,
+            "explain": "A drought happens when there is no rain for a long time, so the land becomes dry.",
+            "page": "ص٤٢"
+        },
+        {
+            "id": "en5-997",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "eat dinner",
+            "level": "سهل",
+            "text": "Where do people go to eat dinner?",
+            "options": [
+                "A club",
+                "A restaurant",
+                "A bakery",
+                "A theme park"
+            ],
+            "answer": 1,
+            "explain": "A restaurant is the place where people go to eat dinner and other meals.",
+            "page": "ص٦٢"
+        },
+        {
+            "id": "en5-998",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "relax with coffee",
+            "level": "سهل",
+            "text": "Which place do people visit to relax and drink coffee?",
+            "options": [
+                "A coffee shop",
+                "A bakery",
+                "A supermarket",
+                "A club"
+            ],
+            "answer": 0,
+            "explain": "People relax and drink coffee at the coffee shop.",
+            "page": "ص٦٢"
+        },
+        {
+            "id": "en5-999",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "play sports",
+            "level": "سهل",
+            "text": "The club is a fun place to",
+            "options": [
+                "buy bread",
+                "buy groceries",
+                "play sports",
+                "eat dinner"
+            ],
+            "answer": 2,
+            "explain": "The club is a fun place where people play sports.",
+            "page": "ص٦٢"
+        },
+        {
+            "id": "en5-1000",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "places for play",
+            "level": "متوسط",
+            "text": "Which two places are sorted as places for play?",
+            "options": [
+                "The bakery and the coffee shop",
+                "The theme park and the club",
+                "The bakery and the restaurant",
+                "The supermarket and the coffee shop"
+            ],
+            "answer": 1,
+            "explain": "In the sorting exercise, the theme park and the club are places for play.",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "en5-1001",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "places for food",
+            "level": "متوسط",
+            "text": "Which two places are sorted as places for food and drink?",
+            "options": [
+                "The bakery and the club",
+                "The club and the theme park",
+                "The supermarket and the theme park",
+                "The restaurant and the coffee shop"
+            ],
+            "answer": 3,
+            "explain": "The restaurant and the coffee shop are the places for food and drink in the sorting exercise.",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "en5-1002",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "not food or drink",
+            "level": "صعب",
+            "text": "Which place is NOT a place for food and drink?",
+            "options": [
+                "A restaurant",
+                "A bakery",
+                "A theme park",
+                "A coffee shop"
+            ],
+            "answer": 2,
+            "explain": "A theme park is a place for play, while the restaurant, coffee shop, and bakery are places for food and drink.",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "en5-1003",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "groceries",
+            "level": "متوسط",
+            "text": "Which place sells groceries and food for the home?",
+            "options": [
+                "A coffee shop",
+                "A club",
+                "A supermarket",
+                "A theme park"
+            ],
+            "answer": 2,
+            "explain": "A supermarket is the place where families buy groceries and food for the home.",
+            "page": "ص٦٢"
+        },
+        {
+            "id": "en5-1004",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "Tamer's place",
+            "level": "سهل",
+            "text": "Where does Tamer usually go with his family?",
+            "options": [
+                "The supermarket",
+                "The bakery",
+                "The theme park",
+                "The club"
+            ],
+            "answer": 0,
+            "explain": "Tamer says he usually goes to the supermarket with his family to pick out groceries together.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-1005",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "restaurants",
+            "level": "متوسط",
+            "text": "What does Tamer's family like to do every weekend?",
+            "options": [
+                "Go on rides at the theme park",
+                "Play video games at the club",
+                "Try different restaurants for dinner",
+                "Buy bread from the bakery"
+            ],
+            "answer": 2,
+            "explain": "Tamer's family often goes to restaurants for dinner, and they like to try different places every weekend.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-1006",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "bakery",
+            "level": "متوسط",
+            "text": "Where does Tamer want to get some fresh bread from?",
+            "options": [
+                "The bakery near the park",
+                "The supermarket near the school",
+                "The restaurant near the sea",
+                "The coffee shop near the club"
+            ],
+            "answer": 0,
+            "explain": "Tamer invites Adel to the bakery near the park to get some fresh bread.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-1007",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "Adel's favorite",
+            "level": "سهل",
+            "text": "Why does Adel like going to the coffee shop?",
+            "options": [
+                "Because it is noisy",
+                "Because it sells fresh bread",
+                "Because it is relaxing",
+                "Because it has rides"
+            ],
+            "answer": 2,
+            "explain": "Adel likes the coffee shop for coffee and cake, because it is so relaxing for him.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-1008",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "frequency",
+            "level": "متوسط",
+            "text": "How often do Tamer and his family go to restaurants for dinner?",
+            "options": [
+                "Rarely",
+                "Always",
+                "Never",
+                "Often"
+            ],
+            "answer": 3,
+            "explain": "Tamer says they often go to restaurants for dinner.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-1009",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "weekend",
+            "level": "سهل",
+            "text": "Tamer's family likes to try different places every",
+            "options": [
+                "morning",
+                "winter",
+                "month",
+                "weekend"
+            ],
+            "answer": 3,
+            "explain": "The family likes to try different places every weekend, as Tamer says in the dialog.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-1010",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "the waiter",
+            "level": "متوسط",
+            "text": "The waiter brought us a healthy meal at the",
+            "options": [
+                "club",
+                "theme park",
+                "bakery",
+                "restaurant"
+            ],
+            "answer": 3,
+            "explain": "A waiter brings meals to the table, so the sentence is about a restaurant.",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "en5-1011",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "at",
+            "level": "متوسط",
+            "text": "We use at with",
+            "options": [
+                "parts of the day only",
+                "months, seasons, and years",
+                "days and dates",
+                "clock times, mealtimes, and some time phrases"
+            ],
+            "answer": 3,
+            "explain": "We use at with clock times, mealtimes, and some time phrases, like at lunchtime and at night.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-1012",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "in",
+            "level": "متوسط",
+            "text": "We use in with",
+            "options": [
+                "days and dates",
+                "mealtimes only",
+                "parts of the day, months, seasons, and years",
+                "clock times only"
+            ],
+            "answer": 2,
+            "explain": "We use in with parts of the day, months, seasons, and years, like in summer and in the afternoons.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-1013",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "clock time",
+            "level": "سهل",
+            "text": "Let's meet ___ three p.m.",
+            "options": [
+                "at",
+                "on",
+                "in",
+                "of"
+            ],
+            "answer": 0,
+            "explain": "We use at with clock times, so we say at three p.m.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-1014",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "evening",
+            "level": "سهل",
+            "text": "I like to relax ___ the evening.",
+            "options": [
+                "in",
+                "at",
+                "by",
+                "on"
+            ],
+            "answer": 0,
+            "explain": "The evening is a part of the day, so we use in with it.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-1015",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "summer",
+            "level": "سهل",
+            "text": "The weather is hot ___ summer.",
+            "options": [
+                "from",
+                "in",
+                "on",
+                "at"
+            ],
+            "answer": 1,
+            "explain": "We use in with seasons, so the sentence reads in summer.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-1016",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "night",
+            "level": "متوسط",
+            "text": "Which preposition of time do we use in the phrase ___ night?",
+            "options": [
+                "for",
+                "on",
+                "in",
+                "at"
+            ],
+            "answer": 3,
+            "explain": "Night is one of the time phrases that takes at, as in at night the village is calm and quiet.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-1017",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "on",
+            "level": "متوسط",
+            "text": "We use on with days and",
+            "options": [
+                "years",
+                "dates",
+                "seasons",
+                "clock times"
+            ],
+            "answer": 1,
+            "explain": "We use on with days and dates, like on Saturday and on June eighth.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-1018",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "natural resources",
+            "level": "متوسط",
+            "text": "According to Ali, what are natural resources?",
+            "options": [
+                "Things made in factories",
+                "Places we visit in the city",
+                "Machines that work with oil",
+                "Things we find in nature, like water and trees"
+            ],
+            "answer": 3,
+            "explain": "Ali says natural resources are the things we find in nature, like water and trees.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-1019",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Nile water uses",
+            "level": "سهل",
+            "text": "What does the Nile River provide water for, according to Mona?",
+            "options": [
+                "Drinking and farming",
+                "Washing cars only",
+                "Fishing boats only",
+                "Making electricity only"
+            ],
+            "answer": 0,
+            "explain": "Mona says the Nile provides water for drinking and farming.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-1020",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "crops",
+            "level": "متوسط",
+            "text": "Which crops do the students say Egypt grows?",
+            "options": [
+                "Rice, tea, and coffee",
+                "Cotton, wheat, and many kinds of fruit",
+                "Only cotton",
+                "Bananas and chocolate"
+            ],
+            "answer": 1,
+            "explain": "Mona says Egypt grows cotton, wheat, and many kinds of fruit.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-1021",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "fertile land",
+            "level": "متوسط",
+            "text": "Egypt's land along the Nile is ___ , so we can grow food.",
+            "options": [
+                "fertile",
+                "dry",
+                "poor",
+                "rocky"
+            ],
+            "answer": 0,
+            "explain": "The land along the Nile is fertile, which is why crops can grow there.",
+            "page": "ص٨٠"
+        },
+        {
+            "id": "en5-1022",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "daily life",
+            "level": "سهل",
+            "text": "Natural resources help us in our",
+            "options": [
+                "summer holidays only",
+                "daily lives",
+                "school exams only",
+                "travel plans only"
+            ],
+            "answer": 1,
+            "explain": "Mr. Hani says natural resources help us in our daily lives.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-1023",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "the oil company",
+            "level": "سهل",
+            "text": "Who works for an oil company?",
+            "options": [
+                "Ali's brother",
+                "Mona's father",
+                "Ali's uncle",
+                "Mr. Hani"
+            ],
+            "answer": 2,
+            "explain": "Ali says his uncle works for an oil company.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-1024",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "resources in Egypt",
+            "level": "متوسط",
+            "text": "Which of these are natural resources that Egypt has?",
+            "options": [
+                "Oil and natural gas",
+                "Volcanoes",
+                "Snow and ice",
+                "Coal mines only"
+            ],
+            "answer": 0,
+            "explain": "Ali says Egypt has oil and natural gas among its natural resources.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-1025",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "fossil fuel",
+            "level": "صعب",
+            "text": "Which word from the lesson box describes fuels like oil and gas that form underground?",
+            "options": [
+                "Soil",
+                "Minerals",
+                "Fossil fuel",
+                "Sunlight"
+            ],
+            "answer": 2,
+            "explain": "Oil and natural gas are fossil fuels, and fossil fuel is one of the words listed with sunlight, minerals, and soil in the lesson box.",
+            "page": "ص٨٠"
+        },
+        {
+            "id": "en5-1026",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "use of comparatives",
+            "level": "سهل",
+            "text": "Comparative adjectives are used to compare",
+            "options": [
+                "only animals",
+                "more than ten things",
+                "two people, things, or animals",
+                "only places"
+            ],
+            "answer": 2,
+            "explain": "We use comparative adjectives when we compare two people, things, or animals.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-1027",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "short adjectives",
+            "level": "متوسط",
+            "text": "With short adjectives, we add",
+            "options": [
+                "less after the adjective",
+                "est and then than",
+                "more before the adjective only",
+                "er and then than"
+            ],
+            "answer": 3,
+            "explain": "Short adjectives take er plus than, as in gold is cheaper than diamond.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-1028",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "adjectives ending in y",
+            "level": "صعب",
+            "text": "With adjectives ending in y, we change the y to i and add",
+            "options": [
+                "more and then than",
+                "est only",
+                "ly and then than",
+                "er and then than"
+            ],
+            "answer": 3,
+            "explain": "Adjectives ending in y change the y to i and take er plus than, as in happier than.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-1029",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "long adjectives",
+            "level": "متوسط",
+            "text": "With most long adjectives, we use",
+            "options": [
+                "more or less before the adjective and than after it",
+                "est before the adjective",
+                "the before the adjective only",
+                "er after the adjective only"
+            ],
+            "answer": 0,
+            "explain": "With most long adjectives we put more or less before the adjective and than after it.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-1030",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "irregular bad",
+            "level": "متوسط",
+            "text": "Complete: This road is ___ than that one. (bad)",
+            "options": [
+                "badder",
+                "worse",
+                "more bad",
+                "worst"
+            ],
+            "answer": 1,
+            "explain": "Bad has an irregular comparative form, worse than, just as good becomes better than.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-1031",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "happier",
+            "level": "سهل",
+            "text": "Complete: Amira is ___ than Mohamed.",
+            "options": [
+                "happy more",
+                "more happy",
+                "happiest",
+                "happier"
+            ],
+            "answer": 3,
+            "explain": "Happy ends in y, so the y changes to i and we add er, giving happier than.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-1032",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "copper and gold",
+            "level": "متوسط",
+            "text": "Copper is ___ than gold.",
+            "options": [
+                "cheapest",
+                "cheap more",
+                "cheaper",
+                "more cheap"
+            ],
+            "answer": 2,
+            "explain": "Cheap is a short adjective, so its comparative is cheaper than, and copper costs less than gold.",
+            "page": "ص٨١"
         }
     ]
 };
