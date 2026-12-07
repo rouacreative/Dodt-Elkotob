@@ -18,6 +18,7 @@ export type Route =
     | { kind: 'study'; yearId: string; subjectId: string; lessonKey: string | null; slug?: string }
     | { kind: 'exam'; yearId: string; subjectId: string; lessonKey: string | null; slug?: string }
     | { kind: 'teacher' }
+    | { kind: 'student' }
     | { kind: 'register' }
     | { kind: 'admin' }
     | { kind: 'take'; examId: string }
@@ -103,6 +104,7 @@ export const subjectPath = (yearId: string, subjectId: string, tab: Tab = 'lesso
     `/years/${enc(yearId)}/${enc(subjectId)}${tab === 'lessons' ? '' : `/${tab}`}`;
 export const paperPath = (paperId: string) => `/papers/${enc(paperId)}`;
 export const teacherPath = () => '/teacher';
+export const studentPath = () => '/student';
 export const registerPath = () => '/teacher/register';
 export const adminPath = () => '/admin';
 export const takePath = (examId: string) => `/e/${enc(examId)}`;
@@ -152,6 +154,7 @@ export function parsePath(pathname: string): Route {
     if (head === 'admin') {
         return { kind: 'admin' };
     }
+    if (head === 'student') return { kind: 'student' };
     if (head === 'teacher') {
         return { kind: 'teacher' };
     }
@@ -228,6 +231,8 @@ export function routePath(route: Route): string {
         case 'join': return joinPath();
         case 'statement': return statementPath(route.slug);
         case 'result': return resultPath(route.token);
+        case 'teacher': return teacherPath();
+        case 'student': return studentPath();
         case 'register': return registerPath();
         case 'admin': return adminPath();
         case 'study': return route.lessonKey

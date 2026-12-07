@@ -11,6 +11,7 @@ import { SubjectScreen } from './screens/SubjectScreen';
 import type { SubjectTab } from './screens/SubjectScreen';
 import { BooksScreen } from './screens/BooksScreen';
 import { TeacherScreen } from './screens/TeacherScreen';
+import { StudentScreen } from './screens/StudentScreen';
 import { TeacherRegisterScreen } from './screens/TeacherRegisterScreen';
 import { AdminScreen } from './screens/AdminScreen';
 import { ExamRunScreen } from './screens/ExamRunScreen';
@@ -22,6 +23,7 @@ import {
     examAllPath, homePath, keyFromSlug, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
     studyPath, subjectOf, subjectPath, yearPath, booksPath,
     teacherPath,
+    studentPath,
     registerPath,
     adminPath,
     takePath,
@@ -32,7 +34,7 @@ import {
 import type { Route } from './lib/routes';
 import type { Bank } from './data/types';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -213,6 +215,10 @@ export function App() {
             go('teacher');
             return;
         }
+        if (route.kind === 'student') {
+            go('student');
+            return;
+        }
         if (route.kind === 'take') {
             setTakeExamId(route.examId);
             go('take');
@@ -282,6 +288,7 @@ export function App() {
         if (screen === 'year') return yearPath(yearId);
         if (screen === 'books') return booksPath(yearId || undefined);
         if (screen === 'teacher') return teacherPath();
+        if (screen === 'student') return studentPath();
         if (screen === 'register') return registerPath();
         if (screen === 'admin') return adminPath();
         if (screen === 'take') return takePath(takeExamId);
@@ -331,6 +338,10 @@ export function App() {
 
     if (screen === 'teacher') {
         return <TeacherScreen onHome={goHome} />;
+    }
+
+    if (screen === 'student') {
+        return <StudentScreen onHome={goHome} />;
     }
 
     if (screen === 'take') {
