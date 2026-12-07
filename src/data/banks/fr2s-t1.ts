@@ -17144,6 +17144,262 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "التنازل يبدأ بالإقرار بحق المخاطب ثم يُعطف بـ « mais »: « Tu as raison mais écoute-moi quand même ! ». (ص٢١)"
+        },
+        {
+            "id": "fr2su6-994",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "Dans quelle ville se trouve la nouvelle école de langues ?",
+            "options": [
+                "à Rennes",
+                "à Paris",
+                "à Lyon",
+                "à Bordeaux"
+            ],
+            "answer": 0,
+            "explain": "تقول السكرتيرة: « Nous venons d'ouvrir une école de langues à Rennes ». (ص٦٧)"
+        },
+        {
+            "id": "fr2su6-995",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "Comment s'appelle la secrétaire qui téléphone à Nicolas ?",
+            "options": [
+                "Sophie Legrand",
+                "Marie Vasseur",
+                "Cécile Dubois",
+                "Alice Dubois"
+            ],
+            "answer": 3,
+            "explain": "تقدّم نفسها: « Je me présente, Alice Dubois. » (ص٦٧)"
+        },
+        {
+            "id": "fr2su6-996",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Quelles langues la secrétaire cite-t-elle pour les cours gratuits ?",
+            "options": [
+                "le français et l'anglais seulement",
+                "toutes les langues du monde",
+                "l'anglais, l'allemand et l'italien",
+                "le grec, l'anglais et l'espagnol"
+            ],
+            "answer": 2,
+            "explain": "تقول: « dix heures de cours gratuits pour apprendre la langue de votre choix : anglais, allemand, italien… » — واليونانية ليست متوفرة. (ص٦٧)"
+        },
+        {
+            "id": "fr2su6-997",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Pourquoi l'école ne peut-elle pas donner à Nicolas les cours de grec qu'il demande ?",
+            "options": [
+                "parce que Nicolas est déjà inscrit ailleurs",
+                "parce que l'école n'a pas de professeur de grec",
+                "parce que le grec n'est pas une langue étrangère",
+                "parce que les cours de grec sont payants"
+            ],
+            "answer": 1,
+            "explain": "ترد السكرتيرة: « nous n'avons pas de professeur de grec »، فيقترح نيكولا أن توظّف زوجته اليونانية مقابل عشر ساعات. (ص٦٧)"
+        },
+        {
+            "id": "fr2su6-998",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « ___ son manque d'expérience, il a été accepté comme guide. »",
+            "options": [
+                "Malgré",
+                "Bien que",
+                "Pourtant",
+                "À supposer que"
+            ],
+            "answer": 0,
+            "explain": "« malgré » يتبعها اسم (لا جملة): « Malgré mon manque d'expérience en langues étrangères, j'aime voyager ». (ص٧١)"
+        },
+        {
+            "id": "fr2su6-999",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
+            "topic": "القواعد",
+            "level": "سهل",
+            "text": "Complétez : « Il est très fatigué, ___ il continue à travailler. »",
+            "options": [
+                "malgré",
+                "bien que",
+                "afin que",
+                "pourtant"
+            ],
+            "answer": 3,
+            "explain": "« pourtant » تربط بين جملتين لتعبر عن التنازل، ومثلها « cependant » و« malgré tout ». (ص٧١)"
+        },
+        {
+            "id": "fr2su6-1000",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Transformez avec « malgré » : « Bien qu'il fasse très froid, nous sortons. »",
+            "options": [
+                "Malgré il fait très froid, nous sortons.",
+                "Malgré le froid qu'il fait, nous sortons.",
+                "Malgré le froid, nous sortons.",
+                "Malgré qu'il fasse très froid, nous sortons."
+            ],
+            "answer": 2,
+            "explain": "« bien que + جملة » تتحول إلى « malgré + اسم »: « Bien qu'il fasse très froid » ← « Malgré le froid ». (ص٧١)"
+        },
+        {
+            "id": "fr2su6-1001",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Transformez avec « bien que » : « Malgré sa fatigue, elle continue ses cours. »",
+            "options": [
+                "Bien qu'elle sera fatiguée, elle continue ses cours.",
+                "Bien qu'elle soit fatiguée, elle continue ses cours.",
+                "Bien qu'elle est fatiguée, elle continue ses cours.",
+                "Bien que sa fatigue, elle continue ses cours."
+            ],
+            "answer": 1,
+            "explain": "« malgré + اسم » تتحول إلى « bien que + subjonctif »: « Bien qu'elle soit fatiguée, … ». (ص٧١)"
+        },
+        {
+            "id": "fr2su6-1002",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Quelle est la différence entre « bien que » et « malgré » ?",
+            "options": [
+                "« bien que » est suivi du subjonctif, « malgré » est suivi d'un nom",
+                "« bien que » est suivi d'un nom, « malgré » du subjonctif",
+                "les deux sont suivis d'un nom",
+                "les deux sont suivis de l'indicatif"
+            ],
+            "answer": 0,
+            "explain": "الصفحة تحدد: « bien que + subjonctif » و« malgré + nom ». (ص٧١)"
+        },
+        {
+            "id": "fr2su6-1003",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « ___ l'anglais est la première langue étrangère en France, 63 % des Français ne peuvent pas le parler. »",
+            "options": [
+                "Bien que",
+                "Malgré",
+                "À supposer que",
+                "Même si"
+            ],
+            "answer": 3,
+            "explain": "« même si » يتبعها indicatif: « Même si l'anglais est la première langue étrangère… », أما « bien que » فتحتاج subjonctif. (ص٧٤)"
+        },
+        {
+            "id": "fr2su6-1004",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « ___ cette école ait d'excellents professeurs, il y a moins d'élèves cette année. »",
+            "options": [
+                "Malgré",
+                "Pourtant",
+                "Bien que",
+                "Même si"
+            ],
+            "answer": 2,
+            "explain": "الفعل « ait » في صيغة subjonctif، فلا يصلح إلا « bien que »: « Bien que cette école ait d'excellents professeurs… ». (ص٧٤)"
+        },
+        {
+            "id": "fr2su6-1005",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « En Europe, on étudie plusieurs langues ; ___ on parle surtout l'anglais. »",
+            "options": [
+                "bien que",
+                "pourtant",
+                "malgré",
+                "à supposer que"
+            ],
+            "answer": 1,
+            "explain": "« pourtant » تربط جملتين مستقلتين للتنازل، أما « malgré » و« bien que » فتحتاجان اسمًا أو جملة تابعة. (ص٧٤)"
+        },
+        {
+            "id": "fr2su6-1006",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Ça m'étonnerait qu'on ___ apprendre une langue en dix heures. » (pouvoir)",
+            "options": [
+                "puisse",
+                "peut",
+                "pourra",
+                "pourrait"
+            ],
+            "answer": 0,
+            "explain": "بعد « ça m'étonnerait que » يلزم الـ subjonctif: « qu'on puisse apprendre… »، وهي صيغة نيكولا في الحوار. (ص٦٧)"
+        },
+        {
+            "id": "fr2su6-1007",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « À supposer que j'___ le temps, je suivrais ces cours. » (avoir)",
+            "options": [
+                "ai",
+                "aurai",
+                "aurais",
+                "aie"
+            ],
+            "answer": 3,
+            "explain": "« à supposer que » + subjonctif: « à supposer que j'aie le temps »، كما في الحوار. (ص٦٧)"
+        },
+        {
+            "id": "fr2su6-1008",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Transformez en exprimant le doute : « Je pense qu'il a raison. »",
+            "options": [
+                "Ça m'étonnerait qu'il aura raison.",
+                "Ça m'étonnerait qu'il aurait raison.",
+                "Ça m'étonnerait qu'il ait raison.",
+                "Ça m'étonnerait qu'il a raison."
+            ],
+            "answer": 2,
+            "explain": "الشك يُصاغ بـ « ça m'étonnerait que » + subjonctif: « qu'il ait raison » (subjonctif passé من avoir). (ص٧٤)"
+        },
+        {
+            "id": "fr2su6-1009",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Il paraît que cette école est très chère. — Ça m'étonnerait qu'elle ___ si chère. » (être)",
+            "options": [
+                "serait",
+                "soit",
+                "est",
+                "sera"
+            ],
+            "answer": 1,
+            "explain": "« ça m'étonnerait que » + subjonctif: « qu'elle soit si chère ». (ص٧٤)"
         }
     ]
 };
