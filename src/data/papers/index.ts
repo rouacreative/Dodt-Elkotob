@@ -172,6 +172,8 @@ import { paper as p161 } from './sec-2--spanish-2--spec-paper-1';
 
 import { paper as p162 } from './prep-2--italian--spec-paper-1';
 
+import { paper as p163 } from './prep-2--english--spec-paper-1';
+
 const RAW: ModelPaper[] = [
     p0,
     p1,
@@ -335,6 +337,7 @@ const RAW: ModelPaper[] = [
     p160,
     p161,
     p162,
+    p163,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
