@@ -1195,3 +1195,42 @@
     .tsh-report-sheet { border: none; box-shadow: none; padding: 0; }
     .tsh-block { break-inside: avoid; page-break-inside: avoid; }
 }
+
+/* ===== خط الورق: Times New Roman ١٤ (العربي بيرجع لخط عربي احتياطي) ===== */
+.bk-sheet {
+    font-family: "Times New Roman", "Traditional Arabic", "Simplified Arabic", "Noto Naskh Arabic", serif;
+}
+@media print {
+    .bk-sheet, .bk-sheet * {
+        font-family: "Times New Roman", "Traditional Arabic", "Simplified Arabic", "Noto Naskh Arabic", serif !important;
+    }
+    .bk-sheet { font-size: 14pt; }
+    .bk-title, .bk-cover-title { font-size: 20pt !important; }
+    .bk-sub, .bk-brand-sub { font-size: 12pt !important; }
+    .bk-q-text { font-size: 14pt !important; line-height: 1.9 !important; }
+    .bk-option { font-size: 14pt !important; line-height: 1.8 !important; }
+    .bk-option-letter { font-size: 11pt !important; min-width: 18px; height: 18px; }
+    .bk-key-title { font-size: 14pt !important; }
+    .bk-key-row, .bk-index-row { font-size: 13pt !important; }
+    .bk-foot { font-size: 10pt !important; }
+}
+
+/* اسم المنصة: تحت على اليمين، مش في الترويسة */
+.bk-foot {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 22px;
+    padding-top: 10px;
+    border-top: 1px solid #e6ebf1;
+}
+.bk-foot-brand { font-weight: 700; color: #14263c; font-size: 13px; }
+.bk-foot-note { color: #7a8896; font-size: 12px; }
+
+/* الطباعة: ورقة بيضا نضيفة من غير خلفية الكارت */
+@media print {
+    html, body { background: #fff !important; }
+    .bk-page { background: #fff !important; padding: 0 !important; }
+    .bk-sheet { box-shadow: none !important; border-radius: 0 !important; margin: 0 !important; max-width: none !important; padding: 0 !important; }
+}

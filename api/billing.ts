@@ -1,7 +1,7 @@
 // الاشتراك والمدفوعات: خطة المدرس (١٤٩ج/شهر)، تحويل إنستاباي، وفواتير بتتأكد يدوي من الإدارة.
 // مفيش أي بوابة دفع هنا — التأكيد يدوي، والاشتراك بيتفعّل بعد التأكيد بس.
 
-import { bearer, ensureStudentSchema, fail, q, readBody, userFromToken, type Req, type Res } from './_lib.js';
+import { bearer, ensureStudentSchema, fail, one, q, readBody, userFromToken, type Req, type Res } from './_lib.js';
 
 const PRICE = 149;
 
@@ -32,10 +32,12 @@ export default async function handler(req: Req, res: Res) {
                  from invoices where teacher_id = $1 order by created_at desc limit 50`,
                 [user.id],
             );
+            const instapay = await one<{ value: string }>("select value from app_settings where key = 'instapay_number'");
             return res.status(200).json({
                 subscription: sub[0] || { status: 'trial', amount: PRICE, started_at: null, renews_at: null },
                 invoices,
                 price: PRICE,
+                instapayNumber: instapay?.value || '',
             });
         }
 

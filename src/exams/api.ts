@@ -390,10 +390,24 @@ export type Invoice = {
 export type PendingInvoice = Invoice & { teacher_name: string; teacher_email: string };
 
 export const billingApi = {
-    status: () => call<{ subscription: Subscription; invoices: Invoice[]; price: number }>('/api/billing', { action: 'status' }),
+    status: () => call<{ subscription: Subscription; invoices: Invoice[]; price: number; instapayNumber: string }>('/api/billing', { action: 'status' }),
     submitPayment: (input: { reference: string; note?: string }) =>
         call<{ invoice: Invoice }>('/api/billing', { action: 'submitPayment', ...input }),
     pending: () => call<{ invoices: PendingInvoice[] }>('/api/billing', { action: 'pending' }),
     decide: (id: string, confirmed: boolean) =>
         call<{ invoice: { id: string; status: string } }>('/api/billing', { action: 'decide', id, confirmed }),
+};
+
+// ===== الإعدادات =====
+export type TeacherProfile = { name: string; email: string; phone: string; whatsapp: string };
+export type SettingsData = { profile: TeacherProfile; code: string; instapayNumber: string; isAdmin: boolean };
+
+export const settingsApi = {
+    get: () => call<SettingsData>('/api/settings', { action: 'get' }),
+    saveProfile: (input: { name: string; phone: string; whatsapp: string }) =>
+        call<{ ok: boolean }>('/api/settings', { action: 'saveProfile', ...input }),
+    newCode: () => call<{ code: string }>('/api/settings', { action: 'newCode' }),
+    changePassword: (input: { current: string; next: string }) =>
+        call<{ ok: boolean }>('/api/settings', { action: 'changePassword', ...input }),
+    saveInstapay: (number: string) => call<{ number: string }>('/api/settings', { action: 'saveInstapay', number }),
 };

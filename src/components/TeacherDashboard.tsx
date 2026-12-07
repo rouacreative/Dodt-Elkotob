@@ -8,6 +8,7 @@ import { BookletsPanel } from './BookletsPanel';
 import { BooksPanel } from './BooksPanel';
 import { ReportsPanel } from './ReportsPanel';
 import { AdminInvoices, BillingPanel } from './BillingPanel';
+import { SettingsPanel } from './SettingsPanel';
 
 export type SectionId = 'overview' | 'exams' | 'bank' | 'booklets' | 'books' | 'students' | 'reports' | 'billing' | 'settings';
 
@@ -224,6 +225,8 @@ export function TeacherDashboard({
                     <ReportsPanel />
                 ) : section === 'billing' ? (
                     admin ? <AdminInvoices /> : <BillingPanel />
+                ) : section === 'settings' ? (
+                    <SettingsPanel />
                 ) : (
                     <section className="tsh-block tsh-soon">
                         <h2 className="tsh-block-title">{SECTIONS.filter((s) => s.id === section)[0]?.label}</h2>

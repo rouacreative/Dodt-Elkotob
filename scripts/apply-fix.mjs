@@ -25,7 +25,7 @@ const coercePage = (value) => {
 };
 bank.questions = bank.questions.filter(q => !del.has(String(q.id)));
 let patched = 0;
-const updates = Array.isArray(fix.updates) ? fix.updates : [];
+const updates = fix.kind === 'page-fix' && Array.isArray(fix.updates) ? fix.updates : [];
 let pagePatched = 0;
 const pageMiss = [];
 for (const update of updates) {
@@ -37,6 +37,18 @@ for (const update of updates) {
     q.page = value;
     pagePatched += 1;
 }
+// explain-fix: بيستبدل نص الشرح بس لسؤال موجود — النص والاختيارات والإجابة مايتلمسوش.
+let explainPatched = 0;
+const explainMiss = [];
+for (const update of (Array.isArray(fix.updates) && fix.kind === 'explain-fix' ? fix.updates : [])) {
+    const q = bank.questions.find((item) => String(item.id) === String(update.id));
+    if (!q) { explainMiss.push(update.id); continue; }
+    const text = String(update.explain ?? '').trim();
+    if (!text) { explainMiss.push(update.id); continue; }
+    if (String(q.explain ?? '') === text) continue;
+    q.explain = text;
+    explainPatched += 1;
+}
 for (const pt of (fix.patch||[])) {
   const q = bank.questions.find(q => String(q.id) === String(pt.id));
   if (!q) { console.log('PATCH MISS', pt.id); continue; }
@@ -46,4 +58,6 @@ for (const pt of (fix.patch||[])) {
 const head = src.slice(0, src.indexOf('export const bank'));
 fs.writeFileSync(p, head + 'export const bank: Bank = ' + JSON.stringify(bank,null,4) + ';\n');
 console.log('deleted', before-bank.questions.length, 'patched', patched, 'page-patched', pagePatched,
-    'page-miss', pageMiss.length ? pageMiss.join(',') : '0', 'total', bank.questions.length);
+    'page-miss', pageMiss.length ? pageMiss.join(',') : '0',
+    'explain-patched', explainPatched, 'explain-miss', explainMiss.length ? explainMiss.join(',') : '0',
+    'total', bank.questions.length);

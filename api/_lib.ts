@@ -246,6 +246,14 @@ export function ensureStudentSchema(): Promise<void> {
                 created_at timestamptz not null default now()
             )`);
             await q('create index if not exists books_teacher_idx on books (teacher_id, created_at desc)');
+            // إعدادات المنصة (زي رقم إنستاباي) + رقم واتساب المدرس.
+            await q(`create table if not exists app_settings (
+                key text primary key,
+                value text not null default '',
+                updated_at timestamptz not null default now()
+            )`);
+            await q("insert into app_settings (key, value) values ('instapay_number', '01111011288') on conflict (key) do nothing");
+            await q("alter table profiles add column if not exists whatsapp text not null default ''");
             // الاشتراك والمدفوعات: اشتراك المدرس + فواتير إنستاباي بتتأكد يدوي من الإدارة.
             await q(`create table if not exists subscriptions (
                 teacher_id uuid primary key references profiles(id) on delete cascade,

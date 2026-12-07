@@ -23,7 +23,7 @@ const demoUser = { id: 'stu-1', email: '', role: 'student', name: 'أحمد مح
 if (screen === 'admin') {
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-admin', user: { id: 'a-1', email: 'admin@dodt', role: 'teacher', name: 'الإدارة', status: 'approved', admin: true } }));
 }
-if (['account','teacher','student','booklets','print','books','bookprint','reports','billing','billingadmin'].includes(screen)) {
+if (['account','teacher','student','booklets','print','books','bookprint','reports','billing','billingadmin','settings','settingsadmin'].includes(screen)) {
     window.localStorage.removeItem('dodt.exams.session');
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-token', user: screen === 'teacher' ? { ...demoUser, role: 'teacher', name: 'أ. محمد عبد الرحمن' } : demoUser }));
 }
@@ -81,6 +81,17 @@ window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
             ] });
         }
         return json({ ok: true });
+    }
+    if (url.includes('/api/settings')) {
+        if (body.action === 'get') {
+            return json({
+                profile: { name: 'أ. محمد عبد الرحمن', email: 'teacher@example.com', phone: '01090532600', whatsapp: '01090532600' },
+                code: 'K7QM4P',
+                instapayNumber: '01111011288',
+                isAdmin: false,
+            });
+        }
+        return json({ ok: true, code: 'NEWC0D', number: '01111011288' });
     }
     if (url.includes('/api/billing')) {
         if (body.action === 'pending') {
@@ -211,6 +222,21 @@ if (screen === 'teacher') {
     );
 } else if (screen === 'bookprint') {
     root.render(<BookPrintScreen id="bk1" onHome={() => {}} />);
+} else if (screen === 'settings' || screen === 'settingsadmin') {
+    root.render(
+        <TeacherDashboard
+            name="أ. محمد عبد الرحمن"
+            email="teacher@example.com"
+            initial="م"
+            admin={screen === 'settingsadmin'}
+            section="settings"
+            onSection={() => {}}
+            stats={{ exams: 9, published: 7, drafts: 2, attempts: 313, weekAttempts: 48, graded: 290, avg: 78, pending: 23 }}
+            recent={[]}
+            onSignOut={() => {}}
+            onHome={() => {}}
+        />,
+    );
 } else if (screen === 'billing' || screen === 'billingadmin') {
     root.render(
         <TeacherDashboard

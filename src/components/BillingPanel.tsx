@@ -22,6 +22,7 @@ export function BillingPanel() {
     const [subscription, setSubscription] = React.useState<Subscription | null>(null);
     const [invoices, setInvoices] = React.useState<Invoice[]>([]);
     const [price, setPrice] = React.useState(149);
+    const [instapay, setInstapay] = React.useState('');
     const [reference, setReference] = React.useState('');
     const [note, setNote] = React.useState('');
     const [busy, setBusy] = React.useState(false);
@@ -35,6 +36,7 @@ export function BillingPanel() {
                 setSubscription(data.subscription);
                 setInvoices(data.invoices);
                 setPrice(data.price);
+                setInstapay(data.instapayNumber);
             })
             .catch((err: unknown) => setError(err instanceof Error ? err.message : 'مقدرناش نجيب حالة الاشتراك'));
     }, []);
@@ -89,8 +91,8 @@ export function BillingPanel() {
             <section className="tsh-block">
                 <h2 className="tsh-block-title">الدفع بإنستاباي</h2>
                 <p className="tsh-soon-text">
-                    حوّل {ar(price)} جنيه على حساب إنستاباي الخاص بالمنصة، وبعدها اكتب رقم العملية هنا. الاشتراك بيتفعّل
-                    بعد ما الإدارة تتأكد من التحويل — مش أوتوماتيك.
+                    حوّل {ar(price)} جنيه على رقم إنستاباي: <strong dir="ltr">{instapay || '—'}</strong>، وبعدها اكتب رقم
+                    العملية هنا. الاشتراك بيتفعّل بعد ما الإدارة تتأكد من التحويل — مش أوتوماتيك.
                 </p>
                 <div className="tsh-form">
                     <label className="tsh-field">

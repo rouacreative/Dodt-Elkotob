@@ -41,10 +41,6 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
 
             <article className="bk-sheet">
                 <header className="bk-head">
-                    <div className="bk-brand">
-                        <span className="bk-brand-name">دودة الكتب</span>
-                        <span className="bk-brand-sub">ملازم المراجعة</span>
-                    </div>
                     <div className="bk-head-meta">
                         <h1 className="bk-title">{booklet.title}</h1>
                         <p className="bk-sub">
@@ -84,7 +80,10 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
                     </ol>
                 </section>
 
-                <footer className="bk-foot">دودة الكتب — ملازم ومراجعات على مناهج وزارة التربية والتعليم</footer>
+                <footer className="bk-foot">
+                    <span className="bk-foot-brand">دودة الكتب</span>
+                    <span className="bk-foot-note">ملازم ومراجعات على مناهج وزارة التربية والتعليم</span>
+                </footer>
             </article>
         </main>
     );

@@ -42,8 +42,7 @@ export function BookPrintScreen({ id, onHome }: { id: string; onHome: () => void
 
             <article className="bk-sheet">
                 <section className="bk-cover">
-                    <span className="bk-brand-name">دودة الكتب</span>
-                    <h1 className="bk-cover-title">{book.title}</h1>
+                                        <h1 className="bk-cover-title">{book.title}</h1>
                     <p className="bk-sub">{book.subject || 'مراجعة'} · {book.grade || ''}</p>
                     <p className="bk-sub">إعداد: {book.teacher_name || 'المدرس'} · {day}</p>
                     <p className="bk-sub">{ar(book.items.length)} فصل · {ar(book.items.reduce((sum, item) => sum + item.questions.length, 0))} سؤال</p>
@@ -101,7 +100,10 @@ export function BookPrintScreen({ id, onHome }: { id: string; onHome: () => void
                     </ol>
                 </section>
 
-                <footer className="bk-foot">دودة الكتب — ملازم ومراجعات على مناهج وزارة التربية والتعليم</footer>
+                <footer className="bk-foot">
+                    <span className="bk-foot-brand">دودة الكتب</span>
+                    <span className="bk-foot-note">ملازم ومراجعات على مناهج وزارة التربية والتعليم</span>
+                </footer>
             </article>
         </main>
     );
