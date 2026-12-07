@@ -65,6 +65,12 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     // سؤال mrq بيفضل مفتوح لحد ما الطالب يختار اختيارين، وبعدها بس بيظهر التصحيح.
     const mrqFull = typeof chosen === 'number' && [0,1,2,3,4,5,6,7].filter((b) => ((chosen >> b) & 1) === 1).length >= 2;
     const showResult = mode !== 'exam' && picked !== null && (!isMrq || mrqFull);
+    // تصحيح mrq: صح لما الطالب يختار نفس المجموعة الصح بالظبط، مش لما رقمه يساوي رقم الإجابة.
+    const mrqChosenBits = [0,1,2,3,4,5,6,7].filter((b) => (((chosen || 0) >> b) & 1) === 1);
+    const mrqOk = !!mrqAnswers && mrqFull
+        && mrqChosenBits.length === mrqAnswers.length
+        && mrqAnswers.every((i) => (((chosen || 0) >> i) & 1) === 1);
+    const isRightAnswer = isMrq ? mrqOk : picked === q.answer;
     // سؤال إجابته مش منشورة (مش محسوب في الدرجة): مفيش «صح» نعرضه.
     const unscored = q.answer < 0 && !(q.answers && q.answers.length > 1);
     // سؤال مقالي: مفيش اختيارات، وبيتصحح يدويًا، والإجابة النموذجية بتظهر لما الطالب يطلبها.
@@ -212,12 +218,12 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         })}
                     </div>}
                     {showResult
-                        ? <div ref={fbRef} className={`ex-fb${unscored ? ' is-none' : picked === q.answer ? ' is-right' : ' is-wrong'}`}>
+                        ? <div ref={fbRef} className={`ex-fb${unscored ? ' is-none' : isRightAnswer ? ' is-right' : ' is-wrong'}`}>
                             <p className="ex-fb-h">
-                                <span className="ex-fb-i" aria-hidden="true">{unscored ? '!' : picked === q.answer ? '✓' : '✕'}</span>
+                                <span className="ex-fb-i" aria-hidden="true">{unscored ? '!' : isRightAnswer ? '✓' : '✕'}</span>
                                 {unscored
                                     ? 'السؤال ده مش محسوب في الدرجة'
-                                    : picked === q.answer
+                                    : isRightAnswer
                                         ? 'إجابة صح'
                                         : <>غلط · الصح: <span className="ex-fb-ok" dir={dirOf(q.options[q.answer] || '')}>{q.options[q.answer]}</span></>}
                             </p>
