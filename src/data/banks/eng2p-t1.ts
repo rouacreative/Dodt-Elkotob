@@ -8488,6 +8488,422 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ندى بدأت الكلام: I haven't seen you since we were in Prep 1. (ص٨٠)"
+        },
+        {
+            "id": "eng2p-984",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Which landmark has Student B seen?",
+            "options": [
+                "The Citadel in Cairo",
+                "The Colosseum in Rome",
+                "Big Ben in London",
+                "The Temple of Horus"
+            ],
+            "answer": 0,
+            "explain": "الطالب B قال إنه شاف القلعة في القاهرة، وهي من أكتر المباني اللي أثرت فيه. (ص٨١)"
+        },
+        {
+            "id": "eng2p-985",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Who built the Citadel in Cairo?",
+            "options": [
+                "Mahmoud Mokhtar",
+                "Salah El Din",
+                "King Tutankhamun",
+                "Omar Sharif"
+            ],
+            "answer": 1,
+            "explain": "الطالب A سأل: Is that the one built by Salah El Din? والطالب B أكد. (ص٨١)"
+        },
+        {
+            "id": "eng2p-986",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "When was the Citadel built?",
+            "options": [
+                "In 1928",
+                "In 1176",
+                "In 1876",
+                "In 1934"
+            ],
+            "answer": 2,
+            "explain": "الطالب B قال إن القلعة اتبنت سنة ١١٧٦. (ص٨١)"
+        },
+        {
+            "id": "eng2p-987",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "The Citadel was built in order to ...",
+            "options": [
+                "To be a museum of art",
+                "To protect Cairo from attacks",
+                "To be a school for children",
+                "To store souvenirs"
+            ],
+            "answer": 3,
+            "explain": "الطالب B قال إنها اتبنت عشان تحمي القاهرة من الهجمات. (ص٨١)"
+        },
+        {
+            "id": "eng2p-988",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Did Student B see any special ceremonies at the Citadel?",
+            "options": [
+                "No, not when he was there",
+                "Yes, he saw many ceremonies",
+                "Yes, but he did not enjoy them",
+                "No, because the Citadel was closed"
+            ],
+            "answer": 0,
+            "explain": "الطالب B قال: Not when I was there, لكنه اتعلم كتير عن تاريخها. (ص٨١)"
+        },
+        {
+            "id": "eng2p-989",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "According to the Real Talk Tip, which tense do we use to talk about experiences?",
+            "options": [
+                "The imperative",
+                "The present perfect",
+                "The past simple",
+                "The future"
+            ],
+            "answer": 1,
+            "explain": "نصيحة Real Talk: الـpresent perfect للخبرات زي I've seen the Citadel. (ص٨١)"
+        },
+        {
+            "id": "eng2p-990",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "According to the Real Talk Tip, which tense do we use for specific details or history?",
+            "options": [
+                "The present continuous",
+                "The past simple",
+                "The present perfect",
+                "The comparative"
+            ],
+            "answer": 2,
+            "explain": "نصيحة Real Talk: الـpast simple للتفاصيل والتواريخ زي It was built in 1176. (ص٨١)"
+        },
+        {
+            "id": "eng2p-991",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the dialogue: \"It was one of the most ... trips we've ever had!\"",
+            "options": [
+                "peace",
+                "impressive",
+                "local",
+                "carved"
+            ],
+            "answer": 3,
+            "explain": "من تدريب المفردات: impressive، يعني رحلة من أكتر الرحلات اللي أثّرت فيهم. (ص٨١)"
+        },
+        {
+            "id": "eng2p-992",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the dialogue: \"the temple is huge and it has beautifully ... statues of ancient Egyptian kings.\"",
+            "options": [
+                "carved",
+                "local",
+                "colorful",
+                "impressive"
+            ],
+            "answer": 0,
+            "explain": "من تدريب المفردات: carved statues، يعني تماثيل محفورة ومنقوشة. (ص٨١)"
+        },
+        {
+            "id": "eng2p-993",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "What did Rodayna buy to remind her of the visit?",
+            "options": [
+                "peace",
+                "souvenir",
+                "memory",
+                "ceremony"
+            ],
+            "answer": 1,
+            "explain": "من تدريب المفردات: التمثال الصغير ده تذكار (souvenir) من الزيارة. (ص٨١)"
+        },
+        {
+            "id": "eng2p-994",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the dialogue: \"It's made by a ... artist from Edfu.\"",
+            "options": [
+                "colorful",
+                "local",
+                "carved",
+                "impressive"
+            ],
+            "answer": 2,
+            "explain": "من تدريب المفردات: local artist، يعني فنان من نفس المكان. (ص٨١)"
+        },
+        {
+            "id": "eng2p-995",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Zeinab felt a sense of ... because the temple was calm and quiet inside.",
+            "options": [
+                "memory",
+                "peace",
+                "souvenir",
+                "culture"
+            ],
+            "answer": 3,
+            "explain": "من تدريب المفردات: جو المعبد كان هادي، فكان عندها إحساس بالسلام (peace). (ص٨١)"
+        },
+        {
+            "id": "eng2p-996",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the dialogue: \"I think this trip gave us the best ... we'll keep forever.\"",
+            "options": [
+                "memory",
+                "souvenir",
+                "ceremony",
+                "peace"
+            ],
+            "answer": 0,
+            "explain": "من تدريب المفردات: أفضل ذكرى (memory) هيفضلوا يفتكروها للأبد. (ص٨١)"
+        },
+        {
+            "id": "eng2p-997",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "Complete the post: \"My trip was well ... by a local travel agency.\"",
+            "options": [
+                "impressive",
+                "organized",
+                "traditional",
+                "curious"
+            ],
+            "answer": 1,
+            "explain": "من تدريب الكتابة: الرحلة كانت منظمة كويس (well organized) عن طريق وكالة سفر محلية. (ص٨٢)"
+        },
+        {
+            "id": "eng2p-998",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "Complete the post: \"I also learned so much about the rich history and lively ... of the country.\"",
+            "options": [
+                "population",
+                "culture",
+                "ceremony",
+                "treasures"
+            ],
+            "answer": 2,
+            "explain": "من تدريب الكتابة: ثقافة البلد (culture) هي التاريخ الغني والحياة النابضة. (ص٨٢)"
+        },
+        {
+            "id": "eng2p-999",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "Complete the post: \"I even watched a beautiful marriage ... during my stay.\"",
+            "options": [
+                "culture",
+                "ceremony",
+                "souvenir",
+                "treasure"
+            ],
+            "answer": 3,
+            "explain": "من تدريب الكتابة: حفل جواز (marriage ceremony). (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1000",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "Complete the post: \"... exploring the Khan El-Khalili market and buying some ... and traditional handicrafts to take home.\"",
+            "options": [
+                "souvenirs",
+                "ceremonies",
+                "landmarks",
+                "populations"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الكتابة: بيشتري تذكارات (souvenirs) وحرف تقليدية ياخدها معاه. (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1001",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "Complete the post: \"I'm leaving with so many amazing memories of Egypt's hidden ...\"",
+            "options": [
+                "populations",
+                "treasures",
+                "ceremonies",
+                "souvenirs"
+            ],
+            "answer": 1,
+            "explain": "من تدريب الكتابة: كنوز مصر المخفية (hidden treasures). (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1002",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "Which landmark did the visitor see first?",
+            "options": [
+                "The Citadel",
+                "The Giza Pyramids",
+                "Khan El-Khalili",
+                "The Temple of Horus"
+            ],
+            "answer": 2,
+            "explain": "البوست بيقول: The first landmark I visited was the Giza Pyramids. (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1003",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "The sentence \"Cairo is more crowded than Tanta\" is an example of ...",
+            "options": [
+                "a superlative",
+                "a comparative",
+                "the present perfect",
+                "an imperative"
+            ],
+            "answer": 3,
+            "explain": "من صندوق Target Language: بنقارن بين مدينتين، فدي صيغة مقارنة (comparative). (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1004",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "The sentence \"Mona is the most intelligent girl in her classroom\" is an example of ...",
+            "options": [
+                "a superlative",
+                "a comparative",
+                "the past simple",
+                "a question"
+            ],
+            "answer": 0,
+            "explain": "من صندوق Target Language: the most intelligent بتفضّل مونا على كل البنات، فدي صيغة تفضيل. (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1005",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "The lesson asks you to include at least six words from ...",
+            "options": [
+                "None",
+                "At least 6",
+                "At least 20",
+                "Only 1"
+            ],
+            "answer": 1,
+            "explain": "تعليمات صندوق المفردات: حاول تستخدم ٦ كلمات على الأقل في البوست. (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1006",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "The writing task in this lesson is to write ...",
+            "options": [
+                "a science report",
+                "a social media post",
+                "a long letter to a museum",
+                "a shopping list"
+            ],
+            "answer": 2,
+            "explain": "عنوان الدرس وهدفه إنك تكتب بوست على السوشيال ميديا عن رحلتك. (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1007",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "Which word appears in the vocabulary box for this writing task?",
+            "options": [
+                "compass",
+                "treasures",
+                "tunnel",
+                "tagine"
+            ],
+            "answer": 3,
+            "explain": "صندوق المفردات فيه culture و landmark و souvenirs و traditional و impressive و treasures وغيرها. (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1008",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "In the sample post, when was it published?",
+            "options": [
+                "Ten minutes ago",
+                "Yesterday morning",
+                "Last summer",
+                "Two years ago"
+            ],
+            "answer": 0,
+            "explain": "البوست مكتوب فوق: 10 minutes ago. (ص٨٢)"
+        },
+        {
+            "id": "eng2p-1009",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "A Social Media Post",
+            "level": "متوسط",
+            "text": "Where did the visitor buy souvenirs and traditional handicrafts?",
+            "options": [
+                "At a travel agency",
+                "At the Khan El-Khalili market",
+                "At the Giza Pyramids",
+                "At the airport"
+            ],
+            "answer": 1,
+            "explain": "البوست بيقول إنه اشترى التذكارات من سوق خان الخليلي. (ص٨٢)"
         }
     ]
 };
