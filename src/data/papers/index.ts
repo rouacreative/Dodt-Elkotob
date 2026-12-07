@@ -163,6 +163,11 @@ import { paper as p155 } from './primary-6--science--spec-paper-1';
 
 import { paper as p156 } from './sec-1--german-2--spec-paper-1';
 
+import { paper as p157 } from './primary-6--social-studies--spec-paper-1';
+import { paper as p158 } from './primary-6--math--spec-paper-1';
+import { paper as p159 } from './primary-6--islamic-education--spec-paper-1';
+import { paper as p160 } from './primary-6--christian-education--spec-paper-1';
+
 const RAW: ModelPaper[] = [
     p0,
     p1,
@@ -320,6 +325,10 @@ const RAW: ModelPaper[] = [
     p154,
     p155,
     p156,
+    p157,
+    p158,
+    p159,
+    p160,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
