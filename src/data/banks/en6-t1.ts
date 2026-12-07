@@ -1976,6 +1976,1110 @@ export const bank: Bank = {
             "explain": "أصحاب نور وقفوا جانبها وما سابوش التنمر يوقفهم عن اللي بيعملوه (ص٨٩).",
             "page": "",
             "id": "en6-t1-1023"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "سهل",
+            "text": "Who did Fady write the email to?",
+            "options": [
+                "His teacher",
+                "His friend Mark",
+                "His father",
+                "His cousin in Cairo"
+            ],
+            "answer": 1,
+            "explain": "فادي كتب الإيميل لصاحبه مارك (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1024"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "سهل",
+            "text": "What is the subject of Fady's email?",
+            "options": [
+                "My Summer Holiday",
+                "Daily School Life in Egypt",
+                "A Letter to My Teacher",
+                "My Favourite Food"
+            ],
+            "answer": 1,
+            "explain": "عنوان الإيميل (Subject) هو Daily School Life in Egypt (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1025"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "سهل",
+            "text": "What time does Fady's school day begin?",
+            "options": [
+                "At 6:30",
+                "At 7:30",
+                "At 8:15",
+                "At 10:15"
+            ],
+            "answer": 1,
+            "explain": "فادي بيقول إن يوم المدرسة بيبدأ الساعة ٧:٣٠ (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1026"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "سهل",
+            "text": "What does Fady usually have for breakfast?",
+            "options": [
+                "Rice and chicken",
+                "Bread, cheese and fruit",
+                "Milk and cake",
+                "Eggs and tea"
+            ],
+            "answer": 1,
+            "explain": "فطار فادي السريع عادةً عيش وجبنة وفاكهة (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1027"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "سهل",
+            "text": "What is Fady's favourite subject?",
+            "options": [
+                "Arabic",
+                "Science",
+                "P.E.",
+                "Computer"
+            ],
+            "answer": 2,
+            "explain": "فادي بيقول إن مادته المفضلة هي التربية الرياضية P.E. (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1028"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "متوسط",
+            "text": "When does Fady's school day end?",
+            "options": [
+                "At 12:30 p.m.",
+                "At 1:30 p.m.",
+                "At 2:30 p.m.",
+                "At 3:00 p.m."
+            ],
+            "answer": 1,
+            "explain": "يوم المدرسة بيخلص الساعة ١:٣٠ الضهر، وده رد على سؤال التمرين (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1029"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "متوسط",
+            "text": "What does Fady do after he goes home?",
+            "options": [
+                "He goes back to school",
+                "He eats lunch, rests a little and does his homework",
+                "He watches TV all evening",
+                "He studies English with his father"
+            ],
+            "answer": 1,
+            "explain": "فادي بيروح البيت، يتغدى، يرتاح شوية، وبعدين يعمل الواجب (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1030"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "متوسط",
+            "text": "Which subjects does Fady have after Arabic?",
+            "options": [
+                "Art, music and drama",
+                "Math, English and science",
+                "Arabic, religion and computer",
+                "History and geography"
+            ],
+            "answer": 1,
+            "explain": "بعد العربي عنده مواد زي الرياضيات والإنجليزي والعلوم (ص١٦–١٧).",
+            "page": "",
+            "id": "en6-t1-1031"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "متوسط",
+            "text": "What does Fady say about some of the topics?",
+            "options": [
+                "They are very easy",
+                "They are a bit tricky, but he tries his best",
+                "They are boring",
+                "They are too long"
+            ],
+            "answer": 1,
+            "explain": "فادي بيقول إن بعض الموضوعات صعبة شوية (tricky) بس هو بيعمل اللي عليه (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1032"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "متوسط",
+            "text": "Which lesson does Fady enjoy learning in?",
+            "options": [
+                "Religion",
+                "Social studies",
+                "Computer",
+                "Math"
+            ],
+            "answer": 2,
+            "explain": "فادي بيحب يتعلم استخدام الكمبيوتر في الحصة (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1033"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "سهل",
+            "text": "In the morning, students sing the national ............ .",
+            "options": [
+                "song",
+                "poem",
+                "anthem",
+                "line"
+            ],
+            "answer": 2,
+            "explain": "التمرين بيقول إن الطلبة بيغنوا النشيد الوطني، يعني national anthem (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1034"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "سهل",
+            "text": "Fady usually feels a bit ............ after school.",
+            "options": [
+                "relaxed",
+                "tired",
+                "quiet",
+                "worried"
+            ],
+            "answer": 1,
+            "explain": "فادي بيحس إنه تعبان شوية بعد المدرسة بس مبسوط (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1035"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "سهل",
+            "text": "The informal word \"typical\" matches the formal meaning ...",
+            "options": [
+                "work hard",
+                "normal",
+                "Hello",
+                "talk"
+            ],
+            "answer": 1,
+            "explain": "typical معناها normal يعني عادي (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1036"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "سهل",
+            "text": "The informal word \"chat\" matches the formal meaning ...",
+            "options": [
+                "work hard",
+                "Hello",
+                "talk",
+                "normal"
+            ],
+            "answer": 2,
+            "explain": "chat معناها talk يعني يتكلم (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1037"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "متوسط",
+            "text": "The expression \"try my best\" matches the formal meaning ...",
+            "options": [
+                "talk",
+                "normal",
+                "Hello",
+                "work hard"
+            ],
+            "answer": 3,
+            "explain": "try my best معناها work hard يعني يبذل مجهود (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1038"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "level": "متوسط",
+            "text": "According to the Tip, which tense do we use to talk about a routine or a typical day?",
+            "options": [
+                "The past simple",
+                "The present simple",
+                "The present continuous",
+                "The future"
+            ],
+            "answer": 1,
+            "explain": "التيب بتقول استخدم الـ present simple عشان تتكلم عن الروتين أو يوم عادي (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1039"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "متوسط",
+            "text": "In the lesson, the word \"argue\" means ...",
+            "options": [
+                "being strong",
+                "to come together",
+                "gave reasons for or against something",
+                "a group of things tied together"
+            ],
+            "answer": 2,
+            "explain": "argue معناها إن حد يدّي أسباب مع أو ضد حاجة، يعني يتجادل (ص٧٦).",
+            "page": "",
+            "id": "en6-t1-1040"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "سهل",
+            "text": "In the lesson, the word \"strength\" means ...",
+            "options": [
+                "being strong",
+                "to come together",
+                "using your knowledge to make good decisions",
+                "a group of things tied together"
+            ],
+            "answer": 0,
+            "explain": "strength معناها القوة، يعني being strong (ص٧٦).",
+            "page": "",
+            "id": "en6-t1-1041"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "متوسط",
+            "text": "In the lesson, the word \"unite\" means ...",
+            "options": [
+                "being strong",
+                "to come together",
+                "gave reasons for something",
+                "the lesson we learn"
+            ],
+            "answer": 1,
+            "explain": "unite معناها يتحدوا ويجتمعوا مع بعض (ص٧٦).",
+            "page": "",
+            "id": "en6-t1-1042"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "سهل",
+            "text": "Which story element means \"the place and time of a story\"?",
+            "options": [
+                "characters",
+                "setting",
+                "moral",
+                "beginning"
+            ],
+            "answer": 1,
+            "explain": "الـ setting هو المكان والزمان اللي بتحصل فيهما القصة (ص٧٦).",
+            "page": "",
+            "id": "en6-t1-1043"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "سهل",
+            "text": "Which story element means \"the people or animals in a story\"?",
+            "options": [
+                "setting",
+                "middle",
+                "characters",
+                "end"
+            ],
+            "answer": 2,
+            "explain": "الـ characters هما الأشخاص أو الحيوانات اللي في القصة (ص٧٦).",
+            "page": "",
+            "id": "en6-t1-1044"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "سهل",
+            "text": "Which story element means \"the lesson we learn from a story\"?",
+            "options": [
+                "beginning",
+                "moral",
+                "setting",
+                "middle"
+            ],
+            "answer": 1,
+            "explain": "الـ moral هي الدرس اللي بنتعلمه من القصة (ص٧٦).",
+            "page": "",
+            "id": "en6-t1-1045"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "متوسط",
+            "text": "Which story element is the part where the problem or main event happens?",
+            "options": [
+                "the beginning",
+                "the middle",
+                "the setting",
+                "the moral"
+            ],
+            "answer": 1,
+            "explain": "الجزء اللي فيه المشكلة أو الحدث الرئيسي هو الـ middle (ص٧٦).",
+            "page": "",
+            "id": "en6-t1-1046"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "متوسط",
+            "text": "According to the Tip, when you read a story you should try to feel ...",
+            "options": [
+                "how long the story is",
+                "what the character feels",
+                "where the story was written",
+                "who the writer is"
+            ],
+            "answer": 1,
+            "explain": "التيب بتقول جرّب تحس بإحساس الشخصية وإنت بتقرا (ص٧٦).",
+            "page": "",
+            "id": "en6-t1-1047"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "سهل",
+            "text": "The old man was very ............ about his sons.",
+            "options": [
+                "happy",
+                "worried",
+                "excited",
+                "proud"
+            ],
+            "answer": 1,
+            "explain": "الأب كان قلقان (worried) على ولاده (ص٧٧).",
+            "page": "",
+            "id": "en6-t1-1048"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "سهل",
+            "text": "The bundle of sticks was ............ to break.",
+            "options": [
+                "easy",
+                "hard",
+                "soft",
+                "quick"
+            ],
+            "answer": 1,
+            "explain": "حزمة العصي كانت صعبة (hard) إنها تتكسر (ص٧٧).",
+            "page": "",
+            "id": "en6-t1-1049"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "متوسط",
+            "text": "Why did the old man use the bundle of sticks?",
+            "options": [
+                "To make a fire",
+                "To teach his sons that they are stronger together",
+                "To sell it in the market",
+                "To build a fence"
+            ],
+            "answer": 1,
+            "explain": "الأب استخدم حزمة العصي عشان يعلّم ولاده إنهم لما يتحدوا يبقوا أقوى (ص٧٧).",
+            "page": "",
+            "id": "en6-t1-1050"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "متوسط",
+            "text": "Where did the old man live?",
+            "options": [
+                "In a big city in Egypt today",
+                "In a small village near the Nile, a long time ago",
+                "Near the sea in Sinai",
+                "In a house in the desert"
+            ],
+            "answer": 1,
+            "explain": "الـ setting بتاع القصة: قرية صغيرة جنب النيل من زمان (ص٧٧).",
+            "page": "",
+            "id": "en6-t1-1051"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "متوسط",
+            "text": "What did the sons always do?",
+            "options": [
+                "They helped their father every day",
+                "They argued and did not work together",
+                "They worked in the field alone",
+                "They travelled to another village"
+            ],
+            "answer": 1,
+            "explain": "الولاد كانوا دايمًا بيتخانقوا ومش بيشتغلوا مع بعض (ص٧٧).",
+            "page": "",
+            "id": "en6-t1-1052"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "متوسط",
+            "text": "What happened when the father gave his sons single sticks?",
+            "options": [
+                "They could not break them",
+                "They broke them easily",
+                "They gave them back",
+                "They tied them together"
+            ],
+            "answer": 1,
+            "explain": "لما الأب إداهم عصي فردية كسروها بسهولة (ص٧٧).",
+            "page": "",
+            "id": "en6-t1-1053"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "صعب",
+            "text": "What did the sons do at the end of the story?",
+            "options": [
+                "They left the village",
+                "They understood the lesson and started working together",
+                "They broke the bundle",
+                "They sold the sticks"
+            ],
+            "answer": 1,
+            "explain": "في النهاية الولاد فهموا الدرس وبدأوا يشتغلوا مع بعض (ص٧٧).",
+            "page": "",
+            "id": "en6-t1-1054"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "The Bundle of Sticks",
+            "level": "سهل",
+            "text": "Who are the characters of the story?",
+            "options": [
+                "The old man and his three sons",
+                "A farmer and his wife",
+                "Three friends at school",
+                "A boy and his teacher"
+            ],
+            "answer": 0,
+            "explain": "شخصيات القصة هم الراجل العجوز وولاده التلاتة (ص٧٧).",
+            "page": "",
+            "id": "en6-t1-1055"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "level": "متوسط",
+            "text": "What do farmers grow using the soil the Nile brings?",
+            "options": [
+                "Rice and cotton only",
+                "Wheat and vegetables",
+                "Dates and grapes",
+                "Sugar cane only"
+            ],
+            "answer": 1,
+            "explain": "الفلاحين بيستخدموا الطمي اللي النيل بيجيبه عشان يزرعوا حاجات زي القمح والخضار (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1056"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "level": "متوسط",
+            "text": "Name two fish that live in the Nile.",
+            "options": [
+                "Salmon and tuna",
+                "Nile perch and tilapia",
+                "Sharks and whales",
+                "Sardines and cod"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن في سمك كبير زي النيل برش والتيلابيا بيعيش في النيل (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1057"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "level": "سهل",
+            "text": "Which bird can you see near the Nile, according to the text?",
+            "options": [
+                "An eagle",
+                "A kingfisher",
+                "A penguin",
+                "An ostrich"
+            ],
+            "answer": 1,
+            "explain": "من الطيور اللي بتتشاهد جنب النيل الـ kingfishers والبلشون والبط (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1058"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "level": "متوسط",
+            "text": "What did the Ancient Egyptians build near the river?",
+            "options": [
+                "Schools",
+                "Temples",
+                "Factories",
+                "Hospitals"
+            ],
+            "answer": 1,
+            "explain": "المصريين القدماء بنوا معابد جنب النيل (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1059"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "level": "متوسط",
+            "text": "Besides drinking water, what do people use the Nile for?",
+            "options": [
+                "To make electricity only",
+                "To travel in boats",
+                "To build houses on",
+                "To grow sand"
+            ],
+            "answer": 1,
+            "explain": "الناس كمان بيستخدموا النيل إنهم يسافروا بالقوارب (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1060"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "level": "سهل",
+            "text": "Why do many birds come to the Nile?",
+            "options": [
+                "To sleep in the water",
+                "To drink and find food",
+                "To build nests in the river",
+                "To swim with the fish"
+            ],
+            "answer": 1,
+            "explain": "طيور كتير بتيجي على النيل عشان تشرب وتلاقي أكل (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1061"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "level": "متوسط",
+            "text": "The Nile goes through the desert and brings ............ to the country.",
+            "options": [
+                "sand",
+                "life",
+                "rain",
+                "stones"
+            ],
+            "answer": 1,
+            "explain": "النيل بيمر في الصحرا وبيجيب الحياة للبلد (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1062"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "level": "سهل",
+            "text": "What do people buy from Khan El Khalili?",
+            "options": [
+                "Furniture",
+                "Souvenirs",
+                "Medicine",
+                "Books"
+            ],
+            "answer": 1,
+            "explain": "في درس A day in Egypt بنشتري الهدايا التذكارية (souvenirs) من خان الخليلي (ص٨).",
+            "page": "",
+            "id": "en6-t1-1063"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "level": "سهل",
+            "text": "Where do carpenters make furniture?",
+            "options": [
+                "In Aswan",
+                "In Damietta",
+                "In Sinai",
+                "In Alexandria"
+            ],
+            "answer": 1,
+            "explain": "النجارين بيعملوا الأثاث في دمياط (ص٨).",
+            "page": "",
+            "id": "en6-t1-1064"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "level": "متوسط",
+            "text": "What is a souvenir?",
+            "options": [
+                "A kind of food",
+                "Something you buy to remember a place you visited",
+                "A piece of furniture",
+                "A musical instrument"
+            ],
+            "answer": 1,
+            "explain": "الـ souvenir هي حاجة بتشتريها عشان تفتكر بيها المكان اللي زرته، زي اللي بنشتريه من خان الخليلي (ص٨).",
+            "page": "",
+            "id": "en6-t1-1065"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "level": "سهل",
+            "text": "Which activity do you do with a camera?",
+            "options": [
+                "Play music",
+                "Take photos",
+                "Make furniture",
+                "Buy souvenirs"
+            ],
+            "answer": 1,
+            "explain": "بناخد صور بالكاميرا، يعني take photos (ص٨).",
+            "page": "",
+            "id": "en6-t1-1066"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "level": "سهل",
+            "text": "Which of these is something tourists do in Egypt?",
+            "options": [
+                "Build pyramids",
+                "Visit ancient sites",
+                "Make cars",
+                "Teach in schools"
+            ],
+            "answer": 1,
+            "explain": "السياح بيجوا مصر عشان يزوروا الأماكن الأثرية (ص٨).",
+            "page": "",
+            "id": "en6-t1-1067"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "level": "متوسط",
+            "text": "According to the lesson, what can people do in one day in Egypt?",
+            "options": [
+                "Only visit museums",
+                "Buy souvenirs, make furniture, play music, visit ancient sites and take photos",
+                "Only take photos",
+                "Work in a factory"
+            ],
+            "answer": 1,
+            "explain": "الدرس بيعرض أنشطة يوم واحد في مصر: شراء الهدايا، صناعة الأثاث، العزف، زيارة الأماكن الأثرية، والتصوير (ص٨).",
+            "page": "",
+            "id": "en6-t1-1068"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "level": "سهل",
+            "text": "Which verb goes with the word \"music\"?",
+            "options": [
+                "make",
+                "play",
+                "buy",
+                "visit"
+            ],
+            "answer": 1,
+            "explain": "بنقول play music يعني يعزف موسيقى (ص٨).",
+            "page": "",
+            "id": "en6-t1-1069"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 2: Ras Mohamed National Park",
+            "level": "متوسط",
+            "text": "Besides fish, what animals can you see in Ras Mohamed National Park?",
+            "options": [
+                "Lions and tigers",
+                "Sea turtles, dolphins and many types of birds",
+                "Camels and horses",
+                "Penguins and seals"
+            ],
+            "answer": 1,
+            "explain": "الحديقة موطن لحيوانات كتير زي السلاحف البحرية والدلافين وأنواع كتير من الطيور (ص١١).",
+            "page": "",
+            "id": "en6-t1-1070"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 2: Ras Mohamed National Park",
+            "level": "متوسط",
+            "text": "What trees grow near the beach in Ras Mohamed?",
+            "options": [
+                "Palm trees only",
+                "Mangrove trees",
+                "Olive trees",
+                "Pine trees"
+            ],
+            "answer": 1,
+            "explain": "جنب الشاطئ في راس محمد في أشجار المانجروف (mangrove trees) (ص١١).",
+            "page": "",
+            "id": "en6-t1-1071"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 2: Ras Mohamed National Park",
+            "level": "متوسط",
+            "text": "What does the word \"snorkel\" mean in the lesson?",
+            "options": [
+                "To drive a boat fast",
+                "To swim with a mask and a tube to look under the water",
+                "To cook fish on the beach",
+                "To climb the mountains"
+            ],
+            "answer": 1,
+            "explain": "الناس بتروح راس محمد عشان تعوم وتعمل snorkel، يعني تعوم بقناع وأنبوبة وتشوف تحت المية (ص١١).",
+            "page": "",
+            "id": "en6-t1-1072"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 2: Ras Mohamed National Park",
+            "level": "متوسط",
+            "text": "What can visitors learn about in Ras Mohamed National Park?",
+            "options": [
+                "Only about fishing",
+                "Nature, marine life and how to protect the environment",
+                "About building houses",
+                "About farming"
+            ],
+            "answer": 1,
+            "explain": "الزوار بيتعلموا عن الطبيعة والحياة البحرية وإزاي يحموا البيئة (ص١١).",
+            "page": "",
+            "id": "en6-t1-1073"
+        },
+        {
+            "unit": "Unit 4: Resources Around Us",
+            "lesson": "Let's Use Energy Wisely",
+            "level": "متوسط",
+            "text": "What types of energy do people use in Egypt, according to the text?",
+            "options": [
+                "Only wood and coal",
+                "Electricity, gas and solar power",
+                "Only wind power",
+                "Oil and water only"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إننا في مصر بنستخدم الكهرباء والغاز والطاقة الشمسية (ص٥٨).",
+            "page": "",
+            "id": "en6-t1-1074"
+        },
+        {
+            "unit": "Unit 4: Resources Around Us",
+            "lesson": "Let's Use Energy Wisely",
+            "level": "متوسط",
+            "text": "Why should we turn off lights and fans when we don't need them?",
+            "options": [
+                "To make the room dark",
+                "To save energy",
+                "Because they are old",
+                "To make more noise"
+            ],
+            "answer": 1,
+            "explain": "بنطفي النور والمراوح لما مش محتاجينها عشان نوفر الطاقة (ص٥٩).",
+            "page": "",
+            "id": "en6-t1-1075"
+        },
+        {
+            "unit": "Unit 4: Resources Around Us",
+            "lesson": "Let's Use Energy Wisely",
+            "level": "متوسط",
+            "text": "How can walking or riding a bike help?",
+            "options": [
+                "It makes us late",
+                "It saves energy and keeps us healthy",
+                "It pollutes the air",
+                "It uses more fuel"
+            ],
+            "answer": 1,
+            "explain": "المشي أو ركوب العجلة بيوفر طاقة وكمان بيخلينا أصح (ص٥٨).",
+            "page": "",
+            "id": "en6-t1-1076"
+        },
+        {
+            "unit": "Unit 4: Resources Around Us",
+            "lesson": "Let's Use Energy Wisely",
+            "level": "متوسط",
+            "text": "What does the word \"climate\" mean?",
+            "options": [
+                "The weather today only",
+                "The usual weather in a place over a long time",
+                "A very hot day",
+                "The rain in winter only"
+            ],
+            "answer": 1,
+            "explain": "climate معناها الطقس المعتاد في مكان على مدى فترة طويلة (ص٥٩).",
+            "page": "",
+            "id": "en6-t1-1077"
+        },
+        {
+            "unit": "Unit 4: Resources Around Us",
+            "lesson": "Let's Use Energy Wisely",
+            "level": "متوسط",
+            "text": "Why are solar panels a good idea in Egypt?",
+            "options": [
+                "Because Egypt has little sun",
+                "Egypt has lots of sunshine, so they save money and help the planet",
+                "Because they are cheap to break",
+                "Because they make rain"
+            ],
+            "answer": 1,
+            "explain": "مصر عندها شمس كتير، فالألواح الشمسية بتوفر فلوس وتساعد الكوكب (ص٥٨).",
+            "page": "",
+            "id": "en6-t1-1078"
+        },
+        {
+            "unit": "Unit 4: Resources Around Us",
+            "lesson": "Let's Use Energy Wisely",
+            "level": "صعب",
+            "text": "What does wasting energy cause?",
+            "options": [
+                "More rain in winter",
+                "Climate change, which affects animals and their homes",
+                "More trees in the desert",
+                "Cheaper electricity"
+            ],
+            "answer": 1,
+            "explain": "إهدار الطاقة بيسبب تغير المناخ اللي بيأثر على الحيوانات وبيوتها (ص٥٨).",
+            "page": "",
+            "id": "en6-t1-1079"
+        },
+        {
+            "unit": "Unit 4: Resources Around Us",
+            "lesson": "Let's Use Energy Wisely",
+            "level": "متوسط",
+            "text": "Which of these is a way to save electricity at home?",
+            "options": [
+                "Leaving the TV on all night",
+                "Closing the fridge door quickly",
+                "Using the biggest pot for everything",
+                "Charging phones all day"
+            ],
+            "answer": 1,
+            "explain": "من طرق توفير الكهرباء في البيت: نطفي النور والأجهزة لما مش بنستخدمها، نقفل باب التلاجة بسرعة، ونستخدم حلّة بالمقاس المناسب (ص٥٨).",
+            "page": "",
+            "id": "en6-t1-1080"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "Language in Use: Present Continuous",
+            "level": "متوسط",
+            "text": "Choose the correct sentence in the present continuous.",
+            "options": [
+                "She is reading a book now.",
+                "She reads a book now.",
+                "She read a book now.",
+                "She is read a book now."
+            ],
+            "answer": 0,
+            "explain": "الجملة الصحيحة بتبني المضارع المستمر من am/is/are + الفعل + ing، يعني She is reading a book now (ص٢٦).",
+            "page": "",
+            "id": "en6-t1-1081"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "Language in Use: Present Continuous",
+            "level": "سهل",
+            "text": "Maged ________ tennis in the club now.",
+            "options": [
+                "is playing",
+                "plays",
+                "played",
+                "play"
+            ],
+            "answer": 0,
+            "explain": "كلمة now بتدل على حدث بيحصل دلوقتي، فبنستخدم المضارع المستمر: Maged is playing tennis (ص٢٦).",
+            "page": "",
+            "id": "en6-t1-1082"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "Language in Use: Present Continuous",
+            "level": "متوسط",
+            "text": "________ you ________ your lunch at the moment?",
+            "options": [
+                "Are / eating",
+                "Do / eat",
+                "Are / eat",
+                "Is / eating"
+            ],
+            "answer": 0,
+            "explain": "السؤال في المضارع المستمر بيبدأ بـ am/is/are + الفاعل + الفعل + ing، ومع you بنستخدم Are، يعني Are you eating (ص٢٦).",
+            "page": "",
+            "id": "en6-t1-1083"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "Language in Use: Present Continuous",
+            "level": "متوسط",
+            "text": "I ________ my jacket. It's hot. (negative)",
+            "options": [
+                "am not wearing",
+                "don't wear",
+                "not wearing",
+                "am not wear"
+            ],
+            "answer": 0,
+            "explain": "النفي في المضارع المستمر بيتكوّن من am/is/are + not + الفعل + ing، يعني I am not wearing (ص٢٦).",
+            "page": "",
+            "id": "en6-t1-1084"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "Language in Use: Present Continuous",
+            "level": "صعب",
+            "text": "What is the question form of \"Malik is watching a football match now.\"?",
+            "options": [
+                "Is Malik watching a football match now?",
+                "Does Malik watch a football match now?",
+                "Did Malik watch a football match now?",
+                "Malik is watching a football match now?"
+            ],
+            "answer": 0,
+            "explain": "لتحويل الجملة لسؤال بنقدّم is على الفاعل: Is Malik watching a football match now? (ص٢٦).",
+            "page": "",
+            "id": "en6-t1-1085"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "Language in Use: Present Continuous",
+            "level": "سهل",
+            "text": "My friend and I ________ London now.",
+            "options": [
+                "are visiting",
+                "visit",
+                "visited",
+                "visits"
+            ],
+            "answer": 0,
+            "explain": "مع الفاعل الجمع My friend and I بنستخدم are + الفعل + ing: are visiting (ص٢٦).",
+            "page": "",
+            "id": "en6-t1-1086"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "Language in Use: Past Simple",
+            "level": "متوسط",
+            "text": "Which sentence describes a habit in the past?",
+            "options": [
+                "They played outside after school every day.",
+                "They are playing outside now.",
+                "They will play outside tomorrow.",
+                "They play outside after school every day."
+            ],
+            "answer": 0,
+            "explain": "الماضي البسيط بنستخدمه كمان للعادات في الماضي: They played outside after school every day (ص٧٥).",
+            "page": "",
+            "id": "en6-t1-1087"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "Language in Use: Past Simple",
+            "level": "سهل",
+            "text": "To form the past of regular verbs, we add ________.",
+            "options": [
+                "-ed, -d, or -ied",
+                "-s or -es",
+                "-ing",
+                "-er or -est"
+            ],
+            "answer": 0,
+            "explain": "الأفعال المنتظمة بنضيف لها ed أو d أو ied زي played و smiled و cried (ص٧٥).",
+            "page": "",
+            "id": "en6-t1-1088"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "Language in Use: Past Simple",
+            "level": "سهل",
+            "text": "What is the past form of the verb eat?",
+            "options": [
+                "ate",
+                "eated",
+                "eaten",
+                "eats"
+            ],
+            "answer": 0,
+            "explain": "الفعل eat فعل شاذ وماضيه ate مش eated (ص٧٥).",
+            "page": "",
+            "id": "en6-t1-1089"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "Language in Use: Past Simple",
+            "level": "متوسط",
+            "text": "The teacher ________ at the library yesterday. (not be)",
+            "options": [
+                "wasn't",
+                "didn't",
+                "weren't",
+                "isn't"
+            ],
+            "answer": 0,
+            "explain": "مع الفاعل المفرد the teacher بنستخدم was، والنفي بتاعها wasn't (ص٧٥).",
+            "page": "",
+            "id": "en6-t1-1090"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "Language in Use: Past Simple",
+            "level": "صعب",
+            "text": "Did you ________ the report yesterday?",
+            "options": [
+                "finish",
+                "finished",
+                "finishing",
+                "finishes"
+            ],
+            "answer": 0,
+            "explain": "بعد did في السؤال بنستخدم المصدر بدون إضافات، يعني finish مش finished (ص٧٥).",
+            "page": "",
+            "id": "en6-t1-1091"
+        },
+        {
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "Language in Use: Past Simple",
+            "level": "صعب",
+            "text": "Which sentence is correct?",
+            "options": [
+                "He cleaned his new shoes last morning.",
+                "He clean his new shoes last morning.",
+                "He did cleaned his new shoes last morning.",
+                "He was clean his new shoes last morning."
+            ],
+            "answer": 0,
+            "explain": "الماضي المثبت بيتكوّن من الفاعل + تصريف الفعل الثاني، يعني He cleaned، وبنستخدم did مع المصدر بس في النفي والسؤال (ص٧٥).",
+            "page": "",
+            "id": "en6-t1-1092"
         }
     ]
 };

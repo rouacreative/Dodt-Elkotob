@@ -2808,6 +2808,567 @@ export const bank: Bank = {
             "explain": "useful صفة طويلة، فبنستخدم more قبلها وthan بعدها (ص٨٣).",
             "page": "",
             "id": "en5-t1-1075"
+        },
+        {
+            "id": "en5-961",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "birds' food",
+            "level": "متوسط",
+            "text": "In the dialog, what do birds eat?",
+            "options": [
+                "Crocodiles and big fish",
+                "Rocks and sand",
+                "Small fish, insects, and plants near the river",
+                "Only water weeds"
+            ],
+            "answer": 2,
+            "explain": "Laila says birds eat small fish, insects, and even plants that grow near the river.",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-962",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "big fish",
+            "level": "متوسط",
+            "text": "Big fish eat smaller fish, insects, and",
+            "options": [
+                "crocodiles",
+                "tiny creatures in the water",
+                "water weeds only",
+                "large animals"
+            ],
+            "answer": 1,
+            "explain": "Big fish eat smaller fish, insects, and tiny creatures that live in the water.",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-963",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "crocodiles' food",
+            "level": "متوسط",
+            "text": "According to Laila, what do crocodiles eat?",
+            "options": [
+                "Fish, birds, and sometimes larger animals near the water",
+                "Only insects",
+                "Only plants and weeds",
+                "Only small fish"
+            ],
+            "answer": 0,
+            "explain": "Crocodiles eat fish, birds, and sometimes larger animals that come near the water.",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-964",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "crocodiles hunted",
+            "level": "صعب",
+            "text": "Do any animals hunt huge crocodiles, according to the dialog?",
+            "options": [
+                "No, they are the kings of the Nile",
+                "Yes, birds hunt them",
+                "Yes, big fish hunt them",
+                "Yes, people hunt them every day"
+            ],
+            "answer": 0,
+            "explain": "Laila says no animal really hunts them, because they are the kings of the Nile.",
+            "page": "ص١٠"
+        },
+        {
+            "id": "en5-965",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "importance of the river",
+            "level": "سهل",
+            "text": "The Nile River is important for",
+            "options": [
+                "people only",
+                "neither animals nor people",
+                "animals only",
+                "both animals and people"
+            ],
+            "answer": 3,
+            "explain": "The river matters for the animals that live in it and for people too, and that is why we must keep it clean and safe.",
+            "page": "ص١٠"
+        },
+        {
+            "id": "en5-966",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "water weeds",
+            "level": "سهل",
+            "text": "What are water weeds?",
+            "options": [
+                "Plants that grow in the water",
+                "A kind of bird",
+                "Small fish",
+                "Tiny creatures in the water"
+            ],
+            "answer": 0,
+            "explain": "Water weeds are the plants that grow in the river, and small fish eat them.",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-967",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "plants and insects",
+            "level": "صعب",
+            "text": "Which animals in the dialog eat both plants and insects?",
+            "options": [
+                "Crocodiles",
+                "Water weeds",
+                "Birds",
+                "Big fish"
+            ],
+            "answer": 2,
+            "explain": "Birds are the ones that eat small fish, insects, and plants near the river.",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-968",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "topic": "hiding under rocks",
+            "level": "متوسط",
+            "text": "Why do some desert animals hide under rocks during the day?",
+            "options": [
+                "To sleep at night",
+                "To stay cool",
+                "To find water",
+                "To hide from birds"
+            ],
+            "answer": 1,
+            "explain": "The desert is hot during the day, so some animals hide under rocks to stay cool.",
+            "page": "ص١١"
+        },
+        {
+            "id": "en5-969",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "topic": "snakes' food",
+            "level": "سهل",
+            "text": "What do snakes often eat?",
+            "options": [
+                "Plants and weeds",
+                "Large birds",
+                "Small animals like rats or lizards",
+                "Camels"
+            ],
+            "answer": 2,
+            "explain": "Snakes often eat small animals such as rats or lizards.",
+            "page": "ص١١"
+        },
+        {
+            "id": "en5-970",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "topic": "balance",
+            "level": "متوسط",
+            "text": "Each animal in the desert has an important role that helps nature stay",
+            "options": [
+                "in balance",
+                "the same size",
+                "very cold",
+                "without water"
+            ],
+            "answer": 0,
+            "explain": "Every desert animal has an important role, and together they help nature stay in balance.",
+            "page": "ص١١"
+        },
+        {
+            "id": "en5-971",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "topic": "adverb position",
+            "level": "صعب",
+            "text": "Where do adverbs of frequency come in a sentence?",
+            "options": [
+                "After the object only",
+                "Always at the start of the sentence",
+                "Always at the end of the sentence",
+                "Before the main verb and after the verb to be"
+            ],
+            "answer": 3,
+            "explain": "Adverbs of frequency come before the main verb like eat or play, and after the verb to be like am, is, are.",
+            "page": "ص١٢"
+        },
+        {
+            "id": "en5-972",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "topic": "adverb of frequency",
+            "level": "سهل",
+            "text": "Which adverb of frequency shows seventy percent?",
+            "options": [
+                "Always",
+                "Never",
+                "Often",
+                "Rarely"
+            ],
+            "answer": 2,
+            "explain": "On the frequency line, often shows about seventy percent, between usually and sometimes.",
+            "page": "ص١٢"
+        },
+        {
+            "id": "en5-973",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "branch",
+            "level": "متوسط",
+            "text": "What does the word branch mean in the story?",
+            "options": [
+                "A dark shadow under a tree",
+                "A part that grows out from a tree's trunk where leaves grow",
+                "The main thick part of the tree",
+                "A hat worn by kings"
+            ],
+            "answer": 1,
+            "explain": "A branch is the part that grows out from the trunk of the tree, and the leaves grow on it.",
+            "page": "ص١٣"
+        },
+        {
+            "id": "en5-974",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "care for",
+            "level": "متوسط",
+            "text": "What does care for mean?",
+            "options": [
+                "To travel far away",
+                "To cut something down",
+                "To take everything for yourself",
+                "To show interest and concern for something"
+            ],
+            "answer": 3,
+            "explain": "To care for something means to show interest and concern for it, like Tom did with the tree.",
+            "page": "ص١٣"
+        },
+        {
+            "id": "en5-975",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "shade",
+            "level": "سهل",
+            "text": "We sat under the tree to rest in the",
+            "options": [
+                "crown",
+                "shade",
+                "branch",
+                "trunk"
+            ],
+            "answer": 1,
+            "explain": "The shade is the dark shadow made when sunlight is blocked by the tree, and it is a cool place to rest.",
+            "page": "ص١٣"
+        },
+        {
+            "id": "en5-976",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "the tree at the end",
+            "level": "صعب",
+            "text": "When Tom came back home after years, how did the tree look?",
+            "options": [
+                "Taller than before",
+                "Strong and full of apples",
+                "Covered with crowns",
+                "Sad, with bent leaves and weak branches"
+            ],
+            "answer": 3,
+            "explain": "The tree looked sad, its leaves were bent and its branches were weak, because Tom had taken more than he gave.",
+            "page": "ص١٤"
+        },
+        {
+            "id": "en5-977",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "morning routine",
+            "level": "سهل",
+            "text": "What does Adam do every morning now?",
+            "options": [
+                "He wakes up early and exercises",
+                "He wakes up late",
+                "He eats chips and burgers",
+                "He watches TV all day"
+            ],
+            "answer": 0,
+            "explain": "Adam says he now wakes up early and exercises every morning, and that makes him feel strong and happy.",
+            "page": "ص٢٨"
+        },
+        {
+            "id": "en5-978",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "favorite snack",
+            "level": "متوسط",
+            "text": "What is Adam's favorite snack?",
+            "options": [
+                "Bread and cheese",
+                "Sweets and soda",
+                "Apples, bananas, and carrots",
+                "Chips and burgers"
+            ],
+            "answer": 2,
+            "explain": "Adam's favorite snacks are apples, bananas, and carrots, instead of the sweets he loved before.",
+            "page": "ص٢٨"
+        },
+        {
+            "id": "en5-979",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "after dinner",
+            "level": "متوسط",
+            "text": "What does Adam's family do now after eating dinner early?",
+            "options": [
+                "They watch TV",
+                "They eat sweets",
+                "They go to sleep at once",
+                "They go for a walk"
+            ],
+            "answer": 3,
+            "explain": "The family now eats dinner early, and after dinner they go for a walk.",
+            "page": "ص٢٨"
+        },
+        {
+            "id": "en5-980",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "vitamins",
+            "level": "سهل",
+            "text": "Fruits and vegetables give us important",
+            "options": [
+                "chips",
+                "vitamins",
+                "sweets",
+                "soda"
+            ],
+            "answer": 1,
+            "explain": "Fruits and vegetables are the food that gives us important vitamins.",
+            "page": "ص٢٩"
+        },
+        {
+            "id": "en5-981",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "the heart's job",
+            "level": "سهل",
+            "text": "What is the heart's job?",
+            "options": [
+                "To pump blood to all parts of the body",
+                "To make new blood vessels",
+                "To carry oxygen to the blood",
+                "To clean the lungs"
+            ],
+            "answer": 0,
+            "explain": "The heart works like a pump that sends blood to every part of the body.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-982",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "waste",
+            "level": "متوسط",
+            "text": "What waste does blood take away from the cells?",
+            "options": [
+                "Nutrients",
+                "Carbon dioxide",
+                "Oxygen",
+                "Water"
+            ],
+            "answer": 1,
+            "explain": "Blood carries oxygen and nutrients to the cells, and it takes away waste like carbon dioxide.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-983",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "stress",
+            "level": "متوسط",
+            "text": "What can hurt your heart, according to the text?",
+            "options": [
+                "Sleeping well",
+                "Drinking water",
+                "Too much stress",
+                "Eating good food"
+            ],
+            "answer": 2,
+            "explain": "The text warns that too much stress can hurt the heart, so it is important to keep it healthy.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-984",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "heart care",
+            "level": "متوسط",
+            "text": "Which habits help you take care of your heart?",
+            "options": [
+                "Sleeping late every night",
+                "Drinking soda instead of water",
+                "Eating good food, sleeping well, and drinking a lot of water",
+                "Eating sweets and watching TV"
+            ],
+            "answer": 2,
+            "explain": "You take care of your heart by eating good food, sleeping well, and drinking a lot of water.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-985",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "exercise",
+            "level": "صعب",
+            "text": "What does exercise do for your heart?",
+            "options": [
+                "It helps the heart pump better and keeps you from getting sick",
+                "It stops the heart from pumping",
+                "It makes the heart smaller",
+                "It takes oxygen away from the blood"
+            ],
+            "answer": 0,
+            "explain": "Exercise makes the heart pump better and keeps you from getting sick.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-986",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "muscle",
+            "level": "سهل",
+            "text": "The heart is a strong",
+            "options": [
+                "cell",
+                "bone",
+                "tube",
+                "muscle"
+            ],
+            "answer": 3,
+            "explain": "The heart is a strong muscle, and it keeps us alive.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-987",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "ea sound",
+            "level": "متوسط",
+            "text": "In the word leap, what sound does ea make?",
+            "options": [
+                "The long o sound",
+                "The short u sound",
+                "The short a sound",
+                "The long e sound"
+            ],
+            "answer": 3,
+            "explain": "In leap, the letters ea come together and make just one sound, the long e sound.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-988",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "oa sound",
+            "level": "متوسط",
+            "text": "In the word boat, what sound does oa make?",
+            "options": [
+                "The long e sound",
+                "The short u sound",
+                "The long o sound",
+                "The short i sound"
+            ],
+            "answer": 2,
+            "explain": "In boat, the two vowels oa make one sound only, the long o sound.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-989",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "find digraphs",
+            "level": "صعب",
+            "text": "Which pair of words both have vowel digraphs?",
+            "options": [
+                "cup and hot",
+                "well and hot",
+                "read and feet",
+                "frog and thumb"
+            ],
+            "answer": 2,
+            "explain": "Read has ea and feet has ee, so both words have vowel digraphs, while cup, hot, frog, and thumb have none.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-990",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "digraphs in a sentence",
+            "level": "صعب",
+            "text": "Which words in the sentence We read two books last week have vowel digraphs?",
+            "options": [
+                "We and two",
+                "read, books, and week",
+                "last and week only",
+                "read and last only"
+            ],
+            "answer": 1,
+            "explain": "Read has ea, books has oo, and week has ee, and each pair makes one vowel sound.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-991",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "fill in",
+            "level": "سهل",
+            "text": "The ___ sailed across the lake.",
+            "options": [
+                "thumb",
+                "boat",
+                "frog",
+                "cup"
+            ],
+            "answer": 1,
+            "explain": "Boat is the word that completes the sentence, and its oa is a vowel digraph.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-992",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "fill in",
+            "level": "سهل",
+            "text": "It's nice to ___ my teacher at the break.",
+            "options": [
+                "cup",
+                "frog",
+                "hot",
+                "meet"
+            ],
+            "answer": 3,
+            "explain": "Meet fits the sentence, and its ee is a vowel digraph that makes the long e sound.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-993",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "fill in",
+            "level": "متوسط",
+            "text": "The heavy ___ covered the roads.",
+            "options": [
+                "floods",
+                "thumbs",
+                "frogs",
+                "cups"
+            ],
+            "answer": 0,
+            "explain": "Floods completes the sentence, and its oo makes the short u sound.",
+            "page": "ص٥١"
         }
     ]
 };
