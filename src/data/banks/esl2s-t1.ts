@@ -2392,6 +2392,118 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطلوب في التمرين: Write a simple email to your friend. Tell him how to get to your house from the school. (ص٣١)"
+        },
+        {
+            "id": "eng2nd2s-150",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "What does the verb check mean?",
+            "options": [
+                "To look at something carefully to make sure it is correct or okay",
+                "To get something from the internet",
+                "To talk with someone online",
+                "To look for something"
+            ],
+            "answer": 0,
+            "explain": "من جدول كلمات الدرس: check يعني تبص على حاجة بتركيز تتأكد إنها صح، زي ما عمر بيشيك على تليفونه الصبح. (ص٣٥)"
+        },
+        {
+            "id": "eng2nd2s-151",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "What is a laptop?",
+            "options": [
+                "A kind of phone",
+                "A small computer",
+                "A social media app",
+                "A video on the internet"
+            ],
+            "answer": 1,
+            "explain": "من جدول كلمات الدرس: laptop هو كمبيوتر صغير، وعمر بيستخدمه بعد المدرسة يدور على معلومات. (ص٣٥)"
+        },
+        {
+            "id": "eng2nd2s-152",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "What is social media?",
+            "options": [
+                "A place where you buy computers",
+                "A kind of small laptop",
+                "Apps to talk and share, like Facebook",
+                "Facts you learn at school"
+            ],
+            "answer": 2,
+            "explain": "من جدول كلمات الدرس: social media هي تطبيقات الكلام والمشاركة زي فيسبوك، وعمر بيستخدمها في المسا مع أصحابه. (ص٣٥)"
+        },
+        {
+            "id": "eng2nd2s-153",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "What does the verb chat mean?",
+            "options": [
+                "Look for information",
+                "Download a video",
+                "Check your phone",
+                "Talk with someone, usually online"
+            ],
+            "answer": 3,
+            "explain": "من جدول كلمات الدرس: chat يعني تتكلم مع حد، وغالبًا أونلاين. (ص٣٥)"
+        },
+        {
+            "id": "eng2nd2s-154",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "What does the verb search mean?",
+            "options": [
+                "Look for something",
+                "Get something from the internet",
+                "Talk with friends",
+                "Wake up early"
+            ],
+            "answer": 0,
+            "explain": "من جدول كلمات الدرس: search يعني تدور على حاجة، زي search for information. (ص٣٥)"
+        },
+        {
+            "id": "eng2nd2s-155",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "present simple",
+            "level": "متوسط",
+            "text": "Complete: Sara is a teenager. She lives in Cairo. She wakes up at 7:00. She ……… a video before breakfast.",
+            "options": [
+                "download",
+                "downloads",
+                "downloading",
+                "downloaded"
+            ],
+            "answer": 1,
+            "explain": "من تمرين ملء الفراغات في الدرس: She downloads a video before breakfast، والفاعل she فالفعل بياخد s. (ص٣٥)"
+        },
+        {
+            "id": "eng2nd2s-156",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 1: A Day in the Life of a Teenager",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "According to the Reading Tips, which words help you understand the order of events?",
+            "options": [
+                "Words like bank, hospital, cinema",
+                "Adjectives like bigger and the biggest",
+                "Time words like at 7:00, then, after school, in the evening",
+                "Words like never, usually and always"
+            ],
+            "answer": 2,
+            "explain": "Reading Tips في الدرس بتقول: Look for time words، لأنها بتساعدك تفهم الترتيب: at 7:00 – then – after school – in the evening. (ص٣٤)"
         }
     ]
 };
