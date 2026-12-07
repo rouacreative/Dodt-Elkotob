@@ -3848,6 +3848,486 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الكتاب بيقول إن École polytechnique من المدارس العليا اللي بتخرّج مهندسين على أعلى مستوى، وهي من الـGrandes Écoles."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-1",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
+            "topic": "Futur antérieur",
+            "level": "صعب",
+            "text": "Complétez : « Dès que nous ... les titres de propriété, nous créerons la société. » (recevoir)",
+            "options": [
+                "aurons reçu",
+                "avons reçu",
+                "recevrons",
+                "recevions"
+            ],
+            "answer": 0,
+            "explain": "بعد « dès que » لفعل مستقبلي سابق، بنستخدم futur antérieur: nous aurons reçu. المضارع والمركب المستقبل البسيط مش بينفعوا هنا."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-2",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
+            "topic": "Futur antérieur",
+            "level": "صعب",
+            "text": "Complétez : « D'ici là, j'... le permis de construire. » (obtenir)",
+            "options": [
+                "ai obtenu",
+                "obtiendrai",
+                "obtenais",
+                "aurai obtenu"
+            ],
+            "answer": 3,
+            "explain": "« d'ici là » بتحتاج futur antérieur لأن الفعل هيكون خلص قبل الميعاد ده: j'aurai obtenu."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-3",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
+            "topic": "Expression du futur",
+            "level": "صعب",
+            "text": "Complétez : « Nous habiterons chez nos parents jusqu'à ce que la maison ... construite. » (être)",
+            "options": [
+                "serait",
+                "est",
+                "soit",
+                "sera"
+            ],
+            "answer": 2,
+            "explain": "بعد « jusqu'à ce que » بنستخدم الشرط (subjonctif): qu'elle soit construite. المستقبل البسيط مش ينفع بعد الأداة دي."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-4",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
+            "topic": "Expression du futur",
+            "level": "متوسط",
+            "text": "Quel temps emploie-t-on après « dès que » pour une action future qui se passe avant une autre action future ?",
+            "options": [
+                "le passé composé",
+                "le futur antérieur",
+                "le présent de l'indicatif",
+                "l'imparfait"
+            ],
+            "answer": 1,
+            "explain": "« dès que nous aurons reçu…, nous créerons… »: الحدث الأول في futur antérieur والحدث التاني في futur simple."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-5",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
+            "topic": "Expression du futur",
+            "level": "سهل",
+            "text": "Que signifie « il est sur le point de partir » ?",
+            "options": [
+                "Il va partir bientôt",
+                "Il vient de partir",
+                "Il ne partira jamais",
+                "Il est déjà parti"
+            ],
+            "answer": 0,
+            "explain": "الكتاب بيعرض صيغ القرب: « il va partir »، « il est sur le point de partir »، « il ne va pas tarder à partir »، وكلها معناها إنه هيمشي قريب."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-6",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
+            "topic": "Compréhension du document",
+            "level": "سهل",
+            "text": "Où se trouve le village-aéroport de Plaisson ?",
+            "options": [
+                "En Belgique, près d'Amsterdam",
+                "Sur la côte bretonne, à 30 km de la mer",
+                "Au bord de la Seine, près de Paris",
+                "Dans le Languedoc, à 3 km de la mer Méditerranée"
+            ],
+            "answer": 3,
+            "explain": "الإعلان بيقول إن المشروع في منطقة اللانغدوك على بعد ٣ كم من البحر المتوسط، قريب من قرية Plaisson."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-7",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Pour qui le village-aéroport est-il conçu ?",
+            "options": [
+                "Pour les étudiants de l'université de Montpellier",
+                "Pour les touristes qui arrivent par le train",
+                "Pour des clients aisés comme M. et Mme De Moor, qui travaillent à Amsterdam et viennent en avion privé le week-end",
+                "Pour les agriculteurs de la région de Plaisson"
+            ],
+            "answer": 2,
+            "explain": "الإعلان بيستشهد بزوجين بيعيشوا ويشتغلوا في أمستردام وبييجوا كل ويك إند بطيارة خاصة لبيتهم التاني في Plaisson، وده مثال على الجمهور المستهدف."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-8",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Quand Béatrice Laroque sera-t-elle propriétaire des terrains ?",
+            "options": [
+                "Quand la banque belge aura reçu les titres de propriété",
+                "Dans dix jours, quand elle aura signé avec le propriétaire",
+                "Dans trois ans, quand le village sera construit",
+                "Dès qu'elle aura obtenu le permis de construire"
+            ],
+            "answer": 1,
+            "explain": "هي قالت إن التمليك هيحصل بعد عشرة أيام، لما توقّع مع المالك. التلات سنين هي مدة بناء القرية، والتصريح والشركة بعد كده."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-9",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
+            "topic": "Compréhension du document",
+            "level": "سهل",
+            "text": "Quel serait le nom de la société créée par Béatrice et Michel ?",
+            "options": [
+                "Village-aéroport",
+                "Plaisson-Banque",
+                "Languedoc-Villas",
+                "Aéroport-du-Sud"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إنهم هيعملوا شركة اسمها Village-aéroport بعد استلام سندات الملكية."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-10",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "D'après le document sur les villes du futur, qu'est-ce qui servira de toits aux immeubles ?",
+            "options": [
+                "Des jardins suspendus",
+                "Des vitres teintées",
+                "Des toits en tuiles",
+                "Des panneaux solaires"
+            ],
+            "answer": 3,
+            "explain": "الوثيقة بتقول إن ألواح الطاقة الشمسية هتبقى أسطح العمارات، وهتسمح بإنارة وتدفئة المدينة."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-11",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 17 : Le climat — la mise en relief",
+            "topic": "Mise en relief",
+            "level": "صعب",
+            "text": "Complétez : « ... j'ai besoin, c'est de calme et de silence. »",
+            "options": [
+                "Ce qui",
+                "Ce à quoi",
+                "Ce dont",
+                "Ce que"
+            ],
+            "answer": 2,
+            "explain": "avoir besoin de + شيء، فالمسألة محتاجة ce dont في المقدمة: « ce dont j'ai besoin, c'est… ». ce que وce qui مش بيعوّضوا de."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-12",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 17 : Le climat — la mise en relief",
+            "topic": "Mise en relief",
+            "level": "متوسط",
+            "text": "Quelle structure sert à mettre en relief un élément de la phrase ?",
+            "options": [
+                "Parce que…",
+                "Ce qui…, c'est… / Ce que…, c'est…",
+                "Il faut que…",
+                "Bien que…"
+            ],
+            "answer": 1,
+            "explain": "الإبراز (mise en relief) بيعتمد على « ce qui/ce que…, c'est… » زي: « Ce que je préfère, c'est la mer ». il faut que للإلزام، وbien que للتنازل."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-13",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 17 : Le climat — la mise en relief",
+            "topic": "Compréhension du document",
+            "level": "سهل",
+            "text": "De combien la Terre s'est-elle réchauffée en un siècle, d'après le document sur le climat ?",
+            "options": [
+                "De 1 °C",
+                "De 18 °C",
+                "De 5 °C",
+                "De 10 °C"
+            ],
+            "answer": 0,
+            "explain": "المقال بيبدأ بجملة « La Terre s'est réchauffée de 1 °C en un siècle ». رقم ١٨ درجة كان في شرح طبقة الغازات مش في مقدار التسخين."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-14",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 17 : Le climat — la mise en relief",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "À quoi est dû le réchauffement de la Terre, selon Annette Richard ?",
+            "options": [
+                "À une évolution naturelle sans rapport avec l'homme",
+                "Aux seules éruptions volcaniques",
+                "À la fonte des glaces polaires",
+                "Aux activités humaines : transports, industries, consommation d'énergie"
+            ],
+            "answer": 3,
+            "explain": "هي بتنضم للرأي اللي بيقول إن السبب بشري: النقل والصناعة واستهلاك الطاقة، وده اللي بيزوّد غازات الدفيئة."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-15",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 17 : Le climat — la mise en relief",
+            "topic": "Compréhension du document",
+            "level": "صعب",
+            "text": "Pourquoi les pays du Sud vont-ils rejeter de plus en plus de gaz à effet de serre ?",
+            "options": [
+                "Parce que leurs forêts vont disparaître",
+                "Parce qu'ils vont arrêter leur industrie",
+                "Parce qu'ils vont se développer et consommer plus d'énergie",
+                "Parce qu'ils refusent de signer les accords internationaux"
+            ],
+            "answer": 2,
+            "explain": "النص بيربط الزيادة بتنمية دول الجنوب اللي هتستهلك طاقة أكتر، فمش متعلقة برفض اتفاقيات ولا بإغلاق الصناعة."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-16",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 17 : Le climat — la mise en relief",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Quel est l'effet des couches de gaz sur la température de la Terre ?",
+            "options": [
+                "Elles n'ont aucun effet sur la température",
+                "Plus elles sont épaisses, plus elles retiennent la chaleur et plus la température s'élève",
+                "Plus elles sont épaisses, plus la Terre se refroidit",
+                "Elles empêchent le Soleil d'éclairer la Terre"
+            ],
+            "answer": 1,
+            "explain": "النص بيشرح إن أشعة الشمس بتوصل للأرض، والطبقة الغازية بتحبس الحرارة: كل ما تبقى أسمك، الحرارة تزيد."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-17",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 17 : Le climat — la mise en relief",
+            "topic": "Compréhension du document",
+            "level": "صعب",
+            "text": "À part le climat, quelles autres conséquences le réchauffement aura-t-il ?",
+            "options": [
+                "Les ressources, les activités humaines et les paysages se transformeront",
+                "Seuls les océans seront touchés",
+                "Il n'y aura aucune autre conséquence",
+                "Seule l'agriculture européenne changera"
+            ],
+            "answer": 0,
+            "explain": "أنيت ريتشارد قالت إن المناخ هيتغير، وكمان الموارد والأنشطة البشرية والمناظر الطبيعية هتتغير مع ارتفاع الحرارة."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-18",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 17 : Le climat — la mise en relief",
+            "topic": "Lexique",
+            "level": "متوسط",
+            "text": "Que signifie « une couche » de gaz ?",
+            "options": [
+                "Une petite quantité de gaz dans un ballon",
+                "Un appareil qui mesure la température",
+                "Un nuage qui apporte la pluie",
+                "Une épaisseur d'une matière étalée sur une surface"
+            ],
+            "answer": 3,
+            "explain": "couche = طبقة، أي سمك مادة منتشرة على سطح، زي طبقة الغازات اللي بتلف الأرض."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-19",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 17 : Le climat — la mise en relief",
+            "topic": "Lexique",
+            "level": "سهل",
+            "text": "Que signifie « un phénomène » ?",
+            "options": [
+                "Un objet fabriqué par l'homme",
+                "Une loi votée par le parlement",
+                "Une chose qui se passe, qu'on voit ou qu'on sent",
+                "Une opinion personnelle"
+            ],
+            "answer": 2,
+            "explain": "phénomène هو حدث أو ظاهرة بنشوفها أو بنحسها، زي ظاهرة الاحتباس الحراري اللي بيدور عليها الحوار."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-20",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 17 : Le climat — la mise en relief",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Complétez : « Plus la couche de gaz est épaisse, ... la température de la Terre s'élève. »",
+            "options": [
+                "autant",
+                "plus",
+                "moins",
+                "aussi"
+            ],
+            "answer": 1,
+            "explain": "صيغة التدرج plus… plus: كل ما الطبقة تبقى أسمك، الحرارة تزيد. moins وaussi وautant مش بيتوافقوا مع المعنى."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-21",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            "topic": "Expression des conditions",
+            "level": "متوسط",
+            "text": "Complétez : « Nous irons à la plage ... il pleut. »",
+            "options": [
+                "sauf s'",
+                "à condition que",
+                "pour que",
+                "bien que"
+            ],
+            "answer": 0,
+            "explain": "sauf si = إلا لو، وبتاخد المؤشر بعدها: « sauf s'il pleut ». à condition que وbien que بياخدوا شرط، وpour que للهدف."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-22",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            "topic": "Expression des conditions",
+            "level": "صعب",
+            "text": "Complétez : « ... d'arriver avant huit heures, tu pourras entrer. »",
+            "options": [
+                "À moins",
+                "Sauf si",
+                "À cause",
+                "À condition"
+            ],
+            "answer": 3,
+            "explain": "à condition de + مصدر هي الصيغة الصح لما الفاعل واحد: « à condition d'arriver ». à moins وsauf si بيحتاجوا جملة كاملة."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-23",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            "topic": "Expression des conditions",
+            "level": "متوسط",
+            "text": "Transformez avec « à moins que » : « Je viendrai si rien ne m'arrive. »",
+            "options": [
+                "Je viendrai à moins qu'il n'arrive rien.",
+                "Je viendrai à moins que je n'arrive quelque chose.",
+                "Je viendrai à moins qu'il ne m'arrive quelque chose.",
+                "Je viendrai à moins que rien ne m'arrive."
+            ],
+            "answer": 2,
+            "explain": "à moins que + شرط (subjonctif) وبعدها ne explétif: « à moins qu'il ne m'arrive quelque chose ». المعنى: هأجي إلا لو حصل لي حاجة."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-24",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            "topic": "Expression de la confiance",
+            "level": "متوسط",
+            "text": "Que signifie « compter sur quelqu'un » ?",
+            "options": [
+                "Parler de lui en son absence",
+                "Avoir confiance en lui, pouvoir se fier à lui",
+                "Calculer son argent",
+                "Lui demander des comptes"
+            ],
+            "answer": 1,
+            "explain": "compter sur = يعتمد على حد ويثق فيه، زي se fier à وavoir confiance en اللي في نفس جدول الثقة."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-25",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            "topic": "Expression de la confiance",
+            "level": "سهل",
+            "text": "Complétez : « Je lui ... confiance pour garder ma fille. »",
+            "options": [
+                "fais",
+                "donne",
+                "prends",
+                "mets"
+            ],
+            "answer": 0,
+            "explain": "التعبير الثابت هو « faire confiance à quelqu'un »: je lui fais confiance. باقي الأفعال مش مستخدمة في التعبير ده."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-26",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Quel service Charlotte demande-t-elle à Patrick Marin ?",
+            "options": [
+                "De l'argent pour financer un spectacle",
+                "Une place gratuite pour voir « L'Avare »",
+                "De l'aider à trouver un appartement",
+                "Un petit rôle au théâtre pour sa fille Valentine"
+            ],
+            "answer": 3,
+            "explain": "شارلوت طلبت منه خدمة صغيرة لبنتها فالنتين اللي بتحب التمثيل، مش فلوس ولا تذاكر."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-27",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            "topic": "Compréhension du document",
+            "level": "متوسط",
+            "text": "Pourquoi Patrick refuse-t-il d'abord de donner un rôle à Valentine ?",
+            "options": [
+                "Parce que Valentine n'a jamais fait de théâtre",
+                "Parce que la salle est trop petite",
+                "Parce que les acteurs de « L'Avare » sont déjà choisis",
+                "Parce qu'il n'a plus d'argent pour payer les acteurs"
+            ],
+            "answer": 2,
+            "explain": "باتريك قال « je regrette » لأنهم اختاروا الممثلين خلاص لمسرحية L'Avare، وبعدين فتح الباب لحل تاني."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-28",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            "topic": "Compréhension du document",
+            "level": "صعب",
+            "text": "À quelles conditions Patrick accepterait-il finalement de prendre Valentine ?",
+            "options": [
+                "À condition qu'elle vienne tous les matins à huit heures",
+                "À condition qu'elle soit un peu débrouillarde et qu'elle s'occupe des accessoires",
+                "À condition qu'elle paie sa place dans le spectacle",
+                "À condition que Charlotte joue aussi dans la pièce"
+            ],
+            "answer": 1,
+            "explain": "باتريك قال « à moins qu'un petit travail d'assistante lui convienne… à condition qu'elle soit un peu débrouillarde »، يعني مساعدة في الإكسسوارات بشرط تكون بتعرف تدبّر نفسها."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-29",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            "topic": "Compréhension du document",
+            "level": "صعب",
+            "text": "Qu'est-ce qui a le plus changé dans la vie des femmes, selon Colette ?",
+            "options": [
+                "Le choix du moment et du nombre d'enfants",
+                "Le montant des salaires",
+                "La durée des études",
+                "Le nombre de femmes célibataires"
+            ],
+            "answer": 0,
+            "explain": "كوليت قالت إن الست المتجوزة دلوقتي بتختار إمتى تخلف وكام طفل، وده أكتر حاجة اتغيرت مقارنة بجيلها وجيل بنتها."
+        },
+        {
+            "id": "fr3s-t1-u3-66da09f8.json-30",
+            "unit": "Unité 3 : Leçons 13 à 18",
+            "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
+            "topic": "Lexique",
+            "level": "سهل",
+            "text": "Que signifie « motiver » quelqu'un ?",
+            "options": [
+                "Le critiquer sévèrement",
+                "Lui poser une question",
+                "Le laisser tranquille",
+                "Le pousser à agir"
+            ],
+            "answer": 3,
+            "explain": "motiver = يحفّز ويشجّع على الفعل، وده المعنى اللي في مفردات صفحة الآباء والأبناء."
         }
     ]
 };
