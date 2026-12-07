@@ -27,6 +27,8 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
     const [name, setName] = useState('');
     const [started, setStarted] = useState<Started | null>(null);
     const [answers, setAnswers] = useState<Record<string, number>>({});
+    // إجابات الأسئلة المقالية نص حر، بتتبعت للسيرفر زي ما هي وتتصحح عند المدرس.
+    const [texts, setTexts] = useState<Record<string, string>>({});
     const [pos, setPos] = useState(0);
     const [result, setResult] = useState<Result | null>(null);
     const [error, setError] = useState('');
@@ -57,7 +59,15 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
             const data = await post<Result>({
                 action: 'submit',
                 token: started.attempt.token,
-                answers: Object.entries(answers).map(([questionId, chosen]) => ({ questionId, chosen })),
+                answers: (started.questions || []).reduce<{ questionId: string; chosen?: number; text?: string }[]>((list, question) => {
+                    if (question.type === 'open') {
+                        const text = (texts[question.id] || '').trim();
+                        if (text) list.push({ questionId: question.id, text });
+                    } else if (typeof answers[question.id] === 'number') {
+                        list.push({ questionId: question.id, chosen: answers[question.id] });
+                    }
+                    return list;
+                }, []),
             });
             setResult(data);
         } catch (err) {
@@ -150,7 +160,11 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
     }
 
     // ---------- شاشة الحل ----------
-    const answered = Object.keys(answers).length;
+    const answered = started
+        ? started.questions.filter((question) => (question.type === 'open'
+            ? (texts[question.id] || '').trim().length > 0
+            : typeof answers[question.id] === 'number')).length
+        : 0;
     const progress = total ? Math.round(((pos + 1) / total) * 100) : 0;
 
     return (
@@ -175,6 +189,16 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
                     {current ? (
                         <section className="staff-card is-question">
                             <p className="staff-q-text">{current.text}</p>
+                            {current.type === 'open' ? (
+                                <textarea
+                                    className="staff-textarea"
+                                    value={texts[current.id] || ''}
+                                    onChange={(event) => setTexts({ ...texts, [current.id]: event.target.value })}
+                                    placeholder="اكتب إجابتك هنا"
+                                    rows={7}
+                                    aria-label={`إجابة السؤال ${ar(current.n)}`}
+                                />
+                            ) : null}
                             <div className="staff-opt-list">
                                 {current.options.map((option, index) => (
                                     <button
