@@ -16,7 +16,8 @@ export type Route =
     | { kind: 'subject'; yearId: string; subjectId: string; tab: Tab }
     | { kind: 'paper'; paperId: string }
     | { kind: 'study'; yearId: string; subjectId: string; lessonKey: string | null }
-    | { kind: 'exam'; yearId: string; subjectId: string; lessonKey: string | null };
+    | { kind: 'exam'; yearId: string; subjectId: string; lessonKey: string | null }
+    | { kind: 'teacher' };
 
 export const enc = (part: string) => encodeURIComponent(part);
 
@@ -89,6 +90,7 @@ export const booksPath = (yearId?: string) => (yearId ? `/books/${enc(yearId)}` 
 export const subjectPath = (yearId: string, subjectId: string, tab: Tab = 'lessons') =>
     `/years/${enc(yearId)}/${enc(subjectId)}${tab === 'lessons' ? '' : `/${tab}`}`;
 export const paperPath = (paperId: string) => `/papers/${enc(paperId)}`;
+export const teacherPath = () => '/teacher';
 export const lessonPath = (yearId: string, subjectId: string, key: string, exam = false) =>
     `${exam ? '/exam' : '/lessons'}/${enc(yearId)}/${enc(subjectId)}/${lessonSlug(key)}`;
 export const studyPath = (yearId: string, subjectId: string) => `/study/${enc(yearId)}/${enc(subjectId)}`;
@@ -113,6 +115,9 @@ export function parsePath(pathname: string): Route {
     }
     if (head === 'books') {
         return { kind: 'books', yearId: a && stageOfYear(a) ? a : undefined };
+    }
+    if (head === 'teacher') {
+        return { kind: 'teacher' };
     }
     if (head === 'papers' && a) {
         return PAPERS.some((paper) => paper.id === a) ? { kind: 'paper', paperId: a } : { kind: 'home' };

@@ -10,15 +10,17 @@ import { YearScreen } from './screens/YearScreen';
 import { SubjectScreen } from './screens/SubjectScreen';
 import type { SubjectTab } from './screens/SubjectScreen';
 import { BooksScreen } from './screens/BooksScreen';
+import { TeacherScreen } from './screens/TeacherScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
 import {
     examAllPath, homePath, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
     studyPath, subjectOf, subjectPath, yearPath, booksPath,
+    teacherPath,
 } from './lib/routes';
 import type { Route } from './lib/routes';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -161,6 +163,10 @@ export function App() {
             go('books');
             return;
         }
+        if (route.kind === 'teacher') {
+            go('teacher');
+            return;
+        }
         if (route.kind === 'paper') {
             startPaper(route.paperId);
             return;
@@ -198,6 +204,7 @@ export function App() {
         if (screen === 'stage') return stagePath(stageId);
         if (screen === 'year') return yearPath(yearId);
         if (screen === 'books') return booksPath(yearId || undefined);
+        if (screen === 'teacher') return teacherPath();
         if (screen === 'subject') return subjectPath(yearId, subjectId, subjectTab);
         if (mode === 'paper') return paperPath(paperId);
         if (lesson) return lessonPath(yearId, subjectId, lesson, mode === 'exam');
@@ -230,6 +237,10 @@ export function App() {
         const path = currentPath();
         if (path !== window.location.pathname) window.history.pushState(null, '', path);
     }, [screen, stageId, yearId, subjectId, subjectTab, mode, paperId, lesson]);
+
+    if (screen === 'teacher') {
+        return <TeacherScreen onHome={goHome} />;
+    }
 
     if (screen === 'books') {
         return <BooksScreen onHome={goHome} onBack={() => go('home')} year={yearId ? year : undefined} />;
