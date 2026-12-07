@@ -508,7 +508,7 @@ export const bank: Bank = {
         {
             "id": "en5-932",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
             "topic": "مفردات الطقس المتطرف",
             "level": "سهل",
             "text": "Which weather condition is a severe wind that carries sand and dust through the air and makes it hard to breathe?",
@@ -524,7 +524,7 @@ export const bank: Bank = {
         {
             "id": "en5-933",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
             "topic": "مفردات الطقس المتطرف",
             "level": "سهل",
             "text": "What happens during a drought?",
@@ -540,7 +540,7 @@ export const bank: Bank = {
         {
             "id": "en5-934",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
             "topic": "مفردات الطقس المتطرف",
             "level": "سهل",
             "text": "In a heat wave, ...",
@@ -556,7 +556,7 @@ export const bank: Bank = {
         {
             "id": "en5-935",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
             "topic": "مفردات الطقس المتطرف",
             "level": "سهل",
             "text": "What does a wildfire do?",
@@ -572,7 +572,7 @@ export const bank: Bank = {
         {
             "id": "en5-936",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
             "topic": "مفردات الطقس المتطرف",
             "level": "سهل",
             "text": "A flood is when ...",
@@ -588,7 +588,7 @@ export const bank: Bank = {
         {
             "id": "en5-937",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "قراءة: الطقس المتطرف",
             "level": "سهل",
             "text": "In the dialog, what happened in Mazen and Dina's city last week?",
@@ -604,7 +604,7 @@ export const bank: Bank = {
         {
             "id": "en5-938",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "قراءة: الطقس المتطرف",
             "level": "متوسط",
             "text": "How did the flood affect Mazen's uncle?",
@@ -620,7 +620,7 @@ export const bank: Bank = {
         {
             "id": "en5-939",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "قراءة: الطقس المتطرف",
             "level": "متوسط",
             "text": "Why can't farmers grow crops in the drought Dina mentions?",
@@ -636,7 +636,7 @@ export const bank: Bank = {
         {
             "id": "en5-940",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "قراءة: الطقس المتطرف",
             "level": "متوسط",
             "text": "Why does the wildfire in the U.S.A. spread quickly?",
@@ -652,7 +652,7 @@ export const bank: Bank = {
         {
             "id": "en5-941",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "مفردات: كلمات في السياق",
             "level": "سهل",
             "text": "Complete the sentence: \"I was ...... in my car during the flood. I could not move.\"",
@@ -668,7 +668,7 @@ export const bank: Bank = {
         {
             "id": "en5-942",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٤٩",
+            "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
             "level": "سهل",
             "text": "Where did the two frogs live?",
@@ -684,7 +684,7 @@ export const bank: Bank = {
         {
             "id": "en5-943",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٤٩",
+            "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
             "level": "متوسط",
             "text": "Why did the two frogs decide to leave the pond?",
@@ -700,7 +700,7 @@ export const bank: Bank = {
         {
             "id": "en5-944",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٤٩",
+            "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
             "level": "سهل",
             "text": "What did the two frogs find after leaping through fields and grass?",
@@ -716,7 +716,7 @@ export const bank: Bank = {
         {
             "id": "en5-945",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٤٩",
+            "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
             "level": "متوسط",
             "text": "Why did the second frog refuse to live in the well?",
@@ -732,7 +732,7 @@ export const bank: Bank = {
         {
             "id": "en5-946",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
             "level": "متوسط",
             "text": "True or False: \"The two frogs had a lot of fun catching fish.\"",
@@ -748,7 +748,7 @@ export const bank: Bank = {
         {
             "id": "en5-947",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
             "level": "متوسط",
             "text": "What does the story of the two frogs teach us?",
@@ -764,7 +764,7 @@ export const bank: Bank = {
         {
             "id": "en5-948",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 3: Pronunciation — ص٥١",
+            "lesson": "Lesson 3: Pronunciation",
             "topic": "الصوتيات: vowel digraph",
             "level": "سهل",
             "text": "What is a vowel digraph?",
@@ -780,7 +780,7 @@ export const bank: Bank = {
         {
             "id": "en5-949",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 3: Pronunciation — ص٥١",
+            "lesson": "Lesson 3: Pronunciation",
             "topic": "الصوتيات: vowel digraph",
             "level": "متوسط",
             "text": "In the word \"flood\", what sound does \"oo\" make?",
@@ -796,7 +796,7 @@ export const bank: Bank = {
         {
             "id": "en5-950",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 3: Pronunciation — ص٥١",
+            "lesson": "Lesson 3: Pronunciation",
             "topic": "الصوتيات: vowel digraph",
             "level": "متوسط",
             "text": "Which of these words has a vowel digraph?",
@@ -812,7 +812,7 @@ export const bank: Bank = {
         {
             "id": "en5-951",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 4: Writing — ص٥٢",
+            "lesson": "Lesson 4: Writing",
             "topic": "كتابة: القصة الخيالية",
             "level": "سهل",
             "text": "What is a fiction story?",
@@ -828,7 +828,7 @@ export const bank: Bank = {
         {
             "id": "en5-952",
             "unit": "Unit 4: My Community",
-            "lesson": "Lesson 1: Places in Our Community — ص٦٢",
+            "lesson": "Lesson 1: Places in Our Community",
             "topic": "أماكن في المجتمع",
             "level": "سهل",
             "text": "Where can you go on rides?",
@@ -844,7 +844,7 @@ export const bank: Bank = {
         {
             "id": "en5-953",
             "unit": "Unit 4: My Community",
-            "lesson": "Lesson 1: Places in Our Community — ص٦٢",
+            "lesson": "Lesson 1: Places in Our Community",
             "topic": "أماكن في المجتمع",
             "level": "سهل",
             "text": "Complete: \"You can buy bread and cakes at the ......\"",
@@ -860,7 +860,7 @@ export const bank: Bank = {
         {
             "id": "en5-954",
             "unit": "Unit 4: My Community",
-            "lesson": "Lesson 1: Places in Our Community — ص٦٢",
+            "lesson": "Lesson 1: Places in Our Community",
             "topic": "أماكن في المجتمع",
             "level": "سهل",
             "text": "Complete: \"If you want to buy groceries, go to the ......\"",
@@ -876,7 +876,7 @@ export const bank: Bank = {
         {
             "id": "en5-955",
             "unit": "Unit 4: My Community",
-            "lesson": "Lesson 1: Let's Go Out! — ص٦٣",
+            "lesson": "Lesson 1: Let's Go Out!",
             "topic": "قراءة: حوار",
             "level": "سهل",
             "text": "What does Adel like to do at the club?",
@@ -892,7 +892,7 @@ export const bank: Bank = {
         {
             "id": "en5-956",
             "unit": "Unit 4: My Community",
-            "lesson": "Lesson 1: Let's Go Out! — ص٦٣",
+            "lesson": "Lesson 1: Let's Go Out!",
             "topic": "قراءة: حوار",
             "level": "سهل",
             "text": "What does Adel like to have at the coffee shop?",
@@ -908,7 +908,7 @@ export const bank: Bank = {
         {
             "id": "en5-957",
             "unit": "Unit 4: My Community",
-            "lesson": "Lesson 1: Let's Go Out! — ص٦٣",
+            "lesson": "Lesson 1: Let's Go Out!",
             "topic": "قراءة: حوار",
             "level": "متوسط",
             "text": "When do Tamer and Adel plan to visit the bakery?",
@@ -924,7 +924,7 @@ export const bank: Bank = {
         {
             "id": "en5-958",
             "unit": "Unit 4: My Community",
-            "lesson": "Lesson 3: Prepositions of Time — ص٦٧",
+            "lesson": "Lesson 3: Prepositions of Time",
             "topic": "حروف الجر: الزمن",
             "level": "متوسط",
             "text": "We use \"on\" with ...",
@@ -940,7 +940,7 @@ export const bank: Bank = {
         {
             "id": "en5-959",
             "unit": "Unit 4: My Community",
-            "lesson": "Lesson 3: Prepositions of Time — ص٦٧",
+            "lesson": "Lesson 3: Prepositions of Time",
             "topic": "حروف الجر: الزمن",
             "level": "سهل",
             "text": "Complete: \"I was born ...... March.\"",
@@ -956,7 +956,7 @@ export const bank: Bank = {
         {
             "id": "en5-960",
             "unit": "Unit 4: My Community",
-            "lesson": "Lesson 3: Prepositions of Time — ص٦٧",
+            "lesson": "Lesson 3: Prepositions of Time",
             "topic": "حروف الجر: الزمن",
             "level": "سهل",
             "text": "Complete: \"The party is ...... Friday.\"",
@@ -971,7 +971,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 4: Writing — ص٥٢",
+            "lesson": "Lesson 4: Writing",
             "level": "سهل",
             "text": "In the story, what did Lily see outside her window?",
             "options": [
@@ -987,7 +987,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 4: Writing — ص٥٢",
+            "lesson": "Lesson 4: Writing",
             "level": "سهل",
             "text": "Why was Lily worried about her flowers?",
             "options": [
@@ -1003,7 +1003,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 4: Writing — ص٥٢",
+            "lesson": "Lesson 4: Writing",
             "level": "متوسط",
             "text": "What did Lily remember her grandma saying?",
             "options": [
@@ -1019,7 +1019,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 4: Writing — ص٥٢",
+            "lesson": "Lesson 4: Writing",
             "level": "سهل",
             "text": "What did Lily whisper to the clouds?",
             "options": [
@@ -1035,7 +1035,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 4: Writing — ص٥٢",
+            "lesson": "Lesson 4: Writing",
             "level": "متوسط",
             "text": "What happened after Lily whispered to the clouds?",
             "options": [
@@ -1051,7 +1051,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 4: Writing — ص٥٢",
+            "lesson": "Lesson 4: Writing",
             "level": "متوسط",
             "text": "In the plot diagram, which part introduces the characters and the setting?",
             "options": [
@@ -1067,7 +1067,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 4: Writing — ص٥٢",
+            "lesson": "Lesson 4: Writing",
             "level": "سهل",
             "text": "Which part of the plot is described as the most exciting part?",
             "options": [
@@ -1083,7 +1083,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 4: Writing — ص٥٢",
+            "lesson": "Lesson 4: Writing",
             "level": "متوسط",
             "text": "According to the plot diagram, what happens in the Middle?",
             "options": [
@@ -1099,7 +1099,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 4: Writing — ص٥٢",
+            "lesson": "Lesson 4: Writing",
             "level": "صعب",
             "text": "What did Lily learn at the end of the story?",
             "options": [
@@ -1115,7 +1115,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "سهل",
             "text": "In the dialog, what happened to many cars during the flood?",
             "options": [
@@ -1131,7 +1131,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "متوسط",
             "text": "Where did Dina say the drought was happening?",
             "options": [
@@ -1147,7 +1147,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "سهل",
             "text": "For how long had there been no rain in the drought Dina mentioned?",
             "options": [
@@ -1163,7 +1163,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "متوسط",
             "text": "Which room of Mazen's uncle's house was flooded?",
             "options": [
@@ -1179,7 +1179,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "متوسط",
             "text": "What happened to the animals because of the wildfire?",
             "options": [
@@ -1195,7 +1195,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "صعب",
             "text": "What did Dina suggest at the end of the dialog?",
             "options": [
@@ -1211,7 +1211,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "سهل",
             "text": "Complete: \"A lot of trees burned down in a ......\"",
             "options": [
@@ -1227,7 +1227,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "سهل",
             "text": "Complete: \"During a ......, the weather is very hot.\"",
             "options": [
@@ -1243,7 +1243,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "متوسط",
             "text": "Complete: \"A ...... can prevent farmers from growing food.\"",
             "options": [
@@ -1259,7 +1259,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "سهل",
             "text": "Complete: \"I heard on the ...... that there was a bad storm in the village.\"",
             "options": [
@@ -1275,7 +1275,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "سهل",
             "text": "Complete: \"The wildfire ...... quickly in the forest.\"",
             "options": [
@@ -1291,7 +1291,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "متوسط",
             "text": "Complete: \"Medhat's house was ...... after the storm hit it.\"",
             "options": [
@@ -1307,7 +1307,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "سهل",
             "text": "Complete: \"To save our ......, we must keep it clean.\"",
             "options": [
@@ -1323,7 +1323,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "level": "متوسط",
             "text": "Which word means a storm with thunder and heavy rain?",
             "options": [
@@ -1339,7 +1339,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "lesson": "Lesson 2: The Two Frogs",
             "level": "متوسط",
             "text": "True or False: \"There was enough water in the pond in the summer.\"",
             "options": [
@@ -1355,7 +1355,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "lesson": "Lesson 2: The Two Frogs",
             "level": "سهل",
             "text": "Complete the summary: \"So, they decided to look for a new ......\"",
             "options": [
@@ -1371,7 +1371,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "lesson": "Lesson 2: The Two Frogs",
             "level": "سهل",
             "text": "Complete the summary: \"After a long time, they saw a ...... well.\"",
             "options": [
@@ -1387,7 +1387,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "lesson": "Lesson 2: The Two Frogs",
             "level": "متوسط",
             "text": "Complete the summary: \"One of the frogs said, 'This ...... looks like a great place for us to live!'\"",
             "options": [
@@ -1403,7 +1403,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "lesson": "Lesson 2: The Two Frogs",
             "level": "متوسط",
             "text": "How did the two frogs feel about their pond?",
             "options": [
@@ -1419,7 +1419,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "lesson": "Lesson 2: The Two Frogs",
             "level": "متوسط",
             "text": "What did the two frogs do every day in the pond?",
             "options": [
@@ -1435,7 +1435,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "lesson": "Lesson 2: The Two Frogs",
             "level": "صعب",
             "text": "What did the second frog think about the well?",
             "options": [
@@ -1451,7 +1451,7 @@ export const bank: Bank = {
         },
         {
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "lesson": "Lesson 2: The Two Frogs",
             "level": "متوسط",
             "text": "What did the frogs do at the end of the story?",
             "options": [

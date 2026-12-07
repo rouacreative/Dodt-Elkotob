@@ -14,6 +14,7 @@ const RE = /\s*[—–\-]+\s*ص\s*[\u0660-\u0669\d]+\s*$/;
 
 let total = 0;
 const report = [];
+const aliases = {};
 for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.ts') && f !== 'index.ts')) {
     const tmp = path.join(os.tmpdir(), 'ps-' + file.replace('.ts', '') + '.mjs');
     fs.writeFileSync(tmp, esbuild.transformSync(fs.readFileSync(path.join(dir, file), 'utf8'), { loader: 'ts', format: 'esm' }).code);
@@ -28,6 +29,8 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.ts') && f !== 
     for (const q of bank.questions) {
         const clean = String(q.lesson || '').replace(RE, '').trim();
         if (clean && clean !== q.lesson) {
+            aliases[bank.id] = aliases[bank.id] || {};
+            aliases[bank.id][q.lesson] = clean;
             q.lesson = clean;
             n += 1;
         }
@@ -41,4 +44,14 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.ts') && f !== 
     }
 }
 for (const r of report.sort((a, b) => b.n - a.n)) console.log((apply ? '✓ ' : '· ') + r.bank + ': ' + r.n + ' سؤال — المفاتيح بقت ' + r.keys);
+if (apply && Object.keys(aliases).length) {
+    const out = path.join(root, 'src', 'data', 'lesson-aliases.json');
+    let existing = {};
+    try {
+        existing = JSON.parse(fs.readFileSync(out, 'utf8'));
+    } catch {}
+    for (const [bankId, map] of Object.entries(aliases)) existing[bankId] = { ...(existing[bankId] || {}), ...map };
+    fs.writeFileSync(out, JSON.stringify(existing, null, 1), 'utf8');
+    console.log('aliases: ' + Object.keys(aliases).length + ' بنك');
+}
 console.log('إجمالي: ' + total + (apply ? ' (اتكتب)' : ' (معاينة — شغّل بـ--apply)'));

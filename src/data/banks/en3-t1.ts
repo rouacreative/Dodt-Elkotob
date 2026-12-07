@@ -604,7 +604,7 @@ export const bank: Bank = {
         {
             "id": "en3-301",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "قواعد الفصل",
             "level": "سهل",
             "text": "What should you do when the teacher talks?",
@@ -620,7 +620,7 @@ export const bank: Bank = {
         {
             "id": "en3-302",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "قواعد الفصل",
             "level": "سهل",
             "text": "If you want to answer the teacher, you should ...",
@@ -636,7 +636,7 @@ export const bank: Bank = {
         {
             "id": "en3-303",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "قواعد الفصل",
             "level": "سهل",
             "text": "Which of these is one of the classroom rules in the lesson?",
@@ -652,7 +652,7 @@ export const bank: Bank = {
         {
             "id": "en3-304",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "قواعد الفصل",
             "level": "متوسط",
             "text": "If you need to use the bathroom during the lesson, what do you say?",
@@ -668,7 +668,7 @@ export const bank: Bank = {
         {
             "id": "en3-305",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "الروتين اليومي",
             "level": "سهل",
             "text": "Which of these is a daily routine from the lesson?",
@@ -684,7 +684,7 @@ export const bank: Bank = {
         {
             "id": "en3-306",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "الروتين اليومي",
             "level": "سهل",
             "text": "What do you do first in the morning, according to the lesson?",
@@ -700,7 +700,7 @@ export const bank: Bank = {
         {
             "id": "en3-307",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "الروتين اليومي",
             "level": "سهل",
             "text": "Complete: \"I ...... at 7 a.m.\"",
@@ -716,7 +716,7 @@ export const bank: Bank = {
         {
             "id": "en3-308",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "الصوتيات: صوت x",
             "level": "متوسط",
             "text": "In which word does the letter \"x\" make the /gz/ sound?",
@@ -732,7 +732,7 @@ export const bank: Bank = {
         {
             "id": "en3-309",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "الصوتيات: صوت x",
             "level": "سهل",
             "text": "Which word from the lesson has the /gz/ sound?",
@@ -748,7 +748,7 @@ export const bank: Bank = {
         {
             "id": "en3-310",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "الصوتيات: ph",
             "level": "سهل",
             "text": "Which word has the digraph \"ph\" that makes the /f/ sound?",
@@ -764,7 +764,7 @@ export const bank: Bank = {
         {
             "id": "en3-311",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "الصوتيات: ph",
             "level": "سهل",
             "text": "Which letters complete the word \"ele__ant\"?",
@@ -812,7 +812,7 @@ export const bank: Bank = {
         {
             "id": "en3-314",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "الصوتيات: ck",
             "level": "سهل",
             "text": "What sound do the letters \"ck\" make together?",
@@ -828,7 +828,7 @@ export const bank: Bank = {
         {
             "id": "en3-315",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "الصوتيات: ck",
             "level": "سهل",
             "text": "Which word has the \"ck\" sound?",
@@ -844,7 +844,7 @@ export const bank: Bank = {
         {
             "id": "en3-316",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "أدوات الربط",
             "level": "متوسط",
             "text": "In the story \"Adam and Omar in the Garden\", which word is a linking word?",
@@ -860,7 +860,7 @@ export const bank: Bank = {
         {
             "id": "en3-317",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "أدوات الربط",
             "level": "متوسط",
             "text": "What do linking words do in a story?",
@@ -876,7 +876,7 @@ export const bank: Bank = {
         {
             "id": "en3-318",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "قراءة: قصة",
             "level": "سهل",
             "text": "What did Omar find in the park?",
@@ -892,7 +892,7 @@ export const bank: Bank = {
         {
             "id": "en3-319",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "الصوتيات: g القوية",
             "level": "متوسط",
             "text": "Which word has the hard /g/ sound?",
@@ -908,7 +908,7 @@ export const bank: Bank = {
         {
             "id": "en3-320",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "قراءة: قصة",
             "level": "متوسط",
             "text": "What was the problem in the story \"We Share, We Care\"?",
@@ -924,7 +924,7 @@ export const bank: Bank = {
         {
             "id": "en3-321",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "lesson": "Punctuation and Capital Letters",
             "topic": "الكتابة: الترقيم",
             "level": "متوسط",
             "text": "Which sentence is written with correct capital letters and punctuation?",
@@ -940,7 +940,7 @@ export const bank: Bank = {
         {
             "id": "en3-322",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "قراءة: قصة",
             "level": "سهل",
             "text": "What is Mona learning to do?",
@@ -956,7 +956,7 @@ export const bank: Bank = {
         {
             "id": "en3-323",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "قراءة: قصة",
             "level": "سهل",
             "text": "According to the text, what does practice bring?",
@@ -1196,7 +1196,7 @@ export const bank: Bank = {
         {
             "id": "en3-338",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Grammar",
             "level": "سهل",
             "text": "Complete: \"The teacher says, ____ on page 5.\"",
@@ -1212,7 +1212,7 @@ export const bank: Bank = {
         {
             "id": "en3-339",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Grammar",
             "level": "سهل",
             "text": "Complete: \"When class starts, we ____.\"",
@@ -1228,7 +1228,7 @@ export const bank: Bank = {
         {
             "id": "en3-340",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Which of these is NOT a classroom rule in the lesson?",
@@ -1244,7 +1244,7 @@ export const bank: Bank = {
         {
             "id": "en3-341",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which action shows that you follow the rule \"Be kind\"?",
@@ -1260,7 +1260,7 @@ export const bank: Bank = {
         {
             "id": "en3-342",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "In the self-check table, which word means that you follow the rule all the time?",
@@ -1564,7 +1564,7 @@ export const bank: Bank = {
         {
             "id": "en3-361",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Reading",
             "level": "سهل",
             "text": "In the text about Amir, what time does he wake up?",
@@ -1580,7 +1580,7 @@ export const bank: Bank = {
         {
             "id": "en3-362",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Reading",
             "level": "سهل",
             "text": "What does Amir do right after breakfast?",
@@ -1596,7 +1596,7 @@ export const bank: Bank = {
         {
             "id": "en3-363",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Reading",
             "level": "سهل",
             "text": "Where does Amir go after school?",
@@ -1612,7 +1612,7 @@ export const bank: Bank = {
         {
             "id": "en3-364",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which routine does Amir do after school?",
@@ -1628,7 +1628,7 @@ export const bank: Bank = {
         {
             "id": "en3-365",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Grammar",
             "level": "سهل",
             "text": "Complete: \"I ____ my teeth every morning.\"",
@@ -1644,7 +1644,7 @@ export const bank: Bank = {
         {
             "id": "en3-366",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Grammar",
             "level": "سهل",
             "text": "Complete: \"I make my ____ to keep it tidy.\"",
@@ -1660,7 +1660,7 @@ export const bank: Bank = {
         {
             "id": "en3-367",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: \"He ____ football.\"",
@@ -1676,7 +1676,7 @@ export const bank: Bank = {
         {
             "id": "en3-368",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: \"They ____ to school every day.\"",
@@ -1692,7 +1692,7 @@ export const bank: Bank = {
         {
             "id": "en3-369",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: \"She ____ up at 7 a.m.\"",
@@ -1708,7 +1708,7 @@ export const bank: Bank = {
         {
             "id": "en3-370",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Grammar",
             "level": "صعب",
             "text": "Complete: \"Mariam ____ her teeth every morning.\"",
@@ -1724,7 +1724,7 @@ export const bank: Bank = {
         {
             "id": "en3-371",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Grammar",
             "level": "صعب",
             "text": "Complete: \"We ____ hard at school.\"",
@@ -1740,7 +1740,7 @@ export const bank: Bank = {
         {
             "id": "en3-372",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Reading",
             "level": "متوسط",
             "text": "In the reading text, Sara says she has ____ hair.",
@@ -1756,7 +1756,7 @@ export const bank: Bank = {
         {
             "id": "en3-373",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Daily Routines — ص١٩",
+            "lesson": "Daily Routines",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "In the present simple, what do we add to the verb with he, she or it?",
@@ -2044,7 +2044,7 @@ export const bank: Bank = {
         {
             "id": "en3-391",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Spelling",
             "level": "سهل",
             "text": "Which letter completes the word e_am, a test you have at school?",
@@ -2060,7 +2060,7 @@ export const bank: Bank = {
         {
             "id": "en3-392",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Which word completes the sentence: I see the e_it sign, we leave from there.",
@@ -2076,7 +2076,7 @@ export const bank: Bank = {
         {
             "id": "en3-393",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "I start with E and have an X. I am the way out of a room. What am I?",
@@ -2092,7 +2092,7 @@ export const bank: Bank = {
         {
             "id": "en3-394",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Reorder the letters to make a word from the lesson: x e a m",
@@ -2108,7 +2108,7 @@ export const bank: Bank = {
         {
             "id": "en3-395",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which sound does the letter x make in the words exam, exit and example?",
@@ -2124,7 +2124,7 @@ export const bank: Bank = {
         {
             "id": "en3-396",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "سهل",
             "text": "In Nour's text, who takes her to school?",
@@ -2140,7 +2140,7 @@ export const bank: Bank = {
         {
             "id": "en3-397",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "سهل",
             "text": "Who plays with Nour?",
@@ -2156,7 +2156,7 @@ export const bank: Bank = {
         {
             "id": "en3-398",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "In the lesson, who helps you do your homework?",
@@ -2172,7 +2172,7 @@ export const bank: Bank = {
         {
             "id": "en3-399",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "In the lesson, who reads you a story?",
@@ -2188,7 +2188,7 @@ export const bank: Bank = {
         {
             "id": "en3-400",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What else do Nour's father and mother do for her?",
@@ -2204,7 +2204,7 @@ export const bank: Bank = {
         {
             "id": "en3-401",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "In the lesson, who cooks food for the family every day?",
@@ -2220,7 +2220,7 @@ export const bank: Bank = {
         {
             "id": "en3-402",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Who helps patients?",
@@ -2236,7 +2236,7 @@ export const bank: Bank = {
         {
             "id": "en3-403",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Where does a teacher work?",
@@ -2252,7 +2252,7 @@ export const bank: Bank = {
         {
             "id": "en3-404",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "What does a baker do?",
@@ -2268,7 +2268,7 @@ export const bank: Bank = {
         {
             "id": "en3-405",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Reading",
             "level": "متوسط",
             "text": "In the lesson, what does the mother do?",
@@ -2284,7 +2284,7 @@ export const bank: Bank = {
         {
             "id": "en3-406",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Reading",
             "level": "سهل",
             "text": "In the lesson, what is the job of the uncle?",
@@ -2300,7 +2300,7 @@ export const bank: Bank = {
         {
             "id": "en3-407",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Which job works on a farm and grows plants?",
@@ -2316,7 +2316,7 @@ export const bank: Bank = {
         {
             "id": "en3-408",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Complete the sentence: My aunt works as a ____. She helps patients.",
@@ -2332,7 +2332,7 @@ export const bank: Bank = {
         {
             "id": "en3-409",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Complete the sentence: He is a ____. He works at a school.",
@@ -2348,7 +2348,7 @@ export const bank: Bank = {
         {
             "id": "en3-410",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Reorder the words to form a sentence: cousin - My - a - doctor - is",
@@ -2364,7 +2364,7 @@ export const bank: Bank = {
         {
             "id": "en3-411",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Reorder the words to form a sentence: grandfather - His - farmer - is - a",
@@ -2380,7 +2380,7 @@ export const bank: Bank = {
         {
             "id": "en3-412",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Spelling",
             "level": "سهل",
             "text": "Which letters complete the word __one?",
@@ -2396,7 +2396,7 @@ export const bank: Bank = {
         {
             "id": "en3-413",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "You press a button, I make a sound. A memory saved, forever found. What am I?",
@@ -2412,7 +2412,7 @@ export const bank: Bank = {
         {
             "id": "en3-414",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "I help you call your friend today, even if they are far away. What am I?",
@@ -2428,7 +2428,7 @@ export const bank: Bank = {
         {
             "id": "en3-415",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Reorder the letters to make a word from the lesson: h g a p r",
@@ -2444,7 +2444,7 @@ export const bank: Bank = {
         {
             "id": "en3-416",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Which word from the lesson means all the letters from A to Z?",
@@ -2460,7 +2460,7 @@ export const bank: Bank = {
         {
             "id": "en3-417",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Phonics",
             "level": "سهل",
             "text": "The digraph ph makes the same sound as which letter?",
@@ -2972,7 +2972,7 @@ export const bank: Bank = {
         {
             "id": "en3-449",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Which two letters make the /k/ sound at the end of duck?",
@@ -2988,7 +2988,7 @@ export const bank: Bank = {
         {
             "id": "en3-450",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Reorder the letters to make a word from the lesson: u c k d",
@@ -3004,7 +3004,7 @@ export const bank: Bank = {
         {
             "id": "en3-451",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Reorder the letters to make a word from the lesson: k o s c",
@@ -3020,7 +3020,7 @@ export const bank: Bank = {
         {
             "id": "en3-452",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Reorder the letters to make a word from the lesson: t k c u r",
@@ -3036,7 +3036,7 @@ export const bank: Bank = {
         {
             "id": "en3-453",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which word does NOT have the digraph ck?",
@@ -3052,7 +3052,7 @@ export const bank: Bank = {
         {
             "id": "en3-454",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Punctuation",
             "level": "سهل",
             "text": "Every sentence begins with a ____ letter.",
@@ -3068,7 +3068,7 @@ export const bank: Bank = {
         {
             "id": "en3-455",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Punctuation",
             "level": "سهل",
             "text": "What do we put at the end of a question?",
@@ -3084,7 +3084,7 @@ export const bank: Bank = {
         {
             "id": "en3-456",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Punctuation",
             "level": "سهل",
             "text": "Which sentence is a question?",
@@ -3100,7 +3100,7 @@ export const bank: Bank = {
         {
             "id": "en3-457",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Punctuation",
             "level": "متوسط",
             "text": "Which sentence about the Pyramids is punctuated correctly?",
@@ -3116,7 +3116,7 @@ export const bank: Bank = {
         {
             "id": "en3-458",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Punctuation",
             "level": "متوسط",
             "text": "Which sentence about the shopping mall is punctuated correctly?",
@@ -3132,7 +3132,7 @@ export const bank: Bank = {
         {
             "id": "en3-459",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Punctuation",
             "level": "متوسط",
             "text": "Which sentence needs a question mark at the end?",
@@ -3516,7 +3516,7 @@ export const bank: Bank = {
         {
             "id": "en3-555",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Which word from the lesson means «to make something not dirty»?",
@@ -3532,7 +3532,7 @@ export const bank: Bank = {
         {
             "id": "en3-556",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "What does «tidy up the bed» mean?",
@@ -3548,7 +3548,7 @@ export const bank: Bank = {
         {
             "id": "en3-557",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "In picture 8 on page 84, the boy carries a box of clothes and toys for other people. Which word goes with the picture?",
@@ -3564,7 +3564,7 @@ export const bank: Bank = {
         {
             "id": "en3-558",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Lina hugs her friend because she ____ about her.",
@@ -3580,7 +3580,7 @@ export const bank: Bank = {
         {
             "id": "en3-559",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The boys are happy because their team ____ the football match.",
@@ -3596,7 +3596,7 @@ export const bank: Bank = {
         {
             "id": "en3-560",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "In picture 6 on page 84, the students raise their hands and shout to support their team. Which word is this?",
@@ -3612,7 +3612,7 @@ export const bank: Bank = {
         {
             "id": "en3-561",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Reading",
             "level": "سهل",
             "text": "In «Having Fun», who are the two children at home?",
@@ -3628,7 +3628,7 @@ export const bank: Bank = {
         {
             "id": "en3-562",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Reading",
             "level": "متوسط",
             "text": "In «Having Fun», what did Mona and Karim tidy up first?",
@@ -3644,7 +3644,7 @@ export const bank: Bank = {
         {
             "id": "en3-563",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Reading",
             "level": "متوسط",
             "text": "In «Having Fun», what did Mona and Karim clean after tidying the living room?",
@@ -3660,7 +3660,7 @@ export const bank: Bank = {
         {
             "id": "en3-564",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Reading",
             "level": "متوسط",
             "text": "In «Having Fun», what did the mother say at the end?",
@@ -3676,7 +3676,7 @@ export const bank: Bank = {
         {
             "id": "en3-565",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Reading",
             "level": "متوسط",
             "text": "In «Having Fun», why were Mona and Karim happy?",
@@ -3692,7 +3692,7 @@ export const bank: Bank = {
         {
             "id": "en3-566",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Reading",
             "level": "سهل",
             "text": "Where did Omar, Youssef and Ziad go?",
@@ -3708,7 +3708,7 @@ export const bank: Bank = {
         {
             "id": "en3-567",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What was too big to jump over in the park?",
@@ -3724,7 +3724,7 @@ export const bank: Bank = {
         {
             "id": "en3-568",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Who found a piece of wood?",
@@ -3740,7 +3740,7 @@ export const bank: Bank = {
         {
             "id": "en3-569",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did the three boys make with the piece of wood?",
@@ -3756,7 +3756,7 @@ export const bank: Bank = {
         {
             "id": "en3-570",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Who helped Omar make the bridge?",
@@ -3772,7 +3772,7 @@ export const bank: Bank = {
         {
             "id": "en3-571",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did the dog do when it came by?",
@@ -3788,7 +3788,7 @@ export const bank: Bank = {
         {
             "id": "en3-572",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Action verbs are words that ____.",
@@ -3804,7 +3804,7 @@ export const bank: Bank = {
         {
             "id": "en3-573",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Which word from the Language in Use box is an action verb?",
@@ -3820,7 +3820,7 @@ export const bank: Bank = {
         {
             "id": "en3-574",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Choose the correct verb: The students ____ the questions together.",
@@ -3836,7 +3836,7 @@ export const bank: Bank = {
         {
             "id": "en3-575",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Choose the correct verb: They ____ the broken chair in class.",
@@ -3852,7 +3852,7 @@ export const bank: Bank = {
         {
             "id": "en3-576",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "We use a ____ at the end of a question.",
@@ -3868,7 +3868,7 @@ export const bank: Bank = {
         {
             "id": "en3-577",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "According to the Tip box, we put a comma after words like ____.",
@@ -3884,7 +3884,7 @@ export const bank: Bank = {
         {
             "id": "en3-578",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "«g» has a hard sound when it is followed by ____.",
@@ -3900,7 +3900,7 @@ export const bank: Bank = {
         {
             "id": "en3-579",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which of these words has the hard /g/ sound, like «game»?",
@@ -3916,7 +3916,7 @@ export const bank: Bank = {
         {
             "id": "en3-580",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "In the word «dog», where does the hard /g/ sound come?",
@@ -3932,7 +3932,7 @@ export const bank: Bank = {
         {
             "id": "en3-581",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Complete the word with the missing letter: _ um",
@@ -3948,7 +3948,7 @@ export const bank: Bank = {
         {
             "id": "en3-582",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Complete the word with the missing letter: do _",
@@ -3964,7 +3964,7 @@ export const bank: Bank = {
         {
             "id": "en3-583",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Complete the word with the missing letter: _ ood",
@@ -3980,7 +3980,7 @@ export const bank: Bank = {
         {
             "id": "en3-584",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Complete the word with the missing letter: _ reen",
@@ -3996,7 +3996,7 @@ export const bank: Bank = {
         {
             "id": "en3-585",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Rearrange the letters to make a word from the lesson: m g u",
@@ -4012,7 +4012,7 @@ export const bank: Bank = {
         {
             "id": "en3-586",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Rearrange the letters to make a word from the lesson: g n e e r",
@@ -4028,7 +4028,7 @@ export const bank: Bank = {
         {
             "id": "en3-587",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Rearrange the letters to make a word from the lesson: g d o",
@@ -4044,7 +4044,7 @@ export const bank: Bank = {
         {
             "id": "en3-588",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "سهل",
             "text": "What did Salma and Youssef have at school?",
@@ -4060,7 +4060,7 @@ export const bank: Bank = {
         {
             "id": "en3-589",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What was Salma and Youssef's problem at first?",
@@ -4076,7 +4076,7 @@ export const bank: Bank = {
         {
             "id": "en3-590",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Salma and Youssef solve their problem?",
@@ -4092,7 +4092,7 @@ export const bank: Bank = {
         {
             "id": "en3-591",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "سهل",
             "text": "What did Salma do on the project?",
@@ -4108,7 +4108,7 @@ export const bank: Bank = {
         {
             "id": "en3-592",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "سهل",
             "text": "What did Youssef do on the project?",
@@ -4124,7 +4124,7 @@ export const bank: Bank = {
         {
             "id": "en3-593",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Youssef do when Salma felt tired?",
@@ -4140,7 +4140,7 @@ export const bank: Bank = {
         {
             "id": "en3-594",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "سهل",
             "text": "What did the teacher say about the project?",
@@ -4156,7 +4156,7 @@ export const bank: Bank = {
         {
             "id": "en3-595",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Salma and Youssef work on the project?",
@@ -4172,7 +4172,7 @@ export const bank: Bank = {
         {
             "id": "en3-596",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Which word from the story means «to have the same idea»?",
@@ -4188,7 +4188,7 @@ export const bank: Bank = {
         {
             "id": "en3-597",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which sentence from the story tells the end of the work?",
@@ -5004,7 +5004,7 @@ export const bank: Bank = {
         {
             "id": "en3-648",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "A Day to Remember — ص١٠٤",
+            "lesson": "A Day to Remember",
             "topic": "Reading",
             "level": "سهل",
             "text": "In «A Day To Remember», what season is it?",
@@ -5020,7 +5020,7 @@ export const bank: Bank = {
         {
             "id": "en3-649",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "A Day to Remember — ص١٠٤",
+            "lesson": "A Day to Remember",
             "topic": "Reading",
             "level": "سهل",
             "text": "In «A Day To Remember», where is Laila playing?",
@@ -5036,7 +5036,7 @@ export const bank: Bank = {
         {
             "id": "en3-650",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "A Day to Remember — ص١٠٤",
+            "lesson": "A Day to Remember",
             "topic": "Reading",
             "level": "سهل",
             "text": "In «A Day To Remember», what is Laila spraying?",
@@ -5052,7 +5052,7 @@ export const bank: Bank = {
         {
             "id": "en3-651",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "A Day to Remember — ص١٠٤",
+            "lesson": "A Day to Remember",
             "topic": "Reading",
             "level": "متوسط",
             "text": "In «A Day To Remember», what does the water make?",
@@ -5068,7 +5068,7 @@ export const bank: Bank = {
         {
             "id": "en3-652",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "A Day to Remember — ص١٠٤",
+            "lesson": "A Day to Remember",
             "topic": "Reading",
             "level": "سهل",
             "text": "In «A Day To Remember», what toy does Laila play with in the garden?",
@@ -5084,7 +5084,7 @@ export const bank: Bank = {
         {
             "id": "en3-653",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "A Day to Remember — ص١٠٤",
+            "lesson": "A Day to Remember",
             "topic": "Reading",
             "level": "متوسط",
             "text": "In «A Day To Remember», what happens when the car bumps into a rock?",
@@ -5100,7 +5100,7 @@ export const bank: Bank = {
         {
             "id": "en3-654",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "A Day to Remember — ص١٠٤",
+            "lesson": "A Day to Remember",
             "topic": "Reading",
             "level": "متوسط",
             "text": "In «A Day To Remember», what does Laila watch on the screen?",
@@ -5116,7 +5116,7 @@ export const bank: Bank = {
         {
             "id": "en3-655",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "A Day to Remember — ص١٠٤",
+            "lesson": "A Day to Remember",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Which word from the story means «to break apart»?",
@@ -5132,7 +5132,7 @@ export const bank: Bank = {
         {
             "id": "en3-656",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "A Day to Remember — ص١٠٤",
+            "lesson": "A Day to Remember",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Which word from the story means «to turn around very quickly»?",
@@ -5148,7 +5148,7 @@ export const bank: Bank = {
         {
             "id": "en3-657",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "A Day to Remember — ص١٠٤",
+            "lesson": "A Day to Remember",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which sentence from the story tells what Laila does at the end?",
@@ -5164,7 +5164,7 @@ export const bank: Bank = {
         {
             "id": "en3-658",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "lesson": "Punctuation and Capital Letters",
             "topic": "Writing",
             "level": "سهل",
             "text": "Which punctuation mark goes at the end of «Where is Laila playing»?",
@@ -5180,7 +5180,7 @@ export const bank: Bank = {
         {
             "id": "en3-659",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "lesson": "Punctuation and Capital Letters",
             "topic": "Writing",
             "level": "سهل",
             "text": "Which punctuation mark goes at the end of «She runs in the garden»?",
@@ -5196,7 +5196,7 @@ export const bank: Bank = {
         {
             "id": "en3-660",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "lesson": "Punctuation and Capital Letters",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which is the correct rewrite of «she is spraying water every where»?",
@@ -5212,7 +5212,7 @@ export const bank: Bank = {
         {
             "id": "en3-661",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "lesson": "Punctuation and Capital Letters",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which is the correct rewrite of «the car spins fast»?",
@@ -5228,7 +5228,7 @@ export const bank: Bank = {
         {
             "id": "en3-662",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "lesson": "Punctuation and Capital Letters",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which is the correct rewrite of «yara is a fast runner»?",
@@ -5244,7 +5244,7 @@ export const bank: Bank = {
         {
             "id": "en3-663",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "lesson": "Punctuation and Capital Letters",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which is the correct rewrite of «what did Basel do every day»?",
@@ -5260,7 +5260,7 @@ export const bank: Bank = {
         {
             "id": "en3-664",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "lesson": "Punctuation and Capital Letters",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which is the correct rewrite of «kareem studied for his exam»?",
@@ -5276,7 +5276,7 @@ export const bank: Bank = {
         {
             "id": "en3-665",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "lesson": "Punctuation and Capital Letters",
             "topic": "Writing",
             "level": "سهل",
             "text": "Every sentence begins with a ____.",
@@ -5292,7 +5292,7 @@ export const bank: Bank = {
         {
             "id": "en3-666",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "lesson": "Punctuation and Capital Letters",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which sentence is written with correct punctuation?",
@@ -5308,7 +5308,7 @@ export const bank: Bank = {
         {
             "id": "en3-667",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "The words in this phonics lesson begin with ____ consonants.",
@@ -5324,7 +5324,7 @@ export const bank: Bank = {
         {
             "id": "en3-668",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which of these is a three-consonant cluster from the lesson?",
@@ -5340,7 +5340,7 @@ export const bank: Bank = {
         {
             "id": "en3-669",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which word begins with the cluster «spl»?",
@@ -5356,7 +5356,7 @@ export const bank: Bank = {
         {
             "id": "en3-670",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which word begins with the cluster «str»?",
@@ -5372,7 +5372,7 @@ export const bank: Bank = {
         {
             "id": "en3-671",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which word begins with the cluster «scr»?",
@@ -5388,7 +5388,7 @@ export const bank: Bank = {
         {
             "id": "en3-672",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Complete the word with the correct cluster: ___ing",
@@ -5404,7 +5404,7 @@ export const bank: Bank = {
         {
             "id": "en3-673",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Complete the word with the correct cluster: ___ash",
@@ -5420,7 +5420,7 @@ export const bank: Bank = {
         {
             "id": "en3-674",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Complete the word with the correct cluster: ___eet",
@@ -5436,7 +5436,7 @@ export const bank: Bank = {
         {
             "id": "en3-675",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Complete the word with the correct cluster: ___een",
@@ -5452,7 +5452,7 @@ export const bank: Bank = {
         {
             "id": "en3-676",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Rearrange the letters to make a word from the lesson: g s n i r p",
@@ -5468,7 +5468,7 @@ export const bank: Bank = {
         {
             "id": "en3-677",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Rearrange the letters to make a word from the lesson: h s a l p s",
@@ -5484,7 +5484,7 @@ export const bank: Bank = {
         {
             "id": "en3-678",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "lesson": "Phonics: Three-Consonant Clusters",
             "topic": "Spelling",
             "level": "متوسط",
             "text": "Rearrange the letters to make a word from the lesson: e r s c e n",
@@ -5500,7 +5500,7 @@ export const bank: Bank = {
         {
             "id": "en3-679",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "Reading",
             "level": "سهل",
             "text": "According to «Mona's Red Bike», what new skill is Mona learning?",
@@ -5516,7 +5516,7 @@ export const bank: Bank = {
         {
             "id": "en3-680",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "Reading",
             "level": "متوسط",
             "text": "When does Mona practice riding her bike?",
@@ -5532,7 +5532,7 @@ export const bank: Bank = {
         {
             "id": "en3-681",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "Reading",
             "level": "سهل",
             "text": "Where does Mona practice riding her bike?",
@@ -5548,7 +5548,7 @@ export const bank: Bank = {
         {
             "id": "en3-682",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Mona do first when she practices?",
@@ -5564,7 +5564,7 @@ export const bank: Bank = {
         {
             "id": "en3-683",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Mona do then?",
@@ -5580,7 +5580,7 @@ export const bank: Bank = {
         {
             "id": "en3-684",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What is Mona doing now?",
@@ -5596,7 +5596,7 @@ export const bank: Bank = {
         {
             "id": "en3-685",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "Reading",
             "level": "متوسط",
             "text": "How does Mona feel when she rides her bike?",
@@ -5612,7 +5612,7 @@ export const bank: Bank = {
         {
             "id": "en3-686",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Mona's story show?",
@@ -5628,7 +5628,7 @@ export const bank: Bank = {
         {
             "id": "en3-687",
             "unit": "Unit 6: Dare to Dream",
-            "lesson": "Mona's Red Bike — ص١٠٦",
+            "lesson": "Mona's Red Bike",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Which verb from Mona's story is in the present continuous?",
@@ -6205,7 +6205,7 @@ export const bank: Bank = {
         {
             "id": "en3-722",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Grammar",
             "level": "سهل",
             "text": "Which linking word tells us what happens next in a story?",
@@ -6222,7 +6222,7 @@ export const bank: Bank = {
         {
             "id": "en3-723",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Grammar",
             "level": "سهل",
             "text": "Which linking word do we use to add more information or join ideas?",
@@ -6239,7 +6239,7 @@ export const bank: Bank = {
         {
             "id": "en3-724",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Which linking word shows a difference between two ideas?",
@@ -6256,7 +6256,7 @@ export const bank: Bank = {
         {
             "id": "en3-725",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "In \"Because the hole was small, Adam held the fence\", which word is a linking word?",
@@ -6273,7 +6273,7 @@ export const bank: Bank = {
         {
             "id": "en3-726",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: Adam held the fence ____ Omar pulled the cat out.",
@@ -6290,7 +6290,7 @@ export const bank: Bank = {
         {
             "id": "en3-727",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Grammar",
             "level": "صعب",
             "text": "Complete: ____ they worked as a team, they saved the cat.",
@@ -6307,7 +6307,7 @@ export const bank: Bank = {
         {
             "id": "en3-728",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Which list shows the linking words used in \"Adam and Omar in the Garden\" to tell the story in order?",
@@ -6324,7 +6324,7 @@ export const bank: Bank = {
         {
             "id": "en3-729",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: Sara was hurt, ____ her friend helped her stand up.",
@@ -6341,7 +6341,7 @@ export const bank: Bank = {
         {
             "id": "en3-730",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Punctuation",
             "level": "سهل",
             "text": "Which mark do we put at the end of a sentence that tells us something?",
@@ -6358,7 +6358,7 @@ export const bank: Bank = {
         {
             "id": "en3-731",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Punctuation",
             "level": "متوسط",
             "text": "Which sentence is punctuated correctly?",
@@ -6375,7 +6375,7 @@ export const bank: Bank = {
         {
             "id": "en3-732",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Punctuation",
             "level": "متوسط",
             "text": "Why does the sentence \"When was the Grand Egyptian Museum built?\" end with a question mark?",
@@ -6392,7 +6392,7 @@ export const bank: Bank = {
         {
             "id": "en3-733",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Punctuation",
             "level": "متوسط",
             "text": "Which sentence has a mistake in its capital letters?",
@@ -6409,7 +6409,7 @@ export const bank: Bank = {
         {
             "id": "en3-734",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Where does the digraph \"ck\" usually come in a word?",
@@ -6426,7 +6426,7 @@ export const bank: Bank = {
         {
             "id": "en3-735",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "How many example words with \"ck\" are listed in the lesson?",
@@ -6443,7 +6443,7 @@ export const bank: Bank = {
         {
             "id": "en3-736",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which two words both have the digraph \"ck\"?",
@@ -6630,7 +6630,7 @@ export const bank: Bank = {
         {
             "id": "en3-747",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Usage",
             "level": "متوسط",
             "text": "In the self-check table, what does \"Sometimes\" mean?",
@@ -6647,7 +6647,7 @@ export const bank: Bank = {
         {
             "id": "en3-748",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "سهل",
             "text": "According to Nour, what do her family members do for her?",
@@ -6664,7 +6664,7 @@ export const bank: Bank = {
         {
             "id": "en3-749",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "سهل",
             "text": "Complete: My father takes me to ____.",
@@ -6681,7 +6681,7 @@ export const bank: Bank = {
         {
             "id": "en3-750",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Complete: My grandmother ____ me a story.",
@@ -6698,7 +6698,7 @@ export const bank: Bank = {
         {
             "id": "en3-751",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "متوسط",
             "text": "In the lesson, what does my brother help me do?",
@@ -6715,7 +6715,7 @@ export const bank: Bank = {
         {
             "id": "en3-752",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which word does NOT have the /gz/ sound?",
@@ -6732,7 +6732,7 @@ export const bank: Bank = {
         {
             "id": "en3-753",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "How many words with the /gz/ sound are in the lesson's \"Listen and say\" list?",
@@ -6749,7 +6749,7 @@ export const bank: Bank = {
         {
             "id": "en3-754",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Complete the word: This is an ____ of how to write a sentence.",
@@ -6800,7 +6800,7 @@ export const bank: Bank = {
         {
             "id": "en3-757",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Complete the word: gra____",
@@ -6817,7 +6817,7 @@ export const bank: Bank = {
         {
             "id": "en3-758",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "How many words are in the lesson's \"Listen and say\" list for \"ph\"?",
@@ -7106,7 +7106,7 @@ export const bank: Bank = {
         {
             "id": "en3-775",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Classroom",
             "level": "سهل",
             "text": "Which classroom rule matches a picture of a raised hand?",
@@ -7123,7 +7123,7 @@ export const bank: Bank = {
         {
             "id": "en3-776",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Classroom",
             "level": "سهل",
             "text": "Which rule helps keep the classroom quiet while everyone works?",
@@ -7140,7 +7140,7 @@ export const bank: Bank = {
         {
             "id": "en3-777",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Classroom",
             "level": "متوسط",
             "text": "In the self-check chart, which sentence is about being kind?",
@@ -7157,7 +7157,7 @@ export const bank: Bank = {
         {
             "id": "en3-778",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Classroom",
             "level": "متوسط",
             "text": "In the self-check chart, what three words show how well you follow each rule?",
@@ -7174,7 +7174,7 @@ export const bank: Bank = {
         {
             "id": "en3-779",
             "unit": "Unit 1: Let's Learn Together!",
-            "lesson": "Classroom Rules — ص١٠",
+            "lesson": "Classroom Rules",
             "topic": "Classroom",
             "level": "سهل",
             "text": "What do we do when class starts?",
@@ -7327,7 +7327,7 @@ export const bank: Bank = {
         {
             "id": "en3-788",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which word has the /gz/ sound for the letter x?",
@@ -7344,7 +7344,7 @@ export const bank: Bank = {
         {
             "id": "en3-789",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Which word completes the sentence: 'I see the ___ sign'?",
@@ -7361,7 +7361,7 @@ export const bank: Bank = {
         {
             "id": "en3-790",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "In the riddle 'I start with E and have an X, I'm where you leave', the answer is:",
@@ -7378,7 +7378,7 @@ export const bank: Bank = {
         {
             "id": "en3-791",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "How is the letter x pronounced in the word 'example'?",
@@ -7395,7 +7395,7 @@ export const bank: Bank = {
         {
             "id": "en3-792",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "lesson": "Phonics: Letter \"x\" = /gz/",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Which word from the lesson is spelled correctly?",
@@ -7412,7 +7412,7 @@ export const bank: Bank = {
         {
             "id": "en3-793",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Which word has the /f/ sound spelled with 'ph'?",
@@ -7429,7 +7429,7 @@ export const bank: Bank = {
         {
             "id": "en3-794",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Which letters make the /f/ sound in the word 'graph'?",
@@ -7446,7 +7446,7 @@ export const bank: Bank = {
         {
             "id": "en3-795",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "In the riddle 'I help you call your friend today, even if they're far away', the answer is:",
@@ -7463,7 +7463,7 @@ export const bank: Bank = {
         {
             "id": "en3-796",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Which word completes the sentence: 'The ___ has a long trunk'?",
@@ -7480,7 +7480,7 @@ export const bank: Bank = {
         {
             "id": "en3-797",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "lesson": "Phonics: Digraph \"ph\" = /f/",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "In the riddle 'You press a button, I make a sound, a memory saved forever found', the answer is:",
@@ -7497,7 +7497,7 @@ export const bank: Bank = {
         {
             "id": "en3-798",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Who takes Nour to school according to the text?",
@@ -7514,7 +7514,7 @@ export const bank: Bank = {
         {
             "id": "en3-799",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Who plays with Nour according to the text?",
@@ -7531,7 +7531,7 @@ export const bank: Bank = {
         {
             "id": "en3-800",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "سهل",
             "text": "In the lesson pictures, who reads a story to the child?",
@@ -7548,7 +7548,7 @@ export const bank: Bank = {
         {
             "id": "en3-801",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "سهل",
             "text": "In the lesson pictures, who cooks food for the family every day?",
@@ -7565,7 +7565,7 @@ export const bank: Bank = {
         {
             "id": "en3-802",
             "unit": "Unit 2: My Family and I",
-            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "lesson": "My Family Helps Me Grow",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Nour say about her family at the end of the text?",
@@ -7582,7 +7582,7 @@ export const bank: Bank = {
         {
             "id": "en3-803",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "What is the job of the aunt in the lesson?",
@@ -7599,7 +7599,7 @@ export const bank: Bank = {
         {
             "id": "en3-804",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Who bakes delicious bread in the lesson?",
@@ -7616,7 +7616,7 @@ export const bank: Bank = {
         {
             "id": "en3-805",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Where does the father work in the lesson?",
@@ -7633,7 +7633,7 @@ export const bank: Bank = {
         {
             "id": "en3-806",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "What does the mother do in her job as a pilot?",
@@ -7650,7 +7650,7 @@ export const bank: Bank = {
         {
             "id": "en3-807",
             "unit": "Unit 2: My Family and I",
-            "lesson": "Jobs in My Family — ص٣٩",
+            "lesson": "Jobs in My Family",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Which job in the lesson is described as helping patients?",
@@ -8007,7 +8007,7 @@ export const bank: Bank = {
         {
             "id": "en3-828",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Which word has the /k/ sound spelled with the letters ck?",
@@ -8024,7 +8024,7 @@ export const bank: Bank = {
         {
             "id": "en3-829",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "Where do we usually find the letters ck in a word?",
@@ -8041,7 +8041,7 @@ export const bank: Bank = {
         {
             "id": "en3-830",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Which word means something you wear on your foot?",
@@ -8058,7 +8058,7 @@ export const bank: Bank = {
         {
             "id": "en3-831",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "How many sounds do the letters ck make together?",
@@ -8075,7 +8075,7 @@ export const bank: Bank = {
         {
             "id": "en3-832",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "lesson": "Phonics: Digraph \"ck\"",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Which word is spelled correctly with ck?",
@@ -8092,7 +8092,7 @@ export const bank: Bank = {
         {
             "id": "en3-833",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Writing",
             "level": "سهل",
             "text": "Which mark do we put at the end of a question?",
@@ -8109,7 +8109,7 @@ export const bank: Bank = {
         {
             "id": "en3-834",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Writing",
             "level": "سهل",
             "text": "Which mark do we put at the end of a statement that is not a question?",
@@ -8126,7 +8126,7 @@ export const bank: Bank = {
         {
             "id": "en3-835",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Writing",
             "level": "سهل",
             "text": "Which letter do we use at the beginning of a sentence?",
@@ -8143,7 +8143,7 @@ export const bank: Bank = {
         {
             "id": "en3-836",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which question is punctuated correctly?",
@@ -8160,7 +8160,7 @@ export const bank: Bank = {
         {
             "id": "en3-837",
             "unit": "Unit 3: New Adventures",
-            "lesson": "Punctuation Tips — ص٥٤",
+            "lesson": "Punctuation Tips",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which sentence has a capital letter and the correct end mark?",
@@ -8347,7 +8347,7 @@ export const bank: Bank = {
         {
             "id": "en3-848",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which linking word in the story shows a reason?",
@@ -8364,7 +8364,7 @@ export const bank: Bank = {
         {
             "id": "en3-849",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which linking word does the story use to end the events?",
@@ -8381,7 +8381,7 @@ export const bank: Bank = {
         {
             "id": "en3-850",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which list of linking words does the lesson give for ordering events?",
@@ -8398,7 +8398,7 @@ export const bank: Bank = {
         {
             "id": "en3-851",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Reading",
             "level": "سهل",
             "text": "What is the name of the story in the linking words lesson?",
@@ -8415,7 +8415,7 @@ export const bank: Bank = {
         {
             "id": "en3-852",
             "unit": "Unit 4: Let's Tell Stories!",
-            "lesson": "Linking Words — ص٧٠",
+            "lesson": "Linking Words",
             "topic": "Writing",
             "level": "متوسط",
             "text": "Why do we use linking words in a story?",
@@ -8568,7 +8568,7 @@ export const bank: Bank = {
         {
             "id": "en3-861",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Who went to the park in the story 'Teamwork at School'?",
@@ -8585,7 +8585,7 @@ export const bank: Bank = {
         {
             "id": "en3-862",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork at School — ص٨٧",
+            "lesson": "Teamwork at School",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did the boys make from the piece of wood?",
@@ -8602,7 +8602,7 @@ export const bank: Bank = {
         {
             "id": "en3-863",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Which word has the hard g sound?",
@@ -8619,7 +8619,7 @@ export const bank: Bank = {
         {
             "id": "en3-864",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "متوسط",
             "text": "When does the letter g have the hard sound?",
@@ -8636,7 +8636,7 @@ export const bank: Bank = {
         {
             "id": "en3-865",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Complete the word with the hard g: ___um",
@@ -8653,7 +8653,7 @@ export const bank: Bank = {
         {
             "id": "en3-866",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "lesson": "Phonics: Hard \"g\"",
             "topic": "Phonics",
             "level": "سهل",
             "text": "Which word ends with the hard g sound?",
@@ -8670,7 +8670,7 @@ export const bank: Bank = {
         {
             "id": "en3-867",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Who had a school project in the story 'We Share, We Care'?",
@@ -8687,7 +8687,7 @@ export const bank: Bank = {
         {
             "id": "en3-868",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What was the problem at first in the story?",
@@ -8704,7 +8704,7 @@ export const bank: Bank = {
         {
             "id": "en3-869",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Salma and Youssef share the work?",
@@ -8721,7 +8721,7 @@ export const bank: Bank = {
         {
             "id": "en3-870",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "We Share, We Care — ص٨٨",
+            "lesson": "We Share, We Care",
             "topic": "Reading",
             "level": "سهل",
             "text": "What did the teacher say when Salma and Youssef finished the project?",
@@ -8738,7 +8738,7 @@ export const bank: Bank = {
         {
             "id": "en3-871",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Reading",
             "level": "سهل",
             "text": "What did the mother ask Mona and Karim to do?",
@@ -8755,7 +8755,7 @@ export const bank: Bank = {
         {
             "id": "en3-872",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Mona and Karim tidy up first?",
@@ -8772,7 +8772,7 @@ export const bank: Bank = {
         {
             "id": "en3-873",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Mona and Karim do the chores?",
@@ -8789,7 +8789,7 @@ export const bank: Bank = {
         {
             "id": "en3-874",
             "unit": "Unit 5: Together Is Better",
-            "lesson": "Teamwork & Chores — ص٨٣",
+            "lesson": "Teamwork & Chores",
             "topic": "Reading",
             "level": "سهل",
             "text": "What did the mother say when the house looked clean?",

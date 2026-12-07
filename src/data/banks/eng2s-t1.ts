@@ -1,4621 +1,4621 @@
 import type { Bank } from '../types';
 
 export const bank: Bank = {
-    id: "eng2s-t1",
-    stage: "المرحلة الثانوية",
-    grade: "الصف الثاني الثانوي",
-    subject: "اللغة الإنجليزية",
-    term: "الترم الأول",
-    unit: "مراجعة ١: الوحدات ١–٣ + مراجعة ٢: الوحدات ٤–٦ + الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG) + الوحدة الرابعة: Natural Disasters + الوحدة الخامسة: Media Manipulation + الوحدة السادسة: Soft Skills Vs. Hard Skills",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: مراجعة ١ على الوحدات ١–٣: ص٤١–٤٧ من الكتاب + مراجعة ٢ على الوحدات ٤–٦: ص٨٣–٩٠ من الكتاب + الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب + الوحدة الرابعة: ص٤٨–٥٨ من الكتاب + الوحدة الخامسة: ص٥٩–٧٠ من الكتاب + الوحدة السادسة: ص٧١–٨٢ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: The two-answer vocabulary items (choose two correct answers out of five) were turned into single-answer items so that every question has exactly one correct option | The rewrite exercises in section B and the free written tasks were skipped because they need open production, not a single correct choice | The full reading passages in section D are printed on the pages; only the questions with a clear single answer were used | The two-answer vocabulary items in section A were turned into single-answer items so every question has exactly one correct option | The rewrite exercises in section B and the free writing tasks in section E were skipped because they need open production | The remaining writing questions on page ٩٠ continue the same section; only the item whose answer is printed clearly was used | Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank | Listening exercises (emergency awareness audio and the disasters audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play and the report writing task were skipped because they are free production activities | The word-table exercises (suffixes, synonyms and antonyms) were skipped because their answers are not printed in the book | Listening exercises (the radio debate and the media contexts audio) were not turned into questions because they depend on audio that is not printed on the page | The simulated radio debate, the source evaluation task and the opinion essay writing task were skipped because they are free production activities | The paragraph-matching exercise in Lesson 1 was skipped because its answer key is not printed in the book | Listening exercises (the radio debate and the skills audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play, the class discussion and the descriptive essay writing task were skipped because they are free production activities | Review 2 (from page ٨٣) is a separate review section for Units ٤–٦ and was not included in this unit bank",
-    questions: [
+    "id": "eng2s-t1",
+    "stage": "المرحلة الثانوية",
+    "grade": "الصف الثاني الثانوي",
+    "subject": "اللغة الإنجليزية",
+    "term": "الترم الأول",
+    "unit": "مراجعة ١: الوحدات ١–٣ + مراجعة ٢: الوحدات ٤–٦ + الوحدة الأولى: Egypt-Africa Cooperation + الوحدة الثانية: Startups & Young Entrepreneurs + الوحدة الثالثة: Sustainable Development Goals (SDG) + الوحدة الرابعة: Natural Disasters + الوحدة الخامسة: Media Manipulation + الوحدة السادسة: Soft Skills Vs. Hard Skills",
+    "note": "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الثانوي) — الترم الأول. الصفحات: مراجعة ١ على الوحدات ١–٣: ص٤١–٤٧ من الكتاب + مراجعة ٢ على الوحدات ٤–٦: ص٨٣–٩٠ من الكتاب + الوحدة الأولى: ص٦–١٧ من الكتاب + الوحدة الثانية: ص١٨–٢٩ من الكتاب + الوحدة الثالثة: ص٣٠–٤٠ من الكتاب + الوحدة الرابعة: ص٤٨–٥٨ من الكتاب + الوحدة الخامسة: ص٥٩–٧٠ من الكتاب + الوحدة السادسة: ص٧١–٨٢ من الكتاب. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: The two-answer vocabulary items (choose two correct answers out of five) were turned into single-answer items so that every question has exactly one correct option | The rewrite exercises in section B and the free written tasks were skipped because they need open production, not a single correct choice | The full reading passages in section D are printed on the pages; only the questions with a clear single answer were used | The two-answer vocabulary items in section A were turned into single-answer items so every question has exactly one correct option | The rewrite exercises in section B and the free writing tasks in section E were skipped because they need open production | The remaining writing questions on page ٩٠ continue the same section; only the item whose answer is printed clearly was used | Listening exercises (audio tracks) were not turned into questions because they depend on audio that is not part of the printed page | Speaking role-plays and group work were skipped because they are free production tasks | The essay ordering exercise in Lesson 5 was skipped because it asks students to reorder given sentences, and its answer is not printed in the book | Listening exercises (the three startup pitches) were not turned into questions because they depend on audio that is not printed on the page | The investor role-play and the writing tasks were skipped because they are free production activities | The collocation table in Lesson 1 was skipped because it asks students to build pairs from a table whose answers are not printed | Listening exercises (healthcare and national projects audio) were not turned into questions because they depend on audio that is not printed on the page | The blog writing task in Lesson 5 and the discussion questions were skipped because they are free production activities | Review 1 (pages ٤١–٤٧) is a separate review section for Units ١–٣ and was not included in this unit bank | Listening exercises (emergency awareness audio and the disasters audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play and the report writing task were skipped because they are free production activities | The word-table exercises (suffixes, synonyms and antonyms) were skipped because their answers are not printed in the book | Listening exercises (the radio debate and the media contexts audio) were not turned into questions because they depend on audio that is not printed on the page | The simulated radio debate, the source evaluation task and the opinion essay writing task were skipped because they are free production activities | The paragraph-matching exercise in Lesson 1 was skipped because its answer key is not printed in the book | Listening exercises (the radio debate and the skills audio) were not turned into questions because they depend on audio that is not printed on the page | The role-play, the class discussion and the descriptive essay writing task were skipped because they are free production activities | Review 2 (from page ٨٣) is a separate review section for Units ٤–٦ and was not included in this unit bank",
+    "questions": [
         {
-            id: "en2sreview1-901",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Choose the synonym of « manufactures » : « He works for a company that manufactures car parts. »",
-            options: [
+            "id": "en2sreview1-901",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Choose the synonym of « manufactures » : « He works for a company that manufactures car parts. »",
+            "options": [
                 "produces",
                 "joins",
                 "cracks",
                 "cleans"
             ],
-            answer: 0,
-            explain: "manufacture تعني يُنتج أو يصنع، ومن مرادفاتها produce وmake."
+            "answer": 0,
+            "explain": "manufacture تعني يُنتج أو يصنع، ومن مرادفاتها produce وmake."
         },
         {
-            id: "en2sreview1-902",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Choose the synonym of « founder » : « She is the founder and managing director of the company. »",
-            options: [
+            "id": "en2sreview1-902",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Choose the synonym of « founder » : « She is the founder and managing director of the company. »",
+            "options": [
                 "client",
                 "originator",
                 "employee",
                 "agent"
             ],
-            answer: 1,
-            explain: "founder هو المؤسس، ومن مرادفاته originator وestablisher."
+            "answer": 1,
+            "explain": "founder هو المؤسس، ومن مرادفاته originator وestablisher."
         },
         {
-            id: "en2sreview1-903",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Choose the antonym of « mutual » : « a partnership based on mutual respect »",
-            options: [
+            "id": "en2sreview1-903",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Choose the antonym of « mutual » : « a partnership based on mutual respect »",
+            "options": [
                 "shared",
                 "common",
                 "one-sided",
                 "joint"
             ],
-            answer: 2,
-            explain: "mutual يعني متبادلًا ومشتركًا، وعكسه one-sided أو unilateral."
+            "answer": 2,
+            "explain": "mutual يعني متبادلًا ومشتركًا، وعكسه one-sided أو unilateral."
         },
         {
-            id: "en2sreview1-904",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Choose the antonym of « affordable » : « This small apartment is cozy but also affordable. »",
-            options: [
+            "id": "en2sreview1-904",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Choose the antonym of « affordable » : « This small apartment is cozy but also affordable. »",
+            "options": [
                 "reasonable",
                 "inexpensive",
                 "cheap",
                 "expensive"
             ],
-            answer: 3,
-            explain: "affordable يعني في متناول اليد، وعكسه expensive أو costly."
+            "answer": 3,
+            "explain": "affordable يعني في متناول اليد، وعكسه expensive أو costly."
         },
         {
-            id: "en2sreview1-905",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Choose the synonym of « boosted » : « branding has boosted sales »",
-            options: [
+            "id": "en2sreview1-905",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Choose the synonym of « boosted » : « branding has boosted sales »",
+            "options": [
                 "increased",
                 "decreased",
                 "worsen",
                 "reduced"
             ],
-            answer: 0,
-            explain: "boost تعني يزيد أو يرفع، ومن مرادفاتها increase وimprove."
+            "answer": 0,
+            "explain": "boost تعني يزيد أو يرفع، ومن مرادفاتها increase وimprove."
         },
         {
-            id: "en2sreview1-906",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Complete: « Egypt serves as a strategic ... between Africa, the Middle East and Europe. »",
-            options: [
+            "id": "en2sreview1-906",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « Egypt serves as a strategic ... between Africa, the Middle East and Europe. »",
+            "options": [
                 "gateway",
                 "border",
                 "economy",
                 "barrier"
             ],
-            answer: 0,
-            explain: "مصر بوابة استراتيجية بين القارات، فالأنسب gateway."
+            "answer": 0,
+            "explain": "مصر بوابة استراتيجية بين القارات، فالأنسب gateway."
         },
         {
-            id: "en2sreview1-907",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Complete: « Egyptian companies are offering ... to African students. »",
-            options: [
+            "id": "en2sreview1-907",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « Egyptian companies are offering ... to African students. »",
+            "options": [
                 "funding",
                 "procedures",
                 "integration",
                 "scholarships"
             ],
-            answer: 3,
-            explain: "المنح الدراسية للطلاب تُسمى scholarships."
+            "answer": 3,
+            "explain": "المنح الدراسية للطلاب تُسمى scholarships."
         },
         {
-            id: "en2sreview1-908",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Complete: « The solar project is a ... in Egypt's renewable energy cooperation. »",
-            options: [
+            "id": "en2sreview1-908",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « The solar project is a ... in Egypt's renewable energy cooperation. »",
+            "options": [
                 "limitation",
                 "procedure",
                 "milestone",
                 "yield"
             ],
-            answer: 2,
-            explain: "milestone تعني إنجازًا أو محطة فارقة في مسار ما."
+            "answer": 2,
+            "explain": "milestone تعني إنجازًا أو محطة فارقة في مسار ما."
         },
         {
-            id: "en2sreview1-909",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Complete: « Farmers in dry regions benefit from ... crops developed by scientists. »",
-            options: [
+            "id": "en2sreview1-909",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « Farmers in dry regions benefit from ... crops developed by scientists. »",
+            "options": [
                 "annual",
                 "stable",
                 "hybrid",
                 "rural"
             ],
-            answer: 2,
-            explain: "المحاصيل المهجّنة hybrid crops تتحمل الظروف القاسية."
+            "answer": 2,
+            "explain": "المحاصيل المهجّنة hybrid crops تتحمل الظروف القاسية."
         },
         {
-            id: "en2sreview1-910",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Complete: « Talaat Harb founded Bank Misr with completely Egyptian ... »",
-            options: [
+            "id": "en2sreview1-910",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « Talaat Harb founded Bank Misr with completely Egyptian ... »",
+            "options": [
                 "institutions",
                 "setbacks",
                 "independence",
                 "capital"
             ],
-            answer: 3,
-            explain: "رأس المال هو capital، وقد أُسس بنك مصر برأس مال مصري بالكامل."
+            "answer": 3,
+            "explain": "رأس المال هو capital، وقد أُسس بنك مصر برأس مال مصري بالكامل."
         },
         {
-            id: "en2sreview1-911",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Complete: « Language games are usually intended to encourage student ... »",
-            options: [
+            "id": "en2sreview1-911",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « Language games are usually intended to encourage student ... »",
+            "options": [
                 "interact",
                 "interaction",
                 "interactively",
                 "interactive"
             ],
-            answer: 1,
-            explain: "بعد possessives أو الأفعال نحتاج اسمًا: student interaction."
+            "answer": 1,
+            "explain": "بعد possessives أو الأفعال نحتاج اسمًا: student interaction."
         },
         {
-            id: "en2sreview1-912",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « Think outside the box » mean ?",
-            options: [
+            "id": "en2sreview1-912",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « Think outside the box » mean ?",
+            "options": [
                 "to work slowly",
                 "to avoid problems",
                 "to think differently and creatively",
                 "to follow rules strictly"
             ],
-            answer: 2,
-            explain: "التعبير يدعو إلى التفكير بطريقة مختلفة ومبتكرة."
+            "answer": 2,
+            "explain": "التعبير يدعو إلى التفكير بطريقة مختلفة ومبتكرة."
         },
         {
-            id: "en2sreview1-913",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Complete: « Organic farming avoids the use of harmful ... »",
-            options: [
+            "id": "en2sreview1-913",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « Organic farming avoids the use of harmful ... »",
+            "options": [
                 "risks",
                 "pesticides",
                 "profits",
                 "capital"
             ],
-            answer: 1,
-            explain: "المبيدات الحشرية pesticides هي المواد الضارة التي يتجنبها الزرع العضوي."
+            "answer": 1,
+            "explain": "المبيدات الحشرية pesticides هي المواد الضارة التي يتجنبها الزرع العضوي."
         },
         {
-            id: "en2sreview1-914",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Complete: « Many villages are being turned from consumers into ... »",
-            options: [
+            "id": "en2sreview1-914",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « Many villages are being turned from consumers into ... »",
+            "options": [
                 "tourists",
                 "producers",
                 "exporters",
                 "investors"
             ],
-            answer: 1,
-            explain: "تحويل القرى من مستهلكة إلى منتجة، أي producers."
+            "answer": 1,
+            "explain": "تحويل القرى من مستهلكة إلى منتجة، أي producers."
         },
         {
-            id: "en2sreview1-915",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Complete: « Egypt Vision 2030 is a long-term plan for ... development. »",
-            options: [
+            "id": "en2sreview1-915",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « Egypt Vision 2030 is a long-term plan for ... development. »",
+            "options": [
                 "temporary",
                 "random",
                 "limited",
                 "sustainable"
             ],
-            answer: 3,
-            explain: "التنمية المستدامة sustainable development هي هدف رؤية مصر ٢٠٣٠."
+            "answer": 3,
+            "explain": "التنمية المستدامة sustainable development هي هدف رؤية مصر ٢٠٣٠."
         },
         {
-            id: "en2sreview1-916",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « Every year, Egypt ... the African Development Forum. »",
-            options: [
+            "id": "en2sreview1-916",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « Every year, Egypt ... the African Development Forum. »",
+            "options": [
                 "is hosting",
                 "hosted",
                 "hosts",
                 "host"
             ],
-            answer: 2,
-            explain: "كل عام مع مضارع بسيط للحدث المتكرر: Egypt hosts."
+            "answer": 2,
+            "explain": "كل عام مع مضارع بسيط للحدث المتكرر: Egypt hosts."
         },
         {
-            id: "en2sreview1-917",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « When she called me, I ... already ... to bed. »",
-            options: [
+            "id": "en2sreview1-917",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « When she called me, I ... already ... to bed. »",
+            "options": [
                 "have / been",
                 "had / gone",
                 "had / been",
                 "have / gone"
             ],
-            answer: 1,
-            explain: "حدث سابق لحدث ماضٍ آخر يأخذ الماضي التام: had gone to bed."
+            "answer": 1,
+            "explain": "حدث سابق لحدث ماضٍ آخر يأخذ الماضي التام: had gone to bed."
         },
         {
-            id: "en2sreview1-918",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « She speaks English ... »",
-            options: [
+            "id": "en2sreview1-918",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « She speaks English ... »",
+            "options": [
                 "clarity",
                 "clearly",
                 "clears",
                 "clear"
             ],
-            answer: 1,
-            explain: "الحال يصف الفعل: speaks clearly."
+            "answer": 1,
+            "explain": "الحال يصف الفعل: speaks clearly."
         },
         {
-            id: "en2sreview1-919",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « He is a ... student. He always gets high grades. »",
-            options: [
+            "id": "en2sreview1-919",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « He is a ... student. He always gets high grades. »",
+            "options": [
                 "succeed",
                 "successful",
                 "successfully",
                 "success"
             ],
-            answer: 1,
-            explain: "الصفة تصف الاسم: a successful student."
+            "answer": 1,
+            "explain": "الصفة تصف الاسم: a successful student."
         },
         {
-            id: "en2sreview1-920",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « The team worked ... to finish the project on time. »",
-            options: [
+            "id": "en2sreview1-920",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « The team worked ... to finish the project on time. »",
+            "options": [
                 "hard",
                 "hardly",
                 "hardness",
                 "harder"
             ],
-            answer: 0,
-            explain: "hard تعني بجد، وhardly تعني بالكاد."
+            "answer": 0,
+            "explain": "hard تعني بجد، وhardly تعني بالكاد."
         },
         {
-            id: "en2sreview1-921",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which sentence is structurally correct ?",
-            options: [
+            "id": "en2sreview1-921",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence is structurally correct ?",
+            "options": [
                 "The tickets were sold out before we had reached the box office.",
                 "The tickets had been sold out before we reached the box office.",
                 "The tickets have been sold out before we reached the box office.",
                 "The tickets was sold out before we had reached the box office."
             ],
-            answer: 1,
-            explain: "الأسبق زمنيًا يأخذ الماضي التام في المبني للمجهول: had been sold out."
+            "answer": 1,
+            "explain": "الأسبق زمنيًا يأخذ الماضي التام في المبني للمجهول: had been sold out."
         },
         {
-            id: "en2sreview1-922",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which sentence is structurally correct ?",
-            options: [
+            "id": "en2sreview1-922",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence is structurally correct ?",
+            "options": [
                 "She sings beautifully at the school concert.",
                 "She sings more beautiful at the school concert.",
                 "She sings beautiful at the school concert.",
                 "She sings beauty at the school concert."
             ],
-            answer: 0,
-            explain: "الحال beautifully يصف الفعل sings."
+            "answer": 0,
+            "explain": "الحال beautifully يصف الفعل sings."
         },
         {
-            id: "en2sreview1-923",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « It is ... cold outside. »",
-            options: [
+            "id": "en2sreview1-923",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « It is ... cold outside. »",
+            "options": [
                 "too",
                 "few",
                 "many",
                 "a lot"
             ],
-            answer: 0,
-            explain: "too cold تعني أشد البرودة مما نحتمل."
+            "answer": 0,
+            "explain": "too cold تعني أشد البرودة مما نحتمل."
         },
         {
-            id: "en2sreview1-924",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « She answered the question in a ... way. »",
-            options: [
+            "id": "en2sreview1-924",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « She answered the question in a ... way. »",
+            "options": [
                 "logically",
                 "logic",
                 "logics",
                 "logical"
             ],
-            answer: 3,
-            explain: "الصفة تصف الاسم way: a logical way."
+            "answer": 3,
+            "explain": "الصفة تصف الاسم way: a logical way."
         },
         {
-            id: "en2sreview1-925",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
-            topic: "Translation",
-            level: "متوسط",
-            text: "Choose the correct Arabic translation: « Egypt maintains strong political and economic ties with African nations through its active participation in the African Union. »",
-            options: [
+            "id": "en2sreview1-925",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Choose the correct Arabic translation: « Egypt maintains strong political and economic ties with African nations through its active participation in the African Union. »",
+            "options": [
                 "تحافظ مصر على علاقات تجارية فقط مع الدول الأفريقية",
                 "تحافظ مصر على علاقات سياسية واجتماعية قوية مع الدول الأفريقية",
                 "تحافظ مصر على علاقات سياسية واقتصادية قوية مع الدول الأفريقية من خلال مشاركتها الفعالة في الاتحاد الأفريقي",
                 "تحافظ مصر على علاقات سياسية واقتصادية قوية مع الدول الأفريقية من خلال الاتحاد الأوروبي"
             ],
-            answer: 2,
-            explain: "النص يتحدث عن علاقات سياسية واقتصادية مع أفريقيا عبر الاتحاد الأفريقي."
+            "answer": 2,
+            "explain": "النص يتحدث عن علاقات سياسية واقتصادية مع أفريقيا عبر الاتحاد الأفريقي."
         },
         {
-            id: "en2sreview1-926",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
-            topic: "Translation",
-            level: "متوسط",
-            text: "Choose the correct English translation: « بصفتها جسرًا استراتيجيًا بين أفريقيا والشرق الأوسط، تُعزز مصر التبادل الثقافي والتعاون مع الدول الأفريقية »",
-            options: [
+            "id": "en2sreview1-926",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Choose the correct English translation: « بصفتها جسرًا استراتيجيًا بين أفريقيا والشرق الأوسط، تُعزز مصر التبادل الثقافي والتعاون مع الدول الأفريقية »",
+            "options": [
                 "Egypt fosters cultural exchange among European countries only",
                 "As a strategic bridge between Africa and the Far East, Egypt fosters cultural change",
                 "As a strategic bridge between Africa and the Middle East, Egypt fosters cultural exchange and cooperation with African countries",
                 "As a strategic bridge among Africa and the Middle East, Egypt foresters cultural exchange"
             ],
-            answer: 2,
-            explain: "الترجمة الصحيحة تستخدم cultural exchange وbetween."
+            "answer": 2,
+            "explain": "الترجمة الصحيحة تستخدم cultural exchange وbetween."
         },
         {
-            id: "en2sreview1-927",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the main idea of the entrepreneurship passage ?",
-            options: [
+            "id": "en2sreview1-927",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the main idea of the entrepreneurship passage ?",
+            "options": [
                 "it is a simple way to get rich quickly",
                 "it is a complex process of risk-taking and innovation",
                 "it is not important for economic development",
                 "it is only for people with technical skills"
             ],
-            answer: 1,
-            explain: "الفقرة تصف ريادة الأعمال بعملية ديناميكية من المخاطرة والابتكار."
+            "answer": 1,
+            "explain": "الفقرة تصف ريادة الأعمال بعملية ديناميكية من المخاطرة والابتكار."
         },
         {
-            id: "en2sreview1-928",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Entrepreneurship is described as a process of ...",
-            options: [
+            "id": "en2sreview1-928",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Entrepreneurship is described as a process of ...",
+            "options": [
                 "working for a tech company",
                 "identifying opportunities and creating new ventures",
                 "starting a large corporation",
                 "securing bank loans"
             ],
-            answer: 1,
-            explain: "ريادة الأعمال هي تحديد الفرص وإنشاء مشروعات جديدة."
+            "answer": 1,
+            "explain": "ريادة الأعمال هي تحديد الفرص وإنشاء مشروعات جديدة."
         },
         {
-            id: "en2sreview1-929",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is a key characteristic of an entrepreneurial mindset ?",
-            options: [
+            "id": "en2sreview1-929",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is a key characteristic of an entrepreneurial mindset ?",
+            "options": [
                 "working alone always",
                 "copying other businesses",
                 "innovation and adaptability",
                 "avoiding all risks"
             ],
-            answer: 2,
-            explain: "عقلية رائد الأعمال تتسم بالابتكار والقدرة على التكيف."
+            "answer": 2,
+            "explain": "عقلية رائد الأعمال تتسم بالابتكار والقدرة على التكيف."
         },
         {
-            id: "en2sreview1-930",
-            unit: "مراجعة ١: الوحدات ١–٣",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why are entrepreneurs described as catalysts for economic growth ?",
-            options: [
+            "id": "en2sreview1-930",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why are entrepreneurs described as catalysts for economic growth ?",
+            "options": [
                 "they reduce competition",
                 "they create jobs and stimulate competition",
                 "they avoid technology",
                 "they raise prices"
             ],
-            answer: 1,
-            explain: "رواد الأعمال يخلقون وظائف ويحفزون المنافسة، فينتفع المستهلك بمنتجات أفضل."
+            "answer": 1,
+            "explain": "رواد الأعمال يخلقون وظائف ويحفزون المنافسة، فينتفع المستهلك بمنتجات أفضل."
         },
         {
-            id: "en2sreview2-901",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Choose the synonym of « accuracy » : « The computer will calculate your position with pinpoint accuracy. »",
-            options: [
+            "id": "en2sreview2-901",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Choose the synonym of « accuracy » : « The computer will calculate your position with pinpoint accuracy. »",
+            "options": [
                 "politeness",
                 "fragment",
                 "intensity",
                 "precision"
             ],
-            answer: 3,
-            explain: "accuracy تعني الدقة، ومن مرادفاتها precision وexactness."
+            "answer": 3,
+            "explain": "accuracy تعني الدقة، ومن مرادفاتها precision وexactness."
         },
         {
-            id: "en2sreview2-902",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Choose the synonym of « blocked » : « The road is often blocked by much traffic. »",
-            options: [
+            "id": "en2sreview2-902",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Choose the synonym of « blocked » : « The road is often blocked by much traffic. »",
+            "options": [
                 "flapped",
                 "tracked",
                 "cracked",
                 "congested"
             ],
-            answer: 3,
-            explain: "الطريق المزدحم بالسيارات يكون congested أو jammed."
+            "answer": 3,
+            "explain": "الطريق المزدحم بالسيارات يكون congested أو jammed."
         },
         {
-            id: "en2sreview2-903",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Complete: « Some people find that certain foods ... their headaches. »",
-            options: [
+            "id": "en2sreview2-903",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « Some people find that certain foods ... their headaches. »",
+            "options": [
                 "cite",
                 "cause harm",
                 "trigger",
                 "match"
             ],
-            answer: 2,
-            explain: "trigger تعني تُثير أو تُحفّز، وهي الأنسب لبدء الصداع."
+            "answer": 2,
+            "explain": "trigger تعني تُثير أو تُحفّز، وهي الأنسب لبدء الصداع."
         },
         {
-            id: "en2sreview2-904",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Choose the antonym of « cooperative » : « they're not being very cooperative »",
-            options: [
+            "id": "en2sreview2-904",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Choose the antonym of « cooperative » : « they're not being very cooperative »",
+            "options": [
                 "stubborn",
                 "uncooperative",
                 "reliable",
                 "helpful"
             ],
-            answer: 1,
-            explain: "عكس cooperative هو uncooperative، أي غير متعاون."
+            "answer": 1,
+            "explain": "عكس cooperative هو uncooperative، أي غير متعاون."
         },
         {
-            id: "en2sreview2-905",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « algorithm » mean ?",
-            options: [
+            "id": "en2sreview2-905",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « algorithm » mean ?",
+            "options": [
                 "a device that prints documents",
                 "a system that shows you similar content based on your past activity",
                 "a kind of battery",
                 "a type of camera"
             ],
-            answer: 1,
-            explain: "الخوارزمية نظام يقترح محتوى مشابهًا بناءً على نشاطك السابق."
+            "answer": 1,
+            "explain": "الخوارزمية نظام يقترح محتوى مشابهًا بناءً على نشاطك السابق."
         },
         {
-            id: "en2sreview2-906",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « verification » mean ?",
-            options: [
+            "id": "en2sreview2-906",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « verification » mean ?",
+            "options": [
                 "sharing a post",
                 "checking if information is true or accurate",
                 "printing a page",
                 "guessing an answer"
             ],
-            answer: 1,
-            explain: "التحقق verification هو التأكد من صحة المعلومة ودقتها."
+            "answer": 1,
+            "explain": "التحقق verification هو التأكد من صحة المعلومة ودقتها."
         },
         {
-            id: "en2sreview2-907",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What are « misprints » ?",
-            options: [
+            "id": "en2sreview2-907",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What are « misprints » ?",
+            "options": [
                 "mistakes in written text",
                 "photos and videos",
                 "headlines only",
                 "digital filters"
             ],
-            answer: 0,
-            explain: "misprints هي أخطاء مطبعية في النص المكتوب."
+            "answer": 0,
+            "explain": "misprints هي أخطاء مطبعية في النص المكتوب."
         },
         {
-            id: "en2sreview2-908",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Media uses ... tactics to influence how people think.",
-            options: [
+            "id": "en2sreview2-908",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Media uses ... tactics to influence how people think.",
+            "options": [
                 "harmful",
                 "slow",
                 "subtle",
                 "old"
             ],
-            answer: 2,
-            explain: "الوسائل الإعلامية تستخدم أساليب خفية subtle للتأثير في الرأي."
+            "answer": 2,
+            "explain": "الوسائل الإعلامية تستخدم أساليب خفية subtle للتأثير في الرأي."
         },
         {
-            id: "en2sreview2-909",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "« Going viral » is an example of ... content.",
-            options: [
+            "id": "en2sreview2-909",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "« Going viral » is an example of ... content.",
+            "options": [
                 "hidden",
                 "trending",
                 "forgotten",
                 "boring"
             ],
-            answer: 1,
-            explain: "المحتوى المنتشر بسرعة يكون trending."
+            "answer": 1,
+            "explain": "المحتوى المنتشر بسرعة يكون trending."
         },
         {
-            id: "en2sreview2-910",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "... skills are personal qualities that affect how you work with others.",
-            options: [
+            "id": "en2sreview2-910",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "... skills are personal qualities that affect how you work with others.",
+            "options": [
                 "Measurable",
                 "Technical",
                 "Hard",
                 "Soft"
             ],
-            answer: 3,
-            explain: "المهارات الناعمة صفات شخصية تؤثر في التعامل مع الآخرين."
+            "answer": 3,
+            "explain": "المهارات الناعمة صفات شخصية تؤثر في التعامل مع الآخرين."
         },
         {
-            id: "en2sreview2-911",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "The ability to fix a machine is an example of a ... skill.",
-            options: [
+            "id": "en2sreview2-911",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The ability to fix a machine is an example of a ... skill.",
+            "options": [
                 "hard",
                 "social",
                 "emotional",
                 "soft"
             ],
-            answer: 0,
-            explain: "إصلاح الآلة مهارة تقنية صلبة لأنها قابلة للقياس."
+            "answer": 0,
+            "explain": "إصلاح الآلة مهارة تقنية صلبة لأنها قابلة للقياس."
         },
         {
-            id: "en2sreview2-912",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Being able to work well in a team is a key ... skill.",
-            options: [
+            "id": "en2sreview2-912",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Being able to work well in a team is a key ... skill.",
+            "options": [
                 "programming",
                 "mechanical",
                 "leadership",
                 "teamwork"
             ],
-            answer: 3,
-            explain: "العمل الجماعي هو teamwork."
+            "answer": 3,
+            "explain": "العمل الجماعي هو teamwork."
         },
         {
-            id: "en2sreview2-913",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "A person who can solve problems quickly is said to ... on their feet.",
-            options: [
+            "id": "en2sreview2-913",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "A person who can solve problems quickly is said to ... on their feet.",
+            "options": [
                 "walk",
                 "run",
                 "jump",
                 "think"
             ],
-            answer: 3,
-            explain: "التعبير think on your feet يعني اتخاذ قرارات سريعة في الموقف."
+            "answer": 3,
+            "explain": "التعبير think on your feet يعني اتخاذ قرارات سريعة في الموقف."
         },
         {
-            id: "en2sreview2-914",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "... is the ability to plan and use your time effectively.",
-            options: [
+            "id": "en2sreview2-914",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "... is the ability to plan and use your time effectively.",
+            "options": [
                 "Debate",
                 "Time management",
                 "Leadership",
                 "Programming"
             ],
-            answer: 1,
-            explain: "إدارة الوقت time management هي تخطيط الوقت واستغلاله بفاعلية."
+            "answer": 1,
+            "explain": "إدارة الوقت time management هي تخطيط الوقت واستغلاله بفاعلية."
         },
         {
-            id: "en2sreview2-915",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "A ... helps you stay organized and « on top of things ».",
-            options: [
+            "id": "en2sreview2-915",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "A ... helps you stay organized and « on top of things ».",
+            "options": [
                 "friend",
                 "phone",
                 "game",
                 "planner"
             ],
-            answer: 3,
-            explain: "المفكرة planner تساعد على التنظيم والبقاء مسيطرًا على المهام."
+            "answer": 3,
+            "explain": "المفكرة planner تساعد على التنظيم والبقاء مسيطرًا على المهام."
         },
         {
-            id: "en2sreview2-916",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "A brilliant programmer needs ... to explain ideas to others.",
-            options: [
+            "id": "en2sreview2-916",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "A brilliant programmer needs ... to explain ideas to others.",
+            "options": [
                 "isolation",
                 "silence",
                 "communication",
                 "coding"
             ],
-            answer: 2,
-            explain: "المبرمج البارع يحتاج إلى مهارة التواصل لشرح أفكاره."
+            "answer": 2,
+            "explain": "المبرمج البارع يحتاج إلى مهارة التواصل لشرح أفكاره."
         },
         {
-            id: "en2sreview2-917",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Complete: « This box is ... than the other one. »",
-            options: [
+            "id": "en2sreview2-917",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: « This box is ... than the other one. »",
+            "options": [
                 "heavier",
                 "more heavy",
                 "heavy",
                 "heaviest"
             ],
-            answer: 0,
-            explain: "الصفة القصيرة تأخذ er في المقارنة: heavier."
+            "answer": 0,
+            "explain": "الصفة القصيرة تأخذ er في المقارنة: heavier."
         },
         {
-            id: "en2sreview2-918",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Complete: « She is the ... student in the class. »",
-            options: [
+            "id": "en2sreview2-918",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: « She is the ... student in the class. »",
+            "options": [
                 "intelligent",
                 "more intelligent",
                 "most intelligent",
                 "less intelligent"
             ],
-            answer: 2,
-            explain: "التفضيل بين مجموعة يأخذ the most مع الصفة الطويلة."
+            "answer": 2,
+            "explain": "التفضيل بين مجموعة يأخذ the most مع الصفة الطويلة."
         },
         {
-            id: "en2sreview2-919",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Complete: « This is ... movie I've ever seen! »",
-            options: [
+            "id": "en2sreview2-919",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: « This is ... movie I've ever seen! »",
+            "options": [
                 "the best",
                 "good",
                 "better",
                 "the better"
             ],
-            answer: 0,
-            explain: "أفضل فيلم على الإطلاق: the best."
+            "answer": 0,
+            "explain": "أفضل فيلم على الإطلاق: the best."
         },
         {
-            id: "en2sreview2-920",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « My brother is ... taller than me. »",
-            options: [
+            "id": "en2sreview2-920",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « My brother is ... taller than me. »",
+            "options": [
                 "more",
                 "such",
                 "many",
                 "much"
             ],
-            answer: 3,
-            explain: "much تقوّي المقارنة: much taller."
+            "answer": 3,
+            "explain": "much تقوّي المقارنة: much taller."
         },
         {
-            id: "en2sreview2-921",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « Mount Everest is ... mountain in the world. »",
-            options: [
+            "id": "en2sreview2-921",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « Mount Everest is ... mountain in the world. »",
+            "options": [
                 "higher",
                 "high",
                 "the highest",
                 "most high"
             ],
-            answer: 2,
-            explain: "التفضيل: the highest mountain."
+            "answer": 2,
+            "explain": "التفضيل: the highest mountain."
         },
         {
-            id: "en2sreview2-922",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « She speaks French fluently, ... she? »",
-            options: [
+            "id": "en2sreview2-922",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « She speaks French fluently, ... she? »",
+            "options": [
                 "does",
                 "is",
                 "doesn't",
                 "isn't"
             ],
-            answer: 2,
-            explain: "الفعل المضارع البسيط speaks يأخذ doesn't في السؤال المذيل."
+            "answer": 2,
+            "explain": "الفعل المضارع البسيط speaks يأخذ doesn't في السؤال المذيل."
         },
         {
-            id: "en2sreview2-923",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « They didn't finish the project, ... they? »",
-            options: [
+            "id": "en2sreview2-923",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « They didn't finish the project, ... they? »",
+            "options": [
                 "do",
                 "didn't",
                 "have",
                 "did"
             ],
-            answer: 3,
-            explain: "بعد النفي في الماضي نستخدم did في السؤال المذيل."
+            "answer": 3,
+            "explain": "بعد النفي في الماضي نستخدم did في السؤال المذيل."
         },
         {
-            id: "en2sreview2-924",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « He's been to Paris before, ... he? »",
-            options: [
+            "id": "en2sreview2-924",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « He's been to Paris before, ... he? »",
+            "options": [
                 "is",
                 "haven't",
                 "hasn't",
                 "isn't"
             ],
-            answer: 2,
-            explain: "الفعل has been يأخذ hasn't في السؤال المذيل."
+            "answer": 2,
+            "explain": "الفعل has been يأخذ hasn't في السؤال المذيل."
         },
         {
-            id: "en2sreview2-925",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « They are sad as they have lost the match, ... they? »",
-            options: [
+            "id": "en2sreview2-925",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « They are sad as they have lost the match, ... they? »",
+            "options": [
                 "haven't",
                 "isn't",
                 "don't",
                 "aren't"
             ],
-            answer: 3,
-            explain: "الفعل are يأخذ aren't في السؤال المذيل."
+            "answer": 3,
+            "explain": "الفعل are يأخذ aren't في السؤال المذيل."
         },
         {
-            id: "en2sreview2-926",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which sentence is structurally correct ?",
-            options: [
+            "id": "en2sreview2-926",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence is structurally correct ?",
+            "options": [
                 "One of the more beautiful places is Hawaii.",
                 "One of the most beautiful places is Hawaii.",
                 "One of the beautiful places Hawaii.",
                 "One of the beautiful places is Hawaii."
             ],
-            answer: 1,
-            explain: "بعد one of نستخدم التفضيل: one of the most beautiful places."
+            "answer": 1,
+            "explain": "بعد one of نستخدم التفضيل: one of the most beautiful places."
         },
         {
-            id: "en2sreview2-927",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which sentence is structurally correct ?",
-            options: [
+            "id": "en2sreview2-927",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence is structurally correct ?",
+            "options": [
                 "The movie which was directed by Spielberg, won an Oscar.",
                 "The movie, which was directed by Spielberg, won an Oscar.",
                 "The movie, who was directed by Spielberg, won an Oscar.",
                 "The movie, that was directed by Spielberg, won an Oscar."
             ],
-            answer: 1,
-            explain: "المعلومة الإضافية غير المحددة تُفصل بفاصلتين وتأخذ which لا that."
+            "answer": 1,
+            "explain": "المعلومة الإضافية غير المحددة تُفصل بفاصلتين وتأخذ which لا that."
         },
         {
-            id: "en2sreview2-928",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which sentence is structurally correct ?",
-            options: [
+            "id": "en2sreview2-928",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence is structurally correct ?",
+            "options": [
                 "I'm the most high in my family.",
                 "I'm taller than anyone in my family.",
                 "I'm more taller than my brother.",
                 "I'm the most tallest in my family."
             ],
-            answer: 1,
-            explain: "المقارنة الصحيحة taller than، ولا نجمع most مع er."
+            "answer": 1,
+            "explain": "المقارنة الصحيحة taller than، ولا نجمع most مع er."
         },
         {
-            id: "en2sreview2-929",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
-            topic: "Translation",
-            level: "متوسط",
-            text: "Choose the correct Arabic translation: « Soft skills, like communication and teamwork, are personal qualities that help individuals work effectively with others. »",
-            options: [
+            "id": "en2sreview2-929",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Choose the correct Arabic translation: « Soft skills, like communication and teamwork, are personal qualities that help individuals work effectively with others. »",
+            "options": [
                 "المهارات المكتسبة، مثل التواصل والعمل الجماعي، هي صفات تساعد الأفراد",
                 "المهارات الشخصية، مثل التواصل والعمل الفردي، هي صفات تساعد الأفراد",
                 "المهارات الشخصية، مثل التواصل والعمل الجماعي، هي صفات شخصية تساعد الأفراد على العمل بفعالية مع الآخرين",
                 "المهارات المكتسبة، مثل التواصل والعمل الفردي، هي صفات عامة"
             ],
-            answer: 2,
-            explain: "الترجمة الدقيقة تستخدم المهارات الشخصية والعمل الجماعي وبفعالية."
+            "answer": 2,
+            "explain": "الترجمة الدقيقة تستخدم المهارات الشخصية والعمل الجماعي وبفعالية."
         },
         {
-            id: "en2sreview2-930",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
-            topic: "Translation",
-            level: "متوسط",
-            text: "Choose the correct Arabic translation: « Sensational headlines and biased reporting can mislead audiences, undermining trust in truthful journalism. »",
-            options: [
+            "id": "en2sreview2-930",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Choose the correct Arabic translation: « Sensational headlines and biased reporting can mislead audiences, undermining trust in truthful journalism. »",
+            "options": [
                 "يمكن للعناوين المثيرة أن تعزز الثقة في الصحافة",
                 "يمكن للعناوين العادية أن تضلل الجمهور وتقوض الصحافة",
                 "يمكن للتقارير الصادقة أن تضلل الجمهور",
                 "يمكن للعناوين الرئيسية المثيرة والتقارير المتحيزة أن تضلل الجمهور، مما يقوض الثقة في الصحافة الصادقة"
             ],
-            answer: 3,
-            explain: "undermining تعني يُقوّض، وbiased تعني متحيزًا."
+            "answer": 3,
+            "explain": "undermining تعني يُقوّض، وbiased تعني متحيزًا."
         },
         {
-            id: "en2sreview2-931",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
-            topic: "Translation",
-            level: "متوسط",
-            text: "Choose the correct Arabic translation: « Earthquakes can cause widespread destruction by shaking the ground violently, often collapsing buildings and triggering tsunamis. »",
-            options: [
+            "id": "en2sreview2-931",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Choose the correct Arabic translation: « Earthquakes can cause widespread destruction by shaking the ground violently, often collapsing buildings and triggering tsunamis. »",
+            "options": [
                 "يمكن أن تسبب الزلازل دمارًا واسع النطاق من خلال هز الأرض برفق",
                 "يمكن أن تسبب الزلازل دمارًا محدود النطاق من خلال هز الأرض برفق",
                 "يمكن أن تسبب الزلازل دمارًا واسع النطاق من خلال هز الأرض بعنف، وغالبًا ما تؤدي إلى انهيار المباني وتسبب موجات تسونامي",
                 "يمكن أن تسبب الزلازل ترميم المباني"
             ],
-            answer: 2,
-            explain: "widespread destruction دمار واسع النطاق، وviolently بعنف."
+            "answer": 2,
+            "explain": "widespread destruction دمار واسع النطاق، وviolently بعنف."
         },
         {
-            id: "en2sreview2-932",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
-            topic: "Translation",
-            level: "متوسط",
-            text: "Choose the correct English translation: « تُسبب الأعاصير رياحًا قوية وأمطارًا غزيرة، مما يؤدي إلى فيضانات وأضرار جسيمة في المناطق الساحلية »",
-            options: [
+            "id": "en2sreview2-932",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Choose the correct English translation: « تُسبب الأعاصير رياحًا قوية وأمطارًا غزيرة، مما يؤدي إلى فيضانات وأضرار جسيمة في المناطق الساحلية »",
+            "options": [
                 "Hurricanes bring powerful winds and heavy rainfall, leading to flooding and significant damage in coastal areas.",
                 "Hurricanes bring powerless winds and heavy rainfall in desert areas.",
                 "Hurricanes bring powerful winds in desert areas only.",
                 "Hurricanes prevent powerful winds and cause bleeding."
             ],
-            answer: 0,
-            explain: "الترجمة الصحيحة تستخدم powerful winds وcoastal areas."
+            "answer": 0,
+            "explain": "الترجمة الصحيحة تستخدم powerful winds وcoastal areas."
         },
         {
-            id: "en2sreview2-933",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the main idea of the mass media passage ?",
-            options: [
+            "id": "en2sreview2-933",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the main idea of the mass media passage ?",
+            "options": [
                 "mass media has both positive and negative impacts, and the negative ones are a real concern",
                 "mass media is not a powerful force",
                 "mass media is entirely beneficial",
                 "mass media is only a problem for young people"
             ],
-            answer: 0,
-            explain: "الفقرة تعرض دور الإعلام في نشر المعلومات مع تحذير من آثاره السلبية."
+            "answer": 0,
+            "explain": "الفقرة تعرض دور الإعلام في نشر المعلومات مع تحذير من آثاره السلبية."
         },
         {
-            id: "en2sreview2-934",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "The pressure to conform can be a result of ...",
-            options: [
+            "id": "en2sreview2-934",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The pressure to conform can be a result of ...",
+            "options": [
                 "a focus on individuality",
                 "the promotion of diverse opinions",
                 "media-driven trends",
                 "traditional values"
             ],
-            answer: 2,
-            explain: "الضغط للتماشي مع الموضة والاتجاهات الإعلامية media-driven trends."
+            "answer": 2,
+            "explain": "الضغط للتماشي مع الموضة والاتجاهات الإعلامية media-driven trends."
         },
         {
-            id: "en2sreview2-935",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "The feeling of « fear of missing out » (FOMO) is linked to which negative effect ?",
-            options: [
+            "id": "en2sreview2-935",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The feeling of « fear of missing out » (FOMO) is linked to which negative effect ?",
+            "options": [
                 "reduced need for media",
                 "a desire to disconnect from devices",
                 "improved productivity",
                 "disrupted sleep and strained relationships"
             ],
-            answer: 3,
-            explain: "الخوف من فوات الشيء يرتبط باضطراب النوم وإجهاد العلاقات."
+            "answer": 3,
+            "explain": "الخوف من فوات الشيء يرتبط باضطراب النوم وإجهاد العلاقات."
         },
         {
-            id: "en2sreview2-936",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Mass media can distort reality by ...",
-            options: [
+            "id": "en2sreview2-936",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Mass media can distort reality by ...",
+            "options": [
                 "encouraging people to be themselves",
                 "presenting a curated and unrealistic view of life",
                 "only showing the negative aspects of life",
                 "limiting access to information"
             ],
-            answer: 1,
-            explain: "الإعلام يشوّه الواقع بعرض صور منسقة وغير واقعية للحياة."
+            "answer": 1,
+            "explain": "الإعلام يشوّه الواقع بعرض صور منسقة وغير واقعية للحياة."
         },
         {
-            id: "en2sreview2-937",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "The spread of « fake news » is a concern because it can ...",
-            options: [
+            "id": "en2sreview2-937",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The spread of « fake news » is a concern because it can ...",
+            "options": [
                 "increase trust in traditional news",
                 "affect only a few people",
                 "be easily verified by anyone",
                 "influence public opinion and polarize society"
             ],
-            answer: 3,
-            explain: "الأخبار الزائفة تؤثر في الرأي العام وتُحدث استقطابًا في المجتمع."
+            "answer": 3,
+            "explain": "الأخبار الزائفة تؤثر في الرأي العام وتُحدث استقطابًا في المجتمع."
         },
         {
-            id: "en2sreview2-938",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "« Information overload » refers to ...",
-            options: [
+            "id": "en2sreview2-938",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "« Information overload » refers to ...",
+            "options": [
                 "an interest in various topics",
                 "having too much information to process",
                 "the process of fact-checking",
                 "the lack of available information"
             ],
-            answer: 1,
-            explain: "التحميل المعلوماتي الزائد هو كثرة المعلومات عن قدرة المعالجة."
+            "answer": 1,
+            "explain": "التحميل المعلوماتي الزائد هو كثرة المعلومات عن قدرة المعالجة."
         },
         {
-            id: "en2sreview2-939",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "A potential solution to the negative effects of media suggested by the author is ...",
-            options: [
+            "id": "en2sreview2-939",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "A potential solution to the negative effects of media suggested by the author is ...",
+            "options": [
                 "relying solely on social media",
                 "increasing the amount of media consumed",
                 "completely avoiding all media",
                 "promoting media literacy education"
             ],
-            answer: 3,
-            explain: "الكاتب يقترح التربية الإعلامية media literacy."
+            "answer": 3,
+            "explain": "الكاتب يقترح التربية الإعلامية media literacy."
         },
         {
-            id: "en2sreview2-940",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which of the following is NOT listed as a form of mass media in the passage ?",
-            options: [
+            "id": "en2sreview2-940",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which of the following is NOT listed as a form of mass media in the passage ?",
+            "options": [
                 "television",
                 "newspapers",
                 "social gatherings",
                 "radio"
             ],
-            answer: 2,
-            explain: "الفقرة تذكر التلفزيون والراديو والصحف والإنترنت، لا التجمعات الاجتماعية."
+            "answer": 2,
+            "explain": "الفقرة تذكر التلفزيون والراديو والصحف والإنترنت، لا التجمعات الاجتماعية."
         },
         {
-            id: "en2sreview2-941",
-            unit: "مراجعة ٢: الوحدات ٤–٦",
-            lesson: "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "A formal report should begin with a clear ... that tells the reader the topic.",
-            options: [
+            "id": "en2sreview2-941",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "A formal report should begin with a clear ... that tells the reader the topic.",
+            "options": [
                 "joke",
                 "title",
                 "signature",
                 "story"
             ],
-            answer: 1,
-            explain: "التقرير الرسمي يبدأ بعنوان واضح يحدد الموضوع."
+            "answer": 1,
+            "explain": "التقرير الرسمي يبدأ بعنوان واضح يحدد الموضوع."
         },
         {
-            id: "en2su1-901",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
-            topic: "Reading",
-            level: "سهل",
-            text: "What is the main idea of the article « Egypt: Gateway to Africa » ?",
-            options: [
+            "id": "en2su1-901",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What is the main idea of the article « Egypt: Gateway to Africa » ?",
+            "options": [
                 "Egypt has stopped working with African countries",
                 "Egypt depends only on tourism",
                 "Egypt plays a vital role in African cooperation in many fields",
                 "Egypt imports all its food from Europe"
             ],
-            answer: 2,
-            explain: "الفكرة الرئيسية أن مصر بوابة أفريقيا الشمالية الشرقية وتلعب دورًا حيويًا في التعاون مع دول القارة."
+            "answer": 2,
+            "explain": "الفكرة الرئيسية أن مصر بوابة أفريقيا الشمالية الشرقية وتلعب دورًا حيويًا في التعاون مع دول القارة."
         },
         {
-            id: "en2su1-902",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
-            topic: "Reading",
-            level: "سهل",
-            text: "Why is Egypt described as a gateway to Africa ?",
-            options: [
+            "id": "en2su1-902",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Why is Egypt described as a gateway to Africa ?",
+            "options": [
                 "because it is the largest country in Africa",
                 "because of its unique position as Africa's northeastern gateway linking the continent with the Middle East and Europe",
                 "because it has the longest river",
                 "because it has the biggest army"
             ],
-            answer: 1,
-            explain: "موقع مصر الفريد كبوابة شمالية شرقية يجعلها جسرًا بين أفريقيا والشرق الأوسط وأوروبا."
+            "answer": 1,
+            "explain": "موقع مصر الفريد كبوابة شمالية شرقية يجعلها جسرًا بين أفريقيا والشرق الأوسط وأوروبا."
         },
         {
-            id: "en2su1-903",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does Egypt export to African markets ?",
-            options: [
+            "id": "en2su1-903",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Egypt export to African markets ?",
+            "options": [
                 "oil only",
                 "cars and airplanes only",
                 "manufactured goods, textiles and agricultural products",
                 "raw materials and natural resources"
             ],
-            answer: 2,
-            explain: "النص يذكر أن مصر تصدّر سلعًا مصنّعة ومنسوجات ومنتجات زراعية."
+            "answer": 2,
+            "explain": "النص يذكر أن مصر تصدّر سلعًا مصنّعة ومنسوجات ومنتجات زراعية."
         },
         {
-            id: "en2su1-904",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which countries does Egypt import raw materials and natural resources from ?",
-            options: [
+            "id": "en2su1-904",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which countries does Egypt import raw materials and natural resources from ?",
+            "options": [
                 "Saudi Arabia and Jordan",
                 "Sudan, Uganda and Kenya",
                 "Morocco and Algeria",
                 "France, Germany and Italy"
             ],
-            answer: 1,
-            explain: "النص يحدد السودان وأوغندا وكينيا كمصادر للمواد الخام والموارد الطبيعية."
+            "answer": 1,
+            "explain": "النص يحدد السودان وأوغندا وكينيا كمصادر للمواد الخام والموارد الطبيعية."
         },
         {
-            id: "en2su1-905",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How does Egypt support healthcare in Africa beyond medical treatment ?",
-            options: [
+            "id": "en2su1-905",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How does Egypt support healthcare in Africa beyond medical treatment ?",
+            "options": [
                 "by exporting medical equipment",
                 "by building schools",
                 "by training African doctors and nurses and supporting joint research",
                 "by sending only medicines"
             ],
-            answer: 2,
-            explain: "إلى جانب القوافل الطبية والمستشفيات، تدرّب مصر الأطباء والممرضين وتدعم البحث المشترك ضد أمراض مثل الملاريا والالتهاب الكبدي وكوفيد."
+            "answer": 2,
+            "explain": "إلى جانب القوافل الطبية والمستشفيات، تدرّب مصر الأطباء والممرضين وتدعم البحث المشترك ضد أمراض مثل الملاريا والالتهاب الكبدي وكوفيد."
         },
         {
-            id: "en2su1-906",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which diseases are mentioned as examples of joint research ?",
-            options: [
+            "id": "en2su1-906",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which diseases are mentioned as examples of joint research ?",
+            "options": [
                 "cancer and flu",
                 "polio and measles",
                 "malaria, hepatitis and COVID-19",
                 "diabetes and asthma"
             ],
-            answer: 2,
-            explain: "النص يذكر الملاريا والالتهاب الكبدي وكوفيد ١٩ كأمثلة على البحث المشترك."
+            "answer": 2,
+            "explain": "النص يذكر الملاريا والالتهاب الكبدي وكوفيد ١٩ كأمثلة على البحث المشترك."
         },
         {
-            id: "en2su1-907",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Name three types of projects Egypt invests in to connect with its African neighbours.",
-            options: [
+            "id": "en2su1-907",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Name three types of projects Egypt invests in to connect with its African neighbours.",
+            "options": [
                 "road networks, telecommunications systems and energy partnerships",
                 "farms, factories and shops",
                 "ports, airports and hotels",
                 "schools, hospitals and museums"
             ],
-            answer: 0,
-            explain: "مشروعات البنية التحتية المذكورة هي شبكات الطرق وأنظمة الاتصالات وشراكات الطاقة."
+            "answer": 0,
+            "explain": "مشروعات البنية التحتية المذكورة هي شبكات الطرق وأنظمة الاتصالات وشراكات الطاقة."
         },
         {
-            id: "en2su1-908",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « a gateway » mean ?",
-            options: [
+            "id": "en2su1-908",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « a gateway » mean ?",
+            "options": [
                 "a large building",
                 "a point of entry or access to something larger",
                 "a type of ship",
                 "a border that stops trade"
             ],
-            answer: 1,
-            explain: "كلمة gateway تعني نقطة دخول أو منفذ إلى شيء أكبر، وهي من مفردات الدرس الأول."
+            "answer": 1,
+            "explain": "كلمة gateway تعني نقطة دخول أو منفذ إلى شيء أكبر، وهي من مفردات الدرس الأول."
         },
         {
-            id: "en2su1-909",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « infrastructure » mean ?",
-            options: [
+            "id": "en2su1-909",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « infrastructure » mean ?",
+            "options": [
                 "the basic physical and organizational structures and facilities needed for the operation of a society",
                 "a mix of two different things",
                 "money given to support a project",
                 "the process of bringing groups together"
             ],
-            answer: 0,
-            explain: "البنية التحتية هي المنشآت والمرافق الأساسية كالمباني والطرق وشبكات الكهرباء."
+            "answer": 0,
+            "explain": "البنية التحتية هي المنشآت والمرافق الأساسية كالمباني والطرق وشبكات الكهرباء."
         },
         {
-            id: "en2su1-910",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « mutual » mean ?",
-            options: [
+            "id": "en2su1-910",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « mutual » mean ?",
+            "options": [
                 "done by one side only",
                 "temporary",
                 "very expensive",
                 "experienced or done by each of two or more parties toward the other"
             ],
-            answer: 3,
-            explain: "كلمة mutual تعني متبادلًا بين طرفين أو أكثر، مثل التبادل التجاري المتبادل."
+            "answer": 3,
+            "explain": "كلمة mutual تعني متبادلًا بين طرفين أو أكثر، مثل التبادل التجاري المتبادل."
         },
         {
-            id: "en2su1-911",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « rural » mean ?",
-            options: [
+            "id": "en2su1-911",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « rural » mean ?",
+            "options": [
                 "an industrial area",
                 "places in the countryside, away from big cities",
                 "the centre of a big city",
                 "a place near the sea"
             ],
-            answer: 1,
-            explain: "كلمة rural تصف الريف بعيدًا عن المدن الكبيرة."
+            "answer": 1,
+            "explain": "كلمة rural تصف الريف بعيدًا عن المدن الكبيرة."
         },
         {
-            id: "en2su1-912",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « funding » mean ?",
-            options: [
+            "id": "en2su1-912",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « funding » mean ?",
+            "options": [
                 "money that is given to support a project, business or activity",
                 "a plan for the future",
                 "a group of people who work together",
                 "a mix of two things"
             ],
-            answer: 0,
-            explain: "كلمة funding تعني التمويل، أي المال المخصص لدعم مشروع أو نشاط."
+            "answer": 0,
+            "explain": "كلمة funding تعني التمويل، أي المال المخصص لدعم مشروع أو نشاط."
         },
         {
-            id: "en2su1-913",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « hybrid » mean ?",
-            options: [
+            "id": "en2su1-913",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « hybrid » mean ?",
+            "options": [
                 "a mix of two different things, especially to make something better",
                 "something made of one material",
                 "something very old",
                 "something that cannot change"
             ],
-            answer: 0,
-            explain: "كلمة hybrid تعني خليطًا من شيئين مختلفين، غالبًا لتحسين النتيجة."
+            "answer": 0,
+            "explain": "كلمة hybrid تعني خليطًا من شيئين مختلفين، غالبًا لتحسين النتيجة."
         },
         {
-            id: "en2su1-914",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « stable » mean ?",
-            options: [
+            "id": "en2su1-914",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « stable » mean ?",
+            "options": [
                 "temporary and weak",
                 "not changing too much; strong and steady",
                 "expanding very quickly",
                 "expensive"
             ],
-            answer: 1,
-            explain: "كلمة stable تعني مستقرًا وثابتًا وقويًا."
+            "answer": 1,
+            "explain": "كلمة stable تعني مستقرًا وثابتًا وقويًا."
         },
         {
-            id: "en2su1-915",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « integration » mean ?",
-            options: [
+            "id": "en2su1-915",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « integration » mean ?",
+            "options": [
                 "the act of selling products",
                 "the process of bringing different groups or systems together to work as one",
                 "the act of building roads",
                 "the act of separating groups"
             ],
-            answer: 1,
-            explain: "كلمة integration تعني دمج مجموعات أو أنظمة مختلفة لتعمل كوحدة واحدة."
+            "answer": 1,
+            "explain": "كلمة integration تعني دمج مجموعات أو أنظمة مختلفة لتعمل كوحدة واحدة."
         },
         {
-            id: "en2su1-916",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
-            topic: "Grammar",
-            level: "سهل",
-            text: "What is the form of the present continuous ?",
-            options: [
+            "id": "en2su1-916",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "What is the form of the present continuous ?",
+            "options": [
                 "subject + did + verb",
                 "subject + will + verb",
                 "subject + have/has + past participle",
                 "subject + am/is/are + verb + ing"
             ],
-            answer: 3,
-            explain: "المضارع المستمر يُكوَّن من الفاعل مع am/is/are ثم الفعل مضافًا إليه ing."
+            "answer": 3,
+            "explain": "المضارع المستمر يُكوَّن من الفاعل مع am/is/are ثم الفعل مضافًا إليه ing."
         },
         {
-            id: "en2su1-917",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which sentence uses the present continuous for a future arrangement ?",
-            options: [
+            "id": "en2su1-917",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence uses the present continuous for a future arrangement ?",
+            "options": [
                 "We gave a party last night.",
                 "We're giving a party at eight o'clock tomorrow.",
                 "We will gave a party tomorrow.",
                 "We give a party every year."
             ],
-            answer: 1,
-            explain: "المضارع المستمر يعبّر عن ترتيبات مستقبلية محددة: We're giving a party at eight o'clock tomorrow."
+            "answer": 1,
+            "explain": "المضارع المستمر يعبّر عن ترتيبات مستقبلية محددة: We're giving a party at eight o'clock tomorrow."
         },
         {
-            id: "en2su1-918",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "What is the form of the present continuous passive ?",
-            options: [
+            "id": "en2su1-918",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the form of the present continuous passive ?",
+            "options": [
                 "am/is/are + past participle",
                 "will be + verb + ing",
                 "have/has been + past participle",
                 "am/is/are + being + past participle"
             ],
-            answer: 3,
-            explain: "المبني للمجهول في المضارع المستمر: am/is/are + being + التصريف الثالث."
+            "answer": 3,
+            "explain": "المبني للمجهول في المضارع المستمر: am/is/are + being + التصريف الثالث."
         },
         {
-            id: "en2su1-919",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Change into the passive: « They are building a bridge. »",
-            options: [
+            "id": "en2su1-919",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Change into the passive: « They are building a bridge. »",
+            "options": [
                 "A bridge is building.",
                 "A bridge has been built.",
                 "A bridge is built.",
                 "A bridge is being built."
             ],
-            answer: 3,
-            explain: "في التحويل إلى المجهول يصبح المفعول فاعلًا: A bridge is being built."
+            "answer": 3,
+            "explain": "في التحويل إلى المجهول يصبح المفعول فاعلًا: A bridge is being built."
         },
         {
-            id: "en2su1-920",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete with the present continuous passive: « New houses ... quickly in this area. »",
-            options: [
+            "id": "en2su1-920",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the present continuous passive: « New houses ... quickly in this area. »",
+            "options": [
                 "are being built",
                 "are building",
                 "being built",
                 "is built"
             ],
-            answer: 0,
-            explain: "المبني للمجهول للجمع: are being built."
+            "answer": 0,
+            "explain": "المبني للمجهول للجمع: are being built."
         },
         {
-            id: "en2su1-921",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete with the present continuous: « The students ... for their exams this week. »",
-            options: [
+            "id": "en2su1-921",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the present continuous: « The students ... for their exams this week. »",
+            "options": [
                 "are studied",
                 "is studying",
                 "study",
                 "are studying"
             ],
-            answer: 3,
-            explain: "الفعل في المضارع المستمر مع فاعل جمع: are studying."
+            "answer": 3,
+            "explain": "الفعل في المضارع المستمر مع فاعل جمع: are studying."
         },
         {
-            id: "en2su1-922",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete with the present continuous passive: « The roads ... because of the heavy rain today. »",
-            options: [
+            "id": "en2su1-922",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the present continuous passive: « The roads ... because of the heavy rain today. »",
+            "options": [
                 "are cleaning",
                 "are being cleaned",
                 "is being cleaned",
                 "was cleaned"
             ],
-            answer: 1,
-            explain: "الطرق تُنظَّف الآن، فالفاعل جمع في المبني للمجهول: are being cleaned."
+            "answer": 1,
+            "explain": "الطرق تُنظَّف الآن، فالفاعل جمع في المبني للمجهول: are being cleaned."
         },
         {
-            id: "en2su1-923",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which sentence is grammatically correct in the present continuous ?",
-            options: [
+            "id": "en2su1-923",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence is grammatically correct in the present continuous ?",
+            "options": [
                 "I am listened to music while doing my homework.",
                 "I listens to music while doing my homework.",
                 "I am listening to music while doing my homework.",
                 "I is listening to music while doing my homework."
             ],
-            answer: 2,
-            explain: "الصيغة الصحيحة: I am listening، لأن الفاعل I يأخذ am."
+            "answer": 2,
+            "explain": "الصيغة الصحيحة: I am listening، لأن الفاعل I يأخذ am."
         },
         {
-            id: "en2su1-924",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How much has food production increased in the Egypt-Sudan Agricultural Project ?",
-            options: [
+            "id": "en2su1-924",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How much has food production increased in the Egypt-Sudan Agricultural Project ?",
+            "options": [
                 "thirty-five per cent",
                 "forty per cent",
                 "twenty-five per cent",
                 "fifty per cent"
             ],
-            answer: 0,
-            explain: "المشروع الزراعي المصري السوداني رفع الإنتاج الغذائي بنسبة ٣٥٪ في المناطق المستهدفة."
+            "answer": 0,
+            "explain": "المشروع الزراعي المصري السوداني رفع الإنتاج الغذائي بنسبة ٣٥٪ في المناطق المستهدفة."
         },
         {
-            id: "en2su1-925",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Since when has the Egypt-Sudan Agricultural Project been transforming farming communities ?",
-            options: [
+            "id": "en2su1-925",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Since when has the Egypt-Sudan Agricultural Project been transforming farming communities ?",
+            "options": [
                 "since two thousand and eight",
                 "since two thousand and nineteen",
                 "since two thousand and twenty-three",
                 "since two thousand"
             ],
-            answer: 1,
-            explain: "النص يذكر أن المشروع يعمل على تطوير مجتمعات المزارعين على النيل منذ عام ٢٠١٩."
+            "answer": 1,
+            "explain": "النص يذكر أن المشروع يعمل على تطوير مجتمعات المزارعين على النيل منذ عام ٢٠١٩."
         },
         {
-            id: "en2su1-926",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What methods did Egyptian experts use with Sudanese farmers ?",
-            options: [
+            "id": "en2su1-926",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What methods did Egyptian experts use with Sudanese farmers ?",
+            "options": [
                 "opening supermarkets",
                 "enhancing crop yields and introducing modern irrigation techniques",
                 "training football teams",
                 "building new cities"
             ],
-            answer: 1,
-            explain: "الخبراء المصريون يعملون مع المزارعين السودانيين لتحسين المحاصيل وإدخال تقنيات ري حديثة."
+            "answer": 1,
+            "explain": "الخبراء المصريون يعملون مع المزارعين السودانيين لتحسين المحاصيل وإدخال تقنيات ري حديثة."
         },
         {
-            id: "en2su1-927",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why is the dam project in Tanzania described as a milestone ?",
-            options: [
+            "id": "en2su1-927",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why is the dam project in Tanzania described as a milestone ?",
+            "options": [
                 "because it was built by European companies",
                 "because it is the biggest dam in the world",
                 "because it shows Egypt's expanding international expertise across Africa, Europe and Asia",
                 "because it stopped all farming"
             ],
-            answer: 2,
-            explain: "السد في تنزانيا يُعد علامة بارزة تُظهر خبرة مصر الدولية الممتدة في أفريقيا وأوروبا وآسيا."
+            "answer": 2,
+            "explain": "السد في تنزانيا يُعد علامة بارزة تُظهر خبرة مصر الدولية الممتدة في أفريقيا وأوروبا وآسيا."
         },
         {
-            id: "en2su1-928",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What have the solar panel factories created in the Egyptian-Kenyan collaboration ?",
-            options: [
+            "id": "en2su1-928",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What have the solar panel factories created in the Egyptian-Kenyan collaboration ?",
+            "options": [
                 "a new capital city",
                 "ten new hospitals",
                 "over five hundred schools",
                 "over five thousand jobs"
             ],
-            answer: 3,
-            explain: "مصانع ألواح الطاقة الشمسية الاستثمارية المصرية في كينيا خلقت أكثر من ٥٠٠٠ فرصة عمل."
+            "answer": 3,
+            "explain": "مصانع ألواح الطاقة الشمسية الاستثمارية المصرية في كينيا خلقت أكثر من ٥٠٠٠ فرصة عمل."
         },
         {
-            id: "en2su1-929",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which festival is mentioned as an example of cultural exchange ?",
-            options: [
+            "id": "en2su1-929",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which festival is mentioned as an example of cultural exchange ?",
+            "options": [
                 "a book fair in Aswan",
                 "a theatre festival in Luxor",
                 "the annual African movies Festival in Cairo",
                 "a music festival in Alexandria"
             ],
-            answer: 2,
-            explain: "مهرجان الأفلام الأفريقية السنوي في القاهرة، الذي انطلق عام ٢٠١٨ ويعرض أفلامًا من ٢٥ دولة أفريقية."
+            "answer": 2,
+            "explain": "مهرجان الأفلام الأفريقية السنوي في القاهرة، الذي انطلق عام ٢٠١٨ ويعرض أفلامًا من ٢٥ دولة أفريقية."
         },
         {
-            id: "en2su1-930",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the main idea of the paragraph about healthcare in the passage ?",
-            options: [
+            "id": "en2su1-930",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the main idea of the paragraph about healthcare in the passage ?",
+            "options": [
                 "Egypt is reducing medical aid to African countries",
                 "Egyptian medical teams boost healthcare through training and services",
                 "Egyptian hospitals are opening in Europe",
                 "Egypt employs African doctors to work in local towns"
             ],
-            answer: 1,
-            explain: "الفقرة تؤكد أن الفرق الطبية المصرية تقدم العلاج وتدرب الكوادر لبناء قدرات مستدامة."
+            "answer": 1,
+            "explain": "الفقرة تؤكد أن الفرق الطبية المصرية تقدم العلاج وتدرب الكوادر لبناء قدرات مستدامة."
         },
         {
-            id: "en2su1-931",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الخامس: Essay Writing — ص١٦–١٧",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What are the two main jobs of the introduction in an essay ?",
-            options: [
+            "id": "en2su1-931",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What are the two main jobs of the introduction in an essay ?",
+            "options": [
                 "to list sources and dates",
                 "to summarize the essay and give examples",
                 "to hook the reader and to state the main point (thesis statement)",
                 "to ask questions only"
             ],
-            answer: 2,
-            explain: "المقدمة تجذب القارئ بجملة مشوقة ثم تعلن الفكرة الأساسية في جملة الأطروحة."
+            "answer": 2,
+            "explain": "المقدمة تجذب القارئ بجملة مشوقة ثم تعلن الفكرة الأساسية في جملة الأطروحة."
         },
         {
-            id: "en2su1-932",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الخامس: Essay Writing — ص١٦–١٧",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What is a thesis statement ?",
-            options: [
+            "id": "en2su1-932",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is a thesis statement ?",
+            "options": [
                 "the most important sentence in the introduction that tells what the essay is about",
                 "the title of the essay",
                 "the first example in a body paragraph",
                 "the last sentence of the conclusion"
             ],
-            answer: 0,
-            explain: "جملة الأطروحة هي أهم جملة في المقدمة، وتحدد موضوع المقال بدقة."
+            "answer": 0,
+            "explain": "جملة الأطروحة هي أهم جملة في المقدمة، وتحدد موضوع المقال بدقة."
         },
         {
-            id: "en2su1-933",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الخامس: Essay Writing — ص١٦–١٧",
-            topic: "Writing",
-            level: "متوسط",
-            text: "How many body paragraphs should an essay have according to the lesson ?",
-            options: [
+            "id": "en2su1-933",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "How many body paragraphs should an essay have according to the lesson ?",
+            "options": [
                 "exactly one",
                 "at least six",
                 "no body paragraphs",
                 "at least two or three"
             ],
-            answer: 3,
-            explain: "الدرس ينصح بكتابة فقرتين أو ثلاث على الأقل في صلب المقال."
+            "answer": 3,
+            "explain": "الدرس ينصح بكتابة فقرتين أو ثلاث على الأقل في صلب المقال."
         },
         {
-            id: "en2su1-934",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الخامس: Essay Writing — ص١٦–١٧",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What should each body paragraph start with ?",
-            options: [
+            "id": "en2su1-934",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What should each body paragraph start with ?",
+            "options": [
                 "a topic sentence",
                 "a question",
                 "a quotation",
                 "the conclusion"
             ],
-            answer: 0,
-            explain: "كل فقرة تبدأ بجملة موضوعية تقدّم فكرتها، ثم تأتي الأسباب والأمثلة."
+            "answer": 0,
+            "explain": "كل فقرة تبدأ بجملة موضوعية تقدّم فكرتها، ثم تأتي الأسباب والأمثلة."
         },
         {
-            id: "en2su1-935",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الخامس: Essay Writing — ص١٦–١٧",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What does the conclusion do ?",
-            options: [
+            "id": "en2su1-935",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What does the conclusion do ?",
+            "options": [
                 "it lists the paragraphs",
                 "it gives the thesis statement for the first time",
                 "it introduces a completely new topic",
                 "it summarizes the main points and restates the main idea in a new way"
             ],
-            answer: 3,
-            explain: "الخاتمة تلخّص الأفكار الرئيسية وتعيد صياغة الفكرة الأساسية بطريقة جديدة."
+            "answer": 3,
+            "explain": "الخاتمة تلخّص الأفكار الرئيسية وتعيد صياغة الفكرة الأساسية بطريقة جديدة."
         },
         {
-            id: "en2su1-936",
-            unit: "الوحدة الأولى: Egypt-Africa Cooperation",
-            lesson: "الدرس الخامس: Essay Writing — ص١٦–١٧",
-            topic: "Writing",
-            level: "متوسط",
-            text: "How many main parts does an essay have according to the tip box ?",
-            options: [
+            "id": "en2su1-936",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "How many main parts does an essay have according to the tip box ?",
+            "options": [
                 "two: title and body",
                 "three: introduction, body paragraphs and conclusion",
                 "five: introduction and four conclusions",
                 "four: title, body, notes and sources"
             ],
-            answer: 1,
-            explain: "المقال ثلاثة أجزاء: المقدمة وصلب المقال والخاتمة."
+            "answer": 1,
+            "explain": "المقال ثلاثة أجزاء: المقدمة وصلب المقال والخاتمة."
         },
         {
-            id: "en2su2-901",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Reading",
-            level: "سهل",
-            text: "How old was Talaat Harb when he launched Bank Misr ?",
-            options: [
+            "id": "en2su2-901",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How old was Talaat Harb when he launched Bank Misr ?",
+            "options": [
                 "thirty",
                 "forty",
                 "twenty-five",
                 "twenty"
             ],
-            answer: 3,
-            explain: "طلعت حرب أسّس بنك مصر وعمره عشرون عامًا فقط."
+            "answer": 3,
+            "explain": "طلعت حرب أسّس بنك مصر وعمره عشرون عامًا فقط."
         },
         {
-            id: "en2su2-902",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What was special about the capital of Bank Misr ?",
-            options: [
+            "id": "en2su2-902",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was special about the capital of Bank Misr ?",
+            "options": [
                 "it was shared with European banks",
                 "it was borrowed from the government",
                 "it was completely Egyptian capital",
                 "it came from foreign investors"
             ],
-            answer: 2,
-            explain: "البنك أُنشئ برأس مال مصري بالكامل في وقت كانت المؤسسات الأجنبية تسيطر على المشهد المالي."
+            "answer": 2,
+            "explain": "البنك أُنشئ برأس مال مصري بالكامل في وقت كانت المؤسسات الأجنبية تسيطر على المشهد المالي."
         },
         {
-            id: "en2su2-903",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How many Egyptians did Talaat Harb convince to invest in the project ?",
-            options: [
+            "id": "en2su2-903",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How many Egyptians did Talaat Harb convince to invest in the project ?",
+            "options": [
                 "about twenty",
                 "more than fifty",
                 "more than a thousand",
                 "more than one hundred and twenty"
             ],
-            answer: 3,
-            explain: "النص يذكر أنه أقنع أكثر من ١٢٠ مصريًا بالاستثمار في المشروع لتأمين رأس المال."
+            "answer": 3,
+            "explain": "النص يذكر أنه أقنع أكثر من ١٢٠ مصريًا بالاستثمار في المشروع لتأمين رأس المال."
         },
         {
-            id: "en2su2-904",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which industries did Egyptian capital support according to the passage ?",
-            options: [
+            "id": "en2su2-904",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which industries did Egyptian capital support according to the passage ?",
+            "options": [
                 "farming, fishing and mining",
                 "tourism, sports and media",
                 "banking only",
                 "shipping, aviation and filmmaking"
             ],
-            answer: 3,
-            explain: "رأس المال المصري دعم صناعات منها الشحن والطيران وصناعة الأفلام."
+            "answer": 3,
+            "explain": "رأس المال المصري دعم صناعات منها الشحن والطيران وصناعة الأفلام."
         },
         {
-            id: "en2su2-905",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What advantages do young founders of national enterprises have ?",
-            options: [
+            "id": "en2su2-905",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What advantages do young founders of national enterprises have ?",
+            "options": [
                 "they work alone",
                 "they never fail",
                 "they are deeply connected to their homeland and not afraid to take risks",
                 "they have more money than older founders"
             ],
-            answer: 2,
-            explain: "المؤسسون الشباب يعرفون حاجات بلدهم وثقافته، ولا يخافون المخاطرة من أجل رؤية وطنية."
+            "answer": 2,
+            "explain": "المؤسسون الشباب يعرفون حاجات بلدهم وثقافته، ولا يخافون المخاطرة من أجل رؤية وطنية."
         },
         {
-            id: "en2su2-906",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What motivates young founders to take risks according to the passage ?",
-            options: [
+            "id": "en2su2-906",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What motivates young founders to take risks according to the passage ?",
+            "options": [
                 "pressure from family",
                 "a greater national vision",
                 "guaranteed financial returns",
                 "desire for personal fame"
             ],
-            answer: 1,
-            explain: "الدافع هو رؤية وطنية أكبر، لا الشهرة الشخصية أو ضغط الأسرة."
+            "answer": 1,
+            "explain": "الدافع هو رؤية وطنية أكبر، لا الشهرة الشخصية أو ضغط الأسرة."
         },
         {
-            id: "en2su2-907",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the key to success for founders of national enterprises ?",
-            options: [
+            "id": "en2su2-907",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the key to success for founders of national enterprises ?",
+            "options": [
                 "starting any business that seems cool",
                 "solving real social problems",
                 "copying successful foreign businesses",
                 "avoiding teamwork"
             ],
-            answer: 1,
-            explain: "النص يؤكد أن النجاح يكمن في حل مشكلات اجتماعية حقيقية، لا في إنشاء مشروع يبدو جذابًا فقط."
+            "answer": 1,
+            "explain": "النص يؤكد أن النجاح يكمن في حل مشكلات اجتماعية حقيقية، لا في إنشاء مشروع يبدو جذابًا فقط."
         },
         {
-            id: "en2su2-908",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why is building a team described as vital ?",
-            options: [
+            "id": "en2su2-908",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why is building a team described as vital ?",
+            "options": [
                 "because teams are cheaper",
                 "because investors require it",
                 "because no one can do everything alone",
                 "because it looks professional"
             ],
-            answer: 2,
-            explain: "بناء فريق أمر حيوي لأنه لا أحد يستطيع أن يفعل كل شيء بمفرده، خاصة في مؤسسة وطنية."
+            "answer": 2,
+            "explain": "بناء فريق أمر حيوي لأنه لا أحد يستطيع أن يفعل كل شيء بمفرده، خاصة في مؤسسة وطنية."
         },
         {
-            id: "en2su2-909",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « commitment » mean ?",
-            options: [
+            "id": "en2su2-909",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « commitment » mean ?",
+            "options": [
                 "taking a short break",
                 "staying dedicated and working hard to achieve something even when it is difficult",
                 "changing your mind often",
                 "working only for money"
             ],
-            answer: 1,
-            explain: "كلمة commitment تعني الالتزام والاجتهاد لتحقيق الهدف رغم الصعوبات."
+            "answer": 1,
+            "explain": "كلمة commitment تعني الالتزام والاجتهاد لتحقيق الهدف رغم الصعوبات."
         },
         {
-            id: "en2su2-910",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « institutions » mean ?",
-            options: [
+            "id": "en2su2-910",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « institutions » mean ?",
+            "options": [
                 "organizations or important establishments that serve a public purpose",
                 "temporary projects",
                 "small shops owned by one family",
                 "personal letters"
             ],
-            answer: 0,
-            explain: "المؤسسات هي منظمات أو هيئات مهمة كالبنوك والمدارس والمستشفيات."
+            "answer": 0,
+            "explain": "المؤسسات هي منظمات أو هيئات مهمة كالبنوك والمدارس والمستشفيات."
         },
         {
-            id: "en2su2-911",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « founder » mean ?",
-            options: [
+            "id": "en2su2-911",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « founder » mean ?",
+            "options": [
                 "a person who works as an employee",
                 "a person who starts or creates a business, organization or company",
                 "a person who invests money only",
                 "a person who writes reports"
             ],
-            answer: 1,
-            explain: "المؤسس هو من يبدأ المشروع أو الشركة أو المنظمة."
+            "answer": 1,
+            "explain": "المؤسس هو من يبدأ المشروع أو الشركة أو المنظمة."
         },
         {
-            id: "en2su2-912",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « a competition » mean ?",
-            options: [
+            "id": "en2su2-912",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « a competition » mean ?",
+            "options": [
                 "supporting someone with a task",
                 "trying to win against others",
                 "helping someone learn one-on-one",
                 "paying to use something for a short time"
             ],
-            answer: 1,
-            explain: "كلمة competition تعني محاولة التفوق على الآخرين في منافسة."
+            "answer": 1,
+            "explain": "كلمة competition تعني محاولة التفوق على الآخرين في منافسة."
         },
         {
-            id: "en2su2-913",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « tutoring » mean ?",
-            options: [
+            "id": "en2su2-913",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « tutoring » mean ?",
+            "options": [
                 "giving money to a project",
                 "helping someone learn one-on-one",
                 "designing a product",
                 "trying to win against others"
             ],
-            answer: 1,
-            explain: "كلمة tutoring تعني التدريس الفردي أو المساعدة في التعلم وجهًا لوجه."
+            "answer": 1,
+            "explain": "كلمة tutoring تعني التدريس الفردي أو المساعدة في التعلم وجهًا لوجه."
         },
         {
-            id: "en2su2-914",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « assist » mean ?",
-            options: [
+            "id": "en2su2-914",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « assist » mean ?",
+            "options": [
                 "to pay for something",
                 "to compete with someone",
                 "to invent something",
                 "to help or give support to someone with a task"
             ],
-            answer: 3,
-            explain: "كلمة assist تعني المساعدة وتقديم الدعم في مهمة."
+            "answer": 3,
+            "explain": "كلمة assist تعني المساعدة وتقديم الدعم في مهمة."
         },
         {
-            id: "en2su2-915",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does the idiom « think outside the box » encourage ?",
-            options: [
+            "id": "en2su2-915",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does the idiom « think outside the box » encourage ?",
+            "options": [
                 "following the usual method exactly",
                 "copying other companies",
                 "working only inside an office",
                 "thinking in a new and creative way"
             ],
-            answer: 3,
-            explain: "التعبير يشجع على التفكير بطريقة جديدة ومبتكرة خارج الأفكار التقليدية."
+            "answer": 3,
+            "explain": "التعبير يشجع على التفكير بطريقة جديدة ومبتكرة خارج الأفكار التقليدية."
         },
         {
-            id: "en2su2-916",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
-            topic: "Grammar",
-            level: "سهل",
-            text: "What is the form of the past perfect ?",
-            options: [
+            "id": "en2su2-916",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "What is the form of the past perfect ?",
+            "options": [
                 "had + past participle",
                 "have/has + past participle",
                 "was/were + verb + ing",
                 "will have + verb"
             ],
-            answer: 0,
-            explain: "الماضي التام يُكوَّن من had مع التصريف الثالث للفعل."
+            "answer": 0,
+            "explain": "الماضي التام يُكوَّن من had مع التصريف الثالث للفعل."
         },
         {
-            id: "en2su2-917",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "When do we use the past perfect ?",
-            options: [
+            "id": "en2su2-917",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "When do we use the past perfect ?",
+            "options": [
                 "for an action happening now",
                 "for a repeated habit",
                 "for a future plan",
                 "for an action that happened before another action in the past"
             ],
-            answer: 3,
-            explain: "نستخدم الماضي التام لحدث وقع قبل حدث آخر في الماضي."
+            "answer": 3,
+            "explain": "نستخدم الماضي التام لحدث وقع قبل حدث آخر في الماضي."
         },
         {
-            id: "en2su2-918",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "What is the form of the past perfect passive ?",
-            options: [
+            "id": "en2su2-918",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the form of the past perfect passive ?",
+            "options": [
                 "was being + past participle",
                 "had been + past participle",
                 "has been + past participle",
                 "had + past participle"
             ],
-            answer: 1,
-            explain: "المبني للمجهول في الماضي التام: had been مع التصريف الثالث."
+            "answer": 1,
+            "explain": "المبني للمجهول في الماضي التام: had been مع التصريف الثالث."
         },
         {
-            id: "en2su2-919",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « By the age of twenty-five, Omar ... his own startup. »",
-            options: [
+            "id": "en2su2-919",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « By the age of twenty-five, Omar ... his own startup. »",
+            "options": [
                 "develops",
                 "is developed",
                 "has developed",
                 "had developed"
             ],
-            answer: 3,
-            explain: "الحدث وقع قبل سن الخامسة والعشرين، فيلزم الماضي التام: had developed."
+            "answer": 3,
+            "explain": "الحدث وقع قبل سن الخامسة والعشرين، فيلزم الماضي التام: had developed."
         },
         {
-            id: "en2su2-920",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « Before launching his business, he ... environmental engineering at Alexandria University. »",
-            options: [
+            "id": "en2su2-920",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « Before launching his business, he ... environmental engineering at Alexandria University. »",
+            "options": [
                 "was studying",
                 "had studied",
                 "is studying",
                 "studies"
             ],
-            answer: 1,
-            explain: "الدراسة سبقت إطلاق المشروع، فتُستعمل had studied."
+            "answer": 1,
+            "explain": "الدراسة سبقت إطلاق المشروع، فتُستعمل had studied."
         },
         {
-            id: "en2su2-921",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete in the passive: « Many single-use plastics ... in some cities before his products reached the market. »",
-            options: [
+            "id": "en2su2-921",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete in the passive: « Many single-use plastics ... in some cities before his products reached the market. »",
+            "options": [
                 "had been banned",
                 "were banning",
                 "are banning",
                 "have banned"
             ],
-            answer: 0,
-            explain: "البلاستيك أُحظر قبل وصول المنتجات، والمبني للمجهول في الماضي التام: had been banned."
+            "answer": 0,
+            "explain": "البلاستيك أُحظر قبل وصول المنتجات، والمبني للمجهول في الماضي التام: had been banned."
         },
         {
-            id: "en2su2-922",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete in the passive: « Within a year, his products ... in more than fifty cafés. »",
-            options: [
+            "id": "en2su2-922",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete in the passive: « Within a year, his products ... in more than fifty cafés. »",
+            "options": [
                 "had been used",
                 "have used",
                 "were using",
                 "had used"
             ],
-            answer: 0,
-            explain: "المنتجات استُخدمت قبل تلك السنة، والفاعل غير مهم، فنستخدم had been used."
+            "answer": 0,
+            "explain": "المنتجات استُخدمت قبل تلك السنة، والفاعل غير مهم، فنستخدم had been used."
         },
         {
-            id: "en2su2-923",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did Omar Khalil study at Alexandria University ?",
-            options: [
+            "id": "en2su2-923",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Omar Khalil study at Alexandria University ?",
+            "options": [
                 "environmental engineering",
                 "computer science",
                 "business management",
                 "marketing"
             ],
-            answer: 0,
-            explain: "عمر خليل درس الهندسة البيئية في جامعة الإسكندرية."
+            "answer": 0,
+            "explain": "عمر خليل درس الهندسة البيئية في جامعة الإسكندرية."
         },
         {
-            id: "en2su2-924",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What materials did Omar's team use for their packaging ?",
-            options: [
+            "id": "en2su2-924",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What materials did Omar's team use for their packaging ?",
+            "options": [
                 "metal cans",
                 "plastic bottles",
                 "recycled fibers",
                 "glass containers"
             ],
-            answer: 2,
-            explain: "فريقه استخدم أليافًا معاد تدويرها في صناعة العبوات الصديقة للبيئة."
+            "answer": 2,
+            "explain": "فريقه استخدم أليافًا معاد تدويرها في صناعة العبوات الصديقة للبيئة."
         },
         {
-            id: "en2su2-925",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "About what percentage of Egypt's population lives in villages ?",
-            options: [
+            "id": "en2su2-925",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "About what percentage of Egypt's population lives in villages ?",
+            "options": [
                 "fifty-seven per cent",
                 "forty-five per cent",
                 "seventy-five per cent",
                 "twenty-five per cent"
             ],
-            answer: 0,
-            explain: "النص يذكر أن نحو ٥٧٪ من السكان يعيشون في القرى، وأن عدد القرى ٤٧٤٠ قرية."
+            "answer": 0,
+            "explain": "النص يذكر أن نحو ٥٧٪ من السكان يعيشون في القرى، وأن عدد القرى ٤٧٤٠ قرية."
         },
         {
-            id: "en2su2-926",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which village is notable for producing a large portion of the world's jasmine used in perfumes ?",
-            options: [
+            "id": "en2su2-926",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which village is notable for producing a large portion of the world's jasmine used in perfumes ?",
+            "options": [
                 "Shubra Beloula",
                 "Sidi Heneish",
                 "Shubra Mellas",
                 "Baharif"
             ],
-            answer: 0,
-            explain: "قرية شبرا بلولة تشتهر بإنتاج جزء كبير من ياسمين العالم المستخدم في العطور."
+            "answer": 0,
+            "explain": "قرية شبرا بلولة تشتهر بإنتاج جزء كبير من ياسمين العالم المستخدم في العطور."
         },
         {
-            id: "en2su2-927",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is Sidi Heneish in Marsa Matrouh famous for ?",
-            options: [
+            "id": "en2su2-927",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is Sidi Heneish in Marsa Matrouh famous for ?",
+            "options": [
                 "date palms",
                 "jasmine flowers",
                 "flax for export",
                 "organic figs grown without pesticides and with rainwater"
             ],
-            answer: 3,
-            explain: "سيدي حنيش مشهورة بالتين العضوي الذي يُزرع دون مبيدات وبمياه الأمطار."
+            "answer": 3,
+            "explain": "سيدي حنيش مشهورة بالتين العضوي الذي يُزرع دون مبيدات وبمياه الأمطار."
         },
         {
-            id: "en2su2-928",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which village is Egypt's largest flax-producing village ?",
-            options: [
+            "id": "en2su2-928",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which village is Egypt's largest flax-producing village ?",
+            "options": [
                 "Shubra Mellas",
                 "Shubra Beloula",
                 "Baharif",
                 "Sidi Heneish"
             ],
-            answer: 0,
-            explain: "شبرا ملّس هي أكبر قرية منتجة للكتان في مصر، وتصدّر إلى الصين وبلجيكا."
+            "answer": 0,
+            "explain": "شبرا ملّس هي أكبر قرية منتجة للكتان في مصر، وتصدّر إلى الصين وبلجيكا."
         },
         {
-            id: "en2su2-929",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does the program « Productive Village and Exporting Governorate » aim to do ?",
-            options: [
+            "id": "en2su2-929",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the program « Productive Village and Exporting Governorate » aim to do ?",
+            "options": [
                 "move all villagers to big cities",
                 "build more schools in remote villages",
                 "stop using traditional crafts",
                 "turn villages into productive and exporting centres"
             ],
-            answer: 3,
-            explain: "البرنامج يهدف إلى تحويل القرى إلى مراكز إنتاج وتصدير تدعم الاقتصاد المحلي والوطني."
+            "answer": 3,
+            "explain": "البرنامج يهدف إلى تحويل القرى إلى مراكز إنتاج وتصدير تدعم الاقتصاد المحلي والوطني."
         },
         {
-            id: "en2su2-930",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How do village industries help young people ?",
-            options: [
+            "id": "en2su2-930",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How do village industries help young people ?",
+            "options": [
                 "they provide jobs and increase income",
                 "they close local factories",
                 "they reduce education opportunities",
                 "they make them move to cities"
             ],
-            answer: 0,
-            explain: "الصناعات القروية توفّر فرص عمل للشباب وترفع دخل الأسرة."
+            "answer": 0,
+            "explain": "الصناعات القروية توفّر فرص عمل للشباب وترفع دخل الأسرة."
         },
         {
-            id: "en2su2-931",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How do these villages contribute to Egypt's economy ?",
-            options: [
+            "id": "en2su2-931",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How do these villages contribute to Egypt's economy ?",
+            "options": [
                 "by closing small businesses",
                 "by increasing exports and enhancing tourism and preserving traditional crafts",
                 "by importing more goods",
                 "by reducing the number of farms"
             ],
-            answer: 1,
-            explain: "القرى تزيد الصادرات وتدعم السياحة وتحفظ الحرف التقليدية، فتحسّن صورة مصر الدولية."
+            "answer": 1,
+            "explain": "القرى تزيد الصادرات وتدعم السياحة وتحفظ الحرف التقليدية، فتحسّن صورة مصر الدولية."
         },
         {
-            id: "en2su2-932",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الخامس: Business Email — ص٢٨–٢٩",
-            topic: "Writing",
-            level: "سهل",
-            text: "What is a business email ?",
-            options: [
+            "id": "en2su2-932",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What is a business email ?",
+            "options": [
                 "a formal message sent for professional purposes",
                 "a printed letter only",
                 "a short text message",
                 "a message sent only to friends"
             ],
-            answer: 0,
-            explain: "البريد المهني رسالة رسمية تُستخدم لأغراض العمل مع الزملاء والعملاء والمديرين."
+            "answer": 0,
+            "explain": "البريد المهني رسالة رسمية تُستخدم لأغراض العمل مع الزملاء والعملاء والمديرين."
         },
         {
-            id: "en2su2-933",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الخامس: Business Email — ص٢٨–٢٩",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What should the subject line of a business email be like ?",
-            options: [
+            "id": "en2su2-933",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What should the subject line of a business email be like ?",
+            "options": [
                 "short and clear",
                 "long and detailed",
                 "empty",
                 "funny"
             ],
-            answer: 0,
-            explain: "سطر الموضوع يجب أن يكون قصيرًا وواضحًا، مثل Meeting Request – Project Update."
+            "answer": 0,
+            "explain": "سطر الموضوع يجب أن يكون قصيرًا وواضحًا، مثل Meeting Request – Project Update."
         },
         {
-            id: "en2su2-934",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الخامس: Business Email — ص٢٨–٢٩",
-            topic: "Writing",
-            level: "متوسط",
-            text: "How do you greet the reader when you do not know their name ?",
-            options: [
+            "id": "en2su2-934",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "How do you greet the reader when you do not know their name ?",
+            "options": [
                 "Dear Mr. Smith,",
                 "Dear Sir/Madam,",
                 "Hello friend,",
                 "Hi there!"
             ],
-            answer: 1,
-            explain: "عند عدم معرفة الاسم نستخدم Dear Sir/Madam في المراسلات الرسمية."
+            "answer": 1,
+            "explain": "عند عدم معرفة الاسم نستخدم Dear Sir/Madam في المراسلات الرسمية."
         },
         {
-            id: "en2su2-935",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الخامس: Business Email — ص٢٨–٢٩",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Which sign-off do you use if you used the reader's name ?",
-            options: [
+            "id": "en2su2-935",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which sign-off do you use if you used the reader's name ?",
+            "options": [
                 "Yours faithfully,",
                 "Bye for now,",
                 "Yours sincerely,",
                 "See you,"
             ],
-            answer: 2,
-            explain: "في الخطاب الرسمي: Yours sincerely عند معرفة الاسم، وYours faithfully عند عدم معرفته."
+            "answer": 2,
+            "explain": "في الخطاب الرسمي: Yours sincerely عند معرفة الاسم، وYours faithfully عند عدم معرفته."
         },
         {
-            id: "en2su2-936",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الخامس: Business Email — ص٢٨–٢٩",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What is Sarah Lee's job title in the model email ?",
-            options: [
+            "id": "en2su2-936",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is Sarah Lee's job title in the model email ?",
+            "options": [
                 "sales manager",
                 "project coordinator",
                 "accountant",
                 "chief executive"
             ],
-            answer: 1,
-            explain: "سارة لي هي منسقة المشروع في شركة GreenTech Solutions."
+            "answer": 1,
+            "explain": "سارة لي هي منسقة المشروع في شركة GreenTech Solutions."
         },
         {
-            id: "en2su2-937",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الخامس: Business Email — ص٢٨–٢٩",
-            topic: "Writing",
-            level: "متوسط",
-            text: "When does Sarah suggest meeting ?",
-            options: [
+            "id": "en2su2-937",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "When does Sarah suggest meeting ?",
+            "options": [
                 "Saturday at noon",
                 "Tuesday or Thursday afternoon",
                 "Friday evening",
                 "Monday morning"
             ],
-            answer: 1,
-            explain: "سارة تقترح الثلاثاء أو الخميس بعد الظهر، وتذكر أنها متاحة بين الساعة الثانية والخامسة."
+            "answer": 1,
+            "explain": "سارة تقترح الثلاثاء أو الخميس بعد الظهر، وتذكر أنها متاحة بين الساعة الثانية والخامسة."
         },
         {
-            id: "en2su2-938",
-            unit: "الوحدة الثانية: Startups & Young Entrepreneurs",
-            lesson: "الدرس الخامس: Business Email — ص٢٨–٢٩",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Which phrase is a polite request in a business email ?",
-            options: [
+            "id": "en2su2-938",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase is a polite request in a business email ?",
+            "options": [
                 "Why didn't you send the report ?",
                 "You must send the report.",
                 "Send the report now.",
                 "Could you please send the report ?"
             ],
-            answer: 3,
-            explain: "الطلب المهذب يكون بصيغة مثل Could you please…? أو I would appreciate it if you could…"
+            "answer": 3,
+            "explain": "الطلب المهذب يكون بصيغة مثل Could you please…? أو I would appreciate it if you could…"
         },
         {
-            id: "en2su3-901",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does the Sustainable Development Strategy (SDS) mean ?",
-            options: [
+            "id": "en2su3-901",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the Sustainable Development Strategy (SDS) mean ?",
+            "options": [
                 "a plan to increase imports",
                 "a long-term plan that focuses on improving people's lives in a fair and balanced way",
                 "a short plan to build new cities",
                 "a yearly report about schools"
             ],
-            answer: 1,
-            explain: "استراتيجية التنمية المستدامة خطة طويلة المدى لتحسين حياة الناس بعدل وتوازن."
+            "answer": 1,
+            "explain": "استراتيجية التنمية المستدامة خطة طويلة المدى لتحسين حياة الناس بعدل وتوازن."
         },
         {
-            id: "en2su3-902",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the main goal of Egypt Vision 2030 ?",
-            options: [
+            "id": "en2su3-902",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the main goal of Egypt Vision 2030 ?",
+            "options": [
                 "to depend only on international partners",
                 "to reduce education opportunities",
                 "to build prosperity through economic growth, social fairness and stronger regional leadership",
                 "to focus only on tourism"
             ],
-            answer: 2,
-            explain: "هدف الرؤية بناء الرفاه عبر النمو الاقتصادي والعدالة الاجتماعية وقيادة إقليمية أقوى."
+            "answer": 2,
+            "explain": "هدف الرؤية بناء الرفاه عبر النمو الاقتصادي والعدالة الاجتماعية وقيادة إقليمية أقوى."
         },
         {
-            id: "en2su3-903",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Who participated in designing the SDS plan ?",
-            options: [
+            "id": "en2su3-903",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who participated in designing the SDS plan ?",
+            "options": [
                 "only foreign investors",
                 "civil society, government agencies and local and international partners",
                 "only university professors",
                 "only the government"
             ],
-            answer: 1,
-            explain: "الخطة اعتمدت على مشاركة الطبقات: المجتمع المدني والجهات الحكومية والشركاء المحليون والدوليون."
+            "answer": 1,
+            "explain": "الخطة اعتمدت على مشاركة الطبقات: المجتمع المدني والجهات الحكومية والشركاء المحليون والدوليون."
         },
         {
-            id: "en2su3-904",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which three main pillars does Egypt Vision 2030 focus on ?",
-            options: [
+            "id": "en2su3-904",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which three main pillars does Egypt Vision 2030 focus on ?",
+            "options": [
                 "education, transport and technology",
                 "the economy, society and the environment",
                 "health, tourism and culture",
                 "politics, security and religion"
             ],
-            answer: 1,
-            explain: "الرؤية تقوم على ثلاث ركائز: الاقتصاد والمجتمع والبيئة."
+            "answer": 1,
+            "explain": "الرؤية تقوم على ثلاث ركائز: الاقتصاد والمجتمع والبيئة."
         },
         {
-            id: "en2su3-905",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does « inclusive and balanced development » mean ?",
-            options: [
+            "id": "en2su3-905",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does « inclusive and balanced development » mean ?",
+            "options": [
                 "only big cities should develop",
                 "every person should take part in development, benefit equally and have fair opportunities",
                 "only young people should benefit",
                 "development should be limited to industry"
             ],
-            answer: 1,
-            explain: "التنمية الشاملة المتوازنة تعني مشاركة الجميع والاستفادة المتساوية والفرص العادلة، مع تقليص الفجوات بين المناطق."
+            "answer": 1,
+            "explain": "التنمية الشاملة المتوازنة تعني مشاركة الجميع والاستفادة المتساوية والفرص العادلة، مع تقليص الفجوات بين المناطق."
         },
         {
-            id: "en2su3-906",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « sustainable » mean ?",
-            options: [
+            "id": "en2su3-906",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « sustainable » mean ?",
+            "options": [
                 "lasting only one year",
                 "very expensive",
                 "related to money only",
                 "able to continue over time without causing harm to the environment, economy or society"
             ],
-            answer: 3,
-            explain: "كلمة sustainable تعني القابل للاستمرار دون إضرار بالبيئة أو الاقتصاد أو المجتمع."
+            "answer": 3,
+            "explain": "كلمة sustainable تعني القابل للاستمرار دون إضرار بالبيئة أو الاقتصاد أو المجتمع."
         },
         {
-            id: "en2su3-907",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « pillars » mean ?",
-            options: [
+            "id": "en2su3-907",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « pillars » mean ?",
+            "options": [
                 "temporary plans",
                 "private companies",
                 "important parts or strong supports of a system, idea or structure",
                 "small mistakes"
             ],
-            answer: 2,
-            explain: "الأعمدة (pillars) هي الأجزاء المهمة أو الدعامات القوية لأي نظام أو فكرة."
+            "answer": 2,
+            "explain": "الأعمدة (pillars) هي الأجزاء المهمة أو الدعامات القوية لأي نظام أو فكرة."
         },
         {
-            id: "en2su3-908",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « comprehensive » mean ?",
-            options: [
+            "id": "en2su3-908",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « comprehensive » mean ?",
+            "options": [
                 "complete and covering all or nearly all aspects of something",
                 "unclear",
                 "limited to one field",
                 "very short"
             ],
-            answer: 0,
-            explain: "كلمة comprehensive تعني شاملًا يغطي كل الجوانب أو معظمها."
+            "answer": 0,
+            "explain": "كلمة comprehensive تعني شاملًا يغطي كل الجوانب أو معظمها."
         },
         {
-            id: "en2su3-909",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « affordable » mean ?",
-            options: [
+            "id": "en2su3-909",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « affordable » mean ?",
+            "options": [
                 "temporary",
                 "free of charge",
                 "not too expensive",
                 "extremely expensive"
             ],
-            answer: 2,
-            explain: "كلمة affordable تعني بسعر معقول غير مكلف."
+            "answer": 2,
+            "explain": "كلمة affordable تعني بسعر معقول غير مكلف."
         },
         {
-            id: "en2su3-910",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « screening » mean ?",
-            options: [
+            "id": "en2su3-910",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « screening » mean ?",
+            "options": [
                 "giving medicine after treatment",
                 "checking people for diseases before they show symptoms",
                 "training doctors abroad",
                 "building new hospitals"
             ],
-            answer: 1,
-            explain: "الفحص المبكر (screening) هو الكشف عن الأمراض قبل ظهور الأعراض."
+            "answer": 1,
+            "explain": "الفحص المبكر (screening) هو الكشف عن الأمراض قبل ظهور الأعراض."
         },
         {
-            id: "en2su3-911",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « chronic disease » mean ?",
-            options: [
+            "id": "en2su3-911",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « chronic disease » mean ?",
+            "options": [
                 "a disease that lasts one day",
                 "an injury from sport",
                 "a disease of animals only",
                 "a long-term disease, like diabetes or asthma"
             ],
-            answer: 3,
-            explain: "المرض المزمن يدوم طويلًا مثل السكري والربو."
+            "answer": 3,
+            "explain": "المرض المزمن يدوم طويلًا مثل السكري والربو."
         },
         {
-            id: "en2su3-912",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « equitable access » mean ?",
-            options: [
+            "id": "en2su3-912",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « equitable access » mean ?",
+            "options": [
                 "services only for rich people",
                 "fair and equal opportunities for all to get the same services",
                 "services in cities only",
                 "free services for tourists"
             ],
-            answer: 1,
-            explain: "الوصول العادل يعني فرصًا متكافئة للجميع للحصول على الخدمات نفسها."
+            "answer": 1,
+            "explain": "الوصول العادل يعني فرصًا متكافئة للجميع للحصول على الخدمات نفسها."
         },
         {
-            id: "en2su3-913",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « vaccination coverage » mean ?",
-            options: [
+            "id": "en2su3-913",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « vaccination coverage » mean ?",
+            "options": [
                 "the percentage of people who have received vaccines",
                 "the number of doctors per city",
                 "the price of vaccines",
                 "the number of hospitals"
             ],
-            answer: 0,
-            explain: "تغطية التطعيم هي نسبة الأشخاص الذين تلقوا اللقاحات."
+            "answer": 0,
+            "explain": "تغطية التطعيم هي نسبة الأشخاص الذين تلقوا اللقاحات."
         },
         {
-            id: "en2su3-914",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does Egypt Vision 2030 aim to provide in healthcare ?",
-            options: [
+            "id": "en2su3-914",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Egypt Vision 2030 aim to provide in healthcare ?",
+            "options": [
                 "healthcare in cities only",
                 "private clinics only",
                 "quality healthcare to all",
                 "free medicine to tourists"
             ],
-            answer: 2,
-            explain: "من أهداف الرؤية توفير رعاية صحية جيدة للجميع."
+            "answer": 2,
+            "explain": "من أهداف الرؤية توفير رعاية صحية جيدة للجميع."
         },
         {
-            id: "en2su3-915",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
-            topic: "Grammar",
-            level: "سهل",
-            text: "What do adjectives describe ?",
-            options: [
+            "id": "en2su3-915",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثالث: Adjectives vs Adverbs",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "What do adjectives describe ?",
+            "options": [
                 "nouns",
                 "verbs",
                 "adverbs only",
                 "sentences"
             ],
-            answer: 0,
-            explain: "الصفة تصف الاسم وتجيب عن أسئلة مثل: أي نوع؟ أي واحد؟ كم العدد؟"
+            "answer": 0,
+            "explain": "الصفة تصف الاسم وتجيب عن أسئلة مثل: أي نوع؟ أي واحد؟ كم العدد؟"
         },
         {
-            id: "en2su3-916",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "What do adverbs describe ?",
-            options: [
+            "id": "en2su3-916",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثالث: Adjectives vs Adverbs",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What do adverbs describe ?",
+            "options": [
                 "nouns only",
                 "verbs, adjectives or other adverbs",
                 "prepositions",
                 "pronouns"
             ],
-            answer: 1,
-            explain: "الظرف يصف الفعل أو الصفة أو ظرفًا آخر، ويجيب عن: كيف؟ متى؟ أين؟"
+            "answer": 1,
+            "explain": "الظرف يصف الفعل أو الصفة أو ظرفًا آخر، ويجيب عن: كيف؟ متى؟ أين؟"
         },
         {
-            id: "en2su3-917",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Choose the correct word: « She sings ... »",
-            options: [
+            "id": "en2su3-917",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثالث: Adjectives vs Adverbs",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct word: « She sings ... »",
+            "options": [
                 "beautifully",
                 "beauty",
                 "beautiful",
                 "beautify"
             ],
-            answer: 0,
-            explain: "الفعل sings يوصف بظرف، لذلك نستخدم beautifully."
+            "answer": 0,
+            "explain": "الفعل sings يوصف بظرف، لذلك نستخدم beautifully."
         },
         {
-            id: "en2su3-918",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Choose the correct word: « She speaks ... English. »",
-            options: [
+            "id": "en2su3-918",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثالث: Adjectives vs Adverbs",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct word: « She speaks ... English. »",
+            "options": [
                 "fluent",
                 "fluentness",
                 "fluency",
                 "fluently"
             ],
-            answer: 0,
-            explain: "كلمة English اسم، فتُوصف بصفة: fluent English."
+            "answer": 0,
+            "explain": "كلمة English اسم، فتُوصف بصفة: fluent English."
         },
         {
-            id: "en2su3-919",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Choose the correct word: « He ran ... to catch the bus. »",
-            options: [
+            "id": "en2su3-919",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثالث: Adjectives vs Adverbs",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct word: « He ran ... to catch the bus. »",
+            "options": [
                 "quickness",
                 "quickly",
                 "quicken",
                 "quick"
             ],
-            answer: 1,
-            explain: "الفعل ran يوصف بظرف: quickly."
+            "answer": 1,
+            "explain": "الفعل ran يوصف بظرف: quickly."
         },
         {
-            id: "en2su3-920",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Choose the correct word: « The soup tastes ... »",
-            options: [
+            "id": "en2su3-920",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثالث: Adjectives vs Adverbs",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct word: « The soup tastes ... »",
+            "options": [
                 "delicious",
                 "deliciousing",
                 "deliciousness",
                 "deliciously"
             ],
-            answer: 0,
-            explain: "أفعال الحواس مثل taste تأخذ صفة لا ظرفًا: the soup tastes delicious."
+            "answer": 0,
+            "explain": "أفعال الحواس مثل taste تأخذ صفة لا ظرفًا: the soup tastes delicious."
         },
         {
-            id: "en2su3-921",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الثالث: Adjectives vs Adverbs — ص٣٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Find the mistake: « The flowers smell sweetly. »",
-            options: [
+            "id": "en2su3-921",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الثالث: Adjectives vs Adverbs",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Find the mistake: « The flowers smell sweetly. »",
+            "options": [
                 "sweetly should be sweet",
                 "flowers should be flower",
                 "smell should be smells",
                 "there is no mistake"
             ],
-            answer: 0,
-            explain: "أفعال الحواس تُتبع بصفة، فالصواب: the flowers smell sweet."
+            "answer": 0,
+            "explain": "أفعال الحواس تُتبع بصفة، فالصواب: the flowers smell sweet."
         },
         {
-            id: "en2su3-922",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the main idea of the passage about education ?",
-            options: [
+            "id": "en2su3-922",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the main idea of the passage about education ?",
+            "options": [
                 "students prefer vocational training",
                 "technology is replacing teachers",
                 "Egypt Vision 2030 aims to transform education to support development",
                 "Egypt is struggling to fund its education system"
             ],
-            answer: 2,
-            explain: "الفكرة الرئيسية أن إصلاح التعليم أساس لتمكين المواطنين ودفع التنمية المستدامة."
+            "answer": 2,
+            "explain": "الفكرة الرئيسية أن إصلاح التعليم أساس لتمكين المواطنين ودفع التنمية المستدامة."
         },
         {
-            id: "en2su3-923",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does the word « cornerstone » most likely mean ?",
-            options: [
+            "id": "en2su3-923",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the word « cornerstone » most likely mean ?",
+            "options": [
                 "problem",
                 "result",
                 "foundation",
                 "weakness"
             ],
-            answer: 2,
-            explain: "كلمة cornerstone تعني حجر الأساس، أي القاعدة التي يقوم عليها الأمر."
+            "answer": 2,
+            "explain": "كلمة cornerstone تعني حجر الأساس، أي القاعدة التي يقوم عليها الأمر."
         },
         {
-            id: "en2su3-924",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is a synonym for « enhance » as used in the passage ?",
-            options: [
+            "id": "en2su3-924",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is a synonym for « enhance » as used in the passage ?",
+            "options": [
                 "ignore",
                 "replace",
                 "improve",
                 "weaken"
             ],
-            answer: 2,
-            explain: "كلمة enhance تعني التحسين والتطوير، ومرادفها improve."
+            "answer": 2,
+            "explain": "كلمة enhance تعني التحسين والتطوير، ومرادفها improve."
         },
         {
-            id: "en2su3-925",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is one specific change being made to education ?",
-            options: [
+            "id": "en2su3-925",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is one specific change being made to education ?",
+            "options": [
                 "exams are being eliminated",
                 "students are leaving school early",
                 "teachers are given ongoing training",
                 "schools are being closed"
             ],
-            answer: 2,
-            explain: "من التغييرات المذكورة تدريب المعلمين المستمر لتحسين طرق التدريس."
+            "answer": 2,
+            "explain": "من التغييرات المذكورة تدريب المعلمين المستمر لتحسين طرق التدريس."
         },
         {
-            id: "en2su3-926",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What are curricula being redesigned to focus on ?",
-            options: [
+            "id": "en2su3-926",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What are curricula being redesigned to focus on ?",
+            "options": [
                 "sports and games only",
                 "memorisation only",
                 "foreign languages only",
                 "creativity, critical thinking and problem-solving rather than rote memorisation"
             ],
-            answer: 3,
-            explain: "المناهج تُعاد صياغتها لتركز على الإبداع والتفكير النقدي وحل المشكلات بدل الحفظ الآلي."
+            "answer": 3,
+            "explain": "المناهج تُعاد صياغتها لتركز على الإبداع والتفكير النقدي وحل المشكلات بدل الحفظ الآلي."
         },
         {
-            id: "en2su3-927",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which areas does Egypt Vision 2030 focus on besides curricula ?",
-            options: [
+            "id": "en2su3-927",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which areas does Egypt Vision 2030 focus on besides curricula ?",
+            "options": [
                 "reducing the number of teachers",
                 "building stadiums and museums",
                 "reducing illiteracy, expanding early childhood education and increasing technical and vocational students",
                 "increasing imports"
             ],
-            answer: 2,
-            explain: "الرؤية تركز أيضًا على خفض الأمية وتوسيع تعليم الطفولة المبكرة وزيادة الطلاب في التعليم الفني والمهني."
+            "answer": 2,
+            "explain": "الرؤية تركز أيضًا على خفض الأمية وتوسيع تعليم الطفولة المبكرة وزيادة الطلاب في التعليم الفني والمهني."
         },
         {
-            id: "en2su3-928",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What challenges to educational reform are mentioned ?",
-            options: [
+            "id": "en2su3-928",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What challenges to educational reform are mentioned ?",
+            "options": [
                 "funding and infrastructure",
                 "no national plan",
                 "too many teachers",
                 "lack of students"
             ],
-            answer: 0,
-            explain: "النص يذكر أن تحديات التمويل والبنية التحتية ما زالت قائمة."
+            "answer": 0,
+            "explain": "النص يذكر أن تحديات التمويل والبنية التحتية ما زالت قائمة."
         },
         {
-            id: "en2su3-929",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What is the Grand Egyptian Museum designed to be ?",
-            options: [
+            "id": "en2su3-929",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is the Grand Egyptian Museum designed to be ?",
+            "options": [
                 "a new capital city",
                 "the largest library in Africa",
                 "a research hospital",
                 "the largest archaeological museum in the world"
             ],
-            answer: 3,
-            explain: "المتحف المصري الكبير مصمم ليكون أكبر متحف أثري في العالم، ويقع قرب أهرامات الجيزة."
+            "answer": 3,
+            "explain": "المتحف المصري الكبير مصمم ليكون أكبر متحف أثري في العالم، ويقع قرب أهرامات الجيزة."
         },
         {
-            id: "en2su3-930",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "How many artifacts will the museum display ?",
-            options: [
+            "id": "en2su3-930",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "How many artifacts will the museum display ?",
+            "options": [
                 "about five hundred",
                 "more than one hundred thousand",
                 "more than one thousand",
                 "more than one million"
             ],
-            answer: 1,
-            explain: "المتحف سيعرض أكثر من ١٠٠ ألف قطعة أثرية، منها مجموعة توت عنخ آمون كاملة لأول مرة."
+            "answer": 1,
+            "explain": "المتحف سيعرض أكثر من ١٠٠ ألف قطعة أثرية، منها مجموعة توت عنخ آمون كاملة لأول مرة."
         },
         {
-            id: "en2su3-931",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Which technologies will help visitors learn about ancient Egyptian history ?",
-            options: [
+            "id": "en2su3-931",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which technologies will help visitors learn about ancient Egyptian history ?",
+            "options": [
                 "guided buses",
                 "printed maps only",
                 "digital screens, interactive guides and three-dimensional models",
                 "audio books only"
             ],
-            answer: 2,
-            explain: "التقنيات المذكورة: شاشات رقمية وأدلة تفاعلية ونماذج ثلاثية الأبعاد."
+            "answer": 2,
+            "explain": "التقنيات المذكورة: شاشات رقمية وأدلة تفاعلية ونماذج ثلاثية الأبعاد."
         },
         {
-            id: "en2su3-932",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Besides being a museum, what else is the GEM ?",
-            options: [
+            "id": "en2su3-932",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Besides being a museum, what else is the GEM ?",
+            "options": [
                 "a research and education centre",
                 "a railway station",
                 "a sports centre",
                 "a shopping mall"
             ],
-            answer: 0,
-            explain: "المتحف مركز للبحث والتعليم، ويضم مساحات للترميم والتدريب والتبادل الثقافي."
+            "answer": 0,
+            "explain": "المتحف مركز للبحث والتعليم، ويضم مساحات للترميم والتدريب والتبادل الثقافي."
         },
         {
-            id: "en2su3-933",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What should a blog post start with according to the lesson ?",
-            options: [
+            "id": "en2su3-933",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What should a blog post start with according to the lesson ?",
+            "options": [
                 "a hook that grabs the reader's attention",
                 "a long list of sources",
                 "a table of contents",
                 "a formal greeting"
             ],
-            answer: 0,
-            explain: "المدونة تبدأ بجملة جاذبة تشد انتباه القارئ وتدفعه لقراءة المزيد، ثم تُنظَّم الأفكار بعناوين."
+            "answer": 0,
+            "explain": "المدونة تبدأ بجملة جاذبة تشد انتباه القارئ وتدفعه لقراءة المزيد، ثم تُنظَّم الأفكار بعناوين."
         },
         {
-            id: "en2su3-934",
-            unit: "الوحدة الثالثة: Sustainable Development Goals (SDG)",
-            lesson: "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "How should a blog post end ?",
-            options: [
+            "id": "en2su3-934",
+            "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
+            "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "How should a blog post end ?",
+            "options": [
                 "with a strong conclusion that leaves the reader something to think about or a call to action",
                 "with a question about grammar",
                 "with a blank line",
                 "with a list of names"
             ],
-            answer: 0,
-            explain: "الخاتمة القوية تترك للقارئ ما يفكر فيه أو تدعوه إلى التصرف."
+            "answer": 0,
+            "explain": "الخاتمة القوية تترك للقارئ ما يفكر فيه أو تدعوه إلى التصرف."
         },
         {
-            id: "en2su4-901",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What has improved in weather prediction over the past century ?",
-            options: [
+            "id": "en2su4-901",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What has improved in weather prediction over the past century ?",
+            "options": [
                 "scientists can now stop hurricanes",
                 "satellites are no longer needed",
                 "scientists can now predict many weather patterns with impressive accuracy",
                 "weather no longer changes"
             ],
-            answer: 2,
-            explain: "التنبؤ بالطقس تقدم كثيرًا بفضل التقنية وفهم علم الغلاف الجوي، حتى أنه يتوقع أنماطًا كثيرة بدقة."
+            "answer": 2,
+            "explain": "التنبؤ بالطقس تقدم كثيرًا بفضل التقنية وفهم علم الغلاف الجوي، حتى أنه يتوقع أنماطًا كثيرة بدقة."
         },
         {
-            id: "en2su4-902",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which tools do meteorologists use to monitor weather ?",
-            options: [
+            "id": "en2su4-902",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which tools do meteorologists use to monitor weather ?",
+            "options": [
                 "paper charts only",
                 "drones only",
                 "telescopes and microscopes",
                 "satellites, radar systems and computer models"
             ],
-            answer: 3,
-            explain: "علماء الأرصاد يستخدمون الأقمار الصناعية وأنظمة الرادار ونماذج الحاسوب لرصد الحرارة والرياح والضغط والرطوبة."
+            "answer": 3,
+            "explain": "علماء الأرصاد يستخدمون الأقمار الصناعية وأنظمة الرادار ونماذج الحاسوب لرصد الحرارة والرياح والضغط والرطوبة."
         },
         {
-            id: "en2su4-903",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why is hurricane prediction important ?",
-            options: [
+            "id": "en2su4-903",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why is hurricane prediction important ?",
+            "options": [
                 "it stops the hurricane",
                 "governments can organize evacuations, hospitals can prepare and lives can be saved",
                 "it helps farmers sell crops",
                 "it reduces the price of electricity"
             ],
-            answer: 1,
-            explain: "التنبؤ بمسار الإعصار يتيح تنظيم الإخلاء واستعداد المستشفيات، فينقذ الأرواح."
+            "answer": 1,
+            "explain": "التنبؤ بمسار الإعصار يتيح تنظيم الإخلاء واستعداد المستشفيات، فينقذ الأرواح."
         },
         {
-            id: "en2su4-904",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why can't scientists predict earthquakes like storms ?",
-            options: [
+            "id": "en2su4-904",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why can't scientists predict earthquakes like storms ?",
+            "options": [
                 "because there are no scientists studying them",
                 "because they are caused by weather",
                 "because earthquakes happen only at sea",
                 "because seismic activity occurs deep beneath the Earth's surface with no clear warning signs"
             ],
-            answer: 3,
-            explain: "الزلازل تحدث في أعماق الأرض نتيجة حركة الصفائح، ولا تسبقها علامات تحذير واضحة."
+            "answer": 3,
+            "explain": "الزلازل تحدث في أعماق الأرض نتيجة حركة الصفائح، ولا تسبقها علامات تحذير واضحة."
         },
         {
-            id: "en2su4-905",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What remains a major challenge even with advanced models ?",
-            options: [
+            "id": "en2su4-905",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What remains a major challenge even with advanced models ?",
+            "options": [
                 "the exact intensity and timing of natural disasters",
                 "the cost of computers",
                 "the colour of the sky",
                 "the number of satellites"
             ],
-            answer: 0,
-            explain: "حتى مع النماذج المتقدمة يبقى تحديد شدة الكارثة وتوقيتها بالضبط تحديًا كبيرًا."
+            "answer": 0,
+            "explain": "حتى مع النماذج المتقدمة يبقى تحديد شدة الكارثة وتوقيتها بالضبط تحديًا كبيرًا."
         },
         {
-            id: "en2su4-906",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What should have been done years ago to reduce the impact of disasters ?",
-            options: [
+            "id": "en2su4-906",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What should have been done years ago to reduce the impact of disasters ?",
+            "options": [
                 "strong building rules, health and safety lessons and practice drills",
                 "moving all people to cities",
                 "stopping weather forecasts",
                 "building more airports"
             ],
-            answer: 0,
-            explain: "النص يقول إن قواعد البناء القوية ودروس السلامة والتدريبات العملية كان يجب أن تكون موجودة منذ سنوات."
+            "answer": 0,
+            "explain": "النص يقول إن قواعد البناء القوية ودروس السلامة والتدريبات العملية كان يجب أن تكون موجودة منذ سنوات."
         },
         {
-            id: "en2su4-907",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « accuracy » mean ?",
-            options: [
+            "id": "en2su4-907",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « accuracy » mean ?",
+            "options": [
                 "how correct or exact something is",
                 "the amount of water in the air",
                 "how strong something is",
                 "a practice activity"
             ],
-            answer: 0,
-            explain: "كلمة accuracy تعني مدى الدقة والصحة."
+            "answer": 0,
+            "explain": "كلمة accuracy تعني مدى الدقة والصحة."
         },
         {
-            id: "en2su4-908",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « humidity » mean ?",
-            options: [
+            "id": "en2su4-908",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « humidity » mean ?",
+            "options": [
                 "the strength of a storm",
                 "the depth of the sea",
                 "the amount of water in the air",
                 "the speed of wind"
             ],
-            answer: 2,
-            explain: "الرطوبة هي كمية بخار الماء في الهواء."
+            "answer": 2,
+            "explain": "الرطوبة هي كمية بخار الماء في الهواء."
         },
         {
-            id: "en2su4-909",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What are « tectonic plates » ?",
-            options: [
+            "id": "en2su4-909",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What are « tectonic plates » ?",
+            "options": [
                 "types of storms",
                 "huge pieces of Earth's surface that move and cause earthquakes",
                 "safety rules for buildings",
                 "screens used by meteorologists"
             ],
-            answer: 1,
-            explain: "الصفائح التكتونية قطع ضخمة من سطح الأرض تتحرك وتسبب الزلازل."
+            "answer": 1,
+            "explain": "الصفائح التكتونية قطع ضخمة من سطح الأرض تتحرك وتسبب الزلازل."
         },
         {
-            id: "en2su4-910",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What are « drills » ?",
-            options: [
+            "id": "en2su4-910",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What are « drills » ?",
+            "options": [
                 "weather reports",
                 "tools used by doctors",
                 "practice activities to prepare for real emergencies",
                 "computer programs"
             ],
-            answer: 2,
-            explain: "التدريبات (drills) أنشطة عملية للاستعداد للطوارئ الحقيقية."
+            "answer": 2,
+            "explain": "التدريبات (drills) أنشطة عملية للاستعداد للطوارئ الحقيقية."
         },
         {
-            id: "en2su4-911",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
-            topic: "Listening",
-            level: "متوسط",
-            text: "Why should families choose an out-of-state contact person ?",
-            options: [
+            "id": "en2su4-911",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "Why should families choose an out-of-state contact person ?",
+            "options": [
                 "because they can send money",
                 "because they live closer",
                 "because they know the police",
                 "because long-distance calls often work when local calls do not"
             ],
-            answer: 3,
-            explain: "في الكوارث تتعطل خطوط الهاتف المحلية، لذلك يُختار شخص خارج المدينة للتواصل."
+            "answer": 3,
+            "explain": "في الكوارث تتعطل خطوط الهاتف المحلية، لذلك يُختار شخص خارج المدينة للتواصل."
         },
         {
-            id: "en2su4-912",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
-            topic: "Listening",
-            level: "متوسط",
-            text: "Where should copies of important documents be stored ?",
-            options: [
+            "id": "en2su4-912",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "Where should copies of important documents be stored ?",
+            "options": [
                 "in a backpack",
                 "in a waterproof container",
                 "in a bank vault",
                 "in the kitchen"
             ],
-            answer: 1,
-            explain: "الوثائق المهمة تُحفظ في حاوية مقاومة للماء لحمايتها من الفيضان."
+            "answer": 1,
+            "explain": "الوثائق المهمة تُحفظ في حاوية مقاومة للماء لحمايتها من الفيضان."
         },
         {
-            id: "en2su4-913",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
-            topic: "Listening",
-            level: "متوسط",
-            text: "What should families prepare before a disaster ?",
-            options: [
+            "id": "en2su4-913",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "What should families prepare before a disaster ?",
+            "options": [
                 "a new car",
                 "a bank loan",
                 "an emergency kit with water, food, a flashlight and medicine",
                 "a big house"
             ],
-            answer: 2,
-            explain: "الاستعداد يكون قبل الكارثة بتجهيز حقيبة طوارئ تحتوي ماءً وطعامًا ومصباحًا ودواءً."
+            "answer": 2,
+            "explain": "الاستعداد يكون قبل الكارثة بتجهيز حقيبة طوارئ تحتوي ماءً وطعامًا ومصباحًا ودواءً."
         },
         {
-            id: "en2su4-914",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
-            topic: "Listening",
-            level: "متوسط",
-            text: "What is the main topic of the radio show في الدرس الثاني؟",
-            options: [
+            "id": "en2su4-914",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "What is the main topic of the radio show في الدرس الثاني؟",
+            "options": [
                 "the importance of non-local contacts only",
                 "preventing fires",
                 "creating family emergency plans",
                 "storing non-perishable food only"
             ],
-            answer: 2,
-            explain: "موضوع الحلقة هو إعداد خطط طوارئ للأسرة والاستعداد قبل الكوارث."
+            "answer": 2,
+            "explain": "موضوع الحلقة هو إعداد خطط طوارئ للأسرة والاستعداد قبل الكوارث."
         },
         {
-            id: "en2su4-915",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « preparedness » mean ?",
-            options: [
+            "id": "en2su4-915",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « preparedness » mean ?",
+            "options": [
                 "the habit of sleeping early",
                 "the state of being afraid",
                 "the act of travelling",
                 "the state of being ready for something, especially an emergency"
             ],
-            answer: 3,
-            explain: "كلمة preparedness تعني حالة الاستعداد للطوارئ."
+            "answer": 3,
+            "explain": "كلمة preparedness تعني حالة الاستعداد للطوارئ."
         },
         {
-            id: "en2su4-916",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
-            topic: "Grammar",
-            level: "سهل",
-            text: "What do comparative adjectives do ?",
-            options: [
+            "id": "en2su4-916",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "What do comparative adjectives do ?",
+            "options": [
                 "compare three or more things",
                 "describe only one thing",
                 "compare two things or people",
                 "replace verbs"
             ],
-            answer: 2,
-            explain: "المقارنة (comparative) تُستخدم بين شيئين أو شخصين: taller, faster."
+            "answer": 2,
+            "explain": "المقارنة (comparative) تُستخدم بين شيئين أو شخصين: taller, faster."
         },
         {
-            id: "en2su4-917",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "What do superlative adjectives do ?",
-            options: [
+            "id": "en2su4-917",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What do superlative adjectives do ?",
+            "options": [
                 "give an order",
                 "describe a habit",
                 "compare only two things",
                 "show the highest degree among three or more things or people"
             ],
-            answer: 3,
-            explain: "التفضيل (superlative) يُظهر أعلى درجة بين ثلاثة أو أكثر: the tallest."
+            "answer": 3,
+            "explain": "التفضيل (superlative) يُظهر أعلى درجة بين ثلاثة أو أكثر: the tallest."
         },
         {
-            id: "en2su4-918",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "How do we form the comparative of short adjectives like « tall » ?",
-            options: [
+            "id": "en2su4-918",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "How do we form the comparative of short adjectives like « tall » ?",
+            "options": [
                 "add -er",
                 "add -est",
                 "use the most",
                 "use more"
             ],
-            answer: 0,
-            explain: "الصفات القصيرة تأخذ er- في المقارنة وest- في التفضيل."
+            "answer": 0,
+            "explain": "الصفات القصيرة تأخذ er- في المقارنة وest- في التفضيل."
         },
         {
-            id: "en2su4-919",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "How do we form the superlative of long adjectives like « beautiful » ?",
-            options: [
+            "id": "en2su4-919",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "How do we form the superlative of long adjectives like « beautiful » ?",
+            "options": [
                 "use more",
                 "add -er",
                 "use the most",
                 "add -est"
             ],
-            answer: 2,
-            explain: "الصفات الطويلة تأخذ more في المقارنة وthe most في التفضيل."
+            "answer": 2,
+            "explain": "الصفات الطويلة تأخذ more في المقارنة وthe most في التفضيل."
         },
         {
-            id: "en2su4-920",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "What is the comparative and superlative of « good » ?",
-            options: [
+            "id": "en2su4-920",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the comparative and superlative of « good » ?",
+            "options": [
                 "best and better",
                 "gooder and the goodest",
                 "more good and the most good",
                 "better and the best"
             ],
-            answer: 3,
-            explain: "الصفة good شاذة: better في المقارنة وthe best في التفضيل."
+            "answer": 3,
+            "explain": "الصفة good شاذة: better في المقارنة وthe best في التفضيل."
         },
         {
-            id: "en2su4-921",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Choose the correct answer: « The Nile is the ... river in the world. »",
-            options: [
+            "id": "en2su4-921",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct answer: « The Nile is the ... river in the world. »",
+            "options": [
                 "most long",
                 "longest",
                 "longer",
                 "long"
             ],
-            answer: 1,
-            explain: "التفضيل بين أكثر من شيئين: the longest river."
+            "answer": 1,
+            "explain": "التفضيل بين أكثر من شيئين: the longest river."
         },
         {
-            id: "en2su4-922",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Choose the correct answer: « Cairo is ... than many other African cities. »",
-            options: [
+            "id": "en2su4-922",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct answer: « Cairo is ... than many other African cities. »",
+            "options": [
                 "busy",
                 "busier",
                 "the busier",
                 "busiest"
             ],
-            answer: 1,
-            explain: "المقارنة بين شيئين تأخذ صيغة المقارنة: busier than."
+            "answer": 1,
+            "explain": "المقارنة بين شيئين تأخذ صيغة المقارنة: busier than."
         },
         {
-            id: "en2su4-923",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الثالث: Comparative vs Superlative Adjectives — ص٥٤",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Choose the correct answer: « Yesterday was the ... day of the summer; it reached forty-five degrees. »",
-            options: [
+            "id": "en2su4-923",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثالث: Comparative vs Superlative Adjectives",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct answer: « Yesterday was the ... day of the summer; it reached forty-five degrees. »",
+            "options": [
                 "hotter",
                 "hot",
                 "most hot",
                 "hottest"
             ],
-            answer: 3,
-            explain: "التفضيل: the hottest day."
+            "answer": 3,
+            "explain": "التفضيل: the hottest day."
         },
         {
-            id: "en2su4-924",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What happened in the coastal town in 2023 ?",
-            options: [
+            "id": "en2su4-924",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What happened in the coastal town in 2023 ?",
+            "options": [
                 "a flood closed the airport only",
                 "a powerful storm destroyed homes and blocked roads for days",
                 "a fire burned the schools",
                 "an earthquake destroyed the port"
             ],
-            answer: 1,
-            explain: "في ٢٠٢٣ ضرب عاصفة قوية بلدة ساحلية صغيرة فدمّرت منازل وأغلقت الطرق لأيام."
+            "answer": 1,
+            "explain": "في ٢٠٢٣ ضرب عاصفة قوية بلدة ساحلية صغيرة فدمّرت منازل وأغلقت الطرق لأيام."
         },
         {
-            id: "en2su4-925",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What should people have done after hearing the early warnings ?",
-            options: [
+            "id": "en2su4-925",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What should people have done after hearing the early warnings ?",
+            "options": [
                 "they should have stayed at home",
                 "they should have called the police",
                 "they should have evacuated in time",
                 "they should have ignored the warnings"
             ],
-            answer: 2,
-            explain: "الناس أدركوا بعد الكارثة أنهم كانوا يجب أن يستمعوا للتحذيرات المبكرة ويُخلوا المكان في الوقت المناسب."
+            "answer": 2,
+            "explain": "الناس أدركوا بعد الكارثة أنهم كانوا يجب أن يستمعوا للتحذيرات المبكرة ويُخلوا المكان في الوقت المناسب."
         },
         {
-            id: "en2su4-926",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What could schools and hospitals have done before the storm season ?",
-            options: [
+            "id": "en2su4-926",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What could schools and hospitals have done before the storm season ?",
+            "options": [
                 "practise evacuation drills",
                 "close permanently",
                 "cancel the school year",
                 "build new sports halls"
             ],
-            answer: 0,
-            explain: "كان يمكن للمدارس والمستشفيات أن تتدرب على الإخلاء قبل موسم العواصف."
+            "answer": 0,
+            "explain": "كان يمكن للمدارس والمستشفيات أن تتدرب على الإخلاء قبل موسم العواصف."
         },
         {
-            id: "en2su4-927",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does disaster preparedness include ?",
-            options: [
+            "id": "en2su4-927",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does disaster preparedness include ?",
+            "options": [
                 "making a plan, staying informed and taking action before it is too late",
                 "buying a new house",
                 "travelling abroad",
                 "waiting for help"
             ],
-            answer: 0,
-            explain: "الاستعداد للكوارث يشمل وضع خطة والبقاء على علم والتحرك قبل فوات الأوان."
+            "answer": 0,
+            "explain": "الاستعداد للكوارث يشمل وضع خطة والبقاء على علم والتحرك قبل فوات الأوان."
         },
         {
-            id: "en2su4-928",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the main idea of the text « Learning from the Past » ?",
-            options: [
+            "id": "en2su4-928",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the main idea of the text « Learning from the Past » ?",
+            "options": [
                 "storms are not dangerous",
                 "preparation saves lives even though disasters cannot be stopped",
                 "governments cause disasters",
                 "disasters can be prevented completely"
             ],
-            answer: 1,
-            explain: "الفكرة الأساسية أن الاستعداد ينقذ الأرواح، حتى وإن لم نستطع منع الكوارث."
+            "answer": 1,
+            "explain": "الفكرة الأساسية أن الاستعداد ينقذ الأرواح، حتى وإن لم نستطع منع الكوارث."
         },
         {
-            id: "en2su4-929",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which saying summarizes the lesson of the text ?",
-            options: [
+            "id": "en2su4-929",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which saying summarizes the lesson of the text ?",
+            "options": [
                 "Easier said than done.",
                 "Time is money.",
                 "Practice makes perfect.",
                 "Better safe than sorry."
             ],
-            answer: 3,
-            explain: "المثل المذكور في النص هو Better safe than sorry، أي الحيطة خير من الندم."
+            "answer": 3,
+            "explain": "المثل المذكور في النص هو Better safe than sorry، أي الحيطة خير من الندم."
         },
         {
-            id: "en2su4-930",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What is a formal report ?",
-            options: [
+            "id": "en2su4-930",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is a formal report ?",
+            "options": [
                 "a short text message",
                 "a serious written document that gives information about a topic and usually includes advice",
                 "a story for children",
                 "a personal letter to a friend"
             ],
-            answer: 1,
-            explain: "التقرير الرسمي وثيقة جدية تقدّم معلومات عن موضوع وتشمل عادة توصيات."
+            "answer": 1,
+            "explain": "التقرير الرسمي وثيقة جدية تقدّم معلومات عن موضوع وتشمل عادة توصيات."
         },
         {
-            id: "en2su4-931",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Which parts should a formal report include ?",
-            options: [
+            "id": "en2su4-931",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which parts should a formal report include ?",
+            "options": [
                 "only a title and a signature",
                 "an introduction and a poem",
                 "title, to/from, introduction, findings, recommendations and conclusion",
                 "findings only"
             ],
-            answer: 2,
-            explain: "بنية التقرير: العنوان، ومن/إلى، والمقدمة، والنتائج، والتوصيات، والخاتمة."
+            "answer": 2,
+            "explain": "بنية التقرير: العنوان، ومن/إلى، والمقدمة، والنتائج، والتوصيات، والخاتمة."
         },
         {
-            id: "en2su4-932",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What is a key language feature of a formal report ?",
-            options: [
+            "id": "en2su4-932",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is a key language feature of a formal report ?",
+            "options": [
                 "slang and contractions",
                 "humour",
                 "formal language with no contractions",
                 "questions only"
             ],
-            answer: 2,
-            explain: "التقرير الرسمي يستخدم لغة رسمية بلا اختصارات مثل don't، بل do not، وبنبرة مهذبة محايدة."
+            "answer": 2,
+            "explain": "التقرير الرسمي يستخدم لغة رسمية بلا اختصارات مثل don't، بل do not، وبنبرة مهذبة محايدة."
         },
         {
-            id: "en2su4-933",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Which phrase is useful in the recommendations of a report ?",
-            options: [
+            "id": "en2su4-933",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase is useful in the recommendations of a report ?",
+            "options": [
                 "Guess what!",
                 "See you soon!",
                 "Once upon a time...",
                 "It is recommended that..."
             ],
-            answer: 3,
-            explain: "من عبارات التوصيات: It is recommended that…، ومن الخاتمة: In conclusion، To summarize."
+            "answer": 3,
+            "explain": "من عبارات التوصيات: It is recommended that…، ومن الخاتمة: In conclusion، To summarize."
         },
         {
-            id: "en2su4-934",
-            unit: "الوحدة الرابعة: Natural Disasters",
-            lesson: "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
-            topic: "Writing",
-            level: "متوسط",
-            text: "According to the model report, how much water should people store per person for at least three days ?",
-            options: [
+            "id": "en2su4-934",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the model report, how much water should people store per person for at least three days ?",
+            "options": [
                 "four litres",
                 "one litre",
                 "two litres",
                 "ten litres"
             ],
-            answer: 0,
-            explain: "التقرير النموذجي ينصح بتخزين أربعة لترات لكل شخص لما لا يقل عن ثلاثة أيام."
+            "answer": 0,
+            "explain": "التقرير النموذجي ينصح بتخزين أربعة لترات لكل شخص لما لا يقل عن ثلاثة أيام."
         },
         {
-            id: "en2su5-901",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How much faster do false news stories spread on social media than true stories according to the text ?",
-            options: [
+            "id": "en2su5-901",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How much faster do false news stories spread on social media than true stories according to the text ?",
+            "options": [
                 "ten times faster",
                 "they spread at the same speed",
                 "six times faster",
                 "twice as fast"
             ],
-            answer: 2,
-            explain: "دراسة ذكرها النص تقول إن الأخبار الكاذبة تنتشر أسرع بست مرات من الأخبار الصحيحة."
+            "answer": 2,
+            "explain": "دراسة ذكرها النص تقول إن الأخبار الكاذبة تنتشر أسرع بست مرات من الأخبار الصحيحة."
         },
         {
-            id: "en2su5-902",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the first red flag of fake news according to the media literacy expert ?",
-            options: [
+            "id": "en2su5-902",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the first red flag of fake news according to the media literacy expert ?",
+            "options": [
                 "pictures of people",
                 "long articles",
                 "sensational headlines designed to trigger strong emotions",
                 "official dates"
             ],
-            answer: 2,
-            explain: "أول علامة خطر هي العناوين المثيرة التي تستهدف إثارة مشاعر قوية."
+            "answer": 2,
+            "explain": "أول علامة خطر هي العناوين المثيرة التي تستهدف إثارة مشاعر قوية."
         },
         {
-            id: "en2su5-903",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which phrases are examples of misleading headlines ?",
-            options: [
+            "id": "en2su5-903",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which phrases are examples of misleading headlines ?",
+            "options": [
                 "The study included five schools",
                 "You won't believe what happened next!",
                 "The report was published in May",
                 "According to the ministry of health"
             ],
-            answer: 1,
-            explain: "العبارات مثل You won't believe what happened next وThis will shock you من علامات الإثارة والتضليل."
+            "answer": 1,
+            "explain": "العبارات مثل You won't believe what happened next وThis will shock you من علامات الإثارة والتضليل."
         },
         {
-            id: "en2su5-904",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Name three characteristics of reliable journalism.",
-            options: [
+            "id": "en2su5-904",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Name three characteristics of reliable journalism.",
+            "options": [
                 "using emotional words and shocking titles",
                 "citing information, including quotes from multiple views and providing publication dates",
                 "sharing only one opinion",
                 "hiding the author, using misprints and making claims without evidence"
             ],
-            answer: 1,
-            explain: "الصحافة الموثوقة تستشهد بمصادرها وتنقل آراء متعددة وتذكر تاريخ النشر."
+            "answer": 1,
+            "explain": "الصحافة الموثوقة تستشهد بمصادرها وتنقل آراء متعددة وتذكر تاريخ النشر."
         },
         {
-            id: "en2su5-905",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What do fake news articles often hide ?",
-            options: [
+            "id": "en2su5-905",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do fake news articles often hide ?",
+            "options": [
                 "their language",
                 "their pictures",
                 "who wrote them",
                 "their country"
             ],
-            answer: 2,
-            explain: "الأخبار المزيفة كثيرًا ما تخفي هوية كاتبها وتكثر فيها الأخطاء المطبعية والادعاءات بلا دليل."
+            "answer": 2,
+            "explain": "الأخبار المزيفة كثيرًا ما تخفي هوية كاتبها وتكثر فيها الأخطاء المطبعية والادعاءات بلا دليل."
         },
         {
-            id: "en2su5-906",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What are « echo chambers » ?",
-            options: [
+            "id": "en2su5-906",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What are « echo chambers » ?",
+            "options": [
                 "situations where you mostly see content that already agrees with what you think",
                 "websites that check facts",
                 "rooms where journalists work",
                 "official news agencies"
             ],
-            answer: 0,
-            explain: "غرف الصدى تعني أن المستخدم يرى غالبًا ما يوافق رأيه، فتُعزَّز قناعاته دون تحقق."
+            "answer": 0,
+            "explain": "غرف الصدى تعني أن المستخدم يرى غالبًا ما يوافق رأيه، فتُعزَّز قناعاته دون تحقق."
         },
         {
-            id: "en2su5-907",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which advice does the expert give to news consumers ?",
-            options: [
+            "id": "en2su5-907",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which advice does the expert give to news consumers ?",
+            "options": [
                 "believe the first source you read",
                 "avoid all news websites",
                 "share news quickly to warn others",
                 "check more than one source before trusting the news"
             ],
-            answer: 3,
-            explain: "من نصائح الخبير: لا تصدّق الخبر المشبوه فورًا، وتحقق من أكثر من مصدر، وارجع إلى الجهات الرسمية."
+            "answer": 3,
+            "explain": "من نصائح الخبير: لا تصدّق الخبر المشبوه فورًا، وتحقق من أكثر من مصدر، وارجع إلى الجهات الرسمية."
         },
         {
-            id: "en2su5-908",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « sensational » mean ?",
-            options: [
+            "id": "en2su5-908",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « sensational » mean ?",
+            "options": [
                 "very accurate",
                 "very short",
                 "causing great public excitement or interest",
                 "very old"
             ],
-            answer: 2,
-            explain: "كلمة sensational تعني المثير للاهتمام والضجة."
+            "answer": 2,
+            "explain": "كلمة sensational تعني المثير للاهتمام والضجة."
         },
         {
-            id: "en2su5-909",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « misleading » mean ?",
-            options: [
+            "id": "en2su5-909",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « misleading » mean ?",
+            "options": [
                 "completely true",
                 "carefully checked",
                 "giving the wrong idea or impression; deceptive",
                 "well organised"
             ],
-            answer: 2,
-            explain: "كلمة misleading تعني المضلل الذي يعطي انطباعًا خاطئًا."
+            "answer": 2,
+            "explain": "كلمة misleading تعني المضلل الذي يعطي انطباعًا خاطئًا."
         },
         {
-            id: "en2su5-910",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What do « algorithms » mean ?",
-            options: [
+            "id": "en2su5-910",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What do « algorithms » mean ?",
+            "options": [
                 "official documents",
                 "a set of rules a computer follows to solve a problem or complete a task",
                 "human editors",
                 "printed mistakes in a text"
             ],
-            answer: 1,
-            explain: "الخوارزميات قواعد يتبعها الحاسوب لإنجاز مهمة، وهي التي تشكل ما نراه على المنصات."
+            "answer": 1,
+            "explain": "الخوارزميات قواعد يتبعها الحاسوب لإنجاز مهمة، وهي التي تشكل ما نراه على المنصات."
         },
         {
-            id: "en2su5-911",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What do « misprints » mean ?",
-            options: [
+            "id": "en2su5-911",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What do « misprints » mean ?",
+            "options": [
                 "strong emotions",
                 "false identities",
                 "secret sources",
                 "errors in printing; mistakes in written text"
             ],
-            answer: 3,
-            explain: "الأخطاء المطبعية من علامات ضعف المصداقية في الأخبار المزيفة."
+            "answer": 3,
+            "explain": "الأخطاء المطبعية من علامات ضعف المصداقية في الأخبار المزيفة."
         },
         {
-            id: "en2su5-912",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « regulation » mean ?",
-            options: [
+            "id": "en2su5-912",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « regulation » mean ?",
+            "options": [
                 "the act of checking facts",
                 "a rule or law made by a government or authority to control how something is done",
                 "the act of removing something",
                 "the quality of being honest and open"
             ],
-            answer: 1,
-            explain: "كلمة regulation تعني لائحة أو قانونًا تنظيميًا."
+            "answer": 1,
+            "explain": "كلمة regulation تعني لائحة أو قانونًا تنظيميًا."
         },
         {
-            id: "en2su5-913",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « transparency » mean ?",
-            options: [
+            "id": "en2su5-913",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « transparency » mean ?",
+            "options": [
                 "the quality of being popular",
                 "the act of removing content",
                 "the quality of being open, honest and easy to understand",
                 "the act of hiding information"
             ],
-            answer: 2,
-            explain: "الشفافية تعني الانفتاح والصدق وسهولة الفهم بلا أسرار."
+            "answer": 2,
+            "explain": "الشفافية تعني الانفتاح والصدق وسهولة الفهم بلا أسرار."
         },
         {
-            id: "en2su5-914",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « deception » mean ?",
-            options: [
+            "id": "en2su5-914",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « deception » mean ?",
+            "options": [
                 "the act of regulating platforms",
                 "the act of verifying facts",
                 "the act of tricking someone into believing something that is not true",
                 "the act of removing content"
             ],
-            answer: 2,
-            explain: "الخداع هو إيهام الشخص بأمر غير صحيح."
+            "answer": 2,
+            "explain": "الخداع هو إيهام الشخص بأمر غير صحيح."
         },
         {
-            id: "en2su5-915",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
-            topic: "Listening",
-            level: "متوسط",
-            text: "What does Professor Mike Chen compare social media regulation to ?",
-            options: [
+            "id": "en2su5-915",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "What does Professor Mike Chen compare social media regulation to ?",
+            "options": [
                 "rules for newspapers only",
                 "existing rules for TV and radio",
                 "rules for telephone companies",
                 "rules for schools"
             ],
-            answer: 1,
-            explain: "الأستاذ تشن يقول إننا ننظّم التلفزيون والراديو بالفعل، فلا يصح معاملة المنصات الرقمية بشكل مختلف."
+            "answer": 1,
+            "explain": "الأستاذ تشن يقول إننا ننظّم التلفزيون والراديو بالفعل، فلا يصح معاملة المنصات الرقمية بشكل مختلف."
         },
         {
-            id: "en2su5-916",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
-            topic: "Listening",
-            level: "متوسط",
-            text: "What does Professor Chen believe is a better long-term solution than censorship ?",
-            options: [
+            "id": "en2su5-916",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "What does Professor Chen believe is a better long-term solution than censorship ?",
+            "options": [
                 "removing all suspicious content automatically",
                 "banning all opinions that differ",
                 "education",
                 "closing social media platforms"
             ],
-            answer: 2,
-            explain: "تشن يرى أن التعليم (الوعي الإعلامي) حل أفضل على المدى الطويل من الرقابة."
+            "answer": 2,
+            "explain": "تشن يرى أن التعليم (الوعي الإعلامي) حل أفضل على المدى الطويل من الرقابة."
         },
         {
-            id: "en2su5-917",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
-            topic: "Listening",
-            level: "متوسط",
-            text: "What does Dr. Lisa Park suggest about content removal ?",
-            options: [
+            "id": "en2su5-917",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "What does Dr. Lisa Park suggest about content removal ?",
+            "options": [
                 "removal is always the best solution",
                 "removal should be done by companies only",
                 "mandatory content removal could threaten free speech and lead to censorship",
                 "removal has no effect at all"
             ],
-            answer: 2,
-            explain: "د. بارك تحذر من أن الإزالة الإلزامية للمحتوى قد تهدد حرية التعبير وتؤدي إلى رقابة."
+            "answer": 2,
+            "explain": "د. بارك تحذر من أن الإزالة الإلزامية للمحتوى قد تهدد حرية التعبير وتؤدي إلى رقابة."
         },
         {
-            id: "en2su5-918",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
-            topic: "Grammar",
-            level: "سهل",
-            text: "How is a tag question formed after a positive statement ?",
-            options: [
+            "id": "en2su5-918",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "How is a tag question formed after a positive statement ?",
+            "options": [
                 "with an infinitive",
                 "with a negative tag",
                 "with a question word",
                 "with a positive tag"
             ],
-            answer: 1,
-            explain: "الجملة المثبتة تأخذ ذيلًا منفيًا: You look happy, don't you?"
+            "answer": 1,
+            "explain": "الجملة المثبتة تأخذ ذيلًا منفيًا: You look happy, don't you?"
         },
         {
-            id: "en2su5-919",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "How is a tag question formed after a negative statement ?",
-            options: [
+            "id": "en2su5-919",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "How is a tag question formed after a negative statement ?",
+            "options": [
                 "with a modal only",
                 "with no auxiliary",
                 "with a negative tag",
                 "with a positive tag"
             ],
-            answer: 3,
-            explain: "الجملة المنفية تأخذ ذيلًا مثبتًا: Mariam hasn't gone shopping, has she?"
+            "answer": 3,
+            "explain": "الجملة المنفية تأخذ ذيلًا مثبتًا: Mariam hasn't gone shopping, has she?"
         },
         {
-            id: "en2su5-920",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which auxiliaries do we use to make tag questions ?",
-            options: [
+            "id": "en2su5-920",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which auxiliaries do we use to make tag questions ?",
+            "options": [
                 "only modals",
                 "do, be, have or a modal",
                 "only have",
                 "only do"
             ],
-            answer: 1,
-            explain: "نستخدم المساعد المناسب: do أو be أو have أو فعلًا ناقصًا."
+            "answer": 1,
+            "explain": "نستخدم المساعد المناسب: do أو be أو have أو فعلًا ناقصًا."
         },
         {
-            id: "en2su5-921",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "What kind of tag follows statements with « hardly », « never » or « nobody » ?",
-            options: [
+            "id": "en2su5-921",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What kind of tag follows statements with « hardly », « never » or « nobody » ?",
+            "options": [
                 "a question word",
                 "no tag",
                 "a negative tag",
                 "an affirmative tag"
             ],
-            answer: 3,
-            explain: "مع hardly وnever وnobody تكون الجملة في معنى منفي، فيأتي الذيل مثبتًا: Babies can hardly depend on themselves, can they?"
+            "answer": 3,
+            "explain": "مع hardly وnever وnobody تكون الجملة في معنى منفي، فيأتي الذيل مثبتًا: Babies can hardly depend on themselves, can they?"
         },
         {
-            id: "en2su5-922",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "When does the intonation of a tag question fall ?",
-            options: [
+            "id": "en2su5-922",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "When does the intonation of a tag question fall ?",
+            "options": [
                 "when the tag is positive",
                 "when the statement is negative",
                 "when the speaker is sure the statement is true",
                 "when the speaker asks a real question"
             ],
-            answer: 2,
-            explain: "ينخفض النبر عندما يكون المتكلم واثقًا من صحة كلامه، ويرتفع عند السؤال الحقيقي."
+            "answer": 2,
+            "explain": "ينخفض النبر عندما يكون المتكلم واثقًا من صحة كلامه، ويرتفع عند السؤال الحقيقي."
         },
         {
-            id: "en2su5-923",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « They went to the cinema, ... ? »",
-            options: [
+            "id": "en2su5-923",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « They went to the cinema, ... ? »",
+            "options": [
                 "don't they",
                 "didn't they",
                 "weren't they",
                 "did they"
             ],
-            answer: 1,
-            explain: "الجملة مثبتة في الماضي، فالذيل منفي بـ didn't they."
+            "answer": 1,
+            "explain": "الجملة مثبتة في الماضي، فالذيل منفي بـ didn't they."
         },
         {
-            id: "en2su5-924",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « She won't forget, ... ? »",
-            options: [
+            "id": "en2su5-924",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « She won't forget, ... ? »",
+            "options": [
                 "won't she",
                 "is she",
                 "will she",
                 "does she"
             ],
-            answer: 2,
-            explain: "الجملة منفية بـ won't، فالذيل مثبت: will she."
+            "answer": 2,
+            "explain": "الجملة منفية بـ won't، فالذيل مثبت: will she."
         },
         {
-            id: "en2su5-925",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Find the mistake: « She's your sister, doesn't she ? »",
-            options: [
+            "id": "en2su5-925",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Find the mistake: « She's your sister, doesn't she ? »",
+            "options": [
                 "there is no mistake",
                 "the tag should be does she",
                 "the statement should be negative",
                 "the tag should be isn't she"
             ],
-            answer: 3,
-            explain: "الفعل في الجملة هو is، فالذيل الصحيح isn't she."
+            "answer": 3,
+            "explain": "الفعل في الجملة هو is، فالذيل الصحيح isn't she."
         },
         {
-            id: "en2su5-926",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the main idea of « The Puppet Masters » ?",
-            options: [
+            "id": "en2su5-926",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the main idea of « The Puppet Masters » ?",
+            "options": [
                 "people should stop using the internet completely",
                 "scientists create online content",
                 "social media is the best way to stay informed",
                 "media subtly shapes thoughts and behaviours using psychological techniques"
             ],
-            answer: 3,
-            explain: "الفكرة أن الإعلام يشكّل أفكارنا وسلوكنا بوسائل نفسية غير مباشرة."
+            "answer": 3,
+            "explain": "الفكرة أن الإعلام يشكّل أفكارنا وسلوكنا بوسائل نفسية غير مباشرة."
         },
         {
-            id: "en2su5-927",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does « emotional manipulation » mean in media ?",
-            options: [
+            "id": "en2su5-927",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does « emotional manipulation » mean in media ?",
+            "options": [
                 "choosing words that spark strong feelings so people react without thinking",
                 "explaining facts calmly",
                 "checking information twice",
                 "hiding the author's name"
             ],
-            answer: 0,
-            explain: "التلاعب العاطفي هو اختيار كلمات مثل shocking لاستثارة المشاعر وإضعاف التفكير النقدي."
+            "answer": 0,
+            "explain": "التلاعب العاطفي هو اختيار كلمات مثل shocking لاستثارة المشاعر وإضعاف التفكير النقدي."
         },
         {
-            id: "en2su5-928",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the « either-or framing » tactic ?",
-            options: [
+            "id": "en2su5-928",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the « either-or framing » tactic ?",
+            "options": [
                 "giving many detailed options",
                 "providing statistics",
                 "citing several sources",
                 "simplifying complex topics into two extreme options"
             ],
-            answer: 3,
-            explain: "الإطار الثنائي يبسّط الموضوعات المعقدة إلى خيارين متطرفين، فيقلل الفضول والتحليل."
+            "answer": 3,
+            "explain": "الإطار الثنائي يبسّط الموضوعات المعقدة إلى خيارين متطرفين، فيقلل الفضول والتحليل."
         },
         {
-            id: "en2su5-929",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How does social proof work ?",
-            options: [
+            "id": "en2su5-929",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How does social proof work ?",
+            "options": [
                 "by hiding mistakes",
                 "by publishing dates",
                 "by proving facts scientifically",
                 "phrases like « going viral » or « everyone is trying this » create urgency and belonging"
             ],
-            answer: 3,
-            explain: "الدليل الاجتماعي يستخدم عبارات مثل going viral لخلق إحساس بالإلحاح والانتماء والخوف من فوات الشيء."
+            "answer": 3,
+            "explain": "الدليل الاجتماعي يستخدم عبارات مثل going viral لخلق إحساس بالإلحاح والانتماء والخوف من فوات الشيء."
         },
         {
-            id: "en2su5-930",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How do algorithms create a feedback loop ?",
-            options: [
+            "id": "en2su5-930",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How do algorithms create a feedback loop ?",
+            "options": [
                 "they publish official news only",
                 "they delete old content",
                 "they show content similar to what users engaged with before, limiting new ideas",
                 "they block all advertisements"
             ],
-            answer: 2,
-            explain: "الخوارزميات تعرض ما يشبه تفاعلات المستخدم السابقة، فتكرّس تفضيلاته وتضيّق رؤيته للعالم."
+            "answer": 2,
+            "explain": "الخوارزميات تعرض ما يشبه تفاعلات المستخدم السابقة، فتكرّس تفضيلاته وتضيّق رؤيته للعالم."
         },
         {
-            id: "en2su5-931",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why is attention described as the most valuable resource in the digital age ?",
-            options: [
+            "id": "en2su5-931",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why is attention described as the most valuable resource in the digital age ?",
+            "options": [
                 "because people need more sleep",
                 "because companies profit when users click, watch or share content",
                 "because internet speed is limited",
                 "because schools use more technology"
             ],
-            answer: 1,
-            explain: "انتباه المستخدم هو المورد الأثمن لأن الشركات تربح من النقرات والمشاهدة والمشاركة."
+            "answer": 1,
+            "explain": "انتباه المستخدم هو المورد الأثمن لأن الشركات تربح من النقرات والمشاهدة والمشاركة."
         },
         {
-            id: "en2su5-932",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What helps people gain control according to the text ?",
-            options: [
+            "id": "en2su5-932",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What helps people gain control according to the text ?",
+            "options": [
                 "sharing more content",
                 "recognising these patterns and developing mindful media habits",
                 "stopping trusting scientists",
                 "deleting all applications"
             ],
-            answer: 1,
-            explain: "الوعي بالأنماط وتطوير عادات استخدام واعية، مع التوقف للسؤال: لماذا أرى هذا؟ من يستفيد؟"
+            "answer": 1,
+            "explain": "الوعي بالأنماط وتطوير عادات استخدام واعية، مع التوقف للسؤال: لماذا أرى هذا؟ من يستفيد؟"
         },
         {
-            id: "en2su5-933",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What is an opinion essay ?",
-            options: [
+            "id": "en2su5-933",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is an opinion essay ?",
+            "options": [
                 "a story about personal experience only",
                 "an essay that presents the writer's viewpoint supported by evidence and reasoning",
                 "a report with findings and recommendations",
                 "a formal letter of complaint"
             ],
-            answer: 1,
-            explain: "مقال الرأي يعرض وجهة نظر الكاتب ويدعمها بالأدلة والتفكير المنطقي لإقناع القارئ."
+            "answer": 1,
+            "explain": "مقال الرأي يعرض وجهة نظر الكاتب ويدعمها بالأدلة والتفكير المنطقي لإقناع القارئ."
         },
         {
-            id: "en2su5-934",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Which phrases are useful for starting an opinion essay ?",
-            options: [
+            "id": "en2su5-934",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrases are useful for starting an opinion essay ?",
+            "options": [
                 "Nowadays many people talk about…, In my opinion…, I believe that…",
                 "Once upon a time…",
                 "To/From…",
                 "Yours faithfully…"
             ],
-            answer: 0,
-            explain: "من عبارات المقدمة: Nowadays many people talk about…، In my opinion…، I believe that…"
+            "answer": 0,
+            "explain": "من عبارات المقدمة: Nowadays many people talk about…، In my opinion…، I believe that…"
         },
         {
-            id: "en2su5-935",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Which phrases are useful in the body of an opinion essay ?",
-            options: [
+            "id": "en2su5-935",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrases are useful in the body of an opinion essay ?",
+            "options": [
                 "Best regards…",
                 "First of all…, Secondly…, This is because…, For example…",
                 "In conclusion…",
                 "Dear Sir/Madam…"
             ],
-            answer: 1,
-            explain: "في صلب المقال: First of all، Secondly، This is because، For example، مع أمثلة محلية مثل In Egypt many students…"
+            "answer": 1,
+            "explain": "في صلب المقال: First of all، Secondly، This is because، For example، مع أمثلة محلية مثل In Egypt many students…"
         },
         {
-            id: "en2su5-936",
-            unit: "الوحدة الخامسة: Media Manipulation",
-            lesson: "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Which phrase begins the conclusion of an opinion essay ?",
-            options: [
+            "id": "en2su5-936",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase begins the conclusion of an opinion essay ?",
+            "options": [
                 "I am writing to…",
                 "In conclusion…",
                 "First of all…",
                 "Could you please…"
             ],
-            answer: 1,
-            explain: "الخاتمة تبدأ بـ In conclusion أو To summarize ثم تلخيص الفكرة الأساسية."
+            "answer": 1,
+            "explain": "الخاتمة تبدأ بـ In conclusion أو To summarize ثم تلخيص الفكرة الأساسية."
         },
         {
-            id: "en2su6-901",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Reading",
-            level: "سهل",
-            text: "What are hard skills ?",
-            options: [
+            "id": "en2su6-901",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What are hard skills ?",
+            "options": [
                 "personal qualities that affect how you work with others",
                 "habits you are born with",
                 "feelings and emotions",
                 "technical abilities or knowledge you learn through education or training"
             ],
-            answer: 3,
-            explain: "المهارات الصلبة قدرات تقنية أو معرفة تُكتسب بالتعليم والتدريب، مثل البرمجة أو اللغة."
+            "answer": 3,
+            "explain": "المهارات الصلبة قدرات تقنية أو معرفة تُكتسب بالتعليم والتدريب، مثل البرمجة أو اللغة."
         },
         {
-            id: "en2su6-902",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What are soft skills ?",
-            options: [
+            "id": "en2su6-902",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What are soft skills ?",
+            "options": [
                 "measurable technical abilities",
                 "computer programs",
                 "personal qualities that affect how you work and interact with others",
                 "certificates and degrees"
             ],
-            answer: 2,
-            explain: "المهارات الناعمة صفات شخصية تؤثر في طريقة العمل والتفاعل مع الآخرين."
+            "answer": 2,
+            "explain": "المهارات الناعمة صفات شخصية تؤثر في طريقة العمل والتفاعل مع الآخرين."
         },
         {
-            id: "en2su6-903",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which of these are examples of soft skills ?",
-            options: [
+            "id": "en2su6-903",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which of these are examples of soft skills ?",
+            "options": [
                 "communication, teamwork, time management, problem-solving and leadership",
                 "coding, fixing a machine and speaking a language",
                 "certificates and diplomas",
                 "typing speed only"
             ],
-            answer: 0,
-            explain: "من أمثلة المهارات الناعمة: التواصل والعمل الجماعي وإدارة الوقت وحل المشكلات والقيادة."
+            "answer": 0,
+            "explain": "من أمثلة المهارات الناعمة: التواصل والعمل الجماعي وإدارة الوقت وحل المشكلات والقيادة."
         },
         {
-            id: "en2su6-904",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why can a brilliant programmer suffer in performance according to the text ?",
-            options: [
+            "id": "en2su6-904",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why can a brilliant programmer suffer in performance according to the text ?",
+            "options": [
                 "because they have no certificate",
                 "because they work alone at night",
                 "because they write perfect code",
                 "because they cannot explain their ideas or work well in a team"
             ],
-            answer: 3,
-            explain: "المبرمج البارع قد يتأثر أداؤه إذا لم يستطع شرح أفكاره أو العمل ضمن فريق."
+            "answer": 3,
+            "explain": "المبرمج البارع قد يتأثر أداؤه إذا لم يستطع شرح أفكاره أو العمل ضمن فريق."
         },
         {
-            id: "en2su6-905",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which skills are easier to teach according to employers ?",
-            options: [
+            "id": "en2su6-905",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which skills are easier to teach according to employers ?",
+            "options": [
                 "hard skills",
                 "neither can be taught",
                 "soft skills",
                 "both are equally easy"
             ],
-            answer: 0,
-            explain: "أصحاب العمل يقولون إن المهارات الصلبة يمكن تعليمها، أما الناعمة فأصعب لأنها تتعلق بالشخصية والسلوك والذكاء العاطفي."
+            "answer": 0,
+            "explain": "أصحاب العمل يقولون إن المهارات الصلبة يمكن تعليمها، أما الناعمة فأصعب لأنها تتعلق بالشخصية والسلوك والذكاء العاطفي."
         },
         {
-            id: "en2su6-906",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why are soft skills harder to develop ?",
-            options: [
+            "id": "en2su6-906",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why are soft skills harder to develop ?",
+            "options": [
                 "because they involve personality, attitude and emotional intelligence",
                 "because they need expensive courses",
                 "because they are only for artists",
                 "because they are not important"
             ],
-            answer: 0,
-            explain: "صعوبة تطوير المهارات الناعمة تعود إلى ارتباطها بالشخصية والموقف والذكاء العاطفي."
+            "answer": 0,
+            "explain": "صعوبة تطوير المهارات الناعمة تعود إلى ارتباطها بالشخصية والموقف والذكاء العاطفي."
         },
         {
-            id: "en2su6-907",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What do companies look for today besides technical expertise ?",
-            options: [
+            "id": "en2su6-907",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do companies look for today besides technical expertise ?",
+            "options": [
                 "employees with no qualifications",
                 "employees who can collaborate, solve problems and adapt to change",
                 "employees who work alone",
                 "employees who never change"
             ],
-            answer: 1,
-            explain: "الشركات تبحث اليوم عن التعاون وحل المشكلات والتكيّف مع التغيير، إضافة إلى الخبرة التقنية."
+            "answer": 1,
+            "explain": "الشركات تبحث اليوم عن التعاون وحل المشكلات والتكيّف مع التغيير، إضافة إلى الخبرة التقنية."
         },
         {
-            id: "en2su6-908",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the difference between hard skills and soft skills in terms of career ?",
-            options: [
+            "id": "en2su6-908",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the difference between hard skills and soft skills in terms of career ?",
+            "options": [
                 "both have no effect",
                 "soft skills help you get hired only",
                 "hard skills help you keep the job only",
                 "hard skills help you get hired, soft skills help you grow and advance"
             ],
-            answer: 3,
-            explain: "المهارات الصلبة تساعدك على الحصول على الوظيفة، والناعمة على البقاء والتقدم فيها."
+            "answer": 3,
+            "explain": "المهارات الصلبة تساعدك على الحصول على الوظيفة، والناعمة على البقاء والتقدم فيها."
         },
         {
-            id: "en2su6-909",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « leadership » mean ?",
-            options: [
+            "id": "en2su6-909",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « leadership » mean ?",
+            "options": [
                 "the ability to avoid work",
                 "the ability to guide, inspire and influence others toward a common goal",
                 "the ability to copy others",
                 "the ability to work alone"
             ],
-            answer: 1,
-            explain: "القيادة هي القدرة على توجيه الآخرين وإلهامهم نحو هدف مشترك."
+            "answer": 1,
+            "explain": "القيادة هي القدرة على توجيه الآخرين وإلهامهم نحو هدف مشترك."
         },
         {
-            id: "en2su6-910",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « reliable » mean ?",
-            options: [
+            "id": "en2su6-910",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « reliable » mean ?",
+            "options": [
                 "relating to technology",
                 "trustworthy and consistently good in quality or performance",
                 "exceptionally intelligent",
                 "able to be measured"
             ],
-            answer: 1,
-            explain: "كلمة reliable تعني موثوقًا وثابت الجودة في الأداء."
+            "answer": 1,
+            "explain": "كلمة reliable تعني موثوقًا وثابت الجودة في الأداء."
         },
         {
-            id: "en2su6-911",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « measurable » mean ?",
-            options: [
+            "id": "en2su6-911",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « measurable » mean ?",
+            "options": [
                 "very polite",
                 "very intelligent",
                 "able to be measured or quantified",
                 "very creative"
             ],
-            answer: 2,
-            explain: "كلمة measurable تعني قابلًا للقياس والكم، وهي صفة المهارات الصلبة غالبًا."
+            "answer": 2,
+            "explain": "كلمة measurable تعني قابلًا للقياس والكم، وهي صفة المهارات الصلبة غالبًا."
         },
         {
-            id: "en2su6-912",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « resilient » mean ?",
-            options: [
+            "id": "en2su6-912",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « resilient » mean ?",
+            "options": [
                 "very ambitious",
                 "able to recover quickly from difficulties or challenges",
                 "always late",
                 "unwilling to work with others"
             ],
-            answer: 1,
-            explain: "كلمة resilient تعني القادر على التعافي سريعًا من الصعوبات."
+            "answer": 1,
+            "explain": "كلمة resilient تعني القادر على التعافي سريعًا من الصعوبات."
         },
         {
-            id: "en2su6-913",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « cooperative » mean ?",
-            options: [
+            "id": "en2su6-913",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « cooperative » mean ?",
+            "options": [
                 "willing to work with others and help as part of a team",
                 "unable to change",
                 "not trusted",
                 "wanting to succeed at any cost"
             ],
-            answer: 0,
-            explain: "كلمة cooperative تعني المستعد للعمل مع الآخرين ومساعدتهم ضمن فريق."
+            "answer": 0,
+            "explain": "كلمة cooperative تعني المستعد للعمل مع الآخرين ومساعدتهم ضمن فريق."
         },
         {
-            id: "en2su6-914",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « ambitious » mean ?",
-            options: [
+            "id": "en2su6-914",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « ambitious » mean ?",
+            "options": [
                 "willing to help",
                 "having a strong desire to succeed or achieve something important",
                 "able to be measured",
                 "able to recover quickly"
             ],
-            answer: 1,
-            explain: "كلمة ambitious تعني الطموح صاحب الرغبة القوية في النجاح."
+            "answer": 1,
+            "explain": "كلمة ambitious تعني الطموح صاحب الرغبة القوية في النجاح."
         },
         {
-            id: "en2su6-915",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does « vital » mean ?",
-            options: [
+            "id": "en2su6-915",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does « vital » mean ?",
+            "options": [
                 "not important",
                 "creative",
                 "extremely important; absolutely needed",
                 "temporary"
             ],
-            answer: 2,
-            explain: "كلمة vital تعني بالغ الأهمية والضرورة."
+            "answer": 2,
+            "explain": "كلمة vital تعني بالغ الأهمية والضرورة."
         },
         {
-            id: "en2su6-916",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
-            topic: "Listening",
-            level: "متوسط",
-            text: "Which statement about personal qualities is true ?",
-            options: [
+            "id": "en2su6-916",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "Which statement about personal qualities is true ?",
+            "options": [
                 "teamwork is not important in jobs",
                 "being reliable means being late",
                 "only artists and writers need to be creative",
                 "being flexible helps you adapt to new situations"
             ],
-            answer: 3,
-            explain: "المرونة تساعد على التكيف مع المواقف الجديدة، والإبداع مطلوب في وظائف غير فنية أيضًا."
+            "answer": 3,
+            "explain": "المرونة تساعد على التكيف مع المواقف الجديدة، والإبداع مطلوب في وظائف غير فنية أيضًا."
         },
         {
-            id: "en2su6-917",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثاني: Radio Debate on Personal Qualities — ص٧٥",
-            topic: "Listening",
-            level: "متوسط",
-            text: "What does being reliable mean in the workplace ?",
-            options: [
+            "id": "en2su6-917",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "What does being reliable mean in the workplace ?",
+            "options": [
                 "being the most ambitious person",
                 "being the loudest person",
                 "being the most creative person",
                 "being someone others can trust to do something well or on time"
             ],
-            answer: 3,
-            explain: "الشخص الموثوق هو من يمكن الاعتماد عليه لإنجاز العمل جيدًا وفي وقته."
+            "answer": 3,
+            "explain": "الشخص الموثوق هو من يمكن الاعتماد عليه لإنجاز العمل جيدًا وفي وقته."
         },
         {
-            id: "en2su6-918",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "What is the function of a defining relative clause ?",
-            options: [
+            "id": "en2su6-918",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the function of a defining relative clause ?",
+            "options": [
                 "it asks a question",
                 "it gives necessary information about a person or an object",
                 "it gives an order",
                 "it gives extra information only"
             ],
-            answer: 1,
-            explain: "الجملة الموصولة المحددة تعطي معلومة ضرورية لتحديد الشخص أو الشيء."
+            "answer": 1,
+            "explain": "الجملة الموصولة المحددة تعطي معلومة ضرورية لتحديد الشخص أو الشيء."
         },
         {
-            id: "en2su6-919",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Can we omit the relative pronoun in a defining relative clause ?",
-            options: [
+            "id": "en2su6-919",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Can we omit the relative pronoun in a defining relative clause ?",
+            "options": [
                 "yes, if it defines the object",
                 "only in questions",
                 "no, never",
                 "yes, always"
             ],
-            answer: 0,
-            explain: "يمكن حذف ضمير الوصل إذا كان مفعولًا: the glory (that) we inherited."
+            "answer": 0,
+            "explain": "يمكن حذف ضمير الوصل إذا كان مفعولًا: the glory (that) we inherited."
         },
         {
-            id: "en2su6-920",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which relative pronoun can replace who, whom and which in defining clauses ?",
-            options: [
+            "id": "en2su6-920",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which relative pronoun can replace who, whom and which in defining clauses ?",
+            "options": [
                 "where",
                 "when",
                 "that",
                 "whose"
             ],
-            answer: 2,
-            explain: "في الجمل المحددة يمكن استخدام that بدلًا من who وwhom وwhich."
+            "answer": 2,
+            "explain": "في الجمل المحددة يمكن استخدام that بدلًا من who وwhom وwhich."
         },
         {
-            id: "en2su6-921",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "What is the function of a non-defining relative clause ?",
-            options: [
+            "id": "en2su6-921",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the function of a non-defining relative clause ?",
+            "options": [
                 "it asks for details",
                 "it gives extra information that is not important",
                 "it replaces the subject",
                 "it gives necessary information"
             ],
-            answer: 1,
-            explain: "الجملة غير المحددة تعطي معلومة إضافية غير ضرورية، وتُفصل بفواصل."
+            "answer": 1,
+            "explain": "الجملة غير المحددة تعطي معلومة إضافية غير ضرورية، وتُفصل بفواصل."
         },
         {
-            id: "en2su6-922",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which word cannot replace who or which in a non-defining relative clause ?",
-            options: [
+            "id": "en2su6-922",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which word cannot replace who or which in a non-defining relative clause ?",
+            "options": [
                 "whose",
                 "that",
                 "which",
                 "who"
             ],
-            answer: 1,
-            explain: "لا يمكن استخدام that في الجمل غير المحددة، ويجب ذكر ضمير الوصل."
+            "answer": 1,
+            "explain": "لا يمكن استخدام that في الجمل غير المحددة، ويجب ذكر ضمير الوصل."
         },
         {
-            id: "en2su6-923",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: « Hard skills are abilities ... can be measured. »",
-            options: [
+            "id": "en2su6-923",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: « Hard skills are abilities ... can be measured. »",
+            "options": [
                 "which",
                 "who",
                 "where",
                 "when"
             ],
-            answer: 0,
-            explain: "الاسم abilities غير عاقل، فنستخدم which أو that."
+            "answer": 0,
+            "explain": "الاسم abilities غير عاقل، فنستخدم which أو that."
         },
         {
-            id: "en2su6-924",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Find the mistake: « The teacher which explained the lesson is from Alexandria. »",
-            options: [
+            "id": "en2su6-924",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Find the mistake: « The teacher which explained the lesson is from Alexandria. »",
+            "options": [
                 "the lesson should be lessons",
                 "which should be who",
                 "there is no mistake",
                 "explained should be explains"
             ],
-            answer: 1,
-            explain: "العاقل يأخذ who، فالصواب the teacher who explained the lesson."
+            "answer": 1,
+            "explain": "العاقل يأخذ who، فالصواب the teacher who explained the lesson."
         },
         {
-            id: "en2su6-925",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Find the mistake: « She is the student whose her project won first prize. »",
-            options: [
+            "id": "en2su6-925",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Find the mistake: « She is the student whose her project won first prize. »",
+            "options": [
                 "« her » must be removed after whose",
                 "whose should be who",
                 "there is no mistake",
                 "won should be wins"
             ],
-            answer: 0,
-            explain: "بعد whose لا نضع ضمير الملكية مرة أخرى: whose project won first prize."
+            "answer": 0,
+            "explain": "بعد whose لا نضع ضمير الملكية مرة أخرى: whose project won first prize."
         },
         {
-            id: "en2su6-926",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What do soft skills show ?",
-            options: [
+            "id": "en2su6-926",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do soft skills show ?",
+            "options": [
                 "what you know",
                 "where you studied",
                 "how much you studied",
                 "how you use the knowledge you have"
             ],
-            answer: 3,
-            explain: "المهارات الصلبة تُظهر ما تعرفه، والناعمة تُظهر كيف تستخدم هذا العلم."
+            "answer": 3,
+            "explain": "المهارات الصلبة تُظهر ما تعرفه، والناعمة تُظهر كيف تستخدم هذا العلم."
         },
         {
-            id: "en2su6-927",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How are soft skills learned according to the text ?",
-            options: [
+            "id": "en2su6-927",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How are soft skills learned according to the text ?",
+            "options": [
                 "from books only",
                 "through practice and real-life experience",
                 "from exams",
                 "by watching television"
             ],
-            answer: 1,
-            explain: "المهارات الناعمة لا تُتعلَّم من الكتب، بل تنمو بالممارسة والخبرة الحقيقية."
+            "answer": 1,
+            "explain": "المهارات الناعمة لا تُتعلَّم من الكتب، بل تنمو بالممارسة والخبرة الحقيقية."
         },
         {
-            id: "en2su6-928",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How can you improve your communication skills ?",
-            options: [
+            "id": "en2su6-928",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How can you improve your communication skills ?",
+            "options": [
                 "by joining a school debate or practising speaking in front of others",
                 "by staying silent",
                 "by copying answers",
                 "by studying alone"
             ],
-            answer: 0,
-            explain: "من طرق تحسين التواصل الانضمام إلى مناظرة مدرسية أو التدرب على الكلام أمام الآخرين."
+            "answer": 0,
+            "explain": "من طرق تحسين التواصل الانضمام إلى مناظرة مدرسية أو التدرب على الكلام أمام الآخرين."
         },
         {
-            id: "en2su6-929",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How can you stay on top of things ?",
-            options: [
+            "id": "en2su6-929",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How can you stay on top of things ?",
+            "options": [
                 "by taking long naps",
                 "by throwing away your planner",
                 "by always being late",
                 "by using a planner or making a to-do list"
             ],
-            answer: 3,
-            explain: "إدارة الوقت تتم بمفكرة أو قائمة مهام، وهذا يساعد على البقاء مسيطرًا على العمل."
+            "answer": 3,
+            "explain": "إدارة الوقت تتم بمفكرة أو قائمة مهام، وهذا يساعد على البقاء مسيطرًا على العمل."
         },
         {
-            id: "en2su6-930",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does « think on your feet » mean ?",
-            options: [
+            "id": "en2su6-930",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does « think on your feet » mean ?",
+            "options": [
                 "to work while standing",
                 "to run quickly",
                 "to make quick, smart decisions, especially in unexpected situations",
                 "to avoid decisions"
             ],
-            answer: 2,
-            explain: "التعبير يعني اتخاذ قرارات سريعة وذكية في المواقف غير المتوقعة."
+            "answer": 2,
+            "explain": "التعبير يعني اتخاذ قرارات سريعة وذكية في المواقف غير المتوقعة."
         },
         {
-            id: "en2su6-931",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does « step out of your comfort zone » mean ?",
-            options: [
+            "id": "en2su6-931",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does « step out of your comfort zone » mean ?",
+            "options": [
                 "to get your first job",
                 "to leave your safe habits and try something new",
                 "to stay at home",
                 "to compromise with others"
             ],
-            answer: 1,
-            explain: "الخروج من منطقة الراحة يعني تجربة أشياء جديدة وترك العادات الآمنة."
+            "answer": 1,
+            "explain": "الخروج من منطقة الراحة يعني تجربة أشياء جديدة وترك العادات الآمنة."
         },
         {
-            id: "en2su6-932",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does emotional intelligence mean ?",
-            options: [
+            "id": "en2su6-932",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does emotional intelligence mean ?",
+            "options": [
                 "knowing technical skills",
                 "understanding your own feelings and the feelings of others",
                 "solving maths problems quickly",
                 "avoiding all problems"
             ],
-            answer: 1,
-            explain: "الذكاء العاطفي هو فهم مشاعرك ومشاعر الآخرين، مما يساعد على حل المشكلات بهدوء وبناء علاقات قوية."
+            "answer": 1,
+            "explain": "الذكاء العاطفي هو فهم مشاعرك ومشاعر الآخرين، مما يساعد على حل المشكلات بهدوء وبناء علاقات قوية."
         },
         {
-            id: "en2su6-933",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What does « get your foot in the door » mean ?",
-            options: [
+            "id": "en2su6-933",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does « get your foot in the door » mean ?",
+            "options": [
                 "to close the door quickly",
                 "to achieve your first opportunity to enter a business or profession",
                 "to compromise with someone",
                 "to be well organised"
             ],
-            answer: 1,
-            explain: "التعبير يعني الحصول على أول فرصة لدخول مجال أو مهنة."
+            "answer": 1,
+            "explain": "التعبير يعني الحصول على أول فرصة لدخول مجال أو مهنة."
         },
         {
-            id: "en2su6-934",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What is a descriptive essay ?",
-            options: [
+            "id": "en2su6-934",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is a descriptive essay ?",
+            "options": [
                 "an essay that describes a person, place, object, event or experience in vivid detail",
                 "a report with findings",
                 "an essay that argues a viewpoint",
                 "a formal letter"
             ],
-            answer: 0,
-            explain: "المقال الوصفي يصف شخصًا أو مكانًا أو تجربة بتفاصيل حية تخلق صورة قوية في ذهن القارئ."
+            "answer": 0,
+            "explain": "المقال الوصفي يصف شخصًا أو مكانًا أو تجربة بتفاصيل حية تخلق صورة قوية في ذهن القارئ."
         },
         {
-            id: "en2su6-935",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What is sensory language ?",
-            options: [
+            "id": "en2su6-935",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is sensory language ?",
+            "options": [
                 "words that give orders",
                 "words that give statistics",
                 "words that make you see, hear, smell, taste or feel something",
                 "words that ask questions"
             ],
-            answer: 2,
-            explain: "اللغة الحسية تستدعي الحواس الخمس لدى القارئ."
+            "answer": 2,
+            "explain": "اللغة الحسية تستدعي الحواس الخمس لدى القارئ."
         },
         {
-            id: "en2su6-936",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
-            topic: "Writing",
-            level: "متوسط",
-            text: "How many body paragraphs does a descriptive essay usually have ?",
-            options: [
+            "id": "en2su6-936",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "How many body paragraphs does a descriptive essay usually have ?",
+            "options": [
                 "none",
                 "exactly one",
                 "two to four",
                 "at least eight"
             ],
-            answer: 2,
-            explain: "المقال الوصفي يحتوي عادة على فقرتين إلى أربع فقرات في الصلب."
+            "answer": 2,
+            "explain": "المقال الوصفي يحتوي عادة على فقرتين إلى أربع فقرات في الصلب."
         },
         {
-            id: "en2su6-937",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What should the introduction of a descriptive essay include ?",
-            options: [
+            "id": "en2su6-937",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What should the introduction of a descriptive essay include ?",
+            "options": [
                 "a list of sources",
                 "a hook, a brief overview and a thesis statement",
                 "findings and recommendations",
                 "a signature only"
             ],
-            answer: 1,
-            explain: "المقدمة تضم جملة جاذبة ونظرة عامة سريعة وجملة أطروحة تشير إلى الإحساس العام."
+            "answer": 1,
+            "explain": "المقدمة تضم جملة جاذبة ونظرة عامة سريعة وجملة أطروحة تشير إلى الإحساس العام."
         },
         {
-            id: "en2su6-938",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Which champion is described in the model descriptive essay ?",
-            options: [
+            "id": "en2su6-938",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which champion is described in the model descriptive essay ?",
+            "options": [
                 "Omar Khalil",
                 "Mohamed Salah",
                 "Ahmed Elgendy",
                 "Talaat Harb"
             ],
-            answer: 2,
-            explain: "المقال النموذجي يصف أحمد الجندي على منصة التتويج بعد الخماسي الحديث."
+            "answer": 2,
+            "explain": "المقال النموذجي يصف أحمد الجندي على منصة التتويج بعد الخماسي الحديث."
         },
         {
-            id: "en2su6-939",
-            unit: "الوحدة السادسة: Soft Skills Vs. Hard Skills",
-            lesson: "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
-            topic: "Writing",
-            level: "متوسط",
-            text: "What figurative language does a descriptive essay use ?",
-            options: [
+            "id": "en2su6-939",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What figurative language does a descriptive essay use ?",
+            "options": [
                 "tag questions",
                 "similes, metaphors and hyperbole",
                 "formal greetings",
                 "statistics and dates"
             ],
-            answer: 1,
-            explain: "المقال الوصفي يستخدم التشبيهات والاستعارات والمبالغة لإثراء الوصف."
+            "answer": 1,
+            "explain": "المقال الوصفي يستخدم التشبيهات والاستعارات والمبالغة لإثراء الوصف."
         }
     ]
 };

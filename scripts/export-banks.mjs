@@ -11,6 +11,13 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const srcDir = path.join(root, 'src/data/banks');
 const outDir = path.join(root, 'public/banks');
 
+let aliases = {};
+try {
+    aliases = JSON.parse(fs.readFileSync(path.join(root, 'src/data/lesson-aliases.json'), 'utf8'));
+} catch {
+    aliases = {};
+}
+
 const load = (file) => {
     const source = fs.readFileSync(path.join(srcDir, file), 'utf8');
     const js = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText;
@@ -52,7 +59,7 @@ for (const file of fs.readdirSync(srcDir).filter((name) => name.endsWith('.ts') 
     total += questions.length;
     fs.writeFileSync(
         path.join(outDir, `${bank.id}.json`),
-        JSON.stringify({ bankId: bank.id, stage: bank.stage || '', grade: bank.grade, subject: bank.subject, term: bank.term || '', total: questions.length, questions }),
+        JSON.stringify({ bankId: bank.id, stage: bank.stage || '', grade: bank.grade, subject: bank.subject, term: bank.term || '', total: questions.length, lessonAliases: aliases[bank.id] || {}, questions }),
         'utf8',
     );
     // المانيفست: أسماء الدروس وعدد الأسئلة في كل درس وأعلى id في البنك
@@ -93,6 +100,7 @@ for (const file of fs.readdirSync(srcDir).filter((name) => name.endsWith('.ts') 
         lessons: lessons.length,
         lessonsUnder10: lessons.filter((l) => l.count < 10).length,
         maxQuestionId,
+        aliases: Object.keys(aliases[bank.id] || {}).length,
         url: `/banks/${bank.id}.json`,
         lessonList: lessons,
     });
