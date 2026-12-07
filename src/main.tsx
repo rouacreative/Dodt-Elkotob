@@ -2,11 +2,12 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
 import './styles/global.css';
+import { Analytics } from '@vercel/analytics/react';
 import { siteVisits } from './lib/visits';
 
 void siteVisits();
 
 const root = document.getElementById('root');
 if (root) {
-    createRoot(root).render(<StrictMode><App /></StrictMode>);
+    createRoot(root).render(<StrictMode><App /><Analytics /></StrictMode>);
 }
