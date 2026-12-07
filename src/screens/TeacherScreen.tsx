@@ -7,6 +7,30 @@ import { auth, type ExamUser } from '../exams/auth';
 import { examsApi, gradeApi, statementApi, type AttemptRow, type DraftQuestion, type NewQuestion, type PaperItem, type TeacherExam } from '../exams/api';
 import { ResultsTable } from './ResultsTable';
 import { StudentAnalysis } from './StudentAnalysis';
+import { banks } from '../data/banks';
+
+// مطابقة نص السؤال مع بنك الأسئلة عشان نحط المحور/الدرس تلقائيًا.
+const norm = (value: string) => value
+    .normalize('NFKC')
+    .replace(/[\u064B-\u0652\u0640]/g, '')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim()
+    .toLowerCase();
+
+let topicIndex: Map<string, string> | null = null;
+const topicForText = (text: string): string => {
+    if (!text.trim()) return '';
+    if (!topicIndex) {
+        topicIndex = new Map();
+        for (const bank of banks) {
+            for (const item of bank.questions) {
+                const key = norm(item.text);
+                if (key && item.lesson && !topicIndex.has(key)) topicIndex.set(key, item.lesson);
+            }
+        }
+    }
+    return topicIndex.get(norm(text)) || '';
+};
 import { CONTACT_LINE, CONTACT_URL } from '../exams/contact';
 import '../styles/staff-chat.css';
 import { Alert, Card, CheckIcon, ClockIcon, Empty, ExamPage, Field, NoticeText, PageHead, PageLoading, Spinner, StateMark } from '../components/exam-ui';
@@ -42,7 +66,7 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
     const [attemptsTitle, setAttemptsTitle] = useState('');
     const [copiedCode, setCopiedCode] = useState('');
     // إعدادات بيان الأوائل ولينكه بعد الإنشاء.
-    const [stmt, setStmt] = useState({ examId: '', scope: 'single' as 'single' | 'term', topN: '5', showScore: true, showPercent: true, showClass: true, school: '', signature: '' });
+    const [stmt, setStmt] = useState({ examId: '', scope: 'single' as 'single' | 'term', topN: '5', showScore: true, showPercent: true, showClass: true, school: '', signature: '', logo: '' });
     const [stmtLink, setStmtLink] = useState('');
     // الطالب اللي بنعرض تحليل مستواه دلوقتي (بمحاولته).
     const [analyzeFor, setAnalyzeFor] = useState<{ id: string; name: string } | null>(null);
@@ -280,6 +304,7 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                 showPercent: stmt.showPercent,
                 showClass: stmt.showClass,
                 school: stmt.school,
+                logo: stmt.logo || null,
                 signature: stmt.signature,
             });
             setStmtLink(data.link);
@@ -595,6 +620,45 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                     <label><input type="checkbox" checked={stmt.showPercent} onChange={(event) => setStmt({ ...stmt, showPercent: event.target.checked })} /> إظهار النسبة</label>
                     <label><input type="checkbox" checked={stmt.showClass} onChange={(event) => setStmt({ ...stmt, showClass: event.target.checked })} /> إظهار الفصل</label>
                 </div>
+                <Field id="stmt-logo" label="لوجو المدرسة (اختياري)" hint="صورة PNG أو JPG لحد ١ ميجا، بتتصغّر تلقائيًا وبتتحفظ مع البيان.">
+                    <input
+                        id="stmt-logo"
+                        className="staff-input"
+                        type="file"
+                        accept="image/png,image/jpeg"
+                        onChange={(event) => {
+                            const file = event.target.files && event.target.files[0];
+                            if (!file) return;
+                            if (file.size > 1024 * 1024) {
+                                setError('اللوجو أكبر من ١ ميجا — صغّره وجرب تاني.');
+                                return;
+                            }
+                            const reader = new FileReader();
+                            reader.onload = () => {
+                                const raw = String(reader.result || '');
+                                const image = new Image();
+                                image.onload = () => {
+                                    const max = 320;
+                                    const scale = Math.min(1, max / Math.max(image.width, image.height));
+                                    const canvas = document.createElement('canvas');
+                                    canvas.width = Math.round(image.width * scale);
+                                    canvas.height = Math.round(image.height * scale);
+                                    const context = canvas.getContext('2d');
+                                    if (!context) {
+                                        setStmt((current) => ({ ...current, logo: raw }));
+                                        return;
+                                    }
+                                    context.drawImage(image, 0, 0, canvas.width, canvas.height);
+                                    setStmt((current) => ({ ...current, logo: canvas.toDataURL('image/png') }));
+                                };
+                                image.onerror = () => setError('مش قادرين نقرا الصورة دي.');
+                                image.src = raw;
+                            };
+                            reader.readAsDataURL(file);
+                        }}
+                    />
+                </Field>
+                {stmt.logo ? <p className="staff-foot-hint">اللوجو اتحمّل وبيظهر في البيان. <button type="button" className="staff-link" onClick={() => setStmt({ ...stmt, logo: '' })}>شيله</button></p> : null}
                 <Field id="stmt-school" label="اسم المدرسة (اختياري)">
                     <input
                         id="stmt-school"
@@ -804,6 +868,12 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                         className="staff-textarea"
                         value={question.text}
                         onChange={(e) => setQuestion({ ...question, text: e.target.value })}
+                        onBlur={() => {
+                            // المحور اللي المدرس كتبه بيدوس على المطابقة التلقائية.
+                            if (question.topic && question.topic.trim()) return;
+                            const found = topicForText(question.text);
+                            if (found) setQuestion((current) => ({ ...current, topic: found }));
+                        }}
                         rows={3}
                     />
                 </Field>
