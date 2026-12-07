@@ -94,7 +94,7 @@ export default async function handler(req: Req, res: Res) {
         }
 
         // ===== التلاميذ: قايمة حسابات التلاميذ وإعادة تعيين كلمة سرهم =====
-        if (action === 'students' || action === 'resetStudentPassword') {
+        if (action === 'students' || action === 'resetStudentPassword' || action === 'deleteStudent') {
             await ensureStudentSchema();
         }
 
@@ -132,6 +132,17 @@ export default async function handler(req: Req, res: Res) {
             // كل الجلسات القديمة بتتقفل، والباسورد المؤقت بيظهر مرة واحدة بس.
             await withTx((run) => run('delete from sessions where profile_id = $1', [studentId]));
             return res.status(200).json({ student: rows[0], password, once: true });
+        }
+
+        // حذف حساب تلميذ: المحاولات بتفضل في السجل، بس بتفصل عن الحساب.
+        if (action === 'deleteStudent') {
+            const studentId = String(body.studentId || '');
+            if (!studentId) return fail(res, 400, 'التلميذ مش محدد');
+            const rows = await withTx((run) =>
+                run("delete from profiles where id = $1 and role = 'student' returning id, full_name, phone", [studentId]),
+            );
+            if (!rows[0]) return fail(res, 404, 'التلميذ مش موجود');
+            return res.status(200).json({ deleted: rows[0] });
         }
 
         if (action === 'exams') {

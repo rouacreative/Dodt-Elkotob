@@ -153,6 +153,21 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
         }
     };
 
+    const deleteStudent = async (student: AdminStudent) => {
+        setBusy(`${student.id}:delete`);
+        setError('');
+        setNotice('');
+        try {
+            await adminApi.deleteStudent(student.id);
+            setNotice(`اتحذف حساب ${student.full_name || student.phone}. المحاولات فضلت في السجل.`);
+            setStudents((list) => list.filter((row) => row.id !== student.id));
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر حذف الحساب');
+        } finally {
+            setBusy('');
+        }
+    };
+
     const resetPassword = async (teacher: AdminTeacher) => {
         setBusy(`${teacher.id}:reset`);
         setError('');
@@ -486,6 +501,14 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
                                             disabled={busy === `${student.id}:reset`}
                                         >
                                             {busy === `${student.id}:reset` ? 'لحظة…' : 'كلمة سر جديدة'}
+                                        </button>
+                                        <button
+                                            type="button"
+                                            className="staff-btn is-ghost is-sm"
+                                            onClick={() => { void deleteStudent(student); }}
+                                            disabled={busy === `${student.id}:delete`}
+                                        >
+                                            حذف الحساب
                                         </button>
                                     </div>
                                 </li>

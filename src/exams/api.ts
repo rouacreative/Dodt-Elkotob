@@ -105,6 +105,11 @@ export type AdminStudent = {
 export const adminApi = {
     students: (query = '') =>
         call<{ students: AdminStudent[] }>('/api/admin', { action: 'students', query }),
+    deleteStudent: (studentId: string) =>
+        call<{ deleted: { id: string; full_name: string; phone: string } }>('/api/admin', {
+            action: 'deleteStudent',
+            studentId,
+        }),
     resetStudentPassword: (studentId: string) =>
         call<{ student: { id: string; full_name: string; phone: string }; password: string }>('/api/admin', {
             action: 'resetStudentPassword',
