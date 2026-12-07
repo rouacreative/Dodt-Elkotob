@@ -49,10 +49,40 @@ export const examsApi = {
 
 export type PendingTeacher = { id: string; full_name: string; email: string; approval_status: string; created_at: string };
 
+// المدرس زي ما بيظهر في لوحة الإدارة: حالته وعدد امتحاناته والمنشور منها.
+export type AdminTeacher = PendingTeacher & { is_admin: boolean; exams: number; published: number };
+
+export type AdminExam = TeacherExam & { attempts: number };
+
+export type AdminAttempt = {
+    id: string;
+    student_name: string;
+    status: string;
+    score: number | null;
+    max_score: number | null;
+    started_at: string | null;
+    submitted_at: string | null;
+};
+
+// إجراءات الإدارة: الحساب الإداري بس اللي بيقدر يناديها، وأي حساب تاني بياخد 403.
 export const adminApi = {
     pending: () => call<{ teachers: PendingTeacher[] }>('/api/admin', { action: 'pending' }),
+    teachers: () => call<{ teachers: AdminTeacher[] }>('/api/admin', { action: 'teachers' }),
     approve: (teacherId: string) => call<{ teacher: PendingTeacher }>('/api/admin', { action: 'approve', teacherId }),
     reject: (teacherId: string) => call<{ teacher: PendingTeacher }>('/api/admin', { action: 'reject', teacherId }),
+    suspend: (teacherId: string) => call<{ teacher: PendingTeacher }>('/api/admin', { action: 'suspend', teacherId }),
+    activate: (teacherId: string) => call<{ teacher: PendingTeacher }>('/api/admin', { action: 'activate', teacherId }),
+    deleteTeacher: (teacherId: string) => call<{ deleted: { id: string; email: string } }>('/api/admin', { action: 'deleteTeacher', teacherId }),
+    resetPassword: (teacherId: string) =>
+        call<{ teacher: { id: string; full_name: string; email: string }; password: string; once: true }>('/api/admin', {
+            action: 'resetPassword',
+            teacherId,
+        }),
+    exams: (teacherId?: string) => call<{ exams: AdminExam[] }>('/api/admin', { action: 'exams', teacherId: teacherId || '' }),
+    closeExam: (examId: string) => call<{ exam: { id: string; title: string; status: string } }>('/api/admin', { action: 'closeExam', examId }),
+    openExam: (examId: string) => call<{ exam: { id: string; title: string; status: string } }>('/api/admin', { action: 'openExam', examId }),
+    deleteExam: (examId: string) => call<{ deleted: { id: string; title: string } }>('/api/admin', { action: 'deleteExam', examId }),
+    attempts: (examId: string) => call<{ attempts: AdminAttempt[] }>('/api/admin', { action: 'attempts', examId }),
 };
 
 export type AttemptRow = { id: string; student_name: string; status: string; score: string | null; max_score: string | null; submitted_at: string | null; pending: number };

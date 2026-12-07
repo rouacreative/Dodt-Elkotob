@@ -1,7 +1,20 @@
-// لوحة الإدارة: قايمة المدرسين المستنيين، وموافقة أو رفض.
-// الموافقة على المدرس مرة واحدة بس، وبعدها كل امتحاناته بتنشر عادي.
+// لوحة الإدارة: كل المدرسين وحالتهم، موافقة/رفض/إيقاف/حذف، امتحاناتهم،
+// محاولات الطلبة ودرجاتهم، وإعادة تعيين باسورد مدرس.
+// الحساب الإداري بس اللي بيوصل هنا؛ أي حساب تاني بياخد 403.
 
-import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { randomBytes } from 'node:crypto';
+import { bearer, fail, hashPassword, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+
+type Row = Record<string, unknown>;
+
+// باسورد مؤقت مقروء: حروف وأرقام من غير ما يتلخبط (بدون 0/O و1/l/I).
+function tempPassword(length = 12) {
+    const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';
+    const bytes = randomBytes(length);
+    let out = '';
+    for (let i = 0; i < length; i += 1) out += alphabet[bytes[i] % alphabet.length];
+    return `${out}9aA!`;
+}
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
@@ -13,46 +26,119 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
-        if (action === 'pending') {
+        if (action === 'teachers' || action === 'pending') {
+            const onlyPending = action === 'pending';
             const rows = await withTx((run) =>
                 run(
-                    `select id, full_name, email, approval_status, created_at
-                     from profiles
-                     where role = 'teacher' and approval_status <> 'approved'
-                     order by created_at asc limit 100`,
+                    `select p.id, p.full_name, p.email, p.approval_status, p.is_admin, p.created_at,
+                            (select count(*)::int from exams e where e.teacher_id = p.id) as exams,
+                            (select count(*)::int from exams e where e.teacher_id = p.id and e.status = 'published') as published
+                     from profiles p
+                     where p.role = 'teacher' ${onlyPending ? "and p.approval_status <> 'approved'" : ''}
+                     order by p.created_at desc limit 200`,
                 ),
             );
             return res.status(200).json({ teachers: rows });
         }
 
-        if (action === 'teachers') {
-            const rows = await withTx((run) =>
-                run(
-                    `select id, full_name, email, approval_status, created_at
-                     from profiles where role = 'teacher'
-                     order by created_at desc limit 100`,
-                ),
-            );
-            return res.status(200).json({ teachers: rows });
-        }
-
-        if (action === 'approve' || action === 'reject') {
+        if (action === 'approve' || action === 'reject' || action === 'suspend' || action === 'activate') {
             const teacherId = String(body.teacherId || '');
             if (!teacherId) return fail(res, 400, 'المدرس مش محدد');
-            const status = action === 'approve' ? 'approved' : 'rejected';
+            const status = action === 'approve' || action === 'activate' ? 'approved' : action === 'reject' ? 'rejected' : 'suspended';
             const rows = await withTx((run) =>
                 run(
                     `update profiles
                      set approval_status = $2,
-                         approved_at = case when $2 = 'approved' then now() else null end,
+                         approved_at = case when $2 = 'approved' then now() else approved_at end,
                          approved_by = $3
-                     where id = $1 and role = 'teacher'
+                     where id = $1 and role = 'teacher' and is_admin = false
                      returning id, full_name, email, approval_status`,
                     [teacherId, status, user.id],
                 ),
             );
-            if (!rows[0]) return fail(res, 404, 'المدرس مش موجود');
+            if (!rows[0]) return fail(res, 404, 'المدرس مش موجود أو إنه حساب إداري');
+            // الإيقاف بيقفل امتحاناته المنشورة كمان، عشان الطلبة مايقدموش فيها.
+            if (status !== 'approved') {
+                await withTx((run) => run("update exams set status = 'closed' where teacher_id = $1 and status = 'published'", [teacherId]));
+            }
             return res.status(200).json({ teacher: rows[0] });
+        }
+
+        if (action === 'deleteTeacher') {
+            const teacherId = String(body.teacherId || '');
+            if (!teacherId) return fail(res, 400, 'المدرس مش محدد');
+            const rows = await withTx((run) =>
+                run(
+                    "delete from profiles where id = $1 and role = 'teacher' and is_admin = false returning id, email",
+                    [teacherId],
+                ),
+            );
+            if (!rows[0]) return fail(res, 404, 'المدرس مش موجود أو إنه حساب إداري');
+            return res.status(200).json({ deleted: rows[0] });
+        }
+
+        if (action === 'resetPassword') {
+            const teacherId = String(body.teacherId || '');
+            if (!teacherId) return fail(res, 400, 'المدرس مش محدد');
+            const password = tempPassword();
+            const rows = await withTx((run) =>
+                run(
+                    `update profiles set password_hash = $2
+                     where id = $1 and role = 'teacher'
+                     returning id, full_name, email`,
+                    [teacherId, hashPassword(password)],
+                ),
+            );
+            if (!rows[0]) return fail(res, 404, 'المدرس مش موجود');
+            // الباسورد المؤقت بيظهر مرة واحدة هنا وبس؛ مش بيتخزن بأي شكل قابل للقراءة.
+            await withTx((run) => run('delete from sessions where profile_id = $1', [teacherId]));
+            return res.status(200).json({ teacher: rows[0], password, once: true });
+        }
+
+        if (action === 'exams') {
+            const teacherId = String(body.teacherId || '');
+            const rows = await withTx((run) =>
+                run(
+                    `select e.id, e.title, e.subject, e.grade, e.minutes, e.status, e.created_at,
+                            (select count(*)::int from questions q where q.exam_id = e.id) as questions,
+                            (select count(*)::int from attempts a where a.exam_id = e.id) as attempts
+                     from exams e
+                     where ($1 = '' or e.teacher_id::text = $1)
+                     order by e.created_at desc limit 200`,
+                    [teacherId],
+                ),
+            );
+            return res.status(200).json({ exams: rows });
+        }
+
+        if (action === 'closeExam' || action === 'deleteExam' || action === 'openExam') {
+            const examId = String(body.examId || '');
+            if (!examId) return fail(res, 400, 'الامتحان مش محدد');
+            if (action === 'deleteExam') {
+                const rows = await withTx((run) => run('delete from exams where id = $1 returning id, title', [examId]));
+                if (!rows[0]) return fail(res, 404, 'الامتحان مش موجود');
+                return res.status(200).json({ deleted: rows[0] });
+            }
+            const status = action === 'closeExam' ? 'closed' : 'published';
+            const rows = await withTx((run) =>
+                run('update exams set status = $2 where id = $1 returning id, title, status', [examId, status]),
+            );
+            if (!rows[0]) return fail(res, 404, 'الامتحان مش موجود');
+            return res.status(200).json({ exam: rows[0] });
+        }
+
+        if (action === 'attempts') {
+            const examId = String(body.examId || '');
+            if (!examId) return fail(res, 400, 'الامتحان مش محدد');
+            const rows = await withTx((run) =>
+                run(
+                    `select a.id, a.student_name, a.status, a.score::float8 as score, a.max_score::float8 as max_score, a.started_at, a.submitted_at
+                     from attempts a where a.exam_id = $1
+                     order by a.submitted_at desc nulls last, a.started_at desc limit 300`,
+                    [examId],
+                ),
+            );
+            return res.status(200).json({ attempts: rows });
         }
 
         return fail(res, 400, 'إجراء غير معروف');
