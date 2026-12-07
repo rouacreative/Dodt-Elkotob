@@ -408,13 +408,13 @@ export const paper: ModelPaper = {
                 "It explains how solar and wind energy convert natural resources into electricity and are becoming more common.",
                 "It argues that solar energy remains too costly for most people to install or maintain.",
                 "It describes how hydropower is the oldest and most reliable energy source still used I many countries today.",
-                "It focuses on the environmental problems caused by burning fossil fuel for electricity. :اسئلة موضوعية بدرجتين"
+                "It focuses on the environmental problems caused by burning fossil fuel for electricity."
             ],
             answer: null,
             why: "summary of paragraph 2 needs the passage text; not verified, so unscored",
             passage: "",
             marks: 1,
-            scored: true
+            scored: false
         },
         {
             n: 28,
