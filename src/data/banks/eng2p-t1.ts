@@ -1,2845 +1,3501 @@
 import type { Bank } from '../types';
 
 export const bank: Bank = {
-    id: "eng2p-t1",
-    stage: "المرحلة الإعدادية",
-    grade: "الصف الثاني الإعدادي",
-    subject: "اللغة الإنجليزية",
-    term: "الترم الأول",
-    unit: "Unit 1: Gen Alpha + Unit 2: My Digital Footprint + Unit 3: Facing Challenges + Unit 4: Art and Expression + Unit 5: Around the World + Unit 6: Young Innovators",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الإعدادي) — الترم الأول. الصفحات: PDF ١٤–٢٧ (الوحدة الأولى: Gen Alpha)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٢٨–٤١ (الوحدة الثانية: My Digital Footprint)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٤٢–٥٥ (الوحدة الثالثة: Facing Challenges)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٥٩–٧٢ (الوحدة الرابعة: Art and Expression)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٧٣–٨٦ (الوحدة الخامسة: Around the World)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٨٨–١٠٠ (الوحدة السادسة: Young Innovators)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: درس الاستماع (Listening: Gen Alpha's Digital Life) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص١٧ تدريب الاستماع مبني على تسجيل صوتي على رمز QR غير مطبوع في الكتاب، فاعتمدت على أهداف الدرس المطبوعة وعلى عبارات الصح والخطأ والفراغات الموجودة في الصفحة | أسئلة التحدث وكتابة المدونة مفتوحة ولا إجابة واحدة عليها، فوضعت أسئلة اختيار من متعدد في القواعد والمفردات المرتبطة بها فقط | لم أضع أسئلة على سنوات ميلاد الجيلين لأن الأرقام اللاتينية ممنوعة في الملف | ص٢٧ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Staying Safe Online) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على السوابق (prefixes) لأن الصفحات التي قرأتها لا تحتوي تدريبًا مطبوعًا عليها، والهدف مذكور في أهداف الوحدة فقط | جدول المترادفات والأضداد في ص٣٤ متروك للطالب بدون إجابات مطبوعة، فلم أبنِ عليه أسئلة | أسئلة التحدث وكتابة النصائح المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد المرتبطة بها | ص٤١ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Laila's story) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص٥٦ صفحة مراجعة Review 1 قائمة على تسجيل صوتي ومحادثة قصيرة عن جيل ألفا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة الفقرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أستخدم أرقام الخطوط والكباري (مثل خطوط المترو الجديدة) لأن الأرقام اللاتينية ممنوعة في الملف | ص٥٥ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: the interview with the artist Youssef) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على سنوات ميلاد محمود مختار ووفاته لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة الإيميل المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | ص٧٢ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: A Tour around Cairo) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على أعمار المدن والأماكن (زي عمر البترا وماتشو بيتشو) لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة البوست المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أضع أسئلة على صفحة التقييم الذاتي لأنها تكرار للأهداف بدون محتوى جديد | درس الاستماع (Listening: Ahmed Zewail's biography) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه، وكذلك تدريب المفردات المبني على نفس التسجيل في ص٩٢ | لم أضع أسئلة على سنوات ميلاد الشخصيات وتواريخ الأوسمة لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة السيرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أضع أسئلة على صفحة التقييم الذاتي لأنها تكرار للأهداف بدون محتوى جديد",
-    questions: [
+    "id": "eng2p-t1",
+    "stage": "المرحلة الإعدادية",
+    "grade": "الصف الثاني الإعدادي",
+    "subject": "اللغة الإنجليزية",
+    "term": "الترم الأول",
+    "unit": "Unit 1: Gen Alpha + Unit 2: My Digital Footprint + Unit 3: Facing Challenges + Unit 4: Art and Expression + Unit 5: Around the World + Unit 6: Young Innovators",
+    "note": "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثاني الإعدادي) — الترم الأول. الصفحات: PDF ١٤–٢٧ (الوحدة الأولى: Gen Alpha)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٢٨–٤١ (الوحدة الثانية: My Digital Footprint)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٤٢–٥٥ (الوحدة الثالثة: Facing Challenges)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٥٩–٧٢ (الوحدة الرابعة: Art and Expression)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٧٣–٨٦ (الوحدة الخامسة: Around the World)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي + PDF ٨٨–١٠٠ (الوحدة السادسة: Young Innovators)، الكتاب صور بلا طبقة نص فقرأت الصفحات بالتعرف الضوئي. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: درس الاستماع (Listening: Gen Alpha's Digital Life) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص١٧ تدريب الاستماع مبني على تسجيل صوتي على رمز QR غير مطبوع في الكتاب، فاعتمدت على أهداف الدرس المطبوعة وعلى عبارات الصح والخطأ والفراغات الموجودة في الصفحة | أسئلة التحدث وكتابة المدونة مفتوحة ولا إجابة واحدة عليها، فوضعت أسئلة اختيار من متعدد في القواعد والمفردات المرتبطة بها فقط | لم أضع أسئلة على سنوات ميلاد الجيلين لأن الأرقام اللاتينية ممنوعة في الملف | ص٢٧ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Staying Safe Online) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على السوابق (prefixes) لأن الصفحات التي قرأتها لا تحتوي تدريبًا مطبوعًا عليها، والهدف مذكور في أهداف الوحدة فقط | جدول المترادفات والأضداد في ص٣٤ متروك للطالب بدون إجابات مطبوعة، فلم أبنِ عليه أسئلة | أسئلة التحدث وكتابة النصائح المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في المفردات والقواعد المرتبطة بها | ص٤١ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: Laila's story) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | ص٥٦ صفحة مراجعة Review 1 قائمة على تسجيل صوتي ومحادثة قصيرة عن جيل ألفا، فلم أضع عليها أسئلة | أسئلة التحدث وكتابة الفقرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أستخدم أرقام الخطوط والكباري (مثل خطوط المترو الجديدة) لأن الأرقام اللاتينية ممنوعة في الملف | ص٥٥ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: the interview with the artist Youssef) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على سنوات ميلاد محمود مختار ووفاته لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة الإيميل المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | ص٧٢ صفحة تقييم ذاتي وتكرار للأهداف، لا تحتوي محتوى جديدًا | درس الاستماع (Listening: A Tour around Cairo) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه | لم أضع أسئلة على أعمار المدن والأماكن (زي عمر البترا وماتشو بيتشو) لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة البوست المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أضع أسئلة على صفحة التقييم الذاتي لأنها تكرار للأهداف بدون محتوى جديد | درس الاستماع (Listening: Ahmed Zewail's biography) مالهوش نص مطبوع في الكتاب لأن التسجيل على رمز QR، فمافيش أسئلة عليه، وكذلك تدريب المفردات المبني على نفس التسجيل في ص٩٢ | لم أضع أسئلة على سنوات ميلاد الشخصيات وتواريخ الأوسمة لأن الأرقام اللاتينية ممنوعة في الملف | أسئلة التحدث وكتابة السيرة المفتوحة لا إجابة واحدة لها، فوضعت أسئلة في القواعد والمفردات المرتبطة بها | لم أضع أسئلة على صفحة التقييم الذاتي لأنها تكرار للأهداف بدون محتوى جديد",
+    "questions": [
         {
-            id: "eng2p-101",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Reading: Meet Gen Alpha",
-            topic: "digital natives",
-            level: "سهل",
-            text: "According to the text, why are Gen Alpha called digital natives?",
-            options: [
+            "id": "eng2p-101",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "digital natives",
+            "level": "سهل",
+            "text": "According to the text, why are Gen Alpha called digital natives?",
+            "options": [
                 "Because they were born before the internet",
                 "Because they only watch television",
                 "Because they never use social media",
                 "Because they learn to use technology before they can read"
             ],
-            answer: 3,
-            explain: "النص بيقول إنهم بيتعلموا يستخدموا التكنولوجيا قبل ما يعرفوا يقرأوا، وعشان كده سموهم digital natives."
+            "answer": 3,
+            "explain": "النص بيقول إنهم بيتعلموا يستخدموا التكنولوجيا قبل ما يعرفوا يقرأوا، وعشان كده سموهم digital natives."
         },
         {
-            id: "eng2p-102",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Reading: Meet Gen Alpha",
-            topic: "social media use",
-            level: "سهل",
-            text: "Why do many Gen Alpha children use social media, according to the text?",
-            options: [
+            "id": "eng2p-102",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "social media use",
+            "level": "سهل",
+            "text": "Why do many Gen Alpha children use social media, according to the text?",
+            "options": [
                 "To stop using technology",
                 "To sell their old toys online",
                 "To learn about the world and to connect with others",
                 "To avoid talking to their families"
             ],
-            answer: 2,
-            explain: "الفقرة بتقول إنهم بيستخدموا السوشيال ميديا عشان يتعلموا عن العالم ويتواصلوا مع غيرهم."
+            "answer": 2,
+            "explain": "الفقرة بتقول إنهم بيستخدموا السوشيال ميديا عشان يتعلموا عن العالم ويتواصلوا مع غيرهم."
         },
         {
-            id: "eng2p-103",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Reading: Meet Gen Alpha",
-            topic: "emojis and memes",
-            level: "متوسط",
-            text: "Why do Gen Alpha sometimes send emojis instead of words?",
-            options: [
+            "id": "eng2p-103",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "emojis and memes",
+            "level": "متوسط",
+            "text": "Why do Gen Alpha sometimes send emojis instead of words?",
+            "options": [
                 "Because emojis are the only thing on the internet",
                 "Because they like showing emotions in a creative, fun way",
                 "Because their teachers ask them to",
                 "Because they cannot write words"
             ],
-            answer: 1,
-            explain: "الكتاب بيقول إنهم بيحبوا يعبروا عن مشاعرهم بطريقة مبتكرة ومسلية، فبيستخدموا الإيموجي."
+            "answer": 1,
+            "explain": "الكتاب بيقول إنهم بيحبوا يعبروا عن مشاعرهم بطريقة مبتكرة ومسلية، فبيستخدموا الإيموجي."
         },
         {
-            id: "eng2p-104",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Reading: Meet Gen Alpha",
-            topic: "parents and screen time",
-            level: "متوسط",
-            text: "What are many parents doing right now, according to the text?",
-            options: [
+            "id": "eng2p-104",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "parents and screen time",
+            "level": "متوسط",
+            "text": "What are many parents doing right now, according to the text?",
+            "options": [
                 "Limiting screen time and encouraging useful digital skills",
                 "Buying more tablets for their children",
                 "Stopping their children from using technology completely",
                 "Ignoring what their children do online"
             ],
-            answer: 0,
-            explain: "النص بيقول إن الأهل بيحاولوا يقللوا وقت الشاشة وفي نفس الوقت يشجعوا المهارات الرقمية المفيدة."
+            "answer": 0,
+            "explain": "النص بيقول إن الأهل بيحاولوا يقللوا وقت الشاشة وفي نفس الوقت يشجعوا المهارات الرقمية المفيدة."
         },
         {
-            id: "eng2p-105",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Language in Use: Present Continuous",
-            topic: "present continuous form",
-            level: "سهل",
-            text: "Look! The birds ___ in the sky.",
-            options: [
+            "id": "eng2p-105",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "present continuous form",
+            "level": "سهل",
+            "text": "Look! The birds ___ in the sky.",
+            "options": [
                 "flew",
                 "fly",
                 "is flying",
                 "are flying"
             ],
-            answer: 3,
-            explain: "المضارع المستمر بيتكون من am أو is أو are مع الفعل مضاف له ing، ومع birds بنستخدم are flying."
+            "answer": 3,
+            "explain": "المضارع المستمر بيتكون من am أو is أو are مع الفعل مضاف له ing، ومع birds بنستخدم are flying."
         },
         {
-            id: "eng2p-106",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Language in Use: Present Continuous",
-            topic: "present continuous uses",
-            level: "متوسط",
-            text: "We use the present continuous to talk about ___.",
-            options: [
+            "id": "eng2p-106",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "present continuous uses",
+            "level": "متوسط",
+            "text": "We use the present continuous to talk about ___.",
+            "options": [
                 "things that will never happen",
                 "habits that never change",
                 "actions happening right now, temporary actions and future arrangements",
                 "actions that finished in the past"
             ],
-            answer: 2,
-            explain: "المضارع المستمر بنستخدمه للحاجات اللي بتحصل دلوقتي، والحاجات المؤقتة، والترتيبات المستقبلية."
+            "answer": 2,
+            "explain": "المضارع المستمر بنستخدمه للحاجات اللي بتحصل دلوقتي، والحاجات المؤقتة، والترتيبات المستقبلية."
         },
         {
-            id: "eng2p-107",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Language in Use: Present Continuous",
-            topic: "present continuous: temporary action",
-            level: "متوسط",
-            text: "Nader ___ to help his classmates today.",
-            options: [
+            "id": "eng2p-107",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "present continuous: temporary action",
+            "level": "متوسط",
+            "text": "Nader ___ to help his classmates today.",
+            "options": [
                 "volunteer",
                 "is volunteering",
                 "are volunteering",
                 "volunteers"
             ],
-            answer: 1,
-            explain: "كلمة today بتدل على حاجة مؤقتة، فنستخدم المضارع المستمر is volunteering."
+            "answer": 1,
+            "explain": "كلمة today بتدل على حاجة مؤقتة، فنستخدم المضارع المستمر is volunteering."
         },
         {
-            id: "eng2p-108",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Language in Use: Present Continuous",
-            topic: "correcting mistakes",
-            level: "متوسط",
-            text: "Which sentence is correct?",
-            options: [
+            "id": "eng2p-108",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "correcting mistakes",
+            "level": "متوسط",
+            "text": "Which sentence is correct?",
+            "options": [
                 "Listen! The children are singing in their room.",
                 "Listen! The children are sing in their room.",
                 "Listen! The children singing in their room.",
                 "Listen! The children is singing in their room."
             ],
-            answer: 0,
-            explain: "بعد are لازم الفعل ياخد ing، والفاعل children جمع فنستخدم are singing."
+            "answer": 0,
+            "explain": "بعد are لازم الفعل ياخد ing، والفاعل children جمع فنستخدم are singing."
         },
         {
-            id: "eng2p-109",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Language in Use: Present Continuous",
-            topic: "future arrangement",
-            level: "صعب",
-            text: "Which sentence expresses a future arrangement?",
-            options: [
+            "id": "eng2p-109",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "future arrangement",
+            "level": "صعب",
+            "text": "Which sentence expresses a future arrangement?",
+            "options": [
                 "The ship is sail on Monday next week.",
                 "The ship sails every Monday.",
                 "The ship sailed last Monday.",
                 "The ship is sailing on Monday next week."
             ],
-            answer: 3,
-            explain: "المضارع المستمر مع تعبير زمني مستقبلي بيعبر عن ترتيب مؤكد، زي is sailing on Monday."
+            "answer": 3,
+            "explain": "المضارع المستمر مع تعبير زمني مستقبلي بيعبر عن ترتيب مؤكد، زي is sailing on Monday."
         },
         {
-            id: "eng2p-110",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Reading: The Digital Bridge",
-            topic: "main idea",
-            level: "متوسط",
-            text: "What is the passage about Gen Z and Gen Alpha mostly about?",
-            options: [
+            "id": "eng2p-110",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "main idea",
+            "level": "متوسط",
+            "text": "What is the passage about Gen Z and Gen Alpha mostly about?",
+            "options": [
                 "Travelling to different countries",
                 "How to build a bridge over a river",
                 "Digital trends that connect the two generations",
                 "Why older people hate technology"
             ],
-            answer: 2,
-            explain: "الفقرة كلها بتتكلم عن الترندات الرقمية اللي بتقرب بين جيل Z وجيل ألفا."
+            "answer": 2,
+            "explain": "الفقرة كلها بتتكلم عن الترندات الرقمية اللي بتقرب بين جيل Z وجيل ألفا."
         },
         {
-            id: "eng2p-111",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Reading: The Digital Bridge",
-            topic: "shared activities",
-            level: "سهل",
-            text: "What do Gen Z and Gen Alpha both enjoy?",
-            options: [
+            "id": "eng2p-111",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "shared activities",
+            "level": "سهل",
+            "text": "What do Gen Z and Gen Alpha both enjoy?",
+            "options": [
                 "Reading newspapers",
                 "Using digital devices and apps",
                 "Riding bikes all day",
                 "Playing only board games"
             ],
-            answer: 1,
-            explain: "النص بيقول إن الجيلين بيستخدموا الموبايلات والتابلت والكمبيوتر كل يوم."
+            "answer": 1,
+            "explain": "النص بيقول إن الجيلين بيستخدموا الموبايلات والتابلت والكمبيوتر كل يوم."
         },
         {
-            id: "eng2p-112",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Reading: The Digital Bridge",
-            topic: "shared values",
-            level: "متوسط",
-            text: "What do these two generations care about?",
-            options: [
+            "id": "eng2p-112",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "shared values",
+            "level": "متوسط",
+            "text": "What do these two generations care about?",
+            "options": [
                 "The environment and fairness",
                 "Pets and animals only",
                 "Nothing at all",
                 "Only video games"
             ],
-            answer: 0,
-            explain: "الفقرة ذكرت إنهم بيهتموا بالبيئة واللطف والعدل بين الناس."
+            "answer": 0,
+            "explain": "الفقرة ذكرت إنهم بيهتموا بالبيئة واللطف والعدل بين الناس."
         },
         {
-            id: "eng2p-113",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Reading: The Digital Bridge",
-            topic: "vocabulary: in common",
-            level: "متوسط",
-            text: "In the text, the phrase in common means ___.",
-            options: [
+            "id": "eng2p-113",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "vocabulary: in common",
+            "level": "متوسط",
+            "text": "In the text, the phrase in common means ___.",
+            "options": [
                 "being completely different",
                 "living in distant places",
                 "living in the same house",
                 "having similar ideas or interests"
             ],
-            answer: 3,
-            explain: "in common معناها إن عندهم حاجات متشابهة أو اهتمامات مشتركة."
+            "answer": 3,
+            "explain": "in common معناها إن عندهم حاجات متشابهة أو اهتمامات مشتركة."
         },
         {
-            id: "eng2p-114",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Reading: The Digital Bridge",
-            topic: "vocabulary: far apart",
-            level: "سهل",
-            text: "The phrase far apart means ___.",
-            options: [
+            "id": "eng2p-114",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "vocabulary: far apart",
+            "level": "سهل",
+            "text": "The phrase far apart means ___.",
+            "options": [
                 "joining two things together",
                 "having the same ideas",
                 "being in distant places",
                 "being very close to each other"
             ],
-            answer: 2,
-            explain: "far apart معناها إنهم بعيد عن بعض في المكان."
+            "answer": 2,
+            "explain": "far apart معناها إنهم بعيد عن بعض في المكان."
         },
         {
-            id: "eng2p-115",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: characters",
-            level: "سهل",
-            text: "Why did the other children call Amal strange?",
-            options: [
+            "id": "eng2p-115",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: characters",
+            "level": "سهل",
+            "text": "Why did the other children call Amal strange?",
+            "options": [
                 "Because she was lazy at school",
                 "Because she loved building things and her room was full of old toys and machines",
                 "Because she copied other children's work",
                 "Because she never talked to anyone"
             ],
-            answer: 1,
-            explain: "الأطفال حسوها غريبة لأنها كانت بتحب تعمل حاجات وأوضتها مليانة ألعاب قديمة وأسلاك وماكينات صغيرة."
+            "answer": 1,
+            "explain": "الأطفال حسوها غريبة لأنها كانت بتحب تعمل حاجات وأوضتها مليانة ألعاب قديمة وأسلاك وماكينات صغيرة."
         },
         {
-            id: "eng2p-116",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: parents' advice",
-            level: "متوسط",
-            text: "What did Amal's parents always tell her?",
-            options: [
+            "id": "eng2p-116",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: parents' advice",
+            "level": "متوسط",
+            "text": "What did Amal's parents always tell her?",
+            "options": [
                 "Your identity is what makes you special, so never be afraid to express who you are",
                 "You should hide your ideas from everyone",
                 "You should stop building things",
                 "You must be exactly like the other children"
             ],
-            answer: 0,
-            explain: "أهلها كانوا بيقولوا لها إن هويتها هي اللي بتميزها، ومتخافيش تعبري عن نفسك."
+            "answer": 0,
+            "explain": "أهلها كانوا بيقولوا لها إن هويتها هي اللي بتميزها، ومتخافيش تعبري عن نفسك."
         },
         {
-            id: "eng2p-117",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: the project",
-            level: "سهل",
-            text: "What did Amal decide to build for the Creative Fair?",
-            options: [
+            "id": "eng2p-117",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: the project",
+            "level": "سهل",
+            "text": "What did Amal decide to build for the Creative Fair?",
+            "options": [
                 "A big kite",
                 "A paper boat",
                 "A wooden car",
                 "A talking robot"
             ],
-            answer: 3,
-            explain: "أمل قررت تعمل روبوت بيتكلم تعرضه في المعرض الإبداعي."
+            "answer": 3,
+            "explain": "أمل قررت تعمل روبوت بيتكلم تعرضه في المعرض الإبداعي."
         },
         {
-            id: "eng2p-118",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: online safety",
-            level: "متوسط",
-            text: "How did Amal use the internet safely while looking for ideas?",
-            options: [
+            "id": "eng2p-118",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: online safety",
+            "level": "متوسط",
+            "text": "How did Amal use the internet safely while looking for ideas?",
+            "options": [
                 "She shared her address with her friends online",
                 "She downloaded everything she found",
                 "She asked for permission before downloading anything and never shared her personal information",
                 "She gave her password to a stranger"
             ],
-            answer: 2,
-            explain: "القصة بتقول إنها استأذنت قبل ما تنزل أي حاجة، ومشاركتش معلوماتها الشخصية."
+            "answer": 2,
+            "explain": "القصة بتقول إنها استأذنت قبل ما تنزل أي حاجة، ومشاركتش معلوماتها الشخصية."
         },
         {
-            id: "eng2p-119",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Story Time: The Little Inventor",
-            topic: "vocabulary: encouraged",
-            level: "متوسط",
-            text: "In the story, the word encouraged means ___.",
-            options: [
+            "id": "eng2p-119",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "vocabulary: encouraged",
+            "level": "متوسط",
+            "text": "In the story, the word encouraged means ___.",
+            "options": [
                 "punished someone",
                 "gave someone support and confidence",
                 "laughed at someone",
                 "warned someone about danger"
             ],
-            answer: 1,
-            explain: "encouraged معناها شجعت، يعني أدت حد دعم وثقة عشان يكمل."
+            "answer": 1,
+            "explain": "encouraged معناها شجعت، يعني أدت حد دعم وثقة عشان يكمل."
         },
         {
-            id: "eng2p-120",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Let's Talk: Finding Balance",
-            topic: "dialogue: details",
-            level: "سهل",
-            text: "What does Saja use her smartphone for?",
-            options: [
+            "id": "eng2p-120",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "dialogue: details",
+            "level": "سهل",
+            "text": "What does Saja use her smartphone for?",
+            "options": [
                 "Doing her homework, researching, chatting and watching short videos",
                 "Taking photos of her teachers",
                 "Only playing games all day",
                 "Shopping online all night"
             ],
-            answer: 0,
-            explain: "سجى قالت إنها بتستخدم الموبايل في الواجب والبحث والشات ومشاهدة فيديوهات قصيرة."
+            "answer": 0,
+            "explain": "سجى قالت إنها بتستخدم الموبايل في الواجب والبحث والشات ومشاهدة فيديوهات قصيرة."
         },
         {
-            id: "eng2p-121",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Let's Talk: Finding Balance",
-            topic: "dialogue: balance",
-            level: "متوسط",
-            text: "What does Saja do to balance her screen time?",
-            options: [
+            "id": "eng2p-121",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "dialogue: balance",
+            "level": "متوسط",
+            "text": "What does Saja do to balance her screen time?",
+            "options": [
                 "She uses her phone while she is eating",
                 "She keeps her phone next to her bed all night",
                 "She never uses her phone at all",
                 "She puts her phone away during meals and limits screen time before bed"
             ],
-            answer: 3,
-            explain: "سجى بتبعد الموبايل وقت الأكل وبتقلل وقت الشاشة قبل النوم عشان توازن حياتها."
+            "answer": 3,
+            "explain": "سجى بتبعد الموبايل وقت الأكل وبتقلل وقت الشاشة قبل النوم عشان توازن حياتها."
         },
         {
-            id: "eng2p-122",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Let's Talk: Finding Balance",
-            topic: "dialogue: advice",
-            level: "متوسط",
-            text: "What is Saja's advice to other students?",
-            options: [
+            "id": "eng2p-122",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "dialogue: advice",
+            "level": "متوسط",
+            "text": "What is Saja's advice to other students?",
+            "options": [
                 "Screen time is never a problem",
                 "You should stop using the internet completely",
                 "It is okay to enjoy your screen, but do not let it control you",
                 "You should use your phone all day"
             ],
-            answer: 2,
-            explain: "نصيحتها كانت إنه عادي تستمتع بالشاشة بس متسيبهاش تتحكم فيك."
+            "answer": 2,
+            "explain": "نصيحتها كانت إنه عادي تستمتع بالشاشة بس متسيبهاش تتحكم فيك."
         },
         {
-            id: "eng2p-123",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "polite disagreement",
-            level: "سهل",
-            text: "Which phrase shows polite disagreement?",
-            options: [
+            "id": "eng2p-123",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "polite disagreement",
+            "level": "سهل",
+            "text": "Which phrase shows polite disagreement?",
+            "options": [
                 "You are completely wrong.",
                 "That's true, but in my opinion...",
                 "I do not want to talk to you.",
                 "That is a silly idea."
             ],
-            answer: 1,
-            explain: "عبارة That's true, but in my opinion بتوافق جزء بعدين تعرض رأي مختلف بأدب."
+            "answer": 1,
+            "explain": "عبارة That's true, but in my opinion بتوافق جزء بعدين تعرض رأي مختلف بأدب."
         },
         {
-            id: "eng2p-124",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "vocabulary: digital habits",
-            level: "متوسط",
-            text: "The expression digital habits means ___.",
-            options: [
+            "id": "eng2p-124",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "vocabulary: digital habits",
+            "level": "متوسط",
+            "text": "The expression digital habits means ___.",
+            "options": [
                 "the things you usually do online",
                 "the friends you meet in person",
                 "the number of phones in your house",
                 "the games you play at school"
             ],
-            answer: 0,
-            explain: "digital habits هي العادات اللي بنعملها على الإنترنت بشكل متكرر."
+            "answer": 0,
+            "explain": "digital habits هي العادات اللي بنعملها على الإنترنت بشكل متكرر."
         },
         {
-            id: "eng2p-125",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "vocabulary: trends",
-            level: "متوسط",
-            text: "The word trends in the unit means ___.",
-            options: [
+            "id": "eng2p-125",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "vocabulary: trends",
+            "level": "متوسط",
+            "text": "The word trends in the unit means ___.",
+            "options": [
                 "old stories that nobody reads",
                 "school lessons about history",
                 "private messages between two friends",
                 "popular new ideas or styles that spread quickly"
             ],
-            answer: 3,
-            explain: "trends هي الأفكار أو الموضة الجديدة اللي بتنتشر بسرعة بين الناس."
+            "answer": 3,
+            "explain": "trends هي الأفكار أو الموضة الجديدة اللي بتنتشر بسرعة بين الناس."
         },
         {
-            id: "eng2p-126",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Writing: Expressing Identity Online",
-            topic: "writing: tense",
-            level: "متوسط",
-            text: "In a blog about A Day in the Life of a Gen Alpha Teen, which tense should you use most?",
-            options: [
+            "id": "eng2p-126",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "writing: tense",
+            "level": "متوسط",
+            "text": "In a blog about A Day in the Life of a Gen Alpha Teen, which tense should you use most?",
+            "options": [
                 "The future perfect for plans",
                 "The present perfect for experiences",
                 "The present continuous for actions happening now and arranged future",
                 "The past simple for finished actions"
             ],
-            answer: 2,
-            explain: "المطلوب في الكتابة وصف يوم، فبنستخدم المضارع المستمر للحاجات اللي بتحصل دلوقتي والمرتبة للمستقبل."
+            "answer": 2,
+            "explain": "المطلوب في الكتابة وصف يوم، فبنستخدم المضارع المستمر للحاجات اللي بتحصل دلوقتي والمرتبة للمستقبل."
         },
         {
-            id: "eng2p-127",
-            unit: "Unit 1: Gen Alpha",
-            lesson: "Writing: Expressing Identity Online",
-            topic: "writing: target vocabulary",
-            level: "سهل",
-            text: "Which group of words belongs to the target vocabulary of the unit?",
-            options: [
+            "id": "eng2p-127",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "writing: target vocabulary",
+            "level": "سهل",
+            "text": "Which group of words belongs to the target vocabulary of the unit?",
+            "options": [
                 "train, airport, ticket, luggage",
                 "trends, emojis, screen time, balance",
                 "kitchen, spoon, oven, plate",
                 "doctor, nurse, hospital, medicine"
             ],
-            answer: 1,
-            explain: "مفردات الوحدة كلها عن الحياة الرقمية زي trends وemojis وscreen time وbalance."
+            "answer": 1,
+            "explain": "مفردات الوحدة كلها عن الحياة الرقمية زي trends وemojis وscreen time وbalance."
         },
         {
-            id: "eng2p-201",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Protecting Your Privacy",
-            topic: "digital footprint",
-            level: "سهل",
-            text: "What is a digital footprint, according to the text?",
-            options: [
+            "id": "eng2p-201",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "digital footprint",
+            "level": "سهل",
+            "text": "What is a digital footprint, according to the text?",
+            "options": [
                 "The number of friends you have at school",
                 "The books you read at home",
                 "The websites you visit and the things you post online",
                 "The shoes you wear when you use a computer"
             ],
-            answer: 2,
-            explain: "الأثر الرقمي هو كل حاجة بتعملها على الإنترنت، زي المواقع اللي بتزورها والحاجات اللي بتنزلها."
+            "answer": 2,
+            "explain": "الأثر الرقمي هو كل حاجة بتعملها على الإنترنت، زي المواقع اللي بتزورها والحاجات اللي بتنزلها."
         },
         {
-            id: "eng2p-202",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Protecting Your Privacy",
-            topic: "strong passwords",
-            level: "سهل",
-            text: "What should a strong password include?",
-            options: [
+            "id": "eng2p-202",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "strong passwords",
+            "level": "سهل",
+            "text": "What should a strong password include?",
+            "options": [
                 "Only numbers that are easy to guess",
                 "Letters, numbers and symbols",
                 "Only your birth date",
                 "Only your name"
             ],
-            answer: 1,
-            explain: "النص بيقول إن كلمة السر القوية فيها حروف وأرقام ورموز، ومينفعش تكون كلمة سهلة زي اسمك."
+            "answer": 1,
+            "explain": "النص بيقول إن كلمة السر القوية فيها حروف وأرقام ورموز، ومينفعش تكون كلمة سهلة زي اسمك."
         },
         {
-            id: "eng2p-203",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Protecting Your Privacy",
-            topic: "why strong passwords",
-            level: "متوسط",
-            text: "Why is it important to have a strong password?",
-            options: [
+            "id": "eng2p-203",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "why strong passwords",
+            "level": "متوسط",
+            "text": "Why is it important to have a strong password?",
+            "options": [
                 "It keeps your information safe",
                 "It deletes your old posts",
                 "It gives you more followers",
                 "It makes the internet faster"
             ],
-            answer: 0,
-            explain: "كلمة السر القوية بتحمي معلوماتك من إن حد تاني يوصلها."
+            "answer": 0,
+            "explain": "كلمة السر القوية بتحمي معلوماتك من إن حد تاني يوصلها."
         },
         {
-            id: "eng2p-204",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Protecting Your Privacy",
-            topic: "privacy settings",
-            level: "متوسط",
-            text: "Why should you check the privacy settings of websites and apps?",
-            options: [
+            "id": "eng2p-204",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "privacy settings",
+            "level": "متوسط",
+            "text": "Why should you check the privacy settings of websites and apps?",
+            "options": [
                 "To make your phone faster",
                 "To download music for free",
                 "To change the language of the site",
                 "To control who sees your information"
             ],
-            answer: 3,
-            explain: "إعدادات الخصوصية بتخليك تتحكم مين يشوف معلوماتك، ولو مظبطتهاش ممكن ناس غريبة تشوفها."
+            "answer": 3,
+            "explain": "إعدادات الخصوصية بتخليك تتحكم مين يشوف معلوماتك، ولو مظبطتهاش ممكن ناس غريبة تشوفها."
         },
         {
-            id: "eng2p-205",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Protecting Your Privacy",
-            topic: "personal data",
-            level: "سهل",
-            text: "Which personal data should you never share online, according to the text?",
-            options: [
+            "id": "eng2p-205",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "personal data",
+            "level": "سهل",
+            "text": "Which personal data should you never share online, according to the text?",
+            "options": [
                 "The name of your school subject",
                 "Your favourite cartoon",
                 "Your address and your phone number",
                 "Your favourite colour"
             ],
-            answer: 2,
-            explain: "النص نبه إنك متشاركش بيانات شخصية زي العنوان ورقم التليفون مع حد."
+            "answer": 2,
+            "explain": "النص نبه إنك متشاركش بيانات شخصية زي العنوان ورقم التليفون مع حد."
         },
         {
-            id: "eng2p-206",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Language in Use: Present Simple Passive",
-            topic: "passive with modals",
-            level: "متوسط",
-            text: "Passwords ___ by users often.",
-            options: [
+            "id": "eng2p-206",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "passive with modals",
+            "level": "متوسط",
+            "text": "Passwords ___ by users often.",
+            "options": [
                 "change",
                 "should be changed",
                 "should change",
                 "are changing"
             ],
-            answer: 1,
-            explain: "مع should بنستخدم المبني للمجهول should be changed، يعني لازم المستخدمين يغيروها."
+            "answer": 1,
+            "explain": "مع should بنستخدم المبني للمجهول should be changed، يعني لازم المستخدمين يغيروها."
         },
         {
-            id: "eng2p-207",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Language in Use: Present Simple Passive",
-            topic: "present simple passive",
-            level: "سهل",
-            text: "Important data ___ by the system every hour.",
-            options: [
+            "id": "eng2p-207",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "present simple passive",
+            "level": "سهل",
+            "text": "Important data ___ by the system every hour.",
+            "options": [
                 "is saved",
                 "have saved",
                 "are saving",
                 "saves"
             ],
-            answer: 0,
-            explain: "data كلمة مفردة هنا، فبنستخدم is saved في المبني للمجهول للزمن المضارع البسيط."
+            "answer": 0,
+            "explain": "data كلمة مفردة هنا، فبنستخدم is saved في المبني للمجهول للزمن المضارع البسيط."
         },
         {
-            id: "eng2p-208",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Language in Use: Present Simple Passive",
-            topic: "passive with modals",
-            level: "متوسط",
-            text: "Online profiles ___ carefully.",
-            options: [
+            "id": "eng2p-208",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "passive with modals",
+            "level": "متوسط",
+            "text": "Online profiles ___ carefully.",
+            "options": [
                 "should design",
                 "are design",
                 "designed",
                 "should be designed"
             ],
-            answer: 3,
-            explain: "لما مفيش فاعل معروف بنستخدم should be designed، يعني لازم تصمم بعناية."
+            "answer": 3,
+            "explain": "لما مفيش فاعل معروف بنستخدم should be designed، يعني لازم تصمم بعناية."
         },
         {
-            id: "eng2p-209",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Language in Use: Present Simple Passive",
-            topic: "negative passive",
-            level: "متوسط",
-            text: "Personal photos ___ without permission.",
-            options: [
+            "id": "eng2p-209",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "negative passive",
+            "level": "متوسط",
+            "text": "Personal photos ___ without permission.",
+            "options": [
                 "have not shared",
                 "should not share",
                 "should not be shared",
                 "not shared"
             ],
-            answer: 2,
-            explain: "النفي في المبني للمجهول مع should بيكون should not be shared، يعني مينفعش تتنشر بدون إذن."
+            "answer": 2,
+            "explain": "النفي في المبني للمجهول مع should بيكون should not be shared، يعني مينفعش تتنشر بدون إذن."
         },
         {
-            id: "eng2p-210",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Language in Use: Present Simple Passive",
-            topic: "passive with modals",
-            level: "صعب",
-            text: "Which is the passive form of: You should keep your passwords secret?",
-            options: [
+            "id": "eng2p-210",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "passive with modals",
+            "level": "صعب",
+            "text": "Which is the passive form of: You should keep your passwords secret?",
+            "options": [
                 "Your passwords are keeping secret",
                 "Your passwords should be kept secret",
                 "Your passwords should keep secret",
                 "You should be kept your passwords secret"
             ],
-            answer: 1,
-            explain: "مع should في المبني للمجهول بنقول should be kept، يعني كلمات السر لازم تتخلى سرية."
+            "answer": 1,
+            "explain": "مع should في المبني للمجهول بنقول should be kept، يعني كلمات السر لازم تتخلى سرية."
         },
         {
-            id: "eng2p-211",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Managing Your Online Data",
-            topic: "active footprint",
-            level: "متوسط",
-            text: "What is an active digital footprint?",
-            options: [
+            "id": "eng2p-211",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "active footprint",
+            "level": "متوسط",
+            "text": "What is an active digital footprint?",
+            "options": [
                 "It happens when you choose to share something online",
                 "It happens when a website collects information without your knowing",
                 "It happens when you turn off your phone",
                 "It happens only when you read a book"
             ],
-            answer: 0,
-            explain: "الأثر النشط هو اللي بيحصل لما تختار انت تنشر حاجة على الإنترنت."
+            "answer": 0,
+            "explain": "الأثر النشط هو اللي بيحصل لما تختار انت تنشر حاجة على الإنترنت."
         },
         {
-            id: "eng2p-212",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Managing Your Online Data",
-            topic: "passive footprint",
-            level: "متوسط",
-            text: "What is a passive digital footprint?",
-            options: [
+            "id": "eng2p-212",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "passive footprint",
+            "level": "متوسط",
+            "text": "What is a passive digital footprint?",
+            "options": [
                 "It happens when you post a photo yourself",
                 "It happens only at school",
                 "It happens when you delete your account",
                 "It happens without your knowing, when websites collect information about you"
             ],
-            answer: 3,
-            explain: "الأثر السلبي بيحصل من غير ما تعرف، زي المواقع اللي بتجمع معلومات عن اللي بتدور عليه."
+            "answer": 3,
+            "explain": "الأثر السلبي بيحصل من غير ما تعرف، زي المواقع اللي بتجمع معلومات عن اللي بتدور عليه."
         },
         {
-            id: "eng2p-213",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Managing Your Online Data",
-            topic: "importance of footprint",
-            level: "متوسط",
-            text: "Why is your digital footprint important?",
-            options: [
+            "id": "eng2p-213",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "importance of footprint",
+            "level": "متوسط",
+            "text": "Why is your digital footprint important?",
+            "options": [
                 "Because it deletes your old comments",
                 "Because it stops people from using the internet",
                 "Friends, teachers or even future schools may look at your posts",
                 "Because it makes your phone work faster"
             ],
-            answer: 2,
-            explain: "الفقرة قالت إن الناس زي أصحابك ومدرسينك وحتى المدارس اللي جاية ممكن يشوفوا اللي بتنزله."
+            "answer": 2,
+            "explain": "الفقرة قالت إن الناس زي أصحابك ومدرسينك وحتى المدارس اللي جاية ممكن يشوفوا اللي بتنزله."
         },
         {
-            id: "eng2p-214",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Managing Your Online Data",
-            topic: "true or false",
-            level: "سهل",
-            text: "True or false: your digital footprint only happens when you post something online.",
-            options: [
+            "id": "eng2p-214",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "true or false",
+            "level": "سهل",
+            "text": "True or false: your digital footprint only happens when you post something online.",
+            "options": [
                 "True, because browsing leaves no trace",
                 "False, because websites also collect information about you without your knowing",
                 "False, because your footprint disappears quickly",
                 "True, because posting is the only way"
             ],
-            answer: 1,
-            explain: "العبارة غلط، لأن فيه أثر سلبي بيحصل من غير ما تنشر حاجة، لما المواقع تجمع معلومات عنك."
+            "answer": 1,
+            "explain": "العبارة غلط، لأن فيه أثر سلبي بيحصل من غير ما تنشر حاجة، لما المواقع تجمع معلومات عنك."
         },
         {
-            id: "eng2p-215",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Managing Your Online Data",
-            topic: "vocabulary: clue",
-            level: "سهل",
-            text: "The word clue means ___.",
-            options: [
+            "id": "eng2p-215",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "vocabulary: clue",
+            "level": "سهل",
+            "text": "The word clue means ___.",
+            "options": [
                 "a small piece of information that helps you solve a problem",
                 "a large amount of money",
                 "a place where people live",
                 "a game played on a phone"
             ],
-            answer: 0,
-            explain: "clue معناها دليل أو معلومة صغيرة تساعدك تحل مشكلة."
+            "answer": 0,
+            "explain": "clue معناها دليل أو معلومة صغيرة تساعدك تحل مشكلة."
         },
         {
-            id: "eng2p-216",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Managing Your Online Data",
-            topic: "vocabulary: forever",
-            level: "سهل",
-            text: "The word forever means ___.",
-            options: [
+            "id": "eng2p-216",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "vocabulary: forever",
+            "level": "سهل",
+            "text": "The word forever means ___.",
+            "options": [
                 "for a very short time",
                 "only at night",
                 "never again",
                 "for all time; always"
             ],
-            answer: 3,
-            explain: "forever معناها للأبد، يعني لكل الوقت."
+            "answer": 3,
+            "explain": "forever معناها للأبد، يعني لكل الوقت."
         },
         {
-            id: "eng2p-217",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Reading: Managing Your Online Data",
-            topic: "vocabulary: online identity",
-            level: "متوسط",
-            text: "The expression online identity means ___.",
-            options: [
+            "id": "eng2p-217",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "vocabulary: online identity",
+            "level": "متوسط",
+            "text": "The expression online identity means ___.",
+            "options": [
                 "the number of hours you sleep",
                 "the name of your school",
                 "the way a person presents themselves on the internet",
                 "the password of your account"
             ],
-            answer: 2,
-            explain: "الهوية على الإنترنت هي الطريقة اللي بتقدم بيها نفسك للناس على الشبكة."
+            "answer": 2,
+            "explain": "الهوية على الإنترنت هي الطريقة اللي بتقدم بيها نفسك للناس على الشبكة."
         },
         {
-            id: "eng2p-218",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: problems",
-            level: "سهل",
-            text: "What problems did Amal face as the fair day came closer?",
-            options: [
+            "id": "eng2p-218",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: problems",
+            "level": "سهل",
+            "text": "What problems did Amal face as the fair day came closer?",
+            "options": [
                 "The robot was too heavy to carry",
                 "The robot would not talk and the wires kept breaking",
                 "Her teacher refused to let her join the fair",
                 "She lost her robot in the street"
             ],
-            answer: 1,
-            explain: "في الفصل الثاني الروبوت كان مش بيتكلم والأسلاك بتتكسر، والأطفال ضحكوا عليها."
+            "answer": 1,
+            "explain": "في الفصل الثاني الروبوت كان مش بيتكلم والأسلاك بتتكسر، والأطفال ضحكوا عليها."
         },
         {
-            id: "eng2p-219",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: perseverance",
-            level: "متوسط",
-            text: "When Amal felt like giving up, what did she decide to do?",
-            options: [
+            "id": "eng2p-219",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: perseverance",
+            "level": "متوسط",
+            "text": "When Amal felt like giving up, what did she decide to do?",
+            "options": [
                 "She decided to persevere and fix the problem",
                 "She decided to copy her friend's robot",
                 "She decided to go home and forget the fair",
                 "She decided to hide her robot from everyone"
             ],
-            answer: 0,
-            explain: "أمل افتكرت كلام أهلها وقررت تكمل وتصلح المشكلة، يعني persevere."
+            "answer": 0,
+            "explain": "أمل افتكرت كلام أهلها وقررت تكمل وتصلح المشكلة، يعني persevere."
         },
         {
-            id: "eng2p-220",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: Yara's help",
-            level: "متوسط",
-            text: "How did Yara help Amal?",
-            options: [
+            "id": "eng2p-220",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: Yara's help",
+            "level": "متوسط",
+            "text": "How did Yara help Amal?",
+            "options": [
                 "She built the whole robot for her",
                 "She laughed at Amal's mistakes",
                 "She told her to stop trying",
                 "She gave her ideas and showed empathy when Amal felt frustrated"
             ],
-            answer: 3,
-            explain: "يارا ساعدتها بأفكار وواسيتها لما كانت متضايقة، وده معناه empathy."
+            "answer": 3,
+            "explain": "يارا ساعدتها بأفكار وواسيتها لما كانت متضايقة، وده معناه empathy."
         },
         {
-            id: "eng2p-221",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: honesty",
-            level: "متوسط",
-            text: "What did Amal make sure she never did?",
-            options: [
+            "id": "eng2p-221",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: honesty",
+            "level": "متوسط",
+            "text": "What did Amal make sure she never did?",
+            "options": [
                 "Check her sources online",
                 "Ask her parents for advice",
                 "Copy other people's work without permission",
                 "Fix her robot at night"
             ],
-            answer: 2,
-            explain: "القصة قالت إنها حافظت على قيمها وعمرها ما نسخت شغل حد بدون إذن."
+            "answer": 2,
+            "explain": "القصة قالت إنها حافظت على قيمها وعمرها ما نسخت شغل حد بدون إذن."
         },
         {
-            id: "eng2p-222",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Story Time: The Little Inventor",
-            topic: "vocabulary: persevere",
-            level: "متوسط",
-            text: "In the story, the word persevere means ___.",
-            options: [
+            "id": "eng2p-222",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "vocabulary: persevere",
+            "level": "متوسط",
+            "text": "In the story, the word persevere means ___.",
+            "options": [
                 "forget the problem quickly",
                 "keep trying and never give up",
                 "stop working and rest",
                 "ask someone else to do the work"
             ],
-            answer: 1,
-            explain: "persevere معناها تستمر وتحاول ومتستسلمش."
+            "answer": 1,
+            "explain": "persevere معناها تستمر وتحاول ومتستسلمش."
         },
         {
-            id: "eng2p-223",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Let's Talk: Staying Safe Online",
-            topic: "dialogue: privacy settings",
-            level: "سهل",
-            text: "What does Salma check regularly?",
-            options: [
+            "id": "eng2p-223",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "dialogue: privacy settings",
+            "level": "سهل",
+            "text": "What does Salma check regularly?",
+            "options": [
                 "Her privacy settings",
                 "Her phone battery",
                 "Her school timetable",
                 "Her email password"
             ],
-            answer: 0,
-            explain: "سلمى قالت إنها بتراجع إعدادات الخصوصية بتاعتها باستمرار."
+            "answer": 0,
+            "explain": "سلمى قالت إنها بتراجع إعدادات الخصوصية بتاعتها باستمرار."
         },
         {
-            id: "eng2p-224",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Let's Talk: Staying Safe Online",
-            topic: "dialogue: hacked account",
-            level: "متوسط",
-            text: "Why was Hana's cousin's account hacked?",
-            options: [
+            "id": "eng2p-224",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "dialogue: hacked account",
+            "level": "متوسط",
+            "text": "Why was Hana's cousin's account hacked?",
+            "options": [
                 "Because she never used the internet",
                 "Because she changed her password every week",
                 "Because she shared her photos with friends",
                 "Because her passwords were too simple"
             ],
-            answer: 3,
-            explain: "هنا قالت إن حساب بنت خالتها اتهكر لأن كلمات السر كانت بسيطة جدًا."
+            "answer": 3,
+            "explain": "هنا قالت إن حساب بنت خالتها اتهكر لأن كلمات السر كانت بسيطة جدًا."
         },
         {
-            id: "eng2p-225",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Let's Talk: Staying Safe Online",
-            topic: "dialogue: updates",
-            level: "متوسط",
-            text: "Why does Salma make sure her apps have the latest updates?",
-            options: [
+            "id": "eng2p-225",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "dialogue: updates",
+            "level": "متوسط",
+            "text": "Why does Salma make sure her apps have the latest updates?",
+            "options": [
                 "Because updates make the phone heavier",
                 "Because updates delete your photos",
                 "Because old software can be used to steal your data",
                 "Because updates stop the internet"
             ],
-            answer: 2,
-            explain: "سلمى قرأت إن البرامج القديمة ممكن حد يستخدمها عشان يسرق بياناتك."
+            "answer": 2,
+            "explain": "سلمى قرأت إن البرامج القديمة ممكن حد يستخدمها عشان يسرق بياناتك."
         },
         {
-            id: "eng2p-226",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Let's Talk: Staying Safe Online",
-            topic: "dialogue: advice",
-            level: "سهل",
-            text: "What does Hana always say about posting online?",
-            options: [
+            "id": "eng2p-226",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "dialogue: advice",
+            "level": "سهل",
+            "text": "What does Hana always say about posting online?",
+            "options": [
                 "Post as much as you can every day",
                 "Think before you post, because once it is online it stays forever",
                 "Post only when you are with friends",
                 "Never post anything at all"
             ],
-            answer: 1,
-            explain: "هنا بتقول فكر قبل ما تنشر، لأن اللي بيتنشر على الإنترنت بيفضل موجود للأبد."
+            "answer": 1,
+            "explain": "هنا بتقول فكر قبل ما تنشر، لأن اللي بيتنشر على الإنترنت بيفضل موجود للأبد."
         },
         {
-            id: "eng2p-227",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "target vocabulary: password",
-            level: "سهل",
-            text: "Rody uses his name and birth year as his ___. His teacher says that is very easy to guess.",
-            options: [
+            "id": "eng2p-227",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "target vocabulary: password",
+            "level": "سهل",
+            "text": "Rody uses his name and birth year as his ___. His teacher says that is very easy to guess.",
+            "options": [
                 "password",
                 "trace",
                 "account",
                 "privacy"
             ],
-            answer: 0,
-            explain: "اللي بيستخدمه للدخول على الحساب هو كلمة السر password، والاسم وسنة الميلاد سهل تخمينهم."
+            "answer": 0,
+            "explain": "اللي بيستخدمه للدخول على الحساب هو كلمة السر password، والاسم وسنة الميلاد سهل تخمينهم."
         },
         {
-            id: "eng2p-228",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "target vocabulary: secure",
-            level: "متوسط",
-            text: "Mr. Aziz advises Rody to use a more complex password to keep his account ___.",
-            options: [
+            "id": "eng2p-228",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "target vocabulary: secure",
+            "level": "متوسط",
+            "text": "Mr. Aziz advises Rody to use a more complex password to keep his account ___.",
+            "options": [
                 "scary",
                 "famous",
                 "public",
                 "secure"
             ],
-            answer: 3,
-            explain: "كلمة السر المعقدة بتخلي الحساب secure، يعني آمن."
+            "answer": 3,
+            "explain": "كلمة السر المعقدة بتخلي الحساب secure، يعني آمن."
         },
         {
-            id: "eng2p-229",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Writing: Digital Detectives",
-            topic: "writing task",
-            level: "سهل",
-            text: "In the Digital Detectives task, what are you asked to write?",
-            options: [
+            "id": "eng2p-229",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "writing task",
+            "level": "سهل",
+            "text": "In the Digital Detectives task, what are you asked to write?",
+            "options": [
                 "A description of your school",
                 "A story about a detective",
                 "Tips to protect your online privacy",
                 "A letter to your teacher"
             ],
-            answer: 2,
-            explain: "المطلوب في الكتابة هو نصائح لحماية خصوصيتك على الإنترنت."
+            "answer": 2,
+            "explain": "المطلوب في الكتابة هو نصائح لحماية خصوصيتك على الإنترنت."
         },
         {
-            id: "eng2p-230",
-            unit: "Unit 2: My Digital Footprint",
-            lesson: "Writing: Digital Detectives",
-            topic: "writing: safe tips",
-            level: "متوسط",
-            text: "Which of these is a good tip for staying safe online?",
-            options: [
+            "id": "eng2p-230",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Writing: Digital Detectives",
+            "topic": "writing: safe tips",
+            "level": "متوسط",
+            "text": "Which of these is a good tip for staying safe online?",
+            "options": [
                 "You should share your password with your friends",
                 "Your full name, address or school should not be shared online",
                 "You should accept every message from strangers",
                 "Your address should be posted on your profile"
             ],
-            answer: 1,
-            explain: "من أهم النصائح إن الاسم الكامل والعنوان والمدرسة ميتنشرش على الإنترنت."
+            "answer": 1,
+            "explain": "من أهم النصائح إن الاسم الكامل والعنوان والمدرسة ميتنشرش على الإنترنت."
         },
         {
-            id: "eng2p-301",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Overcoming Challenges",
-            topic: "reading: the challenge",
-            level: "سهل",
-            text: "What challenge did Soha face in her English class?",
-            options: [
+            "id": "eng2p-301",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "reading: the challenge",
+            "level": "سهل",
+            "text": "What challenge did Soha face in her English class?",
+            "options": [
                 "She had no friends in the class",
                 "Grammar lessons became very difficult, especially the passive voice",
                 "She could not find her English book",
                 "She forgot how to read English words"
             ],
-            answer: 1,
-            explain: "سها اتحدت صعوبة في دروس القواعد وخصوصًا المبني للمجهول."
+            "answer": 1,
+            "explain": "سها اتحدت صعوبة في دروس القواعد وخصوصًا المبني للمجهول."
         },
         {
-            id: "eng2p-302",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Overcoming Challenges",
-            topic: "reading: feelings",
-            level: "سهل",
-            text: "How did Soha feel after she failed a quiz?",
-            options: [
+            "id": "eng2p-302",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "reading: feelings",
+            "level": "سهل",
+            "text": "How did Soha feel after she failed a quiz?",
+            "options": [
                 "She felt discouraged",
                 "She felt bored",
                 "She felt proud of herself",
                 "She felt very confident"
             ],
-            answer: 0,
-            explain: "النص بيقول إنها حسّت بالإحباط discouraged بعد ما رسبت في الكويز."
+            "answer": 0,
+            "explain": "النص بيقول إنها حسّت بالإحباط discouraged بعد ما رسبت في الكويز."
         },
         {
-            id: "eng2p-303",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Overcoming Challenges",
-            topic: "reading: teacher's advice",
-            level: "متوسط",
-            text: "What did Soha's teacher advise her to do?",
-            options: [
+            "id": "eng2p-303",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "reading: teacher's advice",
+            "level": "متوسط",
+            "text": "What did Soha's teacher advise her to do?",
+            "options": [
                 "Stop studying English and rest",
                 "Study all the rules in one night",
                 "Copy the answers from a friend",
                 "Take it step by step, focus on one rule at a time and ask for help"
             ],
-            answer: 3,
-            explain: "المعلمة نصيحتها كانت تمشي خطوة خطوة وتركز على قاعدة واحدة ومتخافش تطلب مساعدة."
+            "answer": 3,
+            "explain": "المعلمة نصيحتها كانت تمشي خطوة خطوة وتركز على قاعدة واحدة ومتخافش تطلب مساعدة."
         },
         {
-            id: "eng2p-304",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Overcoming Challenges",
-            topic: "reading: determination",
-            level: "متوسط",
-            text: "How did Soha show determination?",
-            options: [
+            "id": "eng2p-304",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "reading: determination",
+            "level": "متوسط",
+            "text": "How did Soha show determination?",
+            "options": [
                 "She asked her teacher to make the quiz easier",
                 "She stopped going to her English class",
                 "She watched videos, practised with a friend and made grammar posters",
                 "She decided to change her school"
             ],
-            answer: 2,
-            explain: "سها اشتغلت على نفسها أكتر، شافت فيديوهات واتدربت مع صاحبتها وعملت بوسترات للقواعد."
+            "answer": 2,
+            "explain": "سها اشتغلت على نفسها أكتر، شافت فيديوهات واتدربت مع صاحبتها وعملت بوسترات للقواعد."
         },
         {
-            id: "eng2p-305",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Overcoming Challenges",
-            topic: "reading: conclusion",
-            level: "متوسط",
-            text: "Which word best describes Soha's feeling after she passed her next quiz?",
-            options: [
+            "id": "eng2p-305",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "reading: conclusion",
+            "level": "متوسط",
+            "text": "Which word best describes Soha's feeling after she passed her next quiz?",
+            "options": [
                 "Lazy",
                 "Proud",
                 "Sorry",
                 "Careless"
             ],
-            answer: 1,
-            explain: "بعد ما نجحت في الكويز اللي بعده حسّت بالفخر proud."
+            "answer": 1,
+            "explain": "بعد ما نجحت في الكويز اللي بعده حسّت بالفخر proud."
         },
         {
-            id: "eng2p-306",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Overcoming Challenges",
-            topic: "vocabulary",
-            level: "متوسط",
-            text: "An obstacle is ___.",
-            options: [
+            "id": "eng2p-306",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Overcoming Challenges",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "An obstacle is ___.",
+            "options": [
                 "something that blocks your path",
                 "a difficult situation that you enjoy",
                 "a person who helps you study",
                 "a prize that you win at school"
             ],
-            answer: 0,
-            explain: "obstacle معناها عقبة، يعني حاجة بتسد طريقك."
+            "answer": 0,
+            "explain": "obstacle معناها عقبة، يعني حاجة بتسد طريقك."
         },
         {
-            id: "eng2p-307",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Language in Use: Past Simple and Past Continuous",
-            topic: "past continuous",
-            level: "سهل",
-            text: "While I ___ to school, I ___ my friend.",
-            options: [
+            "id": "eng2p-307",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "past continuous",
+            "level": "سهل",
+            "text": "While I ___ to school, I ___ my friend.",
+            "options": [
                 "walked / was seeing",
                 "walked / saw",
                 "was walking / was seeing",
                 "was walking / saw"
             ],
-            answer: 3,
-            explain: "الحدث الطويل اللي كان مستمر نستخدم له الماضي المستمر was walking، والحدث القصير اللي قطعه نستخدم له الماضي البسيط saw."
+            "answer": 3,
+            "explain": "الحدث الطويل اللي كان مستمر نستخدم له الماضي المستمر was walking، والحدث القصير اللي قطعه نستخدم له الماضي البسيط saw."
         },
         {
-            id: "eng2p-308",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Language in Use: Past Simple and Past Continuous",
-            topic: "past continuous",
-            level: "متوسط",
-            text: "We ___ dinner when the phone ___.",
-            options: [
+            "id": "eng2p-308",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "past continuous",
+            "level": "متوسط",
+            "text": "We ___ dinner when the phone ___.",
+            "options": [
                 "were eating / was ringing",
                 "ate / was ringing",
                 "were eating / rang",
                 "ate / rang"
             ],
-            answer: 2,
-            explain: "كنا بنتعشى والحدث مستمر، فبنقول were eating، والتليفون رن فجأة فنستخدم rang."
+            "answer": 2,
+            "explain": "كنا بنتعشى والحدث مستمر، فبنقول were eating، والتليفون رن فجأة فنستخدم rang."
         },
         {
-            id: "eng2p-309",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Language in Use: Past Simple and Past Continuous",
-            topic: "past continuous",
-            level: "متوسط",
-            text: "My brother ___ while I ___ my homework.",
-            options: [
+            "id": "eng2p-309",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "past continuous",
+            "level": "متوسط",
+            "text": "My brother ___ while I ___ my homework.",
+            "options": [
                 "was arriving / did",
                 "arrived / was doing",
                 "was arriving / was doing",
                 "arrived / did"
             ],
-            answer: 1,
-            explain: "أخويا وصل فجأة في الماضي البسيط arrived، وأنا كنت بعمل الواجب فبنستخدم was doing."
+            "answer": 1,
+            "explain": "أخويا وصل فجأة في الماضي البسيط arrived، وأنا كنت بعمل الواجب فبنستخدم was doing."
         },
         {
-            id: "eng2p-310",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Language in Use: Past Simple and Past Continuous",
-            topic: "past continuous",
-            level: "متوسط",
-            text: "It ___ when we ___ the house.",
-            options: [
+            "id": "eng2p-310",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "past continuous",
+            "level": "متوسط",
+            "text": "It ___ when we ___ the house.",
+            "options": [
                 "was raining / left",
                 "rained / were leaving",
                 "rained / left",
                 "was raining / were leaving"
             ],
-            answer: 0,
-            explain: "المطر كان مستمر فنستخدم was raining، وإحنا خرجنا في الماضي البسيط left."
+            "answer": 0,
+            "explain": "المطر كان مستمر فنستخدم was raining، وإحنا خرجنا في الماضي البسيط left."
         },
         {
-            id: "eng2p-311",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Language in Use: Past Simple and Past Continuous",
-            topic: "past continuous",
-            level: "صعب",
-            text: "The students ___ quietly when the teacher ___ in.",
-            options: [
+            "id": "eng2p-311",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Language in Use: Past Simple and Past Continuous",
+            "topic": "past continuous",
+            "level": "صعب",
+            "text": "The students ___ quietly when the teacher ___ in.",
+            "options": [
                 "worked / came",
                 "were working / was coming",
                 "worked / was coming",
                 "were working / came"
             ],
-            answer: 3,
-            explain: "الطلبة كانوا بيشتغلوا في هدوء was working، والمدرس دخل فجأة came."
+            "answer": 3,
+            "explain": "الطلبة كانوا بيشتغلوا في هدوء was working، والمدرس دخل فجأة came."
         },
         {
-            id: "eng2p-312",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Facing Traffic Challenges",
-            topic: "traffic: results",
-            level: "سهل",
-            text: "What is one result of traffic jams in Cairo, according to the text?",
-            options: [
+            "id": "eng2p-312",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "traffic: results",
+            "level": "سهل",
+            "text": "What is one result of traffic jams in Cairo, according to the text?",
+            "options": [
                 "Clean air",
                 "Empty streets",
                 "Pollution",
                 "Less travel"
             ],
-            answer: 2,
-            explain: "النص بيقول إن الزحمة بتسبب تلوث pollution وبتخلي الهوا غير نضيف."
+            "answer": 2,
+            "explain": "النص بيقول إن الزحمة بتسبب تلوث pollution وبتخلي الهوا غير نضيف."
         },
         {
-            id: "eng2p-313",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Facing Traffic Challenges",
-            topic: "traffic: solutions",
-            level: "متوسط",
-            text: "Which of these bridges helps solve traffic problems in Egypt?",
-            options: [
+            "id": "eng2p-313",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "traffic: solutions",
+            "level": "متوسط",
+            "text": "Which of these bridges helps solve traffic problems in Egypt?",
+            "options": [
                 "Peace Bridge",
                 "Tahya Misr Bridge",
                 "Nile River Bridge",
                 "Freedom Bridge"
             ],
-            answer: 1,
-            explain: "النص ذكر كوبري تحيا مصر Tahya Misr Bridge كأحد المشروعات اللي بتسهل حركة العربيات."
+            "answer": 1,
+            "explain": "النص ذكر كوبري تحيا مصر Tahya Misr Bridge كأحد المشروعات اللي بتسهل حركة العربيات."
         },
         {
-            id: "eng2p-314",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Facing Traffic Challenges",
-            topic: "traffic: purpose",
-            level: "متوسط",
-            text: "Why does Egypt want more metro lines and roads?",
-            options: [
+            "id": "eng2p-314",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "traffic: purpose",
+            "level": "متوسط",
+            "text": "Why does Egypt want more metro lines and roads?",
+            "options": [
                 "To make travel easier and cleaner",
                 "To stop people from walking",
                 "To make the streets narrower",
                 "To sell more cars"
             ],
-            answer: 0,
-            explain: "الهدف إن السفر يبقى أسهل والقاهرة أنضف."
+            "answer": 0,
+            "explain": "الهدف إن السفر يبقى أسهل والقاهرة أنضف."
         },
         {
-            id: "eng2p-315",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Facing Traffic Challenges",
-            topic: "vocabulary: flyover",
-            level: "متوسط",
-            text: "A flyover is ___.",
-            options: [
+            "id": "eng2p-315",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "vocabulary: flyover",
+            "level": "متوسط",
+            "text": "A flyover is ___.",
+            "options": [
                 "a passage built under the ground",
                 "a long line of cars that cannot move",
                 "a train that runs on a single rail",
                 "a road that passes over another road on a bridge"
             ],
-            answer: 3,
-            explain: "flyover هو الكوبري اللي بيعدي فوق طريق تاني."
+            "answer": 3,
+            "explain": "flyover هو الكوبري اللي بيعدي فوق طريق تاني."
         },
         {
-            id: "eng2p-316",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Facing Traffic Challenges",
-            topic: "vocabulary: monorail",
-            level: "متوسط",
-            text: "A monorail is ___.",
-            options: [
+            "id": "eng2p-316",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "vocabulary: monorail",
+            "level": "متوسط",
+            "text": "A monorail is ___.",
+            "options": [
                 "a tunnel under the mountain",
                 "a bus that carries many people",
                 "a train that runs on a single rail, usually above the ground",
                 "a road that passes over another road"
             ],
-            answer: 2,
-            explain: "المونوريل قطار بيمشي على قضيب واحد وعادة بيكون فوق الشوارع."
+            "answer": 2,
+            "explain": "المونوريل قطار بيمشي على قضيب واحد وعادة بيكون فوق الشوارع."
         },
         {
-            id: "eng2p-317",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Reading: Facing Traffic Challenges",
-            topic: "vocabulary: stressed",
-            level: "سهل",
-            text: "The word stressed means ___.",
-            options: [
+            "id": "eng2p-317",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Reading: Facing Traffic Challenges",
+            "topic": "vocabulary: stressed",
+            "level": "سهل",
+            "text": "The word stressed means ___.",
+            "options": [
                 "feeling very relaxed",
                 "feeling worried, nervous or under pressure",
                 "feeling hungry",
                 "feeling proud"
             ],
-            answer: 1,
-            explain: "stressed معناها إنك متوتر أو تحت ضغط."
+            "answer": 1,
+            "explain": "stressed معناها إنك متوتر أو تحت ضغط."
         },
         {
-            id: "eng2p-318",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: why proud",
-            level: "متوسط",
-            text: "Why did Amal feel proud at the end of the fair?",
-            options: [
+            "id": "eng2p-318",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: why proud",
+            "level": "متوسط",
+            "text": "Why did Amal feel proud at the end of the fair?",
+            "options": [
                 "Because she expressed herself honestly and used digital tools responsibly",
                 "Because the children bought her robot",
                 "Because her robot was the biggest one",
                 "Because she won the first prize"
             ],
-            answer: 0,
-            explain: "أمل حسّت بالفخر مش عشان كسبت جائزة، لكن لأنها عبرت عن نفسها بصدق واستخدمت الأدوات الرقمية بمسؤولية."
+            "answer": 0,
+            "explain": "أمل حسّت بالفخر مش عشان كسبت جائزة، لكن لأنها عبرت عن نفسها بصدق واستخدمت الأدوات الرقمية بمسؤولية."
         },
         {
-            id: "eng2p-319",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: the message",
-            level: "سهل",
-            text: "What message did Amal's robot give at the fair?",
-            options: [
+            "id": "eng2p-319",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: the message",
+            "level": "سهل",
+            "text": "What message did Amal's robot give at the fair?",
+            "options": [
                 "Never speak in front of people",
                 "Study hard only for exams",
                 "Buy the newest robot",
                 "Be yourself and never give up"
             ],
-            answer: 3,
-            explain: "الروبوت قال: كن نفسك ولا تستسلم أبدًا."
+            "answer": 3,
+            "explain": "الروبوت قال: كن نفسك ولا تستسلم أبدًا."
         },
         {
-            id: "eng2p-320",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: the children",
-            level: "متوسط",
-            text: "What did the children who once laughed at Amal do at the fair?",
-            options: [
+            "id": "eng2p-320",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: the children",
+            "level": "متوسط",
+            "text": "What did the children who once laughed at Amal do at the fair?",
+            "options": [
                 "They asked her to stop building robots",
                 "They laughed at her again",
                 "They admired her hard work and creativity",
                 "They left the fair early"
             ],
-            answer: 2,
-            explain: "الأطفال اللي كانوا بيضحكوا عليها بقوا معجبين بشغلها وإبداعها."
+            "answer": 2,
+            "explain": "الأطفال اللي كانوا بيضحكوا عليها بقوا معجبين بشغلها وإبداعها."
         },
         {
-            id: "eng2p-321",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Story Time: The Little Inventor",
-            topic: "story: teacher's words",
-            level: "متوسط",
-            text: "The teacher told Amal that she showed determination and ___.",
-            options: [
+            "id": "eng2p-321",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "story: teacher's words",
+            "level": "متوسط",
+            "text": "The teacher told Amal that she showed determination and ___.",
+            "options": [
                 "a bad attitude",
                 "honesty",
                 "great humor",
                 "sadness"
             ],
-            answer: 1,
-            explain: "المعلمة قالت إن أمل أظهرت الإصرار determination والصدق honesty."
+            "answer": 1,
+            "explain": "المعلمة قالت إن أمل أظهرت الإصرار determination والصدق honesty."
         },
         {
-            id: "eng2p-322",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Story Time: The Little Inventor",
-            topic: "vocabulary: inspire",
-            level: "متوسط",
-            text: "In the story, the word inspire means ___.",
-            options: [
+            "id": "eng2p-322",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "vocabulary: inspire",
+            "level": "متوسط",
+            "text": "In the story, the word inspire means ___.",
+            "options": [
                 "to be a role model for others in doing good things",
                 "to make someone feel afraid",
                 "to copy someone's work",
                 "to stop someone from trying"
             ],
-            answer: 0,
-            explain: "inspire معناها تلهم الناس وتكون قدوة لهم في عمل الحاجات الحلوة."
+            "answer": 0,
+            "explain": "inspire معناها تلهم الناس وتكون قدوة لهم في عمل الحاجات الحلوة."
         },
         {
-            id: "eng2p-323",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Let's Talk: When Things Get Hard",
-            topic: "dialogue: the challenge",
-            level: "سهل",
-            text: "What was Hany's challenge?",
-            options: [
+            "id": "eng2p-323",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "dialogue: the challenge",
+            "level": "سهل",
+            "text": "What was Hany's challenge?",
+            "options": [
                 "He had to write a long story",
                 "He had to run a long race",
                 "He had to fix a robot",
                 "He gave a short speech to his class about facing problems"
             ],
-            answer: 3,
-            explain: "تحدي هاني كان إنه يقدم كلمة قصيرة قدام فصله عن مواجهة المشاكل."
+            "answer": 3,
+            "explain": "تحدي هاني كان إنه يقدم كلمة قصيرة قدام فصله عن مواجهة المشاكل."
         },
         {
-            id: "eng2p-324",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Let's Talk: When Things Get Hard",
-            topic: "dialogue: feelings",
-            level: "متوسط",
-            text: "Why did Hany feel discouraged while he was speaking?",
-            options: [
+            "id": "eng2p-324",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "dialogue: feelings",
+            "level": "متوسط",
+            "text": "Why did Hany feel discouraged while he was speaking?",
+            "options": [
                 "Because the teacher stopped him",
                 "Because his friends were not listening",
                 "Because he made a mistake while he was speaking",
                 "Because he forgot his name"
             ],
-            answer: 2,
-            explain: "هاني حسّ بالإحباط لأنه غلط وهو بيتكلم."
+            "answer": 2,
+            "explain": "هاني حسّ بالإحباط لأنه غلط وهو بيتكلم."
         },
         {
-            id: "eng2p-325",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Let's Talk: When Things Get Hard",
-            topic: "dialogue: determination",
-            level: "متوسط",
-            text: "How did Hany keep going during the difficult moment?",
-            options: [
+            "id": "eng2p-325",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "dialogue: determination",
+            "level": "متوسط",
+            "text": "How did Hany keep going during the difficult moment?",
+            "options": [
                 "He started crying",
                 "He told himself to stay calm and was sure he could do it",
                 "He asked his friend to speak instead of him",
                 "He left the classroom quickly"
             ],
-            answer: 1,
-            explain: "هاني قال لنفسه يفضل هادي وكان واثق إنه يقدر يكمل."
+            "answer": 1,
+            "explain": "هاني قال لنفسه يفضل هادي وكان واثق إنه يقدر يكمل."
         },
         {
-            id: "eng2p-326",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Let's Talk: When Things Get Hard",
-            topic: "dialogue: honesty",
-            level: "متوسط",
-            text: "What did Hany do when he was asked a question he was not sure of?",
-            options: [
+            "id": "eng2p-326",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Let's Talk: When Things Get Hard",
+            "topic": "dialogue: honesty",
+            "level": "متوسط",
+            "text": "What did Hany do when he was asked a question he was not sure of?",
+            "options": [
                 "He said honestly that he was not sure and that he would do more research",
                 "He refused to answer and sat down",
                 "He guessed any answer",
                 "He asked the teacher for the answer"
             ],
-            answer: 0,
-            explain: "هاني قال بصراحة إنه مش متأكد وإنه هيعمل بحث أكتر، وده اللي وصفه سامي بالشجاعة."
+            "answer": 0,
+            "explain": "هاني قال بصراحة إنه مش متأكد وإنه هيعمل بحث أكتر، وده اللي وصفه سامي بالشجاعة."
         },
         {
-            id: "eng2p-327",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "role-play: feelings",
-            level: "سهل",
-            text: "In the role-play, why is Fatma upset?",
-            options: [
+            "id": "eng2p-327",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "role-play: feelings",
+            "level": "سهل",
+            "text": "In the role-play, why is Fatma upset?",
+            "options": [
                 "She has no homework to give",
                 "She is late for school",
                 "She lost her science project",
                 "She has to stand in front of the whole class tomorrow"
             ],
-            answer: 3,
-            explain: "فاطمة متضايقة لأنها لازم تقف قدام الفصل كله بكرة."
+            "answer": 3,
+            "explain": "فاطمة متضايقة لأنها لازم تقف قدام الفصل كله بكرة."
         },
         {
-            id: "eng2p-328",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "role-play: advice",
-            level: "متوسط",
-            text: "What does Mr. Shaker tell Fatma to do?",
-            options: [
+            "id": "eng2p-328",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "role-play: advice",
+            "level": "متوسط",
+            "text": "What does Mr. Shaker tell Fatma to do?",
+            "options": [
                 "Ask a friend to speak for her",
                 "Stay at home and rest",
                 "Take a deep breath, relax and remember that she has prepared well",
                 "Cancel her presentation"
             ],
-            answer: 2,
-            explain: "أبوها قال لها تاخد نفس عميق وتهدى وتفتكر إنها متحضرة كويس."
+            "answer": 2,
+            "explain": "أبوها قال لها تاخد نفس عميق وتهدى وتفتكر إنها متحضرة كويس."
         },
         {
-            id: "eng2p-329",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Writing: The Power of Facing Challenges",
-            topic: "writing: topic sentence",
-            level: "متوسط",
-            text: "What is a topic sentence?",
-            options: [
+            "id": "eng2p-329",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "writing: topic sentence",
+            "level": "متوسط",
+            "text": "What is a topic sentence?",
+            "options": [
                 "A sentence that asks the reader a question",
                 "A clear sentence that tells the reader what the paragraph is about",
                 "The last sentence of the paragraph",
                 "A sentence that gives an example only"
             ],
-            answer: 1,
-            explain: "الجملة الافتتاحية topic sentence بتقول للقارئ موضوع الفقرة."
+            "answer": 1,
+            "explain": "الجملة الافتتاحية topic sentence بتقول للقارئ موضوع الفقرة."
         },
         {
-            id: "eng2p-330",
-            unit: "Unit 3: Facing Challenges",
-            lesson: "Writing: The Power of Facing Challenges",
-            topic: "writing: concluding sentence",
-            level: "متوسط",
-            text: "What does a concluding sentence do?",
-            options: [
+            "id": "eng2p-330",
+            "unit": "Unit 3: Facing Challenges",
+            "lesson": "Writing: The Power of Facing Challenges",
+            "topic": "writing: concluding sentence",
+            "level": "متوسط",
+            "text": "What does a concluding sentence do?",
+            "options": [
                 "It summarizes the idea or shares the writer's opinion or feeling",
                 "It repeats the topic sentence word for word",
                 "It lists all the vocabulary words",
                 "It gives new unrelated information"
             ],
-            answer: 0,
-            explain: "الجملة الختامية بتلخص الفكرة أو بتعرض رأي الكاتب."
+            "answer": 0,
+            "explain": "الجملة الختامية بتلخص الفكرة أو بتعرض رأي الكاتب."
         },
         {
-            id: "eng2p-401",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: A Journey Through Art",
-            topic: "what is an artwork",
-            level: "سهل",
-            text: "What is an artwork?",
-            options: [
+            "id": "eng2p-401",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "what is an artwork",
+            "level": "سهل",
+            "text": "What is an artwork?",
+            "options": [
                 "Anything an artist makes to express ideas and emotions",
                 "A room where artists work",
                 "Any picture that is printed in a book",
                 "A tool that artists use to paint"
             ],
-            answer: 0,
-            explain: "العمل الفني هو أي حاجة الفنان بيعملها عشان يعبر عن أفكاره ومشاعره."
+            "answer": 0,
+            "explain": "العمل الفني هو أي حاجة الفنان بيعملها عشان يعبر عن أفكاره ومشاعره."
         },
         {
-            id: "eng2p-402",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: A Journey Through Art",
-            topic: "creativity as a life skill",
-            level: "متوسط",
-            text: "Why is creativity considered an important life skill?",
-            options: [
+            "id": "eng2p-402",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "creativity as a life skill",
+            "level": "متوسط",
+            "text": "Why is creativity considered an important life skill?",
+            "options": [
                 "It stops us from making mistakes",
                 "It makes us spend more money on art",
                 "It helps us copy other artists' work",
                 "It helps us solve problems, think in new ways and express ourselves"
             ],
-            answer: 3,
-            explain: "النص بيقول إن الإبداع بيساعدنا نحل مشاكل ونفكر بطرق جديدة ونعبر عن نفسنا."
+            "answer": 3,
+            "explain": "النص بيقول إن الإبداع بيساعدنا نحل مشاكل ونفكر بطرق جديدة ونعبر عن نفسنا."
         },
         {
-            id: "eng2p-403",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: A Journey Through Art",
-            topic: "what you see in a gallery",
-            level: "متوسط",
-            text: "What else can you see in some galleries besides paintings?",
-            options: [
+            "id": "eng2p-403",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "what you see in a gallery",
+            "level": "متوسط",
+            "text": "What else can you see in some galleries besides paintings?",
+            "options": [
                 "Only books about art",
                 "Nothing at all",
                 "Exciting performances in lively places",
                 "Only old machines"
             ],
-            answer: 2,
-            explain: "النص ذكر إن بعض الجاليري فيها عروض حية ومثيرة للاهتمام غير اللوحات."
+            "answer": 2,
+            "explain": "النص ذكر إن بعض الجاليري فيها عروض حية ومثيرة للاهتمام غير اللوحات."
         },
         {
-            id: "eng2p-404",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: A Journey Through Art",
-            topic: "the artist's message",
-            level: "متوسط",
-            text: "What message does every artwork carry, according to the passage?",
-            options: [
+            "id": "eng2p-404",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "the artist's message",
+            "level": "متوسط",
+            "text": "What message does every artwork carry, according to the passage?",
+            "options": [
                 "A copy of the artist's previous work",
                 "A hidden story or a strong feeling",
                 "A historical fact or date",
                 "Instructions on how to make art"
             ],
-            answer: 1,
-            explain: "كل عمل فني فيه رسالة خاصة، زي قصة مخفية أو إحساس قوي."
+            "answer": 1,
+            "explain": "كل عمل فني فيه رسالة خاصة، زي قصة مخفية أو إحساس قوي."
         },
         {
-            id: "eng2p-405",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: A Journey Through Art",
-            topic: "vocabulary: sculpture",
-            level: "سهل",
-            text: "A sculpture is ___.",
-            options: [
+            "id": "eng2p-405",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "vocabulary: sculpture",
+            "level": "سهل",
+            "text": "A sculpture is ___.",
+            "options": [
                 "an object made by shaping materials like stone or wood",
                 "a song about art",
                 "a book about artists",
                 "a painting made with bright colours"
             ],
-            answer: 0,
-            explain: "التمثال sculpture بيتعمل من تشكيل مواد زي الحجر أو الخشب."
+            "answer": 0,
+            "explain": "التمثال sculpture بيتعمل من تشكيل مواد زي الحجر أو الخشب."
         },
         {
-            id: "eng2p-406",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: A Journey Through Art",
-            topic: "vocabulary: original",
-            level: "متوسط",
-            text: "The word original means ___.",
-            options: [
+            "id": "eng2p-406",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: A Journey Through Art",
+            "topic": "vocabulary: original",
+            "level": "متوسط",
+            "text": "The word original means ___.",
+            "options": [
                 "more important than usual",
                 "very old and broken",
                 "worth a lot of money",
                 "the first copy of its kind"
             ],
-            answer: 3,
-            explain: "original معناها إن الحاجة أول نسخة من نوعها، يعني مبتكرة ومش مقلدة."
+            "answer": 3,
+            "explain": "original معناها إن الحاجة أول نسخة من نوعها، يعني مبتكرة ومش مقلدة."
         },
         {
-            id: "eng2p-407",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Language in Use: Connectors",
-            topic: "connector: contrast",
-            level: "سهل",
-            text: "I failed my first test, ___ I didn't give up.",
-            options: [
+            "id": "eng2p-407",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "connector: contrast",
+            "level": "سهل",
+            "text": "I failed my first test, ___ I didn't give up.",
+            "options": [
                 "because",
                 "so",
                 "but",
                 "although"
             ],
-            answer: 2,
-            explain: "الرابط but بيوضح التناقض: رسبت بس مااستسلمتش."
+            "answer": 2,
+            "explain": "الرابط but بيوضح التناقض: رسبت بس مااستسلمتش."
         },
         {
-            id: "eng2p-408",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Language in Use: Connectors",
-            topic: "connector: contrast",
-            level: "متوسط",
-            text: "___ he was afraid of speaking, he still gave the presentation.",
-            options: [
+            "id": "eng2p-408",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "connector: contrast",
+            "level": "متوسط",
+            "text": "___ he was afraid of speaking, he still gave the presentation.",
+            "options": [
                 "Because",
                 "Although",
                 "So",
                 "But"
             ],
-            answer: 1,
-            explain: "Although بتوضع في أول الجملة للتناقض: رغم إنه كان خايف بس قدم العرض."
+            "answer": 1,
+            "explain": "Although بتوضع في أول الجملة للتناقض: رغم إنه كان خايف بس قدم العرض."
         },
         {
-            id: "eng2p-409",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Language in Use: Connectors",
-            topic: "connector: result",
-            level: "متوسط",
-            text: "He showed great effort, ___ the teacher was proud of him.",
-            options: [
+            "id": "eng2p-409",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "connector: result",
+            "level": "متوسط",
+            "text": "He showed great effort, ___ the teacher was proud of him.",
+            "options": [
                 "so",
                 "although",
                 "because",
                 "but"
             ],
-            answer: 0,
-            explain: "so بتوضح النتيجة: بذل مجهود كبير فالمدرس بقى فخور بيه."
+            "answer": 0,
+            "explain": "so بتوضح النتيجة: بذل مجهود كبير فالمدرس بقى فخور بيه."
         },
         {
-            id: "eng2p-410",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Language in Use: Connectors",
-            topic: "connector: cause",
-            level: "متوسط",
-            text: "I was nervous ___ it was my first time on stage.",
-            options: [
+            "id": "eng2p-410",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "connector: cause",
+            "level": "متوسط",
+            "text": "I was nervous ___ it was my first time on stage.",
+            "options": [
                 "so",
                 "but",
                 "although",
                 "because"
             ],
-            answer: 3,
-            explain: "because بتوضح السبب: كنت متوتر لأنها أول مرة أقف على المسرح."
+            "answer": 3,
+            "explain": "because بتوضح السبب: كنت متوتر لأنها أول مرة أقف على المسرح."
         },
         {
-            id: "eng2p-411",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Language in Use: Connectors",
-            topic: "connector: result",
-            level: "سهل",
-            text: "I felt tired ___ I went to bed early.",
-            options: [
+            "id": "eng2p-411",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "connector: result",
+            "level": "سهل",
+            "text": "I felt tired ___ I went to bed early.",
+            "options": [
                 "but",
                 "because",
                 "so",
                 "although"
             ],
-            answer: 2,
-            explain: "النتيجة إنه نام بدري، فالرابط المناسب هو so."
+            "answer": 2,
+            "explain": "النتيجة إنه نام بدري، فالرابط المناسب هو so."
         },
         {
-            id: "eng2p-412",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Language in Use: Connectors",
-            topic: "connector: contrast",
-            level: "صعب",
-            text: "Rahma was smiling ___ she wasn't feeling well.",
-            options: [
+            "id": "eng2p-412",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Language in Use: Connectors",
+            "topic": "connector: contrast",
+            "level": "صعب",
+            "text": "Rahma was smiling ___ she wasn't feeling well.",
+            "options": [
                 "so",
                 "although",
                 "but",
                 "because"
             ],
-            answer: 1,
-            explain: "هنا بنستخدم although لأن الجملة فيها تناقض: كانت بتضحك رغم إنها تعبانة."
+            "answer": 1,
+            "explain": "هنا بنستخدم although لأن الجملة فيها تناقض: كانت بتضحك رغم إنها تعبانة."
         },
         {
-            id: "eng2p-413",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: An Article about an Artist",
-            topic: "article: education",
-            level: "متوسط",
-            text: "Where did Mahmoud Mokhtar go to art schools?",
-            options: [
+            "id": "eng2p-413",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "article: education",
+            "level": "متوسط",
+            "text": "Where did Mahmoud Mokhtar go to art schools?",
+            "options": [
                 "In Egypt and Paris",
                 "Only in Cairo",
                 "In London and Rome",
                 "In Alexandria and Athens"
             ],
-            answer: 0,
-            explain: "النص بيقول إنه اتعلم في مدارس فنية في مصر وباريس."
+            "answer": 0,
+            "explain": "النص بيقول إنه اتعلم في مدارس فنية في مصر وباريس."
         },
         {
-            id: "eng2p-414",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: An Article about an Artist",
-            topic: "article: famous work",
-            level: "سهل",
-            text: "What is Mokhtar's most famous work?",
-            options: [
+            "id": "eng2p-414",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "article: famous work",
+            "level": "سهل",
+            "text": "What is Mokhtar's most famous work?",
+            "options": [
                 "The Sphinx Mask",
                 "A museum in Cairo",
                 "Al-Khamaseen",
                 "Nahdat Misr Statue"
             ],
-            answer: 3,
-            explain: "أشهر أعمال محمود مختار هو تمثال نهضة مصر."
+            "answer": 3,
+            "explain": "أشهر أعمال محمود مختار هو تمثال نهضة مصر."
         },
         {
-            id: "eng2p-415",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: An Article about an Artist",
-            topic: "article: details",
-            level: "متوسط",
-            text: "What does the Nahdat Misr statue show?",
-            options: [
+            "id": "eng2p-415",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "article: details",
+            "level": "متوسط",
+            "text": "What does the Nahdat Misr statue show?",
+            "options": [
                 "A peasant woman in a storm",
                 "Two soldiers on horses",
                 "A woman and a Sphinx",
                 "A group of children at school"
             ],
-            answer: 2,
-            explain: "التمثال بيوضح ست وأبو الهول، وده بيرمز لتاريخ مصر وزراعتها."
+            "answer": 2,
+            "explain": "التمثال بيوضح ست وأبو الهول، وده بيرمز لتاريخ مصر وزراعتها."
         },
         {
-            id: "eng2p-416",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: An Article about an Artist",
-            topic: "article: al-Khamaseen",
-            level: "متوسط",
-            text: "What does Mokhtar's sculpture al-Khamaseen show?",
-            options: [
+            "id": "eng2p-416",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "article: al-Khamaseen",
+            "level": "متوسط",
+            "text": "What does Mokhtar's sculpture al-Khamaseen show?",
+            "options": [
                 "A woman and a Sphinx",
                 "A peasant woman battling sandstorms",
                 "An art school in Cairo",
                 "A famous singer in Paris"
             ],
-            answer: 1,
-            explain: "تمثال الخماسين بيوضح فلاحة بتقاوم العواصف الرملية."
+            "answer": 1,
+            "explain": "تمثال الخماسين بيوضح فلاحة بتقاوم العواصف الرملية."
         },
         {
-            id: "eng2p-417",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: An Article about an Artist",
-            topic: "article: style",
-            level: "متوسط",
-            text: "What kind of art did Mokhtar mix together?",
-            options: [
+            "id": "eng2p-417",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "article: style",
+            "level": "متوسط",
+            "text": "What kind of art did Mokhtar mix together?",
+            "options": [
                 "Ancient Egyptian art and modern European art",
                 "Only modern European art",
                 "African and Asian art",
                 "Old Roman and Greek art"
             ],
-            answer: 0,
-            explain: "النص قال إنه خلط الفن المصري القديم بالفن الأوروبي الحديث."
+            "answer": 0,
+            "explain": "النص قال إنه خلط الفن المصري القديم بالفن الأوروبي الحديث."
         },
         {
-            id: "eng2p-418",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Reading: An Article about an Artist",
-            topic: "vocabulary: recognition",
-            level: "متوسط",
-            text: "In the article, recognition means ___.",
-            options: [
+            "id": "eng2p-418",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "vocabulary: recognition",
+            "level": "متوسط",
+            "text": "In the article, recognition means ___.",
+            "options": [
                 "a kind of sculpture",
                 "a school exam",
                 "money paid for a ticket",
                 "attention and praise for your work"
             ],
-            answer: 3,
-            explain: "recognition معناها إن الناس تعترف بشغلك وتقدره."
+            "answer": 3,
+            "explain": "recognition معناها إن الناس تعترف بشغلك وتقدره."
         },
         {
-            id: "eng2p-419",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: the discovery",
-            level: "سهل",
-            text: "What did the group of friends find one sunny morning?",
-            options: [
+            "id": "eng2p-419",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: the discovery",
+            "level": "سهل",
+            "text": "What did the group of friends find one sunny morning?",
+            "options": [
                 "A treasure box in the sand",
                 "A big boat on the beach",
                 "An old map that showed a Hidden Island across the sea",
                 "A compass inside a cave"
             ],
-            answer: 2,
-            explain: "الأصدقاء لقوا خريطة قديمة بتوضح جزيرة مخفية في البحر."
+            "answer": 2,
+            "explain": "الأصدقاء لقوا خريطة قديمة بتوضح جزيرة مخفية في البحر."
         },
         {
-            id: "eng2p-420",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: the rule",
-            level: "متوسط",
-            text: "What rule did the friends agree on?",
-            options: [
+            "id": "eng2p-420",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: the rule",
+            "level": "متوسط",
+            "text": "What rule did the friends agree on?",
+            "options": [
                 "The bravest friend decides everything",
                 "No one is the boss; they work together and listen to everyone's ideas",
                 "They must not talk while sailing",
                 "Everyone must travel alone"
             ],
-            answer: 1,
-            explain: "اتفقوا إن مفيش حد رئيس، وبيشتغلوا مع بعض ويسمعوا أفكار بعض."
+            "answer": 1,
+            "explain": "اتفقوا إن مفيش حد رئيس، وبيشتغلوا مع بعض ويسمعوا أفكار بعض."
         },
         {
-            id: "eng2p-421",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: Malik",
-            level: "سهل",
-            text: "What did Malik enjoy doing as they sailed?",
-            options: [
+            "id": "eng2p-421",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: Malik",
+            "level": "سهل",
+            "text": "What did Malik enjoy doing as they sailed?",
+            "options": [
                 "Drawing the scenery",
                 "Cooking food",
                 "Fishing in the sea",
                 "Singing songs"
             ],
-            answer: 0,
-            explain: "مالك كان بيحب يرسم المناظر وهو بيحب الرسم."
+            "answer": 0,
+            "explain": "مالك كان بيحب يرسم المناظر وهو بيحب الرسم."
         },
         {
-            id: "eng2p-422",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: respect",
-            level: "متوسط",
-            text: "Although they were all different, the friends ___ each other's thoughts.",
-            options: [
+            "id": "eng2p-422",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: respect",
+            "level": "متوسط",
+            "text": "Although they were all different, the friends ___ each other's thoughts.",
+            "options": [
                 "forgot",
                 "criticized",
                 "ignored",
                 "respected"
             ],
-            answer: 3,
-            explain: "رغم إنهم مختلفين، كانوا بيحترموا أفكار بعض."
+            "answer": 3,
+            "explain": "رغم إنهم مختلفين، كانوا بيحترموا أفكار بعض."
         },
         {
-            id: "eng2p-423",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "vocabulary: appreciate",
-            level: "متوسط",
-            text: "The word appreciate means ___.",
-            options: [
+            "id": "eng2p-423",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "vocabulary: appreciate",
+            "level": "متوسط",
+            "text": "The word appreciate means ___.",
+            "options": [
                 "to buy something quickly",
                 "to destroy something",
                 "to understand and enjoy the value of something",
                 "to forget something"
             ],
-            answer: 2,
-            explain: "appreciate معناها تقدّر قيمة الحاجة وتستمتع بيها."
+            "answer": 2,
+            "explain": "appreciate معناها تقدّر قيمة الحاجة وتستمتع بيها."
         },
         {
-            id: "eng2p-424",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Let's Talk: Art in the Museum",
-            topic: "dialogue: the sculpture",
-            level: "سهل",
-            text: "What did the student see in the modern art section?",
-            options: [
+            "id": "eng2p-424",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "dialogue: the sculpture",
+            "level": "سهل",
+            "text": "What did the student see in the modern art section?",
+            "options": [
                 "A statue made of gold",
                 "A sculpture made from paper and metal",
                 "A photograph of a museum",
                 "A painting made of sand"
             ],
-            answer: 1,
-            explain: "الطالب شاف تمثال معمول من الورق والمعدن."
+            "answer": 1,
+            "explain": "الطالب شاف تمثال معمول من الورق والمعدن."
         },
         {
-            id: "eng2p-425",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Let's Talk: Art in the Museum",
-            topic: "dialogue: recognition",
-            level: "متوسط",
-            text: "Why doesn't all art receive recognition immediately?",
-            options: [
+            "id": "eng2p-425",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "dialogue: recognition",
+            "level": "متوسط",
+            "text": "Why doesn't all art receive recognition immediately?",
+            "options": [
                 "Because it can take time for people to connect with an artist's style",
                 "Because artists hide their work",
                 "Because museums never show new art",
                 "Because good art is always ugly"
             ],
-            answer: 0,
-            explain: "المعلمة قالت إن الاعتراف بالفنان ممكن ياخد وقت لحد ما الناس تتصل بأسلوبه."
+            "answer": 0,
+            "explain": "المعلمة قالت إن الاعتراف بالفنان ممكن ياخد وقت لحد ما الناس تتصل بأسلوبه."
         },
         {
-            id: "eng2p-426",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Let's Talk: Art in the Museum",
-            topic: "dialogue: simple art",
-            level: "متوسط",
-            text: "What does the tourist believe about simple art?",
-            options: [
+            "id": "eng2p-426",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "dialogue: simple art",
+            "level": "متوسط",
+            "text": "What does the tourist believe about simple art?",
+            "options": [
                 "It is never shown in museums",
                 "It is always boring",
                 "It must be perfect",
                 "It can still have a powerful message"
             ],
-            answer: 3,
-            explain: "الزائر شايف إن الفن البسيط ممكن تكون له رسالة قوية."
+            "answer": 3,
+            "explain": "الزائر شايف إن الفن البسيط ممكن تكون له رسالة قوية."
         },
         {
-            id: "eng2p-427",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "target vocabulary: materials",
-            level: "سهل",
-            text: "The artist used different ___ like fabric and metal.",
-            options: [
+            "id": "eng2p-427",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "target vocabulary: materials",
+            "level": "سهل",
+            "text": "The artist used different ___ like fabric and metal.",
+            "options": [
                 "messages",
                 "deserves",
                 "materials",
                 "recognition"
             ],
-            answer: 2,
-            explain: "المواد اللي الفنان بيستخدمها اسمها materials زي القماش والمعدن."
+            "answer": 2,
+            "explain": "المواد اللي الفنان بيستخدمها اسمها materials زي القماش والمعدن."
         },
         {
-            id: "eng2p-428",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "target vocabulary: deserves",
-            level: "متوسط",
-            text: "He is not very famous yet, but I think he ___ more recognition.",
-            options: [
+            "id": "eng2p-428",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "target vocabulary: deserves",
+            "level": "متوسط",
+            "text": "He is not very famous yet, but I think he ___ more recognition.",
+            "options": [
                 "describes",
                 "deserves",
                 "decides",
                 "discovers"
             ],
-            answer: 1,
-            explain: "deserves معناها يستاهل، فهو يستاهل اعتراف أكتر بشغله."
+            "answer": 1,
+            "explain": "deserves معناها يستاهل، فهو يستاهل اعتراف أكتر بشغله."
         },
         {
-            id: "eng2p-429",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Writing: An Email about Art",
-            topic: "writing: email opening",
-            level: "سهل",
-            text: "How should you start an email to a friend about art?",
-            options: [
+            "id": "eng2p-429",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "writing: email opening",
+            "level": "سهل",
+            "text": "How should you start an email to a friend about art?",
+            "options": [
                 "Hi, then your friend's name",
                 "Dear Sir or Madam",
                 "Once upon a time",
                 "To the manager"
             ],
-            answer: 0,
-            explain: "الإيميل لصاحبك بيبدأ بتحية بسيطة زي Hi وبعدها اسمه."
+            "answer": 0,
+            "explain": "الإيميل لصاحبك بيبدأ بتحية بسيطة زي Hi وبعدها اسمه."
         },
         {
-            id: "eng2p-430",
-            unit: "Unit 4: Art and Expression",
-            lesson: "Writing: An Email about Art",
-            topic: "writing: email closing",
-            level: "سهل",
-            text: "Which sentence is a good way to close an email to a friend?",
-            options: [
+            "id": "eng2p-430",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Writing: An Email about Art",
+            "topic": "writing: email closing",
+            "level": "سهل",
+            "text": "Which sentence is a good way to close an email to a friend?",
+            "options": [
                 "This email is finished now.",
                 "Yours faithfully, the manager",
                 "Please send me money.",
                 "Write back soon!"
             ],
-            answer: 3,
-            explain: "من طرق إغلاق الإيميل الودي إنك تقول Write back soon."
+            "answer": 3,
+            "explain": "من طرق إغلاق الإيميل الودي إنك تقول Write back soon."
         },
         {
-            id: "eng2p-501",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: A Blogger's Journey",
-            topic: "countries visited",
-            level: "سهل",
-            text: "Which two countries did Rokaya visit last year?",
-            options: [
+            "id": "eng2p-501",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "countries visited",
+            "level": "سهل",
+            "text": "Which two countries did Rokaya visit last year?",
+            "options": [
                 "Egypt and Jordan",
                 "Iceland and Peru",
                 "Italy and Spain",
                 "Japan and Morocco"
             ],
-            answer: 3,
-            explain: "البلوجر رقبة زارت اليابان والمغرب، وهما في قارتين مختلفتين."
+            "answer": 3,
+            "explain": "البلوجر رقبة زارت اليابان والمغرب، وهما في قارتين مختلفتين."
         },
         {
-            id: "eng2p-502",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: A Blogger's Journey",
-            topic: "Tokyo",
-            level: "متوسط",
-            text: "What does Rokaya think of Tokyo?",
-            options: [
+            "id": "eng2p-502",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "Tokyo",
+            "level": "متوسط",
+            "text": "What does Rokaya think of Tokyo?",
+            "options": [
                 "It is full of empty streets",
                 "It has the smallest population in Asia",
                 "It is one of the most organized places she has ever seen",
                 "It is the quietest city in the world"
             ],
-            answer: 2,
-            explain: "رقبة وصفت طوكيو بأنها من أكتر الأماكن المنظمة اللي شافتها."
+            "answer": 2,
+            "explain": "رقبة وصفت طوكيو بأنها من أكتر الأماكن المنظمة اللي شافتها."
         },
         {
-            id: "eng2p-503",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: A Blogger's Journey",
-            topic: "tea ceremony",
-            level: "متوسط",
-            text: "What tradition did Rokaya join in Japan?",
-            options: [
+            "id": "eng2p-503",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "tea ceremony",
+            "level": "متوسط",
+            "text": "What tradition did Rokaya join in Japan?",
+            "options": [
                 "A football match",
                 "A tea ceremony",
                 "A cooking class",
                 "A wedding ceremony"
             ],
-            answer: 1,
-            explain: "النص بيقول إنها حضرت حفل شاي tea ceremony اللي بيعبر عن الهدوء واللطف."
+            "answer": 1,
+            "explain": "النص بيقول إنها حضرت حفل شاي tea ceremony اللي بيعبر عن الهدوء واللطف."
         },
         {
-            id: "eng2p-504",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: A Blogger's Journey",
-            topic: "Moroccan food",
-            level: "سهل",
-            text: "What traditional food did Rokaya eat in Morocco?",
-            options: [
+            "id": "eng2p-504",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "Moroccan food",
+            "level": "سهل",
+            "text": "What traditional food did Rokaya eat in Morocco?",
+            "options": [
                 "Tagine",
                 "Pizza",
                 "Sushi",
                 "Ramen"
             ],
-            answer: 0,
-            explain: "أكلت الطاجين tagine، وهو أكل تقليدي مغربي."
+            "answer": 0,
+            "explain": "أكلت الطاجين tagine، وهو أكل تقليدي مغربي."
         },
         {
-            id: "eng2p-505",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: A Blogger's Journey",
-            topic: "landmark in Japan",
-            level: "سهل",
-            text: "Which landmark did Rokaya see in Japan?",
-            options: [
+            "id": "eng2p-505",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "landmark in Japan",
+            "level": "سهل",
+            "text": "Which landmark did Rokaya see in Japan?",
+            "options": [
                 "The Koutoubia Mosque",
                 "The Blue Lagoon",
                 "The Treasury",
                 "Mount Fuji"
             ],
-            answer: 3,
-            explain: "شافت جبل فوجي Mount Fuji في اليابان."
+            "answer": 3,
+            "explain": "شافت جبل فوجي Mount Fuji في اليابان."
         },
         {
-            id: "eng2p-506",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: A Blogger's Journey",
-            topic: "vocabulary: landmark",
-            level: "متوسط",
-            text: "A landmark is ___.",
-            options: [
+            "id": "eng2p-506",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: A Blogger's Journey",
+            "topic": "vocabulary: landmark",
+            "level": "متوسط",
+            "text": "A landmark is ___.",
+            "options": [
                 "a kind of traditional food",
                 "the main city of a country",
                 "a famous place or building that people visit",
                 "a group of countries on one land area"
             ],
-            answer: 2,
-            explain: "landmark هو معلم مشهور الناس بتزوره."
+            "answer": 2,
+            "explain": "landmark هو معلم مشهور الناس بتزوره."
         },
         {
-            id: "eng2p-507",
-            unit: "Unit 5: Around the World",
-            lesson: "Language in Use: Comparatives and Superlatives",
-            topic: "comparative",
-            level: "سهل",
-            text: "The population in Marrakech is ___ than Tokyo's.",
-            options: [
+            "id": "eng2p-507",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "comparative",
+            "level": "سهل",
+            "text": "The population in Marrakech is ___ than Tokyo's.",
+            "options": [
                 "smallest",
                 "smaller",
                 "more small",
                 "the smallest"
             ],
-            answer: 1,
-            explain: "بنقارن بين مدينتين فبنستخدم المقارنة smaller + than."
+            "answer": 1,
+            "explain": "بنقارن بين مدينتين فبنستخدم المقارنة smaller + than."
         },
         {
-            id: "eng2p-508",
-            unit: "Unit 5: Around the World",
-            lesson: "Language in Use: Comparatives and Superlatives",
-            topic: "superlative",
-            level: "سهل",
-            text: "Tokyo is one of the ___ organized places I have ever seen.",
-            options: [
+            "id": "eng2p-508",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "superlative",
+            "level": "سهل",
+            "text": "Tokyo is one of the ___ organized places I have ever seen.",
+            "options": [
                 "most",
                 "more",
                 "many",
                 "much"
             ],
-            answer: 0,
-            explain: "بنستخدم most مع الصفة الطويلة organized لأننا بنتكلم عن الأفضل بين مجموعة."
+            "answer": 0,
+            "explain": "بنستخدم most مع الصفة الطويلة organized لأننا بنتكلم عن الأفضل بين مجموعة."
         },
         {
-            id: "eng2p-509",
-            unit: "Unit 5: Around the World",
-            lesson: "Language in Use: Comparatives and Superlatives",
-            topic: "superlative",
-            level: "سهل",
-            text: "Cairo is the ___ city in Egypt.",
-            options: [
+            "id": "eng2p-509",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "superlative",
+            "level": "سهل",
+            "text": "Cairo is the ___ city in Egypt.",
+            "options": [
                 "big",
                 "bigger",
                 "more big",
                 "biggest"
             ],
-            answer: 3,
-            explain: "بنستخدم التفضيل the biggest لأن القاهرة أكبر مدينة في مصر."
+            "answer": 3,
+            "explain": "بنستخدم التفضيل the biggest لأن القاهرة أكبر مدينة في مصر."
         },
         {
-            id: "eng2p-510",
-            unit: "Unit 5: Around the World",
-            lesson: "Language in Use: Comparatives and Superlatives",
-            topic: "comparative",
-            level: "متوسط",
-            text: "Mount Fuji is ___ impressive than any mountain I have visited before.",
-            options: [
+            "id": "eng2p-510",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "comparative",
+            "level": "متوسط",
+            "text": "Mount Fuji is ___ impressive than any mountain I have visited before.",
+            "options": [
                 "most",
                 "the most",
                 "more",
                 "much more than"
             ],
-            answer: 2,
-            explain: "الصفة impressive طويلة فبنستخدم more قبلها في المقارنة مع than."
+            "answer": 2,
+            "explain": "الصفة impressive طويلة فبنستخدم more قبلها في المقارنة مع than."
         },
         {
-            id: "eng2p-511",
-            unit: "Unit 5: Around the World",
-            lesson: "Language in Use: Comparatives and Superlatives",
-            topic: "superlative",
-            level: "متوسط",
-            text: "Salma is ___ intelligent girl in the class.",
-            options: [
+            "id": "eng2p-511",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "superlative",
+            "level": "متوسط",
+            "text": "Salma is ___ intelligent girl in the class.",
+            "options": [
                 "most",
                 "the most",
                 "much",
                 "more"
             ],
-            answer: 1,
-            explain: "بنقول the most intelligent لأنها الأذكى بين كل البنات في الفصل."
+            "answer": 1,
+            "explain": "بنقول the most intelligent لأنها الأذكى بين كل البنات في الفصل."
         },
         {
-            id: "eng2p-512",
-            unit: "Unit 5: Around the World",
-            lesson: "Language in Use: Comparatives and Superlatives",
-            topic: "superlative",
-            level: "متوسط",
-            text: "July is usually the ___ month of the year in Egypt.",
-            options: [
+            "id": "eng2p-512",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Language in Use: Comparatives and Superlatives",
+            "topic": "superlative",
+            "level": "متوسط",
+            "text": "July is usually the ___ month of the year in Egypt.",
+            "options": [
                 "hottest",
                 "hot",
                 "hotter",
                 "more hot"
             ],
-            answer: 0,
-            explain: "الصفة hot قصيرة فبنضيف est وبنضاعف الحرف الأخير: the hottest."
+            "answer": 0,
+            "explain": "الصفة hot قصيرة فبنضيف est وبنضاعف الحرف الأخير: the hottest."
         },
         {
-            id: "eng2p-513",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: Around the World in Four Amazing Places",
-            topic: "Petra",
-            level: "متوسط",
-            text: "What is Petra famous for?",
-            options: [
+            "id": "eng2p-513",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Petra",
+            "level": "متوسط",
+            "text": "What is Petra famous for?",
+            "options": [
                 "It is a modern city with tall towers",
                 "It is a small lake near the sea",
                 "It is the capital of Morocco",
                 "It is an ancient city carved into red rocks"
             ],
-            answer: 3,
-            explain: "البترا مدينة قديمة منحوتة في الصخور الحمراء وفيها الخزنة الشهيرة."
+            "answer": 3,
+            "explain": "البترا مدينة قديمة منحوتة في الصخور الحمراء وفيها الخزنة الشهيرة."
         },
         {
-            id: "eng2p-514",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: Around the World in Four Amazing Places",
-            topic: "Machu Picchu",
-            level: "متوسط",
-            text: "How can visitors reach Machu Picchu?",
-            options: [
+            "id": "eng2p-514",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Machu Picchu",
+            "level": "متوسط",
+            "text": "How can visitors reach Machu Picchu?",
+            "options": [
                 "By boat across the sea",
                 "By car through the desert",
                 "By train or by hiking the Inca Trail",
                 "Only by plane"
             ],
-            answer: 2,
-            explain: "النص بيقول إنك تقدر توصلها بالقطار أو بالمشي في طريق الإنكا."
+            "answer": 2,
+            "explain": "النص بيقول إنك تقدر توصلها بالقطار أو بالمشي في طريق الإنكا."
         },
         {
-            id: "eng2p-515",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: Around the World in Four Amazing Places",
-            topic: "Chefchaouen",
-            level: "سهل",
-            text: "Why is the city of Chefchaouen special?",
-            options: [
+            "id": "eng2p-515",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Chefchaouen",
+            "level": "سهل",
+            "text": "Why is the city of Chefchaouen special?",
+            "options": [
                 "It is under the sea",
                 "It is famous for its blue streets and houses",
                 "It is the largest city in Africa",
                 "It has the tallest building in the world"
             ],
-            answer: 1,
-            explain: "شفشاون مشهورة بشوارعها وبيوتها الزرقاء."
+            "answer": 1,
+            "explain": "شفشاون مشهورة بشوارعها وبيوتها الزرقاء."
         },
         {
-            id: "eng2p-516",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: Around the World in Four Amazing Places",
-            topic: "Reykjavik",
-            level: "متوسط",
-            text: "What is Reykjavik famous for?",
-            options: [
+            "id": "eng2p-516",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Reykjavik",
+            "level": "متوسط",
+            "text": "What is Reykjavik famous for?",
+            "options": [
                 "It is the northernmost capital in the world and the home of amazing nature",
                 "It is the capital of Peru",
                 "It is a small village in the desert",
                 "It is the oldest city in Europe"
             ],
-            answer: 0,
-            explain: "ريكيافيك هي أقصى عاصمة في الشمال وفيها الطبيعة الجميلة زي البلوجون."
+            "answer": 0,
+            "explain": "ريكيافيك هي أقصى عاصمة في الشمال وفيها الطبيعة الجميلة زي البلوجون."
         },
         {
-            id: "eng2p-517",
-            unit: "Unit 5: Around the World",
-            lesson: "Reading: Around the World in Four Amazing Places",
-            topic: "vocabulary: glacier",
-            level: "متوسط",
-            text: "A glacier is ___.",
-            options: [
+            "id": "eng2p-517",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "vocabulary: glacier",
+            "level": "متوسط",
+            "text": "A glacier is ___.",
+            "options": [
                 "a path for walking in the mountains",
                 "a warm pool of water",
                 "a small lake near the sea",
                 "a large mass of ice that moves slowly"
             ],
-            answer: 3,
-            explain: "الجلاسير هو كتلة كبيرة من التلج بتتحرك ببطء."
+            "answer": 3,
+            "explain": "الجلاسير هو كتلة كبيرة من التلج بتتحرك ببطء."
         },
         {
-            id: "eng2p-518",
-            unit: "Unit 5: Around the World",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: the island",
-            level: "سهل",
-            text: "What did the friends find when they reached the Hidden Island?",
-            options: [
+            "id": "eng2p-518",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: the island",
+            "level": "سهل",
+            "text": "What did the friends find when they reached the Hidden Island?",
+            "options": [
                 "A big city with cars",
                 "An old school and a library",
                 "Strange plants, colorful birds and mysterious caves",
                 "Tall buildings and busy streets"
             ],
-            answer: 2,
-            explain: "لما وصلوا الجزيرة المخفية لقوا نباتات غريبة وطيور ملونة وكهوف غامضة."
+            "answer": 2,
+            "explain": "لما وصلوا الجزيرة المخفية لقوا نباتات غريبة وطيور ملونة وكهوف غامضة."
         },
         {
-            id: "eng2p-519",
-            unit: "Unit 5: Around the World",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: Hany's suggestion",
-            level: "متوسط",
-            text: "What did Hany suggest they do on the island?",
-            options: [
+            "id": "eng2p-519",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: Hany's suggestion",
+            "level": "متوسط",
+            "text": "What did Hany suggest they do on the island?",
+            "options": [
                 "Stay in one place all day",
                 "Split into pairs to explore, but stay close and safe",
                 "Explore alone without any rules",
                 "Go back to the boat immediately"
             ],
-            answer: 1,
-            explain: "هاني اقترح إنهم يتقسموا لمجموعات صغيرة يستكشفوا بس يفضلوا قريبين وآمنين."
+            "answer": 1,
+            "explain": "هاني اقترح إنهم يتقسموا لمجموعات صغيرة يستكشفوا بس يفضلوا قريبين وآمنين."
         },
         {
-            id: "eng2p-520",
-            unit: "Unit 5: Around the World",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: Malik",
-            level: "سهل",
-            text: "What did Malik do on the island?",
-            options: [
+            "id": "eng2p-520",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: Malik",
+            "level": "سهل",
+            "text": "What did Malik do on the island?",
+            "options": [
                 "He used his creativity to draw maps of the island",
                 "He slept under a tree",
                 "He cooked food for everyone",
                 "He swam in the sea all day"
             ],
-            answer: 0,
-            explain: "مالك استخدم إبداعه ورسم خرائط للجزيرة."
+            "answer": 0,
+            "explain": "مالك استخدم إبداعه ورسم خرائط للجزيرة."
         },
         {
-            id: "eng2p-521",
-            unit: "Unit 5: Around the World",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: Sami",
-            level: "متوسط",
-            text: "What did Sami share with the group?",
-            options: [
+            "id": "eng2p-521",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: Sami",
+            "level": "متوسط",
+            "text": "What did Sami share with the group?",
+            "options": [
                 "A book about islands",
                 "A new song he wrote",
                 "A map of the sea",
                 "His discovery of a hidden cave"
             ],
-            answer: 3,
-            explain: "سامي شارك اكتشافه لكهف مخفي، وده كان أول مرة يعبر عن أفكاره بحرية."
+            "answer": 3,
+            "explain": "سامي شارك اكتشافه لكهف مخفي، وده كان أول مرة يعبر عن أفكاره بحرية."
         },
         {
-            id: "eng2p-522",
-            unit: "Unit 5: Around the World",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: freedom",
-            level: "صعب",
-            text: "What did the friends learn about freedom?",
-            options: [
+            "id": "eng2p-522",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: freedom",
+            "level": "صعب",
+            "text": "What did the friends learn about freedom?",
+            "options": [
                 "It means travelling alone without friends",
                 "It means staying at home",
                 "It is not about doing anything you want, but about respecting one another and working together",
                 "It means doing whatever you want without rules"
             ],
-            answer: 2,
-            explain: "الأصدقاء فهموا إن الحرية مش إنك تعمل أي حاجة، لكن إنك تحترم غيرك وتسمعه وتشتغل معاه."
+            "answer": 2,
+            "explain": "الأصدقاء فهموا إن الحرية مش إنك تعمل أي حاجة، لكن إنك تحترم غيرك وتسمعه وتشتغل معاه."
         },
         {
-            id: "eng2p-523",
-            unit: "Unit 5: Around the World",
-            lesson: "Let's Talk: Around the World",
-            topic: "dialogue: continent",
-            level: "سهل",
-            text: "Which continent has Noura visited?",
-            options: [
+            "id": "eng2p-523",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "dialogue: continent",
+            "level": "سهل",
+            "text": "Which continent has Noura visited?",
+            "options": [
                 "Australia",
                 "Europe",
                 "Asia",
                 "Africa"
             ],
-            answer: 1,
-            explain: "نورة زارت أوروبا وتحديدًا إيطاليا."
+            "answer": 1,
+            "explain": "نورة زارت أوروبا وتحديدًا إيطاليا."
         },
         {
-            id: "eng2p-524",
-            unit: "Unit 5: Around the World",
-            lesson: "Let's Talk: Around the World",
-            topic: "dialogue: landmark",
-            level: "متوسط",
-            text: "What is the most impressive landmark Noura has seen?",
-            options: [
+            "id": "eng2p-524",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "dialogue: landmark",
+            "level": "متوسط",
+            "text": "What is the most impressive landmark Noura has seen?",
+            "options": [
                 "The Colosseum",
                 "The Blue Lagoon",
                 "The Citadel",
                 "Big Ben"
             ],
-            answer: 0,
-            explain: "نورة قالت إن الكولوسيوم من أقدم وأكتر المعالم اللي شافتها إعجابًا."
+            "answer": 0,
+            "explain": "نورة قالت إن الكولوسيوم من أقدم وأكتر المعالم اللي شافتها إعجابًا."
         },
         {
-            id: "eng2p-525",
-            unit: "Unit 5: Around the World",
-            lesson: "Let's Talk: Around the World",
-            topic: "dialogue: souvenir",
-            level: "سهل",
-            text: "What souvenir did Nada buy in London?",
-            options: [
+            "id": "eng2p-525",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "dialogue: souvenir",
+            "level": "سهل",
+            "text": "What souvenir did Nada buy in London?",
+            "options": [
                 "A postcard",
                 "A blue cup",
                 "A small statue",
                 "A necklace"
             ],
-            answer: 3,
-            explain: "ندى اشترت عقد necklace ووصفته بأنه أجمل تذكار عندها."
+            "answer": 3,
+            "explain": "ندى اشترت عقد necklace ووصفته بأنه أجمل تذكار عندها."
         },
         {
-            id: "eng2p-526",
-            unit: "Unit 5: Around the World",
-            lesson: "Let's Talk: Around the World",
-            topic: "dialogue: travel value",
-            level: "متوسط",
-            text: "What does Noura think is one of the best ways to learn about the world?",
-            options: [
+            "id": "eng2p-526",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Let's Talk: Around the World",
+            "topic": "dialogue: travel value",
+            "level": "متوسط",
+            "text": "What does Noura think is one of the best ways to learn about the world?",
+            "options": [
                 "Playing video games",
                 "Sleeping early",
                 "Travelling",
                 "Watching television"
             ],
-            answer: 2,
-            explain: "نورة قالت إن السفر من أحسن الطرق اللي نتعلم بيها عن العالم."
+            "answer": 2,
+            "explain": "نورة قالت إن السفر من أحسن الطرق اللي نتعلم بيها عن العالم."
         },
         {
-            id: "eng2p-527",
-            unit: "Unit 5: Around the World",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "target vocabulary: souvenir",
-            level: "سهل",
-            text: "I bought a small statue of Horus as a ___.",
-            options: [
+            "id": "eng2p-527",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "target vocabulary: souvenir",
+            "level": "سهل",
+            "text": "I bought a small statue of Horus as a ___.",
+            "options": [
                 "glacier",
                 "souvenir",
                 "ceremony",
                 "tradition"
             ],
-            answer: 1,
-            explain: "التذكار اللي بتشتريه عشان تفتكر الرحلة اسمه souvenir."
+            "answer": 1,
+            "explain": "التذكار اللي بتشتريه عشان تفتكر الرحلة اسمه souvenir."
         },
         {
-            id: "eng2p-528",
-            unit: "Unit 5: Around the World",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "target vocabulary: peace",
-            level: "متوسط",
-            text: "I had a sense of ___ inside the temple. It was so calm and quiet.",
-            options: [
+            "id": "eng2p-528",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "target vocabulary: peace",
+            "level": "متوسط",
+            "text": "I had a sense of ___ inside the temple. It was so calm and quiet.",
+            "options": [
                 "peace",
                 "trading",
                 "charm",
                 "population"
             ],
-            answer: 0,
-            explain: "الإحساس بالهدوء والسكينة جوه المعبد هو peace."
+            "answer": 0,
+            "explain": "الإحساس بالهدوء والسكينة جوه المعبد هو peace."
         },
         {
-            id: "eng2p-529",
-            unit: "Unit 5: Around the World",
-            lesson: "Writing: A Social Media Post",
-            topic: "writing: what is a post",
-            level: "سهل",
-            text: "What is a social media post?",
-            options: [
+            "id": "eng2p-529",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "writing: what is a post",
+            "level": "سهل",
+            "text": "What is a social media post?",
+            "options": [
                 "A school exam",
                 "A long book about a country",
                 "A letter sent by post",
                 "A short message people share online about their ideas, feelings or activities"
             ],
-            answer: 3,
-            explain: "البوست على السوشيال ميديا رسالة قصيرة بتشارك بيها أفكارك ومشاعرك."
+            "answer": 3,
+            "explain": "البوست على السوشيال ميديا رسالة قصيرة بتشارك بيها أفكارك ومشاعرك."
         },
         {
-            id: "eng2p-530",
-            unit: "Unit 5: Around the World",
-            lesson: "Writing: A Social Media Post",
-            topic: "writing: how to start",
-            level: "متوسط",
-            text: "How should you start a social media post?",
-            options: [
+            "id": "eng2p-530",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Writing: A Social Media Post",
+            "topic": "writing: how to start",
+            "level": "متوسط",
+            "text": "How should you start a social media post?",
+            "options": [
                 "With a long list of dates",
                 "With your school address",
                 "With a catchy intro that catches attention",
                 "With a complaint about the weather"
             ],
-            answer: 2,
-            explain: "بنبدأ البوست بمقدمة جذابة تلفت الانتباه."
+            "answer": 2,
+            "explain": "بنبدأ البوست بمقدمة جذابة تلفت الانتباه."
         },
         {
-            id: "eng2p-601",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: Making Your Ideas Happen",
-            topic: "first step",
-            level: "سهل",
-            text: "What is the first step in turning an idea into an invention?",
-            options: [
+            "id": "eng2p-601",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "first step",
+            "level": "سهل",
+            "text": "What is the first step in turning an idea into an invention?",
+            "options": [
                 "Showing it to other people",
                 "Making a plan",
                 "Finding a problem",
                 "Building a model"
             ],
-            answer: 2,
-            explain: "أول خطوة إنك تلاقي مشكلة محتاجة حل، وبعدها تبدأ تفكر في طرق لحلها."
+            "answer": 2,
+            "explain": "أول خطوة إنك تلاقي مشكلة محتاجة حل، وبعدها تبدأ تفكر في طرق لحلها."
         },
         {
-            id: "eng2p-602",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: Making Your Ideas Happen",
-            topic: "the model",
-            level: "متوسط",
-            text: "What is a model of an idea used for?",
-            options: [
+            "id": "eng2p-602",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "the model",
+            "level": "متوسط",
+            "text": "What is a model of an idea used for?",
+            "options": [
                 "Drawing a picture of the invention",
                 "Testing if the idea works",
                 "Selling the invention quickly",
                 "Finding a problem to solve"
             ],
-            answer: 1,
-            explain: "بنعمل نموذج بسيط من الفكرة عشان نختبره ونشوف بيشتغل ولا لأ."
+            "answer": 1,
+            "explain": "بنعمل نموذج بسيط من الفكرة عشان نختبره ونشوف بيشتغل ولا لأ."
         },
         {
-            id: "eng2p-603",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: Making Your Ideas Happen",
-            topic: "final step",
-            level: "متوسط",
-            text: "What is the final step mentioned in the text?",
-            options: [
+            "id": "eng2p-603",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "final step",
+            "level": "متوسط",
+            "text": "What is the final step mentioned in the text?",
+            "options": [
                 "Showing or selling the invention",
                 "Thinking of ways to solve the problem",
                 "Making a plan",
                 "Testing the model again"
             ],
-            answer: 0,
-            explain: "آخر خطوة إنك تعرض الاختراع على الناس أو تحاول تبيعه."
+            "answer": 0,
+            "explain": "آخر خطوة إنك تعرض الاختراع على الناس أو تحاول تبيعه."
         },
         {
-            id: "eng2p-604",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: Making Your Ideas Happen",
-            topic: "the impact",
-            level: "متوسط",
-            text: "According to the text, what is the most important thing about an invention?",
-            options: [
+            "id": "eng2p-604",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "the impact",
+            "level": "متوسط",
+            "text": "According to the text, what is the most important thing about an invention?",
+            "options": [
                 "Who made it",
                 "How big it is",
                 "How difficult it is",
                 "The impact it has on people"
             ],
-            answer: 3,
-            explain: "النص قال إن المهم مش حجم الاختراع، لكن تأثيره في حياة الناس."
+            "answer": 3,
+            "explain": "النص قال إن المهم مش حجم الاختراع، لكن تأثيره في حياة الناس."
         },
         {
-            id: "eng2p-605",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: Making Your Ideas Happen",
-            topic: "vocabulary: complex",
-            level: "متوسط",
-            text: "The word complex means ___.",
-            options: [
+            "id": "eng2p-605",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "vocabulary: complex",
+            "level": "متوسط",
+            "text": "The word complex means ___.",
+            "options": [
                 "something very easy and simple",
                 "something that is very cheap",
                 "something that has many parts and may be difficult to understand",
                 "something that is very old"
             ],
-            answer: 2,
-            explain: "complex معناها حاجة فيها أجزاء كتير وصعب تفهمها بسهولة."
+            "answer": 2,
+            "explain": "complex معناها حاجة فيها أجزاء كتير وصعب تفهمها بسهولة."
         },
         {
-            id: "eng2p-606",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: Making Your Ideas Happen",
-            topic: "vocabulary: impact",
-            level: "سهل",
-            text: "The word impact means ___.",
-            options: [
+            "id": "eng2p-606",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: Making Your Ideas Happen",
+            "topic": "vocabulary: impact",
+            "level": "سهل",
+            "text": "The word impact means ___.",
+            "options": [
                 "a short story about an inventor",
                 "a strong effect that something has on someone or something",
                 "a kind of machine",
                 "a small mistake in a plan"
             ],
-            answer: 1,
-            explain: "impact معناها التأثير القوي اللي بيعمله حاجة في الناس أو في حاجة تانية."
+            "answer": 1,
+            "explain": "impact معناها التأثير القوي اللي بيعمله حاجة في الناس أو في حاجة تانية."
         },
         {
-            id: "eng2p-607",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Language in Use: First and Second Conditionals",
-            topic: "second conditional",
-            level: "متوسط",
-            text: "If it rained tomorrow, we ___ at home.",
-            options: [
+            "id": "eng2p-607",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "second conditional",
+            "level": "متوسط",
+            "text": "If it rained tomorrow, we ___ at home.",
+            "options": [
                 "would stay",
                 "stay",
                 "will stay",
                 "would stayed"
             ],
-            answer: 0,
-            explain: "الحالة التانية (second conditional) بتستخدم would مع الفعل الأساسي: would stay."
+            "answer": 0,
+            "explain": "الحالة التانية (second conditional) بتستخدم would مع الفعل الأساسي: would stay."
         },
         {
-            id: "eng2p-608",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Language in Use: First and Second Conditionals",
-            topic: "second conditional",
-            level: "متوسط",
-            text: "If I ___ a plane, I would fly around the world.",
-            options: [
+            "id": "eng2p-608",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "second conditional",
+            "level": "متوسط",
+            "text": "If I ___ a plane, I would fly around the world.",
+            "options": [
                 "will have",
                 "have",
                 "would have",
                 "had"
             ],
-            answer: 3,
-            explain: "في الحالة التانية بنستخدم الماضي البسيط بعد if، فبنقول If I had a plane."
+            "answer": 3,
+            "explain": "في الحالة التانية بنستخدم الماضي البسيط بعد if، فبنقول If I had a plane."
         },
         {
-            id: "eng2p-609",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Language in Use: First and Second Conditionals",
-            topic: "first conditional",
-            level: "سهل",
-            text: "If you study, you ___ the test.",
-            options: [
+            "id": "eng2p-609",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "first conditional",
+            "level": "سهل",
+            "text": "If you study, you ___ the test.",
+            "options": [
                 "passed",
                 "would pass",
                 "will pass",
                 "will passed"
             ],
-            answer: 2,
-            explain: "الحالة الأولى بتستخدم will مع الفعل في النتيجة: will pass."
+            "answer": 2,
+            "explain": "الحالة الأولى بتستخدم will مع الفعل في النتيجة: will pass."
         },
         {
-            id: "eng2p-610",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Language in Use: First and Second Conditionals",
-            topic: "first conditional",
-            level: "سهل",
-            text: "If you help me, I ___ faster.",
-            options: [
+            "id": "eng2p-610",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "first conditional",
+            "level": "سهل",
+            "text": "If you help me, I ___ faster.",
+            "options": [
                 "finished",
                 "will finish",
                 "would finish",
                 "will finishing"
             ],
-            answer: 1,
-            explain: "الحالة الأولى بتتكلم عن موقف حقيقي محتمل، فالنتيجة بتبقى will finish."
+            "answer": 1,
+            "explain": "الحالة الأولى بتتكلم عن موقف حقيقي محتمل، فالنتيجة بتبقى will finish."
         },
         {
-            id: "eng2p-611",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Language in Use: First and Second Conditionals",
-            topic: "second conditional",
-            level: "صعب",
-            text: "If I ___ a bird, I would fly to school.",
-            options: [
+            "id": "eng2p-611",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "second conditional",
+            "level": "صعب",
+            "text": "If I ___ a bird, I would fly to school.",
+            "options": [
                 "were",
                 "am",
                 "would be",
                 "will be"
             ],
-            answer: 0,
-            explain: "مع I في الحالة التانية الخيالية بنستخدم were: If I were a bird."
+            "answer": 0,
+            "explain": "مع I في الحالة التانية الخيالية بنستخدم were: If I were a bird."
         },
         {
-            id: "eng2p-612",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Language in Use: First and Second Conditionals",
-            topic: "correcting mistakes",
-            level: "صعب",
-            text: "Which sentence is correct?",
-            options: [
+            "id": "eng2p-612",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "correcting mistakes",
+            "level": "صعب",
+            "text": "Which sentence is correct?",
+            "options": [
                 "If it rained tomorrow, we will cancel the picnic.",
                 "If it will rain tomorrow, we will cancel the picnic.",
                 "If it rain tomorrow, we would cancel the picnic.",
                 "If it rains tomorrow, we will cancel the picnic."
             ],
-            answer: 3,
-            explain: "بعد if في الحالة الأولى بنستخدم المضارع البسيط rains، والنتيجة بـ will cancel."
+            "answer": 3,
+            "explain": "بعد if في الحالة الأولى بنستخدم المضارع البسيط rains، والنتيجة بـ will cancel."
         },
         {
-            id: "eng2p-613",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: A Man of Impact",
-            topic: "reading: who",
-            level: "سهل",
-            text: "Who is the text about?",
-            options: [
+            "id": "eng2p-613",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "reading: who",
+            "level": "سهل",
+            "text": "Who is the text about?",
+            "options": [
                 "Ahmed Idris, a soldier",
                 "Ahmed Zewail, a scientist",
                 "Hany Azer, a famous Egyptian engineer",
                 "Mahmoud Mokhtar, a sculptor"
             ],
-            answer: 2,
-            explain: "النص عن هاني عازر المهندس المصري الشهير."
+            "answer": 2,
+            "explain": "النص عن هاني عازر المهندس المصري الشهير."
         },
         {
-            id: "eng2p-614",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: A Man of Impact",
-            topic: "reading: project",
-            level: "متوسط",
-            text: "What big project did Hany Azer work on in Germany?",
-            options: [
+            "id": "eng2p-614",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "reading: project",
+            "level": "متوسط",
+            "text": "What big project did Hany Azer work on in Germany?",
+            "options": [
                 "A hospital in Berlin",
                 "The Berlin Main Station",
                 "The Cairo Metro",
                 "A bridge in Tanta"
             ],
-            answer: 1,
-            explain: "هو اشتغل المهندس الرئيسي لمحطة برلين المركزية، وهي من أكبر محطات القطر في أوروبا."
+            "answer": 1,
+            "explain": "هو اشتغل المهندس الرئيسي لمحطة برلين المركزية، وهي من أكبر محطات القطر في أوروبا."
         },
         {
-            id: "eng2p-615",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: A Man of Impact",
-            topic: "reading: belief",
-            level: "متوسط",
-            text: "What do Hany Azer and his relative believe in?",
-            options: [
+            "id": "eng2p-615",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "reading: belief",
+            "level": "متوسط",
+            "text": "What do Hany Azer and his relative believe in?",
+            "options": [
                 "Using science and technology to help people live better lives",
                 "Working only outside Egypt",
                 "Building the tallest buildings in the world",
                 "Travelling to every country"
             ],
-            answer: 0,
-            explain: "هو وقريبه بيؤمنوا إن العلم والتكنولوجيا لازم يساعدوا الناس يعيشوا حياة أحسن."
+            "answer": 0,
+            "explain": "هو وقريبه بيؤمنوا إن العلم والتكنولوجيا لازم يساعدوا الناس يعيشوا حياة أحسن."
         },
         {
-            id: "eng2p-616",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: A Man of Impact",
-            topic: "reading: sensors",
-            level: "متوسط",
-            text: "What do biomedical engineers use to help patients?",
-            options: [
+            "id": "eng2p-616",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "reading: sensors",
+            "level": "متوسط",
+            "text": "What do biomedical engineers use to help patients?",
+            "options": [
                 "Trains",
                 "Paintings",
                 "Bridges",
                 "Sensors"
             ],
-            answer: 3,
-            explain: "مهندسي الطب الحيوي بيستخدموا حساسات sensors تساعد الناس اللي عندهم مشاكل في السمع أو الحركة."
+            "answer": 3,
+            "explain": "مهندسي الطب الحيوي بيستخدموا حساسات sensors تساعد الناس اللي عندهم مشاكل في السمع أو الحركة."
         },
         {
-            id: "eng2p-617",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Reading: A Man of Impact",
-            topic: "reading: role model",
-            level: "متوسط",
-            text: "Why is Hany Azer considered a role model?",
-            options: [
+            "id": "eng2p-617",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "reading: role model",
+            "level": "متوسط",
+            "text": "Why is Hany Azer considered a role model?",
+            "options": [
                 "Because he only builds train stations",
                 "Because he stopped working in Egypt",
                 "Because he supports science and young inventors",
                 "Because he won a football match"
             ],
-            answer: 2,
-            explain: "هو قدوة لأنه بيدعم العلم والمخترعين الصغيرين، مش بس بسبب مبانيه."
+            "answer": 2,
+            "explain": "هو قدوة لأنه بيدعم العلم والمخترعين الصغيرين، مش بس بسبب مبانيه."
         },
         {
-            id: "eng2p-618",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: friendship",
-            level: "سهل",
-            text: "What did the children agree on as they prepared to leave the island?",
-            options: [
+            "id": "eng2p-618",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: friendship",
+            "level": "سهل",
+            "text": "What did the children agree on as they prepared to leave the island?",
+            "options": [
                 "They would never come back to the sea",
                 "Their friendship grew stronger",
                 "They wanted to stay on the island for ever",
                 "They had lost their map"
             ],
-            answer: 1,
-            explain: "الأطفال اتفقوا إن صداقتهم بقت أقوى بعد الرحلة."
+            "answer": 1,
+            "explain": "الأطفال اتفقوا إن صداقتهم بقت أقوى بعد الرحلة."
         },
         {
-            id: "eng2p-619",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: leadership",
-            level: "متوسط",
-            text: "According to Hany, what is leadership about?",
-            options: [
+            "id": "eng2p-619",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: leadership",
+            "level": "متوسط",
+            "text": "According to Hany, what is leadership about?",
+            "options": [
                 "Caring for others and helping them shine",
                 "Being the loudest person in the group",
                 "Giving orders to everyone",
                 "Doing everything alone"
             ],
-            answer: 0,
-            explain: "هاني قال إن القيادة مش إنك تكون أعلى صوت، لكن إنك تهتم بالناس وتساعدهم ينجحوا."
+            "answer": 0,
+            "explain": "هاني قال إن القيادة مش إنك تكون أعلى صوت، لكن إنك تهتم بالناس وتساعدهم ينجحوا."
         },
         {
-            id: "eng2p-620",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: the sky",
-            level: "سهل",
-            text: "They sailed back home under the ___ sky.",
-            options: [
+            "id": "eng2p-620",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: the sky",
+            "level": "سهل",
+            "text": "They sailed back home under the ___ sky.",
+            "options": [
                 "dark",
                 "gray",
                 "cloudy",
                 "pink"
             ],
-            answer: 3,
-            explain: "النص بيقول إنهم رجعوا بالمركب تحت سما وردية pink."
+            "answer": 3,
+            "explain": "النص بيقول إنهم رجعوا بالمركب تحت سما وردية pink."
         },
         {
-            id: "eng2p-621",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Story Time: The Adventure of the Hidden Island",
-            topic: "story: the name",
-            level: "سهل",
-            text: "What did the four friends become known as?",
-            options: [
+            "id": "eng2p-621",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "story: the name",
+            "level": "سهل",
+            "text": "What did the four friends become known as?",
+            "options": [
                 "The Island Builders",
                 "The Island Teachers",
                 "The Island Explorers",
                 "The Island Chiefs"
             ],
-            answer: 2,
-            explain: "من يومها الأصدقاء الأربعة اتعرفوا باسم Island Explorers."
+            "answer": 2,
+            "explain": "من يومها الأصدقاء الأربعة اتعرفوا باسم Island Explorers."
         },
         {
-            id: "eng2p-622",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Let's Talk: Young Innovators",
-            topic: "dialogue: brainstorming",
-            level: "متوسط",
-            text: "What did Lina say they might do if they brainstormed together?",
-            options: [
+            "id": "eng2p-622",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "dialogue: brainstorming",
+            "level": "متوسط",
+            "text": "What did Lina say they might do if they brainstormed together?",
+            "options": [
                 "Travel to another country",
                 "Come up with a great idea",
                 "Win a football match",
                 "Finish school early"
             ],
-            answer: 1,
-            explain: "لينا قالت إنهم لو فكروا مع بعض (brainstorm) ممكن يطلعوا بفكرة عظيمة."
+            "answer": 1,
+            "explain": "لينا قالت إنهم لو فكروا مع بعض (brainstorm) ممكن يطلعوا بفكرة عظيمة."
         },
         {
-            id: "eng2p-623",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Let's Talk: Young Innovators",
-            topic: "dialogue: past innovation",
-            level: "متوسط",
-            text: "What innovation helped a town last year?",
-            options: [
+            "id": "eng2p-623",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "dialogue: past innovation",
+            "level": "متوسط",
+            "text": "What innovation helped a town last year?",
+            "options": [
                 "A water-saving device",
                 "A talking robot",
                 "A new kind of bread",
                 "A solar-powered car"
             ],
-            answer: 0,
-            explain: "طالبة عملت جهاز لتوفير المياه، وده كان له تأثير كبير على مدينتها."
+            "answer": 0,
+            "explain": "طالبة عملت جهاز لتوفير المياه، وده كان له تأثير كبير على مدينتها."
         },
         {
-            id: "eng2p-624",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Let's Talk: Young Innovators",
-            topic: "dialogue: Lina's idea",
-            level: "متوسط",
-            text: "What would Lina design if she had more time?",
-            options: [
+            "id": "eng2p-624",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "dialogue: Lina's idea",
+            "level": "متوسط",
+            "text": "What would Lina design if she had more time?",
+            "options": [
                 "A water-saving pump",
                 "A new school bus",
                 "A talking robot",
                 "A solar-powered backpack"
             ],
-            answer: 3,
-            explain: "لينا قالت إنها لو كان عندها وقت أكتر كانت هتعمل شنطة تشتغل بالطاقة الشمسية."
+            "answer": 3,
+            "explain": "لينا قالت إنها لو كان عندها وقت أكتر كانت هتعمل شنطة تشتغل بالطاقة الشمسية."
         },
         {
-            id: "eng2p-625",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Let's Talk: Young Innovators",
-            topic: "dialogue: feedback",
-            level: "متوسط",
-            text: "Why is feedback important when testing a model?",
-            options: [
+            "id": "eng2p-625",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "dialogue: feedback",
+            "level": "متوسط",
+            "text": "Why is feedback important when testing a model?",
+            "options": [
                 "It changes the problem you are solving",
                 "It makes the model bigger",
                 "It helps you know how to improve the model",
                 "It stops people from testing"
             ],
-            answer: 2,
-            explain: "التقييم والملاحظات (feedback) بيوريك إزاي تحسن النموذج بتاعك."
+            "answer": 2,
+            "explain": "التقييم والملاحظات (feedback) بيوريك إزاي تحسن النموذج بتاعك."
         },
         {
-            id: "eng2p-626",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "target vocabulary: water saving",
-            level: "سهل",
-            text: "Asmaa is designing a ___ water pump for farms in dry areas.",
-            options: [
+            "id": "eng2p-626",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "target vocabulary: water saving",
+            "level": "سهل",
+            "text": "Asmaa is designing a ___ water pump for farms in dry areas.",
+            "options": [
                 "deadline",
                 "water saving",
                 "solar-powered",
                 "feedback"
             ],
-            answer: 1,
-            explain: "المضخة اللي بتوفر الميه اسمها water saving، وده اللي أسماء بتصممه للمزارع في المناطق الجافة."
+            "answer": 1,
+            "explain": "المضخة اللي بتوفر الميه اسمها water saving، وده اللي أسماء بتصممه للمزارع في المناطق الجافة."
         },
         {
-            id: "eng2p-627",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "target vocabulary: feedback",
-            level: "متوسط",
-            text: "Asmaa needs to get some ___ from her science teacher before the final model.",
-            options: [
+            "id": "eng2p-627",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "target vocabulary: feedback",
+            "level": "متوسط",
+            "text": "Asmaa needs to get some ___ from her science teacher before the final model.",
+            "options": [
                 "feedback",
                 "deadline",
                 "enemy",
                 "victory"
             ],
-            answer: 0,
-            explain: "محتاجة تاخد ملاحظات feedback من مدرس العلوم قبل النموذج النهائي."
+            "answer": 0,
+            "explain": "محتاجة تاخد ملاحظات feedback من مدرس العلوم قبل النموذج النهائي."
         },
         {
-            id: "eng2p-628",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Role-Play and Target Vocabulary",
-            topic: "target vocabulary: deadline",
-            level: "متوسط",
-            text: "If you do not manage your time carefully, you may miss the ___.",
-            options: [
+            "id": "eng2p-628",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "target vocabulary: deadline",
+            "level": "متوسط",
+            "text": "If you do not manage your time carefully, you may miss the ___.",
+            "options": [
                 "impact",
                 "sensor",
                 "feedback",
                 "deadline"
             ],
-            answer: 3,
-            explain: "deadline هو آخر ميعاد لتسليم الشغل، ولو مظبطتش وقتك ممكن يعدي عليك."
+            "answer": 3,
+            "explain": "deadline هو آخر ميعاد لتسليم الشغل، ولو مظبطتش وقتك ممكن يعدي عليك."
         },
         {
-            id: "eng2p-629",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Writing: A Biography",
-            topic: "writing: Ahmed Idris",
-            level: "متوسط",
-            text: "In the biography of Ahmed Idris, what did he suggest before the October War?",
-            options: [
+            "id": "eng2p-629",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "writing: Ahmed Idris",
+            "level": "متوسط",
+            "text": "In the biography of Ahmed Idris, what did he suggest before the October War?",
+            "options": [
                 "Building a new bridge",
                 "Teaching soldiers English",
                 "Using the Nubian language as a secret code for the army",
                 "Writing a book about Nubia"
             ],
-            answer: 2,
-            explain: "أحمد إدريس اقترح استخدام اللغة النوبية كشفرة سرية للجيش لأنها لغة مش مكتوبة ويعرفها النوبيين بس."
+            "answer": 2,
+            "explain": "أحمد إدريس اقترح استخدام اللغة النوبية كشفرة سرية للجيش لأنها لغة مش مكتوبة ويعرفها النوبيين بس."
         },
         {
-            id: "eng2p-630",
-            unit: "Unit 6: Young Innovators",
-            lesson: "Writing: A Biography",
-            topic: "writing: the honour",
-            level: "متوسط",
-            text: "What did President Abdel Fattah El-Sisi give Ahmed Idris?",
-            options: [
+            "id": "eng2p-630",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "writing: the honour",
+            "level": "متوسط",
+            "text": "What did President Abdel Fattah El-Sisi give Ahmed Idris?",
+            "options": [
                 "A gold medal for sport",
                 "The Order of the Sinai Star",
                 "A new house in Cairo",
                 "A university degree"
             ],
-            answer: 1,
-            explain: "الرئيس منحه وسام نجمة سيناء تقديرًا لدوره الكبير في الحرب."
+            "answer": 1,
+            "explain": "الرئيس منحه وسام نجمة سيناء تقديرًا لدوره الكبير في الحرب."
+        },
+        {
+            "id": "eng2p-631",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "According to the text, Gen Alpha were born from around ...",
+            "options": [
+                "2010 to the mid-2020s",
+                "1997 to 2012",
+                "1980 to 1995",
+                "2000 to 2005"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن Gen Alpha اتولدوا من حوالي 2010 لحد نص العشرينيات. (ص١٣)"
+        },
+        {
+            "id": "eng2p-632",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "The text describes Gen Alpha as \"digital natives\" because ...",
+            "options": [
+                "they only watch television",
+                "they learn to use technology before they can read",
+                "they were born before the internet",
+                "they never use social media"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إنهم digital natives لأنهم بيتعلموا يستخدموا التكنولوجيا قبل ما يعرفوا يقرأوا. (ص١٣)"
+        },
+        {
+            "id": "eng2p-633",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "What do Gen Alpha children like creating online?",
+            "options": [
+                "Printed newspapers",
+                "Short videos to show their hobbies or opinions",
+                "Long written reports",
+                "Handmade toys only"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إنهم بيحبوا يعملوا فيديوهات قصيرة يعرضوا بيها هواياتهم أو آراءهم. (ص١٣)"
+        },
+        {
+            "id": "eng2p-634",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "According to the passage, new trends spread quickly across ...",
+            "options": [
+                "their school classrooms",
+                "their digital communities",
+                "their family gatherings",
+                "printed newspapers"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إنهم بيكتشفوا تريندات جديدة بتنتشر بسرعة في مجتمعاتهم الرقمية. (ص١٣)"
+        },
+        {
+            "id": "eng2p-635",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "What are many parents trying to do at the moment?",
+            "options": [
+                "Limit screen time while encouraging useful digital skills",
+                "Stop their children from using technology completely",
+                "Buy more digital devices",
+                "Teach their children to read before using technology"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن الأهل بيحاولوا يحددوا وقت الشاشة وفي نفس الوقت يشجعوا المهارات الرقمية المفيدة. (ص١٣)"
+        },
+        {
+            "id": "eng2p-636",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "According to the passage, Gen Alpha rarely ...",
+            "options": [
+                "shares memes with friends",
+                "spends a day without using technology",
+                "uses social media",
+                "watches short videos"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن Gen Alpha نادرًا ما يعدّي عليهم يوم من غير استخدام التكنولوجيا، بس بيتعلموا يوازنوا بين الأنشطة الأونلاين والعلاقات الحقيقية. (ص١٣)"
+        },
+        {
+            "id": "eng2p-637",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "The passage says Gen Alpha always looks for new ways to ...",
+            "options": [
+                "copy older generations",
+                "express themselves and create their identity",
+                "avoid their teachers",
+                "study without technology"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إنهم دايمًا بيدوروا على طرق جديدة يعبروا بيها عن نفسهم ويعملوا هويتهم باستخدام الأدوات الرقمية. (ص١٣)"
+        },
+        {
+            "id": "eng2p-638",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, \"digital natives\" means ...",
+            "options": [
+                "popular new developments seen in digital content",
+                "individuals who have grown up with technology, such as computers, the internet and mobile devices",
+                "the amount of time spent looking at a screen",
+                "a group of people born around the same time"
+            ],
+            "answer": 3,
+            "explain": "كلمة digital natives معناها ناس اتربت واتولدت وسط التكنولوجيا زي الكمبيوتر والإنترنت والموبايل. (ص١٤)"
+        },
+        {
+            "id": "eng2p-639",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "\"Screen time\" means ...",
+            "options": [
+                "the amount of time spent looking at a screen",
+                "small digital images used to express emotions",
+                "a group of people born around the same time",
+                "popular new developments in social behaviour"
+            ],
+            "answer": 0,
+            "explain": "كلمة screen time معناها مقدار الوقت اللي الواحد بيقضيه قدام الشاشة. (ص١٤)"
+        },
+        {
+            "id": "eng2p-640",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "Which word means \"popular new developments, often seen in digital content or social behaviour\"?",
+            "options": [
+                "generation",
+                "trends",
+                "emojis",
+                "screen time"
+            ],
+            "answer": 1,
+            "explain": "كلمة trends معناها تطورات جديدة شائعة، بانت في المحتوى الرقمي أو السلوك الاجتماعي. (ص١٤)"
+        },
+        {
+            "id": "eng2p-641",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: Meet Gen Alpha",
+            "topic": "Meet Gen Alpha",
+            "level": "متوسط",
+            "text": "\"Balance\" in the passage means ...",
+            "options": [
+                "small digital images used in messages",
+                "a situation in which different things are of equal or proper weight or amount",
+                "a group of people born around the same time",
+                "popular new developments in digital content"
+            ],
+            "answer": 2,
+            "explain": "كلمة balance معناها إن حاجات مختلفة تكون متساوية أو بنسبة مناسبة، زي الموازنة بين الأونلاين والحياة الحقيقية. (ص١٤)"
+        },
+        {
+            "id": "eng2p-642",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "Present Continuous",
+            "level": "متوسط",
+            "text": "Which sentence uses the present continuous for a future arrangement?",
+            "options": [
+                "The baby is sleeping.",
+                "The ship is sailing on Monday next week.",
+                "I am not watching TV now.",
+                "The students are studying now."
+            ],
+            "answer": 3,
+            "explain": "الدرس بيقول إن المضارع المستمر بيستخدم للترتيبات المستقبلية المؤكدة، زي: The ship is sailing on Monday next week. (ص١٦)"
+        },
+        {
+            "id": "eng2p-643",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "Present Continuous",
+            "level": "متوسط",
+            "text": "The rule for the present continuous is: Subject + ...",
+            "options": [
+                "am / is / are + verb + ing",
+                "have / has + past participle",
+                "did + verb",
+                "will + verb + ing"
+            ],
+            "answer": 0,
+            "explain": "القاعدة اللي في الدرس: Subject + am/is/are + verb + ing. (ص١٦)"
+        },
+        {
+            "id": "eng2p-644",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "Present Continuous",
+            "level": "متوسط",
+            "text": "Which time adverb is used with the present continuous?",
+            "options": [
+                "two years ago",
+                "at the moment",
+                "yesterday",
+                "last week"
+            ],
+            "answer": 1,
+            "explain": "من ظروف الزمن اللي بتستخدم مع المضارع المستمر: now, at the moment, today, this week, right now. (ص١٦)"
+        },
+        {
+            "id": "eng2p-645",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "Present Continuous",
+            "level": "متوسط",
+            "text": "Find the mistake: \"Ali doesn't visit his cousins at this moment.\" The correct sentence is ...",
+            "options": [
+                "Ali isn't visit his cousins at this moment",
+                "Ali isn't visiting his cousins at this moment",
+                "Ali doesn't visited his cousins at this moment",
+                "Ali not visiting his cousins at this moment"
+            ],
+            "answer": 2,
+            "explain": "مع at this moment بنستخدم المضارع المستمر، فالصح: Ali isn't visiting his cousins at this moment. (ص١٦)"
+        },
+        {
+            "id": "eng2p-646",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "Present Continuous",
+            "level": "متوسط",
+            "text": "Complete: \"He ... his posts in English now.\"",
+            "options": [
+                "writes",
+                "is writing",
+                "wrote",
+                "has written"
+            ],
+            "answer": 3,
+            "explain": "مع now بنستخدم المضارع المستمر: He is writing his posts in English now. (ص١٦)"
+        },
+        {
+            "id": "eng2p-647",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "Present Continuous",
+            "level": "متوسط",
+            "text": "Complete the negative sentence: \"I ... TV now.\"",
+            "options": [
+                "am not watching",
+                "do not watch",
+                "did not watch",
+                "will not watch"
+            ],
+            "answer": 0,
+            "explain": "الجملة في الدرس: I am not watching TV now، والنفي في المضارع المستمر بيبقى am/is/are + not + verb + ing. (ص١٦)"
+        },
+        {
+            "id": "eng2p-648",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "Present Continuous",
+            "level": "متوسط",
+            "text": "Complete: \"Now, they ... a new project on how to use the internet safely.\"",
+            "options": [
+                "will do",
+                "are doing",
+                "do",
+                "did"
+            ],
+            "answer": 1,
+            "explain": "مع Now بنستخدم المضارع المستمر: they are doing a new project. (ص١٦)"
+        },
+        {
+            "id": "eng2p-649",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "Present Continuous",
+            "level": "متوسط",
+            "text": "Find the mistake: \"He plays online games next week.\" The correct sentence is ...",
+            "options": [
+                "He is play online games next week",
+                "He is playing online games next week",
+                "He play online games next week",
+                "He played online games next week"
+            ],
+            "answer": 2,
+            "explain": "الترتيب المستقبلي بيتقال بالمضارع المستمر، فالصح: He is playing online games next week. (ص١٦)"
+        },
+        {
+            "id": "eng2p-650",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "Present Continuous",
+            "level": "متوسط",
+            "text": "In \"I am traveling to Luxor tomorrow at 9 p.m.\", the present continuous expresses ...",
+            "options": [
+                "an action happening at this moment",
+                "a future arrangement that is already arranged and confirmed",
+                "a habit in the past",
+                "a completed action"
+            ],
+            "answer": 3,
+            "explain": "الدرس بيقول إن المضارع المستمر بيستخدم للترتيبات المستقبلية اللي اتقررت واتأكدت، زي السفر بكرة الساعة ٩. (ص١٦)"
+        },
+        {
+            "id": "eng2p-651",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Language in Use: Present Continuous",
+            "topic": "Present Continuous",
+            "level": "متوسط",
+            "text": "Find the mistake: \"Rahma eats apples at the moment.\" The correct sentence is ...",
+            "options": [
+                "Rahma is eating apples at the moment",
+                "Rahma ate apples at the moment",
+                "Rahma has eaten apples at the moment",
+                "Rahma will eat apples at the moment"
+            ],
+            "answer": 0,
+            "explain": "مع at the moment لازم مضارع مستمر، فالصح: Rahma is eating apples at the moment. (ص١٦)"
+        },
+        {
+            "id": "eng2p-652",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "The Digital Bridge",
+            "level": "متوسط",
+            "text": "According to the passage, Gen Z includes people born between ...",
+            "options": [
+                "2005 and 2015",
+                "1997 and 2012",
+                "2010 and 2025",
+                "1980 and 1990"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن Gen Z هم الناس اللي اتولدوا بين 1997 و 2012. (ص١٧)"
+        },
+        {
+            "id": "eng2p-653",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "The Digital Bridge",
+            "level": "متوسط",
+            "text": "The passage says Gen Alpha includes children born ...",
+            "options": [
+                "before 1990",
+                "from 2010 till now",
+                "between 1997 and 2012",
+                "only in 2020"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن Gen Alpha هم الأطفال اللي اتولدوا من 2010 لحد دلوقتي. (ص١٧)"
+        },
+        {
+            "id": "eng2p-654",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "The Digital Bridge",
+            "level": "متوسط",
+            "text": "What do both generations use every day?",
+            "options": [
+                "Only printed books",
+                "Smartphones, tablets and computers",
+                "Only televisions",
+                "Nothing digital"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن الجيلين بيستخدموا الموبايلات والتابلت والكمبيوتر كل يوم. (ص١٧)"
+        },
+        {
+            "id": "eng2p-655",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "The Digital Bridge",
+            "level": "متوسط",
+            "text": "What is the passage mostly about?",
+            "options": [
+                "Digital trends connecting Gen Z and Gen Alpha",
+                "How to repair computers",
+                "Travelling to different countries",
+                "Playing board games"
+            ],
+            "answer": 0,
+            "explain": "السؤال في الكتاب عن الفكرة العامة، والإجابة إن النص بيتكلم عن التريندات الرقمية اللي بتربط الجيلين. (ص١٧)"
+        },
+        {
+            "id": "eng2p-656",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "The Digital Bridge",
+            "level": "متوسط",
+            "text": "Both generations care about ...",
+            "options": [
+                "nothing except school",
+                "the environment, being kind and treating people with fairness",
+                "video games only",
+                "money and shopping only"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن الاتنين يهتموا بالبيئة واللطف والتعامل بعدل مع الناس. (ص١٧)"
+        },
+        {
+            "id": "eng2p-657",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "The Digital Bridge",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, \"in common\" means ...",
+            "options": [
+                "to be part of something",
+                "having similar ideas and interests",
+                "being in distant places",
+                "to join two things together"
+            ],
+            "answer": 2,
+            "explain": "كلمة in common معناها إن عندهم أفكار واهتمامات متشابهة. (ص١٨)"
+        },
+        {
+            "id": "eng2p-658",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "The Digital Bridge",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, \"far apart\" means ...",
+            "options": [
+                "having similar ideas",
+                "being in distant places",
+                "to be part of something",
+                "to join or link"
+            ],
+            "answer": 3,
+            "explain": "كلمة far apart معناها إنهم في أماكن بعيدة عن بعض. (ص١٨)"
+        },
+        {
+            "id": "eng2p-659",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "The Digital Bridge",
+            "level": "متوسط",
+            "text": "Which word means \"to join or link with someone or something\"?",
+            "options": [
+                "connect",
+                "include",
+                "balance",
+                "trend"
+            ],
+            "answer": 0,
+            "explain": "كلمة connect معناها يوصل أو يربط بشخص أو شيء. (ص١٨)"
+        },
+        {
+            "id": "eng2p-660",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "The Digital Bridge",
+            "level": "متوسط",
+            "text": "According to the passage, technology helps the two generations ...",
+            "options": [
+                "live without meeting anyone",
+                "understand each other and work together to make the world a better place",
+                "forget their own languages",
+                "stop using social media"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن التكنولوجيا بتساعدهم يفهموا بعض ويشتغلوا مع بعض عشان يخلوا العالم أحسن. (ص١٧)"
+        },
+        {
+            "id": "eng2p-661",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Reading: The Digital Bridge",
+            "topic": "The Digital Bridge",
+            "level": "متوسط",
+            "text": "Which digital trends are popular with both Gen Z and Gen Alpha?",
+            "options": [
+                "Radio and cassette tapes",
+                "Short videos, emojis and memes",
+                "Printed books and newspapers",
+                "Letters and postcards"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن الفيديوهات القصيرة والإيموجي والميمز شائعة عند الجيلين. (ص١٧)"
+        },
+        {
+            "id": "eng2p-662",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "The story describes Amal as a girl who ...",
+            "options": [
+                "hated school and reading",
+                "loved to build things and was very curious",
+                "never used the internet",
+                "wanted to be a teacher"
+            ],
+            "answer": 3,
+            "explain": "القصة بتقول إن عمال كانت بنت فضولية بتحب تبني حاجات، وأوضتها مليانة ألعاب قديمة وأسلاك وماكينات صغيرة. (ص١٩)"
+        },
+        {
+            "id": "eng2p-663",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Amal's parents always advised her to ...",
+            "options": [
+                "express who she is and never be afraid of it",
+                "stop building machines",
+                "copy what other children do",
+                "hide her ideas from everyone"
+            ],
+            "answer": 0,
+            "explain": "أهل عمال قالولها: هويتك هي اللي بتخليكي مميزة، وعمرك ما تخافي تعبري عن نفسك. (ص١٩)"
+        },
+        {
+            "id": "eng2p-664",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Yara, Amal's best friend, ... her to be herself.",
+            "options": [
+                "teased",
+                "encouraged",
+                "warned",
+                "punished"
+            ],
+            "answer": 1,
+            "explain": "صاحبتها يارا شجعتها وقالتلها: Just be yourself, Amal. We believe in you. (ص١٩)"
+        },
+        {
+            "id": "eng2p-665",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Before downloading anything from the internet, Amal asked ... permission.",
+            "options": [
+                "in",
+                "for",
+                "on",
+                "at"
+            ],
+            "answer": 2,
+            "explain": "القصة بتقول إنها كانت بتطلب الإذن قبل ما تنزّل أي حاجة من الإنترنت. (ص١٩)"
+        },
+        {
+            "id": "eng2p-666",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "For the Creative Fair, Amal planned to present ...",
+            "options": [
+                "a wooden boat",
+                "a talking robot she built herself",
+                "a paper kite",
+                "a small garden"
+            ],
+            "answer": 3,
+            "explain": "المدرسة أعلنت عن معرض إبداعي، وعمال قررت تبني روبوت بيتكلم. (ص١٩)"
+        },
+        {
+            "id": "eng2p-667",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "How did the other children in the village treat Amal?",
+            "options": [
+                "They annoyed her and told her that she was strange",
+                "They helped her build her machines",
+                "They invited her to present at the fair",
+                "They praised everything she made"
+            ],
+            "answer": 0,
+            "explain": "الأطفال كانوا بيضايقوها ويقولوا لها غريبة، لأنها كانت بتحب تبني حاجات وأوضتها مليانة ألعاب قديمة وأسلاك. (ص١٩)"
+        },
+        {
+            "id": "eng2p-668",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Which word means \"wanting to know or learn something\"?",
+            "options": [
+                "fair",
+                "curious",
+                "passionate",
+                "special"
+            ],
+            "answer": 1,
+            "explain": "كلمة curious معناها إن الواحد عايز يعرف أو يتعلم حاجة. (ص٢٠)"
+        },
+        {
+            "id": "eng2p-669",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Amal's parents told her that her ... is what makes her special.",
+            "options": [
+                "fair",
+                "identity",
+                "permission",
+                "curiosity"
+            ],
+            "answer": 2,
+            "explain": "كلمة identity معناها هويتك، يعني مين انت. (ص٢٠)"
+        },
+        {
+            "id": "eng2p-670",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Which word from the story means \"being allowed to do something\"?",
+            "options": [
+                "identity",
+                "permission",
+                "passionate",
+                "curious"
+            ],
+            "answer": 3,
+            "explain": "كلمة permission معناها إن حد مسموح له يعمل حاجة. (ص٢٠)"
+        },
+        {
+            "id": "eng2p-671",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "While looking for ideas on the internet, Amal remembered her digital responsibility. This means she ...",
+            "options": [
+                "asked for permission before downloading and never shared her personal information",
+                "copied everything she found without asking",
+                "shared her address and phone number online",
+                "stopped using the internet completely"
+            ],
+            "answer": 0,
+            "explain": "القصة بتقول إنها كانت بتستخدم الإنترنت بأمان، وتطلب الإذن قبل التنزيل، وعمرها ما تشارك معلوماتها الشخصية. (ص١٩)"
         }
     ]
 };
