@@ -8248,6 +8248,566 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أول سبب يبدأ بعبارة First: dogs are excellent companions. (ص١٧)"
+        },
+        {
+            "id": "en2sreview1-943",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "In « Egypt maintains strong political and economic ties with African nations », the word « ties » is closest in meaning to ...",
+            "options": [
+                "relations",
+                "journeys",
+                "borders",
+                "taxes"
+            ],
+            "answer": 0,
+            "explain": "كلمة ties هنا تعني علاقات أو روابط بين الدول، وليست حدودًا أو ضرائب. (ص٤٤)"
+        },
+        {
+            "id": "en2sreview1-944",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Which Arabic phrase correctly translates « regional development initiatives » ?",
+            "options": [
+                "مبادرات التنمية العالمية",
+                "مبادرات التنمية الإقليمية",
+                "مبادرات التنمية الوطنية",
+                "مبادرات التنمية المحلية"
+            ],
+            "answer": 1,
+            "explain": "regional development initiatives تعني مبادرات التنمية الإقليمية، وregional تعني إقليمي. (ص٤٤)"
+        },
+        {
+            "id": "en2sreview1-945",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "The phrase « take calculated risks » means that entrepreneurs ...",
+            "options": [
+                "take risks after thinking carefully about them",
+                "avoid every kind of risk",
+                "take risks without thinking about results",
+                "never spend money on new ideas"
+            ],
+            "answer": 0,
+            "explain": "calculated risks تعني مخاطر محسوبة، أي مخاطر مدروسة بعد تفكير. (ص٤٤)"
+        },
+        {
+            "id": "en2sreview1-946",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Which is the correct Arabic translation of « sustainable businesses » ?",
+            "options": [
+                "مشاريع مؤقتة",
+                "مشاريع صغيرة",
+                "مشاريع مستدامة",
+                "مشاريع خيرية"
+            ],
+            "answer": 2,
+            "explain": "sustainable تعني مستدام، أي يستمر وينمو، وليست مؤقتة. (ص٤٤)"
+        },
+        {
+            "id": "en2sreview1-947",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Choose the correct Arabic translation of « adapt to challenges » :",
+            "options": [
+                "يتجنبون التحديات",
+                "يتبنون التحديات",
+                "يرفضون التحديات",
+                "يتكيفون مع التحديات"
+            ],
+            "answer": 3,
+            "explain": "adapt to تعني يتكيف مع، وadapt لا تعني يتبنى. (ص٤٤)"
+        },
+        {
+            "id": "en2sreview1-948",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "The correct English translation of « التبادل الثقافي » is ...",
+            "options": [
+                "cultural change",
+                "cultural exchange",
+                "cultural heritage",
+                "cultural identity"
+            ],
+            "answer": 1,
+            "explain": "التبادل الثقافي = cultural exchange، أما cultural change فهو التغير الثقافي. (ص٤٥)"
+        },
+        {
+            "id": "en2sreview1-949",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "The correct English translation of « جسر استراتيجي » is ...",
+            "options": [
+                "a strategic bridge",
+                "a strong border",
+                "a historic bridge",
+                "a strategic port"
+            ],
+            "answer": 0,
+            "explain": "جسر استراتيجي = a strategic bridge، وbridge هي الجسر. (ص٤٥)"
+        },
+        {
+            "id": "en2sreview1-950",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "In « Egypt fosters cultural exchange and cooperation », the verb « fosters » means ...",
+            "options": [
+                "prevents",
+                "measures",
+                "encourages and supports",
+                "borrows"
+            ],
+            "answer": 2,
+            "explain": "foster تعني يشجع ويدعم، ومنها جاءت ترجمة «تُعزز». (ص٤٥)"
+        },
+        {
+            "id": "en2sreview1-951",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "The correct English translation of « البنية التحتية » is ...",
+            "options": [
+                "carpentry",
+                "infrastructure",
+                "furniture",
+                "transport fees"
+            ],
+            "answer": 1,
+            "explain": "البنية التحتية = infrastructure، وهي الطرق والمرافق والخدمات الأساسية. (ص٤٥)"
+        },
+        {
+            "id": "en2sreview1-952",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "In item 66, « active participation » is translated into Arabic as ...",
+            "options": [
+                "مشاركتها الفعالة",
+                "مشاركتها المؤقتة",
+                "مشاركتها الإقليمية",
+                "مشاركتها الوطنية"
+            ],
+            "answer": 0,
+            "explain": "active participation = مشاركة فعالة، وactive تعني فعال. (ص٤٤)"
+        },
+        {
+            "id": "en2sreview1-953",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Which English sentence gives the meaning of « رواد الأعمال الناجحون يحوّلون أفكارهم إلى مشاريع مستدامة » ?",
+            "options": [
+                "Successful entrepreneurs borrow ideas from sustainable businesses.",
+                "Successful entrepreneurs turn their businesses into new ideas.",
+                "Successful entrepreneurs turn their ideas into sustainable businesses.",
+                "Successful entrepreneurs sell their sustainable ideas to other businesses."
+            ],
+            "answer": 2,
+            "explain": "«يحوّلون أفكارهم إلى مشاريع» = turn their ideas into businesses، وليس العكس. (ص٤٤)"
+        },
+        {
+            "id": "en2sreview1-954",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "According to the Arabic sentence in item 68, Egypt acts as a strategic bridge between ...",
+            "options": [
+                "Africa and Europe",
+                "Egypt and Africa",
+                "the Middle East and Asia",
+                "Africa and the Middle East"
+            ],
+            "answer": 3,
+            "explain": "الجملة تقول «بين أفريقيا والشرق الأوسط»، وليس أوروبا. (ص٤٥)"
+        },
+        {
+            "id": "en2sreview1-955",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the passage, the word « catalysts » describes entrepreneurs as people who ...",
+            "options": [
+                "cause growth and change to happen",
+                "stop companies from growing",
+                "only lend money to start-ups",
+                "work for the government"
+            ],
+            "answer": 0,
+            "explain": "catalyst هو المحفز الذي يُسرّع التغيير، والنص يصفهم بأنهم محفزات للنمو الاقتصادي. (ص٤٥)"
+        },
+        {
+            "id": "en2sreview1-956",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The passage says entrepreneurship is « not just about starting a business » but also ...",
+            "options": [
+                "a way to get a bank loan",
+                "a mindset of innovation and adaptability",
+                "a school subject for children",
+                "a government department"
+            ],
+            "answer": 1,
+            "explain": "النص يقول إنها mindset characterised by innovation, adaptability. (ص٤٥)"
+        },
+        {
+            "id": "en2sreview1-957",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the passage, « intrinsic motivation » refers to motivation that comes from ...",
+            "options": [
+                "investors and banks",
+                "advice from mentors",
+                "inside the person himself",
+                "government awards"
+            ],
+            "answer": 2,
+            "explain": "intrinsic تعني داخلي، أي دافع من داخل الشخص نفسه. (ص٤٥)"
+        },
+        {
+            "id": "en2sreview1-958",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the passage, which of the following is NOT mentioned as a challenge for entrepreneurs ?",
+            "options": [
+                "securing funding",
+                "market uncertainties",
+                "managing a growing team",
+                "hiring a personal assistant"
+            ],
+            "answer": 3,
+            "explain": "النص ذكر securing funding وmarket uncertainties وmanaging a growing team فقط. (ص٤٥)"
+        },
+        {
+            "id": "en2sreview1-959",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the passage, the noun « resilience » refers to ...",
+            "options": [
+                "the ability to recover quickly from difficulties",
+                "the wish to earn more money",
+                "the fear of making mistakes",
+                "the habit of working alone"
+            ],
+            "answer": 0,
+            "explain": "resilience تعني القدرة على التعافي سريعًا من الصعاب والانتكاسات. (ص٤٥)"
+        },
+        {
+            "id": "en2sreview1-960",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the passage, a supportive network for entrepreneurs includes ...",
+            "options": [
+                "banks and lawyers only",
+                "customers and competitors",
+                "mentors, advisors and collaborators",
+                "family members only"
+            ],
+            "answer": 2,
+            "explain": "النص: a supportive network of mentors, advisors, and collaborators is crucial. (ص٤٦)"
+        },
+        {
+            "id": "en2su1-967",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means « the process of bringing different groups or systems together to work as one » ?",
+            "options": [
+                "integration",
+                "hybrid",
+                "funding",
+                "stable"
+            ],
+            "answer": 0,
+            "explain": "integration هي دمج الجماعات أو الأنظمة لتعمل معًا كوحدة واحدة. (ص١٠)"
+        },
+        {
+            "id": "en2su1-968",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means « money that is given to support a project, business, or activity » ?",
+            "options": [
+                "stable",
+                "funding",
+                "rural",
+                "expanding"
+            ],
+            "answer": 1,
+            "explain": "funding هي التمويل، أي المال الذي يدعم مشروعًا أو نشاطًا. (ص١٠)"
+        },
+        {
+            "id": "en2su1-969",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means « places in the countryside, away from big cities » ?",
+            "options": [
+                "hybrid",
+                "stable",
+                "rural",
+                "integration"
+            ],
+            "answer": 2,
+            "explain": "rural تعني المناطق الريفية بعيدًا عن المدن الكبيرة. (ص١٠)"
+        },
+        {
+            "id": "en2su1-970",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « The company is ... its business into three new African markets. »",
+            "options": [
+                "stable",
+                "rural",
+                "hybrid",
+                "expanding"
+            ],
+            "answer": 3,
+            "explain": "expanding تعني التوسع، وهي المناسبة هنا لتوسع الشركة في أسواق جديدة. (ص١٠)"
+        },
+        {
+            "id": "en2su1-971",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "« a mix of two different things, especially to make something better » describes the word ...",
+            "options": [
+                "hybrid",
+                "funding",
+                "integration",
+                "rural"
+            ],
+            "answer": 0,
+            "explain": "hybrid هو المزيج من شيئين مختلفين لتحسين النتيجة. (ص١٠)"
+        },
+        {
+            "id": "en2su1-972",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the Role-Play task, the phrase « We see eye to eye on... » means ...",
+            "options": [
+                "we disagree about it",
+                "we agree about it",
+                "we are looking at it",
+                "we will discuss it later"
+            ],
+            "answer": 1,
+            "explain": "التعبير see eye to eye on يعني أننا نتفق في الرأي حول شيء ما. (ص١١)"
+        },
+        {
+            "id": "en2su1-973",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The phrase « This project builds bridges between... » is used to talk about ...",
+            "options": [
+                "building roads and bridges",
+                "borrowing money",
+                "creating links and understanding between groups",
+                "ending a project"
+            ],
+            "answer": 2,
+            "explain": "build bridges تعبير مجازي معناه إنشاء روابط وتفاهم بين مجموعتين. (ص١١)"
+        },
+        {
+            "id": "en2su1-974",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "A delegate says « Our countries have been cooperating since 2020. » This means the cooperation ...",
+            "options": [
+                "ended in 2020",
+                "will start in 2020",
+                "happened only once in 2020",
+                "started in 2020 and continues now"
+            ],
+            "answer": 3,
+            "explain": "المضارع التام المستمر مع since يعني أن التعاون بدأ في ٢٠٢٠ ومستمر حتى الآن. (ص١١)"
+        },
+        {
+            "id": "en2su1-975",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the Role-Play, « We are currently working on... » is used to describe ...",
+            "options": [
+                "a project in progress now",
+                "a project that finished last year",
+                "a project that will never start",
+                "a project they refused"
+            ],
+            "answer": 0,
+            "explain": "currently مع المضارع المستمر تعني أن العمل جارٍ الآن. (ص١١)"
+        },
+        {
+            "id": "en2su2-968",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means « a list or count of all the goods, items, or products a business has for sale » ?",
+            "options": [
+                "competition",
+                "inventory",
+                "rental",
+                "tutoring"
+            ],
+            "answer": 1,
+            "explain": "inventory هو جرد البضائع المتاحة للبيع عند التاجر. (ص٢٢)"
+        },
+        {
+            "id": "en2su2-969",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means « giving a short, persuasive talk for investors, partners, or customers » ?",
+            "options": [
+                "tutoring",
+                "rental",
+                "pitching",
+                "assist"
+            ],
+            "answer": 2,
+            "explain": "pitching هو تقديم عرض قصير مقنع للمستثمرين أو العملاء. (ص٢٢)"
+        },
+        {
+            "id": "en2su2-970",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: « After the holiday sale, the shop checked its ... and ordered more stock. »",
+            "options": [
+                "inventory",
+                "pitch",
+                "tutor",
+                "rental"
+            ],
+            "answer": 0,
+            "explain": "inventory هي الكلمة المناسبة لأن المتجر يراجع بضاعته ثم يطلب المزيد. (ص٢٢)"
+        },
+        {
+            "id": "en2su2-971",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "« paying to use something for a short time » describes the word ...",
+            "options": [
+                "competition",
+                "inventory",
+                "assist",
+                "rental"
+            ],
+            "answer": 3,
+            "explain": "rental هو الدفع مقابل استخدام شيء لفترة قصيرة. (ص٢٢)"
+        },
+        {
+            "id": "en2su2-972",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the sentence from the lesson: « The traditional marketing approach wasn't working, so we had to ... »",
+            "options": [
+                "increase the inventory",
+                "think outside the box",
+                "hire a tutor",
+                "rent a bigger office"
+            ],
+            "answer": 1,
+            "explain": "الدرس يكمل الجملة بعبارة think outside the box، أي نفكر بطريقة جديدة ومبتكرة. (ص٢٢)"
+        },
+        {
+            "id": "en2su2-973",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the investor Role-Play, the investor should ask questions such as ...",
+            "options": [
+                "« What is your favourite colour? »",
+                "« Where did you go to school? »",
+                "« How will you make money? »",
+                "« How old are you? »"
+            ],
+            "answer": 2,
+            "explain": "من أسئلة المستثمر في الدرس: How will you make money? وHow big is your target market? (ص٢٣)"
+        },
+        {
+            "id": "en2su2-974",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the investor Role-Play, the entrepreneur's pitch must include ...",
+            "options": [
+                "the problem, the solution and the funding needed",
+                "only the name of the company",
+                "a list of all the employees",
+                "the history of the country"
+            ],
+            "answer": 0,
+            "explain": "الدرس يطلب من رائد الأعمال أن يذكر المشكلة والحل والتمويل المطلوب. (ص٢٣)"
+        },
+        {
+            "id": "en2su2-975",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which business areas are listed in the lesson for the three pitches ?",
+            "options": [
+                "tourism, banking and farming",
+                "sports, music and travel",
+                "food delivery, education technology and sustainable fashion",
+                "health, transport and housing"
+            ],
+            "answer": 2,
+            "explain": "الدرس يذكر Food delivery وEducation technology وSustainable fashion. (ص٢٢)"
         }
     ]
 };
