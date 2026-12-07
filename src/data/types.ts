@@ -33,6 +33,16 @@ export type Bank = {
     questions: Question[];
 };
 
+// بيانات البنك من غير الأسئلة: بتتحمّل مع الموقع، والأسئلة بتتحمّل كسول وقت فتح الدرس
+export type BankMeta = {
+    id: string;
+    stage: string;
+    grade: string;
+    subject: string;
+    term: string;
+    total: number;
+};
+
 export type BankUnit = {
     unit: string;
     official: string;

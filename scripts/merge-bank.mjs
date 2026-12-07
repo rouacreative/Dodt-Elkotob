@@ -177,6 +177,9 @@ for (const [id, bank] of cache) writeBank(bank);
 if (cache.size) {
     runStrip();
     runExport();
+    // بيانات البنوك المولّدة لازم تتحدّث مع كل دمج، وإلا عدّادات الموقع تفضل قديمة
+    const meta = spawnSync('node', [path.join(root, 'scripts', 'gen-bank-meta.mjs')], { stdio: 'inherit' });
+    if (meta.status !== 0) console.error('تحذير: توليد meta فشل');
 }
 
 // سطر إجمالي واضح لكل بنك: قبل/بعد، دخل، اتخطى وليه، واترقّم جديد

@@ -7,7 +7,7 @@ import { auth, type ExamUser } from '../exams/auth';
 import { examsApi, gradeApi, statementApi, type AttemptRow, type DraftQuestion, type NewQuestion, type PaperItem, type TeacherExam } from '../exams/api';
 import { ResultsTable } from './ResultsTable';
 import { StudentAnalysis } from './StudentAnalysis';
-import { banks } from '../data/banks';
+import { banks, loadBank } from '../data/banks';
 
 // مطابقة نص السؤال مع بنك الأسئلة عشان نحط المحور/الدرس تلقائيًا.
 const norm = (value: string) => value
@@ -17,19 +17,28 @@ const norm = (value: string) => value
     .trim()
     .toLowerCase();
 
-let topicIndex: Map<string, string> | null = null;
-const topicForText = (text: string): string => {
-    if (!text.trim()) return '';
-    if (!topicIndex) {
-        topicIndex = new Map();
-        for (const bank of banks) {
-            for (const item of bank.questions) {
-                const key = norm(item.text);
-                if (key && item.lesson && !topicIndex.has(key)) topicIndex.set(key, item.lesson);
-            }
-        }
+// فهرس المحاور بيتعمل لبنك المادة اللي المدرس شغال عليها بس، ويتحمّل أول مرة،
+// بدل ما كل أسئلة الموقع تتحمّل مع صفحة المدرس.
+const topicIndexes = new Map<string, Map<string, string>>();
+const topicIndexFor = async (bankId: string): Promise<Map<string, string>> => {
+    const hit = topicIndexes.get(bankId);
+    if (hit) return hit;
+    const index = new Map<string, string>();
+    const bank = await loadBank(bankId);
+    for (const item of bank ? bank.questions : []) {
+        const key = norm(item.text);
+        if (key && item.lesson && !index.has(key)) index.set(key, item.lesson);
     }
-    return topicIndex.get(norm(text)) || '';
+    topicIndexes.set(bankId, index);
+    return index;
+};
+// المطابقة التلقائية بتشتغل جوه مادة الامتحان وصفه؛ لو مالهمش بنك مسجّل بترجع فاضي.
+const topicForText = async (text: string, subject: string, grade: string): Promise<string> => {
+    if (!text.trim()) return '';
+    const meta = banks.filter((b) => b.subject === subject && b.grade === grade)[0];
+    if (!meta) return '';
+    const index = await topicIndexFor(meta.id);
+    return index.get(norm(text)) || '';
 };
 import { CONTACT_LINE, CONTACT_URL } from '../exams/contact';
 import '../styles/staff-chat.css';
@@ -868,10 +877,10 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                         className="staff-textarea"
                         value={question.text}
                         onChange={(e) => setQuestion({ ...question, text: e.target.value })}
-                        onBlur={() => {
+                        onBlur={async () => {
                             // المحور اللي المدرس كتبه بيدوس على المطابقة التلقائية.
                             if (question.topic && question.topic.trim()) return;
-                            const found = topicForText(question.text);
+                            const found = await topicForText(question.text, draft.subject, draft.grade);
                             if (found) setQuestion((current) => ({ ...current, topic: found }));
                         }}
                         rows={3}

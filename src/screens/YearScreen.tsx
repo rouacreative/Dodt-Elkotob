@@ -18,7 +18,7 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
 }) {
     const bankCount = (bankId?: string) => {
         const found = banks.filter((b) => b.id === bankId)[0];
-        return found ? found.questions.length : 0;
+        return found ? found.total : 0;
     };
     const yearPapers = PAPERS.filter((paper) => paper.year === year.id);
     const paperSubjects: { name: string; count: number; ministry: number; ours: number }[] = [];

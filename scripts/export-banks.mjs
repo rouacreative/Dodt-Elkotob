@@ -31,7 +31,7 @@ fs.mkdirSync(outDir, { recursive: true });
 
 const index = [];
 let total = 0;
-for (const file of fs.readdirSync(srcDir).filter((name) => name.endsWith('.ts') && name !== 'index.ts')) {
+for (const file of fs.readdirSync(srcDir).filter((name) => name.endsWith('.ts') && name !== 'index.ts' && name !== 'meta.ts')) {
     let bank;
     try {
         bank = load(file);

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { STAGES } from './data/curriculum';
-import { banks } from './data/banks';
+import { banks, loadBank } from './data/banks';
 import { PAPERS, MODEL_IMAGES } from './data/papers';
 import { prepare, paperQuestions, questionsForLesson, paperTime, EXAM_SIZE, FULL_EXAM_SIZE, LESSON_EXAM_SIZE, LESSON_EXAM_MINUTES } from './lib/quiz';
 import type { QuizQ } from './lib/quiz';
@@ -19,7 +19,7 @@ import { StatementScreen } from './screens/StatementScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
 import {
-    examAllPath, homePath, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
+    examAllPath, homePath, keyFromSlug, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
     studyPath, subjectOf, subjectPath, yearPath, booksPath,
     teacherPath,
     registerPath,
@@ -30,6 +30,7 @@ import {
     statementPath,
 } from './lib/routes';
 import type { Route } from './lib/routes';
+import type { Bank } from './data/types';
 
 type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement';
 type Mode = 'study' | 'exam' | 'paper';
@@ -41,6 +42,8 @@ export function App() {
     const [subjectId, setSubjectId] = useState('');
     const [subjectTab, setSubjectTab] = useState<SubjectTab>('lessons');
     const [bankId, setBankId] = useState('');
+    // بنك الأسئلة المحمّل حاليًا (بيتحمّل كسول لما المادة تتفتح)
+    const [bank, setBank] = useState<Bank | undefined>(undefined);
     const [lesson, setLesson] = useState<string | null>(null);
     const [deadline, setDeadline] = useState<number | undefined>(undefined);
     // خلص وقت الورقة والطالب لسه في النص: شاشة النتيجة لازم تقول كده وتوري الأسئلة اللي ماوصلتلهاش.
@@ -69,6 +72,20 @@ export function App() {
         setScreen(next);
         window.scrollTo(0, 0);
     };
+
+    // أسئلة المادة بتتحمّل لما صفحة المادة تتفتح، مش مع الموقع كله.
+    const subjectBankId = subject && subject.bankId ? subject.bankId : '';
+    useEffect(() => {
+        if (!subjectBankId) {
+            setBank(undefined);
+            return;
+        }
+        let live = true;
+        loadBank(subjectBankId).then((found) => {
+            if (live) setBank(found);
+        });
+        return () => { live = false; };
+    }, [subjectBankId]);
 
     // كل شاشة جديدة لازم تبدأ من فوق، وإلا الشاشة اللي قبلها بتسيب الصفحة متزحلقة
     // والهيدر بيلزق في المحتوى على الموبايل.
@@ -99,9 +116,13 @@ export function App() {
         go('home');
     };
 
-    const start = (nextMode: 'study' | 'exam', id?: string, key: string | null = null, minutes = 10) => {
-        const target = banks.filter((b) => b.id === (id || bankId))[0];
+    const start = async (nextMode: 'study' | 'exam', id?: string, key: string | null = null, minutes = 10) => {
+        const meta = banks.filter((b) => b.id === (id || bankId))[0];
+        if (!meta) return;
+        // الأسئلة بتتحمّل هنا وقت بدء الحل؛ لو فشل التحميل مفيش امتحان فاضي.
+        const target = bank && bank.id === meta.id ? bank : await loadBank(meta.id);
         if (!target) return;
+        setBank(target);
         setBankId(target.id);
         setLesson(key);
         setMode(nextMode);
@@ -156,7 +177,7 @@ export function App() {
 
     // ---------- الراوتنج ----------
     // الشاشة مصدر الحقيقة، والـURL بيتبعها؛ والروابط القديمة بالـhash بتتحوّل لمسار حقيقي.
-    const applyRoute = (route: Route) => {
+    const applyRoute = async (route: Route) => {
         if (route.kind === 'home') {
             setAnswers({});
             setPicked(null);
@@ -236,8 +257,20 @@ export function App() {
             return;
         }
         const isExam = route.kind === 'exam';
-        const minutes = isExam ? (route.lessonKey ? 10 : 30) : 10;
-        start(isExam ? 'exam' : 'study', bankIdForRoute, route.lessonKey, minutes);
+        // الرابط فيه بصمة الدرس، والمفتاح بيتحل بعد ما البنك يتحمّل.
+        let key = route.lessonKey;
+        if (route.slug) {
+            const loaded = await loadBank(bankIdForRoute);
+            key = loaded ? keyFromSlug(loaded, route.slug) : null;
+            if (!key) {
+                setSubjectTab('lessons');
+                go('subject');
+                return;
+            }
+            if (loaded) setBank(loaded);
+        }
+        const minutes = isExam ? (key ? 10 : 30) : 10;
+        await start(isExam ? 'exam' : 'study', bankIdForRoute, key, minutes);
     };
 
     const applyRef = useRef(applyRoute);
@@ -359,7 +392,7 @@ export function App() {
             subjectPapers={subjectPapers}
             onHome={goHome}
             onBack={() => go('year')}
-            bank={subject && subject.bankId ? banks.filter((b) => b.id === subject.bankId)[0] : undefined}
+            bank={bank && subject && subject.bankId === bank.id ? bank : undefined}
             onStudy={(key) => subject && subject.bankId ? start('study', subject.bankId, key) : undefined}
             onExam={(key) => subject && subject.bankId ? start('exam', subject.bankId, key, 10) : undefined}
             onFullExam={() => subject && subject.bankId ? start('exam', subject.bankId, null, 30) : undefined}

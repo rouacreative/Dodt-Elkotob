@@ -1,7 +1,7 @@
 import { STAGES } from '../data/curriculum';
 import { PAPERS } from '../data/papers';
 import { banks } from '../data/banks';
-import { groupLessons } from './quiz';
+import type { Bank } from '../data/types';
 
 // مسارات الموقع الحقيقية: /years/sec-3/اللغة-العربية/exams بدل الـhash القديم.
 // الراوت بيتقرأ من location.pathname، والشاشة بتتحوّل لمسار كل ما تتغيّر.
@@ -15,8 +15,8 @@ export type Route =
     | { kind: 'books'; yearId?: string }
     | { kind: 'subject'; yearId: string; subjectId: string; tab: Tab }
     | { kind: 'paper'; paperId: string }
-    | { kind: 'study'; yearId: string; subjectId: string; lessonKey: string | null }
-    | { kind: 'exam'; yearId: string; subjectId: string; lessonKey: string | null }
+    | { kind: 'study'; yearId: string; subjectId: string; lessonKey: string | null; slug?: string }
+    | { kind: 'exam'; yearId: string; subjectId: string; lessonKey: string | null; slug?: string }
     | { kind: 'teacher' }
     | { kind: 'register' }
     | { kind: 'admin' }
@@ -76,15 +76,21 @@ export function lessonSlug(key: string) {
     return `k${hash.toString(36)}`;
 }
 
-export function lessonKeyFromSlug(yearId: string, subjectId: string, slug: string) {
-    const bank = bankOf(yearId, subjectId);
-    if (!bank) return null;
-    const groups = groupLessons(bank);
-    for (let g = 0; g < groups.length; g += 1) {
-        const lessons = groups[g].lessons;
-        for (let i = 0; i < lessons.length; i += 1) {
-            if (lessonSlug(lessons[i].key) === slug) return lessons[i].key;
-        }
+// بصمة الدرس في الرابط بتتحوّل لمفتاحه بعد ما بنك الأسئلة يتحمّل،
+// لأن الأسئلة مبقيتش في الملف الرئيسي.
+export function keyFromSlug(bank: Bank, slug: string) {
+    const seen = new Set<string>();
+    for (const q of bank.questions) {
+        const key = `${q.unit || bank.unit}||${q.lesson}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        if (lessonSlug(key) === slug) return key;
+    }
+    for (const row of bank.lessons || []) {
+        const key = `${row.unit}||${row.lesson}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        if (lessonSlug(key) === slug) return key;
     }
     return null;
 }
@@ -108,6 +114,9 @@ export const statementPath = (slug: string) => `/h/${enc(slug)}`;
 export const resultPath = (token: string) => `/r/${enc(token)}`;
 export const lessonPath = (yearId: string, subjectId: string, key: string, exam = false) =>
     `${exam ? '/exam' : '/lessons'}/${enc(yearId)}/${enc(subjectId)}/${lessonSlug(key)}`;
+// نفس المسار لكن بالبصمة الجاهزة (لما الدرس لسه ما اتحمّلش ومفتاحه مش معروف)
+export const lessonSlugPath = (yearId: string, subjectId: string, slug: string, exam = false) =>
+    `${exam ? '/exam' : '/lessons'}/${enc(yearId)}/${enc(subjectId)}/${slug}`;
 export const studyPath = (yearId: string, subjectId: string) => `/study/${enc(yearId)}/${enc(subjectId)}`;
 export const examAllPath = (yearId: string, subjectId: string) => `/exam/${enc(yearId)}/${enc(subjectId)}`;
 
@@ -150,12 +159,10 @@ export function parsePath(pathname: string): Route {
         return PAPERS.some((paper) => paper.id === a) ? { kind: 'paper', paperId: a } : { kind: 'home' };
     }
     if (head === 'lessons' && a && b && c && stageOfYear(a)) {
-        const key = lessonKeyFromSlug(a, b, c);
-        return key ? { kind: 'study', yearId: a, subjectId: b, lessonKey: key } : { kind: 'subject', yearId: a, subjectId: b, tab: 'lessons' };
+        return { kind: 'study', yearId: a, subjectId: b, lessonKey: null, slug: c };
     }
     if (head === 'exam' && a && b && stageOfYear(a)) {
-        const key = c ? lessonKeyFromSlug(a, b, c) : null;
-        return { kind: 'exam', yearId: a, subjectId: b, lessonKey: key };
+        return { kind: 'exam', yearId: a, subjectId: b, lessonKey: null, slug: c || undefined };
     }
     if (head === 'study' && a && b && stageOfYear(a)) {
         return { kind: 'study', yearId: a, subjectId: b, lessonKey: null };
@@ -225,10 +232,10 @@ export function routePath(route: Route): string {
         case 'admin': return adminPath();
         case 'study': return route.lessonKey
             ? lessonPath(route.yearId, route.subjectId, route.lessonKey, false)
-            : studyPath(route.yearId, route.subjectId);
+            : route.slug ? lessonSlugPath(route.yearId, route.subjectId, route.slug, false) : studyPath(route.yearId, route.subjectId);
         case 'exam': return route.lessonKey
             ? lessonPath(route.yearId, route.subjectId, route.lessonKey, true)
-            : examAllPath(route.yearId, route.subjectId);
+            : route.slug ? lessonSlugPath(route.yearId, route.subjectId, route.slug, true) : examAllPath(route.yearId, route.subjectId);
         default: return homePath();
     }
 }
