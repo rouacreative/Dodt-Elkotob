@@ -2616,6 +2616,134 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من تمرين الدرس: Sara always uses the internet safely، يعني بتستخدم النت بأمان. (ص٣٨)"
+        },
+        {
+            "id": "eng2nd2s-164",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "What does balance mean in this lesson?",
+            "options": [
+                "Having enough time for different activities",
+                "Spending all your time on one thing",
+                "Being safe online",
+                "Learning lessons at school"
+            ],
+            "answer": 0,
+            "explain": "من جدول كلمات الدرس: balance يعني إن عندك وقت كافي لحاجات مختلفة، وحسن بيحاول يوازن وقته. (ص٤١)"
+        },
+        {
+            "id": "eng2nd2s-165",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "What does careful mean?",
+            "options": [
+                "Spending a long time on devices",
+                "Being safe and thinking well",
+                "Learning lessons quickly",
+                "Spending time with family"
+            ],
+            "answer": 1,
+            "explain": "من جدول كلمات الدرس: careful يعني إنك حريص وآمن وبتفكر كويس قبل ما تعمل حاجة. (ص٤١)"
+        },
+        {
+            "id": "eng2nd2s-166",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "What does family time mean?",
+            "options": [
+                "Time spent using devices",
+                "Time spent at school",
+                "Spending time with family",
+                "Learning new lessons"
+            ],
+            "answer": 2,
+            "explain": "من جدول كلمات الدرس: family time هي الوقت اللي بتقضيه مع أسرتك. (ص٤١)"
+        },
+        {
+            "id": "eng2nd2s-167",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "Does Hassan spend time with his family?",
+            "options": [
+                "No, he spends all his time on his phone",
+                "No, he only studies at night",
+                "Yes, but only on Fridays",
+                "Yes, he usually spends time with his family and reads books in the evening"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول: He usually spends time with his family and reads books in the evening. (ص٤٠)"
+        },
+        {
+            "id": "eng2nd2s-168",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "pronunciation",
+            "level": "متوسط",
+            "text": "Choose the correct sound for the -s ending in: He plays",
+            "options": [
+                "/z/",
+                "/s/",
+                "/ɪz/",
+                "/t/"
+            ],
+            "answer": 0,
+            "explain": "من Tip 2: نهاية الفعل plays بتتنطق /z/، زي plays في الأمثلة. (ص٤٢)"
+        },
+        {
+            "id": "eng2nd2s-169",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "pronunciation",
+            "level": "صعب",
+            "text": "Choose the correct sound for the -es ending in: She watches",
+            "options": [
+                "/s/",
+                "/ɪz/",
+                "/z/",
+                "/d/"
+            ],
+            "answer": 1,
+            "explain": "من Tip 2: الأفعال اللي بتنتهي بصوت زي ch بتاخد /ɪz/، فwatches بتتنطق /ɪz/. (ص٤٢)"
+        },
+        {
+            "id": "eng2nd2s-170",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "pronunciation",
+            "level": "صعب",
+            "text": "Choose the correct sound for the -s ending in: It stops",
+            "options": [
+                "/z/",
+                "/ɪz/",
+                "/s/",
+                "/ɪd/"
+            ],
+            "answer": 2,
+            "explain": "من Tip 2: نهاية stops بتتنطق /s/، زي likes، لأن الفعل بينتهي بصوت مهموس. (ص٤٢)"
+        },
+        {
+            "id": "eng2nd2s-171",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 3: Healthy Technology Use",
+            "topic": "present simple",
+            "level": "متوسط",
+            "text": "According to Tip 2, what is the correct spelling when we add -s to the verb study with he/she/it?",
+            "options": [
+                "studys",
+                "studyes",
+                "studyies",
+                "studies"
+            ],
+            "answer": 3,
+            "explain": "Tip 2 بيقول: مع he/she/it بنضيف -s أو -es، والفعل study بيتحول لـ studies. (ص٤٢)"
         }
     ]
 };
