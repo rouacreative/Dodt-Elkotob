@@ -1544,6 +1544,118 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "السؤال في المضارع المستمر بيبدأ بـ Are مع you: Are you helping your classmate? (ص١٠)"
+        },
+        {
+            "id": "eng2nd2s-97",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "سهل",
+            "text": "Complete: Salma and her friends are ……… in the classroom.",
+            "options": [
+                "sitting",
+                "sit",
+                "sits",
+                "sat"
+            ],
+            "answer": 0,
+            "explain": "بعد are بنستخدم الفعل + ing، فالصح sitting، وده من تمرين الاستماع في الدرس. (ص١١)"
+        },
+        {
+            "id": "eng2nd2s-98",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "سهل",
+            "text": "Complete: They are sitting ……… .",
+            "options": [
+                "alone",
+                "together",
+                "fast",
+                "outside"
+            ],
+            "answer": 1,
+            "explain": "الجملة في الدرس: They are sitting together، يعني قاعدين مع بعض مش لوحدهم. (ص١١)"
+        },
+        {
+            "id": "eng2nd2s-99",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "متوسط",
+            "text": "Complete: One friend is writing ……… a notebook.",
+            "options": [
+                "on",
+                "at",
+                "in",
+                "from"
+            ],
+            "answer": 2,
+            "explain": "بنكتب في الكشكول بـ in: writing in her notebook، وحرف on بيبقى للحاجات اللي بنكتب عليها زي السبورة. (ص١٢)"
+        },
+        {
+            "id": "eng2nd2s-100",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "متوسط",
+            "text": "Complete: Another friend is asking ……… question.",
+            "options": [
+                "an",
+                "the",
+                "some",
+                "a"
+            ],
+            "answer": 3,
+            "explain": "كلمة question بتبدأ بحرف ساكن (q)، فبناخد a مش an: asking a question. (ص١٢)"
+        },
+        {
+            "id": "eng2nd2s-101",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "متوسط",
+            "text": "Complete: They are working together ……… a team.",
+            "options": [
+                "as",
+                "in",
+                "at",
+                "on"
+            ],
+            "answer": 0,
+            "explain": "التعبير في الدرس: working together as a team، يعني شغالين كفريق واحد. (ص١٢)"
+        },
+        {
+            "id": "eng2nd2s-102",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "سهل",
+            "text": "Complete: She is talking to her friend ……… .",
+            "options": [
+                "yesterday",
+                "now",
+                "last week",
+                "always"
+            ],
+            "answer": 1,
+            "explain": "المضارع المستمر بيوصف اللي بيحصل دلوقتي، فالكلمة المناسبة now، والباقي أزمنة ماضي أو تكرار. (ص١٣)"
+        },
+        {
+            "id": "eng2nd2s-103",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 2: Friends in Action (Present Continuous)",
+            "topic": "present continuous",
+            "level": "صعب",
+            "text": "Which sentence is the correct short negative form of: They are studying?",
+            "options": [
+                "They don't studying.",
+                "They not studying.",
+                "They aren't studying.",
+                "They isn't studying."
+            ],
+            "answer": 2,
+            "explain": "النفي المختصر لـ are not هو aren't، فالصح They aren't studying، زي ما الدرس وضّح في Tip 1. (ص١٢)"
         }
     ]
 };
