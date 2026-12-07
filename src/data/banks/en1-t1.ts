@@ -76,7 +76,7 @@ export const bank: Bank = {
         {
             "id": "en1-905",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "Phonics Tt",
             "level": "سهل",
             "text": "Which letter does the word \"tiger\" begin with?",
@@ -92,7 +92,7 @@ export const bank: Bank = {
         {
             "id": "en1-906",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "Phonics Tt",
             "level": "سهل",
             "text": "Which word begins with the letter Tt?",
@@ -124,7 +124,7 @@ export const bank: Bank = {
         {
             "id": "en1-908",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "Phonics Ii",
             "level": "سهل",
             "text": "Which word begins with the letter Ii?",
@@ -204,7 +204,7 @@ export const bank: Bank = {
         {
             "id": "en1-913",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "Phonics Ss",
             "level": "سهل",
             "text": "Which word begins with the letter Ss?",
@@ -284,7 +284,7 @@ export const bank: Bank = {
         {
             "id": "en1-918",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "Phonics Aa",
             "level": "سهل",
             "text": "Which word begins with the letter Aa?",
@@ -348,7 +348,7 @@ export const bank: Bank = {
         {
             "id": "en1-922",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "Phonics Nn Pp",
             "level": "سهل",
             "text": "Which word begins with the letter Nn?",
@@ -364,7 +364,7 @@ export const bank: Bank = {
         {
             "id": "en1-923",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "Phonics Nn Pp",
             "level": "سهل",
             "text": "Which word begins with the letter Pp?",
@@ -428,7 +428,7 @@ export const bank: Bank = {
         {
             "id": "en1-927",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "Phonics Hh Dd",
             "level": "سهل",
             "text": "Which word begins with the letter Hh?",
@@ -444,7 +444,7 @@ export const bank: Bank = {
         {
             "id": "en1-928",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "Phonics Hh Dd",
             "level": "سهل",
             "text": "Which word begins with the letter Dd?",
@@ -1068,7 +1068,7 @@ export const bank: Bank = {
         {
             "id": "en1-967",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "x",
             "level": "سهل",
             "text": "Choose the word that starts with the letter Tt.",
@@ -1084,7 +1084,7 @@ export const bank: Bank = {
         {
             "id": "en1-968",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "x",
             "level": "سهل",
             "text": "The word 'tree' starts with which letter?",
@@ -1100,7 +1100,7 @@ export const bank: Bank = {
         {
             "id": "en1-969",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "x",
             "level": "سهل",
             "text": "Which of these words does NOT start with the letter Tt?",
@@ -1116,7 +1116,7 @@ export const bank: Bank = {
         {
             "id": "en1-970",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "x",
             "level": "متوسط",
             "text": "In activity 8 on page 15 you trace the missing first letter of 'omato'. Which letter is it?",
@@ -1132,7 +1132,7 @@ export const bank: Bank = {
         {
             "id": "en1-971",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "x",
             "level": "متوسط",
             "text": "How many words do you write the beginning letter of in activity 8 on page 15?",
@@ -1148,7 +1148,7 @@ export const bank: Bank = {
         {
             "id": "en1-972",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "x",
             "level": "سهل",
             "text": "What is the uppercase form of the letter t?",
@@ -1164,7 +1164,7 @@ export const bank: Bank = {
         {
             "id": "en1-973",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "x",
             "level": "سهل",
             "text": "Which letter do 'table' and 'tomato' both begin with?",
@@ -1180,7 +1180,7 @@ export const bank: Bank = {
         {
             "id": "en1-974",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "x",
             "level": "متوسط",
             "text": "In activity 5 on page 14 the word is printed as 'Tt ___'. Which word completes it?",
@@ -1340,7 +1340,7 @@ export const bank: Bank = {
         {
             "id": "en1-984",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "x",
             "level": "سهل",
             "text": "Which of the four words in Lesson 4 is the shortest?",
@@ -1356,7 +1356,7 @@ export const bank: Bank = {
         {
             "id": "en1-985",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from the lesson has a double l at the end?",
@@ -1372,7 +1372,7 @@ export const bank: Bank = {
         {
             "id": "en1-986",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "x",
             "level": "سهل",
             "text": "Pick the word that starts with a letter other than Ii.",
@@ -1388,7 +1388,7 @@ export const bank: Bank = {
         {
             "id": "en1-987",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "x",
             "level": "سهل",
             "text": "Which pair shows the letter Ii in its uppercase and lowercase forms?",
@@ -1404,7 +1404,7 @@ export const bank: Bank = {
         {
             "id": "en1-988",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "x",
             "level": "متوسط",
             "text": "How many words are given in activity 1 of Lesson 4 on page 21?",
@@ -1420,7 +1420,7 @@ export const bank: Bank = {
         {
             "id": "en1-989",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "x",
             "level": "متوسط",
             "text": "In activity 8 on page 24 you choose the picture of a word that starts with Ii. Which word fits?",
@@ -1436,7 +1436,7 @@ export const bank: Bank = {
         {
             "id": "en1-990",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "x",
             "level": "سهل",
             "text": "In activity 2 on page 21, how many times do you trace the small letter i?",
@@ -1452,7 +1452,7 @@ export const bank: Bank = {
         {
             "id": "en1-991",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from the lesson is the coloured liquid inside a pen?",
@@ -1468,7 +1468,7 @@ export const bank: Bank = {
         {
             "id": "en1-992",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "x",
             "level": "سهل",
             "text": "Which of the four words in Lesson 4 has the most letters?",
@@ -1580,7 +1580,7 @@ export const bank: Bank = {
         {
             "id": "en1-999",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "x",
             "level": "سهل",
             "text": "Lesson 2 has five words. Which of them means the animal that has no legs?",
@@ -1596,7 +1596,7 @@ export const bank: Bank = {
         {
             "id": "en1-1000",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 2 names the thing you eat soup with?",
@@ -1612,7 +1612,7 @@ export const bank: Bank = {
         {
             "id": "en1-1001",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 2 names an animal with eight legs?",
@@ -1628,7 +1628,7 @@ export const bank: Bank = {
         {
             "id": "en1-1002",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 2 names a light you see in the night sky?",
@@ -1644,7 +1644,7 @@ export const bank: Bank = {
         {
             "id": "en1-1003",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word starts with a letter other than Ss?",
@@ -1660,7 +1660,7 @@ export const bank: Bank = {
         {
             "id": "en1-1004",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "x",
             "level": "متوسط",
             "text": "In activity 10 on page 33 the word is printed as 'nake'. Which letter is missing?",
@@ -1676,7 +1676,7 @@ export const bank: Bank = {
         {
             "id": "en1-1005",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "x",
             "level": "متوسط",
             "text": "Activity 10 on page 33 gives four words with the first letter missing. How many of them begin with the letter s?",
@@ -1692,7 +1692,7 @@ export const bank: Bank = {
         {
             "id": "en1-1006",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "x",
             "level": "سهل",
             "text": "How is the capital letter S written together with its small form?",
@@ -1708,7 +1708,7 @@ export const bank: Bank = {
         {
             "id": "en1-1007",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "x",
             "level": "سهل",
             "text": "How many words are in activity 1 of Lesson 2?",
@@ -1820,7 +1820,7 @@ export const bank: Bank = {
         {
             "id": "en1-1014",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "x",
             "level": "سهل",
             "text": "Lesson 4 has four words. Which of them is a fruit?",
@@ -1836,7 +1836,7 @@ export const bank: Bank = {
         {
             "id": "en1-1015",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 4 names a small insect?",
@@ -1852,7 +1852,7 @@ export const bank: Bank = {
         {
             "id": "en1-1016",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 4 names a tool used to cut wood?",
@@ -1868,7 +1868,7 @@ export const bank: Bank = {
         {
             "id": "en1-1017",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 4 names the thing a bow shoots?",
@@ -1884,7 +1884,7 @@ export const bank: Bank = {
         {
             "id": "en1-1018",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "x",
             "level": "سهل",
             "text": "Three of these words start with Aa. Which one does not?",
@@ -1900,7 +1900,7 @@ export const bank: Bank = {
         {
             "id": "en1-1019",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "x",
             "level": "متوسط",
             "text": "Activity 8 on page 41 shows the word 'pple' with the first letter missing. The complete word is:",
@@ -1916,7 +1916,7 @@ export const bank: Bank = {
         {
             "id": "en1-1020",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "x",
             "level": "سهل",
             "text": "Which is the small form of the capital letter A?",
@@ -1932,7 +1932,7 @@ export const bank: Bank = {
         {
             "id": "en1-1021",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "x",
             "level": "سهل",
             "text": "Activity 5 on page 40 asks you to trace lines and then write a word under the letter A. Which word is it?",
@@ -1948,7 +1948,7 @@ export const bank: Bank = {
         {
             "id": "en1-1022",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "x",
             "level": "متوسط",
             "text": "In activity 9 on page 41 you circle the beginning letter. The word 'ant' begins with:",
@@ -2076,7 +2076,7 @@ export const bank: Bank = {
         {
             "id": "en1-1030",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 2 begins with Nn and names the part between your head and your shoulders?",
@@ -2092,7 +2092,7 @@ export const bank: Bank = {
         {
             "id": "en1-1031",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 2 begins with Nn and is used to catch fish?",
@@ -2108,7 +2108,7 @@ export const bank: Bank = {
         {
             "id": "en1-1032",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 2 begins with Nn and names a person who works in a hospital?",
@@ -2124,7 +2124,7 @@ export const bank: Bank = {
         {
             "id": "en1-1033",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 2 begins with Pp and names a black and white animal?",
@@ -2140,7 +2140,7 @@ export const bank: Bank = {
         {
             "id": "en1-1034",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 2 begins with Pp and names a bird that can talk?",
@@ -2156,7 +2156,7 @@ export const bank: Bank = {
         {
             "id": "en1-1035",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 2 begins with Pp and names a food you eat with cheese on top?",
@@ -2172,7 +2172,7 @@ export const bank: Bank = {
         {
             "id": "en1-1036",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 2 begins with Pp and names something that grows in the ground?",
@@ -2188,7 +2188,7 @@ export const bank: Bank = {
         {
             "id": "en1-1037",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "x",
             "level": "متوسط",
             "text": "In activity 6 on page 51 you circle the beginning letter of each picture. The picture of the nose begins with:",
@@ -2316,7 +2316,7 @@ export const bank: Bank = {
         {
             "id": "en1-1045",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 4 begins with Hh and names the place where you live?",
@@ -2332,7 +2332,7 @@ export const bank: Bank = {
         {
             "id": "en1-1046",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 4 begins with Hh and is worn on your head?",
@@ -2348,7 +2348,7 @@ export const bank: Bank = {
         {
             "id": "en1-1047",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Hh word from Lesson 4 ends with the letter r?",
@@ -2364,7 +2364,7 @@ export const bank: Bank = {
         {
             "id": "en1-1048",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 4 begins with Dd and names the thing you open to enter a room?",
@@ -2380,7 +2380,7 @@ export const bank: Bank = {
         {
             "id": "en1-1049",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 4 begins with Dd and names a toy?",
@@ -2396,7 +2396,7 @@ export const bank: Bank = {
         {
             "id": "en1-1050",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "x",
             "level": "سهل",
             "text": "Which word from Lesson 4 begins with Dd and makes a sound when you hit it?",
@@ -2412,7 +2412,7 @@ export const bank: Bank = {
         {
             "id": "en1-1051",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "x",
             "level": "متوسط",
             "text": "Activity 9 on page 60 prints 'rum' with the first letter missing. Which letter completes it?",
@@ -2428,7 +2428,7 @@ export const bank: Bank = {
         {
             "id": "en1-1052",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "x",
             "level": "سهل",
             "text": "On page 59 the letter Dd is followed by an animal word to trace. Which animal is it?",
@@ -2444,7 +2444,7 @@ export const bank: Bank = {
         {
             "id": "en1-1053",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
             "topic": "x",
             "level": "سهل",
             "text": "In Lesson 2 the Rr words are red, ring, rabbit, robot and rocket. Which one is a living animal?",
@@ -2460,7 +2460,7 @@ export const bank: Bank = {
         {
             "id": "en1-1054",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Rr word names a machine that can move and help people?",
@@ -2476,7 +2476,7 @@ export const bank: Bank = {
         {
             "id": "en1-1055",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Rr word names a thing that flies into space?",
@@ -2492,7 +2492,7 @@ export const bank: Bank = {
         {
             "id": "en1-1056",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Rr word is the colour of blood?",
@@ -2508,7 +2508,7 @@ export const bank: Bank = {
         {
             "id": "en1-1057",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Rr word is something you wear on your finger?",
@@ -2524,7 +2524,7 @@ export const bank: Bank = {
         {
             "id": "en1-1058",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ee word names a big grey animal with a long nose?",
@@ -2540,7 +2540,7 @@ export const bank: Bank = {
         {
             "id": "en1-1059",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ee word names food that comes from a chicken?",
@@ -2556,7 +2556,7 @@ export const bank: Bank = {
         {
             "id": "en1-1060",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ee word names a purple vegetable?",
@@ -2572,7 +2572,7 @@ export const bank: Bank = {
         {
             "id": "en1-1061",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ee word names the part of your arm that bends?",
@@ -2588,7 +2588,7 @@ export const bank: Bank = {
         {
             "id": "en1-1062",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
             "topic": "x",
             "level": "متوسط",
             "text": "'nter' is missing its first letter in activity 11 on page 74. The whole word is:",
@@ -2764,7 +2764,7 @@ export const bank: Bank = {
         {
             "id": "en1-1073",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Cc word names a food you eat on your birthday?",
@@ -2780,7 +2780,7 @@ export const bank: Bank = {
         {
             "id": "en1-1074",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Cc word names an animal that says 'meow'?",
@@ -2796,7 +2796,7 @@ export const bank: Bank = {
         {
             "id": "en1-1075",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Cc word names a vegetable that is orange?",
@@ -2812,7 +2812,7 @@ export const bank: Bank = {
         {
             "id": "en1-1076",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Cc word names a thing you drink from?",
@@ -2828,7 +2828,7 @@ export const bank: Bank = {
         {
             "id": "en1-1077",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Cc word names a vehicle with four wheels?",
@@ -2844,7 +2844,7 @@ export const bank: Bank = {
         {
             "id": "en1-1078",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Kk word names an animal from Australia that jumps?",
@@ -2860,7 +2860,7 @@ export const bank: Bank = {
         {
             "id": "en1-1079",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Kk word names a man who rules a country?",
@@ -2876,7 +2876,7 @@ export const bank: Bank = {
         {
             "id": "en1-1080",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Kk word names the room where you cook?",
@@ -2892,7 +2892,7 @@ export const bank: Bank = {
         {
             "id": "en1-1081",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Kk word names a toy that flies on a string?",
@@ -2908,7 +2908,7 @@ export const bank: Bank = {
         {
             "id": "en1-1082",
             "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Kk word names the thing you use to open a door?",
@@ -2972,7 +2972,7 @@ export const bank: Bank = {
         {
             "id": "en1-1086",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Mm word names the animal that climbs trees?",
@@ -2988,7 +2988,7 @@ export const bank: Bank = {
         {
             "id": "en1-1087",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Mm word names the white drink that comes from cows?",
@@ -3004,7 +3004,7 @@ export const bank: Bank = {
         {
             "id": "en1-1088",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Mm word names the bright thing you see in the night sky?",
@@ -3020,7 +3020,7 @@ export const bank: Bank = {
         {
             "id": "en1-1089",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Gg word names a farm animal with horns and a beard?",
@@ -3036,7 +3036,7 @@ export const bank: Bank = {
         {
             "id": "en1-1090",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Gg word names a small fruit that grows in bunches?",
@@ -3052,7 +3052,7 @@ export const bank: Bank = {
         {
             "id": "en1-1091",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Gg word names a young female person?",
@@ -3068,7 +3068,7 @@ export const bank: Bank = {
         {
             "id": "en1-1092",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
             "topic": "x",
             "level": "متوسط",
             "text": "Activity 10 on page 93 gives 'ango'. Which letter goes at the start to make a fruit?",
@@ -3084,7 +3084,7 @@ export const bank: Bank = {
         {
             "id": "en1-1093",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
             "topic": "x",
             "level": "متوسط",
             "text": "Activity 10 on page 93 prints 'rapes'. Which letter is missing at the start?",
@@ -3100,7 +3100,7 @@ export const bank: Bank = {
         {
             "id": "en1-1094",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
             "topic": "x",
             "level": "سهل",
             "text": "Which letter do 'moon', 'milk' and 'monkey' all begin with?",
@@ -3116,7 +3116,7 @@ export const bank: Bank = {
         {
             "id": "en1-1095",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
             "topic": "x",
             "level": "سهل",
             "text": "Which letter do 'goat', 'girl' and 'grapes' all begin with?",
@@ -3292,7 +3292,7 @@ export const bank: Bank = {
         {
             "id": "en1-1106",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Oo word names a sea animal with eight arms?",
@@ -3308,7 +3308,7 @@ export const bank: Bank = {
         {
             "id": "en1-1107",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Oo word names a big bird that runs fast and cannot fly?",
@@ -3324,7 +3324,7 @@ export const bank: Bank = {
         {
             "id": "en1-1108",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Oo word names a small green or black fruit?",
@@ -3340,7 +3340,7 @@ export const bank: Bank = {
         {
             "id": "en1-1109",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Oo word is the opposite of 'under'?",
@@ -3356,7 +3356,7 @@ export const bank: Bank = {
         {
             "id": "en1-1110",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ff word names an animal that lives in water?",
@@ -3372,7 +3372,7 @@ export const bank: Bank = {
         {
             "id": "en1-1111",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ff word names the thing you use to eat?",
@@ -3388,7 +3388,7 @@ export const bank: Bank = {
         {
             "id": "en1-1112",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ff word names an animal that jumps and says 'croak'?",
@@ -3404,7 +3404,7 @@ export const bank: Bank = {
         {
             "id": "en1-1113",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ff word names a thing that keeps you cool?",
@@ -3420,7 +3420,7 @@ export const bank: Bank = {
         {
             "id": "en1-1114",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
             "topic": "x",
             "level": "متوسط",
             "text": "Activity 10 on page 102 asks you to trace the beginning letter of 'ostrich'. Which letter is it?",
@@ -3436,7 +3436,7 @@ export const bank: Bank = {
         {
             "id": "en1-1115",
             "unit": "Unit 5: On the Farm",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
             "topic": "x",
             "level": "سهل",
             "text": "Which letter do 'fish', 'fan' and 'frog' all begin with?",
@@ -3532,7 +3532,7 @@ export const bank: Bank = {
         {
             "id": "en1-1121",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Bb word names the yellow fruit that monkeys love?",
@@ -3548,7 +3548,7 @@ export const bank: Bank = {
         {
             "id": "en1-1122",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Bb word names a round thing you play with?",
@@ -3564,7 +3564,7 @@ export const bank: Bank = {
         {
             "id": "en1-1123",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Bb word names a young male person?",
@@ -3580,7 +3580,7 @@ export const bank: Bank = {
         {
             "id": "en1-1124",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Bb word names a thing with two wheels that you ride?",
@@ -3596,7 +3596,7 @@ export const bank: Bank = {
         {
             "id": "en1-1125",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ll word names a fruit that is yellow and sour?",
@@ -3612,7 +3612,7 @@ export const bank: Bank = {
         {
             "id": "en1-1126",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ll word names the thing that gives light in a room?",
@@ -3628,7 +3628,7 @@ export const bank: Bank = {
         {
             "id": "en1-1127",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ll word names the green part of a plant?",
@@ -3644,7 +3644,7 @@ export const bank: Bank = {
         {
             "id": "en1-1128",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Ll word names the meal you eat in the middle of the day?",
@@ -3660,7 +3660,7 @@ export const bank: Bank = {
         {
             "id": "en1-1129",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
             "topic": "x",
             "level": "متوسط",
             "text": "Activity 10 on page 112 prints 'ike'. Which letter completes it?",
@@ -3676,7 +3676,7 @@ export const bank: Bank = {
         {
             "id": "en1-1130",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
             "topic": "x",
             "level": "سهل",
             "text": "Which letter do 'lamp', 'lemon' and 'lion' all begin with?",
@@ -3692,7 +3692,7 @@ export const bank: Bank = {
         {
             "id": "en1-1131",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Uu word is the opposite of 'down'?",
@@ -3708,7 +3708,7 @@ export const bank: Bank = {
         {
             "id": "en1-1132",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Uu word names the thing you hold in the rain?",
@@ -3724,7 +3724,7 @@ export const bank: Bank = {
         {
             "id": "en1-1133",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Uu word means 'to open with a key'?",
@@ -3740,7 +3740,7 @@ export const bank: Bank = {
         {
             "id": "en1-1134",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Uu word do you use when the cat is below the table?",
@@ -3756,7 +3756,7 @@ export const bank: Bank = {
         {
             "id": "en1-1135",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Jj word names a sweet food you put on bread?",
@@ -3772,7 +3772,7 @@ export const bank: Bank = {
         {
             "id": "en1-1136",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Jj word names a thing you wear when it is cold?",
@@ -3788,7 +3788,7 @@ export const bank: Bank = {
         {
             "id": "en1-1137",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Jj word is the name of an animal that lives in the sea and stings?",
@@ -3804,7 +3804,7 @@ export const bank: Bank = {
         {
             "id": "en1-1138",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Jj word names a glass container for food?",
@@ -3820,7 +3820,7 @@ export const bank: Bank = {
         {
             "id": "en1-1139",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
             "topic": "x",
             "level": "سهل",
             "text": "Which Jj word names trousers made of strong blue cloth?",
@@ -3836,7 +3836,7 @@ export const bank: Bank = {
         {
             "id": "en1-1140",
             "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
             "topic": "x",
             "level": "متوسط",
             "text": "'nlock' appears in activity 10 on page 121 with a letter missing. The full word is:",
@@ -5292,7 +5292,7 @@ export const bank: Bank = {
         {
             "id": "en1-1231",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "Phonics Tt",
             "level": "سهل",
             "text": "The word 'tiger' ends with which letter?",
@@ -5309,7 +5309,7 @@ export const bank: Bank = {
         {
             "id": "en1-1232",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "Phonics Tt",
             "level": "سهل",
             "text": "How many letters are there in the word 'table'?",
@@ -5326,7 +5326,7 @@ export const bank: Bank = {
         {
             "id": "en1-1233",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "Phonics Tt",
             "level": "سهل",
             "text": "Which capital letter matches the small letter t?",
@@ -5343,7 +5343,7 @@ export const bank: Bank = {
         {
             "id": "en1-1234",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "Phonics Tt",
             "level": "سهل",
             "text": "Which two words begin with the same letter?",
@@ -5360,7 +5360,7 @@ export const bank: Bank = {
         {
             "id": "en1-1235",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 1 · Lesson 2: Phonics (Tt)",
             "topic": "Phonics Tt",
             "level": "سهل",
             "text": "In activity 7 on page 15 you circle the correct beginning letter for each picture. The picture of the tiger takes the letter:",
@@ -5377,7 +5377,7 @@ export const bank: Bank = {
         {
             "id": "en1-1236",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "Phonics Ii",
             "level": "سهل",
             "text": "Which of the four words in Lesson 4 ends with the letter k?",
@@ -5394,7 +5394,7 @@ export const bank: Bank = {
         {
             "id": "en1-1237",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "Phonics Ii",
             "level": "سهل",
             "text": "The word 'insect' is made of how many letters?",
@@ -5411,7 +5411,7 @@ export const bank: Bank = {
         {
             "id": "en1-1238",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "Phonics Ii",
             "level": "سهل",
             "text": "Which of these is the capital form of the small letter i?",
@@ -5428,7 +5428,7 @@ export const bank: Bank = {
         {
             "id": "en1-1239",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "Phonics Ii",
             "level": "سهل",
             "text": "Which pair of words from Lesson 4 both begin with the letter Ii?",
@@ -5445,7 +5445,7 @@ export const bank: Bank = {
         {
             "id": "en1-1240",
             "unit": "Unit 1: Welcome to My School",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 1 · Lesson 4: Phonics (Ii)",
             "topic": "Phonics Ii",
             "level": "سهل",
             "text": "Which word in Lesson 4 begins with a vowel letter?",
@@ -5462,7 +5462,7 @@ export const bank: Bank = {
         {
             "id": "en1-1241",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "Phonics Ss",
             "level": "سهل",
             "text": "Which of these words ends with the letter r?",
@@ -5479,7 +5479,7 @@ export const bank: Bank = {
         {
             "id": "en1-1242",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "Phonics Ss",
             "level": "سهل",
             "text": "How many letters are in the word 'spoon'?",
@@ -5496,7 +5496,7 @@ export const bank: Bank = {
         {
             "id": "en1-1243",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "Phonics Ss",
             "level": "سهل",
             "text": "In activity 7 on page 32 you trace and colour the pictures that start with the letter Ss. Which picture would you colour?",
@@ -5513,7 +5513,7 @@ export const bank: Bank = {
         {
             "id": "en1-1244",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "Phonics Ss",
             "level": "سهل",
             "text": "Which two words from Lesson 2 begin with the letter Ss?",
@@ -5530,7 +5530,7 @@ export const bank: Bank = {
         {
             "id": "en1-1245",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 2 · Lesson 2: Phonics (Ss)",
             "topic": "Phonics Ss",
             "level": "سهل",
             "text": "Which word from Lesson 2 starts with a vowel?",
@@ -5547,7 +5547,7 @@ export const bank: Bank = {
         {
             "id": "en1-1246",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "Phonics Aa",
             "level": "سهل",
             "text": "The word 'arrow' ends with which letter?",
@@ -5564,7 +5564,7 @@ export const bank: Bank = {
         {
             "id": "en1-1247",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "Phonics Aa",
             "level": "سهل",
             "text": "How many letters are in the word 'apple'?",
@@ -5581,7 +5581,7 @@ export const bank: Bank = {
         {
             "id": "en1-1248",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "Phonics Aa",
             "level": "سهل",
             "text": "Which capital letter matches the small letter a?",
@@ -5598,7 +5598,7 @@ export const bank: Bank = {
         {
             "id": "en1-1249",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "Phonics Aa",
             "level": "سهل",
             "text": "Which two words from Lesson 4 begin with the letter Aa?",
@@ -5615,7 +5615,7 @@ export const bank: Bank = {
         {
             "id": "en1-1250",
             "unit": "Unit 2: The Garden of Colors and Shapes",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 2 · Lesson 4: Phonics (Aa)",
             "topic": "Phonics Aa",
             "level": "سهل",
             "text": "In activity 9 on page 41 you look at the picture then circle the beginning letter. How many of the four pictures in it begin with the letter Aa?",
@@ -5632,7 +5632,7 @@ export const bank: Bank = {
         {
             "id": "en1-1251",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "Phonics Nn Pp",
             "level": "سهل",
             "text": "Which Nn word from Lesson 2 ends with the letter e?",
@@ -5649,7 +5649,7 @@ export const bank: Bank = {
         {
             "id": "en1-1252",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "Phonics Nn Pp",
             "level": "سهل",
             "text": "The word 'panda' ends with which letter?",
@@ -5666,7 +5666,7 @@ export const bank: Bank = {
         {
             "id": "en1-1253",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "Phonics Nn Pp",
             "level": "سهل",
             "text": "How many letters are in the word 'nurse'?",
@@ -5683,7 +5683,7 @@ export const bank: Bank = {
         {
             "id": "en1-1254",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "Phonics Nn Pp",
             "level": "سهل",
             "text": "Which two words from Lesson 2 begin with the letter Pp?",
@@ -5700,7 +5700,7 @@ export const bank: Bank = {
         {
             "id": "en1-1255",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 2: Phonics",
+            "lesson": "Unit 3 · Lesson 2: Phonics (Nn Pp)",
             "topic": "Phonics Nn Pp",
             "level": "سهل",
             "text": "The small letter n is written in capital as:",
@@ -5717,7 +5717,7 @@ export const bank: Bank = {
         {
             "id": "en1-1256",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "Phonics Hh Dd",
             "level": "سهل",
             "text": "Three of these words begin with the letter Hh. Which one does not?",
@@ -5734,7 +5734,7 @@ export const bank: Bank = {
         {
             "id": "en1-1257",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "Phonics Hh Dd",
             "level": "سهل",
             "text": "The word 'door' ends with which letter?",
@@ -5751,7 +5751,7 @@ export const bank: Bank = {
         {
             "id": "en1-1258",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "Phonics Hh Dd",
             "level": "سهل",
             "text": "How many letters are in the word 'horse'?",
@@ -5768,7 +5768,7 @@ export const bank: Bank = {
         {
             "id": "en1-1259",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "Phonics Hh Dd",
             "level": "سهل",
             "text": "Which two words from Lesson 4 begin with the letter Dd?",
@@ -5785,7 +5785,7 @@ export const bank: Bank = {
         {
             "id": "en1-1260",
             "unit": "Unit 3: I Love My Family",
-            "lesson": "Lesson 4: Phonics",
+            "lesson": "Unit 3 · Lesson 4: Phonics (Hh Dd)",
             "topic": "Phonics Hh Dd",
             "level": "سهل",
             "text": "In capital letters, the letter h is written as:",
@@ -5798,6 +5798,516 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "الصورة الكبيرة للحرف الصغير h هي H، وتكتب Hh معاً كما في النشاط ٢ ص٥٦. (ص٥٦)",
             "page": "56"
+        },
+        {
+            "id": "en1-1261",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
+            "topic": "Phonics Rr Ee",
+            "level": "سهل",
+            "text": "On page 74 you trace the beginning letter of five words: enter, rabbit, egg, ring and elbow. Which letter do you write for 'elbow'?",
+            "options": [
+                "e",
+                "l",
+                "b",
+                "o"
+            ],
+            "answer": 0,
+            "explain": "كلمة elbow تبدأ بحرف e، وهي آخر كلمة في نشاط التتبع ص٧٤. (ص٧٤)",
+            "page": "74"
+        },
+        {
+            "id": "en1-1262",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
+            "topic": "Phonics Rr Ee",
+            "level": "سهل",
+            "text": "Which of these Rr words ends with the letter g?",
+            "options": [
+                "ring",
+                "rabbit",
+                "robot",
+                "rocket"
+            ],
+            "answer": 0,
+            "explain": "ring تنتهي بحرف g، أما rabbit فتنتهي بحرف t وrobot وrocket فتنتهيان بحرف t. (ص٧٤)",
+            "page": "74"
+        },
+        {
+            "id": "en1-1263",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
+            "topic": "Phonics Rr Ee",
+            "level": "سهل",
+            "text": "The word 'elephant' ends with which letter?",
+            "options": [
+                "e",
+                "n",
+                "g",
+                "t"
+            ],
+            "answer": 3,
+            "explain": "elephant تبدأ بحرف e وتنتهي بحرف t، وهي من صور النشاط ص٧٤. (ص٧٤)",
+            "page": "74"
+        },
+        {
+            "id": "en1-1264",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
+            "topic": "Phonics Rr Ee",
+            "level": "سهل",
+            "text": "How many letters are in the word 'rabbit'?",
+            "options": [
+                "5",
+                "6",
+                "7",
+                "4"
+            ],
+            "answer": 1,
+            "explain": "rabbit مكونة من ستة حروف r-a-b-b-i-t، وقد تتبعتها في النشاط ص٧٤. (ص٧٤)",
+            "page": "74"
+        },
+        {
+            "id": "en1-1265",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Unit 4 · Lesson 2: Phonics (Rr Ee)",
+            "topic": "Phonics Rr Ee",
+            "level": "سهل",
+            "text": "Three of these words begin with the letter Ee. Which one does not?",
+            "options": [
+                "egg",
+                "enter",
+                "robot",
+                "elbow"
+            ],
+            "answer": 2,
+            "explain": "egg وenter وelbow تبدأ بحرف Ee، أما robot فتبدأ بحرف Rr. (ص٧٤)",
+            "page": "74"
+        },
+        {
+            "id": "en1-1266",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
+            "topic": "Phonics Cc Kk",
+            "level": "سهل",
+            "text": "Which of these Cc words ends with the letter r?",
+            "options": [
+                "cat",
+                "car",
+                "cup",
+                "cake"
+            ],
+            "answer": 1,
+            "explain": "car تنتهي بحرف r، أما cat فتنتهي بحرف t وcup بحرف p وcake بحرف e. (ص٧٩)",
+            "page": "79"
+        },
+        {
+            "id": "en1-1267",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
+            "topic": "Phonics Cc Kk",
+            "level": "سهل",
+            "text": "The word 'king' ends with which letter?",
+            "options": [
+                "k",
+                "n",
+                "e",
+                "g"
+            ],
+            "answer": 3,
+            "explain": "king تبدأ بحرف k وتنتهي بحرف g، وهي من كلمات درس الحرف Kk. (ص٨٠)",
+            "page": "80"
+        },
+        {
+            "id": "en1-1268",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
+            "topic": "Phonics Cc Kk",
+            "level": "سهل",
+            "text": "How many letters are in the word 'kangaroo'?",
+            "options": [
+                "7",
+                "9",
+                "8",
+                "6"
+            ],
+            "answer": 2,
+            "explain": "kangaroo مكونة من ثمانية حروف: k-a-n-g-a-r-o-o. (ص٨٠)",
+            "page": "80"
+        },
+        {
+            "id": "en1-1269",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
+            "topic": "Phonics Cc Kk",
+            "level": "سهل",
+            "text": "Which two words from Lesson 4 begin with the letter Cc?",
+            "options": [
+                "cat and cup",
+                "cake and king",
+                "car and kite",
+                "cup and key"
+            ],
+            "answer": 0,
+            "explain": "cat وcup تبدأان بحرف Cc، أما king وkite وkey فتبدأ بحرف Kk. (ص٧٩)",
+            "page": "79"
+        },
+        {
+            "id": "en1-1270",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Unit 4 · Lesson 4: Phonics (Cc Kk)",
+            "topic": "Phonics Cc Kk",
+            "level": "سهل",
+            "text": "The small letter c is written in capital as:",
+            "options": [
+                "G",
+                "C",
+                "K",
+                "S"
+            ],
+            "answer": 1,
+            "explain": "الصورة الكبيرة للحرف الصغير c هي C، وتكتب Cc معاً كما في نشاط التتبع ص٧٩. (ص٧٩)",
+            "page": "79"
+        },
+        {
+            "id": "en1-1271",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
+            "topic": "Phonics Mm Gg",
+            "level": "سهل",
+            "text": "Which of these Gg words ends with the letter s?",
+            "options": [
+                "goat",
+                "girl",
+                "guitar",
+                "grapes"
+            ],
+            "answer": 3,
+            "explain": "grapes تنتهي بحرف s، أما goat فتنتهي بحرف t وgirl بحرف l وguitar بحرف r. (ص٩١)",
+            "page": "91"
+        },
+        {
+            "id": "en1-1272",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
+            "topic": "Phonics Mm Gg",
+            "level": "سهل",
+            "text": "The word 'milk' ends with which letter?",
+            "options": [
+                "m",
+                "n",
+                "k",
+                "o"
+            ],
+            "answer": 2,
+            "explain": "milk تبدأ بحرف m وتنتهي بحرف k، وهي من كلمات درس الحرف Mm. (ص٩٠)",
+            "page": "90"
+        },
+        {
+            "id": "en1-1273",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
+            "topic": "Phonics Mm Gg",
+            "level": "سهل",
+            "text": "How many letters are in the word 'guitar'?",
+            "options": [
+                "5",
+                "7",
+                "6",
+                "4"
+            ],
+            "answer": 2,
+            "explain": "guitar مكونة من ستة حروف g-u-i-t-a-r، وهي من كلمات النشاط ١ ص٩١. (ص٩١)",
+            "page": "91"
+        },
+        {
+            "id": "en1-1274",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
+            "topic": "Phonics Mm Gg",
+            "level": "سهل",
+            "text": "Which two words from Lesson 2 begin with the letter Mm?",
+            "options": [
+                "moon and goat",
+                "mango and milk",
+                "monkey and girl",
+                "milk and guitar"
+            ],
+            "answer": 1,
+            "explain": "mango وmilk تبدأان بحرف Mm، أما goat وgirl وguitar فتبدأ بحرف Gg. (ص٩٠)",
+            "page": "90"
+        },
+        {
+            "id": "en1-1275",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Unit 5 · Lesson 2: Phonics (Mm Gg)",
+            "topic": "Phonics Mm Gg",
+            "level": "سهل",
+            "text": "Which of these words begins with the same letter as 'grapes'?",
+            "options": [
+                "goat",
+                "moon",
+                "lemon",
+                "fish"
+            ],
+            "answer": 0,
+            "explain": "goat تبدأ بحرف g مثل grapes، أما moon فبحرف Mm وlemon بحرف Ll وfish بحرف Ff. (ص٩١)",
+            "page": "91"
+        },
+        {
+            "id": "en1-1276",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
+            "topic": "Phonics Oo Ff",
+            "level": "سهل",
+            "text": "Which of these Oo words ends with the letter s?",
+            "options": [
+                "on",
+                "octopus",
+                "ostrich",
+                "olive"
+            ],
+            "answer": 1,
+            "explain": "octopus تنتهي بحرف s، أما on فتنتهي بحرف n وostrich بحرف h وolive بحرف e. (ص٩٩)",
+            "page": "99"
+        },
+        {
+            "id": "en1-1277",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
+            "topic": "Phonics Oo Ff",
+            "level": "سهل",
+            "text": "The word 'fork' ends with which letter?",
+            "options": [
+                "f",
+                "r",
+                "k",
+                "o"
+            ],
+            "answer": 2,
+            "explain": "fork تبدأ بحرف f وتنتهي بحرف k، وهي من كلمات درس الحرف Ff. (ص١٠٠)",
+            "page": "100"
+        },
+        {
+            "id": "en1-1278",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
+            "topic": "Phonics Oo Ff",
+            "level": "سهل",
+            "text": "How many letters are in the word 'ostrich'?",
+            "options": [
+                "6",
+                "8",
+                "5",
+                "7"
+            ],
+            "answer": 3,
+            "explain": "ostrich مكونة من سبعة حروف: o-s-t-r-i-c-h. (ص٩٩)",
+            "page": "99"
+        },
+        {
+            "id": "en1-1279",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
+            "topic": "Phonics Oo Ff",
+            "level": "سهل",
+            "text": "Which two words from Lesson 4 begin with the letter Ff?",
+            "options": [
+                "fish and fork",
+                "fan and olive",
+                "frog and ostrich",
+                "fork and on"
+            ],
+            "answer": 0,
+            "explain": "fish وfork تبدأان بحرف Ff، أما olive وon وostrich فتبدأ بحرف Oo. (ص١٠٠)",
+            "page": "100"
+        },
+        {
+            "id": "en1-1280",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Unit 5 · Lesson 4: Phonics (Oo Ff)",
+            "topic": "Phonics Oo Ff",
+            "level": "سهل",
+            "text": "Which of these words begins with the same letter as 'fan'?",
+            "options": [
+                "olive",
+                "frog",
+                "moon",
+                "girl"
+            ],
+            "answer": 1,
+            "explain": "frog تبدأ بحرف f مثل fan، أما olive فبحرف Oo وmoon بحرف Mm وgirl بحرف Gg. (ص١٠٠)",
+            "page": "100"
+        },
+        {
+            "id": "en1-1281",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
+            "topic": "Phonics Bb Ll",
+            "level": "سهل",
+            "text": "Which of these Bb words ends with the letter l?",
+            "options": [
+                "ball",
+                "banana",
+                "boy",
+                "bike"
+            ],
+            "answer": 0,
+            "explain": "ball تنتهي بحرف l، أما banana فتنتهي بحرف a وboy بحرف y وbike بحرف e. (ص١٠٩)",
+            "page": "109"
+        },
+        {
+            "id": "en1-1282",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
+            "topic": "Phonics Bb Ll",
+            "level": "سهل",
+            "text": "The word 'leaf' ends with which letter?",
+            "options": [
+                "l",
+                "f",
+                "e",
+                "t"
+            ],
+            "answer": 1,
+            "explain": "leaf تبدأ بحرف l وتنتهي بحرف f، وهي من كلمات النشاط ١ ص١١٠. (ص١١٠)",
+            "page": "110"
+        },
+        {
+            "id": "en1-1283",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
+            "topic": "Phonics Bb Ll",
+            "level": "سهل",
+            "text": "How many letters are in the word 'banana'?",
+            "options": [
+                "5",
+                "7",
+                "4",
+                "6"
+            ],
+            "answer": 3,
+            "explain": "banana مكونة من ستة حروف b-a-n-a-n-a. (ص١٠٩)",
+            "page": "109"
+        },
+        {
+            "id": "en1-1284",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
+            "topic": "Phonics Bb Ll",
+            "level": "سهل",
+            "text": "Which two words from Lesson 2 begin with the letter Ll?",
+            "options": [
+                "lemon and ball",
+                "lamp and leaf",
+                "lion and bike",
+                "lunch and boy"
+            ],
+            "answer": 1,
+            "explain": "lamp وleaf تبدأان بحرف Ll، أما ball وbike وboy فتبدأ بحرف Bb. (ص١١٠)",
+            "page": "110"
+        },
+        {
+            "id": "en1-1285",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Unit 6 · Lesson 2: Phonics (Bb Ll)",
+            "topic": "Phonics Bb Ll",
+            "level": "سهل",
+            "text": "Which of these words begins with the same letter as 'ball'?",
+            "options": [
+                "boy",
+                "lemon",
+                "lamp",
+                "fish"
+            ],
+            "answer": 0,
+            "explain": "boy تبدأ بحرف b مثل ball، أما lemon وlamp فتبدآن بحرف Ll وfish بحرف Ff. (ص١٠٩)",
+            "page": "109"
+        },
+        {
+            "id": "en1-1286",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
+            "topic": "Phonics Uu Jj",
+            "level": "سهل",
+            "text": "Which of these Uu words ends with the letter r?",
+            "options": [
+                "up",
+                "under",
+                "umbrella",
+                "unlock"
+            ],
+            "answer": 1,
+            "explain": "under تنتهي بحرف r، أما up فتنتهي بحرف p وumbrella بحرف a وunlock بحرف k. (ص١١٨)",
+            "page": "118"
+        },
+        {
+            "id": "en1-1287",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
+            "topic": "Phonics Uu Jj",
+            "level": "سهل",
+            "text": "The word 'jacket' ends with which letter?",
+            "options": [
+                "j",
+                "e",
+                "k",
+                "t"
+            ],
+            "answer": 3,
+            "explain": "jacket تبدأ بحرف j وتنتهي بحرف t، وهي من كلمات درس الحرف Jj. (ص١١٩)",
+            "page": "119"
+        },
+        {
+            "id": "en1-1288",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
+            "topic": "Phonics Uu Jj",
+            "level": "سهل",
+            "text": "How many letters are in the word 'umbrella'?",
+            "options": [
+                "7",
+                "9",
+                "8",
+                "6"
+            ],
+            "answer": 2,
+            "explain": "umbrella مكونة من ثمانية حروف: u-m-b-r-e-l-l-a. (ص١١٨)",
+            "page": "118"
+        },
+        {
+            "id": "en1-1289",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
+            "topic": "Phonics Uu Jj",
+            "level": "سهل",
+            "text": "Which two words from Lesson 4 begin with the letter Jj?",
+            "options": [
+                "jam and up",
+                "jar and jacket",
+                "jeans and under",
+                "jacket and umbrella"
+            ],
+            "answer": 1,
+            "explain": "jar وjacket تبدأان بحرف Jj، أما up وunder وumbrella فتبدأ بحرف Uu. (ص١١٩)",
+            "page": "119"
+        },
+        {
+            "id": "en1-1290",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Unit 6 · Lesson 4: Phonics (Uu Jj)",
+            "topic": "Phonics Uu Jj",
+            "level": "سهل",
+            "text": "Which of these words begins with the same letter as 'jam'?",
+            "options": [
+                "jar",
+                "up",
+                "moon",
+                "ball"
+            ],
+            "answer": 0,
+            "explain": "jar تبدأ بحرف j مثل jam، أما up فبحرف Uu وmoon بحرف Mm وball بحرف Bb. (ص١١٩)",
+            "page": "119"
         }
     ]
 };

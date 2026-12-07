@@ -40,6 +40,7 @@ import {
 } from './lib/routes';
 import type { Route } from './lib/routes';
 import type { Bank } from './data/types';
+import { useSeo, organizationLd, websiteLd, courseLd, quizLd, breadcrumbLd } from './lib/seo';
 
 type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
 type Mode = 'study' | 'exam' | 'paper';
@@ -331,6 +332,118 @@ export function App() {
         if (lesson) return lessonPath(yearId, subjectId, lesson, mode === 'exam');
         return mode === 'exam' ? examAllPath(yearId, subjectId) : studyPath(yearId, subjectId);
     };
+
+    // ===== SEO =====
+    // عنوان ووصف وcanonical وschema لكل شاشة، كلها من بيانات حقيقية (عدد الأسئلة والصف والمادة).
+    const seoPath = currentPath();
+    const bankMetaRow = banks.filter((row) => row.id === bankId)[0];
+    const bankTotal = bankMetaRow ? bankMetaRow.total : 0;
+    const allQuestions = banks.reduce((sum, row) => sum + row.total, 0);
+    const lessonName = lesson ? (lesson.split('||')[1] || lesson) : '';
+    const paperRow = paperId ? PAPERS.filter((row) => row.id === paperId)[0] : undefined;
+    const seoTitle = (main: string) => `${main} | دودة الكتب`;
+    const subjectLabel = subject ? subject.name : '';
+    const crumb = (extra?: { name: string; path: string }) => {
+        const trail = [{ name: 'دودة الكتب', path: '/' }, { name: stage.name, path: stagePath(stage.id) }, { name: year.name, path: yearPath(year.id) }];
+        if (extra) trail.push(extra);
+        return breadcrumbLd(trail);
+    };
+    const seo = (() => {
+        switch (screen) {
+            case 'stage':
+                return {
+                    title: seoTitle(`${stage.name} — أسئلة على المنهج`),
+                    description: `كل صفوف ${stage.name} على دودة الكتب: ${stage.years.map((row) => row.name).join(' · ')}. بنوك أسئلة اختيار من متعدد على مناهج وزارة التربية والتعليم، بدراسة وامتحان وشرح للإجابات.`,
+                    path: seoPath,
+                    jsonLd: [crumb()],
+                };
+            case 'year':
+                return {
+                    title: seoTitle(`${year.name} — كل المواد والبنوك`),
+                    description: `${year.name}: ${year.subjects.filter((row) => row.bankId).map((row) => row.name).join(' · ')}. كل مادة ببنك أسئلة على المنهج، ووضع دراسة وامتحان بدرجة.`,
+                    path: seoPath,
+                    jsonLd: [crumb()],
+                };
+            case 'subject':
+                return {
+                    title: seoTitle(`${subjectLabel} — ${year.name}`),
+                    description: `${bankTotal ? `${bankTotal} سؤال` : 'أسئلة'} على ${year.name} في مادة ${subjectLabel}${bank && bank.unit ? ` — ${bank.unit}` : ''}. حل بالدراسة مع الإجابة والشرح، أو امتحان بدرجة في الآخر.`,
+                    path: seoPath,
+                    jsonLd: [
+                        courseLd({ name: `${subjectLabel} — ${year.name}`, description: `بنك أسئلة ${subjectLabel} لـ${year.name} على منهج وزارة التربية والتعليم.`, path: seoPath }),
+                        quizLd({ name: `${subjectLabel} — ${year.name}`, path: seoPath, questions: bankTotal, about: subjectLabel }),
+                        crumb({ name: subjectLabel, path: seoPath }),
+                    ],
+                };
+            case 'quiz':
+                if (mode === 'paper') {
+                    return {
+                        title: seoTitle(paperRow ? `${paperRow.title} — ${paperRow.subject}` : 'نموذج امتحان'),
+                        description: paperRow ? `نموذج ${paperRow.subject} — ${paperRow.year} على دودة الكتب، بأسئلة اختيار من متعدد وإجابة في الآخر.` : 'نموذج امتحان على دودة الكتب.',
+                        path: seoPath,
+                        jsonLd: [quizLd({ name: paperRow ? paperRow.title : 'نموذج امتحان', path: seoPath, questions: 0 })],
+                    };
+                }
+                return {
+                    title: seoTitle(`${lessonName || subjectLabel} — ${year.name}`),
+                    description: `${lessonName ? `${lessonName}: ` : ''}أسئلة ${subjectLabel} لـ${year.name}${bankTotal ? ` (${bankTotal} سؤال في البنك)` : ''}. ${mode === 'exam' ? 'امتحان بدرجة وإجابة نموذجية في الآخر.' : 'وضع دراسة: الإجابة والشرح بعد كل سؤال.'}`,
+                    path: seoPath,
+                    jsonLd: [quizLd({ name: `${lessonName || subjectLabel} — ${year.name}`, path: seoPath, questions: bankTotal, about: subjectLabel })],
+                };
+            case 'books':
+                return {
+                    title: seoTitle('كتب وملازم المنهج'),
+                    description: `ملازم ومراجعات وكتب المنهج بصيغة PDF${yearId ? ` لـ${year.name}` : ''} — من إعداد دودة الكتب على مناهج وزارة التربية والتعليم.`,
+                    path: seoPath,
+                };
+            case 'teacher':
+                return {
+                    title: seoTitle('لوحة المدرس'),
+                    description: 'لوحة المدرس على دودة الكتب: امتحانات أونلاين بكود، تصحيح تلقائي، ملازم وكتب PDF، وتقارير أداء لكل طالب.',
+                    path: seoPath,
+                };
+            case 'register':
+                return {
+                    title: seoTitle('تسجيل مدرس جديد'),
+                    description: 'سجّل حساب مدرس على دودة الكتب واعمل امتحانات أونلاين وملازم لطلابك.',
+                    path: seoPath,
+                };
+            case 'student-login':
+                return {
+                    title: seoTitle('دخول الطالب'),
+                    description: 'ادخل بحساب الطالب على دودة الكتب لمتابعة محاولاتك ودرجاتك وتحليل مستواك في كل درس.',
+                    path: seoPath,
+                };
+            case 'student-register':
+                return {
+                    title: seoTitle('تسجيل طالب جديد'),
+                    description: 'اعمل حساب طالب على دودة الكتب برقم موبايلك، وتابع درجاتك وتحليل مستواك، واربط حسابك بكود مدرسك.',
+                    path: seoPath,
+                };
+            case 'student':
+            case 'admin':
+            case 'take':
+            case 'join':
+            case 'result':
+            case 'statement':
+            case 'booklet-print':
+            case 'book-print':
+                return {
+                    title: seoTitle(screen === 'admin' ? 'لوحة الإدارة' : screen === 'student' ? 'حساب الطالب' : 'صفحة خاصة'),
+                    description: 'صفحة داخلية على دودة الكتب.',
+                    path: seoPath,
+                    robots: 'noindex' as const,
+                };
+            default:
+                return {
+                    title: 'دودة الكتب — أسئلة اختيار من متعدد على مناهج وزارة التربية والتعليم',
+                    description: `أكثر من ${allQuestions} سؤال اختيار من متعدد على مناهج وزارة التربية والتعليم في ${banks.length} بنك أسئلة، مرتبة بالمرحلة والصف والمادة والدرس. دراسة بإجابة وشرح فوري، أو امتحان بدرجة في الآخر.`,
+                    path: '/',
+                    jsonLd: [organizationLd(), websiteLd()],
+                };
+        }
+    })();
+    useSeo(seo);
 
     // أول تحميل: لو الرابط قديم بالـhash بنستبدله بمسار حقيقي، وبعدين بنفتح الشاشة.
     useEffect(() => {

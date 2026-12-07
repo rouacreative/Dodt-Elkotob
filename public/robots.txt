@@ -1,0 +1,14 @@
+# دودة الكتب — robots
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /join
+Disallow: /e/
+Disallow: /r/
+Disallow: /h/
+Disallow: /booklets/
+Disallow: /*/print
+Disallow: /prototype/
+
+Sitemap: https://dodt-elkotob.vercel.app/sitemap.xml

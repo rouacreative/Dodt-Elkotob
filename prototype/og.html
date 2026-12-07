@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; }
+  body {
+    font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+    background: radial-gradient(circle at 80% 10%, #123a86 0%, #04245c 45%, #02142f 100%);
+    color: #fff; display: flex; flex-direction: column; justify-content: space-between;
+    padding: 64px 72px;
+  }
+  .top { display: flex; align-items: center; gap: 20px; }
+  .badge { width: 92px; height: 92px; border-radius: 24px; background: #fff; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .badge img { width: 100%; height: 100%; object-fit: cover; }
+  .brand { font-size: 34px; font-weight: 700; letter-spacing: 0.5px; }
+  .kicker { font-size: 20px; opacity: 0.75; margin-top: 6px; }
+  h1 { font-size: 74px; line-height: 1.25; font-weight: 800; max-width: 1000px; }
+  h1 span { color: #f3c14b; }
+  .foot { display: flex; align-items: center; justify-content: space-between; font-size: 24px; opacity: 0.85; }
+  .pills { display: flex; gap: 14px; font-size: 20px; }
+  .pill { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); padding: 8px 18px; border-radius: 999px; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="badge"><img src="/src/assets/photos/logo.jpg" alt="دودة الكتب" /></div>
+    <div>
+      <div class="brand">دودة الكتب</div>
+      <div class="kicker">أسئلة اختيار من متعدد على مناهج وزارة التربية والتعليم</div>
+    </div>
+  </div>
+  <h1>ذاكر <span>سؤال ورا سؤال</span><br />على منهجك بالظبط</h1>
+  <div class="foot">
+    <div class="pills">
+      <span class="pill">وضع دراسة</span>
+      <span class="pill">امتحان بدرجة</span>
+      <span class="pill">١٤٧ بنك أسئلة</span>
+    </div>
+    <div>dodt-elkotob.vercel.app</div>
+  </div>
+</body>
+</html>

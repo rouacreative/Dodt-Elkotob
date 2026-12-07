@@ -41,6 +41,18 @@ for (const update of updates) {
     q.page = value;
     pagePatched += 1;
 }
+// unit-fix: بيغيّر اسم الوحدة/الفصل بس لسؤال موجود.
+let unitPatched = 0;
+const unitMiss = [];
+for (const update of (Array.isArray(fix.updates) && fix.kind === 'unit-fix' ? fix.updates : [])) {
+    const q = bank.questions.find((item) => String(item.id) === String(update.id));
+    if (!q) { unitMiss.push(update.id); continue; }
+    const name = String(update.unit ?? '').trim();
+    if (!name) { unitMiss.push(update.id); continue; }
+    if (String(q.unit ?? '') === name) continue;
+    q.unit = name;
+    unitPatched += 1;
+}
 // answer-fix: بيغيّر مؤشر الإجابة بس (رقم صحيح جوه نطاق الاختيارات)، وبيبلّغ باللي اتغير واللي اترفض.
 let answerPatched = 0;
 const answerMiss = [];
@@ -89,6 +101,7 @@ const head = src.slice(0, src.indexOf('export const bank'));
 fs.writeFileSync(p, head + 'export const bank: Bank = ' + JSON.stringify(bank,null,4) + ';\n');
 console.log('deleted', before-bank.questions.length, 'patched', patched, 'page-patched', pagePatched,
     'page-miss', pageMiss.length ? pageMiss.join(',') : '0',
+    'unit-patched', unitPatched, 'unit-miss', unitMiss.length ? unitMiss.join(',') : '0',
     'answer-patched', answerPatched, 'answer-miss', answerMiss.length ? answerMiss.join(',') : '0',
     'answer-bad', answerBad.length ? answerBad.join(',') : '0',
     'lesson-patched', lessonPatched, 'lesson-miss', lessonMiss.length ? lessonMiss.join(',') : '0',

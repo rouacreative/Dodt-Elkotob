@@ -1,6 +1,7 @@
 import { STAGES } from '../data/curriculum';
 import { PAPERS } from '../data/papers';
 import { banks } from '../data/banks';
+import { subjectSlug, slugMatchesSubject } from './slugs';
 import type { Bank } from '../data/types';
 
 // مسارات الموقع الحقيقية: /years/sec-3/اللغة-العربية/exams بدل الـhash القديم.
@@ -58,7 +59,9 @@ export function subjectOf(yearId: string, subjectId: string) {
     // لينك جاي بالاسم بدل المعرّف (مسافة أو حروف مش لاتينية): بنطابقه بالاسم
     // وبالشكل اللي المعرّف بيتكتب بيه، عشان الصفحة تفتح بالأسئلة مش «قريبًا».
     const key = (v: string) => v.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '');
-    return year.subjects.filter((subject) => key(subject.id) === key(subjectId) || key(subject.name) === key(subjectId))[0];
+    // الرابط الجديد بيستخدم سلاج إنجليزي للمادة، والقديم بالاسم العربي لسه شغال.
+    return year.subjects.filter((subject) => slugMatchesSubject(subject.name, subjectId)
+        || key(subject.id) === key(subjectId) || key(subject.name) === key(subjectId))[0];
 }
 
 export function subjectPapersOf(yearId: string, subjectId: string) {
@@ -104,8 +107,13 @@ export const homePath = () => '/';
 export const stagePath = (stageId: string) => `/stages/${enc(stageId)}`;
 export const yearPath = (yearId: string) => `/years/${enc(yearId)}`;
 export const booksPath = (yearId?: string) => (yearId ? `/books/${enc(yearId)}` : '/books');
+// المادة في الرابط بسلاج إنجليزي مفهوم (arabic · math · science…) بدل الاسم العربي.
+export const subjectPart = (yearId: string, subjectId: string) => {
+    const target = subjectOf(yearId, subjectId);
+    return target ? subjectSlug(target.name) : subjectId;
+};
 export const subjectPath = (yearId: string, subjectId: string, tab: Tab = 'lessons') =>
-    `/years/${enc(yearId)}/${enc(subjectId)}${tab === 'lessons' ? '' : `/${tab}`}`;
+    `/years/${enc(yearId)}/${enc(subjectPart(yearId, subjectId))}${tab === 'lessons' ? '' : `/${tab}`}`;
 export const paperPath = (paperId: string) => `/papers/${enc(paperId)}`;
 export const teacherPath = () => '/teacher';
 export const studentPath = () => '/student';
@@ -126,12 +134,12 @@ export const bookPrintPath = (id: string) => `/books/${enc(id)}/print`;
 // صفحة نتيجة الطالب بلينك منفصل، الكود اللي فيها هو كود جلسته.
 export const resultPath = (token: string) => `/r/${enc(token)}`;
 export const lessonPath = (yearId: string, subjectId: string, key: string, exam = false) =>
-    `${exam ? '/exam' : '/lessons'}/${enc(yearId)}/${enc(subjectId)}/${lessonSlug(key)}`;
+    `${exam ? '/exam' : '/lessons'}/${enc(yearId)}/${enc(subjectPart(yearId, subjectId))}/${lessonSlug(key)}`;
 // نفس المسار لكن بالبصمة الجاهزة (لما الدرس لسه ما اتحمّلش ومفتاحه مش معروف)
 export const lessonSlugPath = (yearId: string, subjectId: string, slug: string, exam = false) =>
-    `${exam ? '/exam' : '/lessons'}/${enc(yearId)}/${enc(subjectId)}/${slug}`;
-export const studyPath = (yearId: string, subjectId: string) => `/study/${enc(yearId)}/${enc(subjectId)}`;
-export const examAllPath = (yearId: string, subjectId: string) => `/exam/${enc(yearId)}/${enc(subjectId)}`;
+    `${exam ? '/exam' : '/lessons'}/${enc(yearId)}/${enc(subjectPart(yearId, subjectId))}/${slug}`;
+export const studyPath = (yearId: string, subjectId: string) => `/study/${enc(yearId)}/${enc(subjectPart(yearId, subjectId))}`;
+export const examAllPath = (yearId: string, subjectId: string) => `/exam/${enc(yearId)}/${enc(subjectPart(yearId, subjectId))}`;
 
 export function parsePath(pathname: string): Route {
     const clean = pathname.replace(/\/+$/, '');
