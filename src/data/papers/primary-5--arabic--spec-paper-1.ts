@@ -3,7 +3,7 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     "id": "primary-5--arabic--spec-paper-1",
     "kind": "ours",
-    "year": "primary-3",
+    "year": "primary-5",
     "subject": "arabic",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Arabic_1_2_3_4_5_6.pdf",
     "title": "اللغة العربية - الصف الخامس الابتدائي - الفصل الدراسي الأول - ورقة نموذجية على مواصفات الوزارة",
