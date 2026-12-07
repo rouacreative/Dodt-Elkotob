@@ -4915,6 +4915,771 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "المقال: We should use the knowledge we gain to reflect on our global responsibilities (ص٤٦).",
             "page": "46"
+        },
+        {
+            "id": "eng3su4-31",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 1: A Colorful Underwater City",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How long do coral reefs take to grow, according to the article?",
+            "options": [
+                "Thousands of years",
+                "A few months",
+                "About ten years",
+                "One season"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر أن الشعاب المرجانية تنمو ببطء على مدى آلاف السنين (ص٥٦).",
+            "page": "56"
+        },
+        {
+            "id": "eng3su4-32",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 1: A Colorful Underwater City",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do marine biologists do to protect coral reefs?",
+            "options": [
+                "Build artificial reefs in every ocean",
+                "Stop all fishing worldwide",
+                "Move corals to aquariums",
+                "Educate communities and promote eco-friendly tourism"
+            ],
+            "answer": 3,
+            "explain": "النص يذكر أن جهودهم تشمل توعية المجتمعات وتشجيع السياحة الصديقة للبيئة (ص٥٦).",
+            "page": "56"
+        },
+        {
+            "id": "eng3su4-33",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 1: A Colorful Underwater City",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How does the article describe the value of coral reefs?",
+            "options": [
+                "Useful only for tourism",
+                "Important only to fish",
+                "Priceless",
+                "Cheap and common"
+            ],
+            "answer": 2,
+            "explain": "النص يقول إن بعض الناس قد يقللون من أهمية الشعاب، لكنها لا تُقدَّر بثمن (ص٥٦).",
+            "page": "56"
+        },
+        {
+            "id": "eng3su4-34",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 1: A Colorful Underwater City",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What final message does the article give about the ocean?",
+            "options": [
+                "Tourism is the biggest threat to the ocean",
+                "Everything is connected, so every little action makes a difference",
+                "Only governments can save the ocean",
+                "The ocean can recover without any effort"
+            ],
+            "answer": 1,
+            "explain": "الخاتمة: in the ocean, everything is connected، فكل فعل صغير يُحدث فرقًا (ص٥٦).",
+            "page": "56"
+        },
+        {
+            "id": "eng3su4-35",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 1: A Colorful Underwater City",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How does the article describe a healthy reef compared with a bleached one?",
+            "options": [
+                "A healthy reef is alive with motion and brilliant colours",
+                "A healthy reef is completely silent and pale",
+                "A healthy reef has no fish",
+                "A healthy reef is colder than a bleached one"
+            ],
+            "answer": 0,
+            "explain": "النص يقارن: الشعاب المريضة تفقد ألوانها وتصبح بلا حياة، أما الشعاب السليمة فمليئة بالحركة والألوان الزاهية (ص٥٦).",
+            "page": "56"
+        },
+        {
+            "id": "eng3su4-36",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 2: The Ocean's Gentle Giants (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word means (very impressive, beautiful, or splendid)?",
+            "options": [
+                "hazardous",
+                "entangled",
+                "non-invasive",
+                "magnificent"
+            ],
+            "answer": 3,
+            "explain": "من قائمة المفردات في الدرس: magnificent تعني مبهرًا أو جميلًا أو رائعًا (ص٥٨).",
+            "page": "58"
+        },
+        {
+            "id": "eng3su4-37",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 2: The Ocean's Gentle Giants (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word means (to try very hard to do something difficult)?",
+            "options": [
+                "detect",
+                "coordinate",
+                "struggle",
+                "disrupt"
+            ],
+            "answer": 2,
+            "explain": "من قائمة المفردات: struggle تعني أن يحاول بجد ليفعل شيئًا صعبًا (ص٥٨).",
+            "page": "58"
+        },
+        {
+            "id": "eng3su4-38",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 2: The Ocean's Gentle Giants (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means (twisted or scrambled together in a complicated way)?",
+            "options": [
+                "magnificent",
+                "entangled",
+                "dedicated",
+                "haunting"
+            ],
+            "answer": 1,
+            "explain": "من قائمة المفردات: entangled تعني متشابكًا أو ملتفًّا بطريقة معقدة (ص٥٨).",
+            "page": "58"
+        },
+        {
+            "id": "eng3su4-39",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 2: The Ocean's Gentle Giants (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "What is the title of the listening text in Lesson 2?",
+            "options": [
+                "Saving the Whales",
+                "Giants of the Deep",
+                "The Ocean's Song",
+                "Life Under Water"
+            ],
+            "answer": 0,
+            "explain": "الدرس يعتمد على مقطع بودكاست بعنوان Saving the Whales (ص٥٨).",
+            "page": "58"
+        },
+        {
+            "id": "eng3su4-40",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 2: The Ocean's Gentle Giants (vocabulary)",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "What does the lesson say about the claim that all whale species are currently safe?",
+            "options": [
+                "It is true, because whales are protected everywhere",
+                "It is true only for the largest species",
+                "It is false only for whales in the Red Sea",
+                "It is false, because whales face human-made dangers"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة الاستماع: العبارة (كل أنواع الحيتان آمنة ولا تواجه تهديدات) خاطئة، فالدرس كله عن الأخطار التي تهددها (ص٥٨).",
+            "page": "58"
+        },
+        {
+            "id": "eng3su4-41",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 2: The Ocean's Gentle Giants (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "What do scientists use to study whales without disturbing them?",
+            "options": [
+                "Underwater cages",
+                "Sonar bombs",
+                "Non-invasive drones",
+                "Large fishing nets"
+            ],
+            "answer": 2,
+            "explain": "من أسئلة الاستماع: العبارة (يستخدم العلماء طائرات مسيّرة غير تداخلية لدراسة الحيتان دون إزعاجها) صحيحة (ص٥٨).",
+            "page": "58"
+        },
+        {
+            "id": "eng3su4-42",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 2: The Ocean's Gentle Giants (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which of these is listed in the lesson as a human-made danger to whales?",
+            "options": [
+                "Ocean tides",
+                "Ship strikes and noise pollution",
+                "Coral bleaching",
+                "Volcanic eruptions"
+            ],
+            "answer": 1,
+            "explain": "من مهمة التحدث في الدرس: الأخطار البشرية تشمل plastic pollution وoil spills وship strikes وnoise pollution (ص٥٩).",
+            "page": "59"
+        },
+        {
+            "id": "eng3su4-43",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 2: The Ocean's Gentle Giants (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which of these dangers belongs to coral reefs rather than to whales?",
+            "options": [
+                "Coral bleaching",
+                "Plastic pollution",
+                "Oil spills",
+                "Ship strikes"
+            ],
+            "answer": 0,
+            "explain": "ابيضاض المرجان من أخطار الشعاب المرجانية المذكورة في الدرس، أما البلاستيك والتسرب النفطي واصطدام السفن فهي أخطار بشرية على الحيتان (ص٥٩).",
+            "page": "59"
+        },
+        {
+            "id": "eng3su4-44",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 2: The Ocean's Gentle Giants (vocabulary)",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the lesson say about whales' role in the ecosystem?",
+            "options": [
+                "They have no effect on the ocean",
+                "They only help fishermen",
+                "They harm other marine species",
+                "Their survival ensures healthier oceans for all"
+            ],
+            "answer": 3,
+            "explain": "الدرس يذكر أن الحيتان تلعب دورًا مهمًّا في نظامنا البيئي، وبقاؤها يضمن محيطات أصح للجميع (ص٥٩).",
+            "page": "59"
+        },
+        {
+            "id": "eng3su4-45",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 3: The Underwater World (compound adjectives)",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "When a compound adjective comes before the noun it modifies, the words are usually joined by:",
+            "options": [
+                "a full stop",
+                "a semicolon",
+                "a hyphen",
+                "a comma"
+            ],
+            "answer": 2,
+            "explain": "Language Tip: الشرطة الواصلة hyphen ضرورية عندما يأتي المركب قبل الاسم الذي يصفه (ص٦٠).",
+            "page": "60"
+        },
+        {
+            "id": "eng3su4-46",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 3: The Underwater World (compound adjectives)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with a compound adjective: (It was a ...... journey.) [ten / hour]",
+            "options": [
+                "ten-hours-long",
+                "ten-hour",
+                "ten-hours",
+                "ten hour"
+            ],
+            "answer": 1,
+            "explain": "في التركيب Number + Noun يبقى الاسم مفردًا: a ten-hour journey وليس ten-hours (ص٦٠-٦١).",
+            "page": "61"
+        },
+        {
+            "id": "eng3su4-47",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 3: The Underwater World (compound adjectives)",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete with a compound adjective: (He is a ...... scientist.) [world / famous]",
+            "options": [
+                "world-famous",
+                "world-famous-ly",
+                "worlds-famous",
+                "famous-world"
+            ],
+            "answer": 0,
+            "explain": "الصيغة الصحيحة world-famous أي مشهور عالميًّا، بشرطة واصلة (ص٦١).",
+            "page": "61"
+        },
+        {
+            "id": "eng3su4-48",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 3: The Underwater World (compound adjectives)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with a compound adjective: (My ...... grandmother still loves hiking.) [seventy / year / old]",
+            "options": [
+                "seventy-years-old",
+                "seventy year old",
+                "seventy-years",
+                "seventy-year-old"
+            ],
+            "answer": 3,
+            "explain": "التركيب Number + Noun + Adjective يبقى فيه الاسم مفردًا: seventy-year-old (ص٦١).",
+            "page": "61"
+        },
+        {
+            "id": "eng3su4-49",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 3: The Underwater World (compound adjectives)",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: (The children at the party were very ...... and listened to the rules.)",
+            "options": [
+                "long-lasting",
+                "brand-new",
+                "well-behaved",
+                "densely-populated"
+            ],
+            "answer": 2,
+            "explain": "well-behaved تعني حسن السلوك، وهي المناسبة لوصف أطفال يلتزمون بالقواعد (ص٦٢).",
+            "page": "62"
+        },
+        {
+            "id": "eng3su4-50",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 3: The Underwater World (compound adjectives)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: (The city is so ...... that there's always traffic.)",
+            "options": [
+                "time-consuming",
+                "densely-populated",
+                "old-fashioned",
+                "well-behaved"
+            ],
+            "answer": 1,
+            "explain": "densely-populated تعني كثيف السكان، وهو سبب الزحام الدائم (ص٦٢).",
+            "page": "62"
+        },
+        {
+            "id": "eng3su4-51",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 3: The Underwater World (compound adjectives)",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: (The battery in my phone is ...... , so it rarely needs to be charged.)",
+            "options": [
+                "long-lasting",
+                "brand-new",
+                "well-behaved",
+                "densely-populated"
+            ],
+            "answer": 0,
+            "explain": "long-lasting تعني طويل الأمد، وهذا سبب عدم الحاجة للشحن المتكرر (ص٦٢).",
+            "page": "62"
+        },
+        {
+            "id": "eng3su4-52",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 3: The Underwater World (compound adjectives)",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: (We bought a ...... car that had a unique color.)",
+            "options": [
+                "old-fashioned",
+                "time-consuming",
+                "long-lasting",
+                "brand-new"
+            ],
+            "answer": 3,
+            "explain": "brand-new تعني جديدًا تمامًا، وهي وصف مناسب للسيارة التي اشتروها (ص٦٢).",
+            "page": "62"
+        },
+        {
+            "id": "eng3su4-53",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 3: The Underwater World (compound adjectives)",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: (My grandma loves to wear ...... dresses from 1970.)",
+            "options": [
+                "densely-populated",
+                "well-behaved",
+                "old-fashioned",
+                "brand-new"
+            ],
+            "answer": 2,
+            "explain": "old-fashioned تعني قديم الطراز، وهو المناسب لفساتين من عام ١٩٧٠ (ص٦٢).",
+            "page": "62"
+        },
+        {
+            "id": "eng3su4-54",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 3: The Underwater World (compound adjectives)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "In the common form (Number + Noun) for compound adjectives, the noun is used in the:",
+            "options": [
+                "comparative form",
+                "singular form",
+                "plural form",
+                "possessive form"
+            ],
+            "answer": 1,
+            "explain": "من صيغ المركب الشائعة: Number + Noun في صيغة المفرد، مثل a three-hour meeting (ص٦٠).",
+            "page": "60"
+        },
+        {
+            "id": "eng3su4-55",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 4: Into the Depth of the Ocean",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What are the (glow-producing organs) of deep-sea animals used for?",
+            "options": [
+                "Attracting prey in the darkness",
+                "Digesting food",
+                "Breathing under water",
+                "Protecting them from heat"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر أن حيوانات أعماق البحار تستخدم أعضاء مُضيئة لجذب الفريسة في الظلام التام (ص٦٣).",
+            "page": "63"
+        },
+        {
+            "id": "eng3su4-56",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 4: Into the Depth of the Ocean",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How far away can a shark detect a single drop of blood?",
+            "options": [
+                "A few centimetres",
+                "One metre",
+                "Only in the same pool",
+                "Miles away"
+            ],
+            "answer": 3,
+            "explain": "النص يذكر أن للقرش حاسة شم لا تُصدق ويستطيع اكتشاف قطرة دم من على بُعد أميال (ص٦٣).",
+            "page": "63"
+        },
+        {
+            "id": "eng3su4-57",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 4: Into the Depth of the Ocean",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to the passage, most sharks are:",
+            "options": [
+                "unable to smell",
+                "found only in the Red Sea",
+                "not dangerous to humans",
+                "extremely dangerous to humans"
+            ],
+            "answer": 2,
+            "explain": "النص يوضح أنه رغم سمعتها، فمعظم أسماك القرش ليست خطيرة على البشر (ص٦٣).",
+            "page": "63"
+        },
+        {
+            "id": "eng3su4-58",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 4: Into the Depth of the Ocean",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What are coral reefs built by?",
+            "options": [
+                "Marine biologists",
+                "Tiny animals called coral polyps",
+                "Volcanic rocks",
+                "Sea turtles"
+            ],
+            "answer": 1,
+            "explain": "النص يذكر أن الشعاب المرجانية تبنيها حيوانات صغيرة تسمى coral polyps (ص٦٣).",
+            "page": "63"
+        },
+        {
+            "id": "eng3su4-59",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 4: Into the Depth of the Ocean",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (The sonar device can ...... movement under the water.)",
+            "options": [
+                "detect",
+                "hatch",
+                "coordinate",
+                "underestimate"
+            ],
+            "answer": 0,
+            "explain": "detect تعني يكتشف، وهو ما يفعله جهاز السونار بحركة تحت الماء (ص٦٥).",
+            "page": "65"
+        },
+        {
+            "id": "eng3su4-60",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 4: Into the Depth of the Ocean",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Coral reef ...... is important to marine life.)",
+            "options": [
+                "reputation",
+                "disability",
+                "hatching",
+                "conservation"
+            ],
+            "answer": 3,
+            "explain": "conservation تعني الحفاظ على الشعاب المرجانية، وهو مهم للحياة البحرية (ص٦٥).",
+            "page": "65"
+        },
+        {
+            "id": "eng3su4-61",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 4: Into the Depth of the Ocean",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the sentence (we cannot afford to underestimate the value of the ocean), the verb (underestimate) means:",
+            "options": [
+                "to protect something carefully",
+                "to describe something in detail",
+                "to think something is less important than it really is",
+                "to measure something exactly"
+            ],
+            "answer": 2,
+            "explain": "underestimate تعني التقليل من قيمة الشيء أو أهميته، والنص يحذر من التقليل من قيمة المحيط (ص٦٤).",
+            "page": "64"
+        },
+        {
+            "id": "eng3su4-62",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 4: Into the Depth of the Ocean",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the idiom (in deep water) mean in the last paragraph?",
+            "options": [
+                "Feeling calm and safe",
+                "In serious trouble",
+                "Swimming far from the shore",
+                "Doing scientific research"
+            ],
+            "answer": 1,
+            "explain": "النص يستخدم التعبير بمعناه الحرفي والمجازي: الوقوع في مشكلة خطيرة (ص٦٤).",
+            "page": "64"
+        },
+        {
+            "id": "eng3su4-63",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "In the three-part story structure, the middle part shows:",
+            "options": [
+                "what happens (the action or conflict)",
+                "where the story takes place only",
+                "the title of the story",
+                "the writer's opinion about the story"
+            ],
+            "answer": 0,
+            "explain": "البنية الثلاثية: Middle (Development) يعرض ما يحدث من أحداث وصراع ومحاولات لحل المشكلة (ص٦٦).",
+            "page": "66"
+        },
+        {
+            "id": "eng3su4-64",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What does the ending of a short story usually do?",
+            "options": [
+                "Introduces the main characters",
+                "Sets the time and place",
+                "Lists the characters' names",
+                "Solves the problem and shows what the character learns or feels"
+            ],
+            "answer": 3,
+            "explain": "Ending (Resolution): تنتهي القصة بوضوح، ويُحل الصراع ويظهر ما تعلمه الشخصية أو شعرت به (ص٦٦).",
+            "page": "66"
+        },
+        {
+            "id": "eng3su4-65",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which linking words does the lesson recommend for a short story?",
+            "options": [
+                "Firstly, secondly, thirdly",
+                "In conclusion, to sum up",
+                "Then, suddenly, after that, while, finally, in the end",
+                "However, therefore, moreover, nevertheless"
+            ],
+            "answer": 2,
+            "explain": "Useful Tools: Linking Words مثل Then, suddenly, after that, while, finally, in the end (ص٦٦).",
+            "page": "66"
+        },
+        {
+            "id": "eng3su4-66",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What should a writer add to a short story to bring the characters to life?",
+            "options": [
+                "Long paragraphs only",
+                "Dialogue using quotation marks",
+                "A list of references",
+                "A table of numbers"
+            ],
+            "answer": 1,
+            "explain": "من الأدوات المفيدة: Dialog، أي إضافة كلام الشخصيات باستخدام علامات التنصيص (ص٦٦).",
+            "page": "66"
+        },
+        {
+            "id": "eng3su4-67",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which compound adjectives does the writing tip suggest for stories?",
+            "options": [
+                "ice-cold rain and a heart-warming ending",
+                "ten-hour and world-famous",
+                "densely-populated and well-behaved",
+                "brand-new and long-lasting"
+            ],
+            "answer": 0,
+            "explain": "Writing Tip يقترح استخدام مركبات مثل ice-cold rain وheart-warming ending (ص٦٦).",
+            "page": "66"
+        },
+        {
+            "id": "eng3su4-68",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the model story, where did the sea woman live?",
+            "options": [
+                "In a cave on the beach",
+                "In the fishing village",
+                "On a mountain top",
+                "In the deepest part of the ocean"
+            ],
+            "answer": 3,
+            "explain": "القصة تذكر أن الأسطورة تقول إن امرأة البحر تعيش في أعمق جزء من المحيط (ص٦٧).",
+            "page": "67"
+        },
+        {
+            "id": "eng3su4-69",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the model story, who was out fishing alone one summer evening?",
+            "options": [
+                "The village chief",
+                "A marine biologist",
+                "Young Elias",
+                "The sea woman"
+            ],
+            "answer": 2,
+            "explain": "القصة: One summer evening, young Elias was out fishing alone (ص٦٧).",
+            "page": "67"
+        },
+        {
+            "id": "eng3su4-70",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did the sea woman tell Elias?",
+            "options": [
+                "Bring her food from the shore",
+                "Go home, because the sea is angry tonight",
+                "Come closer to hear her song",
+                "Never return to the village"
+            ],
+            "answer": 1,
+            "explain": "القصة تنقل قولها: Go home. The sea is angry tonight (ص٦٧).",
+            "page": "67"
+        },
+        {
+            "id": "eng3su4-71",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What happened when Elias turned his boat around?",
+            "options": [
+                "The storm slowly faded and the sky became clear",
+                "The storm grew stronger",
+                "The sea woman followed him",
+                "His boat sank"
+            ],
+            "answer": 0,
+            "explain": "القصة: As he sailed away, the storm slowly faded، وبحلول وصوله كان الجو صافيًا (ص٦٧).",
+            "page": "67"
+        },
+        {
+            "id": "eng3su4-72",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Elias become after that night?",
+            "options": [
+                "A fisherman who never went to sea again",
+                "The leader of the village",
+                "A storyteller who collected legends",
+                "A wise sailor who was always respectful of the ocean"
+            ],
+            "answer": 3,
+            "explain": "القصة: He became a wise sailor, always respectful of the ocean (ص٦٧).",
+            "page": "67"
+        },
+        {
+            "id": "eng3su4-73",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How did people react to Elias's story the next day?",
+            "options": [
+                "They asked him to repeat it",
+                "They wrote it down in a book",
+                "No one believed it",
+                "Everyone believed it"
+            ],
+            "answer": 2,
+            "explain": "القصة: The next day, no one believed his story (ص٦٧).",
+            "page": "67"
+        },
+        {
+            "id": "eng3su4-74",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the ending of the model story remind people of?",
+            "options": [
+                "That the village was destroyed by a storm",
+                "That the sea is beautiful, powerful and full of secrets",
+                "That fishing is a dangerous job",
+                "That legends are never true"
+            ],
+            "answer": 1,
+            "explain": "الخاتمة تذكر أن أغنية امرأة البحر تُذكّر الناس بأن البحر جميل وقوي ومليء بالأسرار (ص٦٧).",
+            "page": "67"
+        },
+        {
+            "id": "eng3su4-75",
+            "unit": "Unit 4: Marine Life",
+            "lesson": "Lesson 5: Ocean Legends and Storytelling",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What feelings does the writing tip suggest adding to a story?",
+            "options": [
+                "scared, excited, proud",
+                "bored, tired, sleepy",
+                "angry, jealous, greedy",
+                "calm, silent, empty"
+            ],
+            "answer": 0,
+            "explain": "Writing Tip: أضف مشاعر مثل scared وexcited وproud (ص٦٦).",
+            "page": "66"
         }
     ]
 };
