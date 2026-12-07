@@ -2744,6 +2744,150 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Tip 2 بيقول: مع he/she/it بنضيف -s أو -es، والفعل study بيتحول لـ studies. (ص٤٢)"
+        },
+        {
+            "id": "eng2nd2s-172",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "Complete: Using the internet is useful, but we must be ……… .",
+            "options": [
+                "careful",
+                "fast",
+                "lucky",
+                "silent"
+            ],
+            "answer": 0,
+            "explain": "أول جملة في النص: Using the internet is useful, but we must be careful. (ص٤٣)"
+        },
+        {
+            "id": "eng2nd2s-173",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: We should not ……… personal information online.",
+            "options": [
+                "limit",
+                "share",
+                "respect",
+                "show"
+            ],
+            "answer": 1,
+            "explain": "من تمرين ملء الفراغات في الدرس: We should not share personal information، يعني منشاركش معلوماتنا الشخصية. (ص٤٤)"
+        },
+        {
+            "id": "eng2nd2s-174",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: It is important to ……… others and be kind online.",
+            "options": [
+                "limit",
+                "share",
+                "respect",
+                "take"
+            ],
+            "answer": 2,
+            "explain": "من تمرين الدرس: It is important to respect others and be kind online، يعني نحترم الآخرين ونكون طيبين. (ص٤٤)"
+        },
+        {
+            "id": "eng2nd2s-175",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: We should also ……… our screen time.",
+            "options": [
+                "increase",
+                "forget",
+                "show",
+                "limit"
+            ],
+            "answer": 3,
+            "explain": "من تمرين الدرس: We should also limit our screen time، يعني نقلل وقت الشاشة. (ص٤٤)"
+        },
+        {
+            "id": "eng2nd2s-176",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "Complete: We should show good ……… online.",
+            "options": [
+                "behavior",
+                "screen time",
+                "information",
+                "password"
+            ],
+            "answer": 0,
+            "explain": "من تمرين الدرس: show good behavior، يعني سلوك كويس على الإنترنت. (ص٤٤)"
+        },
+        {
+            "id": "eng2nd2s-177",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "writing",
+            "level": "متوسط",
+            "text": "According to the writing tip, which linking words should you use?",
+            "options": [
+                "always, usually, sometimes, never",
+                "and, but, because, so, then",
+                "bigger, smaller, the biggest",
+                "in, on, at, from"
+            ],
+            "answer": 1,
+            "explain": "خطوة ٣ في Tip: Use linking words، وهي and – but – because – so – then. (ص٤٤)"
+        },
+        {
+            "id": "eng2nd2s-178",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "writing",
+            "level": "متوسط",
+            "text": "According to the writing tip, a topic sentence should tell:",
+            "options": [
+                "The names of all your friends",
+                "A long list of examples",
+                "The main idea",
+                "The end of the paragraph"
+            ],
+            "answer": 2,
+            "explain": "خطوة ١ في Tip: Start with a topic sentence، والجملة دي بتقول الفكرة الرئيسية. (ص٤٤)"
+        },
+        {
+            "id": "eng2nd2s-179",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "writing",
+            "level": "سهل",
+            "text": "According to the writing tip, how many supporting details should you give?",
+            "options": [
+                "Ten long details",
+                "Only one word",
+                "No details at all",
+                "Two or three simple details"
+            ],
+            "answer": 3,
+            "explain": "خطوة ٢ في Tip: Add supporting ideas، وبتدي ٢-٣ تفاصيل بسيطة. (ص٤٤)"
+        },
+        {
+            "id": "eng2nd2s-180",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 4: Online Safety & Responsibility",
+            "topic": "writing",
+            "level": "سهل",
+            "text": "According to the writing tip, a paragraph should end with:",
+            "options": [
+                "A closing sentence that finishes your idea",
+                "A question to the reader",
+                "A list of new words",
+                "Nothing"
+            ],
+            "answer": 0,
+            "explain": "خطوة ٦ في Tip: End with a closing sentence، يعني جملة ختامية تكمّل فكرتك. (ص٤٥)"
         }
     ]
 };
