@@ -1,5 +1,11 @@
 import type { ModelPaper } from '../types';
 
+export const images: Record<string, string> = {
+    "prim1ar-fig-bayt": "/figs/prim1ar-fig-bayt.png",
+    "prim1ar-fig-kitab": "/figs/prim1ar-fig-kitab.png",
+    "prim1ar-fig-qalam": "/figs/prim1ar-fig-qalam.png",
+    "prim1ar-fig-kura": "/figs/prim1ar-fig-kura.png"
+};
 export const paper: ModelPaper = {
     "id": "primary-1--arabic--spec-paper-1",
     "kind": "ours",
