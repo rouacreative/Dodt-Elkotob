@@ -34,7 +34,6 @@ export const paper: ModelPaper = {
         }
     ],
     "note": "Model paper, not issued by the ministry. Printed table: 30 marks, 3 hours (180 minutes). Sections as printed: A Vocabulary and Structure, B Reading 7, C Translation 4, D The Novel 3, E Writing 8. The table prints A as '(14 Marks)', but its own two items are 2 + 6 = 8, and 8+7+4+3+8 = 30, the printed total, so I used 8 and note the misprint here. Question count, 30: 2 (multiple response, half a mark per correct option) + 12 (half a mark each) + 7 + 2 translation + 3 novel + 3 rewrite + 1 writing task; marks 2+6+7+4+3+3+5 = 30. The table does not print the word booklet. The two multiple-response items have five options and two correct answers, which the site's single-answer field cannot hold, so their options sit in the question text and the correct pair is in the model answer. The reading passage is the book's own text (p.62), not an invented one, so every answer has a page. Page numbers are the book's printed pages.",
-    "skipped": null,
     "questions": [
         {
             "n": 1,
@@ -48,6 +47,10 @@ export const paper: ModelPaper = {
                 "refusal"
             ],
             "answer": null,
+            "answers": [
+                0,
+                2
+            ],
             "why": "Vocabulary 'gateway' = 'a point of entry or access to something larger', book p.9 (Match the words to their meanings).",
             "passage": null,
             "passageId": null,
@@ -70,6 +73,10 @@ export const paper: ModelPaper = {
                 "accurate"
             ],
             "answer": null,
+            "answers": [
+                1,
+                3
+            ],
             "why": "Vocabulary 'reliable sources' / unreliable, Unit 5, book p.62; the pair reliable / unreliable is the unit's key contrast.",
             "passage": null,
             "passageId": null,
