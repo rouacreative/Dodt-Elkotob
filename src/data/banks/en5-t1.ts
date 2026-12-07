@@ -4032,6 +4032,754 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "Cheap is a short adjective, so its comparative is cheaper than, and copper costs less than gold.",
             "page": "ص٨١"
+        },
+        {
+            "id": "en5-t1-1076",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "Food in the river",
+            "level": "سهل",
+            "text": "According to Laila, which animals eat small fish, insects, and plants near the river?",
+            "options": [
+                "Crocodiles",
+                "Small fish",
+                "Big fish",
+                "Birds"
+            ],
+            "answer": 3,
+            "explain": "ليلى بتقول إن الطيور بتاكل سمك صغير وحشرات وكمان نباتات قريبة من النهر.",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-t1-1077",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "Food in the river",
+            "level": "متوسط",
+            "text": "Laila explains that big fish eat smaller fish, insects, and:",
+            "options": [
+                "tiny creatures in the water",
+                "plants near the river",
+                "water weeds only",
+                "birds and crocodiles"
+            ],
+            "answer": 0,
+            "explain": "السمك الكبير ياكل سمك أصغر وحشرات وكائنات صغيرة جدًا في الماء.",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-t1-1078",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "Food in the river",
+            "level": "صعب",
+            "text": "What does Laila say about animals that hunt crocodiles?",
+            "options": [
+                "Birds hunt them at night",
+                "No animal really hunts them",
+                "People hunt them every day",
+                "Big fish hunt them"
+            ],
+            "answer": 1,
+            "explain": "أحمد سأل لو فيه حيوانات بتصطاد التماسيح، وليلى ردت إن مفيش حد بيصطادها فعليًا، عشان كده هي «ملوك النيل».",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-t1-1079",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the dialog, water weeds are:",
+            "options": [
+                "Plants that grow in the water",
+                "Tiny fish",
+                "Small insects",
+                "Rocks in the river"
+            ],
+            "answer": 0,
+            "explain": "ليلى شرحت إن السمك الصغير ياكل نباتات في الماء، والنباتات دي اسمها water weeds.",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-t1-1080",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word from the lesson means to chase animals in order to catch them?",
+            "options": [
+                "protect",
+                "hunt",
+                "flow",
+                "boil"
+            ],
+            "answer": 1,
+            "explain": "كلمة hunt معناها يصطاد أو يطارد حيوان عشان يمسكه، وهي من كلمات الدرس الجديدة.",
+            "page": "ص١٠"
+        },
+        {
+            "id": "en5-t1-1081",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "Food in the river",
+            "level": "سهل",
+            "text": "Ahmed is amazed by the small fish because they are:",
+            "options": [
+                "covered with weeds",
+                "huge and grey",
+                "colorful",
+                "invisible"
+            ],
+            "answer": 2,
+            "explain": "أحمد بدأ الحوار وهو منبهر بألوان السمك الصغير في النيل، فقال إنها colorful.",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-t1-1082",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "Food in the river",
+            "level": "متوسط",
+            "text": "Laila says that crocodiles eat fish, birds, and sometimes:",
+            "options": [
+                "larger animals that come near the water",
+                "nothing at all",
+                "water weeds and plants",
+                "small insects only"
+            ],
+            "answer": 0,
+            "explain": "التماسيح بتاكل سمك وطيور وأحيانًا حيوانات أكبر بتيجي قريب من الماء.",
+            "page": "ص٩"
+        },
+        {
+            "id": "en5-t1-1083",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "topic": "The Koshari recipe",
+            "level": "سهل",
+            "text": "In the Koshari text, what do you do after cooking the rice and preparing the pasta?",
+            "options": [
+                "Pour the red sauce",
+                "Add the chickpeas",
+                "Boil lentils in water",
+                "Fry the onions"
+            ],
+            "answer": 2,
+            "explain": "الوصفة بتبدأ بسلق الأرز في حلة وتحضير المكرونة الصغيرة، وبعدين سلق العدس في الماء.",
+            "page": "ص١٧"
+        },
+        {
+            "id": "en5-t1-1084",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "topic": "The Koshari recipe",
+            "level": "متوسط",
+            "text": "How are the onions prepared for Koshari?",
+            "options": [
+                "Baked in the oven",
+                "Eaten raw on top",
+                "Sliced thin and fried until brown and crunchy",
+                "Boiled with the lentils"
+            ],
+            "answer": 2,
+            "explain": "البصل بيتقطع شرائح رفيعة ويتقلى في الزيت لحد ما يبقى بني ومقرمش، وده اللي بيعمل البصل المقرمش.",
+            "page": "ص١٧"
+        },
+        {
+            "id": "en5-t1-1085",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "topic": "The Koshari recipe",
+            "level": "سهل",
+            "text": "According to the recipe, what is added on top of the rice, pasta, and lentils?",
+            "options": [
+                "Spices only",
+                "Vinegar",
+                "More water",
+                "Chickpeas"
+            ],
+            "answer": 3,
+            "explain": "بعد ما الأرز والمكرونة والعدس يتحطوا في الطبق، بتضيف الحمص فوقهم.",
+            "page": "ص١٧"
+        },
+        {
+            "id": "en5-t1-1086",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "topic": "The Koshari recipe",
+            "level": "سهل",
+            "text": "Which of these is listed in the main ingredients of Koshari?",
+            "options": [
+                "Fish",
+                "Chicken",
+                "Cheese",
+                "Brown lentils"
+            ],
+            "answer": 3,
+            "explain": "قائمة المكونات الأساسية فيها أرز أبيض وعدس بني ومكرونة صغيرة وحمص مسلوق.",
+            "page": "ص١٧"
+        },
+        {
+            "id": "en5-t1-1087",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "topic": "The Koshari recipe",
+            "level": "متوسط",
+            "text": "What is the last step in making Koshari according to the text?",
+            "options": [
+                "Pouring the red sauce and putting crispy onions on top",
+                "Cutting the onions",
+                "Cooking the rice",
+                "Boiling the lentils"
+            ],
+            "answer": 0,
+            "explain": "آخر خطوة في الوصفة هي سكب الصلصة الحمراء فوق الطبق ووضع البصل المقرمش على الوش.",
+            "page": "ص١٧"
+        },
+        {
+            "id": "en5-t1-1088",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "topic": "The Koshari recipe",
+            "level": "صعب",
+            "text": "Besides the red sauce, which two sauces can be added for more flavor?",
+            "options": [
+                "A white sauce and a cheese sauce",
+                "A spicy tomato sauce and Dakka sauce",
+                "A sweet sauce and honey",
+                "Lemon juice and oil"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن فيه صلصتين تانيين ممكن تضيفهم: صلصة طماطم حارة وصلصة دقة.",
+            "page": "ص١٧"
+        },
+        {
+            "id": "en5-t1-1089",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "topic": "The Koshari recipe",
+            "level": "سهل",
+            "text": "The text says that Koshari is:",
+            "options": [
+                "a cold salad",
+                "a famous Italian meal",
+                "a kind of sweet dessert",
+                "a traditional Egyptian food"
+            ],
+            "answer": 3,
+            "explain": "آخر سطر في النص بيوصف الكشري بأنه أكل مصري تقليدي.",
+            "page": "ص١٧"
+        },
+        {
+            "id": "en5-t1-1090",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "topic": "Writing checklist",
+            "level": "متوسط",
+            "text": "According to the checklist at the end of the lesson, a good piece of writing should have:",
+            "options": [
+                "long sentences only",
+                "pictures of the food",
+                "a clear title and sequencing words",
+                "no title at all"
+            ],
+            "answer": 2,
+            "explain": "قائمة المراجعة بتسأل لو الكاتب حط عنوان واضح واستخدم كلمات الترتيب زي first وnext وfinally.",
+            "page": "ص١٩"
+        },
+        {
+            "id": "en5-t1-1091",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Natural resources",
+            "level": "سهل",
+            "text": "In the dialog, what are natural resources?",
+            "options": [
+                "Things made in factories",
+                "Things we buy in shops",
+                "Only gold and iron",
+                "Things we find in nature, like water and trees"
+            ],
+            "answer": 3,
+            "explain": "علي عرّف الموارد الطبيعية بأنها الحاجات اللي بنلاقيها في الطبيعة زي الماء والشجر.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-t1-1092",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Farming in Egypt",
+            "level": "سهل",
+            "text": "What do the students say we grow in Egypt?",
+            "options": [
+                "Cotton, wheat, and many kinds of fruit",
+                "Rice and tea only",
+                "Oil and natural gas",
+                "Sugar cane and coffee"
+            ],
+            "answer": 0,
+            "explain": "منى ذكرت إن مصر بتزرع القطن والقمح وأنواع كتير من الفاكهة.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-t1-1093",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Minerals in Egypt",
+            "level": "متوسط",
+            "text": "Where can gold be found in Egypt according to the dialog?",
+            "options": [
+                "In the Nile River",
+                "In Egypt's deserts",
+                "On the beaches",
+                "In the Delta lakes"
+            ],
+            "answer": 1,
+            "explain": "علي قرأ إن صحراء مصر فيها ذهب وحديد ومعادن تانية.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-t1-1094",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Farming in Egypt",
+            "level": "متوسط",
+            "text": "Why can we grow food on the land along the Nile and in the Delta?",
+            "options": [
+                "Because the land is fertile",
+                "Because the land is poor",
+                "Because the land is dry",
+                "Because the land is covered with sand"
+            ],
+            "answer": 0,
+            "explain": "الأرض الخصبة fertile على طول النيل وفي الدلتا هي اللي بتساعدنا نزرع الأكل.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-t1-1095",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Minerals in Egypt",
+            "level": "متوسط",
+            "text": "According to the dialog, minerals like gold and iron are used to:",
+            "options": [
+                "produce rain",
+                "make jewelry and buildings",
+                "make bread",
+                "grow cotton"
+            ],
+            "answer": 1,
+            "explain": "منى قالت إن المعادن بتستخدم في عمل الحلي والمباني وفي إن البلد تكبر.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-t1-1096",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Vocabulary",
+            "level": "صعب",
+            "text": "Which word in the lesson means the top layer of earth in which plants grow?",
+            "options": [
+                "mineral",
+                "sunlight",
+                "soil",
+                "fossil fuel"
+            ],
+            "answer": 2,
+            "explain": "كلمة soil معناها التربة، وهي الكلمة اللي بتتكمل بيها الفراغ في تمرين Look and write.",
+            "page": "ص٨٠"
+        },
+        {
+            "id": "en5-t1-1097",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Fossil fuel is an example of:",
+            "options": [
+                "a natural resource",
+                "a weather condition",
+                "a kind of plant",
+                "a building made by people"
+            ],
+            "answer": 0,
+            "explain": "الوقود الأحفوري مورد طبيعي بنجيبه من الطبيعة زي البترول والغاز.",
+            "page": "ص٨٠"
+        },
+        {
+            "id": "en5-t1-1098",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Water in Egypt",
+            "level": "سهل",
+            "text": "Mona says the Nile River provides water for:",
+            "options": [
+                "making jewelry",
+                "fuel and electricity",
+                "drinking and farming",
+                "swimming and fishing only"
+            ],
+            "answer": 2,
+            "explain": "منى قالت إن النيل بيوفر مياه للشرب والزراعة، وده اللي بيخليه أهم مورد مائي في مصر.",
+            "page": "ص٧٩"
+        },
+        {
+            "id": "en5-t1-1099",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "Using comparatives",
+            "level": "سهل",
+            "text": "Comparative adjectives are used to compare:",
+            "options": [
+                "the past and the future",
+                "a thing with itself",
+                "two people, things, or animals",
+                "more than three things only"
+            ],
+            "answer": 2,
+            "explain": "الدرس بيبدأ بتعريف واضح: صيغة المقارنة بنستخدمها لما نقارن بين اتنين أشخاص أو حاجتين أو حيوانين.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-t1-1100",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "Short adjectives",
+            "level": "سهل",
+            "text": "With short adjectives, the comparative is formed by adding:",
+            "options": [
+                "the before the adjective",
+                "–est and then than",
+                "more and then than",
+                "–er and then than"
+            ],
+            "answer": 3,
+            "explain": "الصفة القصيرة بنزود عليها –er وبعدها بنحط than، زي cheaper than.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-t1-1101",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "Irregular forms",
+            "level": "متوسط",
+            "text": "Complete: This book is ______ the movie. (bad)",
+            "options": [
+                "more bad than",
+                "badder than",
+                "worst than",
+                "worse than"
+            ],
+            "answer": 3,
+            "explain": "bad من الصفات الشاذة، فمقارنتها worse than مش badder than.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-t1-1102",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "Irregular forms",
+            "level": "صعب",
+            "text": "Complete: I have ______ time than you today. (little)",
+            "options": [
+                "less than",
+                "more little than",
+                "least than",
+                "littler than"
+            ],
+            "answer": 0,
+            "explain": "little صفة شاذة كمان، ومقارنتها less than مش littler than.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-t1-1103",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "Adjectives ending in y",
+            "level": "متوسط",
+            "text": "Complete: Amira is ______ Mohamed. (happy)",
+            "options": [
+                "more happy than",
+                "happier than",
+                "happy than",
+                "happiest than"
+            ],
+            "answer": 1,
+            "explain": "الصفة اللي بتخلص بـ y بنحولها لـ i ونزود –er، فتبقى happier than.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-t1-1104",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "Long adjectives",
+            "level": "متوسط",
+            "text": "With most long adjectives, we put ______ before the adjective and than after it.",
+            "options": [
+                "very",
+                "the most",
+                "–er",
+                "more or less"
+            ],
+            "answer": 3,
+            "explain": "الصفة الطويلة بنحط قبلها more أو less وبعدها than، زي more valuable than.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-t1-1105",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "Short adjectives",
+            "level": "متوسط",
+            "text": "Complete: Winter is ______ summer. (cold)",
+            "options": [
+                "coldest than",
+                "cold than",
+                "colder than",
+                "more cold than"
+            ],
+            "answer": 2,
+            "explain": "cold صفة قصيرة، فبنزود –er ونحط than بعدها فتبقى colder than.",
+            "page": "ص٨٣"
+        },
+        {
+            "id": "en5-t1-1106",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "Places in the community",
+            "level": "سهل",
+            "text": "Complete: The ______ is a fun place to play sports.",
+            "options": [
+                "coffee shop",
+                "restaurant",
+                "bakery",
+                "club"
+            ],
+            "answer": 3,
+            "explain": "النادي هو المكان اللي بنمارس فيه الرياضة ونتقابل مع الأصحاب.",
+            "page": "ص٦٢"
+        },
+        {
+            "id": "en5-t1-1107",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "Places in the community",
+            "level": "سهل",
+            "text": "Where do people relax and drink coffee in the community?",
+            "options": [
+                "At the theme park",
+                "At the club",
+                "At the bakery",
+                "At the coffee shop"
+            ],
+            "answer": 3,
+            "explain": "الكافيه هو المكان اللي الناس بترتاح فيه وتشرب قهوة، زي ما في تمرين Read and complete.",
+            "page": "ص٦٢"
+        },
+        {
+            "id": "en5-t1-1108",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "Places in the community",
+            "level": "سهل",
+            "text": "Where can a family go to eat dinner?",
+            "options": [
+                "At the club",
+                "At the restaurant",
+                "At the bakery",
+                "At the supermarket"
+            ],
+            "answer": 1,
+            "explain": "المطعم هو المكان المخصص لأكل العشاء، وده اللي بيقوله تمرين الكلمات في الدرس.",
+            "page": "ص٦٢"
+        },
+        {
+            "id": "en5-t1-1109",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "Places in the community",
+            "level": "متوسط",
+            "text": "Which of these places is for play rather than for food and drink?",
+            "options": [
+                "Coffee shop",
+                "Restaurant",
+                "Bakery",
+                "Theme park"
+            ],
+            "answer": 3,
+            "explain": "في تمرين الفرز، الملاهي والنادي اتحطوا تحت Places for Play، أما المطعم والكافيه فتحت Places for Food and Drink.",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "en5-t1-1110",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "Places in the community",
+            "level": "متوسط",
+            "text": "In the sorting exercise, the club and the theme park belong to:",
+            "options": [
+                "places for food and drink",
+                "places for study",
+                "places for play",
+                "places for work"
+            ],
+            "answer": 2,
+            "explain": "النادي والملاهي أماكن لعب، عشان كده بيتحطوا في خانة Places for Play.",
+            "page": "ص٦٤"
+        },
+        {
+            "id": "en5-t1-1111",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "Places in the community",
+            "level": "متوسط",
+            "text": "Where does Tamer usually go with his family?",
+            "options": [
+                "The restaurant",
+                "The club",
+                "The supermarket",
+                "The bakery"
+            ],
+            "answer": 2,
+            "explain": "تامر بيقول إنه بيروح السوبر ماركت مع أسرته وبيختاروا البقالة سوا.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-t1-1112",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community",
+            "topic": "Places in the community",
+            "level": "متوسط",
+            "text": "Why do Tamer and Adel want to go to the bakery?",
+            "options": [
+                "To get some fresh bread",
+                "To eat dinner",
+                "To play sports",
+                "To buy coffee"
+            ],
+            "answer": 0,
+            "explain": "تامر عايز عيش طازة من الفرن اللي جانب الحديقة، وأدل بيقول إن عيشهم أحسن حاجة.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-t1-1113",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "Places in the neighborhood",
+            "level": "سهل",
+            "text": "What does Tamer usually do with his family at the supermarket?",
+            "options": [
+                "Pick out groceries together",
+                "Drink coffee",
+                "Play video games",
+                "Watch a film"
+            ],
+            "answer": 0,
+            "explain": "تامر قال إنهم بيختاروا البقالة سوا وبيتبسطوا، وده معنى picking out groceries.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-t1-1114",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "Places in the neighborhood",
+            "level": "متوسط",
+            "text": "Where does Tamer's family like to try different places every weekend?",
+            "options": [
+                "Theme parks",
+                "Restaurants",
+                "Bakeries",
+                "Clubs"
+            ],
+            "answer": 1,
+            "explain": "أسرة تامر بتحب تجرب مطاعم مختلفة كل ويك إند.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-t1-1115",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "Places in the neighborhood",
+            "level": "متوسط",
+            "text": "Adel says he always buys a few ______ when he is near the bakery.",
+            "options": [
+                "loaves of bread",
+                "cakes",
+                "bottles of milk",
+                "cups of coffee"
+            ],
+            "answer": 0,
+            "explain": "أدل قال إنه بيشتري كام رغيف عيش كل مرة يكون قريب من الفرن.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-t1-1116",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "Places in the neighborhood",
+            "level": "سهل",
+            "text": "What is Adel's opinion about the bakery's bread?",
+            "options": [
+                "It is not fresh",
+                "It is the best",
+                "It is very sweet",
+                "It is too expensive"
+            ],
+            "answer": 1,
+            "explain": "أدل بيقول إن عيشهم أحسن عيش، وده اللي بيخليه يشتري منه دايمًا.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-t1-1117",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "Places in the neighborhood",
+            "level": "متوسط",
+            "text": "At the end of the dialog, Tamer says \"Let's go this afternoon.\" He means they should go to the:",
+            "options": [
+                "bakery",
+                "club",
+                "restaurant",
+                "supermarket"
+            ],
+            "answer": 0,
+            "explain": "تامر اقترح إنهم يروحوا الفرن بعد الظهر، وأدل وافق على الفكرة.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-t1-1118",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "Vocabulary",
+            "level": "صعب",
+            "text": "Which phrase in the dialog means to spend time with friends in a relaxed way?",
+            "options": [
+                "pick out",
+                "try out",
+                "get up",
+                "hang out"
+            ],
+            "answer": 3,
+            "explain": "أدل قال إنه بيحب يروح النادي يلعب رياضة وفيديو جيمز ويقعد مع أصحابه، وده معنى hang out.",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "en5-t1-1119",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out!",
+            "topic": "Places in the neighborhood",
+            "level": "سهل",
+            "text": "In the dialog, who usually goes to the supermarket with his family?",
+            "options": [
+                "Mona",
+                "Mr. Hani",
+                "Tamer",
+                "Adel"
+            ],
+            "answer": 2,
+            "explain": "تامر هو اللي قال إنه بيروح السوبر ماركت مع أسرته، وأدل فضل يحكي عن النادي والكافيه.",
+            "page": "ص٦٣"
         }
     ]
 };

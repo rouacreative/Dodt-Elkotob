@@ -1,5 +1,11 @@
 import type { ModelPaper } from '../types';
 
+export const images: Record<string, string> = {
+    "prim3en-fig-cat": "/figs/prim3en-fig-cat.png",
+    "prim3en-fig-fish": "/figs/prim3en-fig-fish.png",
+    "prim3en-fig-book": "/figs/prim3en-fig-book.png"
+};
+
 export const paper: ModelPaper = {
     "id": "primary-3--english--spec-paper-1",
     "kind": "ours",
@@ -226,8 +232,8 @@ export const paper: ModelPaper = {
         },
         {
             "n": 13,
-            "text": "Look at the picture: a small animal with soft fur that says «meow». Rearrange the letters to make the word: t-a-c",
-            "image": null,
+            "text": "Look at the picture. Rearrange the letters to make the word: t-a-c",
+            "image": "prim3en-fig-cat",
             "options": [],
             "answer": null,
             "why": "Reading exercise 4: three words to unscramble, one mark each, from the vocabulary of the book's Scope and Sequence (Unit 2 «My Family and I» and the everyday nouns of Units 1-3). The table prints a picture above each scrambled word; this file carries no images, so the picture is described in words, which is the same information the picture gives.",
@@ -242,8 +248,8 @@ export const paper: ModelPaper = {
         },
         {
             "n": 14,
-            "text": "Look at the picture: an animal that lives in water and has fins. Rearrange the letters to make the word: h-s-i-f",
-            "image": null,
+            "text": "Look at the picture. Rearrange the letters to make the word: h-s-i-f",
+            "image": "prim3en-fig-fish",
             "options": [],
             "answer": null,
             "why": "Reading exercise 4: three words to unscramble, one mark each, from the vocabulary of the book's Scope and Sequence (Unit 2 «My Family and I» and the everyday nouns of Units 1-3). The table prints a picture above each scrambled word; this file carries no images, so the picture is described in words, which is the same information the picture gives.",
@@ -258,8 +264,8 @@ export const paper: ModelPaper = {
         },
         {
             "n": 15,
-            "text": "Look at the picture: you read it, and it has many pages. Rearrange the letters to make the word: k-o-o-b",
-            "image": null,
+            "text": "Look at the picture. Rearrange the letters to make the word: k-o-o-b",
+            "image": "prim3en-fig-book",
             "options": [],
             "answer": null,
             "why": "Reading exercise 4: three words to unscramble, one mark each, from the vocabulary of the book's Scope and Sequence (Unit 2 «My Family and I» and the everyday nouns of Units 1-3). The table prints a picture above each scrambled word; this file carries no images, so the picture is described in words, which is the same information the picture gives.",
@@ -425,7 +431,7 @@ export const paper: ModelPaper = {
             "section": "C. Writing"
         }
     ],
-    "skipped": "Nothing skipped, but one component is not fully reproduced: exercise 4 asks the learner to look at three pictures and unscramble the word under each. This paper file carries no images, so each picture is described in words, which gives the learner the same information the picture gives.",
+    "skipped": "Nothing skipped: every component the table prints is present, and the three pictures of exercise 4 are supplied as real PNG drawings in the images map.",
     "minutes": 90,
     "sections": [
         {
@@ -441,5 +447,5 @@ export const paper: ModelPaper = {
             "marks": 12
         }
     ],
-    "note": "Model paper, not issued by the ministry. The Third Year Primary table prints: 30 marks, one hour and a half. A. Listening 6: four words with four missing letters for sounds the learners have studied, one mark and a half each. B. Reading 12: six multiple-choice questions with three options each, three on vocabulary and three on structures (3, half a mark each); a dialog of 20-30 words with two deletions and a box of three words (1, half a mark each); three pictures with a scrambled word under each, one mark each (3); an unseen text of 50-60 words with two multiple-choice questions (1) and two open-ended questions at two marks (4) = 5. C. Writing 12: two scrambled sentences of about six words each (1, half a mark each); two statements to punctuate, two missing marks each (4); a paragraph of three sentences of not less than 15 words using three guiding words (7: 2 relevance, 2 vocabulary, 1 grammar, 1 spelling, 1 punctuation). 6+12+12 = 30, checked section by section and against the printed total; item count 24. ONE CONTRADICTION IN THE TABLE, stated here: exercise 7 is headed four marks but says one mark each for two statements. Following the printed section total and the printed grand total, each statement carries two marks; otherwise the writing section would be 10 instead of the printed 12 and the paper 28 instead of 30. SOURCES: the sounds and the vocabulary come from the Term 1 student book for primary three. The copy in the library is an image scan, so the items cite the book's printed Scope and Sequence (pages 4-5) by unit instead of a lesson page: Unit 1 «Let's Learn Together!» (verb to be; greetings: good morning, I'm fine, see you later; digraph «wh» = /w/: what, whale, white), Unit 2 «My Family and I» (possessive pronouns; family and jobs vocabulary: grandmother, uncle, cousin, baker, pilot, farmer; digraph «ph» = /f/: phone, elephant, graph), Unit 3 «New Adventures» (prepositions of place; house, museum, supermarket, park, library, train station; digraph «ck» = /k/: duck, neck, truck). LISTENING: the table gives words with missing letters rather than a listening text; the words here are whale, phone, duck and elephant, and the teacher reads each word aloud. TEXTS: the dialog, the unscrambled words and the reading text are written for this paper (23 and 58 words); the table asks for an unseen text here, so no book page is claimed for it. All model answers are mine."
+    "note": "Model paper, not issued by the ministry. The Third Year Primary table prints: 30 marks, one hour and a half. A. Listening 6: four words with four missing letters for sounds the learners have studied, one mark and a half each. B. Reading 12: six multiple-choice questions with three options each, three on vocabulary and three on structures (3, half a mark each); a dialog of 20-30 words with two deletions and a box of three words (1, half a mark each); three pictures with a scrambled word under each, one mark each (3); an unseen text of 50-60 words with two multiple-choice questions (1) and two open-ended questions at two marks (4) = 5. C. Writing 12: two scrambled sentences of about six words each (1, half a mark each); two statements to punctuate, two missing marks each (4); a paragraph of three sentences of not less than 15 words using three guiding words (7: 2 relevance, 2 vocabulary, 1 grammar, 1 spelling, 1 punctuation). 6+12+12 = 30, checked section by section and against the printed total; item count 24. ONE CONTRADICTION IN THE TABLE, stated here: exercise 7 is headed four marks but says one mark each for two statements. Following the printed section total and the printed grand total, each statement carries two marks; otherwise the writing section would be 10 instead of the printed 12 and the paper 28 instead of 30. SOURCES: the sounds and the vocabulary come from the Term 1 student book for primary three. The copy in the library is an image scan, so the items cite the book's printed Scope and Sequence (pages 4-5) by unit instead of a lesson page: Unit 1 «Let's Learn Together!» (verb to be; greetings: good morning, I'm fine, see you later; digraph «wh» = /w/: what, whale, white), Unit 2 «My Family and I» (possessive pronouns; family and jobs vocabulary: grandmother, uncle, cousin, baker, pilot, farmer; digraph «ph» = /f/: phone, elephant, graph), Unit 3 «New Adventures» (prepositions of place; house, museum, supermarket, park, library, train station; digraph «ck» = /k/: duck, neck, truck). LISTENING: the table gives words with missing letters rather than a listening text; the words here are whale, phone, duck and elephant, and the teacher reads each word aloud. TEXTS: the dialog, the unscrambled words and the reading text are written for this paper (23 and 58 words); the table asks for an unseen text here, so no book page is claimed for it. PICTURES: exercise 4 of the table asks the learner to look at three pictures and unscramble the word under each. The three pictures are supplied as real PNG drawings in the paper's images map (prim3en-fig-cat, prim3en-fig-fish, prim3en-fig-book), and each of the three items carries its key in the image field. All model answers are mine."
 };

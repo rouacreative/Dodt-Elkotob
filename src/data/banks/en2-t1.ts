@@ -1544,6 +1544,550 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "ص٤٤: Language in use: a full sentence — This is a red book. I have three pencils. (ص٤٤)",
             "page": "44"
+        },
+        {
+            "id": "en2-966",
+            "unit": "Unit 4: Everyday Life",
+            "lesson": "Unit 4: Everyday Life",
+            "level": "سهل",
+            "text": "Which word completes the sentence for the woman who is your mother's mother: This is my ______.",
+            "options": [
+                "grandmother",
+                "sister",
+                "brother",
+                "grandfather"
+            ],
+            "answer": 0,
+            "explain": "ص٥٠ تعرض أفراد الأسرة: grandmother هي جدة الأم، وgrandfather هو الجد. (ص٥٠)",
+            "page": "50"
+        },
+        {
+            "id": "en2-967",
+            "unit": "Unit 4: Everyday Life",
+            "lesson": "Unit 4: Everyday Life",
+            "level": "سهل",
+            "text": "How do you introduce a boy in your family who has the same parents as you?",
+            "options": [
+                "This is my sister.",
+                "This is my mother.",
+                "This is my grandfather.",
+                "This is my brother."
+            ],
+            "answer": 3,
+            "explain": "ص٥٠: brother هو الأخ، والجملة التعريفية This is my brother. (ص٥٠)",
+            "page": "50"
+        },
+        {
+            "id": "en2-968",
+            "unit": "Unit 4: Everyday Life",
+            "lesson": "Unit 4: Everyday Life",
+            "level": "سهل",
+            "text": "The question is: Who is she? Which answer fits the picture of the mother?",
+            "options": [
+                "This is my brother.",
+                "This is my desk.",
+                "This is my mother.",
+                "This is my father."
+            ],
+            "answer": 2,
+            "explain": "ص٥٠ نشاط ٢: Who is she? This is my mother. والسؤال عن الأنثى يُجاب عنه بـ she. (ص٥٠)",
+            "page": "50"
+        },
+        {
+            "id": "en2-969",
+            "unit": "Unit 4: Everyday Life",
+            "lesson": "Unit 4: Everyday Life",
+            "level": "سهل",
+            "text": "In the sentence This is my sister, when do we use the word my?",
+            "options": [
+                "When we name a colour",
+                "When something belongs to the person who is speaking",
+                "When something belongs to the person you are talking to",
+                "When we ask a question"
+            ],
+            "answer": 1,
+            "explain": "ص٥١ في Language in Use: نستخدم my عندما يكون الشيء ملكًا للمتحدث. (ص٥١)",
+            "page": "51"
+        },
+        {
+            "id": "en2-970",
+            "unit": "Unit 4: Everyday Life",
+            "lesson": "Unit 4: Everyday Life",
+            "level": "سهل",
+            "text": "In the sentence This is your bag, who does the bag belong to?",
+            "options": [
+                "The person you are talking to",
+                "The person who is speaking",
+                "The teacher only",
+                "The whole school"
+            ],
+            "answer": 0,
+            "explain": "ص٥١: نستخدم your للشيء الذي يملكه الشخص الذي تتحدث إليه. (ص٥١)",
+            "page": "51"
+        },
+        {
+            "id": "en2-971",
+            "unit": "Unit 4: Everyday Life",
+            "lesson": "Unit 4: Everyday Life",
+            "level": "سهل",
+            "text": "Ahmed has a car. Which sentence shows that the car belongs to Ahmed?",
+            "options": [
+                "It's Ahmed car.",
+                "It's car Ahmed.",
+                "Ahmed is car.",
+                "It's Ahmed's car."
+            ],
+            "answer": 3,
+            "explain": "ص٥١: نضيف 's إلى الاسم لنبيّن الملكية: It's Ahmed's car. (ص٥١)",
+            "page": "51"
+        },
+        {
+            "id": "en2-972",
+            "unit": "Unit 4: Everyday Life",
+            "lesson": "Unit 4: Everyday Life",
+            "level": "سهل",
+            "text": "In the sentence This is my mom, the word mom means the same as ______.",
+            "options": [
+                "sister",
+                "grandfather",
+                "mother",
+                "father"
+            ],
+            "answer": 2,
+            "explain": "ص٥٢: mom كلمة أخرى تعني mother (الأم). (ص٥٢)",
+            "page": "52"
+        },
+        {
+            "id": "en2-973",
+            "unit": "Unit 4: Everyday Life",
+            "lesson": "Unit 4: Everyday Life",
+            "level": "سهل",
+            "text": "Rearrange the letters h / m / r / e / o / t to make a family word.",
+            "options": [
+                "grandmother",
+                "mother",
+                "father",
+                "brother"
+            ],
+            "answer": 1,
+            "explain": "ص٥٤ نشاط ٥: ترتيب الحروف h m r e o t يعطي كلمة mother. (ص٥٤)",
+            "page": "54"
+        },
+        {
+            "id": "en2-974",
+            "unit": "Unit 4: Everyday Life",
+            "lesson": "Unit 4: Everyday Life",
+            "level": "سهل",
+            "text": "In activity 3 you circle the correct word. In pair 1 (red / rose), which word is correct for the long o sound?",
+            "options": [
+                "rose",
+                "red",
+                "nose",
+                "cube"
+            ],
+            "answer": 0,
+            "explain": "ص٥٥ نشاط ٣: في الزوج الأول (red / rose) الكلمة الصحيحة هي rose لأن فيها long o. (ص٥٥)",
+            "page": "55"
+        },
+        {
+            "id": "en2-975",
+            "unit": "Unit 4: Everyday Life",
+            "lesson": "Unit 4: Everyday Life",
+            "level": "سهل",
+            "text": "Rearrange the letters s e r o to make a word from the phonics lesson.",
+            "options": [
+                "sore",
+                "eros",
+                "nose",
+                "rose"
+            ],
+            "answer": 3,
+            "explain": "ص٥٦ نشاط ٥: ترتيب الحروف s e r o يعطي كلمة rose من كلمات long o. (ص٥٦)",
+            "page": "56"
+        },
+        {
+            "id": "en2-976",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "In the vocabulary page, which word names the thing you sleep on at night?",
+            "options": [
+                "bed",
+                "table",
+                "cup",
+                "door"
+            ],
+            "answer": 0,
+            "explain": "ص٦٥ تعرض مفردات البيت: bed هو السرير الذي ننام عليه. (ص٦٥)",
+            "page": "65"
+        },
+        {
+            "id": "en2-977",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "Which word names the thing you open to go into a room?",
+            "options": [
+                "window",
+                "lamp",
+                "plate",
+                "door"
+            ],
+            "answer": 3,
+            "explain": "ص٦٥: door هو الباب الذي نفتحه للدخول إلى الغرفة. (ص٦٥)",
+            "page": "65"
+        },
+        {
+            "id": "en2-978",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "Student A asks: Where is the lamp? Student B answers: It is ______ the table.",
+            "options": [
+                "under",
+                "next to",
+                "on",
+                "in"
+            ],
+            "answer": 2,
+            "explain": "ص٦٦ في Listening and Speaking: Where is the lamp? It is on the table. (ص٦٦)",
+            "page": "66"
+        },
+        {
+            "id": "en2-979",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "In activity 4, the ball is below the table. Which word completes: There is a ball ______ the table.",
+            "options": [
+                "in",
+                "under",
+                "on",
+                "next to"
+            ],
+            "answer": 1,
+            "explain": "ص٦٧ نشاط ٤: الصورة تظهر الكرة أسفل الطاولة، والجملة There is a ball under the table. (ص٦٧)",
+            "page": "67"
+        },
+        {
+            "id": "en2-980",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "In activity 4, the cat stands beside the small house. Which word completes: The cat is ______ the house.",
+            "options": [
+                "next to",
+                "under",
+                "on",
+                "in"
+            ],
+            "answer": 0,
+            "explain": "ص٦٧ نشاط ٤: القطة بجانب البيت، والجملة The cat is next to the house. (ص٦٧)",
+            "page": "67"
+        },
+        {
+            "id": "en2-981",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "Language in Use gives: The bed is ______ the bedroom. Which preposition goes with a room?",
+            "options": [
+                "on",
+                "under",
+                "next to",
+                "in"
+            ],
+            "answer": 3,
+            "explain": "ص٦٦: The bed is in the bedroom، ونستخدم in مع الغرفة. (ص٦٦)",
+            "page": "66"
+        },
+        {
+            "id": "en2-982",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "Look at the picture of the bedroom. Where is the bed?",
+            "options": [
+                "It is under the bedroom.",
+                "It is next to the bedroom.",
+                "It is in the bedroom.",
+                "It is on the bedroom."
+            ],
+            "answer": 2,
+            "explain": "ص٦٨ نشاط ٦: Where is the bed? It is in the bedroom. (ص٦٨)",
+            "page": "68"
+        },
+        {
+            "id": "en2-983",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "In activity 5, the picture shows a table with chairs in a room for eating. Which sentence is correct?",
+            "options": [
+                "I eat in the garden.",
+                "I eat in the dining room.",
+                "I eat in the bathroom.",
+                "I eat in the bedroom."
+            ],
+            "answer": 1,
+            "explain": "ص٦٨ نشاط ٥: نأكل في dining room (غرفة الطعام). (ص٦٨)",
+            "page": "68"
+        },
+        {
+            "id": "en2-984",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "Which room do you cook food in?",
+            "options": [
+                "kitchen",
+                "bedroom",
+                "bathroom",
+                "living room"
+            ],
+            "answer": 0,
+            "explain": "ص٦٩: kitchen هي المطبخ الذي نطبخ فيه، ووردت في مفردات الغرف. (ص٦٩)",
+            "page": "69"
+        },
+        {
+            "id": "en2-985",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "Rearrange the letters o / b / h / a / t / m / r / o to make a room word.",
+            "options": [
+                "bedroom",
+                "kitchen",
+                "living room",
+                "bathroom"
+            ],
+            "answer": 3,
+            "explain": "ص٧٠ نشاط ٣: ترتيب الحروف o b h a t m r o يعطي كلمة bathroom أمام صورة الحمام. (ص٧٠)",
+            "page": "70"
+        },
+        {
+            "id": "en2-986",
+            "unit": "Unit 5: My Home",
+            "lesson": "Unit 5: My Home",
+            "level": "سهل",
+            "text": "Complete: There ______ a table in my room.",
+            "options": [
+                "am",
+                "be",
+                "is",
+                "are"
+            ],
+            "answer": 2,
+            "explain": "ص٧١: There is a table in my room، نستخدم is مع المفرد. (ص٧١)",
+            "page": "71"
+        },
+        {
+            "id": "en2-987",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "Which room from the vocabulary page is the place where we cook food?",
+            "options": [
+                "kitchen",
+                "bedroom",
+                "garden",
+                "balcony"
+            ],
+            "answer": 0,
+            "explain": "ص٨٣ تعرض أسماء غرف البيت: kitchen هي المطبخ الذي نطبخ فيه. (ص٨٣)",
+            "page": "83"
+        },
+        {
+            "id": "en2-988",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "Which word from the vocabulary page names the place outside the house where plants and flowers grow?",
+            "options": [
+                "hall",
+                "bathroom",
+                "living room",
+                "garden"
+            ],
+            "answer": 3,
+            "explain": "ص٨٣: garden هي الحديقة خارج البيت حيث تنمو النباتات والزهور. (ص٨٣)",
+            "page": "83"
+        },
+        {
+            "id": "en2-989",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "Which room do we use to wash our face and brush our teeth?",
+            "options": [
+                "bedroom",
+                "kitchen",
+                "bathroom",
+                "dining room"
+            ],
+            "answer": 2,
+            "explain": "ص٨٣: bathroom هي الحمام، وفيه الحوض الذي نغسل فيه وجوهنا وننظف أسناننا. (ص٨٣)",
+            "page": "83"
+        },
+        {
+            "id": "en2-990",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "Which word names a small place outside the house, up high, where you can stand and look out?",
+            "options": [
+                "bathroom",
+                "balcony",
+                "hall",
+                "garden"
+            ],
+            "answer": 1,
+            "explain": "ص٨٣: balcony هي الشرفة، مكان صغير مرتفع خارج البيت نطل منه على الخارج. (ص٨٣)",
+            "page": "83"
+        },
+        {
+            "id": "en2-991",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "Complete from the listening page: I sleep in my ______ at night.",
+            "options": [
+                "bedroom",
+                "kitchen",
+                "bathroom",
+                "garden"
+            ],
+            "answer": 0,
+            "explain": "ص٨٦: I sleep in my bedroom at night، ننام في غرفة النوم ليلاً. (ص٨٦)",
+            "page": "86"
+        },
+        {
+            "id": "en2-992",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "On the listening and speaking page, which sentence tells us where the family cooks dinner?",
+            "options": [
+                "We cook dinner in the bedroom.",
+                "We cook dinner in the hall.",
+                "We cook dinner in the bathroom.",
+                "We cook dinner in the kitchen."
+            ],
+            "answer": 3,
+            "explain": "ص٨٦: الجملة هي We cook dinner in the kitchen، أي نطبخ العشاء في المطبخ. (ص٨٦)",
+            "page": "86"
+        },
+        {
+            "id": "en2-993",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "Which room does the family use when they want to watch TV?",
+            "options": [
+                "garden",
+                "dining room",
+                "living room",
+                "bathroom"
+            ],
+            "answer": 2,
+            "explain": "ص٨٦: We watch TV in the living room، أي غرفة المعيشة هي مكان مشاهدة التلفاز. (ص٨٦)",
+            "page": "86"
+        },
+        {
+            "id": "en2-994",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "In the question and answer page, what is the right answer to: Where do you eat?",
+            "options": [
+                "I eat in the garden.",
+                "I eat in the kitchen.",
+                "I eat in the bedroom.",
+                "I eat in the bathroom."
+            ],
+            "answer": 1,
+            "explain": "ص٨٧: السؤال Where do you eat? إجابته I eat in the kitchen، أي آكل في المطبخ. (ص٨٧)",
+            "page": "87"
+        },
+        {
+            "id": "en2-995",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "What is the right answer to: Where is the bed?",
+            "options": [
+                "It is next to the window.",
+                "It is next to the garden.",
+                "It is in the kitchen.",
+                "It is on the balcony."
+            ],
+            "answer": 0,
+            "explain": "ص٨٧: Where is the bed? إجابتها It is next to the window، السرير بجوار الشباك. (ص٨٧)",
+            "page": "87"
+        },
+        {
+            "id": "en2-996",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "Choose the correct word: There ______ three bedrooms in my house.",
+            "options": [
+                "is",
+                "am",
+                "be",
+                "are"
+            ],
+            "answer": 3,
+            "explain": "ص٨٨: مع الجمع three bedrooms نستخدم There are، كما في There are three bedrooms. (ص٨٨)",
+            "page": "88"
+        },
+        {
+            "id": "en2-997",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "Complete with the right preposition: The flowers are ______ the garden.",
+            "options": [
+                "next to",
+                "under",
+                "in",
+                "on"
+            ],
+            "answer": 2,
+            "explain": "ص٨٨: The flowers are in the garden، نستخدم in للدلالة على المكان المغلق مثل الحديقة. (ص٨٨)",
+            "page": "88"
+        },
+        {
+            "id": "en2-998",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "Complete with the right preposition: The bed is ______ the window.",
+            "options": [
+                "under",
+                "next to",
+                "in",
+                "on"
+            ],
+            "answer": 1,
+            "explain": "ص٨٨: The bed is next to the window، next to تعني بجوار. (ص٨٨)",
+            "page": "88"
+        },
+        {
+            "id": "en2-999",
+            "unit": "Unit 6: Rooms at Home",
+            "lesson": "Unit 6: Rooms at Home",
+            "level": "سهل",
+            "text": "On the ch sound page, which word has the ch sound at the end of the word?",
+            "options": [
+                "beach",
+                "cheese",
+                "chicken",
+                "chin"
+            ],
+            "answer": 0,
+            "explain": "ص٨٩: beach تنتهي بصوت ch، أما cheese وchicken وchin فصوت ch في أولها. (ص٨٩)",
+            "page": "89"
         }
     ]
 };
