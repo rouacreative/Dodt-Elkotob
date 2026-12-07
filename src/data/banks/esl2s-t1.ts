@@ -1656,6 +1656,134 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النفي المختصر لـ are not هو aren't، فالصح They aren't studying، زي ما الدرس وضّح في Tip 1. (ص١٢)"
+        },
+        {
+            "id": "eng2nd2s-104",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Which word means helping other people?",
+            "options": [
+                "helpful",
+                "friendly",
+                "polite",
+                "happy"
+            ],
+            "answer": 0,
+            "explain": "helpful معناها إن الشخص بيساعد غيره، وده تعريفها في جدول كلمات الدرس. (ص١٥)"
+        },
+        {
+            "id": "eng2nd2s-105",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Which word means speaking to someone?",
+            "options": [
+                "sharing",
+                "talking",
+                "smiling",
+                "laughing"
+            ],
+            "answer": 1,
+            "explain": "talking معناها الكلام مع حد، وده تعريفها في جدول كلمات الدرس. (ص١٥)"
+        },
+        {
+            "id": "eng2nd2s-106",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "According to the text, what are the neighbors sharing together?",
+            "options": [
+                "Food and money",
+                "Books and pens",
+                "Stories and learning from each other",
+                "Homework and tests"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول: They are sharing stories and learning from each other. (ص١٤)"
+        },
+        {
+            "id": "eng2nd2s-107",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "What is Huda helping an old neighbor do?",
+            "options": [
+                "Carry the bags",
+                "Drink tea",
+                "Write a message",
+                "Open the door"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول: Huda is helping an old neighbor open the door. (ص١٤)"
+        },
+        {
+            "id": "eng2nd2s-108",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "What is another neighbor drinking?",
+            "options": [
+                "Tea",
+                "Water",
+                "Juice",
+                "Milk"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول: One neighbor is laughing, and another is drinking tea. (ص١٤)"
+        },
+        {
+            "id": "eng2nd2s-109",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "pronunciation",
+            "level": "متوسط",
+            "text": "In the word friendly, which syllable is stressed?",
+            "options": [
+                "The second syllable (friend-LY)",
+                "The first syllable (FRIEND-ly)",
+                "Both syllables equally",
+                "Neither syllable"
+            ],
+            "answer": 1,
+            "explain": "friendly كلمة من مقطعين، والنبر (stress) على المقطع الأول: FRIEND-ly، زي ما في Tip 1. (ص١٦)"
+        },
+        {
+            "id": "eng2nd2s-110",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "pronunciation",
+            "level": "صعب",
+            "text": "In the word polite, which syllable is stressed?",
+            "options": [
+                "The first syllable (PO-lite)",
+                "Both syllables equally",
+                "The second syllable (po-LITE)",
+                "The last letter only"
+            ],
+            "answer": 2,
+            "explain": "polite النبر فيها على المقطع التاني: po-LITE، وده من أمثلة Tip 1 في الدرس. (ص١٦)"
+        },
+        {
+            "id": "eng2nd2s-111",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 3: People and Friendship",
+            "topic": "pronunciation",
+            "level": "متوسط",
+            "text": "Choose the correct vowel pattern for the word sun.",
+            "options": [
+                "a",
+                "e",
+                "o",
+                "u"
+            ],
+            "answer": 3,
+            "explain": "كلمة sun فيها صوت /ʌ/ اللي بيتكتب بحرف u، زي ما في تمرين vowel pattern. (ص١٦)"
         }
     ]
 };
