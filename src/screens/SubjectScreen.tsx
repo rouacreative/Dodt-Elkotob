@@ -74,7 +74,9 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
     };
     // أقسام المادة: قسم لكل بنك. مادة من غير أقسام بتفضل زي ما هي.
     const sections = subjectSections(yearId, subject ? subject.name : '');
-    const hasExams = subjectPapers.length > 0;
+    // الأوراق الموقوفة (مفيش كتاب طالب) مش بتتحسب كنماذج جاهزة.
+    const readyPapers = subjectPapers.filter((p) => !p.skipped);
+    const hasExams = readyPapers.length > 0;
     const hasBooks = books.length > 0 || models.length > 0;
     const tabButton = (id: SubjectTab, label: string, count?: number) => <button
         type="button"
@@ -101,7 +103,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
             <h1 className="bwq-h1">{subject ? subject.name : ''}</h1>
             <div className="bwq-headmeta">
                 {bank ? <span className="bwq-chipx is-solid">{ar(bank.questions.length)} سؤال على المنهج</span> : null}
-                {hasExams ? <span className="bwq-chipx is-gold">{ar(subjectPapers.length)} نموذج امتحان</span> : null}
+                {hasExams ? <span className="bwq-chipx is-gold">{ar(readyPapers.length)} نموذج امتحان</span> : null}
                 {hasBooks ? <span className="bwq-chipx">{ar(books.length + models.length)} ملف من الوزارة</span> : null}
             </div>
         </header>
@@ -109,7 +111,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
         <div className="bwq-tabsbar">
             <nav className="bwq-tabs" aria-label="أقسام المادة">
                 {bank ? tabButton('lessons', 'الدروس', bank.questions.length) : null}
-                {tabButton('exams', 'نماذج الامتحانات', hasExams ? subjectPapers.length : undefined)}
+                {tabButton('exams', 'نماذج الامتحانات', hasExams ? readyPapers.length : undefined)}
                 {hasBooks ? tabButton('books', 'الكتب') : null}
             </nav>
         </div>
@@ -135,7 +137,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                             </div>
                             <p className="bwq-sec-note">{ar(bank.questions.length)} سؤال على المنهج. الإجابات والشروح من إعداد دودة الكتب، مش منشورة من الوزارة.</p>
                         </>
-                        : <p className="bwq-note-line">الأسئلة قريبًا. لحد ما نخلّصها، تقدر تفتح نماذج الامتحانات أو كتاب الوزارة من التابات فوق.</p>}
+                        : <p className="bwq-note-line">{sections && sections[0] && sections[0].note ? sections[0].note : 'الأسئلة قريبًا. لحد ما نخلّصها، تقدر تفتح نماذج الامتحانات أو كتاب الوزارة من التابات فوق.'}</p>}
                 </section>
 
                 {bank

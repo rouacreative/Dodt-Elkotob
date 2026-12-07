@@ -17,7 +17,7 @@ export function HomeScreen({ onStage, onBooks, onJoin }: {
     onJoin: () => void;
 }) {
     // أرقام الصفحة الرئيسية بتتحسب من نفس البيانات، فمش محتاجة تحديث يدوي.
-    const subjects = STAGES.reduce((sum, stage) => sum + stage.years.reduce((n, year) => n + year.subjects.length, 0), 0);
+    const subjects = STAGES.reduce((sum, stage) => sum + stage.years.reduce((n, year) => n + year.subjects.filter((s) => s.bankId).length, 0), 0);
     const questions = banks.reduce((sum, bank) => sum + bank.total, 0);
     return <SiteLayout
         head={<SiteHead variant="home" onBooks={onBooks} />}
