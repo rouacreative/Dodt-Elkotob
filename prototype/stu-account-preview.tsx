@@ -88,6 +88,7 @@ window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
                 profile: { name: 'أ. محمد عبد الرحمن', email: 'teacher@example.com', phone: '01090532600', whatsapp: '01090532600' },
                 code: 'K7QM4P',
                 instapayNumber: '01111011288',
+                instapayPending: true,
                 isAdmin: false,
             });
         }
@@ -109,6 +110,7 @@ window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
                 { id: 'i2', amount: 149, method: 'instapay', reference: '4100882', note: '', status: 'pending', created_at: new Date(Date.now() - 3600000).toISOString(), decided_at: null },
             ],
             price: 149,
+            instapayPending: false,
         });
     }
     if (url.includes('/api/reports')) {

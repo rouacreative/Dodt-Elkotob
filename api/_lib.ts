@@ -253,6 +253,8 @@ export function ensureStudentSchema(): Promise<void> {
                 updated_at timestamptz not null default now()
             )`);
             await q("insert into app_settings (key, value) values ('instapay_number', '01111011288') on conflict (key) do nothing");
+            // لحد ما الإدارة تأكد الرقم، تعليمات الدفع بتظهر «قيد التأكيد» ومش بنعرض الرقم للمدرس.
+            await q("insert into app_settings (key, value) values ('instapay_confirmed', '0') on conflict (key) do nothing");
             await q("alter table profiles add column if not exists whatsapp text not null default ''");
             // الاشتراك والمدفوعات: اشتراك المدرس + فواتير إنستاباي بتتأكد يدوي من الإدارة.
             await q(`create table if not exists subscriptions (

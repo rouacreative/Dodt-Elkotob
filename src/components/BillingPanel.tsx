@@ -23,6 +23,7 @@ export function BillingPanel() {
     const [invoices, setInvoices] = React.useState<Invoice[]>([]);
     const [price, setPrice] = React.useState(149);
     const [instapay, setInstapay] = React.useState('');
+    const [pending, setPending] = React.useState(false);
     const [reference, setReference] = React.useState('');
     const [note, setNote] = React.useState('');
     const [busy, setBusy] = React.useState(false);
@@ -37,6 +38,7 @@ export function BillingPanel() {
                 setInvoices(data.invoices);
                 setPrice(data.price);
                 setInstapay(data.instapayNumber);
+                setPending(Boolean(data.instapayPending));
             })
             .catch((err: unknown) => setError(err instanceof Error ? err.message : 'مقدرناش نجيب حالة الاشتراك'));
     }, []);
@@ -60,7 +62,7 @@ export function BillingPanel() {
         }
     };
 
-    const pending = invoices.some((invoice) => invoice.status === 'pending');
+    const hasPendingInvoice = invoices.some((invoice) => invoice.status === 'pending');
 
     return (
         <>
@@ -83,17 +85,21 @@ export function BillingPanel() {
                     <div className="tsh-kpi">
                         <span className="tsh-kpi-label">فواتير</span>
                         <span className="tsh-kpi-value">{ar(invoices.length)}</span>
-                        <span className="tsh-kpi-hint">{pending ? 'فيه فاتورة مستنية التأكيد' : 'مفيش فواتير معلّقة'}</span>
+                        <span className="tsh-kpi-hint">{hasPendingInvoice ? 'فيه فاتورة مستنية التأكيد' : 'مفيش فواتير معلّقة'}</span>
                     </div>
                 </div>
             </section>
 
             <section className="tsh-block">
                 <h2 className="tsh-block-title">الدفع بإنستاباي</h2>
-                <p className="tsh-soon-text">
-                    حوّل {ar(price)} جنيه على رقم إنستاباي: <strong dir="ltr">{instapay || '—'}</strong>، وبعدها اكتب رقم
-                    العملية هنا. الاشتراك بيتفعّل بعد ما الإدارة تتأكد من التحويل — مش أوتوماتيك.
-                </p>
+                {pending ? (
+                    <p className="tsh-note is-err">تعليمات الدفع (رقم إنستاباي) قيد التأكيد — هتظهر هنا أول ما تتأكد.</p>
+                ) : (
+                    <p className="tsh-soon-text">
+                        حوّل {ar(price)} جنيه على رقم إنستاباي: <strong dir="ltr">{instapay || '—'}</strong>، وبعدها اكتب رقم
+                        العملية هنا. الاشتراك بيتفعّل بعد ما الإدارة تتأكد من التحويل — مش أوتوماتيك.
+                    </p>
+                )}
                 <div className="tsh-form">
                     <label className="tsh-field">
                         <span className="tsh-label">رقم عملية التحويل</span>
@@ -116,10 +122,10 @@ export function BillingPanel() {
                     <button
                         type="button"
                         className="tsh-btn is-primary"
-                        disabled={busy || pending || reference.trim().length < 4}
+                        disabled={busy || hasPendingInvoice || reference.trim().length < 4}
                         onClick={() => { void submit(); }}
                     >
-                        {busy ? 'بنسجّل…' : pending ? 'فيه فاتورة مستنية التأكيد' : 'سجّل التحويل'}
+                        {busy ? 'بنسجّل…' : hasPendingInvoice ? 'فيه فاتورة مستنية التأكيد' : 'سجّل التحويل'}
                     </button>
                 </div>
                 {notice ? <p className="tsh-note is-ok">{notice}</p> : null}

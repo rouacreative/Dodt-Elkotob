@@ -30,10 +30,12 @@ export default async function handler(req: Req, res: Res) {
             );
             const code = user.role === 'teacher' ? await ensureTeacherCode(user.id) : '';
             const instapay = await one<{ value: string }>("select value from app_settings where key = 'instapay_number'");
+            const confirmed = await one<{ value: string }>("select value from app_settings where key = 'instapay_confirmed'");
             return res.status(200).json({
                 profile: rows[0] || { name: '', email: '', phone: '', whatsapp: '' },
                 code,
                 instapayNumber: instapay?.value || '',
+                instapayPending: confirmed?.value !== '1',
                 isAdmin: Boolean(user.admin),
             });
         }
@@ -83,7 +85,9 @@ export default async function handler(req: Req, res: Res) {
                 "insert into app_settings (key, value, updated_at) values ('instapay_number', $1, now()) on conflict (key) do update set value = excluded.value, updated_at = now()",
                 [number],
             );
-            return res.status(200).json({ number });
+            // حفظ الرقم من الإدارة = تأكيده، فيظهر للمدرسين في قسم الاشتراك.
+            await q("insert into app_settings (key, value, updated_at) values ('instapay_confirmed', '1', now()) on conflict (key) do update set value = '1', updated_at = now()");
+            return res.status(200).json({ number, confirmed: true });
         }
 
         return fail(res, 400, 'طلب غير معروف');

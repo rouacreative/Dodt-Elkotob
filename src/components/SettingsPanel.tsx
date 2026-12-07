@@ -127,7 +127,9 @@ export function SettingsPanel() {
             {data?.isAdmin ? (
                 <section className="tsh-block">
                     <h2 className="tsh-block-title">رقم إنستاباي</h2>
-                    <p className="tsh-soon-text">الرقم اللي بيظهر للمدرسين في قسم الاشتراك.</p>
+                    <p className="tsh-soon-text">
+                        الرقم اللي بيظهر للمدرسين في قسم الاشتراك. لحد ما تحفظه من هنا، تعليمات الدفع بتظهر «قيد التأكيد».
+                    </p>
                     <div className="tsh-form">
                         <label className="tsh-field">
                             <span className="tsh-label">رقم إنستاباي</span>

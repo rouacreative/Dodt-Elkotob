@@ -33,11 +33,13 @@ export default async function handler(req: Req, res: Res) {
                 [user.id],
             );
             const instapay = await one<{ value: string }>("select value from app_settings where key = 'instapay_number'");
+            const confirmed = await one<{ value: string }>("select value from app_settings where key = 'instapay_confirmed'");
             return res.status(200).json({
                 subscription: sub[0] || { status: 'trial', amount: PRICE, started_at: null, renews_at: null },
                 invoices,
                 price: PRICE,
-                instapayNumber: instapay?.value || '',
+                instapayNumber: confirmed?.value === '1' ? (instapay?.value || '') : '',
+                instapayPending: confirmed?.value !== '1',
             });
         }
 
