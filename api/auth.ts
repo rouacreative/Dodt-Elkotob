@@ -1,7 +1,7 @@
 // المصادقة: تسجيل دخول المدرس والتحقق من الجلسة والخروج.
 // الحساب والباسورد في قاعدة البيانات نفسها، والسيرفر بيكلمها مباشرة.
 
-import { bearer, createSession, dropSession, fail, loginWithPassword, readBody, userFromToken, type Req, type Res } from './_lib';
+import { bearer, createSession, dropSession, fail, loginWithPassword, readBody, registerTeacher, userFromToken, type Req, type Res } from './_lib';
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
@@ -17,6 +17,19 @@ export default async function handler(req: Req, res: Res) {
             if (!user) return fail(res, 401, 'بيانات الدخول غلط');
             const token = await createSession(user.id);
             return res.status(200).json({ token, user });
+        }
+
+        if (action === 'register') {
+            const email = String(body.email || '').trim().toLowerCase();
+            const name = String(body.name || '').trim();
+            const password = String(body.password || '');
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail(res, 400, 'اكتب إيميل صح');
+            if (name.length < 2) return fail(res, 400, 'اكتب اسمك');
+            if (password.length < 8) return fail(res, 400, 'الباسورد لازم ٨ حروف أو أكتر');
+            const out = await registerTeacher(email, name, password);
+            if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
+            // مفيش جلسة هنا: الحساب مستني موافقة الإدارة.
+            return res.status(200).json({ pending: true, email: out.user!.email });
         }
 
         if (action === 'me') {

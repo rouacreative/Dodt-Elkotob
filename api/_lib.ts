@@ -85,13 +85,24 @@ export function verifyPassword(password: string, stored: string | null): boolean
 
 export const tokenHash = (token: string) => createHash('sha256').update(token).digest('hex');
 
-export type ExamUser = { id: string; email: string; role: 'teacher' | 'student'; name: string };
+export type Approval = 'pending' | 'approved' | 'rejected';
+
+export type ExamUser = {
+    id: string;
+    email: string;
+    role: 'teacher' | 'student';
+    name: string;
+    status: Approval;
+    admin: boolean;
+};
 
 type ProfileRow = {
     id: string;
     role: 'teacher' | 'student';
     full_name: string | null;
     email: string | null;
+    approval_status: Approval;
+    is_admin: boolean;
 };
 
 const toUser = (row: ProfileRow): ExamUser => ({
@@ -99,13 +110,15 @@ const toUser = (row: ProfileRow): ExamUser => ({
     email: row.email || '',
     role: row.role,
     name: row.full_name || '',
+    status: row.approval_status,
+    admin: Boolean(row.is_admin),
 });
 
 // الجلسة: بناخد التوكن من الهيدر، بنبصم عليه، وندور على البصمة في جدول sessions.
 export async function userFromToken(token: string | null): Promise<ExamUser | null> {
     if (!token) return null;
     const row = await one<ProfileRow>(
-        `select p.id, p.role, p.full_name, p.email
+        `select p.id, p.role, p.full_name, p.email, p.approval_status, p.is_admin
          from sessions s join profiles p on p.id = s.profile_id
          where s.token_hash = $1 and s.expires_at > now()`,
         [tokenHash(token)],
@@ -130,11 +143,24 @@ export type LoginRow = ProfileRow & { password_hash: string | null };
 
 export async function loginWithPassword(email: string, password: string) {
     const row = await one<LoginRow>(
-        'select id, role, full_name, email, password_hash from profiles where lower(email) = $1 limit 1',
+        'select id, role, full_name, email, password_hash, approval_status, is_admin from profiles where lower(email) = $1 limit 1',
         [email],
     );
     if (!row || !verifyPassword(password, row.password_hash)) return null;
     return toUser(row);
+}
+
+// تسجيل مدرس جديد: الحساب بيتعمل بحالة pending لحد موافقة الإدارة.
+export async function registerTeacher(email: string, name: string, password: string) {
+    const existing = await one('select id from profiles where lower(email) = lower($1) limit 1', [email]);
+    if (existing) return { error: 'فيه حساب بالإيميل ده بالفعل', code: 409 as const };
+    const rows = await q<ProfileRow>(
+        `insert into profiles (role, full_name, email, password_hash, approval_status)
+         values ('teacher', $1, $2, $3, 'pending')
+         returning id, role, full_name, email, approval_status, is_admin`,
+        [name, email, hashPassword(password)],
+    );
+    return { user: toUser(rows[0]) };
 }
 
 export function fail(res: Res, code: number, error: string) {

@@ -46,10 +46,11 @@ export const examsApi = {
     remove: (examId: string) => call<{ ok: true }>('/api/exams', { action: 'remove', examId }),
 };
 
-export type Invitation = { id: string; email: string; token: string; link: string; used_at: string | null; expires_at: string; created_at: string };
 
-export const inviteApi = {
-    create: (email: string) => call<{ email: string; token: string; link: string; expiresAt: string }>('/api/invite', { action: 'create', email }),
-    list: () => call<{ invitations: Invitation[] }>('/api/invite', { action: 'list' }),
-    peek: (token: string) => call<{ email: string; inviter: string }>('/api/invite', { action: 'peek', token }),
+export type PendingTeacher = { id: string; full_name: string; email: string; approval_status: string; created_at: string };
+
+export const adminApi = {
+    pending: () => call<{ teachers: PendingTeacher[] }>('/api/admin', { action: 'pending' }),
+    approve: (teacherId: string) => call<{ teacher: PendingTeacher }>('/api/admin', { action: 'approve', teacherId }),
+    reject: (teacherId: string) => call<{ teacher: PendingTeacher }>('/api/admin', { action: 'reject', teacherId }),
 };

@@ -10,6 +10,7 @@ export default async function handler(req: Req, res: Res) {
     const user = await userFromToken(bearer(req));
     if (!user) return fail(res, 401, 'الجلسة باطلة');
     if (user.role !== 'teacher') return fail(res, 403, 'الصفحة دي للمدرسين بس');
+    if (user.status !== 'approved') return fail(res, 403, 'حسابك لسه مستني موافقة الإدارة');
 
     const body = await readBody(req);
     const action = String(body.action || '');

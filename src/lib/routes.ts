@@ -18,7 +18,8 @@ export type Route =
     | { kind: 'study'; yearId: string; subjectId: string; lessonKey: string | null }
     | { kind: 'exam'; yearId: string; subjectId: string; lessonKey: string | null }
     | { kind: 'teacher' }
-    | { kind: 'join' }
+    | { kind: 'register' }
+    | { kind: 'admin' }
     | { kind: 'take'; examId: string };
 
 export const enc = (part: string) => encodeURIComponent(part);
@@ -93,7 +94,8 @@ export const subjectPath = (yearId: string, subjectId: string, tab: Tab = 'lesso
     `/years/${enc(yearId)}/${enc(subjectId)}${tab === 'lessons' ? '' : `/${tab}`}`;
 export const paperPath = (paperId: string) => `/papers/${enc(paperId)}`;
 export const teacherPath = () => '/teacher';
-export const joinPath = () => '/teacher/join';
+export const registerPath = () => '/teacher/register';
+export const adminPath = () => '/admin';
 export const takePath = (examId: string) => `/e/${enc(examId)}`;
 export const lessonPath = (yearId: string, subjectId: string, key: string, exam = false) =>
     `${exam ? '/exam' : '/lessons'}/${enc(yearId)}/${enc(subjectId)}/${lessonSlug(key)}`;
@@ -123,8 +125,11 @@ export function parsePath(pathname: string): Route {
     if (head === 'e' && a) {
         return { kind: 'take', examId: a };
     }
-    if (head === 'teacher' && a === 'join') {
-        return { kind: 'join' };
+    if (head === 'teacher' && a === 'register') {
+        return { kind: 'register' };
+    }
+    if (head === 'admin') {
+        return { kind: 'admin' };
     }
     if (head === 'teacher') {
         return { kind: 'teacher' };
@@ -201,7 +206,8 @@ export function routePath(route: Route): string {
         case 'books': return booksPath(route.yearId);
         case 'subject': return subjectPath(route.yearId, route.subjectId, route.tab);
         case 'paper': return paperPath(route.paperId);
-        case 'join': return joinPath();
+        case 'register': return registerPath();
+        case 'admin': return adminPath();
         case 'study': return route.lessonKey
             ? lessonPath(route.yearId, route.subjectId, route.lessonKey, false)
             : studyPath(route.yearId, route.subjectId);

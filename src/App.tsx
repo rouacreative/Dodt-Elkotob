@@ -11,7 +11,8 @@ import { SubjectScreen } from './screens/SubjectScreen';
 import type { SubjectTab } from './screens/SubjectScreen';
 import { BooksScreen } from './screens/BooksScreen';
 import { TeacherScreen } from './screens/TeacherScreen';
-import { TeacherJoinScreen } from './screens/TeacherJoinScreen';
+import { TeacherRegisterScreen } from './screens/TeacherRegisterScreen';
+import { AdminScreen } from './screens/AdminScreen';
 import { ExamRunScreen } from './screens/ExamRunScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
@@ -19,12 +20,13 @@ import {
     examAllPath, homePath, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
     studyPath, subjectOf, subjectPath, yearPath, booksPath,
     teacherPath,
-    joinPath,
+    registerPath,
+    adminPath,
     takePath,
 } from './lib/routes';
 import type { Route } from './lib/routes';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'join' | 'take';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'register' | 'admin' | 'take';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -168,8 +170,12 @@ export function App() {
             go('books');
             return;
         }
-        if (route.kind === 'join') {
-            go('join');
+        if (route.kind === 'register') {
+            go('register');
+            return;
+        }
+        if (route.kind === 'admin') {
+            go('admin');
             return;
         }
         if (route.kind === 'teacher') {
@@ -219,7 +225,8 @@ export function App() {
         if (screen === 'year') return yearPath(yearId);
         if (screen === 'books') return booksPath(yearId || undefined);
         if (screen === 'teacher') return teacherPath();
-        if (screen === 'join') return joinPath();
+        if (screen === 'register') return registerPath();
+        if (screen === 'admin') return adminPath();
         if (screen === 'take') return takePath(takeExamId);
         if (screen === 'subject') return subjectPath(yearId, subjectId, subjectTab);
         if (mode === 'paper') return paperPath(paperId);
@@ -254,8 +261,12 @@ export function App() {
         if (path !== window.location.pathname) window.history.pushState(null, '', path);
     }, [screen, stageId, yearId, subjectId, subjectTab, mode, paperId, lesson]);
 
-    if (screen === 'join') {
-        return <TeacherJoinScreen onHome={goHome} onTeacher={() => go('teacher')} />;
+    if (screen === 'register') {
+        return <TeacherRegisterScreen onHome={goHome} onLogin={() => go('teacher')} />;
+    }
+
+    if (screen === 'admin') {
+        return <AdminScreen onHome={goHome} onTeacher={() => go('teacher')} />;
     }
 
     if (screen === 'teacher') {

@@ -5,11 +5,15 @@
 
 export type ExamRole = 'teacher' | 'student';
 
+export type ApprovalStatus = 'pending' | 'approved' | 'rejected';
+
 export type ExamUser = {
     id: string;
     email: string;
     role: ExamRole;
     name: string;
+    status: ApprovalStatus;
+    admin: boolean;
 };
 
 export type Session = {
@@ -21,7 +25,7 @@ export interface AuthProvider {
     stored(): Session | null;
     verify(): Promise<ExamUser | null>;
     signIn(email: string, password: string): Promise<Session>;
-    join(token: string, name: string, password: string): Promise<Session>;
+    signUp(email: string, name: string, password: string): Promise<{ pending: true; email: string }>;
     signOut(): Promise<void>;
     token(): string | null;
 }
@@ -98,13 +102,10 @@ export const auth: AuthProvider = {
         write(session);
         return session;
     },
-    // إنشاء حساب مدرس من لينك دعوة: نفس طبقة المصادقة، فالباقي مايتغيّرش.
-    async join(inviteToken: string, name: string, password: string) {
-        const data = await post('/api/invite', { action: 'accept', token: inviteToken, name, password });
-        const session: Session = { token: data.token as string, user: data.user as ExamUser };
-        memory = session;
-        write(session);
-        return session;
+    // تسجيل مدرس جديد: الحساب بيفضل pending، فمفيش جلسة هنا.
+    async signUp(email: string, name: string, password: string) {
+        const data = await post('/api/auth', { action: 'register', email, name, password });
+        return { pending: true as const, email: String(data?.email || email) };
     },
     async signOut() {
         memory = null;
