@@ -6830,6 +6830,363 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "كلمات القائمة خمس: phone, photo, elephant, graph, alphabet. (p. 38)",
             "page": "p. 38"
+        },
+        {
+            "id": "en3-759",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Greetings",
+            "level": "سهل",
+            "text": "How do you reply when someone says 'How are you?'",
+            "options": [
+                "I am fine, thank you.",
+                "My name is Sara.",
+                "See you later!",
+                "I am eight years old."
+            ],
+            "answer": 0,
+            "explain": "In the greetings lesson, the reply to 'How are you?' is 'I am fine, thank you.' (p. 6)",
+            "page": "p. 6"
+        },
+        {
+            "id": "en3-760",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Greetings",
+            "level": "سهل",
+            "text": "Which phrase do you use when you meet someone for the first time?",
+            "options": [
+                "How old are you?",
+                "Nice to meet you.",
+                "See you later!",
+                "Goodbye!"
+            ],
+            "answer": 1,
+            "explain": "We say 'Nice to meet you.' when we meet someone new. (p. 6)",
+            "page": "p. 6"
+        },
+        {
+            "id": "en3-761",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Greetings",
+            "level": "سهل",
+            "text": "Which phrase tells someone that you will meet them again later?",
+            "options": [
+                "Nice to meet you.",
+                "I am fine, thank you.",
+                "See you later!",
+                "Good morning!"
+            ],
+            "answer": 2,
+            "explain": "'See you later!' is the phrase we use when we say goodbye. (p. 6)",
+            "page": "p. 6"
+        },
+        {
+            "id": "en3-762",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Greetings",
+            "level": "متوسط",
+            "text": "In the dialog 'Meeting a New Friend', how old is Sara?",
+            "options": [
+                "Six years old",
+                "Ten years old",
+                "Nine years old",
+                "Eight years old"
+            ],
+            "answer": 3,
+            "explain": "Sara says: 'I am 8 years old! I am in Primary 3.' (p. 7)",
+            "page": "p. 7"
+        },
+        {
+            "id": "en3-763",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Greetings",
+            "level": "متوسط",
+            "text": "Which question does Lina ask Sara to find out her age?",
+            "options": [
+                "How old are you?",
+                "What is your name?",
+                "Where are you from?",
+                "How are you?"
+            ],
+            "answer": 0,
+            "explain": "Lina asks: 'How old are you?' and Sara answers with her age. (p. 7)",
+            "page": "p. 7"
+        },
+        {
+            "id": "en3-764",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Classroom",
+            "level": "سهل",
+            "text": "What should you do when the teacher is talking?",
+            "options": [
+                "Close your eyes",
+                "Listen carefully",
+                "Shout loudly",
+                "Run in class"
+            ],
+            "answer": 1,
+            "explain": "When the teacher talks, you should listen carefully. (p. 11)",
+            "page": "p. 11"
+        },
+        {
+            "id": "en3-765",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Classroom",
+            "level": "سهل",
+            "text": "If you want to answer a question in class, what do you do?",
+            "options": [
+                "Close your book",
+                "Eat your snack",
+                "Raise your hand",
+                "Run to the board"
+            ],
+            "answer": 2,
+            "explain": "If you want to answer, you raise your hand. (p. 11)",
+            "page": "p. 11"
+        },
+        {
+            "id": "en3-766",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Classroom",
+            "level": "متوسط",
+            "text": "Which classroom phrase do you use when you need to leave the room?",
+            "options": [
+                "I shout in class.",
+                "I keep my classroom clean.",
+                "I sit down.",
+                "May I go to the bathroom?"
+            ],
+            "answer": 3,
+            "explain": "'May I go to the bathroom?' is one of the classroom phrases in the lesson. (p. 10)",
+            "page": "p. 10"
+        },
+        {
+            "id": "en3-767",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Classroom",
+            "level": "متوسط",
+            "text": "What does the rule 'Keep your classroom clean' mean?",
+            "options": [
+                "Do not throw things on the floor",
+                "Run quickly in the classroom",
+                "Shout at your friends",
+                "Open all the windows"
+            ],
+            "answer": 0,
+            "explain": "Keeping the classroom clean means you do not make it dirty or throw things on the floor. (p. 10)",
+            "page": "p. 10"
+        },
+        {
+            "id": "en3-768",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Classroom",
+            "level": "متوسط",
+            "text": "Which of these is NOT a classroom phrase from the lesson?",
+            "options": [
+                "Don't shout",
+                "Feed the cat",
+                "Sit down",
+                "Be kind"
+            ],
+            "answer": 1,
+            "explain": "The classroom phrases are: raise your hand, listen carefully, sit down, be kind, keep your classroom clean and don't shout. (p. 10)",
+            "page": "p. 10"
+        },
+        {
+            "id": "en3-769",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word has the same 'wh' sound as 'what'?",
+            "options": [
+                "school",
+                "book",
+                "wheel",
+                "table"
+            ],
+            "answer": 2,
+            "explain": "The words 'what, when, where, whale, wheel, white' all begin with the digraph 'wh'. (p. 12)",
+            "page": "p. 12"
+        },
+        {
+            "id": "en3-770",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word is spelled correctly?",
+            "options": [
+                "wite",
+                "whit",
+                "whyte",
+                "white"
+            ],
+            "answer": 3,
+            "explain": "The correct spelling is 'white', with the digraph 'wh'. (p. 12)",
+            "page": "p. 12"
+        },
+        {
+            "id": "en3-771",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the sentence: '___ do you live?'",
+            "options": [
+                "Where",
+                "What",
+                "White",
+                "Wheel"
+            ],
+            "answer": 0,
+            "explain": "We ask 'Where do you live?' about a place. (p. 12)",
+            "page": "p. 12"
+        },
+        {
+            "id": "en3-772",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the sentence: 'I saw a big ___ in the ocean.'",
+            "options": [
+                "when",
+                "whale",
+                "wheel",
+                "white"
+            ],
+            "answer": 1,
+            "explain": "A whale is a very big animal that lives in the ocean. (p. 12)",
+            "page": "p. 12"
+        },
+        {
+            "id": "en3-773",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "How many letters are in the digraph 'wh'?",
+            "options": [
+                "One letter",
+                "Four letters",
+                "Two letters",
+                "Three letters"
+            ],
+            "answer": 2,
+            "explain": "A digraph is two letters that make one sound, so 'wh' has two letters. (p. 12)",
+            "page": "p. 12"
+        },
+        {
+            "id": "en3-774",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which sentence describes someone's personality?",
+            "options": [
+                "She has long hair.",
+                "He is tall.",
+                "He has brown eyes.",
+                "She is friendly and helpful."
+            ],
+            "answer": 3,
+            "explain": "The lesson separates describing looks (tall, short, curly hair, brown eyes) from describing personality (funny, shy, friendly, helpful, polite). (p. 13)",
+            "page": "p. 13"
+        },
+        {
+            "id": "en3-775",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Classroom",
+            "level": "سهل",
+            "text": "Which classroom rule matches a picture of a raised hand?",
+            "options": [
+                "Raise your hand.",
+                "Sit down.",
+                "Don't shout.",
+                "Be kind."
+            ],
+            "answer": 0,
+            "explain": "In the matching activity, the picture of a raised hand goes with the rule 'Raise your hand.' (p. 10)",
+            "page": "p. 10"
+        },
+        {
+            "id": "en3-776",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Classroom",
+            "level": "سهل",
+            "text": "Which rule helps keep the classroom quiet while everyone works?",
+            "options": [
+                "Sing loudly.",
+                "Don't shout.",
+                "Run fast.",
+                "Open the door."
+            ],
+            "answer": 1,
+            "explain": "'Don't shout.' is one of the classroom rules that keeps the room quiet. (p. 10)",
+            "page": "p. 10"
+        },
+        {
+            "id": "en3-777",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Classroom",
+            "level": "متوسط",
+            "text": "In the self-check chart, which sentence is about being kind?",
+            "options": [
+                "I don't shout in class.",
+                "I keep my classroom clean.",
+                "I am kind to my classmates.",
+                "I raise my hand to speak."
+            ],
+            "answer": 2,
+            "explain": "The chart lists: I raise my hand to speak, I listen carefully when the teacher speaks, I am kind to my classmates, I keep my classroom clean, I don't shout in class. (p. 11)",
+            "page": "p. 11"
+        },
+        {
+            "id": "en3-778",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Classroom",
+            "level": "متوسط",
+            "text": "In the self-check chart, what three words show how well you follow each rule?",
+            "options": [
+                "Yes, No, Maybe",
+                "A, B, C",
+                "One, Two, Three",
+                "Not yet, Sometimes, Always"
+            ],
+            "answer": 3,
+            "explain": "Students check one of three words for each rule: Not yet, Sometimes or Always. (p. 11)",
+            "page": "p. 11"
+        },
+        {
+            "id": "en3-779",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Classroom",
+            "level": "سهل",
+            "text": "What do we do when class starts?",
+            "options": [
+                "We sit down.",
+                "We shout.",
+                "We leave the class.",
+                "We run around."
+            ],
+            "answer": 0,
+            "explain": "When class starts, we sit down. (p. 11)",
+            "page": "p. 11"
         }
     ]
 };
