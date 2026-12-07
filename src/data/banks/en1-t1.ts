@@ -23,7 +23,7 @@ export const bank: Bank = {
                 "What's your name?"
             ],
             "answer": 3,
-            "explain": "في الحوار تسأل هنا مايا: What's your name؟ فتجيب مايا: My name is Maya."
+            "explain": "في الحوار تسأل هنا مايا: What's your name؟ فتجيب مايا: My name is Maya ص٨."
         },
         {
             "id": "en1-902",
@@ -39,7 +39,7 @@ export const bank: Bank = {
                 "Nice to meet you, too, Hana!"
             ],
             "answer": 3,
-            "explain": "ترد مايا في الحوار بعبارة Nice to meet you, too, Hana! أي: وأنا سعيدة بلقائك أيضاً."
+            "explain": "ترد مايا في الحوار بعبارة Nice to meet you, too, Hana! أي: وأنا سعيدة بلقائك أيضاً ص٨."
         },
         {
             "id": "en1-903",
@@ -55,7 +55,7 @@ export const bank: Bank = {
                 "Pencil"
             ],
             "answer": 1,
-            "explain": "كلمة Goodbye نقولها عند الوداع، وفي الحوار تقولها مايا لهنا في النهاية."
+            "explain": "كلمة Goodbye نقولها عند الوداع، وفي الحوار تقولها مايا لهنا في النهاية ص٨."
         },
         {
             "id": "en1-904",
@@ -71,7 +71,7 @@ export const bank: Bank = {
                 "They stand up"
             ],
             "answer": 1,
-            "explain": "في الحوار توافق هنا ويقومان بـ shake hands أي يتصافحان."
+            "explain": "في الحوار توافق هنا ويقومان بـ shake hands أي يتصافحان ص٨."
         },
         {
             "id": "en1-905",
@@ -87,7 +87,7 @@ export const bank: Bank = {
                 "Mm"
             ],
             "answer": 1,
-            "explain": "كلمة tiger تبدأ بحرف t، وهي من كلمات الكتاب مع tomato وtable وtree."
+            "explain": "كلمة tiger تبدأ بحرف t، وهي من كلمات الكتاب مع tomato وtable وtree ص١٢."
         },
         {
             "id": "en1-906",
@@ -103,7 +103,7 @@ export const bank: Bank = {
                 "ink"
             ],
             "answer": 0,
-            "explain": "كلمة table تبدأ بحرف t كما في تدريب تتبع الحرف الأول في الكتاب."
+            "explain": "كلمة table تبدأ بحرف t كما في تدريب تتبع الحرف الأول في الكتاب ص١٢."
         },
         {
             "id": "en1-907",
@@ -119,7 +119,7 @@ export const bank: Bank = {
                 "teacher"
             ],
             "answer": 3,
-            "explain": "كلمة teacher معناها معلم، أما book وdesk وchair فهي أشياء داخل الفصل."
+            "explain": "كلمة teacher معناها معلم، أما book وdesk وchair فهي أشياء داخل الفصل ص١٧."
         },
         {
             "id": "en1-908",
@@ -135,7 +135,7 @@ export const bank: Bank = {
                 "tiger"
             ],
             "answer": 1,
-            "explain": "كلمة insect تبدأ بحرف i كما في الكتاب مع ink وin وill."
+            "explain": "كلمة insect تبدأ بحرف i كما في الكتاب مع ink وin وill ص٢١."
         },
         {
             "id": "en1-909",
@@ -151,7 +151,7 @@ export const bank: Bank = {
                 "red"
             ],
             "answer": 2,
-            "explain": "تقول مايا في الحوار: The grass is green. أي العشب أخضر."
+            "explain": "تقول مايا في الحوار: The grass is green. أي العشب أخضر ص٢٦."
         },
         {
             "id": "en1-910",
@@ -167,7 +167,7 @@ export const bank: Bank = {
                 "blue"
             ],
             "answer": 0,
-            "explain": "في الحوار: Yes, the flower is red. أي الزهرة حمراء."
+            "explain": "في الحوار: Yes, the flower is red. أي الزهرة حمراء ص٢٦."
         },
         {
             "id": "en1-911",
@@ -183,7 +183,7 @@ export const bank: Bank = {
                 "in the tree"
             ],
             "answer": 3,
-            "explain": "تقول هنا: And I see a little bird in the tree! أي العصفور الصغير على الشجرة."
+            "explain": "تقول هنا: And I see a little bird in the tree! أي العصفور الصغير على الشجرة ص٢٦."
         },
         {
             "id": "en1-912",
@@ -199,7 +199,7 @@ export const bank: Bank = {
                 "in the cage"
             ],
             "answer": 0,
-            "explain": "تقول مايا: The butterfly is flying near the tree! أي الفراشة تطير قرب الشجرة."
+            "explain": "تقول مايا: The butterfly is flying near the tree! أي الفراشة تطير قرب الشجرة ص٢٦."
         },
         {
             "id": "en1-913",
@@ -215,7 +215,7 @@ export const bank: Bank = {
                 "ink"
             ],
             "answer": 0,
-            "explain": "كلمة sun تبدأ بحرف s وهي من كلمات درس Ss في الكتاب مع snake وspoon وspider."
+            "explain": "كلمة sun تبدأ بحرف s وهي من كلمات درس Ss في الكتاب مع snake وspoon وspider ص٣٠."
         },
         {
             "id": "en1-914",
@@ -231,7 +231,7 @@ export const bank: Bank = {
                 "blue"
             ],
             "answer": 0,
-            "explain": "الكتاب يقول: The sun is yellow. أي الشمس صفراء."
+            "explain": "الكتاب يقول: The sun is yellow. أي الشمس صفراء ص٣٥."
         },
         {
             "id": "en1-915",
@@ -247,7 +247,7 @@ export const bank: Bank = {
                 "blue"
             ],
             "answer": 3,
-            "explain": "الكتاب يقول: The sky is blue. أي السماء زرقاء."
+            "explain": "الكتاب يقول: The sky is blue. أي السماء زرقاء ص٣٤."
         },
         {
             "id": "en1-916",
@@ -263,7 +263,7 @@ export const bank: Bank = {
                 "5"
             ],
             "answer": 0,
-            "explain": "الكتاب يقول: The triangle has ٣ sides. أي للمثلث ثلاثة أضلاع."
+            "explain": "الكتاب يقول: The triangle has ٣ sides. أي للمثلث ثلاثة أضلاع ص٣٦."
         },
         {
             "id": "en1-917",
@@ -279,7 +279,7 @@ export const bank: Bank = {
                 "5"
             ],
             "answer": 1,
-            "explain": "الكتاب يقول: The rectangle has ٤ sides. أي للمستطيل أربعة أضلاع."
+            "explain": "الكتاب يقول: The rectangle has ٤ sides. أي للمستطيل أربعة أضلاع ص٣٦."
         },
         {
             "id": "en1-918",
@@ -295,7 +295,7 @@ export const bank: Bank = {
                 "table"
             ],
             "answer": 1,
-            "explain": "كلمة arrow تبدأ بحرف a، وهي من كلمات الكتاب مع ant وaxe وapple."
+            "explain": "كلمة arrow تبدأ بحرف a، وهي من كلمات الكتاب مع ant وaxe وapple ص٣٨."
         },
         {
             "id": "en1-919",
@@ -311,7 +311,7 @@ export const bank: Bank = {
                 "grandfather"
             ],
             "answer": 0,
-            "explain": "في الحوار تقول سارة: They are my parents. أي الأب والأم هما الوالدان."
+            "explain": "في الحوار تقول سارة: They are my parents. أي الأب والأم هما الوالدان ص٤٣."
         },
         {
             "id": "en1-920",
@@ -327,7 +327,7 @@ export const bank: Bank = {
                 "2"
             ],
             "answer": 1,
-            "explain": "تقول سارة: I have ١ brother. أي لها أخ واحد."
+            "explain": "تقول سارة: I have ١ brother. أي لها أخ واحد ص٤٣."
         },
         {
             "id": "en1-921",
@@ -343,7 +343,7 @@ export const bank: Bank = {
                 "3"
             ],
             "answer": 0,
-            "explain": "تقول مايا: I have ٢ sisters. أي لها أختان."
+            "explain": "تقول مايا: I have ٢ sisters. أي لها أختان ص٤٣."
         },
         {
             "id": "en1-922",
@@ -359,7 +359,7 @@ export const bank: Bank = {
                 "nose"
             ],
             "answer": 3,
-            "explain": "كلمة nose تبدأ بحرف n وهي من كلمات الكتاب مع nurse وnail وneck وnet."
+            "explain": "كلمة nose تبدأ بحرف n وهي من كلمات الكتاب مع nurse وnail وneck وnet ص٤٧."
         },
         {
             "id": "en1-923",
@@ -375,7 +375,7 @@ export const bank: Bank = {
                 "pizza"
             ],
             "answer": 3,
-            "explain": "كلمة pizza تبدأ بحرف p وهي من كلمات الكتاب مع panda وpencil وparrot وpotato."
+            "explain": "كلمة pizza تبدأ بحرف p وهي من كلمات الكتاب مع panda وpencil وparrot وpotato ص٤٩."
         },
         {
             "id": "en1-924",
@@ -391,7 +391,7 @@ export const bank: Bank = {
                 "1"
             ],
             "answer": 0,
-            "explain": "قال علي في الحوار: There are ٣ books. أي ثلاثة كتب."
+            "explain": "قال علي في الحوار: There are ٣ books. أي ثلاثة كتب ص٥٢."
         },
         {
             "id": "en1-925",
@@ -407,7 +407,7 @@ export const bank: Bank = {
                 "2"
             ],
             "answer": 0,
-            "explain": "قال علي: There are ٤ flowers! أي أربع زهرات."
+            "explain": "قال علي: There are ٤ flowers! أي أربع زهرات ص٥٢."
         },
         {
             "id": "en1-926",
@@ -423,7 +423,7 @@ export const bank: Bank = {
                 "5"
             ],
             "answer": 3,
-            "explain": "قال عمر: I have ٥ apples. أي خمس تفاحات."
+            "explain": "قال عمر: I have ٥ apples. أي خمس تفاحات ص٥٢."
         },
         {
             "id": "en1-927",
@@ -439,7 +439,7 @@ export const bank: Bank = {
                 "nose"
             ],
             "answer": 0,
-            "explain": "كلمة horse تبدأ بحرف h وهي من كلمات الكتاب مع hair وhat وhands وhouse."
+            "explain": "كلمة horse تبدأ بحرف h وهي من كلمات الكتاب مع hair وhat وhands وhouse ص٥٦."
         },
         {
             "id": "en1-928",
@@ -455,7 +455,7 @@ export const bank: Bank = {
                 "horse"
             ],
             "answer": 2,
-            "explain": "كلمة duck تبدأ بحرف d وهي من كلمات الكتاب مع door وdoll وdog وdrum."
+            "explain": "كلمة duck تبدأ بحرف d وهي من كلمات الكتاب مع door وdoll وdog وdrum ص٥٨."
         },
         {
             "id": "en1-929",
@@ -471,7 +471,7 @@ export const bank: Bank = {
                 "The cat is under the chair."
             ],
             "answer": 3,
-            "explain": "الكتاب يقول: The cat is under the chair. أما الكلب فعلى الأريكة والعصفور في القفص."
+            "explain": "الكتاب يقول: The cat is under the chair. أما الكلب فعلى الأريكة والعصفور في القفص ص١١٤."
         },
         {
             "id": "en1-930",
@@ -487,7 +487,7 @@ export const bank: Bank = {
                 "4"
             ],
             "answer": 3,
-            "explain": "تقول ليلى: A tiger has ٤ legs. أي للنمر أربع أرجل."
+            "explain": "تقول ليلى: A tiger has ٤ legs. أي للنمر أربع أرجل ص١٠٤."
         },
         {
             "id": "en1-931",

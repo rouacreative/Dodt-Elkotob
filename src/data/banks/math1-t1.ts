@@ -568,7 +568,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "page": "36",
-            "explain": "١ + ٣ = ٤."
+            "explain": "جملة الجمع ١ + ٣ = ٤ هي الوحيدة التي ناتجها ٤؛ أما ١ + ٨ = ٩ و٣ + ٤ = ٧ و٨ + ٢ = ١٠ فنواتجها ليست ٤ (ص٣٦)."
         },
         {
             "id": "math1-954",
@@ -789,7 +789,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "page": "44",
-            "explain": "٥ − ٣ = ٢."
+            "explain": "عندما نأخذ ٣ من ٥ يتبقى ٢، لأن ٥ − ٣ = ٢ (ص٤٤)."
         },
         {
             "id": "math1-967",
@@ -840,7 +840,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "page": "46",
-            "explain": "٧ − ٤ = ٣."
+            "explain": "معك ٧ ثمرات وأكلت ٤، فيتبقى ٣ لأن ٧ − ٤ = ٣ (ص٤٦)."
         },
         {
             "id": "math1-970",
@@ -857,7 +857,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "page": "46",
-            "explain": "٩ − ٣ = ٦."
+            "explain": "من ٩ قطع حلوى أكلت ٣، فيتبقى ٦ لأن ٩ − ٣ = ٦ (ص٤٦)."
         },
         {
             "id": "math1-971",
@@ -1027,7 +1027,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "page": "50",
-            "explain": "٧ − ٤ = ٣."
+            "explain": "الفرق بين ٧ سيارات و٤ دراجات هو ٧ − ٤ = ٣ (ص٥٠)."
         },
         {
             "id": "math1-981",
@@ -1044,7 +1044,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "page": "50",
-            "explain": "٦ − ٤ = ٢."
+            "explain": "الفرق بين ٦ زهور حمراء و٤ زهور بيضاء هو ٦ − ٤ = ٢ (ص٥٠)."
         },
         {
             "id": "math1-982",
@@ -1061,7 +1061,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "page": "50",
-            "explain": "٦ − ٥ = ١."
+            "explain": "الفرق بين ٦ و٥ هو ٦ − ٥ = ١ (ص٥٠)."
         },
         {
             "id": "math1-1001",
