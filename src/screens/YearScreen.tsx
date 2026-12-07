@@ -23,6 +23,8 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
     const yearPapers = PAPERS.filter((paper) => paper.year === year.id);
     const paperSubjects: { name: string; count: number; ministry: number; ours: number }[] = [];
     yearPapers.forEach((paper) => {
+        // مواد «مواد أخرى» ليها قسم لوحدها تحت، فمش بتتكرر في قائمة النماذج فوق.
+        if (!year.subjects.some((sub) => sub.name === paper.subject)) return;
         const found = paperSubjects.filter((item) => item.name === paper.subject)[0];
         if (found) {
             found.count += 1;
@@ -32,6 +34,19 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
         }
     });
     const yearQuestions = year.subjects.reduce((sum, item) => sum + bankCount(item.bankId), 0);
+    // مواد بتتدرس فعلًا في المدارس بس مش من مواد المنهج الأساسية: بتظهر في قسم لوحده «مواد أخرى».
+    const otherNames: string[] = [];
+    const pushOther = (name: string) => {
+        if (!name) return;
+        if (year.subjects.some((sub) => sub.name === name)) return;
+        if (otherNames.indexOf(name) >= 0) return;
+        otherNames.push(name);
+    };
+    (year.extraSubjects || []).forEach(pushOther);
+    yearPapers.forEach((paper) => pushOther(paper.subject));
+    const otherSubjects = otherNames
+        .map((name) => ({ name, count: yearPapers.filter((paper) => paper.subject === name).length }))
+        .filter((item) => item.count > 0);
     return <SiteLayout
         head={<SiteHead variant="inner" onHome={onHome} onBooks={onBooks} />}
         trail={<Crumb onBack={onBack} items={[{ label: 'الرئيسية', onClick: onHome }, { label: year.name }]} />}
@@ -101,28 +116,33 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
                         <span className="bwq-chev"><ChevronEnd /></span>
                     </button>;
                 })}
-                {PAPERS
-                    .filter((paper) => paper.year === year.id && !year.subjects.some((sub) => sub.name === paper.subject))
-                    .filter((paper, index, list) => list.findIndex((other) => other.subject === paper.subject) === index)
-                    .map((paper) => {
-                        const count = PAPERS.filter((other) => other.year === year.id && other.subject === paper.subject).length;
-                        return <button
-                            key={`extra-${paper.subject}`}
-                            type="button"
-                            className="bwq-card"
-                            onClick={() => onSubject(paper.subject)}
-                        >
-                            <span className="bwq-card-body">
-                                <span className="bwq-card-title">{paper.subject}</span>
-                                <span className="bwq-card-meta">
-                                    <span className="bwq-chipx is-solid">{ar(count)} نماذج</span>
-                                    <span className="bwq-chipx">بإجابات دودة الكتب</span>
-                                </span>
-                            </span>
-                            <span className="bwq-chev"><ChevronEnd /></span>
-                        </button>;
-                    })}
             </div>
         </section>
+
+        {otherSubjects.length > 0
+            ? <section className="bwq-sec">
+                <div className="bwq-sec-head">
+                    <h2 className="bwq-sec-t">مواد أخرى</h2>
+                    <span className="bwq-sec-n">{ar(otherSubjects.length)} مادة</span>
+                </div>
+                <p className="bwq-sec-note">مواد وامتحانات بتتدرس فعلًا في مدارس تانية. عندها نماذج امتحانات من إعداد دودة الكتب، وباقي عليها بنك الأسئلة.</p>
+                <div className="bwq-grid">
+                    {otherSubjects.map((item) => <button
+                        key={`other-${item.name}`}
+                        type="button"
+                        className="bwq-card"
+                        onClick={() => onSubject(item.name)}
+                    >
+                        <span className="bwq-card-body">
+                            <span className="bwq-card-title">{item.name}</span>
+                            <span className="bwq-card-meta">
+                                <span className="bwq-chipx is-gold">{ar(item.count)} نماذج امتحانات</span>
+                            </span>
+                        </span>
+                        <span className="bwq-chev"><ChevronEnd /></span>
+                    </button>)}
+                </div>
+            </section>
+            : null}
     </SiteLayout>;
 }

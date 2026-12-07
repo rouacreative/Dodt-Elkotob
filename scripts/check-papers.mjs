@@ -36,7 +36,9 @@ const loadFile = (file) => {
 const curriculum = loadFile(path.join(root, 'src/data/curriculum.ts'));
 const subjectsByYear = {};
 for (const stage of curriculum.STAGES || []) {
-    for (const year of stage.years || []) subjectsByYear[year.id] = (year.subjects || []).map((subject) => subject.name);
+    for (const year of stage.years || []) {
+        subjectsByYear[year.id] = (year.subjects || []).map((subject) => subject.name).concat(year.extraSubjects || []);
+    }
 }
 
 const subjectMismatch = {};

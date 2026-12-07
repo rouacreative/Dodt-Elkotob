@@ -4,7 +4,7 @@
 export type ResourceKind = "book" | "models" | "assessments";
 export type Resource = { label: string; url: string; kind: ResourceKind };
 export type Subject = { id: string; name: string; edition?: string; resources: Resource[]; bankId?: string };
-export type Year = { id: string; name: string; short: string; subjects: Subject[]; officialLinks?: Resource[] };
+export type Year = { id: string; name: string; short: string; subjects: Subject[]; extraSubjects?: string[]; officialLinks?: Resource[] };
 export type Stage = { id: string; name: string; years: Year[] };
 
 export const STAGES: Stage[] = [
@@ -584,6 +584,7 @@ export const STAGES: Stage[] = [
                 "id": "primary-6",
                 "name": "الصف السادس الابتدائي",
                 "short": "السادس",
+                "extraSubjects": ["امتحان مجمع متعدد التخصصات"],
                 "subjects": [
                     {
                         "id": "اللغة-العربية",
@@ -1174,6 +1175,7 @@ export const STAGES: Stage[] = [
                 "id": "prep-3",
                 "name": "الصف الثالث الإعدادي",
                 "short": "الثالث",
+                "extraSubjects": ["اللغة الصينية - لغة ثانية", "اللغة الألمانية - لغة أولى", "اللغة الألمانية - لغة ثانية", "اللغة الإيطالية - لغة ثانية", "اللغة الإسبانية - لغة ثانية", "اللغة الفرنسية - لغة أولى", "امتحان مجمع متعدد التخصصات"],
                 "subjects": [
                     {
                         "id": "اللغة-العربية",
