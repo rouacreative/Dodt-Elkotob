@@ -7,7 +7,7 @@ export const paper: ModelPaper = {
     "id": "sec-2--english-2--spec-paper-1",
     "kind": "ours",
     "title": "English (second foreign language) - Second Year Secondary - Term 1 - model paper on the ministry specification",
-    "subject": "اللغة الإنجليزية-لغة أجنبية ثانية",
+    "subject": "اللغة الإنجليزية (لغة ثانية)",
     "year": "sec-2",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/English_2_sec_1_2.pdf",
     "minutes": 120,

@@ -7,7 +7,7 @@ export const paper: ModelPaper = {
     "id": "sec-2--italian--spec-paper-1",
     "kind": "ours",
     "title": "Italiano (seconda lingua straniera) - Seconda classe secondaria - Primo semestre - modello sulla specifica del ministero",
-    "subject": "اللغة الإيطالية-لغة أجنبية ثانية",
+    "subject": "اللغة الإيطالية (لغة ثانية)",
     "year": "sec-2",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Italy_sec_1_2.pdf",
     "minutes": 90,

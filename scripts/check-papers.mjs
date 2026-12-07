@@ -12,6 +12,7 @@ import ts from 'typescript';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dir = path.join(root, 'src/data/papers');
 const baselinePath = path.join(root, 'scripts/papers-unscored-baseline.json');
+const subjectBaselinePath = path.join(root, 'scripts/papers-subject-baseline.json');
 const update = process.argv.includes('--update');
 
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.ts') && f !== 'index.ts' && f !== 'examInfo.ts');
@@ -24,6 +25,21 @@ const load = (file) => {
     return exports.paper;
 };
 
+// المنهج: كل ورقة لازم مادتها تكون مكتوبة بنفس الاسم في منهج صفها، وإلا بتظهر برّه مكانها.
+const loadFile = (file) => {
+    const source = fs.readFileSync(file, 'utf8');
+    const js = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText;
+    const exports = {};
+    new Function('exports', 'module', 'require', js)(exports, { exports }, () => ({}));
+    return exports;
+};
+const curriculum = loadFile(path.join(root, 'src/data/curriculum.ts'));
+const subjectsByYear = {};
+for (const stage of curriculum.STAGES || []) {
+    for (const year of stage.years || []) subjectsByYear[year.id] = (year.subjects || []).map((subject) => subject.name);
+}
+
+const subjectMismatch = {};
 const unscoredByPaper = {};
 const problems = [];
 let papers = 0;
@@ -56,12 +72,18 @@ for (const file of files) {
         if (!String(question.why || '').trim()) problems.push(`${file} س${question.n}: اختيار من متعدد بلا إجابة ومن غير سبب مكتوب`);
     }
     if (unscored) unscoredByPaper[paper.id || file] = unscored;
+
+    const yearSubjects = subjectsByYear[paper.year];
+    if (!yearSubjects) subjectMismatch[file] = `الصف ${paper.year} مش موجود في المنهج`;
+    else if (!yearSubjects.includes(paper.subject)) subjectMismatch[file] = `${paper.year} · ${paper.subject}`;
 }
 
 const baseline = fs.existsSync(baselinePath) ? JSON.parse(fs.readFileSync(baselinePath, 'utf8')) : {};
+const subjectBaseline = fs.existsSync(subjectBaselinePath) ? JSON.parse(fs.readFileSync(subjectBaselinePath, 'utf8')) : {};
 
 if (update) {
     fs.writeFileSync(baselinePath, JSON.stringify(unscoredByPaper, null, 2) + '\n', 'utf8');
+    fs.writeFileSync(subjectBaselinePath, JSON.stringify(subjectMismatch, null, 2) + '\n', 'utf8');
     console.log(`اتحدّث الـbaseline: ${Object.keys(unscoredByPaper).length} ورقة فيها أسئلة مش محسوبة.`);
     process.exit(0);
 }
@@ -75,7 +97,12 @@ for (const [id, count] of Object.entries(unscoredByPaper)) {
     }
 }
 
-console.log(`أوراق: ${papers} · أسئلة: ${questions} · أوراق فيها أسئلة مش محسوبة (قديمة): ${Object.keys(unscoredByPaper).length}`);
+for (const [file, detail] of Object.entries(subjectMismatch)) {
+    if (subjectBaseline[file] === detail) continue;
+    problems.push(`${file}: المادة «${detail}» مش مكتوبة بنفس الاسم في منهج الصف — الورقة هتظهر برّه مادتها. صحّح الاسم أو ضيف المادة للمنهج الأول`);
+}
+
+console.log(`أوراق: ${papers} · أسئلة: ${questions} · أوراق فيها أسئلة مش محسوبة (قديمة): ${Object.keys(unscoredByPaper).length} · أوراق مادتها مش مطابقة للمنهج: ${Object.keys(subjectMismatch).length}`);
 if (problems.length) {
     console.error('مشاكل:');
     for (const problem of problems) console.error(' - ' + problem);

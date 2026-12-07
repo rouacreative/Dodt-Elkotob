@@ -6,7 +6,7 @@ export const images: Record<string, string> = {
 export const paper: ModelPaper = {
     "id": "prep-3--french-2--spec-paper-1",
     "title": "اللغة الفرنسية (لغة ثانية) - الصف الثالث الإعدادي - الفصل الدراسي الأول - ورقة على مواصفات الوزارة (استرشادية)",
-    "subject": "اللغة الفرنسية - لغة ثانية",
+    "subject": "اللغة الفرنسية (لغة ثانية)",
     "year": "prep-3",
     "sourceUrl": "https://ellibrary.moe.gov.eg/ExamPaperSpecifications/",
     "minutes": 90,

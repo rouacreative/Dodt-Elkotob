@@ -7,7 +7,7 @@ export const paper: ModelPaper = {
     "id": "sec-2--french-2--spec-paper-1",
     "kind": "ours",
     "title": "Français (2ème langue étrangère) - 2ème année secondaire - 1er semestre - Épreuve modèle selon la spécification ministérielle",
-    "subject": "اللغة الفرنسية-لغة أجنبية ثانية",
+    "subject": "اللغة الفرنسية (لغة ثانية)",
     "year": "sec-2",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/French_2_sec_1_2.pdf",
     "minutes": 90,

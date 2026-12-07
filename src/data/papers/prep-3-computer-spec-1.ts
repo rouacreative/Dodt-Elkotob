@@ -4,7 +4,7 @@ export const paper: ModelPaper = {
     "id": "prep-3--computer--spec-paper-1",
     "kind": "ours",
     "title": "الكمبيوتر وتكنولوجيا المعلومات والاتصالات - الصف الثالث الإعدادي - الفصل الدراسي الأول - ورقة على مواصفات الوزارة (استرشادية)",
-    "subject": "الكمبيوتر وتكنولوجيا المعلومات والاتصالات",
+    "subject": "تكنولوجيا المعلومات والاتصالات",
     "year": "prep-3",
     "sourceUrl": "https://ellibrary.moe.gov.eg/ExamPaperSpecifications/",
     "sections": [
