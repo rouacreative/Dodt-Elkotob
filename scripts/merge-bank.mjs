@@ -77,7 +77,14 @@ const runExport = () => {
     }
 };
 
-const files = fillIdx >= 0 ? argv.filter((a, i) => i !== fillIdx && i !== fillIdx + 1) : argv;
+// --bank <id>: لملف فيه مصفوفة أسئلة بس من غير bankId
+const bankIdx = argv.indexOf('--bank');
+const bankOverride = bankIdx >= 0 ? argv[bankIdx + 1] : null;
+const files = argv.filter((a, i) => {
+    if (fillIdx >= 0 && (i === fillIdx || i === fillIdx + 1)) return false;
+    if (bankIdx >= 0 && (i === bankIdx || i === bankIdx + 1)) return false;
+    return true;
+});
 if (!files.length) {
     console.error('استخدام: node scripts/merge-bank.mjs <ملف-إضافات.json> [...]');
     process.exit(1);
@@ -99,8 +106,8 @@ for (const f of files) {
         report.push({ file: p, error: 'JSON غير صالح: ' + e.message });
         continue;
     }
-    const bankId = data.bankId;
-    const incoming = Array.isArray(data.questions) ? data.questions : Array.isArray(data) ? data : null;
+    const bankId = (data && !Array.isArray(data) ? data.bankId : null) || bankOverride;
+    const incoming = Array.isArray(data) ? data : Array.isArray(data.questions) ? data.questions : null;
     if (!bankId || !incoming) {
         report.push({ file: p, error: 'محتاج bankId و questions[]' });
         continue;
