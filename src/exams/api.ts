@@ -354,3 +354,23 @@ export const booksApi = {
     remove: (id: string) => call<{ ok: boolean }>('/api/books', { action: 'delete', id }),
     get: (id: string) => call<{ book: BookFull }>('/api/books', { action: 'get', id }),
 };
+
+// ===== التقارير والتحليلات =====
+export type ReportStudent = { id: string; name: string; phone: string; attempts: number; submitted: number; last_at: string | null; avg: string | null };
+export type ReportTopic = { topic: string; asked: number; wrong: number; wrongPct: number };
+export type ReportWeek = { attempts: number; students: number; avg: string | null };
+export type ReportDay = { day: string; attempts: number; avg: string | null };
+export type ReportStudentWeek = { name: string; attempts: number; avg: string | null; last_at: string | null };
+export type Reports = {
+    students: ReportStudent[];
+    topics: ReportTopic[];
+    week: ReportWeek;
+    before: ReportWeek;
+    days: ReportDay[];
+    studentWeek: ReportStudentWeek[];
+    generatedAt: string;
+};
+
+export const reportsApi = {
+    summary: () => call<Reports>('/api/reports', { action: 'summary' }),
+};

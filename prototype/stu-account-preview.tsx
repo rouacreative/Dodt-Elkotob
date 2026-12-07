@@ -23,7 +23,7 @@ const demoUser = { id: 'stu-1', email: '', role: 'student', name: 'أحمد مح
 if (screen === 'admin') {
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-admin', user: { id: 'a-1', email: 'admin@dodt', role: 'teacher', name: 'الإدارة', status: 'approved', admin: true } }));
 }
-if (['account','teacher','student','booklets','print','books','bookprint'].includes(screen)) {
+if (['account','teacher','student','booklets','print','books','bookprint','reports'].includes(screen)) {
     window.localStorage.removeItem('dodt.exams.session');
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-token', user: screen === 'teacher' ? { ...demoUser, role: 'teacher', name: 'أ. محمد عبد الرحمن' } : demoUser }));
 }
@@ -81,6 +81,35 @@ window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
             ] });
         }
         return json({ ok: true });
+    }
+    if (url.includes('/api/reports')) {
+        const days = [0,1,2,3,4,5,6].map((i) => {
+            const d = new Date(Date.now() - (6 - i) * 86400000);
+            const key = d.toISOString().slice(0, 10);
+            const attempts = [4, 0, 7, 11, 9, 0, 13][i];
+            return { day: key, attempts, avg: attempts ? String([72, 0, 65, 81, 76, 0, 84][i]) : null };
+        });
+        return json({
+            students: [
+                { id: 'p1', name: 'سلمى أحمد', phone: '01011112222', attempts: 12, submitted: 11, last_at: new Date().toISOString(), avg: '84' },
+                { id: 'p2', name: 'يوسف محمود', phone: '01033334444', attempts: 8, submitted: 7, last_at: new Date(Date.now() - 2 * 86400000).toISOString(), avg: '71' },
+                { id: 'p3', name: 'مريم حسن', phone: '01055556666', attempts: 3, submitted: 2, last_at: new Date(Date.now() - 5 * 86400000).toISOString(), avg: '58' },
+            ],
+            topics: [
+                { topic: 'الوحدة الأولى — القوى والحركة', asked: 42, wrong: 24, wrongPct: 57.1 },
+                { topic: 'قواعد النحو — الفاعل والمفعول', asked: 31, wrong: 12, wrongPct: 38.7 },
+                { topic: 'الكسور العشرية', asked: 18, wrong: 5, wrongPct: 27.8 },
+            ],
+            week: { attempts: 44, students: 3, avg: '76' },
+            before: { attempts: 37, students: 3, avg: '72' },
+            days,
+            studentWeek: [
+                { name: 'سلمى أحمد', attempts: 18, avg: '84', last_at: new Date().toISOString() },
+                { name: 'يوسف محمود', attempts: 15, avg: '73', last_at: new Date(Date.now() - 86400000).toISOString() },
+                { name: 'مريم حسن', attempts: 11, avg: '62', last_at: new Date(Date.now() - 2 * 86400000).toISOString() },
+            ],
+            generatedAt: new Date().toISOString(),
+        });
     }
     if (url.includes('/api/books')) {
         if (body.action === 'list') {
@@ -164,6 +193,21 @@ if (screen === 'teacher') {
     );
 } else if (screen === 'bookprint') {
     root.render(<BookPrintScreen id="bk1" onHome={() => {}} />);
+} else if (screen === 'reports') {
+    root.render(
+        <TeacherDashboard
+            name="أ. محمد عبد الرحمن"
+            email="teacher@example.com"
+            initial="م"
+            admin={false}
+            section="reports"
+            onSection={() => {}}
+            stats={{ exams: 9, published: 7, drafts: 2, attempts: 313, weekAttempts: 48, graded: 290, avg: 78, pending: 23 }}
+            recent={[]}
+            onSignOut={() => {}}
+            onHome={() => {}}
+        />,
+    );
 } else if (screen === 'books') {
     root.render(
         <TeacherDashboard
