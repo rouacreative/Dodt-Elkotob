@@ -1848,6 +1848,294 @@ export const bank: Bank = {
             "explain": "الدرس بيقول إن المنيو بيجذب العملاء (ص٢١).",
             "page": "",
             "id": "en5-t1-1015"
+        },
+        {
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "level": "سهل",
+            "text": "What did Adam do on weekends in the past?",
+            "options": [
+                "He woke up early and exercised",
+                "He woke up late and did not exercise much",
+                "He played football every Saturday",
+                "He walked after dinner"
+            ],
+            "answer": 1,
+            "explain": "آدم بيقول إنه في الماضي كان بيصحى متأخر في الويك إند ومكانش بيتحرك كتير (ص٢٨).",
+            "page": "",
+            "id": "en5-t1-1016"
+        },
+        {
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "level": "سهل",
+            "text": "What is Adam's favorite snack now?",
+            "options": [
+                "Chips and burgers",
+                "Apples, bananas, and carrots",
+                "Sweets and soda",
+                "Bread and cheese"
+            ],
+            "answer": 1,
+            "explain": "آدم بيقول إن وجباته الخفيفة المفضلة التفاح والموز والجزر (ص٢٨).",
+            "page": "",
+            "id": "en5-t1-1017"
+        },
+        {
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "level": "متوسط",
+            "text": "How did Adam's family cook their food in the past?",
+            "options": [
+                "They grilled it",
+                "They baked it",
+                "They fried it",
+                "They boiled it"
+            ],
+            "answer": 2,
+            "explain": "آدم بيقول إن أسرته بقت تشوي أو تخبز بدل ما كانت تقلي في الماضي (ص٢٨).",
+            "page": "",
+            "id": "en5-t1-1018"
+        },
+        {
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "level": "سهل",
+            "text": "What do fruits and vegetables give us?",
+            "options": [
+                "Sugar and fat",
+                "Important vitamins",
+                "Carbon dioxide",
+                "Extra water"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن الفواكه والخضروات بتدينا فيتامينات مهمة (ص٢٨–٢٩).",
+            "page": "",
+            "id": "en5-t1-1019"
+        },
+        {
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "level": "سهل",
+            "text": "What is the heart's job?",
+            "options": [
+                "To help us breathe",
+                "To pump blood to all parts of the body",
+                "To carry oxygen only",
+                "To make new blood"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن شغل القلب إنه يضخ الدم لكل أجزاء الجسم (ص٣١).",
+            "page": "",
+            "id": "en5-t1-1020"
+        },
+        {
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "level": "متوسط",
+            "text": "What waste does blood take away?",
+            "options": [
+                "Vitamins",
+                "Carbon dioxide",
+                "Water",
+                "Oxygen"
+            ],
+            "answer": 1,
+            "explain": "الدم بينقل الأكسجين والغذاء للخلايا وبيشيل الفضلات زي ثاني أكسيد الكربون (ص٣١).",
+            "page": "",
+            "id": "en5-t1-1021"
+        },
+        {
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "level": "سهل",
+            "text": "What is the heart?",
+            "options": [
+                "A small tube",
+                "A strong muscle",
+                "A kind of blood vessel",
+                "A bone"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن القلب عضلة قوية (ص٣١).",
+            "page": "",
+            "id": "en5-t1-1022"
+        },
+        {
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "level": "متوسط",
+            "text": "What can hurt your heart, according to the text?",
+            "options": [
+                "Drinking water",
+                "Too much stress",
+                "Sleeping well",
+                "Eating good food"
+            ],
+            "answer": 1,
+            "explain": "النص بيحذر إن التوتر الزائد ممكن يأذي القلب (ص٣١).",
+            "page": "",
+            "id": "en5-t1-1023"
+        },
+        {
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "level": "متوسط",
+            "text": "How can you take care of your heart?",
+            "options": [
+                "By eating fast food and watching TV",
+                "By sleeping late every night",
+                "By eating good food, sleeping well, and drinking a lot of water",
+                "By drinking soda instead of water"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول: اهتم بقلبك بأكل كويس ونوم كافي وشرب مياه كتير (ص٣١).",
+            "page": "",
+            "id": "en5-t1-1024"
+        },
+        {
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "level": "متوسط",
+            "text": "What does exercise do for your heart?",
+            "options": [
+                "It makes it smaller",
+                "It helps it pump better and keeps you from getting sick",
+                "It stops it from beating fast",
+                "It makes blood vessels longer"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن الرياضة بتساعد القلب يضخ أحسن وتمنعك من المرض (ص٣١).",
+            "page": "",
+            "id": "en5-t1-1025"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes!",
+            "level": "سهل",
+            "text": "In the example on page 44, how is the man in Picture (1) feeling?",
+            "options": [
+                "Very cold",
+                "Very hot",
+                "Very tired",
+                "Very hungry"
+            ],
+            "answer": 1,
+            "explain": "المثال بيقول إن في الصورة (١) موجة حر والراجل حاسس بحرارة شديدة (ص٤٤).",
+            "page": "",
+            "id": "en5-t1-1026"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "level": "سهل",
+            "text": "In the word \"leap\", what sound does \"ea\" make?",
+            "options": [
+                "The long \"e\" sound",
+                "The short \"u\" sound",
+                "The long \"o\" sound",
+                "The short \"a\" sound"
+            ],
+            "answer": 0,
+            "explain": "الدرس بيقول إن ea في leap بتطلع صوت e الطويل (ص٥١).",
+            "page": "",
+            "id": "en5-t1-1027"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "level": "سهل",
+            "text": "In the word \"boat\", what sound does \"oa\" make?",
+            "options": [
+                "The long \"e\" sound",
+                "The short \"u\" sound",
+                "The long \"o\" sound",
+                "The short \"i\" sound"
+            ],
+            "answer": 2,
+            "explain": "الدرس بيقول إن oa في boat بتطلع صوت o الطويل (ص٥١).",
+            "page": "",
+            "id": "en5-t1-1028"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "level": "متوسط",
+            "text": "Which of these words has a vowel digraph?",
+            "options": [
+                "cup",
+                "thumb",
+                "well",
+                "read"
+            ],
+            "answer": 3,
+            "explain": "read فيها حرفين متحركين ea بيعملوا صوت واحد، فهي vowel digraph (ص٥١).",
+            "page": "",
+            "id": "en5-t1-1029"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "level": "صعب",
+            "text": "Which of these words does NOT have a vowel digraph?",
+            "options": [
+                "goat",
+                "foot",
+                "hear",
+                "hot"
+            ],
+            "answer": 3,
+            "explain": "goat وfoot وhear فيهم حرفين متحركين، لكن hot فيها حرف متحرك واحد بس (ص٥١).",
+            "page": "",
+            "id": "en5-t1-1030"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "level": "سهل",
+            "text": "Complete: \"The ...... sailed across the lake.\"",
+            "options": [
+                "boat",
+                "meet",
+                "weak",
+                "floods"
+            ],
+            "answer": 0,
+            "explain": "من الكلمات في الصندوق: القارب (boat) هو اللي بيبحر في البحيرة (ص٥١).",
+            "page": "",
+            "id": "en5-t1-1031"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "level": "سهل",
+            "text": "Complete: \"It's nice to ...... my teacher at the break.\"",
+            "options": [
+                "boat",
+                "meet",
+                "weak",
+                "floods"
+            ],
+            "answer": 1,
+            "explain": "meet يعني أقابل، وهي المناسبة للجملة (ص٥١).",
+            "page": "",
+            "id": "en5-t1-1032"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "level": "متوسط",
+            "text": "Complete: \"The ...... made the plants ......\"",
+            "options": [
+                "floods — weak",
+                "boat — weak",
+                "meet — weak",
+                "floods — strong"
+            ],
+            "answer": 0,
+            "explain": "الفيضانات (floods) خلت النباتات ضعيفة (weak) (ص٥١).",
+            "page": "",
+            "id": "en5-t1-1033"
         }
     ]
 };
