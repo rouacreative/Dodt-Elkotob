@@ -1,4 +1,5 @@
 import type { Bank, Question, ModelPaper } from '../data/types';
+import aliasesByBank from '../data/lesson-aliases.json';
 
 // سؤال جاي من نموذج وزارة: نص السؤال للوزارة، والإجابة والشرح من دودة الكتب.
 export type QuizQ = Question & { passage?: string; passageId?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours'; n?: number; modelAnswer?: string; provisional?: boolean; hasMarks?: boolean; answers?: number[] | null };
@@ -175,7 +176,23 @@ export function groupLessons(bank: Bank): LessonGroup[] {
     return groups;
 }
 
+// أسماء دروس قديمة اتغيّرت: مفتاح الدرس القديم بيتحوّل للاسم الحالي بدل ما اللينك يكسر
+const lessonAliases: Record<string, string> = (() => {
+    const flat: Record<string, string> = {};
+    Object.values(aliasesByBank as Record<string, Record<string, string>>).forEach((rows) => {
+        Object.entries(rows || {}).forEach(([from, to]) => {
+            flat[from] = to;
+        });
+    });
+    return flat;
+})();
+
 export function questionsForLesson(list: Question[], key: string | null): Question[] {
     if (!key) return list;
-    return list.filter((q) => lessonKey(q) === key);
+    const direct = list.filter((q) => lessonKey(q) === key);
+    if (direct.length) return direct;
+    const [unit, lesson] = key.split('||');
+    const current = lessonAliases[lesson || ''];
+    if (!current) return direct;
+    return list.filter((q) => lessonKey(q) === `${unit}||${current}`);
 }
