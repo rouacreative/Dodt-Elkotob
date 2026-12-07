@@ -3496,6 +3496,598 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة بتقول إنها كانت بتستخدم الإنترنت بأمان، وتطلب الإذن قبل التنزيل، وعمرها ما تشارك معلوماتها الشخصية. (ص١٩)"
+        },
+        {
+            "id": "eng2p-672",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "Who is being interviewed in the dialogue?",
+            "options": [
+                "Saja, a 14-year-old student",
+                "Amal, a young inventor",
+                "Yara, a teacher",
+                "Nader, a football player"
+            ],
+            "answer": 0,
+            "explain": "الحوار بين مذيع و سجى، طالبة عندها 14 سنة، بيتكلموا عن عاداتها الرقمية. (ص٢١)"
+        },
+        {
+            "id": "eng2p-673",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "How much screen time does Saja usually have each day?",
+            "options": [
+                "She does not use screens at all",
+                "Around 5 to 6 hours including homework",
+                "Less than one hour",
+                "About 12 hours"
+            ],
+            "answer": 1,
+            "explain": "سجى قالت إنها بتقعد حوالي 5 لـ6 ساعات قدام الشاشة، وده شامل الواجب. (ص٢١)"
+        },
+        {
+            "id": "eng2p-674",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "According to Saja, her smartphone is used for homework, researching, chatting and ...",
+            "options": [
+                "driving a car",
+                "watching memes or short videos",
+                "cooking and cleaning",
+                "teaching in a school"
+            ],
+            "answer": 2,
+            "explain": "سجى بتستخدم الموبايل في الواجب والبحث والدردشة ومشاهدة الميمز والفيديوهات القصيرة. (ص٢١)"
+        },
+        {
+            "id": "eng2p-675",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "What is Saja's opinion about emojis and memes?",
+            "options": [
+                "They are always a waste of time",
+                "They can be funny and creative",
+                "They should be banned in schools",
+                "They are only for adults"
+            ],
+            "answer": 3,
+            "explain": "سجى قالت إن استخدام الإيموجي والميمز ممكن يكون مضحك ومبدع. (ص٢١)"
+        },
+        {
+            "id": "eng2p-676",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "How does Saja try to balance real life and screen time?",
+            "options": [
+                "She puts her phone away during meals",
+                "She turns off her phone all day",
+                "She deletes all her social media accounts",
+                "She only uses her phone at night"
+            ],
+            "answer": 0,
+            "explain": "سجى بتقول إنها بتحط الموبايل بعيد وقت الأكل، وبتحدد وقت الشاشة قبل النوم. (ص٢١)"
+        },
+        {
+            "id": "eng2p-677",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "According to Saja, what should we limit before bed?",
+            "options": [
+                "Family meals",
+                "Screen time",
+                "Homework",
+                "Sport"
+            ],
+            "answer": 1,
+            "explain": "سجى رأيها إننا لازم نحدد وقت الشاشة قبل النوم. (ص٢١)"
+        },
+        {
+            "id": "eng2p-678",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "What does Saja do instead of spending more time on screens?",
+            "options": [
+                "She studies all night",
+                "She spends more time outside with friends or does sports",
+                "She sleeps all afternoon",
+                "She watches more videos"
+            ],
+            "answer": 2,
+            "explain": "سجى بتحاول تقضي وقت أكتر برة مع أصحابها أو تعمل رياضة. (ص٢١)"
+        },
+        {
+            "id": "eng2p-679",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "Saja warns other students not to let their screen ...",
+            "options": [
+                "break down",
+                "control them",
+                "go offline",
+                "help them learn"
+            ],
+            "answer": 3,
+            "explain": "نصيحة سجى: عادي تستمتع بالشاشة، بس ما تسيبهاش تتحكم فيك. (ص٢١)"
+        },
+        {
+            "id": "eng2p-680",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "In the dialogue, the host describes Saja's generation as ...",
+            "options": [
+                "digital natives",
+                "the lost generation",
+                "slow learners",
+                "offline students"
+            ],
+            "answer": 0,
+            "explain": "المذيع وصف جيلها بأنه digital natives، يعني اللي اتربوا وسط التكنولوجيا. (ص٢١)"
+        },
+        {
+            "id": "eng2p-681",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "The \"Real Talk Tip\" in the lesson is about ...",
+            "options": [
+                "interrupting your partner",
+                "using polite disagreement to express your opinion",
+                "speaking as fast as possible",
+                "avoiding eye contact"
+            ],
+            "answer": 1,
+            "explain": "الـReal Talk Tip بيقول استخدم اعتراض مؤدب عشان تعبر عن رأيك. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-682",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "Which phrase shows polite disagreement according to the Real Talk Tip?",
+            "options": [
+                "I will not listen to you",
+                "That's true, but in my opinion ...",
+                "You are completely wrong",
+                "Stop talking, please"
+            ],
+            "answer": 2,
+            "explain": "من العبارات اللي بيوصي بيها الدرس: That's true, but in my opinion... و I understand, but I prefer... (ص٢٢)"
+        },
+        {
+            "id": "eng2p-683",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Let's Talk: Finding Balance",
+            "topic": "Finding Balance",
+            "level": "متوسط",
+            "text": "In the dialogue, Saja says her screen time includes ...",
+            "options": [
+                "sports training",
+                "homework",
+                "family visits",
+                "sleeping hours"
+            ],
+            "answer": 3,
+            "explain": "سجى حسبت الـ5 لـ6 ساعات شاملة الواجب. (ص٢١)"
+        },
+        {
+            "id": "eng2p-684",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "What does Student A think about their screen time?",
+            "options": [
+                "That it is fine because they are digital natives",
+                "That it is too long and unhealthy",
+                "That it should be doubled",
+                "That screens are useless for learning"
+            ],
+            "answer": 0,
+            "explain": "الطالب A بيقول إن وقت الشاشة بتاعهم كويس لأنهم digital natives وبيتعلموا ويتكلموا ويتسلوا بيه. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-685",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "What is Student B's opinion in the role-play?",
+            "options": [
+                "Learning online is impossible",
+                "Too much time on smartphones can be unhealthy and we need more balance",
+                "Screen time does not affect anyone",
+                "Students should use phones all day"
+            ],
+            "answer": 1,
+            "explain": "الطالب B بيقول: That's true, but too much time on smartphones can be unhealthy. I think we need more balance. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-686",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Which phrase does Student B use to disagree politely?",
+            "options": [
+                "I refuse",
+                "That's true, but ...",
+                "You are wrong",
+                "Nonsense"
+            ],
+            "answer": 2,
+            "explain": "الطالب B استخدم That's true, but ... عشان يعترض بأدب. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-687",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "What does Student A love doing online?",
+            "options": [
+                "Reading long articles",
+                "Checking social media and sending emojis and funny memes",
+                "Writing formal emails",
+                "Watching the news only"
+            ],
+            "answer": 3,
+            "explain": "الطالب A بيقول إنه بيحب يتصفح السوشيال ميديا ويبعت إيموجي وميمز مضحكة. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-688",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Student B says we should also enjoy life ...",
+            "options": [
+                "offline",
+                "online only",
+                "at night only",
+                "on social media"
+            ],
+            "answer": 0,
+            "explain": "الطالب B قال: I get it, but we should also enjoy life offline. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-689",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "\"I get it, but ...\" is used to ...",
+            "options": [
+                "end the conversation",
+                "show that you understand the other person and then give a different opinion",
+                "agree completely with the speaker",
+                "change the subject"
+            ],
+            "answer": 1,
+            "explain": "التعبير I get it, but ... معناه إني فاهمك، بس عندي رأي مختلف. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-690",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Which set of words is in the Target Vocabulary box of the lesson?",
+            "options": [
+                "run, jump, swim, climb",
+                "balance, connect, digital habits, generation, smartphone, trends",
+                "apple, banana, orange, grape",
+                "teacher, doctor, engineer, farmer"
+            ],
+            "answer": 2,
+            "explain": "صندوق المفردات فيه: balance - connect - digital habits - generation - smartphone - trends وعبارات الاعتراض المؤدب. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-691",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "In the Target Vocabulary, \"digital habits\" refers to ...",
+            "options": [
+                "the number of devices a school owns",
+                "the regular way a person uses digital devices and the internet",
+                "the speed of an internet connection",
+                "a type of computer game"
+            ],
+            "answer": 3,
+            "explain": "digital habits يعني عاداتك اليومية في استخدام الأجهزة الرقمية والإنترنت. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-692",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "In the Target Vocabulary, \"connect\" means ...",
+            "options": [
+                "to join or link with someone",
+                "to disconnect the internet",
+                "to delete an account",
+                "to write a long text"
+            ],
+            "answer": 0,
+            "explain": "connect معناها توصل أو تربط بشخص. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-693",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Which vocabulary word means \"a group of people born around the same time\"?",
+            "options": [
+                "trends",
+                "generation",
+                "balance",
+                "connect"
+            ],
+            "answer": 1,
+            "explain": "generation يعني مجموعة ناس اتولدوا في نفس الفترة الزمنية. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-694",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Student A supports his opinion by saying ...",
+            "options": [
+                "It's how we cook at home",
+                "It's how we learn, chat, and have fun",
+                "It's how we sleep and rest",
+                "It's how we travel abroad"
+            ],
+            "answer": 2,
+            "explain": "الطالب A قال: We're digital natives! It's how we learn, chat, and have fun. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-695",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "The role-play task asks you to read the conversation, then ...",
+            "options": [
+                "translate it into Arabic",
+                "switch roles and create your own using the words in bold",
+                "copy it three times",
+                "memorise it without speaking"
+            ],
+            "answer": 3,
+            "explain": "تعليمات الـRole-Play: اقرأ الحوار بوضوح واحترام، بعدين بدّل الأدوار واعمل حوارك باستخدام الكلمات الغامقة. (ص٢٢)"
+        },
+        {
+            "id": "eng2p-696",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "According to the lesson tip, a blog is ...",
+            "options": [
+                "like an online journal or website where someone writes regularly about a topic",
+                "a printed school magazine",
+                "a private letter to a friend",
+                "a short video on social media"
+            ],
+            "answer": 0,
+            "explain": "الدرس بيقول إن المدونة blog زي مجلة أونلاين أو موقع حد بيكتب فيه بانتظام عن موضوع. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-697",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "A person who writes a blog is called a ...",
+            "options": [
+                "translator",
+                "blogger",
+                "reporter",
+                "novelist"
+            ],
+            "answer": 1,
+            "explain": "اللي بيكتب مدونة اسمه blogger. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-698",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "According to the tip, blogs often include ...",
+            "options": [
+                "only advertisements",
+                "photos, links and even videos",
+                "only long paragraphs",
+                "only comments from readers"
+            ],
+            "answer": 2,
+            "explain": "المدونات كتير بتحتوي على صور ولينكات وحتى فيديوهات. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-699",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "In the blog completion exercise, Gen Alpha are described as true ... because they grow up using technology.",
+            "options": [
+                "digital habits",
+                "digital natives",
+                "screen times",
+                "bloggers"
+            ],
+            "answer": 3,
+            "explain": "نص المدونة بيقول إنهم true digital natives لأنهم اتربوا على التكنولوجيا من سن صغير. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-700",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "In the blog exercise, Gen Alpha follow the latest ... like watching short videos.",
+            "options": [
+                "trends",
+                "games",
+                "smartphones",
+                "emojis"
+            ],
+            "answer": 0,
+            "explain": "الجملة في المدونة: They follow the latest trends like watching short videos. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-701",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "In the blog exercise, Gen Alpha use ... to express their feelings.",
+            "options": [
+                "videos",
+                "emojis",
+                "links",
+                "photos"
+            ],
+            "answer": 1,
+            "explain": "المدونة بتكمل: using emojis، لأنهم بيعبروا بيها عن مشاعرهم. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-702",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "In the blog exercise, Gen Alpha play online ...",
+            "options": [
+                "music",
+                "games",
+                "sports",
+                "cards"
+            ],
+            "answer": 2,
+            "explain": "المدونة بتقول إنهم بيلعبوا online games. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-703",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "In the blog exercise, Gen Alpha spend a lot of ... on their smartphones, tablets and computers.",
+            "options": [
+                "homework",
+                "screen time",
+                "money",
+                "holidays"
+            ],
+            "answer": 3,
+            "explain": "المدونة بتكمل: They spend a lot of screen time on their smartphones, tablets and computers. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-704",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "In the blog exercise, this digital life makes Gen Alpha ... with others and learn new things.",
+            "options": [
+                "connect",
+                "compete",
+                "argue",
+                "travel"
+            ],
+            "answer": 0,
+            "explain": "الجملة: This makes them connect with others and learn new things. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-705",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "In the blog exercise, many Gen Alpha kids have things ... with Generation Z.",
+            "options": [
+                "in balance",
+                "in common",
+                "far apart",
+                "in order"
+            ],
+            "answer": 1,
+            "explain": "المدونة بتكمل: have things in common with Generation Z، زي الاهتمام بالبيئة. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-706",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "The target language in the writing lesson says today's young generation is changing the way we ...",
+            "options": [
+                "work and travel",
+                "live and communicate",
+                "eat and sleep",
+                "read and write"
+            ],
+            "answer": 2,
+            "explain": "من جمل الدرس: Today's young generation is changing the way we live and communicate. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-707",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "The second target language sentence says Gen Alpha rarely spends a day without ...",
+            "options": [
+                "going to school",
+                "using technology",
+                "meeting friends",
+                "eating sweets"
+            ],
+            "answer": 3,
+            "explain": "الجملة التانية في الدرس: Gen Alpha rarely spends a day without using technology. (ص٢٣)"
+        },
+        {
+            "id": "eng2p-708",
+            "unit": "Unit 1: Gen Alpha",
+            "lesson": "Writing: Expressing Identity Online",
+            "topic": "Expressing Identity Online",
+            "level": "متوسط",
+            "text": "The writing task at the end of the unit asks you to write a blog about ...",
+            "options": [
+                "\"A Day in the Life of a Gen Alpha Teen\"",
+                "\"My Favourite Football Team\"",
+                "\"How to Repair a Computer\"",
+                "\"A Trip to the Museum\""
+            ],
+            "answer": 0,
+            "explain": "من صفحة التقييم الذاتي: I can write a blog about \"A Day in the Life of a Gen Alpha Teen\". (ص٢٥)"
         }
     ]
 };
