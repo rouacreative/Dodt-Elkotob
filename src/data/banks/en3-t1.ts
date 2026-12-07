@@ -7187,6 +7187,482 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "When class starts, we sit down. (p. 11)",
             "page": "p. 11"
+        },
+        {
+            "id": "en3-780",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word means the mother of your father or your mother?",
+            "options": [
+                "grandmother",
+                "aunt",
+                "sister",
+                "cousin"
+            ],
+            "answer": 0,
+            "explain": "The family words in the lesson include grandmother, grandfather, aunt, uncle, cousin, sister and brother. (p. 29)",
+            "page": "p. 29"
+        },
+        {
+            "id": "en3-781",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means the daughter of your aunt or your uncle?",
+            "options": [
+                "aunt",
+                "cousin",
+                "sister",
+                "grandmother"
+            ],
+            "answer": 1,
+            "explain": "Your aunt's or uncle's daughter is your cousin. (p. 29)",
+            "page": "p. 29"
+        },
+        {
+            "id": "en3-782",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence uses the possessive pronoun correctly?",
+            "options": [
+                "Hers cat is friendly.",
+                "Him cat is friendly.",
+                "Her cat is friendly.",
+                "She cat is friendly."
+            ],
+            "answer": 2,
+            "explain": "We use my, her and his before a noun: 'Her cat is friendly.' (p. 30)",
+            "page": "p. 30"
+        },
+        {
+            "id": "en3-783",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Culture",
+            "level": "متوسط",
+            "text": "Which celebration reminds Egyptians how brave the Egyptian soldiers are?",
+            "options": [
+                "Sham El-Nessim",
+                "Mother's Day",
+                "Eid Al-Fitr",
+                "The 6th of October"
+            ],
+            "answer": 3,
+            "explain": "The child in the lesson says: 'My favorite celebration is 6th of October. It reminds us how brave the Egyptian soldiers are.' (p. 33)",
+            "page": "p. 33"
+        },
+        {
+            "id": "en3-784",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Culture",
+            "level": "متوسط",
+            "text": "What do families do on Sham El-Nessim according to the lesson?",
+            "options": [
+                "They go to the garden all day, play, and eat salted fish.",
+                "They stay at home and sleep all day.",
+                "They visit their school together.",
+                "They bake bread for the family."
+            ],
+            "answer": 0,
+            "explain": "The lesson says: 'I love Sham El-Nessim as we go to the garden all day, play, and eat salted fish.' (p. 33)",
+            "page": "p. 33"
+        },
+        {
+            "id": "en3-785",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Culture",
+            "level": "متوسط",
+            "text": "Which of these celebrations is NOT mentioned in the lesson?",
+            "options": [
+                "Eid Al-Fitr",
+                "New Year's Day",
+                "Sham El-Nessim",
+                "Mother's Day"
+            ],
+            "answer": 1,
+            "explain": "The celebrations in the lesson are Sham El-Nessim, Mother's Day, Eid Al-Fitr and the 6th of October. (p. 34)",
+            "page": "p. 34"
+        },
+        {
+            "id": "en3-786",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Culture",
+            "level": "سهل",
+            "text": "Complete: 'My favourite celebration is the ___ of October.'",
+            "options": [
+                "1st",
+                "25th",
+                "6th",
+                "21st"
+            ],
+            "answer": 2,
+            "explain": "The lesson text says: 'My favorite celebration is 6th of October.' (p. 33)",
+            "page": "p. 33"
+        },
+        {
+            "id": "en3-787",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the lesson, Eid Al-Fitr is given as an example of:",
+            "options": [
+                "a job",
+                "a family member",
+                "a place",
+                "a celebration"
+            ],
+            "answer": 3,
+            "explain": "The lesson lists Eid Al-Fitr with the other celebrations families celebrate. (p. 34)",
+            "page": "p. 34"
+        },
+        {
+            "id": "en3-788",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word has the /gz/ sound for the letter x?",
+            "options": [
+                "exam",
+                "box",
+                "six",
+                "next"
+            ],
+            "answer": 0,
+            "explain": "In words like exam, exit, example, examine and exist the letter x says /gz/. (p. 35)",
+            "page": "p. 35"
+        },
+        {
+            "id": "en3-789",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word completes the sentence: 'I see the ___ sign'?",
+            "options": [
+                "exist",
+                "exit",
+                "exam",
+                "example"
+            ],
+            "answer": 1,
+            "explain": "The lesson sentence is: 'I see the exit sign.' (p. 35)",
+            "page": "p. 35"
+        },
+        {
+            "id": "en3-790",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "In the riddle 'I start with E and have an X, I'm where you leave', the answer is:",
+            "options": [
+                "example",
+                "elephant",
+                "exit",
+                "exam"
+            ],
+            "answer": 2,
+            "explain": "The riddle describes an exit: it starts with E, has an X, and it is where you leave. (p. 35)",
+            "page": "p. 35"
+        },
+        {
+            "id": "en3-791",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "How is the letter x pronounced in the word 'example'?",
+            "options": [
+                "/ks/",
+                "/z/",
+                "/s/",
+                "/gz/"
+            ],
+            "answer": 3,
+            "explain": "The lesson teaches that x says /gz/ in example, exam, exit, examine and exist. (p. 35)",
+            "page": "p. 35"
+        },
+        {
+            "id": "en3-792",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word from the lesson is spelled correctly?",
+            "options": [
+                "examine",
+                "exsamine",
+                "egzamine",
+                "examin"
+            ],
+            "answer": 0,
+            "explain": "The word in the lesson is 'examine'. (p. 35)",
+            "page": "p. 35"
+        },
+        {
+            "id": "en3-793",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word has the /f/ sound spelled with 'ph'?",
+            "options": [
+                "father",
+                "elephant",
+                "fish",
+                "farm"
+            ],
+            "answer": 1,
+            "explain": "In elephant the letters ph make the /f/ sound. (p. 38)",
+            "page": "p. 38"
+        },
+        {
+            "id": "en3-794",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which letters make the /f/ sound in the word 'graph'?",
+            "options": [
+                "f",
+                "ff",
+                "ph",
+                "gh"
+            ],
+            "answer": 2,
+            "explain": "In graph the digraph ph makes the /f/ sound. (p. 38)",
+            "page": "p. 38"
+        },
+        {
+            "id": "en3-795",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "In the riddle 'I help you call your friend today, even if they're far away', the answer is:",
+            "options": [
+                "photo",
+                "graph",
+                "alphabet",
+                "phone"
+            ],
+            "answer": 3,
+            "explain": "A phone helps you call a friend who is far away. (p. 38)",
+            "page": "p. 38"
+        },
+        {
+            "id": "en3-796",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word completes the sentence: 'The ___ has a long trunk'?",
+            "options": [
+                "elephant",
+                "phone",
+                "photo",
+                "graph"
+            ],
+            "answer": 0,
+            "explain": "The elephant is the animal with a long trunk. (p. 38)",
+            "page": "p. 38"
+        },
+        {
+            "id": "en3-797",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "In the riddle 'You press a button, I make a sound, a memory saved forever found', the answer is:",
+            "options": [
+                "graph",
+                "photo",
+                "phone",
+                "alphabet"
+            ],
+            "answer": 1,
+            "explain": "A photo saves a memory forever. (p. 38)",
+            "page": "p. 38"
+        },
+        {
+            "id": "en3-798",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who takes Nour to school according to the text?",
+            "options": [
+                "Her grandmother",
+                "Her aunt",
+                "Her father and mother",
+                "Her brother"
+            ],
+            "answer": 2,
+            "explain": "Nour says: 'My father and mother take me to school.' (p. 37)",
+            "page": "p. 37"
+        },
+        {
+            "id": "en3-799",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who plays with Nour according to the text?",
+            "options": [
+                "Her sister",
+                "Her cousin",
+                "Her uncle",
+                "Her brother"
+            ],
+            "answer": 3,
+            "explain": "Nour says: 'My brother plays with me.' (p. 37)",
+            "page": "p. 37"
+        },
+        {
+            "id": "en3-800",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the lesson pictures, who reads a story to the child?",
+            "options": [
+                "The grandmother",
+                "The father",
+                "The brother",
+                "The mother"
+            ],
+            "answer": 0,
+            "explain": "The picture shows: 'My grandmother reads me a story.' (p. 36)",
+            "page": "p. 36"
+        },
+        {
+            "id": "en3-801",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the lesson pictures, who cooks food for the family every day?",
+            "options": [
+                "The grandmother",
+                "The mother",
+                "The father",
+                "The brother"
+            ],
+            "answer": 1,
+            "explain": "The picture shows: 'My mother cooks us food every day.' (p. 36)",
+            "page": "p. 36"
+        },
+        {
+            "id": "en3-802",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Nour say about her family at the end of the text?",
+            "options": [
+                "They work at her school.",
+                "They are all teachers.",
+                "They help her grow.",
+                "They live far away."
+            ],
+            "answer": 2,
+            "explain": "Nour ends the text with: 'I love my family. They help me grow.' (p. 37)",
+            "page": "p. 37"
+        },
+        {
+            "id": "en3-803",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What is the job of the aunt in the lesson?",
+            "options": [
+                "A teacher",
+                "A baker",
+                "A pilot",
+                "A doctor"
+            ],
+            "answer": 3,
+            "explain": "The lesson says: 'My aunt works as a doctor. She helps patients.' (p. 40)",
+            "page": "p. 40"
+        },
+        {
+            "id": "en3-804",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Who bakes delicious bread in the lesson?",
+            "options": [
+                "The uncle",
+                "The aunt",
+                "The father",
+                "The mother"
+            ],
+            "answer": 0,
+            "explain": "The lesson says: 'My uncle bakes delicious bread. He is a baker.' (p. 40)",
+            "page": "p. 40"
+        },
+        {
+            "id": "en3-805",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Where does the father work in the lesson?",
+            "options": [
+                "At an airport",
+                "At a school",
+                "In a hospital",
+                "In a bakery"
+            ],
+            "answer": 1,
+            "explain": "The lesson says: 'My father is a teacher. He works at a school.' (p. 40)",
+            "page": "p. 40"
+        },
+        {
+            "id": "en3-806",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does the mother do in her job as a pilot?",
+            "options": [
+                "She teaches children at school.",
+                "She helps patients in a hospital.",
+                "She travels around the world.",
+                "She bakes bread every morning."
+            ],
+            "answer": 2,
+            "explain": "The lesson says: 'My mother is a pilot. She travels around the world.' (p. 40)",
+            "page": "p. 40"
+        },
+        {
+            "id": "en3-807",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which job in the lesson is described as helping patients?",
+            "options": [
+                "A baker",
+                "A pilot",
+                "A teacher",
+                "A doctor"
+            ],
+            "answer": 3,
+            "explain": "The lesson says the aunt works as a doctor and she helps patients. (p. 40)",
+            "page": "p. 40"
         }
     ]
 };
