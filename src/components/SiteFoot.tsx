@@ -17,6 +17,7 @@ export function SiteFoot({ onHome, onBooks }: { onHome?: () => void; onBooks?: (
             <nav className="bwq-foot-nav" aria-label="روابط سريعة">
                 {onHome ? <button type="button" className="bwq-foot-link" onClick={onHome}>الرئيسية</button> : null}
                 {onBooks ? <button type="button" className="bwq-foot-link" onClick={onBooks}>كتب المنهج</button> : null}
+                <a className="bwq-foot-link" href="/teacher">دخول المدرس</a>
             </nav>
         </div>
     </footer>;

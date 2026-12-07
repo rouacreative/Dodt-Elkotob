@@ -30,6 +30,7 @@ export function SiteHead({ onHome, onBooks, variant = 'none' }: {
                 ? <nav className="bwq-nav" aria-label="روابط الموقع">
                     <a href="#stages" onClick={jump('stages')}>الصفوف</a>
                     <a href="#how" onClick={jump('how')}>إزاي تذاكر</a>
+                <a href="/teacher">دخول المدرس</a>
                 </nav>
                 : null}
             {variant === 'none' && onHome
