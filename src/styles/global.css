@@ -2171,3 +2171,7 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 /* الأس والأس السفلي في أي نص، والقاعدة ممكن تكون عربي */
 .mt-sup { font-size: .68em; line-height: 0; vertical-align: super; }
 .mt-sub { font-size: .68em; line-height: 0; vertical-align: sub; }
+
+/* القطعة الأجنبية في سؤال عربي: بلوك ltr لوحده، والتعليمات العربية سطر مستقل */
+.bwq-ltrblock { display: block; direction: ltr; unicode-bidi: isolate; text-align: left; white-space: pre-wrap; margin: 0.45em 0; }
+.bwq-arblock { display: block; unicode-bidi: isolate; }

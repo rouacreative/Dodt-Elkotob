@@ -2,7 +2,7 @@ import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
 import { useEffect, useRef, useState } from 'react';
-import { fmt, fmtMixed, mixedDir, ar } from '../lib/text';
+import { fmt, fmtBlocks, fmtMixed, mixedDir, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
 import { copyText } from '../lib/routes';
 import { loadDraft, saveDraft } from '../lib/drafts';
@@ -142,7 +142,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             </>
                             : null}
                         {q.text
-                            ? <p className="ex-q" dir={dirOf(q.text)}>{fmt(q.text)}</p>
+                            ? <div className="ex-q">{fmtBlocks(q.text)}</div>
                             : null}
                     </section>
                     {isOpen

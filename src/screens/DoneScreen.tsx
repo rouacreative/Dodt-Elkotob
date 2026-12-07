@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
-import { fmt, fmtMixed, mixedDir, ar } from '../lib/text';
+import { fmt, fmtBlocks, fmtMixed, mixedDir, ar } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
 import { paperMarks, paperTime, markingLoaded, paperPrintedTotal, paperOpenMarks } from '../lib/quiz';
 import type { ModelPaper } from '../data/types';
@@ -106,7 +106,7 @@ function ReviewItem({ q, chosen, n, sec }: { q: QuizQ; chosen: number | undefine
             <span className={`ex-pill is-${status}`}>{q.modelAnswer ? 'مقالي' : STATUS_LABEL[status]}</span>
         </header>
         {q.image ? <ZoomFig src={q.image} small /> : null}
-        {q.text ? <p className="ex-ritem-q" dir={dirOf(q.text)}>{fmt(q.text)}</p> : null}
+        {q.text ? <div className="ex-ritem-q">{fmtBlocks(q.text)}</div> : null}
         {status === 'right' ? <AnswerLine kind="right" label="إجابتك" text={chosenText} /> : null}
         {status === 'wrong' ? <>
             <AnswerLine kind="wrong" label="إجابتك" text={chosenText} />

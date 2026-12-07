@@ -135,6 +135,34 @@ export function fmt(text: string): React.ReactNode {
     return <>{parts}</>;
 }
 
+// القطعة الأجنبية (صيني/ياباني/كوري أو نص لاتيني طويل) بتتعزل في بلوك ltr لوحدها
+// والتعليمات العربية تفضل سطر لوحدها، عشان مايدخلش جوه القطعة أي حرف عربي ولا علامة سؤال.
+const CJK = /[\u3400-\u4DBF\u4E00-\u9FFF\u3040-\u30FF\uAC00-\uD7AF]/;
+const AR_SPLIT = /([\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]+)/;
+
+export function fmtBlocks(text: string): React.ReactNode {
+    const parts = text.split(AR_SPLIT);
+    const blocks: { text: string; ltr: boolean }[] = [];
+    for (const part of parts) {
+        const t = part.trim();
+        if (!t) continue;
+        const arabic = /^[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/.test(t);
+        if (arabic) { blocks.push({ text: t, ltr: false }); continue; }
+        if (CJK.test(t) || t.length >= 40) { blocks.push({ text: t, ltr: true }); continue; }
+        const last = blocks[blocks.length - 1];
+        if (last && !last.ltr) last.text += ' ' + t;
+        else blocks.push({ text: t, ltr: false });
+    }
+    if (blocks.length <= 1 && !blocks.some((b) => b.ltr)) return fmt(text);
+    return (
+        <>
+            {blocks.map((b, i) => b.ltr
+                ? <span key={`fb${i}`} dir="ltr" className="bwq-ltrblock">{b.text}</span>
+                : <span key={`fb${i}`} className="bwq-arblock">{fmt(b.text)}</span>)}
+        </>
+    );
+}
+
 export function isArabic(text: string): boolean {
     return ARABIC.test(text);
 }
