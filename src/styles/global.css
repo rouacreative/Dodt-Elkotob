@@ -2209,24 +2209,12 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
     padding: 16px;
     margin: 0 0 14px;
     border-radius: var(--r-lg);
-    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-700) 62%, var(--navy-600) 100%);
+    background:
+        radial-gradient(170px 170px at 100% 0%, rgba(255, 194, 31, 0.2), rgba(255, 194, 31, 0) 72%),
+        linear-gradient(135deg, var(--navy) 0%, var(--navy-700) 62%, var(--navy-600) 100%);
     color: #fff;
     box-shadow: var(--shadow-2);
 }
-
-.staff-hero::after {
-    content: "";
-    position: absolute;
-    inset-inline-start: -46px;
-    top: -56px;
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    background: rgba(255, 194, 31, 0.16);
-    pointer-events: none;
-}
-
-.staff-hero > * { position: relative; z-index: 1; }
 
 .staff-head { display: grid; gap: 6px; justify-items: start; margin: 0 0 14px; }
 
