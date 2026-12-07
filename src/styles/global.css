@@ -2614,12 +2614,12 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 .staff-row-meta { font-size: 12.5px; color: var(--muted); }
 
 .staff-row-foot {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    display: grid;
     gap: 8px;
-    flex-wrap: wrap;
+    justify-items: start;
 }
+
+.staff-row-foot > .staff-chip { justify-self: start; }
 
 .staff-row-actions { display: flex; align-items: center; gap: 8px; }
 
@@ -2715,6 +2715,44 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
     font-weight: 700;
     color: inherit;
     text-decoration: underline;
+}
+
+
+/* ---------- لوحة الإدارة: المدرسين والامتحانات والمحاولات ---------- */
+.staff-ltr { direction: ltr; unicode-bidi: isolate; text-align: right; }
+
+.staff-admin-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.staff-admin-actions .staff-btn { width: 100%; min-height: 42px; padding: 0 10px; }
+.staff-admin-actions .staff-btn.is-quiet { border: 1px solid var(--line); background: #fff; color: var(--navy-700); font-weight: 600; }
+.staff-admin-actions .staff-btn.is-quiet:hover:not(:disabled) { border-color: var(--navy-600); background: var(--gold-soft); }
+.staff-admin-actions .staff-confirm { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; grid-column: 1 / -1; }
+
+.staff-confirm { display: inline-flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+
+.staff-sub {
+    display: grid;
+    gap: 10px;
+    margin-top: 4px;
+    padding: 12px;
+    border-radius: var(--r-md);
+    border: 1px dashed #ddcfae;
+    background: var(--cream);
+}
+
+.staff-sub-title { margin: 0; font-size: 12.5px; font-weight: 700; color: var(--navy-700); }
+.staff-row.is-flat { background: #fffdf8; border-color: var(--line-soft); }
+
+.staff-temp {
+    margin: 0 0 12px;
+    padding: 14px;
+    border-radius: 12px;
+    background: var(--navy);
+    color: var(--gold);
+    font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-align: center;
+    word-break: break-all;
 }
 
 /* ---------- صفحة الطالب ---------- */
@@ -2879,28 +2917,36 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 
 .staff-foot-hint { margin: 10px 0 0; font-size: 12px; line-height: 1.7; color: var(--muted-2); text-align: center; }
 
-/* شريط انتقال سريع بين أقسام لوحة المدرس */
-.staff-jump { display: flex; gap: 8px; overflow-x: auto; margin: 0 0 14px; padding-bottom: 2px; scrollbar-width: none; }
-.staff-jump::-webkit-scrollbar { height: 0; }
-.staff-jump a,
-.staff-jump button {
-    flex: 0 0 auto;
-    display: inline-flex;
+/* شريط انتقال سريع بين أقسام لوحة المدرس: شبكة عمودين على الموبايل، مفيش قص */
+.staff-jump {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 0 0 14px;
+}
+
+.staff-jump button,
+.staff-jump a {
+    display: flex;
     align-items: center;
-    min-height: 38px;
-    padding: 0 14px;
-    border-radius: 999px;
+    justify-content: center;
+    width: 100%;
+    min-height: 40px;
+    padding: 0 10px;
+    border-radius: 12px;
     border: 1px solid var(--line);
     background: #fff;
     color: var(--navy);
+    font: inherit;
     font-size: 13px;
     font-weight: 600;
     text-decoration: none;
-    white-space: nowrap;
+    text-align: center;
+    cursor: pointer;
 }
 
-.staff-jump a:hover,
-.staff-jump button:hover { border-color: var(--navy-600); background: var(--gold-soft); }
+.staff-jump button:hover,
+.staff-jump a:hover { border-color: var(--navy-600); background: var(--gold-soft); }
 
 /* ---------- امتحان الطالب ---------- */
 .exr-page { max-width: 720px; margin: 0 auto; padding: 16px 16px 90px; }

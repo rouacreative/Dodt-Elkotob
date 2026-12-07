@@ -1,18 +1,55 @@
-// لوحة الإدارة: المدرسين اللي مستنيين الموافقة، وموافقة أو رفض.
-// الموافقة على المدرس مرة واحدة، وبعدها امتحاناته بتنشر على طول.
+// لوحة الإدارة: كل المدرسين وحالتهم، موافقة/رفض/إيقاف/تنشيط/حذف،
+// امتحانات المدرس مع إغلاق/فتح/حذف، محاولات الطلبة ودرجاتهم، وباسورد مؤقت بيظهر مرة واحدة.
+// كل النداءات بتمر على src/exams/api (adminApi). الشاشة عرض بس: مافيش أي منطق مصادقة أو schema هنا.
 
 import { useEffect, useState } from 'react';
-import { SiteHead } from '../components/SiteHead';
 import { auth, type ExamUser } from '../exams/auth';
-import { adminApi, type PendingTeacher } from '../exams/api';
+import { adminApi, type AdminAttempt, type AdminExam, type AdminTeacher } from '../exams/api';
+import { Alert, Card, Empty, ExamPage, PageHead, PageLoading, Spinner } from '../components/exam-ui';
+
+type TempPass = { name: string; email: string; password: string };
+
+const STATUS_TEXT: Record<string, string> = {
+    pending: 'مستني الموافقة',
+    approved: 'مفعّل',
+    rejected: 'مرفوض',
+    suspended: 'موقوف',
+};
+
+const statusClass = (status: string) => (
+    status === 'approved' ? 'is-live' : status === 'pending' ? 'is-pending' : 'is-closed'
+);
+
+const examStatusText = (status: AdminExam['status']) => (
+    status === 'draft' ? 'مسودة' : status === 'published' ? 'منشور' : 'مقفول'
+);
+
+const examStatusClass = (status: AdminExam['status']) => (
+    status === 'draft' ? 'is-draft' : status === 'published' ? 'is-live' : 'is-closed'
+);
+
+const ar = (value: number) => value.toLocaleString('ar-EG');
+
+const dayOf = (value: string | null) => {
+    if (!value) return '';
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? '' : date.toLocaleDateString('ar-EG', { day: 'numeric', month: 'short' });
+};
 
 export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeacher: () => void }) {
     const [user, setUser] = useState<ExamUser | null>(auth.stored()?.user || null);
     const [checking, setChecking] = useState(true);
-    const [teachers, setTeachers] = useState<PendingTeacher[]>([]);
+    const [teachers, setTeachers] = useState<AdminTeacher[]>([]);
     const [busy, setBusy] = useState('');
     const [error, setError] = useState('');
     const [notice, setNotice] = useState('');
+    const [tempPass, setTempPass] = useState<TempPass | null>(null);
+    const [query, setQuery] = useState('');
+    const [openTeacher, setOpenTeacher] = useState('');
+    const [teacherExams, setTeacherExams] = useState<AdminExam[]>([]);
+    const [openExam, setOpenExam] = useState('');
+    const [examAttempts, setExamAttempts] = useState<AdminAttempt[]>([]);
+    const [askDelete, setAskDelete] = useState('');
 
     useEffect(() => {
         let alive = true;
@@ -26,7 +63,7 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
 
     const load = async () => {
         try {
-            const data = await adminApi.pending();
+            const data = await adminApi.teachers();
             setTeachers(data.teachers);
         } catch (err) {
             setError(err instanceof Error ? err.message : 'تعذّر تحميل القايمة');
@@ -38,12 +75,20 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [user?.id]);
 
-    const decide = async (teacherId: string, action: 'approve' | 'reject') => {
-        setBusy(teacherId);
+    const decide = async (teacher: AdminTeacher, action: 'approve' | 'reject' | 'suspend' | 'activate') => {
+        setBusy(`${teacher.id}:${action}`);
         setError('');
         try {
-            await (action === 'approve' ? adminApi.approve(teacherId) : adminApi.reject(teacherId));
-            setNotice(action === 'approve' ? 'المدرس اتفعّل.' : 'المدرس اترفض.');
+            if (action === 'approve') await adminApi.approve(teacher.id);
+            else if (action === 'reject') await adminApi.reject(teacher.id);
+            else if (action === 'suspend') await adminApi.suspend(teacher.id);
+            else await adminApi.activate(teacher.id);
+            setNotice(
+                action === 'approve' ? 'المدرس اتفعّل.'
+                    : action === 'reject' ? 'المدرس اترفض.'
+                        : action === 'suspend' ? 'المدرس اتوقف.'
+                            : 'المدرس رجع مفعّل.',
+            );
             await load();
         } catch (err) {
             setError(err instanceof Error ? err.message : 'تعذّر تنفيذ الطلب');
@@ -52,52 +97,306 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
         }
     };
 
+    const removeTeacher = async (teacher: AdminTeacher) => {
+        setAskDelete('');
+        setBusy(`${teacher.id}:delete`);
+        setError('');
+        try {
+            await adminApi.deleteTeacher(teacher.id);
+            setNotice('المدرس اتحذف.');
+            if (openTeacher === teacher.id) {
+                setOpenTeacher('');
+                setTeacherExams([]);
+                setOpenExam('');
+                setExamAttempts([]);
+            }
+            await load();
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر حذف المدرس');
+        } finally {
+            setBusy('');
+        }
+    };
+
+    const resetPassword = async (teacher: AdminTeacher) => {
+        setBusy(`${teacher.id}:reset`);
+        setError('');
+        try {
+            const data = await adminApi.resetPassword(teacher.id);
+            setTempPass({
+                name: data.teacher.full_name || data.teacher.email,
+                email: data.teacher.email,
+                password: data.password,
+            });
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر إعادة تعيين الباسورد');
+        } finally {
+            setBusy('');
+        }
+    };
+
+    const openTeacherExams = async (teacher: AdminTeacher) => {
+        setOpenExam('');
+        setExamAttempts([]);
+        if (openTeacher === teacher.id) {
+            setOpenTeacher('');
+            setTeacherExams([]);
+            return;
+        }
+        setOpenTeacher(teacher.id);
+        setTeacherExams([]);
+        setBusy(`${teacher.id}:exams`);
+        setError('');
+        try {
+            const data = await adminApi.exams(teacher.id);
+            setTeacherExams(data.exams);
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر تحميل امتحانات المدرس');
+        } finally {
+            setBusy('');
+        }
+    };
+
+    const examAction = async (exam: AdminExam, action: 'close' | 'open' | 'delete') => {
+        setAskDelete('');
+        setBusy(`${exam.id}:${action}`);
+        setError('');
+        try {
+            if (action === 'close') {
+                await adminApi.closeExam(exam.id);
+                setNotice('الامتحان اتقفل.');
+            } else if (action === 'open') {
+                await adminApi.openExam(exam.id);
+                setNotice('الامتحان اترجع منشور.');
+            } else {
+                await adminApi.deleteExam(exam.id);
+                setNotice('الامتحان اتحذف.');
+                if (openExam === exam.id) {
+                    setOpenExam('');
+                    setExamAttempts([]);
+                }
+            }
+            if (openTeacher) {
+                const data = await adminApi.exams(openTeacher);
+                setTeacherExams(data.exams);
+            }
+            await load();
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر تنفيذ الطلب');
+        } finally {
+            setBusy('');
+        }
+    };
+
+    const openExamAttempts = async (exam: AdminExam) => {
+        if (openExam === exam.id) {
+            setOpenExam('');
+            setExamAttempts([]);
+            return;
+        }
+        setOpenExam(exam.id);
+        setExamAttempts([]);
+        setBusy(`${exam.id}:attempts`);
+        setError('');
+        try {
+            const data = await adminApi.attempts(exam.id);
+            setExamAttempts(data.attempts);
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر تحميل المحاولات');
+        } finally {
+            setBusy('');
+        }
+    };
+
     if (checking) {
-        return <main className="tch-page"><p>بنحمّل…</p></main>;
+        return <ExamPage onHome={onHome}><PageLoading /></ExamPage>;
     }
 
     if (!user || !user.admin) {
         return (
-            <main className="tch-page">
-                <SiteHead />
-                <h1>لوحة الإدارة</h1>
-                <p className="tch-err">الصفحة دي للإدارة بس.</p>
-                <button type="button" className="tch-link" onClick={onTeacher}>صفحة المدرس</button>
-                <button type="button" className="tch-link" onClick={onHome}>رجوع للرئيسية</button>
-            </main>
+            <ExamPage onHome={onHome}>
+                <PageHead eyebrow="منصة الامتحانات" title="لوحة الإدارة" lede="الصفحة دي للإدارة بس." />
+                <Card className="is-auth">
+                    <Alert>الحساب اللي داخل مش حساب إدارة.</Alert>
+                    <div className="staff-actions">
+                        <button type="button" className="staff-btn is-ghost" onClick={onTeacher}>صفحة المدرس</button>
+                        <button type="button" className="staff-btn is-quiet" onClick={onHome}>رجوع للرئيسية</button>
+                    </div>
+                </Card>
+            </ExamPage>
         );
     }
 
-    return (
-        <main className="tch-page">
-            <SiteHead />
-            <header className="tch-top">
-                <h1>لوحة الإدارة</h1>
-                <button type="button" className="tch-link" onClick={onTeacher}>لوحة المدرس</button>
-            </header>
-            {notice ? <p className="tch-ok">{notice}</p> : null}
-            {error ? <p className="tch-err">{error}</p> : null}
+    const term = query.trim();
+    const shown = term
+        ? teachers.filter((teacher) => `${teacher.full_name} ${teacher.email}`.includes(term))
+        : teachers;
+    const pendingCount = teachers.filter((teacher) => teacher.approval_status === 'pending').length;
 
-            <section className="tch-card">
-                <h2>مدرسين مستنيين الموافقة</h2>
-                {teachers.length === 0 ? <p className="tch-sub">مفيش طلبات مستنية.</p> : (
-                    <ul className="tch-list">
-                        {teachers.map((teacher) => (
-                            <li key={teacher.id}>
-                                <div className="tch-item is-static">
-                                    <b>{teacher.full_name || 'من غير اسم'}</b>
-                                    <span dir="ltr">{teacher.email}</span>
-                                    <span>{teacher.approval_status === 'pending' ? 'مستني' : 'مرفوض'}</span>
-                                </div>
-                                <div className="tch-row">
-                                    <button type="button" className="tch-primary" onClick={() => decide(teacher.id, 'approve')} disabled={busy === teacher.id}>موافق</button>
-                                    <button type="button" className="tch-link" onClick={() => decide(teacher.id, 'reject')} disabled={busy === teacher.id}>رفض</button>
-                                </div>
-                            </li>
-                        ))}
+    return (
+        <ExamPage onHome={onHome} wide>
+            <header className="staff-dash-head">
+                <div className="staff-dash-title">
+                    <span className="staff-eyebrow">منصة الامتحانات</span>
+                    <h1 className="staff-title">لوحة الإدارة</h1>
+                </div>
+                <div className="staff-top-actions">
+                    <button type="button" className="staff-top-btn" onClick={onTeacher}>لوحة المدرس</button>
+                </div>
+            </header>
+
+            {notice ? <Alert tone="ok">{notice}</Alert> : null}
+            {error ? <Alert>{error}</Alert> : null}
+
+            {tempPass ? (
+                <Card className="is-auth" title="باسورد مؤقت" note="بيظهر مرة واحدة">
+                    <p className="staff-state-text">
+                        باسورد جديد لـ <b>{tempPass.name}</b> (<span dir="ltr">{tempPass.email}</span>).
+                        ابعته للمدرس، وخلّيه يغيّره بعد أول دخول.
+                    </p>
+                    <p className="staff-temp" dir="ltr">{tempPass.password}</p>
+                    <button type="button" className="staff-btn is-quiet" onClick={() => setTempPass(null)}>تمام، شيله من الشاشة</button>
+                </Card>
+            ) : null}
+
+            <Card
+                title="المدرسين"
+                note={pendingCount ? `${ar(teachers.length)} مدرس · ${ar(pendingCount)} مستني` : `${ar(teachers.length)} مدرس`}
+            >
+                <div className="staff-field">
+                    <label className="staff-label" htmlFor="admin-search">دوّر بالاسم أو الإيميل</label>
+                    <input
+                        id="admin-search"
+                        className="staff-input"
+                        value={query}
+                        onChange={(e) => setQuery(e.target.value)}
+                        placeholder="مثال: سارة أو sara@"
+                    />
+                </div>
+
+                {shown.length === 0 ? <Empty>{teachers.length ? 'مفيش نتايج للبحث ده.' : 'مفيش مدرسين على المنصة لسه.'}</Empty> : (
+                    <ul className="staff-list">
+                        {shown.map((teacher) => {
+                            const isOpen = openTeacher === teacher.id;
+                            return (
+                                <li key={teacher.id} className={`staff-row${isOpen ? ' is-on' : ''}`}>
+                                    <div className="staff-row-main is-static">
+                                        <span className="staff-row-title">{teacher.full_name || 'من غير اسم'}</span>
+                                        <span className="staff-row-meta staff-ltr">{teacher.email}</span>
+                                        <span className="staff-row-meta">
+                                            {ar(teacher.exams)} امتحان · {ar(teacher.published)} منشور
+                                            {teacher.created_at ? ` · سجل ${dayOf(teacher.created_at)}` : ''}
+                                        </span>
+                                    </div>
+
+                                    <div className="staff-row-foot">
+                                        <span className={`staff-chip ${statusClass(teacher.approval_status)}`}>
+                                            {STATUS_TEXT[teacher.approval_status] || teacher.approval_status}
+                                        </span>
+                                        {teacher.is_admin ? <span className="staff-chip is-draft">إدارة</span> : null}
+                                    </div>
+
+                                    <div className="staff-admin-actions">
+                                        {teacher.approval_status === 'pending' ? (
+                                            <>
+                                                <button type="button" className="staff-btn is-primary is-sm" onClick={() => decide(teacher, 'approve')} disabled={busy.startsWith(teacher.id)}>
+                                                    {busy === `${teacher.id}:approve` ? <><Spinner />…</> : 'موافق'}
+                                                </button>
+                                                <button type="button" className="staff-btn is-danger is-sm" onClick={() => decide(teacher, 'reject')} disabled={busy.startsWith(teacher.id)}>رفض</button>
+                                            </>
+                                        ) : null}
+                                        {teacher.approval_status === 'approved' ? (
+                                            <button type="button" className="staff-btn is-ghost is-sm" onClick={() => decide(teacher, 'suspend')} disabled={busy.startsWith(teacher.id)}>إيقاف</button>
+                                        ) : null}
+                                        {teacher.approval_status === 'suspended' || teacher.approval_status === 'rejected' ? (
+                                            <button type="button" className="staff-btn is-ghost is-sm" onClick={() => decide(teacher, 'activate')} disabled={busy.startsWith(teacher.id)}>تنشيط</button>
+                                        ) : null}
+                                        <button type="button" className="staff-btn is-ghost is-sm" onClick={() => resetPassword(teacher)} disabled={busy.startsWith(teacher.id)}>
+                                            {busy === `${teacher.id}:reset` ? <><Spinner />…</> : 'باسورد مؤقت'}
+                                        </button>
+                                        <button type="button" className="staff-btn is-ghost is-sm" onClick={() => openTeacherExams(teacher)} disabled={busy.startsWith(teacher.id)}>
+                                            {isOpen ? 'قفل الامتحانات' : 'امتحاناته'}
+                                        </button>
+                                        {askDelete === teacher.id ? (
+                                            <span className="staff-confirm">
+                                                <button type="button" className="staff-btn is-danger is-sm" onClick={() => removeTeacher(teacher)}>متأكد؟ احذف</button>
+                                                <button type="button" className="staff-btn is-quiet is-sm" onClick={() => setAskDelete('')}>إلغاء</button>
+                                            </span>
+                                        ) : (
+                                            <button type="button" className="staff-btn is-quiet is-sm" onClick={() => setAskDelete(teacher.id)} disabled={busy.startsWith(teacher.id)}>حذف</button>
+                                        )}
+                                    </div>
+
+                                    {isOpen ? (
+                                        <div className="staff-sub">
+                                            <p className="staff-sub-title">امتحانات {teacher.full_name || teacher.email}</p>
+                                            {busy === `${teacher.id}:exams` ? <p className="staff-empty"><Spinner /> بنحمّل…</p> : null}
+                                            {!busy && teacherExams.length === 0 ? <Empty>المدرس ده ملهوش امتحانات.</Empty> : null}
+                                            <ul className="staff-list">
+                                                {teacherExams.map((exam) => (
+                                                    <li key={exam.id} className="staff-row is-quiet">
+                                                        <div className="staff-row-main is-static">
+                                                            <span className="staff-row-title">{exam.title}</span>
+                                                            <span className="staff-row-meta">
+                                                                {ar(exam.questions)} سؤال · {ar(exam.attempts)} محاولة
+                                                                {exam.minutes ? ` · ${ar(exam.minutes)} دقيقة` : ''}
+                                                            </span>
+                                                        </div>
+                                                        <div className="staff-row-foot">
+                                                            <span className={`staff-chip ${examStatusClass(exam.status)}`}>{examStatusText(exam.status)}</span>
+                                                            <div className="staff-admin-actions">
+                                                                <button type="button" className="staff-btn is-ghost is-sm" onClick={() => openExamAttempts(exam)} disabled={busy.startsWith(exam.id)}>
+                                                                    {openExam === exam.id ? 'قفل المحاولات' : 'المحاولات'}
+                                                                </button>
+                                                                {exam.status === 'published' ? (
+                                                                    <button type="button" className="staff-btn is-ghost is-sm" onClick={() => examAction(exam, 'close')} disabled={busy.startsWith(exam.id)}>إغلاق</button>
+                                                                ) : null}
+                                                                {exam.status === 'closed' ? (
+                                                                    <button type="button" className="staff-btn is-ghost is-sm" onClick={() => examAction(exam, 'open')} disabled={busy.startsWith(exam.id)}>فتح</button>
+                                                                ) : null}
+                                                                {askDelete === exam.id ? (
+                                                                    <span className="staff-confirm">
+                                                                        <button type="button" className="staff-btn is-danger is-sm" onClick={() => examAction(exam, 'delete')}>متأكد؟ احذف</button>
+                                                                        <button type="button" className="staff-btn is-quiet is-sm" onClick={() => setAskDelete('')}>إلغاء</button>
+                                                                    </span>
+                                                                ) : (
+                                                                    <button type="button" className="staff-btn is-quiet is-sm" onClick={() => setAskDelete(exam.id)} disabled={busy.startsWith(exam.id)}>حذف</button>
+                                                                )}
+                                                            </div>
+                                                        </div>
+
+                                                        {openExam === exam.id ? (
+                                                            <div className="staff-sub">
+                                                                {busy === `${exam.id}:attempts` ? <p className="staff-empty"><Spinner /> بنحمّل…</p> : null}
+                                                                {!busy && examAttempts.length === 0 ? <Empty>مفيش محاولات على الامتحان ده.</Empty> : null}
+                                                                <ul className="staff-list">
+                                                                    {examAttempts.map((attempt) => (
+                                                                        <li key={attempt.id} className="staff-row is-flat">
+                                                                            <div className="staff-row-main is-static">
+                                                                                <span className="staff-row-title">{attempt.student_name}</span>
+                                                                                <span className="staff-row-meta">
+                                                                                    {attempt.score === null
+                                                                                        ? 'لسه ماتصححش'
+                                                                                        : `${ar(Number(attempt.score))} من ${ar(Number(attempt.max_score || 0))}`}
+                                                                                    {attempt.submitted_at ? ` · سلّم ${dayOf(attempt.submitted_at)}` : ''}
+                                                                                </span>
+                                                                            </div>
+                                                                        </li>
+                                                                    ))}
+                                                                </ul>
+                                                            </div>
+                                                        ) : null}
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </div>
+                                    ) : null}
+                                </li>
+                            );
+                        })}
                     </ul>
                 )}
-            </section>
-        </main>
+            </Card>
+        </ExamPage>
     );
 }
