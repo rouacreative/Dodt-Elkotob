@@ -1385,6 +1385,159 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "جدول أسماء المفعول الشاذة في الدرس: bere → bevuto، spegnere → spento، vincere → vinto، scegliere → scelto. (ص٢٧)",
             "page": "٢٧"
+        },
+        {
+            "id": "it2s-2047",
+            "unit": "Unità 4: Quanti regali!",
+            "lesson": "Unità 4: Quanti regali!",
+            "topic": "الأعياد",
+            "level": "متوسط",
+            "text": "ماذا يستطيع الشاب الإيطالي أن يفعل عندما يتم ١٨ عامًا كما ورد في الدرس؟",
+            "options": [
+                "يصبح راشدًا ويحق له التصويت واستخراج رخصة القيادة",
+                "يستطيع الزواج دون إذن الأهل",
+                "يُعفى من الخدمة العسكرية",
+                "يحصل على الجنسية الإيطالية"
+            ],
+            "answer": 0,
+            "explain": "الدرس يذكر أن عيد الميلاد الثامن عشر مهم جدًا لشاب إيطالي: في ذلك اليوم يصبح الشخص راشدًا، ويستطيع التصويت واستخراج رخصة القيادة. (ص٣٢)",
+            "page": "٣٢"
+        },
+        {
+            "id": "it2s-2048",
+            "unit": "Unità 4: Quanti regali!",
+            "lesson": "Unità 4: Quanti regali!",
+            "topic": "الأعياد",
+            "level": "متوسط",
+            "text": "متى يُحتفل بعيد الأم في إيطاليا كما ورد في الدرس؟",
+            "options": [
+                "الأحد الأول من مارس",
+                "الأحد الثاني من مايو",
+                "الثامن من مارس",
+                "التاسع عشر من مارس"
+            ],
+            "answer": 1,
+            "explain": "الدرس يذكر: festa della mamma في الأحد الثاني من مايو، وfesta della donna في ٨ مارس، وfesta del papà في ١٩ مارس، وSan Valentino في ١٤ فبراير. (ص٣٢)",
+            "page": "٣٢"
+        },
+        {
+            "id": "it2s-2049",
+            "unit": "Unità 4: Quanti regali!",
+            "lesson": "Unità 4: Quanti regali!",
+            "topic": "الأسماء",
+            "level": "سهل",
+            "text": "ما أشهر لقب عائلي في إيطاليا كما ورد في الدرس؟",
+            "options": [
+                "Russo",
+                "Ferrari",
+                "Rossi",
+                "Esposito"
+            ],
+            "answer": 2,
+            "explain": "الدرس يعرض أكثر الألقاب الإيطالية شيوعًا بهذا الترتيب: Rossi، Russo، Ferrari، Esposito، Bianchi. (ص٣٣)",
+            "page": "٣٣"
+        },
+        {
+            "id": "it2s-2050",
+            "unit": "Unità 5: A tavola",
+            "lesson": "Unità 5: A tavola",
+            "topic": "الملكية",
+            "level": "صعب",
+            "text": "كيف يأتي ضمير الملكية مع أسماء القرابة المفردة مثل «madre» كما ورد في الدرس؟",
+            "options": [
+                "بأداة التعريف دائمًا في الجمع فقط",
+                "بأداة التعريف: la mia madre",
+                "بأداة النكرة: una mia madre",
+                "بدون أداة تعريف: mia madre"
+            ],
+            "answer": 3,
+            "explain": "الدرس يوضح أن أسماء القرابة المفردة تأتي بدون أداة تعريف مع ضمير الملكية: mio padre، tua madre، suo nipote، بينما الجمع يأتي بأداة: i miei genitori. (ص٣٩)",
+            "page": "٣٩"
+        },
+        {
+            "id": "it2s-2051",
+            "unit": "Unità 5: A tavola",
+            "lesson": "Unità 5: A tavola",
+            "topic": "مطاعم",
+            "level": "سهل",
+            "text": "ما الطبق المفضل للاعب كرة القدم Cristiano Ronaldo كما ورد في الدرس؟",
+            "options": [
+                "spaghetti al pomodoro",
+                "lasagne وtortellini",
+                "bistecca ai ferri",
+                "pizza"
+            ],
+            "answer": 0,
+            "explain": "الدرس يعرض أطباق المشاهير: Laura Pausini تحب lasagne وtortellini، وCristiano Ronaldo يحب spaghetti al pomodoro، وLewis Hamilton يفضل bistecca ai ferri. (ص٤٠)",
+            "page": "٤٠"
+        },
+        {
+            "id": "it2s-2052",
+            "unit": "Unità 5: A tavola",
+            "lesson": "Unità 5: A tavola",
+            "topic": "مشروع الصف",
+            "level": "متوسط",
+            "text": "ما الذي لا يجب أن يُعدّه التلاميذ في مشروع الطبخ كما ورد في الدرس؟",
+            "options": [
+                "antipasto وprimo",
+                "hamburger وpatatine fritte",
+                "verdure طازجة",
+                "أطباق إقليمية إيطالية"
+            ],
+            "answer": 1,
+            "explain": "في حوار الدرس تقول المدرسة: «bisogna preparare piatti veri... e niente hamburger e patatine fritte». (ص٣٦)",
+            "page": "٣٦"
+        },
+        {
+            "id": "it2s-2053",
+            "unit": "Unità 6: Cosa cuciniamo?",
+            "lesson": "Unità 6: Cosa cuciniamo?",
+            "topic": "تاريخ الطعام",
+            "level": "متوسط",
+            "text": "من الذي يقول الدرس إنه، حسب الأسطورة، نقل الإسباجيتي من الصين عام ١٢٩٢؟",
+            "options": [
+                "Leonardo da Vinci",
+                "Cristoforo Colombo",
+                "Marco Polo",
+                "Galileo Galilei"
+            ],
+            "answer": 2,
+            "explain": "الدرس يذكر: «Nel lontano 1292, secondo la leggenda, Marco Polo porta gli spaghetti dalla Cina». (ص٤٦)",
+            "page": "٤٦"
+        },
+        {
+            "id": "it2s-2054",
+            "unit": "Unità 6: Cosa cuciniamo?",
+            "lesson": "Unità 6: Cosa cuciniamo?",
+            "topic": "تاريخ الطعام",
+            "level": "صعب",
+            "text": "في أي قرن أصبح الطماطم جزءًا من البيتزا كما ورد في الدرس؟",
+            "options": [
+                "القرن الثاني عشر",
+                "القرن العشرين",
+                "القرن الخامس عشر",
+                "القرن الثامن عشر"
+            ],
+            "answer": 3,
+            "explain": "الدرس يذكر أن نكهة البيتزا أُثرِيَت في القرن الثامن عشر (Settecento) بالطماطم التي وصلت من أمريكا. (ص٤٦)",
+            "page": "٤٦"
+        },
+        {
+            "id": "it2s-2055",
+            "unit": "Unità 6: Cosa cuciniamo?",
+            "lesson": "Unità 6: Cosa cuciniamo?",
+            "topic": "عادات الأكل",
+            "level": "سهل",
+            "text": "ما أهم وجبة في اليوم كما ورد في الدرس؟",
+            "options": [
+                "الفطور (la colazione)",
+                "العشاء (la cena)",
+                "الغداء (il pranzo)",
+                "الوجبة الخفيفة (la merenda)"
+            ],
+            "answer": 0,
+            "explain": "الدرس يذكر أن «La colazione è il pasto più importante della giornata». (ص٤٣)",
+            "page": "٤٣"
         }
     ]
 };
