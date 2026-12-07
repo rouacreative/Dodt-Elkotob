@@ -1912,6 +1912,118 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "خطوة ٦ في Tip: End with a closing sentence، يعني جملة ختامية تقفل بيها الفقرة. (ص١٨)"
+        },
+        {
+            "id": "eng2nd2s-120",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Which place is a place where you buy food and daily items?",
+            "options": [
+                "The supermarket",
+                "The library",
+                "The bank",
+                "The bus stop"
+            ],
+            "answer": 0,
+            "explain": "من جدول الكلمات في الدرس: supermarket هي المكان اللي بنشتري منه الأكل والحاجات اليومية. (ص٢٣)"
+        },
+        {
+            "id": "eng2nd2s-121",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Which place is a place where you keep or get money?",
+            "options": [
+                "The cinema",
+                "The bank",
+                "The park",
+                "The school"
+            ],
+            "answer": 1,
+            "explain": "من جدول الكلمات: bank هي المكان اللي بنحفظ فيه الفلوس أو بنسحبها منه. (ص٢٣)"
+        },
+        {
+            "id": "eng2nd2s-122",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Which place is a place where you wait for a bus?",
+            "options": [
+                "The hospital",
+                "The library",
+                "The bus stop",
+                "The supermarket"
+            ],
+            "answer": 2,
+            "explain": "من جدول الكلمات: bus stop هي المكان اللي بنستنى فيه الأتوبيس. (ص٢٣)"
+        },
+        {
+            "id": "eng2nd2s-123",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "Which place is an open area where people can play and enjoy?",
+            "options": [
+                "The bank",
+                "The cinema",
+                "The bus stop",
+                "The park"
+            ],
+            "answer": 3,
+            "explain": "من جدول الكلمات: park هي مساحة مفتوحة الناس بتلعب وتستمتع فيها، وزي ما في النص إن آدم بيلعب كورة فيها يوم الجمعة. (ص٢٣)"
+        },
+        {
+            "id": "eng2nd2s-124",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Which place is a place where students go to learn and study?",
+            "options": [
+                "The school",
+                "The cinema",
+                "The park",
+                "The bus stop"
+            ],
+            "answer": 0,
+            "explain": "من جدول الكلمات: school هي المكان اللي بيروحه الطلبة عشان يتعلموا ويدرسوا. (ص٢٣)"
+        },
+        {
+            "id": "eng2nd2s-125",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "How does Adam describe his town at the beginning of the text?",
+            "options": [
+                "A very quiet village",
+                "A nice place to live",
+                "A busy and dirty city",
+                "A small and dangerous town"
+            ],
+            "answer": 1,
+            "explain": "أول جملة في النص: My name is Adam. My town is a nice place to live. (ص٢١)"
+        },
+        {
+            "id": "eng2nd2s-126",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 1: Places In My Town",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "According to the text, Adam likes watching films at the cinema with:",
+            "options": [
+                "his classmates",
+                "his neighbors",
+                "his family",
+                "his teacher"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول: I like watching films at the cinema with my family. (ص٢١)"
         }
     ]
 };
