@@ -1,5 +1,15 @@
 {
   "rewrites": [
+    { "source": "/api/statement", "destination": "/api/billing?__r=statement" },
+    { "source": "/api/settings", "destination": "/api/billing?__r=settings" },
+    { "source": "/api/reports", "destination": "/api/admin?__r=reports" },
+    { "source": "/api/books", "destination": "/api/content?__r=books" },
+    { "source": "/api/booklets", "destination": "/api/content?__r=booklets" },
+    { "source": "/api/exams", "destination": "/api/exam?__r=exams" },
+    { "source": "/api/attempt", "destination": "/api/exam?__r=attempt" },
+    { "source": "/api/analysis", "destination": "/api/exam?__r=analysis" },
+    { "source": "/api/generate", "destination": "/api/exam?__r=generate" },
+    { "source": "/api/grade", "destination": "/api/exam?__r=grade" },
     {
       "source": "/api/bank/(.*)",
       "destination": "/banks/$1"
