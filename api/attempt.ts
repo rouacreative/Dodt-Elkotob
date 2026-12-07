@@ -2,7 +2,7 @@
 // الطالب مابيشوفش مفاتيح الإجابة في أي رد، والتصحيح بيحصل هنا على السيرفر.
 
 import { randomBytes } from 'node:crypto';
-import { fail, readBody, withTx, type Req, type Res } from './_lib';
+import { fail, readBody, withTx, type Req, type Res } from './_lib.js';
 
 type QuestionRow = { id: string; n: number; type: string; text: string; options: string[]; marks: string | number };
 

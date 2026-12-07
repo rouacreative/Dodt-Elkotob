@@ -1,7 +1,7 @@
 // المصادقة: تسجيل دخول المدرس والتحقق من الجلسة والخروج.
 // الحساب والباسورد في قاعدة البيانات نفسها، والسيرفر بيكلمها مباشرة.
 
-import { bearer, createSession, dropSession, fail, loginWithPassword, readBody, registerTeacher, userFromToken, type Req, type Res } from './_lib';
+import { bearer, createSession, dropSession, fail, loginWithPassword, readBody, registerTeacher, userFromToken, type Req, type Res } from './_lib.js';
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');

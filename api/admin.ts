@@ -1,7 +1,7 @@
 // لوحة الإدارة: قايمة المدرسين المستنيين، وموافقة أو رفض.
 // الموافقة على المدرس مرة واحدة بس، وبعدها كل امتحاناته بتنشر عادي.
 
-import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib';
+import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');

@@ -1,7 +1,7 @@
 // إدارة الامتحانات من ناحية المدرس: إنشاء، إضافة أسئلة، نشر، حذف.
 // كل إجراء بيتأكد إن المستخدم مدرس وإن الامتحان بتاعه هو.
 
-import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib';
+import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 type Question = { text?: string; options?: string[]; answer?: number; marks?: number; modelAnswer?: string };
 
