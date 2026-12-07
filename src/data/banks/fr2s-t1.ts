@@ -17400,6 +17400,214 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "« ça m'étonnerait que » + subjonctif: « qu'elle soit si chère ». (ص٧٤)"
+        },
+        {
+            "id": "fr2su2-1009",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Quelle phrase du dialogue montre que la demande a déjà été faite plusieurs fois ?",
+            "options": [
+                "« ça fait au moins dix fois qu'on en parle »",
+                "« on a bien réfléchi »",
+                "« on voudrait avoir un ordinateur »",
+                "« Il n'en est pas question »"
+            ],
+            "answer": 0,
+            "explain": "تقول الأم: « ça fait au moins dix fois qu'on en parle, et ça fait dix fois que je vous dis non ». (ص١٩)"
+        },
+        {
+            "id": "fr2su2-1010",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "Comment s'appelle le premier enfant qui expose le projet à sa mère ?",
+            "options": [
+                "Arthur",
+                "Martin",
+                "Lemercier",
+                "Adrien"
+            ],
+            "answer": 3,
+            "explain": "يبدأ الحوار بـ « Adrien : Voilà, maman, on a bien réfléchi : on voudrait avoir un ordinateur à la maison. » (ص١٩)"
+        },
+        {
+            "id": "fr2su2-1011",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Quel est le prénom du frère qui intervient ensuite dans la discussion ?",
+            "options": [
+                "Alain",
+                "Antoine",
+                "Arthur",
+                "Adrien"
+            ],
+            "answer": 2,
+            "explain": "أسئلة الفهم تذكر « Quel argument supplémentaire Arthur donne-t-il pour convaincre sa mère ? » — إنه الأخ الثاني. (ص٢٠)"
+        },
+        {
+            "id": "fr2su2-1012",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que répond Mme Lemercier quand Adrien expose son projet ?",
+            "options": [
+                "« Tu peux l'acheter avec ton argent. »",
+                "« Il n'en est pas question ! »",
+                "« C'est une excellente idée ! »",
+                "« Nous en parlerons à ton père. »"
+            ],
+            "answer": 1,
+            "explain": "ترد الأم برفض قاطع: « Il n'en est pas question ! »، والقواميس تشرحها بـ « exprime un refus catégorique ». (ص١٩)"
+        },
+        {
+            "id": "fr2su6-1010",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "À quoi les après-midi sont-ils consacrés chez Langado ?",
+            "options": [
+                "aux pratiques sportives",
+                "aux cours de langue",
+                "aux visites de musées",
+                "au travail scolaire"
+            ],
+            "answer": 0,
+            "explain": "« Les après-midi seront consacrés à des pratiques sportives. » (ص٧٠)"
+        },
+        {
+            "id": "fr2su6-1011",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "À quel moment de la journée les cours de langue ont-ils lieu chez Langado ?",
+            "options": [
+                "l'après-midi",
+                "le soir",
+                "toute la journée",
+                "le matin"
+            ],
+            "answer": 3,
+            "explain": "« vos adolescents recevront le matin des cours de langue dispensés par des enseignants qualifiés et dynamiques ». (ص٧٠)"
+        },
+        {
+            "id": "fr2su6-1012",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Où se trouve le stand de la revue Polyglotte ?",
+            "options": [
+                "à l'entrée principale",
+                "allée B, stand 12",
+                "allée C, stand 23",
+                "allée G, numéro 7"
+            ],
+            "answer": 2,
+            "explain": "« passez nous voir au stand Polyglotte, allée C, stand 23 ». (ص٧٠)"
+        },
+        {
+            "id": "fr2su6-1013",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Comment sont les enseignants de l'école Langues Plus ?",
+            "options": [
+                "étrangers et bénévoles",
+                "dynamiques et hautement qualifiés",
+                "jeunes et débutants",
+                "rares et très occupés"
+            ],
+            "answer": 1,
+            "explain": "« des cours animés par des enseignants dynamiques et hautement qualifiés ». (ص٧١)"
+        },
+        {
+            "id": "fr2su6-1014",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Comment sont les méthodes employées par Langues Plus ?",
+            "options": [
+                "actives et motivantes",
+                "traditionnelles et lentes",
+                "gratuites et rapides",
+                "écrites et silencieuses"
+            ],
+            "answer": 0,
+            "explain": "« Les méthodes employées sont actives et motivantes. » (ص٧١)"
+        },
+        {
+            "id": "fr2su6-1015",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Quelles langues propose la méthode d'apprentissage par téléphone ?",
+            "options": [
+                "l'anglais et l'allemand seulement",
+                "le français et l'anglais",
+                "le grec et le russe",
+                "l'anglais, l'italien, l'arabe, le japonais et l'espagnol"
+            ],
+            "answer": 3,
+            "explain": "« Un aimable correspondant vous invite à parler avec lui en anglais (ou en italien, en arabe, en japonais, en espagnol) ». (ص٧٣)"
+        },
+        {
+            "id": "fr2su6-1016",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
+            "topic": "النص",
+            "level": "صعب",
+            "text": "Que pense le journal de la méthode par téléphone ?",
+            "options": [
+                "elle est parfaite pour les débutants",
+                "elle est interdite aux professionnels",
+                "elle est un peu chère mais convient si l'on a des relations professionnelles avec des étrangers",
+                "elle est bon marché et inutile"
+            ],
+            "answer": 2,
+            "explain": "« Notre avis : Vous trouvez peut-être que c'est un peu cher ! … à supposer que vous ayez, dans votre vie professionnelle, des relations avec des étrangers, cette méthode vous conviendra parfaitement. » (ص٧٣)"
+        },
+        {
+            "id": "fr2su6-1017",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Quelles professions des membres du club de conversation sont citées ?",
+            "options": [
+                "un journaliste, un acteur et un architecte",
+                "une étudiante, un directeur d'agence de voyages et un médecin",
+                "un professeur, un avocat et un ingénieur",
+                "une secrétaire, un facteur et une infirmière"
+            ],
+            "answer": 1,
+            "explain": "« Une étudiante, un directeur d'agence de voyages, un médecin se racontent des choses en anglais, en espagnol, en arabe ou en allemand. » (ص٧٣)"
+        },
+        {
+            "id": "fr2su6-1018",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "À quelle heure les membres du club de conversation se retrouvent-ils ?",
+            "options": [
+                "à vingt heures",
+                "à sept heures et demie du matin",
+                "à midi",
+                "à dix-huit heures"
+            ],
+            "answer": 0,
+            "explain": "« Cela ressemble à une salle de gym pour langues vivantes. Il est 20 heures. » (ص٧٣)"
         }
     ]
 };
