@@ -58,7 +58,7 @@ function runsOf(text: string, keyBase = ''): React.ReactNode[] {
         const core = match[0];
         if (match.index > last) parts.push(text.slice(last, match.index));
         if (core.trim()) {
-            parts.push(<span key={`run-${keyBase}${match.index}`} className="bwq-math">{mathNodes(core, `${keyBase}r${match.index}`)}</span>);
+            parts.push(<bdi key={`run-${keyBase}${match.index}`} dir="ltr" className="bwq-math">{mathNodes(core, `${keyBase}r${match.index}`)}</bdi>);
         } else {
             parts.push(core);
         }
@@ -75,7 +75,7 @@ function runsOf(text: string, keyBase = ''): React.ReactNode[] {
 // بنمرّر كل جزء على مقاطع العربي/اللاتيني.
 const POW = /([\^_])(\{[^}]*\}|[0-9\u0660-\u0669\u00B9\u00B2\u00B3\u2070-\u2079]+|[A-Za-z\u0621-\u064A])/g;
 
-export function fmt(text: string): React.ReactNode {
+function fmtInner(text: string): React.ReactNode {
     if (!ARABIC.test(text) && !/[\^_]/.test(text)) return text;
     const parts: React.ReactNode[] = [];
     let last = 0;
@@ -95,6 +95,43 @@ export function fmt(text: string): React.ReactNode {
     }
     const tail = text.slice(last);
     if (tail) parts.push(...runsOf(tail, 'tail-'));
+    return <>{parts}</>;
+}
+
+// تعبير رياضي كامل بيتعزل في bdi اتجاهه ltr، وإلا الأقواس بتتقفل في الاتجاه الغلط
+// في وسط جملة عربية: (٥^٤)^٢ كانت تطلع ٥)⁴(². وبيغطي حالتين: قوس فيه حروف عربي وأس
+// بره القوس زي (س + ص)^ن، ومقطع أرقام ورموز فيه أس أو كسر زي (٥^٤)^٢ و١/٦.
+const AR_EXPR = /\([^()]*[\u0621-\u064A][^()]*\)\s*[\^_]\s*(?:\{[^}]*\}|[0-9\u0660-\u0669\u00B9\u00B2\u00B3\u2070-\u2079]+|[A-Za-z\u0621-\u064A])/g;
+const MATH_WINDOW = /[0-9\u0660-\u0669\u00B9\u00B2\u00B3\u2070-\u2079A-Za-z^_{}()\[\]\u2212+\-−×÷=\/%., ]+/g;
+
+export function fmt(text: string): React.ReactNode {
+    if (!/[\^_]/.test(text)) return fmtInner(text);
+    const spans: { start: number; end: number; core: string }[] = [];
+    let m: RegExpExecArray | null;
+    AR_EXPR.lastIndex = 0;
+    while ((m = AR_EXPR.exec(text)) !== null) {
+        spans.push({ start: m.index, end: m.index + m[0].length, core: m[0] });
+    }
+    MATH_WINDOW.lastIndex = 0;
+    while ((m = MATH_WINDOW.exec(text)) !== null) {
+        const start = m.index;
+        const end = m.index + m[0].length;
+        if (spans.some((s) => start < s.end && end > s.start)) continue;
+        const lead = m[0].length - m[0].replace(/^[\s.,]+/, '').length;
+        const core = m[0].slice(lead).replace(/[\s.,]+$/, '').replace(/[\^_]+$/, '');
+        if (!core || !/[\^_]/.test(core)) continue;
+        spans.push({ start: start + lead, end: start + lead + core.length, core });
+    }
+    spans.sort((a, b) => a.start - b.start);
+    const parts: React.ReactNode[] = [];
+    let last = 0;
+    for (const sp of spans) {
+        if (sp.start < last) continue;
+        if (sp.start > last) parts.push(fmtInner(text.slice(last, sp.start)));
+        parts.push(<bdi key={`mx-${sp.start}`} dir="ltr" className="bwq-math">{mathNodes(sp.core, `mx${sp.start}`)}</bdi>);
+        last = sp.end;
+    }
+    if (last < text.length) parts.push(fmtInner(text.slice(last)));
     return <>{parts}</>;
 }
 
