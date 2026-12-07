@@ -8428,6 +8428,380 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "The lesson says linking words make the story clear and easy to follow. (p. 70)",
             "page": "p. 70"
+        },
+        {
+            "id": "en3-853",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the coach tell the team to do in the story 'We win together!'?",
+            "options": [
+                "Work as a team!",
+                "Score alone!",
+                "Stop playing!",
+                "Run faster!"
+            ],
+            "answer": 0,
+            "explain": "The coach said: 'Work as a team!' (p. 91)",
+            "page": "p. 91"
+        },
+        {
+            "id": "en3-854",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who scored the goal in the story We win together?",
+            "options": [
+                "Youssef",
+                "Karim",
+                "Omar",
+                "The coach"
+            ],
+            "answer": 1,
+            "explain": "Omar passed to Karim, and Karim scored. (p. 91)",
+            "page": "p. 91"
+        },
+        {
+            "id": "en3-855",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Omar do before Karim scored?",
+            "options": [
+                "He left the field.",
+                "He shouted at Karim.",
+                "He passed the ball to Karim.",
+                "He stopped the game."
+            ],
+            "answer": 2,
+            "explain": "Omar passed to Karim, and Karim scored. (p. 91)",
+            "page": "p. 91"
+        },
+        {
+            "id": "en3-856",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the story say about winning?",
+            "options": [
+                "They won the game alone.",
+                "They lost the game.",
+                "They did not play at all.",
+                "They didn't win alone, they won together."
+            ],
+            "answer": 3,
+            "explain": "The story says: 'They didn't win alone, they won together.' (p. 91)",
+            "page": "p. 91"
+        },
+        {
+            "id": "en3-857",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word has the soft g sound?",
+            "options": [
+                "giraffe",
+                "game",
+                "goat",
+                "garden"
+            ],
+            "answer": 0,
+            "explain": "Giraffe has the soft g sound; game, goat and garden have the hard g sound. (p. 93)",
+            "page": "p. 93"
+        },
+        {
+            "id": "en3-858",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "When does the letter g usually make the soft sound?",
+            "options": [
+                "At the end of every word",
+                "When it is followed by e, i or y",
+                "When it is followed by a, o or u",
+                "At the beginning of every word"
+            ],
+            "answer": 1,
+            "explain": "The lesson says g usually makes a soft sound when it is followed by e, i or y. (p. 93)",
+            "page": "p. 93"
+        },
+        {
+            "id": "en3-859",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which of these words has a soft g?",
+            "options": [
+                "big",
+                "gum",
+                "page",
+                "gate"
+            ],
+            "answer": 2,
+            "explain": "In page the g is soft; gate, big and gum have the hard g sound. (p. 93)",
+            "page": "p. 93"
+        },
+        {
+            "id": "en3-860",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Complete the word: E___ypt",
+            "options": [
+                "j",
+                "c",
+                "k",
+                "g"
+            ],
+            "answer": 3,
+            "explain": "Egypt is spelled with g, and here the g is soft. (p. 93)",
+            "page": "p. 93"
+        },
+        {
+            "id": "en3-861",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who went to the park in the story 'Teamwork at School'?",
+            "options": [
+                "Omar, Youssef and Ziad",
+                "Mona and Karim",
+                "Salma and Youssef",
+                "Omar and Karim"
+            ],
+            "answer": 0,
+            "explain": "The story starts: 'Omar, Youssef, and Ziad went to the park.' (p. 87)",
+            "page": "p. 87"
+        },
+        {
+            "id": "en3-862",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the boys make from the piece of wood?",
+            "options": [
+                "A house",
+                "A bridge",
+                "A table",
+                "A boat"
+            ],
+            "answer": 1,
+            "explain": "Youssef and Ziad helped Omar make a good bridge from the piece of wood. (p. 87)",
+            "page": "p. 87"
+        },
+        {
+            "id": "en3-863",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word has the hard g sound?",
+            "options": [
+                "page",
+                "Egypt",
+                "game",
+                "giraffe"
+            ],
+            "answer": 2,
+            "explain": "Game has the hard g sound; giraffe, page and Egypt have the soft g sound. (p. 87)",
+            "page": "p. 87"
+        },
+        {
+            "id": "en3-864",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "When does the letter g have the hard sound?",
+            "options": [
+                "When it is followed by e or i",
+                "Only in the middle of a word",
+                "Only in people's names",
+                "When it is followed by a, o or u, or at the end of a word"
+            ],
+            "answer": 3,
+            "explain": "The lesson says g has a hard sound when followed by a, o or u, or at the end of a word. (p. 87)",
+            "page": "p. 87"
+        },
+        {
+            "id": "en3-865",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Complete the word with the hard g: ___um",
+            "options": [
+                "g",
+                "j",
+                "d",
+                "c"
+            ],
+            "answer": 0,
+            "explain": "Gum begins with the hard g sound. (p. 87)",
+            "page": "p. 87"
+        },
+        {
+            "id": "en3-866",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which word ends with the hard g sound?",
+            "options": [
+                "giraffe",
+                "dog",
+                "page",
+                "huge"
+            ],
+            "answer": 1,
+            "explain": "Dog ends with the hard g sound. (p. 87)",
+            "page": "p. 87"
+        },
+        {
+            "id": "en3-867",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who had a school project in the story 'We Share, We Care'?",
+            "options": [
+                "Mona and Karim",
+                "Laila and Salma",
+                "Salma and Youssef",
+                "Omar and Karim"
+            ],
+            "answer": 2,
+            "explain": "The story starts: 'Salma and Youssef had a project at school.' (p. 88)",
+            "page": "p. 88"
+        },
+        {
+            "id": "en3-868",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was the problem at first in the story?",
+            "options": [
+                "They lost their books.",
+                "They were late for school.",
+                "They forgot their teacher's name.",
+                "They could not agree on what to do."
+            ],
+            "answer": 3,
+            "explain": "The story says: 'At first, they couldn't agree on what to do.' (p. 88)",
+            "page": "p. 88"
+        },
+        {
+            "id": "en3-869",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Salma and Youssef share the work?",
+            "options": [
+                "Salma wrote and Youssef drew.",
+                "Salma drew and Youssef wrote.",
+                "Both of them only wrote.",
+                "Neither of them worked."
+            ],
+            "answer": 0,
+            "explain": "The story says: 'Salma wrote, and Youssef drew.' (p. 88)",
+            "page": "p. 88"
+        },
+        {
+            "id": "en3-870",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did the teacher say when Salma and Youssef finished the project?",
+            "options": [
+                "Be quiet!",
+                "Good job!",
+                "Try again!",
+                "Sit down!"
+            ],
+            "answer": 1,
+            "explain": "Their teacher was happy and said: 'Good job!' (p. 88)",
+            "page": "p. 88"
+        },
+        {
+            "id": "en3-871",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did the mother ask Mona and Karim to do?",
+            "options": [
+                "To watch TV",
+                "To play outside",
+                "To do some chores",
+                "To go shopping"
+            ],
+            "answer": 2,
+            "explain": "Their mother asks them to do some chores. (p. 85)",
+            "page": "p. 86"
+        },
+        {
+            "id": "en3-872",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Mona and Karim tidy up first?",
+            "options": [
+                "The kitchen",
+                "The bedroom",
+                "The garden",
+                "The living room"
+            ],
+            "answer": 3,
+            "explain": "The story says: 'First, they tidy up the living room.' (p. 85)",
+            "page": "p. 86"
+        },
+        {
+            "id": "en3-873",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Mona and Karim do the chores?",
+            "options": [
+                "They worked together and shared the chores.",
+                "They took turns working alone.",
+                "They did nothing.",
+                "They asked a friend to help."
+            ],
+            "answer": 0,
+            "explain": "Mona and Karim work together and share the chores. (p. 85)",
+            "page": "p. 85"
+        },
+        {
+            "id": "en3-874",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did the mother say when the house looked clean?",
+            "options": [
+                "Go to bed!",
+                "Good job, team!",
+                "Try again!",
+                "It is still messy!"
+            ],
+            "answer": 1,
+            "explain": "Their mother smiles and says: 'Good job, team!' (p. 85)",
+            "page": "p. 85"
         }
     ]
 };
