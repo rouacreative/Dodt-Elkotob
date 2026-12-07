@@ -1,27 +1,28 @@
 {
-  "name": "dodt-elkotob",
-  "private": true,
-  "version": "1.0.0",
-  "type": "module",
-  "description": "دودة الكتب — موقع أسئلة اختيار من متعدد على مناهج وزارة التربية والتعليم",
-  "scripts": {
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "@vercel/analytics": "^2.0.1",
-    "pg": "^8.23.1",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
-  },
-  "devDependencies": {
-    "@types/node": "^20.19.43",
-    "@types/pg": "^8.23.1",
-    "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.4",
-    "typescript": "^5.6.3",
-    "vite": "^5.4.11"
-  }
+    "name": "dodt-elkotob",
+    "private": true,
+    "version": "1.0.0",
+    "type": "module",
+    "description": "دودة الكتب — موقع أسئلة اختيار من متعدد على مناهج وزارة التربية والتعليم",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc --noEmit && vite build",
+        "preview": "vite preview",
+        "check:papers": "node scripts/check-papers.mjs"
+    },
+    "dependencies": {
+        "@vercel/analytics": "^2.0.1",
+        "pg": "^8.23.1",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1"
+    },
+    "devDependencies": {
+        "@types/node": "^20.19.43",
+        "@types/pg": "^8.23.1",
+        "@types/react": "^18.3.12",
+        "@types/react-dom": "^18.3.1",
+        "@vitejs/plugin-react": "^4.3.4",
+        "typescript": "^5.6.3",
+        "vite": "^5.4.11"
+    }
 }
