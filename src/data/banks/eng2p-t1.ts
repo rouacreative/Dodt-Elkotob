@@ -7096,6 +7096,406 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "القصة بتقول إنهم كانوا مختلفين بس بيحترموا أفكار بعض، وده معنى عنوان الفصل. (ص٦٤)"
+        },
+        {
+            "id": "eng2p-897",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "Where did the student just walk?",
+            "options": [
+                "Through the modern art section in the museum",
+                "Through the school library",
+                "Through a new gallery in Paris",
+                "Through the science museum"
+            ],
+            "answer": 0,
+            "explain": "الطالب بيقول إنه لسه ماشي في قسم الفن الحديث في المتحف. (ص٦٦)"
+        },
+        {
+            "id": "eng2p-898",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "What did the student see made from paper and metal?",
+            "options": [
+                "A poster",
+                "A sculpture",
+                "A painting",
+                "A photograph"
+            ],
+            "answer": 1,
+            "explain": "الطالب شاف sculpture معمول من الورق والمعدن. (ص٦٦)"
+        },
+        {
+            "id": "eng2p-899",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "According to the art teacher, artists use their imagination to ...",
+            "options": [
+                "sell their work quickly",
+                "express ideas and emotions in new ways",
+                "copy famous paintings",
+                "teach children to draw"
+            ],
+            "answer": 2,
+            "explain": "مدرس الفن بيقول إن الفنانين بيستخدموا خيالهم عشان يعبّروا عن أفكارهم ومشاعرهم بطرق جديدة. (ص٦٦)"
+        },
+        {
+            "id": "eng2p-900",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "What reason does the art teacher give for recognition coming late?",
+            "options": [
+                "Because artists hide their work",
+                "Because it can take time for people to connect with an artist's style",
+                "Because museums are closed",
+                "Because art is not important"
+            ],
+            "answer": 3,
+            "explain": "المدرس بيشرح إن التقدير (recognition) ساعات بييجي متأخر لأن الناس بتحتاج وقت عشان تتواصل مع أسلوب الفنان. (ص٦٦)"
+        },
+        {
+            "id": "eng2p-901",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "The student thinks that simple art ...",
+            "options": [
+                "Even simple art can have a powerful message",
+                "Simple art has no meaning",
+                "Simple art is always famous",
+                "Simple art is not real art"
+            ],
+            "answer": 0,
+            "explain": "الطالب قال إن حتى الفن البسيط ممكن يكون فيه رسالة قوية. (ص٦٦)"
+        },
+        {
+            "id": "eng2p-902",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "According to the teacher, every piece is original in its own way, even if it ...",
+            "options": [
+                "is not in a museum",
+                "isn't perfect",
+                "is very cheap",
+                "is very old"
+            ],
+            "answer": 1,
+            "explain": "المدرس قال إن كل عمل أصلي بطريقته حتى لو مش كامل (not perfect). (ص٦٦)"
+        },
+        {
+            "id": "eng2p-903",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "What makes art special, according to the teacher?",
+            "options": [
+                "Every piece is made of metal",
+                "Every piece is original in its own way",
+                "Every piece costs a lot of money",
+                "Every piece is famous"
+            ],
+            "answer": 2,
+            "explain": "المدرس ختم إن ده اللي بيخلي الفن مميز: كل عمل أصلي بطريقته. (ص٦٦)"
+        },
+        {
+            "id": "eng2p-904",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "Why did the student say the sculpture looked special?",
+            "options": [
+                "Because it was very small",
+                "Because he had never seen anything like it",
+                "Because it was made of gold",
+                "Because the teacher made it"
+            ],
+            "answer": 3,
+            "explain": "الطالب قال إن التمثال شكله مميز لأنه ما شافش حاجة زي كده قبل كده. (ص٦٦)"
+        },
+        {
+            "id": "eng2p-905",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "The teacher describes the paper and metal sculpture as a great example of ...",
+            "options": [
+                "creativity",
+                "history",
+                "science",
+                "sport"
+            ],
+            "answer": 0,
+            "explain": "المدرس وصف التمثال بأنه مثال عظيم على الإبداع (creativity). (ص٦٦)"
+        },
+        {
+            "id": "eng2p-906",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "According to the Conversation Tip, what makes a conversation more interesting?",
+            "options": [
+                "Saying only yes or no",
+                "Sharing your opinion and asking for the other person's",
+                "Speaking very fast",
+                "Changing the subject often"
+            ],
+            "answer": 1,
+            "explain": "نصيحة المحادثة: شارك رأيك واسأل الطرف التاني عن رأيه عشان المحادثة تبقى أمتع. (ص٦٦)"
+        },
+        {
+            "id": "eng2p-907",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "In the Conversation Tip example, the speaker says \"This piece is so special. Do you like this style of art?\" This shows ...",
+            "options": [
+                "asking a question about the price",
+                "giving an opinion and then asking the other person's",
+                "refusing to give an opinion",
+                "changing the topic of art"
+            ],
+            "answer": 2,
+            "explain": "المثال بيوضح إنك تقول رأيك وبعدين تسأل الطرف التاني، وده بيساعدك تتعلم وجهات نظر مختلفة. (ص٦٦)"
+        },
+        {
+            "id": "eng2p-908",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Let's Talk: Art in the Museum",
+            "topic": "Art in the Museum",
+            "level": "متوسط",
+            "text": "The teacher says the student is right because art can have a powerful message even when it is ...",
+            "options": [
+                "expensive",
+                "simple",
+                "famous",
+                "modern"
+            ],
+            "answer": 3,
+            "explain": "المدرس وافق الطالب: حتى الفن البسيط ممكن يكون فيه رسالة قوية. (ص٦٦)"
+        },
+        {
+            "id": "eng2p-909",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "In the Target Vocabulary dialogue, the tourist says: \"This painting is so ... . I love its bright colors.\"",
+            "options": [
+                "amazing",
+                "fabric",
+                "recognition",
+                "original"
+            ],
+            "answer": 0,
+            "explain": "السائح بيقول إن اللوحة amazing (مذهلة) وبتبهره ألوانها. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-910",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "The tour guide says the artist used different ... like fabric and metal.",
+            "options": [
+                "deserves",
+                "materials",
+                "creativity",
+                "recognition"
+            ],
+            "answer": 1,
+            "explain": "المرشد بيقول إن الفنان استخدم materials (خامات) مختلفة زي القماش والمعدن. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-911",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the guide's sentence: \"The artist used different materials like ... and metal.\"",
+            "options": [
+                "imagination",
+                "fabric",
+                "recognition",
+                "amazing"
+            ],
+            "answer": 2,
+            "explain": "من صندوق المفردات: fabric يعني القماش، وهو واحد من الخامات اللي استخدمها الفنان. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-912",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the guide's sentence: \"His work is ... .\"",
+            "options": [
+                "fabric",
+                "original",
+                "materials",
+                "recognition"
+            ],
+            "answer": 3,
+            "explain": "المرشد بيوصف الشغل بأنه original، يعني أصلي ومبتكر. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-913",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "The guide says the artist used a lot of imagination and ...",
+            "options": [
+                "creativity",
+                "recognition",
+                "fabric",
+                "metal"
+            ],
+            "answer": 0,
+            "explain": "المرشد بيقول إن الفنان استخدم خيال وإبداع (creativity) كتير. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-914",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "The tourist ends the dialogue by saying the artist is not very famous yet but he ... more ...",
+            "options": [
+                "makes / metal",
+                "deserves / recognition",
+                "needs / fabric",
+                "wants / materials"
+            ],
+            "answer": 1,
+            "explain": "السائح قال إن الفنان لسه مش مشهور بس يستاهل تقدير أكتر: he deserves more recognition. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-915",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Which section of the museum does the tour guide welcome the tourist to?",
+            "options": [
+                "The science section",
+                "The modern art section",
+                "The ancient history section",
+                "The children's section"
+            ],
+            "answer": 2,
+            "explain": "المرشد رحّب بالسائح في قسم الفن الحديث اللي مليان أعمال حديثة. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-916",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "The tourist says the visit made him think about art ...",
+            "options": [
+                "as a waste of time",
+                "in a new way",
+                "as a school subject only",
+                "as something expensive"
+            ],
+            "answer": 3,
+            "explain": "السائح قال إن الزيارة خلّته يفكر في الفن بطريقة جديدة. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-917",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "In the Role-Play task, you take turns being ...",
+            "options": [
+                "the art teacher and the student",
+                "the tour guide and the tourist only",
+                "two artists",
+                "a painter and a sculptor"
+            ],
+            "answer": 0,
+            "explain": "تعليمات الـRole-Play: خد الأدوار بالتبادل بين مدرس الفن والطالب. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-918",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Which of these words is in the Target Vocabulary table of the Role-Play?",
+            "options": [
+                "tunnel",
+                "fabric",
+                "traffic jam",
+                "compass"
+            ],
+            "answer": 1,
+            "explain": "جدول المفردات فيه deserves و fabric و creativity و materials و original و recognition و amazing. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-919",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "In the dialogue, \"materials\" refers to ...",
+            "options": [
+                "the name of the museum",
+                "the things the artist used to make the work, like fabric and metal",
+                "the price of the painting",
+                "the tourist's opinion"
+            ],
+            "answer": 2,
+            "explain": "الخامات (materials) هي الحاجات اللي الفنان استخدمها في العمل الفني زي القماش والمعدن. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-920",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Which words show that the tourist strongly likes the painting?",
+            "options": [
+                "\"I've never seen anything like this before.\"",
+                "\"Wow! This painting is so amazing. I love its bright colors.\"",
+                "\"He's not very famous yet.\"",
+                "\"This visit really made me think.\""
+            ],
+            "answer": 3,
+            "explain": "تعبير السائح Wow! This painting is so amazing. I love its bright colors بيوضح إعجابه القوي باللوحة. (ص٦٧)"
+        },
+        {
+            "id": "eng2p-921",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "The guide calls the artist's work original because he used ...",
+            "options": [
+                "a lot of imagination and creativity",
+                "old copies of famous paintings",
+                "only one material",
+                "the museum's money"
+            ],
+            "answer": 0,
+            "explain": "العمل وصف بأنه original لأنه مبني على خيال وإبداع، مش نسخ لأعمال تانية. (ص٦٧)"
         }
     ]
 };
