@@ -5912,6 +5912,431 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من ص١١٠: كلمة race تعني سباقًا، وقد وردت في getting ready for a race."
+        },
+        {
+            "id": "en3-705",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word describes how you feel when you meet new people and do not want to talk?",
+            "options": [
+                "shy",
+                "proud",
+                "helpful",
+                "polite"
+            ],
+            "answer": 0,
+            "explain": "كلمة shy تعني الخجول. أما proud فتعني الفخور، وhelpful المتعاون، وpolite المؤدب. (p. 69)",
+            "page": "p. 69"
+        },
+        {
+            "id": "en3-706",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word describes how you feel when there is nothing to do?",
+            "options": [
+                "tired",
+                "bored",
+                "scared",
+                "happy"
+            ],
+            "answer": 1,
+            "explain": "كلمة bored تعني الضجر أو الملل من عدم وجود ما نفعله. (p. 69)",
+            "page": "p. 69"
+        },
+        {
+            "id": "en3-707",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Adam and Omar saved the cat. Which word describes how they felt about what they did?",
+            "options": [
+                "shy",
+                "worried",
+                "proud",
+                "bored"
+            ],
+            "answer": 2,
+            "explain": "ورد في القصة أن الولدين شعرا بالسعادة والفخر proud بعد إنقاذ القطة. (p. 70)",
+            "page": "p. 70"
+        },
+        {
+            "id": "en3-708",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Your friend carries your books for you. Which word describes your friend?",
+            "options": [
+                "shy",
+                "bored",
+                "scared",
+                "helpful"
+            ],
+            "answer": 3,
+            "explain": "من يساعد الآخرين ويحمل لهم كتبهم يكون helpful أي متعاونا. (p. 66)",
+            "page": "p. 66"
+        },
+        {
+            "id": "en3-709",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Usage",
+            "level": "سهل",
+            "text": "Which question do we ask to know about someone's feelings?",
+            "options": [
+                "How do you feel?",
+                "Where do you live?",
+                "What is your name?",
+                "How old are you?"
+            ],
+            "answer": 0,
+            "explain": "السؤال How do you feel? هو الذي نسأل به عن الشعور. (p. 69)",
+            "page": "p. 69"
+        },
+        {
+            "id": "en3-710",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the story, Sara fell and hurt her knee. How did she feel?",
+            "options": [
+                "shy and polite",
+                "sad and scared",
+                "happy and proud",
+                "bored and tired"
+            ],
+            "answer": 1,
+            "explain": "ورد في القصة أن سارة شعرت بالحزن والخوف sad and scared بعد أن سقطت. (p. 74)",
+            "page": "p. 74"
+        },
+        {
+            "id": "en3-711",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "At the end of the story, how did Sara feel after her friend helped her?",
+            "options": [
+                "scared and shy",
+                "sad and worried",
+                "tired but better",
+                "angry and bored"
+            ],
+            "answer": 2,
+            "explain": "في نهاية القصة قالت سارة Thank you وابتسمت، وكانت متعبة لكنها تشعر بتحسن tired but better. (p. 74)",
+            "page": "p. 74"
+        },
+        {
+            "id": "en3-712",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word describes how you feel when your body needs rest?",
+            "options": [
+                "excited",
+                "helpful",
+                "polite",
+                "tired"
+            ],
+            "answer": 3,
+            "explain": "كلمة tired تعني المتعب الذي يحتاج إلى الراحة. (p. 74)",
+            "page": "p. 74"
+        },
+        {
+            "id": "en3-713",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Usage",
+            "level": "متوسط",
+            "text": "You say \"please\" and \"thank you\" to your teacher. Which word describes you?",
+            "options": [
+                "polite",
+                "bored",
+                "scared",
+                "tired"
+            ],
+            "answer": 0,
+            "explain": "من يقول please وthank you يكون polite أي مؤدبا. (p. 66)",
+            "page": "p. 66"
+        },
+        {
+            "id": "en3-714",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which sentence is in the past simple tense?",
+            "options": [
+                "She will go to the park tomorrow.",
+                "She went to the park.",
+                "She goes to the park every day.",
+                "She is going to the park now."
+            ],
+            "answer": 1,
+            "explain": "الفعل went هو الماضي من go، فالجملة في الزمن الماضي البسيط. (p. 71)",
+            "page": "p. 71"
+        },
+        {
+            "id": "en3-715",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the past tense of the verb \"eat\"?",
+            "options": [
+                "eating",
+                "eats",
+                "ate",
+                "eated"
+            ],
+            "answer": 2,
+            "explain": "الفعل eat فعل شاذ، وماضيه ate وليس eated. (p. 71)",
+            "page": "p. 71"
+        },
+        {
+            "id": "en3-716",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the past tense of the verb \"see\"?",
+            "options": [
+                "seed",
+                "seeing",
+                "sees",
+                "saw"
+            ],
+            "answer": 3,
+            "explain": "ماضي الفعل see هو saw. (p. 71)",
+            "page": "p. 71"
+        },
+        {
+            "id": "en3-717",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: Adam and Omar ____ playing in the garden.",
+            "options": [
+                "were",
+                "are",
+                "is",
+                "was"
+            ],
+            "answer": 0,
+            "explain": "الفاعل جمع (Adam and Omar)، وماضي الفعل to be مع الجمع هو were. (p. 71)",
+            "page": "p. 71"
+        },
+        {
+            "id": "en3-718",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: She ____ a picture with her pencil.",
+            "options": [
+                "drawing",
+                "drew",
+                "draw",
+                "draws"
+            ],
+            "answer": 1,
+            "explain": "ماضي الفعل draw هو drew. (p. 74)",
+            "page": "p. 74"
+        },
+        {
+            "id": "en3-719",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which verb is a regular past tense verb that takes -ed?",
+            "options": [
+                "went",
+                "drew",
+                "helped",
+                "fell"
+            ],
+            "answer": 2,
+            "explain": "الفعل المنتظم يأخذ ed في الماضي مثل helped، أما fell وwent وdrew فأفعال شاذة. (p. 74)",
+            "page": "p. 74"
+        },
+        {
+            "id": "en3-720",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the past tense of the verb \"do\"?",
+            "options": [
+                "does",
+                "done",
+                "doing",
+                "did"
+            ],
+            "answer": 3,
+            "explain": "ماضي الفعل do هو did. (p. 71)",
+            "page": "p. 71"
+        },
+        {
+            "id": "en3-721",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the past tense of the verb \"come\"?",
+            "options": [
+                "came",
+                "comed",
+                "coming",
+                "comes"
+            ],
+            "answer": 0,
+            "explain": "ماضي الفعل come هو came. (p. 71)",
+            "page": "p. 71"
+        },
+        {
+            "id": "en3-722",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which linking word tells us what happens next in a story?",
+            "options": [
+                "Because",
+                "Then",
+                "and",
+                "but"
+            ],
+            "answer": 1,
+            "explain": "ورد في الدرس أن then تخبرنا بما يحدث بعد ذلك. (p. 75)",
+            "page": "p. 75"
+        },
+        {
+            "id": "en3-723",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which linking word do we use to add more information or join ideas?",
+            "options": [
+                "then",
+                "Since",
+                "and",
+                "but"
+            ],
+            "answer": 2,
+            "explain": "ورد في الدرس أن and تستخدم لإضافة معلومة أو للربط بين الأفكار. (p. 75)",
+            "page": "p. 75"
+        },
+        {
+            "id": "en3-724",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which linking word shows a difference between two ideas?",
+            "options": [
+                "and",
+                "Then",
+                "Finally",
+                "but"
+            ],
+            "answer": 3,
+            "explain": "ورد في الدرس أن but تستخدم لإظهار الاختلاف بين فكرتين. (p. 75)",
+            "page": "p. 75"
+        },
+        {
+            "id": "en3-725",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "In \"Because the hole was small, Adam held the fence\", which word is a linking word?",
+            "options": [
+                "Because",
+                "hole",
+                "fence",
+                "small"
+            ],
+            "answer": 0,
+            "explain": "Because في بداية الجملة أداة ربط توضح السبب. (p. 70)",
+            "page": "p. 70"
+        },
+        {
+            "id": "en3-726",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: Adam held the fence ____ Omar pulled the cat out.",
+            "options": [
+                "First",
+                "while",
+                "but",
+                "Finally"
+            ],
+            "answer": 1,
+            "explain": "وردت الجملة في القصة بـ while لأن العملين حدثا في الوقت نفسه. (p. 70)",
+            "page": "p. 70"
+        },
+        {
+            "id": "en3-727",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Complete: ____ they worked as a team, they saved the cat.",
+            "options": [
+                "After that",
+                "but",
+                "Since",
+                "Then"
+            ],
+            "answer": 2,
+            "explain": "وردت الجملة في القصة بـ Since أي لأنهم عملوا كفريق. (p. 70)",
+            "page": "p. 70"
+        },
+        {
+            "id": "en3-728",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which list shows the linking words used in \"Adam and Omar in the Garden\" to tell the story in order?",
+            "options": [
+                "happy, sad, scared, proud",
+                "cat, fence, garden, hands",
+                "Adam, Omar, cat, team",
+                "First, Then, After that, Finally"
+            ],
+            "answer": 3,
+            "explain": "أدوات الربط التي ترتب أحداث القصة هي First, Then, After that, Finally. (p. 70)",
+            "page": "p. 70"
+        },
+        {
+            "id": "en3-729",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: Sara was hurt, ____ her friend helped her stand up.",
+            "options": [
+                "but",
+                "and",
+                "Since",
+                "First"
+            ],
+            "answer": 0,
+            "explain": "الجملة تعارض بين إصابة سارة ومساعدة صديقتها لها، فناسبها but. (p. 75)",
+            "page": "p. 75"
         }
     ]
 };
