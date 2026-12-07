@@ -16824,6 +16824,326 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تقول: « Depuis que l'informatique est entrée à l'école, les mathématiques sont devenues un plaisir pour les enfants. » (ص٢٢)"
+        },
+        {
+            "id": "fr2su2-998",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Complétez : « Si tu manges trop, tu ___ malade. » (être)",
+            "options": [
+                "seras",
+                "serais",
+                "étais",
+                "sois"
+            ],
+            "answer": 0,
+            "explain": "« si + présent » ← الجواب في المستقبل: « Si tu manges trop, tu seras malade ». (ص٨٦)"
+        },
+        {
+            "id": "fr2su2-999",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Complétez : « Si nous partions plus tôt, nous ___ le train. » (prendre)",
+            "options": [
+                "prendrons",
+                "prenions",
+                "prendriez",
+                "prendrions"
+            ],
+            "answer": 3,
+            "explain": "« si + imparfait » ← الجواب في الشرطية الحاضرة: « nous prendrions le train ». (ص٨٦)"
+        },
+        {
+            "id": "fr2su2-1000",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            "topic": "الشرط",
+            "level": "صعب",
+            "text": "Quel temps ne doit jamais suivre « si » dans une phrase conditionnelle ?",
+            "options": [
+                "l'imparfait",
+                "le plus-que-parfait",
+                "le conditionnel",
+                "le présent"
+            ],
+            "answer": 2,
+            "explain": "لا تُستعمل الشرطية بعد « si »: نقول « Si j'avais de l'argent » لا « si j'aurais de l'argent ». (ص٨٦)"
+        },
+        {
+            "id": "fr2su2-1001",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Quel temps emploie-t-on dans la principale quand la condition est à l'imparfait ?",
+            "options": [
+                "le subjonctif",
+                "le conditionnel présent",
+                "le futur simple",
+                "le passé composé"
+            ],
+            "answer": 1,
+            "explain": "« si + imparfait » تعبّر عن احتمال قابل للتحقق، وجوابها في الشرطية الحاضرة: « Si tu suivais un régime, tu maigrirais ». (ص٨٦)"
+        },
+        {
+            "id": "fr2su2-1002",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Quand la condition est au présent, quel temps emploie-t-on généralement dans la principale ?",
+            "options": [
+                "le futur simple",
+                "le conditionnel passé",
+                "l'imparfait",
+                "le subjonctif"
+            ],
+            "answer": 0,
+            "explain": "« si + présent » ← المستقبل: « Si tu suis un régime, tu vas maigrir / tu maigriras ». (ص٨٦)"
+        },
+        {
+            "id": "fr2su2-1003",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
+            "topic": "الشرط",
+            "level": "صعب",
+            "text": "Mettez la phrase au futur : « Si tu viens, nous mangeons ensemble. »",
+            "options": [
+                "Si tu viendras, nous mangerons ensemble.",
+                "Si tu venais, nous mangerions ensemble.",
+                "Si tu viens, nous mangerions ensemble.",
+                "Si tu viens, nous mangerons ensemble."
+            ],
+            "answer": 3,
+            "explain": "الفعل بعد « si » يبقى في المضارع، والجواب ينتقل إلى المستقبل: « Si tu viens, nous mangerons ensemble ». (ص٨٦)"
+        },
+        {
+            "id": "fr2sgram-1061",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
+            "topic": "التصريف",
+            "level": "صعب",
+            "text": "Complétez : « Cette voiture, nous l'avons ___ hier. » (contrôler)",
+            "options": [
+                "contrôlés",
+                "contrôler",
+                "contrôlée",
+                "contrôlé"
+            ],
+            "answer": 2,
+            "explain": "مع avoir يطابق اسم المفعول المفعولَ المباشر إذا تقدم عليه: « l' » تعود على « cette voiture » ← « contrôlée ». (ص٨٤)"
+        },
+        {
+            "id": "fr2sgram-1062",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
+            "topic": "التصريف",
+            "level": "متوسط",
+            "text": "Quel temps marque un état ou une action en train de se dérouler au moment où une autre se produit ?",
+            "options": [
+                "le conditionnel passé",
+                "l'imparfait",
+                "le passé composé",
+                "le futur simple"
+            ],
+            "answer": 1,
+            "explain": "الـ imparfait يصف حالة أو فعلًا جاريًا عندما يحدث فعل آخر: « Quand le cambriolage a eu lieu, les voisins dormaient ». (ص٨٣)"
+        },
+        {
+            "id": "fr2sgram-1063",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
+            "topic": "التصريف",
+            "level": "متوسط",
+            "text": "Complétez : « J'ai vu le film que tu m'___ conseillé. » (avoir)",
+            "options": [
+                "avais",
+                "as",
+                "aurais",
+                "avais eu"
+            ],
+            "answer": 0,
+            "explain": "حدث سابق لحدث ماضٍ آخر يُصاغ بـ plus-que-parfait: « le film que tu m'avais conseillé ». (ص٨٤)"
+        },
+        {
+            "id": "fr2sgram-1064",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
+            "topic": "التصريف",
+            "level": "سهل",
+            "text": "Dans « Nous allons nous installer dans le Midi », quel futur est employé ?",
+            "options": [
+                "le futur simple",
+                "le conditionnel présent",
+                "le passé récent",
+                "le futur proche"
+            ],
+            "answer": 3,
+            "explain": "« aller au présent + infinitif » = futur proche، ويشير إلى مستقبل قريب، بينما futur simple للمستقبل البعيد. (ص٨٤)"
+        },
+        {
+            "id": "fr2su4-1033",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que se dit l'auteur de la lettre chaque soir ?",
+            "options": [
+                "qu'il va changer de travail",
+                "qu'il va reprendre sa femme",
+                "qu'il va arrêter de fumer",
+                "qu'il va consulter un médecin"
+            ],
+            "answer": 2,
+            "explain": "يكتب: « Chaque soir, je me dis : j'arrête ». (ص٥٣)"
+        },
+        {
+            "id": "fr2su4-1034",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "Quand l'auteur prend-il sa première cigarette de la journée ?",
+            "options": [
+                "avant de se coucher",
+                "le matin, avec son café",
+                "au déjeuner",
+                "en sortant du travail"
+            ],
+            "answer": 1,
+            "explain": "« et tous les matins je prends ma première cigarette pour accompagner mon café ». (ص٥٣)"
+        },
+        {
+            "id": "fr2su4-1035",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Pourquoi l'auteur dit-il qu'il n'est pas « un fumeur heureux » ?",
+            "options": [
+                "parce que sa femme vient de le quitter à cause de l'odeur de la cigarette",
+                "parce qu'il a perdu son travail",
+                "parce qu'il est malade",
+                "parce qu'il n'a plus d'argent pour acheter des cigarettes"
+            ],
+            "answer": 0,
+            "explain": "« Je ne suis pas un fumeur heureux : ma femme vient de me quitter sous prétexte qu'elle ne supportait plus l'odeur de la cigarette. » (ص٥٣)"
+        },
+        {
+            "id": "fr2su4-1036",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "D'où écrit l'auteur de la lettre ?",
+            "options": [
+                "de Paris",
+                "de Lyon",
+                "de Marseille",
+                "du Cantal"
+            ],
+            "answer": 3,
+            "explain": "الرسالة موقّعة: « Lucien, Cantal ». (ص٥٣)"
+        },
+        {
+            "id": "fr2su4-1037",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "Depuis combien de temps l'auteur fume-t-il ?",
+            "options": [
+                "depuis un an",
+                "depuis vingt ans",
+                "depuis trois ans",
+                "depuis dix ans"
+            ],
+            "answer": 2,
+            "explain": "يكتب: « je fume depuis 3 ans, un paquet par jour ». (ص٥٣)"
+        },
+        {
+            "id": "fr2su2-1004",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Il faut absolument que tu ___ le chien. » (sortir)",
+            "options": [
+                "sortirais",
+                "sortes",
+                "sors",
+                "sortiras"
+            ],
+            "answer": 1,
+            "explain": "بعد « il faut que » يلزم الـ subjonctif: « il faut absolument que tu sortes le chien ». (ص٢١)"
+        },
+        {
+            "id": "fr2su2-1005",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Quelle phrase exprime un dernier avertissement ?",
+            "options": [
+                "Je ne le répéterai plus : va te coucher !",
+                "Tu as raison mais écoute-moi quand même !",
+                "Je ne dis pas le contraire mais…",
+                "On peut voir les choses autrement !"
+            ],
+            "answer": 0,
+            "explain": "« Je ne le répéterai plus : va te coucher ! » إعلان بأن الأمر لن يتكرر — قمة نفاد الصبر. (ص٢١)"
+        },
+        {
+            "id": "fr2su2-1006",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Quelle phrase exprime l'exaspération sous la forme d'une question ?",
+            "options": [
+                "Tu as raison mais écoute-moi quand même !",
+                "Je ne dis pas le contraire mais…",
+                "C'est vrai mais enfin…",
+                "Comment faut-il te le dire : arrête cette télévision !"
+            ],
+            "answer": 3,
+            "explain": "« Comment faut-il te le dire : arrête cette télévision ! » سؤال يزيد من حدّة الأمر ويُظهر الضيق. (ص٢١)"
+        },
+        {
+            "id": "fr2su2-1007",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            "topic": "القواعد",
+            "level": "سهل",
+            "text": "Complétez : « J'en ai assez de répéter la même chose : ___ ta chambre ! » (ranger, à l'impératif)",
+            "options": [
+                "rangera",
+                "rangerais",
+                "range",
+                "ranges"
+            ],
+            "answer": 2,
+            "explain": "بعد « j'en ai assez de répéter la même chose » يأتي أمر بصيغة المخاطب المفرد: « range ta chambre ! ». (ص٢١)"
+        },
+        {
+            "id": "fr2su2-1008",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
+            "topic": "القواعد",
+            "level": "سهل",
+            "text": "Complétez la concession : « Tu as raison, ___ écoute-moi quand même ! »",
+            "options": [
+                "pour que",
+                "mais",
+                "donc",
+                "car"
+            ],
+            "answer": 1,
+            "explain": "التنازل يبدأ بالإقرار بحق المخاطب ثم يُعطف بـ « mais »: « Tu as raison mais écoute-moi quand même ! ». (ص٢١)"
         }
     ]
 };
