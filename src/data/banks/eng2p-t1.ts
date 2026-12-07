@@ -3030,7 +3030,7 @@ export const bank: Bank = {
                 "I am not watching TV now.",
                 "The students are studying now."
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "الدرس بيقول إن المضارع المستمر بيستخدم للترتيبات المستقبلية المؤكدة، زي: The ship is sailing on Monday next week. (ص١٦)"
         },
         {
@@ -3078,7 +3078,7 @@ export const bank: Bank = {
                 "Ali doesn't visited his cousins at this moment",
                 "Ali not visiting his cousins at this moment"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "مع at this moment بنستخدم المضارع المستمر، فالصح: Ali isn't visiting his cousins at this moment. (ص١٦)"
         },
         {
@@ -3094,7 +3094,7 @@ export const bank: Bank = {
                 "wrote",
                 "has written"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "مع now بنستخدم المضارع المستمر: He is writing his posts in English now. (ص١٦)"
         },
         {
@@ -3142,7 +3142,7 @@ export const bank: Bank = {
                 "He play online games next week",
                 "He played online games next week"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الترتيب المستقبلي بيتقال بالمضارع المستمر، فالصح: He is playing online games next week. (ص١٦)"
         },
         {
@@ -3462,7 +3462,7 @@ export const bank: Bank = {
                 "permission",
                 "curiosity"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "كلمة identity معناها هويتك، يعني مين انت. (ص٢٠)"
         },
         {
@@ -3478,7 +3478,7 @@ export const bank: Bank = {
                 "passionate",
                 "curious"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "كلمة permission معناها إن حد مسموح له يعمل حاجة. (ص٢٠)"
         },
         {
@@ -3670,7 +3670,7 @@ export const bank: Bank = {
                 "You are completely wrong",
                 "Stop talking, please"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من العبارات اللي بيوصي بيها الدرس: That's true, but in my opinion... و I understand, but I prefer... (ص٢٢)"
         },
         {
@@ -3734,7 +3734,7 @@ export const bank: Bank = {
                 "You are wrong",
                 "Nonsense"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الطالب B استخدم That's true, but ... عشان يعترض بأدب. (ص٢٢)"
         },
         {
@@ -3798,7 +3798,7 @@ export const bank: Bank = {
                 "apple, banana, orange, grape",
                 "teacher, doctor, engineer, farmer"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "صندوق المفردات فيه: balance - connect - digital habits - generation - smartphone - trends وعبارات الاعتراض المؤدب. (ص٢٢)"
         },
         {
@@ -3862,7 +3862,7 @@ export const bank: Bank = {
                 "It's how we sleep and rest",
                 "It's how we travel abroad"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الطالب A قال: We're digital natives! It's how we learn, chat, and have fun. (ص٢٢)"
         },
         {
@@ -3942,7 +3942,7 @@ export const bank: Bank = {
                 "screen times",
                 "bloggers"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "نص المدونة بيقول إنهم true digital natives لأنهم اتربوا على التكنولوجيا من سن صغير. (ص٢٣)"
         },
         {
@@ -3990,7 +3990,7 @@ export const bank: Bank = {
                 "sports",
                 "cards"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "المدونة بتقول إنهم بيلعبوا online games. (ص٢٣)"
         },
         {
@@ -4006,7 +4006,7 @@ export const bank: Bank = {
                 "money",
                 "holidays"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "المدونة بتكمل: They spend a lot of screen time on their smartphones, tablets and computers. (ص٢٣)"
         },
         {
@@ -4054,7 +4054,7 @@ export const bank: Bank = {
                 "eat and sleep",
                 "read and write"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من جمل الدرس: Today's young generation is changing the way we live and communicate. (ص٢٣)"
         },
         {
@@ -4070,7 +4070,7 @@ export const bank: Bank = {
                 "meeting friends",
                 "eating sweets"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "الجملة التانية في الدرس: Gen Alpha rarely spends a day without using technology. (ص٢٣)"
         },
         {
@@ -4262,7 +4262,7 @@ export const bank: Bank = {
                 "the active voice",
                 "the past continuous"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الجملة دي passive، لأن اللي بيعمل الفعل مش هو الفاعل، والفعل بصيغة is + past participle. (ص٣٠)"
         },
         {
@@ -4326,7 +4326,7 @@ export const bank: Bank = {
                 "Your passwords should kept safe",
                 "Your passwords should keeping safe"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "في المودال باسيف بنستخدم modal + be + p.p.: Your passwords should be kept safe. (ص٣٠)"
         },
         {
@@ -4342,7 +4342,7 @@ export const bank: Bank = {
                 "Videos upload on social media",
                 "Videos were uploaded by social media"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب الدرس: People upload videos on social media → Videos are uploaded on social media. (ص٣٠)"
         },
         {
@@ -4406,7 +4406,7 @@ export const bank: Bank = {
                 "The use of social media should be limited.",
                 "Photos are shared online."
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "People create a digital trail جملة مبنية للمعلوم (Active)، والدرج بيحولها لـ A digital trail is created by people. (ص٣٠)"
         },
         {
@@ -4470,7 +4470,7 @@ export const bank: Bank = {
                 "your password",
                 "your phone battery"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "النص بيقول إن كل حاجة بتعملها أونلاين بتساعد تبني الـonline identity بتاعتك. (ص٣١)"
         },
         {
@@ -4582,7 +4582,7 @@ export const bank: Bank = {
                 "anger",
                 "confusion"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "يارا ساعدت أمل بالأفكار وأظهرت empathy لما أمل اتضايقت. (ص٣٤)"
         },
         {
@@ -4598,7 +4598,7 @@ export const bank: Bank = {
                 "trying",
                 "asking a question"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "أمل اتأكدت إنها ما تنسخش شغل حد من غير permission. (ص٣٤)"
         },
         {
@@ -4710,7 +4710,7 @@ export const bank: Bank = {
                 "a photo on the screen",
                 "a paper copy"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "سلمى بتقول إن كل حاجة بنعملها أونلاين بتسيب mark ويمكن تتعقّب. (ص٣٥)"
         },
         {
@@ -4854,7 +4854,7 @@ export const bank: Bank = {
                 "\"Maybe next time ...\" and \"Perhaps ...\"",
                 "\"I forgot to ...\" and \"I didn't ...\""
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "صندوق Conversation Tip بيقول إننا نستخدم \"It's important to ...\" و \"We should ...\" لتقديم نصيحة قوية. (ص٣٥)"
         },
         {
@@ -5046,7 +5046,7 @@ export const bank: Bank = {
                 "It is important",
                 "I collect"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "رودي ختم الحوار بـ I believe we should think twice before posting or clicking anything online. (ص٣٦)"
         },
         {
@@ -5110,7 +5110,7 @@ export const bank: Bank = {
                 "the present continuous",
                 "the comparative"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من صندوق Target Language: Passwords should be changed often، ودي صيغة modal passive. (ص٣٧)"
         },
         {
@@ -5334,7 +5334,7 @@ export const bank: Bank = {
                 "Proud",
                 "Bored"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "بعد ما رسبت في كويز حسّت إنها discouraged (اتحطمت). (ص٤١)"
         },
         {
@@ -5398,7 +5398,7 @@ export const bank: Bank = {
                 "challenge",
                 "determination"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب المفردات: courage = إنك تكون شجاع في مواجهة الصعاب. (ص٤٢)"
         },
         {
@@ -5414,7 +5414,7 @@ export const bank: Bank = {
                 "determination",
                 "challenge"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب المفردات: obstacle = حاجة بتسد طريقك. (ص٤٢)"
         },
         {
@@ -5478,7 +5478,7 @@ export const bank: Bank = {
                 "was walking / was seeing",
                 "walked / saw"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب الدرس: While I was walking to school, I saw my friend. (ص٤٤)"
         },
         {
@@ -5526,7 +5526,7 @@ export const bank: Bank = {
                 "rained / was leaving",
                 "rained / left"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب الدرس: It was raining when we left the house. (ص٤٤)"
         },
         {
@@ -5542,7 +5542,7 @@ export const bank: Bank = {
                 "broke / rode",
                 "was breaking / was riding"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب الدرس: I broke my arm while I was riding my bike، الحدث اللي قطع الحدث المستمر بيبقى past simple. (ص٤٤)"
         },
         {
@@ -5606,7 +5606,7 @@ export const bank: Bank = {
                 "Less travel",
                 "Empty streets"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "النص بيقول إن الزحمة بتسبب pollution وتخلي الهوا ملوّث. (ص٤٥)"
         },
         {
@@ -5654,7 +5654,7 @@ export const bank: Bank = {
                 "busier and more crowded",
                 "faster but more polluted"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الهدف إن القاهرة تبقى أنضف وأسهل في التنقل، يعني travel easier and cleaner. (ص٤٥)"
         },
         {
@@ -5718,7 +5718,7 @@ export const bank: Bank = {
                 "A metro",
                 "A flyover"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب المفردات: monorail = قطار بيمشي على قضيب واحد وغالبًا فوق الأرض. (ص٤٦)"
         },
         {
@@ -5734,7 +5734,7 @@ export const bank: Bank = {
                 "flyover",
                 "monorail"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب المفردات: got stuck in a traffic jam، يعني اتزنقنا في الزحمة. (ص٤٦)"
         },
         {
@@ -5782,7 +5782,7 @@ export const bank: Bank = {
                 "a bad attitude",
                 "great humor"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "المدرسة قالت لأمل إنها أظهرت determination و honesty. (ص٤٨)"
         },
         {
@@ -5798,7 +5798,7 @@ export const bank: Bank = {
                 "indifference",
                 "fear"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "أمل حسّت بالفخر لأنها عبّرت عن نفسها بصدق واستخدمت الأدوات الرقمية بمسؤولية وأظهرت empathy للناس. (ص٤٨)"
         },
         {
@@ -6054,7 +6054,7 @@ export const bank: Bank = {
                 "so",
                 "then"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "المثال: I felt discouraged because I made a mistake، وكلمة because بتوضح السبب. (ص٤٩)"
         },
         {
@@ -6182,7 +6182,7 @@ export const bank: Bank = {
                 "\"First ...\" and \"Finally ...\"",
                 "\"However ...\" and \"Therefore ...\""
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "نصيحة Real Talk بتقول استخدم تعبيرات زي To be honest و I didn't expect that, but عشان قصتك تبان حقيقية. (ص٥٠)"
         },
         {
@@ -6246,7 +6246,7 @@ export const bank: Bank = {
                 "To be honest",
                 "I don't expect that"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "فاتن وافقت بكلمة I agree إن الموضوع مش سهل. (ص٥٠)"
         },
         {
@@ -6454,7 +6454,7 @@ export const bank: Bank = {
                 "went out",
                 "the lights"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الحدث المستمر هو were playing، أما went out فهو الحدث اللي قطعه في الماضي البسيط. (ص٥١)"
         },
         {
@@ -6614,7 +6614,7 @@ export const bank: Bank = {
                 "special",
                 "amazing"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب المفردات: valuable = ليه قيمة كبيرة/غالي. (ص٥٩)"
         },
         {
@@ -6678,7 +6678,7 @@ export const bank: Bank = {
                 "so and although",
                 "because and but"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من صندوق Tip: التناقض (Contrast) بيتبني بـ although / but. (ص٦١)"
         },
         {
@@ -6726,7 +6726,7 @@ export const bank: Bank = {
                 "They were nervous, but they behaved quietly although",
                 "They were nervous but although quiet"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب الدرس: They were nervous, but they behaved quietly. (ص٦١)"
         },
         {
@@ -6742,7 +6742,7 @@ export const bank: Bank = {
                 "So I was hungry, I made a sandwich",
                 "I was hungry, so I making a sandwich"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب الدرس: I was hungry, so I made a sandwich. (ص٦١)"
         },
         {
@@ -7334,7 +7334,7 @@ export const bank: Bank = {
                 "recognition",
                 "amazing"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من صندوق المفردات: fabric يعني القماش، وهو واحد من الخامات اللي استخدمها الفنان. (ص٦٧)"
         },
         {
@@ -7350,7 +7350,7 @@ export const bank: Bank = {
                 "materials",
                 "recognition"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "المرشد بيوصف الشغل بأنه original، يعني أصلي ومبتكر. (ص٦٧)"
         },
         {
@@ -7478,7 +7478,7 @@ export const bank: Bank = {
                 "\"He's not very famous yet.\"",
                 "\"This visit really made me think.\""
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "تعبير السائح Wow! This painting is so amazing. I love its bright colors بيوضح إعجابه القوي باللوحة. (ص٦٧)"
         },
         {
@@ -7542,7 +7542,7 @@ export const bank: Bank = {
                 "An actress",
                 "A symbol"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب الإيميل: An artist ممكن يكون رسام أو موسيقي أو كاتب أو حتى ممثل. (ص٦٨)"
         },
         {
@@ -7558,7 +7558,7 @@ export const bank: Bank = {
                 "symbol",
                 "imagination"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب الإيميل: amazing movies، يعني أفلام مذهلة. (ص٦٨)"
         },
         {
@@ -7670,7 +7670,7 @@ export const bank: Bank = {
                 "\"Yours faithfully\" only",
                 "\"The end of my email\""
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من Helpful Hints: اختم بجملة زي Write back soon! أو Talk to you later! (ص٦٨)"
         },
         {
@@ -7894,7 +7894,7 @@ export const bank: Bank = {
                 "the smallest",
                 "smallest"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب الدرس: بنقارن بين مدينتين فبنستخدم المقارنة: smaller than. (ص٧٥)"
         },
         {
@@ -7910,7 +7910,7 @@ export const bank: Bank = {
                 "the more expensive",
                 "expensivest"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب الدرس: expensive صفة طويلة، والتفضيل بيجي the most expensive. (ص٧٥)"
         },
         {
@@ -7958,7 +7958,7 @@ export const bank: Bank = {
                 "the most interesting",
                 "most interesting"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب الدرس: interesting صفة طويلة، فالمقارنة بـ more interesting than. (ص٧٥)"
         },
         {
@@ -7974,7 +7974,7 @@ export const bank: Bank = {
                 "the hotter",
                 "more hot"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب الدرس: hot صفة قصيرة، فالتفضيل بـ the hottest. (ص٧٥)"
         },
         {
@@ -8038,7 +8038,7 @@ export const bank: Bank = {
                 "The Blue Lagoon",
                 "The Koutoubia Mosque"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "النص بيقول إن أشهر مبنى في البترا هو الخزنة (the Treasury). (ص٧٦)"
         },
         {
@@ -8598,7 +8598,7 @@ export const bank: Bank = {
                 "The present perfect",
                 "The comparative"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "نصيحة Real Talk: الـpast simple للتفاصيل والتواريخ زي It was built in 1176. (ص٨١)"
         },
         {
@@ -8614,7 +8614,7 @@ export const bank: Bank = {
                 "local",
                 "carved"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب المفردات: impressive، يعني رحلة من أكتر الرحلات اللي أثّرت فيهم. (ص٨١)"
         },
         {
@@ -8662,7 +8662,7 @@ export const bank: Bank = {
                 "carved",
                 "impressive"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب المفردات: local artist، يعني فنان من نفس المكان. (ص٨١)"
         },
         {
@@ -8678,7 +8678,7 @@ export const bank: Bank = {
                 "souvenir",
                 "culture"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب المفردات: جو المعبد كان هادي، فكان عندها إحساس بالسلام (peace). (ص٨١)"
         },
         {
@@ -8726,7 +8726,7 @@ export const bank: Bank = {
                 "ceremony",
                 "treasures"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب الكتابة: ثقافة البلد (culture) هي التاريخ الغني والحياة النابضة. (ص٨٢)"
         },
         {
@@ -8742,7 +8742,7 @@ export const bank: Bank = {
                 "souvenir",
                 "treasure"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب الكتابة: حفل جواز (marriage ceremony). (ص٨٢)"
         },
         {
@@ -8790,7 +8790,7 @@ export const bank: Bank = {
                 "Khan El-Khalili",
                 "The Temple of Horus"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "البوست بيقول: The first landmark I visited was the Giza Pyramids. (ص٨٢)"
         },
         {
@@ -8806,7 +8806,7 @@ export const bank: Bank = {
                 "the present perfect",
                 "an imperative"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من صندوق Target Language: بنقارن بين مدينتين، فدي صيغة مقارنة (comparative). (ص٨٢)"
         },
         {
@@ -8870,7 +8870,7 @@ export const bank: Bank = {
                 "tunnel",
                 "tagine"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "صندوق المفردات فيه culture و landmark و souvenirs و traditional و impressive و treasures وغيرها. (ص٨٢)"
         },
         {
@@ -9014,7 +9014,7 @@ export const bank: Bank = {
                 "impact",
                 "version"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب المفردات: complex يعني حاجة ليها أجزاء كتير وصعب فهمها. (ص٨٨)"
         },
         {
@@ -9030,7 +9030,7 @@ export const bank: Bank = {
                 "thought",
                 "step"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب المفردات: impact هو التأثير القوي لحاجة على حاجة تانية. (ص٨٨)"
         },
         {
@@ -9110,7 +9110,7 @@ export const bank: Bank = {
                 "the past continuous",
                 "the present perfect"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "صندوق Tip بيقول إن الحالات الخيالية أو غير الحقيقية بتيجي في الـsecond conditional زي If I had wings, I would fly. (ص٩٠)"
         },
         {
@@ -9158,7 +9158,7 @@ export const bank: Bank = {
                 "I would finish faster",
                 "I would have finished faster"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب الدرس: الحالة حقيقية وممكنة فبنستخدم الأول: will finish. (ص٩٠)"
         },
         {
@@ -9174,7 +9174,7 @@ export const bank: Bank = {
                 "played",
                 "would have played"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب الدرس: الشرط الأول: If + present simple, will + infinitive، فـ will play. (ص٩٠)"
         },
         {
@@ -9238,7 +9238,7 @@ export const bank: Bank = {
                 "He was the station's driver",
                 "He was a biomedical engineer there"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "النص بيقول إنه اشتغل chief engineer لمحطة برلين الرئيسية. (ص٩١)"
         },
         {
@@ -9350,7 +9350,7 @@ export const bank: Bank = {
                 "engineers",
                 "chiefs"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب المفردات: الأدوات اللي بيستخدموها هي الحساسات (sensors). (ص٩١)"
         },
         {
@@ -9398,7 +9398,7 @@ export const bank: Bank = {
                 "dark",
                 "cloudy"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "القصة بتقول إنهم رجعوا بالمركب تحت سما لونها وردي (pink). (ص٩٣)"
         },
         {
@@ -9414,7 +9414,7 @@ export const bank: Bank = {
                 "Chiefs",
                 "Builders"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من يومها الأربعة اتعرفوا باسم The Island Explorers. (ص٩٣)"
         },
         {
@@ -9750,7 +9750,7 @@ export const bank: Bank = {
                 "A bigger model",
                 "A longer holiday"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الطالب A قال إن الناس لو ادّوهم ملاحظات مفيدة (helpful feedback) هيعرفوا يحسّنوا الاختراع. (ص٩٥)"
         },
         {
@@ -9814,7 +9814,7 @@ export const bank: Bank = {
                 "come up with",
                 "get feedback"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب المفردات: عايزة تعمل فرق (make a difference) بتوفير المية والطاقة. (ص٩٥)"
         },
         {
@@ -9830,7 +9830,7 @@ export const bank: Bank = {
                 "feedback",
                 "deadline"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب المفردات: النظام اللي بيعمل بالطاقة الشمسية (solar-powered). (ص٩٥)"
         },
         {
@@ -10006,7 +10006,7 @@ export const bank: Bank = {
                 "army",
                 "feedback"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "من تدريب الكتابة: العدو (the enemy) ما كانش يفهم اللغة. (ص٩٦)"
         },
         {
@@ -10022,7 +10022,7 @@ export const bank: Bank = {
                 "honored",
                 "solar-powered"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب الكتابة: الجيش كان بيبعت الرسايل بأمان وسرية (secretly). (ص٩٦)"
         },
         {
