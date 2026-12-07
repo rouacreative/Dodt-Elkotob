@@ -195,6 +195,7 @@ import { paper as p183 } from './primary-3--islamic-education--spec-paper-1';
 import { paper as p184 } from './primary-3--christian-education--spec-paper-1';
 import { paper as p185 } from './primary-2--math--spec-paper-1';
 import { paper as p186, images as i186 } from './primary-1--english--spec-paper-1';
+import { paper as p187 } from './primary-1--math--spec-paper-1';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -381,6 +382,7 @@ const RAW: ModelPaper[] = [
     p184,
     p185,
     p186,
+    p187,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
