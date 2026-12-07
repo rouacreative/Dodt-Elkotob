@@ -51,11 +51,6 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     const q = queue[pos];
     const docText = documentText;
     void docText;
-    const showResult = mode !== 'exam' && picked !== null;
-    // سؤال إجابته مش منشورة (مش محسوب في الدرجة): مفيش «صح» نعرضه.
-    const unscored = q.answer < 0;
-    // سؤال مقالي: مفيش اختيارات، وبيتصحح يدويًا، والإجابة النموذجية بتظهر لما الطالب يطلبها.
-    const isOpen = q.options.length === 0;
     // سؤال mrq: الطالب بيختار اختيارين من خمسة، والاختيار بيتخزن كبت-ماسك في نفس الحقل الرقمي.
     const mrqAnswers = (q.answers && q.answers.length > 1) ? q.answers : null;
     const isMrq = !!mrqAnswers && q.options.length > 1;
@@ -67,6 +62,13 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
         if (bits.length > 2) return; // أقصى اختيارين
         onAnswer(next);
     };
+    // سؤال mrq بيفضل مفتوح لحد ما الطالب يختار اختيارين، وبعدها بس بيظهر التصحيح.
+    const mrqFull = typeof chosen === 'number' && [0,1,2,3,4,5,6,7].filter((b) => ((chosen >> b) & 1) === 1).length >= 2;
+    const showResult = mode !== 'exam' && picked !== null && (!isMrq || mrqFull);
+    // سؤال إجابته مش منشورة (مش محسوب في الدرجة): مفيش «صح» نعرضه.
+    const unscored = q.answer < 0;
+    // سؤال مقالي: مفيش اختيارات، وبيتصحح يدويًا، والإجابة النموذجية بتظهر لما الطالب يطلبها.
+    const isOpen = q.options.length === 0;
     const [revealed, setRevealed] = useState(false);
     useEffect(() => { setRevealed(false); }, [pos]);
     // إجابة الطالب في السؤال المقالي: بتتحفظ على جهازه هو، ولو التخزين مش متاح بتفضل في الصفحة.
