@@ -6462,6 +6462,1026 @@ export const bank: Bank = {
             "answer": 3,
             "explain": "أسئلة الاستماع في الدرس تبدأ بـ What types of skills will be important in the future workforce? (ص٧٢).",
             "page": "72"
+        },
+        {
+            "id": "eng3su6-31",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 1: An Embarrassing Moment",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (The manager congratulated Yara on her well-deserved ...... to team leader.)",
+            "options": [
+                "promotion",
+                "disaster",
+                "ignorance",
+                "glamour"
+            ],
+            "answer": 0,
+            "explain": "promotion هي الترقية، وهي المناسبة لتوبيخ مدير يهنئ موظفة بمنصب جديد (ص٨٤).",
+            "page": "84"
+        },
+        {
+            "id": "eng3su6-32",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 1: An Embarrassing Moment",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (The lecture was so ...... that several students nearly fell asleep.)",
+            "options": [
+                "glamorous",
+                "mortifying",
+                "cruel",
+                "dull"
+            ],
+            "answer": 3,
+            "explain": "dull تعني مملًّا، وهو سبب نعاس الطلاب (ص٨٥).",
+            "page": "85"
+        },
+        {
+            "id": "eng3su6-33",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 1: An Embarrassing Moment",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (The little boy dropped the plate because he was ...... .)",
+            "options": [
+                "relaxed",
+                "glamorous",
+                "clumsy",
+                "broadened"
+            ],
+            "answer": 2,
+            "explain": "clumsy تعني غير متقن الحركة، وهو سبب سقوط الطبق (ص٨٥).",
+            "page": "85"
+        },
+        {
+            "id": "eng3su6-34",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 1: An Embarrassing Moment",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (The actress looked absolutely ...... in her red evening gown.)",
+            "options": [
+                "affection",
+                "glamorous",
+                "unaware",
+                "confidence"
+            ],
+            "answer": 1,
+            "explain": "glamorous تعني ساحرًا أو براقًا في المظهر، وهي المناسبة لوصف النجمة في فستانها (ص٨٥).",
+            "page": "85"
+        },
+        {
+            "id": "eng3su6-35",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 2: The Power of Socializing (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "According to the listening, does socializing benefit only our mental health?",
+            "options": [
+                "No, it benefits our physical health as well",
+                "Yes, mental health is the only benefit",
+                "No, it benefits only our physical health",
+                "Yes, and it has no other effects"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة الاستماع: العبارة (العلاقات الاجتماعية تفيد الصحة النفسية فقط) خاطئة، فهي تفيد الصحة البدنية أيضًا (ص٨٦).",
+            "page": "86"
+        },
+        {
+            "id": "eng3su6-36",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 2: The Power of Socializing (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "What do people with friends tend to do, according to the listening?",
+            "options": [
+                "Sleep less",
+                "Work harder",
+                "Change jobs more often",
+                "Live longer"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة الاستماع: العبارة (من لديهم أصدقاء يعيشون أطول) صحيحة (ص٨٦).",
+            "page": "86"
+        },
+        {
+            "id": "eng3su6-37",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 2: The Power of Socializing (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "What effect does socializing have on people's confidence?",
+            "options": [
+                "It has no effect on confidence",
+                "It lowers their confidence",
+                "It makes them more confident",
+                "It makes them more anxious"
+            ],
+            "answer": 2,
+            "explain": "من أسئلة الاستماع: العبارة (العلاقات الاجتماعية تجعل الناس أكثر ثقة) صحيحة (ص٨٦).",
+            "page": "86"
+        },
+        {
+            "id": "eng3su6-38",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 2: The Power of Socializing (vocabulary)",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "Which is better according to the listening: many superficial friends or a few close ones?",
+            "options": [
+                "Neither is useful",
+                "A few close friends",
+                "Many superficial friends",
+                "Both are equally valuable"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة الاستماع: العبارة (كثرة الأصدقاء السطحيين أفضل من قلة الأصدقاء المقربين) خاطئة، فالنوع أهم من الكم (ص٨٦-٨٧).",
+            "page": "87"
+        },
+        {
+            "id": "eng3su6-39",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 2: The Power of Socializing (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "What does the speaker encourage people to do?",
+            "options": [
+                "Accept social invitations",
+                "Avoid meeting new people",
+                "Rely only on online contact",
+                "Reduce time with friends"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة الاستماع: المتحدث يشجع على قبول الدعوات الاجتماعية (ص٨٦).",
+            "page": "86"
+        },
+        {
+            "id": "eng3su6-40",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 2: The Power of Socializing (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (When we socialize, our bodies release ...... that reduce stress.)",
+            "options": [
+                "drivers",
+                "cables",
+                "appliances",
+                "hormones"
+            ],
+            "answer": 3,
+            "explain": "النص يذكر أن الجسم يفرز هرمونات تقلل التوتر عند الاجتماع بالأصدقاء (ص٨٧).",
+            "page": "87"
+        },
+        {
+            "id": "eng3su6-41",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 2: The Power of Socializing (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (People with strong friendships have lower rates of ...... and anxiety.)",
+            "options": [
+                "entertainment",
+                "glamour",
+                "depression",
+                "promotion"
+            ],
+            "answer": 2,
+            "explain": "الاكتئاب depression والقلق anxiety ينخفض معدلهما عند من لديهم صداقات قوية (ص٨٧).",
+            "page": "87"
+        },
+        {
+            "id": "eng3su6-42",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 2: The Power of Socializing (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Doctors recommend regular exercise to help you ...... good health.)",
+            "options": [
+                "accept",
+                "maintain",
+                "detain",
+                "trap"
+            ],
+            "answer": 1,
+            "explain": "maintain تعني الحفاظ على الشيء في حالة جيدة، وهو ما ينصح به الأطباء للصحة (ص٨٧).",
+            "page": "87"
+        },
+        {
+            "id": "eng3su6-43",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 2: The Power of Socializing (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Meeting new people and making friends is an important part of ...... at university.)",
+            "options": [
+                "socializing",
+                "personalizing",
+                "maintaining",
+                "releasing"
+            ],
+            "answer": 0,
+            "explain": "socializing هي المشاركة في الأنشطة الاجتماعية والاختلاط بالناس (ص٨٧).",
+            "page": "87"
+        },
+        {
+            "id": "eng3su6-44",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Report this question: (Will you come to the party?), she asked.",
+            "options": [
+                "She asked will I come to the party",
+                "She asked that I will come to the party",
+                "She asked if I will come to the party",
+                "She asked if I would come to the party"
+            ],
+            "answer": 3,
+            "explain": "السؤال المغلق يُنقل بـ if ويتحول will إلى would، كما في مثال الكتاب (ص٨٨).",
+            "page": "88"
+        },
+        {
+            "id": "eng3su6-45",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Report this question: (Have you finished it?), Hany asked.",
+            "options": [
+                "Hany asked have you finished it",
+                "Hany asked that if I had finished it",
+                "Hany asked if I had finished it",
+                "Hany asked if I have finished it"
+            ],
+            "answer": 2,
+            "explain": "السؤال المغلق يُنقل بـ if، والمضارع التام يتحول إلى الماضي التام: asked if I had finished it (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3su6-46",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Report this question: (How long will you be in town?), he asked.",
+            "options": [
+                "He asked if how long I would be in town",
+                "He asked how long I would be in town",
+                "He asked how long will I be in town",
+                "He asked how long would I be in town"
+            ],
+            "answer": 1,
+            "explain": "will تتحول إلى would، والترتيب يصبح: how long I would be (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3su6-47",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Report this question: (When are you free next week?), my friend asked.",
+            "options": [
+                "My friend asked when I was free the following week",
+                "My friend asked when was I free next week",
+                "My friend asked when I am free next week",
+                "My friend asked that when I was free next week"
+            ],
+            "answer": 0,
+            "explain": "المضارع يتحول إلى ماضٍ، وnext week تصبح the following week (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3su6-48",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Report this question: (What are you doing tonight?), he asked.",
+            "options": [
+                "He asked what are you doing tonight",
+                "He asked what was I doing tonight",
+                "He asked if what I was doing that night",
+                "He asked what I was doing that night"
+            ],
+            "answer": 3,
+            "explain": "في الأسئلة المنقولة نعيد ترتيب الكلمات ولا نستخدم علامة استفهام: what I was doing that night (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3su6-49",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Find the mistake: (She asked do I want to go shopping.)",
+            "options": [
+                "go should be going",
+                "shopping should be shop",
+                "do I want should be if I wanted",
+                "asked should be said"
+            ],
+            "answer": 2,
+            "explain": "السؤال المغلق يُنقل بـ if مع تحويل الزمن: asked if I wanted to go shopping (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3su6-50",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Find the mistake: (They asked can we meet earlier.)",
+            "options": [
+                "we should be us",
+                "can we should be if we could",
+                "asked should be told",
+                "earlier should be early"
+            ],
+            "answer": 1,
+            "explain": "نستخدم if ونحول can إلى could ونعيد ترتيب الكلمات: asked if we could meet earlier (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3su6-51",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Find the mistake: (She asked me why I didn't came to the party.)",
+            "options": [
+                "came should be come",
+                "didn't should be don't",
+                "asked should be said",
+                "why should be if"
+            ],
+            "answer": 0,
+            "explain": "بعد didn't يأتي المصدر المجرد: why I didn't come (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3su6-52",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which connecting word is used to report a Yes/No question?",
+            "options": [
+                "that",
+                "because",
+                "although",
+                "if / whether"
+            ],
+            "answer": 3,
+            "explain": "القاعدة: نستخدم if/whether للأسئلة المغلقة التي لا تبدأ بأداة استفهام (ص٨٨).",
+            "page": "88"
+        },
+        {
+            "id": "eng3su6-53",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "How are reported questions written?",
+            "options": [
+                "As commands",
+                "With the verb before the subject",
+                "As statements, without question marks",
+                "With a question mark at the end"
+            ],
+            "answer": 2,
+            "explain": "القاعدة الرابعة: الأسئلة المنقولة تُكتب كجمل خبرية بلا علامة استفهام (ص٨٨).",
+            "page": "88"
+        },
+        {
+            "id": "eng3su6-54",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 3: A Beautiful Day with Friends (reported questions)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Report this question: (Where is the party?), she asked.",
+            "options": [
+                "She asked if where the party was",
+                "She asked where the party was",
+                "She asked where was the party",
+                "She asked where is the party"
+            ],
+            "answer": 1,
+            "explain": "الفعل is يتحول إلى was، والترتيب يصبح where the party was (ص٨٩).",
+            "page": "89"
+        },
+        {
+            "id": "eng3su6-55",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 4: Why Hanging Out Matters",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What chemicals does the brain release when we hang out with friends?",
+            "options": [
+                "Chemicals that make us feel happy and relaxed",
+                "Chemicals that make us sleepy",
+                "Chemicals that increase stress",
+                "Chemicals that stop us thinking"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر أن المخ يفرز مواد كيميائية تجعلنا نشعر بالسعادة والاسترخاء (ص٩٠).",
+            "page": "90"
+        },
+        {
+            "id": "eng3su6-56",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 4: Why Hanging Out Matters",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which social skills do we practise when we chat with friends?",
+            "options": [
+                "Reading, writing and spelling",
+                "Driving and cooking",
+                "Typing and drawing",
+                "Communication, compromise and empathy"
+            ],
+            "answer": 3,
+            "explain": "النص يذكر أننا نتدرب على التواصل والتسوية والتعاطف empathy (ص٩٠).",
+            "page": "90"
+        },
+        {
+            "id": "eng3su6-57",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 4: Why Hanging Out Matters",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What challenge do many people face in today's busy world?",
+            "options": [
+                "Learning new languages",
+                "Choosing a school",
+                "Finding time in their packed schedules",
+                "Finding good restaurants"
+            ],
+            "answer": 2,
+            "explain": "النص يذكر أن كثيرين يجدون صعوبة في إيجاد وقت داخل جداولهم المزدحمة (ص٩٠).",
+            "page": "90"
+        },
+        {
+            "id": "eng3su6-58",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 4: Why Hanging Out Matters",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (The storm had a ...... effect on the coastal village, destroying many homes.)",
+            "options": [
+                "beneficial",
+                "destructive",
+                "overwhelming",
+                "packed"
+            ],
+            "answer": 1,
+            "explain": "destructive تعني مدمّرًا ويسبب ضررًا كبيرًا، وهو أثر العاصفة على القرية (ص٩٠).",
+            "page": "90"
+        },
+        {
+            "id": "eng3su6-59",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 4: Why Hanging Out Matters",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Regular social ...... helps reduce stress and boost the immune system.)",
+            "options": [
+                "interaction",
+                "entertainment",
+                "compromise",
+                "depression"
+            ],
+            "answer": 0,
+            "explain": "interaction هي التواصل والتفاعل بين الناس، وهو ما يقلل التوتر ويقوي المناعة (ص٩٠).",
+            "page": "90"
+        },
+        {
+            "id": "eng3su6-60",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 4: Why Hanging Out Matters",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Choosing from so many ...... options available today can feel overwhelming.)",
+            "options": [
+                "interaction",
+                "destructive",
+                "packed",
+                "entertainment"
+            ],
+            "answer": 3,
+            "explain": "entertainment تعني وسائل الترفيه، وكثرة الخيارات قد تكون مرهقة (ص٩٠).",
+            "page": "90"
+        },
+        {
+            "id": "eng3su6-61",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 4: Why Hanging Out Matters",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the passage say makes life meaningful?",
+            "options": [
+                "Having a packed schedule",
+                "Spending time online",
+                "Moments of connection with friends",
+                "Earning more money"
+            ],
+            "answer": 2,
+            "explain": "النص يقول إن لحظات التواصل مع الأصدقاء هي ما يجعل الحياة ذات معنى (ص٩١).",
+            "page": "91"
+        },
+        {
+            "id": "eng3su6-62",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 4: Why Hanging Out Matters",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What advice does the final paragraph give for the next time a friend suggests hanging out?",
+            "options": [
+                "Wait until you are less busy",
+                "Remember that you are investing in your health and happiness",
+                "Refuse politely to save time",
+                "Suggest meeting online instead"
+            ],
+            "answer": 1,
+            "explain": "الخاتمة: next time a friend suggests hanging out... you're investing in your health and happiness (ص٩١).",
+            "page": "91"
+        },
+        {
+            "id": "eng3su6-63",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 4: Why Hanging Out Matters",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What must people do as friend groups change with age?",
+            "options": [
+                "Make an effort to maintain old friendships while being open to new ones",
+                "Give up on old friendships completely",
+                "Avoid meeting new people",
+                "Only keep friends from school"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر أننا نحتاج إلى جهد للحفاظ على الصداقات القديمة مع الانفتاح على تكوين صداقات جديدة (ص٩١).",
+            "page": "91"
+        },
+        {
+            "id": "eng3su6-64",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "How many main parts does a good review usually have?",
+            "options": [
+                "Two",
+                "Three",
+                "Six",
+                "Four"
+            ],
+            "answer": 3,
+            "explain": "بنية المراجعة: Introduction وBody Paragraph 1 وBody Paragraphs 2 (اختياري) وConclusion، أي أربعة أجزاء رئيسة (ص٩٣).",
+            "page": "93"
+        },
+        {
+            "id": "eng3su6-65",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What basic information does the introduction of a review give?",
+            "options": [
+                "A list of similar products",
+                "The price of every item",
+                "The title, director or author, location, or type of product",
+                "The writer's phone number"
+            ],
+            "answer": 2,
+            "explain": "المقدمة تعطي معلومات أساسية: العنوان، المخرج أو المؤلف، المكان، أو نوع المنتج (ص٩٣).",
+            "page": "93"
+        },
+        {
+            "id": "eng3su6-66",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In the introduction of a review, what does the writer briefly state?",
+            "options": [
+                "The history of the restaurant",
+                "Their overall impression",
+                "The full plot of the film",
+                "Every character's name"
+            ],
+            "answer": 1,
+            "explain": "المقدمة تعرض الانطباع العام بإيجاز مثل It's a must-see أو I was quite disappointed (ص٩٣).",
+            "page": "93"
+        },
+        {
+            "id": "eng3su6-67",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What should Body Paragraph 1 describe in a restaurant review?",
+            "options": [
+                "Atmosphere, food quality, service and prices",
+                "Only the prices",
+                "The chef's family history",
+                "The building's address"
+            ],
+            "answer": 0,
+            "explain": "الفقرة الأولى من المتن تصف الجوانب الرئيسة، وفي المطعم: الجو وجودة الطعام والخدمة والأسعار (ص٩٣).",
+            "page": "93"
+        },
+        {
+            "id": "eng3su6-68",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is the purpose of Body Paragraph 2 in a review?",
+            "options": [
+                "Repeating the introduction",
+                "Listing sources",
+                "Introducing the restaurant's owner",
+                "Giving the writer's opinion with reasons and examples"
+            ],
+            "answer": 3,
+            "explain": "الفقرة الثانية (اختيارية) تعرض رأي الكاتب وأسبابه مع أمثلة تدعم النقاط (ص٩٤).",
+            "page": "94"
+        },
+        {
+            "id": "eng3su6-69",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What should the conclusion of a review include?",
+            "options": [
+                "A list of prices",
+                "The writer's personal address",
+                "A summary of the opinion and a recommendation",
+                "A new topic for discussion"
+            ],
+            "answer": 2,
+            "explain": "الخاتمة تلخص الرأي ثم توصي أو لا توصي، وتحدد لمن تصلح (ص٩٤).",
+            "page": "94"
+        },
+        {
+            "id": "eng3su6-70",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase is used to give a balanced opinion in a review?",
+            "options": [
+                "I wouldn't recommend it to...",
+                "On the one hand...",
+                "I really enjoyed...",
+                "The best thing about... was..."
+            ],
+            "answer": 1,
+            "explain": "من قائمة العبارات: On the one hand تُستخدم لتقديم رأي متوازن (ص٩٥).",
+            "page": "95"
+        },
+        {
+            "id": "eng3su6-71",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase highlights a positive point in a review?",
+            "options": [
+                "The best thing about... was...",
+                "It was a bit disappointing because...",
+                "I wouldn't recommend it to...",
+                "Although it was interesting, I thought..."
+            ],
+            "answer": 0,
+            "explain": "The best thing about... was... تُبرز نقطة إيجابية محددة (ص٩٥).",
+            "page": "95"
+        },
+        {
+            "id": "eng3su6-72",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase makes a recommendation in a review?",
+            "options": [
+                "I really enjoyed...",
+                "On the one hand...",
+                "The best thing about... was...",
+                "I wouldn't recommend it to..."
+            ],
+            "answer": 3,
+            "explain": "عبارات التوصية تشمل I wouldn't recommend it to... كما في قائمة الدرس (ص٩٥).",
+            "page": "95"
+        },
+        {
+            "id": "eng3su6-73",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the review of The Olive Tree, why was the service disappointing?",
+            "options": [
+                "The restaurant was closed",
+                "The prices were too low",
+                "The waiter took a long time to greet them and drinks took over 30 minutes",
+                "The food was cold and tasteless"
+            ],
+            "answer": 2,
+            "explain": "المراجعة تذكر أن النادل تأخر في الترحيب بهم وأن المشروبات استغرقت أكثر من ٣٠ دقيقة (ص٩٤).",
+            "page": "94"
+        },
+        {
+            "id": "eng3su6-74",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where is The Olive Tree restaurant located?",
+            "options": [
+                "In Aswan",
+                "In Giza",
+                "In Cairo",
+                "In Alexandria"
+            ],
+            "answer": 1,
+            "explain": "المراجعة تبدأ: Last weekend, I visited The Olive Tree, an Italian restaurant in Giza (ص٩٤).",
+            "page": "94"
+        },
+        {
+            "id": "eng3su6-75",
+            "unit": "Unit 6: Let's Hang Out!",
+            "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase gives a negative opinion in the review phrases list?",
+            "options": [
+                "It was a bit disappointing because...",
+                "The best thing about... was...",
+                "I really enjoyed...",
+                "I wouldn't recommend it to..."
+            ],
+            "answer": 0,
+            "explain": "من قائمة العبارات: It was a bit disappointing because... تُعبر عن رأي سلبي (ص٩٥).",
+            "page": "95"
+        },
+        {
+            "id": "eng3su1-61",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does (collapse) mean?",
+            "options": [
+                "To fall down suddenly, usually because of illness or weakness",
+                "To run quickly towards danger",
+                "To speak clearly to an operator",
+                "To breathe deeply and slowly"
+            ],
+            "answer": 0,
+            "explain": "من قائمة مفردات الدرس: collapse أي السقوط المفاجئ عادة بسبب المرض أو الضعف (ص١٦).",
+            "page": "16"
+        },
+        {
+            "id": "eng3su1-62",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does (grab) mean?",
+            "options": [
+                "To let something fall slowly",
+                "To press gently on a patient's chest",
+                "To call an ambulance",
+                "To take or hold something quickly and strongly"
+            ],
+            "answer": 3,
+            "explain": "من مفردات الدرس: grab أي الأخذ أو الإمساك بالشيء بسرعة وقوة (ص١٦).",
+            "page": "16"
+        },
+        {
+            "id": "eng3su1-63",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What is the (chest)?",
+            "options": [
+                "The state of being awake and aware",
+                "A medical team in an ambulance",
+                "The front part of the body between the neck and the stomach",
+                "The regular beating felt on the wrist"
+            ],
+            "answer": 2,
+            "explain": "من مفردات الدرس: chest هو الجزء الأمامي من الجسم بين الرقبة والمعدة (ص١٦).",
+            "page": "16"
+        },
+        {
+            "id": "eng3su1-64",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What does (pulse) mean?",
+            "options": [
+                "A procedure using chest compressions",
+                "The regular beating of the heart that you can feel on your wrist or neck",
+                "The front part of the body between neck and stomach",
+                "A sudden fall because of illness"
+            ],
+            "answer": 1,
+            "explain": "من مفردات الدرس: pulse هو نبض القلب المنتظم الذي يمكن الإحساس به في المعصم أو الرقبة (ص١٦).",
+            "page": "16"
+        },
+        {
+            "id": "eng3su1-65",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What is CPR?",
+            "options": [
+                "An emergency procedure that uses chest compressions to help someone whose heart has stopped",
+                "A medicine given to a patient with a fever",
+                "A type of ambulance used in hospitals",
+                "A test to measure blood pressure"
+            ],
+            "answer": 0,
+            "explain": "من مفردات الدرس: CPR إجراء طارئ يستخدم ضغطات الصدر لمساعدة من توقف قلبه (ص١٦).",
+            "page": "16"
+        },
+        {
+            "id": "eng3su1-66",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does (consciousness) mean?",
+            "options": [
+                "The regular beating of the heart",
+                "The front part of the body between neck and stomach",
+                "A sudden fall because of weakness",
+                "The state of being awake and aware of what is happening around you"
+            ],
+            "answer": 3,
+            "explain": "من مفردات الدرس: consciousness هي حالة الوعي والانتباه لما يحدث حولك (ص١٦).",
+            "page": "16"
+        },
+        {
+            "id": "eng3su1-67",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Who are (paramedics)?",
+            "options": [
+                "Nurses who work only in operating rooms",
+                "Drivers who deliver medicine to pharmacies",
+                "Medical professionals who give emergency care and take people to hospital by ambulance",
+                "People who answer phone calls at a company"
+            ],
+            "answer": 2,
+            "explain": "من مفردات الدرس: paramedics هم المسعفون الذين يقدمون الرعاية الطارئة وينقلون المصابين إلى المستشفى بالإسعاف (ص١٦).",
+            "page": "16"
+        },
+        {
+            "id": "eng3su1-68",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (The lifeguard tried to check the man's ...... before starting first aid.)",
+            "options": [
+                "consciousness",
+                "pulse",
+                "chest",
+                "CPR"
+            ],
+            "answer": 1,
+            "explain": "المنقذ يتحقق من النبض pulse قبل بدء الإسعاف الأولي (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3su1-69",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (You must start ...... immediately if the person is not breathing.)",
+            "options": [
+                "CPR",
+                "pulse",
+                "consciousness",
+                "paramedics"
+            ],
+            "answer": 0,
+            "explain": "إذا توقف التنفس نبدأ فورًا بالإنعاش القلبي الرئوي CPR (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3su1-70",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (The firefighter had to ...... the child's arm and pull her to safety.)",
+            "options": [
+                "collapse",
+                "pulse",
+                "examine",
+                "grab"
+            ],
+            "answer": 3,
+            "explain": "grab أي يمسك بسرعة وقوة، وهو ما فعله رجل الإطفاء بذراع الطفلة (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3su1-71",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (After running up the stairs, he felt dizzy and nearly ...... .)",
+            "options": [
+                "checked",
+                "arrived",
+                "collapsed",
+                "grabbed"
+            ],
+            "answer": 2,
+            "explain": "collapsed أي سقط من الإجهاد والدوار بعد صعود السلالم (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3su1-72",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (The nurse pressed gently on the patient's ...... to check for pain.)",
+            "options": [
+                "consciousness",
+                "chest",
+                "pulse",
+                "CPR"
+            ],
+            "answer": 1,
+            "explain": "الممرضة تضغط برفق على صدر المريض chest للتحقق من الألم (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3su1-73",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (The ...... arrived within minutes to give emergency first aid to the patient.)",
+            "options": [
+                "paramedics",
+                "pulse",
+                "chest",
+                "consciousness"
+            ],
+            "answer": 0,
+            "explain": "المسعفون paramedics هم من يصلون سريعًا لتقديم الإسعاف الأولي (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3su1-74",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "What emergency number is used in the role-play of this lesson?",
+            "options": [
+                "180",
+                "997",
+                "112",
+                "123"
+            ],
+            "answer": 3,
+            "explain": "مهمة Role-Play تطلب إعادة تمثيل مكالمة 123 (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3su1-75",
+            "unit": "Unit 1: Inside the World of Care",
+            "lesson": "Lesson 2: Emergency Call",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "According to the role-play note, which tenses are used for the background information when reporting a patient's condition?",
+            "options": [
+                "Future tenses",
+                "Conditional tenses",
+                "Present tenses",
+                "Past perfect tenses"
+            ],
+            "answer": 2,
+            "explain": "الملاحظة في مهمة Role-Play: استخدام الأزمنة المضارعة للمعلومات الخلفية عن حالة المريض (ص١٧).",
+            "page": "17"
         }
     ]
 };
