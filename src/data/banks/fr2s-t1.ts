@@ -14248,6 +14248,246 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الفاعل واحد (nous) في الجملتين، فبنستخدم pour + مصدر. pour que وafin que بتيجي لما الفاعل يختلف. (ص٨٦)"
+        },
+        {
+            "id": "fr2su5-1031",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            "topic": "En + participe présent",
+            "level": "متوسط",
+            "text": "Complétez : « ... ses courses aujourd'hui, on bénéficie des promotions. » (faire)",
+            "options": [
+                "En faisant",
+                "En fait",
+                "Faisant",
+                "En faire"
+            ],
+            "answer": 0,
+            "explain": "الصيغة en + participe présent: en faisant. « en fait » تعبير تاني معناه « في الحقيقة »، و« faisant » من غير en مش نفس التركيب. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1032",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            "topic": "En + participe présent",
+            "level": "متوسط",
+            "text": "Complétez : « ... dans un grand magasin, vous trouverez plus de choix. » (aller)",
+            "options": [
+                "En allé",
+                "Allant",
+                "En aller",
+                "En allant"
+            ],
+            "answer": 3,
+            "explain": "aller في participe présent هو allant، والتركيب المطلوب en + participe: en allant. « en allé » مش موجودة. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1033",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            "topic": "En + participe présent",
+            "level": "متوسط",
+            "text": "Complétez : « ... un cadeau, tu lui feras plaisir. » (offrir)",
+            "options": [
+                "Offrant",
+                "En offrir",
+                "En offrant",
+                "En offert"
+            ],
+            "answer": 2,
+            "explain": "participe présent من offrir هو offrant، فنقول en offrant: بمعنى « لو أهديته هدية ». (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1034",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            "topic": "En + participe présent",
+            "level": "صعب",
+            "text": "Complétez : « ... mieux ce qu'on achète, on réduit ses dépenses. » (choisir)",
+            "options": [
+                "En choisir",
+                "En choisissant",
+                "En choisi",
+                "Choisissant"
+            ],
+            "answer": 1,
+            "explain": "choisir ← choisissant، والتركيب en choisissant بيعبّر عن الوسيلة أو الشرط: باختيار أفضل بنقلل المصاريف. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1035",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            "topic": "En + participe présent",
+            "level": "صعب",
+            "text": "Quel est le participe présent du verbe « bénéficier » ?",
+            "options": [
+                "bénéficiant",
+                "bénéficient",
+                "bénéficier",
+                "bénéficié"
+            ],
+            "answer": 0,
+            "explain": "بناخد جذر « nous bénéficions » ونضيف -ant: bénéficiant. « bénéficient » مضارع، و« bénéficié » اسم المفعول. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1036",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            "topic": "En + participe présent",
+            "level": "متوسط",
+            "text": "Mettez au participe présent : « Ils offrent des fleurs. » → ... des fleurs, ils font plaisir.",
+            "options": [
+                "Offert",
+                "Offrent",
+                "Offrir",
+                "Offrant"
+            ],
+            "answer": 3,
+            "explain": "participe présent من offrir هو offrant. « offert » اسم المفعول، و« offrent » مضارع، و« offrir » مصدر. (ص٦٢)"
+        },
+        {
+            "id": "fr2su5-1037",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
+            "topic": "En + participe présent",
+            "level": "صعب",
+            "text": "Complétez : « Elle économise ... moins de vêtements. » (acheter)",
+            "options": [
+                "achetant",
+                "en acheter",
+                "en achetant",
+                "en acheté"
+            ],
+            "answer": 2,
+            "explain": "نفس الفاعل (elle) فبنستخدم en + participe présent: en achetant، بمعنى « عن طريق شراء أقل ». (ص٦٢)"
+        },
+        {
+            "id": "fr2sgram-1025",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
+            "topic": "Expression du temps",
+            "level": "متوسط",
+            "text": "Dans un récit au passé, comment dit-on « demain » ?",
+            "options": [
+                "ce jour-là",
+                "le lendemain",
+                "le surlendemain",
+                "la veille"
+            ],
+            "answer": 1,
+            "explain": "جدول الدرس: demain ← le lendemain في الكلام المنقول للماضي. la veille هي « hier »، وle surlendemain هي « après-demain ». (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1026",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
+            "topic": "Expression du temps",
+            "level": "متوسط",
+            "text": "Complétez : « Il est arrivé lundi et il est reparti le ... , deux jours plus tard. »",
+            "options": [
+                "surlendemain",
+                "lendemain",
+                "avant-veille",
+                "veille"
+            ],
+            "answer": 0,
+            "explain": "اليومين بعد الحدث = le surlendemain (après-demain في الماضي). le lendemain يوم واحد بس بعد كده. (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1027",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
+            "topic": "Expression du temps",
+            "level": "صعب",
+            "text": "Complétez : « Il était déjà parti ... , deux jours avant notre arrivée. »",
+            "options": [
+                "la veille",
+                "le surlendemain",
+                "le lendemain",
+                "l'avant-veille"
+            ],
+            "answer": 3,
+            "explain": "يومين قبل الحدث = l'avant-veille (avant-hier في الماضي)، وla veille يوم واحد قبله. (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1028",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
+            "topic": "Expression du temps",
+            "level": "متوسط",
+            "text": "Complétez : « Ils se sont revus ... , la semaine qui a suivi. »",
+            "options": [
+                "cette semaine-là",
+                "la semaine dernière",
+                "la semaine suivante",
+                "la semaine précédente"
+            ],
+            "answer": 2,
+            "explain": "la semaine prochaine في الماضي = la semaine suivante، أي الأسبوع اللي بعد اللحظة المرجعية. (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1029",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
+            "topic": "Expression du temps",
+            "level": "صعب",
+            "text": "Complétez : « Elle avait déménagé ... , l'année d'avant. »",
+            "options": [
+                "l'année d'après",
+                "l'année précédente",
+                "l'année suivante",
+                "cette année-là"
+            ],
+            "answer": 1,
+            "explain": "l'année dernière في الماضي = l'année précédente (أو l'année d'avant). l'année suivante هي اللي بعدها. (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1030",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
+            "topic": "Expression du temps",
+            "level": "متوسط",
+            "text": "Complétez : « Il a téléphoné ... cinq minutes. »",
+            "options": [
+                "il y a",
+                "dans",
+                "depuis",
+                "pendant"
+            ],
+            "answer": 0,
+            "explain": "il y a + ماضي مركب بيعبّر عن المدة اللي عدّت من بعد ما حصل الحدث. dans للمستقبل، وdepuis للحدث المستمر. (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1031",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
+            "topic": "Expression du temps",
+            "level": "متوسط",
+            "text": "Complétez : « ... trois jours, il partira à Paris. »",
+            "options": [
+                "Il y a",
+                "Depuis",
+                "Pendant",
+                "Dans"
+            ],
+            "answer": 3,
+            "explain": "dans + مدة بيعبّر عن حدث هيحصل بعد المدة دي في المستقبل، زي « dans trois jours ». (ص٨٥)"
+        },
+        {
+            "id": "fr2sgram-1032",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
+            "topic": "Expression du temps",
+            "level": "سهل",
+            "text": "Complétez : « Nous avons travaillé ... deux heures hier soir. »",
+            "options": [
+                "dans",
+                "il y a",
+                "pendant",
+                "depuis"
+            ],
+            "answer": 2,
+            "explain": "pendant + مدة بيعبّر عن مدة محددة خلصت في الماضي، وده اللي يناسب « deux heures hier soir ». (ص٨٥)"
         }
     ]
 };
