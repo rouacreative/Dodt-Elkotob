@@ -2455,6 +2455,176 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "في السؤال الماضي نستخدم did ثم الفعل في المصدر بدلًا من does (ص٤٥).",
             "page": "ص٤٥"
+        },
+        {
+            "id": "engp1-1151",
+            "unit": "Unit 4: Smart Choices",
+            "lesson": "Lesson 1: Think Before You Choose",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "The word 'careless' means ......",
+            "options": [
+                "not caring about your actions",
+                "to act with care and think of others",
+                "a choice you can make",
+                "a good or hopeful thing"
+            ],
+            "answer": 0,
+            "explain": "في تدريب المفردات أن careless تعني عدم الاهتمام بما تفعل، وهي عكس responsible (ص٦١).",
+            "page": "ص٦١"
+        },
+        {
+            "id": "engp1-1152",
+            "unit": "Unit 4: Smart Choices",
+            "lesson": "Lesson 1: Think Before You Choose",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "The word 'negative' means ......",
+            "options": [
+                "a good or hopeful thing",
+                "bad or harmful",
+                "to think carefully before deciding",
+                "the result of an action"
+            ],
+            "answer": 1,
+            "explain": "negative تعني سلبيًا أو ضارًّا، وهي عكس positive في قائمة المفردات (ص٦١).",
+            "page": "ص٦١"
+        },
+        {
+            "id": "engp1-1153",
+            "unit": "Unit 4: Smart Choices",
+            "lesson": "Lesson 1: Think Before You Choose",
+            "topic": "الفهم والتحليل",
+            "level": "متوسط",
+            "text": "Why did Youssef think that letting the two classmates come might be a problem?",
+            "options": [
+                "Because they never did their homework",
+                "Because the party might become too big and make others uncomfortable",
+                "Because his parents did not allow it",
+                "Because the party was too expensive"
+            ],
+            "answer": 1,
+            "explain": "فكّر يوسف في أن حضورهم قد يجعل الحفلة أكبر من اللازم ويسبب عدم ارتياح للآخرين (ص٦٠).",
+            "page": "ص٦٠"
+        },
+        {
+            "id": "engp1-1154",
+            "unit": "Unit 4: Smart Choices",
+            "lesson": "Lesson 1: Think Before You Choose",
+            "topic": "الفهم والتحليل",
+            "level": "سهل",
+            "text": "What did one of the two classmates promise to do?",
+            "options": [
+                "To improve",
+                "To leave the class",
+                "To invite more friends",
+                "To stop talking to Youssef"
+            ],
+            "answer": 0,
+            "explain": "ذكر النص أن أحد الطالبين وعد بأن يتحسّن بعد أن تفهّم القرار (ص٦٠).",
+            "page": "ص٦٠"
+        },
+        {
+            "id": "engp1-1155",
+            "unit": "Unit 4: Smart Choices",
+            "lesson": "Lesson 1: Think Before You Choose",
+            "topic": "الفهم العام",
+            "level": "متوسط",
+            "text": "What is the main idea of the text about Youssef?",
+            "options": [
+                "How to organise a birthday party",
+                "Why friends should always be invited",
+                "Thinking carefully before making a decision",
+                "The importance of finishing homework"
+            ],
+            "answer": 2,
+            "explain": "يدور النص حول قرار يوسف الصعب وتفكيره في إيجابياته وسلبياته قبل أن يقرر (ص٦٠-٦١).",
+            "page": "ص٦١"
+        },
+        {
+            "id": "engp1-1156",
+            "unit": "Unit 4: Smart Choices",
+            "lesson": "Lesson 2: Decisions and Consequences",
+            "topic": "قواعد",
+            "level": "سهل",
+            "text": "Complete with the correct form: You'll ...... the competition if you train well.",
+            "options": [
+                "win",
+                "won",
+                "winning",
+                "wins"
+            ],
+            "answer": 0,
+            "explain": "في الشرط الأول يأتي بعد will الفعل في المصدر، فنقول will win أو 'll win (ص٦٣).",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "engp1-1157",
+            "unit": "Unit 4: Smart Choices",
+            "lesson": "Lesson 2: Decisions and Consequences",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Complete with the correct form: If he ...... his homework, his teacher will be angry.",
+            "options": [
+                "didn't do",
+                "doesn't do",
+                "don't do",
+                "not do"
+            ],
+            "answer": 1,
+            "explain": "جملة الشرط الأول تُصاغ بالمضارع البسيط، ومع he نستخدم doesn't ثم المصدر (ص٦٣).",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "engp1-1158",
+            "unit": "Unit 4: Smart Choices",
+            "lesson": "Lesson 2: Decisions and Consequences",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Complete with the correct form: What should I ...... to stay healthy?",
+            "options": [
+                "did",
+                "done",
+                "do",
+                "doing"
+            ],
+            "answer": 2,
+            "explain": "بعد should يأتي الفعل في المصدر، فالصواب should I do (ص٦٣).",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "engp1-1159",
+            "unit": "Unit 4: Smart Choices",
+            "lesson": "Lesson 2: Decisions and Consequences",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Rewrite using should / shouldn't: 'Don't waste time on computer games.'",
+            "options": [
+                "You shouldn't waste time on computer games.",
+                "You should waste time on computer games.",
+                "You shouldn't wasting time on computer games.",
+                "You don't should waste time on computer games."
+            ],
+            "answer": 0,
+            "explain": "النصيحة بالنفي تُصاغ بـ shouldn't ثم الفعل في المصدر (ص٦٣).",
+            "page": "ص٦٣"
+        },
+        {
+            "id": "engp1-1160",
+            "unit": "Unit 4: Smart Choices",
+            "lesson": "Lesson 2: Decisions and Consequences",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Correct the mistake: 'If you eat less sugar, you will being healthy and strong.'",
+            "options": [
+                "If you eat less sugar, you will be healthy and strong.",
+                "If you eat less sugar, you will been healthy and strong.",
+                "If you eat less sugar, you are being healthy and strong.",
+                "If you eat less sugar, you will is healthy and strong."
+            ],
+            "answer": 0,
+            "explain": "بعد will يأتي الفعل في المصدر be، وليس being، في جواب الشرط الأول (ص٦٣).",
+            "page": "ص٦٣"
         }
     ]
 };
