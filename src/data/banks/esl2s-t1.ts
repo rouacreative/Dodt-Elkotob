@@ -2120,6 +2120,134 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصفة القصيرة small بتاخد est مش most، فالصح: This is the smallest shop، وده من تمرين تصحيح الخطأ. (ص٢٦)"
+        },
+        {
+            "id": "eng2nd2s-133",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "A shop assistant is a person who:",
+            "options": [
+                "works in a store and helps people buy things",
+                "works in a library and gives books to students",
+                "helps people take care of their teeth",
+                "controls the cars in the street"
+            ],
+            "answer": 0,
+            "explain": "من جدول كلمات الدرس: shop assistant هو اللي بيشتغل في محل وبيساعد الناس يشتروا حاجاتهم. (ص٢٨)"
+        },
+        {
+            "id": "eng2nd2s-134",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "A librarian is a person who:",
+            "options": [
+                "works in a store and sells food",
+                "works in a library and gives books to people",
+                "helps people take care of their teeth",
+                "helps others for free"
+            ],
+            "answer": 1,
+            "explain": "من جدول كلمات الدرس: librarian هو اللي بيشتغل في المكتبة وبيدي الكتب للناس. (ص٢٨)"
+        },
+        {
+            "id": "eng2nd2s-135",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "A dentist is a person who:",
+            "options": [
+                "controls the cars in the street",
+                "gives books to students",
+                "helps people take care of their teeth",
+                "works in a store"
+            ],
+            "answer": 2,
+            "explain": "من جدول كلمات الدرس: dentist هو اللي بيساعد الناس يحافظوا على سنانهم. (ص٢٨)"
+        },
+        {
+            "id": "eng2nd2s-136",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "A traffic officer is a person who:",
+            "options": [
+                "works in a library and gives books",
+                "helps people buy things in a store",
+                "teaches students at school",
+                "controls cars and keeps people safe in the street"
+            ],
+            "answer": 3,
+            "explain": "من جدول كلمات الدرس: traffic officer هو اللي بينظم العربيات ويحافظ على أمان الناس في الشارع. (ص٢٨)"
+        },
+        {
+            "id": "eng2nd2s-137",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "According to the text, what do all these people do for the community?",
+            "options": [
+                "They make our community better",
+                "They make the town more crowded",
+                "They close the shops early",
+                "They stop people from working"
+            ],
+            "answer": 0,
+            "explain": "آخر جملة في النص: All these people make our community better. (ص٢٧)"
+        },
+        {
+            "id": "eng2nd2s-138",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "Why are volunteers important in the community?",
+            "options": [
+                "Because they get a lot of money for their work",
+                "Because they help others for free and make the community better",
+                "Because they control the cars in the street",
+                "Because they sell books in the library"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول: A volunteer helps others for free، وكلهم بيخلوا المجتمع أحسن، فالشغل من غير مقابل هو اللي بيميز المتطوع. (ص٢٧)"
+        },
+        {
+            "id": "eng2nd2s-139",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "pronunciation",
+            "level": "متوسط",
+            "text": "Which word has the consonant cluster bl?",
+            "options": [
+                "train",
+                "drink",
+                "blue",
+                "dress"
+            ],
+            "answer": 2,
+            "explain": "من أمثلة Tip: مجموعة bl في كلمات زي blue وblack، وtr في train، وdr في drink وdress. (ص٢٩)"
+        },
+        {
+            "id": "eng2nd2s-140",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 3: People In My Town",
+            "topic": "pronunciation",
+            "level": "متوسط",
+            "text": "Which word has the consonant cluster dr?",
+            "options": [
+                "black",
+                "tree",
+                "try",
+                "drink"
+            ],
+            "answer": 3,
+            "explain": "drink فيها dr، زي dress وdraw، أما black فيها bl وtree وtry فيهم tr. (ص٢٩)"
         }
     ]
 };
