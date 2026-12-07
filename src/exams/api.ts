@@ -91,7 +91,25 @@ export type AdminAttempt = {
 };
 
 // إجراءات الإدارة: الحساب الإداري بس اللي بيقدر يناديها، وأي حساب تاني بياخد 403.
+export type AdminStudent = {
+    id: string;
+    full_name: string;
+    phone: string;
+    teacher_name: string | null;
+    attempts: number;
+    last_at: string | null;
+    created_at: string;
+    approval_status: string;
+};
+
 export const adminApi = {
+    students: (query = '') =>
+        call<{ students: AdminStudent[] }>('/api/admin', { action: 'students', query }),
+    resetStudentPassword: (studentId: string) =>
+        call<{ student: { id: string; full_name: string; phone: string }; password: string }>('/api/admin', {
+            action: 'resetStudentPassword',
+            studentId,
+        }),
     pending: () => call<{ teachers: PendingTeacher[] }>('/api/admin', { action: 'pending' }),
     teachers: () => call<{ teachers: AdminTeacher[] }>('/api/admin', { action: 'teachers' }),
     approve: (teacherId: string) => call<{ teacher: PendingTeacher }>('/api/admin', { action: 'approve', teacherId }),

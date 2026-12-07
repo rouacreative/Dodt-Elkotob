@@ -4,10 +4,10 @@
 
 import { useEffect, useState } from 'react';
 import { auth, type ExamUser } from '../exams/auth';
-import { adminApi, type AdminAttempt, type AdminExam, type AdminTeacher } from '../exams/api';
+import { adminApi, type AdminAttempt, type AdminExam, type AdminStudent, type AdminTeacher } from '../exams/api';
 import { Alert, Card, Empty, ExamPage, PageHead, PageLoading, Spinner } from '../components/exam-ui';
 
-type TempPass = { name: string; email: string; password: string };
+type TempPass = { name: string; contact: string; password: string; role: 'teacher' | 'student' };
 
 const STATUS_TEXT: Record<string, string> = {
     pending: 'مستني الموافقة',
@@ -40,6 +40,8 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
     const [user, setUser] = useState<ExamUser | null>(auth.stored()?.user || null);
     const [checking, setChecking] = useState(true);
     const [teachers, setTeachers] = useState<AdminTeacher[]>([]);
+    const [students, setStudents] = useState<AdminStudent[]>([]);
+    const [studentQuery, setStudentQuery] = useState('');
     const [busy, setBusy] = useState('');
     const [error, setError] = useState('');
     const [notice, setNotice] = useState('');
@@ -70,8 +72,20 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
         }
     };
 
+    const loadStudents = async () => {
+        try {
+            const data = await adminApi.students();
+            setStudents(data.students);
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر تحميل التلاميذ');
+        }
+    };
+
     useEffect(() => {
-        if (user?.admin) void load();
+        if (user?.admin) {
+            void load();
+            void loadStudents();
+        }
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [user?.id]);
 
@@ -118,6 +132,27 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
         }
     };
 
+    // إعادة تعيين كلمة سر تلميذ: الباسورد المؤقت بيظهر هنا مرة واحدة، وبيتقفل كل دخوله القديم.
+    const resetStudentPassword = async (student: AdminStudent) => {
+        setBusy(`${student.id}:reset`);
+        setError('');
+        setNotice('');
+        try {
+            const data = await adminApi.resetStudentPassword(student.id);
+            setTempPass({
+                name: data.student.full_name || 'تلميذ',
+                contact: data.student.phone || '',
+                password: data.password,
+                role: 'student',
+            });
+            setNotice('كلمة السر اتغيّرت. ابعتهاله على واتساب وهو يدخل بيها.');
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر إعادة تعيين كلمة السر');
+        } finally {
+            setBusy('');
+        }
+    };
+
     const resetPassword = async (teacher: AdminTeacher) => {
         setBusy(`${teacher.id}:reset`);
         setError('');
@@ -125,8 +160,9 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
             const data = await adminApi.resetPassword(teacher.id);
             setTempPass({
                 name: data.teacher.full_name || data.teacher.email,
-                email: data.teacher.email,
+                contact: data.teacher.email,
                 password: data.password,
+                role: 'teacher',
             });
         } catch (err) {
             setError(err instanceof Error ? err.message : 'تعذّر إعادة تعيين الباسورد');
@@ -251,8 +287,10 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
             {tempPass ? (
                 <Card className="is-auth" title="باسورد مؤقت" note="بيظهر مرة واحدة">
                     <p className="staff-state-text">
-                        باسورد جديد لـ <b>{tempPass.name}</b> (<span dir="ltr">{tempPass.email}</span>).
-                        ابعته للمدرس، وخلّيه يغيّره بعد أول دخول.
+                        باسورد جديد لـ <b>{tempPass.name}</b> (<span dir="ltr">{tempPass.contact}</span>).
+                        {tempPass.role === 'student'
+                            ? ' ابعتهوله على واتساب، وخلّيه يدخل بيه ويغيّره من حسابه.'
+                            : ' ابعته للمدرس، وخلّيه يغيّره بعد أول دخول.'}
                     </p>
                     <p className="staff-temp" dir="ltr">{tempPass.password}</p>
                     <button type="button" className="staff-btn is-quiet" onClick={() => setTempPass(null)}>تمام، شيله من الشاشة</button>
@@ -402,6 +440,59 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
                         })}
                     </ul>
                 )}
+            </Card>
+
+            <Card
+                title="التلاميذ"
+                note={students.length ? `${ar(students.length)} حساب` : 'مفيش حسابات تلاميذ لسه'}
+            >
+                <div className="staff-field">
+                    <label className="staff-label" htmlFor="admin-student-search">دوّر بالموبايل أو الاسم</label>
+                    <input
+                        id="admin-student-search"
+                        className="staff-input"
+                        value={studentQuery}
+                        onChange={(e) => setStudentQuery(e.target.value)}
+                        placeholder="مثال: 0101 أو أحمد"
+                    />
+                </div>
+
+                {(() => {
+                    const term = studentQuery.trim();
+                    const shownStudents = term
+                        ? students.filter((student) => `${student.full_name} ${student.phone}`.includes(term))
+                        : students;
+                    if (!shownStudents.length) {
+                        return <Empty>{students.length ? 'مفيش نتايج للبحث ده.' : 'مفيش تلاميذ سجّلوا حسابات لسه.'}</Empty>;
+                    }
+                    return (
+                        <ul className="staff-list">
+                            {shownStudents.map((student) => (
+                                <li key={student.id} className="staff-row">
+                                    <div className="staff-row-main is-static">
+                                        <span className="staff-row-title">{student.full_name || 'من غير اسم'}</span>
+                                        <span className="staff-row-meta staff-ltr">{student.phone}</span>
+                                        <span className="staff-row-meta">
+                                            {ar(student.attempts)} محاولة
+                                            {student.teacher_name ? ` · مدرسه ${student.teacher_name}` : ' · مش مربوط بمدرس'}
+                                            {student.last_at ? ` · آخر نشاط ${dayOf(student.last_at)}` : ''}
+                                        </span>
+                                    </div>
+                                    <div className="staff-row-foot">
+                                        <button
+                                            type="button"
+                                            className="staff-btn is-ghost is-sm"
+                                            onClick={() => { void resetStudentPassword(student); }}
+                                            disabled={busy === `${student.id}:reset`}
+                                        >
+                                            {busy === `${student.id}:reset` ? 'لحظة…' : 'كلمة سر جديدة'}
+                                        </button>
+                                    </div>
+                                </li>
+                            ))}
+                        </ul>
+                    );
+                })()}
             </Card>
         </ExamPage>
     );

@@ -3,7 +3,7 @@
 // الحساب الإداري بس اللي بيوصل هنا؛ أي حساب تاني بياخد 403.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, fail, hashPassword, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { bearer, ensureStudentSchema, fail, hashPassword, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 // باسورد مؤقت مقروء: حروف وأرقام من غير ما يتلخبط (بدون 0/O و1/l/I).
 function tempPassword(length = 12) {
@@ -91,6 +91,47 @@ export default async function handler(req: Req, res: Res) {
             // الباسورد المؤقت بيظهر مرة واحدة هنا وبس؛ مش بيتخزن بأي شكل قابل للقراءة.
             await withTx((run) => run('delete from sessions where profile_id = $1', [teacherId]));
             return res.status(200).json({ teacher: rows[0], password, once: true });
+        }
+
+        // ===== التلاميذ: قايمة حسابات التلاميذ وإعادة تعيين كلمة سرهم =====
+        if (action === 'students' || action === 'resetStudentPassword') {
+            await ensureStudentSchema();
+        }
+
+        if (action === 'students') {
+            const term = String(body.query || '').trim();
+            const rows = await withTx((run) =>
+                run(
+                    `select p.id, p.full_name, p.phone, p.created_at, p.approval_status,
+                            t.full_name as teacher_name,
+                            (select count(*)::int from attempts a where a.student_id = p.id) as attempts,
+                            (select max(coalesce(a.submitted_at, a.started_at)) from attempts a where a.student_id = p.id) as last_at
+                     from profiles p left join profiles t on t.id = p.teacher_id
+                     where p.role = 'student'
+                       and ($1 = '' or p.phone like $2 or p.full_name ilike $3)
+                     order by p.created_at desc limit 100`,
+                    [term, `%${term}%`, `%${term}%`],
+                ),
+            );
+            return res.status(200).json({ students: rows });
+        }
+
+        if (action === 'resetStudentPassword') {
+            const studentId = String(body.studentId || '');
+            if (!studentId) return fail(res, 400, 'التلميذ مش محدد');
+            const password = tempPassword();
+            const rows = await withTx((run) =>
+                run(
+                    `update profiles set password_hash = $2
+                     where id = $1 and role = 'student'
+                     returning id, full_name, phone`,
+                    [studentId, hashPassword(password)],
+                ),
+            );
+            if (!rows[0]) return fail(res, 404, 'التلميذ مش موجود');
+            // كل الجلسات القديمة بتتقفل، والباسورد المؤقت بيظهر مرة واحدة بس.
+            await withTx((run) => run('delete from sessions where profile_id = $1', [studentId]));
+            return res.status(200).json({ student: rows[0], password, once: true });
         }
 
         if (action === 'exams') {

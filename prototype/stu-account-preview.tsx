@@ -6,6 +6,7 @@ import '../src/styles/staff-chat.css';
 import { StudentAuthScreen } from '../src/screens/StudentAuthScreen';
 import { StudentAccountPanel } from '../src/screens/StudentAccountPanel';
 import { StudentScreen } from '../src/screens/StudentScreen';
+import { AdminScreen } from '../src/screens/AdminScreen';
 import { TeacherDashboard } from '../src/components/TeacherDashboard';
 
 const screen = new URLSearchParams(window.location.search).get('screen') || 'login';
@@ -17,6 +18,9 @@ const json = (body: unknown) => Promise.resolve(new Response(JSON.stringify(body
 
 // جلسة تلميذ وهمية عشان «حسابي» تفتح بالشكل النهائي.
 const demoUser = { id: 'stu-1', email: '', role: 'student', name: 'أحمد محمود', status: 'approved', admin: false, phone: '01012345678', teacherId: 't-1' };
+if (screen === 'admin') {
+    window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-admin', user: { id: 'a-1', email: 'admin@dodt', role: 'teacher', name: 'الإدارة', status: 'approved', admin: true } }));
+}
 if (screen === 'account' || screen === 'teacher' || screen === 'student') {
     window.localStorage.removeItem('dodt.exams.session');
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-token', user: screen === 'teacher' ? { ...demoUser, role: 'teacher', name: 'أ. محمد عبد الرحمن' } : demoUser }));
@@ -48,6 +52,25 @@ window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
             ],
         });
     }
+    if (url.includes('/api/auth')) {
+        return json({ user: { id: 'a-1', email: 'admin@dodt', role: 'teacher', name: 'الإدارة', status: 'approved', admin: true } });
+    }
+    if (url.includes('/api/admin')) {
+        if (body.action === 'students') {
+            return json({
+                students: [
+                    { id: 's1', full_name: 'أحمد محمود', phone: '01012345678', teacher_name: 'أ. محمد عبد الرحمن', attempts: 7, last_at: new Date().toISOString(), created_at: new Date().toISOString(), approval_status: 'approved' },
+                    { id: 's2', full_name: 'مريم سيد', phone: '01198765432', teacher_name: null, attempts: 0, last_at: null, created_at: new Date().toISOString(), approval_status: 'approved' },
+                ],
+            });
+        }
+        if (body.action === 'teachers') {
+            return json({ teachers: [
+                { id: 't1', full_name: 'أ. محمد عبد الرحمن', email: 'teacher@example.com', approval_status: 'approved', is_admin: false, exams: 9, published: 7, created_at: new Date().toISOString() },
+            ] });
+        }
+        return json({ ok: true });
+    }
     if (url.includes('/api/attempt')) {
         return json({
             attempts: [
@@ -76,6 +99,8 @@ if (screen === 'teacher') {
             onHome={() => {}}
         />,
     );
+} else if (screen === 'admin') {
+    root.render(<AdminScreen onHome={() => {}} onTeacher={() => {}} />);
 } else if (screen === 'student' || screen === 'guest') {
     root.render(<StudentScreen onHome={() => {}} />);
 } else if (screen === 'account') {
