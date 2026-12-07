@@ -7800,6 +7800,454 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الخاتمة تلخص النقاط الرئيسية وتضيف فكرة شخصية أخيرة أو توقعًا للمستقبل. (ص٤٠)"
+        },
+        {
+            "id": "en2sreview1-931",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: Right now, engineers ---------- a new highway to Sudan.",
+            "options": [
+                "are building",
+                "build",
+                "have built",
+                "built"
+            ],
+            "answer": 0,
+            "explain": "المضارع المستمر يعبّر عن عمل يجري الآن، وRight now تدل عليه. (ص٤٢)"
+        },
+        {
+            "id": "en2sreview1-932",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: Egyptian companies ---------- goods to Africa for decades.",
+            "options": [
+                "export",
+                "are exporting",
+                "have been exporting",
+                "exported"
+            ],
+            "answer": 2,
+            "explain": "for decades تدل على مدة مستمرة من الماضي حتى الآن، فيأتي المضارع التام المستمر. (ص٤٢)"
+        },
+        {
+            "id": "en2sreview1-933",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: By the time we arrived at the theater, the movie ----------.",
+            "options": [
+                "starts",
+                "had started",
+                "started",
+                "has started"
+            ],
+            "answer": 1,
+            "explain": "الفعل الذي تم قبل فعل ماضٍ آخر يوضع في الماضي التام: had started. (ص٤٢)"
+        },
+        {
+            "id": "en2sreview1-934",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: The teacher explained the lesson ----------.",
+            "options": [
+                "careful",
+                "care",
+                "cares",
+                "carefully"
+            ],
+            "answer": 3,
+            "explain": "الظرف carefully يصف طريقة شرح الفعل explained. (ص٤٣)"
+        },
+        {
+            "id": "en2sreview1-935",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Which of the following sentences is structurally correct ?",
+            "options": [
+                "She go to the gym every morning.",
+                "She is going to the gym every morning.",
+                "She goes to the gym every morning.",
+                "She going to the gym every morning."
+            ],
+            "answer": 2,
+            "explain": "مع she في المضارع البسيط نضيف s للفعل: She goes. (ص٤٣)"
+        },
+        {
+            "id": "en2sreview1-936",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Which of the following sentences is structurally correct ?",
+            "options": [
+                "She sings beautifully at the school concert.",
+                "She sings beautiful at the school concert.",
+                "She sings beauty at the school concert.",
+                "She sings more beautiful at the school concert."
+            ],
+            "answer": 0,
+            "explain": "الظرف beautifully يصف الفعل sings، ولا نستخدم الصفة أو الاسم هنا. (ص٤٣)"
+        },
+        {
+            "id": "en2sreview1-937",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٤٤–٤٥",
+            "topic": "Translation",
+            "level": "صعب",
+            "text": "Choose the correct Arabic translation: « Successful entrepreneurs take calculated risks, adapt to challenges, and turn their ideas into sustainable businesses. »",
+            "options": [
+                "رواد الأعمال الناجحون لا يُخاطرون بحذر، ويتكيفون مع التحديات، ويُحوّلون أفكارهم إلى مشاريع مؤقتة.",
+                "رواد الأعمال الناجحون يُخاطرون بحذر، ويتبنون مع التحديات، ويُحوّلون أموالهم إلى مشاريع مستدامة.",
+                "رواد الأعمال الناجحون يُخاطرون بلا حساب، ويتكيفون مع التحديات، ويُحوّلون أفكارهم إلى مشاريع مؤقتة.",
+                "رواد الأعمال الناجحون يُخاطرون بحذر، ويتكيفون مع التحديات، ويُحوّلون أفكارهم إلى مشاريع مستدامة."
+            ],
+            "answer": 3,
+            "explain": "الترجمة الصحيحة تحفظ calculated risks أي المخاطرة المحسوبة، وadapt أي التكيف، وsustainable أي مستدامة. (ص٤٤)"
+        },
+        {
+            "id": "en2sreview1-938",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The passage suggests that the journey of an entrepreneur is often ----------.",
+            "options": [
+                "guaranteed to be profitable",
+                "filled with uncertainties and setbacks",
+                "free of any challenges",
+                "strictly guided by a business plan"
+            ],
+            "answer": 1,
+            "explain": "النص يقول إن الرحلة مليئة بالتحديات وعدم اليقين في السوق والتعلم من الإخفاقات. (ص٤٦)"
+        },
+        {
+            "id": "en2sreview1-939",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the passage, entrepreneurs contribute to economic growth by ----------.",
+            "options": [
+                "introducing new technologies and creating jobs",
+                "reducing consumer choices",
+                "limiting competition",
+                "increasing government regulations"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر أنهم يقدمون تقنيات جديدة ويخلقون وظائف وينشطون المنافسة. (ص٤٦)"
+        },
+        {
+            "id": "en2sreview1-940",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The passage indicates that the success of a new venture depends on ----------.",
+            "options": [
+                "a large initial investment only",
+                "having no competitors",
+                "a supportive network and a strong business plan",
+                "avoiding all market uncertainties"
+            ],
+            "answer": 2,
+            "explain": "من عوامل النجاح خطة عمل قوية وفهم السوق وشبكة دعم من المرشدين والمتعاونين. (ص٤٦)"
+        },
+        {
+            "id": "en2sreview1-941",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The passage implies that in today’s world, entrepreneurship is ----------.",
+            "options": [
+                "more difficult than in the past",
+                "more accessible due to technology",
+                "limited to a few specific countries",
+                "primarily for large corporations"
+            ],
+            "answer": 1,
+            "explain": "النص يقول إن ريادة الأعمال أصبحت أكثر إتاحة بفضل التقدم التقني والسوق العالمية. (ص٤٦)"
+        },
+        {
+            "id": "en2sreview1-942",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The ability to « adapt » means ----------.",
+            "options": [
+                "sticking to the original plan at all costs",
+                "hiring new employees frequently",
+                "focusing on a single unchanging product",
+                "being flexible and changing direction when needed"
+            ],
+            "answer": 3,
+            "explain": "adapt تعني التكيف مع الظروف والاستعداد لتغيير المسار عند الحاجة. (ص٤٦)"
+        },
+        {
+            "id": "en2sreview2-942",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: This box is ---------- than the other one.",
+            "options": [
+                "heavier",
+                "heavy",
+                "more heavy",
+                "heaviest"
+            ],
+            "answer": 0,
+            "explain": "الصفة القصيرة heavy تتحول في المقارنة إلى heavier. (ص٨٥)"
+        },
+        {
+            "id": "en2sreview2-943",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: This is one of ---------- cities I’ve visited.",
+            "options": [
+                "beautiful",
+                "more beautiful",
+                "the most beautiful",
+                "the less beautiful"
+            ],
+            "answer": 2,
+            "explain": "بعد one of نستخدم أعلى درجة: the most beautiful. (ص٨٥)"
+        },
+        {
+            "id": "en2sreview2-944",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: You won’t tell anyone, ---------- you?",
+            "options": [
+                "won’t",
+                "will",
+                "do",
+                "don’t"
+            ],
+            "answer": 1,
+            "explain": "بعد جملة منفية بـ won’t يأتي السؤال الذيل مثبتًا: will you? (ص٨٦)"
+        },
+        {
+            "id": "en2sreview2-945",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In a formal report, you should write « do not » instead of « don’t » because formal writing avoids ----------.",
+            "options": [
+                "headings",
+                "paragraphs",
+                "punctuation",
+                "contractions"
+            ],
+            "answer": 3,
+            "explain": "الكتابة الرسمية تتجنب الاختصارات (contractions) مثل don’t وتكتب do not. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-946",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "The section that explains the purpose of the report is called the ----------.",
+            "options": [
+                "conclusion",
+                "findings",
+                "introduction",
+                "greeting"
+            ],
+            "answer": 2,
+            "explain": "المقدمة هي التي تشرح الغرض من التقرير بإيجاز. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-947",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "A formal report uses a ---------- tone, not casual or emotional language.",
+            "options": [
+                "neutral and polite",
+                "funny",
+                "angry",
+                "poetic"
+            ],
+            "answer": 0,
+            "explain": "التقرير الرسمي يستخدم نبرة محايدة ومهذبة بعيدًا عن العاطفة أو المزاح. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-948",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Using bullet points and headings helps to make the report ---------- to read.",
+            "options": [
+                "harder",
+                "longer",
+                "more colorful",
+                "more organized"
+            ],
+            "answer": 3,
+            "explain": "النقاط والعناوين تجعل التقرير أكثر تنظيمًا وأسهل في القراءة. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-949",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase is most appropriate for making a recommendation in a formal report ?",
+            "options": [
+                "I think we should…",
+                "It is recommended that…",
+                "Maybe we can…",
+                "Let’s try…"
+            ],
+            "answer": 1,
+            "explain": "الصيغة الرسمية للتوصية هي It is recommended that، أما I think وLet’s فأسلوب غير رسمي. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-950",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "A strong introduction should include a hook, background, and ----------.",
+            "options": [
+                "thesis statement",
+                "secret",
+                "joke",
+                "song"
+            ],
+            "answer": 0,
+            "explain": "المقدمة القوية تضم خطافًا وخلفية وجملة أطروحة (thesis statement). (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-951",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In the conclusion, you should restate your opinion and give a ----------.",
+            "options": [
+                "random guess",
+                "movie title",
+                "future prediction",
+                "phone number"
+            ],
+            "answer": 2,
+            "explain": "الخاتمة تعيد صياغة الرأي وتضيف توقعًا للمستقبل. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-952",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "The part of the report that presents facts and observations is called the ----------.",
+            "options": [
+                "title",
+                "findings",
+                "story",
+                "opinion"
+            ],
+            "answer": 1,
+            "explain": "قسم النتائج (findings) هو الذي يعرض الحقائق والملاحظات. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-953",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is the primary purpose of an opinion essay ?",
+            "options": [
+                "to provide a factual and unbiased report",
+                "to narrate a personal experience",
+                "to compare and contrast two subjects",
+                "to argue for and support a specific point of view on a topic"
+            ],
+            "answer": 3,
+            "explain": "مقال الرأي يهدف إلى الدفاع عن وجهة نظر معينة ودعمها بالأدلة. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-954",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which of the following is a good hook for a descriptive essay ?",
+            "options": [
+                "I don’t know what to say.",
+                "This is a normal day.",
+                "The room was silent, but the air buzzed with tension.",
+                "Let’s skip this."
+            ],
+            "answer": 2,
+            "explain": "الخطاف الجيد صورة لافتة تثير الحواس، مثل وصف الصمت والترقب في الغرفة. (ص٩٠)"
+        },
+        {
+            "id": "en2su1-964",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In the example introduction about sports, what is the writer’s main point ?",
+            "options": [
+                "Football is his favourite sport because it is fun, teaches teamwork and keeps him healthy.",
+                "Sports are dangerous and should be avoided.",
+                "All sports are exactly the same.",
+                "Football is only played at school."
+            ],
+            "answer": 0,
+            "explain": "جملة الأطروحة في المثال تعلن أن كرة القدم هي الرياضة المفضلة لثلاثة أسباب: المتعة والعمل الجماعي والصحة. (ص١٦)"
+        },
+        {
+            "id": "en2su1-965",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "How many body paragraphs does the example essay about football have ?",
+            "options": [
+                "one",
+                "two",
+                "three",
+                "five"
+            ],
+            "answer": 2,
+            "explain": "المثال يضم ثلاث فقرات في المتن: المتعة، والعمل الجماعي، والصحة. (ص١٧)"
+        },
+        {
+            "id": "en2su1-966",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In the essay about dogs, which sentence introduces the first reason ?",
+            "options": [
+                "Another reason is that dogs can protect your home.",
+                "First, dogs are excellent companions.",
+                "Dogs are great pets for many reasons.",
+                "In conclusion, dogs make wonderful pets."
+            ],
+            "answer": 1,
+            "explain": "أول سبب يبدأ بعبارة First: dogs are excellent companions. (ص١٧)"
         }
     ]
 };
