@@ -144,6 +144,7 @@ const gradeRollup = [...byGrade.entries()].sort((a, b) => a[0].localeCompare(b[0
     url: `/banks/manifest/${slug}.json`,
 }));
 fs.writeFileSync(path.join(outDir, 'index.json'), JSON.stringify({ banks: index.length, questions: total, list: index.map(({ lessonList, ...rest }) => rest) }, null, 1), 'utf8');
+fs.writeFileSync(path.join(outDir, 'manifest', 'all.json'), JSON.stringify({ banks: index.length, questions: total, list: light }, null, 1), 'utf8');
 fs.writeFileSync(
     path.join(outDir, 'manifest.json'),
     JSON.stringify({ banks: index.length, questions: total, gradeRollup, generatedFor: 'دودة الكتب — الترم الأول ٢٠٢٦/٢٠٢٧', note: 'ده فهرس خفيف: أرقام بس من غير قائمة الدروس. تفاصيل دروس كل صف على /banks/manifest/<grade>.json', list: light }, null, 1),

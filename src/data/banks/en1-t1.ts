@@ -3848,6 +3848,326 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ١٠ يطلب كتابة الحرف الناقص: nlock ← unlock (ص١٢١)."
+        },
+        {
+            "id": "en1-1141",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In activity 2 on page 62 you put ✔ or ✘ next to 'The sky is yellow.' Which mark is right?",
+            "options": [
+                "✘",
+                "✔",
+                "both",
+                "neither"
+            ],
+            "answer": 0,
+            "explain": "السماء زرقاء كما في الدرس The sky is blue، فالجملة خطأ (ص٣٤ و٦٢)."
+        },
+        {
+            "id": "en1-1142",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Look at activity 2 on page 62: the sentence about the sun says it is blue. What colour is the sun in the unit?",
+            "options": [
+                "yellow",
+                "blue",
+                "green",
+                "red"
+            ],
+            "answer": 0,
+            "explain": "الدرس يقول The sun is yellow، فجملة النشاط خطأ (ص٣٤ و٦٢)."
+        },
+        {
+            "id": "en1-1143",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Activity 2 on page 62 asks you to mark the sentence about the flower. Is 'The flower is red.' correct?",
+            "options": [
+                "Yes, it is correct.",
+                "No, the flower is blue.",
+                "No, the flower is green.",
+                "The page does not say."
+            ],
+            "answer": 0,
+            "explain": "الدرس يقول The flower is red، فالجملة صحيحة (ص٣٤ و٦٢)."
+        },
+        {
+            "id": "en1-1144",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Activity 1 on page 61 matches pictures with words. Which word goes with a picture of two people shaking hands?",
+            "options": [
+                "shake hands",
+                "pencil",
+                "desk",
+                "book"
+            ],
+            "answer": 0,
+            "explain": "ص٦١ فيها كلمة shake hands بين الكلمات المطلوب وصلها بالصور."
+        },
+        {
+            "id": "en1-1145",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Activity 3 on page 62 asks you to count and match. Which numbers are used there?",
+            "options": [
+                "1, 2, 3",
+                "6, 7, 8",
+                "1, 5, 10",
+                "4, 5, 6"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٣ ص٦٢ فيه الأعداد ١ و٢ و٣."
+        },
+        {
+            "id": "en1-1146",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 5 on page 63 gives the letters a–s–t for one picture. Which word is it?",
+            "options": [
+                "sun",
+                "table",
+                "apple",
+                "hat"
+            ],
+            "answer": 0,
+            "explain": "الحروف a-s-t تكوّن كلمة sun من درس الحرف Ss (ص٣٠ و٦٣)."
+        },
+        {
+            "id": "en1-1147",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Activity 6 on page 63 groups pictures by their first letter. A picture of a tomato belongs under which letter?",
+            "options": [
+                "Tt",
+                "Pp",
+                "Hh",
+                "Aa"
+            ],
+            "answer": 0,
+            "explain": "tomato تبدأ بحرف Tt (ص١٢ و٦٣)."
+        },
+        {
+            "id": "en1-1148",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the same activity on page 63, a picture of a pizza belongs under which letter?",
+            "options": [
+                "Pp",
+                "Tt",
+                "Hh",
+                "Aa"
+            ],
+            "answer": 0,
+            "explain": "pizza تبدأ بحرف Pp (ص٤٩ و٦٣)."
+        },
+        {
+            "id": "en1-1149",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 7 on page 64 asks you to find the odd one out. Which of these is not a classroom object?",
+            "options": [
+                "cow",
+                "desk",
+                "chair",
+                "book"
+            ],
+            "answer": 0,
+            "explain": "البقرة حيوان مزرعة وليست من أدوات الفصل (ص١٧ و٦٤)."
+        },
+        {
+            "id": "en1-1150",
+            "unit": "Review 1",
+            "lesson": "Review 1",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Activity 9 on page 64 asks you to colour the items you can see in a garden. Which one would you colour?",
+            "options": [
+                "flower",
+                "desk",
+                "chair",
+                "board"
+            ],
+            "answer": 0,
+            "explain": "الزهرة من مفردات الحديقة في الوحدة الثانية (ص٢٧ و٦٤)."
+        },
+        {
+            "id": "en1-1151",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Activity 1 on page 122 checks the correct beginning letter. The word 'fish' begins with:",
+            "options": [
+                "Ff",
+                "Jj",
+                "Uu",
+                "Bb"
+            ],
+            "answer": 0,
+            "explain": "fish من كلمات درس Ff (ص١٠١ و١٢٢)."
+        },
+        {
+            "id": "en1-1152",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which letter does 'jam' start with, as activity 1 on page 122 checks?",
+            "options": [
+                "Jj",
+                "Ff",
+                "Uu",
+                "Ll"
+            ],
+            "answer": 0,
+            "explain": "jam من كلمات درس Jj (ص١١٩ و١٢٢)."
+        },
+        {
+            "id": "en1-1153",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Activity 1 on page 122 gives three letter choices per row. Which letter starts 'umbrella'?",
+            "options": [
+                "Uu",
+                "Oo",
+                "Aa",
+                "Ee"
+            ],
+            "answer": 0,
+            "explain": "umbrella من كلمات درس Uu (ص١١٧ و١٢٢)."
+        },
+        {
+            "id": "en1-1154",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which sense do you use with your eyes?",
+            "options": [
+                "see",
+                "hear",
+                "smell",
+                "taste"
+            ],
+            "answer": 0,
+            "explain": "I can see with my eyes (ص٧٦ و١٢٣)."
+        },
+        {
+            "id": "en1-1155",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In activity 3 on page 123, which body part do you use to hear?",
+            "options": [
+                "ears",
+                "eyes",
+                "hands",
+                "nose"
+            ],
+            "answer": 0,
+            "explain": "I can hear with my ears (ص٧٦ و١٢٣)."
+        },
+        {
+            "id": "en1-1156",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Activity 5 on page 123 asks what we get from farm animals. What do we get from a cow?",
+            "options": [
+                "milk",
+                "eggs",
+                "wool",
+                "honey"
+            ],
+            "answer": 0,
+            "explain": "الوحدة الخامسة: The cow gives us milk (ص٨٤ و١٢٣)."
+        },
+        {
+            "id": "en1-1157",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which farm product comes from a chicken?",
+            "options": [
+                "eggs",
+                "milk",
+                "cheese",
+                "wool"
+            ],
+            "answer": 0,
+            "explain": "الوحدة الخامسة: The chicken gives us eggs (ص٨٤ و١٢٣)."
+        },
+        {
+            "id": "en1-1158",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 6 on page 124 counts fruits and matches them to a number. Which numbers are the choices?",
+            "options": [
+                "8, 6, 10",
+                "1, 2, 3",
+                "4, 5, 6",
+                "6, 7, 8"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٦ ص١٢٤ فيه الأعداد ٨ و٦ و١٠."
+        },
+        {
+            "id": "en1-1159",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 9 on page 125 prints 'oat'. Which letter completes it?",
+            "options": [
+                "g",
+                "c",
+                "b",
+                "f"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٩ يطلب كتابة الحرف الأول: oat ← goat (ص١٢٥)."
+        },
+        {
+            "id": "en1-1160",
+            "unit": "Review 2",
+            "lesson": "Review 2",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "The word 'ocket' in activity 9 on page 125 needs its first letter. Which one?",
+            "options": [
+                "r",
+                "p",
+                "l",
+                "b"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٩: ocket ← rocket (ص١٢٥)."
         }
     ]
 };
