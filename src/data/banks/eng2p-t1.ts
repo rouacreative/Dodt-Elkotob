@@ -6792,6 +6792,310 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "because بتيجي قبل السبب، وهنا السبب إنه كان واثق في نفسه. (ص٦١)"
+        },
+        {
+            "id": "eng2p-878",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "An Article about an Artist",
+            "level": "متوسط",
+            "text": "When was Mahmoud Mokhtar born?",
+            "options": [
+                "1891",
+                "1991",
+                "1881",
+                "1189"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن محمود مختار اتولد سنة ١٨٩١. (ص٦٢)"
+        },
+        {
+            "id": "eng2p-879",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "An Article about an Artist",
+            "level": "متوسط",
+            "text": "Mokhtar's style was a mixture of ...",
+            "options": [
+                "Only modern European art",
+                "Ancient Egyptian and modern European art",
+                "Old Roman and Greek art",
+                "African and Asian art"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إنه خلط الفن المصري القديم بالأساليب الأوروبية الحديثة. (ص٦٣)"
+        },
+        {
+            "id": "eng2p-880",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "An Article about an Artist",
+            "level": "متوسط",
+            "text": "Which of Mokhtar's pieces shows a peasant woman battling sandstorms?",
+            "options": [
+                "the Sphinx",
+                "al-Khamaseen",
+                "Nahdat Misr",
+                "a portrait of a singer"
+            ],
+            "answer": 2,
+            "explain": "من أسئلة النص: تمثال الخماسين بيوضح فلاحة بتصارع العواصف الرملية، يعني ست وعاصفة. (ص٦٣)"
+        },
+        {
+            "id": "eng2p-881",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "An Article about an Artist",
+            "level": "متوسط",
+            "text": "When did Mahmoud Mokhtar die?",
+            "options": [
+                "In 1928",
+                "In 1934",
+                "In 1891",
+                "In 1952"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إنه مات سنة ١٩٣٤. (ص٦٢)"
+        },
+        {
+            "id": "eng2p-882",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "An Article about an Artist",
+            "level": "متوسط",
+            "text": "The statue that became a big symbol for Egypt is ...",
+            "options": [
+                "Nahdat Misr Statue",
+                "al-Khamaseen",
+                "the Sphinx of Giza",
+                "the Cairo Opera House"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن أشهر أعماله تمثال نهضة مصر. (ص٦٢)"
+        },
+        {
+            "id": "eng2p-883",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "An Article about an Artist",
+            "level": "متوسط",
+            "text": "The Nahdat Misr Statue shows ...",
+            "options": [
+                "a soldier on a horse",
+                "a woman and a Sphinx, symbolizing Egypt's history and agriculture",
+                "a peasant woman battling sandstorms",
+                "a group of children playing"
+            ],
+            "answer": 1,
+            "explain": "التمثال بيوضح ست وأبو الهول، وده رمز لتاريخ مصر والزراعة. (ص٦٢)"
+        },
+        {
+            "id": "eng2p-884",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "An Article about an Artist",
+            "level": "متوسط",
+            "text": "Besides Egypt, Mokhtar continued his art studies in ...",
+            "options": [
+                "London",
+                "Paris",
+                "Rome",
+                "Athens"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إنه دخل مدارس فنية في مصر وبعدين باريس. (ص٦٢)"
+        },
+        {
+            "id": "eng2p-885",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "An Article about an Artist",
+            "level": "متوسط",
+            "text": "Complete with a word from the box: \"The ... used clay to create a statue that showed the life of ordinary people.\"",
+            "options": [
+                "recognition",
+                "sculptor",
+                "participate",
+                "promote"
+            ],
+            "answer": 3,
+            "explain": "من تدريب المفردات: الـsculptor (النحات) هو اللي بيستخدم الطين لعمل التمثال. (ص٦٣)"
+        },
+        {
+            "id": "eng2p-886",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Reading: An Article about an Artist",
+            "topic": "An Article about an Artist",
+            "level": "متوسط",
+            "text": "Complete with a word from the box: \"The school organized an exhibition to ... creativity and teamwork among students.\"",
+            "options": [
+                "promote",
+                "recognition",
+                "participate",
+                "national"
+            ],
+            "answer": 0,
+            "explain": "من تدريب المفردات: المعرض اتعمل عشان promote، يعني يشجع الإبداع والعمل الجماعي. (ص٦٣)"
+        },
+        {
+            "id": "eng2p-887",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "While exploring one sunny morning, the group discovered ...",
+            "options": [
+                "A lost notebook",
+                "An old map that showed a \"Hidden Island\" across the sea",
+                "A small boat on the beach",
+                "A box of gold coins"
+            ],
+            "answer": 1,
+            "explain": "القصة بتبدأ إنهم لقوا خريطة قديمة فيها جزيرة مخفية عبر البحر. (ص٦٤)"
+        },
+        {
+            "id": "eng2p-888",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Who were the four friends in the story?",
+            "options": [
+                "Faris, Basem, Omar and Rody",
+                "Hany, Faris, Malik and Sami",
+                "Hany, Samy, Yara and Amal",
+                "Malik, Salma, Hana and Fatma"
+            ],
+            "answer": 2,
+            "explain": "أسماء الأصدقاء في الفصل الأول: هاني وفارس ومالك وسامي. (ص٦٤)"
+        },
+        {
+            "id": "eng2p-889",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Which friend was the bravest?",
+            "options": [
+                "Faris",
+                "Hany",
+                "Malik",
+                "Sami"
+            ],
+            "answer": 3,
+            "explain": "القصة بتقول إن هاني هو الأشجع وهو اللي اقترح يبدأوا المغامرة. (ص٦٤)"
+        },
+        {
+            "id": "eng2p-890",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "What did Faris say about their adventure?",
+            "options": [
+                "We have the freedom to explore, but we must respect nature and each other",
+                "We must go alone without a map",
+                "We should stay at home",
+                "We should take a lot of money"
+            ],
+            "answer": 0,
+            "explain": "فارس قال إنهم أحرار يستكشفوا، بس لازم يحترموا الطبيعة وبعض. (ص٦٤)"
+        },
+        {
+            "id": "eng2p-891",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "What did the friends pack for the trip?",
+            "options": [
+                "Books and a lamp",
+                "Food, water, a compass and notebooks",
+                "Only a camera",
+                "Clothes and a football"
+            ],
+            "answer": 1,
+            "explain": "جهزوا الأكل والمية والبوصلة ودفاتر عشان يرسموا اللي بيكتشفوه. (ص٦٤)"
+        },
+        {
+            "id": "eng2p-892",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Which rule did the group set before they started?",
+            "options": [
+                "Only Hany can speak",
+                "No one is the boss; they work together and listen to everyone's ideas",
+                "The oldest friend gives all the orders",
+                "They must not talk while sailing"
+            ],
+            "answer": 2,
+            "explain": "اتفقوا على قاعدة: مفيش حد رئيس، بنشتغل مع بعض ونسمع أفكار كل واحد. (ص٦٤)"
+        },
+        {
+            "id": "eng2p-893",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "As they sailed, the friends ...",
+            "options": [
+                "argued about the map",
+                "sang songs and appreciated the beauty of the sea, birds and fresh air",
+                "slept all the way",
+                "took photos of the island"
+            ],
+            "answer": 3,
+            "explain": "وهم مسافرين غنّوا وقدّروا جمال البحر والطيور والهوا النضيف. (ص٦٤)"
+        },
+        {
+            "id": "eng2p-894",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Which friend loved drawing and sketched the scenery?",
+            "options": [
+                "Malik",
+                "Sami",
+                "Faris",
+                "Hany"
+            ],
+            "answer": 0,
+            "explain": "مالك هو اللي كان بيحب الرسم وبدأ يرسم المناظر. (ص٦٤)"
+        },
+        {
+            "id": "eng2p-895",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Sami, who was shy, felt free to ... for the first time.",
+            "options": [
+                "cook the food",
+                "share his ideas",
+                "lead the group",
+                "draw the map"
+            ],
+            "answer": 1,
+            "explain": "سامي الخجول حسّ إنه حر يشارك أفكاره لأول مرة. (ص٦٤)"
+        },
+        {
+            "id": "eng2p-896",
+            "unit": "Unit 4: Art and Expression",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Although the friends were all different, they ...",
+            "options": [
+                "sailed back home at once",
+                "respected each other's thoughts",
+                "argued about the map",
+                "refused to listen to Sami"
+            ],
+            "answer": 2,
+            "explain": "القصة بتقول إنهم كانوا مختلفين بس بيحترموا أفكار بعض، وده معنى عنوان الفصل. (ص٦٤)"
         }
     ]
 };
