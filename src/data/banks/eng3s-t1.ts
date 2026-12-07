@@ -5680,6 +5680,788 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "Writing Tip: أضف مشاعر مثل scared وexcited وproud (ص٦٦).",
             "page": "66"
+        },
+        {
+            "id": "eng3su5-30",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 1: Discover Your Future!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "After machines take over repetitive jobs, what do human workers focus on?",
+            "options": [
+                "Tasks that require creativity and judgment",
+                "Tasks that need physical strength",
+                "Tasks that are repeated all day",
+                "Tasks that need no training"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر أن الأنظمة المتقدمة تتولى الأعمال المتكررة لتتيح للبشر التركيز على مهام تحتاج إبداعًا وحكمًا (ص٦٩).",
+            "page": "69"
+        },
+        {
+            "id": "eng3su5-31",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 1: Discover Your Future!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do organizations get their teams to do in order to improve collaboration?",
+            "options": [
+                "Work longer hours without breaks",
+                "Compete with each other for promotions",
+                "Avoid using digital tools",
+                "Participate in problem-solving workshops or online training"
+            ],
+            "answer": 3,
+            "explain": "النص يذكر أن المؤسسات تجعل فرقها تشارك في ورش حل المشكلات أو برامج تدريب عبر الإنترنت لتحسين التعاون (ص٦٩).",
+            "page": "69"
+        },
+        {
+            "id": "eng3su5-32",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 1: Discover Your Future!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do governments and educational institutions get designed for students?",
+            "options": [
+                "Machines that replace teachers",
+                "Shorter school days",
+                "Training programs for roles that technology can't fully handle",
+                "Exams that depend on physical strength"
+            ],
+            "answer": 2,
+            "explain": "النص يذكر أنهم يوفّرون برامج تدريبية تُعد الطلاب لأدوار لا تستطيع التقنية القيام بها بالكامل (ص٧٠).",
+            "page": "70"
+        },
+        {
+            "id": "eng3su5-33",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "According to the lesson, will all jobs be done by machines in the future?",
+            "options": [
+                "No, because machines will stop developing",
+                "No, some jobs will still need human skills",
+                "Yes, every job will be automated",
+                "Yes, but only in technology companies"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة الاستماع: العبارة (كل الوظائف ستؤديها الآلات في المستقبل) خاطئة، فالدرس يؤكد الحاجة إلى مهارات بشرية (ص٧٢).",
+            "page": "72"
+        },
+        {
+            "id": "eng3su5-34",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "Which skill does the lesson describe as valuable in the future workforce?",
+            "options": [
+                "Emotional intelligence",
+                "Physical strength",
+                "Handwriting speed",
+                "Memorising facts"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة الاستماع: الذكاء العاطفي مهارة قيّمة في المستقبل (ص٧٢).",
+            "page": "72"
+        },
+        {
+            "id": "eng3su5-35",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "Who will need digital skills in the future workforce?",
+            "options": [
+                "Only software engineers",
+                "Only company managers",
+                "Only students of computer science",
+                "People in all fields, not only in technology"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة الاستماع: العبارة (من يعملون في مجال التقنية فقط هم من يحتاجون المهارات الرقمية) خاطئة (ص٧٢).",
+            "page": "72"
+        },
+        {
+            "id": "eng3su5-36",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which job area is expected to grow according to the lesson?",
+            "options": [
+                "Manual labour in factories",
+                "Traditional printing",
+                "Green energy",
+                "Coal mining"
+            ],
+            "answer": 2,
+            "explain": "من أسئلة الاستماع: وظائف الطاقة الخضراء يُتوقع أن تزيد (ص٧٢).",
+            "page": "72"
+        },
+        {
+            "id": "eng3su5-37",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "What does the lesson say about communication in future jobs?",
+            "options": [
+                "It will be needed only in sales",
+                "It will remain important",
+                "It will no longer matter",
+                "It will be replaced by coding only"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة الاستماع: العبارة (التواصل لن يكون مهمًّا في وظائف المستقبل) خاطئة (ص٧٢).",
+            "page": "72"
+        },
+        {
+            "id": "eng3su5-38",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which set of skills will be important in the future workforce?",
+            "options": [
+                "Technical skills together with soft skills such as communication and adaptability",
+                "Physical strength and speed only",
+                "Memory and repetition only",
+                "One single specialised skill for life"
+            ],
+            "answer": 0,
+            "explain": "الدرس يجمع بين المهارات التقنية والمهارات الشخصية كالتواصل والقدرة على التكيف (ص٧٢).",
+            "page": "72"
+        },
+        {
+            "id": "eng3su5-39",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why will people need to keep learning new things?",
+            "options": [
+                "Because schools will close",
+                "Because companies will stop training staff",
+                "Because jobs will disappear completely",
+                "Because technology keeps changing the way work is done"
+            ],
+            "answer": 3,
+            "explain": "الدرس يوضح أن التغير التقني المستمر يفرض التعلم الدائم لاكتساب مهارات جديدة (ص٧٢).",
+            "page": "72"
+        },
+        {
+            "id": "eng3su5-40",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the role-play task, what do students choose?",
+            "options": [
+                "Three countries to work in",
+                "Three machines to buy",
+                "Three skills people will need most to keep their jobs",
+                "Three jobs that will disappear"
+            ],
+            "answer": 2,
+            "explain": "مهمة Role-Play: اختيار ثلاث مهارات سيحتاجها الناس أكثر للحفاظ على وظائفهم (ص٧٣).",
+            "page": "73"
+        },
+        {
+            "id": "eng3su5-41",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does the role-play imagine about the year 2030?",
+            "options": [
+                "No one works from home",
+                "Half of the jobs have changed because of new technology",
+                "All schools have closed",
+                "Machines have stopped working"
+            ],
+            "answer": 1,
+            "explain": "السيناريو في المهمة: في عام ٢٠٣٠ تغيّر نصف الوظائف بسبب التقنية الجديدة (ص٧٣).",
+            "page": "73"
+        },
+        {
+            "id": "eng3su5-42",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which of these is NOT presented as a future skill in the lesson?",
+            "options": [
+                "Physical strength",
+                "Flexibility",
+                "Emotional intelligence",
+                "Digital skills"
+            ],
+            "answer": 0,
+            "explain": "مهارات المستقبل في الدرس هي المرونة والذكاء العاطفي والمهارات الرقمية والتواصل، أما القوة البدنية فهي من سمات الماضي (ص٧٢-٧٣).",
+            "page": "73"
+        },
+        {
+            "id": "eng3su5-43",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (Her ...... helped her move from marketing to teaching without difficulty.)",
+            "options": [
+                "strength",
+                "repetition",
+                "construction",
+                "flexibility"
+            ],
+            "answer": 3,
+            "explain": "flexibility هي القدرة على التغيير والتكيف بسهولة، وهي ما يفسر انتقالها بين مجالين (ص٧٣).",
+            "page": "73"
+        },
+        {
+            "id": "eng3su5-44",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (A manager with high ...... can calm an angry customer and understand the team's feelings.)",
+            "options": [
+                "physical effort",
+                "flexibility of the body",
+                "emotional intelligence",
+                "digital literacy"
+            ],
+            "answer": 2,
+            "explain": "الذكاء العاطفي هو القدرة على إدارة مشاعر النفس والآخرين، وهو المطلوب لتهدئة عميل غاضب (ص٧٣).",
+            "page": "73"
+        },
+        {
+            "id": "eng3su5-45",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 3: The Rapid Change in Technology (causative verbs)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: (I had the mechanic ...... my brakes yesterday.)",
+            "options": [
+                "fixing",
+                "fix",
+                "fixed",
+                "to fix"
+            ],
+            "answer": 1,
+            "explain": "التركيب have + person + المصدر المجرد: had the mechanic fix (ص٧٤).",
+            "page": "74"
+        },
+        {
+            "id": "eng3su5-46",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 3: The Rapid Change in Technology (causative verbs)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: (She got her brother ...... her with her project.)",
+            "options": [
+                "to help",
+                "help",
+                "helped",
+                "helping"
+            ],
+            "answer": 0,
+            "explain": "مع get يأتي to + المصدر: got her brother to help (ص٧٤).",
+            "page": "74"
+        },
+        {
+            "id": "eng3su5-47",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 3: The Rapid Change in Technology (causative verbs)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: (We get the carpets ...... every three months.)",
+            "options": [
+                "clean",
+                "to clean",
+                "cleaning",
+                "cleaned"
+            ],
+            "answer": 3,
+            "explain": "الصيغة المبنية للمجهول في السببية: get + object + past participle، أي get the carpets cleaned (ص٧٤).",
+            "page": "74"
+        },
+        {
+            "id": "eng3su5-48",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 3: The Rapid Change in Technology (causative verbs)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: (They got the teacher ...... the instructions again.)",
+            "options": [
+                "explained",
+                "explains",
+                "to explain",
+                "explain"
+            ],
+            "answer": 2,
+            "explain": "مع get + شخص نستخدم to + المصدر: got the teacher to explain (ص٧٥).",
+            "page": "75"
+        },
+        {
+            "id": "eng3su5-49",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 3: The Rapid Change in Technology (causative verbs)",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: (He had his phone ...... at the service center.)",
+            "options": [
+                "repairing",
+                "repaired",
+                "repair",
+                "to repair"
+            ],
+            "answer": 1,
+            "explain": "have + object + past participle: had his phone repaired، لأن الفعل يقع على الهاتف لا على الفاعل (ص٧٥).",
+            "page": "75"
+        },
+        {
+            "id": "eng3su5-50",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 3: The Rapid Change in Technology (causative verbs)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Find the mistake: (I had the electrician fixes the lights yesterday.)",
+            "options": [
+                "fixes should be fix",
+                "had should be has",
+                "the electrician should be an electrician",
+                "yesterday should be tomorrow"
+            ],
+            "answer": 0,
+            "explain": "بعد have + الشخص يأتي المصدر المجرد: had the electrician fix (ص٧٥).",
+            "page": "75"
+        },
+        {
+            "id": "eng3su5-51",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 3: The Rapid Change in Technology (causative verbs)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Find the mistake: (She got her laptop repair at the shop.)",
+            "options": [
+                "got should be get",
+                "laptop should be laptops",
+                "at should be on",
+                "repair should be repaired"
+            ],
+            "answer": 3,
+            "explain": "لأن الإصلاح يقع على اللاب توب نستخدم التصريف الثالث: got her laptop repaired (ص٧٥).",
+            "page": "75"
+        },
+        {
+            "id": "eng3su5-52",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 3: The Rapid Change in Technology (causative verbs)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Find the mistake: (We will have the gardener to water the plants tomorrow.)",
+            "options": [
+                "will should be would",
+                "plants should be plant",
+                "to water should be water",
+                "have should be has"
+            ],
+            "answer": 2,
+            "explain": "مع have + الشخص لا نستخدم to: will have the gardener water (ص٧٥).",
+            "page": "75"
+        },
+        {
+            "id": "eng3su5-53",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 3: The Rapid Change in Technology (causative verbs)",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Rewrite using the causative: (A technician is installing their internet.)",
+            "options": [
+                "Their internet is having installed",
+                "They are having their internet installed",
+                "They are having their internet install",
+                "They have installed their internet by a technician"
+            ],
+            "answer": 1,
+            "explain": "الصيغة السببية للمجهول: have + object + past participle → are having their internet installed (ص٧٥).",
+            "page": "75"
+        },
+        {
+            "id": "eng3su5-54",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 4: The Power of Human Connection",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In what year is the story set?",
+            "options": [
+                "2045",
+                "2050",
+                "2030",
+                "2100"
+            ],
+            "answer": 0,
+            "explain": "القصة تبدأ: We are now in the year 2045 (ص٧٧).",
+            "page": "77"
+        },
+        {
+            "id": "eng3su5-55",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 4: The Power of Human Connection",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What had Dr. Sami's newest creation just won?",
+            "options": [
+                "A prize for medicine",
+                "A contract with the government",
+                "A competition in music",
+                "A prize for storytelling"
+            ],
+            "answer": 3,
+            "explain": "النص يذكر أن أحدث ابتكاراته فاز بجائزة في رواية القصص (ص٧٧).",
+            "page": "77"
+        },
+        {
+            "id": "eng3su5-56",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 4: The Power of Human Connection",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Dr. Sami ask Amina to allow?",
+            "options": [
+                "To teach him how to write programs",
+                "To move to another city",
+                "To let his system analyze her storytelling",
+                "To close the café"
+            ],
+            "answer": 2,
+            "explain": "د. سامي طلب أن يسمح له تحليله بتحليل أسلوبها في الحكي ليفهم سرّ تميزه (ص٧٧).",
+            "page": "77"
+        },
+        {
+            "id": "eng3su5-57",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 4: The Power of Human Connection",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What was Amina's story about?",
+            "options": [
+                "A robot and a school",
+                "A lonely moon and a brave firefly",
+                "A lost ship and a storm",
+                "A wise king and his daughter"
+            ],
+            "answer": 1,
+            "explain": "أمينة حكت قصة عن قمر وحيد ويراعة شجاعة (ص٧٨).",
+            "page": "78"
+        },
+        {
+            "id": "eng3su5-58",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 4: The Power of Human Connection",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the system fail to capture?",
+            "options": [
+                "The gasps, smiles and wide eyes of the children",
+                "The words of the story",
+                "The metaphors and plot twists",
+                "The length of the story"
+            ],
+            "answer": 0,
+            "explain": "النظام جمع كل شيء من الاستعارات والمفاجآت والمشاعر، لكنه لم يستطع التقاط لهفات الأطفال وابتساماتهم وعيونهم الواسعة (ص٧٨).",
+            "page": "78"
+        },
+        {
+            "id": "eng3su5-59",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 4: The Power of Human Connection",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: (Dr. Sami was ...... about what made Amina's stories special.)",
+            "options": [
+                "lonely",
+                "advanced",
+                "captured",
+                "curious"
+            ],
+            "answer": 3,
+            "explain": "curious تعني فضوليًا ومتشوقًا للمعرفة، وهو ما دفعه لزيارة المقهى (ص٧٨).",
+            "page": "78"
+        },
+        {
+            "id": "eng3su5-60",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 4: The Power of Human Connection",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (The café was a place full of human ...... and connection.)",
+            "options": [
+                "magic",
+                "curiosity",
+                "warmth",
+                "emotion"
+            ],
+            "answer": 2,
+            "explain": "warmth تعني الدفء الإنساني، وهو ما يميز المقهى في القصة (ص٧٨).",
+            "page": "78"
+        },
+        {
+            "id": "eng3su5-61",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 4: The Power of Human Connection",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Complete: (The storytelling had a kind of ...... that technology couldn't explain.)",
+            "options": [
+                "curiosity",
+                "magic",
+                "warmth",
+                "advanced systems"
+            ],
+            "answer": 1,
+            "explain": "magic تعني السحر، وهو ما وصف به الآباء حكايات أمينة التي لا يستطيع أي برنامج تقليدها (ص٧٨).",
+            "page": "78"
+        },
+        {
+            "id": "eng3su5-62",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 4: The Power of Human Connection",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where was the café in which Amina told her stories?",
+            "options": [
+                "In a quiet corner of Cairo",
+                "On the banks of the Nile in Aswan",
+                "In a school in Alexandria",
+                "In a factory in Giza"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر: in a quiet corner of Cairo, a small café remained a place of warmth (ص٧٧).",
+            "page": "77"
+        },
+        {
+            "id": "eng3su5-63",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What is the name of the writer's AI assistant in the text?",
+            "options": [
+                "Amina",
+                "Sami",
+                "Sama",
+                "Noor"
+            ],
+            "answer": 3,
+            "explain": "النص يقول: a soft voice from my AI assistant, Noor (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3su5-64",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How does the writer wake up in 2050?",
+            "options": [
+                "To the sound of a robot vacuum",
+                "To a phone call from school",
+                "To a soft voice from the AI assistant",
+                "To an alarm clock"
+            ],
+            "answer": 2,
+            "explain": "النص يذكر أنه لا يستيقظ على منبه بل على صوت لطيف من مساعده الذكي (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3su5-65",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the writer use at school instead of books?",
+            "options": [
+                "Paper notebooks",
+                "Smart glasses that show lessons in 3D",
+                "Tablets with printed pages",
+                "Audio recorders"
+            ],
+            "answer": 1,
+            "explain": "النص: We wear smart glasses that show us lessons in 3D (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3su5-66",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How does Noor help the writer with homework?",
+            "options": [
+                "She asks questions to guide the writer instead of giving answers",
+                "She writes the homework herself",
+                "She refuses to help at all",
+                "She copies the answers from the internet"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر أنها لا تعطيه الإجابات بل تطرح أسئلة لترشده (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3su5-67",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What worries the writer about life in 2050?",
+            "options": [
+                "Having too much free time",
+                "Not being able to use technology",
+                "Living far from school",
+                "Thinking less independently and losing the feeling of doing things alone"
+            ],
+            "answer": 3,
+            "explain": "الكاتب يتساءل: Sometimes I wonder if I'm thinking less on my own، ويقول إن كل شيء أسهل لكنه أكثر تحكمًا (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3su5-68",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the writer miss about the past?",
+            "options": [
+                "Writing with a pen at school",
+                "Travelling by bus",
+                "Doing things for themselves, like cooking or reading a real book",
+                "Using an alarm clock"
+            ],
+            "answer": 2,
+            "explain": "النص: I miss the feeling of doing things for myself, like cooking or getting lost in a real book (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3su5-69",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "What type of writing is the text (My AI Assistant)?",
+            "options": [
+                "A persuasive letter",
+                "Narrative writing",
+                "An argumentative essay",
+                "A formal report"
+            ],
+            "answer": 1,
+            "explain": "النص سردي يحكي قصة يوم في حياة الكاتب عام ٢٠٥٠، وهو ما يوضحه Writing Tip عن Narrative Writing (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3su5-70",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "According to the writing tip, narrative writing can be:",
+            "options": [
+                "real (personal experience) or imagined (fiction)",
+                "only about real events",
+                "only about the future",
+                "only written in the third person"
+            ],
+            "answer": 0,
+            "explain": "Writing Tip: قد تكون القصة حقيقية (تجربة شخصية) أو متخيلة (خيال) (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3su5-71",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which element of narrative writing presents the events in order with a beginning, middle and end?",
+            "options": [
+                "Setting",
+                "Theme",
+                "Point of view",
+                "Plot"
+            ],
+            "answer": 3,
+            "explain": "الخاصية الثالثة Plot: تسلسل الأحداث ببداية ووسط ونهاية، وغالبًا مع مشكلة وحل (ص٨١).",
+            "page": "81"
+        },
+        {
+            "id": "eng3su5-72",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What does the element (Emotion and Voice) add to a narrative?",
+            "options": [
+                "The exact time and place",
+                "A summary of the plot",
+                "The writer's feelings and thoughts that connect with the reader",
+                "A list of characters' names"
+            ],
+            "answer": 2,
+            "explain": "الخاصية السابعة: Emotion and Voice، حيث يشارك الكاتب مشاعره وأفكاره للتواصل مع القارئ (ص٨١).",
+            "page": "81"
+        },
+        {
+            "id": "eng3su5-73",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What does (Dialog and Description) bring to a story?",
+            "options": [
+                "A formal conclusion",
+                "Conversations and detailed descriptions that bring the story to life",
+                "A numbered list of events",
+                "The writer's opinion about technology"
+            ],
+            "answer": 1,
+            "explain": "الخاصية الخامسة: Dialog and Description، حوارات وأوصاف تفصيلية تجعل القصة حيّة (ص٨١).",
+            "page": "81"
+        },
+        {
+            "id": "eng3su5-74",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What plans the writer's free time in 2050?",
+            "options": [
+                "An app",
+                "A teacher",
+                "A robot chef",
+                "A friend"
+            ],
+            "answer": 0,
+            "explain": "النص: Even my free time is planned by an app (ص٨٠).",
+            "page": "80"
+        },
+        {
+            "id": "eng3su5-75",
+            "unit": "Unit 5: From Muscles to Mindset",
+            "lesson": "Lesson 2: Skills for the Future (vocabulary)",
+            "topic": "Listening",
+            "level": "سهل",
+            "text": "Which question does the Lesson 2 listening task ask students to answer?",
+            "options": [
+                "What did the ancient Egyptians use to build the pyramids?",
+                "How do you repair a broken printer?",
+                "Where did the sea woman live?",
+                "What types of skills will be important in the future workforce?"
+            ],
+            "answer": 3,
+            "explain": "أسئلة الاستماع في الدرس تبدأ بـ What types of skills will be important in the future workforce? (ص٧٢).",
+            "page": "72"
         }
     ]
 };
