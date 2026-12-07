@@ -227,6 +227,7 @@ import { paper as p216 } from './sec-3--biology--spec-paper-1';
 import { paper as p217 } from './sec-3--chemistry--spec-paper-1';
 import { paper as p218 } from './sec-3--history--spec-paper-1';
 import { paper as p219 } from './sec-3--statistics--spec-paper-1';
+import { paper as p220 } from './prep-3--french-1--spec-paper-1';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -445,6 +446,7 @@ const RAW: ModelPaper[] = [
     p217,
     p218,
     p219,
+    p220,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
