@@ -1,70 +1,51 @@
-// إدارة الامتحانات من ناحية المدرس: إنشاء، إضافة أسئلة، نشر.
+// إدارة الامتحانات من ناحية المدرس: إنشاء، إضافة أسئلة، نشر، حذف.
 // كل إجراء بيتأكد إن المستخدم مدرس وإن الامتحان بتاعه هو.
 
-import { bearer, fail, profileOf, readBody, readUser, sb, type Req, type Res } from './_lib';
+import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib';
 
 type Question = { text?: string; options?: string[]; answer?: number; marks?: number; modelAnswer?: string };
 
-async function ownedExam(examId: string, teacherId: string) {
-    const rows = await sb(`/rest/v1/exams?id=eq.${encodeURIComponent(examId)}&select=id,teacher_id,status`, { method: 'GET' });
-    const exam = Array.isArray(rows) ? rows[0] : null;
-    if (!exam) return null;
-    return exam.teacher_id === teacherId ? exam : null;
-}
-
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
-    const user = await readUser(bearer(req));
+    const user = await userFromToken(bearer(req));
     if (!user) return fail(res, 401, 'الجلسة باطلة');
-    const profile = await profileOf(user.id);
-    if (!profile || profile.role !== 'teacher') return fail(res, 403, 'الصفحة دي للمدرسين بس');
+    if (user.role !== 'teacher') return fail(res, 403, 'الصفحة دي للمدرسين بس');
 
     const body = await readBody(req);
     const action = String(body.action || '');
 
     try {
         if (action === 'list') {
-            const exams = await sb(
-                `/rest/v1/exams?teacher_id=eq.${encodeURIComponent(user.id)}&select=id,title,subject,grade,minutes,status,created_at,questions(count)&order=created_at.desc`,
-                { method: 'GET' },
+            const exams = await withTx((run) =>
+                run(
+                    `select e.id, e.title, e.subject, e.grade, e.minutes, e.status, e.created_at,
+                            (select count(*)::int from questions q where q.exam_id = e.id) as questions
+                     from exams e where e.teacher_id = $1 order by e.created_at desc`,
+                    [user.id],
+                ),
             );
-            return res.status(200).json({
-                exams: (Array.isArray(exams) ? exams : []).map((exam: Record<string, unknown>) => ({
-                    ...exam,
-                    questions: Array.isArray(exam.questions) && exam.questions[0]
-                        ? (exam.questions[0] as { count: number }).count
-                        : 0,
-                })),
-            });
+            return res.status(200).json({ exams });
         }
 
         if (action === 'create') {
             const exam = (body.exam || {}) as Record<string, unknown>;
             const title = String(exam.title || '').trim();
             if (!title) return fail(res, 400, 'عنوان الامتحان مطلوب');
-            const minutes = exam.minutes === null || exam.minutes === undefined || exam.minutes === ''
-                ? null
-                : Number(exam.minutes);
-            const rows = await sb('/rest/v1/exams', {
-                method: 'POST',
-                headers: { prefer: 'return=representation' },
-                body: JSON.stringify({
-                    teacher_id: user.id,
-                    title,
-                    subject: String(exam.subject || '').trim(),
-                    grade: String(exam.grade || '').trim(),
-                    minutes: minutes && minutes > 0 ? Math.round(minutes) : null,
-                }),
-            });
-            return res.status(200).json({ exam: Array.isArray(rows) ? rows[0] : rows });
+            const rawMinutes = exam.minutes === null || exam.minutes === undefined || exam.minutes === '' ? 0 : Number(exam.minutes);
+            const minutes = rawMinutes > 0 ? Math.round(rawMinutes) : null;
+            const rows = await withTx((run) =>
+                run(
+                    `insert into exams (teacher_id, title, subject, grade, minutes)
+                     values ($1, $2, $3, $4, $5)
+                     returning id, title, subject, grade, minutes, status, created_at, 0 as questions`,
+                    [user.id, title, String(exam.subject || '').trim(), String(exam.grade || '').trim(), minutes],
+                ),
+            );
+            return res.status(200).json({ exam: rows[0] });
         }
 
         if (action === 'addQuestion') {
             const examId = String(body.examId || '');
-            const exam = await ownedExam(examId, user.id);
-            if (!exam) return fail(res, 404, 'الامتحان مش موجود');
-            if (exam.status !== 'draft') return fail(res, 409, 'الامتحان اتنشر، مش هينفع تعدّل فيه');
-
             const question = (body.question || {}) as Question;
             const text = String(question.text || '').trim();
             const options = Array.isArray(question.options) ? question.options.map((option) => String(option).trim()) : [];
@@ -74,56 +55,58 @@ export default async function handler(req: Req, res: Res) {
             if (!Number.isInteger(answer) || answer < 0 || answer >= options.length) {
                 return fail(res, 400, 'الإجابة الصح لازم تكون واحد من الاختيارات');
             }
+            const marks = Number(question.marks) > 0 ? Number(question.marks) : 1;
 
-            const countRows = await sb(`/rest/v1/questions?exam_id=eq.${encodeURIComponent(examId)}&select=n&order=n.desc&limit=1`, {
-                method: 'GET',
+            const out = await withTx(async (run) => {
+                const exams = await run<{ status: string }>(
+                    'select status from exams where id = $1 and teacher_id = $2',
+                    [examId, user.id],
+                );
+                if (!exams[0]) return { error: 'الامتحان مش موجود', code: 404 };
+                if (exams[0].status !== 'draft') return { error: 'الامتحان اتنشر، مش هينفع تعدّل فيه', code: 409 };
+                const next = await run<{ n: number }>(
+                    'select coalesce(max(n), 0)::int + 1 as n from questions where exam_id = $1',
+                    [examId],
+                );
+                const n = Number(next[0]?.n || 1);
+                const inserted = await run<{ id: string }>(
+                    `insert into questions (exam_id, n, type, text, options, marks)
+                     values ($1, $2, 'mcq', $3, $4::jsonb, $5) returning id`,
+                    [examId, n, text, JSON.stringify(options), marks],
+                );
+                const questionId = inserted[0]?.id;
+                if (!questionId) return { error: 'السؤال ماتسجلش', code: 500 };
+                await run(
+                    'insert into question_keys (question_id, answers, model_answer) values ($1, $2::int[], $3)',
+                    [questionId, [answer], question.modelAnswer ? String(question.modelAnswer) : null],
+                );
+                return { n };
             });
-            const n = Array.isArray(countRows) && countRows[0] ? Number(countRows[0].n) + 1 : 1;
 
-            const inserted = await sb('/rest/v1/questions', {
-                method: 'POST',
-                headers: { prefer: 'return=representation' },
-                body: JSON.stringify({
-                    exam_id: examId,
-                    n,
-                    type: 'mcq',
-                    text,
-                    options,
-                    marks: Number(question.marks) > 0 ? Number(question.marks) : 1,
-                }),
-            });
-            const questionId = Array.isArray(inserted) ? inserted[0]?.id : inserted?.id;
-            if (!questionId) return fail(res, 500, 'السؤال ماتسجلش');
-
-            await sb('/rest/v1/question_keys', {
-                method: 'POST',
-                body: JSON.stringify({
-                    question_id: questionId,
-                    answers: [answer],
-                    model_answer: question.modelAnswer ? String(question.modelAnswer) : null,
-                }),
-            });
-            return res.status(200).json({ ok: true, n });
+            if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
+            return res.status(200).json({ ok: true, n: out.n });
         }
 
         if (action === 'publish') {
             const examId = String(body.examId || '');
-            const exam = await ownedExam(examId, user.id);
-            if (!exam) return fail(res, 404, 'الامتحان مش موجود');
-            const questions = await sb(`/rest/v1/questions?exam_id=eq.${encodeURIComponent(examId)}&select=id`, { method: 'GET' });
-            if (!Array.isArray(questions) || questions.length === 0) return fail(res, 400, 'مفيش أسئلة في الامتحان');
-            await sb(`/rest/v1/exams?id=eq.${encodeURIComponent(examId)}`, {
-                method: 'PATCH',
-                body: JSON.stringify({ status: 'published', published_at: new Date().toISOString() }),
+            const out = await withTx(async (run) => {
+                const exams = await run('select id from exams where id = $1 and teacher_id = $2', [examId, user.id]);
+                if (!exams[0]) return { error: 'الامتحان مش موجود', code: 404 };
+                const count = await run<{ c: number }>('select count(*)::int as c from questions where exam_id = $1', [examId]);
+                if (!Number(count[0]?.c)) return { error: 'مفيش أسئلة في الامتحان', code: 400 };
+                await run("update exams set status = 'published', published_at = now() where id = $1", [examId]);
+                return { ok: true, link: `/e/${examId}` };
             });
-            return res.status(200).json({ ok: true, link: `/e/${examId}` });
+            if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
+            return res.status(200).json({ ok: true, link: out.link });
         }
 
         if (action === 'remove') {
             const examId = String(body.examId || '');
-            const exam = await ownedExam(examId, user.id);
-            if (!exam) return fail(res, 404, 'الامتحان مش موجود');
-            await sb(`/rest/v1/exams?id=eq.${encodeURIComponent(examId)}`, { method: 'DELETE' });
+            const rows = await withTx((run) =>
+                run('delete from exams where id = $1 and teacher_id = $2 returning id', [examId, user.id]),
+            );
+            if (!rows[0]) return fail(res, 404, 'الامتحان مش موجود');
             return res.status(200).json({ ok: true });
         }
 

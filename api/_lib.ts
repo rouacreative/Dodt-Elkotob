@@ -1,5 +1,8 @@
-// أدوات السيرفر المشتركة. المفاتيح السرّية بتتقرأ من متغيرات البيئة على Vercel
-// ومابتدخلش الواجهة ولا الريبو.
+// أدوات السيرفر: اتصال مباشر بقاعدة Postgres + تشفير كلمات السر + الجلسات.
+// مفيش أي مفتاح API هنا. كل السر في متغير البيئة DATABASE_URL اللي على Vercel بس.
+
+import { createHash, randomBytes, scryptSync, timingSafeEqual } from 'node:crypto';
+import { Pool } from 'pg';
 
 export type Req = {
     method?: string;
@@ -12,29 +15,29 @@ export type Res = {
     setHeader: (name: string, value: string) => void;
 };
 
-const env = (key: string) => {
-    const value = process.env[key];
-    if (!value) throw new Error(`متغير البيئة ${key} مش متظبط`);
-    return value;
-};
+let pool: Pool | null = null;
 
-export const supabaseUrl = () => env('SUPABASE_URL');
+function db() {
+    if (!pool) {
+        const connectionString = process.env.DATABASE_URL;
+        if (!connectionString) throw new Error('DATABASE_URL مش متظبط');
+        pool = new Pool({
+            connectionString,
+            ssl: connectionString.includes('sslmode=disable') ? undefined : { rejectUnauthorized: false },
+            max: 3,
+        });
+    }
+    return pool;
+}
 
-// نداء REST على Supabase بمفتاح السيرفر. كل الاستعلامات بتعدّي من هنا.
-export async function sb(path: string, init: RequestInit = {}, key?: string) {
-    const res = await fetch(`${supabaseUrl()}${path}`, {
-        ...init,
-        headers: {
-            apikey: key || env('SUPABASE_SERVICE_ROLE_KEY'),
-            authorization: `Bearer ${key || env('SUPABASE_SERVICE_ROLE_KEY')}`,
-            'content-type': 'application/json',
-            ...(init.headers || {}),
-        },
-    });
-    const text = await res.text();
-    const data = text ? JSON.parse(text) : null;
-    if (!res.ok) throw new Error(typeof data?.message === 'string' ? data.message : `Supabase ${res.status}`);
-    return data;
+export async function q<T = Record<string, unknown>>(text: string, params: unknown[] = []): Promise<T[]> {
+    const result = await db().query(text, params);
+    return result.rows as T[];
+}
+
+export async function one<T = Record<string, unknown>>(text: string, params: unknown[] = []): Promise<T | null> {
+    const rows = await q<T>(text, params);
+    return rows[0] || null;
 }
 
 export async function readBody(req: Req): Promise<Record<string, unknown>> {
@@ -64,34 +67,96 @@ export function bearer(req: Req): string | null {
     return match ? match[1] : null;
 }
 
-export type SbUser = { id: string; email: string };
-
-// التحقق من التوكن مع Supabase Auth (بمفتاح الـanon، مش السيرفر).
-export async function readUser(token: string | null): Promise<SbUser | null> {
-    if (!token) return null;
-    try {
-        // التوكن بتاع المستخدم هو اللي بيتحقق منه، مش مفتاح السيرفر.
-        const res = await fetch(`${supabaseUrl()}/auth/v1/user`, {
-            headers: { apikey: env('SUPABASE_ANON_KEY'), authorization: `Bearer ${token}` },
-        });
-        if (!res.ok) return null;
-        const user = await res.json();
-        if (user?.id) return { id: user.id as string, email: (user.email as string) || '' };
-    } catch {
-        // توكن باطل أو منتهي
-    }
-    return null;
+// كلمة السر: scrypt بملح عشوائي لكل مستخدم، والمتخزن بالشكل salt:hash.
+export function hashPassword(password: string): string {
+    const salt = randomBytes(16).toString('hex');
+    const hash = scryptSync(password, salt, 64).toString('hex');
+    return `${salt}:${hash}`;
 }
 
-export type Profile = { id: string; role: 'teacher' | 'student'; full_name: string; teacher_id: string | null };
+export function verifyPassword(password: string, stored: string | null): boolean {
+    if (!stored) return false;
+    const [salt, hash] = stored.split(':');
+    if (!salt || !hash) return false;
+    const candidate = scryptSync(password, salt, 64);
+    const expected = Buffer.from(hash, 'hex');
+    return candidate.length === expected.length && timingSafeEqual(candidate, expected);
+}
 
-export async function profileOf(userId: string): Promise<Profile | null> {
-    const rows = await sb(`/rest/v1/profiles?id=eq.${encodeURIComponent(userId)}&select=id,role,full_name,teacher_id`, {
-        method: 'GET',
-    });
-    return Array.isArray(rows) && rows[0] ? (rows[0] as Profile) : null;
+export const tokenHash = (token: string) => createHash('sha256').update(token).digest('hex');
+
+export type ExamUser = { id: string; email: string; role: 'teacher' | 'student'; name: string };
+
+type ProfileRow = {
+    id: string;
+    role: 'teacher' | 'student';
+    full_name: string | null;
+    email: string | null;
+};
+
+const toUser = (row: ProfileRow): ExamUser => ({
+    id: row.id,
+    email: row.email || '',
+    role: row.role,
+    name: row.full_name || '',
+});
+
+// الجلسة: بناخد التوكن من الهيدر، بنبصم عليه، وندور على البصمة في جدول sessions.
+export async function userFromToken(token: string | null): Promise<ExamUser | null> {
+    if (!token) return null;
+    const row = await one<ProfileRow>(
+        `select p.id, p.role, p.full_name, p.email
+         from sessions s join profiles p on p.id = s.profile_id
+         where s.token_hash = $1 and s.expires_at > now()`,
+        [tokenHash(token)],
+    );
+    if (!row) return null;
+    await q('update sessions set last_seen_at = now() where token_hash = $1', [tokenHash(token)]);
+    return toUser(row);
+}
+
+export async function createSession(profileId: string): Promise<string> {
+    const token = randomBytes(32).toString('hex');
+    await q('insert into sessions (profile_id, token_hash) values ($1, $2)', [profileId, tokenHash(token)]);
+    return token;
+}
+
+export async function dropSession(token: string | null) {
+    if (!token) return;
+    await q('delete from sessions where token_hash = $1', [tokenHash(token)]);
+}
+
+export type LoginRow = ProfileRow & { password_hash: string | null };
+
+export async function loginWithPassword(email: string, password: string) {
+    const row = await one<LoginRow>(
+        'select id, role, full_name, email, password_hash from profiles where lower(email) = $1 limit 1',
+        [email],
+    );
+    if (!row || !verifyPassword(password, row.password_hash)) return null;
+    return toUser(row);
 }
 
 export function fail(res: Res, code: number, error: string) {
     res.status(code).json({ error });
+}
+
+// معاملة واحدة: يا كل الخطوات تنجح يا مفيش حاجة بتتسجل.
+export async function withTx<T>(fn: (run: <R = Record<string, unknown>>(text: string, params?: unknown[]) => Promise<R[]>) => Promise<T>): Promise<T> {
+    const client = await db().connect();
+    try {
+        await client.query('begin');
+        const run = async <R = Record<string, unknown>>(text: string, params: unknown[] = []) => {
+            const result = await client.query(text, params);
+            return result.rows as R[];
+        };
+        const out = await fn(run);
+        await client.query('commit');
+        return out;
+    } catch (error) {
+        await client.query('rollback').catch(() => undefined);
+        throw error;
+    } finally {
+        client.release();
+    }
 }
