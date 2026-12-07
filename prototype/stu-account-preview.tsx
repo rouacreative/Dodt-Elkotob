@@ -110,7 +110,8 @@ window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
                 { id: 'i2', amount: 149, method: 'instapay', reference: '4100882', note: '', status: 'pending', created_at: new Date(Date.now() - 3600000).toISOString(), decided_at: null },
             ],
             price: 149,
-            instapayPending: false,
+            instapayNumber: '',
+            instapayPending: true,
         });
     }
     if (url.includes('/api/reports')) {
