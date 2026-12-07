@@ -2115,6 +2115,176 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "في المضارع البسيط نسأل عن المفرد الغائب بـ Does ثم المصدر، كما في أمثلة القاعدة (ص١٧).",
             "page": "ص١٧"
+        },
+        {
+            "id": "engp1-1131",
+            "unit": "Unit 2: Learning to Learn",
+            "lesson": "Lesson 1: My Learning Journey",
+            "topic": "الفهم والتحليل",
+            "level": "سهل",
+            "text": "Which learning style does the colour 'yellow' in the quiz point to?",
+            "options": [
+                "Visual",
+                "Auditory",
+                "Kinesthetic",
+                "Digital"
+            ],
+            "answer": 0,
+            "explain": "يحدد الكويز أن اللون الأصفر يدل على المتعلّم البصري، والأحمر على السمعي، والأخضر على الحركي (ص٢٨).",
+            "page": "ص٢٨"
+        },
+        {
+            "id": "engp1-1132",
+            "unit": "Unit 2: Learning to Learn",
+            "lesson": "Lesson 1: My Learning Journey",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "The word 'auditory' means ......",
+            "options": [
+                "related to sight and seeing",
+                "related to hearing things",
+                "related to hands-on activities",
+                "related to reading quickly"
+            ],
+            "answer": 1,
+            "explain": "في تدريب المفردات أن auditory تعني متعلقًا بالسمع، وهي صفة المتعلّم الذي يفهم بالأذن (ص٢٩).",
+            "page": "ص٢٩"
+        },
+        {
+            "id": "engp1-1133",
+            "unit": "Unit 2: Learning to Learn",
+            "lesson": "Lesson 1: My Learning Journey",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "The word 'kinesthetic' means ......",
+            "options": [
+                "related to hearing things",
+                "related to sight and seeing",
+                "related to hands-on activities and physical action",
+                "related to organizing information"
+            ],
+            "answer": 2,
+            "explain": "kinesthetic تعني متعلقًا بالأنشطة العملية والحركة الجسدية، ومنها المتعلّم الحركي (ص٢٩).",
+            "page": "ص٢٩"
+        },
+        {
+            "id": "engp1-1134",
+            "unit": "Unit 2: Learning to Learn",
+            "lesson": "Lesson 1: My Learning Journey",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "The word 'organize' means ......",
+            "options": [
+                "to repeat information out loud",
+                "to arrange or put things in a particular order or a neat way",
+                "to make something look colourful",
+                "to write down every word"
+            ],
+            "answer": 1,
+            "explain": "organize تعني ترتيب الأشياء أو تنظيمها بطريقة منظمة ومرتبة (ص٢٩).",
+            "page": "ص٢٩"
+        },
+        {
+            "id": "engp1-1135",
+            "unit": "Unit 2: Learning to Learn",
+            "lesson": "Lesson 1: My Learning Journey",
+            "topic": "الفهم والتحليل",
+            "level": "متوسط",
+            "text": "According to the text, visual learners often make ...... to organize information.",
+            "options": [
+                "recordings of their lessons",
+                "models and buildings",
+                "maps and charts",
+                "short videos"
+            ],
+            "answer": 2,
+            "explain": "ذكر النص أن المتعلمين البصريين يستخدمون الخرائط والجداول لتنظيم المعلومات (ص٢٩).",
+            "page": "ص٢٩"
+        },
+        {
+            "id": "engp1-1136",
+            "unit": "Unit 2: Learning to Learn",
+            "lesson": "Lesson 2: Learning Challenges and Solutions",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "The word 'successful' means ......",
+            "options": [
+                "achieving what you wanted to do",
+                "doing something often at the same times",
+                "looking at something again",
+                "making something better"
+            ],
+            "answer": 0,
+            "explain": "في تدريب المفردات أن successful تعني الوصول إلى ما أردت تحقيقه (ص٣٠).",
+            "page": "ص٣٠"
+        },
+        {
+            "id": "engp1-1137",
+            "unit": "Unit 2: Learning to Learn",
+            "lesson": "Lesson 2: Learning Challenges and Solutions",
+            "topic": "قواعد",
+            "level": "سهل",
+            "text": "To form the present continuous tense, we use ......",
+            "options": [
+                "the verb 'be' and the (-ing) form of the main verb",
+                "'can' and the infinitive",
+                "'did' and the past form",
+                "'have' and the past participle"
+            ],
+            "answer": 0,
+            "explain": "تنص القاعدة على أن المضارع المستمر يُكوَّن من فعل be مع الفعل الأساسي مضافًا إليه ing (ص٣١).",
+            "page": "ص٣١"
+        },
+        {
+            "id": "engp1-1138",
+            "unit": "Unit 2: Learning to Learn",
+            "lesson": "Lesson 2: Learning Challenges and Solutions",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Rewrite in the present continuous: 'We do experiments in the lab.'",
+            "options": [
+                "We are doing experiments in the lab.",
+                "We doing experiments in the lab.",
+                "We are do experiments in the lab.",
+                "We did experiments in the lab."
+            ],
+            "answer": 0,
+            "explain": "نضيف are ونحوّل الفعل إلى doing للدلالة على الحدوث الآن (ص٣١).",
+            "page": "ص٣١"
+        },
+        {
+            "id": "engp1-1139",
+            "unit": "Unit 2: Learning to Learn",
+            "lesson": "Lesson 2: Learning Challenges and Solutions",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Find the mistake and choose the correct sentence: 'She can swims very well.'",
+            "options": [
+                "She can swim very well.",
+                "She can swimming very well.",
+                "She cans swim very well.",
+                "She can to swim very well."
+            ],
+            "answer": 0,
+            "explain": "بعد can يأتي الفعل في المصدر بدون to وبدون إضافة s، فالصواب can swim (ص٣١).",
+            "page": "ص٣١"
+        },
+        {
+            "id": "engp1-1140",
+            "unit": "Unit 2: Learning to Learn",
+            "lesson": "Lesson 2: Learning Challenges and Solutions",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "After the verb 'can', the main verb comes in the ...... form.",
+            "options": [
+                "infinitive without 'to'",
+                "past simple",
+                "(-ing) form",
+                "plural"
+            ],
+            "answer": 0,
+            "explain": "تنص القاعدة على أن can يأتي بعدها الفعل في المصدر بدون to للتعبير عن القدرة (ص٣١).",
+            "page": "ص٣١"
         }
     ]
 };
