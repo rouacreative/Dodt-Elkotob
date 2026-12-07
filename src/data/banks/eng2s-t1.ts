@@ -5048,6 +5048,470 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الخاتمة هي الجملة التي تبدأ بـ In conclusion وتعيد الفكرة الرئيسية بإيجاز. (ص١٧)"
+        },
+        {
+            "id": "en2su2-939",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « inspire » in the lesson means:",
+            "options": [
+                "to make someone feel they want to do something and can do it",
+                "to force someone to obey orders",
+                "to stop someone from taking risks",
+                "to lend someone money for a project"
+            ],
+            "answer": 0,
+            "explain": "inspire تعني يُلهم، أي يجعل الشخص يرغب في فعل شيء ويثق بقدرته عليه. (ص٢١)"
+        },
+        {
+            "id": "en2su2-940",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « independence » in the lesson means:",
+            "options": [
+                "working for a foreign company",
+                "sharing profits with a partner",
+                "being free to make your own choices and not relying on others",
+                "depending on imported goods"
+            ],
+            "answer": 2,
+            "explain": "independence تعني الاستقلال، أي حرية القرار وعدم الاعتماد على الآخرين. (ص٢١)"
+        },
+        {
+            "id": "en2su2-941",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « evolve » in the lesson means:",
+            "options": [
+                "to stay exactly the same",
+                "to change and develop over time",
+                "to close down suddenly",
+                "to copy another company"
+            ],
+            "answer": 1,
+            "explain": "evolve تعني يتطور ويتغير مع الوقت. (ص٢١)"
+        },
+        {
+            "id": "en2su2-942",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
+            "topic": "Vocabulary",
+            "level": "صعب",
+            "text": "The word « mobilization » in the lesson means:",
+            "options": [
+                "the study of machines and engines",
+                "the price paid for borrowing money",
+                "the process of closing a business",
+                "the act of preparing people for active service or use"
+            ],
+            "answer": 3,
+            "explain": "mobilization تعني التعبئة، أي تهيئة الناس للعمل أو المشاركة الفعلية. (ص٢١)"
+        },
+        {
+            "id": "en2su2-943",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « inventory » in the lesson means:",
+            "options": [
+                "a short talk to persuade investors",
+                "money paid for using something for a short time",
+                "a list or count of all the goods a business has for sale",
+                "a person who helps students learn"
+            ],
+            "answer": 2,
+            "explain": "inventory تعني جرد البضاعة، أي قائمة بكل ما تملكه الشركة للبيع. (ص٢٢)"
+        },
+        {
+            "id": "en2su2-944",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « pitching » in the lesson means:",
+            "options": [
+                "giving a short, persuasive talk for investors or customers",
+                "writing a long formal report",
+                "counting the goods in a store",
+                "renting equipment for a short time"
+            ],
+            "answer": 0,
+            "explain": "pitching تعني تقديم عرض قصير مقنع للمستثمرين أو العملاء. (ص٢٢)"
+        },
+        {
+            "id": "en2su2-945",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word « rental » in the lesson means:",
+            "options": [
+                "buying something and keeping it for ever",
+                "giving something away for free",
+                "repairing something that is broken",
+                "paying to use something for a short time"
+            ],
+            "answer": 3,
+            "explain": "rental تعني الإيجار، أي الدفع لاستخدام شيء لفترة قصيرة. (ص٢٢)"
+        },
+        {
+            "id": "en2su2-946",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "By the time investors offered funding, what had Omar already achieved ?",
+            "options": [
+                "He had graduated from university.",
+                "He had built strong partnerships and signed agreements.",
+                "He had opened a factory in Cairo.",
+                "He had expanded into Europe."
+            ],
+            "answer": 1,
+            "explain": "قبل عرض التمويل كان عمر قد بنى شراكات قوية ووقّع اتفاقيات، أي فعل سبق فعلًا ماضيًا آخر. (ص٢٤)"
+        },
+        {
+            "id": "en2su2-947",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct answer: His team proudly said they ---------- eco-friendly boxes and cups.",
+            "options": [
+                "had designed",
+                "were designed",
+                "have designed",
+                "are designed"
+            ],
+            "answer": 0,
+            "explain": "بعد said نستخدم الماضي التام للحديث عن فعل تم قبل القول: had designed. (ص٢٥)"
+        },
+        {
+            "id": "en2su2-948",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the past perfect: Before launching his business, he ---------- the market.",
+            "options": [
+                "studies",
+                "was studying",
+                "had studied",
+                "is studying"
+            ],
+            "answer": 2,
+            "explain": "الفعل تم قبل إطلاق المشروع، فيأتي في الماضي التام: had studied. (ص٢٥)"
+        },
+        {
+            "id": "en2su2-949",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "The past perfect is often used with verbs like thought, said and realized to talk about:",
+            "options": [
+                "future plans and promises",
+                "thoughts or conversations in the past",
+                "habits that never change",
+                "instructions given now"
+            ],
+            "answer": 1,
+            "explain": "الكتاب ينبّه إلى أن الماضي التام يأتي كثيرًا مع أفعال مثل thought وsaid وrealized للحديث عن أفكار أو كلام في الماضي. (ص٢٤)"
+        },
+        {
+            "id": "en2su2-950",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct answer: The reports ---------- well before sending them to the manager.",
+            "options": [
+                "had revised",
+                "were revising",
+                "are revised",
+                "had been revised"
+            ],
+            "answer": 3,
+            "explain": "التقارير نُوقِعت مراجعتها قبل الإرسال، فالمبني للمجهول في الماضي التام: had been revised. (ص٢٤)"
+        },
+        {
+            "id": "en2su2-951",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Decide True or False: « Omar Khalil had studied business administration before launching his startup. »",
+            "options": [
+                "True, he had studied business administration.",
+                "True, he had studied both subjects.",
+                "False, he had studied environmental engineering.",
+                "False, he had not studied at university."
+            ],
+            "answer": 2,
+            "explain": "عمر درس الهندسة البيئية لا إدارة الأعمال، فالجملة خطأ. (ص٢٥)"
+        },
+        {
+            "id": "en2su2-952",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « organic » in the passage means:",
+            "options": [
+                "grown without harmful chemicals",
+                "produced in large factories",
+                "imported from another country",
+                "sold at a higher price"
+            ],
+            "answer": 0,
+            "explain": "organic تعني عضوي، أي مزروع بدون مواد كيميائية ضارة. (ص٢٦)"
+        },
+        {
+            "id": "en2su2-953",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « heritage » in the passage means:",
+            "options": [
+                "modern machines used in farming",
+                "money invested in new projects",
+                "a list of exported products",
+                "traditions and culture passed down through generations"
+            ],
+            "answer": 3,
+            "explain": "heritage تعني التراث، أي التقاليد والثقافة الموروثة عبر الأجيال. (ص٢٦)"
+        },
+        {
+            "id": "en2su2-954",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « boost » in the passage means:",
+            "options": [
+                "to reduce something quickly",
+                "to increase or improve something",
+                "to measure something exactly",
+                "to replace something old"
+            ],
+            "answer": 1,
+            "explain": "boost تعني يزيد أو يحسّن. (ص٢٦)"
+        },
+        {
+            "id": "en2su2-955",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Vocabulary",
+            "level": "صعب",
+            "text": "The word « pesticides » in the passage refers to:",
+            "options": [
+                "chemicals used to kill insects that harm crops",
+                "natural rainwater collected for farming",
+                "tools used for cutting flax",
+                "fertilizers made from dates"
+            ],
+            "answer": 0,
+            "explain": "pesticides تعني مبيدات الآفات التي تُستخدم للتخلص من الحشرات الضارة بالمحاصيل. (ص٢٦)"
+        },
+        {
+            "id": "en2su2-956",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « notable » in the passage means:",
+            "options": [
+                "very small and hidden",
+                "old and useless",
+                "important and worth noticing",
+                "cheap and common"
+            ],
+            "answer": 2,
+            "explain": "notable تعني جدير بالملاحظة أو مهم. (ص٢٦)"
+        },
+        {
+            "id": "en2su2-957",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « processing » in the passage refers to:",
+            "options": [
+                "planting seeds in the field",
+                "treating raw materials to prepare them for use or sale",
+                "moving goods from one city to another",
+                "counting the number of workers"
+            ],
+            "answer": 1,
+            "explain": "processing تعني التصنيع أو المعالجة، أي تحويل المواد الخام إلى منتج صالح للاستخدام أو البيع. (ص٢٦)"
+        },
+        {
+            "id": "en2su2-958",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « flax » in the passage refers to:",
+            "options": [
+                "a kind of date palm",
+                "a type of organic fig",
+                "a machine used in farming",
+                "a plant used to make cloth and oil"
+            ],
+            "answer": 3,
+            "explain": "flax تعني الكتان، وهو نبات يُستخدم في صناعة الأقمشة والزيوت. (ص٢٦)"
+        },
+        {
+            "id": "en2su2-959",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « investment » in the passage means:",
+            "options": [
+                "money paid as a tax to the government",
+                "a gift given to village workers",
+                "money put into a project to make a profit",
+                "a loan that is never repaid"
+            ],
+            "answer": 2,
+            "explain": "investment تعني الاستثمار، أي وضع المال في مشروع بهدف الربح. (ص٢٦)"
+        },
+        {
+            "id": "en2su2-960",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is the purpose of Sarah Lee's email ?",
+            "options": [
+                "to request a meeting to discuss the City Park project",
+                "to apply for a job at GreenTech Solutions",
+                "to complain about a late delivery",
+                "to invite Mr. Thompson to a conference"
+            ],
+            "answer": 0,
+            "explain": "سارة تكتب لتطلب اجتماعًا لمناقشة تقدم مشروع City Park والميزانية والجدول الزمني. (ص٢٨)"
+        },
+        {
+            "id": "en2su2-961",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which company does Sarah Lee work for ?",
+            "options": [
+                "City Park Company",
+                "Thompson & Partners",
+                "Global Meeting Group",
+                "GreenTech Solutions"
+            ],
+            "answer": 3,
+            "explain": "سارة منسقة مشروعات في شركة GreenTech Solutions. (ص٢٨)"
+        },
+        {
+            "id": "en2su2-962",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which of these is a good subject line for a business email ?",
+            "options": [
+                "Hello, I have something to tell you about many things",
+                "Meeting Request – Project Update",
+                "no subject",
+                "Re: Re: Re: urgent!!!"
+            ],
+            "answer": 1,
+            "explain": "عنوان الرسالة الجيد قصير وواضح، مثل: Meeting Request – Project Update. (ص٢٨)"
+        },
+        {
+            "id": "en2su2-963",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "« I hope this email finds you well » is an example of:",
+            "options": [
+                "an opening line",
+                "a sign-off",
+                "a subject line",
+                "a polite request"
+            ],
+            "answer": 0,
+            "explain": "هذه العبارة من سطور الافتتاح (Opening Lines) في البريد الرسمي. (ص٢٨)"
+        },
+        {
+            "id": "en2su2-964",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which of these is a closing phrase in a business email ?",
+            "options": [
+                "I am writing to request a meeting.",
+                "Dear Sir/Madam,",
+                "Please do not hesitate to contact me.",
+                "Yours faithfully,"
+            ],
+            "answer": 2,
+            "explain": "عبارة Please do not hesitate to contact me من عبارات الختام (Closing Phrases). (ص٢٨)"
+        },
+        {
+            "id": "en2su2-965",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which of these is a formal greeting in a business email ?",
+            "options": [
+                "Hey buddy,",
+                "Dear Hiring Manager,",
+                "Hi there!",
+                "Hello my friend,"
+            ],
+            "answer": 1,
+            "explain": "التحية الرسمية تكون مثل Dear Mr. Smith أو Dear Hiring Manager. (ص٢٨)"
+        },
+        {
+            "id": "en2su2-966",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Sarah says she is free on Tuesday or Thursday between:",
+            "options": [
+                "9:00 and 12:00",
+                "1:00 and 3:00",
+                "4:00 and 7:00",
+                "2:00 and 5:00"
+            ],
+            "answer": 3,
+            "explain": "سارة تذكر أنها متاحة بين الثانية والخامسة. (ص٢٨)"
+        },
+        {
+            "id": "en2su2-967",
+            "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
+            "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which sign-off do you use if you did not know the reader's name ?",
+            "options": [
+                "Yours sincerely,",
+                "Best wishes,",
+                "Yours faithfully,",
+                "See you soon,"
+            ],
+            "answer": 2,
+            "explain": "لو لم تعرف اسم القارئ تستخدم Yours faithfully، أما Yours sincerely فمع الاسم. (ص٢٨)"
         }
     ]
 };
