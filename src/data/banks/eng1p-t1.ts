@@ -2795,6 +2795,176 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "نحوّل المضارع المستمر إلى going to ثم المصدر visit للدلالة على خطة مستقبلية (ص٧٧).",
             "page": "ص٧٧"
+        },
+        {
+            "id": "engp1-1171",
+            "unit": "Unit 6: Global Citizens",
+            "lesson": "Lesson 1: Being a Global Citizen",
+            "topic": "الفهم والتحليل",
+            "level": "متوسط",
+            "text": "According to the handbook, why must students follow each rule and law?",
+            "options": [
+                "To win a school prize",
+                "To keep everyone safe and happy",
+                "To finish school early",
+                "To become famous leaders"
+            ],
+            "answer": 1,
+            "explain": "ذكر الدليل المدرسي أن اتباع كل قاعدة وقانون هدفه الحفاظ على أمان الجميع وسعادتهم (ص٨٨).",
+            "page": "ص٨٨"
+        },
+        {
+            "id": "engp1-1172",
+            "unit": "Unit 6: Global Citizens",
+            "lesson": "Lesson 1: Being a Global Citizen",
+            "topic": "الفهم والتحليل",
+            "level": "سهل",
+            "text": "According to the text, what mustn't students be to others?",
+            "options": [
+                "Kind and helpful",
+                "Unkind or unfair",
+                "Quiet and calm",
+                "Brave and strong"
+            ],
+            "answer": 1,
+            "explain": "ينص النص على أنه يجب ألا نكون غير لطفاء أو غير عادلين مع الآخرين (ص٨٨).",
+            "page": "ص٨٨"
+        },
+        {
+            "id": "engp1-1173",
+            "unit": "Unit 6: Global Citizens",
+            "lesson": "Lesson 1: Being a Global Citizen",
+            "topic": "الفهم والتحليل",
+            "level": "متوسط",
+            "text": "What does the text say students can do to improve their world?",
+            "options": [
+                "Plant trees, share with others and keep the community safe and clean",
+                "Travel to other countries and learn languages",
+                "Buy new computers for the school",
+                "Write reports about famous leaders"
+            ],
+            "answer": 0,
+            "explain": "تذكر الفقرة الأخيرة زراعة الأشجار والمشاركة مع الآخرين والحفاظ على نظافة المجتمع وأمانه (ص٨٨).",
+            "page": "ص٨٨"
+        },
+        {
+            "id": "engp1-1174",
+            "unit": "Unit 6: Global Citizens",
+            "lesson": "Lesson 1: Being a Global Citizen",
+            "topic": "الفهم والتحليل",
+            "level": "متوسط",
+            "text": "At the end of the handbook, what does the school call each student?",
+            "options": [
+                "A young leader who can change the world",
+                "A visitor of the school",
+                "A future scientist",
+                "A member of the school team"
+            ],
+            "answer": 0,
+            "explain": "تختم المدرسة النص بأن الطالب ليس مجرد تلميذ بل قائد صغير يستطيع تغيير العالم (ص٨٨).",
+            "page": "ص٨٨"
+        },
+        {
+            "id": "engp1-1175",
+            "unit": "Unit 6: Global Citizens",
+            "lesson": "Lesson 1: Being a Global Citizen",
+            "topic": "الفهم والتحليل",
+            "level": "سهل",
+            "text": "Complete: We must encourage students to ...... to help others in need.",
+            "options": [
+                "volunteer",
+                "waste",
+                "throw",
+                "complain"
+            ],
+            "answer": 0,
+            "explain": "ذكر النص أن علينا تشجيع الطلاب على التطوع لمساعدة المحتاجين وحماية الحيوانات والطبيعة (ص٨٨).",
+            "page": "ص٨٨"
+        },
+        {
+            "id": "engp1-1176",
+            "unit": "Unit 6: Global Citizens",
+            "lesson": "Lesson 2: Global Citizen Talk",
+            "topic": "قواعد",
+            "level": "سهل",
+            "text": "Fill in with must / mustn't: We ...... be kind to each other every day.",
+            "options": [
+                "must",
+                "mustn't",
+                "don't",
+                "shouldn't"
+            ],
+            "answer": 0,
+            "explain": "اللطف مع الآخرين أمر ضروري، فنستخدم must للتعبير عن الضرورة (ص٩١).",
+            "page": "ص٩١"
+        },
+        {
+            "id": "engp1-1177",
+            "unit": "Unit 6: Global Citizens",
+            "lesson": "Lesson 2: Global Citizen Talk",
+            "topic": "قواعد",
+            "level": "سهل",
+            "text": "Fill in with must / mustn't: We ...... waste water or electricity.",
+            "options": [
+                "must",
+                "mustn't",
+                "are",
+                "were"
+            ],
+            "answer": 1,
+            "explain": "إهدار الماء والكهرباء أمر غير مسموح به، فنستخدم mustn't (ص٩١).",
+            "page": "ص٩١"
+        },
+        {
+            "id": "engp1-1178",
+            "unit": "Unit 6: Global Citizens",
+            "lesson": "Lesson 2: Global Citizen Talk",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Complete with the correct form: Marwa ...... an interesting book at the moment. (read)",
+            "options": [
+                "is reading",
+                "reads",
+                "read",
+                "was reading"
+            ],
+            "answer": 0,
+            "explain": "at the moment تدل على الحدوث الآن، فنستخدم المضارع المستمر is reading (ص٩١).",
+            "page": "ص٩١"
+        },
+        {
+            "id": "engp1-1179",
+            "unit": "Unit 6: Global Citizens",
+            "lesson": "Lesson 2: Global Citizen Talk",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Complete with the correct form: They ...... in a tour around the world. It's their plan. (travel)",
+            "options": [
+                "are going to travel",
+                "travelled",
+                "are travelling now",
+                "travel"
+            ],
+            "answer": 0,
+            "explain": "الخطة المستقبلية تُصاغ بـ be going to ثم المصدر، وهنا الفاعل They فنستخدم are going to travel (ص٩١).",
+            "page": "ص٩١"
+        },
+        {
+            "id": "engp1-1180",
+            "unit": "Unit 6: Global Citizens",
+            "lesson": "Lesson 2: Global Citizen Talk",
+            "topic": "قواعد",
+            "level": "متوسط",
+            "text": "Complete with the correct form: He ...... to school yesterday. (not go)",
+            "options": [
+                "didn't go",
+                "doesn't go",
+                "isn't going",
+                "not went"
+            ],
+            "answer": 0,
+            "explain": "yesterday تدل على الماضي، والنفي يكون بـ didn't ثم المصدر go (ص٩١).",
+            "page": "ص٩١"
         }
     ]
 };
