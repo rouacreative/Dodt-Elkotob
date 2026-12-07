@@ -1,5 +1,17 @@
 import type { ModelPaper } from '../types';
 
+export const images: Record<string, string> = {
+    "prim2en-fig-cat": "/figs/prim2en-fig-cat.png",
+    "prim2en-fig-pen": "/figs/prim2en-fig-pen.png",
+    "prim2en-fig-book": "/figs/prim2en-fig-book.png",
+    "prim2en-fig-red-circle": "/figs/prim2en-fig-red-circle.png",
+    "prim2en-fig-bag": "/figs/prim2en-fig-bag.png",
+    "prim2en-fig-sun": "/figs/prim2en-fig-sun.png",
+    "prim2en-fig-boy-read": "/figs/prim2en-fig-boy-read.png",
+    "prim2en-fig-girl-draw": "/figs/prim2en-fig-girl-draw.png",
+    "prim2en-fig-sister": "/figs/prim2en-fig-sister.png"
+};
+
 export const paper: ModelPaper = {
     "id": "primary-2--english--spec-paper-1",
     "kind": "ours",

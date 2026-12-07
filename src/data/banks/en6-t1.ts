@@ -3425,6 +3425,726 @@ export const bank: Bank = {
             "explain": "بداية الإيميل: Hi Mark, وهي تحية غير رسمية لصديق (ص١٦).",
             "page": "",
             "id": "en6-t1-1115"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "Language in Use: Present Continuous",
+            "text": "I ________ my jacket. It's hot.",
+            "options": [
+                "am not wearing",
+                "not wear",
+                "do not wearing",
+                "am not wear"
+            ],
+            "answer": 0,
+            "explain": "النفي في المضارع المستمر: am/is/are + not + verb-ing، فالصواب am not wearing (ص٢٦).",
+            "page": "",
+            "id": "en6-t1-1116"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "Language in Use: Present Continuous",
+            "text": "My friend and I ________ London now.",
+            "options": [
+                "are visiting",
+                "is visiting",
+                "visit",
+                "visits"
+            ],
+            "answer": 0,
+            "explain": "الفاعل جمع (My friend and I) فنستخدم are visiting (ص٢٦).",
+            "page": "",
+            "id": "en6-t1-1117"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "Language in Use: Present Continuous",
+            "text": "Choose the correct question form: Malik is watching a football match now.",
+            "options": [
+                "Is Malik watching a football match now?",
+                "Does Malik watching a football match now?",
+                "Malik is watching a football match now?",
+                "Is Malik watch a football match now?"
+            ],
+            "answer": 0,
+            "explain": "السؤال في المضارع المستمر: am/is/are + الفاعل + verb-ing (ص٢٦).",
+            "page": "",
+            "id": "en6-t1-1118"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "Language in Use: Present Continuous",
+            "text": "Choose the correct question form: She is playing with her dog in the park at the moment.",
+            "options": [
+                "Is she playing with her dog in the park at the moment?",
+                "She is playing with her dog in the park at the moment?",
+                "Does she playing with her dog in the park at the moment?",
+                "Is she play with her dog in the park at the moment?"
+            ],
+            "answer": 0,
+            "explain": "نقدّم is على الفاعل ونترك الفعل بصيغة ing: Is she playing ...? (ص٢٦).",
+            "page": "",
+            "id": "en6-t1-1119"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "text": "Which two fish swim in the Nile?",
+            "options": [
+                "Nile perch and tilapia",
+                "Salmon and tuna",
+                "Sharks and whales",
+                "Sardines and cod"
+            ],
+            "answer": 0,
+            "explain": "النص: Big fish like Nile perch and tilapia swim in the water (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1120"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "text": "Which bird can you see near the Nile?",
+            "options": [
+                "A kingfisher",
+                "A penguin",
+                "An ostrich",
+                "A parrot"
+            ],
+            "answer": 0,
+            "explain": "النص يذكر kingfishers وherons وducks قرب النيل (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1121"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "text": "The Nile goes through the desert and brings ________ to the country.",
+            "options": [
+                "life",
+                "sand",
+                "snow",
+                "ice"
+            ],
+            "answer": 0,
+            "explain": "النص: It goes through the desert and brings life to the country (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1122"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "text": "Why is the Nile important for farmers?",
+            "options": [
+                "Because it flooded and brought good soil for growing food",
+                "Because it brought sand to the fields",
+                "Because it stopped the rain",
+                "Because it made the weather cold"
+            ],
+            "answer": 0,
+            "explain": "النص: in the past the river flooded and brought good soil، واستخدمها الفلاحون لزراعة القمح والخضروات (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1123"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "text": "In the past, Ancient Egyptians built ________ near the river.",
+            "options": [
+                "temples",
+                "factories",
+                "airports",
+                "cinemas"
+            ],
+            "answer": 0,
+            "explain": "النص: They built temples near the river (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1124"
+        },
+        {
+            "unit": "Unit 2: Our Nature",
+            "lesson": "The Wonderful Nile River",
+            "text": "Today, many people still depend on the Nile for their ________.",
+            "options": [
+                "jobs and food",
+                "cars and roads",
+                "books and pens",
+                "clothes and shoes"
+            ],
+            "answer": 0,
+            "explain": "النص: many people still depend on the Nile for their jobs and food (ص٢٨).",
+            "page": "",
+            "id": "en6-t1-1125"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Language in Use: can, can't, able to",
+            "text": "Put the words in the correct order: play / I / outside / can / football.",
+            "options": [
+                "I can play football outside.",
+                "I play can football outside.",
+                "Can I football play outside.",
+                "I outside can play football."
+            ],
+            "answer": 0,
+            "explain": "الترتيب: الفاعل + can + الفعل في مصدره + بقية الجملة (ص٤١).",
+            "page": "",
+            "id": "en6-t1-1126"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Language in Use: can, can't, able to",
+            "text": "Put the words in the correct order: speak / well / She's / able to / very.",
+            "options": [
+                "She's able to speak very well.",
+                "She's able very well to speak.",
+                "She's speak able to very well.",
+                "Able to she's speak very well."
+            ],
+            "answer": 0,
+            "explain": "be able to يأتي بعدها الفعل في مصدره: She is able to speak very well (ص٤١).",
+            "page": "",
+            "id": "en6-t1-1127"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Language in Use: can, can't, able to",
+            "text": "Put the words in the correct order: clean / room / Can / the / today / they / ?",
+            "options": [
+                "Can they clean the room today?",
+                "They can clean the room today?",
+                "Can clean they the room today?",
+                "Do they can clean the room today?"
+            ],
+            "answer": 0,
+            "explain": "السؤال بـ can: can + الفاعل + الفعل في مصدره (ص٤١).",
+            "page": "",
+            "id": "en6-t1-1128"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Language in Use: can, can't, able to",
+            "text": "Put the words in the correct order: able to / They / sing / are / beautifully.",
+            "options": [
+                "They are able to sing beautifully.",
+                "They able are to sing beautifully.",
+                "They are sing able to beautifully.",
+                "Are they able to sing beautifully."
+            ],
+            "answer": 0,
+            "explain": "be able to + الفعل في مصدره، والجملة هنا خبرية: They are able to sing beautifully (ص٤١).",
+            "page": "",
+            "id": "en6-t1-1129"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Language in Use: can, can't, able to",
+            "text": "She ________ walk to school. (not can)",
+            "options": [
+                "can't",
+                "not can",
+                "does not can",
+                "is not can"
+            ],
+            "answer": 0,
+            "explain": "النفي بـ can هو can't أو cannot + الفعل في مصدره، فالصواب: She cannot walk to school (ص٤١).",
+            "page": "",
+            "id": "en6-t1-1130"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Language in Use: can, can't, able to",
+            "text": "I am ________ run fast. (able)",
+            "options": [
+                "able to",
+                "able",
+                "able for",
+                "can"
+            ],
+            "answer": 0,
+            "explain": "الصيغة الكاملة: am/is/are + able to + الفعل في مصدره (ص٤١).",
+            "page": "",
+            "id": "en6-t1-1131"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Language in Use: can, can't, able to",
+            "text": "________ they do the research? - Yes, they can.",
+            "options": [
+                "Can",
+                "Do",
+                "Are",
+                "Have"
+            ],
+            "answer": 0,
+            "explain": "الرد Yes, they can يوضح أن السؤال بدأ بـ Can (ص٤١).",
+            "page": "",
+            "id": "en6-t1-1132"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "What does the word \"community\" mean?",
+            "options": [
+                "A group of people who live or work together in the same place",
+                "A place where people buy clothes",
+                "A sudden situation that needs quick help",
+                "A car or a bus"
+            ],
+            "answer": 0,
+            "explain": "من تمرين المطابقة: community = مجموعة أشخاص يعيشون أو يعملون معًا في مكان واحد (ص٣٧).",
+            "page": "",
+            "id": "en6-t1-1133"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "What does the word \"brave\" mean?",
+            "options": [
+                "Not afraid to do difficult or scary things",
+                "Very tired after work",
+                "Good at fixing cars",
+                "Living in a big city"
+            ],
+            "answer": 0,
+            "explain": "من تمرين المطابقة: brave = غير خائف من فعل الأشياء الصعبة أو المخيفة (ص٣٧).",
+            "page": "",
+            "id": "en6-t1-1134"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "What does the word \"vehicles\" mean?",
+            "options": [
+                "Things that people use to travel, like cars, buses and bikes",
+                "People who work in hospitals",
+                "Places where people learn",
+                "Tools used in cooking"
+            ],
+            "answer": 0,
+            "explain": "من تمرين المطابقة: vehicles = وسائل يستخدمها الناس للتنقل مثل السيارات والأتوبيسات والدراجات (ص٣٧).",
+            "page": "",
+            "id": "en6-t1-1135"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "What does the word \"emergency\" mean?",
+            "options": [
+                "A sudden situation that needs quick help",
+                "A long holiday",
+                "A kind of building",
+                "A type of food"
+            ],
+            "answer": 0,
+            "explain": "من تمرين المطابقة: emergency = موقف مفاجئ يحتاج مساعدة سريعة (ص٣٧).",
+            "page": "",
+            "id": "en6-t1-1136"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "What does the word \"control\" mean?",
+            "options": [
+                "Make something happen or stop",
+                "Look for information",
+                "Travel by bus",
+                "Build a house"
+            ],
+            "answer": 0,
+            "explain": "من تمرين المطابقة: control = تجعل الشيء يحدث أو يتوقف (ص٣٧).",
+            "page": "",
+            "id": "en6-t1-1137"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "Who plans and designs buildings?",
+            "options": [
+                "An architect",
+                "A tailor",
+                "A mechanic",
+                "A street cleaner"
+            ],
+            "answer": 0,
+            "explain": "من مهن الدرس: architect هو من يصمم المباني (ص٣٧).",
+            "page": "",
+            "id": "en6-t1-1138"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "A ________ makes and repairs clothes.",
+            "options": [
+                "tailor",
+                "mechanic",
+                "paramedic",
+                "architect"
+            ],
+            "answer": 0,
+            "explain": "من مهن الدرس: tailor هو من يصنع الملابس ويصلحها (ص٣٧).",
+            "page": "",
+            "id": "en6-t1-1139"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "Who brings packages and food to people in their homes?",
+            "options": [
+                "A delivery person",
+                "A traffic officer",
+                "A street cleaner",
+                "A water resources engineer"
+            ],
+            "answer": 0,
+            "explain": "من مهن الدرس: delivery person هو من يوصل الطلبات إلى البيوت (ص٣٧).",
+            "page": "",
+            "id": "en6-t1-1140"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "What does a paramedic do?",
+            "options": [
+                "Help people in emergencies and take them to hospital",
+                "Fix cars and engines",
+                "Design buildings",
+                "Make and repair clothes"
+            ],
+            "answer": 0,
+            "explain": "من مهن الدرس: الـ paramedic يساعد الناس في حالات الطوارئ وينقلهم للمستشفى (ص٣٧-٣٨).",
+            "page": "",
+            "id": "en6-t1-1141"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "What do water resources engineers do?",
+            "options": [
+                "Provide clean water",
+                "Control traffic",
+                "Clean the streets",
+                "Make furniture"
+            ],
+            "answer": 0,
+            "explain": "من مهن الدرس: مهندس الموارد المائية يعمل على توفير المياه النظيفة (ص٣٨).",
+            "page": "",
+            "id": "en6-t1-1142"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "What does a mechanic do?",
+            "options": [
+                "He fixes cars and engines",
+                "He teaches children",
+                "He designs bridges",
+                "He sells clothes"
+            ],
+            "answer": 0,
+            "explain": "من مهن الدرس: الميكانيكي يصلح السيارات والمحركات (ص٣٧-٣٨).",
+            "page": "",
+            "id": "en6-t1-1143"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "What does a traffic officer do?",
+            "options": [
+                "He controls the traffic on the road",
+                "He builds houses",
+                "He grows plants",
+                "He writes books"
+            ],
+            "answer": 0,
+            "explain": "من مهن الدرس: ضابط المرور ينظم حركة السير على الطريق (ص٣٧-٣٨).",
+            "page": "",
+            "id": "en6-t1-1144"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "Which of these is NOT one of the jobs in the lesson?",
+            "options": [
+                "A film actor",
+                "A paramedic",
+                "A tailor",
+                "A street cleaner"
+            ],
+            "answer": 0,
+            "explain": "مهن الدرس: paramedic وarchitect وwater resources engineer وmechanic وtailor وdelivery person وstreet cleaner وtraffic officer، وليس الممثل (ص٣٧-٣٨).",
+            "page": "",
+            "id": "en6-t1-1145"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "Omar, Youssef and Salma are talking about ...",
+            "options": [
+                "different jobs in their community",
+                "their favourite food",
+                "a football match",
+                "a trip to Alexandria"
+            ],
+            "answer": 0,
+            "explain": "العنوان في ص٣٨: talking about different jobs in their community.",
+            "page": "",
+            "id": "en6-t1-1146"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "Jobs that Help the Community",
+            "text": "Why are these jobs important for a community?",
+            "options": [
+                "Because they help people and keep life safe, clean and easy",
+                "Because they are easy jobs",
+                "Because they pay a lot of money",
+                "Because they need no training"
+            ],
+            "answer": 0,
+            "explain": "فكرة الدرس: كل هذه المهن تخدم الناس وتساعد المجتمع (ص٣٧-٣٨).",
+            "page": "",
+            "id": "en6-t1-1147"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "What does the word peck mean?",
+            "options": [
+                "To hit or pick up something with a beak, like a bird does",
+                "To sing loudly",
+                "To sleep in the sun",
+                "To grow a new flower"
+            ],
+            "answer": 0,
+            "explain": "من صندوق الكلمات: peck = أن تضرب أو تلتقط شيئًا بالمنقار مثل الطائر (ص٤٢).",
+            "page": "",
+            "id": "en6-t1-1148"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "What is the moral of a story?",
+            "options": [
+                "The lesson or message we learn from a story",
+                "The first line of a story",
+                "The name of the writer",
+                "The picture on the cover"
+            ],
+            "answer": 0,
+            "explain": "نصيحة الدرس: moral هي الدرس أو الرسالة التي نتعلمها من القصة (ص٤٢).",
+            "page": "",
+            "id": "en6-t1-1149"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "The cactus grows in the ________ .",
+            "options": [
+                "desert",
+                "sky",
+                "tree",
+                "water"
+            ],
+            "answer": 0,
+            "explain": "القصة تبدأ: in a dry desert far away، والكاكتوس ينمو في الصحراء (ص٤٢-٤٣).",
+            "page": "",
+            "id": "en6-t1-1150"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "The thorns are very ________ . I can't touch them.",
+            "options": [
+                "sharp",
+                "soft",
+                "nice",
+                "great"
+            ],
+            "answer": 0,
+            "explain": "الشوك حاد sharp، ولهذا لا يمكن لمسه (ص٤٢).",
+            "page": "",
+            "id": "en6-t1-1151"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "Every ________ in the desert admired the rose's beauty.",
+            "options": [
+                "creature",
+                "vehicle",
+                "building",
+                "season"
+            ],
+            "answer": 0,
+            "explain": "من نص القصة: Every creature in the desert admired her beauty (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1152"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "The rose was very ________ of how she looked.",
+            "options": [
+                "proud",
+                "afraid",
+                "tired",
+                "hungry"
+            ],
+            "answer": 0,
+            "explain": "القصة تقول: She was very proud of how she looked، ومنها عنوان الدرس The Proud Rose (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1153"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "Which words describe the cactus in the story?",
+            "options": [
+                "Old, rough and covered in long sharp thorns",
+                "Young, soft and full of bright flowers",
+                "Small, wet and cold",
+                "Tall, thin and full of water"
+            ],
+            "answer": 0,
+            "explain": "القصة: an old, rough cactus covered in long, sharp thorns without any flowers (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1154"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "What happened one summer in the desert?",
+            "options": [
+                "The summer was much hotter and the desert grew even drier",
+                "It rained every day",
+                "The desert became green",
+                "The cactus disappeared"
+            ],
+            "answer": 0,
+            "explain": "القصة: one year the summer was much hotter than usual and the desert grew even drier (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1155"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "What happened to the rose when the desert dried up?",
+            "options": [
+                "She lost her color and her petals became dry and weak",
+                "She grew bigger and brighter",
+                "She moved to another garden",
+                "She became a cactus"
+            ],
+            "answer": 0,
+            "explain": "القصة: the beautiful rose started to lose her color، and her petals became dry and weak (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1156"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "Who found water inside the cactus?",
+            "options": [
+                "A small bird",
+                "A big fish",
+                "A cat",
+                "A farmer"
+            ],
+            "answer": 0,
+            "explain": "القصة: the rose saw a small bird fly down and gently peck at the cactus (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1157"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "How did the bird get the water?",
+            "options": [
+                "It pecked the cactus and drank the water from inside it",
+                "It broke the cactus with a stone",
+                "It waited for the rain",
+                "It asked the rose for water"
+            ],
+            "answer": 0,
+            "explain": "القصة: The bird drank some water from inside the cactus and flew away happy and refreshed (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1158"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "How did the rose feel when she saw the bird drinking?",
+            "options": [
+                "Surprised, because she did not know the cactus had water inside",
+                "Happy, because she had water too",
+                "Angry at the bird",
+                "Bored and sleepy"
+            ],
+            "answer": 0,
+            "explain": "القصة: The rose was surprised. She did not know the cactus had water inside (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1159"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "What did the rose say to the cactus?",
+            "options": [
+                "She said sorry for the way she treated him",
+                "She asked him to go away",
+                "She said he was still unpleasant",
+                "She asked him for more thorns"
+            ],
+            "answer": 0,
+            "explain": "القصة: I am sorry for the way I treated you، وقالت إنه قوي ومفيد (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1160"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "How did the cactus answer the rose?",
+            "options": [
+                "He smiled and shared his water with her",
+                "He refused to help her",
+                "He laughed at her",
+                "He asked her to leave the desert"
+            ],
+            "answer": 0,
+            "explain": "القصة: The kind cactus smiled and shared his water with the rose (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1161"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "What happened to the rose after she drank the water?",
+            "options": [
+                "She came back to life slowly",
+                "She dried up completely",
+                "She turned into a bird",
+                "She lost her petals forever"
+            ],
+            "answer": 0,
+            "explain": "القصة: Slowly, the rose came back to life (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1162"
+        },
+        {
+            "unit": "Unit 3: Community Builders",
+            "lesson": "The Proud Rose",
+            "text": "What is the moral of The Proud Rose?",
+            "options": [
+                "Do not judge anyone by how they look",
+                "Always drink a lot of water",
+                "Birds are stronger than plants",
+                "Never live in the desert"
+            ],
+            "answer": 0,
+            "explain": "نهاية القصة: from that day on, she never judged anyone by how they looked again (ص٤٣).",
+            "page": "",
+            "id": "en6-t1-1163"
         }
     ]
 };
