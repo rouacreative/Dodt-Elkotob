@@ -1,8 +1,10 @@
 // شاشة الطالب: بيفتح لينك الامتحان، يكتب اسمه، يحل في الوقت اللي حدده المدرس، ويشوف درجته.
 // كل حاجة بتمر على السيرفر، ومفاتيح الإجابة عمرها ما بتوصل للجهاز.
+// التصميم عرض بس: نفس الحالة والمنطق زي ما هما.
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { SiteHead } from '../components/SiteHead';
+import { Alert, Card, CheckIcon, ExamPage, Field, PageHead, Spinner, StateMark } from '../components/exam-ui';
 
 type Question = { id: string; n: number; type: string; text: string; options: string[]; marks: number };
 type Started = { attempt: { id: string; token: string }; exam: { title: string; minutes: number | null; maxScore: number }; questions: Question[] };
@@ -92,65 +94,120 @@ export function ExamRunScreen({ examId, onHome }: { examId: string; onHome: () =
         }
     };
 
+    // ---------- شاشة الدرجة بعد التسليم ----------
     if (result) {
         return (
-            <main className="exr-page">
-                <SiteHead />
-                <h1>تم التسليم</h1>
-                <p className="exr-score">{ar(result.score)} من {ar(result.maxScore)}</p>
-                {result.hasOpen ? <p className="exr-sub">فيه أسئلة مقالية بتتصحح يدويًا، ودرجتها هتتضاف بعد المراجعة.</p> : null}
-                <button type="button" className="exr-primary" onClick={onHome}>الرئيسية</button>
-            </main>
+            <ExamPage onHome={onHome}>
+                <PageHead eyebrow="امتحان أونلاين" title="تم التسليم" />
+                <Card className="is-auth is-state">
+                    <StateMark tone="ok"><CheckIcon /></StateMark>
+                    <p className="staff-score">
+                        <b>{ar(result.score)}</b>
+                        <span>من {ar(result.maxScore)}</span>
+                    </p>
+                    {result.hasOpen ? <Alert tone="info">فيه أسئلة مقالية بتتصحح يدويًا، ودرجتها هتتضاف بعد المراجعة.</Alert> : null}
+                    <div className="staff-actions">
+                        <button type="button" className="staff-btn is-primary" onClick={onHome}>الرئيسية</button>
+                    </div>
+                </Card>
+            </ExamPage>
         );
     }
 
+    // ---------- شاشة البدء: اسم الطالب ----------
     if (!started) {
         return (
-            <main className="exr-page">
-                <SiteHead />
-                <h1>امتحان أونلاين</h1>
-                <p className="exr-sub">اكتب اسمك عشان المدرس يعرف مين سلّم، وبعدها الامتحان يبدأ.</p>
-                <label>الاسم<input value={name} onChange={(event) => setName(event.target.value)} /></label>
-                {error ? <p className="exr-err">{error}</p> : null}
-                <button type="button" className="exr-primary" onClick={begin} disabled={busy || name.trim().length < 2}>
-                    {busy ? 'بنجهّز…' : 'ابدأ الامتحان'}
-                </button>
-            </main>
+            <ExamPage onHome={onHome}>
+                <PageHead
+                    eyebrow="امتحان أونلاين"
+                    title="ابدأ امتحانك"
+                    lede="اكتب اسمك عشان المدرس يعرف مين سلّم، وبعدها الامتحان يبدأ."
+                />
+                <Card className="is-auth">
+                    {error ? <Alert>{error}</Alert> : null}
+                    <Field id="student-name" label="اسمك">
+                        <input
+                            id="student-name"
+                            className="staff-input"
+                            value={name}
+                            onChange={(event) => setName(event.target.value)}
+                            autoComplete="name"
+                            aria-invalid={error ? true : undefined}
+                        />
+                    </Field>
+                    <button
+                        type="button"
+                        className="staff-btn is-primary"
+                        onClick={begin}
+                        disabled={busy || name.trim().length < 2}
+                    >
+                        {busy ? <><Spinner />بنجهّز…</> : 'ابدأ الامتحان'}
+                    </button>
+                    <p className="staff-foot-hint">الوقت بيبدأ أول ما تضغط، والامتحان بيتسلّم لوحده لما الوقت يخلص.</p>
+                </Card>
+            </ExamPage>
         );
     }
 
+    // ---------- شاشة الحل ----------
+    const answered = Object.keys(answers).length;
+    const progress = total ? Math.round(((pos + 1) / total) * 100) : 0;
+
     return (
-        <main className="exr-page">
-            <header className="exr-top">
-                <span>{started.exam.title}</span>
-                {clock ? <b className="exr-clock">{clock}</b> : null}
-            </header>
-            <p className="exr-prog">سؤال {ar(pos + 1)} من {ar(total)}</p>
-            {current ? (
-                <section className="exr-card">
-                    <p className="exr-q">{current.text}</p>
-                    <div className="exr-opts">
-                        {current.options.map((option, index) => (
-                            <button
-                                key={index}
-                                type="button"
-                                className={answers[current.id] === index ? 'is-on' : ''}
-                                onClick={() => setAnswers({ ...answers, [current.id]: index })}
-                            >
-                                <span className="exr-num">{ar(index + 1)}</span>
-                                <span>{option}</span>
-                            </button>
-                        ))}
+        <div className="staff-page" lang="ar" dir="rtl">
+            <SiteHead onHome={onHome} />
+            <main className="staff-main is-exam">
+                <div className="staff-wrap">
+                    <div className="staff-exam-bar">
+                        <span className="staff-exam-title">{started.exam.title}</span>
+                        {clock ? <b className={`staff-clock${left !== null && left <= 60_000 ? ' is-low' : ''}`}>{clock}</b> : null}
                     </div>
-                </section>
-            ) : null}
-            {error ? <p className="exr-err">{error}</p> : null}
-            <footer className="exr-foot">
-                {pos > 0 ? <button type="button" onClick={() => setPos(pos - 1)}>السابق</button> : null}
-                {pos + 1 < total
-                    ? <button type="button" className="exr-primary" onClick={() => setPos(pos + 1)}>التالي</button>
-                    : <button type="button" className="exr-primary" onClick={submit} disabled={busy}>{busy ? 'بنسلّم…' : 'سلّم'}</button>}
-            </footer>
-        </main>
+
+                    <div className="staff-progress" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
+                        <span className="staff-progress-bar" style={{ width: `${progress}%` }} />
+                    </div>
+                    <p className="staff-progress-text">
+                        سؤال {ar(pos + 1)} من {ar(total)}
+                        <span className="staff-progress-dot" aria-hidden="true">·</span>
+                        اتجاوب {ar(answered)}
+                    </p>
+
+                    {current ? (
+                        <section className="staff-card is-question">
+                            <p className="staff-q-text">{current.text}</p>
+                            <div className="staff-opt-list">
+                                {current.options.map((option, index) => (
+                                    <button
+                                        key={index}
+                                        type="button"
+                                        className={`staff-opt-btn${answers[current.id] === index ? ' is-on' : ''}`}
+                                        onClick={() => setAnswers({ ...answers, [current.id]: index })}
+                                        aria-pressed={answers[current.id] === index}
+                                    >
+                                        <span className="staff-opt-num">{ar(index + 1)}</span>
+                                        <span className="staff-opt-txt">{option}</span>
+                                    </button>
+                                ))}
+                            </div>
+                        </section>
+                    ) : null}
+
+                    {error ? <Alert>{error}</Alert> : null}
+
+                    <footer className="staff-exam-foot">
+                        {pos > 0
+                            ? <button type="button" className="staff-btn is-ghost" onClick={() => setPos(pos - 1)}>السابق</button>
+                            : null}
+                        {pos + 1 < total
+                            ? <button type="button" className="staff-btn is-primary" onClick={() => setPos(pos + 1)}>التالي</button>
+                            : (
+                                <button type="button" className="staff-btn is-primary" onClick={submit} disabled={busy}>
+                                    {busy ? <><Spinner />بنسلّم…</> : 'سلّم'}
+                                </button>
+                            )}
+                    </footer>
+                </div>
+            </main>
+        </div>
     );
 }
