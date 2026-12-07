@@ -3368,6 +3368,486 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "goûter يأخذ avoir فيبقى اسم المفعول ثابتًا: elles ont goûté (ص٤٩)."
+        },
+        {
+            "id": "fr3s2-t1-93",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 1 : Parler des moyens de transport",
+            "topic": "Leçon 1 : Parler des moyens de transport",
+            "level": "سهل",
+            "text": "Complète : « On va à Paris ...... car. »",
+            "options": [
+                "en",
+                "à",
+                "au",
+                "dans le"
+            ],
+            "answer": 0,
+            "explain": "قاعدة الدرس: en + وسيلة نقل مثل en car / en bus / en train / en voiture (ص٥٧)."
+        },
+        {
+            "id": "fr3s2-t1-94",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 1 : Parler des moyens de transport",
+            "topic": "Leçon 1 : Parler des moyens de transport",
+            "level": "سهل",
+            "text": "Complète : « Elsa se déplace toujours ...... vélo en ville. »",
+            "options": [
+                "par",
+                "à",
+                "en",
+                "au"
+            ],
+            "answer": 1,
+            "explain": "نقول à vélo / à moto / à pied بـ à، بينما السيارات والحافلات والقطارات تأخذ en (ص٥٧)."
+        },
+        {
+            "id": "fr3s2-t1-95",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 1 : Parler des moyens de transport",
+            "topic": "Leçon 1 : Parler des moyens de transport",
+            "level": "سهل",
+            "text": "Quel moyen de transport du lexique se déplace sur l'eau ?",
+            "options": [
+                "l'autocar",
+                "le métro",
+                "le bateau",
+                "le tramway"
+            ],
+            "answer": 2,
+            "explain": "من lexique الدرس: le bateau هو الوسيلة التي تسير على الماء (ص٥٦)."
+        },
+        {
+            "id": "fr3s2-t1-96",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 1 : Parler des moyens de transport",
+            "topic": "Leçon 1 : Parler des moyens de transport",
+            "level": "سهل",
+            "text": "Conjugue le verbe attendre : « Nous ...... le bus depuis dix minutes. »",
+            "options": [
+                "attendons pas",
+                "attendez",
+                "attendent",
+                "attendons"
+            ],
+            "answer": 3,
+            "explain": "تصريف attendre في المضارع: j'attends, tu attends, il attend, nous attendons, vous attendez, ils attendent (ص٥٧)."
+        },
+        {
+            "id": "fr3s2-t1-97",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 1 : Parler des moyens de transport",
+            "topic": "Leçon 1 : Parler des moyens de transport",
+            "level": "متوسط",
+            "text": "Complète : « Les passagers descendent ...... l'autobus. »",
+            "options": [
+                "de",
+                "à",
+                "dans",
+                "sur"
+            ],
+            "answer": 0,
+            "explain": "قاعدة الدرس: descendre de l'autobus / du bus / du train / de la voiture (ص٥٧)."
+        },
+        {
+            "id": "fr3s2-t1-98",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "level": "سهل",
+            "text": "Complète : « Je vais ...... Pierre cet après-midi. »",
+            "options": [
+                "dans",
+                "chez",
+                "à",
+                "au"
+            ],
+            "answer": 1,
+            "explain": "chez + اسم علم: je vais chez Pierre (ص٥٨)."
+        },
+        {
+            "id": "fr3s2-t1-99",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "level": "متوسط",
+            "text": "Complète : « Ils sont ...... le libraire, ils regardent des livres. »",
+            "options": [
+                "dans",
+                "sur",
+                "chez",
+                "à"
+            ],
+            "answer": 2,
+            "explain": "chez + اسم مهنة شائع: ils sont chez le libraire، أي في المكتبة (ص٥٨)."
+        },
+        {
+            "id": "fr3s2-t1-100",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "level": "متوسط",
+            "text": "Complète : « Elle rentre ...... elle à 18 heures. »",
+            "options": [
+                "à",
+                "dans",
+                "avec",
+                "chez"
+            ],
+            "answer": 3,
+            "explain": "chez + ضمير منفصل: elle rentre chez elle (ص٥٨)."
+        },
+        {
+            "id": "fr3s2-t1-101",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "level": "سهل",
+            "text": "Où va-t-on pour acheter du pain ?",
+            "options": [
+                "à la boulangerie",
+                "à la boucherie",
+                "à la poissonnerie",
+                "à la pharmacie"
+            ],
+            "answer": 0,
+            "explain": "من lexique الدرس: la boulangerie هي مكان بيع الخبز (ص٥٨)."
+        },
+        {
+            "id": "fr3s2-t1-102",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "level": "سهل",
+            "text": "Où va-t-on pour acheter des médicaments ?",
+            "options": [
+                "à la boulangerie",
+                "à la pharmacie",
+                "à l'épicerie",
+                "à la librairie"
+            ],
+            "answer": 1,
+            "explain": "من lexique الدرس: la pharmacie هي الصيدلية (ص٥٨)."
+        },
+        {
+            "id": "fr3s2-t1-103",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "level": "سهل",
+            "text": "Complète avec le pronom y : « Vous allez à la librairie ? — Oui, on ...... va. »",
+            "options": [
+                "le",
+                "lui",
+                "y",
+                "en"
+            ],
+            "answer": 2,
+            "explain": "الضمير y يعوّض مكانًا مسبوقًا بـ à أو chez ويوضع قبل الفعل: on y va (ص٥٩)."
+        },
+        {
+            "id": "fr3s2-t1-104",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
+            "level": "متوسط",
+            "text": "Complète au passé composé avec y : « Il est allé au cinéma ? — Oui, il ...... est allé. »",
+            "options": [
+                "en",
+                "le",
+                "l'",
+                "y"
+            ],
+            "answer": 3,
+            "explain": "في الماضي المركب يبقى y قبل الفعل المساعد: il y est allé (ص٥٩)."
+        },
+        {
+            "id": "fr3s2-t1-105",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "level": "متوسط",
+            "text": "Complète avec la forme correcte de « avoir mal » : « Il a fait beaucoup de vélo, il a mal ...... jambes. »",
+            "options": [
+                "aux",
+                "au",
+                "à la",
+                "à l'"
+            ],
+            "answer": 0,
+            "explain": "jambes جمع مؤنث، فنستخدم aux: il a mal aux jambes (ص٦٠)."
+        },
+        {
+            "id": "fr3s2-t1-106",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "level": "سهل",
+            "text": "Complète : « Si nous avons mal ...... dents, allons chez le dentiste ! »",
+            "options": [
+                "à l'",
+                "aux",
+                "au",
+                "à la"
+            ],
+            "answer": 1,
+            "explain": "dents جمع، فنستخدم aux: avoir mal aux dents (ص٦٠)."
+        },
+        {
+            "id": "fr3s2-t1-107",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "level": "متوسط",
+            "text": "Complète : « J'ai mal ...... oreille, je n'entends pas bien. »",
+            "options": [
+                "au",
+                "aux",
+                "à l'",
+                "à la"
+            ],
+            "answer": 2,
+            "explain": "oreille يبدأ بحرف متحرك، فنستخدم à l': avoir mal à l'oreille (ص٦٠)."
+        },
+        {
+            "id": "fr3s2-t1-108",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "level": "متوسط",
+            "text": "Complète : « Si vous ...... , prenez une aspirine ! »",
+            "options": [
+                "avez mal au tête",
+                "avez mal aux tête",
+                "avez mal à tête",
+                "avez mal à la tête"
+            ],
+            "answer": 3,
+            "explain": "من تمارين الدرس: si vous avez mal à la tête, prenez une aspirine، وtête مؤنث مفرد فيأخذ à la (ص٦٣)."
+        },
+        {
+            "id": "fr3s2-t1-109",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "level": "سهل",
+            "text": "Que dit le livre si tu as froid ?",
+            "options": [
+                "Ferme la fenêtre !",
+                "Ouvre la fenêtre !",
+                "Prends une aspirine !",
+                "Va chez le dentiste !"
+            ],
+            "answer": 0,
+            "explain": "من درس التعبيرات: si tu as froid, ferme la fenêtre (ص٦٠)."
+        },
+        {
+            "id": "fr3s2-t1-110",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "level": "متوسط",
+            "text": "Pourquoi cette personne préfère-t-elle le train à l'avion ?",
+            "options": [
+                "parce qu'elle est fatiguée",
+                "parce qu'elle a peur en avion",
+                "parce qu'elle a mal aux dents",
+                "parce qu'elle a froid"
+            ],
+            "answer": 1,
+            "explain": "الكتاب يعطي المثال: elle a peur en avion, elle préfère le train (ص٦٠)."
+        },
+        {
+            "id": "fr3s2-t1-111",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
+            "level": "سهل",
+            "text": "Complète : « Elle a fait beaucoup de ski, elle a mal ...... genoux. »",
+            "options": [
+                "à la",
+                "à l'",
+                "aux",
+                "au"
+            ],
+            "answer": 2,
+            "explain": "genoux جمع، فنستخدم aux حسب قاعدة avoir mal au / à la / à l' / aux (ص٦٠)."
+        },
+        {
+            "id": "fr3s2-t1-112",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "صعب",
+            "text": "Mets au passé composé négatif : « Tu (ne pas se coucher) à 22 heures. »",
+            "options": [
+                "Tu ne s'es pas couché à 22 heures.",
+                "Tu n'es pas te couché à 22 heures.",
+                "Tu ne t'es couché pas à 22 heures.",
+                "Tu ne t'es pas couché à 22 heures."
+            ],
+            "answer": 3,
+            "explain": "مع الأفعال الضميرية: ne + ضمير + être + pas + اسم المفعول، مثل tu ne t'es pas couché (ص٦٣)."
+        },
+        {
+            "id": "fr3s2-t1-113",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "متوسط",
+            "text": "Mets au passé composé négatif : « Vous (ne pas prendre) le bus. »",
+            "options": [
+                "Vous n'avez pas pris le bus.",
+                "Vous ne prenez pas le bus.",
+                "Vous n'avez pris pas le bus.",
+                "Vous ne avez pas prendu le bus."
+            ],
+            "answer": 0,
+            "explain": "prendre يأخذ avoir واسم مفعوله pris، وpas قبل اسم المفعول: vous n'avez pas pris (ص٦٣)."
+        },
+        {
+            "id": "fr3s2-t1-114",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "صعب",
+            "text": "Mets au passé composé négatif : « Adrien et Grégoire (ne pas descendre) de la voiture. »",
+            "options": [
+                "Ils ne sont descendus pas de la voiture.",
+                "Ils ne sont pas descendus de la voiture.",
+                "Ils n'ont pas descendu de la voiture.",
+                "Ils ne sont pas descendu de la voiture."
+            ],
+            "answer": 1,
+            "explain": "descendre يأخذ être، والجمع المذكر يأخذ us: ils ne sont pas descendus (ص٦٣)."
+        },
+        {
+            "id": "fr3s2-t1-115",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "متوسط",
+            "text": "À la forme négative du passé composé, où se place « pas » ?",
+            "options": [
+                "avant l'auxiliaire",
+                "en fin de phrase",
+                "avant le participe passé",
+                "après le participe passé"
+            ],
+            "answer": 2,
+            "explain": "قاعدة الكتاب: on place pas avant le participe passé، مثل je ne suis pas venu en bus (ص٦٠)."
+        },
+        {
+            "id": "fr3s2-t1-116",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "سهل",
+            "text": "Quel commerçant vend le pain ?",
+            "options": [
+                "le libraire",
+                "le pharmacien",
+                "le poissonnier",
+                "le boulanger"
+            ],
+            "answer": 3,
+            "explain": "تمرين الدرس يربط le boulanger بـ la boulangerie، فهو من يبيع الخبز (ص٦٤)."
+        },
+        {
+            "id": "fr3s2-t1-117",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "سهل",
+            "text": "Quel commerce est tenu par le poissonnier ?",
+            "options": [
+                "la poissonnerie",
+                "la boucherie",
+                "la pharmacie",
+                "la librairie"
+            ],
+            "answer": 0,
+            "explain": "تمرين الدرس يربط le poissonnier بـ la poissonnerie (ص٦٤)."
+        },
+        {
+            "id": "fr3s2-t1-118",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "متوسط",
+            "text": "Où travaille le libraire ?",
+            "options": [
+                "dans un magasin de chaussures",
+                "dans une librairie",
+                "dans une bibliothèque",
+                "dans une pharmacie"
+            ],
+            "answer": 1,
+            "explain": "تمرين الدرس يربط le libraire بـ la librairie، وهي متجر الكتب وليست المكتبة العامة (ص٦٤)."
+        },
+        {
+            "id": "fr3s2-t1-119",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "سهل",
+            "text": "Où se déplace l'avion ?",
+            "options": [
+                "sur les rails",
+                "sur l'eau",
+                "dans l'air",
+                "sur la route"
+            ],
+            "answer": 2,
+            "explain": "جدول الدرس يصنف وسائل النقل: l'avion ➞ dans l'air (ص٦٤)."
+        },
+        {
+            "id": "fr3s2-t1-120",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "سهل",
+            "text": "Où se déplace le train ?",
+            "options": [
+                "sur l'eau",
+                "dans l'air",
+                "sur la route",
+                "sur les rails"
+            ],
+            "answer": 3,
+            "explain": "جدول الدرس يصنف: le train ➞ sur les rails (ص٦٤)."
+        },
+        {
+            "id": "fr3s2-t1-121",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "سهل",
+            "text": "Complète : « Nora va à Marrakech ...... avion. »",
+            "options": [
+                "en",
+                "à",
+                "au",
+                "par"
+            ],
+            "answer": 0,
+            "explain": "مثال تمرين الدرس: Nora va à Marrakech en avion (ص٦٢)."
+        },
+        {
+            "id": "fr3s2-t1-122",
+            "unit": "Unité 4 : Le Club des voyageurs",
+            "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
+            "level": "متوسط",
+            "text": "Complète : « Ils sont ...... le coiffeur, ils font couper leurs cheveux. »",
+            "options": [
+                "au",
+                "chez",
+                "à",
+                "dans"
+            ],
+            "answer": 1,
+            "explain": "chez + اسم مهنة: ils sont chez le coiffeur (ص٦٢)."
         }
     ]
 };
