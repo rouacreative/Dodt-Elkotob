@@ -7992,6 +7992,166 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تدريب الدرس: comfortable صفة طويلة، فالمقارنة بـ more comfortable than. (ص٧٥)"
+        },
+        {
+            "id": "eng2p-953",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Around the World in Four Amazing Places",
+            "level": "متوسط",
+            "text": "Petra in Jordan is an ancient city carved into ...",
+            "options": [
+                "red rocks",
+                "white marble",
+                "green forests",
+                "black stone"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن البترا مدينة قديمة محفورة في الصخور الحمراء. (ص٧٦)"
+        },
+        {
+            "id": "eng2p-954",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Around the World in Four Amazing Places",
+            "level": "متوسط",
+            "text": "How old is the city of Petra?",
+            "options": [
+                "Over 10,000 years old",
+                "Over 2,000 years old",
+                "Over 500 years old",
+                "About 100 years old"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن البترا عمرها أكتر من ٢٠٠٠ سنة. (ص٧٦)"
+        },
+        {
+            "id": "eng2p-955",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Around the World in Four Amazing Places",
+            "level": "متوسط",
+            "text": "Which is the most famous building in Petra?",
+            "options": [
+                "The Inca Trail",
+                "The Treasury",
+                "The Blue Lagoon",
+                "The Koutoubia Mosque"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن أشهر مبنى في البترا هو الخزنة (the Treasury). (ص٧٦)"
+        },
+        {
+            "id": "eng2p-956",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Around the World in Four Amazing Places",
+            "level": "متوسط",
+            "text": "Petra is one of ...",
+            "options": [
+                "the oldest museums in Jordan",
+                "the New Seven Wonders of the World",
+                "the four capitals of Asia",
+                "the Inca cities in Peru"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن البترا واحدة من عجائب الدنيا السبع الجديدة. (ص٧٦)"
+        },
+        {
+            "id": "eng2p-957",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Around the World in Four Amazing Places",
+            "level": "متوسط",
+            "text": "Machu Picchu is an old Inca city that sits high in ...",
+            "options": [
+                "the Andes mountains",
+                "the Sahara desert",
+                "the red rocks of Jordan",
+                "the north of Morocco"
+            ],
+            "answer": 0,
+            "explain": "ماتشو بيتشو مدينة إنكا قديمة عالية في جبال الأنديز في بيرو. (ص٧٦)"
+        },
+        {
+            "id": "eng2p-958",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Around the World in Four Amazing Places",
+            "level": "متوسط",
+            "text": "How can travellers get to Machu Picchu?",
+            "options": [
+                "By car from Reykjavik",
+                "By train or by hiking the Inca Trail",
+                "Only by plane",
+                "By boat on the Nile"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إنك تقدر توصلها بالقطار أو بالمشي على درب الإنكا الشهير. (ص٧٦)"
+        },
+        {
+            "id": "eng2p-959",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Around the World in Four Amazing Places",
+            "level": "متوسط",
+            "text": "Reykjavik is described as the ... capital in the world.",
+            "options": [
+                "oldest",
+                "northernmost",
+                "southernmost",
+                "busiest"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن ريكيافيك عاصمة أيسلندا وهي أقصى عاصمة في الشمال. (ص٧٦)"
+        },
+        {
+            "id": "eng2p-960",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Around the World in Four Amazing Places",
+            "level": "متوسط",
+            "text": "Which warm pool can you visit from Reykjavik?",
+            "options": [
+                "The Treasury",
+                "The Blue Lagoon",
+                "The Inca Trail",
+                "The Koutoubia pool"
+            ],
+            "answer": 3,
+            "explain": "من ريكيافيك تقدر تزور البلاجون الأزرق، وهو حوض مياه جوفية دافي. (ص٧٦)"
+        },
+        {
+            "id": "eng2p-961",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Around the World in Four Amazing Places",
+            "level": "متوسط",
+            "text": "Chefchaouen in Morocco is famous for ...",
+            "options": [
+                "its blue streets and houses",
+                "its red rocks",
+                "its geothermal pools",
+                "its Inca ruins"
+            ],
+            "answer": 0,
+            "explain": "شفشاون مشهورة بشوارعها وبيوتها الزرقاء، والمشي فيها زي ما تكون جوه لوحة. (ص٧٦)"
+        },
+        {
+            "id": "eng2p-962",
+            "unit": "Unit 5: Around the World",
+            "lesson": "Reading: Around the World in Four Amazing Places",
+            "topic": "Around the World in Four Amazing Places",
+            "level": "متوسط",
+            "text": "In Chefchaouen, the colour blue was believed to bring ...",
+            "options": [
+                "health and long life",
+                "peace and happiness",
+                "rain and good crops",
+                "money and luck"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن اللون الأزرق كانوا بيعتقدوا إنه بيجيب السلام والسعادة. (ص٧٦)"
         }
     ]
 };
