@@ -5288,6 +5288,516 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "ball تبدأ بحرف Bb من درس الحروف ص١٠٨، ونشاط ٢ ص١٢٢ يطلب كتابة الحرف الأول للصورة. (ص١٢٢)",
             "page": "122"
+        },
+        {
+            "id": "en1-1231",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Tt",
+            "level": "سهل",
+            "text": "The word 'tiger' ends with which letter?",
+            "options": [
+                "t",
+                "e",
+                "g",
+                "r"
+            ],
+            "answer": 3,
+            "explain": "كلمة tiger تبدأ بحرف t وتنتهي بحرف r، وهي من كلمات النشاط ٨ ص١٥. (ص١٥)",
+            "page": "15"
+        },
+        {
+            "id": "en1-1232",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Tt",
+            "level": "سهل",
+            "text": "How many letters are there in the word 'table'?",
+            "options": [
+                "4",
+                "5",
+                "6",
+                "3"
+            ],
+            "answer": 1,
+            "explain": "كلمة table مكونة من خمسة حروف: t-a-b-l-e، وهي من كلمات النشاط ٨ ص١٥. (ص١٥)",
+            "page": "15"
+        },
+        {
+            "id": "en1-1233",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Tt",
+            "level": "سهل",
+            "text": "Which capital letter matches the small letter t?",
+            "options": [
+                "L",
+                "F",
+                "T",
+                "I"
+            ],
+            "answer": 2,
+            "explain": "الصورة الكبيرة للحرف الصغير t هي T، وقد تدرّبت عليها في النشاط ٨ ص١٥. (ص١٥)",
+            "page": "15"
+        },
+        {
+            "id": "en1-1234",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Tt",
+            "level": "سهل",
+            "text": "Which two words begin with the same letter?",
+            "options": [
+                "table and sun",
+                "tiger and tree",
+                "tomato and apple",
+                "tree and ink"
+            ],
+            "answer": 1,
+            "explain": "tiger وtree تبدأان بحرف Tt، أما sun فتبدأ بحرف Ss وapple بحرف Aa وink بحرف Ii. (ص١٥)",
+            "page": "15"
+        },
+        {
+            "id": "en1-1235",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Tt",
+            "level": "سهل",
+            "text": "In activity 7 on page 15 you circle the correct beginning letter for each picture. The picture of the tiger takes the letter:",
+            "options": [
+                "t",
+                "i",
+                "s",
+                "p"
+            ],
+            "answer": 0,
+            "explain": "النشاط ٧ ص١٥ يعرض حرفي t وi لكل صورة، وصورة النمر tiger تبدأ بحرف t. (ص١٥)",
+            "page": "15"
+        },
+        {
+            "id": "en1-1236",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Ii",
+            "level": "سهل",
+            "text": "Which of the four words in Lesson 4 ends with the letter k?",
+            "options": [
+                "in",
+                "ill",
+                "insect",
+                "ink"
+            ],
+            "answer": 3,
+            "explain": "ink تنتهي بحرف k، أما in فتنتهي بحرف n وill بحرف l وinsect بحرف t. (ص٢١)",
+            "page": "21"
+        },
+        {
+            "id": "en1-1237",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Ii",
+            "level": "سهل",
+            "text": "The word 'insect' is made of how many letters?",
+            "options": [
+                "5",
+                "7",
+                "6",
+                "4"
+            ],
+            "answer": 2,
+            "explain": "insect مكونة من ستة حروف i-n-s-e-c-t، وهي من كلمات النشاط ١ ص٢١. (ص٢١)",
+            "page": "21"
+        },
+        {
+            "id": "en1-1238",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Ii",
+            "level": "سهل",
+            "text": "Which of these is the capital form of the small letter i?",
+            "options": [
+                "l",
+                "I",
+                "T",
+                "E"
+            ],
+            "answer": 1,
+            "explain": "الصورة الكبيرة للحرف الصغير i هي I، وتكتب Ii معاً كما في النشاط ٢ ص٢١. (ص٢١)",
+            "page": "21"
+        },
+        {
+            "id": "en1-1239",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Ii",
+            "level": "سهل",
+            "text": "Which pair of words from Lesson 4 both begin with the letter Ii?",
+            "options": [
+                "ink and ill",
+                "ink and ant",
+                "insect and sun",
+                "ill and egg"
+            ],
+            "answer": 0,
+            "explain": "كل كلمات الدرس تبدأ بحرف Ii: in وill وink وinsect، ومنها ink وill. (ص٢١)",
+            "page": "21"
+        },
+        {
+            "id": "en1-1240",
+            "unit": "Unit 1: Welcome to My School",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Ii",
+            "level": "سهل",
+            "text": "Which word in Lesson 4 begins with a vowel letter?",
+            "options": [
+                "table",
+                "sun",
+                "insect",
+                "tree"
+            ],
+            "answer": 2,
+            "explain": "insect تبدأ بحرف i وهو حرف متحرك (vowel)، أما table وsun وtree فتبدأ بحروف ساكنة. (ص٢١)",
+            "page": "21"
+        },
+        {
+            "id": "en1-1241",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Ss",
+            "level": "سهل",
+            "text": "Which of these words ends with the letter r?",
+            "options": [
+                "sun",
+                "snake",
+                "spoon",
+                "star"
+            ],
+            "answer": 3,
+            "explain": "star تنتهي بحرف r، أما sun وspoon فتنتهيان بحرف n وsnake تنتهي بحرف e. (ص٣١)",
+            "page": "31"
+        },
+        {
+            "id": "en1-1242",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Ss",
+            "level": "سهل",
+            "text": "How many letters are in the word 'spoon'?",
+            "options": [
+                "4",
+                "6",
+                "5",
+                "7"
+            ],
+            "answer": 2,
+            "explain": "spoon مكونة من خمسة حروف s-p-o-o-n، وهي من كلمات النشاط ١٠ ص٣٣. (ص٣٣)",
+            "page": "33"
+        },
+        {
+            "id": "en1-1243",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Ss",
+            "level": "سهل",
+            "text": "In activity 7 on page 32 you trace and colour the pictures that start with the letter Ss. Which picture would you colour?",
+            "options": [
+                "sun",
+                "apple",
+                "tiger",
+                "insect"
+            ],
+            "answer": 0,
+            "explain": "النشاط ٧ ص٣٢ يطلب تلوين الصور التي تبدأ بحرف Ss، وصورة الشمس sun تبدأ بهذا الحرف. (ص٣٢)",
+            "page": "32"
+        },
+        {
+            "id": "en1-1244",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Ss",
+            "level": "سهل",
+            "text": "Which two words from Lesson 2 begin with the letter Ss?",
+            "options": [
+                "sun and apple",
+                "spider and snake",
+                "star and tiger",
+                "spoon and ink"
+            ],
+            "answer": 1,
+            "explain": "spider وsnake تبدأان بحرف Ss، أما apple فبحرف Aa وtiger بحرف Tt وink بحرف Ii. (ص٣١)",
+            "page": "31"
+        },
+        {
+            "id": "en1-1245",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Ss",
+            "level": "سهل",
+            "text": "Which word from Lesson 2 starts with a vowel?",
+            "options": [
+                "spoon",
+                "star",
+                "apple",
+                "snake"
+            ],
+            "answer": 2,
+            "explain": "apple تبدأ بحرف a وهو حرف متحرك، أما spoon وstar وsnake فتبدأ بحرف s الساكن. (ص٣٨)",
+            "page": "38"
+        },
+        {
+            "id": "en1-1246",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Aa",
+            "level": "سهل",
+            "text": "The word 'arrow' ends with which letter?",
+            "options": [
+                "t",
+                "e",
+                "r",
+                "w"
+            ],
+            "answer": 3,
+            "explain": "arrow تبدأ بحرف a وتنتهي بحرف w، وهي من كلمات النشاط ١ ص٣٨. (ص٣٨)",
+            "page": "38"
+        },
+        {
+            "id": "en1-1247",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Aa",
+            "level": "سهل",
+            "text": "How many letters are in the word 'apple'?",
+            "options": [
+                "4",
+                "5",
+                "6",
+                "3"
+            ],
+            "answer": 1,
+            "explain": "apple مكونة من خمسة حروف a-p-p-l-e، وقد تدرّبت عليها في النشاط ٧ ص٤١. (ص٤١)",
+            "page": "41"
+        },
+        {
+            "id": "en1-1248",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Aa",
+            "level": "سهل",
+            "text": "Which capital letter matches the small letter a?",
+            "options": [
+                "A",
+                "E",
+                "O",
+                "U"
+            ],
+            "answer": 0,
+            "explain": "الصورة الكبيرة للحرف الصغير a هي A، وتكتب Aa معاً كما في النشاط ٢ ص٣٨. (ص٣٨)",
+            "page": "38"
+        },
+        {
+            "id": "en1-1249",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Aa",
+            "level": "سهل",
+            "text": "Which two words from Lesson 4 begin with the letter Aa?",
+            "options": [
+                "ant and sun",
+                "axe and arrow",
+                "apple and tiger",
+                "arrow and ink"
+            ],
+            "answer": 1,
+            "explain": "axe وarrow تبدأان بحرف Aa، أما sun فبحرف Ss وtiger بحرف Tt وink بحرف Ii. (ص٣٨)",
+            "page": "38"
+        },
+        {
+            "id": "en1-1250",
+            "unit": "Unit 2: The Garden of Colors and Shapes",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Aa",
+            "level": "سهل",
+            "text": "In activity 9 on page 41 you look at the picture then circle the beginning letter. How many of the four pictures in it begin with the letter Aa?",
+            "options": [
+                "2",
+                "3",
+                "4",
+                "5"
+            ],
+            "answer": 2,
+            "explain": "النشاط ٩ ص٤١ يعرض أربع صور: apple وant وarrow وaxe، وكلها تبدأ بحرف Aa. (ص٤١)",
+            "page": "41"
+        },
+        {
+            "id": "en1-1251",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Nn Pp",
+            "level": "سهل",
+            "text": "Which Nn word from Lesson 2 ends with the letter e?",
+            "options": [
+                "nose",
+                "neck",
+                "nail",
+                "net"
+            ],
+            "answer": 0,
+            "explain": "nose تنتهي بحرف e، أما neck فتنتهي بحرف k وnail بحرف l وnet بحرف t. (ص٤٧)",
+            "page": "47"
+        },
+        {
+            "id": "en1-1252",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Nn Pp",
+            "level": "سهل",
+            "text": "The word 'panda' ends with which letter?",
+            "options": [
+                "d",
+                "p",
+                "n",
+                "a"
+            ],
+            "answer": 3,
+            "explain": "panda تبدأ بحرف p وتنتهي بحرف a، وهي من كلمات النشاط ١ ص٤٩. (ص٤٩)",
+            "page": "49"
+        },
+        {
+            "id": "en1-1253",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Nn Pp",
+            "level": "سهل",
+            "text": "How many letters are in the word 'nurse'?",
+            "options": [
+                "4",
+                "6",
+                "5",
+                "7"
+            ],
+            "answer": 2,
+            "explain": "nurse مكونة من خمسة حروف n-u-r-s-e، وهي من كلمات النشاط ١ ص٤٧. (ص٤٧)",
+            "page": "47"
+        },
+        {
+            "id": "en1-1254",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Nn Pp",
+            "level": "سهل",
+            "text": "Which two words from Lesson 2 begin with the letter Pp?",
+            "options": [
+                "pizza and nose",
+                "panda and net",
+                "potato and nail",
+                "parrot and pencil"
+            ],
+            "answer": 3,
+            "explain": "parrot وpencil تبدأان بحرف Pp، أما nose وnet وnail فتبدأ بحرف Nn. (ص٤٩)",
+            "page": "49"
+        },
+        {
+            "id": "en1-1255",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "Phonics Nn Pp",
+            "level": "سهل",
+            "text": "The small letter n is written in capital as:",
+            "options": [
+                "M",
+                "P",
+                "N",
+                "H"
+            ],
+            "answer": 2,
+            "explain": "الصورة الكبيرة للحرف الصغير n هي N، وتكتب Nn معاً كما في النشاط ٢ ص٤٧. (ص٤٧)",
+            "page": "47"
+        },
+        {
+            "id": "en1-1256",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Hh Dd",
+            "level": "سهل",
+            "text": "Three of these words begin with the letter Hh. Which one does not?",
+            "options": [
+                "hat",
+                "hands",
+                "horse",
+                "door"
+            ],
+            "answer": 3,
+            "explain": "hat وhands وhorse تبدأ بحرف Hh، أما door فتبدأ بحرف Dd كما في النشاط ١ ص٥٦. (ص٥٦)",
+            "page": "56"
+        },
+        {
+            "id": "en1-1257",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Hh Dd",
+            "level": "سهل",
+            "text": "The word 'door' ends with which letter?",
+            "options": [
+                "d",
+                "o",
+                "k",
+                "r"
+            ],
+            "answer": 3,
+            "explain": "door تبدأ بحرف d وتنتهي بحرف r، وهي من كلمات النشاط ٥ ص٥٨. (ص٥٨)",
+            "page": "58"
+        },
+        {
+            "id": "en1-1258",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Hh Dd",
+            "level": "سهل",
+            "text": "How many letters are in the word 'horse'?",
+            "options": [
+                "5",
+                "4",
+                "6",
+                "3"
+            ],
+            "answer": 0,
+            "explain": "horse مكونة من خمسة حروف h-o-r-s-e، وهي من كلمات النشاط ١ ص٥٦. (ص٥٦)",
+            "page": "56"
+        },
+        {
+            "id": "en1-1259",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Hh Dd",
+            "level": "سهل",
+            "text": "Which two words from Lesson 4 begin with the letter Dd?",
+            "options": [
+                "door and hat",
+                "drum and dog",
+                "duck and house",
+                "doll and hair"
+            ],
+            "answer": 1,
+            "explain": "drum وdog تبدأان بحرف Dd، أما hat وhouse وhair فتبدأ بحرف Hh. (ص٥٨)",
+            "page": "58"
+        },
+        {
+            "id": "en1-1260",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "Phonics Hh Dd",
+            "level": "سهل",
+            "text": "In capital letters, the letter h is written as:",
+            "options": [
+                "H",
+                "N",
+                "K",
+                "D"
+            ],
+            "answer": 0,
+            "explain": "الصورة الكبيرة للحرف الصغير h هي H، وتكتب Hh معاً كما في النشاط ٢ ص٥٦. (ص٥٦)",
+            "page": "56"
         }
     ]
 };
