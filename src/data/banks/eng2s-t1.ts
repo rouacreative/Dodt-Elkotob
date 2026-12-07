@@ -10584,6 +10584,886 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "on schedule تعني في الموعد المخطط. (ص٢٣)"
+        },
+        {
+            "id": "en2snovel-961",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where did the Mongolia go after leaving Suez ?",
+            "options": [
+                "into the Mediterranean",
+                "into the Red Sea",
+                "into the Indian Ocean",
+                "back to Suez"
+            ],
+            "answer": 1,
+            "explain": "بعد السويس دخلت الباخرة البحر الأحمر متجهة جنوبًا. (ص٢٤)"
+        },
+        {
+            "id": "en2snovel-962",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Mr. Fogg do as the ship left Suez ?",
+            "options": [
+                "He wrote a letter to the Reform Club.",
+                "He went straight to his cabin to sleep.",
+                "He played whist with Fix.",
+                "He checked his watch, compared it with the ship’s clock and opened his guidebook."
+            ],
+            "answer": 3,
+            "explain": "قارن ساعته بساعة السفينة وفتح دليله ليعرف المسافة إلى بومباي. (ص٢٤)"
+        },
+        {
+            "id": "en2snovel-963",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Passepartout say about his master on the ship ?",
+            "options": [
+                "his master behaves as if the world were only another street in London",
+                "his master is afraid of the sea",
+                "his master wants to return home",
+                "his master has forgotten the bet"
+            ],
+            "answer": 0,
+            "explain": "قال إن العالم يكبر كل يوم لكن سيده يتصرف كأنه شارع آخر في لندن. (ص٢٤)"
+        },
+        {
+            "id": "en2snovel-964",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Mr. Fogg play whist during the voyage ?",
+            "options": [
+                "only when he was sure to win",
+                "angrily when he lost",
+                "never on board",
+                "winning or losing with equal calmness"
+            ],
+            "answer": 3,
+            "explain": "كان يلعب بهدوء واحد سواء كسب أو خسر، كأن اللعبة أهم من المال. (ص٢٥)"
+        },
+        {
+            "id": "en2snovel-965",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why was Fix frustrated during the voyage ?",
+            "options": [
+                "Fogg had escaped from the ship",
+                "the arrest warrant had not arrived because the telegraph lines were slow",
+                "he had lost his money at cards",
+                "Passepartout had discovered him"
+            ],
+            "answer": 1,
+            "explain": "كان ينتظر أمر القبض لكن خطوط التلغراف بطيئة ولم يصل شيء. (ص٢٥)"
+        },
+        {
+            "id": "en2snovel-966",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "At which Arabian port did the Mongolia stop to take on coal ?",
+            "options": [
+                "the port of Aden at the southern tip of Arabia",
+                "Brindisi in Italy",
+                "Bombay in India",
+                "Marseilles in France"
+            ],
+            "answer": 0,
+            "explain": "توقفت في عدن عند الطرف الجنوبي لشبه الجزيرة العربية. (ص٢٦)"
+        },
+        {
+            "id": "en2snovel-967",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How long was Passepartout allowed to go ashore at Aden ?",
+            "options": [
+                "ten minutes",
+                "a whole day",
+                "one hour",
+                "three hours"
+            ],
+            "answer": 2,
+            "explain": "سُمح له بالنزول ساعة واحدة فقط. (ص٢٦)"
+        },
+        {
+            "id": "en2snovel-968",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Mr. Fogg do during the stop at Aden ?",
+            "options": [
+                "He visited the bazaar with Passepartout.",
+                "He stayed on the ship writing in his notebook and recording the times.",
+                "He searched for a telegraph office.",
+                "He slept in a hotel."
+            ],
+            "answer": 1,
+            "explain": "بقي على السفينة يكتب في دفتره ويسجل وقت الوصول والمغادرة. (ص٢٦)"
+        },
+        {
+            "id": "en2snovel-969",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was Mr. Fogg’s reply about the heat of the Red Sea ?",
+            "options": [
+                "« We must stop and rest. »",
+                "« The temperature is of no consequence, provided the timetable is maintained. »",
+                "« I feel nothing at all. »",
+                "« Heat is dangerous for us. »"
+            ],
+            "answer": 1,
+            "explain": "قال إن الحرارة لا تهم ما دام الجدول الزمني محفوظًا. (ص٢٦)"
+        },
+        {
+            "id": "en2snovel-970",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How long did the voyage across the Indian Ocean last ?",
+            "options": [
+                "seven days",
+                "ten days",
+                "thirteen days",
+                "twenty days"
+            ],
+            "answer": 2,
+            "explain": "استغرقت الرحلة عبر المحيط الهندي ثلاثة عشر يومًا. (ص٢٧)"
+        },
+        {
+            "id": "en2snovel-971",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Passepartout see racing beside the bow at night ?",
+            "options": [
+                "whales",
+                "fishing boats",
+                "dolphins",
+                "seals"
+            ],
+            "answer": 2,
+            "explain": "الدلافين كانت تتسابق بجانب مقدمة السفينة فصفّق من الفرح. (ص٢٧)"
+        },
+        {
+            "id": "en2snovel-972",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In Bombay, where did Mr. Fogg go straight after stepping ashore ?",
+            "options": [
+                "He went sightseeing.",
+                "He looked for a hotel.",
+                "He wrote to the Reform Club.",
+                "He checked his watch, confirmed the train to Calcutta and walked to the ticket office."
+            ],
+            "answer": 3,
+            "explain": "راجع ساعته وتأكد من موعد قطار كلكتا ثم ذهب لمكتب التذاكر. (ص٢٨)"
+        },
+        {
+            "id": "en2snovel-973",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What happened when Passepartout entered a Hindu temple ?",
+            "options": [
+                "the priests welcomed him",
+                "the priests drove him out angrily because of his shoes",
+                "he was given a gift",
+                "he was asked to play music"
+            ],
+            "answer": 1,
+            "explain": "طردوه بغضب لأن حذاءه لوّث الأرض المقدسة. (ص٢٨)"
+        },
+        {
+            "id": "en2snovel-974",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Passepartout learn from that experience ?",
+            "options": [
+                "temples are dangerous places",
+                "he should never leave the ship",
+                "travelling means respecting unfamiliar traditions",
+                "India is too hot for travel"
+            ],
+            "answer": 2,
+            "explain": "أدرك أن السفر يعني احترام التقاليد غير المألوفة أيضًا. (ص٢٨)"
+        },
+        {
+            "id": "en2snovel-975",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which idiom from the chapter means « unable to choose between two feelings or actions » ?",
+            "options": [
+                "« A page in the timetable »",
+                "« Another world »",
+                "« Torn between »",
+                "« The harbor was alive with ships »"
+            ],
+            "answer": 2,
+            "explain": "torn between تعني ممزق بين شعورين أو قرارين. (ص٣٠)"
+        },
+        {
+            "id": "en2snovel-976",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where was the new railway line supposed to carry travellers ?",
+            "options": [
+                "from Bombay to Allahabad and on to Calcutta on the Ganges",
+                "from Bombay to Madras",
+                "from Calcutta to Delhi",
+                "from Bombay to Aden"
+            ],
+            "answer": 0,
+            "explain": "الخط الجديد يمتد من بومباي عبر الأدغال إلى Allahabad ثم كلكتا على الجانج. (ص٣١)"
+        },
+        {
+            "id": "en2snovel-977",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Mr. Fogg say about elephants ?",
+            "options": [
+                "they are dangerous and must be avoided",
+                "they are used for carrying loads in these regions and are reliable animals",
+                "they are faster than trains",
+                "they cannot work in the heat"
+            ],
+            "answer": 1,
+            "explain": "قال إن الفيلة تُستخدم لحمل الأحمال في هذه المناطق وأنها حيوانات موثوقة. (ص٣٢)"
+        },
+        {
+            "id": "en2snovel-978",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What doubt troubled Fix on the train ?",
+            "options": [
+                "whether Fogg had enough money",
+                "whether the train was safe",
+                "whether Passepartout was honest",
+                "whether such a calm and polite gentleman could really be the thief"
+            ],
+            "answer": 3,
+            "explain": "بدأ يشك: هل يمكن أن يكون رجل بهذا الهدوء والتهذيب هو سارق البنك؟ (ص٣٣)"
+        },
+        {
+            "id": "en2snovel-979",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What happened on the third day of the train journey ?",
+            "options": [
+                "the train reached Calcutta",
+                "the train broke down for a week",
+                "the conductor announced that the line ended there",
+                "they met Aouda"
+            ],
+            "answer": 2,
+            "explain": "في اليوم الثالث أعلن المحصل أن الخط ينتهي في وسط الأدغال. (ص٣٣)"
+        },
+        {
+            "id": "en2snovel-980",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why did the railway line end in the jungle ?",
+            "options": [
+                "the bridge was destroyed",
+                "the construction had not been completed and there was no railway for fifty miles",
+                "the driver was ill",
+                "the passengers refused to continue"
+            ],
+            "answer": 1,
+            "explain": "الشركة لم تكمل البناء، ولا يوجد خط لخمسين ميلًا بعدها. (ص٣٤)"
+        },
+        {
+            "id": "en2snovel-981",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was Mr. Fogg’s reaction to the news ?",
+            "options": [
+                "« We will return to Bombay. »",
+                "« We must wait for the train. »",
+                "« We will find transportation. »",
+                "« This is impossible. »"
+            ],
+            "answer": 2,
+            "explain": "قال بهدوء: سنجد وسيلة نقل. (ص٣٤)"
+        },
+        {
+            "id": "en2snovel-982",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How much did the elephant cost Mr. Fogg ?",
+            "options": [
+                "two hundred pounds",
+                "two thousand pounds",
+                "twenty thousand pounds",
+                "fifty pounds"
+            ],
+            "answer": 1,
+            "explain": "ثمن الفيل ألفا جنيه، ودفعها فوج دون تردد. (ص٣٤)"
+        },
+        {
+            "id": "en2snovel-983",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Mr. Fogg say when he paid such a high price ?",
+            "options": [
+                "« Time is more valuable than gold »",
+                "« Money is everything »",
+                "« We must go back »",
+                "« The elephant is too slow »"
+            ],
+            "answer": 0,
+            "explain": "قال إن الوقت أثمن من الذهب. (ص٣٤)"
+        },
+        {
+            "id": "en2snovel-984",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was the name of the elephant ?",
+            "options": [
+                "Aouda",
+                "Mongolia",
+                "Kiouni",
+                "Fix"
+            ],
+            "answer": 2,
+            "explain": "اسم الفيل Kiouni. (ص٣٤)"
+        },
+        {
+            "id": "en2snovel-985",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is a « mahout » ?",
+            "options": [
+                "an elephant driver",
+                "a railway conductor",
+                "a temple priest",
+                "a British officer"
+            ],
+            "answer": 0,
+            "explain": "mahout هو قائد الفيل الذي انضم إليهم كمرشد. (ص٣٤)"
+        },
+        {
+            "id": "en2snovel-986",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the mahout say about tigers ?",
+            "options": [
+                "they attack elephants every day",
+                "they are not found in India",
+                "they rarely attack elephants",
+                "they are afraid of Passepartout"
+            ],
+            "answer": 2,
+            "explain": "طمأنهم قائلًا إن النمور نادرًا ما تهاجم الفيلة. (ص٣٥)"
+        },
+        {
+            "id": "en2snovel-987",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Passepartout answer the mahout ?",
+            "options": [
+                "« Rarely is not never. »",
+                "« Thank you, I feel safe. »",
+                "« Tigers are beautiful. »",
+                "« Let us go back. »"
+            ],
+            "answer": 0,
+            "explain": "رد باسبارتو: «نادرًا» ليست «أبدًا». (ص٣٥)"
+        },
+        {
+            "id": "en2snovel-988",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Whom did they find on the second day of the jungle crossing ?",
+            "options": [
+                "a lost British officer",
+                "a young woman lying unconscious",
+                "a caravan of merchants",
+                "a broken bridge"
+            ],
+            "answer": 1,
+            "explain": "وجدوا شابة فاقدة الوعي ووجهها شاحب جدًا. (ص٣٥)"
+        },
+        {
+            "id": "en2snovel-989",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who was Aouda ?",
+            "options": [
+                "the wife of the mahout",
+                "a French singer",
+                "the daughter of a wealthy merchant in a terrible situation after her husband’s death",
+                "Fix’s assistant"
+            ],
+            "answer": 2,
+            "explain": "عودة: بنت تاجر ثري وقعت في موقف صعب بعد موت زوجها. (ص٣٦)"
+        },
+        {
+            "id": "en2snovel-990",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Mr. Fogg say when Aouda thanked him ?",
+            "options": [
+                "« You must pay me back. »",
+                "« No thanks are necessary. It was the right thing to do. »",
+                "« We must hurry to the train. »",
+                "« I did it for the money. »"
+            ],
+            "answer": 1,
+            "explain": "قال إن الشكر غير مطلوب لأنه فعل الشيء الصحيح. (ص٣٦)"
+        },
+        {
+            "id": "en2snovel-991",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Mr. Fogg spoke ...",
+            "options": [
+                "loudly and often",
+                "very little but clearly",
+                "quickly and nervously",
+                "only to his family"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة الفصل الأول: كان يتكلم قليلًا لكن بوضوح ودقة. (ص٣٨)"
+        },
+        {
+            "id": "en2snovel-992",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The furniture in Mr. Fogg’s house was ...",
+            "options": [
+                "colorful and heavy",
+                "old and broken",
+                "plain but polished",
+                "expensive and golden"
+            ],
+            "answer": 2,
+            "explain": "من أسئلة الفصل الأول: الأثاث بسيط لكنه مصقول ولامع. (ص٤٠)"
+        },
+        {
+            "id": "en2snovel-993",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "There were no ---------- in the house.",
+            "options": [
+                "chairs",
+                "windows",
+                "clocks",
+                "decorations"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة الفصل الأول: لا توجد زينة أو ديكورات في البيت. (ص٤٠)"
+        },
+        {
+            "id": "en2snovel-994",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The club he visited was for ...",
+            "options": [
+                "farmers",
+                "respected gentlemen",
+                "shopkeepers",
+                "artists"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة الفصل الأول: النادي كان لرجال محترمين من أثرياء لندن. (ص٤١)"
+        },
+        {
+            "id": "en2snovel-995",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Some people thought Mr. Fogg might be ...",
+            "options": [
+                "a spy",
+                "poor",
+                "rich but strange",
+                "a teacher"
+            ],
+            "answer": 2,
+            "explain": "من أسئلة الفصل الأول: بعض الناس ظنوه غنيًا لكنه غريب. (ص٤١)"
+        },
+        {
+            "id": "en2snovel-996",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The Reform Club was located on ...",
+            "options": [
+                "Pall Mall",
+                "Savile Row",
+                "Oxford Street",
+                "Bond Street"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة الفصل الثاني: النادي في Pall Mall. (ص٤٤)"
+        },
+        {
+            "id": "en2snovel-997",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The robbery left the city of London in ...",
+            "options": [
+                "shock",
+                "joy",
+                "confusion",
+                "peace"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة الفصل الثاني: السرقة تركت لندن في حالة صدمة. (ص٤٤)"
+        },
+        {
+            "id": "en2snovel-998",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Newspapers speculated about the ---------- of the thief.",
+            "options": [
+                "age",
+                "family",
+                "address",
+                "identity"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة الفصل الثاني: الصحف تكهّنت في هوية السارق. (ص٤٤)"
+        },
+        {
+            "id": "en2snovel-999",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Mr. Ralph said the world was growing ...",
+            "options": [
+                "larger",
+                "more crowded",
+                "smaller",
+                "more dangerous"
+            ],
+            "answer": 2,
+            "explain": "من أسئلة الفصل الثاني: قال إن العالم يصغر كل يوم. (ص٤٥)"
+        },
+        {
+            "id": "en2snovel-1000",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Fogg pulled out a ---------- from his pocket.",
+            "options": [
+                "a deck of cards",
+                "a newspaper",
+                "a map of London",
+                "a timetable notebook"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة الفصل الثاني: أخرج دفتر جدول زمني دقيق. (ص٤٥)"
+        },
+        {
+            "id": "en2snovel-1001",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to Fogg, a gentleman does not waste time on ...",
+            "options": [
+                "real travel",
+                "imaginary delays",
+                "playing cards",
+                "other people"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة الفصل الثاني: الرجل الحقيقي لا يضيع وقته في تأخيرات خيالية. (ص٤٦)"
+        },
+        {
+            "id": "en2snovel-1002",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The gentlemen thought the challenge was either great confidence or great ...",
+            "options": [
+                "madness",
+                "wisdom",
+                "kindness",
+                "luck"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة الفصل الثاني: قالوا إنها ثقة كبيرة أو جنون كبير. (ص٤٦)"
+        },
+        {
+            "id": "en2snovel-1003",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "As the journey began, gas lamps glowed and ---------- struck the hour.",
+            "options": [
+                "church bells",
+                "the town clock",
+                "Big Ben",
+                "the train whistle"
+            ],
+            "answer": 2,
+            "explain": "من أسئلة الفصل الثالث: أجراس Big Ben دقّت الساعة. (ص٥٠)"
+        },
+        {
+            "id": "en2snovel-1004",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "On the train to Paris, Passepartout saw ---------- in the fields.",
+            "options": [
+                "camels",
+                "grapes and wheat",
+                "elephants",
+                "palm trees"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة الفصل الثالث: حقول القمح وكروم العنب في الريف الفرنسي. (ص٥٠)"
+        },
+        {
+            "id": "en2snovel-1005",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The Mongolia was painted ---------- with brass rails.",
+            "options": [
+                "red",
+                "black",
+                "blue",
+                "white"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة الفصل الثالث: السفينة سوداء بقضبان نحاسية لامعة. (ص٥١)"
+        },
+        {
+            "id": "en2snovel-1006",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "By the time they reached Suez, Passepartout thought the journey might not be ...",
+            "options": [
+                "safe",
+                "possible",
+                "fun",
+                "so bad after all"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة الفصل الثالث: بدأ يظن أن الرحلة قد لا تكون سيئة بعد كل شيء. (ص٥٣)"
+        },
+        {
+            "id": "en2snovel-1007",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "For Mr. Fogg, Cairo was just a place to buy ...",
+            "options": [
+                "train tickets",
+                "food",
+                "souvenirs",
+                "clothes"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة الفصل الرابع: القاهرة عنده مجرد مكان لشراء تذاكر القطار. (ص٥٧)"
+        },
+        {
+            "id": "en2snovel-1008",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Passepartout trusted Fix and spoke to him with ...",
+            "options": [
+                "suspicion",
+                "pride",
+                "fear",
+                "anger"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة الفصل الرابع: كان يثق في فيكس ويتكلم بفخر عن سيده. (ص٥٨)"
+        },
+        {
+            "id": "en2snovel-1009",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Fogg said calmly, « We are still on ---------- . »",
+            "options": [
+                "holiday",
+                "time",
+                "the right road",
+                "schedule"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة الفصل الرابع: قال إنهم ما زالوا في الموعد المحدد. (ص٥٩)"
+        },
+        {
+            "id": "en2snovel-1010",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Fogg quietly said, « Onward to ---------- . »",
+            "options": [
+                "India",
+                "Italy",
+                "France",
+                "America"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة الفصل الرابع: قال عند المغادرة: إلى الأمام نحو الهند. (ص٥٩)"
+        },
+        {
+            "id": "en2snovel-1011",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Passepartout often admired the skill of the ship’s ---------- .",
+            "options": [
+                "captain",
+                "passengers",
+                "crew",
+                "musicians"
+            ],
+            "answer": 2,
+            "explain": "من أسئلة الفصل الخامس: كان يعجب بمهارة طاقم السفينة في إدارة الآلات. (ص٦٢)"
+        },
+        {
+            "id": "en2snovel-1012",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Many passengers hid ---------- during the heat.",
+            "options": [
+                "in the cabins below deck",
+                "on deck",
+                "in the engine room",
+                "in the port"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة الفصل الخامس: كثير من المسافرين اختبأوا في الكبائن تحت السطح. (ص٦٣)"
+        },
+        {
+            "id": "en2snovel-1013",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Fix searched Aden for a ...",
+            "options": [
+                "a ticket",
+                "a hotel",
+                "a servant",
+                "a telegraph office"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة الفصل الخامس: كان يبحث في عدن عن مكتب تلغراف. (ص٦٤)"
+        },
+        {
+            "id": "en2snovel-1014",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The station was filled with vendors shouting and ...",
+            "options": [
+                "playing music",
+                "engines hissing",
+                "fireworks",
+                "dancing"
+            ],
+            "answer": 1,
+            "explain": "من أسئلة الفصل السادس: المحطة مليئة بأصوات الباعة وأزيز المحركات. (ص٦٨)"
+        },
+        {
+            "id": "en2snovel-1015",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "They needed to find another way across ---------- miles of jungle.",
+            "options": [
+                "25",
+                "100",
+                "75",
+                "50"
+            ],
+            "answer": 3,
+            "explain": "من أسئلة الفصل السادس: لا يوجد خط حديد لخمسين ميلًا. (ص٧٠)"
         }
     ]
 };
