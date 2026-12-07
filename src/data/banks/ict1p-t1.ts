@@ -2,8 +2,8 @@ import type { Bank } from '../types';
 
 export const bank: Bank = {
     "id": "ict1p-t1",
-    "stage": "prep",
-    "grade": "1",
+    "stage": "المرحلة الإعدادية",
+    "grade": "الصف الأول الإعدادي",
     "subject": "تكنولوجيا المعلومات والاتصالات",
     "term": "الترم الأول",
     "unit": "الفصل الأول: البرامج والتطبيقات الرقمية",
