@@ -6056,6 +6056,630 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "تاريخ التقرير النموذجي هو April 5, 2025. (ص٥٨)"
+        },
+        {
+            "id": "en2su5-937",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « distinguish » in the lesson means:",
+            "options": [
+                "to tell the difference between two or more things",
+                "to print something again",
+                "to spread news quickly",
+                "to believe something without checking"
+            ],
+            "answer": 0,
+            "explain": "distinguish تعني يميّز، أي يفرّق بين شيئين أو أكثر ويعرف ما يخص كل واحد. (ص٦٣)"
+        },
+        {
+            "id": "en2su5-938",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « trigger » in the lesson means:",
+            "options": [
+                "to stop something from spreading",
+                "to write a short report",
+                "to cause something to start or happen",
+                "to check a publication date"
+            ],
+            "answer": 2,
+            "explain": "trigger تعني يُثير أو يسبب بدء شيء، مثل إثارة مشاعر قوية. (ص٦٣)"
+        },
+        {
+            "id": "en2su5-939",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which paragraph of the text explains how social media algorithms make the problem worse ?",
+            "options": [
+                "the first paragraph",
+                "the fourth paragraph",
+                "the second paragraph",
+                "the last paragraph"
+            ],
+            "answer": 1,
+            "explain": "الفقرة الرابعة هي التي تشرح أن خوارزميات التواصل الاجتماعي تزيد المشكلة وتصنع غرف الصدى. (ص٦٢)"
+        },
+        {
+            "id": "en2su5-940",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the saying at the end of the text advise ?",
+            "options": [
+                "You should never read the news online.",
+                "You should share news quickly with friends.",
+                "You should only trust headlines.",
+                "If you read closely, you can often figure out how you are being tricked."
+            ],
+            "answer": 3,
+            "explain": "الخاتمة تنصح بأن القراءة المتأنية تكشف طريقة محاولة الخداع. (ص٦٢)"
+        },
+        {
+            "id": "en2su5-941",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « removal » in the lesson means:",
+            "options": [
+                "the act of checking facts",
+                "the quality of being honest",
+                "the act of taking something away",
+                "a rule made by a government"
+            ],
+            "answer": 2,
+            "explain": "removal تعني الإزالة، أي أخذ الشيء بعيدًا. (ص٦٤)"
+        },
+        {
+            "id": "en2su5-942",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « restriction » in the lesson means:",
+            "options": [
+                "a limit or control on something",
+                "a full ban that lasts for ever",
+                "a proof that something is true",
+                "an opinion about the news"
+            ],
+            "answer": 0,
+            "explain": "restriction تعني قيدًا أو حدًا يُوضع على شيء ما. (ص٦٤)"
+        },
+        {
+            "id": "en2su5-943",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « verify » in the lesson means:",
+            "options": [
+                "to remove something from a platform",
+                "to make a law about the media",
+                "to share something with friends",
+                "to make sure something is true or accurate"
+            ],
+            "answer": 3,
+            "explain": "verify تعني يتحقق من صحة شيء أو دقته. (ص٦٤)"
+        },
+        {
+            "id": "en2su5-944",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Listening",
+            "level": "صعب",
+            "text": "Dr. Park argues that mandatory content removal could threaten ---------- and lead to censorship.",
+            "options": [
+                "media literacy",
+                "free speech",
+                "the algorithms",
+                "the platforms"
+            ],
+            "answer": 1,
+            "explain": "الدكتورة بارك ترى أن الإزالة الإجبارية للمحتوى تهدد حرية التعبير وقد تؤدي إلى الرقابة. (ص٦٥)"
+        },
+        {
+            "id": "en2su5-945",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "Professor Chen points out that we already ---------- TV and radio, so digital platforms should not be treated differently.",
+            "options": [
+                "regulate",
+                "remove",
+                "verify",
+                "censor"
+            ],
+            "answer": 0,
+            "explain": "الأستاذ تشن يقول إننا ننظّم التلفزيون والراديو بالفعل، فلا داعي لمعاملة المنصات الرقمية بشكل مختلف. (ص٦٥)"
+        },
+        {
+            "id": "en2su5-946",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "Dr. Park supports improving media ---------- so people can think critically and make informed choices.",
+            "options": [
+                "censorship",
+                "removal",
+                "literacy",
+                "bias"
+            ],
+            "answer": 2,
+            "explain": "بارك تدعم تحسين الوعي الإعلامي (media literacy) ليفكر الناس تفكيرًا نقديًا. (ص٦٥)"
+        },
+        {
+            "id": "en2su5-947",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Listening",
+            "level": "متوسط",
+            "text": "Professor Chen says that adding warning labels or reducing distribution is about regulating, not ----------.",
+            "options": [
+                "literacy",
+                "censorship",
+                "verification",
+                "regulation"
+            ],
+            "answer": 1,
+            "explain": "تشن يفرّق بين التنظيم والرقابة: الإجراءات مثل ملصقات التحذير تنظيم وليست رقابة (censorship). (ص٦٥)"
+        },
+        {
+            "id": "en2su5-948",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Listening",
+            "level": "صعب",
+            "text": "Dr. Park warns that ---------- used to flag content can reflect programmer bias.",
+            "options": [
+                "newspapers",
+                "warning labels",
+                "contact persons",
+                "algorithms"
+            ],
+            "answer": 3,
+            "explain": "بارك تحذّر من أن الخوارزميات المستخدمة لتمييز المحتوى قد تعكس تحيّز من كتبوها. (ص٦٥)"
+        },
+        {
+            "id": "en2su5-949",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
+            "topic": "Listening",
+            "level": "صعب",
+            "text": "Professor Chen clarifies that he is not talking about opinions, but about claims that are ---------- false.",
+            "options": [
+                "probably",
+                "surprisingly",
+                "verifiably",
+                "emotionally"
+            ],
+            "answer": 2,
+            "explain": "تشن يوضح أن حديثه عن ادعاءات يمكن التحقق من خطئها (verifiably false)، لا عن آراء شخصية. (ص٦٥)"
+        },
+        {
+            "id": "en2su5-950",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete with the correct tag question: You can swim, ----------?",
+            "options": [
+                "can’t you",
+                "can you",
+                "don’t you",
+                "aren’t you"
+            ],
+            "answer": 0,
+            "explain": "بعد جملة مثبتة بالمساعدة can يأتي السؤال الذيل منفيًا: can’t you? (ص٦٧)"
+        },
+        {
+            "id": "en2su5-951",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the correct tag question: We’ve met before, ----------?",
+            "options": [
+                "have we",
+                "didn’t we",
+                "don’t we",
+                "haven’t we"
+            ],
+            "answer": 3,
+            "explain": "الجملة مثبتة بالمضارع التام، فيأتي الذيل: haven’t we? (ص٦٧)"
+        },
+        {
+            "id": "en2su5-952",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the correct tag question: He’s very kind, ----------?",
+            "options": [
+                "is he",
+                "isn’t he",
+                "doesn’t he",
+                "wasn’t he"
+            ],
+            "answer": 1,
+            "explain": "الـ he’s هنا بمعنى he is، فيأتي الذيل: isn’t he? (ص٦٧)"
+        },
+        {
+            "id": "en2su5-953",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the correct tag question: I’m not late, ----------?",
+            "options": [
+                "am I",
+                "aren’t I",
+                "am not I",
+                "isn’t it"
+            ],
+            "answer": 0,
+            "explain": "بعد I’m not يأتي الذيل مثبتًا: am I? (ص٦٧)"
+        },
+        {
+            "id": "en2su5-954",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the correct tag question: It wasn’t very cold yesterday, ----------?",
+            "options": [
+                "wasn’t it",
+                "is it",
+                "was it",
+                "did it"
+            ],
+            "answer": 2,
+            "explain": "بعد الجملة المنفية في الماضي يأتي الذيل مثبتًا: was it? (ص٦٧)"
+        },
+        {
+            "id": "en2su5-955",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Complete with the correct tag question: You’ve never tried sushi, ----------?",
+            "options": [
+                "haven’t you",
+                "have you",
+                "did you",
+                "don’t you"
+            ],
+            "answer": 1,
+            "explain": "never تجعل الجملة منفية في المعنى، فيأتي الذيل مثبتًا: have you? (ص٦٧)"
+        },
+        {
+            "id": "en2su5-956",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Find the correct version of: « You didn’t call me, do you? »",
+            "options": [
+                "You didn’t call me, do you?",
+                "You didn’t call me, didn’t you?",
+                "You didn’t call me, don’t you?",
+                "You didn’t call me, did you?"
+            ],
+            "answer": 3,
+            "explain": "الفعل في الجملة ماضٍ بسيط منفي، فيأتي الذيل بالمساعدة did: did you? (ص٦٧)"
+        },
+        {
+            "id": "en2su5-957",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « subtle » in the passage means:",
+            "options": [
+                "very loud and clear",
+                "completely false",
+                "not obvious; difficult to notice",
+                "extremely expensive"
+            ],
+            "answer": 2,
+            "explain": "subtle تعني خفيًا أو غير واضح، يصعب ملاحظته. (ص٦٨)"
+        },
+        {
+            "id": "en2su5-958",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « spark » in « spark strong feelings » means:",
+            "options": [
+                "to cause something to start",
+                "to reduce something quickly",
+                "to explain something clearly",
+                "to measure something exactly"
+            ],
+            "answer": 0,
+            "explain": "spark تعني تُشعل أو تسبب بدء شيء، مثل إشعال مشاعر قوية. (ص٦٨)"
+        },
+        {
+            "id": "en2su5-959",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « reflection » in the passage means:",
+            "options": [
+                "a quick reaction without thinking",
+                "a picture printed in a newspaper",
+                "a rule made by a platform",
+                "careful thinking about something"
+            ],
+            "answer": 3,
+            "explain": "reflection تعني التفكير المتأني، والنص يقول إن الناس يتفاعلون دون تفكير. (ص٦٨)"
+        },
+        {
+            "id": "en2su5-960",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « trending » in the passage means:",
+            "options": [
+                "being hidden from most users",
+                "being widely discussed or shared at the moment",
+                "being printed in a school book",
+                "being deleted by the platform"
+            ],
+            "answer": 1,
+            "explain": "trending تعني الأكثر تداولًا وحديثًا على المنصات حاليًا. (ص٦٨)"
+        },
+        {
+            "id": "en2su5-961",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « loop » in « feedback loop » refers to:",
+            "options": [
+                "a cycle that repeats and reinforces itself",
+                "a single short message",
+                "a list of sources",
+                "a kind of advertisement"
+            ],
+            "answer": 0,
+            "explain": "feedback loop هي حلقة متكررة تعيد إنتاج نفس المحتوى وتقوّي التفضيلات القائمة. (ص٦٨)"
+        },
+        {
+            "id": "en2su5-962",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the « either-or » framing reduce ?",
+            "options": [
+                "the number of advertisements",
+                "the price of the platform",
+                "curiosity and deeper exploration",
+                "the length of the article"
+            ],
+            "answer": 2,
+            "explain": "الإطار الثنائي (either-or) يبسّط الموضوع فيقلل الفضول ويضعف البحث الأعمق. (ص٦٨)"
+        },
+        {
+            "id": "en2su5-963",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What feeling do phrases like « going viral » and « everyone is trying this » create ?",
+            "options": [
+                "confusion about the topic",
+                "urgency and a sense of belonging",
+                "complete distrust of the media",
+                "boredom with the content"
+            ],
+            "answer": 1,
+            "explain": "عبارات مثل going viral تخلق إحساسًا بالإلحاح والانتماء والخوف من فوات الشيء. (ص٦٨)"
+        },
+        {
+            "id": "en2su5-964",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
+            "topic": "Reading",
+            "level": "صعب",
+            "text": "Which questions does the text suggest pausing to ask yourself ?",
+            "options": [
+                "How many followers does this page have? Is it a famous page?",
+                "Can I share this quickly with my friends?",
+                "Is this the newest story on the platform?",
+                "Why am I seeing this? Who benefits if I click, believe or share?"
+            ],
+            "answer": 3,
+            "explain": "النص يقترح التوقف والسؤال: لماذا أرى هذا؟ ومن يستفيد إذا ضغطت أو صدّقت أو شاركت؟ (ص٦٩)"
+        },
+        {
+            "id": "en2su5-965",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "An opinion essay aims to:",
+            "options": [
+                "tell a story from the writer’s childhood",
+                "describe a place in detail",
+                "persuade the reader to understand and possibly agree with the writer’s opinion",
+                "report the results of an experiment"
+            ],
+            "answer": 2,
+            "explain": "مقال الرأي يهدف إلى إقناع القارئ بوجهة نظر الكاتب مع دعمها بالأدلة. (ص٧٠)"
+        },
+        {
+            "id": "en2su5-966",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "« Nowadays, people use phones a lot. » — which part of the essay is this sentence ?",
+            "options": [
+                "introduction",
+                "reason 1",
+                "reason 2",
+                "conclusion"
+            ],
+            "answer": 0,
+            "explain": "هذه جملة تمهيدية في المقدمة تعطي خلفية عن الموضوع. (ص٧١)"
+        },
+        {
+            "id": "en2su5-967",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "« First of all, this helps students focus on learning. » — which part of the essay is this sentence ?",
+            "options": [
+                "introduction",
+                "reason 2",
+                "conclusion",
+                "reason 1"
+            ],
+            "answer": 3,
+            "explain": "First of all تبدأ السبب الأول في متن المقال. (ص٧١)"
+        },
+        {
+            "id": "en2su5-968",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "« Secondly, phones can cause health problems. » — which part of the essay is this sentence ?",
+            "options": [
+                "reason 1",
+                "reason 2",
+                "introduction",
+                "conclusion"
+            ],
+            "answer": 1,
+            "explain": "Secondly تبدأ السبب الثاني في متن المقال. (ص٧١)"
+        },
+        {
+            "id": "en2su5-969",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "« In conclusion, phones can be dangerous. » — which part of the essay is this sentence ?",
+            "options": [
+                "conclusion",
+                "introduction",
+                "reason 1",
+                "reason 2"
+            ],
+            "answer": 0,
+            "explain": "In conclusion تبدأ خاتمة المقال. (ص٧١)"
+        },
+        {
+            "id": "en2su5-970",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In an opinion essay, the phrase « For example » is used to:",
+            "options": [
+                "start the essay",
+                "summarize the opinion",
+                "give examples",
+                "ask the reader a question"
+            ],
+            "answer": 2,
+            "explain": "عبارة For example تُستخدم لإعطاء أمثلة تدعم الرأي. (ص٧٠)"
+        },
+        {
+            "id": "en2su5-971",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In an opinion essay, the phrase « To sum up » is used to:",
+            "options": [
+                "introduce the first reason",
+                "summarize the writer’s opinion",
+                "give a new example",
+                "describe a personal experience"
+            ],
+            "answer": 1,
+            "explain": "عبارة To sum up تُستخدم في الخاتمة لتلخيص الرأي. (ص٧٠)"
+        },
+        {
+            "id": "en2su5-972",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the model paragraph, too much media use can cause ----------.",
+            "options": [
+                "better family relationships",
+                "more sleep and rest",
+                "higher self-confidence",
+                "addiction and less real communication"
+            ],
+            "answer": 3,
+            "explain": "الفقرة النموذجية تذكر أن الإفراط في استخدام الإعلام يسبب الإدمان ويقلل التواصل الحقيقي. (ص٧١)"
+        },
+        {
+            "id": "en2su5-973",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "صعب",
+            "text": "In the model paragraph, what does the writer finally conclude about media ?",
+            "options": [
+                "It is always useful for students.",
+                "It has no effect on family life.",
+                "It can be harmful if we do not control how we use it.",
+                "It should be banned completely."
+            ],
+            "answer": 2,
+            "explain": "الكاتب يختم بأن الإعلام قد يكون ضارًا إذا لم نتحكم في طريقة استخدامه. (ص٧١)"
+        },
+        {
+            "id": "en2su5-974",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase from the model paragraph introduces an additional reason ?",
+            "options": [
+                "In addition",
+                "For these reasons",
+                "In conclusion",
+                "Nowadays"
+            ],
+            "answer": 0,
+            "explain": "عبارة In addition تضيف سببًا آخر إلى ما سبق. (ص٧١)"
+        },
+        {
+            "id": "en2su5-975",
+            "unit": "الوحدة الخامسة: Media Manipulation",
+            "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "The phrase « In Egypt, many students... » in an opinion essay is used to:",
+            "options": [
+                "state the opposite opinion",
+                "end the essay",
+                "define a difficult word",
+                "give an example from the writer’s own context"
+            ],
+            "answer": 3,
+            "explain": "عبارة مثل In Egypt, many students تعطي مثالًا من واقع الكاتب لدعم الرأي. (ص٧٠)"
         }
     ]
 };
