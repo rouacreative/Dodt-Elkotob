@@ -15,6 +15,17 @@ export function SiteHead({ onHome, onBooks, variant = 'none' }: {
 }) {
     // لو فيه حساب مسجّل على الجهاز: بنعرض اسمه وزرار خروج بدل مداخل الدخول.
     const [user, setUser] = useState<ExamUser | null>(() => auth.stored()?.user ?? null);
+    // زرار «دخول» بيفتح اختيار: تلميذ ولا مدرس.
+    const [menu, setMenu] = useState(false);
+    const menuRef = React.useRef<HTMLDivElement | null>(null);
+    useEffect(() => {
+        if (!menu) return;
+        const close = (event: MouseEvent) => {
+            if (menuRef.current && !menuRef.current.contains(event.target as Node)) setMenu(false);
+        };
+        document.addEventListener('mousedown', close);
+        return () => document.removeEventListener('mousedown', close);
+    }, [menu]);
     useEffect(() => {
         const sync = () => setUser(auth.stored()?.user ?? null);
         sync();
@@ -50,10 +61,23 @@ export function SiteHead({ onHome, onBooks, variant = 'none' }: {
                     <button type="button" className="bwq-login" onClick={() => { void signOut(); }}>خروج</button>
                 </div>
             ) : (
-                <nav className="bwq-head-logins" aria-label="الدخول">
-                    <a className="bwq-login is-student" href="/student">دخول كطالب</a>
-                    <a className="bwq-login" href="/teacher">دخول المدرس</a>
-                </nav>
+                <div className="bwq-head-logins" ref={menuRef}>
+                    <button
+                        type="button"
+                        className="bwq-login is-student"
+                        aria-expanded={menu}
+                        aria-haspopup="menu"
+                        onClick={() => setMenu((open) => !open)}
+                    >
+                        دخول
+                    </button>
+                    {menu ? (
+                        <div className="bwq-menu" role="menu">
+                            <a role="menuitem" href="/student">دخول كطالب</a>
+                            <a role="menuitem" href="/teacher">دخول كمدرس</a>
+                        </div>
+                    ) : null}
+                </div>
             )}
             {variant === 'home'
                 ? <nav className="bwq-nav" aria-label="روابط الموقع">

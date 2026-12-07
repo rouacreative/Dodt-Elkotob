@@ -3157,3 +3157,45 @@ button.bwq-login {
     .bwq-head { height: auto; min-height: 0; }
     .bwq-head-in { height: auto; min-height: 0; padding-top: 8px; padding-bottom: 8px; }
 }
+
+/* الموبايل: الهيدر سطر واحد — زراير مصغّرة بدل ما تنزل سطر لوحدها. */
+@media (max-width: 430px) {
+    .bwq-head-in { flex-wrap: nowrap; padding: 8px 10px; gap: 6px; }
+    .bwq-mark { width: 26px; height: 26px; }
+    .bwq-logo { font-size: 13px; }
+    .bwq-head-logins { flex: 0 0 auto; gap: 4px; }
+    .bwq-head-logins .bwq-login,
+    .bwq-head-logins .bwq-login.is-student { flex: 0 0 auto; font-size: 11px; padding: 4px 8px; }
+    .bwq-who { max-width: 84px; font-size: 11.5px; }
+    .bwq-head-logins.is-in { justify-content: flex-end; }
+}
+
+/* زرار «دخول» الواحد وقائمة اختيار تلميذ/مدرس. */
+.bwq-head-logins { position: relative; }
+
+.bwq-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    inset-inline-end: 0;
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 150px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(4, 36, 92, 0.22);
+    padding: 6px;
+}
+
+.bwq-menu a {
+    padding: 9px 12px;
+    border-radius: 8px;
+    color: var(--navy, #04245c);
+    font-size: 13.5px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.bwq-menu a:hover { background: #f2f4f8; }
