@@ -30,10 +30,13 @@ export type TeacherExam = {
 };
 
 export type NewQuestion = {
+    // نوع السؤال: اختيار من متعدد أو مقالي (المقالي بيتصحح يدويًا وبيحتاج إجابة نموذجية)
+    type?: 'mcq' | 'open';
     text: string;
     options: string[];
     answer: number;
     marks: number;
+    modelAnswer?: string;
 };
 
 export const examsApi = {

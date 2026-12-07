@@ -3,7 +3,7 @@
 
 import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
-type Question = { text?: string; options?: string[]; answer?: number; marks?: number; modelAnswer?: string };
+type Question = { type?: string; text?: string; options?: string[]; answer?: number; marks?: number; modelAnswer?: string };
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
@@ -51,12 +51,17 @@ export default async function handler(req: Req, res: Res) {
             const text = String(question.text || '').trim();
             const options = Array.isArray(question.options) ? question.options.map((option) => String(option).trim()) : [];
             if (!text) return fail(res, 400, 'نص السؤال مطلوب');
-            if (options.length < 2 || options.some((option) => !option)) return fail(res, 400, 'الاختيارات ناقصة');
+            // نوع السؤال: اختيار من متعدد (افتراضي) أو مقالي بيتصحح يدويًا.
+            const type = question.type === 'open' ? 'open' : 'mcq';
+            if (type === 'mcq' && (options.length < 2 || options.some((option) => !option))) {
+                return fail(res, 400, 'الاختيارات ناقصة');
+            }
             const answer = Number(question.answer);
-            if (!Number.isInteger(answer) || answer < 0 || answer >= options.length) {
+            if (type === 'mcq' && (!Number.isInteger(answer) || answer < 0 || answer >= options.length)) {
                 return fail(res, 400, 'الإجابة الصح لازم تكون واحد من الاختيارات');
             }
             const marks = Number(question.marks) > 0 ? Number(question.marks) : 1;
+            const modelAnswer = question.modelAnswer ? String(question.modelAnswer).trim() : '';
 
             const out = await withTx(async (run) => {
                 const exams = await run<{ status: string }>(
@@ -72,14 +77,14 @@ export default async function handler(req: Req, res: Res) {
                 const n = Number(next[0]?.n || 1);
                 const inserted = await run<{ id: string }>(
                     `insert into questions (exam_id, n, type, text, options, marks)
-                     values ($1, $2, 'mcq', $3, $4::jsonb, $5) returning id`,
-                    [examId, n, text, JSON.stringify(options), marks],
+                     values ($1, $2, $3::question_type, $4, $5::jsonb, $6) returning id`,
+                    [examId, n, type, text, JSON.stringify(type === 'open' ? [] : options), marks],
                 );
                 const questionId = inserted[0]?.id;
                 if (!questionId) return { error: 'السؤال ماتسجلش', code: 500 };
                 await run(
                     'insert into question_keys (question_id, answers, model_answer) values ($1, $2::int[], $3)',
-                    [questionId, [answer], question.modelAnswer ? String(question.modelAnswer) : null],
+                    [questionId, type === 'open' ? null : [answer], modelAnswer || null],
                 );
                 return { n };
             });

@@ -8,7 +8,7 @@ import { examsApi, gradeApi, type AttemptRow, type NewQuestion, type PaperItem, 
 import { CONTACT_LINE, CONTACT_URL } from '../exams/contact';
 import { Alert, Card, CheckIcon, ClockIcon, Empty, ExamPage, Field, NoticeText, PageHead, PageLoading, Spinner, StateMark } from '../components/exam-ui';
 
-const emptyQuestion = (): NewQuestion => ({ text: '', options: ['', '', '', ''], answer: 0, marks: 1 });
+const emptyQuestion = (): NewQuestion => ({ type: 'mcq', text: '', options: ['', '', '', ''], answer: 0, marks: 1, modelAnswer: '' });
 
 const statusLabel = (status: TeacherExam['status']) => (
     status === 'draft' ? 'مسودة' : status === 'published' ? 'منشور' : 'مقفول'
@@ -449,6 +449,24 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
             </Card>
 
             <Card id="new-question" title="سؤال جديد" note={exams.filter((exam) => exam.id === selected)[0]?.title || 'مفيش امتحان مختار'}>
+                <div className="staff-fields-row" role="group" aria-label="نوع السؤال">
+                    <button
+                        type="button"
+                        className={`staff-btn is-sm ${question.type === 'open' ? 'is-ghost' : 'is-primary'}`}
+                        aria-pressed={question.type !== 'open'}
+                        onClick={() => setQuestion({ ...question, type: 'mcq' })}
+                    >
+                        اختيار من متعدد
+                    </button>
+                    <button
+                        type="button"
+                        className={`staff-btn is-sm ${question.type === 'open' ? 'is-primary' : 'is-ghost'}`}
+                        aria-pressed={question.type === 'open'}
+                        onClick={() => setQuestion({ ...question, type: 'open' })}
+                    >
+                        مقالي
+                    </button>
+                </div>
                 <Field id="q-text" label="نص السؤال">
                     <textarea
                         id="q-text"
@@ -458,6 +476,18 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                         rows={3}
                     />
                 </Field>
+                {question.type === 'open' ? (
+                    <Field id="q-model" label="الإجابة النموذجية" hint="بتتعرض للمدرس وقت التصحيح، والدرجة بتتحدد يدويًا.">
+                        <textarea
+                            id="q-model"
+                            className="staff-textarea"
+                            value={question.modelAnswer || ''}
+                            onChange={(e) => setQuestion({ ...question, modelAnswer: e.target.value })}
+                            rows={4}
+                            placeholder="اكتب الإجابة اللي المفروض الطالب يقرب منها"
+                        />
+                    </Field>
+                ) : (
                 <div className="staff-options">
                     {question.options.map((option, index) => (
                         <label key={index} className="staff-opt">
@@ -482,6 +512,7 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                         </label>
                     ))}
                 </div>
+                )}
                 <Field id="q-marks" label="الدرجة">
                     <input
                         id="q-marks"
@@ -491,7 +522,12 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                         inputMode="numeric"
                     />
                 </Field>
-                <button type="button" className="staff-btn is-primary" onClick={addQuestion} disabled={busy || !question.text}>
+                <button
+                    type="button"
+                    className="staff-btn is-primary"
+                    onClick={addQuestion}
+                    disabled={busy || !question.text || (question.type === 'open' && !(question.modelAnswer || '').trim())}
+                >
                     {busy ? <><Spinner />بنحفظ…</> : 'ضيف السؤال'}
                 </button>
             </Card>
