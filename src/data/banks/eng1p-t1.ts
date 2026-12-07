@@ -7,7 +7,24 @@ export const bank: Bank = {
     subject: "اللغة الإنجليزية",
     term: "الترم الأول",
     unit: "Unit 1: Life in a Digital World + Unit 2: Learning to Learn + Unit 3: Role Models + Unit 4: Smart Choices + Unit 5: Future Dreams + Unit 6: Global Citizens",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الأول الإعدادي) — الترم الأول. الصفحات: الوحدات الست من فهرس الكتاب؛ قرأت صور الصفحات ١٣–١٦ و٢٧–٣٠ و٤١–٤٤ و٥٩–٦٢ و٧٣–٧٦ و٨٧–٩٠ (أول درسين من كل وحدة) لأن الملف بلا نص قابل للاستخراج، مع صفحة Scope and Sequence. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: صReview 1 (ص٥٥) و Review 2 (ص١٠١): صفحات مراجعة عامة تشمل تدريبات مختلطة من كل الوحدات | صأنشطة الاستماع ذات الرموز المربعة (QR): تحتاج ملفات صوتية لا يمكن تشغيلها، فلم أضع أسئلة تعتمد على نصوص الاستماع | صأنشطة الكتابة والتحدث (Writing / Speaking): مهام إنتاجية مفتوحة لا تصلح لأسئلة اختيار من متعدد",
+    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الأول الإعدادي) — الترم الأول، النسخة الوزارية (١١٢ صفحة). الصفحات: ص١٤–٩١، الوحدات الست كاملة، قُرئت من طبقة النص الإنجليزية في الملف مباشرة، وكل صفحة مذكورة في الشرح هي صفحة الكتاب المطبوعة. كل درس من دروس البنك الاثني عشر (الدرسان الأول والثاني في كل وحدة) فيه ١٠ أسئلة على الأقل. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: دروس Lesson 3 في كل وحدة (Digital Devices ص١٨، My plan for a future career ص٧٨، Ocean Circle ص٩٢) غير موجودة في قائمة دروس الموقع، فلم تُضف لها أسئلة | صفحات المراجعة Review 1 (ص٥٥) و Review 2 (ص١٠١): تدريبات مختلطة من كل الوحدات | أنشطة الاستماع: تعتمد على ملفات صوتية لا يمكن تشغيلها، فلم تُبنَ أسئلة على نصوصها | أنشطة الكتابة والتحدث: مهام إنتاجية مفتوحة لا تصلح لاختيار من متعدد.",
+    lessons: [
+            {
+                    "unit": "Unit 1: Life in a Digital World",
+                    "lesson": "Lesson 3: Digital Devices",
+                    "page": "ص١٨"
+            },
+            {
+                    "unit": "Unit 5: Future Dreams",
+                    "lesson": "Lesson 3: My plan for a future career",
+                    "page": "ص٧٨"
+            },
+            {
+                    "unit": "Unit 6: Global Citizens",
+                    "lesson": "Lesson 3: Ocean Circle",
+                    "page": "ص٩٢"
+            }
+    ],
     questions: [
         {
             id: "engp1-1001",
@@ -17,12 +34,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "What does Tarek do first when he wakes up?",
             options: [
-                "He reads an ebook.",
+                "He checks his phone.",
                 "He does his homework.",
                 "He plays online games.",
-                "He checks his phone."
+                "He reads an ebook."
             ],
-            answer: 3,
+            answer: 0,
             explain: "في مدونة طارق أنه يبدأ يومه بتفقّد هاتفه ويجد ثلاث أو أربع رسائل (ص١٤)."
         },
         {
@@ -49,12 +66,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "How long does Tarek play online games with his friends?",
             options: [
-                "All the evening.",
+                "For one hour.",
                 "For two hours.",
                 "For half an hour.",
-                "For one hour."
+                "All the evening."
             ],
-            answer: 3,
+            answer: 0,
             explain: "يلعب طارق الألعاب الإلكترونية مع أصدقائه ساعة واحدة يوميًا ثم يتوقف (ص١٤)."
         },
         {
@@ -65,12 +82,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Choose the correct word: I ...... check my phone in the morning.",
             options: [
-                "now",
-                "yesterday",
                 "always",
+                "yesterday",
+                "now",
                 "tomorrow"
             ],
-            answer: 2,
+            answer: 0,
             explain: "always من ظروف التكرار التي تصف عادة يومية مع المضارع البسيط (ص١٦)."
         },
         {
@@ -97,12 +114,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a flat surface on which pictures or words are shown.",
             options: [
-                "smartboard",
+                "screen",
                 "laptop",
                 "website",
-                "screen"
+                "smartboard"
             ],
-            answer: 3,
+            answer: 0,
             explain: "screen هي السطح المستوي الذي تظهر عليه الصور أو الكلمات (ص١٥)."
         },
         {
@@ -113,12 +130,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is an electronic book that you can read on a screen instead of paper.",
             options: [
-                "website",
                 "ebook",
+                "website",
                 "smartboard",
                 "laptop"
             ],
-            answer: 1,
+            answer: 0,
             explain: "ebook هو الكتاب الإلكتروني الذي يُقرأ على الشاشة بدل الورق (ص١٥)."
         },
         {
@@ -129,12 +146,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a portable computer that you can carry with you.",
             options: [
-                "website",
-                "screen",
                 "laptop",
+                "screen",
+                "website",
                 "ebook"
             ],
-            answer: 2,
+            answer: 0,
             explain: "laptop هو الحاسوب المحمول الذي يمكن حمله واستخدامه في أي مكان (ص١٥)."
         },
         {
@@ -145,12 +162,12 @@ export const bank: Bank = {
             level: "صعب",
             text: "Which word is an adjective?",
             options: [
-                "search",
                 "digital",
+                "search",
                 "website",
                 "screen"
             ],
-            answer: 1,
+            answer: 0,
             explain: "digital صفة تصف الاسم، أما search فعل و website و screen اسمان (ص١٥)."
         },
         {
@@ -177,12 +194,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Auditory learners like to ......",
             options: [
-                "do experiments",
+                "listen to music while studying",
                 "look at pictures and colours",
                 "build models",
-                "listen to music while studying"
+                "do experiments"
             ],
-            answer: 3,
+            answer: 0,
             explain: "المتعلم السمعي يتعلم بالاستماع والمناقشة والشرح الشفهي (ص٢٩)."
         },
         {
@@ -209,12 +226,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a diagram used to organize information.",
             options: [
-                "screen",
-                "website",
                 "mind map",
+                "website",
+                "screen",
                 "poster"
             ],
-            answer: 2,
+            answer: 0,
             explain: "mind map رسم تخطيطي يُستخدم لتنظيم المعلومات (ص٢٩)."
         },
         {
@@ -225,12 +242,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Choose the correct verb: They ...... studying for the test now.",
             options: [
-                "be",
+                "are",
                 "is",
                 "am",
-                "are"
+                "be"
             ],
-            answer: 3,
+            answer: 0,
             explain: "المضارع المستمر مع they نستخدم are + الفعل + ing (ص٣١)."
         },
         {
@@ -257,12 +274,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The word ...... means to make something better.",
             options: [
-                "repeat",
+                "improve",
                 "review",
                 "organize",
-                "improve"
+                "repeat"
             ],
-            answer: 3,
+            answer: 0,
             explain: "improve تعني أن تجعل الشيء أفضل (ص٣٠)."
         },
         {
@@ -273,12 +290,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "According to the lesson, a good way to remember information is to ......",
             options: [
-                "avoid taking breaks",
-                "study it once only",
                 "review it regularly",
+                "study it once only",
+                "avoid taking breaks",
                 "study in a noisy place"
             ],
-            answer: 2,
+            answer: 0,
             explain: "المراجعة المنتظمة تساعد على تذكّر المعلومات، والاستراحة القصيرة تحسّن التركيز (ص٣٠)."
         },
         {
@@ -305,12 +322,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "When was Dr. Samira Moussa born?",
             options: [
-                "In 1952",
                 "In 1917",
+                "In 1952",
                 "In 1937",
                 "In 1907"
             ],
-            answer: 1,
+            answer: 0,
             explain: "وُلدت الدكتورة سميرة موسى في مصر عام ١٩١٧ وأحبت العلم منذ صغرها (ص٤٢)."
         },
         {
@@ -321,12 +338,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "What was Dr. Samira Moussa the first Egyptian woman to get?",
             options: [
-                "A job as a teacher",
                 "A PhD in Atomic Radiation",
+                "A job as a teacher",
                 "A prize in literature",
                 "A degree in music"
             ],
-            answer: 1,
+            answer: 0,
             explain: "كانت أول امرأة مصرية تحصل على درجة الدكتوراه في الإشعاع الذري (ص٤٢)."
         },
         {
@@ -337,12 +354,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "What was Dr. Samira Moussa's wish?",
             options: [
-                "To open a school.",
+                "To make cancer treatment as cheap as aspirin.",
                 "To travel to Europe.",
                 "To become a famous writer.",
-                "To make cancer treatment as cheap as aspirin."
+                "To open a school."
             ],
-            answer: 3,
+            answer: 0,
             explain: "قالت إن أمنيتها أن يكون علاج السرطان رخيصًا مثل الأسبرين (ص٤٣)."
         },
         {
@@ -353,12 +370,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "How did Dr. Samira Moussa die?",
             options: [
-                "In a laboratory accident",
                 "In a car accident",
+                "In a laboratory accident",
                 "After a long illness",
                 "On a ship"
             ],
-            answer: 1,
+            answer: 0,
             explain: "توفيت عام ١٩٥٢ في حادث سيارة، لكن علمها ما زال يُلهم الطلاب (ص٤٣)."
         },
         {
@@ -369,12 +386,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is someone you admire and try to be like.",
             options: [
-                "teacher",
-                "scientist",
                 "role model",
+                "scientist",
+                "teacher",
                 "neighbour"
             ],
-            answer: 2,
+            answer: 0,
             explain: "role model هو من تُعجب به وتحاول أن تكون مثله (ص٤٤)."
         },
         {
@@ -385,12 +402,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The word ...... means not giving up easily.",
             options: [
-                "careless",
                 "determined",
+                "careless",
                 "unfair",
                 "silent"
             ],
-            answer: 1,
+            answer: 0,
             explain: "determined تعني أن يكون الشخص مصممًا ولا يستسلم بسهولة (ص٤٤)."
         },
         {
@@ -401,12 +418,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "The word ...... means friendly and caring.",
             options: [
-                "strong",
+                "kind",
                 "brave",
                 "famous",
-                "kind"
+                "strong"
             ],
-            answer: 3,
+            answer: 0,
             explain: "kind تعني ودودًا ويهتم بالآخرين (ص٤٤)."
         },
         {
@@ -417,12 +434,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Choose the correct verb: She ...... to the United States to continue her research.",
             options: [
-                "travels",
+                "travelled",
                 "travel",
                 "travelling",
-                "travelled"
+                "travels"
             ],
-            answer: 3,
+            answer: 0,
             explain: "في الماضي البسيط نضيف ed للفعل المنتظم، فنقول travelled (ص٤٥)."
         },
         {
@@ -433,12 +450,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "Choose the correct verb: Dr. Samira ...... a great love for science when she was young.",
             options: [
-                "shows",
                 "showed",
+                "shows",
                 "is showing",
                 "will show"
             ],
-            answer: 1,
+            answer: 0,
             explain: "الحدث في الماضي، فنستخدم showed مع الماضي البسيط (ص٤٥)."
         },
         {
@@ -465,12 +482,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "What did Youssef finally decide to do?",
             options: [
-                "He invited the whole school.",
-                "He cancelled the party.",
                 "He explained politely that the party was for close friends.",
+                "He cancelled the party.",
+                "He invited the whole school.",
                 "He said nothing to anyone."
             ],
-            answer: 2,
+            answer: 0,
             explain: "قرر يوسف أن يشرح بأدب أن الحفلة لأصدقائه المقربين فقط (ص٦٠)."
         },
         {
@@ -481,12 +498,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "How did the two classmates react to Youssef's decision?",
             options: [
-                "They complained to the teacher.",
-                "They were angry and left the school.",
                 "They understood and respected it.",
+                "They were angry and left the school.",
+                "They complained to the teacher.",
                 "They never spoke to him again."
             ],
-            answer: 2,
+            answer: 0,
             explain: "فهم الزميلان قراره واحترماه، ووعد أحدهما بأن يكون أكثر مسؤولية (ص٦٠)."
         },
         {
@@ -497,12 +514,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a choice you can make.",
             options: [
-                "evaluation",
                 "consequence",
+                "decision",
                 "benefit",
-                "decision"
+                "evaluation"
             ],
-            answer: 3,
+            answer: 1,
             explain: "decision تعني القرار أو الاختيار الذي تتخذه (ص٦١)."
         },
         {
@@ -513,12 +530,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "To ...... means to think carefully before deciding.",
             options: [
-                "protect",
                 "waste",
                 "evaluate",
+                "protect",
                 "encourage"
             ],
-            answer: 2,
+            answer: 1,
             explain: "evaluate تعني أن تفكر بعناية قبل أن تقرر (ص٦١)."
         },
         {
@@ -545,12 +562,12 @@ export const bank: Bank = {
             level: "صعب",
             text: "Choose the correct verb: If you think carefully, you ...... better decisions.",
             options: [
-                "are making",
                 "made",
+                "will make",
                 "make",
-                "will make"
+                "are making"
             ],
-            answer: 3,
+            answer: 1,
             explain: "في الشرط الأول نستخدم will + الفعل في جواب الشرط (ص٦٣)."
         },
         {
@@ -561,12 +578,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Choose the correct word: You ...... ask your parents for advice.",
             options: [
-                "should",
                 "shouldn't",
+                "should",
                 "mustn't",
                 "can't"
             ],
-            answer: 0,
+            answer: 1,
             explain: "should تُستخدم لإعطاء نصيحة مناسبة في هذا الموقف (ص٦٣)."
         },
         {
@@ -577,12 +594,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "What is the advertisement about?",
             options: [
-                "A workshop to help students choose a future career.",
                 "A new computer game.",
+                "A workshop to help students choose a future career.",
                 "A school trip to the museum.",
                 "A book about Egyptian history."
             ],
-            answer: 0,
+            answer: 1,
             explain: "الإعلان عن ورشة Future Career Path لمساعدة الطلاب على اكتشاف مهنة المستقبل (ص٧٤)."
         },
         {
@@ -609,12 +626,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The word ...... means a strong feeling of enthusiasm for something.",
             options: [
-                "passion",
                 "job",
+                "passion",
                 "salary",
                 "plan"
             ],
-            answer: 0,
+            answer: 1,
             explain: "passion هي الشغف أو الحماس القوي تجاه شيء ما (ص٧٥)."
         },
         {
@@ -625,12 +642,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "The word ...... means a chance to do something good.",
             options: [
-                "opportunity",
                 "problem",
+                "opportunity",
                 "mistake",
                 "rule"
             ],
-            answer: 0,
+            answer: 1,
             explain: "opportunity تعني الفرصة التي تتيح لك عمل شيء مفيد (ص٧٥)."
         },
         {
@@ -641,12 +658,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Choose the correct form: I ...... study medicine next year.",
             options: [
-                "am going to",
                 "go to",
+                "am going to",
                 "going to",
                 "am go to"
             ],
-            answer: 0,
+            answer: 1,
             explain: "نستخدم am/is/are going to للتعبير عن خطط المستقبل (ص٧٦)."
         },
         {
@@ -673,12 +690,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The word ...... means the ability to do something well.",
             options: [
-                "salary",
                 "effort",
                 "skill",
+                "salary",
                 "talent"
             ],
-            answer: 2,
+            answer: 1,
             explain: "skill هي المهارة والقدرة المكتسبة على أداء عمل جيد (ص٧٥)."
         },
         {
@@ -705,12 +722,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "According to the handbook, what must students do to protect the planet?",
             options: [
-                "Travel by plane to school.",
                 "Buy new school bags every month.",
                 "Save water and electricity and not waste food.",
+                "Travel by plane to school.",
                 "Keep the lights on all day."
             ],
-            answer: 2,
+            answer: 1,
             explain: "تنص اللائحة على الحفاظ على الماء والكهرباء وعدم إهدار الطعام أو إلقاء القمامة (ص٨٨)."
         },
         {
@@ -753,12 +770,12 @@ export const bank: Bank = {
             level: "سهل",
             text: "Choose the correct word: We ...... waste food or throw rubbish on the ground.",
             options: [
-                "should",
                 "must",
                 "mustn't",
+                "should",
                 "can"
             ],
-            answer: 2,
+            answer: 1,
             explain: "mustn't تعني المنع، وهو المناسب هنا لأن إهدار الطعام ممنوع (ص٨٩)."
         },
         {
@@ -769,12 +786,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "A ...... is a person who gives time to help others without being paid.",
             options: [
-                "citizen",
                 "designer",
                 "volunteer",
+                "citizen",
                 "scientist"
             ],
-            answer: 2,
+            answer: 1,
             explain: "volunteer هو من يمنح وقته لمساعدة الآخرين دون مقابل (ص٩٠)."
         },
         {
@@ -785,12 +802,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The word ...... means to give someone support to do something.",
             options: [
-                "encourage",
                 "protect",
+                "encourage",
                 "waste",
                 "evaluate"
             ],
-            answer: 0,
+            answer: 1,
             explain: "encourage تعني تشجيع شخص ودعمه ليفعل شيئًا (ص٩٠)."
         },
         {
@@ -801,12 +818,12 @@ export const bank: Bank = {
             level: "متوسط",
             text: "The ...... is the world around us, like land, air and water.",
             options: [
-                "culture",
                 "responsibility",
+                "environment",
                 "community",
-                "environment"
+                "culture"
             ],
-            answer: 3,
+            answer: 1,
             explain: "environment هي البيئة من حولنا من أرض وهواء وماء (ص٩٠)."
         },
         {
@@ -817,157 +834,1117 @@ export const bank: Bank = {
             level: "متوسط",
             text: "What are Mariam and Ziad planning to do for their school project?",
             options: [
-                "Paint a classroom.",
                 "Visit a museum.",
+                "Clean the park and plant flowers.",
                 "Collect old clothes.",
-                "Clean the park and plant flowers."
+                "Paint a classroom."
             ],
-            answer: 3,
+            answer: 1,
             explain: "اتفق مريم وزياد على تنظيف الحديقة وزراعة الأزهار في مشروع المدرسة (ص٩٠)."
         },
         {
             id: "engp1-1052",
-            unit: "Unit 2: Learning to Learn",
-            lesson: "Lesson 2: Learning Challenges and Solutions",
-            topic: "Vocabulary",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 1: A Day in My Digital Life",
+            topic: "Reading: Tarek's blog",
             level: "سهل",
-            text: "In the lesson, the word \"techniques\" means:",
+            text: "How many messages does Tarek usually have from his school friends?",
             options: [
-                "special methods or ways of doing something",
-                "looking at something again to remember it",
-                "doing something often at the same time",
-                "achieving what you wanted to do"
+                "One or two",
+                "Three or four",
+                "Five or six",
+                "He never gets messages"
             ],
-            answer: 0,
-            explain: "\"Techniques\" means special methods or ways of doing something, and the lesson matches it with that meaning in the words-and-meanings task. (p. 29)"
+            answer: 1,
+            explain: "تارك بيقول إنه عادةً بيلاقي تلات أو أربع رسائل من أصحابه في المدرسة لما يفتح تليفونه الصبح (ص١٤)."
         },
         {
             id: "engp1-1053",
-            unit: "Unit 2: Learning to Learn",
-            lesson: "Lesson 2: Learning Challenges and Solutions",
-            topic: "Vocabulary",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 1: A Day in My Digital Life",
+            topic: "Reading: Tarek's blog",
             level: "سهل",
-            text: "The word \"review\" means:",
+            text: "What does Tarek often do with his tablet at breakfast?",
             options: [
-                "special methods of studying",
-                "making something better",
-                "doing something often at the same times",
-                "looking at something again to remember it"
+                "He plays online games",
+                "He searches for news",
+                "He records a presentation",
+                "He prints his homework"
             ],
-            answer: 3,
-            explain: "\"Review\" means looking at something again to remember it, and \"regularly\" means doing something often at the same times. (p. 29)"
+            answer: 1,
+            explain: "في الفطار بيفتح التابلت كتير عشان يدور على الأخبار، وأكثر تطبيق بيحبه بيوريه حقائق عن الحيوانات والفضاء (ص١٤)."
         },
         {
             id: "engp1-1054",
-            unit: "Unit 2: Learning to Learn",
-            lesson: "Lesson 2: Learning Challenges and Solutions",
-            topic: "Listening",
-            level: "متوسط",
-            text: "According to the listening text about learning, which sentence is true?",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 1: A Day in My Digital Life",
+            topic: "Reading: Tarek's blog",
+            level: "سهل",
+            text: "How often does Tarek have computer class?",
             options: [
-                "All students have the same learning style.",
-                "Good learners ask questions and review regularly.",
-                "Taking breaks is not helpful when studying is difficult.",
-                "Only weak students try to improve their learning techniques."
+                "Every day",
+                "Twice a week",
+                "Once a month",
+                "He does not have computer class"
             ],
             answer: 1,
-            explain: "The listening text says good learners ask questions and review regularly, and that the most successful students try to improve their learning techniques, while not all students have the same learning style. (p. 29)"
+            explain: "الكتاب بيقول إنهم بيستخدموا الكمبيوتر في حصة الكمبيوتر مرتين في الأسبوع (ص١٤)."
         },
         {
             id: "engp1-1055",
-            unit: "Unit 4: Smart Choices",
-            lesson: "Lesson 2: Decisions and Consequences",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "The word \"consequence\" means:",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 1: A Day in My Digital Life",
+            topic: "Reading: Tarek's blog",
+            level: "متوسط",
+            text: "How fast can Tarek type now?",
             options: [
-                "something you want to achieve",
-                "the result or effect of an action",
-                "a choice between two things",
-                "a way of being useful to someone"
+                "10 words per minute",
+                "25 words per minute",
+                "15 words per minute",
+                "50 words per minute"
             ],
             answer: 1,
-            explain: "\"Consequence\" means the result or effect of an action, while \"goal\" is something you want to achieve and \"benefit\" is to be useful to someone. (p. 61)"
+            explain: "تارك بيقول إنه بيتعلم يكتب أسرع وبيقدر يكتب ٢٥ كلمة في الدقيقة دلوقتي (ص١٤)."
         },
         {
             id: "engp1-1056",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 1: A Day in My Digital Life",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "A ......... is an interactive board used in classrooms for teaching lessons.",
+            options: [
+                "screen",
+                "smartboard",
+                "ebook",
+                "website"
+            ],
+            answer: 1,
+            explain: "السبور الذكي (smartboard) هو لوح تفاعلي بيستخدم في الفصول لتدريس الدروس (ص١٥)."
+        },
+        {
+            id: "engp1-1057",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 2: How We Use Technology",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The time you spend using devices like phones or computers is called ......... .",
+            options: [
+                "digital",
+                "screen time",
+                "social media",
+                "night mode"
+            ],
+            answer: 1,
+            explain: "screen time هو الوقت اللي بتقضيه في استخدام أجهزة زي التليفون أو الكمبيوتر (ص١٦)."
+        },
+        {
+            id: "engp1-1058",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 2: How We Use Technology",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Online platforms where people connect and share content are called ......... .",
+            options: [
+                "screen time",
+                "social media",
+                "websites",
+                "ebooks"
+            ],
+            answer: 1,
+            explain: "السوشيال ميديا هي المنصات الأونلاين اللي الناس بتتواصل عليها وتشارك المحتوى (ص١٦)."
+        },
+        {
+            id: "engp1-1059",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 2: How We Use Technology",
+            topic: "Language: adverbs of frequency",
+            level: "متوسط",
+            text: "Which adverb of frequency shows 70%?",
+            options: [
+                "always",
+                "often",
+                "usually",
+                "sometimes"
+            ],
+            answer: 1,
+            explain: "الكتاب بيحدد النسب: always ‏١٠٠٪، usually ‏٩٠٪، often ‏٧٠٪، sometimes ‏٥٠٪، rarely ‏١٠٪، never ‏٠٪ (ص١٧)."
+        },
+        {
+            id: "engp1-1060",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 2: How We Use Technology",
+            topic: "Language: adverbs of frequency",
+            level: "سهل",
+            text: "Which adverb of frequency means that something never happens?",
+            options: [
+                "rarely",
+                "never",
+                "sometimes",
+                "often"
+            ],
+            answer: 1,
+            explain: "never هي اللي نسبتها ٠٪، زي الجملة اللي في الكتاب: Ali is never late for school (ص١٧)."
+        },
+        {
+            id: "engp1-1061",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 2: How We Use Technology",
+            topic: "Language: adverbs of frequency",
+            level: "صعب",
+            text: "Where does an adverb of frequency come in a sentence that uses the verb 'be'?",
+            options: [
+                "Before the verb be",
+                "At the end of the sentence",
+                "After the verb be",
+                "At the beginning of the sentence only"
+            ],
+            answer: 2,
+            explain: "القاعدة في الكتاب: ظرف التكرار بييجي قبل الفعل الأساسي لكن بعد فعل be، زي Ali is never late (ص١٧)."
+        },
+        {
+            id: "engp1-1062",
+            unit: "Unit 1: Life in a Digital World",
+            lesson: "Lesson 2: How We Use Technology",
+            topic: "Language: present simple",
+            level: "متوسط",
+            text: "We use the present simple tense to express ......... .",
+            options: [
+                "actions happening now",
+                "actions that ended in the past",
+                "facts, habits and daily routines",
+                "future plans"
+            ],
+            answer: 2,
+            explain: "المضارع البسيط بنستخدمه للتعبير عن الحقائق والعادات والروتين اليومي، زي I run / He runs (ص١٧)."
+        },
+        {
+            id: "engp1-1063",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 1: My Learning Journey",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "What do we call a visual tool that learners use to organize information?",
+            options: [
+                "screen",
+                "night mode",
+                "mind map",
+                "ebook"
+            ],
+            answer: 2,
+            explain: "الـ mind map أداة بصرية بتُستخدم لتنظيم المعلومات (ص٢٩)."
+        },
+        {
+            id: "engp1-1064",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 1: My Learning Journey",
+            topic: "Learning styles",
+            level: "متوسط",
+            text: "How do kinesthetic learners prefer to learn?",
+            options: [
+                "reading books and looking at pictures",
+                "listening to explanations",
+                "doing experiments and building models",
+                "repeating information out loud"
+            ],
+            answer: 2,
+            explain: "المتعلم الحركي بيتعلم أفضل بالحركة واللمس: بيعمل تجارب ويبني نماذج وياخد فترات راحة يتحرك فيها (ص٢٩)."
+        },
+        {
+            id: "engp1-1065",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 1: My Learning Journey",
+            topic: "Learning styles",
+            level: "متوسط",
+            text: "Auditory learners often remember information by ......... .",
+            options: [
+                "writing colorful notes",
+                "building models",
+                "repeating it out loud",
+                "drawing maps"
+            ],
+            answer: 2,
+            explain: "المتعلم السمعي بيردد المعلومة بصوت عالي عشان يفتكرها، وبيحب يناقش ويتسمع الشرح (ص٢٩)."
+        },
+        {
+            id: "engp1-1066",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 1: My Learning Journey",
+            topic: "Reading: learning styles",
+            level: "متوسط",
+            text: "According to the text, understanding your learning style helps you ......... .",
+            options: [
+                "avoid studying altogether",
+                "study only in groups",
+                "choose the right methods for yourself",
+                "memorize faster than everyone else"
+            ],
+            answer: 2,
+            explain: "النص بيقول إن معرفة أسلوب تعلمك بتخليك تختار الطرق المناسبة ليك، وده بيخلي التعلم أسهل وأمتع (ص٢٩)."
+        },
+        {
+            id: "engp1-1067",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 1: My Learning Journey",
+            topic: "Learning styles",
+            level: "سهل",
+            text: "In the learning-style quiz, if the colour 'red' has the most marks, you are a/an ......... learner.",
+            options: [
+                "visual",
+                "kinesthetic",
+                "auditory",
+                "fast"
+            ],
+            answer: 2,
+            explain: "نتيجة الاختبار في الكتاب: yellow أكتر = visual، red أكتر = auditory، green أكتر = kinesthetic (ص٢٨)."
+        },
+        {
+            id: "engp1-1068",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 2: Learning Challenges and Solutions",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The word ......... means looking at something again to remember it.",
+            options: [
+                "improve",
+                "organize",
+                "review",
+                "inspire"
+            ],
+            answer: 2,
+            explain: "review يعني تراجع الحاجة تاني عشان تفتكرها، وده من معاني الكلمات في الدرس (ص٣٠)."
+        },
+        {
+            id: "engp1-1069",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 2: Learning Challenges and Solutions",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The word ......... means doing something often at the same times.",
+            options: [
+                "successful",
+                "rarely",
+                "regularly",
+                "careless"
+            ],
+            answer: 2,
+            explain: "regularly يعني إنك بتعمل الحاجة بانتظام في نفس الأوقات، زي المراجعة المنتظمة (ص٣٠)."
+        },
+        {
+            id: "engp1-1070",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 2: Learning Challenges and Solutions",
+            topic: "Language: can / can't",
+            level: "متوسط",
+            text: "We use (can + infinitive) to say ......... .",
+            options: [
+                "what we are not able to do",
+                "what happened in the past",
+                "what we are able to do",
+                "what we must not do"
+            ],
+            answer: 2,
+            explain: "can + المصدر بتقول إحنا قادرين نعمل إيه، و can't + المصدر بتقول إحنا مش قادرين نعمله (ص٣١)."
+        },
+        {
+            id: "engp1-1071",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 2: Learning Challenges and Solutions",
+            topic: "Language: present continuous",
+            level: "متوسط",
+            text: "The present continuous tense is used to talk about ......... .",
+            options: [
+                "habits and daily routines",
+                "actions that ended in the past",
+                "actions happening now",
+                "facts that are always true"
+            ],
+            answer: 2,
+            explain: "المضارع المستمر بنستخدمه للأحداث اللي بتحصل دلوقتي، وبيتكوّن من فعل be + الفعل + ing (ص٣١)."
+        },
+        {
+            id: "engp1-1072",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 2: Learning Challenges and Solutions",
+            topic: "Language: present continuous",
+            level: "متوسط",
+            text: "Complete with the correct form: Layla ......... an app to learn words at the moment.",
+            options: [
+                "uses",
+                "used",
+                "is using",
+                "use"
+            ],
+            answer: 2,
+            explain: "at the moment بتدل على حدث بيحصل دلوقتي، فبنستخدم المضارع المستمر: is using (ص٣١)."
+        },
+        {
+            id: "engp1-1073",
+            unit: "Unit 2: Learning to Learn",
+            lesson: "Lesson 2: Learning Challenges and Solutions",
+            topic: "Language: can / can't",
+            level: "متوسط",
+            text: "Complete: We ......... understand well when we aren't distracted.",
+            options: [
+                "can't",
+                "are",
+                "can",
+                "were"
+            ],
+            answer: 2,
+            explain: "لما مفيش تشتيت بنقدر نفهم كويس، فالمعنى يقتضي can مش can't (ص٣١)."
+        },
+        {
+            id: "engp1-1074",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 1: An Egyptian Hero",
+            topic: "Reading: Dr. Samira Moussa",
+            level: "سهل",
+            text: "Where did Dr. Samira Moussa teach students?",
+            options: [
+                "At Alexandria University",
+                "At a school in the United States",
+                "At Cairo University",
+                "At Mansoura University"
+            ],
+            answer: 2,
+            explain: "النص بيقول إنها اشتغلت بجد في البحث العلمي ودرّست طلبة في جامعة القاهرة (ص٤٢)."
+        },
+        {
+            id: "engp1-1075",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 1: An Egyptian Hero",
+            topic: "Reading: Dr. Samira Moussa",
+            level: "متوسط",
+            text: "What did Samira Moussa believe science should be used for?",
+            options: [
+                "For war and weapons",
+                "For making money",
+                "For peace and improving people's lives",
+                "For entertainment"
+            ],
+            answer: 2,
+            explain: "كانت مؤمنة إن العلم لازم يتستخدم للسلام ولتحسين حياة الناس (ص٤٢)."
+        },
+        {
+            id: "engp1-1076",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 1: An Egyptian Hero",
+            topic: "Reading: Dr. Samira Moussa",
+            level: "متوسط",
+            text: "In which year did Dr. Samira Moussa die?",
+            options: [
+                "1917",
+                "1945",
+                "1952",
+                "1962"
+            ],
+            answer: 2,
+            explain: "النص بيقول إنها توفيت في حادث سيارة سنة ١٩٥٢ (ص٤٢)."
+        },
+        {
+            id: "engp1-1077",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 1: An Egyptian Hero",
+            topic: "Reading: Dr. Samira Moussa",
+            level: "متوسط",
+            text: "Why did Dr. Samira Moussa travel to the United States?",
+            options: [
+                "To get married",
+                "To teach Arabic",
+                "To continue her research and share knowledge with other scientists",
+                "To start a business"
+            ],
+            answer: 2,
+            explain: "سافرت لأمريكا عشان تكمل بحثها وتشارك المعرفة مع علماء تانيين (ص٤٢)."
+        },
+        {
+            id: "engp1-1078",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 1: An Egyptian Hero",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The word 'achievement' means ......... .",
+            options: [
+                "not giving up easily",
+                "friendly and caring",
+                "success in reaching a goal",
+                "a person who does great things for others"
+            ],
+            answer: 2,
+            explain: "achievement معناها النجاح في الوصول لهدف، وده اللي في قائمة معاني الكلمات بالدرس (ص٤٣)."
+        },
+        {
+            id: "engp1-1079",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 1: An Egyptian Hero",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The word 'hero' means ......... .",
+            options: [
+                "success in reaching a goal",
+                "friendly and caring",
+                "a person who does great things for others",
+                "not giving up easily"
+            ],
+            answer: 2,
+            explain: "hero هو الشخص اللي بيعمل أعمال عظيمة للناس التانيين (ص٤٣)."
+        },
+        {
+            id: "engp1-1080",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 2: Heroes and Role Models",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The word 'inspire' means ......... .",
+            options: [
+                "to feel admiration for someone",
+                "to give up",
+                "to motivate or encourage",
+                "to respect someone"
+            ],
+            answer: 2,
+            explain: "inspire يعني يحفّز أو يشجّع، زي ما جاء في تدريب توصيل الكلمات بمعانيها (ص٤٤)."
+        },
+        {
+            id: "engp1-1081",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 2: Heroes and Role Models",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The word 'respect' means ......... .",
+            options: [
+                "to motivate someone",
+                "to be careless about someone",
+                "to feel admiration for someone",
+                "to forget someone"
+            ],
+            answer: 2,
+            explain: "respect يعني تحس بالإعجاب والتقدير لشخص، وده معناه في تدريب الدرس (ص٤٤)."
+        },
+        {
+            id: "engp1-1082",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 2: Heroes and Role Models",
+            topic: "Language: past simple",
+            level: "سهل",
+            text: "We use the past simple to talk about ......... .",
+            options: [
+                "actions happening now",
+                "future plans",
+                "actions that started and ended in the past",
+                "daily habits only"
+            ],
+            answer: 2,
+            explain: "الماضي البسيط لأحداث بدأت وخلصت في الماضي، زي Dr Samira Mousa was a hero (ص٤٥)."
+        },
+        {
+            id: "engp1-1083",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 2: Heroes and Role Models",
+            topic: "Language: past simple",
+            level: "سهل",
+            text: "How do we form the past simple of regular verbs?",
+            options: [
+                "By adding -ing to the verb",
+                "By adding -s to the verb",
+                "By adding -ed to the verb",
+                "By adding will before the verb"
+            ],
+            answer: 2,
+            explain: "الأفعال المنتظمة بنضيف لها ed في الماضي، أما الأفعال الشاذة فمش بتتكوّن بإضافة ed (ص٤٥)."
+        },
+        {
+            id: "engp1-1084",
+            unit: "Unit 3: Role Models",
+            lesson: "Lesson 2: Heroes and Role Models",
+            topic: "Language: past simple",
+            level: "صعب",
+            text: "Choose the correct question in the past simple:",
+            options: [
+                "Where do you went last summer?",
+                "Where you did go last summer?",
+                "Where did you go last summer?",
+                "Where are you go last summer?"
+            ],
+            answer: 2,
+            explain: "سؤال الماضي البسيط بيتكوّن من did + الفاعل + المصدر، زي Where did you go last summer? (ص٤٥)."
+        },
+        {
+            id: "engp1-1085",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 1: Think Before You Choose",
+            topic: "Reading: Youssef's party",
+            level: "سهل",
+            text: "How many friends did Youssef invite to his birthday party?",
+            options: [
+                "Two",
+                "Five",
+                "Eight",
+                "Ten"
+            ],
+            answer: 2,
+            explain: "يوسف خطط لحفلة صغيرة بعد المدرسة وعزم ثمانية من أصحابه المقربين (ص٦٠)."
+        },
+        {
+            id: "engp1-1086",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 1: Think Before You Choose",
+            topic: "Reading: Youssef's party",
+            level: "متوسط",
+            text: "Why did Youssef invite those particular friends?",
+            options: [
+                "Because they lived near his house",
+                "Because they were the oldest in the class",
+                "Because they had been responsible in class and finished their homework",
+                "Because they asked him first"
+            ],
+            answer: 2,
+            explain: "عزم الأصحاب المقربين اللي كانوا مسؤولين في الفصل وخلّصوا واجباتهم (ص٦٠)."
+        },
+        {
+            id: "engp1-1087",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 1: Think Before You Choose",
+            topic: "Reading: Youssef's party",
+            level: "متوسط",
+            text: "What did Youssef do before he made his decision?",
+            options: [
+                "He asked his teacher to decide",
+                "He cancelled the party",
+                "He thought carefully about the positive and negative sides of each choice",
+                "He invited everyone in the class"
+            ],
+            answer: 2,
+            explain: "النص بيقول إنه فكر بعناية في الجوانب الإيجابية والسلبية لكل اختيار قبل ما يقرر (ص٦٠)."
+        },
+        {
+            id: "engp1-1088",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 1: Think Before You Choose",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The word 'positive' means ......... .",
+            options: [
+                "bad or harmful",
+                "not caring about your actions",
+                "a good or hopeful",
+                "a choice you can make"
+            ],
+            answer: 2,
+            explain: "positive معناها حاجة كويسة أو مبشّرة، وعكسها negative اللي معناها سيئ أو ضار (ص٦١)."
+        },
+        {
+            id: "engp1-1089",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 1: Think Before You Choose",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The word 'responsible' means ......... .",
+            options: [
+                "not caring about your actions",
+                "to think carefully before deciding",
+                "to act with care and think of others",
+                "bad or harmful"
+            ],
+            answer: 2,
+            explain: "responsible يعني تتصرف بعناية وتفكر في التانيين، أما careless فمعناها مش مهتم بتصرفاتك (ص٦١)."
+        },
+        {
+            id: "engp1-1090",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 2: Decisions and Consequences",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The word 'goal' means ......... .",
+            options: [
+                "the result or effect of an action",
+                "to be useful to someone",
+                "something you want to achieve",
+                "a choice you can make"
+            ],
+            answer: 2,
+            explain: "goal هي الحاجة اللي عايز توصلها أو تحققها، زي ما جاء في تدريب توصيل الكلمات (ص٦٢)."
+        },
+        {
+            id: "engp1-1091",
             unit: "Unit 4: Smart Choices",
             lesson: "Lesson 2: Decisions and Consequences",
             topic: "Vocabulary",
             level: "متوسط",
-            text: "The word \"benefit\" means:",
+            text: "The word 'benefit' means ......... .",
             options: [
-                "something you want to achieve",
                 "the result of an action",
-                "to be useful to someone",
-                "to make a difficult decision"
+                "something you want to achieve",
+                "to give advice",
+                "to be useful to someone"
             ],
-            answer: 2,
-            explain: "\"Benefit\" means to be useful to someone, as given in the words-and-meanings task of the lesson. (p. 61)"
+            answer: 3,
+            explain: "benefit معناها إن الحاجة تكون مفيدة لشخص، وده معناها في تدريب الدرس (ص٦٢)."
         },
         {
-            id: "engp1-1057",
+            id: "engp1-1092",
             unit: "Unit 4: Smart Choices",
             lesson: "Lesson 2: Decisions and Consequences",
-            topic: "Listening",
+            topic: "Reading: making smart choices",
             level: "متوسط",
-            text: "Which sentence about choices is true according to the lesson?",
+            text: "According to the lesson, if you think carefully before you decide, you will ......... .",
             options: [
-                "Our decisions do not affect our future.",
-                "Finishing homework before playing is not a good decision.",
-                "All choices have consequences.",
-                "People never need advice before deciding."
+                "make more mistakes",
+                "lose your friends",
+                "forget your goal",
+                "avoid problems"
             ],
-            answer: 2,
-            explain: "The lesson states that all choices have consequences and that our decisions affect our future, and finishing homework before playing is a good decision. (p. 61)"
+            answer: 3,
+            explain: "الدرس بيقول إن التفكير بعناية قبل القرار بيخليك تتجنب المشاكل (ص٦٢)."
         },
         {
-            id: "engp1-1058",
+            id: "engp1-1093",
             unit: "Unit 4: Smart Choices",
             lesson: "Lesson 2: Decisions and Consequences",
-            topic: "Grammar",
+            topic: "Reading: making smart choices",
             level: "متوسط",
-            text: "Complete: If I have a school trip, I ______ get up very early.",
+            text: "Which statement is true according to the lesson?",
+            options: [
+                "Finishing homework before playing is not a good decision",
+                "Our decisions do not affect our future",
+                "Only big decisions have consequences",
+                "All choices have consequences"
+            ],
+            answer: 3,
+            explain: "من حقائق الدرس إن كل الاختيارات ليها نتائج، وإن قراراتنا بتأثر في مستقبلنا (ص٦٢)."
+        },
+        {
+            id: "engp1-1094",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 2: Decisions and Consequences",
+            topic: "Language: first conditional",
+            level: "صعب",
+            text: "In the first conditional, we use 'if' or 'when' with the present simple, followed by ......... .",
+            options: [
+                "the past simple",
+                "to + infinitive",
+                "the present continuous",
+                "will + infinitive"
+            ],
+            answer: 3,
+            explain: "الشرط الأول بيتكوّن من if + المضارع البسيط ثم will + المصدر، زي If you study hard, you'll pass the test (ص٦٣)."
+        },
+        {
+            id: "engp1-1095",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 2: Decisions and Consequences",
+            topic: "Language: first conditional",
+            level: "متوسط",
+            text: "Complete: If I have a school trip, I ......... get up very early.",
             options: [
                 "would",
                 "didn't",
-                "was",
+                "am",
                 "will"
             ],
             answer: 3,
-            explain: "In the first conditional we use the present simple after \"if\" and \"will\" + infinitive in the other clause, so the correct form is \"I will get up very early\". (p. 62)"
+            explain: "جواب الشرط في الشرط الأول بياخد will + المصدر، فنقول I will get up (ص٦٣)."
         },
         {
-            id: "engp1-1059",
+            id: "engp1-1096",
+            unit: "Unit 4: Smart Choices",
+            lesson: "Lesson 2: Decisions and Consequences",
+            topic: "Language: should",
+            level: "سهل",
+            text: "We use should / shouldn't to ......... .",
+            options: [
+                "talk about the past",
+                "describe habits",
+                "ask about the future",
+                "give advice"
+            ],
+            answer: 3,
+            explain: "should و shouldn't بنستخدمهم لإعطاء النصيحة، زي You should study hard (ص٦٣)."
+        },
+        {
+            id: "engp1-1097",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 1: Discover Your Future!",
+            topic: "Reading: the advertisement",
+            level: "سهل",
+            text: "Which two professions are mentioned in the advertisement?",
+            options: [
+                "Engineers and pilots",
+                "Nurses and farmers",
+                "Lawyers and chefs",
+                "Doctors and designers"
+            ],
+            answer: 3,
+            explain: "الإعلان بيقول إن فيه اللي عايز يبقى دكتور واللي عايز يبقى مصمم أو مدرس (ص٧٤)."
+        },
+        {
+            id: "engp1-1098",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 1: Discover Your Future!",
+            topic: "Reading: the advertisement",
+            level: "متوسط",
+            text: "What does the word 'path' mean in this text?",
+            options: [
+                "A road or street",
+                "A rule to follow",
+                "A kind of job",
+                "A way to your dream or future"
+            ],
+            answer: 3,
+            explain: "كلمة path هنا مش طريق بالمعنى الحرفي، لكنها الطريق لحلمك أو مستقبلك (ص٧٥)."
+        },
+        {
+            id: "engp1-1099",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 1: Discover Your Future!",
+            topic: "Reading: the advertisement",
+            level: "متوسط",
+            text: "Which word in the advertisement is the opposite of 'fail'?",
+            options: [
+                "support",
+                "explore",
+                "believe",
+                "succeed"
+            ],
+            answer: 3,
+            explain: "كلمة succeed هي عكس fail في نص الإعلان (ص٧٥)."
+        },
+        {
+            id: "engp1-1100",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 1: Discover Your Future!",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Complete: My ......... is to become a doctor and help people.",
+            options: [
+                "plan",
+                "job",
+                "designer",
+                "dream"
+            ],
+            answer: 3,
+            explain: "من تدريب مفردات الدرس: dream هي الأمنية اللي عايز تحققها (ص٧٥)."
+        },
+        {
+            id: "engp1-1101",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 1: Discover Your Future!",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "Complete: We need a skillful ......... for our project.",
+            options: [
+                "opportunity",
+                "passion",
+                "plan",
+                "designer"
+            ],
+            answer: 3,
+            explain: "من تدريب مفردات الدرس: designer هو المصمم الماهر اللي المشروع محتاجه (ص٧٥)."
+        },
+        {
+            id: "engp1-1102",
             unit: "Unit 5: Future Dreams",
             lesson: "Lesson 2: An Interview with a Scientist",
             topic: "Vocabulary",
             level: "سهل",
-            text: "In the lesson, the word \"talent\" means:",
+            text: "The word 'talent' means ......... .",
             options: [
-                "a dream you forget",
-                "a school subject",
-                "natural skill or ability",
-                "a place you visit"
+                "trying hard to do something",
+                "something you want to achieve",
+                "a place you visit",
+                "natural skill or ability"
             ],
-            answer: 2,
-            explain: "\"Talent\" means natural skill or ability, as Malek's social media post in the lesson explains. (p. 75)"
+            answer: 3,
+            explain: "talent هي الموهبة أو القدرة الطبيعية اللي عندك، زي ما جاء في تدريب الدرس (ص٧٦)."
         },
         {
-            id: "engp1-1060",
+            id: "engp1-1103",
             unit: "Unit 5: Future Dreams",
             lesson: "Lesson 2: An Interview with a Scientist",
-            topic: "Reading",
-            level: "متوسط",
-            text: "The lesson asks you to think about which is more important for reaching your goals:",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The word 'effort' means ......... .",
             options: [
-                "talent or hard work",
-                "money or free time",
-                "luck or travel",
-                "school or friends"
+                "a natural skill",
+                "help from a friend",
+                "a gift from a teacher",
+                "trying hard to do something"
             ],
-            answer: 0,
-            explain: "Before you start in the lesson asks what you want to be in the future, what can help you reach your goals, and what you think is more important: talent or hard work. (p. 75)"
+            answer: 3,
+            explain: "effort معناها إنك تحاول بجد لتعمل حاجة، وده معناها في تدريب الدرس (ص٧٦)."
+        },
+        {
+            id: "engp1-1104",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 2: An Interview with a Scientist",
+            topic: "Language: going to",
+            level: "متوسط",
+            text: "We use (be) + going to + infinitive to express ......... .",
+            options: [
+                "actions that ended in the past",
+                "daily habits",
+                "rules and obligations",
+                "future plans, future intentions and predictions with evidence"
+            ],
+            answer: 3,
+            explain: "الكتاب بيحدد ثلاث استخدامات: الخطط المستقبلية، والنوايا، والتوقع المبني على دليل، زي Look at the clouds! It's going to rain (ص٧٧)."
+        },
+        {
+            id: "engp1-1105",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 2: An Interview with a Scientist",
+            topic: "Language: going to",
+            level: "متوسط",
+            text: "Complete: Look at the clouds! It ......... rain.",
+            options: [
+                "are going to",
+                "going to",
+                "will be going",
+                "is going to"
+            ],
+            answer: 3,
+            explain: "توقع مبني على دليل واضح (السحب)، والفاعل It مفرد فنستخدم is going to (ص٧٧)."
+        },
+        {
+            id: "engp1-1106",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 2: An Interview with a Scientist",
+            topic: "Language: going to",
+            level: "متوسط",
+            text: "Complete: Mom ......... delicious cookies for us.",
+            options: [
+                "going to bake",
+                "are going to bake",
+                "is going bake",
+                "is going to bake"
+            ],
+            answer: 3,
+            explain: "الفاعل Mom مفرد، فالصيغة الصحيحة is going to + المصدر: is going to bake (ص٧٧)."
+        },
+        {
+            id: "engp1-1107",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 2: An Interview with a Scientist",
+            topic: "Language: going to",
+            level: "متوسط",
+            text: "Which sentence is grammatically correct?",
+            options: [
+                "They is going to join the basketball team.",
+                "They going to join the basketball team.",
+                "They not going to join the basketball team.",
+                "They are going to join the basketball team."
+            ],
+            answer: 3,
+            explain: "مع they بنستخدم are going to + المصدر، فالجملة الصحيحة هي They are going to join (ص٧٧)."
+        },
+        {
+            id: "engp1-1108",
+            unit: "Unit 5: Future Dreams",
+            lesson: "Lesson 2: An Interview with a Scientist",
+            topic: "Language: going to",
+            level: "صعب",
+            text: "Which sentence corrects the mistake in 'He going to watch a movie'?",
+            options: [
+                "He are going to watch a movie.",
+                "He going watch a movie.",
+                "He is go to watch a movie.",
+                "He is going to watch a movie."
+            ],
+            answer: 3,
+            explain: "الصيغة لازم يكون فيها فعل be مناسب للفاعل: He is going to watch a movie (ص٧٧)."
+        },
+        {
+            id: "engp1-1109",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 1: Being a Global Citizen",
+            topic: "Reading: school handbook",
+            level: "متوسط",
+            text: "According to the school handbook, to protect our planet we must ......... .",
+            options: [
+                "buy more plastic bottles",
+                "stay at home after school",
+                "use the computer all day",
+                "keep our school clean and save water and electricity"
+            ],
+            answer: 3,
+            explain: "النص بيقول إننا لازم نحافظ على نظافة المدرسة ونوفّر المية والكهرباء عشان نحمي كوكبنا (ص٨٨)."
+        },
+        {
+            id: "engp1-1110",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 1: Being a Global Citizen",
+            topic: "Reading: school handbook",
+            level: "متوسط",
+            text: "Find from the text the antonym of 'waste'.",
+            options: [
+                "throw",
+                "worry",
+                "waste",
+                "save"
+            ],
+            answer: 3,
+            explain: "النص بيقابل waste (الإهدار) بـ save (التوفير)، زي save water and electricity (ص٨٩)."
+        },
+        {
+            id: "engp1-1111",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 1: Being a Global Citizen",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "What does the word 'encourage' in the second paragraph mean?",
+            options: [
+                "Make them feel bad",
+                "Ask them politely",
+                "Stop them from doing something",
+                "Give them support to do something"
+            ],
+            answer: 3,
+            explain: "encourage معناها إنك تدعم حد وتعطيه دفعة ليعمل حاجة، وده اللي في قائمة المعاني بالدرس (ص٨٩)."
+        },
+        {
+            id: "engp1-1112",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 1: Being a Global Citizen",
+            topic: "Vocabulary",
+            level: "سهل",
+            text: "The word 'protect' means ......... .",
+            options: [
+                "to be unfair to someone",
+                "to throw away",
+                "to forget about something",
+                "to look after or save"
+            ],
+            answer: 3,
+            explain: "protect يعني تحافظ على الحاجة أو تحميها، وده معناها في تدريب الدرس (ص٨٩)."
+        },
+        {
+            id: "engp1-1113",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 1: Being a Global Citizen",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The word 'unfair' means ......... .",
+            options: [
+                "being fair to people from different countries",
+                "to help people do good things",
+                "to look after nature",
+                "not to treat people in an equal way"
+            ],
+            answer: 3,
+            explain: "unfair يعني إنك مش بتعامل الناس بالعدل أو بالتساوي، وده معناها في تدريب الدرس (ص٨٩)."
+        },
+        {
+            id: "engp1-1114",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 1: Being a Global Citizen",
+            topic: "Reading: school handbook",
+            level: "متوسط",
+            text: "Being a good global citizen means ......... .",
+            options: [
+                "following only the rules you like",
+                "working alone all the time",
+                "learning only about your own culture",
+                "showing respect to everyone, listening to others and working together in peace"
+            ],
+            answer: 3,
+            explain: "النص بيعرّف المواطنة العالمية باحترام الجميع والاستماع للآخرين والعمل معًا في سلام (ص٨٨)."
+        },
+        {
+            id: "engp1-1115",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 2: Global Citizen Talk",
+            topic: "Vocabulary",
+            level: "متوسط",
+            text: "The word 'responsibility' means ......... .",
+            options: [
+                "the world around us, like land, air and water",
+                "to give your time to help others without being paid",
+                "a school project about parks",
+                "to do your duty and take care of something"
+            ],
+            answer: 3,
+            explain: "responsibility معناها إنك تعمل واجبك وتهتم بالحاجة، وده اللي في تدريب توصيل الكلمات (ص٩٠)."
+        },
+        {
+            id: "engp1-1116",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 2: Global Citizen Talk",
+            topic: "Language: must / mustn't",
+            level: "سهل",
+            text: "Complete: We ......... throw rubbish on the ground.",
+            options: [
+                "must",
+                "should",
+                "can",
+                "mustn't"
+            ],
+            answer: 3,
+            explain: "رمي القمامة على الأرض حاجة مش مسموح بها، فبنستخدم mustn't (ص٩١)."
+        },
+        {
+            id: "engp1-1117",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 2: Global Citizen Talk",
+            topic: "Reading: school project",
+            level: "متوسط",
+            text: "Why does Mariam say the project is important?",
+            options: [
+                "It helps them win a prize",
+                "It is a new school rule",
+                "It is part of a science experiment",
+                "It teaches them about global citizenship"
+            ],
+            answer: 3,
+            explain: "مريم بتقول إن المشروع مهم لأنه بيعلمهم المواطنة العالمية (ص٩٠)."
+        },
+        {
+            id: "engp1-1118",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 2: Global Citizen Talk",
+            topic: "Language: must / mustn't",
+            level: "متوسط",
+            text: "We use 'must' to talk about ......... .",
+            options: [
+                "things you are not allowed to do",
+                "things that happened in the past",
+                "things you may do if you like",
+                "things that are necessary to do"
+            ],
+            answer: 3,
+            explain: "must بنستخدمها للأشياء الضرورية اللي لازم نعملها (ص٩١)."
+        },
+        {
+            id: "engp1-1119",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 2: Global Citizen Talk",
+            topic: "Language: must / mustn't",
+            level: "متوسط",
+            text: "Which sentence expresses something that is NOT allowed?",
+            options: [
+                "We must respect different cultures.",
+                "We must plant trees to help the environment.",
+                "We must be kind to each other every day.",
+                "We mustn't throw rubbish on the ground."
+            ],
+            answer: 3,
+            explain: "mustn't بتعبّر عن حاجة مش مسموح تعملها، زي رمي القمامة على الأرض (ص٩١)."
+        },
+        {
+            id: "engp1-1120",
+            unit: "Unit 6: Global Citizens",
+            lesson: "Lesson 2: Global Citizen Talk",
+            topic: "Language: must / mustn't",
+            level: "سهل",
+            text: "Complete: We ......... respect different cultures.",
+            options: [
+                "mustn't",
+                "don't",
+                "not",
+                "must"
+            ],
+            answer: 3,
+            explain: "احترام الثقافات المختلفة حاجة ضرورية، فبنستخدم must مش mustn't (ص٩١)."
         }
     ]
 };

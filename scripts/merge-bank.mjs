@@ -1,0 +1,147 @@
+// دمج ملفات الأضافات في بنوك الأسئلة.
+// الاستخدام: node scripts/merge-bank.mjs /downloads/add-1.json [/downloads/add-2.json ...]
+// الملف لازم يحتوي bankId و questions[]. الإضافة بتتكرر فلترتها بمطابقة نص السؤال + الاختيارات.
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import { fileURLToPath } from 'node:url';
+import * as esbuild from 'esbuild';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const banksDir = path.join(root, 'src', 'data', 'banks');
+
+function stripTs(src, file) {
+    const out = esbuild.transformSync(src, { loader: 'ts', format: 'esm' });
+    return out.code;
+}
+
+async function loadBank(bankId) {
+    const file = path.join(banksDir, bankId + '.ts');
+    if (!fs.existsSync(file)) throw new Error('مفيش ملف بنك بالاسم ده: ' + file);
+    const tmp = path.join(os.tmpdir(), 'bank-' + bankId + '-' + Date.now() + '.mjs');
+    fs.writeFileSync(tmp, stripTs(fs.readFileSync(file, 'utf8'), file));
+    const mod = await import('file://' + tmp);
+    fs.unlinkSync(tmp);
+    if (!mod.bank) throw new Error('الملف مش بيصدّر bank: ' + file);
+    return mod.bank;
+}
+
+const ALLOWED = ['id', 'unit', 'lesson', 'officialLesson', 'topic', 'level', 'text', 'options', 'answer', 'explain', 'page', 'image'];
+
+function normalize(q) {
+    const out = {};
+    for (const k of ALLOWED) if (q[k] !== undefined && q[k] !== null) out[k] = q[k];
+    if (q.explanation !== undefined && out.explain === undefined) out.explain = q.explanation;
+    if (!Array.isArray(out.options)) out.options = [];
+    out.options = out.options.map((o) => (o === null || o === undefined ? '' : String(o)));
+    out.text = String(out.text ?? '').trim();
+    if (typeof out.answer !== 'number') out.answer = Number(out.answer);
+    if (!out.explain) out.explain = '';
+    return out;
+}
+
+const key = (q) => q.text.trim() + '||' + q.options.map((o) => String(o).trim()).join('|');
+
+function writeBank(bank) {
+    const file = path.join(banksDir, bank.id + '.ts');
+    const body = JSON.stringify(bank, null, 4);
+    fs.writeFileSync(file, "import type { Bank } from '../types';\n\nexport const bank: Bank = " + body + ";\n");
+}
+
+function lessonStats(bank) {
+    const map = new Map();
+    for (const q of bank.questions) {
+        const k = q.lesson || '(بدون درس)';
+        map.set(k, (map.get(k) || 0) + 1);
+    }
+    const rows = [...map.entries()].sort((a, b) => a[1] - b[1]);
+    return rows;
+}
+
+const files = process.argv.slice(2);
+if (!files.length) {
+    console.error('استخدام: node scripts/merge-bank.mjs <ملف-إضافات.json> [...]');
+    process.exit(1);
+}
+
+const cache = new Map();
+const report = [];
+
+for (const f of files) {
+    const p = path.resolve(f);
+    if (!fs.existsSync(p)) {
+        report.push({ file: p, error: 'الملف مش موجود' });
+        continue;
+    }
+    let data;
+    try {
+        data = JSON.parse(fs.readFileSync(p, 'utf8'));
+    } catch (e) {
+        report.push({ file: p, error: 'JSON غير صالح: ' + e.message });
+        continue;
+    }
+    const bankId = data.bankId;
+    const incoming = Array.isArray(data.questions) ? data.questions : Array.isArray(data) ? data : null;
+    if (!bankId || !incoming) {
+        report.push({ file: p, error: 'محتاج bankId و questions[]' });
+        continue;
+    }
+    let bank = cache.get(bankId);
+    if (!bank) {
+        try {
+            bank = await loadBank(bankId);
+        } catch (e) {
+            report.push({ file: p, bankId, error: e.message });
+            continue;
+        }
+    }
+    const before = bank.questions.length;
+    const seen = new Set(bank.questions.map(key));
+    const ids = new Set(bank.questions.map((q) => q.id));
+    let maxNum = 0;
+    for (const id of ids) {
+        const m = String(id).match(/(\d+)$/);
+        if (m) maxNum = Math.max(maxNum, parseInt(m[1], 10));
+    }
+    let added = 0;
+    const dup = [];
+    const bad = [];
+    for (const raw of incoming) {
+        const q = normalize(raw);
+        if (!q.text || q.options.length < 2 || Number.isNaN(q.answer)) {
+            bad.push(raw.id || q.text.slice(0, 40));
+            continue;
+        }
+        const k = key(q);
+        if (seen.has(k)) {
+            dup.push(raw.id || q.text.slice(0, 40));
+            continue;
+        }
+        if (!q.id || ids.has(q.id)) {
+            maxNum += 1;
+            q.id = bankId + '-' + maxNum;
+        }
+        ids.add(q.id);
+        seen.add(k);
+        bank.questions.push(q);
+        added += 1;
+    }
+    cache.set(bankId, bank);
+    report.push({ file: p, bankId, before, added, after: bank.questions.length, duplicates: dup, rejected: bad });
+}
+
+for (const [id, bank] of cache) writeBank(bank);
+
+for (const r of report) {
+    if (r.error) {
+        console.log('✗ ' + r.file + ' — ' + r.error);
+        continue;
+    }
+    console.log('✓ ' + r.bankId + ': ' + r.before + ' ← ' + r.after + ' (اتضاف ' + r.added + ')');
+    if (r.duplicates.length) console.log('   مكرر واتخطى: ' + r.duplicates.length + ' — ' + r.duplicates.slice(0, 10).join(', '));
+    if (r.rejected.length) console.log('   مرفوض (ناقص بيانات): ' + r.rejected.length + ' — ' + r.rejected.slice(0, 10).join(', '));
+    const bank = cache.get(r.bankId);
+    const rows = lessonStats(bank);
+    const under = rows.filter((x) => x[1] < 10);
+    console.log('   دروس: ' + rows.length + ' — تحت ١٠: ' + under.length + (under.length ? ' (' + under.map((x) => x[0] + '=' + x[1]).join(' / ') + ')' : ''));
+}

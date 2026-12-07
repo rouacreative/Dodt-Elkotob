@@ -9,7 +9,9 @@
         "build": "node scripts/export-banks.mjs && tsc --noEmit && vite build",
         "preview": "vite preview",
         "check:papers": "node scripts/check-papers.mjs",
-        "export:banks": "node scripts/export-banks.mjs"
+        "export:banks": "node scripts/export-banks.mjs",
+        "merge:bank": "node scripts/merge-bank.mjs",
+        "bank:report": "node scripts/bank-report.mjs"
     },
     "dependencies": {
         "@vercel/analytics": "^2.0.1",

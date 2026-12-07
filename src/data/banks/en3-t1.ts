@@ -1,3517 +1,5917 @@
 import type { Bank } from '../types';
 
 export const bank: Bank = {
-    id: "en3-t1",
-    stage: "المرحلة الابتدائية",
-    grade: "الصف الثالث الابتدائي",
-    subject: "اللغة الإنجليزية",
-    term: "الترم الأول",
-    unit: "Unit 1: Let's Learn Together! + Unit 2: My Family and I + Unit 3: New Adventures + Unit 4: Let's Tell Stories! + Unit 6: Dare to Dream + Unit 5: Together Is Better",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الابتدائي) — الترم الأول. الصفحات: ٥–١١٧ (PDF 5–117: الوحدات ١ و٢ و٣ و٤ و٦) + ٨٢–٩٨ (PDF 82–98: الوحدة الخامسة). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: الوحدة الخامسة: صفحة فاصل الوحدة تصميم بلا طبقة نص واضحة، فتعذر قراءة عنوانها كما هو مطبوع؛ أُجّل بنكها لحين التحقق من العنوان بدل تخمينه. | ص١١٦: أسئلة درجات المشاعر (تعب/خجل/خوف) لها أكثر من إجابة محتملة حسب السياق، فاستُبعدت. | ص٤: جدول Scope and Sequence غير مقروء في نسخة PDF، فاعتمدت عناوين الوحدات من صفحات الفواصل بالصورة. | ص٨٦: أسئلة قصة المهام المنزلية (ماذا يرتبان أولًا؟) خياراتها في الكتاب بلا مفتاح إجابة واضح في نسخة PDF، فاستُبعدت. | ص٨٤: تمرين ترقيم الجمل يعتمد على الصور فقط، فاستُبعد.",
-    questions: [
+    "id": "en3-t1",
+    "stage": "المرحلة الابتدائية",
+    "grade": "الصف الثالث الابتدائي",
+    "subject": "اللغة الإنجليزية",
+    "term": "الترم الأول",
+    "unit": "Unit 1: Let's Learn Together! + Unit 2: My Family and I + Unit 3: New Adventures + Unit 4: Let's Tell Stories! + Unit 6: Dare to Dream + Unit 5: Together Is Better",
+    "note": "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الثالث الابتدائي) — الترم الأول. الصفحات: ٥–١١٧ (PDF 5–117: الوحدات ١ و٢ و٣ و٤ و٦) + ٨٢–٩٨ (PDF 82–98: الوحدة الخامسة). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: الوحدة الخامسة: صفحة فاصل الوحدة تصميم بلا طبقة نص واضحة، فتعذر قراءة عنوانها كما هو مطبوع؛ أُجّل بنكها لحين التحقق من العنوان بدل تخمينه. | ص١١٦: أسئلة درجات المشاعر (تعب/خجل/خوف) لها أكثر من إجابة محتملة حسب السياق، فاستُبعدت. | ص٤: جدول Scope and Sequence غير مقروء في نسخة PDF، فاعتمدت عناوين الوحدات من صفحات الفواصل بالصورة. | ص٨٦: أسئلة قصة المهام المنزلية (ماذا يرتبان أولًا؟) خياراتها في الكتاب بلا مفتاح إجابة واضح في نسخة PDF، فاستُبعدت. | ص٨٤: تمرين ترقيم الجمل يعتمد على الصور فقط، فاستُبعد.",
+    "questions": [
         {
-            id: "en3-101",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Greetings and Introducing Yourself",
-            topic: "Greetings",
-            level: "سهل",
-            text: "Which greeting do you use when you meet someone in the morning?",
-            options: [
+            "id": "en3-101",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Greetings",
+            "level": "سهل",
+            "text": "Which greeting do you use when you meet someone in the morning?",
+            "options": [
                 "Good morning!",
                 "Good night!",
                 "See you later!",
                 "Goodbye!"
             ],
-            answer: 0,
-            explain: "الكتاب يعرض عبارات التحية، و«Good morning!» هي التحية الصحيحة في الصباح. أما «Good night!» فتُقال عند النوم."
+            "answer": 0,
+            "explain": "الكتاب يعرض عبارات التحية، و«Good morning!» هي التحية الصحيحة في الصباح. أما «Good night!» فتُقال عند النوم."
         },
         {
-            id: "en3-102",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Greetings and Introducing Yourself",
-            topic: "Dialogs",
-            level: "سهل",
-            text: "Complete the answer: \"How are you?\" - \"I am fine, ____.\"",
-            options: [
+            "id": "en3-102",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Dialogs",
+            "level": "سهل",
+            "text": "Complete the answer: \"How are you?\" - \"I am fine, ____.\"",
+            "options": [
                 "thank you",
                 "my name is Lina",
                 "see you later",
                 "goodbye"
             ],
-            answer: 0,
-            explain: "الرد الموجود في الكتاب هو «I am fine, thank you». فالشكر يأتي بعد «I am fine»."
+            "answer": 0,
+            "explain": "الرد الموجود في الكتاب هو «I am fine, thank you». فالشكر يأتي بعد «I am fine»."
         },
         {
-            id: "en3-103",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Phrases",
-            topic: "Classroom language",
-            level: "سهل",
-            text: "Which one is a classroom phrase?",
-            options: [
+            "id": "en3-103",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Classroom language",
+            "level": "سهل",
+            "text": "Which one is a classroom phrase?",
+            "options": [
                 "Raise your hand.",
                 "How old are you?",
                 "My name is Sara.",
                 "Nice to meet you."
             ],
-            answer: 0,
-            explain: "«Raise your hand» من عبارات الفصل التي يعرضها الدرس. أما الباقي فمن عبارات التعريف بالنفس والتحية."
+            "answer": 0,
+            "explain": "«Raise your hand» من عبارات الفصل التي يعرضها الدرس. أما الباقي فمن عبارات التعريف بالنفس والتحية."
         },
         {
-            id: "en3-104",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Phrases",
-            topic: "Classroom language",
-            level: "متوسط",
-            text: "If you want to answer the teacher, you should ____.",
-            options: [
+            "id": "en3-104",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Classroom language",
+            "level": "متوسط",
+            "text": "If you want to answer the teacher, you should ____.",
+            "options": [
                 "raise your hand",
                 "shout loudly",
                 "leave the class",
                 "close your book"
             ],
-            answer: 0,
-            explain: "الكتاب يذكر «Raise your hand» عند الرغبة في الإجابة. والصراخ ممنوع كما في عبارة «Don't shout»."
+            "answer": 0,
+            "explain": "الكتاب يذكر «Raise your hand» عند الرغبة في الإجابة. والصراخ ممنوع كما في عبارة «Don't shout»."
         },
         {
-            id: "en3-105",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Phonics: the digraph wh",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Which word has the same sound as the digraph \"wh\"?",
-            options: [
+            "id": "en3-105",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word has the same sound as the digraph \"wh\"?",
+            "options": [
                 "white",
                 "house",
                 "tree",
                 "book"
             ],
-            answer: 0,
-            explain: "حرفا wh في «white» يُنطقان صوتًا واحدًا /w/ كما في what وwhale. أما house فتبدأ بحرف h وحده."
+            "answer": 0,
+            "explain": "حرفا wh في «white» يُنطقان صوتًا واحدًا /w/ كما في what وwhale. أما house فتبدأ بحرف h وحده."
         },
         {
-            id: "en3-106",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Describing people",
-            level: "متوسط",
-            text: "\"She is helpful\" means she ____.",
-            options: [
+            "id": "en3-106",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Describing people",
+            "level": "متوسط",
+            "text": "\"She is helpful\" means she ____.",
+            "options": [
                 "helps people when they need help",
                 "laughs at other people",
                 "does not like to talk",
                 "is very tall"
             ],
-            answer: 0,
-            explain: "الوصف في الكتاب: «She is helpful when someone needs help». فمساعدة الآخرين هي معنى helpful."
+            "answer": 0,
+            "explain": "الوصف في الكتاب: «She is helpful when someone needs help». فمساعدة الآخرين هي معنى helpful."
         },
         {
-            id: "en3-107",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Describing people",
-            level: "سهل",
-            text: "My friend always says \"please\" and \"thank you\". He is ____.",
-            options: [
+            "id": "en3-107",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Describing people",
+            "level": "سهل",
+            "text": "My friend always says \"please\" and \"thank you\". He is ____.",
+            "options": [
                 "polite",
                 "shy",
                 "funny",
                 "tall"
             ],
-            answer: 0,
-            explain: "كلمات الأدب مثل please وthank you تدل على الشخص المهذب polite. أما shy فهو الخجول."
+            "answer": 0,
+            "explain": "كلمات الأدب مثل please وthank you تدل على الشخص المهذب polite. أما shy فهو الخجول."
         },
         {
-            id: "en3-108",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Family members",
-            level: "سهل",
-            text: "Who is your mother's mother?",
-            options: [
+            "id": "en3-108",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Family members",
+            "level": "سهل",
+            "text": "Who is your mother's mother?",
+            "options": [
                 "grandmother",
                 "aunt",
                 "sister",
                 "cousin"
             ],
-            answer: 0,
-            explain: "أم الأم هي الجدة grandmother. والعمة أو الخالة هي aunt."
+            "answer": 0,
+            "explain": "أم الأم هي الجدة grandmother. والعمة أو الخالة هي aunt."
         },
         {
-            id: "en3-109",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Family members",
-            level: "سهل",
-            text: "Your father's brother is your ____.",
-            options: [
+            "id": "en3-109",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Family members",
+            "level": "سهل",
+            "text": "Your father's brother is your ____.",
+            "options": [
                 "uncle",
                 "cousin",
                 "grandfather",
                 "brother"
             ],
-            answer: 0,
-            explain: "أخو الأب هو العم uncle. وابن العم أو الخال هو cousin."
+            "answer": 0,
+            "explain": "أخو الأب هو العم uncle. وابن العم أو الخال هو cousin."
         },
         {
-            id: "en3-110",
-            unit: "Unit 2: My Family and I",
-            lesson: "Family Traditions and Celebrations",
-            topic: "Celebrations",
-            level: "متوسط",
-            text: "Which celebration is for mothers?",
-            options: [
+            "id": "en3-110",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Celebrations",
+            "level": "متوسط",
+            "text": "Which celebration is for mothers?",
+            "options": [
                 "Mother's Day",
                 "Sham El-Nessim",
                 "Eid Al-Fitr",
                 "Sixth of October"
             ],
-            answer: 0,
-            explain: "عيد الأم Mother's Day هو المناسبة التي نكرم فيها الأمهات. وباقي الاختيارات مناسبات أخرى وردت في الدرس."
+            "answer": 0,
+            "explain": "عيد الأم Mother's Day هو المناسبة التي نكرم فيها الأمهات. وباقي الاختيارات مناسبات أخرى وردت في الدرس."
         },
         {
-            id: "en3-111",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "Where did Youssef go first?",
-            options: [
+            "id": "en3-111",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "Where did Youssef go first?",
+            "options": [
                 "the library",
                 "the park",
                 "the museum",
                 "the supermarket"
             ],
-            answer: 0,
-            explain: "النص يبدأ بقوله إن يوسف ذهب أولًا إلى المكتبة ليقرأ كتابًا. ثم ذهب بعد ذلك إلى السوبر ماركت."
+            "answer": 0,
+            "explain": "النص يبدأ بقوله إن يوسف ذهب أولًا إلى المكتبة ليقرأ كتابًا. ثم ذهب بعد ذلك إلى السوبر ماركت."
         },
         {
-            id: "en3-112",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "Who did Youssef go to the supermarket with?",
-            options: [
+            "id": "en3-112",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "Who did Youssef go to the supermarket with?",
+            "options": [
                 "his mom",
                 "his teacher",
                 "his friend",
                 "his sister"
             ],
-            answer: 0,
-            explain: "النص يقول إنه ذهب هو وأمه للتسوق في السوبر ماركت. فرفيقة الرحلة هي أمه."
+            "answer": 0,
+            "explain": "النص يقول إنه ذهب هو وأمه للتسوق في السوبر ماركت. فرفيقة الرحلة هي أمه."
         },
         {
-            id: "en3-113",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Reading comprehension",
-            level: "متوسط",
-            text: "Where did Youssef go after lunch?",
-            options: [
+            "id": "en3-113",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Reading comprehension",
+            "level": "متوسط",
+            "text": "Where did Youssef go after lunch?",
+            "options": [
                 "the museum",
                 "the park",
                 "the supermarket",
                 "the library"
             ],
-            answer: 0,
-            explain: "بعد الغداء زار المتحف، ثم لعب في الحديقة بعد الظهر. فترتيب الأحداث مهم هنا."
+            "answer": 0,
+            "explain": "بعد الغداء زار المتحف، ثم لعب في الحديقة بعد الظهر. فترتيب الأحداث مهم هنا."
         },
         {
-            id: "en3-114",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Places",
-            level: "سهل",
-            text: "Where do you buy food?",
-            options: [
+            "id": "en3-114",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Places",
+            "level": "سهل",
+            "text": "Where do you buy food?",
+            "options": [
                 "the supermarket",
                 "the library",
                 "the museum",
                 "the park"
             ],
-            answer: 0,
-            explain: "نشتري الطعام من السوبر ماركت supermarket. والمكتبة للقراءة والحديقة للعب."
+            "answer": 0,
+            "explain": "نشتري الطعام من السوبر ماركت supermarket. والمكتبة للقراءة والحديقة للعب."
         },
         {
-            id: "en3-115",
-            unit: "Unit 3: New Adventures",
-            lesson: "Egypt's Landmarks",
-            topic: "Landmarks",
-            level: "سهل",
-            text: "Which of these is a famous landmark in Alexandria?",
-            options: [
+            "id": "en3-115",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Landmarks",
+            "level": "سهل",
+            "text": "Which of these is a famous landmark in Alexandria?",
+            "options": [
                 "the Alexandria Library",
                 "the Cairo Tower",
                 "the Pyramids of Giza",
                 "the Nile"
             ],
-            answer: 0,
-            explain: "مكتبة الإسكندرية من معالم الإسكندرية كما في الدرس. أما برج القاهرة والأهرامات فمعالم في القاهرة والجيزة."
+            "answer": 0,
+            "explain": "مكتبة الإسكندرية من معالم الإسكندرية كما في الدرس. أما برج القاهرة والأهرامات فمعالم في القاهرة والجيزة."
         },
         {
-            id: "en3-116",
-            unit: "Unit 3: New Adventures",
-            lesson: "Laila's Holiday Adventure",
-            topic: "Reading comprehension",
-            level: "متوسط",
-            text: "Where did Laila go first?",
-            options: [
+            "id": "en3-116",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading comprehension",
+            "level": "متوسط",
+            "text": "Where did Laila go first?",
+            "options": [
                 "the Cairo Tower",
                 "the Pyramids",
                 "the Alexandria Library",
                 "the zoo"
             ],
-            answer: 0,
-            explain: "بدأت ليلى رحلتها بزيارة برج القاهرة مع أسرتها. ثم ذهبت إلى الأهرامات وبعدها الإسكندرية."
+            "answer": 0,
+            "explain": "بدأت ليلى رحلتها بزيارة برج القاهرة مع أسرتها. ثم ذهبت إلى الأهرامات وبعدها الإسكندرية."
         },
         {
-            id: "en3-117",
-            unit: "Unit 3: New Adventures",
-            lesson: "Laila's Holiday Adventure",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "What did Laila see at the Pyramids?",
-            options: [
+            "id": "en3-117",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "What did Laila see at the Pyramids?",
+            "options": [
                 "camels",
                 "horses",
                 "cars",
                 "boats"
             ],
-            answer: 0,
-            explain: "النص يقول إنها أحبت الجمال camels عند الأهرامات. وهي الحيوانات التي ذكرها النص صراحة."
+            "answer": 0,
+            "explain": "النص يقول إنها أحبت الجمال camels عند الأهرامات. وهي الحيوانات التي ذكرها النص صراحة."
         },
         {
-            id: "en3-118",
-            unit: "Unit 3: New Adventures",
-            lesson: "Samy and the Toy Car",
-            topic: "Prepositions of place",
-            level: "متوسط",
-            text: "The toy car rolled ____ the couch, so Samy could not see it.",
-            options: [
+            "id": "en3-118",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Prepositions of place",
+            "level": "متوسط",
+            "text": "The toy car rolled ____ the couch, so Samy could not see it.",
+            "options": [
                 "under",
                 "on",
                 "next to",
                 "in front of"
             ],
-            answer: 0,
-            explain: "النص يقول إن السيارة تدحرجت تحت الكنبة under the couch. ولذلك لم يرها سامي في البداية."
+            "answer": 0,
+            "explain": "النص يقول إن السيارة تدحرجت تحت الكنبة under the couch. ولذلك لم يرها سامي في البداية."
         },
         {
-            id: "en3-119",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: double consonant endings",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Which word ends with a double consonant?",
-            options: [
+            "id": "en3-119",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word ends with a double consonant?",
+            "options": [
                 "buzz",
                 "cat",
                 "book",
                 "tree"
             ],
-            answer: 0,
-            explain: "كلمة buzz تنتهي بحرفين مضعفين zz. والكلمات الأخرى تنتهي بحرف واحد."
+            "answer": 0,
+            "explain": "كلمة buzz تنتهي بحرفين مضعفين zz. والكلمات الأخرى تنتهي بحرف واحد."
         },
         {
-            id: "en3-120",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "How did the Grade Three students go to the zoo?",
-            options: [
+            "id": "en3-120",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "How did the Grade Three students go to the zoo?",
+            "options": [
                 "by bus",
                 "by car",
                 "by train",
                 "by boat"
             ],
-            answer: 0,
-            explain: "النص يذكر أن تلاميذ الصف الثالث ذهبوا إلى حديقة الحيوان بالأتوبيس by bus."
+            "answer": 0,
+            "explain": "النص يذكر أن تلاميذ الصف الثالث ذهبوا إلى حديقة الحيوان بالأتوبيس by bus."
         },
         {
-            id: "en3-121",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "What did the students eat for lunch at the zoo?",
-            options: [
+            "id": "en3-121",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "What did the students eat for lunch at the zoo?",
+            "options": [
                 "sandwiches and chips",
                 "rice and fish",
                 "cake and juice",
                 "bread and eggs"
             ],
-            answer: 0,
-            explain: "النص يذكر أنهم أكلوا السندوتشات والبطاطس sandwiches and chips في الغداء."
+            "answer": 0,
+            "explain": "النص يذكر أنهم أكلوا السندوتشات والبطاطس sandwiches and chips في الغداء."
         },
         {
-            id: "en3-122",
-            unit: "Unit 4: Let's Tell Stories!",
-            lesson: "How We Feel",
-            topic: "Feelings",
-            level: "سهل",
-            text: "Which word describes how you feel when you are afraid?",
-            options: [
+            "id": "en3-122",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Feelings",
+            "level": "سهل",
+            "text": "Which word describes how you feel when you are afraid?",
+            "options": [
                 "scared",
                 "happy",
                 "proud",
                 "excited"
             ],
-            answer: 0,
-            explain: "كلمة scared تعني الخائف. أما happy وproud فتدلان على السعادة والفخر."
+            "answer": 0,
+            "explain": "كلمة scared تعني الخائف. أما happy وproud فتدلان على السعادة والفخر."
         },
         {
-            id: "en3-123",
-            unit: "Unit 4: Let's Tell Stories!",
-            lesson: "Past Simple",
-            topic: "Past simple",
-            level: "سهل",
-            text: "Which one is a past tense verb?",
-            options: [
+            "id": "en3-123",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Past simple",
+            "level": "سهل",
+            "text": "Which one is a past tense verb?",
+            "options": [
                 "played",
                 "play",
                 "playing",
                 "plays"
             ],
-            answer: 0,
-            explain: "الفعل الماضي المنتظم ينتهي بـ ed، مثل played. أما play وplays فمضارع، وplaying اسم فعل."
+            "answer": 0,
+            "explain": "الفعل الماضي المنتظم ينتهي بـ ed، مثل played. أما play وplays فمضارع، وplaying اسم فعل."
         },
         {
-            id: "en3-124",
-            unit: "Unit 4: Let's Tell Stories!",
-            lesson: "Past Simple",
-            topic: "Past simple",
-            level: "متوسط",
-            text: "Yesterday, Salma ____ with her doll.",
-            options: [
+            "id": "en3-124",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Past simple",
+            "level": "متوسط",
+            "text": "Yesterday, Salma ____ with her doll.",
+            "options": [
                 "played",
                 "plays",
                 "playing",
                 "is playing"
             ],
-            answer: 0,
-            explain: "كلمة Yesterday تدل على الماضي، فيأتي الفعل في صيغة الماضي played. أما plays وis playing فمضارع."
+            "answer": 0,
+            "explain": "كلمة Yesterday تدل على الماضي، فيأتي الفعل في صيغة الماضي played. أما plays وis playing فمضارع."
         },
         {
-            id: "en3-125",
-            unit: "Unit 6: Dare to Dream",
-            lesson: "Goal, My Dream",
-            topic: "Goals",
-            level: "سهل",
-            text: "What is Samer training for?",
-            options: [
+            "id": "en3-125",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Goals",
+            "level": "سهل",
+            "text": "What is Samer training for?",
+            "options": [
                 "football",
                 "swimming",
                 "running",
                 "basketball"
             ],
-            answer: 0,
-            explain: "النص يقول إن سامر يتدرب كل يوم ليصبح أفضل في كرة القدم football. فهو يحلم بإحراز هدف."
+            "answer": 0,
+            "explain": "النص يقول إن سامر يتدرب كل يوم ليصبح أفضل في كرة القدم football. فهو يحلم بإحراز هدف."
         },
         {
-            id: "en3-126",
-            unit: "Unit 6: Dare to Dream",
-            lesson: "Present Continuous",
-            topic: "Present continuous",
-            level: "متوسط",
-            text: "Choose the correct sentence in the present continuous.",
-            options: [
+            "id": "en3-126",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Present continuous",
+            "level": "متوسط",
+            "text": "Choose the correct sentence in the present continuous.",
+            "options": [
                 "Samer is scoring a goal.",
                 "Samer scores a goal.",
                 "Samer scored a goal.",
                 "Samer score a goal."
             ],
-            answer: 0,
-            explain: "المضارع المستمر يُكوَّن من am/is/are مع الفعل وing، مثل «Samer is scoring a goal». وهو ما يعرضه الدرس."
+            "answer": 0,
+            "explain": "المضارع المستمر يُكوَّن من am/is/are مع الفعل وing، مثل «Samer is scoring a goal». وهو ما يعرضه الدرس."
         },
         {
-            id: "en3-127",
-            unit: "Unit 6: Dare to Dream",
-            lesson: "Tamer's Exam",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "Tamer studied hard for his ____.",
-            options: [
+            "id": "en3-127",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "Tamer studied hard for his ____.",
+            "options": [
                 "math exam",
                 "English exam",
                 "science exam",
                 "football match"
             ],
-            answer: 0,
-            explain: "النص يقول إن تامر ذاكر كل يوم لامتحان الرياضيات math exam. ثم حصل على الدرجة النهائية."
+            "answer": 0,
+            "explain": "النص يقول إن تامر ذاكر كل يوم لامتحان الرياضيات math exam. ثم حصل على الدرجة النهائية."
         },
         {
-            id: "en3-128",
-            unit: "Unit 6: Dare to Dream",
-            lesson: "Tamer's Exam",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "Who did Tamer celebrate with?",
-            options: [
+            "id": "en3-128",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "Who did Tamer celebrate with?",
+            "options": [
                 "his family",
                 "his teacher",
                 "his friends",
                 "his team"
             ],
-            answer: 0,
-            explain: "النص يذكر أنه احتفل مع أسرته في المنزل. فالأهل هم من شاركوه الفرحة."
+            "answer": 0,
+            "explain": "النص يذكر أنه احتفل مع أسرته في المنزل. فالأهل هم من شاركوه الفرحة."
         },
         {
-            id: "en3-129",
-            unit: "Unit 6: Dare to Dream",
-            lesson: "Yara the Runner",
-            topic: "Reading comprehension",
-            level: "متوسط",
-            text: "What did Yara teach her friend?",
-            options: [
+            "id": "en3-129",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading comprehension",
+            "level": "متوسط",
+            "text": "What did Yara teach her friend?",
+            "options": [
                 "how to run and practice",
                 "how to swim",
                 "how to read",
                 "how to draw"
             ],
-            answer: 0,
-            explain: "النص يقول إن يارا علمت صديقتها كيف تجري وتتدرب. ثم جريا معًا كل يوم حتى يوم السباق."
+            "answer": 0,
+            "explain": "النص يقول إن يارا علمت صديقتها كيف تجري وتتدرب. ثم جريا معًا كل يوم حتى يوم السباق."
         },
         {
-            id: "en3-201",
-            unit: "Unit 5: Together Is Better",
-            lesson: "Teamwork in Sports",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "In the story \"We win together!\", what did the coach tell the boys?",
-            options: [
+            "id": "en3-201",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "In the story \"We win together!\", what did the coach tell the boys?",
+            "options": [
                 "Work as a team!",
                 "Run faster!",
                 "Play alone!",
                 "Stop the game!"
             ],
-            answer: 0,
-            explain: "المدرب نصحهم بالعمل كفريق «Work as a team». وبعدها بدأوا يتبادلون الكرة ويساعدون بعضهم."
+            "answer": 0,
+            "explain": "المدرب نصحهم بالعمل كفريق «Work as a team». وبعدها بدأوا يتبادلون الكرة ويساعدون بعضهم."
         },
         {
-            id: "en3-202",
-            unit: "Unit 5: Together Is Better",
-            lesson: "Teamwork in Sports",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "Who scored the goal in the story?",
-            options: [
+            "id": "en3-202",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "Who scored the goal in the story?",
+            "options": [
                 "Karim",
                 "Omar",
                 "the coach",
                 "Salma"
             ],
-            answer: 0,
-            explain: "النص يقول إن عمر مرر الكرة إلى كريم وكريم هو من أحرز الهدف. فالفوز كان نتيجة التعاون."
+            "answer": 0,
+            "explain": "النص يقول إن عمر مرر الكرة إلى كريم وكريم هو من أحرز الهدف. فالفوز كان نتيجة التعاون."
         },
         {
-            id: "en3-203",
-            unit: "Unit 5: Together Is Better",
-            lesson: "Teamwork in Sports",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Which word means \"to shout happily to support your team\"?",
-            options: [
+            "id": "en3-203",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means \"to shout happily to support your team\"?",
+            "options": [
                 "cheer",
                 "donate",
                 "tidy up",
                 "plant"
             ],
-            answer: 0,
-            explain: "كلمة cheer تعني الهتاف تشجيعًا للفريق. وقد وردت في الدرس مع صور الفوز والهتاف."
+            "answer": 0,
+            "explain": "كلمة cheer تعني الهتاف تشجيعًا للفريق. وقد وردت في الدرس مع صور الفوز والهتاف."
         },
         {
-            id: "en3-204",
-            unit: "Unit 5: Together Is Better",
-            lesson: "I Help My Community!",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which word means \"to give things to people who need them\"?",
-            options: [
+            "id": "en3-204",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word means \"to give things to people who need them\"?",
+            "options": [
                 "donate",
                 "win",
                 "cheer",
                 "share"
             ],
-            answer: 0,
-            explain: "donate تعني التبرع بما تحتاجه. وقد وردت في الدرس: «Ahmed donates clothes»."
+            "answer": 0,
+            "explain": "donate تعني التبرع بما تحتاجه. وقد وردت في الدرس: «Ahmed donates clothes»."
         },
         {
-            id: "en3-205",
-            unit: "Unit 5: Together Is Better",
-            lesson: "I Help My Community!",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "What do Hady and Salma clean first?",
-            options: [
+            "id": "en3-205",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "What do Hady and Salma clean first?",
+            "options": [
                 "the street",
                 "the school",
                 "the park",
                 "the library"
             ],
-            answer: 0,
-            explain: "النص يذكر أنهما بدآ بتنظيف الشارع «First, they clean the street». ثم جاء بعد ذلك زرع الأشجار."
+            "answer": 0,
+            "explain": "النص يذكر أنهما بدآ بتنظيف الشارع «First, they clean the street». ثم جاء بعد ذلك زرع الأشجار."
         },
         {
-            id: "en3-206",
-            unit: "Unit 5: Together Is Better",
-            lesson: "I Help My Community!",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "What do Hady and Salma plant near the school?",
-            options: [
+            "id": "en3-206",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "What do Hady and Salma plant near the school?",
+            "options": [
                 "trees",
                 "flowers",
                 "grass",
                 "vegetables"
             ],
-            answer: 0,
-            explain: "النص يقول إنهما زرعا أشجارًا بالقرب من المدرسة «they plant trees near the school»."
+            "answer": 0,
+            "explain": "النص يقول إنهما زرعا أشجارًا بالقرب من المدرسة «they plant trees near the school»."
         },
         {
-            id: "en3-207",
-            unit: "Unit 5: Together Is Better",
-            lesson: "I Help My Community!",
-            topic: "Reading comprehension",
-            level: "سهل",
-            text: "What do Hady and Salma donate to children?",
-            options: [
+            "id": "en3-207",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading comprehension",
+            "level": "سهل",
+            "text": "What do Hady and Salma donate to children?",
+            "options": [
                 "clothes and toys",
                 "books and pens",
                 "food and water",
                 "balls and bikes"
             ],
-            answer: 0,
-            explain: "النص يذكر أنهما تبرعا بالملابس والألعاب للأطفال «they donate clothes and toys to children»."
+            "answer": 0,
+            "explain": "النص يذكر أنهما تبرعا بالملابس والألعاب للأطفال «they donate clothes and toys to children»."
         },
         {
-            id: "en3-208",
-            unit: "Unit 5: Together Is Better",
-            lesson: "Phonics: soft g",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Which word has the soft \"g\" sound?",
-            options: [
+            "id": "en3-208",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word has the soft \"g\" sound?",
+            "options": [
                 "giraffe",
                 "game",
                 "goat",
                 "garden"
             ],
-            answer: 0,
-            explain: "حرف g يُنطق ناعمًا /dʒ/ إذا جاء بعده e أو i أو y، كما في giraffe. أما game وgoat وgarden ففيها g قوية."
+            "answer": 0,
+            "explain": "حرف g يُنطق ناعمًا /dʒ/ إذا جاء بعده e أو i أو y، كما في giraffe. أما game وgoat وgarden ففيها g قوية."
         },
         {
-            id: "en3-301",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Rules — ص١٠",
-            topic: "قواعد الفصل",
-            level: "سهل",
-            text: "What should you do when the teacher talks?",
-            options: [
+            "id": "en3-301",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "قواعد الفصل",
+            "level": "سهل",
+            "text": "What should you do when the teacher talks?",
+            "options": [
                 "Listen carefully",
                 "Shout loudly",
                 "Run in class",
                 "Close your book"
             ],
-            answer: 0,
-            explain: "من قواعد الفصل المطبوعة ص١٠: Listen carefully، يعني استمع بتركيز لما المدرس يتكلم."
+            "answer": 0,
+            "explain": "من قواعد الفصل المطبوعة ص١٠: Listen carefully، يعني استمع بتركيز لما المدرس يتكلم."
         },
         {
-            id: "en3-302",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Rules — ص١٠",
-            topic: "قواعد الفصل",
-            level: "سهل",
-            text: "If you want to answer the teacher, you should ...",
-            options: [
+            "id": "en3-302",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "قواعد الفصل",
+            "level": "سهل",
+            "text": "If you want to answer the teacher, you should ...",
+            "options": [
                 "raise your hand",
                 "stand on the chair",
                 "close your book",
                 "leave the class"
             ],
-            answer: 0,
-            explain: "ص١٠: Raise your hand — ارفع إيدك لو عايز تجاوب."
+            "answer": 0,
+            "explain": "ص١٠: Raise your hand — ارفع إيدك لو عايز تجاوب."
         },
         {
-            id: "en3-303",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Rules — ص١٠",
-            topic: "قواعد الفصل",
-            level: "سهل",
-            text: "Which of these is one of the classroom rules in the lesson?",
-            options: [
+            "id": "en3-303",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "قواعد الفصل",
+            "level": "سهل",
+            "text": "Which of these is one of the classroom rules in the lesson?",
+            "options": [
                 "Don't shout",
                 "Open the window",
                 "Eat in class",
                 "Play football"
             ],
-            answer: 0,
-            explain: "من القواعد المطبوعة ص١٠: Don't shout — ماتصرخش في الفصل."
+            "answer": 0,
+            "explain": "من القواعد المطبوعة ص١٠: Don't shout — ماتصرخش في الفصل."
         },
         {
-            id: "en3-304",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Rules — ص١٠",
-            topic: "قواعد الفصل",
-            level: "متوسط",
-            text: "If you need to use the bathroom during the lesson, what do you say?",
-            options: [
+            "id": "en3-304",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "قواعد الفصل",
+            "level": "متوسط",
+            "text": "If you need to use the bathroom during the lesson, what do you say?",
+            "options": [
                 "May I go to the bathroom?",
                 "I am going home.",
                 "Open your book.",
                 "Be quiet."
             ],
-            answer: 0,
-            explain: "العبارة المطبوعة ص١٠ هي May I go to the bathroom?"
+            "answer": 0,
+            "explain": "العبارة المطبوعة ص١٠ هي May I go to the bathroom?"
         },
         {
-            id: "en3-305",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "الروتين اليومي",
-            level: "سهل",
-            text: "Which of these is a daily routine from the lesson?",
-            options: [
+            "id": "en3-305",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "الروتين اليومي",
+            "level": "سهل",
+            "text": "Which of these is a daily routine from the lesson?",
+            "options": [
                 "wake up",
                 "fly a kite",
                 "drive a bus",
                 "bake a cake"
             ],
-            answer: 0,
-            explain: "ص١٩ فيها أفعال الروتين اليومي: wake up, brush my teeth, get dressed, make my bed."
+            "answer": 0,
+            "explain": "ص١٩ فيها أفعال الروتين اليومي: wake up, brush my teeth, get dressed, make my bed."
         },
         {
-            id: "en3-306",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "الروتين اليومي",
-            level: "سهل",
-            text: "What do you do first in the morning, according to the lesson?",
-            options: [
+            "id": "en3-306",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "الروتين اليومي",
+            "level": "سهل",
+            "text": "What do you do first in the morning, according to the lesson?",
+            "options": [
                 "I wake up",
                 "I do my homework",
                 "I go to school",
                 "I have dinner"
             ],
-            answer: 0,
-            explain: "ترتيب ص١٩–٢٠ يبدأ بـ wake up ثم brush my teeth ثم get dressed ثم make my bed."
+            "answer": 0,
+            "explain": "ترتيب ص١٩–٢٠ يبدأ بـ wake up ثم brush my teeth ثم get dressed ثم make my bed."
         },
         {
-            id: "en3-307",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "الروتين اليومي",
-            level: "سهل",
-            text: "Complete: \"I ...... at 7 a.m.\"",
-            options: [
+            "id": "en3-307",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "الروتين اليومي",
+            "level": "سهل",
+            "text": "Complete: \"I ...... at 7 a.m.\"",
+            "options": [
                 "wake up",
                 "go to bed",
                 "brush my hair",
                 "have breakfast"
             ],
-            answer: 0,
-            explain: "الجملة المطبوعة ص٢٠: I wake up at 7 a.m."
+            "answer": 0,
+            "explain": "الجملة المطبوعة ص٢٠: I wake up at 7 a.m."
         },
         {
-            id: "en3-308",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Letter \"x\" = /gz/ — ص٣٥",
-            topic: "الصوتيات: صوت x",
-            level: "متوسط",
-            text: "In which word does the letter \"x\" make the /gz/ sound?",
-            options: [
+            "id": "en3-308",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "الصوتيات: صوت x",
+            "level": "متوسط",
+            "text": "In which word does the letter \"x\" make the /gz/ sound?",
+            "options": [
                 "exam",
                 "box",
                 "six",
                 "next"
             ],
-            answer: 0,
-            explain: "ص٣٥: exam وexit وexample وexamine وexist فيهم x بصوت /gz/."
+            "answer": 0,
+            "explain": "ص٣٥: exam وexit وexample وexamine وexist فيهم x بصوت /gz/."
         },
         {
-            id: "en3-309",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Letter \"x\" = /gz/ — ص٣٥",
-            topic: "الصوتيات: صوت x",
-            level: "سهل",
-            text: "Which word from the lesson has the /gz/ sound?",
-            options: [
+            "id": "en3-309",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "الصوتيات: صوت x",
+            "level": "سهل",
+            "text": "Which word from the lesson has the /gz/ sound?",
+            "options": [
                 "exit",
                 "cat",
                 "dog",
                 "pen"
             ],
-            answer: 0,
-            explain: "من كلمات الدرس ص٣٥: exam, exit, example, examine, exist — كلها بصوت /gz/."
+            "answer": 0,
+            "explain": "من كلمات الدرس ص٣٥: exam, exit, example, examine, exist — كلها بصوت /gz/."
         },
         {
-            id: "en3-310",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
-            topic: "الصوتيات: ph",
-            level: "سهل",
-            text: "Which word has the digraph \"ph\" that makes the /f/ sound?",
-            options: [
+            "id": "en3-310",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "الصوتيات: ph",
+            "level": "سهل",
+            "text": "Which word has the digraph \"ph\" that makes the /f/ sound?",
+            "options": [
                 "elephant",
                 "cat",
                 "dog",
                 "ball"
             ],
-            answer: 0,
-            explain: "ص٣٨: phone, photo, elephant, graph, alphabet — كلها فيها ph بصوت /f/."
+            "answer": 0,
+            "explain": "ص٣٨: phone, photo, elephant, graph, alphabet — كلها فيها ph بصوت /f/."
         },
         {
-            id: "en3-311",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
-            topic: "الصوتيات: ph",
-            level: "سهل",
-            text: "Which letters complete the word \"ele__ant\"?",
-            options: [
+            "id": "en3-311",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "الصوتيات: ph",
+            "level": "سهل",
+            "text": "Which letters complete the word \"ele__ant\"?",
+            "options": [
                 "ph",
                 "ck",
                 "ss",
                 "wh"
             ],
-            answer: 0,
-            explain: "ص٣٨: elephant بتتكتب بـ ph."
+            "answer": 0,
+            "explain": "ص٣٨: elephant بتتكتب بـ ph."
         },
         {
-            id: "en3-312",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: double consonant endings",
-            topic: "الصوتيات: الحرف المضاعف",
-            level: "متوسط",
-            text: "If a short word has a short vowel sound and ends with f, l, s, or z, what do we often do?",
-            options: [
+            "id": "en3-312",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "الصوتيات: الحرف المضاعف",
+            "level": "متوسط",
+            "text": "If a short word has a short vowel sound and ends with f, l, s, or z, what do we often do?",
+            "options": [
                 "We write two of those letters",
                 "We add an e at the end",
                 "We change the vowel",
                 "We add ph"
             ],
-            answer: 0,
-            explain: "القاعدة المطبوعة ص٤٩: بنكتب الحرف مرتين (double consonants) زي off وbell وgrass."
+            "answer": 0,
+            "explain": "القاعدة المطبوعة ص٤٩: بنكتب الحرف مرتين (double consonants) زي off وbell وgrass."
         },
         {
-            id: "en3-313",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: double consonant endings",
-            topic: "الصوتيات: الحرف المضاعف",
-            level: "سهل",
-            text: "Which word has a double consonant at the end?",
-            options: [
+            "id": "en3-313",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "الصوتيات: الحرف المضاعف",
+            "level": "سهل",
+            "text": "Which word has a double consonant at the end?",
+            "options": [
                 "grass",
                 "cat",
                 "dog",
                 "pen"
             ],
-            answer: 0,
-            explain: "ص٤٩: grass فيها ss، ومعاها buzz وwell وless."
+            "answer": 0,
+            "explain": "ص٤٩: grass فيها ss، ومعاها buzz وwell وless."
         },
         {
-            id: "en3-314",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: Digraph \"ck\" — ص٥٣",
-            topic: "الصوتيات: ck",
-            level: "سهل",
-            text: "What sound do the letters \"ck\" make together?",
-            options: [
+            "id": "en3-314",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "الصوتيات: ck",
+            "level": "سهل",
+            "text": "What sound do the letters \"ck\" make together?",
+            "options": [
                 "/k/",
                 "/f/",
                 "/gz/",
                 "/s/"
             ],
-            answer: 0,
-            explain: "ص٥٣: ck بتطلع صوت /k/ واحد زي duck وsock."
+            "answer": 0,
+            "explain": "ص٥٣: ck بتطلع صوت /k/ واحد زي duck وsock."
         },
         {
-            id: "en3-315",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: Digraph \"ck\" — ص٥٣",
-            topic: "الصوتيات: ck",
-            level: "سهل",
-            text: "Which word has the \"ck\" sound?",
-            options: [
+            "id": "en3-315",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "الصوتيات: ck",
+            "level": "سهل",
+            "text": "Which word has the \"ck\" sound?",
+            "options": [
                 "duck",
                 "rain",
                 "dog",
                 "man"
             ],
-            answer: 0,
-            explain: "ص٥٣: duck وsock وback وneck فيهم ck."
+            "answer": 0,
+            "explain": "ص٥٣: duck وsock وback وneck فيهم ck."
         },
         {
-            id: "en3-316",
-            unit: "Unit 4: Let's Tell Stories!",
-            lesson: "Linking Words — ص٧٠",
-            topic: "أدوات الربط",
-            level: "متوسط",
-            text: "In the story \"Adam and Omar in the Garden\", which word is a linking word?",
-            options: [
+            "id": "en3-316",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "أدوات الربط",
+            "level": "متوسط",
+            "text": "In the story \"Adam and Omar in the Garden\", which word is a linking word?",
+            "options": [
                 "Finally",
                 "cat",
                 "garden",
                 "fence"
             ],
-            answer: 0,
-            explain: "ص٧٠: أدوات الربط في القصة هي First, Then, After that, Finally."
+            "answer": 0,
+            "explain": "ص٧٠: أدوات الربط في القصة هي First, Then, After that, Finally."
         },
         {
-            id: "en3-317",
-            unit: "Unit 4: Let's Tell Stories!",
-            lesson: "Linking Words — ص٧٠",
-            topic: "أدوات الربط",
-            level: "متوسط",
-            text: "What do linking words do in a story?",
-            options: [
+            "id": "en3-317",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "أدوات الربط",
+            "level": "متوسط",
+            "text": "What do linking words do in a story?",
+            "options": [
                 "They make the story clear and easy to follow",
                 "They make the story shorter",
                 "They tell us who wrote the story",
                 "They change the ending"
             ],
-            answer: 0,
-            explain: "الجملة المطبوعة ص٧٠ إن أدوات الربط بتخلي القصة واضحة وسهلة المتابعة."
+            "answer": 0,
+            "explain": "الجملة المطبوعة ص٧٠ إن أدوات الربط بتخلي القصة واضحة وسهلة المتابعة."
         },
         {
-            id: "en3-318",
-            unit: "Unit 5: Together Is Better",
-            lesson: "Teamwork at School — ص٨٧",
-            topic: "قراءة: قصة",
-            level: "سهل",
-            text: "What did Omar find in the park?",
-            options: [
+            "id": "en3-318",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "قراءة: قصة",
+            "level": "سهل",
+            "text": "What did Omar find in the park?",
+            "options": [
                 "A piece of wood",
                 "A big ball",
                 "A small cat",
                 "A red bike"
             ],
-            answer: 0,
-            explain: "ص٨٧: عمر لقى قطعة خشب، ويوسف وزياد ساعدوه يعملوا منها كوبري."
+            "answer": 0,
+            "explain": "ص٨٧: عمر لقى قطعة خشب، ويوسف وزياد ساعدوه يعملوا منها كوبري."
         },
         {
-            id: "en3-319",
-            unit: "Unit 5: Together Is Better",
-            lesson: "Phonics: Hard \"g\" — ص٨٧",
-            topic: "الصوتيات: g القوية",
-            level: "متوسط",
-            text: "Which word has the hard /g/ sound?",
-            options: [
+            "id": "en3-319",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "الصوتيات: g القوية",
+            "level": "متوسط",
+            "text": "Which word has the hard /g/ sound?",
+            "options": [
                 "game",
                 "giraffe",
                 "page",
                 "cage"
             ],
-            answer: 0,
-            explain: "ص٨٧: g بتطلع صوت قوي لما تيجي قبل a أو o أو u أو في آخر الكلمة زي game وdog."
+            "answer": 0,
+            "explain": "ص٨٧: g بتطلع صوت قوي لما تيجي قبل a أو o أو u أو في آخر الكلمة زي game وdog."
         },
         {
-            id: "en3-320",
-            unit: "Unit 5: Together Is Better",
-            lesson: "We Share, We Care — ص٨٨",
-            topic: "قراءة: قصة",
-            level: "متوسط",
-            text: "What was the problem in the story \"We Share, We Care\"?",
-            options: [
+            "id": "en3-320",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "قراءة: قصة",
+            "level": "متوسط",
+            "text": "What was the problem in the story \"We Share, We Care\"?",
+            "options": [
                 "Salma and Youssef could not agree on what to do",
                 "They lost their project",
                 "The teacher was angry",
                 "They forgot their books"
             ],
-            answer: 0,
-            explain: "ص٨٨: في الأول مااتفقوش يعملوا إيه، وبعدين شاركوا الأفكار وقسموا الشغل."
+            "answer": 0,
+            "explain": "ص٨٨: في الأول مااتفقوش يعملوا إيه، وبعدين شاركوا الأفكار وقسموا الشغل."
         },
         {
-            id: "en3-321",
-            unit: "Unit 6: Dare to Dream",
-            lesson: "Punctuation and Capital Letters — ص١٠٥",
-            topic: "الكتابة: الترقيم",
-            level: "متوسط",
-            text: "Which sentence is written with correct capital letters and punctuation?",
-            options: [
+            "id": "en3-321",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "topic": "الكتابة: الترقيم",
+            "level": "متوسط",
+            "text": "Which sentence is written with correct capital letters and punctuation?",
+            "options": [
                 "She is spraying water everywhere.",
                 "she is spraying water everywhere",
                 "She is spraying water everywhere",
                 "she is spraying water everywhere."
             ],
-            answer: 0,
-            explain: "ص١٠٥: لازم حرف كبير في أول الجملة ونقطة في آخرها."
+            "answer": 0,
+            "explain": "ص١٠٥: لازم حرف كبير في أول الجملة ونقطة في آخرها."
         },
         {
-            id: "en3-322",
-            unit: "Unit 6: Dare to Dream",
-            lesson: "Mona's Red Bike — ص١٠٦",
-            topic: "قراءة: قصة",
-            level: "سهل",
-            text: "What is Mona learning to do?",
-            options: [
+            "id": "en3-322",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "قراءة: قصة",
+            "level": "سهل",
+            "text": "What is Mona learning to do?",
+            "options": [
                 "Ride her red bike",
                 "Draw a garden",
                 "Play football",
                 "Write a story"
             ],
-            answer: 0,
-            explain: "ص١٠٦: منى بتتعلم تركب عجلتها الحمرا وبتتمرن كل يوم بعد المدرسة."
+            "answer": 0,
+            "explain": "ص١٠٦: منى بتتعلم تركب عجلتها الحمرا وبتتمرن كل يوم بعد المدرسة."
         },
         {
-            id: "en3-323",
-            unit: "Unit 6: Dare to Dream",
-            lesson: "Mona's Red Bike — ص١٠٦",
-            topic: "قراءة: قصة",
-            level: "سهل",
-            text: "According to the text, what does practice bring?",
-            options: [
+            "id": "en3-323",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "قراءة: قصة",
+            "level": "سهل",
+            "text": "According to the text, what does practice bring?",
+            "options": [
                 "Success",
                 "Money",
                 "A bike",
                 "A garden"
             ],
-            answer: 0,
-            explain: "آخر جملة في ص١٠٦: practice brings success."
+            "answer": 0,
+            "explain": "آخر جملة في ص١٠٦: practice brings success."
         },
         {
-            id: "en3-324",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Greetings and Introducing Yourself",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "A friend says to Sami: \"Hello, Sami. How are you?\" What is Sami's reply?",
-            options: [
+            "id": "en3-324",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "A friend says to Sami: \"Hello, Sami. How are you?\" What is Sami's reply?",
+            "options": [
                 "See you later!",
                 "I'm fine, thank you.",
                 "How are you?",
-                "Good night!",
+                "Good night!"
             ],
-            answer: 1,
-            explain: "من ص٩: الرد المناسب على «How are you?» هو «I'm fine, thank you»."
+            "answer": 1,
+            "explain": "من ص٩: الرد المناسب على «How are you?» هو «I'm fine, thank you»."
         },
         {
-            id: "en3-325",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Greetings and Introducing Yourself",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "Rana hears: \"Good morning, Rana!\" What does she answer?",
-            options: [
+            "id": "en3-325",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "Rana hears: \"Good morning, Rana!\" What does she answer?",
+            "options": [
                 "Good morning!",
                 "Good night!",
                 "How do you do?",
-                "See you later!",
+                "See you later!"
             ],
-            answer: 0,
-            explain: "من ص٩: تحية الصباح يُرد عليها بالعبارة نفسها «Good morning!»."
+            "answer": 0,
+            "explain": "من ص٩: تحية الصباح يُرد عليها بالعبارة نفسها «Good morning!»."
         },
         {
-            id: "en3-326",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Greetings and Introducing Yourself",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "Nada hears: \"Nice to meet you, Nada!\" What does she answer?",
-            options: [
+            "id": "en3-326",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "Nada hears: \"Nice to meet you, Nada!\" What does she answer?",
+            "options": [
                 "Good night!",
                 "I'm fine, thank you.",
                 "Good morning!",
-                "Nice to meet you, too.",
+                "Nice to meet you, too."
             ],
-            answer: 3,
-            explain: "من ص٩: الرد على «Nice to meet you» هو «Nice to meet you, too»."
+            "answer": 3,
+            "explain": "من ص٩: الرد على «Nice to meet you» هو «Nice to meet you, too»."
         },
         {
-            id: "en3-327",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Greetings and Introducing Yourself",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "A friend says: \"See you later!\" Which reply fits?",
-            options: [
+            "id": "en3-327",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "A friend says: \"See you later!\" Which reply fits?",
+            "options": [
                 "Good morning!",
                 "I'm fine, thank you.",
                 "Goodbye!",
-                "Nice to meet you, too.",
+                "Nice to meet you, too."
             ],
-            answer: 2,
-            explain: "من ص٩: عبارة «See you later!» تُقابلها «Goodbye!» عند الوداع."
+            "answer": 2,
+            "explain": "من ص٩: عبارة «See you later!» تُقابلها «Goodbye!» عند الوداع."
         },
         {
-            id: "en3-328",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Greetings and Introducing Yourself",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Complete: \"How old are you?\" - \"I am 8 ____ old.\"",
-            options: [
+            "id": "en3-328",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: \"How old are you?\" - \"I am 8 ____ old.\"",
+            "options": [
                 "names",
                 "years",
                 "hellos",
-                "meetings",
+                "meetings"
             ],
-            answer: 1,
-            explain: "من ص٨: نسأل عن العمر بـ«How old are you?» ونجيب «I am eight years old»."
+            "answer": 1,
+            "explain": "من ص٨: نسأل عن العمر بـ«How old are you?» ونجيب «I am eight years old»."
         },
         {
-            id: "en3-329",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Greetings and Introducing Yourself",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Which word means meeting someone for the first time?",
-            options: [
+            "id": "en3-329",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means meeting someone for the first time?",
+            "options": [
                 "meet",
                 "shout",
                 "clean",
-                "wake",
+                "wake"
             ],
-            answer: 0,
-            explain: "من ص٨: الفعل meet يعني أن تتعرف على شخص لأول مرة."
+            "answer": 0,
+            "explain": "من ص٨: الفعل meet يعني أن تتعرف على شخص لأول مرة."
         },
         {
-            id: "en3-330",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Greetings and Introducing Yourself",
-            topic: "Dialogue",
-            level: "سهل",
-            text: "Complete the introduction: \"____, my name is Mariam.\"",
-            options: [
+            "id": "en3-330",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Dialogue",
+            "level": "سهل",
+            "text": "Complete the introduction: \"____, my name is Mariam.\"",
+            "options": [
                 "Goodbye",
                 "Later",
                 "Years",
-                "Hello",
+                "Hello"
             ],
-            answer: 3,
-            explain: "من ص٨: نبدأ التعريف بالنفس بعبارة «Hello, my name is …»."
+            "answer": 3,
+            "explain": "من ص٨: نبدأ التعريف بالنفس بعبارة «Hello, my name is …»."
         },
         {
-            id: "en3-331",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Greetings and Introducing Yourself",
-            topic: "Language in Use",
-            level: "متوسط",
-            text: "What do you say to a friend who you will see again soon?",
-            options: [
+            "id": "en3-331",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Greetings and Introducing Yourself",
+            "topic": "Language in Use",
+            "level": "متوسط",
+            "text": "What do you say to a friend who you will see again soon?",
+            "options": [
                 "Good night!",
                 "Nice to meet you!",
                 "See you later!",
-                "I am 8 years old.",
+                "I am 8 years old."
             ],
-            answer: 2,
-            explain: "من ص٩: نقول «See you later!» لصديق سوف نراه قريبًا."
+            "answer": 2,
+            "explain": "من ص٩: نقول «See you later!» لصديق سوف نراه قريبًا."
         },
         {
-            id: "en3-332",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Phrases",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which classroom phrase tells you to keep the room tidy?",
-            options: [
+            "id": "en3-332",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which classroom phrase tells you to keep the room tidy?",
+            "options": [
                 "Don't shout.",
                 "Keep your classroom clean.",
                 "Raise your hand.",
-                "Sit down.",
+                "Sit down."
             ],
-            answer: 1,
-            explain: "من ص١٠: عبارة «Keep your classroom clean» تعني حافظ على نظافة فصلك."
+            "answer": 1,
+            "explain": "من ص١٠: عبارة «Keep your classroom clean» تعني حافظ على نظافة فصلك."
         },
         {
-            id: "en3-333",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Phrases",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which phrase means \"take your seat\"?",
-            options: [
+            "id": "en3-333",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which phrase means \"take your seat\"?",
+            "options": [
                 "Sit down.",
                 "Stand up.",
                 "Listen carefully.",
-                "Be kind.",
+                "Be kind."
             ],
-            answer: 0,
-            explain: "من ص١٠: «Sit down» تعني اجلس في مكانك."
+            "answer": 0,
+            "explain": "من ص١٠: «Sit down» تعني اجلس في مكانك."
         },
         {
-            id: "en3-334",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Phrases",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Complete the classroom phrase: \"____ your hand before you speak.\"",
-            options: [
+            "id": "en3-334",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete the classroom phrase: \"____ your hand before you speak.\"",
+            "options": [
                 "Close",
                 "Clean",
                 "Shout",
-                "Raise",
+                "Raise"
             ],
-            answer: 3,
-            explain: "من ص١٠: نقول «Raise your hand» قبل أن نتحدث في الفصل."
+            "answer": 3,
+            "explain": "من ص١٠: نقول «Raise your hand» قبل أن نتحدث في الفصل."
         },
         {
-            id: "en3-335",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Phrases",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which phrase asks the students to listen with attention?",
-            options: [
+            "id": "en3-335",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which phrase asks the students to listen with attention?",
+            "options": [
                 "Sit down.",
                 "Don't shout.",
                 "Listen carefully.",
-                "May I go to the bathroom?",
+                "May I go to the bathroom?"
             ],
-            answer: 2,
-            explain: "من ص١٠: «Listen carefully» تعني أنصت باهتمام."
+            "answer": 2,
+            "explain": "من ص١٠: «Listen carefully» تعني أنصت باهتمام."
         },
         {
-            id: "en3-336",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Phrases",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "What does the phrase \"Be kind\" ask you to do?",
-            options: [
+            "id": "en3-336",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does the phrase \"Be kind\" ask you to do?",
+            "options": [
                 "To run in the classroom",
                 "To treat your classmates nicely",
                 "To clean the board",
-                "To open your book",
+                "To open your book"
             ],
-            answer: 1,
-            explain: "من ص١٠: «Be kind» تعني أن تكون لطيفًا مع زملائك."
+            "answer": 1,
+            "explain": "من ص١٠: «Be kind» تعني أن تكون لطيفًا مع زملائك."
         },
         {
-            id: "en3-337",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Phrases",
-            topic: "Language in Use",
-            level: "متوسط",
-            text: "When do you use the phrase \"May I go to the bathroom?\"",
-            options: [
+            "id": "en3-337",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Phrases",
+            "topic": "Language in Use",
+            "level": "متوسط",
+            "text": "When do you use the phrase \"May I go to the bathroom?\"",
+            "options": [
                 "When you need permission to leave the room",
                 "When you want to answer a question",
                 "When you meet a new friend",
-                "When you say goodbye to the teacher",
+                "When you say goodbye to the teacher"
             ],
-            answer: 0,
-            explain: "من ص١٠: «May I go to the bathroom?» نستخدمها لطلب الإذن بالخروج."
+            "answer": 0,
+            "explain": "من ص١٠: «May I go to the bathroom?» نستخدمها لطلب الإذن بالخروج."
         },
         {
-            id: "en3-338",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Rules — ص١٠",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Complete: \"The teacher says, ____ on page 5.\"",
-            options: [
+            "id": "en3-338",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: \"The teacher says, ____ on page 5.\"",
+            "options": [
                 "stand up",
                 "eat",
                 "shout",
-                "open your book",
+                "open your book"
             ],
-            answer: 3,
-            explain: "من ص١١: تقول المعلمة «Open your book on page five» لفتح الكتاب."
+            "answer": 3,
+            "explain": "من ص١١: تقول المعلمة «Open your book on page five» لفتح الكتاب."
         },
         {
-            id: "en3-339",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Rules — ص١٠",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Complete: \"When class starts, we ____.\"",
-            options: [
+            "id": "en3-339",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: \"When class starts, we ____.\"",
+            "options": [
                 "shout",
                 "leave",
                 "sit down",
-                "eat",
+                "eat"
             ],
-            answer: 2,
-            explain: "من ص١١: عند بداية الحصة نجلس في أماكننا «We sit down»."
+            "answer": 2,
+            "explain": "من ص١١: عند بداية الحصة نجلس في أماكننا «We sit down»."
         },
         {
-            id: "en3-340",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Rules — ص١٠",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Which of these is NOT a classroom rule in the lesson?",
-            options: [
+            "id": "en3-340",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which of these is NOT a classroom rule in the lesson?",
+            "options": [
                 "Listen carefully.",
                 "Shout in class.",
                 "Raise your hand.",
-                "Be kind.",
+                "Be kind."
             ],
-            answer: 1,
-            explain: "من ص١١: الصياح في الفصل ليس من قواعد الفصل."
+            "answer": 1,
+            "explain": "من ص١١: الصياح في الفصل ليس من قواعد الفصل."
         },
         {
-            id: "en3-341",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Rules — ص١٠",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which action shows that you follow the rule \"Be kind\"?",
-            options: [
+            "id": "en3-341",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which action shows that you follow the rule \"Be kind\"?",
+            "options": [
                 "You help your classmate.",
                 "You run in the classroom.",
                 "You close your book.",
-                "You shout at your friend.",
+                "You shout at your friend."
             ],
-            answer: 0,
-            explain: "من ص١١: من قواعد «Be kind» مساعدة الزميل."
+            "answer": 0,
+            "explain": "من ص١١: من قواعد «Be kind» مساعدة الزميل."
         },
         {
-            id: "en3-342",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Classroom Rules — ص١٠",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "In the self-check table, which word means that you follow the rule all the time?",
-            options: [
+            "id": "en3-342",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Classroom Rules — ص١٠",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the self-check table, which word means that you follow the rule all the time?",
+            "options": [
                 "Not yet",
                 "Sometimes",
                 "Never",
-                "Always",
+                "Always"
             ],
-            answer: 3,
-            explain: "من ص١١: في جدول التقييم الذاتي تعني كلمة Always أنك تتبع القاعدة دائمًا."
+            "answer": 3,
+            "explain": "من ص١١: في جدول التقييم الذاتي تعني كلمة Always أنك تتبع القاعدة دائمًا."
         },
         {
-            id: "en3-343",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Phonics: the digraph wh",
-            topic: "Phonics",
-            level: "سهل",
-            text: "Complete the question: \"____ do you live?\"",
-            options: [
+            "id": "en3-343",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Complete the question: \"____ do you live?\"",
+            "options": [
                 "What",
                 "White",
                 "Where",
-                "Wheel",
+                "Wheel"
             ],
-            answer: 2,
-            explain: "من ص١٢: نسأل عن المكان بـ«Where do you live?»."
+            "answer": 2,
+            "explain": "من ص١٢: نسأل عن المكان بـ«Where do you live?»."
         },
         {
-            id: "en3-344",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Phonics: the digraph wh",
-            topic: "Phonics",
-            level: "سهل",
-            text: "Which \"wh\" word means a very large sea animal?",
-            options: [
+            "id": "en3-344",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which \"wh\" word means a very large sea animal?",
+            "options": [
                 "wheel",
                 "whale",
                 "white",
-                "when",
+                "when"
             ],
-            answer: 1,
-            explain: "من ص١٢: كلمة whale تعني الحوت، وهو حيوان بحري كبير."
+            "answer": 1,
+            "explain": "من ص١٢: كلمة whale تعني الحوت، وهو حيوان بحري كبير."
         },
         {
-            id: "en3-345",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Phonics: the digraph wh",
-            topic: "Phonics",
-            level: "سهل",
-            text: "Complete: \"My shirt is ____.\"",
-            options: [
+            "id": "en3-345",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Complete: \"My shirt is ____.\"",
+            "options": [
                 "white",
                 "whale",
                 "wheel",
-                "where",
+                "where"
             ],
-            answer: 0,
-            explain: "من ص١٢: نقول «My shirt is white» أي قميصي أبيض."
+            "answer": 0,
+            "explain": "من ص١٢: نقول «My shirt is white» أي قميصي أبيض."
         },
         {
-            id: "en3-346",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Phonics: the digraph wh",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Which \"wh\" word do you use to ask about a thing?",
-            options: [
+            "id": "en3-346",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which \"wh\" word do you use to ask about a thing?",
+            "options": [
                 "Where",
                 "When",
                 "Why",
-                "What",
+                "What"
             ],
-            answer: 3,
-            explain: "من ص١٢: نسأل عن الأشياء بـ«What is your name?»."
+            "answer": 3,
+            "explain": "من ص١٢: نسأل عن الأشياء بـ«What is your name?»."
         },
         {
-            id: "en3-347",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Phonics: the digraph wh",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Complete: \"The teacher asked, ____ are you late?\"",
-            options: [
+            "id": "en3-347",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete: \"The teacher asked, ____ are you late?\"",
+            "options": [
                 "When",
                 "Where",
                 "Why",
-                "What",
+                "What"
             ],
-            answer: 2,
-            explain: "من ص١٢: نسأل عن السبب بـ«Why are you late?»."
+            "answer": 2,
+            "explain": "من ص١٢: نسأل عن السبب بـ«Why are you late?»."
         },
         {
-            id: "en3-348",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Phonics: the digraph wh",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Reorder the letters \"e l h w e\" to make a word from the lesson.",
-            options: [
+            "id": "en3-348",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Phonics: the digraph wh",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Reorder the letters \"e l h w e\" to make a word from the lesson.",
+            "options": [
                 "whale",
                 "wheel",
                 "white",
-                "where",
+                "where"
             ],
-            answer: 1,
-            explain: "من ص١٢: ترتيب الحروف e l h w e يعطي كلمة wheel أي عجلة."
+            "answer": 1,
+            "explain": "من ص١٢: ترتيب الحروف e l h w e يعطي كلمة wheel أي عجلة."
         },
         {
-            id: "en3-349",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which word describes a person who says hello to everyone?",
-            options: [
+            "id": "en3-349",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word describes a person who says hello to everyone?",
+            "options": [
                 "friendly",
                 "shy",
                 "angry",
-                "short",
+                "short"
             ],
-            answer: 0,
-            explain: "من ص١٣: الوصفي friendly يعني ودودًا يسلّم على الجميع."
+            "answer": 0,
+            "explain": "من ص١٣: الوصفي friendly يعني ودودًا يسلّم على الجميع."
         },
         {
-            id: "en3-350",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which word describes a person who helps others when they need it?",
-            options: [
+            "id": "en3-350",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word describes a person who helps others when they need it?",
+            "options": [
                 "shy",
                 "funny",
                 "tall",
-                "helpful",
+                "helpful"
             ],
-            answer: 3,
-            explain: "من ص١٣: helpful تعني شخصًا يساعد غيره عند الحاجة."
+            "answer": 3,
+            "explain": "من ص١٣: helpful تعني شخصًا يساعد غيره عند الحاجة."
         },
         {
-            id: "en3-351",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "The clown makes us laugh. Which word describes him?",
-            options: [
+            "id": "en3-351",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The clown makes us laugh. Which word describes him?",
+            "options": [
                 "shy",
                 "polite",
                 "funny",
-                "tall",
+                "tall"
             ],
-            answer: 2,
-            explain: "من ص١٤: المهرج يضحكنا فهو funny."
+            "answer": 2,
+            "explain": "من ص١٤: المهرج يضحكنا فهو funny."
         },
         {
-            id: "en3-352",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "He does not like to talk much. Which word describes him?",
-            options: [
+            "id": "en3-352",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "He does not like to talk much. Which word describes him?",
+            "options": [
                 "friendly",
                 "shy",
                 "helpful",
-                "funny",
+                "funny"
             ],
-            answer: 1,
-            explain: "من ص١٤: من لا يحب الكلام الكثير shy أي خجول."
+            "answer": 1,
+            "explain": "من ص١٤: من لا يحب الكلام الكثير shy أي خجول."
         },
         {
-            id: "en3-353",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Complete: \"My sister shares her toys. She is very ____.\"",
-            options: [
+            "id": "en3-353",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete: \"My sister shares her toys. She is very ____.\"",
+            "options": [
                 "kind",
                 "shy",
                 "tall",
-                "curly",
+                "curly"
             ],
-            answer: 0,
-            explain: "من ص١٤: الأخت التي تشارك ألعابها kind أي طيبة."
+            "answer": 0,
+            "explain": "من ص١٤: الأخت التي تشارك ألعابها kind أي طيبة."
         },
         {
-            id: "en3-354",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Reading",
-            level: "متوسط",
-            text: "In the text, Laila has big brown eyes and ____.",
-            options: [
+            "id": "en3-354",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the text, Laila has big brown eyes and ____.",
+            "options": [
                 "short hair",
                 "straight hair",
                 "black hair",
-                "curly hair",
+                "curly hair"
             ],
-            answer: 3,
-            explain: "من ص١٥: ليلى لديها شعر مجعد curly hair وعينان بنيتان."
+            "answer": 3,
+            "explain": "من ص١٥: ليلى لديها شعر مجعد curly hair وعينان بنيتان."
         },
         {
-            id: "en3-355",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Reading",
-            level: "سهل",
-            text: "In the text about Mona, what colour is her hair?",
-            options: [
+            "id": "en3-355",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the text about Mona, what colour is her hair?",
+            "options": [
                 "red",
                 "white",
                 "black",
-                "yellow",
+                "yellow"
             ],
-            answer: 2,
-            explain: "من ص١٧: في النص مكتوب «Mona has long black hair» أي شعر أسود طويل."
+            "answer": 2,
+            "explain": "من ص١٧: في النص مكتوب «Mona has long black hair» أي شعر أسود طويل."
         },
         {
-            id: "en3-356",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why does everyone like to play with Mona?",
-            options: [
+            "id": "en3-356",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why does everyone like to play with Mona?",
+            "options": [
                 "Because she is tall and shy",
                 "Because she is friendly, kind and funny",
                 "Because she has short hair",
-                "Because she is quiet",
+                "Because she is quiet"
             ],
-            answer: 1,
-            explain: "من ص١٧: يحب الجميع اللعب مع منى لأنها ودودة وطيبة ومضحكة."
+            "answer": 1,
+            "explain": "من ص١٧: يحب الجميع اللعب مع منى لأنها ودودة وطيبة ومضحكة."
         },
         {
-            id: "en3-357",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Complete: \"It is good to ____ your friends when they need help.\"",
-            options: [
+            "id": "en3-357",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Complete: \"It is good to ____ your friends when they need help.\"",
+            "options": [
                 "help",
                 "tell jokes to",
                 "shout at",
-                "play with",
+                "play with"
             ],
-            answer: 0,
-            explain: "من ص١٨: من الخير أن تساعد أصدقاءك عند الحاجة help."
+            "answer": 0,
+            "explain": "من ص١٨: من الخير أن تساعد أصدقاءك عند الحاجة help."
         },
         {
-            id: "en3-358",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Complete with the verb \"to be\": \"He ____ my brother.\"",
-            options: [
+            "id": "en3-358",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete with the verb \"to be\": \"He ____ my brother.\"",
+            "options": [
                 "am",
                 "are",
                 "be",
-                "is",
+                "is"
             ],
-            answer: 3,
-            explain: "من ص١٦: مع الضمير He نستخدم is من فعل الكينونة."
+            "answer": 3,
+            "explain": "من ص١٦: مع الضمير He نستخدم is من فعل الكينونة."
         },
         {
-            id: "en3-359",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Complete with the verb \"to be\": \"I ____ eight years old.\"",
-            options: [
+            "id": "en3-359",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete with the verb \"to be\": \"I ____ eight years old.\"",
+            "options": [
                 "is",
                 "are",
                 "am",
-                "be",
+                "be"
             ],
-            answer: 2,
-            explain: "من ص١٦: مع الضمير I نستخدم am."
+            "answer": 2,
+            "explain": "من ص١٦: مع الضمير I نستخدم am."
         },
         {
-            id: "en3-360",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Describing People",
-            topic: "Grammar",
-            level: "صعب",
-            text: "Reorder the words to make a correct sentence: \"Egyptian - I - am\"",
-            options: [
+            "id": "en3-360",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Describing People",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Reorder the words to make a correct sentence: \"Egyptian - I - am\"",
+            "options": [
                 "Egyptian I am.",
                 "I am Egyptian.",
                 "Am I Egyptian.",
-                "I Egyptian am.",
+                "I Egyptian am."
             ],
-            answer: 1,
-            explain: "من ص١٨: الترتيب الصحيح هو «I am Egyptian» أي أنا مصري."
+            "answer": 1,
+            "explain": "من ص١٨: الترتيب الصحيح هو «I am Egyptian» أي أنا مصري."
         },
         {
-            id: "en3-361",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Reading",
-            level: "سهل",
-            text: "In the text about Amir, what time does he wake up?",
-            options: [
+            "id": "en3-361",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the text about Amir, what time does he wake up?",
+            "options": [
                 "6 a.m.",
                 "7 a.m.",
                 "8 a.m.",
-                "6:30 a.m.",
+                "6:30 a.m."
             ],
-            answer: 0,
-            explain: "من ص٢٢: يقول أمير «I wake up at six a.m.» أي يستيقظ في السادسة صباحًا."
+            "answer": 0,
+            "explain": "من ص٢٢: يقول أمير «I wake up at six a.m.» أي يستيقظ في السادسة صباحًا."
         },
         {
-            id: "en3-362",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Reading",
-            level: "سهل",
-            text: "What does Amir do right after breakfast?",
-            options: [
+            "id": "en3-362",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does Amir do right after breakfast?",
+            "options": [
                 "He does his homework.",
                 "He makes his bed.",
                 "He watches TV.",
-                "He goes to school.",
+                "He goes to school."
             ],
-            answer: 3,
-            explain: "من ص٢٢: بعد الإفطار يذهب أمير إلى المدرسة."
+            "answer": 3,
+            "explain": "من ص٢٢: بعد الإفطار يذهب أمير إلى المدرسة."
         },
         {
-            id: "en3-363",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Reading",
-            level: "سهل",
-            text: "Where does Amir go after school?",
-            options: [
+            "id": "en3-363",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where does Amir go after school?",
+            "options": [
                 "the park",
                 "the club",
                 "home",
-                "the zoo",
+                "the zoo"
             ],
-            answer: 2,
-            explain: "من ص٢٢: بعد المدرسة يعود أمير إلى البيت."
+            "answer": 2,
+            "explain": "من ص٢٢: بعد المدرسة يعود أمير إلى البيت."
         },
         {
-            id: "en3-364",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which routine does Amir do after school?",
-            options: [
+            "id": "en3-364",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which routine does Amir do after school?",
+            "options": [
                 "He has breakfast.",
                 "He does his homework.",
                 "He gets dressed.",
-                "He brushes his hair.",
+                "He brushes his hair."
             ],
-            answer: 1,
-            explain: "من ص٢٢: بعد المدرسة يؤدي أمير واجبه المنزلي."
+            "answer": 1,
+            "explain": "من ص٢٢: بعد المدرسة يؤدي أمير واجبه المنزلي."
         },
         {
-            id: "en3-365",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Complete: \"I ____ my teeth every morning.\"",
-            options: [
+            "id": "en3-365",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: \"I ____ my teeth every morning.\"",
+            "options": [
                 "brush",
                 "brushes",
                 "brushing",
-                "brushed",
+                "brushed"
             ],
-            answer: 0,
-            explain: "من ص٢٠: نقول «I brush my teeth» أي أنظف أسناني."
+            "answer": 0,
+            "explain": "من ص٢٠: نقول «I brush my teeth» أي أنظف أسناني."
         },
         {
-            id: "en3-366",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Complete: \"I make my ____ to keep it tidy.\"",
-            options: [
+            "id": "en3-366",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Complete: \"I make my ____ to keep it tidy.\"",
+            "options": [
                 "breakfast",
                 "homework",
                 "hair",
-                "bed",
+                "bed"
             ],
-            answer: 3,
-            explain: "من ص٢٤: نقول «I make my bed» أي أرتب سريري."
+            "answer": 3,
+            "explain": "من ص٢٤: نقول «I make my bed» أي أرتب سريري."
         },
         {
-            id: "en3-367",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: \"He ____ football.\"",
-            options: [
+            "id": "en3-367",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: \"He ____ football.\"",
+            "options": [
                 "play",
                 "playes",
                 "plays",
-                "playing",
+                "playing"
             ],
-            answer: 2,
-            explain: "من ص٢٣: مع He نضيف s للفعل فيصبح plays."
+            "answer": 2,
+            "explain": "من ص٢٣: مع He نضيف s للفعل فيصبح plays."
         },
         {
-            id: "en3-368",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: \"They ____ to school every day.\"",
-            options: [
+            "id": "en3-368",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: \"They ____ to school every day.\"",
+            "options": [
                 "goes",
                 "go",
                 "going",
-                "went",
+                "went"
             ],
-            answer: 1,
-            explain: "من ص٢٣: مع They يبقى الفعل go بدون إضافة."
+            "answer": 1,
+            "explain": "من ص٢٣: مع They يبقى الفعل go بدون إضافة."
         },
         {
-            id: "en3-369",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Complete: \"She ____ up at 7 a.m.\"",
-            options: [
+            "id": "en3-369",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete: \"She ____ up at 7 a.m.\"",
+            "options": [
                 "wakes",
                 "wake",
                 "waking",
-                "waked",
+                "waked"
             ],
-            answer: 0,
-            explain: "من ص٢٣: مع She نضيف s للفعل wake فيصبح wakes."
+            "answer": 0,
+            "explain": "من ص٢٣: مع She نضيف s للفعل wake فيصبح wakes."
         },
         {
-            id: "en3-370",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Grammar",
-            level: "صعب",
-            text: "Complete: \"Mariam ____ her teeth every morning.\"",
-            options: [
+            "id": "en3-370",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Complete: \"Mariam ____ her teeth every morning.\"",
+            "options": [
                 "brush",
                 "brushs",
                 "brushing",
-                "brushes",
+                "brushes"
             ],
-            answer: 3,
-            explain: "من ص٢٥: مع مريم نضيف es بعد sh فيصبح brushes."
+            "answer": 3,
+            "explain": "من ص٢٥: مع مريم نضيف es بعد sh فيصبح brushes."
         },
         {
-            id: "en3-371",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Grammar",
-            level: "صعب",
-            text: "Complete: \"We ____ hard at school.\"",
-            options: [
+            "id": "en3-371",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Complete: \"We ____ hard at school.\"",
+            "options": [
                 "studies",
                 "studys",
                 "study",
-                "studying",
+                "studying"
             ],
-            answer: 2,
-            explain: "من ص٢٤: مع We يبقى الفعل study كما هو."
+            "answer": 2,
+            "explain": "من ص٢٤: مع We يبقى الفعل study كما هو."
         },
         {
-            id: "en3-372",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "In the reading text, Sara says she has ____ hair.",
-            options: [
+            "id": "en3-372",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the reading text, Sara says she has ____ hair.",
+            "options": [
                 "short black",
                 "long brown",
                 "curly red",
-                "straight white",
+                "straight white"
             ],
-            answer: 1,
-            explain: "من ص٢٥: تقول سارة «I have long brown hair» أي شعر بني طويل."
+            "answer": 1,
+            "explain": "من ص٢٥: تقول سارة «I have long brown hair» أي شعر بني طويل."
         },
         {
-            id: "en3-373",
-            unit: "Unit 1: Let's Learn Together!",
-            lesson: "Daily Routines — ص١٩",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "In the present simple, what do we add to the verb with he, she or it?",
-            options: [
+            "id": "en3-373",
+            "unit": "Unit 1: Let's Learn Together!",
+            "lesson": "Daily Routines — ص١٩",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "In the present simple, what do we add to the verb with he, she or it?",
+            "options": [
                 "We add -s to the verb",
                 "We add -ed to the verb",
                 "We add -ing to the verb",
-                "We do not change the verb",
+                "We do not change the verb"
             ],
-            answer: 0,
-            explain: "من ص٢٣: نضيف s إلى الفعل مع he وshe وit في المضارع البسيط."
+            "answer": 0,
+            "explain": "من ص٢٣: نضيف s إلى الفعل مع he وshe وit في المضارع البسيط."
         },
         {
-            id: "en3-374",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Your father's father is your ____.",
-            options: [
+            "id": "en3-374",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Your father's father is your ____.",
+            "options": [
                 "uncle",
                 "grandfather",
                 "brother",
-                "cousin",
+                "cousin"
             ],
-            answer: 1,
-            explain: "من ص٢٨: أفراد الأسرة في الدرس هم father و mother و brother و sister و grandfather و grandmother و uncle و aunt و cousin، وأب الأب هو الجد grandfather."
+            "answer": 1,
+            "explain": "من ص٢٨: أفراد الأسرة في الدرس هم father و mother و brother و sister و grandfather و grandmother و uncle و aunt و cousin، وأب الأب هو الجد grandfather."
         },
         {
-            id: "en3-375",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Your mother's sister is your ____.",
-            options: [
+            "id": "en3-375",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Your mother's sister is your ____.",
+            "options": [
                 "aunt",
                 "uncle",
                 "sister",
-                "grandmother",
+                "grandmother"
             ],
-            answer: 0,
-            explain: "من ص٢٨: أخت الأم هي الخالة aunt، وهي من أفراد الأسرة التي عرضها الدرس."
+            "answer": 0,
+            "explain": "من ص٢٨: أخت الأم هي الخالة aunt، وهي من أفراد الأسرة التي عرضها الدرس."
         },
         {
-            id: "en3-376",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "The son of your uncle is your ____.",
-            options: [
+            "id": "en3-376",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The son of your uncle is your ____.",
+            "options": [
                 "brother",
                 "grandfather",
                 "father",
-                "cousin",
+                "cousin"
             ],
-            answer: 3,
-            explain: "من ص٢٨: ابن العم أو ابن الخال هو cousin، وهو من أفراد الأسرة في الدرس."
+            "answer": 3,
+            "explain": "من ص٢٨: ابن العم أو ابن الخال هو cousin، وهو من أفراد الأسرة في الدرس."
         },
         {
-            id: "en3-377",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "The daughter of your parents is your ____.",
-            options: [
+            "id": "en3-377",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The daughter of your parents is your ____.",
+            "options": [
                 "aunt",
                 "cousin",
                 "sister",
-                "mother",
+                "mother"
             ],
-            answer: 2,
-            explain: "من ص٢٨: بنت الأب والأم هي الأخت sister."
+            "answer": 2,
+            "explain": "من ص٢٨: بنت الأب والأم هي الأخت sister."
         },
         {
-            id: "en3-378",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Amira has a kite. ____ kite is flying high.",
-            options: [
+            "id": "en3-378",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Amira has a kite. ____ kite is flying high.",
+            "options": [
                 "His",
+                "Her",
+                "My",
+                "Their"
+            ],
+            "answer": 1,
+            "explain": "من ص٣٠: نستخدم Her مع البنت، فنقول Her kite عن طائرة أميرة."
+        },
+        {
+            "id": "en3-379",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "I have a balloon. ____ balloon is yellow.",
+            "options": [
+                "My",
+                "Her",
+                "His",
+                "Your"
+            ],
+            "answer": 0,
+            "explain": "من ص٣٠: المتكلم يستخدم My، فنقول My balloon عن بالوني."
+        },
+        {
+            "id": "en3-380",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Nader has a new bag. ____ bag is blue.",
+            "options": [
                 "Her",
                 "My",
                 "Their",
+                "His"
             ],
-            answer: 1,
-            explain: "من ص٣٠: نستخدم Her مع البنت، فنقول Her kite عن طائرة أميرة."
+            "answer": 3,
+            "explain": "من ص٣٠: نستخدم His مع الولد، فنقول His bag عن حقيبة نادر."
         },
         {
-            id: "en3-379",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Grammar",
-            level: "سهل",
-            text: "I have a balloon. ____ balloon is yellow.",
-            options: [
-                "My",
-                "Her",
-                "His",
-                "Your",
-            ],
-            answer: 0,
-            explain: "من ص٣٠: المتكلم يستخدم My، فنقول My balloon عن بالوني."
-        },
-        {
-            id: "en3-380",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Nader has a new bag. ____ bag is blue.",
-            options: [
-                "Her",
-                "My",
-                "Their",
-                "His",
-            ],
-            answer: 3,
-            explain: "من ص٣٠: نستخدم His مع الولد، فنقول His bag عن حقيبة نادر."
-        },
-        {
-            id: "en3-381",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Sara loves drawing. ____ pictures are nice.",
-            options: [
+            "id": "en3-381",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Sara loves drawing. ____ pictures are nice.",
+            "options": [
                 "His",
                 "My",
                 "Her",
-                "Their",
+                "Their"
             ],
-            answer: 2,
-            explain: "من ص٣٠: Sara بنت، لذلك نستخدم Her مع الصور التي ترسمها."
+            "answer": 2,
+            "explain": "من ص٣٠: Sara بنت، لذلك نستخدم Her مع الصور التي ترسمها."
         },
         {
-            id: "en3-382",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Which sentence is written correctly?",
-            options: [
+            "id": "en3-382",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which sentence is written correctly?",
+            "options": [
                 "His name Ahmed is.",
                 "His name is Ahmed.",
                 "Name his is Ahmed.",
-                "Ahmed his name is.",
+                "Ahmed his name is."
             ],
-            answer: 1,
-            explain: "من ص٣١: ترتيب الجملة صحيح هكذا His name is Ahmed، وأي ترتيب آخر خطأ."
+            "answer": 1,
+            "explain": "من ص٣١: ترتيب الجملة صحيح هكذا His name is Ahmed، وأي ترتيب آخر خطأ."
         },
         {
-            id: "en3-383",
-            unit: "Unit 2: My Family and I",
-            lesson: "Meet My Family",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Choose the correct sentence about a mother who teaches.",
-            options: [
+            "id": "en3-383",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Meet My Family",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Choose the correct sentence about a mother who teaches.",
+            "options": [
                 "My mother is a teacher.",
                 "My mother are a teacher.",
                 "My mother is teacher.",
-                "My mother am a teacher.",
+                "My mother am a teacher."
             ],
-            answer: 0,
-            explain: "من ص٣٠: مع mother نستخدم is، ولا بد من a قبل الوظيفة، فالجملة الصحيحة My mother is a teacher."
+            "answer": 0,
+            "explain": "من ص٣٠: مع mother نستخدم is، ولا بد من a قبل الوظيفة، فالجملة الصحيحة My mother is a teacher."
         },
         {
-            id: "en3-384",
-            unit: "Unit 2: My Family and I",
-            lesson: "Family Traditions and Celebrations",
-            topic: "Reading",
-            level: "سهل",
-            text: "Which celebration reminds us how brave the Egyptian soldiers are?",
-            options: [
+            "id": "en3-384",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which celebration reminds us how brave the Egyptian soldiers are?",
+            "options": [
                 "Mother's Day",
                 "Sham El-Nessim",
                 "Eid Al-Fitr",
-                "6th of October",
+                "6th of October"
             ],
-            answer: 3,
-            explain: "من ص٣٣: صاحب النص يقول إن احتفاله المفضل هو ٦ أكتوبر لأنه يذكّرنا بشجاعة الجنود المصريين."
+            "answer": 3,
+            "explain": "من ص٣٣: صاحب النص يقول إن احتفاله المفضل هو ٦ أكتوبر لأنه يذكّرنا بشجاعة الجنود المصريين."
         },
         {
-            id: "en3-385",
-            unit: "Unit 2: My Family and I",
-            lesson: "Family Traditions and Celebrations",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "What do families eat on Sham El-Nessim, according to the lesson?",
-            options: [
+            "id": "en3-385",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What do families eat on Sham El-Nessim, according to the lesson?",
+            "options": [
                 "Bread and cheese",
                 "Rice and meat",
                 "Salted fish",
-                "Cake and sweets",
+                "Cake and sweets"
             ],
-            answer: 2,
-            explain: "من ص٣٣: في شم النسيم تذهب الأسرة إلى الحديقة وتأكل السمك المملح salted fish."
+            "answer": 2,
+            "explain": "من ص٣٣: في شم النسيم تذهب الأسرة إلى الحديقة وتأكل السمك المملح salted fish."
         },
         {
-            id: "en3-386",
-            unit: "Unit 2: My Family and I",
-            lesson: "Family Traditions and Celebrations",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What do families do on Sham El-Nessim?",
-            options: [
+            "id": "en3-386",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What do families do on Sham El-Nessim?",
+            "options": [
                 "They visit the school and give gifts.",
                 "They go to the garden all day, play, and eat salted fish.",
                 "They stay at home and study.",
-                "They buy new clothes for the new year.",
+                "They buy new clothes for the new year."
             ],
-            answer: 1,
-            explain: "من ص٣٣: النص يقول إن الأسرة تذهب إلى الحديقة طوال اليوم وتلعب وتأكل السمك المملح."
+            "answer": 1,
+            "explain": "من ص٣٣: النص يقول إن الأسرة تذهب إلى الحديقة طوال اليوم وتلعب وتأكل السمك المملح."
         },
         {
-            id: "en3-387",
-            unit: "Unit 2: My Family and I",
-            lesson: "Family Traditions and Celebrations",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "On which celebration do children give cards and gifts to their mothers?",
-            options: [
+            "id": "en3-387",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "On which celebration do children give cards and gifts to their mothers?",
+            "options": [
                 "Mother's Day",
                 "Eid Al-Fitr",
                 "Sham El-Nessim",
-                "6th of October",
+                "6th of October"
             ],
-            answer: 0,
-            explain: "من ص٣٢: عيد الأم Mother's Day هو يوم تقديم البطاقات والهدايا للأمهات."
+            "answer": 0,
+            "explain": "من ص٣٢: عيد الأم Mother's Day هو يوم تقديم البطاقات والهدايا للأمهات."
         },
         {
-            id: "en3-388",
-            unit: "Unit 2: My Family and I",
-            lesson: "Family Traditions and Celebrations",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Which celebration is shown in the lesson with a crescent moon and a mosque?",
-            options: [
+            "id": "en3-388",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which celebration is shown in the lesson with a crescent moon and a mosque?",
+            "options": [
                 "Mother's Day",
                 "Sham El-Nessim",
                 "6th of October",
-                "Eid Al-Fitr",
+                "Eid Al-Fitr"
             ],
-            answer: 3,
-            explain: "من ص٣٢: صورة عيد الفطر في الدرس تُظهر الأسرة تنظر إلى الهلال أمام المسجد."
+            "answer": 3,
+            "explain": "من ص٣٢: صورة عيد الفطر في الدرس تُظهر الأسرة تنظر إلى الهلال أمام المسجد."
         },
         {
-            id: "en3-389",
-            unit: "Unit 2: My Family and I",
-            lesson: "Family Traditions and Celebrations",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "How many celebrations are presented in this lesson?",
-            options: [
+            "id": "en3-389",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "How many celebrations are presented in this lesson?",
+            "options": [
                 "Two",
                 "Three",
                 "Four",
-                "Five",
+                "Five"
             ],
-            answer: 2,
-            explain: "من ص٣٢: الدرس يعرض أربعة احتفالات: عيد الفطر وشم النسيم وعيد الأم وعيد ٦ أكتوبر."
+            "answer": 2,
+            "explain": "من ص٣٢: الدرس يعرض أربعة احتفالات: عيد الفطر وشم النسيم وعيد الأم وعيد ٦ أكتوبر."
         },
         {
-            id: "en3-390",
-            unit: "Unit 2: My Family and I",
-            lesson: "Family Traditions and Celebrations",
-            topic: "Reading",
-            level: "متوسط",
-            text: "A pupil says his favorite celebration is 6th of October. Why?",
-            options: [
+            "id": "en3-390",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Family Traditions and Celebrations",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "A pupil says his favorite celebration is 6th of October. Why?",
+            "options": [
                 "Because he eats salted fish in the garden.",
                 "Because it reminds us how brave the Egyptian soldiers are.",
                 "Because he gets cards and gifts.",
-                "Because school closes for a long time.",
+                "Because school closes for a long time."
             ],
-            answer: 1,
-            explain: "من ص٣٣: السبب المذكور في النص هو أن ٦ أكتوبر يذكّرنا بشجاعة الجنود المصريين."
+            "answer": 1,
+            "explain": "من ص٣٣: السبب المذكور في النص هو أن ٦ أكتوبر يذكّرنا بشجاعة الجنود المصريين."
         },
         {
-            id: "en3-391",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Letter \"x\" = /gz/ — ص٣٥",
-            topic: "Spelling",
-            level: "سهل",
-            text: "Which letter completes the word e_am, a test you have at school?",
-            options: [
+            "id": "en3-391",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Spelling",
+            "level": "سهل",
+            "text": "Which letter completes the word e_am, a test you have at school?",
+            "options": [
                 "x",
                 "ks",
                 "z",
-                "c",
+                "c"
             ],
-            answer: 0,
-            explain: "من ص٣٥: كلمة exam تُكتب بحرف x الذي يُنطق /gz/."
+            "answer": 0,
+            "explain": "من ص٣٥: كلمة exam تُكتب بحرف x الذي يُنطق /gz/."
         },
         {
-            id: "en3-392",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Letter \"x\" = /gz/ — ص٣٥",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which word completes the sentence: I see the e_it sign, we leave from there.",
-            options: [
+            "id": "en3-392",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word completes the sentence: I see the e_it sign, we leave from there.",
+            "options": [
                 "exam",
                 "exist",
                 "example",
-                "exit",
+                "exit"
             ],
-            answer: 3,
-            explain: "من ص٣٥: كلمة exit تعني باب الخروج، وهي من كلمات الدرس."
+            "answer": 3,
+            "explain": "من ص٣٥: كلمة exit تعني باب الخروج، وهي من كلمات الدرس."
         },
         {
-            id: "en3-393",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Letter \"x\" = /gz/ — ص٣٥",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "I start with E and have an X. I am the way out of a room. What am I?",
-            options: [
+            "id": "en3-393",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "I start with E and have an X. I am the way out of a room. What am I?",
+            "options": [
                 "exam",
                 "example",
                 "exit",
-                "exist",
+                "exist"
             ],
-            answer: 2,
-            explain: "من ص٣٥: حل الفزورة هو exit، أي مخرج الغرفة، ويبدأ بحرف E وفيه حرف X."
+            "answer": 2,
+            "explain": "من ص٣٥: حل الفزورة هو exit، أي مخرج الغرفة، ويبدأ بحرف E وفيه حرف X."
         },
         {
-            id: "en3-394",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Letter \"x\" = /gz/ — ص٣٥",
-            topic: "Spelling",
-            level: "متوسط",
-            text: "Reorder the letters to make a word from the lesson: x e a m",
-            options: [
+            "id": "en3-394",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Reorder the letters to make a word from the lesson: x e a m",
+            "options": [
                 "exit",
                 "exam",
                 "exist",
-                "example",
+                "example"
             ],
-            answer: 1,
-            explain: "من ص٣٥: إعادة ترتيب الحروف x e a m تعطي كلمة exam."
+            "answer": 1,
+            "explain": "من ص٣٥: إعادة ترتيب الحروف x e a m تعطي كلمة exam."
         },
         {
-            id: "en3-395",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Letter \"x\" = /gz/ — ص٣٥",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Which sound does the letter x make in the words exam, exit and example?",
-            options: [
+            "id": "en3-395",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Letter \"x\" = /gz/ — ص٣٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which sound does the letter x make in the words exam, exit and example?",
+            "options": [
                 "/gz/",
                 "/ks/",
                 "/s/",
-                "/z/",
+                "/z/"
             ],
-            answer: 0,
-            explain: "من ص٣٥: عنوان الدرس Phonics Focus Letter x = /gz/، فحرف x في هذه الكلمات يُنطق /gz/."
+            "answer": 0,
+            "explain": "من ص٣٥: عنوان الدرس Phonics Focus Letter x = /gz/، فحرف x في هذه الكلمات يُنطق /gz/."
         },
         {
-            id: "en3-396",
-            unit: "Unit 2: My Family and I",
-            lesson: "My Family Helps Me Grow — ص٣٦",
-            topic: "Reading",
-            level: "سهل",
-            text: "In Nour's text, who takes her to school?",
-            options: [
+            "id": "en3-396",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In Nour's text, who takes her to school?",
+            "options": [
                 "Her brother",
                 "Her grandmother",
                 "Her uncle",
-                "Her father and mother",
+                "Her father and mother"
             ],
-            answer: 3,
-            explain: "من ص٣٧: نور تقول إن أباها وأمها يأخذانها إلى المدرسة."
+            "answer": 3,
+            "explain": "من ص٣٧: نور تقول إن أباها وأمها يأخذانها إلى المدرسة."
         },
         {
-            id: "en3-397",
-            unit: "Unit 2: My Family and I",
-            lesson: "My Family Helps Me Grow — ص٣٦",
-            topic: "Reading",
-            level: "سهل",
-            text: "Who plays with Nour?",
-            options: [
+            "id": "en3-397",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who plays with Nour?",
+            "options": [
                 "Her sister",
                 "Her cousin",
                 "Her brother",
-                "Her teacher",
+                "Her teacher"
             ],
-            answer: 2,
-            explain: "من ص٣٧: نور تقول My brother plays with me، أي أن أخاها يلعب معها."
+            "answer": 2,
+            "explain": "من ص٣٧: نور تقول My brother plays with me، أي أن أخاها يلعب معها."
         },
         {
-            id: "en3-398",
-            unit: "Unit 2: My Family and I",
-            lesson: "My Family Helps Me Grow — ص٣٦",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "In the lesson, who helps you do your homework?",
-            options: [
+            "id": "en3-398",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the lesson, who helps you do your homework?",
+            "options": [
                 "My mother",
                 "My brother",
                 "My father",
-                "My grandmother",
+                "My grandmother"
             ],
-            answer: 1,
-            explain: "من ص٣٦: العبارة في الدرس هي My brother helps me do my homework."
+            "answer": 1,
+            "explain": "من ص٣٦: العبارة في الدرس هي My brother helps me do my homework."
         },
         {
-            id: "en3-399",
-            unit: "Unit 2: My Family and I",
-            lesson: "My Family Helps Me Grow — ص٣٦",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "In the lesson, who reads you a story?",
-            options: [
+            "id": "en3-399",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the lesson, who reads you a story?",
+            "options": [
                 "My grandmother",
                 "My mother",
                 "My sister",
-                "My aunt",
+                "My aunt"
             ],
-            answer: 0,
-            explain: "من ص٣٦: العبارة في الدرس هي My grandmother reads me a story."
+            "answer": 0,
+            "explain": "من ص٣٦: العبارة في الدرس هي My grandmother reads me a story."
         },
         {
-            id: "en3-400",
-            unit: "Unit 2: My Family and I",
-            lesson: "My Family Helps Me Grow — ص٣٦",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What else do Nour's father and mother do for her?",
-            options: [
+            "id": "en3-400",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What else do Nour's father and mother do for her?",
+            "options": [
                 "They read her a story.",
                 "They do her homework.",
                 "They play football with her.",
-                "They cook her lunch.",
+                "They cook her lunch."
             ],
-            answer: 3,
-            explain: "من ص٣٧: نور تقول إن أباها وأمها يأخذانها إلى المدرسة ويطبخان لها الغداء."
+            "answer": 3,
+            "explain": "من ص٣٧: نور تقول إن أباها وأمها يأخذانها إلى المدرسة ويطبخان لها الغداء."
         },
         {
-            id: "en3-401",
-            unit: "Unit 2: My Family and I",
-            lesson: "My Family Helps Me Grow — ص٣٦",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "In the lesson, who cooks food for the family every day?",
-            options: [
+            "id": "en3-401",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "My Family Helps Me Grow — ص٣٦",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the lesson, who cooks food for the family every day?",
+            "options": [
                 "My father",
                 "My brother",
                 "My mother",
-                "My grandmother",
+                "My grandmother"
             ],
-            answer: 2,
-            explain: "من ص٣٦: العبارة في الدرس هي My mother cooks us food every day."
+            "answer": 2,
+            "explain": "من ص٣٦: العبارة في الدرس هي My mother cooks us food every day."
         },
         {
-            id: "en3-402",
-            unit: "Unit 2: My Family and I",
-            lesson: "Jobs in My Family — ص٣٩",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Who helps patients?",
-            options: [
+            "id": "en3-402",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Who helps patients?",
+            "options": [
                 "A baker",
                 "A doctor",
                 "A farmer",
-                "A pilot",
+                "A pilot"
             ],
-            answer: 1,
-            explain: "من ص٤٠: الدرس يقول عن الخالة My aunt works as a doctor. She helps patients."
+            "answer": 1,
+            "explain": "من ص٤٠: الدرس يقول عن الخالة My aunt works as a doctor. She helps patients."
         },
         {
-            id: "en3-403",
-            unit: "Unit 2: My Family and I",
-            lesson: "Jobs in My Family — ص٣٩",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Where does a teacher work?",
-            options: [
+            "id": "en3-403",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Where does a teacher work?",
+            "options": [
                 "At a school",
                 "At a hospital",
                 "On a farm",
-                "At an airport",
+                "At an airport"
             ],
-            answer: 0,
-            explain: "من ص٤٠: الأب في الدرس مدرّس، والنص يقول He works at a school."
+            "answer": 0,
+            "explain": "من ص٤٠: الأب في الدرس مدرّس، والنص يقول He works at a school."
         },
         {
-            id: "en3-404",
-            unit: "Unit 2: My Family and I",
-            lesson: "Jobs in My Family — ص٣٩",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "What does a baker do?",
-            options: [
+            "id": "en3-404",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What does a baker do?",
+            "options": [
                 "He flies planes.",
                 "He helps patients.",
                 "He teaches children.",
-                "He bakes delicious bread.",
+                "He bakes delicious bread."
             ],
-            answer: 3,
-            explain: "من ص٤٠: العم في الدرس خبّاز، والنص يقول He bakes delicious bread."
+            "answer": 3,
+            "explain": "من ص٤٠: العم في الدرس خبّاز، والنص يقول He bakes delicious bread."
         },
         {
-            id: "en3-405",
-            unit: "Unit 2: My Family and I",
-            lesson: "Jobs in My Family — ص٣٩",
-            topic: "Reading",
-            level: "متوسط",
-            text: "In the lesson, what does the mother do?",
-            options: [
+            "id": "en3-405",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the lesson, what does the mother do?",
+            "options": [
                 "She is a doctor and helps patients.",
                 "She is a baker and bakes bread.",
                 "She is a pilot and travels around the world.",
-                "She is a teacher at a school.",
+                "She is a teacher at a school."
             ],
-            answer: 2,
-            explain: "من ص٤٠: النص يقول عن الأم My mother is a pilot. She travels around the world."
+            "answer": 2,
+            "explain": "من ص٤٠: النص يقول عن الأم My mother is a pilot. She travels around the world."
         },
         {
-            id: "en3-406",
-            unit: "Unit 2: My Family and I",
-            lesson: "Jobs in My Family — ص٣٩",
-            topic: "Reading",
-            level: "سهل",
-            text: "In the lesson, what is the job of the uncle?",
-            options: [
+            "id": "en3-406",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the lesson, what is the job of the uncle?",
+            "options": [
                 "A doctor",
                 "A baker",
                 "A pilot",
-                "A farmer",
+                "A farmer"
             ],
-            answer: 1,
-            explain: "من ص٤٠: العم في الدرس خبّاز، لأن النص يقول He is a baker."
+            "answer": 1,
+            "explain": "من ص٤٠: العم في الدرس خبّاز، لأن النص يقول He is a baker."
         },
         {
-            id: "en3-407",
-            unit: "Unit 2: My Family and I",
-            lesson: "Jobs in My Family — ص٣٩",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which job works on a farm and grows plants?",
-            options: [
+            "id": "en3-407",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which job works on a farm and grows plants?",
+            "options": [
                 "A farmer",
                 "A baker",
                 "A pilot",
-                "A doctor",
+                "A doctor"
             ],
-            answer: 0,
-            explain: "من ص٣٩: كلمات الوظائف في الدرس هي farmer و doctor و teacher و baker و pilot، ومن يعمل في المزرعة هو farmer."
+            "answer": 0,
+            "explain": "من ص٣٩: كلمات الوظائف في الدرس هي farmer و doctor و teacher و baker و pilot، ومن يعمل في المزرعة هو farmer."
         },
         {
-            id: "en3-408",
-            unit: "Unit 2: My Family and I",
-            lesson: "Jobs in My Family — ص٣٩",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Complete the sentence: My aunt works as a ____. She helps patients.",
-            options: [
+            "id": "en3-408",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete the sentence: My aunt works as a ____. She helps patients.",
+            "options": [
                 "teacher",
                 "baker",
                 "pilot",
-                "doctor",
+                "doctor"
             ],
-            answer: 3,
-            explain: "من ص٤٠: من تساعد المرضى هي الطبيبة doctor."
+            "answer": 3,
+            "explain": "من ص٤٠: من تساعد المرضى هي الطبيبة doctor."
         },
         {
-            id: "en3-409",
-            unit: "Unit 2: My Family and I",
-            lesson: "Jobs in My Family — ص٣٩",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Complete the sentence: He is a ____. He works at a school.",
-            options: [
+            "id": "en3-409",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Complete the sentence: He is a ____. He works at a school.",
+            "options": [
                 "doctor",
                 "farmer",
                 "teacher",
-                "pilot",
+                "pilot"
             ],
-            answer: 2,
-            explain: "من ص٤٠: من يعمل في المدرسة هو المدرّس teacher."
+            "answer": 2,
+            "explain": "من ص٤٠: من يعمل في المدرسة هو المدرّس teacher."
         },
         {
-            id: "en3-410",
-            unit: "Unit 2: My Family and I",
-            lesson: "Jobs in My Family — ص٣٩",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Reorder the words to form a sentence: cousin - My - a - doctor - is",
-            options: [
+            "id": "en3-410",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Reorder the words to form a sentence: cousin - My - a - doctor - is",
+            "options": [
                 "My doctor is a cousin.",
                 "My cousin is a doctor.",
                 "A cousin my is doctor.",
-                "Doctor is my a cousin.",
+                "Doctor is my a cousin."
             ],
-            answer: 1,
-            explain: "من ص٤٢: الترتيب الصحيح يبدأ بالمبتدأ My cousin ثم is ثم a doctor."
+            "answer": 1,
+            "explain": "من ص٤٢: الترتيب الصحيح يبدأ بالمبتدأ My cousin ثم is ثم a doctor."
         },
         {
-            id: "en3-411",
-            unit: "Unit 2: My Family and I",
-            lesson: "Jobs in My Family — ص٣٩",
-            topic: "Writing",
-            level: "متوسط",
-            text: "Reorder the words to form a sentence: grandfather - His - farmer - is - a",
-            options: [
+            "id": "en3-411",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Jobs in My Family — ص٣٩",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Reorder the words to form a sentence: grandfather - His - farmer - is - a",
+            "options": [
                 "His grandfather is a farmer.",
                 "His farmer is a grandfather.",
                 "A grandfather his is farmer.",
-                "Farmer is his a grandfather.",
+                "Farmer is his a grandfather."
             ],
-            answer: 0,
-            explain: "من ص٤٢: الترتيب الصحيح هو His grandfather is a farmer."
+            "answer": 0,
+            "explain": "من ص٤٢: الترتيب الصحيح هو His grandfather is a farmer."
         },
         {
-            id: "en3-412",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
-            topic: "Spelling",
-            level: "سهل",
-            text: "Which letters complete the word __one?",
-            options: [
+            "id": "en3-412",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Spelling",
+            "level": "سهل",
+            "text": "Which letters complete the word __one?",
+            "options": [
                 "f",
                 "p",
                 "v",
-                "ph",
+                "ph"
             ],
-            answer: 3,
-            explain: "من ص٣٨: كلمة phone تُكتب بالحرفين ph اللذين يُنطقان /f/."
+            "answer": 3,
+            "explain": "من ص٣٨: كلمة phone تُكتب بالحرفين ph اللذين يُنطقان /f/."
         },
         {
-            id: "en3-413",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "You press a button, I make a sound. A memory saved, forever found. What am I?",
-            options: [
+            "id": "en3-413",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "You press a button, I make a sound. A memory saved, forever found. What am I?",
+            "options": [
                 "A phone",
                 "A graph",
                 "A photo",
-                "An elephant",
+                "An elephant"
             ],
-            answer: 2,
-            explain: "من ص٣٨: حل الفزورة هو photo، أي الصورة التي تُحفظ كذكرى."
+            "answer": 2,
+            "explain": "من ص٣٨: حل الفزورة هو photo، أي الصورة التي تُحفظ كذكرى."
         },
         {
-            id: "en3-414",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "I help you call your friend today, even if they are far away. What am I?",
-            options: [
+            "id": "en3-414",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "I help you call your friend today, even if they are far away. What am I?",
+            "options": [
                 "A photo",
                 "A phone",
                 "A graph",
-                "An alphabet",
+                "An alphabet"
             ],
-            answer: 1,
-            explain: "من ص٣٨: حل الفزورة هو phone، أي الهاتف الذي يساعدك على الاتصال بصديقك."
+            "answer": 1,
+            "explain": "من ص٣٨: حل الفزورة هو phone، أي الهاتف الذي يساعدك على الاتصال بصديقك."
         },
         {
-            id: "en3-415",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
-            topic: "Spelling",
-            level: "متوسط",
-            text: "Reorder the letters to make a word from the lesson: h g a p r",
-            options: [
+            "id": "en3-415",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Reorder the letters to make a word from the lesson: h g a p r",
+            "options": [
                 "graph",
                 "phone",
                 "photo",
-                "alphabet",
+                "alphabet"
             ],
-            answer: 0,
-            explain: "من ص٣٨: إعادة ترتيب الحروف h g a p r تعطي كلمة graph."
+            "answer": 0,
+            "explain": "من ص٣٨: إعادة ترتيب الحروف h g a p r تعطي كلمة graph."
         },
         {
-            id: "en3-416",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which word from the lesson means all the letters from A to Z?",
-            options: [
+            "id": "en3-416",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word from the lesson means all the letters from A to Z?",
+            "options": [
                 "graph",
                 "photo",
                 "phone",
-                "alphabet",
+                "alphabet"
             ],
-            answer: 3,
-            explain: "من ص٣٨: كلمة alphabet تعني حروف الهجاء كلها من A إلى Z."
+            "answer": 3,
+            "explain": "من ص٣٨: كلمة alphabet تعني حروف الهجاء كلها من A إلى Z."
         },
         {
-            id: "en3-417",
-            unit: "Unit 2: My Family and I",
-            lesson: "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
-            topic: "Phonics",
-            level: "سهل",
-            text: "The digraph ph makes the same sound as which letter?",
-            options: [
+            "id": "en3-417",
+            "unit": "Unit 2: My Family and I",
+            "lesson": "Phonics: Digraph \"ph\" = /f/ — ص٣٨",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "The digraph ph makes the same sound as which letter?",
+            "options": [
                 "p",
                 "v",
                 "f",
-                "b",
+                "b"
             ],
-            answer: 2,
-            explain: "من ص٣٨: عنوان الدرس Phonics Focus Digraph ph = /f/، أي أن ph يُنطق مثل حرف f."
+            "answer": 2,
+            "explain": "من ص٣٨: عنوان الدرس Phonics Focus Digraph ph = /f/، أي أن ph يُنطق مثل حرف f."
         },
         {
-            id: "en3-418",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Where do you go to buy food?",
-            options: [
+            "id": "en3-418",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Where do you go to buy food?",
+            "options": [
                 "At the library",
                 "At the supermarket",
                 "At the park",
-                "At the museum",
+                "At the museum"
             ],
-            answer: 1,
-            explain: "من ص٤٦: نص السؤال «Where do you buy food?» وإجابته supermarket، أي السوبر ماركت."
+            "answer": 1,
+            "explain": "من ص٤٦: نص السؤال «Where do you buy food?» وإجابته supermarket، أي السوبر ماركت."
         },
         {
-            id: "en3-419",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Where do you read books?",
-            options: [
+            "id": "en3-419",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Where do you read books?",
+            "options": [
                 "At the library",
                 "At the supermarket",
                 "At the park",
-                "At the house",
+                "At the house"
             ],
-            answer: 0,
-            explain: "من ص٤٦: المكتبة library هي المكان الذي تقرأ فيه الكتب."
+            "answer": 0,
+            "explain": "من ص٤٦: المكتبة library هي المكان الذي تقرأ فيه الكتب."
         },
         {
-            id: "en3-420",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Where do you play with friends?",
-            options: [
+            "id": "en3-420",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Where do you play with friends?",
+            "options": [
                 "At the library",
                 "At the museum",
                 "At the train station",
-                "At the park",
+                "At the park"
             ],
-            answer: 3,
-            explain: "من ص٤٦: الحديقة park هي المكان الذي تلعب فيه مع أصدقائك."
+            "answer": 3,
+            "explain": "من ص٤٦: الحديقة park هي المكان الذي تلعب فيه مع أصدقائك."
         },
         {
-            id: "en3-421",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Where do you live?",
-            options: [
+            "id": "en3-421",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Where do you live?",
+            "options": [
                 "In a museum",
                 "In a library",
                 "In a house",
-                "In a train station",
+                "In a train station"
             ],
-            answer: 2,
-            explain: "من ص٤٦: تسأل «Where do you live?» وتكون الإجابة house، أي المنزل الذي تسكن فيه."
+            "answer": 2,
+            "explain": "من ص٤٦: تسأل «Where do you live?» وتكون الإجابة house، أي المنزل الذي تسكن فيه."
         },
         {
-            id: "en3-422",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Which place do you go to when you want to travel by train?",
-            options: [
+            "id": "en3-422",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which place do you go to when you want to travel by train?",
+            "options": [
                 "The library",
                 "The train station",
                 "The park",
-                "The supermarket",
+                "The supermarket"
             ],
-            answer: 1,
-            explain: "من ص٤٥: الدرس يضيف train station، وهو المكان الذي تستقل منه القطار."
+            "answer": 1,
+            "explain": "من ص٤٥: الدرس يضيف train station، وهو المكان الذي تستقل منه القطار."
         },
         {
-            id: "en3-423",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Vocabulary",
-            level: "متوسط",
-            text: "Which place can you visit to see old and special things?",
-            options: [
+            "id": "en3-423",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which place can you visit to see old and special things?",
+            "options": [
                 "The museum",
                 "The park",
                 "The supermarket",
-                "The house",
+                "The house"
             ],
-            answer: 0,
-            explain: "من ص٤٥: المتحف museum هو المكان الذي تشاهد فيه الأشياء القديمة والخاصة."
+            "answer": 0,
+            "explain": "من ص٤٥: المتحف museum هو المكان الذي تشاهد فيه الأشياء القديمة والخاصة."
         },
         {
-            id: "en3-424",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Reading",
-            level: "متوسط",
-            text: "In «Youssef's Busy Day», where did Youssef go first?",
-            options: [
+            "id": "en3-424",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «Youssef's Busy Day», where did Youssef go first?",
+            "options": [
                 "To the museum",
                 "To the park",
                 "To the supermarket",
-                "To the library",
+                "To the library"
             ],
-            answer: 3,
-            explain: "من ص٤٧: بدأ يوسف يومه بالمكتبة library، ثم ذهب بعدها إلى السوبر ماركت."
+            "answer": 3,
+            "explain": "من ص٤٧: بدأ يوسف يومه بالمكتبة library، ثم ذهب بعدها إلى السوبر ماركت."
         },
         {
-            id: "en3-425",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Who went to the supermarket with Youssef?",
-            options: [
+            "id": "en3-425",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who went to the supermarket with Youssef?",
+            "options": [
                 "His dad",
                 "His sister",
                 "His mom",
-                "His teacher",
+                "His teacher"
             ],
-            answer: 2,
-            explain: "من ص٤٧: ذهب يوسف إلى السوبر ماركت مع والدته mom."
+            "answer": 2,
+            "explain": "من ص٤٧: ذهب يوسف إلى السوبر ماركت مع والدته mom."
         },
         {
-            id: "en3-426",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did Youssef see on his way?",
-            options: [
+            "id": "en3-426",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Youssef see on his way?",
+            "options": [
                 "A big museum",
                 "A big train",
                 "A big park",
-                "A big library",
+                "A big library"
             ],
-            answer: 1,
-            explain: "من ص٤٧: مرّ يوسف بمحطة القطار ورأى قطارًا كبيرًا a big train."
+            "answer": 1,
+            "explain": "من ص٤٧: مرّ يوسف بمحطة القطار ورأى قطارًا كبيرًا a big train."
         },
         {
-            id: "en3-427",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Reading",
-            level: "متوسط",
-            text: "After lunch, where did Youssef go in «Youssef's Busy Day»?",
-            options: [
+            "id": "en3-427",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "After lunch, where did Youssef go in «Youssef's Busy Day»?",
+            "options": [
                 "To the museum",
                 "To the library",
                 "To the supermarket",
-                "To the park",
+                "To the park"
             ],
-            answer: 0,
-            explain: "من ص٤٧: بعد الغداء ذهب يوسف إلى المتحف museum."
+            "answer": 0,
+            "explain": "من ص٤٧: بعد الغداء ذهب يوسف إلى المتحف museum."
         },
         {
-            id: "en3-428",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Reading",
-            level: "سهل",
-            text: "Where did Youssef go in the afternoon?",
-            options: [
+            "id": "en3-428",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where did Youssef go in the afternoon?",
+            "options": [
                 "To the library",
                 "To the museum",
                 "To the train station",
-                "To the park",
+                "To the park"
             ],
-            answer: 3,
-            explain: "من ص٤٧: في فترة بعد الظهر ذهب يوسف إلى الحديقة park."
+            "answer": 3,
+            "explain": "من ص٤٧: في فترة بعد الظهر ذهب يوسف إلى الحديقة park."
         },
         {
-            id: "en3-429",
-            unit: "Unit 3: New Adventures",
-            lesson: "Youssef's Busy Day",
-            topic: "Reading",
-            level: "سهل",
-            text: "How was Youssef's day?",
-            options: [
+            "id": "en3-429",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Youssef's Busy Day",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How was Youssef's day?",
+            "options": [
                 "Boring",
                 "Sad",
                 "Busy",
-                "Short",
+                "Short"
             ],
-            answer: 2,
-            explain: "من ص٤٨: أسئلة الفهم في نهاية الدرس تقول إن يوم يوسف كان يومًا مزدحمًا busy."
+            "answer": 2,
+            "explain": "من ص٤٨: أسئلة الفهم في نهاية الدرس تقول إن يوم يوسف كان يومًا مزدحمًا busy."
         },
         {
-            id: "en3-430",
-            unit: "Unit 3: New Adventures",
-            lesson: "Egypt's Landmarks",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "Which landmark is a very tall tower in Cairo?",
-            options: [
+            "id": "en3-430",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which landmark is a very tall tower in Cairo?",
+            "options": [
                 "The Alexandria Library",
                 "The Cairo Tower",
                 "The Pyramids of Giza",
-                "The museum",
+                "The museum"
             ],
-            answer: 1,
-            explain: "من ص٥٠: عرّف الدرس المعالم الثلاثة، ومنها برج القاهرة Cairo Tower وهو برج طويل جدًا في القاهرة."
+            "answer": 1,
+            "explain": "من ص٥٠: عرّف الدرس المعالم الثلاثة، ومنها برج القاهرة Cairo Tower وهو برج طويل جدًا في القاهرة."
         },
         {
-            id: "en3-431",
-            unit: "Unit 3: New Adventures",
-            lesson: "Egypt's Landmarks",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "You can read and borrow many books at ____.",
-            options: [
+            "id": "en3-431",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "You can read and borrow many books at ____.",
+            "options": [
                 "the Alexandria Library",
                 "the Cairo Tower",
                 "the Pyramids of Giza",
-                "the park",
+                "the park"
             ],
-            answer: 0,
-            explain: "من ص٥٠: مكتبة الإسكندرية Alexandria Library هي المكان الذي تقرأ فيه الكتب."
+            "answer": 0,
+            "explain": "من ص٥٠: مكتبة الإسكندرية Alexandria Library هي المكان الذي تقرأ فيه الكتب."
         },
         {
-            id: "en3-432",
-            unit: "Unit 3: New Adventures",
-            lesson: "Egypt's Landmarks",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "The ____ of Giza are very old and famous.",
-            options: [
+            "id": "en3-432",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The ____ of Giza are very old and famous.",
+            "options": [
                 "Towers",
                 "Libraries",
                 "Museums",
-                "Pyramids",
+                "Pyramids"
             ],
-            answer: 3,
-            explain: "من ص٥٠: أهرامات الجيزة The Pyramids of Giza معلم قديم وشهير في مصر."
+            "answer": 3,
+            "explain": "من ص٥٠: أهرامات الجيزة The Pyramids of Giza معلم قديم وشهير في مصر."
         },
         {
-            id: "en3-433",
-            unit: "Unit 3: New Adventures",
-            lesson: "Egypt's Landmarks",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "We visited the Pyramids of Giza ____.",
-            options: [
+            "id": "en3-433",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "We visited the Pyramids of Giza ____.",
+            "options": [
                 "tomorrow",
                 "next week",
                 "yesterday",
-                "every day",
+                "every day"
             ],
-            answer: 2,
-            explain: "من ص٥٠: تمرين ترتيب الجملة «We visited the Pyramids of Giza.» يستخدم الماضي مع yesterday."
+            "answer": 2,
+            "explain": "من ص٥٠: تمرين ترتيب الجملة «We visited the Pyramids of Giza.» يستخدم الماضي مع yesterday."
         },
         {
-            id: "en3-434",
-            unit: "Unit 3: New Adventures",
-            lesson: "Egypt's Landmarks",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which sentence about the Alexandria Library is correct?",
-            options: [
+            "id": "en3-434",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence about the Alexandria Library is correct?",
+            "options": [
                 "I books read at the Alexandria Library.",
                 "I read books at the Alexandria Library.",
                 "Read I books at the Alexandria Library.",
-                "I at read books the Alexandria Library.",
+                "I at read books the Alexandria Library."
             ],
-            answer: 1,
-            explain: "من ص٥٠: تمرين إعادة ترتيب الكلمات يعطي الجملة الصحيحة I read books at the Alexandria Library."
+            "answer": 1,
+            "explain": "من ص٥٠: تمرين إعادة ترتيب الكلمات يعطي الجملة الصحيحة I read books at the Alexandria Library."
         },
         {
-            id: "en3-435",
-            unit: "Unit 3: New Adventures",
-            lesson: "Egypt's Landmarks",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Which sentence about the Cairo Tower is correct?",
-            options: [
+            "id": "en3-435",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence about the Cairo Tower is correct?",
+            "options": [
                 "They visited the Cairo Tower yesterday.",
                 "They yesterday visited tower the Cairo.",
                 "Visited they the Cairo Tower yesterday.",
-                "They the Cairo Tower visited yesterday the.",
+                "They the Cairo Tower visited yesterday the."
             ],
-            answer: 0,
-            explain: "من ص٥٠: الجملة الصحيحة في تمرين الترتيب هي They visited the Cairo Tower yesterday."
+            "answer": 0,
+            "explain": "من ص٥٠: الجملة الصحيحة في تمرين الترتيب هي They visited the Cairo Tower yesterday."
         },
         {
-            id: "en3-436",
-            unit: "Unit 3: New Adventures",
-            lesson: "Egypt's Landmarks",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Which three landmarks does the lesson present?",
-            options: [
+            "id": "en3-436",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Egypt's Landmarks",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which three landmarks does the lesson present?",
+            "options": [
                 "The Eiffel Tower, the museum and the park",
                 "The zoo, the library and the supermarket",
                 "The train station, the museum and the park",
-                "The Cairo Tower, the Alexandria Library and the Pyramids of Giza",
+                "The Cairo Tower, the Alexandria Library and the Pyramids of Giza"
             ],
-            answer: 3,
-            explain: "من ص٥٠: عنوان الدرس Egypt's Landmarks ويعرض ثلاثة معالم هي برج القاهرة ومكتبة الإسكندرية وأهرامات الجيزة."
+            "answer": 3,
+            "explain": "من ص٥٠: عنوان الدرس Egypt's Landmarks ويعرض ثلاثة معالم هي برج القاهرة ومكتبة الإسكندرية وأهرامات الجيزة."
         },
         {
-            id: "en3-437",
-            unit: "Unit 3: New Adventures",
-            lesson: "Laila's Holiday Adventure",
-            topic: "Reading",
-            level: "سهل",
-            text: "Who did Laila travel with?",
-            options: [
+            "id": "en3-437",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who did Laila travel with?",
+            "options": [
                 "Her teacher",
                 "Her friend only",
                 "Her family",
-                "Her cousin only",
+                "Her cousin only"
             ],
-            answer: 2,
-            explain: "من ص٥١: سافرت ليلى مع عائلتها family في رحلة العطلة."
+            "answer": 2,
+            "explain": "من ص٥١: سافرت ليلى مع عائلتها family في رحلة العطلة."
         },
         {
-            id: "en3-438",
-            unit: "Unit 3: New Adventures",
-            lesson: "Laila's Holiday Adventure",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did Laila do at the Cairo Tower?",
-            options: [
+            "id": "en3-438",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Laila do at the Cairo Tower?",
+            "options": [
                 "She read books",
                 "She took pictures",
                 "She rode a camel",
-                "She bought food",
+                "She bought food"
             ],
-            answer: 1,
-            explain: "من ص٥١: في برج القاهرة أخذت ليلى صورًا took pictures."
+            "answer": 1,
+            "explain": "من ص٥١: في برج القاهرة أخذت ليلى صورًا took pictures."
         },
         {
-            id: "en3-439",
-            unit: "Unit 3: New Adventures",
-            lesson: "Laila's Holiday Adventure",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did Laila see from the Cairo Tower?",
-            options: [
+            "id": "en3-439",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Laila see from the Cairo Tower?",
+            "options": [
                 "The whole city",
                 "The whole sea",
                 "The whole school",
-                "The whole zoo",
+                "The whole zoo"
             ],
-            answer: 0,
-            explain: "من ص٥١: من برج القاهرة رأت ليلى المدينة كلها the whole city."
+            "answer": 0,
+            "explain": "من ص٥١: من برج القاهرة رأت ليلى المدينة كلها the whole city."
         },
         {
-            id: "en3-440",
-            unit: "Unit 3: New Adventures",
-            lesson: "Laila's Holiday Adventure",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did Laila love at the Pyramids of Giza?",
-            options: [
+            "id": "en3-440",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Laila love at the Pyramids of Giza?",
+            "options": [
                 "The books",
                 "The towers",
                 "The gardens",
-                "The camels",
+                "The camels"
             ],
-            answer: 3,
-            explain: "من ص٥١: عند أهرامات الجيزة أحبت ليلى الجمال camels."
+            "answer": 3,
+            "explain": "من ص٥١: عند أهرامات الجيزة أحبت ليلى الجمال camels."
         },
         {
-            id: "en3-441",
-            unit: "Unit 3: New Adventures",
-            lesson: "Laila's Holiday Adventure",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Where did Laila read fun books?",
-            options: [
+            "id": "en3-441",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where did Laila read fun books?",
+            "options": [
                 "At the Cairo Tower",
                 "At the Pyramids of Giza",
                 "At the Alexandria Library",
-                "At her school",
+                "At her school"
             ],
-            answer: 2,
-            explain: "من ص٥١: في الإسكندرية قرأت ليلى كتبًا ممتعة في مكتبة الإسكندرية."
+            "answer": 2,
+            "explain": "من ص٥١: في الإسكندرية قرأت ليلى كتبًا ممتعة في مكتبة الإسكندرية."
         },
         {
-            id: "en3-442",
-            unit: "Unit 3: New Adventures",
-            lesson: "Laila's Holiday Adventure",
-            topic: "Reading",
-            level: "سهل",
-            text: "How did Laila describe her holiday?",
-            options: [
+            "id": "en3-442",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Laila's Holiday Adventure",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How did Laila describe her holiday?",
+            "options": [
                 "A boring holiday",
                 "The best holiday ever",
                 "A very short holiday",
-                "A sad holiday",
+                "A sad holiday"
             ],
-            answer: 1,
-            explain: "من ص٥١: قالت ليلى إنها كانت أفضل عطلة على الإطلاق the best holiday ever."
+            "answer": 1,
+            "explain": "من ص٥١: قالت ليلى إنها كانت أفضل عطلة على الإطلاق the best holiday ever."
         },
         {
-            id: "en3-443",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: double consonant endings",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Which of these words ends with a double consonant?",
-            options: [
+            "id": "en3-443",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which of these words ends with a double consonant?",
+            "options": [
                 "grass",
                 "park",
                 "book",
-                "desk",
+                "desk"
             ],
-            answer: 0,
-            explain: "من ص٤٩: قاعدة الدرس أن الكلمة القصيرة التي تنتهي بحرف f أو l أو s أو z تُضاعف، ومن أمثلة ss كلمة grass."
+            "answer": 0,
+            "explain": "من ص٤٩: قاعدة الدرس أن الكلمة القصيرة التي تنتهي بحرف f أو l أو s أو z تُضاعف، ومن أمثلة ss كلمة grass."
         },
         {
-            id: "en3-444",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: double consonant endings",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Complete the word: be__",
-            options: [
+            "id": "en3-444",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word: be__",
+            "options": [
                 "belll",
                 "bel",
                 "beel",
-                "bell",
+                "bell"
             ],
-            answer: 3,
-            explain: "من ص٤٩: تمرين الحروف الناقصة يعطي bell بمضاعفة حرف l."
+            "answer": 3,
+            "explain": "من ص٤٩: تمرين الحروف الناقصة يعطي bell بمضاعفة حرف l."
         },
         {
-            id: "en3-445",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: double consonant endings",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Complete the word: bu__",
-            options: [
+            "id": "en3-445",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word: bu__",
+            "options": [
                 "buz",
                 "buzze",
                 "buzz",
-                "buzs",
+                "buzs"
             ],
-            answer: 2,
-            explain: "من ص٤٩: تمرين الحروف الناقصة يعطي buzz بمضاعفة حرف z."
+            "answer": 2,
+            "explain": "من ص٤٩: تمرين الحروف الناقصة يعطي buzz بمضاعفة حرف z."
         },
         {
-            id: "en3-446",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: double consonant endings",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Complete the word: mi__",
-            options: [
+            "id": "en3-446",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word: mi__",
+            "options": [
                 "mis",
                 "miss",
                 "misse",
-                "mizz",
+                "mizz"
             ],
-            answer: 1,
-            explain: "من ص٤٩: تمرين الحروف الناقصة يعطي miss بمضاعفة حرف s."
+            "answer": 1,
+            "explain": "من ص٤٩: تمرين الحروف الناقصة يعطي miss بمضاعفة حرف s."
         },
         {
-            id: "en3-447",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: double consonant endings",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Which word belongs with the zz group?",
-            options: [
+            "id": "en3-447",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word belongs with the zz group?",
+            "options": [
                 "fuzz",
                 "tell",
                 "class",
-                "cuff",
+                "cuff"
             ],
-            answer: 0,
-            explain: "من ص٤٩: تمرين التصنيف يضع buzz و fuzz في مجموعة zz."
+            "answer": 0,
+            "explain": "من ص٤٩: تمرين التصنيف يضع buzz و fuzz في مجموعة zz."
         },
         {
-            id: "en3-448",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: double consonant endings",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Which word belongs with the ll group?",
-            options: [
+            "id": "en3-448",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: double consonant endings",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word belongs with the ll group?",
+            "options": [
                 "buzz",
                 "less",
                 "staff",
-                "tell",
+                "tell"
             ],
-            answer: 3,
-            explain: "من ص٤٩: تمرين التصنيف يضع tell و well في مجموعة ll."
+            "answer": 3,
+            "explain": "من ص٤٩: تمرين التصنيف يضع tell و well في مجموعة ll."
         },
         {
-            id: "en3-449",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: Digraph \"ck\" — ص٥٣",
-            topic: "Phonics",
-            level: "سهل",
-            text: "Which two letters make the /k/ sound at the end of duck?",
-            options: [
+            "id": "en3-449",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Phonics",
+            "level": "سهل",
+            "text": "Which two letters make the /k/ sound at the end of duck?",
+            "options": [
                 "cc",
                 "k",
                 "ck",
-                "c",
+                "c"
             ],
-            answer: 2,
-            explain: "من ص٥٣: عنوان الدرس Digraph ck = /k/ Sound، فالحرفان ck يُنطقان /k/ في نهاية الكلمة."
+            "answer": 2,
+            "explain": "من ص٥٣: عنوان الدرس Digraph ck = /k/ Sound، فالحرفان ck يُنطقان /k/ في نهاية الكلمة."
         },
         {
-            id: "en3-450",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: Digraph \"ck\" — ص٥٣",
-            topic: "Spelling",
-            level: "متوسط",
-            text: "Reorder the letters to make a word from the lesson: u c k d",
-            options: [
+            "id": "en3-450",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Reorder the letters to make a word from the lesson: u c k d",
+            "options": [
                 "sock",
                 "duck",
                 "back",
-                "neck",
+                "neck"
             ],
-            answer: 1,
-            explain: "من ص٥٣: إعادة ترتيب الحروف u c k d تعطي كلمة duck."
+            "answer": 1,
+            "explain": "من ص٥٣: إعادة ترتيب الحروف u c k d تعطي كلمة duck."
         },
         {
-            id: "en3-451",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: Digraph \"ck\" — ص٥٣",
-            topic: "Spelling",
-            level: "متوسط",
-            text: "Reorder the letters to make a word from the lesson: k o s c",
-            options: [
+            "id": "en3-451",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Reorder the letters to make a word from the lesson: k o s c",
+            "options": [
                 "sock",
                 "duck",
                 "truck",
-                "back",
+                "back"
             ],
-            answer: 0,
-            explain: "من ص٥٣: إعادة ترتيب الحروف k o s c تعطي كلمة sock."
+            "answer": 0,
+            "explain": "من ص٥٣: إعادة ترتيب الحروف k o s c تعطي كلمة sock."
         },
         {
-            id: "en3-452",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: Digraph \"ck\" — ص٥٣",
-            topic: "Spelling",
-            level: "متوسط",
-            text: "Reorder the letters to make a word from the lesson: t k c u r",
-            options: [
+            "id": "en3-452",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Reorder the letters to make a word from the lesson: t k c u r",
+            "options": [
                 "neck",
                 "duck",
                 "sock",
-                "truck",
+                "truck"
             ],
-            answer: 3,
-            explain: "من ص٥٣: إعادة ترتيب الحروف t k c u r تعطي كلمة truck."
+            "answer": 3,
+            "explain": "من ص٥٣: إعادة ترتيب الحروف t k c u r تعطي كلمة truck."
         },
         {
-            id: "en3-453",
-            unit: "Unit 3: New Adventures",
-            lesson: "Phonics: Digraph \"ck\" — ص٥٣",
-            topic: "Phonics",
-            level: "متوسط",
-            text: "Which word does NOT have the digraph ck?",
-            options: [
+            "id": "en3-453",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Phonics: Digraph \"ck\" — ص٥٣",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word does NOT have the digraph ck?",
+            "options": [
                 "duck",
                 "neck",
                 "cat",
-                "back",
+                "back"
             ],
-            answer: 2,
-            explain: "من ص٥٣: كلمات الدرس هي duck و sock و back و neck و truck، وكلمة cat تنتهي بحرف t وليس ck."
+            "answer": 2,
+            "explain": "من ص٥٣: كلمات الدرس هي duck و sock و back و neck و truck، وكلمة cat تنتهي بحرف t وليس ck."
         },
         {
-            id: "en3-454",
-            unit: "Unit 3: New Adventures",
-            lesson: "Punctuation Tips — ص٥٤",
-            topic: "Punctuation",
-            level: "سهل",
-            text: "Every sentence begins with a ____ letter.",
-            options: [
+            "id": "en3-454",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Punctuation",
+            "level": "سهل",
+            "text": "Every sentence begins with a ____ letter.",
+            "options": [
                 "small",
                 "capital",
                 "silent",
-                "double",
+                "double"
             ],
-            answer: 1,
-            explain: "من ص٥٤: قاعدة الدرس أن الجملة تبدأ دائمًا بحرف كبير capital letter."
+            "answer": 1,
+            "explain": "من ص٥٤: قاعدة الدرس أن الجملة تبدأ دائمًا بحرف كبير capital letter."
         },
         {
-            id: "en3-455",
-            unit: "Unit 3: New Adventures",
-            lesson: "Punctuation Tips — ص٥٤",
-            topic: "Punctuation",
-            level: "سهل",
-            text: "What do we put at the end of a question?",
-            options: [
+            "id": "en3-455",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Punctuation",
+            "level": "سهل",
+            "text": "What do we put at the end of a question?",
+            "options": [
                 "A question mark",
                 "A period",
                 "A comma",
-                "A capital letter",
+                "A capital letter"
             ],
-            answer: 0,
-            explain: "من ص٥٤: علامة الاستفهام question mark تُوضع في نهاية السؤال."
+            "answer": 0,
+            "explain": "من ص٥٤: علامة الاستفهام question mark تُوضع في نهاية السؤال."
         },
         {
-            id: "en3-456",
-            unit: "Unit 3: New Adventures",
-            lesson: "Punctuation Tips — ص٥٤",
-            topic: "Punctuation",
-            level: "سهل",
-            text: "Which sentence is a question?",
-            options: [
+            "id": "en3-456",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Punctuation",
+            "level": "سهل",
+            "text": "Which sentence is a question?",
+            "options": [
                 "We went to the supermarket yesterday.",
                 "I saw the Pyramids with my family.",
                 "Cairo Tower is very tall.",
-                "Do you like going to the amusement park?",
+                "Do you like going to the amusement park?"
             ],
-            answer: 3,
-            explain: "من ص٥٤: تمرين إضافة علامة الترقيم يبين أن «Do you like going to the amusement park?» سؤال ينتهي بعلامة استفهام."
+            "answer": 3,
+            "explain": "من ص٥٤: تمرين إضافة علامة الترقيم يبين أن «Do you like going to the amusement park?» سؤال ينتهي بعلامة استفهام."
         },
         {
-            id: "en3-457",
-            unit: "Unit 3: New Adventures",
-            lesson: "Punctuation Tips — ص٥٤",
-            topic: "Punctuation",
-            level: "متوسط",
-            text: "Which sentence about the Pyramids is punctuated correctly?",
-            options: [
+            "id": "en3-457",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Punctuation",
+            "level": "متوسط",
+            "text": "Which sentence about the Pyramids is punctuated correctly?",
+            "options": [
                 "I saw the Pyramids with my family?",
                 "i saw the Pyramids with my family.",
                 "I saw the Pyramids with my family.",
-                "I saw the Pyramids with my family,",
+                "I saw the Pyramids with my family,"
             ],
-            answer: 2,
-            explain: "من ص٥٤: الجملة الخبرية تبدأ بحرف كبير وتنتهي بنقطة، كما في «I saw the Pyramids with my family.»"
+            "answer": 2,
+            "explain": "من ص٥٤: الجملة الخبرية تبدأ بحرف كبير وتنتهي بنقطة، كما في «I saw the Pyramids with my family.»"
         },
         {
-            id: "en3-458",
-            unit: "Unit 3: New Adventures",
-            lesson: "Punctuation Tips — ص٥٤",
-            topic: "Punctuation",
-            level: "متوسط",
-            text: "Which sentence about the shopping mall is punctuated correctly?",
-            options: [
+            "id": "en3-458",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Punctuation",
+            "level": "متوسط",
+            "text": "Which sentence about the shopping mall is punctuated correctly?",
+            "options": [
                 "Is the shopping mall open today.",
                 "Is the shopping mall open today?",
                 "is the shopping mall open today?",
-                "Is the shopping mall open today,",
+                "Is the shopping mall open today,"
             ],
-            answer: 1,
-            explain: "من ص٥٤: تمرين إعادة كتابة الجمل يبين أن السؤال يبدأ بحرف كبير وينتهي بعلامة استفهام."
+            "answer": 1,
+            "explain": "من ص٥٤: تمرين إعادة كتابة الجمل يبين أن السؤال يبدأ بحرف كبير وينتهي بعلامة استفهام."
         },
         {
-            id: "en3-459",
-            unit: "Unit 3: New Adventures",
-            lesson: "Punctuation Tips — ص٥٤",
-            topic: "Punctuation",
-            level: "متوسط",
-            text: "Which sentence needs a question mark at the end?",
-            options: [
+            "id": "en3-459",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Punctuation Tips — ص٥٤",
+            "topic": "Punctuation",
+            "level": "متوسط",
+            "text": "Which sentence needs a question mark at the end?",
+            "options": [
                 "Where is the nearest hospital",
                 "We went to the supermarket yesterday",
                 "My house is next to the hospital",
-                "Cairo Tower is very tall",
+                "Cairo Tower is very tall"
             ],
-            answer: 0,
-            explain: "من ص٥٤: جملة «Where is the nearest hospital» سؤال، لذلك تنتهي بعلامة استفهام."
+            "answer": 0,
+            "explain": "من ص٥٤: جملة «Where is the nearest hospital» سؤال، لذلك تنتهي بعلامة استفهام."
         },
         {
-            id: "en3-460",
-            unit: "Unit 3: New Adventures",
-            lesson: "Samy and the Toy Car",
-            topic: "Grammar",
-            level: "سهل",
-            text: "Which words tell you where something is found?",
-            options: [
+            "id": "en3-460",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Which words tell you where something is found?",
+            "options": [
                 "Punctuation marks",
                 "Capital letters",
                 "Past tense verbs",
-                "Prepositions of place",
+                "Prepositions of place"
             ],
-            answer: 3,
-            explain: "من ص٥٥: درس Map It Out يعرّف حروف الجر Prepositions of Place بأنها كلمات تخبرك أين يوجد الشيء."
+            "answer": 3,
+            "explain": "من ص٥٥: درس Map It Out يعرّف حروف الجر Prepositions of Place بأنها كلمات تخبرك أين يوجد الشيء."
         },
         {
-            id: "en3-461",
-            unit: "Unit 3: New Adventures",
-            lesson: "Samy and the Toy Car",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "The toy car rolled ____ the couch.",
-            options: [
+            "id": "en3-461",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "The toy car rolled ____ the couch.",
+            "options": [
                 "on",
                 "behind",
                 "under",
-                "between",
+                "between"
             ],
-            answer: 2,
-            explain: "من ص٥٦: نص القصة يقول إن السيارة تدحرجت تحت الأريكة rolled under the couch."
+            "answer": 2,
+            "explain": "من ص٥٦: نص القصة يقول إن السيارة تدحرجت تحت الأريكة rolled under the couch."
         },
         {
-            id: "en3-462",
-            unit: "Unit 3: New Adventures",
-            lesson: "Samy and the Toy Car",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Samy looked ____ the curtain.",
-            options: [
+            "id": "en3-462",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Samy looked ____ the curtain.",
+            "options": [
                 "under",
                 "behind",
                 "in",
-                "on",
+                "on"
             ],
-            answer: 1,
-            explain: "من ص٥٦: بحث سامي عن السيارة خلف الستارة behind the curtain."
+            "answer": 1,
+            "explain": "من ص٥٦: بحث سامي عن السيارة خلف الستارة behind the curtain."
         },
         {
-            id: "en3-463",
-            unit: "Unit 3: New Adventures",
-            lesson: "Samy and the Toy Car",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "He looked ____ the TV.",
-            options: [
+            "id": "en3-463",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "He looked ____ the TV.",
+            "options": [
                 "in front of",
                 "between",
                 "under",
-                "in",
+                "in"
             ],
-            answer: 0,
-            explain: "من ص٥٦: بحث سامي أمام التلفاز in front of the TV."
+            "answer": 0,
+            "explain": "من ص٥٦: بحث سامي أمام التلفاز in front of the TV."
         },
         {
-            id: "en3-464",
-            unit: "Unit 3: New Adventures",
-            lesson: "Samy and the Toy Car",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "Then he checked ____ the two chairs.",
-            options: [
+            "id": "en3-464",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Then he checked ____ the two chairs.",
+            "options": [
                 "on",
                 "under",
                 "in front of",
-                "between",
+                "between"
             ],
-            answer: 3,
-            explain: "من ص٥٦: بحث سامي بين الكرسيين between the two chairs."
+            "answer": 3,
+            "explain": "من ص٥٦: بحث سامي بين الكرسيين between the two chairs."
         },
         {
-            id: "en3-465",
-            unit: "Unit 3: New Adventures",
-            lesson: "Samy and the Toy Car",
-            topic: "Reading",
-            level: "سهل",
-            text: "Why couldn't Samy get the toy car out?",
-            options: [
+            "id": "en3-465",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Why couldn't Samy get the toy car out?",
+            "options": [
                 "Because it was broken",
                 "Because it was lost",
                 "Because it was stuck",
-                "Because it was new",
+                "Because it was new"
             ],
-            answer: 2,
-            explain: "من ص٥٦: وجد سامي السيارة لكنها كانت عالقة stuck، ولهذا لم يستطع إخراجها."
+            "answer": 2,
+            "explain": "من ص٥٦: وجد سامي السيارة لكنها كانت عالقة stuck، ولهذا لم يستطع إخراجها."
         },
         {
-            id: "en3-466",
-            unit: "Unit 3: New Adventures",
-            lesson: "Samy and the Toy Car",
-            topic: "Reading",
-            level: "سهل",
-            text: "Who helped Samy?",
-            options: [
+            "id": "en3-466",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who helped Samy?",
+            "options": [
                 "His brother",
                 "His sister",
                 "His mother",
-                "His friend",
+                "His friend"
             ],
-            answer: 1,
-            explain: "من ص٥٦: أخت سامي his sister جاءت لمساعدته."
+            "answer": 1,
+            "explain": "من ص٥٦: أخت سامي his sister جاءت لمساعدته."
         },
         {
-            id: "en3-467",
-            unit: "Unit 3: New Adventures",
-            lesson: "Samy and the Toy Car",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What did his sister use to pull the car out?",
-            options: [
+            "id": "en3-467",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did his sister use to pull the car out?",
+            "options": [
                 "A stick",
                 "A spoon",
                 "A book",
-                "A chair",
+                "A chair"
             ],
-            answer: 0,
-            explain: "من ص٥٦: استخدمت أخته عصا stick لتخرج السيارة من تحت الأريكة."
+            "answer": 0,
+            "explain": "من ص٥٦: استخدمت أخته عصا stick لتخرج السيارة من تحت الأريكة."
         },
         {
-            id: "en3-468",
-            unit: "Unit 3: New Adventures",
-            lesson: "Samy and the Toy Car",
-            topic: "Reading",
-            level: "سهل",
-            text: "Where did Samy put the toy car at the end?",
-            options: [
+            "id": "en3-468",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "Samy and the Toy Car",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where did Samy put the toy car at the end?",
+            "options": [
                 "Under the couch",
                 "Between the chairs",
                 "Behind the curtain",
-                "On the table",
+                "On the table"
             ],
-            answer: 3,
-            explain: "من ص٥٦: في نهاية القصة وضع سامي السيارة على الطاولة on the table."
+            "answer": 3,
+            "explain": "من ص٥٦: في نهاية القصة وضع سامي السيارة على الطاولة on the table."
         },
         {
-            id: "en3-469",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Reading",
-            level: "سهل",
-            text: "Where did the class go?",
-            options: [
+            "id": "en3-469",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where did the class go?",
+            "options": [
                 "To the park",
                 "To the museum",
                 "To the zoo",
-                "To the library",
+                "To the library"
             ],
-            answer: 2,
-            explain: "من ص٥٨: ذهب تلاميذ الصف الثالث في رحلة إلى حديقة الحيوان the zoo."
+            "answer": 2,
+            "explain": "من ص٥٨: ذهب تلاميذ الصف الثالث في رحلة إلى حديقة الحيوان the zoo."
         },
         {
-            id: "en3-470",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Reading",
-            level: "سهل",
-            text: "How did they go to the zoo?",
-            options: [
+            "id": "en3-470",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How did they go to the zoo?",
+            "options": [
                 "By car",
                 "By bus",
                 "By train",
-                "By plane",
+                "By plane"
             ],
-            answer: 1,
-            explain: "من ص٥٨: نص الرحلة يقول إنهم ذهبوا بالحافلة by bus."
+            "answer": 1,
+            "explain": "من ص٥٨: نص الرحلة يقول إنهم ذهبوا بالحافلة by bus."
         },
         {
-            id: "en3-471",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Reading",
-            level: "سهل",
-            text: "What animals did they see?",
-            options: [
+            "id": "en3-471",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What animals did they see?",
+            "options": [
                 "Lions, monkeys and elephants",
                 "Cats and dogs",
                 "Fish and birds",
-                "Camels and horses",
+                "Camels and horses"
             ],
-            answer: 0,
-            explain: "من ص٥٨: رأوا في حديقة الحيوان lions و monkeys و elephants."
+            "answer": 0,
+            "explain": "من ص٥٨: رأوا في حديقة الحيوان lions و monkeys و elephants."
         },
         {
-            id: "en3-472",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How much was the ticket?",
-            options: [
+            "id": "en3-472",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How much was the ticket?",
+            "options": [
                 "10 pounds",
                 "50 pounds",
                 "12 pounds",
-                "20 pounds",
+                "20 pounds"
             ],
-            answer: 3,
-            explain: "من ص٥٨: كان سعر التذكرة ٢٠ pounds كما ورد في النص."
+            "answer": 3,
+            "explain": "من ص٥٨: كان سعر التذكرة ٢٠ pounds كما ورد في النص."
         },
         {
-            id: "en3-473",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Reading",
-            level: "سهل",
-            text: "What did they eat for lunch?",
-            options: [
+            "id": "en3-473",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did they eat for lunch?",
+            "options": [
                 "Rice and fish",
                 "Bread and eggs",
                 "Sandwiches and chips",
-                "Salad and fruit",
+                "Salad and fruit"
             ],
-            answer: 2,
-            explain: "من ص٥٨: في الغداء أكلوا السندوتشات والبطاطس sandwiches and chips."
+            "answer": 2,
+            "explain": "من ص٥٨: في الغداء أكلوا السندوتشات والبطاطس sandwiches and chips."
         },
         {
-            id: "en3-474",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Reading",
-            level: "سهل",
-            text: "What did they drink?",
-            options: [
+            "id": "en3-474",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did they drink?",
+            "options": [
                 "Milk and tea",
                 "Juice and water",
                 "Coffee and juice",
-                "Water only",
+                "Water only"
             ],
-            answer: 1,
-            explain: "من ص٥٨: شربوا العصير والماء juice and water."
+            "answer": 1,
+            "explain": "من ص٥٨: شربوا العصير والماء juice and water."
         },
         {
-            id: "en3-475",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Reading",
-            level: "متوسط",
-            text: "When did the class go on the trip?",
-            options: [
+            "id": "en3-475",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "When did the class go on the trip?",
+            "options": [
                 "Last Monday",
                 "Last Friday",
                 "Last Sunday",
-                "Yesterday",
+                "Yesterday"
             ],
-            answer: 0,
-            explain: "من ص٥٨: بدأت القصة بـ Last Monday، أي يوم الاثنين الماضي."
+            "answer": 0,
+            "explain": "من ص٥٨: بدأت القصة بـ Last Monday، أي يوم الاثنين الماضي."
         },
         {
-            id: "en3-476",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Grammar",
-            level: "سهل",
-            text: "We use the past simple to talk about something that ____.",
-            options: [
+            "id": "en3-476",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "We use the past simple to talk about something that ____.",
+            "options": [
                 "will happen",
                 "is happening now",
                 "happens every day",
-                "happened",
+                "happened"
             ],
-            answer: 3,
-            explain: "من ص٦٠: قاعدة الدرس تقول إننا نستخدم الماضي البسيط للحديث عن شيء حدث happened."
+            "answer": 3,
+            "explain": "من ص٦٠: قاعدة الدرس تقول إننا نستخدم الماضي البسيط للحديث عن شيء حدث happened."
         },
         {
-            id: "en3-477",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Grammar",
-            level: "سهل",
-            text: "For most verbs, we add ____ to make the past simple.",
-            options: [
+            "id": "en3-477",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "For most verbs, we add ____ to make the past simple.",
+            "options": [
                 "-ing",
                 "-s",
                 "-ed",
-                "-es",
+                "-es"
             ],
-            answer: 2,
-            explain: "من ص٦٠: القاعدة أن معظم الأفعال نضيف لها ed لنكوّن الماضي البسيط."
+            "answer": 2,
+            "explain": "من ص٦٠: القاعدة أن معظم الأفعال نضيف لها ed لنكوّن الماضي البسيط."
         },
         {
-            id: "en3-478",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "The past simple of live is ____.",
-            options: [
+            "id": "en3-478",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "The past simple of live is ____.",
+            "options": [
                 "liveed",
                 "lived",
                 "livd",
-                "lives",
+                "lives"
             ],
-            answer: 1,
-            explain: "من ص٦٠: الفعل الذي ينتهي بحرف e نضيف له d فقط، فتصبح live هي lived."
+            "answer": 1,
+            "explain": "من ص٦٠: الفعل الذي ينتهي بحرف e نضيف له d فقط، فتصبح live هي lived."
         },
         {
-            id: "en3-479",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "We ____ our hands before eating.",
-            options: [
+            "id": "en3-479",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "We ____ our hands before eating.",
+            "options": [
                 "cleaned",
                 "clean",
                 "cleaning",
-                "cleans",
+                "cleans"
             ],
-            answer: 0,
-            explain: "من ص٦١: تمرين اختيار الفعل الصحيح يعطي cleaned في الماضي البسيط."
+            "answer": 0,
+            "explain": "من ص٦١: تمرين اختيار الفعل الصحيح يعطي cleaned في الماضي البسيط."
         },
         {
-            id: "en3-480",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "I ____ to school yesterday.",
-            options: [
+            "id": "en3-480",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "I ____ to school yesterday.",
+            "options": [
                 "walk",
                 "walking",
                 "walks",
-                "walked",
+                "walked"
             ],
-            answer: 3,
-            explain: "من ص٦١: مع yesterday نستخدم الماضي البسيط، فالجملة الصحيحة هي I walked to school yesterday."
+            "answer": 3,
+            "explain": "من ص٦١: مع yesterday نستخدم الماضي البسيط، فالجملة الصحيحة هي I walked to school yesterday."
         },
         {
-            id: "en3-481",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "My grandma ____ a cake.",
-            options: [
+            "id": "en3-481",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "My grandma ____ a cake.",
+            "options": [
                 "bakes",
                 "bake",
                 "baked",
-                "baking",
+                "baking"
             ],
-            answer: 2,
-            explain: "من ص٦١: تمرين الدرس يختار baked، لأن الفعل bake ينتهي بحرف e فنضيف d."
+            "answer": 2,
+            "explain": "من ص٦١: تمرين الدرس يختار baked، لأن الفعل bake ينتهي بحرف e فنضيف d."
         },
         {
-            id: "en3-482",
-            unit: "Unit 3: New Adventures",
-            lesson: "A Trip to the Zoo",
-            topic: "Grammar",
-            level: "متوسط",
-            text: "My cousin ____ in Aswan two years ago.",
-            options: [
+            "id": "en3-482",
+            "unit": "Unit 3: New Adventures",
+            "lesson": "A Trip to the Zoo",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "My cousin ____ in Aswan two years ago.",
+            "options": [
                 "lives",
                 "lived",
                 "living",
-                "live",
+                "live"
             ],
-            answer: 1,
-            explain: "من ص٦١: عبارة two years ago تدل على الماضي، فالصواب lived."
+            "answer": 1,
+            "explain": "من ص٦١: عبارة two years ago تدل على الماضي، فالصواب lived."
+        },
+        {
+            "id": "en3-555",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word from the lesson means «to make something not dirty»?",
+            "options": [
+                "donate",
+                "clean",
+                "cheer",
+                "plant"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٣: كلمة clean تعني ينظّف، وهي من كلمات درس Teamwork & Chores."
+        },
+        {
+            "id": "en3-556",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does «tidy up the bed» mean?",
+            "options": [
+                "make the bed neat",
+                "sleep in the bed",
+                "buy a new bed",
+                "paint the bed"
+            ],
+            "answer": 0,
+            "explain": "من ص٨٣ و ص٨٤: tidy up تعني ترتيب، والجملة في التمرين «You should tidy up your bed.» أي يجب ترتيب السرير."
+        },
+        {
+            "id": "en3-557",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In picture 8 on page 84, the boy carries a box of clothes and toys for other people. Which word goes with the picture?",
+            "options": [
+                "cheer",
+                "clean",
+                "tidy up",
+                "donate"
+            ],
+            "answer": 3,
+            "explain": "من ص٨٤: صورة رقم ٨ معها كلمة donate، أي التبرّع بالأشياء لمساعدة الآخرين."
+        },
+        {
+            "id": "en3-558",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Lina hugs her friend because she ____ about her.",
+            "options": [
+                "wins",
+                "plants",
+                "cares",
+                "cleans"
+            ],
+            "answer": 2,
+            "explain": "من ص٨٤: تمرين Read and number the sentences فيه جملة «Lina hugs her friend because she cares.»"
+        },
+        {
+            "id": "en3-559",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The boys are happy because their team ____ the football match.",
+            "options": [
+                "donates",
+                "wins",
+                "plants",
+                "tidies"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٤: صورة رقم ٥ معها كلمة win، والجملة في التمرين «The boys win the football match.»"
+        },
+        {
+            "id": "en3-560",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In picture 6 on page 84, the students raise their hands and shout to support their team. Which word is this?",
+            "options": [
+                "cheer",
+                "share",
+                "care",
+                "plant"
+            ],
+            "answer": 0,
+            "explain": "من ص٨٤: صورة رقم ٦ معها كلمة cheer، أي الهتاف والتشجيع للفريق."
+        },
+        {
+            "id": "en3-561",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In «Having Fun», who are the two children at home?",
+            "options": [
+                "Salma and Youssef",
+                "Omar and Ziad",
+                "Hady and Salma",
+                "Mona and Karim"
+            ],
+            "answer": 3,
+            "explain": "من ص٨٥: بداية القصة تقول Mona and Karim are at home."
+        },
+        {
+            "id": "en3-562",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «Having Fun», what did Mona and Karim tidy up first?",
+            "options": [
+                "The kitchen",
+                "The bedroom",
+                "The living room",
+                "The garden"
+            ],
+            "answer": 2,
+            "explain": "من ص٨٥: القصة تقول First, they tidy up the living room."
+        },
+        {
+            "id": "en3-563",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «Having Fun», what did Mona and Karim clean after tidying the living room?",
+            "options": [
+                "The windows and the door",
+                "The table and the floor",
+                "The dishes and the cups",
+                "The garden and the street"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٥: بعد ترتيب غرفة المعيشة «Then, they clean the table and the floor.»"
+        },
+        {
+            "id": "en3-564",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «Having Fun», what did the mother say at the end?",
+            "options": [
+                "«Good job, team!»",
+                "«Try again!»",
+                "«It is still messy!»",
+                "«Go to bed!»"
+            ],
+            "answer": 0,
+            "explain": "من ص٨٥ و ص٨٦: الأم ابتسمت وقالت «Good job, team!» في نهاية القصة."
+        },
+        {
+            "id": "en3-565",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork & Chores — ص٨٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «Having Fun», why were Mona and Karim happy?",
+            "options": [
+                "Because they watched television",
+                "Because they went to the park",
+                "Because they got money",
+                "Because they helped their mother"
+            ],
+            "answer": 3,
+            "explain": "من ص٨٥: القصة تقول إنهما عملا معًا وتشاركا الأعمال وكانا سعيدين بالمساعدة «They are happy to help.»"
+        },
+        {
+            "id": "en3-566",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where did Omar, Youssef and Ziad go?",
+            "options": [
+                "To the school",
+                "To the library",
+                "To the park",
+                "To the market"
+            ],
+            "answer": 2,
+            "explain": "من ص٨٧: بداية النص تقول Omar, Youssef, and Ziad went to the park."
+        },
+        {
+            "id": "en3-567",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was too big to jump over in the park?",
+            "options": [
+                "A wall",
+                "A puddle",
+                "A tree",
+                "A river"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٧: النص يقول They saw a big puddle. It was too big to jump over."
+        },
+        {
+            "id": "en3-568",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who found a piece of wood?",
+            "options": [
+                "Omar",
+                "Youssef",
+                "Ziad",
+                "The dog"
+            ],
+            "answer": 0,
+            "explain": "من ص٨٧: النص يقول Omar found a piece of wood."
+        },
+        {
+            "id": "en3-569",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the three boys make with the piece of wood?",
+            "options": [
+                "A boat",
+                "A house",
+                "A table",
+                "A bridge"
+            ],
+            "answer": 3,
+            "explain": "من ص٨٧: صنع الأولاد جسرًا جيدًا «make a good bridge» ليعبروا فوق البركة."
+        },
+        {
+            "id": "en3-570",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who helped Omar make the bridge?",
+            "options": [
+                "The dog and the teacher",
+                "Only Ziad",
+                "Youssef and Ziad",
+                "Nobody helped him"
+            ],
+            "answer": 2,
+            "explain": "من ص٨٧: النص يقول Youssef and Ziad helped him make a good bridge."
+        },
+        {
+            "id": "en3-571",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the dog do when it came by?",
+            "options": [
+                "It jumped in the puddle",
+                "It wagged its tail",
+                "It ran away",
+                "It crossed the bridge"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٧: النص يقول A dog came by and wagged its tail، وكان الأولاد سعداء."
+        },
+        {
+            "id": "en3-572",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Action verbs are words that ____.",
+            "options": [
+                "show what someone does",
+                "name a person",
+                "describe a place",
+                "tell the time"
+            ],
+            "answer": 0,
+            "explain": "من ص٨٩: صندوق Language in Use يقول إن أفعال الحركة أفعال تدل على ما يفعله الشخص."
+        },
+        {
+            "id": "en3-573",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which word from the Language in Use box is an action verb?",
+            "options": [
+                "green",
+                "big",
+                "good",
+                "plan"
+            ],
+            "answer": 3,
+            "explain": "من ص٨٩: كلمة plan من أفعال الحركة في الصندوق: «They plan their project first.»"
+        },
+        {
+            "id": "en3-574",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct verb: The students ____ the questions together.",
+            "options": [
+                "help",
+                "fix",
+                "answer",
+                "plan"
+            ],
+            "answer": 2,
+            "explain": "من ص٨٩: تمرين Choose the correct verb يعطي answer في جملة The students answer the questions together."
+        },
+        {
+            "id": "en3-575",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct verb: They ____ the broken chair in class.",
+            "options": [
+                "plan",
+                "fix",
+                "find",
+                "agree"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٩: تمرين الدرس يعطي fix في جملة They fix the broken chair in class."
+        },
+        {
+            "id": "en3-576",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "We use a ____ at the end of a question.",
+            "options": [
+                "question mark",
+                "period",
+                "comma",
+                "capital letter"
+            ],
+            "answer": 0,
+            "explain": "من ص٩٠: صندوق Tip يقول نستخدم علامة الاستفهام question mark في نهاية السؤال."
+        },
+        {
+            "id": "en3-577",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork at School — ص٨٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "According to the Tip box, we put a comma after words like ____.",
+            "options": [
+                "the subject of the sentence",
+                "every verb",
+                "the last word of a sentence",
+                "Then, First and Finally"
+            ],
+            "answer": 3,
+            "explain": "من ص٩٠: صندوق Tip يقول نضع فاصلة comma بعد Then و First و Finally."
+        },
+        {
+            "id": "en3-578",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "«g» has a hard sound when it is followed by ____.",
+            "options": [
+                "e, i or y",
+                "only i",
+                "a, o or u",
+                "only e"
+            ],
+            "answer": 2,
+            "explain": "من ص٨٧: القاعدة تقول إن g تُنطق قوية إذا جاء بعدها a أو o أو u أو جاءت في نهاية الكلمة."
+        },
+        {
+            "id": "en3-579",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which of these words has the hard /g/ sound, like «game»?",
+            "options": [
+                "giraffe",
+                "game",
+                "page",
+                "Egypt"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٧: مثال الدرس على النطق القوي هو game، أما giraffe و page و Egypt ففيها النطق اللين."
+        },
+        {
+            "id": "en3-580",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "In the word «dog», where does the hard /g/ sound come?",
+            "options": [
+                "At the end of the word",
+                "After the letter a",
+                "After the letter o",
+                "After the letter u"
+            ],
+            "answer": 0,
+            "explain": "من ص٨٧: القاعدة تقول إن g تكون قوية أيضًا في نهاية الكلمة، ومن الأمثلة dog."
+        },
+        {
+            "id": "en3-581",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the missing letter: _ um",
+            "options": [
+                "j",
+                "c",
+                "d",
+                "g"
+            ],
+            "answer": 3,
+            "explain": "من ص٨٧: تمرين Listen and fill in the missing letter يعطي gum بحرف g."
+        },
+        {
+            "id": "en3-582",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the missing letter: do _",
+            "options": [
+                "j",
+                "k",
+                "g",
+                "d"
+            ],
+            "answer": 2,
+            "explain": "من ص٨٧: تمرين الحروف الناقصة يعطي dog بحرف g في نهاية الكلمة."
+        },
+        {
+            "id": "en3-583",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the missing letter: _ ood",
+            "options": [
+                "j",
+                "g",
+                "w",
+                "b"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٧: تمرين الحروف الناقصة يعطي good بحرف g."
+        },
+        {
+            "id": "en3-584",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the missing letter: _ reen",
+            "options": [
+                "g",
+                "j",
+                "k",
+                "c"
+            ],
+            "answer": 0,
+            "explain": "من ص٨٧: تمرين الحروف الناقصة يعطي green بحرف g، وهي كلمة وردت أيضًا في نص ص٨٧."
+        },
+        {
+            "id": "en3-585",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Rearrange the letters to make a word from the lesson: m g u",
+            "options": [
+                "mug",
+                "gym",
+                "gush",
+                "gum"
+            ],
+            "answer": 3,
+            "explain": "من ص٨٧: إعادة ترتيب الحروف m g u تعطي كلمة gum."
+        },
+        {
+            "id": "en3-586",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Rearrange the letters to make a word from the lesson: g n e e r",
+            "options": [
+                "genre",
+                "negre",
+                "green",
+                "grene"
+            ],
+            "answer": 2,
+            "explain": "من ص٨٧: إعادة ترتيب الحروف g n e e r تعطي كلمة green."
+        },
+        {
+            "id": "en3-587",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: Hard \"g\" — ص٨٧",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Rearrange the letters to make a word from the lesson: g d o",
+            "options": [
+                "god",
+                "dog",
+                "dgo",
+                "dodge"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٧: إعادة ترتيب الحروف g d o تعطي كلمة dog."
+        },
+        {
+            "id": "en3-588",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Salma and Youssef have at school?",
+            "options": [
+                "A project",
+                "A test",
+                "A party",
+                "A football match"
+            ],
+            "answer": 0,
+            "explain": "من ص٨٨: بداية القصة تقول Salma and Youssef had a project at school."
+        },
+        {
+            "id": "en3-589",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was Salma and Youssef's problem at first?",
+            "options": [
+                "They lost their pencils",
+                "They were late for school",
+                "They forgot their books",
+                "They could not agree on what to do"
+            ],
+            "answer": 3,
+            "explain": "من ص٨٨: النص يقول At first, they couldn't agree on what to do."
+        },
+        {
+            "id": "en3-590",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Salma and Youssef solve their problem?",
+            "options": [
+                "They asked another class",
+                "They stopped the project",
+                "They started to share ideas",
+                "They worked alone"
+            ],
+            "answer": 2,
+            "explain": "من ص٨٨: بعد الخلاف «Then, they started to share ideas.» وهكذا حلّا المشكلة."
+        },
+        {
+            "id": "en3-591",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Salma do on the project?",
+            "options": [
+                "She drew",
+                "She wrote",
+                "She painted the poster",
+                "She read a story"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٨: النص يقول Salma wrote, and Youssef drew."
+        },
+        {
+            "id": "en3-592",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Youssef do on the project?",
+            "options": [
+                "He drew",
+                "He wrote",
+                "He cut paper",
+                "He cleaned the class"
+            ],
+            "answer": 0,
+            "explain": "من ص٨٨: النص يقول Salma wrote, and Youssef drew، فرسم يوسف."
+        },
+        {
+            "id": "en3-593",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Youssef do when Salma felt tired?",
+            "options": [
+                "He finished alone",
+                "He called the teacher",
+                "He went home",
+                "He helped her"
+            ],
+            "answer": 3,
+            "explain": "من ص٨٨: النص يقول When Salma felt tired, Youssef helped her."
+        },
+        {
+            "id": "en3-594",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did the teacher say about the project?",
+            "options": [
+                "«Try again!»",
+                "«It is late!»",
+                "«Good job!»",
+                "«Be quiet!»"
+            ],
+            "answer": 2,
+            "explain": "من ص٨٨: في نهاية القصة كان المعلم سعيدًا وقال «Good job!»."
+        },
+        {
+            "id": "en3-595",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Salma and Youssef work on the project?",
+            "options": [
+                "They worked alone and did not talk",
+                "They showed care and worked well together",
+                "They argued all the time",
+                "They copied from a book"
+            ],
+            "answer": 1,
+            "explain": "من ص٨٨: النص يقول They showed care and worked well together."
+        },
+        {
+            "id": "en3-596",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word from the story means «to have the same idea»?",
+            "options": [
+                "agree",
+                "share",
+                "finish",
+                "draw"
+            ],
+            "answer": 0,
+            "explain": "من ص٨٨: كلمة agree تعني يتفق، وقد وردت في جملة they couldn't agree on what to do."
+        },
+        {
+            "id": "en3-597",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "We Share, We Care — ص٨٨",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which sentence from the story tells the end of the work?",
+            "options": [
+                "At first, they couldn't agree on what to do.",
+                "Then, they started to share ideas.",
+                "When Salma felt tired, Youssef helped her.",
+                "Finally, they finished the project."
+            ],
+            "answer": 3,
+            "explain": "من ص٨٨: جملة النهاية هي Finally, they finished the project، وفيها أداة الربط Finally."
+        },
+        {
+            "id": "en3-598",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In «We win together!», where did Omar and his friends play football?",
+            "options": [
+                "In the park",
+                "In the street",
+                "At school",
+                "At the club"
+            ],
+            "answer": 2,
+            "explain": "من ص٩١: بداية القصة تقول Omar and his friends played football at school."
+        },
+        {
+            "id": "en3-599",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «We win together!», what did the coach tell the team to do?",
+            "options": [
+                "«Run faster!»",
+                "«Work as a team!»",
+                "«Stop playing!»",
+                "«Pass to Omar only!»"
+            ],
+            "answer": 1,
+            "explain": "من ص٩١: المدرب قال «Work as a team!» أي اعملوا كفريق واحد."
+        },
+        {
+            "id": "en3-600",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «We win together!», who scored the goal?",
+            "options": [
+                "Karim",
+                "Omar",
+                "The coach",
+                "A player from the other team"
+            ],
+            "answer": 0,
+            "explain": "من ص٩١: النص يقول Omar passed to Karim, and Karim scored، فكريم هو من سجل."
+        },
+        {
+            "id": "en3-601",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «We win together!», who passed the ball to Karim?",
+            "options": [
+                "The coach",
+                "Karim himself",
+                "A friend from the other team",
+                "Omar"
+            ],
+            "answer": 3,
+            "explain": "من ص٩١: النص يقول Omar passed to Karim، فعمر هو من مرّر الكرة."
+        },
+        {
+            "id": "en3-602",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In «We win together!», what did everyone do after the goal?",
+            "options": [
+                "They went home",
+                "They stopped the match",
+                "They cheered",
+                "They sat down"
+            ],
+            "answer": 2,
+            "explain": "من ص٩١: بعد الهدف «Everyone cheered.» أي هتف الجميع."
+        },
+        {
+            "id": "en3-603",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the story, why did the team win?",
+            "options": [
+                "Because they played alone",
+                "Because they worked together",
+                "Because the other team was late",
+                "Because the coach scored"
+            ],
+            "answer": 1,
+            "explain": "من ص٩١: النص يقول They didn't win alone, they won together، فالسبب هو العمل معًا."
+        },
+        {
+            "id": "en3-604",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The story says teamwork made the game ____.",
+            "options": [
+                "fun and fair",
+                "long and hard",
+                "slow and boring",
+                "easy and quiet"
+            ],
+            "answer": 0,
+            "explain": "من ص٩١: آخر جملة في القصة «Teamwork made the game fun and fair.»"
+        },
+        {
+            "id": "en3-605",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Teamwork in Sports",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «We win together!», what did all the players want at first?",
+            "options": [
+                "To rest",
+                "To change the team",
+                "To leave the match",
+                "To score"
+            ],
+            "answer": 3,
+            "explain": "من ص٩١: النص يقول At first, they all wanted to score، أي أراد الجميع التسجيل."
+        },
+        {
+            "id": "en3-606",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "«g» usually makes a soft sound when it is followed by ____.",
+            "options": [
+                "a, o or u",
+                "only a",
+                "e, i or y",
+                "only o"
+            ],
+            "answer": 2,
+            "explain": "من ص٩٣: القاعدة تقول إن g تُنطق لينة عادة إذا جاء بعدها e أو i أو y."
+        },
+        {
+            "id": "en3-607",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word has the soft «g» sound?",
+            "options": [
+                "game",
+                "giraffe",
+                "goat",
+                "garden"
+            ],
+            "answer": 1,
+            "explain": "من ص٩٣: giraffe من أمثلة النطق اللين في الدرس، أما game و goat و garden ففيها نطق قوي."
+        },
+        {
+            "id": "en3-608",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word from the exercise has the hard «g» sound?",
+            "options": [
+                "goat",
+                "page",
+                "giraffe",
+                "Egypt"
+            ],
+            "answer": 0,
+            "explain": "من ص٩٣: تمرين اختيار الكلمة اللينة يضع goat خارج الإجابة لأن g فيها قوية، أما page و giraffe و Egypt ففيها نطق لين."
+        },
+        {
+            "id": "en3-609",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the missing letter: _ iraffe",
+            "options": [
+                "j",
+                "d",
+                "y",
+                "g"
+            ],
+            "answer": 3,
+            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي giraffe بحرف g."
+        },
+        {
+            "id": "en3-610",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the missing letter: E _ ypt",
+            "options": [
+                "j",
+                "k",
+                "g",
+                "c"
+            ],
+            "answer": 2,
+            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي Egypt بحرف g."
+        },
+        {
+            "id": "en3-611",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the missing letter: pa _ e",
+            "options": [
+                "j",
+                "g",
+                "d",
+                "z"
+            ],
+            "answer": 1,
+            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي page بحرف g."
+        },
+        {
+            "id": "en3-612",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the missing letter: hu _ e",
+            "options": [
+                "g",
+                "j",
+                "d",
+                "z"
+            ],
+            "answer": 0,
+            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي huge بحرف g."
+        },
+        {
+            "id": "en3-613",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Rearrange the letters to make a word from the lesson: f f a g i r e",
+            "options": [
+                "girafe",
+                "graffe",
+                "girafee",
+                "giraffe"
+            ],
+            "answer": 3,
+            "explain": "من ص٩٣: إعادة ترتيب الحروف تعطي كلمة giraffe، وهي من أمثلة النطق اللين."
+        },
+        {
+            "id": "en3-614",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Rearrange the letters to make a word from the lesson: t p y e g",
+            "options": [
+                "Eygpt",
+                "Egpyt",
+                "Egypt",
+                "Eyptg"
+            ],
+            "answer": 2,
+            "explain": "من ص٩٣: إعادة ترتيب الحروف t p y e g تعطي كلمة Egypt."
+        },
+        {
+            "id": "en3-615",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "Phonics: soft g",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Rearrange the letters to make a word from the lesson: g e u h",
+            "options": [
+                "heug",
+                "huge",
+                "hgue",
+                "hug"
+            ],
+            "answer": 1,
+            "explain": "من ص٩٣: إعادة ترتيب الحروف g e u h تعطي كلمة huge."
+        },
+        {
+            "id": "en3-616",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does the word «donate» mean in the lesson?",
+            "options": [
+                "to give things to help people",
+                "to sell things for money",
+                "to keep things at home",
+                "to make new things"
+            ],
+            "answer": 0,
+            "explain": "من ص٩٦: صندوق Vocabulary يعرّف donate بأنه إعطاء الأشياء لمساعدة الناس."
+        },
+        {
+            "id": "en3-617",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "What does the word «plant» mean in the lesson?",
+            "options": [
+                "to pick flowers from a garden",
+                "to clean the street",
+                "to give clothes to children",
+                "to put a flower or tree in the ground"
+            ],
+            "answer": 3,
+            "explain": "من ص٩٦: صندوق Vocabulary يعرّف plant بأنه وضع زهرة أو شجرة في الأرض."
+        },
+        {
+            "id": "en3-618",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the lesson pictures, what do Ahmed and Mariam donate?",
+            "options": [
+                "Books",
+                "Toys",
+                "Clothes",
+                "Food"
+            ],
+            "answer": 2,
+            "explain": "من ص٩٤: الجملة تحت الصورة تقول Ahmed and Mariam donate clothes to people."
+        },
+        {
+            "id": "en3-619",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the lesson pictures, what does Laila plant near her house?",
+            "options": [
+                "Flowers",
+                "A tree",
+                "A small garden",
+                "Vegetables"
+            ],
+            "answer": 1,
+            "explain": "من ص٩٤: الجملة تحت الصورة تقول Laila plants a tree near her house."
+        },
+        {
+            "id": "en3-620",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the dialog on page 95, what is Omar helping to clean?",
+            "options": [
+                "The park",
+                "The school",
+                "The street",
+                "The library"
+            ],
+            "answer": 0,
+            "explain": "من ص٩٥: عمر يقول I am helping clean the park، فهو ينظف الحديقة العامة."
+        },
+        {
+            "id": "en3-621",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the dialog on page 95, what does Sara say they can plant?",
+            "options": [
+                "Trees",
+                "Books",
+                "Clothes",
+                "Flowers"
+            ],
+            "answer": 3,
+            "explain": "من ص٩٥: سارة تقول We can plant flowers، أي يمكنهما زراعة زهور."
+        },
+        {
+            "id": "en3-622",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the dialog on page 95, what can Omar and Sara donate to the school library?",
+            "options": [
+                "Clothes",
+                "Toys",
+                "Books",
+                "Flowers"
+            ],
+            "answer": 2,
+            "explain": "من ص٩٥: عمر يقول And we can donate books to the school library."
+        },
+        {
+            "id": "en3-623",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In «We Help Our Neighborhood!», who are the two children?",
+            "options": [
+                "Mona and Karim",
+                "Hady and Salma",
+                "Ahmed and Mariam",
+                "Omar and Ziad"
+            ],
+            "answer": 1,
+            "explain": "من ص٩٦: بداية القصة تقول Hady and Salma want to help their neighborhood."
+        },
+        {
+            "id": "en3-624",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «We Help Our Neighborhood!», what do Hady and Salma clean first?",
+            "options": [
+                "The street",
+                "The school",
+                "The park",
+                "The classroom"
+            ],
+            "answer": 0,
+            "explain": "من ص٩٦: القصة تقول First, they clean the street."
+        },
+        {
+            "id": "en3-625",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «We Help Our Neighborhood!», where do Hady and Salma plant trees?",
+            "options": [
+                "Near the hospital",
+                "In the park",
+                "In front of their house",
+                "Near the school"
+            ],
+            "answer": 3,
+            "explain": "من ص٩٦: القصة تقول Then, they plant trees near the school."
+        },
+        {
+            "id": "en3-626",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «We Help Our Neighborhood!», what do Hady and Salma donate to children?",
+            "options": [
+                "Books and pencils",
+                "Food and water",
+                "Clothes and toys",
+                "Trees and flowers"
+            ],
+            "answer": 2,
+            "explain": "من ص٩٦: القصة تقول After that, they donate clothes and toys to children."
+        },
+        {
+            "id": "en3-627",
+            "unit": "Unit 5: Together Is Better",
+            "lesson": "I Help My Community!",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In «We Help Our Neighborhood!», what did the teacher say to the children?",
+            "options": [
+                "«Good luck!»",
+                "«Well done!»",
+                "«Be careful!»",
+                "«Come here!»"
+            ],
+            "answer": 1,
+            "explain": "من ص٩٦: المعلم قال «Well done!» أي أحسنتم، وكان الأولاد فخورين بمساعدتهم."
+        },
+        {
+            "id": "en3-628",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the review, what does the word «goal» mean?",
+            "options": [
+                "A group working together",
+                "Something you want to achieve",
+                "An answer to a problem",
+                "A way to get something done"
+            ],
+            "answer": 1,
+            "explain": "من ص١١٤: تمرين المطابقة يعطي معنى goal بأنه شيء تريد تحقيقه Something you want to achieve."
+        },
+        {
+            "id": "en3-629",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In picture 1 on page 100, the boy wears a doctor's coat. Which word goes with the picture?",
+            "options": [
+                "goal",
+                "try",
+                "step",
+                "plan"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٠: صورة رقم ١ معها كلمة goal، والولد يرتدي معطف الطبيب لأنه يحلم بأن يصبح طبيبًا."
+        },
+        {
+            "id": "en3-630",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word from the lesson means «to make an effort to do something»?",
+            "options": [
+                "reach",
+                "step",
+                "success",
+                "try"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٠ و ص١٠١: كلمة try تعني يحاول، وفي التمرين «Nour tries hard to be a great swimmer.»"
+        },
+        {
+            "id": "en3-631",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In picture 3 on page 100, the boy climbs books one after another. Which word goes with the picture?",
+            "options": [
+                "goal",
+                "reach",
+                "step",
+                "celebrate"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٠: صورة رقم ٣ معها كلمة step، أي خطوة، والولد يصعد الكتب خطوة خطوة."
+        },
+        {
+            "id": "en3-632",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In picture 8 on page 101, the boy makes a sign with his hand to show he got what he wanted. Which word is this?",
+            "options": [
+                "plan",
+                "reach",
+                "try",
+                "practice"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠١: صورة رقم ٨ معها كلمة reach، أي يصل إلى هدفه."
+        },
+        {
+            "id": "en3-633",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "In the exercise on page 101, Samer ____ football.",
+            "options": [
+                "practices",
+                "celebrates",
+                "plans",
+                "reaches"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠١: تمرين Read and number فيه جملة «Samer practices football.»"
+        },
+        {
+            "id": "en3-634",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the exercise on page 101, Mariam ____ passing the exam.",
+            "options": [
+                "practices",
+                "tries",
+                "plans",
+                "celebrates"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠١: التمرين فيه جملة «Mariam celebrates passing the exam.» أي تحتفل بالنجاح."
+        },
+        {
+            "id": "en3-635",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «Samer's Goal», what is Samer trying to get better at?",
+            "options": [
+                "Swimming",
+                "Reading",
+                "Football",
+                "Drawing"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٢: بداية القصة تقول Samer is trying to get better at football."
+        },
+        {
+            "id": "en3-636",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «Samer's Goal», how often does Samer train?",
+            "options": [
+                "Once a week",
+                "Every day",
+                "Every month",
+                "Only on match days"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٢: القصة تقول He is training every day."
+        },
+        {
+            "id": "en3-637",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Goal, My Dream",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «Samer's Goal», how did Samer feel after he scored a goal?",
+            "options": [
+                "Very proud",
+                "Scared",
+                "Bored",
+                "Angry"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٢: نهاية القصة تقول He is scoring a goal and is feeling very proud."
+        },
+        {
+            "id": "en3-638",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "We use the present continuous tense to talk about ____.",
+            "options": [
+                "actions that finished last year",
+                "actions that will never happen",
+                "names of people and places",
+                "actions happening now or around now"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٣: صندوق Language in Use يقول إن الزمن المضارع المستمر يُستخدم للأفعال التي تحدث الآن أو في هذه الفترة."
+        },
+        {
+            "id": "en3-639",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which sentence is in the present continuous?",
+            "options": [
+                "Samer scores a goal every day.",
+                "Samer scored a goal yesterday.",
+                "Samer is scoring a goal.",
+                "Samer will score a goal."
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٣: المثال في الدرس «Samer is scoring a goal.» وهو مبني من فعل to be مع الفعل و ing."
+        },
+        {
+            "id": "en3-640",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "We make the present continuous with the verb to be and ____.",
+            "options": [
+                "verb + ed",
+                "verb + ing",
+                "verb + s",
+                "the base verb only"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٣: جدول الدرس يعرض عمودين: Verb to Be و verb + ing."
+        },
+        {
+            "id": "en3-641",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct form: The boys ____ celebrating.",
+            "options": [
+                "are",
+                "is",
+                "am",
+                "be"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٣: جدول الدرس يربط are بالفعل celebrating، لأن الفاعل جمع."
+        },
+        {
+            "id": "en3-642",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct form: I ____ trying to be a better student.",
+            "options": [
+                "is",
+                "are",
+                "be",
+                "am"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٣: المثال في الدرس «I am trying to be a better student.» و am تأتي مع I."
+        },
+        {
+            "id": "en3-643",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct form: He ____ making a plan to practice every day.",
+            "options": [
+                "are",
+                "am",
+                "is",
+                "be"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٣: المثال في الدرس «He is making a plan to practice every day.» و is تأتي مع He."
+        },
+        {
+            "id": "en3-644",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct verb: Omar and Ziad ____ a bridge across the stream.",
+            "options": [
+                "built",
+                "are building",
+                "builds",
+                "build"
+            ],
+            "answer": 1,
+            "explain": "من ص١١٦: تمرين المراجعة يختار are building لأنه مضارع مستمر مع فاعل جمع."
+        },
+        {
+            "id": "en3-645",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct verb: Mai ____ the dog gently.",
+            "options": [
+                "is touching",
+                "touches",
+                "touched",
+                "touch"
+            ],
+            "answer": 0,
+            "explain": "من ص١١٦: تمرين المراجعة يختار is touching لأنه مضارع مستمر مع فاعل مفرد."
+        },
+        {
+            "id": "en3-646",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct verb: Samer ____ football now.",
+            "options": [
+                "plays",
+                "play",
+                "played",
+                "is playing"
+            ],
+            "answer": 3,
+            "explain": "من ص١١٦: كلمة now تدل على المضارع المستمر، فالإجابة is playing."
+        },
+        {
+            "id": "en3-647",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Present Continuous",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct verb: Now, she ____ her lunch.",
+            "options": [
+                "ate",
+                "eats",
+                "is eating",
+                "eat"
+            ],
+            "answer": 2,
+            "explain": "من ص١١٧: تمرين المراجعة يختار is eating لأن الجملة تبدأ بـ Now، أي الآن."
+        },
+        {
+            "id": "en3-648",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember — ص١٠٤",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In «A Day To Remember», what season is it?",
+            "options": [
+                "Winter",
+                "Spring",
+                "Summer",
+                "Autumn"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٤: بداية القصة تقول It is spring، أي فصل الربيع."
+        },
+        {
+            "id": "en3-649",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember — ص١٠٤",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In «A Day To Remember», where is Laila playing?",
+            "options": [
+                "Outside in the garden",
+                "Inside the house",
+                "At school",
+                "In the street"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٤: القصة تقول Laila is playing outside، ثم She runs in the garden."
+        },
+        {
+            "id": "en3-650",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember — ص١٠٤",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In «A Day To Remember», what is Laila spraying?",
+            "options": [
+                "Paint",
+                "Sand",
+                "Milk",
+                "Water"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٤: القصة تقول She is spraying water and laughing."
+        },
+        {
+            "id": "en3-651",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember — ص١٠٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «A Day To Remember», what does the water make?",
+            "options": [
+                "A small river",
+                "A lot of mud",
+                "A big splash",
+                "A loud noise"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٤: القصة تقول she is spraying water and laughing as it makes a big splash."
+        },
+        {
+            "id": "en3-652",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember — ص١٠٤",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In «A Day To Remember», what toy does Laila play with in the garden?",
+            "options": [
+                "A toy train",
+                "A toy car",
+                "A ball",
+                "A kite"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٤: القصة تقول She runs in the garden, playing with her toy car."
+        },
+        {
+            "id": "en3-653",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember — ص١٠٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «A Day To Remember», what happens when the car bumps into a rock?",
+            "options": [
+                "It bounces back",
+                "It breaks into pieces",
+                "It stops for ever",
+                "It goes under the rock"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٤: القصة تقول the car spins fast and bumps into a rock, but it doesn't split, just bounces back."
+        },
+        {
+            "id": "en3-654",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember — ص١٠٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In «A Day To Remember», what does Laila watch on the screen?",
+            "options": [
+                "A football match",
+                "A story about a car",
+                "The news",
+                "A funny cartoon"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٤: نهاية القصة تقول watches a funny cartoon on the screen."
+        },
+        {
+            "id": "en3-655",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember — ص١٠٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word from the story means «to break apart»?",
+            "options": [
+                "bounce",
+                "spin",
+                "split",
+                "spray"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٤: القصة تقول the car doesn't split، أي لا ينكسر أو ينشق."
+        },
+        {
+            "id": "en3-656",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember — ص١٠٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word from the story means «to turn around very quickly»?",
+            "options": [
+                "splits",
+                "spins",
+                "sits",
+                "splashes"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٤: القصة تقول The car spins fast، أي تدور بسرعة."
+        },
+        {
+            "id": "en3-657",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "A Day to Remember — ص١٠٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which sentence from the story tells what Laila does at the end?",
+            "options": [
+                "Laila smiles, sits down, and watches a funny cartoon on the screen.",
+                "It is spring, and Laila is playing outside.",
+                "She runs in the garden, playing with her toy car.",
+                "The car spins fast and bumps into a rock."
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٤: آخر جملة في القصة هي Laila smiles, sits down, and watches a funny cartoon on the screen."
+        },
+        {
+            "id": "en3-658",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which punctuation mark goes at the end of «Where is Laila playing»?",
+            "options": [
+                "A period (.)",
+                "A comma (,)",
+                "A capital letter",
+                "A question mark (?)"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٤: الجملة سؤال لأنها تبدأ بـ Where، فتُختم بعلامة استفهام."
+        },
+        {
+            "id": "en3-659",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which punctuation mark goes at the end of «She runs in the garden»?",
+            "options": [
+                "A question mark (?)",
+                "A comma (,)",
+                "A period (.)",
+                "An exclamation mark"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٤: الجملة خبرية تخبر عن شيء، فتُختم بنقطة."
+        },
+        {
+            "id": "en3-660",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which is the correct rewrite of «she is spraying water every where»?",
+            "options": [
+                "she is spraying water everywhere.",
+                "She is spraying water everywhere.",
+                "She is spraying water every where.",
+                "She is Spraying water everywhere."
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٥: التمرين يطلب حرفًا كبيرًا في أول الجملة ونقطة في آخرها، والكلمة تُكتب everywhere."
+        },
+        {
+            "id": "en3-661",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which is the correct rewrite of «the car spins fast»?",
+            "options": [
+                "The car spins fast.",
+                "the car spins fast.",
+                "The car spins fast?",
+                "The Car spins fast."
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٥: نبدأ الجملة بحرف كبير وننهيها بنقطة، ولا نكبّر الحروف في وسط الجملة."
+        },
+        {
+            "id": "en3-662",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which is the correct rewrite of «yara is a fast runner»?",
+            "options": [
+                "yara is a fast runner.",
+                "Yara is a fast runner?",
+                "Yara Is A Fast Runner.",
+                "Yara is a fast runner."
+            ],
+            "answer": 3,
+            "explain": "من ص١١١: التمرين يطلب إعادة كتابة الجملة بحروف كبيرة وعلامات صحيحة، فتصبح Yara is a fast runner."
+        },
+        {
+            "id": "en3-663",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which is the correct rewrite of «what did Basel do every day»?",
+            "options": [
+                "What did Basel do every day.",
+                "what did Basel do every day?",
+                "What did Basel do every day?",
+                "What did basel do every day?"
+            ],
+            "answer": 2,
+            "explain": "من ص١١٧: الجملة سؤال يبدأ بـ What، فنكبّر أول حرف ونضع علامة استفهام في النهاية."
+        },
+        {
+            "id": "en3-664",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which is the correct rewrite of «kareem studied for his exam»?",
+            "options": [
+                "kareem studied for his exam.",
+                "Kareem studied for his exam.",
+                "Kareem studied for his exam?",
+                "Kareem Studied for his exam."
+            ],
+            "answer": 1,
+            "explain": "من ص١١٧: تمرين Fix the sentences يطلب حرفًا كبيرًا في البداية ونقطة في النهاية."
+        },
+        {
+            "id": "en3-665",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Every sentence begins with a ____.",
+            "options": [
+                "capital letter",
+                "period",
+                "comma",
+                "question mark"
+            ],
+            "answer": 0,
+            "explain": "من ص١١٧: تمرين التصحيح يعتمد على أن الجملة تبدأ بحرف كبير وتنتهي بنقطة أو علامة استفهام."
+        },
+        {
+            "id": "en3-666",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Punctuation and Capital Letters — ص١٠٥",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which sentence is written with correct punctuation?",
+            "options": [
+                "he felt proud after the speech",
+                "He felt proud after the speech?",
+                "he felt Proud after the speech.",
+                "He felt proud after the speech."
+            ],
+            "answer": 3,
+            "explain": "من ص١١٧: الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة، وهي جملة خبرية."
+        },
+        {
+            "id": "en3-667",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "The words in this phonics lesson begin with ____ consonants.",
+            "options": [
+                "two",
+                "four",
+                "three",
+                "one"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٥: عنوان الدرس Three-Consonant Clusters، أي مجموعات من ثلاثة حروف ساكنة في بداية الكلمة."
+        },
+        {
+            "id": "en3-668",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which of these is a three-consonant cluster from the lesson?",
+            "options": [
+                "sp",
+                "spr",
+                "pr",
+                "sr"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٥: الأمثلة في الدرس هي spr و spl و str و scr، وكلها ثلاثة حروف."
+        },
+        {
+            "id": "en3-669",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word begins with the cluster «spl»?",
+            "options": [
+                "splash",
+                "spring",
+                "street",
+                "screen"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٥: كلمة splash تبدأ بـ spl، وقد وردت أيضًا في قصة ص١٠٤."
+        },
+        {
+            "id": "en3-670",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word begins with the cluster «str»?",
+            "options": [
+                "spring",
+                "splash",
+                "scratch",
+                "street"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٥: كلمة street تبدأ بـ str، وهي من كلمات الدرس."
+        },
+        {
+            "id": "en3-671",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Which word begins with the cluster «scr»?",
+            "options": [
+                "split",
+                "string",
+                "screen",
+                "spray"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٥: كلمة screen تبدأ بـ scr، وقد وردت في قصة ص١٠٤ أيضًا."
+        },
+        {
+            "id": "en3-672",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the correct cluster: ___ing",
+            "options": [
+                "spl",
+                "spr",
+                "str",
+                "scr"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٥: التمرين يعطي spring بالمجموعة spr."
+        },
+        {
+            "id": "en3-673",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the correct cluster: ___ash",
+            "options": [
+                "spl",
+                "spr",
+                "str",
+                "scr"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٥: التمرين يعطي splash بالمجموعة spl."
+        },
+        {
+            "id": "en3-674",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the correct cluster: ___eet",
+            "options": [
+                "spr",
+                "spl",
+                "scr",
+                "str"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٥: التمرين يعطي street بالمجموعة str."
+        },
+        {
+            "id": "en3-675",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Phonics",
+            "level": "متوسط",
+            "text": "Complete the word with the correct cluster: ___een",
+            "options": [
+                "spr",
+                "spl",
+                "scr",
+                "str"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٥: التمرين يعطي screen بالمجموعة scr."
+        },
+        {
+            "id": "en3-676",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Rearrange the letters to make a word from the lesson: g s n i r p",
+            "options": [
+                "sprign",
+                "spring",
+                "spirng",
+                "spingr"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٥: إعادة ترتيب الحروف g s n i r p تعطي كلمة spring."
+        },
+        {
+            "id": "en3-677",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Rearrange the letters to make a word from the lesson: h s a l p s",
+            "options": [
+                "splash",
+                "splahs",
+                "spalsh",
+                "sphals"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٥: إعادة ترتيب الحروف h s a l p s تعطي كلمة splash."
+        },
+        {
+            "id": "en3-678",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Phonics: Three-Consonant Clusters — ص١٠٥",
+            "topic": "Spelling",
+            "level": "متوسط",
+            "text": "Rearrange the letters to make a word from the lesson: e r s c e n",
+            "options": [
+                "screne",
+                "scerne",
+                "scren",
+                "screen"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٥: إعادة ترتيب الحروف e r s c e n تعطي كلمة screen."
+        },
+        {
+            "id": "en3-679",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to «Mona's Red Bike», what new skill is Mona learning?",
+            "options": [
+                "Drive a car",
+                "Swim in the sea",
+                "Ride her red bike",
+                "Play football"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٦: بداية القصة تقول Mona is learning how to ride her red bike."
+        },
+        {
+            "id": "en3-680",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "When does Mona practice riding her bike?",
+            "options": [
+                "Only on Fridays",
+                "Every day after school",
+                "Every morning before school",
+                "Once a month"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٦: القصة تقول She is practicing every day in the garden after school."
+        },
+        {
+            "id": "en3-681",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Where does Mona practice riding her bike?",
+            "options": [
+                "In the garden",
+                "In the street",
+                "At the club",
+                "In the school playground"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٦: القصة تقول إنها تتدرب في الحديقة in the garden."
+        },
+        {
+            "id": "en3-682",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Mona do first when she practices?",
+            "options": [
+                "She rides around the garden path",
+                "She pushes her feet on the pedals",
+                "She jumps on the bike",
+                "She holds the bike and walks with it"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٦: القصة تقول First, she is holding the bike and walking with it."
+        },
+        {
+            "id": "en3-683",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Mona do then?",
+            "options": [
+                "She holds the bike and walks with it",
+                "She stops and goes home",
+                "She pushes her feet on the pedals",
+                "She cleans the bike"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٦: بعد الخطوة الأولى «Then, she is pushing her feet on the pedals.»"
+        },
+        {
+            "id": "en3-684",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is Mona doing now?",
+            "options": [
+                "Walking with the bike",
+                "Riding around the garden path",
+                "Cleaning the bike",
+                "Sitting in the garden"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٦: القصة تقول Now, she is riding around the garden path."
+        },
+        {
+            "id": "en3-685",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How does Mona feel when she rides her bike?",
+            "options": [
+                "Proud",
+                "Scared",
+                "Bored",
+                "Angry"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٦: القصة تقول She is feeling proud، أي تشعر بالفخر."
+        },
+        {
+            "id": "en3-686",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Mona's story show?",
+            "options": [
+                "Bikes are hard to buy",
+                "Gardens are small",
+                "Riding is dangerous",
+                "Practice brings success"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٦: آخر جملة في القصة «Mona is showing that practice brings success.»"
+        },
+        {
+            "id": "en3-687",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Mona's Red Bike — ص١٠٦",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Which verb from Mona's story is in the present continuous?",
+            "options": [
+                "rides",
+                "rode",
+                "is riding",
+                "ride"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٦: القصة تستخدم المضارع المستمر مثل is riding و is practicing و is holding."
+        },
+        {
+            "id": "en3-688",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What exam did Tamer study for?",
+            "options": [
+                "An English exam",
+                "A math exam",
+                "A science exam",
+                "A drawing exam"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٨: القصة تقول Tamer studied hard every day for his math exam."
+        },
+        {
+            "id": "en3-689",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Tamer study for his exam?",
+            "options": [
+                "Hard every day",
+                "Only the night before",
+                "With his friends at school",
+                "He did not study"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٨: القصة تقول Tamer studied hard every day."
+        },
+        {
+            "id": "en3-690",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Tamer feel on the exam day?",
+            "options": [
+                "Bored",
+                "Angry",
+                "Tired",
+                "Nervous"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٨: القصة تقول On the exam day, he felt nervous."
+        },
+        {
+            "id": "en3-691",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Tamer do after he felt nervous?",
+            "options": [
+                "He left the exam room",
+                "He asked for help",
+                "He answered all the questions",
+                "He went to sleep"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٨: القصة تقول Then, he answered all the questions."
+        },
+        {
+            "id": "en3-692",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did the teacher tell Tamer?",
+            "options": [
+                "That he failed the exam",
+                "That he got full marks",
+                "That the exam was easy",
+                "That he must study more"
+            ],
+            "answer": 1,
+            "explain": "من ص١٠٨: القصة تقول Later, the teacher told him that he got full marks."
+        },
+        {
+            "id": "en3-693",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How did Tamer feel after he got full marks?",
+            "options": [
+                "Very proud and happy",
+                "Sad and tired",
+                "Scared and shy",
+                "Angry and bored"
+            ],
+            "answer": 0,
+            "explain": "من ص١٠٨: القصة تقول Tamer felt very proud and happy."
+        },
+        {
+            "id": "en3-694",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "At the end of «Tamer's Exam», who did Tamer celebrate his full marks with?",
+            "options": [
+                "His teacher",
+                "His friends at school",
+                "His neighbours",
+                "His family"
+            ],
+            "answer": 3,
+            "explain": "من ص١٠٨ و ص١٠٩: القصة تقول He celebrated with his family at home، وتمرين ص١٠٩ يسأل عن ذلك."
+        },
+        {
+            "id": "en3-695",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Tamer's Exam",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Tamer's family do when he got full marks?",
+            "options": [
+                "They went to the school",
+                "They bought him a bike",
+                "They clapped, smiled and said «Well done!»",
+                "They called the teacher"
+            ],
+            "answer": 2,
+            "explain": "من ص١٠٨: القصة تقول They clapped, smiled, and said «Well done!»"
+        },
+        {
+            "id": "en3-696",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What is Yara good at?",
+            "options": [
+                "Swimming",
+                "Running fast",
+                "Drawing",
+                "Singing"
+            ],
+            "answer": 1,
+            "explain": "من ص١١٠: بداية القصة تقول Yara is a fast runner، أي عدّاءة سريعة."
+        },
+        {
+            "id": "en3-697",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where does Yara practice every day?",
+            "options": [
+                "At the school field",
+                "In her garden",
+                "In the street",
+                "At the sports club"
+            ],
+            "answer": 0,
+            "explain": "من ص١١٠: القصة تقول She practices every day at the school field."
+        },
+        {
+            "id": "en3-698",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Yara's friend need help with?",
+            "options": [
+                "Doing her homework",
+                "Learning to swim",
+                "Finding her shoes",
+                "Getting ready for a race"
+            ],
+            "answer": 3,
+            "explain": "من ص١١٠: القصة تقول her friend needed help getting ready for a race."
+        },
+        {
+            "id": "en3-699",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Yara show her friend?",
+            "options": [
+                "How to draw a picture",
+                "How to read fast",
+                "How to run and practice",
+                "How to cook"
+            ],
+            "answer": 2,
+            "explain": "من ص١١٠: القصة تقول Yara showed her how to run and practice."
+        },
+        {
+            "id": "en3-700",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How often did Yara and her friend run together?",
+            "options": [
+                "Once a week",
+                "Every day",
+                "Only on race day",
+                "Twice a month"
+            ],
+            "answer": 1,
+            "explain": "من ص١١٠: القصة تقول They ran together every day."
+        },
+        {
+            "id": "en3-701",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What happened on race day?",
+            "options": [
+                "Her friend ran well and smiled",
+                "Her friend stopped running",
+                "Yara forgot the race",
+                "The race was cancelled"
+            ],
+            "answer": 0,
+            "explain": "من ص١١٠: القصة تقول On race day, her friend ran well and smiled."
+        },
+        {
+            "id": "en3-702",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How did Yara feel on race day?",
+            "options": [
+                "Sad",
+                "Angry",
+                "Scared",
+                "Happy"
+            ],
+            "answer": 3,
+            "explain": "من ص١١٠: القصة تقول Yara felt happy."
+        },
+        {
+            "id": "en3-703",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Yara and her friend celebrate their success?",
+            "options": [
+                "With a big cake",
+                "With a long sleep",
+                "With big cheers",
+                "With a new bike"
+            ],
+            "answer": 2,
+            "explain": "من ص١١٠: القصة تقول They both celebrated their success with big cheers."
+        },
+        {
+            "id": "en3-704",
+            "unit": "Unit 6: Dare to Dream",
+            "lesson": "Yara the Runner",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word from the story means «a competition to see who is the fastest»?",
+            "options": [
+                "field",
+                "race",
+                "cheer",
+                "goal"
+            ],
+            "answer": 1,
+            "explain": "من ص١١٠: كلمة race تعني سباقًا، وقد وردت في getting ready for a race."
         }
     ]
 };
