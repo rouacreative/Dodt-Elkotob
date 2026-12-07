@@ -1784,6 +1784,134 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "كلمة sun فيها صوت /ʌ/ اللي بيتكتب بحرف u، زي ما في تمرين vowel pattern. (ص١٦)"
+        },
+        {
+            "id": "eng2nd2s-112",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: Friends ……… ideas and help each other every day.",
+            "options": [
+                "share",
+                "hurt",
+                "forget",
+                "hide"
+            ],
+            "answer": 0,
+            "explain": "من تمرين ملء الفراغات في الدرس: Friends share ideas and help each other، والشير هنا نشر الأفكار مع الآخرين. (ص١٨)"
+        },
+        {
+            "id": "eng2nd2s-113",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: Good friends solve ……… together.",
+            "options": [
+                "games",
+                "problems",
+                "homework",
+                "stories"
+            ],
+            "answer": 1,
+            "explain": "من تمرين الدرس: Good friends solve problems together، يعني بيحلوا المشاكل مع بعض. (ص١٨)"
+        },
+        {
+            "id": "eng2nd2s-114",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: It is important to be ……… and friendly.",
+            "options": [
+                "angry",
+                "rude",
+                "kind",
+                "silent"
+            ],
+            "answer": 2,
+            "explain": "من تمرين الدرس: It is important to be kind and friendly، يعني الطيبة مع الناس. (ص١٨)"
+        },
+        {
+            "id": "eng2nd2s-115",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "According to the text, what do friends do together?",
+            "options": [
+                "They compete and fight every day",
+                "They only meet at school",
+                "They keep secrets from each other",
+                "They talk together, share ideas and help each other every day"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول: Friends talk together, share ideas, and help each other every day. (ص١٧)"
+        },
+        {
+            "id": "eng2nd2s-116",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "reading",
+            "level": "متوسط",
+            "text": "According to the text, being friendly and polite helps people feel:",
+            "options": [
+                "happy, safe and comfortable in their community",
+                "busy and tired all the time",
+                "afraid of their neighbors",
+                "stronger than other people"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول: Being friendly and polite helps people feel happy, safe, and comfortable in their community. (ص١٧)"
+        },
+        {
+            "id": "eng2nd2s-117",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "writing",
+            "level": "متوسط",
+            "text": "According to the writing tip, what should you add after the topic sentence?",
+            "options": [
+                "A long list of difficult words",
+                "Two or three simple details as supporting ideas",
+                "A new topic sentence",
+                "Nothing at all"
+            ],
+            "answer": 1,
+            "explain": "خطوة ٢ في Tip: Add supporting ideas، وبتدي ٢-٣ تفاصيل بسيطة عن الشخص اللي بتكتب عنه. (ص١٨)"
+        },
+        {
+            "id": "eng2nd2s-118",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "writing",
+            "level": "سهل",
+            "text": "According to the writing tip, how should your sentences be?",
+            "options": [
+                "Very long and complicated",
+                "Without any verbs",
+                "Short and clear, not long or difficult",
+                "All in the past tense"
+            ],
+            "answer": 2,
+            "explain": "خطوة ٣ في Tip: Write short, clear sentences، وبتنصح بعدم استخدام جمل طويلة أو صعبة. (ص١٨)"
+        },
+        {
+            "id": "eng2nd2s-119",
+            "unit": "Unit 1: People & Friends",
+            "lesson": "Lesson 4: Friendship and Good Behavior",
+            "topic": "writing",
+            "level": "سهل",
+            "text": "According to the writing tip, how should a paragraph end?",
+            "options": [
+                "With a question mark",
+                "With a list of names",
+                "Without any ending",
+                "With a closing sentence"
+            ],
+            "answer": 3,
+            "explain": "خطوة ٦ في Tip: End with a closing sentence، يعني جملة ختامية تقفل بيها الفقرة. (ص١٨)"
         }
     ]
 };
