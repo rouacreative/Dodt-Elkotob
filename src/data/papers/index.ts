@@ -139,6 +139,18 @@ import { paper as p134 } from './prep-2--music--spec-paper-1';
 import { paper as p135 } from './prep-2--science--spec-paper-1';
 import { paper as p136 } from './prep-2--social-studies--spec-paper-1';
 
+import { paper as p137 } from './prep-1--agricultural-skills--spec-paper-1';
+import { paper as p138 } from './prep-1--art-education--spec-paper-1';
+import { paper as p139 } from './prep-1--christian-education--spec-paper-1';
+import { paper as p140 } from './prep-1--family-management--spec-paper-1';
+import { paper as p141 } from './prep-1--ict--spec-paper-1';
+import { paper as p142 } from './prep-1--industry-skills--spec-paper-1';
+import { paper as p143 } from './prep-1--islamic-education--spec-paper-1';
+import { paper as p144 } from './prep-1--pure-math--spec-paper-1';
+import { paper as p145 } from './prep-1--music--spec-paper-1';
+import { paper as p146 } from './prep-1--science--spec-paper-1';
+import { paper as p147 } from './prep-1--social-studies--spec-paper-1';
+
 const RAW: ModelPaper[] = [
     p0,
     p1,
@@ -277,6 +289,17 @@ const RAW: ModelPaper[] = [
     p134,
     p135,
     p136,
+    p137,
+    p138,
+    p139,
+    p140,
+    p141,
+    p142,
+    p143,
+    p144,
+    p145,
+    p146,
+    p147,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
