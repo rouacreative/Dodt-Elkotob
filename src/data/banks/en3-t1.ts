@@ -8173,6 +8173,261 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "The sentence must start with a capital letter and end with a period. (p. 54)",
             "page": "p. 54"
+        },
+        {
+            "id": "en3-838",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "How do you feel when you laugh and smile?",
+            "options": [
+                "happy",
+                "sad",
+                "scared",
+                "bored"
+            ],
+            "answer": 0,
+            "explain": "In the lesson you choose 'happy' when you laugh and smile. (p. 66)",
+            "page": "p. 66"
+        },
+        {
+            "id": "en3-839",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "How do you feel when you cannot find your bag?",
+            "options": [
+                "proud",
+                "worried",
+                "happy",
+                "polite"
+            ],
+            "answer": 1,
+            "explain": "The lesson gives 'worried' for the situation when you cannot find your bag. (p. 66)",
+            "page": "p. 66"
+        },
+        {
+            "id": "en3-840",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "How do you feel when your ice cream falls on the floor?",
+            "options": [
+                "excited",
+                "polite",
+                "sad",
+                "happy"
+            ],
+            "answer": 2,
+            "explain": "The lesson gives 'sad' for the situation when your ice cream falls. (p. 66)",
+            "page": "p. 66"
+        },
+        {
+            "id": "en3-841",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "Which word describes a person who says please and thank you?",
+            "options": [
+                "shy",
+                "bored",
+                "scared",
+                "polite"
+            ],
+            "answer": 3,
+            "explain": "The lesson uses 'polite' for someone who says please and thank you. (p. 66)",
+            "page": "p. 66"
+        },
+        {
+            "id": "en3-842",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "How We Feel",
+            "topic": "Speaking",
+            "level": "سهل",
+            "text": "Which question does the lesson use to ask about feelings?",
+            "options": [
+                "How do you feel?",
+                "How old are you?",
+                "Where do you live?",
+                "What is your name?"
+            ],
+            "answer": 0,
+            "explain": "The lesson asks: 'How do you feel?' and answers 'I feel so happy!' (p. 69)",
+            "page": "p. 69"
+        },
+        {
+            "id": "en3-843",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "What is the past tense of the verb walk?",
+            "options": [
+                "walks",
+                "walked",
+                "walk",
+                "walking"
+            ],
+            "answer": 1,
+            "explain": "For most verbs we add -ed to make the past tense: walk becomes walked. (p. 60)",
+            "page": "p. 60"
+        },
+        {
+            "id": "en3-844",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the past tense of the verb live?",
+            "options": [
+                "lives",
+                "living",
+                "lived",
+                "liveed"
+            ],
+            "answer": 2,
+            "explain": "For verbs ending in e we add only -d: live becomes lived. (p. 60)",
+            "page": "p. 60"
+        },
+        {
+            "id": "en3-845",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the past tense of the verb go?",
+            "options": [
+                "goed",
+                "gone",
+                "goes",
+                "went"
+            ],
+            "answer": 3,
+            "explain": "Irregular verbs do not take -ed: go becomes went. (p. 71)",
+            "page": "p. 71"
+        },
+        {
+            "id": "en3-846",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "What is the past tense of the verb eat?",
+            "options": [
+                "ate",
+                "eated",
+                "eats",
+                "eating"
+            ],
+            "answer": 0,
+            "explain": "Irregular verbs do not take -ed: eat becomes ate. (p. 71)",
+            "page": "p. 71"
+        },
+        {
+            "id": "en3-847",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Past Simple",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Complete with the past tense: 'They ___ playing in the park.'",
+            "options": [
+                "is",
+                "were",
+                "was",
+                "are"
+            ],
+            "answer": 1,
+            "explain": "The past tense of 'are' is 'were': They were playing in the park. (p. 71)",
+            "page": "p. 71"
+        },
+        {
+            "id": "en3-848",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which linking word in the story shows a reason?",
+            "options": [
+                "Finally",
+                "Soon",
+                "Because",
+                "Then"
+            ],
+            "answer": 2,
+            "explain": "The story says: 'Because the hole was small, Adam held the fence.' (p. 70)",
+            "page": "p. 70"
+        },
+        {
+            "id": "en3-849",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which linking word does the story use to end the events?",
+            "options": [
+                "Because",
+                "While",
+                "Since",
+                "Finally"
+            ],
+            "answer": 3,
+            "explain": "The story says: 'Finally, the cat jumped free and licked their hands.' (p. 70)",
+            "page": "p. 70"
+        },
+        {
+            "id": "en3-850",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which list of linking words does the lesson give for ordering events?",
+            "options": [
+                "First, Then, After that, Finally",
+                "Because, Since, While, When",
+                "Happy, Sad, Shy, Bored",
+                "Play, Walk, Jump, Climb"
+            ],
+            "answer": 0,
+            "explain": "The lesson lists the linking words First, Then, After that and Finally for the order of events. (p. 70)",
+            "page": "p. 70"
+        },
+        {
+            "id": "en3-851",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What is the name of the story in the linking words lesson?",
+            "options": [
+                "Youssef's Busy Day",
+                "Adam and Omar in the Garden",
+                "Samy and the Toy Car",
+                "Laila's Holiday Adventure"
+            ],
+            "answer": 1,
+            "explain": "The story in the lesson is called 'Adam and Omar in the Garden'. (p. 70)",
+            "page": "p. 70"
+        },
+        {
+            "id": "en3-852",
+            "unit": "Unit 4: Let's Tell Stories!",
+            "lesson": "Linking Words — ص٧٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Why do we use linking words in a story?",
+            "options": [
+                "They change the past tense.",
+                "They add new characters to the story.",
+                "They make the story clear and easy to follow.",
+                "They make the story longer."
+            ],
+            "answer": 2,
+            "explain": "The lesson says linking words make the story clear and easy to follow. (p. 70)",
+            "page": "p. 70"
         }
     ]
 };
