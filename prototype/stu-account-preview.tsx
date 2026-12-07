@@ -7,6 +7,7 @@ import { StudentAuthScreen } from '../src/screens/StudentAuthScreen';
 import { StudentAccountPanel } from '../src/screens/StudentAccountPanel';
 import { StudentScreen } from '../src/screens/StudentScreen';
 import { AdminScreen } from '../src/screens/AdminScreen';
+import { BookletPrintScreen } from '../src/screens/BookletPrintScreen';
 import { TeacherDashboard } from '../src/components/TeacherDashboard';
 
 const screen = new URLSearchParams(window.location.search).get('screen') || 'login';
@@ -21,7 +22,7 @@ const demoUser = { id: 'stu-1', email: '', role: 'student', name: 'أحمد مح
 if (screen === 'admin') {
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-admin', user: { id: 'a-1', email: 'admin@dodt', role: 'teacher', name: 'الإدارة', status: 'approved', admin: true } }));
 }
-if (screen === 'account' || screen === 'teacher' || screen === 'student') {
+if (screen === 'account' || screen === 'teacher' || screen === 'student' || screen === 'booklets' || screen === 'print') {
     window.localStorage.removeItem('dodt.exams.session');
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-token', user: screen === 'teacher' ? { ...demoUser, role: 'teacher', name: 'أ. محمد عبد الرحمن' } : demoUser }));
 }
@@ -80,6 +81,30 @@ window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
         }
         return json({ ok: true });
     }
+    if (url.includes('/api/booklets')) {
+        if (body.action === 'list') {
+            return json({
+                booklets: [
+                    { id: 'b1', title: 'الوحدة الأولى — مراجعة شاملة', subject: 'العلوم', grade: 'الصف الخامس الابتدائي', status: 'published', created_at: new Date().toISOString(), count: 24 },
+                    { id: 'b2', title: 'قواعد النحو — ملزمة قصيرة', subject: 'اللغة العربية', grade: 'الصف الرابع الابتدائي', status: 'draft', created_at: new Date(Date.now() - 172800000).toISOString(), count: 12 },
+                ],
+            });
+        }
+        if (body.action === 'get') {
+            return json({
+                booklet: {
+                    id: 'b1', title: 'الوحدة الأولى — مراجعة شاملة', subject: 'العلوم', grade: 'الصف الخامس الابتدائي',
+                    status: 'published', created_at: new Date().toISOString(), teacher_name: 'أ. محمد عبد الرحمن',
+                    questions: [
+                        { text: 'الوحدة التي تُقاس بها القوة هي:', options: ['النيوتن', 'الجول', 'المتر', 'الثانية'], answer: 0 },
+                        { text: 'عندما تزداد كتلة الجسم مع ثبات الحجم فإن الكثافة:', options: ['تقل', 'تزيد', 'تظل ثابتة', 'تساوي صفرًا'], answer: 1 },
+                        { text: 'أي مما يلي من أشكال الطاقة؟', options: ['الضوء', 'الكتلة', 'الحجم', 'الطول'], answer: 0 },
+                    ],
+                },
+            });
+        }
+        return json({ ok: true });
+    }
     if (url.includes('/api/attempt')) {
         return json({
             attempts: [
@@ -101,6 +126,23 @@ if (screen === 'teacher') {
             initial="م"
             admin={false}
             section="students"
+            onSection={() => {}}
+            stats={{ exams: 9, published: 7, drafts: 2, attempts: 313, weekAttempts: 48, graded: 290, avg: 78, pending: 23 }}
+            recent={[]}
+            onSignOut={() => {}}
+            onHome={() => {}}
+        />,
+    );
+} else if (screen === 'print') {
+    root.render(<BookletPrintScreen id="b1" onHome={() => {}} />);
+} else if (screen === 'booklets') {
+    root.render(
+        <TeacherDashboard
+            name="أ. محمد عبد الرحمن"
+            email="teacher@example.com"
+            initial="م"
+            admin={false}
+            section="booklets"
             onSection={() => {}}
             stats={{ exams: 9, published: 7, drafts: 2, attempts: 313, weekAttempts: 48, graded: 290, avg: 78, pending: 23 }}
             recent={[]}

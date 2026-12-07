@@ -1,0 +1,91 @@
+// صفحة طباعة الملزمة: ورقة نضيفة بحجم A4 فيها الأسئلة، وفي آخرها مفتاح الإجابة.
+// الطباعة PDF بتحصل من المتصفح نفسه (اطبع → حفظ كـPDF).
+import { useEffect, useState } from 'react';
+import { bookletsApi, type BookletFull } from '../exams/api';
+import { ar } from '../lib/text';
+import '../styles/staff-chat.css';
+
+export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => void }) {
+    const [booklet, setBooklet] = useState<BookletFull | null>(null);
+    const [error, setError] = useState('');
+
+    useEffect(() => {
+        let alive = true;
+        void bookletsApi.get(id)
+            .then((data) => { if (alive) setBooklet(data.booklet); })
+            .catch((err: unknown) => { if (alive) setError(err instanceof Error ? err.message : 'مقدرناش نجيب الملزمة'); });
+        return () => { alive = false; };
+    }, [id]);
+
+    if (error) {
+        return (
+            <main className="bk-page">
+                <p className="tsh-note is-err">{error}</p>
+                <button type="button" className="tsh-btn" onClick={onHome}>رجوع للوحة</button>
+            </main>
+        );
+    }
+
+    if (!booklet) {
+        return <main className="bk-page"><p className="bk-loading">بنحمّل الملزمة…</p></main>;
+    }
+
+    const day = new Date(booklet.created_at).toLocaleDateString('ar-EG', { day: 'numeric', month: 'long', year: 'numeric' });
+
+    return (
+        <main className="bk-page">
+            <div className="bk-toolbar">
+                <button type="button" className="tsh-btn is-primary" onClick={() => window.print()}>اطبع / احفظ PDF</button>
+                <button type="button" className="tsh-btn" onClick={onHome}>رجوع للوحة</button>
+            </div>
+
+            <article className="bk-sheet">
+                <header className="bk-head">
+                    <div className="bk-brand">
+                        <span className="bk-brand-name">دودة الكتب</span>
+                        <span className="bk-brand-sub">ملازم المراجعة</span>
+                    </div>
+                    <div className="bk-head-meta">
+                        <h1 className="bk-title">{booklet.title}</h1>
+                        <p className="bk-sub">
+                            {booklet.subject || 'مراجعة'} · {booklet.grade || ''} · {ar(booklet.questions.length)} سؤال
+                        </p>
+                        <p className="bk-sub">
+                            إعداد: {booklet.teacher_name || 'المدرس'} · {day}
+                        </p>
+                    </div>
+                </header>
+
+                <ol className="bk-questions">
+                    {booklet.questions.map((question, index) => (
+                        <li key={index} className="bk-question">
+                            <p className="bk-q-text">{question.text}</p>
+                            <ul className="bk-options">
+                                {question.options.map((option, optionIndex) => (
+                                    <li key={optionIndex} className="bk-option">
+                                        <span className="bk-option-letter">{'أبجد'[optionIndex] || optionIndex + 1}</span>
+                                        <span>{option}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </li>
+                    ))}
+                </ol>
+
+                <section className="bk-key">
+                    <h2 className="bk-key-title">مفتاح الإجابة</h2>
+                    <ol className="bk-key-list">
+                        {booklet.questions.map((question, index) => (
+                            <li key={index} className="bk-key-row">
+                                <span className="bk-key-n">{ar(index + 1)}</span>
+                                <span className="bk-key-a">{'أبجد'[question.answer] || question.answer + 1}</span>
+                            </li>
+                        ))}
+                    </ol>
+                </section>
+
+                <footer className="bk-foot">دودة الكتب — ملازم ومراجعات على مناهج وزارة التربية والتعليم</footer>
+            </article>
+        </main>
+    );
+}

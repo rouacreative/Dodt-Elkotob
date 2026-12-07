@@ -4,6 +4,7 @@ import React from 'react';
 import { ar } from '../lib/text';
 import { studentAccountApi, type StudentGroup, type TeacherStudentRow } from '../exams/api';
 import { copyText } from '../lib/routes';
+import { BookletsPanel } from './BookletsPanel';
 
 export type SectionId = 'overview' | 'exams' | 'bank' | 'booklets' | 'books' | 'students' | 'reports' | 'billing' | 'settings';
 
@@ -212,6 +213,8 @@ export function TeacherDashboard({
                     children
                 ) : section === 'students' ? (
                     <StudentsPanel />
+                ) : section === 'booklets' ? (
+                    <BookletsPanel />
                 ) : (
                     <section className="tsh-block tsh-soon">
                         <h2 className="tsh-block-title">{SECTIONS.filter((s) => s.id === section)[0]?.label}</h2>
