@@ -4088,6 +4088,326 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من صفحة التقييم الذاتي: I can write a blog about \"A Day in the Life of a Gen Alpha Teen\". (ص٢٥)"
+        },
+        {
+            "id": "eng2p-709",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "Protecting Your Privacy",
+            "level": "متوسط",
+            "text": "According to the text, everything you do online leaves ...",
+            "options": [
+                "a trace, like a footprint",
+                "a photo on your phone",
+                "a letter in the post",
+                "a message on paper"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن كل حاجة بتعملها أونلاين بتسيب أثر، زي بصمة أو footprint. (ص٢٧)"
+        },
+        {
+            "id": "eng2p-710",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "Protecting Your Privacy",
+            "level": "متوسط",
+            "text": "Why should you be careful about what you post online?",
+            "options": [
+                "Because it is always private",
+                "Because it can be hard to remove later",
+                "Because nobody can see it",
+                "Because it disappears in a minute"
+            ],
+            "answer": 1,
+            "explain": "النص بيحذر إن اللي بتpostه ممكن يكون صعب تحذفه بعدين، فخلي بالك من الـdigital footprint. (ص٢٧)"
+        },
+        {
+            "id": "eng2p-711",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "Protecting Your Privacy",
+            "level": "متوسط",
+            "text": "A strong password should include ...",
+            "options": [
+                "only numbers",
+                "letters, numbers and symbols",
+                "only your name",
+                "your birthday"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن الباسورد القوي فيه حروف وأرقام ورموز. (ص٢٧)"
+        },
+        {
+            "id": "eng2p-712",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "Protecting Your Privacy",
+            "level": "متوسط",
+            "text": "According to the text, you should NOT use ... as a password.",
+            "options": [
+                "symbols",
+                "easy words like your name",
+                "a mix of numbers and letters",
+                "long phrases"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول ما تستخدمش كلمات سهلة زي اسمك كباسورد. (ص٢٧)"
+        },
+        {
+            "id": "eng2p-713",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "Protecting Your Privacy",
+            "level": "متوسط",
+            "text": "What should you do with your passwords?",
+            "options": [
+                "Change them every now and then and never share them",
+                "Write them on your desk",
+                "Share them with your friends",
+                "Use the same one for years"
+            ],
+            "answer": 0,
+            "explain": "النص بينصح بتغيير الباسورد من وقت للتاني وعدم مشاركته مع أي حد. (ص٢٧)"
+        },
+        {
+            "id": "eng2p-714",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "Protecting Your Privacy",
+            "level": "متوسط",
+            "text": "What can happen if you do not check the privacy settings of websites and apps?",
+            "options": [
+                "You will lose your internet connection",
+                "Your data might be seen by people you do not know",
+                "Your phone will stop working",
+                "Your password will change itself"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن المواقع والتطبيقات عندها إعدادات تتحكم مين يشوف معلوماتك، ولو مراجعتهاش ممكن ناس ما تعرفهاش تشوف بياناتك. (ص٢٧)"
+        },
+        {
+            "id": "eng2p-715",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "Protecting Your Privacy",
+            "level": "متوسط",
+            "text": "Which personal data should you avoid sharing online?",
+            "options": [
+                "Your favourite football team",
+                "Your address and phone number",
+                "Your favourite colour",
+                "The name of your school subject"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول ما تشاركش بيانات شخصية زي العنوان ورقم التليفون. (ص٢٧)"
+        },
+        {
+            "id": "eng2p-716",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "Protecting Your Privacy",
+            "level": "متوسط",
+            "text": "The word \"digital footprint\" in the passage refers to ...",
+            "options": [
+                "a mark left by your shoe",
+                "the path or history of your activities online",
+                "a secret word used to log in",
+                "the state of being free from public attention"
+            ],
+            "answer": 3,
+            "explain": "digital footprint معناها مسار أو تاريخ أنشطتك على الإنترنت. (ص٢٨)"
+        },
+        {
+            "id": "eng2p-717",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "Protecting Your Privacy",
+            "level": "متوسط",
+            "text": "Which word from the lesson means \"free from danger or risk\"?",
+            "options": [
+                "secure",
+                "private",
+                "data",
+                "trace"
+            ],
+            "answer": 0,
+            "explain": "كلمة secure معناها آمن، يعني بعيد عن الخطر. (ص٢٨)"
+        },
+        {
+            "id": "eng2p-718",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Protecting Your Privacy",
+            "topic": "Protecting Your Privacy",
+            "level": "متوسط",
+            "text": "In the passage, \"privacy\" is closest in meaning to ...",
+            "options": [
+                "leaving a mark behind",
+                "being free from public attention",
+                "being connected to everyone",
+                "storing data on a computer"
+            ],
+            "answer": 1,
+            "explain": "كلمة privacy معناها إن حياتك بعيدة عن أنظار الناس. (ص٢٨)"
+        },
+        {
+            "id": "eng2p-719",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "Present Simple Passive",
+            "level": "متوسط",
+            "text": "In \"A digital trail is created by people\", the sentence is in ...",
+            "options": [
+                "the imperative",
+                "the passive voice",
+                "the active voice",
+                "the past continuous"
+            ],
+            "answer": 2,
+            "explain": "الجملة دي passive، لأن اللي بيعمل الفعل مش هو الفاعل، والفعل بصيغة is + past participle. (ص٣٠)"
+        },
+        {
+            "id": "eng2p-720",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "Present Simple Passive",
+            "level": "متوسط",
+            "text": "The structure of the present simple passive is ...",
+            "options": [
+                "object + modal + be + past participle",
+                "object + am / is / are + past participle",
+                "subject + verb + object",
+                "subject + am / is / are + verb + ing"
+            ],
+            "answer": 3,
+            "explain": "قاعدة الـPresent Simple Passive: object + am/is/are + p.p. (ص٣٠)"
+        },
+        {
+            "id": "eng2p-721",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "Present Simple Passive",
+            "level": "متوسط",
+            "text": "To form the passive with a modal verb such as \"should\", we use: modal + ...",
+            "options": [
+                "be + past participle",
+                "am / is / are + past participle",
+                "been + past participle",
+                "being + past participle"
+            ],
+            "answer": 0,
+            "explain": "قاعدة الـModal Passive: object + Modal + be + p.p. (ص٣٠)"
+        },
+        {
+            "id": "eng2p-722",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "Present Simple Passive",
+            "level": "متوسط",
+            "text": "Change into the passive: \"People share photos online.\"",
+            "options": [
+                "Photos were shared online by people are",
+                "Photos are shared online",
+                "Photos shared online",
+                "Photos are sharing online"
+            ],
+            "answer": 1,
+            "explain": "المثال في الدرس: People share photos online → Photos are shared online. (ص٣٠)"
+        },
+        {
+            "id": "eng2p-723",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "Present Simple Passive",
+            "level": "متوسط",
+            "text": "Change into the passive: \"You should keep your passwords safe.\"",
+            "options": [
+                "Your passwords are keep safe",
+                "Your passwords should be kept safe",
+                "Your passwords should kept safe",
+                "Your passwords should keeping safe"
+            ],
+            "answer": 2,
+            "explain": "في المودال باسيف بنستخدم modal + be + p.p.: Your passwords should be kept safe. (ص٣٠)"
+        },
+        {
+            "id": "eng2p-724",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "Present Simple Passive",
+            "level": "متوسط",
+            "text": "Change into the passive: \"People upload videos on social media.\"",
+            "options": [
+                "Videos are uploading on social media",
+                "Videos are uploaded on social media",
+                "Videos upload on social media",
+                "Videos were uploaded by social media"
+            ],
+            "answer": 3,
+            "explain": "من تدريب الدرس: People upload videos on social media → Videos are uploaded on social media. (ص٣٠)"
+        },
+        {
+            "id": "eng2p-725",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "Present Simple Passive",
+            "level": "متوسط",
+            "text": "Change into the passive: \"You should protect your privacy on the internet.\"",
+            "options": [
+                "Your privacy should be protected on the internet",
+                "Your privacy should protected on the internet",
+                "Your privacy is protect on the internet",
+                "Your privacy should protecting on the internet"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الدرس: Your privacy should be protected on the internet. (ص٣٠)"
+        },
+        {
+            "id": "eng2p-726",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "Present Simple Passive",
+            "level": "متوسط",
+            "text": "Change into the passive: \"Teachers explain the rules of behavior in the classroom.\"",
+            "options": [
+                "The rules of behavior are explaining by teachers",
+                "The rules of behavior are explained by teachers in the classroom",
+                "The rules of behavior explain by teachers",
+                "The rules of behavior is explained by teachers"
+            ],
+            "answer": 1,
+            "explain": "من تدريب الدرس: The rules of behavior are explained by teachers in the classroom. (ص٣٠)"
+        },
+        {
+            "id": "eng2p-727",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "Present Simple Passive",
+            "level": "متوسط",
+            "text": "When we change an active sentence into the passive, the object of the active sentence becomes ...",
+            "options": [
+                "the modal verb",
+                "the subject of the passive sentence",
+                "the past participle",
+                "the adverb of time"
+            ],
+            "answer": 2,
+            "explain": "في المبني للمجهول بنبدأ بالمفعول، فالـobject في الجملة المبنية للمعلوم بيبقى subject في المبنية للمجهول. (ص٣٠)"
+        },
+        {
+            "id": "eng2p-728",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Language in Use: Present Simple Passive",
+            "topic": "Present Simple Passive",
+            "level": "متوسط",
+            "text": "Which of these sentences is in the active voice?",
+            "options": [
+                "A digital trail is created by people.",
+                "People create a digital trail.",
+                "The use of social media should be limited.",
+                "Photos are shared online."
+            ],
+            "answer": 3,
+            "explain": "People create a digital trail جملة مبنية للمعلوم (Active)، والدرج بيحولها لـ A digital trail is created by people. (ص٣٠)"
         }
     ]
 };
