@@ -45,7 +45,7 @@ export function subjectOf(yearId: string, subjectId: string) {
     if (direct) return direct;
     // لينك جاي بالاسم بدل المعرّف (مسافة أو حروف مش لاتينية): بنطابقه بالاسم
     // وبالشكل اللي المعرّف بيتكتب بيه، عشان الصفحة تفتح بالأسئلة مش «قريبًا».
-    const key = (v: string) => v.trim().replace(/\s+/g, '-').toLowerCase();
+    const key = (v: string) => v.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '');
     return year.subjects.filter((subject) => key(subject.id) === key(subjectId) || key(subject.name) === key(subjectId))[0];
 }
 
