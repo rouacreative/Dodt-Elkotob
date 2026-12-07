@@ -1464,6 +1464,390 @@ export const bank: Bank = {
             "explain": "في النهاية كملوا تنطيط ودوران على بيت آمن (ص٤٩–٥٠).",
             "page": "",
             "id": "en5-t1-991"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "level": "سهل",
+            "text": "Which river is described as one of the longest rivers in the world?",
+            "options": [
+                "The Nile",
+                "The Amazon",
+                "The Mississippi",
+                "The Danube"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن النيل واحد من أطول أنهار العالم (ص٨).",
+            "page": "",
+            "id": "en5-t1-992"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "level": "متوسط",
+            "text": "According to the dialog, what do birds eat near the river?",
+            "options": [
+                "Only insects",
+                "Small fish, insects, and plants",
+                "Only water weeds",
+                "Large animals"
+            ],
+            "answer": 1,
+            "explain": "ليلى بتقول إن الطيور بتأكل سمك صغير وحشرات ونباتات قريبة من النهر (ص٩).",
+            "page": "",
+            "id": "en5-t1-993"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "level": "متوسط",
+            "text": "What do big fish eat, according to Laila?",
+            "options": [
+                "Only water weeds",
+                "Smaller fish, insects, and tiny creatures in the water",
+                "Birds and crocodiles",
+                "Larger animals"
+            ],
+            "answer": 1,
+            "explain": "ليلى شرحت إن السمك الكبير بيأكل سمك أصغر وحشرات وكائنات صغيرة في الماء (ص٩).",
+            "page": "",
+            "id": "en5-t1-994"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "level": "سهل",
+            "text": "Which animals are described as strong and dangerous and hunt large animals near the water?",
+            "options": [
+                "Crocodiles",
+                "Birds",
+                "Small fish",
+                "Insects"
+            ],
+            "answer": 0,
+            "explain": "تمرين الكتاب بيقول إن التماسيح قوية وخطيرة وبتصطاد حيوانات كبيرة في الماء أو قريبة منه (ص٨).",
+            "page": "",
+            "id": "en5-t1-995"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "level": "متوسط",
+            "text": "What does the word \"hunt\" mean in this lesson?",
+            "options": [
+                "To swim in the river",
+                "To build a home near the water",
+                "To chase animals in order to catch and eat them",
+                "To hide under the water"
+            ],
+            "answer": 2,
+            "explain": "hunt معناها إن الحيوان يطارد غيره عشان يصطاده ويأكله، زي التماسيح (ص٨).",
+            "page": "",
+            "id": "en5-t1-996"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "level": "سهل",
+            "text": "Complete: \"Small fish in the river eat ......\"",
+            "options": [
+                "water weeds",
+                "birds",
+                "crocodiles",
+                "insects only"
+            ],
+            "answer": 0,
+            "explain": "التمرين بيقول إن السمك الصغير بيأكل النباتات المائية water weeds (ص٨).",
+            "page": "",
+            "id": "en5-t1-997"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "level": "صعب",
+            "text": "What does Ahmed find amazing about the animals in the river?",
+            "options": [
+                "They all eat the same food",
+                "They all live in the same place",
+                "They all find food to survive and each plays an important role",
+                "They are all dangerous"
+            ],
+            "answer": 2,
+            "explain": "أحمد قال إنه عجيب إن كل الحيوانات بتلاقي أكل وتعيش، وكل واحد له دور مهم (ص٩).",
+            "page": "",
+            "id": "en5-t1-998"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "level": "متوسط",
+            "text": "Which small animals do snakes often eat, according to the text?",
+            "options": [
+                "Rats and lizards",
+                "Camels and foxes",
+                "Fish and turtles",
+                "Owls and birds"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن الثعابين غالبًا بتأكل حيوانات صغيرة زي الفئران أو السحالي (ص١١).",
+            "page": "",
+            "id": "en5-t1-999"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "level": "متوسط",
+            "text": "Why do some desert animals hide under rocks during the day?",
+            "options": [
+                "To find food",
+                "To stay cool",
+                "To hide from owls",
+                "To sleep at night"
+            ],
+            "answer": 1,
+            "explain": "بعض الحيوانات بتختبئ تحت الصخور في النهار عشان تفضل باردة (ص١١).",
+            "page": "",
+            "id": "en5-t1-1000"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "level": "صعب",
+            "text": "According to the text, why is each animal in the desert important?",
+            "options": [
+                "Because they are all dangerous",
+                "Because they all eat plants",
+                "Because they help nature stay in balance",
+                "Because they live under rocks"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن كل حيوان له دور مهم لأنهم بيساعدوا الطبيعة تفضل متوازنة (ص١١).",
+            "page": "",
+            "id": "en5-t1-1001"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "level": "سهل",
+            "text": "Which of these groups of animals live in the desert?",
+            "options": [
+                "Lions, elephants, and giraffes",
+                "Camels, snakes, and foxes",
+                "Fish, crocodiles, and turtles",
+                "Owls, fish, and camels"
+            ],
+            "answer": 1,
+            "explain": "سؤال الكتاب بيقول إن حيوانات الصحراء هي الجمال والثعابين والثعالب (ص١١).",
+            "page": "",
+            "id": "en5-t1-1002"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "level": "متوسط",
+            "text": "Where does an adverb of frequency go in a sentence with the verb \"to be\"?",
+            "options": [
+                "Before the subject",
+                "At the end of the sentence",
+                "After the verb \"to be\"",
+                "Before the main verb only"
+            ],
+            "answer": 2,
+            "explain": "قاعدة الدرس: ظرف التكرار بييجي بعد فعل to be، زي Lizards are sometimes dangerous (ص١٢).",
+            "page": "",
+            "id": "en5-t1-1003"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "level": "سهل",
+            "text": "What did Tom make from the tree's leaves?",
+            "options": [
+                "Crowns",
+                "Baskets",
+                "Nests",
+                "Hats for his friends"
+            ],
+            "answer": 0,
+            "explain": "القصة بتقول إن توم كان بيعمل تيجان (crowns) من ورق الشجرة (ص١٤).",
+            "page": "",
+            "id": "en5-t1-1004"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "level": "متوسط",
+            "text": "Why did the tree look sad when Tom came back?",
+            "options": [
+                "It had too many apples",
+                "It had no shade",
+                "Its leaves bent and its branches were weak",
+                "Someone cut its trunk"
+            ],
+            "answer": 2,
+            "explain": "لما رجع توم بعد سنين لقى الشجرة حزينة، ورقها مايل وأغصانها ضعيفة لأنه نادرًا ما سقاها (ص١٤).",
+            "page": "",
+            "id": "en5-t1-1005"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "level": "سهل",
+            "text": "Complete the summary: \"Tom knew that he was ......\"",
+            "options": [
+                "selfish",
+                "strong",
+                "careful",
+                "shy"
+            ],
+            "answer": 0,
+            "explain": "الملخص بيقول إن توم عرف إنه كان أناني (selfish) (ص١٥).",
+            "page": "",
+            "id": "en5-t1-1006"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "level": "سهل",
+            "text": "Complete: \"The tree grew ...... again.\"",
+            "options": [
+                "strong",
+                "weak",
+                "sad",
+                "old"
+            ],
+            "answer": 0,
+            "explain": "لما توم اهتم بالشجرة تاني رجعت بقت قوية (strong) (ص١٥).",
+            "page": "",
+            "id": "en5-t1-1007"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "level": "سهل",
+            "text": "How much white rice does the Koshari recipe need?",
+            "options": [
+                "1 cup",
+                "2 cups",
+                "3 cups",
+                "1½ cups"
+            ],
+            "answer": 1,
+            "explain": "مكونات الكشري في النص: ٢ كوب أرز أبيض (ص١٧).",
+            "page": "",
+            "id": "en5-t1-1008"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "level": "متوسط",
+            "text": "What are the ingredients of the red sauce?",
+            "options": [
+                "Garlic and vinegar only",
+                "Fried garlic, tomato sauce, vinegar, and spices",
+                "Tomato sauce and onions",
+                "Lentils and pasta"
+            ],
+            "answer": 1,
+            "explain": "الصلصة الحمراء بتتعمل من تحمير الثوم في الزيت ثم إضافة صلصة الطماطم والخل والتوابل (ص١٧).",
+            "page": "",
+            "id": "en5-t1-1009"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "level": "سهل",
+            "text": "How should the onions be cut for the crispy onions?",
+            "options": [
+                "Into big pieces",
+                "Into thin slices",
+                "Into small cubes",
+                "They are not cut"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن البصل بيتقطع شرائح رقيقة قبل تحميره (ص١٧).",
+            "page": "",
+            "id": "en5-t1-1010"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "level": "متوسط",
+            "text": "When are the crispy onions added to the bowl?",
+            "options": [
+                "First, before the rice",
+                "With the lentils",
+                "At the end, on top of the red sauce",
+                "Before the chickpeas"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول في النهاية: اسكب الصلصة الحمراء فوق الكل وحط البصل المقرمش على الوش (ص١٧).",
+            "page": "",
+            "id": "en5-t1-1011"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "level": "سهل",
+            "text": "On a flyer, what is the main heading?",
+            "options": [
+                "The smaller title",
+                "The big title",
+                "A photo or drawing",
+                "An invitation"
+            ],
+            "answer": 1,
+            "explain": "الدرس بيقول إن الـ main heading هو العنوان الكبير (ص٢١).",
+            "page": "",
+            "id": "en5-t1-1012"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "level": "متوسط",
+            "text": "On a flyer, what is a \"call to action\"?",
+            "options": [
+                "A photo or drawing",
+                "A smaller title",
+                "A list of prices",
+                "An invitation"
+            ],
+            "answer": 3,
+            "explain": "الـ call to action هو دعوة للقارئ إنه يعمل حاجة (ص٢١).",
+            "page": "",
+            "id": "en5-t1-1013"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "level": "سهل",
+            "text": "On a flyer, what is an image?",
+            "options": [
+                "A big title",
+                "A menu",
+                "A photo or drawing",
+                "An invitation"
+            ],
+            "answer": 2,
+            "explain": "الـ image على الفلاير هي صورة أو رسم (ص٢١).",
+            "page": "",
+            "id": "en5-t1-1014"
+        },
+        {
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "level": "متوسط",
+            "text": "Why is a menu useful on a restaurant flyer?",
+            "options": [
+                "Because it is a small title",
+                "Because it attracts customers",
+                "Because it is a call to action",
+                "Because it replaces the image"
+            ],
+            "answer": 1,
+            "explain": "الدرس بيقول إن المنيو بيجذب العملاء (ص٢١).",
+            "page": "",
+            "id": "en5-t1-1015"
         }
     ]
 };
