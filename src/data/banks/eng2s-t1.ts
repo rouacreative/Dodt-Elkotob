@@ -6680,6 +6680,470 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "عبارة مثل In Egypt, many students تعطي مثالًا من واقع الكاتب لدعم الرأي. (ص٧٠)"
+        },
+        {
+            "id": "en2su6-940",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word that means « a person’s way of thinking, feeling, or behaving » is:",
+            "options": [
+                "outlook",
+                "certificate",
+                "machine",
+                "conflict"
+            ],
+            "answer": 0,
+            "explain": "outlook تعني نظرة الشخص أو أسلوبه في التفكير والشعور والسلوك. (ص٧٥)"
+        },
+        {
+            "id": "en2su6-941",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word that means « exceptionally intelligent, skilled, or impressive » is:",
+            "options": [
+                "reliable",
+                "measurable",
+                "brilliant",
+                "technical"
+            ],
+            "answer": 2,
+            "explain": "brilliant تعني بارعًا أو شديد الذكاء والتميز. (ص٧٥)"
+        },
+        {
+            "id": "en2su6-942",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Both hard skills and soft skills are necessary for success, but they ----------.",
+            "options": [
+                "can never be learned",
+                "serve different purposes",
+                "are exactly the same",
+                "only matter in school"
+            ],
+            "answer": 1,
+            "explain": "النص يقول إن النوعين ضروريان للنجاح لكن لكل منهما غرضًا مختلفًا. (ص٧٤)"
+        },
+        {
+            "id": "en2su6-943",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "A workplace runs smoothly when people ----------.",
+            "options": [
+                "work alone without speaking to anyone",
+                "compete for the same position",
+                "avoid all meetings and emails",
+                "communicate clearly, handle conflicts professionally and support one another"
+            ],
+            "answer": 3,
+            "explain": "النص يذكر أن العمل يسير بسلاسة عندما يتواصل الناس بوضوح ويتعاملون مع الخلافات بمهنية ويدعم بعضهم بعضًا. (ص٧٤)"
+        },
+        {
+            "id": "en2su6-944",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « creative » in the lesson means:",
+            "options": [
+                "able to work long hours without rest",
+                "able to follow orders exactly",
+                "able to use imagination and original ideas",
+                "able to recover quickly from illness"
+            ],
+            "answer": 2,
+            "explain": "creative تعني قادرًا على استخدام الخيال والأفكار الجديدة. (ص٧٦)"
+        },
+        {
+            "id": "en2su6-945",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word that means « extremely important; absolutely needed » is:",
+            "options": [
+                "essential",
+                "ambitious",
+                "cooperative",
+                "resilient"
+            ],
+            "answer": 0,
+            "explain": "essential تعني ضروريًا للغاية ولا يمكن الاستغناء عنه. (ص٧٦)"
+        },
+        {
+            "id": "en2su6-946",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Fill in with the correct relative pronoun: The man ---------- lives next door is very friendly.",
+            "options": [
+                "which",
+                "where",
+                "whose",
+                "who"
+            ],
+            "answer": 3,
+            "explain": "العائد على شخص فاعل يستخدم who. (ص٧٨)"
+        },
+        {
+            "id": "en2su6-947",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Fill in with the correct relative pronoun: This is the book ---------- I borrowed yesterday.",
+            "options": [
+                "who",
+                "which",
+                "where",
+                "whose"
+            ],
+            "answer": 1,
+            "explain": "العائد على شيء مفعول به يستخدم which أو that. (ص٧٨)"
+        },
+        {
+            "id": "en2su6-948",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Fill in with the correct relative pronoun: That is the school ---------- we studied last year.",
+            "options": [
+                "where",
+                "which",
+                "who",
+                "whose"
+            ],
+            "answer": 0,
+            "explain": "العائد على مكان يُستخدم معه where. (ص٧٨)"
+        },
+        {
+            "id": "en2su6-949",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Fill in with the correct relative pronoun: The car ---------- is parked outside belongs to my uncle.",
+            "options": [
+                "who",
+                "where",
+                "which",
+                "whose"
+            ],
+            "answer": 2,
+            "explain": "العائد على شيء فاعل يستخدم which. (ص٧٨)"
+        },
+        {
+            "id": "en2su6-950",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Fill in with the correct relative pronoun: The student ---------- project won first prize is my friend.",
+            "options": [
+                "who",
+                "whose",
+                "which",
+                "where"
+            ],
+            "answer": 1,
+            "explain": "الملكية تُعبَّر عنها بـ whose بدون her بعدها. (ص٧٨)"
+        },
+        {
+            "id": "en2su6-951",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Find the correct sentence:",
+            "options": [
+                "I know the man he lives next door.",
+                "I know the man which lives next door.",
+                "I know the man whose lives next door.",
+                "I know the man who lives next door."
+            ],
+            "answer": 3,
+            "explain": "لا نكرر الضمير he، بل نستخدم who للربط: I know the man who lives next door. (ص٧٨)"
+        },
+        {
+            "id": "en2su6-952",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
+            "topic": "Grammar",
+            "level": "صعب",
+            "text": "Find the correct sentence:",
+            "options": [
+                "That’s the museum where it has ancient Egyptian statues.",
+                "That’s the museum who has ancient Egyptian statues.",
+                "That’s the museum which has ancient Egyptian statues.",
+                "That’s the museum what has ancient Egyptian statues."
+            ],
+            "answer": 2,
+            "explain": "العائد على شيء فاعل يستخدم which، ولا نكرر it بعد where. (ص٧٨)"
+        },
+        {
+            "id": "en2su6-953",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The phrase « long term » in the lesson means:",
+            "options": [
+                "continuing or remaining for a long period into the future",
+                "happening only once and quickly",
+                "lasting for one school year",
+                "ending in a few days"
+            ],
+            "answer": 0,
+            "explain": "long term تعني المدى الطويل، أي يستمر لفترة ممتدة في المستقبل. (ص٧٩)"
+        },
+        {
+            "id": "en2su6-954",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « debate » in the lesson means:",
+            "options": [
+                "a written exam with no speaking",
+                "a short friendly greeting",
+                "a private message between two friends",
+                "an organized discussion about a topic with opposing viewpoints"
+            ],
+            "answer": 3,
+            "explain": "debate تعني مناظرة، أي نقاش منظم حول موضوع بوجهات نظر متعارضة. (ص٧٩)"
+        },
+        {
+            "id": "en2su6-955",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The phrase « meet others halfway » in the lesson means:",
+            "options": [
+                "to refuse to change your opinion",
+                "to compromise with someone to reach an agreement",
+                "to meet someone in the middle of the city",
+                "to finish a task before the deadline"
+            ],
+            "answer": 1,
+            "explain": "meet others halfway تعني التوصل إلى حل وسط مع الطرف الآخر. (ص٧٩)"
+        },
+        {
+            "id": "en2su6-956",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Complete: Soft skills help people ---------- with others in different situations.",
+            "options": [
+                "connect",
+                "argue",
+                "compete",
+                "avoid"
+            ],
+            "answer": 0,
+            "explain": "المهارات الناعمة تساعد الناس على التواصل (connect) مع الآخرين في المواقف المختلفة. (ص٨١)"
+        },
+        {
+            "id": "en2su6-957",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Complete: To develop your communication skills, you can ----------.",
+            "options": [
+                "stay silent",
+                "ignore your classmates",
+                "join a debate",
+                "copy someone’s answers"
+            ],
+            "answer": 2,
+            "explain": "النص ينصح بالانضمام إلى مناظرة مدرسية أو التدرب على التحدث أمام الآخرين. (ص٨١)"
+        },
+        {
+            "id": "en2su6-958",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Complete: If you want to improve time management, it’s helpful to ----------.",
+            "options": [
+                "throw away your planner",
+                "make a to-do list",
+                "take long naps",
+                "always be late"
+            ],
+            "answer": 1,
+            "explain": "إدارة الوقت تتحسن باستخدام مفكرة أو قائمة مهام (to-do list). (ص٨١)"
+        },
+        {
+            "id": "en2su6-959",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the passage, « knowledge fills your mind, but soft skills ---------- ».",
+            "options": [
+                "fill your pocket",
+                "end your career",
+                "limit your choices",
+                "shape your future"
+            ],
+            "answer": 3,
+            "explain": "خاتمة النص: المعرفة تملأ العقل أما المهارات الناعمة فتصنع المستقبل. (ص٨٠)"
+        },
+        {
+            "id": "en2su6-960",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which feature of a descriptive essay helps the reader picture things clearly in their mind ?",
+            "options": [
+                "the sign-off",
+                "the subject line",
+                "imagery",
+                "the recommendations"
+            ],
+            "answer": 2,
+            "explain": "الـ imagery هي الصور الذهنية التي تجعل القارئ يتخيل المشهد بوضوح. (ص٨٢)"
+        },
+        {
+            "id": "en2su6-961",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In a descriptive essay, the ideas are organized ----------.",
+            "options": [
+                "by place, time, or theme",
+                "by alphabetical order of words",
+                "by the length of sentences",
+                "by the number of sources"
+            ],
+            "answer": 0,
+            "explain": "البنية المنظمة في المقال الوصفي ترتب الأفكار حسب المكان أو الزمن أو الموضوع. (ص٨٢)"
+        },
+        {
+            "id": "en2su6-962",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which feature of a descriptive essay shares a feeling or mood, like happiness or sadness ?",
+            "options": [
+                "a to-do list",
+                "a tag question",
+                "a relative clause",
+                "emotional impact"
+            ],
+            "answer": 3,
+            "explain": "الأثر العاطفي (emotional impact) هو الذي ينقل شعورًا أو حالة مزاجية للقارئ. (ص٨٢)"
+        },
+        {
+            "id": "en2su6-963",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Besides a hook and a brief overview, the introduction of a descriptive essay should include:",
+            "options": [
+                "a list of sources",
+                "a thesis statement that hints at the main feeling",
+                "the writer’s phone number",
+                "a summary of the conclusion"
+            ],
+            "answer": 1,
+            "explain": "مقدمة المقال الوصفي تضم خطافًا ونظرة عامة وجملة أطروحة تلمح الشعور الأساسي. (ص٨٢)"
+        },
+        {
+            "id": "en2su6-964",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "A good conclusion of a descriptive essay leaves the reader with ----------.",
+            "options": [
+                "a lasting image or thought",
+                "a list of new questions",
+                "a formal greeting",
+                "a new thesis statement"
+            ],
+            "answer": 0,
+            "explain": "خاتمة المقال الوصفي تترك للقارئ صورة أو فكرة باقية. (ص٨٢)"
+        },
+        {
+            "id": "en2su6-965",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Hyperbole in a descriptive essay is an example of:",
+            "options": [
+                "sensory language only",
+                "formal sign-off",
+                "figurative language",
+                "a tag question"
+            ],
+            "answer": 2,
+            "explain": "المبالغة (hyperbole) من اللغة المجازية إلى جانب التشبيهات والاستعارات. (ص٨٢)"
+        },
+        {
+            "id": "en2su6-966",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In a descriptive essay, the topic sentence of a body paragraph should:",
+            "options": [
+                "give the writer’s name and job title",
+                "focus on one main idea or part of the description",
+                "list all the sources used",
+                "repeat the hook word for word"
+            ],
+            "answer": 1,
+            "explain": "الجملة الرئيسية في كل فقرة تركز على فكرة واحدة أو جزء واحد من الوصف. (ص٨٢)"
+        },
+        {
+            "id": "en2su6-967",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which of these is an example of a hook for a descriptive essay ?",
+            "options": [
+                "the writer’s address",
+                "a list of references",
+                "the date of writing",
+                "a surprising fact, question, or striking image"
+            ],
+            "answer": 3,
+            "explain": "الخطاف يكون حقيقة مفاجئة أو سؤالًا أو صورة لافتة تجذب الانتباه. (ص٨٢)"
+        },
+        {
+            "id": "en2su6-968",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الخامس: Descriptive Essay — ص٨١–٨٢",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "A descriptive essay with a « focused topic » means it:",
+            "options": [
+                "mentions many unrelated subjects",
+                "avoids all adjectives",
+                "talks about one main subject in detail",
+                "uses only numbers and dates"
+            ],
+            "answer": 2,
+            "explain": "الموضوع المركّز يعني الحديث عن موضوع واحد بالتفصيل. (ص٨٢)"
         }
     ]
 };
