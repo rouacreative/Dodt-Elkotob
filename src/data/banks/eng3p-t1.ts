@@ -5472,6 +5472,856 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The writing tip says to check spelling, grammar, and whether the events make sense. (p. 96)"
+        },
+        {
+            "id": "eng3pu1-54",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Lesson 1: Beyond My Looks",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to the text, what has shaped Ahmed's character?",
+            "options": [
+                "the beliefs of a family that values hard work and kindness",
+                "the number of friends he has at school",
+                "the clothes he wears to school",
+                "his marks in the final exams"
+            ],
+            "answer": 0,
+            "explain": "أحمد يقول إن عائلته تقدّر العمل الجاد واللطف، وهذه المعتقدات هي التي تشكّل شخصيته (ص١٤).",
+            "page": "14"
+        },
+        {
+            "id": "eng3pu1-55",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Lesson 1: Beyond My Looks",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Ahmed remind himself when social media pressure makes him feel stressed?",
+            "options": [
+                "that he should copy the loudest students",
+                "that he must change the way he dresses",
+                "that he should stop using his phone for ever",
+                "that being real is more important than being popular"
+            ],
+            "answer": 3,
+            "explain": "عندما يشعر أحمد بالضغط من السوشيال ميديا يذكّر نفسه أن يكون حقيقيًا أهم من أن يكون مشهورًا (ص١٤).",
+            "page": "14"
+        },
+        {
+            "id": "eng3pu1-56",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Language: Present Perfect",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Choose the correct form: The museum ______ by many tourists.",
+            "options": [
+                "have been visited",
+                "is visiting",
+                "has been visited",
+                "has visited"
+            ],
+            "answer": 2,
+            "explain": "المبني للمجهول في المضارع التام: has/have been + التصريف الثالث، والمفعول به هو المتحف (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3pu1-57",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Language: Present Perfect",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Choose the correct form: They ______ to Alexandria.",
+            "options": [
+                "have never be",
+                "have never been",
+                "has never been",
+                "were never"
+            ],
+            "answer": 1,
+            "explain": "مع they نستخدم have، ومع never نستخدم التصريف الثالث been (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3pu1-58",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Language: Present Perfect",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete with the present perfect: My sister ______ her phone again!",
+            "options": [
+                "has broken",
+                "have broken",
+                "has broke",
+                "is breaking"
+            ],
+            "answer": 0,
+            "explain": "الفاعل مفرد غائب (my sister) فيأخذ has، والتصريف الثالث للفعل break هو broken (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3pu1-59",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Language: Present Perfect",
+            "topic": "Language",
+            "level": "سهل",
+            "text": "We use (for) with:",
+            "options": [
+                "a point of time",
+                "a future plan",
+                "a past habit",
+                "a period of time"
+            ],
+            "answer": 3,
+            "explain": "for تُستخدم مع مدة زمنية مثل for 20 years، أما since فمع نقطة زمنية (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3pu1-60",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Language: Present Perfect",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Choose the correct question form: ______ you ever eaten falafel?",
+            "options": [
+                "Are",
+                "Did",
+                "Have",
+                "Has"
+            ],
+            "answer": 2,
+            "explain": "السؤال في المضارع التام يبدأ بـ Have مع you، ويأتي الفعل في التصريف الثالث eaten (ص١٧).",
+            "page": "17"
+        },
+        {
+            "id": "eng3pu1-61",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Lesson 3: The Mirror Moment",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where did Nour find comfort at school?",
+            "options": [
+                "in the sports hall",
+                "in her sketchbook",
+                "in the school garden",
+                "in the library"
+            ],
+            "answer": 1,
+            "explain": "نور كانت تنطوي على نفسها وتجد راحتها في دفتر رسمها فقط (ص١٨).",
+            "page": "18"
+        },
+        {
+            "id": "eng3pu1-62",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Lesson 3: The Mirror Moment",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (adjusting) means:",
+            "options": [
+                "changing something a little to make it better",
+                "refusing to change anything",
+                "drawing a picture of something",
+                "feeling sure about your abilities"
+            ],
+            "answer": 0,
+            "explain": "adjusting تعني تعديل الشيء قليلًا ليكون أفضل، ومنها نور تعدّل جاكتها أمام المرآة (ص١٨-١٩).",
+            "page": "19"
+        },
+        {
+            "id": "eng3pu1-63",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Lesson 3: The Mirror Moment",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (curious) means:",
+            "options": [
+                "feeling sad about the past",
+                "sure about your own abilities",
+                "proud of other people's work",
+                "interested in discovering new things"
+            ],
+            "answer": 3,
+            "explain": "curious تعني مهتمًا باكتشاف أشياء جديدة، وهي من مفردات الدرس (ص١٩).",
+            "page": "19"
+        },
+        {
+            "id": "eng3pu1-64",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Lesson 3: The Mirror Moment",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete: New students should ______ to their new school quickly.",
+            "options": [
+                "be adjusted",
+                "have adjusted",
+                "adjust",
+                "adjusting"
+            ],
+            "answer": 2,
+            "explain": "بعد should يأتي الفعل في المصدر، فالصواب adjust (ص١٩).",
+            "page": "19"
+        },
+        {
+            "id": "eng3pu1-65",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Lesson 3: The Mirror Moment",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does the text say Nour saw where other people did not?",
+            "options": [
+                "fame",
+                "beauty",
+                "mistakes",
+                "money"
+            ],
+            "answer": 1,
+            "explain": "الكتاب يقول إن نور كانت ترى الجمال حيث لا يراه الآخرون (ص١٨).",
+            "page": "18"
+        },
+        {
+            "id": "eng3pu1-66",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Story Time: The School Garden Project - Chapter One",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (honest) means:",
+            "options": [
+                "always telling the truth",
+                "feeling good about success",
+                "something that makes you feel sad",
+                "good enough to deserve the time and effort"
+            ],
+            "answer": 0,
+            "explain": "honest تعني صادقًا يقول الحقيقة دائمًا، وهي من مفردات القصة (ص٢١).",
+            "page": "21"
+        },
+        {
+            "id": "eng3pu1-67",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Story Time: The School Garden Project - Chapter One",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (depressing) means:",
+            "options": [
+                "always telling the truth",
+                "feeling proud of success",
+                "worth the time and money",
+                "something that makes you feel sad"
+            ],
+            "answer": 3,
+            "explain": "depressing تعني شيئًا يجعل الإنسان حزينًا، وبه وصفت نانسي ساحة المدرسة (ص٢١).",
+            "page": "21"
+        },
+        {
+            "id": "eng3pu1-68",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Story Time: The School Garden Project - Chapter One",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word (worth) means:",
+            "options": [
+                "feeling good about success",
+                "making someone feel sad",
+                "good enough to deserve the time, effort or money",
+                "always telling the truth"
+            ],
+            "answer": 2,
+            "explain": "worth تعني مستحقًا للوقت أو الجهد أو المال، وقالتها زينة عن فكرة الحديقة (ص٢١).",
+            "page": "21"
+        },
+        {
+            "id": "eng3pu1-69",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Story Time: The School Garden Project - Chapter One",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Zeina felt that the school playground was full of life.",
+            "options": [
+                "False, she never looked at the playground",
+                "False, she found it large but empty and gray",
+                "True, it was crowded with students",
+                "True, it was full of flowers"
+            ],
+            "answer": 1,
+            "explain": "زينة رأت الساحة كبيرة وفارغة ورمادية، وليست مليئة بالحياة (ص٢٠-٢١).",
+            "page": "21"
+        },
+        {
+            "id": "eng3pu1-70",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Story Time: The School Garden Project - Chapter One",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Zeina imagine students doing among the flowers and plants?",
+            "options": [
+                "eating lunch there",
+                "playing football there",
+                "studying for exams there",
+                "sleeping there"
+            ],
+            "answer": 0,
+            "explain": "تخيّلت زينة الطلاب يأكلون الغداء بين الزهور والنباتات وربما الخضروات (ص٢٠).",
+            "page": "20"
+        },
+        {
+            "id": "eng3pu1-71",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Writing: This Is Me - Descriptive Paragraph",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "How many words should the descriptive paragraph be?",
+            "options": [
+                "about 40 words",
+                "about 200 words",
+                "about 300 words",
+                "about 110 words"
+            ],
+            "answer": 3,
+            "explain": "المهمة الكتابية في نهاية الوحدة تطلب فقرة وصفية من ١١٠ كلمات تقريبًا (ص٢٤).",
+            "page": "24"
+        },
+        {
+            "id": "eng3pu1-72",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Writing: This Is Me - Descriptive Paragraph",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the tip box, what does the explanation part of the paragraph do?",
+            "options": [
+                "it refers back to the topic or shows feelings",
+                "it lists the target vocabulary words",
+                "it gives more details about the topic to help the reader understand",
+                "it introduces the topic in one clear sentence"
+            ],
+            "answer": 2,
+            "explain": "الشرح يعطي تفاصيل أكثر عن الموضوع كي يفهم القارئ، أما الجملة الافتتاحية فتقدّم الموضوع (ص٢٤).",
+            "page": "24"
+        },
+        {
+            "id": "eng3pu1-73",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Writing: This Is Me - Descriptive Paragraph",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the tip box, the evidence part should use:",
+            "options": [
+                "a list of linking words only",
+                "adjectives and the senses to describe and give examples",
+                "only numbers and dates",
+                "direct speech from the writer"
+            ],
+            "answer": 1,
+            "explain": "جزء الشاهد/المثال يستخدم الصفات والحواس للوصف وإعطاء أمثلة (ص٢٤).",
+            "page": "24"
+        },
+        {
+            "id": "eng3pu1-74",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Writing: This Is Me - Descriptive Paragraph",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "How many of the target vocabulary words should the paragraph include at least?",
+            "options": [
+                "six",
+                "two",
+                "ten",
+                "all of them"
+            ],
+            "answer": 0,
+            "explain": "تعليمات الكتاب تطلب استخدام ٦ كلمات على الأقل من مفردات الوحدة المستهدفة (ص٢٤).",
+            "page": "24"
+        },
+        {
+            "id": "eng3pu1-75",
+            "unit": "Unit 1: Personal Identity",
+            "lesson": "Writing: This Is Me - Descriptive Paragraph",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which pair of words from the target vocabulary is about telling the truth?",
+            "options": [
+                "popular and confident",
+                "background and value",
+                "strong and unique",
+                "honesty and honest"
+            ],
+            "answer": 3,
+            "explain": "من قائمة المفردات المستهدفة: honesty وhonest، وكلتاهما عن الصدق (ص٢٤).",
+            "page": "24"
+        },
+        {
+            "id": "eng3pu2-63",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Lesson 1: Stay Connected",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "According to the passage, what can even a simple smile or a text message show someone?",
+            "options": [
+                "that you care",
+                "that you are busy",
+                "that you are clever",
+                "that you are tired"
+            ],
+            "answer": 0,
+            "explain": "النص يقول إن حتى الابتسامة البسيطة أو الرسالة النصية تستطيع أن تُظهر للشخص أنك تهتم به (ص٢٨).",
+            "page": "28"
+        },
+        {
+            "id": "eng3pu2-64",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Lesson 1: Stay Connected",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the passage, what can help when you feel stressed or upset?",
+            "options": [
+                "keeping your feelings inside",
+                "spending more time on social media",
+                "arguing until the other person agrees",
+                "talking to a friend or a family member"
+            ],
+            "answer": 3,
+            "explain": "النص ينصح بأن التحدث مع صديق أو فرد من الأسرة يساعد عند الشعور بالتوتر أو الضيق (ص٢٨).",
+            "page": "28"
+        },
+        {
+            "id": "eng3pu2-65",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Lesson 1: Stay Connected",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (communicate) means:",
+            "options": [
+                "to disagree with someone",
+                "to forget a conversation",
+                "to share thoughts, feelings or ideas",
+                "to keep silent about feelings"
+            ],
+            "answer": 2,
+            "explain": "communicate تعني مشاركة الأفكار والمشاعر والأفكار مع الآخرين، وهي من مفردات الدرس (ص٢٩).",
+            "page": "29"
+        },
+        {
+            "id": "eng3pu2-66",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Language: Third Conditional",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Choose: If he had driven carefully, he ______ the accident.",
+            "options": [
+                "will avoid",
+                "would have avoided",
+                "would avoid",
+                "had avoided"
+            ],
+            "answer": 1,
+            "explain": "الثالث الشرطي: If + past perfect، والجواب would have + التصريف الثالث، فالصواب would have avoided (ص٣١).",
+            "page": "31"
+        },
+        {
+            "id": "eng3pu2-67",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Language: Third Conditional",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Choose: If we had gone to the museum, we ______ the new exhibition.",
+            "options": [
+                "would have seen",
+                "would see",
+                "saw",
+                "see"
+            ],
+            "answer": 0,
+            "explain": "بعد had gone في الشرط يأتي الجواب would have seen (ص٣١).",
+            "page": "31"
+        },
+        {
+            "id": "eng3pu2-68",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Language: Third Conditional",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete: If she ______ the instructions, she wouldn't have done it incorrectly.",
+            "options": [
+                "hadn't done",
+                "reads",
+                "read",
+                "had read"
+            ],
+            "answer": 3,
+            "explain": "الشرط في الثالث الشرطي يكون في الماضي التام: had read (ص٣١).",
+            "page": "31"
+        },
+        {
+            "id": "eng3pu2-69",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Language: Third Conditional",
+            "topic": "Language",
+            "level": "سهل",
+            "text": "According to the tip box, the third conditional can also be used to express:",
+            "options": [
+                "habits in the present",
+                "polite requests",
+                "regret, missed chances or excuses",
+                "future plans and promises"
+            ],
+            "answer": 2,
+            "explain": "صندوق التلميح يقول إن الثالث الشرطي يعبّر عن الندم والفرص الفائتة والأعذار (ص٣١).",
+            "page": "31"
+        },
+        {
+            "id": "eng3pu2-70",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Language: Third Conditional",
+            "topic": "Language",
+            "level": "متوسط",
+            "text": "Complete: If it had rained, we ______ out.",
+            "options": [
+                "won't go",
+                "wouldn't have gone",
+                "wouldn't go",
+                "didn't go"
+            ],
+            "answer": 1,
+            "explain": "الجواب في الثالث الشرطي: would have + التصريف الثالث، والنفي wouldn't have gone (ص٣١).",
+            "page": "31"
+        },
+        {
+            "id": "eng3pu2-71",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Lesson 2: The Silent Dinner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was the room filled with during Omar's dinner?",
+            "options": [
+                "a strange, heavy silence that made everything feel awkward",
+                "loud laughter and music",
+                "the sound of the television",
+                "angry shouting"
+            ],
+            "answer": 0,
+            "explain": "الغرفة كانت مليئة بصمت غريب ثقيل جعل كل شيء يبدو محرجًا (ص٣٢).",
+            "page": "32"
+        },
+        {
+            "id": "eng3pu2-72",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Lesson 2: The Silent Dinner",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Omar say he missed?",
+            "options": [
+                "his old school",
+                "eating with his friends",
+                "watching television at dinner",
+                "how the family used to talk"
+            ],
+            "answer": 3,
+            "explain": "عمر قال: أفتقد الطريقة التي كنا نتحدث بها (ص٣٢).",
+            "page": "32"
+        },
+        {
+            "id": "eng3pu2-73",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Lesson 2: The Silent Dinner",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Omar's mother say when he spoke?",
+            "options": [
+                "We should eat faster.",
+                "We never talk because of your phone.",
+                "We have all been too busy or tired to talk.",
+                "You are wrong about everything."
+            ],
+            "answer": 2,
+            "explain": "أمه قالت بهدوء إنهم جميعًا كانوا مشغولين أو متعبين جدًا للحديث (ص٣٢).",
+            "page": "32"
+        },
+        {
+            "id": "eng3pu2-74",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Lesson 2: The Silent Dinner",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What did Omar's father say after the mother spoke?",
+            "options": [
+                "We will talk tomorrow.",
+                "Let's fix that.",
+                "Let's leave the table.",
+                "It is not important."
+            ],
+            "answer": 1,
+            "explain": "الأب أومأ برأسه وقال: لنصلح ذلك (ص٣٢).",
+            "page": "32"
+        },
+        {
+            "id": "eng3pu2-75",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Lesson 2: The Silent Dinner",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the passage, (awkward) describes:",
+            "options": [
+                "an uncomfortable feeling during the silence",
+                "a loud and happy sound",
+                "a kind of food on the table",
+                "a long conversation"
+            ],
+            "answer": 0,
+            "explain": "awkward تصف الشعور بعدم الارتياح بسبب الصمت الثقيل على مائدة العشاء (ص٣٢).",
+            "page": "32"
+        },
+        {
+            "id": "eng3pu2-76",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Story Time: The School Garden Project - Chapter Two",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (research) means:",
+            "options": [
+                "writing a long letter",
+                "asking for money",
+                "giving a speech",
+                "looking for information about something"
+            ],
+            "answer": 3,
+            "explain": "research تعني البحث عن معلومات حول شيء ما، ومنها بحث زينة عن حدائق المدارس (ص٣٤-٣٥).",
+            "page": "35"
+        },
+        {
+            "id": "eng3pu2-77",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Story Time: The School Garden Project - Chapter Two",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (talent) means:",
+            "options": [
+                "the absence of sound",
+                "a feeling of anger",
+                "a natural ability to do something well",
+                "a plan written for others"
+            ],
+            "answer": 2,
+            "explain": "talent تعني قدرة طبيعية على عمل شيء ما ببراعة (ص٣٥).",
+            "page": "35"
+        },
+        {
+            "id": "eng3pu2-78",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Story Time: The School Garden Project - Chapter Two",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word (shared) means:",
+            "options": [
+                "borrowed for a short time",
+                "given or used by more than one person",
+                "kept hidden from everyone",
+                "written by one student only"
+            ],
+            "answer": 1,
+            "explain": "shared تعني مشتركًا بين أكثر من شخص، وحديقة المدرسة أصبحت مشروعًا مشتركًا (ص٣٥).",
+            "page": "35"
+        },
+        {
+            "id": "eng3pu2-79",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Story Time: The School Garden Project - Chapter Two",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which talent did Amal bring to the project?",
+            "options": [
+                "she was strong",
+                "she was good with tools",
+                "she loved painting",
+                "she was very organized"
+            ],
+            "answer": 0,
+            "explain": "الكتاب يذكر أن نانسي جيدة في الأدوات، ونوحاء تحب الرسم، وأمل قوية، وسارة منظمة جدًا (ص٣٥).",
+            "page": "35"
+        },
+        {
+            "id": "eng3pu2-80",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Story Time: The School Garden Project - Chapter Two",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Zeina say everyone deserves?",
+            "options": [
+                "a new classroom",
+                "a bigger cafeteria",
+                "a longer break",
+                "a nice place to learn and enjoy breaks"
+            ],
+            "answer": 3,
+            "explain": "زينة قالت إن هذه مدرستها أيضًا وإن الجميع يستحق مكانًا جميلًا للتعلم والاستمتاع بالفسحة (ص٣٤).",
+            "page": "34"
+        },
+        {
+            "id": "eng3pu2-81",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Speaking: Let's Talk - Proper Communication Skills",
+            "topic": "Speaking",
+            "level": "سهل",
+            "text": "The phrase (Absolutely) means:",
+            "options": [
+                "please repeat",
+                "I am sorry",
+                "yes, I agree",
+                "I do not know"
+            ],
+            "answer": 2,
+            "explain": "من جدول العبارات: Absolutely تعني نعم أو أوافق (ص٣٧).",
+            "page": "37"
+        },
+        {
+            "id": "eng3pu2-82",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Speaking: Let's Talk - Proper Communication Skills",
+            "topic": "Speaking",
+            "level": "متوسط",
+            "text": "According to the conversation tip, what happens when people feel you listen to them?",
+            "options": [
+                "they will forget the problem",
+                "they will talk more",
+                "they will stop talking",
+                "they will leave the room"
+            ],
+            "answer": 1,
+            "explain": "تلميح المحادثة يقول إن الناس يتحدثون أكثر عندما يشعرون أنك تسمعهم (ص٣٦).",
+            "page": "36"
+        },
+        {
+            "id": "eng3pu2-83",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Speaking: Let's Talk - Proper Communication Skills",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the conversation, how does Naglaa say she feels now?",
+            "options": [
+                "like they have finally reconnected",
+                "like she should stop talking to her cousin",
+                "like the problem is bigger than before",
+                "like she needs new friends"
+            ],
+            "answer": 0,
+            "explain": "نجلاء تقول إنها تشعر أنهم عادوا للتواصل أخيرًا (ص٣٦).",
+            "page": "36"
+        },
+        {
+            "id": "eng3pu2-84",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Speaking: Let's Talk - Proper Communication Skills",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What does Mona find amazing?",
+            "options": [
+                "how quickly people forget their cousins",
+                "how difficult it is to apologise",
+                "how often families argue",
+                "how much better things go when we say what we are feeling"
+            ],
+            "answer": 3,
+            "explain": "منى تقول: كم تتحسن الأمور عندما نقول فقط ما نشعر به (ص٣٦).",
+            "page": "36"
+        },
+        {
+            "id": "eng3pu2-85",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Speaking: Let's Talk - Proper Communication Skills",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to Mona, once people talk openly it is easier to:",
+            "options": [
+                "hide their feelings",
+                "avoid each other",
+                "rebuild the bond",
+                "forget the conversation"
+            ],
+            "answer": 2,
+            "explain": "منى تقول إنه عندما يتحدث الناس بصراحة يصبح إعادة بناء الرابطة أسهل (ص٣٦).",
+            "page": "36"
+        },
+        {
+            "id": "eng3pu2-86",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Writing: Staying Close",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "How long should the opinion paragraph be?",
+            "options": [
+                "about 400 words",
+                "about 110 words",
+                "about 50 words",
+                "about 250 words"
+            ],
+            "answer": 1,
+            "explain": "المهمة تطلب فقرة رأي من ١١٠ كلمات تقريبًا عن أهمية التواصل (ص٣٨).",
+            "page": "38"
+        },
+        {
+            "id": "eng3pu2-87",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Writing: Staying Close",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the helpful hints, which part shares how you felt during the experience?",
+            "options": [
+                "personal feelings and thoughts",
+                "the closing sentence",
+                "the lesson learned",
+                "the introduction"
+            ],
+            "answer": 0,
+            "explain": "من أجزاء الفقرة: المشاعر والأفكار الشخصية، وفيها يشارك الكاتب ما شعر به أثناء التجربة (ص٣٨).",
+            "page": "38"
+        },
+        {
+            "id": "eng3pu2-88",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Writing: Staying Close",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "How many parts does the learning-from-experience paragraph have according to the helpful hints?",
+            "options": [
+                "two",
+                "three",
+                "six",
+                "four"
+            ],
+            "answer": 3,
+            "explain": "الأجزاء: الافتتاحية، شرح ما حدث، المشاعر والأفكار، الدرس المستفاد، والجملة الختامية كما وردت في التلميحات (ص٣٨).",
+            "page": "38"
+        },
+        {
+            "id": "eng3pu2-89",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Writing: Staying Close",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "The words you must use in the opinion paragraph are taken from:",
+            "options": [
+                "the story vocabulary list only",
+                "any words you choose",
+                "the target vocabulary box of the lesson",
+                "the grammar box of Unit 1"
+            ],
+            "answer": 2,
+            "explain": "الكتاب يطلب استخدام ٦ كلمات على الأقل من صندوق المفردات المستهدفة في الدرس (ص٣٨).",
+            "page": "38"
+        },
+        {
+            "id": "eng3pu2-90",
+            "unit": "Unit 2: Communication with Family and Friends",
+            "lesson": "Writing: Staying Close",
+            "topic": "Writing",
+            "level": "سهل",
+            "text": "Which target vocabulary word means a strong link between people?",
+            "options": [
+                "calm",
+                "connection",
+                "courage",
+                "distant"
+            ],
+            "answer": 1,
+            "explain": "connection تعني الرابط القوي بين الناس، وهي من قائمة المفردات المستهدفة للفقرة (ص٣٨).",
+            "page": "38"
         }
     ]
 };
