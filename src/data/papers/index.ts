@@ -238,6 +238,7 @@ import { paper as p228 } from './prep-3--german--spec-paper-1';
 import { paper as p229 } from './prep-3--spanish--spec-paper-1';
 import { paper as p230 } from './prep-3--chinese--spec-paper-1';
 import { paper as p231 } from './prep-2--arabic--spec-paper-1';
+import { paper as p232 } from './primary-5--arabic--spec-paper-1';
 import { paper as p221, images as i221 } from './primary-1--arabic--spec-paper-1';
 
 const RAW: ModelPaper[] = [
@@ -460,6 +461,7 @@ const RAW: ModelPaper[] = [
     p220,
     p230,
     p231,
+    p232,
     p229,
     p228,
     p227,
