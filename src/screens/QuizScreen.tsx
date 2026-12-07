@@ -30,7 +30,7 @@ function dirOf(text: string): 'rtl' | 'ltr' {
     return AR_LETTERS.test(text) ? 'rtl' : 'ltr';
 }
 
-export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, onNext, footTitle, deadline, onTimeUp, timeSource, documentText }: {
+export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, onNext, footTitle, deadline, onTimeUp, timeSource, documentText, draftScope }: {
     queue: QuizQ[];
     mode: 'study' | 'exam' | 'paper';
     pos: number;
@@ -47,6 +47,8 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     // مصدر مدة الورقة: من الورقة نفسها، ولا تقدير من عدد الأسئلة
     timeSource?: 'paper' | 'estimate' | 'none';
     documentText?: string;
+    // نطاق المسودة (بنك أو ورقة) عشان الـids المتكررة بين البنوك ماتتلخبطش
+    draftScope?: string;
 }) {
     const q = queue[pos];
     const docText = documentText;
@@ -79,7 +81,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     useEffect(() => { setRevealed(false); }, [pos]);
     // إجابة الطالب في السؤال المقالي: بتتحفظ على جهازه هو، ولو التخزين مش متاح بتفضل في الصفحة.
     const [draft, setDraft] = useState('');
-    useEffect(() => { setDraft(isOpen ? loadDraft(q.id) : ''); }, [pos, isOpen, q.id]);
+    useEffect(() => { setDraft(isOpen ? loadDraft(q.id, draftScope) : ''); }, [pos, isOpen, q.id, draftScope]);
     const [left, setLeft] = useState(() => (deadline ? Math.max(0, Math.round((deadline - Date.now()) / 1000)) : -1));
     useEffect(() => {
         if (!deadline) return undefined;
@@ -176,7 +178,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             <textarea
                                 className="ex-write"
                                 value={draft}
-                                onChange={(e) => { setDraft(e.target.value); saveDraft(q.id, e.target.value); }}
+                                onChange={(e) => { setDraft(e.target.value); saveDraft(q.id, e.target.value, draftScope); }}
                                 placeholder="اكتب إجابتك هنا…"
                                 rows={6}
                                 dir="rtl"

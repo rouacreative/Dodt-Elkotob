@@ -13,6 +13,10 @@ const before = bank.questions.length;
 const removeList = [
     ...(fix.delete||[]),
     ...(fix.remove||[]).map((item) => (item && typeof item === 'object' ? item.id : item)),
+    // fix-dups / duplicate-fix: الحذف جوه updates[].action = 'delete'
+    ...(['fix-dups','dups-fix','duplicate-fix'].includes(fix.kind) && Array.isArray(fix.updates)
+        ? fix.updates.filter((u) => u && String(u.action||'').toLowerCase() === 'delete').map((u) => u.id)
+        : []),
 ];
 const del = new Set(removeList.map(String));
 
@@ -126,6 +130,11 @@ for (const pt of (fix.patch||[])) {
   if (!q) { console.log('PATCH MISS', pt.id); continue; }
   for (const [k,v] of Object.entries(pt)) { if (k==='id'||k==='reason') continue; q[k]=v; }
   patched++;
+}
+const anyChange = (before - bank.questions.length) + patched + pagePatched + optionsPatched + unitPatched + answerPatched + lessonPatched + explainPatched > 0;
+if (!anyChange) {
+    console.log('\u26a0\ufe0f \u0645\u0641\u064a\u0634 \u0623\u064a \u062a\u063a\u064a\u064a\u0631 \u2014 \u0646\u0648\u0639 \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0633\u0644:', fix.kind, '| \u0645\u0641\u064a\u0634 \u0643\u062a\u0627\u0628\u0629. \u0631\u0627\u062c\u0639 \u0634\u0643\u0644 \u0627\u0644\u0645\u0644\u0641.');
+    process.exit(1);
 }
 const head = src.slice(0, src.indexOf('export const bank'));
 fs.writeFileSync(p, head + 'export const bank: Bank = ' + JSON.stringify(bank,null,4) + ';\n');

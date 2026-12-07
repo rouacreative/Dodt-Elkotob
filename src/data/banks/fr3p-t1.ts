@@ -720,7 +720,7 @@ export const bank: Bank = {
                 "Il y a du soleil.",
                 "Il fait très chaud."
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "Le bulletin annonce de la neige sur les Alpes et les Pyrénées (page ٨٧)."
         },
         {

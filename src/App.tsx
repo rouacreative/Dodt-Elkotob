@@ -647,6 +647,7 @@ export function App() {
         onNext={next}
         deadline={deadline}
         onTimeUp={() => { setTimedOut(true); go('done'); }}
+        draftScope={mode === 'paper' ? paperId : bankId}
         timeSource={mode === 'paper' && currentPaper ? paperTime(currentPaper).source : undefined}
         documentText={mode === 'paper' && currentPaper ? (currentPaper.document ?? undefined) : undefined}
     />;
