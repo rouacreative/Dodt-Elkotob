@@ -18008,6 +18008,230 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من عبارات الشعور في الصفحة: « Je ne supporte pas que… »، ويتبعها subjonctif. (ص٥٢)"
+        },
+        {
+            "id": "fr2su5-1041",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Complétez : « ___ ce pull, tu paieras moins cher. » (prendre, gérondif)",
+            "options": [
+                "En prenant",
+                "Prenant",
+                "En prend",
+                "En prendras"
+            ],
+            "answer": 0,
+            "explain": "الـ gérondif « en + participe présent » يعبّر عن الشرط: « En prenant ce pull, tu paieras moins cher ». (ص٨٦)"
+        },
+        {
+            "id": "fr2su5-1042",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Transformez avec un gérondif : « Si vous achetez deux articles, vous en aurez un gratuit. »",
+            "options": [
+                "Achetant deux articles, vous en aurez un gratuit.",
+                "En acheté deux articles, vous en aurez un gratuit.",
+                "En achetez deux articles, vous en aurez un gratuit.",
+                "En achetant deux articles, vous en aurez un gratuit."
+            ],
+            "answer": 3,
+            "explain": "« si + présent » تتحول إلى gérondif للشرط: « En achetant deux articles, vous en aurez un gratuit ». (ص٨٦)"
+        },
+        {
+            "id": "fr2su5-1043",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Transformez avec un gérondif : « Si tu compares les prix, tu feras une bonne affaire. »",
+            "options": [
+                "En comparé les prix, tu feras une bonne affaire.",
+                "En compares les prix, tu feras une bonne affaire.",
+                "En comparant les prix, tu feras une bonne affaire.",
+                "Comparant les prix, tu feras une bonne affaire."
+            ],
+            "answer": 2,
+            "explain": "الشرط بصيغة الـ gérondif: « En comparant les prix, tu feras une bonne affaire »، بدون « si ». (ص٨٦)"
+        },
+        {
+            "id": "fr2su5-1044",
+            "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
+            "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
+            "topic": "الشرط",
+            "level": "صعب",
+            "text": "Laquelle de ces phrases exprime une condition grâce au gérondif ?",
+            "options": [
+                "Il a répondu en riant.",
+                "En réservant maintenant, vous aurez une réduction.",
+                "Je suis parti en courant.",
+                "Elle chante en travaillant."
+            ],
+            "answer": 1,
+            "explain": "الـ gérondif يعبّر عن الشرط عندما يكون معناه « إذا… »: « En réservant maintenant, vous aurez une réduction »، أما الجمل الأخرى فالـ gérondif فيها للمعيّة أو الطريقة. (ص٨٦)"
+        },
+        {
+            "id": "fr2su6-1019",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « Ah, si j'___ vingt ans de moins ! » (avoir, à l'imparfait)",
+            "options": [
+                "avais",
+                "aurais",
+                "avais eu",
+                "aie"
+            ],
+            "answer": 0,
+            "explain": "الأسف على الحاضر يُصاغ بـ « si + imparfait »: « Ah, si j'avais vingt ans de moins ! ». (ص٧٠)"
+        },
+        {
+            "id": "fr2su6-1020",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
+            "topic": "القواعد",
+            "level": "صعب",
+            "text": "Complétez : « Si nous avions su, nous ___ plus tôt ! » (arriver, au conditionnel passé)",
+            "options": [
+                "arriverions",
+                "étions arrivés",
+                "serons arrivés",
+                "serions arrivés"
+            ],
+            "answer": 3,
+            "explain": "الأسف على الماضي: « si + plus-que-parfait » والجواب بالشرطية الماضية: « nous serions arrivés plus tôt ». (ص٧٠)"
+        },
+        {
+            "id": "fr2su6-1021",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « J'___ dû écouter tes conseils ! » (avoir, au conditionnel)",
+            "options": [
+                "ai",
+                "aie",
+                "aurais",
+                "avais"
+            ],
+            "answer": 2,
+            "explain": "التعبير عن الأسف على تصرف سابق: « j'aurais dû + infinitif » أي كان يجب أن أفعل. (ص٧٠)"
+        },
+        {
+            "id": "fr2su6-1022",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
+            "topic": "القواعد",
+            "level": "سهل",
+            "text": "Complétez : « Arrête de te plaindre ; je n'en ___ plus ! » (pouvoir)",
+            "options": [
+                "pouvais",
+                "peux",
+                "pourrais",
+                "puisse"
+            ],
+            "answer": 1,
+            "explain": "التعبير عن الضيق: « je n'en peux plus ! » أي لم أعد أتحمل. (ص٧٠)"
+        },
+        {
+            "id": "fr2su2-1018",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
+            "topic": "الشرط",
+            "level": "صعب",
+            "text": "Complétez : « Je viendrai à condition que tu ___ la porte. » (fermer)",
+            "options": [
+                "fermes",
+                "fermes pas",
+                "fermeras",
+                "fermerais"
+            ],
+            "answer": 0,
+            "explain": "« à condition que » يتبعها subjonctif: « à condition que tu fermes la porte ». (ص٢٩)"
+        },
+        {
+            "id": "fr2su2-1019",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
+            "topic": "الشرط",
+            "level": "صعب",
+            "text": "Complétez : « Au cas où il ___, préviens-moi. » (pleuvoir)",
+            "options": [
+                "pleuve",
+                "pleuvra",
+                "pleuvait",
+                "pleuvrait"
+            ],
+            "answer": 3,
+            "explain": "« au cas où » يتبعها الشرطية (conditionnel): « au cas où il pleuvrait ». (ص٢٩)"
+        },
+        {
+            "id": "fr2su2-1020",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
+            "topic": "الشرط",
+            "level": "متوسط",
+            "text": "Complétez : « Si nous en ___ un, nous l'utiliserons pour nos devoirs. » (acheter)",
+            "options": [
+                "achèterions",
+                "achetions",
+                "achetons",
+                "achèterons"
+            ],
+            "answer": 2,
+            "explain": "تمرين الصفحة: « Si nous en achetons un, nous l'utiliserons pour nos devoirs » — si + présent ثم مستقبل. (ص٢٩)"
+        },
+        {
+            "id": "fr2seval-1092",
+            "unit": "Évaluation — تقييم نهاية الترم الأول",
+            "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
+            "topic": "فهم النص",
+            "level": "سهل",
+            "text": "Selon le document, qui sort aujourd'hui plus diplômé du système scolaire ?",
+            "options": [
+                "les élèves des écoles privées",
+                "les jeunes femmes",
+                "les jeunes hommes",
+                "les deux à égalité"
+            ],
+            "answer": 1,
+            "explain": "يفتتح النص: « Les jeunes femmes sortent aujourd'hui plus diplômées du système scolaire que les jeunes hommes. » (ص١١٠)"
+        },
+        {
+            "id": "fr2sgram-1065",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
+            "topic": "التصريف",
+            "level": "متوسط",
+            "text": "Complétez au futur simple : « Nous ___ au cinéma demain. » (aller)",
+            "options": [
+                "irons",
+                "allons",
+                "allions",
+                "irions"
+            ],
+            "answer": 0,
+            "explain": "« aller » له مستقبل شاذ: « j'irai, nous irons »، كما في ملخص التصريف: « Nous irons nous installer dans le Midi ». (ص٨٤)"
+        },
+        {
+            "id": "fr2su6-1023",
+            "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
+            "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
+            "topic": "القواعد",
+            "level": "متوسط",
+            "text": "Complétez : « ___ il pleut demain, nous partirons quand même. »",
+            "options": [
+                "Bien que",
+                "À supposer que",
+                "Malgré",
+                "Même si"
+            ],
+            "answer": 3,
+            "explain": "« même si » يتبعها indicatif (« il pleut ») للتعبير عن تنازل مع افتراض: « Même si il pleut demain, nous partirons quand même ». أما « bien que » و« à supposer que » فيحتاجان subjonctif. (ص٧٢)"
         }
     ]
 };
