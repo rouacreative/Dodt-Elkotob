@@ -41,6 +41,18 @@ for (const update of updates) {
     q.page = value;
     pagePatched += 1;
 }
+// lesson-fix: بيغيّر اسم الدرس بس لسؤال موجود.
+let lessonPatched = 0;
+const lessonMiss = [];
+for (const update of (Array.isArray(fix.updates) && fix.kind === 'lesson-fix' ? fix.updates : [])) {
+    const q = bank.questions.find((item) => String(item.id) === String(update.id));
+    if (!q) { lessonMiss.push(update.id); continue; }
+    const name = String(update.lesson ?? '').trim();
+    if (!name) { lessonMiss.push(update.id); continue; }
+    if (String(q.lesson ?? '') === name) continue;
+    q.lesson = name;
+    lessonPatched += 1;
+}
 // explain-fix: بيستبدل نص الشرح بس لسؤال موجود — النص والاختيارات والإجابة مايتلمسوش.
 let explainPatched = 0;
 const explainMiss = [];
@@ -63,5 +75,6 @@ const head = src.slice(0, src.indexOf('export const bank'));
 fs.writeFileSync(p, head + 'export const bank: Bank = ' + JSON.stringify(bank,null,4) + ';\n');
 console.log('deleted', before-bank.questions.length, 'patched', patched, 'page-patched', pagePatched,
     'page-miss', pageMiss.length ? pageMiss.join(',') : '0',
+    'lesson-patched', lessonPatched, 'lesson-miss', lessonMiss.length ? lessonMiss.join(',') : '0',
     'explain-patched', explainPatched, 'explain-miss', explainMiss.length ? explainMiss.join(',') : '0',
     'total', bank.questions.length);
