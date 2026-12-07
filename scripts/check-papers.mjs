@@ -68,7 +68,11 @@ for (const file of files) {
         }
         const options = question.options || [];
         const answer = question.answer;
-        const hasAnswer = typeof answer === 'number' && Number.isInteger(answer) && answer >= 0 && answer < options.length && options.length >= 2;
+        // سؤال mrq: الإجابتين الصح في مصفوفة answers (اختيارين من خمسة)
+        const mrqAnswers = Array.isArray(question.answers) ? question.answers : null;
+        const mrqOk = question.type === 'mrq' && mrqAnswers && mrqAnswers.length >= 2
+            && mrqAnswers.every((i) => Number.isInteger(i) && i >= 0 && i < options.length) && options.length >= 2;
+        const hasAnswer = mrqOk || (typeof answer === 'number' && Number.isInteger(answer) && answer >= 0 && answer < options.length && options.length >= 2);
         if (hasAnswer) continue;
         unscored += 1;
         if (!String(question.why || '').trim()) problems.push(`${file} س${question.n}: اختيار من متعدد بلا إجابة ومن غير سبب مكتوب`);
