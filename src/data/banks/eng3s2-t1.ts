@@ -2783,7 +2783,7 @@ export const bank: Bank = {
         {
             "id": "eng3s2-t1-195",
             "unit": "Unit 3: Jobs & Technology",
-            "lesson": "Lesson 3: Teamwork & Jobs",
+            "lesson": "Lesson 3: Technology at Work",
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Why do doctors work with nurses?",
@@ -2800,7 +2800,7 @@ export const bank: Bank = {
         {
             "id": "eng3s2-t1-196",
             "unit": "Unit 3: Jobs & Technology",
-            "lesson": "Lesson 3: Teamwork & Jobs",
+            "lesson": "Lesson 3: Technology at Work",
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What do engineers do with other engineers?",
@@ -2815,60 +2815,9 @@ export const bank: Bank = {
             "page": "37"
         },
         {
-            "id": "eng3s2-t1-197",
-            "unit": "Unit 3: Jobs & Technology",
-            "lesson": "Lesson 3: Teamwork & Jobs",
-            "topic": "الفهم والتحليل",
-            "level": "متوسط",
-            "text": "Why is teamwork important?",
-            "options": [
-                "People can share ideas and help each other",
-                "It makes people work alone",
-                "It stops people talking",
-                "It saves money only"
-            ],
-            "answer": 0,
-            "explain": "العمل الجماعي مهم لأن الناس يتبادلون الأفكار ويساعدون بعضهم (ص٣٧).",
-            "page": "37"
-        },
-        {
-            "id": "eng3s2-t1-198",
-            "unit": "Unit 3: Jobs & Technology",
-            "lesson": "Lesson 3: Teamwork & Jobs",
-            "topic": "الفهم والتحليل",
-            "level": "متوسط",
-            "text": "How does technology help people communicate?",
-            "options": [
-                "They send emails, share files and talk together",
-                "They travel more",
-                "They sleep better",
-                "They eat together"
-            ],
-            "answer": 0,
-            "explain": "التكنولوجيا تسهّل إرسال الإيميلات ومشاركة الملفات والتحدث (ص٣٧).",
-            "page": "37"
-        },
-        {
-            "id": "eng3s2-t1-199",
-            "unit": "Unit 3: Jobs & Technology",
-            "lesson": "Lesson 3: Teamwork & Jobs",
-            "topic": "الفهم والتحليل",
-            "level": "متوسط",
-            "text": "What does good teamwork make work?",
-            "options": [
-                "Easier, faster and better",
-                "Harder and slower",
-                "More expensive",
-                "Less useful"
-            ],
-            "answer": 0,
-            "explain": "خاتمة النص: العمل الجماعي الجيد يجعل العمل أسهل وأسرع وأفضل (ص٣٧).",
-            "page": "37"
-        },
-        {
             "id": "eng3s2-t1-200",
             "unit": "Unit 3: Jobs & Technology",
-            "lesson": "Lesson 3: Teamwork & Jobs",
+            "lesson": "Lesson 3: Technology at Work",
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Where does a doctor work?",
@@ -2885,7 +2834,7 @@ export const bank: Bank = {
         {
             "id": "eng3s2-t1-201",
             "unit": "Unit 3: Jobs & Technology",
-            "lesson": "Lesson 3: Teamwork & Jobs",
+            "lesson": "Lesson 3: Technology at Work",
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Who do teachers work with at school?",
@@ -2902,7 +2851,7 @@ export const bank: Bank = {
         {
             "id": "eng3s2-t1-202",
             "unit": "Unit 3: Jobs & Technology",
-            "lesson": "Lesson 3: Teamwork & Jobs",
+            "lesson": "Lesson 3: Technology at Work",
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Choose the synonym of «fast».",
@@ -2919,7 +2868,7 @@ export const bank: Bank = {
         {
             "id": "eng3s2-t1-203",
             "unit": "Unit 3: Jobs & Technology",
-            "lesson": "Lesson 3: Teamwork & Jobs",
+            "lesson": "Lesson 3: Technology at Work",
             "topic": "النطق",
             "level": "صعب",
             "text": "Which word has the stress on the FIRST syllable?",
@@ -3068,6 +3017,57 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "المبرمج يكتب الكود (ص٤١).",
             "page": "41"
+        },
+        {
+            "id": "eng3s2-t1-212",
+            "unit": "Unit 3: Jobs & Technology",
+            "lesson": "Lesson 3: Technology at Work",
+            "topic": "Pronunciation: Word Stress",
+            "level": "سهل",
+            "text": "How many syllables are in the word «hospital»?",
+            "options": [
+                "One",
+                "Two",
+                "Three",
+                "Four"
+            ],
+            "answer": 2,
+            "explain": "كلمة «hospital» بتتقسّم hos-pi-tal، يعني تلات مقاطع، والضغط على المقطع الأول HOSpital (ص٣٩).",
+            "page": "39"
+        },
+        {
+            "id": "eng3s2-t1-213",
+            "unit": "Unit 3: Jobs & Technology",
+            "lesson": "Lesson 3: Technology at Work",
+            "topic": "Pronunciation: Word Stress",
+            "level": "متوسط",
+            "text": "Which word has a DIFFERENT stress pattern from the other three?",
+            "options": [
+                "begin",
+                "teacher",
+                "doctor",
+                "worker"
+            ],
+            "answer": 0,
+            "explain": "«begin» الضغط فيها على المقطع الأخير beGIN، أما teacher وdoctor وworker فالضغط على المقطع الأول (ص٣٩).",
+            "page": "39"
+        },
+        {
+            "id": "eng3s2-t1-214",
+            "unit": "Unit 3: Jobs & Technology",
+            "lesson": "Lesson 3: Technology at Work",
+            "topic": "Vocabulary: Synonyms",
+            "level": "سهل",
+            "text": "Choose the synonym of «easy».",
+            "options": [
+                "difficult",
+                "simple",
+                "slow",
+                "late"
+            ],
+            "answer": 1,
+            "explain": "من مفردات الدرس: easy معناها simple (سهل) (ص٣٨).",
+            "page": "38"
         }
     ]
 };
