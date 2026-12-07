@@ -2248,6 +2248,150 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "drink فيها dr، زي dress وdraw، أما black فيها bl وtree وtry فيهم tr. (ص٢٩)"
+        },
+        {
+            "id": "eng2nd2s-141",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: ……… use computers and tablets to study and do activities.",
+            "options": [
+                "Students",
+                "Teachers",
+                "Doctors",
+                "Drivers"
+            ],
+            "answer": 0,
+            "explain": "من تمرين ملء الفراغات في الدرس: Students use computers and tablets to study and do activities. (ص٣١)"
+        },
+        {
+            "id": "eng2nd2s-142",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: They learn many things using modern ……… .",
+            "options": [
+                "streets",
+                "technology",
+                "books",
+                "buses"
+            ],
+            "answer": 1,
+            "explain": "من تمرين الدرس: They learn many things using modern technology، يعني التكنولوجيا الحديثة. (ص٣١)"
+        },
+        {
+            "id": "eng2nd2s-143",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: People also use the ……… to search for information quickly.",
+            "options": [
+                "library",
+                "supermarket",
+                "internet",
+                "park"
+            ],
+            "answer": 2,
+            "explain": "من تمرين الدرس: People also use the internet to search for information quickly. (ص٣١)"
+        },
+        {
+            "id": "eng2nd2s-144",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "vocabulary",
+            "level": "سهل",
+            "text": "Complete: People use the internet to search for ……… quickly.",
+            "options": [
+                "homework",
+                "films",
+                "money",
+                "information"
+            ],
+            "answer": 3,
+            "explain": "من تمرين الدرس: use the internet to search for information quickly، يعني معلومات بسرعة. (ص٣١)"
+        },
+        {
+            "id": "eng2nd2s-145",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "According to the text, what do students watch at the computer center?",
+            "options": [
+                "Videos for study",
+                "Films for fun only",
+                "Matches and games",
+                "The news every morning"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول: They learn new things and watch videos for study. (ص٣٠)"
+        },
+        {
+            "id": "eng2nd2s-146",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "Complete: They learn new things and watch videos for ……… .",
+            "options": [
+                "money",
+                "study",
+                "sport",
+                "travel"
+            ],
+            "answer": 1,
+            "explain": "الجملة في النص: They learn new things and watch videos for study. (ص٣٠)"
+        },
+        {
+            "id": "eng2nd2s-147",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "reading",
+            "level": "سهل",
+            "text": "According to the last sentence of the text, technology helps our town:",
+            "options": [
+                "only on Fridays",
+                "once a year",
+                "every day",
+                "only at school"
+            ],
+            "answer": 2,
+            "explain": "آخر جملة في النص: Technology helps our town every day. (ص٣٠)"
+        },
+        {
+            "id": "eng2nd2s-148",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "writing",
+            "level": "متوسط",
+            "text": "According to the email tip, which direction words should you use?",
+            "options": [
+                "yesterday, today, tomorrow",
+                "bigger, smaller, the biggest",
+                "always, usually, never",
+                "go straight, turn left, turn right, next to"
+            ],
+            "answer": 3,
+            "explain": "Tip الكتابة بيقول استخدم كلمات الاتجاهات: go straight / turn left / turn right / next to. (ص٣١)"
+        },
+        {
+            "id": "eng2nd2s-149",
+            "unit": "Unit 2: Places & Directions in My Town",
+            "lesson": "Lesson 4: My Town and Technology",
+            "topic": "writing",
+            "level": "متوسط",
+            "text": "In the writing task, you write a simple email to your friend to tell him:",
+            "options": [
+                "how to get to your house from the school",
+                "what you ate for breakfast",
+                "the names of your teachers",
+                "how old your town is"
+            ],
+            "answer": 0,
+            "explain": "المطلوب في التمرين: Write a simple email to your friend. Tell him how to get to your house from the school. (ص٣١)"
         }
     ]
 };
