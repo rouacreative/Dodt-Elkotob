@@ -13928,6 +13928,326 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "les بتعوّض « ces techniques »، والفعل بعد je croyais que في الماضي الناقص: on les interdisait. (ص٦٢)"
+        },
+        {
+            "id": "fr2su1-987",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            "topic": "Compréhension du texte",
+            "level": "متوسط",
+            "text": "Combien de femmes au foyer y avait-il en 1968, et combien sont-elles aujourd'hui d'après le document ?",
+            "options": [
+                "5,5 millions en 1968, 3,3 millions aujourd'hui",
+                "3,3 millions en 1968, 5,5 millions aujourd'hui",
+                "5,5 millions en 1968, 5,5 millions aujourd'hui",
+                "3,3 millions en 1968, 1,5 million aujourd'hui"
+            ],
+            "answer": 0,
+            "explain": "المقال بيقول: كانوا ٥٫٥ مليون سنة ١٩٦٨، وبقوا ٣٫٣ مليون دلوقتي، وده دليل إن النموذج ده بيختفي. (ص١٤)"
+        },
+        {
+            "id": "fr2su1-988",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            "topic": "Compréhension du texte",
+            "level": "متوسط",
+            "text": "Quel est le profil de la femme au foyer d'aujourd'hui, selon le document ?",
+            "options": [
+                "Une femme célibataire sans enfant et très diplômée",
+                "Une jeune femme qui travaille à temps partiel",
+                "Une veuve qui vit seule avec ses enfants",
+                "Une mère de famille mariée, avec trois enfants, plutôt peu diplômée"
+            ],
+            "answer": 3,
+            "explain": "الوصف في المقال: أم متجوزة وعندها تلات أطفال، وشهاداتها قليلة نسبيًا، لكن الجديد إن النموذج ده بقى بيختفي. (ص١٤)"
+        },
+        {
+            "id": "fr2su1-989",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            "topic": "Compréhension du texte",
+            "level": "متوسط",
+            "text": "Pourquoi Nathalie n'était-elle pas obligée de travailler au début de son mariage ?",
+            "options": [
+                "Parce que ses enfants étaient déjà grands",
+                "Parce que l'entreprise Bioforce l'avait embauchée",
+                "Parce que son mari Pierre gagnait bien sa vie",
+                "Parce qu'elle avait un diplôme en communication"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن جوزها بيير كان بيكسب كويس، فهي ما كانتش مضطرة تشتغل، وكانت مبسوطة بدورها كأم في البيت. (ص١٤)"
+        },
+        {
+            "id": "fr2su1-990",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            "topic": "Compréhension du texte",
+            "level": "سهل",
+            "text": "Comment s'appellent les deux enfants de Nathalie ?",
+            "options": [
+                "Sophie et Magalie",
+                "Magalie et Victor",
+                "Magalie et Pierre",
+                "Valentine et Victor"
+            ],
+            "answer": 1,
+            "explain": "البنت الأولى ماجالي، وبعد سنتين اتولد ابنهم فيكتور. بيير هو اسم الزوج مش الابن. (ص١٤)"
+        },
+        {
+            "id": "fr2su1-991",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            "topic": "Compréhension du texte",
+            "level": "متوسط",
+            "text": "Quel contrat Nathalie a-t-elle signé à l'entreprise Bioforce ?",
+            "options": [
+                "Un contrat de trois mois",
+                "Un contrat de deux ans",
+                "Un contrat à durée indéterminée",
+                "Un contrat de stage d'un an"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إنها وقّعت عقد لمدة تلات شهور في Bioforce، وبعدها بسنتين بقت في الوظيفة دي. (ص١٤)"
+        },
+        {
+            "id": "fr2su1-992",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            "topic": "Compréhension du texte",
+            "level": "متوسط",
+            "text": "Quel rôle joue le mari de Nathalie dans la maison aujourd'hui ?",
+            "options": [
+                "Il s'occupe seulement des dépenses",
+                "Il ne fait rien parce qu'il travaille beaucoup",
+                "Il garde les enfants le week-end seulement",
+                "Il participe aux travaux de la maison et à l'éducation des enfants"
+            ],
+            "answer": 3,
+            "explain": "في آخر النص: جوزها بيشارك في شغل البيت وفي تربية الأطفال، وده جزء من تنظيم حياتها الجديد. (ص١٤)"
+        },
+        {
+            "id": "fr2su1-993",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            "topic": "Compréhension du texte",
+            "level": "صعب",
+            "text": "Comment Nathalie explique-t-elle sa réussite ?",
+            "options": [
+                "Elle affirme qu'elle a tout fait sans aide",
+                "Elle pense que son mari est le seul responsable",
+                "Elle reconnaît qu'elle a réussi, mais qu'elle a eu de la chance",
+                "Elle dit que sa réussite est due seulement à son diplôme"
+            ],
+            "answer": 2,
+            "explain": "الجملة الأخيرة: « elle reconnaît qu'elle a réussi, mais qu'elle a eu de la chance » — يعني بتعترف بمجهودها وفي نفس الوقت بالحظ. (ص١٤)"
+        },
+        {
+            "id": "fr2su1-994",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            "topic": "Lexique",
+            "level": "سهل",
+            "text": "Dans le texte, « elle s'est inscrite à des cours par correspondance » veut dire :",
+            "options": [
+                "elle a obtenu son diplôme sans étudier",
+                "elle a fait enregistrer son nom pour suivre ces cours",
+                "elle a donné des cours à distance",
+                "elle a payé un entretien d'embauche"
+            ],
+            "answer": 1,
+            "explain": "s'inscrire معناه يسجّل اسمه في مؤسسة أو كورس. هنا سجّلت اسمها في كورسات بالمراسلة، وبعد سنتين خدت الدبلوم. (ص١٤)"
+        },
+        {
+            "id": "fr2su1-995",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
+            "topic": "Compréhension du texte",
+            "level": "صعب",
+            "text": "Pourquoi Nathalie a-t-elle suivi des cours par correspondance ?",
+            "options": [
+                "Parce qu'elle voulait travailler mais n'avait ni formation ni diplôme",
+                "Parce qu'elle voulait changer de pays",
+                "Parce que son mari le lui avait ordonné",
+                "Parce que ses enfants étaient en échec scolaire"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إنها حسّت برغبة في الشغل من غير تكوين ولا دبلوم، فسجلت في كورسات بالمراسلة لدراسة مهن الاتصال، وبعد سنتين خدت الدبلوم. (ص١٤)"
+        },
+        {
+            "id": "fr2sgram-1014",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
+            "topic": "Phrase interrogative",
+            "level": "متوسط",
+            "text": "Complétez : « ... métier choisirez-vous ? »",
+            "options": [
+                "Quelle",
+                "Quels",
+                "Qu'est-ce que",
+                "Quel"
+            ],
+            "answer": 3,
+            "explain": "métier مذكر مفرد، فالصفة الاستفهامية quel. quelle للمؤنث، وquels للجمع، وqu'est-ce que مش صفة تتبع الاسم. (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1015",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
+            "topic": "Phrase interrogative",
+            "level": "سهل",
+            "text": "Quelle est la forme de l'adjectif interrogatif au féminin singulier ?",
+            "options": [
+                "quelles",
+                "quels",
+                "quelle",
+                "quel"
+            ],
+            "answer": 2,
+            "explain": "جدول الصفات الاستفهامية: quel (مذكر مفرد)، quelle (مؤنث مفرد)، quels (مذكر جمع)، quelles (مؤنث جمع). (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1016",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
+            "topic": "Phrase interrogative",
+            "level": "صعب",
+            "text": "Complétez : « Votre femme travaille-... ? »",
+            "options": [
+                "-elle",
+                "t-elle",
+                "elle",
+                "t-il"
+            ],
+            "answer": 1,
+            "explain": "لما الفاعل اسم، بنعيده بضمير بعد الفعل، وبما إن « travaille » بينتهي بحرف متحرك بنضيف -t- للتقوية: travaille-t-elle ? (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1017",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
+            "topic": "Phrase interrogative",
+            "level": "سهل",
+            "text": "Complétez : « Travaillez-... ici ? »",
+            "options": [
+                "vous",
+                "tu",
+                "il",
+                "on"
+            ],
+            "answer": 0,
+            "explain": "السؤال بالقلب (inversion) في اللغة الراقية: الفعل « travaillez » معاه الضمير vous: « Travaillez-vous ici ? ». (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1018",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
+            "topic": "Phrase interrogative",
+            "level": "صعب",
+            "text": "Dans « À quoi avez-vous réfléchi ? », sur quel élément porte l'interrogation ?",
+            "options": [
+                "Sur le sujet de la phrase",
+                "Sur un complément de temps",
+                "Sur toute la phrase (interrogation totale)",
+                "Sur un complément introduit par « à » et portant sur une chose"
+            ],
+            "answer": 3,
+            "explain": "« à quoi » أداة استفهام مركبة تسأل عن متمم بحرف الجر à يخص شيء (réfléchir à quelque chose)، وده سؤال جزئي مش كلي. (ص٨١)"
+        },
+        {
+            "id": "fr2sgram-1019",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
+            "topic": "Relations logiques",
+            "level": "متوسط",
+            "text": "Complétez : « On m'a beaucoup encouragé, ... j'ai réussi à mon examen. »",
+            "options": [
+                "pour que",
+                "à condition que",
+                "si bien que",
+                "bien que"
+            ],
+            "answer": 2,
+            "explain": "si bien que بتعبر عن النتيجة (conséquence) وبعدها مؤشر. bien que وpour que وà condition que بياخدوا شرط ومعناها مختلف. (ص٨٦)"
+        },
+        {
+            "id": "fr2sgram-1020",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
+            "topic": "Relations logiques",
+            "level": "متوسط",
+            "text": "Complétez : « Il a réussi ... son courage. »",
+            "options": [
+                "pour que",
+                "grâce à",
+                "à cause de",
+                "sous prétexte que"
+            ],
+            "answer": 1,
+            "explain": "الكتاب بيوضح إن grâce à للتعبير عن سبب إيجابي، أما à cause de فللسبب السلبي، وsous prétexte que لحجة المتكلم مش مقتنع بيها. (ص٨٦)"
+        },
+        {
+            "id": "fr2sgram-1021",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
+            "topic": "Relations logiques",
+            "level": "صعب",
+            "text": "Complétez : « Il a été condamné ... vol. »",
+            "options": [
+                "pour",
+                "grâce à",
+                "si bien que",
+                "afin que"
+            ],
+            "answer": 0,
+            "explain": "pour هنا بتعبر عن سبب الحكم أو الإدانة، ودي ملاحظة خاصة ذكرها الكتاب: « il a été condamné pour vol ». (ص٨٦)"
+        },
+        {
+            "id": "fr2sgram-1022",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
+            "topic": "Relations logiques",
+            "level": "متوسط",
+            "text": "Complétez : « Il est parti ... la pollution. »",
+            "options": [
+                "grâce à",
+                "pour que",
+                "si bien que",
+                "à cause de"
+            ],
+            "answer": 3,
+            "explain": "à cause de + اسم للتعبير عن سبب سلبي، زي التلوث اللي خلاه يسافر. grâce à للسبب الإيجابي. (ص٨٦)"
+        },
+        {
+            "id": "fr2sgram-1023",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
+            "topic": "Relations logiques",
+            "level": "صعب",
+            "text": "Complétez : « Nous avons créé le Téléthon pour que la recherche ... » (progresser)",
+            "options": [
+                "progressait",
+                "progresserait",
+                "progresse",
+                "progressera"
+            ],
+            "answer": 2,
+            "explain": "pour que + شرط (subjonctif): que la recherche progresse. المستقبل والماضي الناقص مش ينفعوا بعد pour que. (ص٨٦)"
+        },
+        {
+            "id": "fr2sgram-1024",
+            "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
+            "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
+            "topic": "Relations logiques",
+            "level": "سهل",
+            "text": "Complétez : « Nous avons travaillé ... réussir. »",
+            "options": [
+                "parce que",
+                "pour",
+                "pour que",
+                "afin que"
+            ],
+            "answer": 1,
+            "explain": "الفاعل واحد (nous) في الجملتين، فبنستخدم pour + مصدر. pour que وafin que بتيجي لما الفاعل يختلف. (ص٨٦)"
         }
     ]
 };
