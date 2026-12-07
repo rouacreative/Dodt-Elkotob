@@ -1,7 +1,7 @@
 import type { Bank, Question, ModelPaper } from '../data/types';
 
 // سؤال جاي من نموذج وزارة: نص السؤال للوزارة، والإجابة والشرح من دودة الكتب.
-export type QuizQ = Question & { passage?: string; passageId?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours'; n?: number; modelAnswer?: string; provisional?: boolean; hasMarks?: boolean };
+export type QuizQ = Question & { passage?: string; passageId?: string; scored?: boolean; image?: string; marks?: number; section?: string; paperKind?: 'ministry' | 'ours'; n?: number; modelAnswer?: string; provisional?: boolean; hasMarks?: boolean; answers?: number[] | null };
 
 export const EXAM_SIZE = 10;
 // امتحان الدرس بياخد أسئلة الدرس كلها لحد ٢٠ سؤال، والوقت دقيقة لكل سؤال.

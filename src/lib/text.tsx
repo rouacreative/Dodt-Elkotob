@@ -174,6 +174,11 @@ export function ar(value: number): string {
     return value.toLocaleString('ar-EG');
 }
 // جمع العدد العربي: ١ درس واحد، ٢ درسان، ٣–١٠ دروس، ١١+ درسًا
+// صيغة الدرجة في الواجهة: المفرد «درجة واحدة» مش «١ درجات».
+export function marksLabel(n: number): string {
+    return n === 1 ? 'درجة واحدة' : `${ar(n)} درجات`;
+}
+
 export function arLessons(n: number): string {
     if (n === 1) return 'درس واحد';
     if (n === 2) return 'درسان';

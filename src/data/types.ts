@@ -64,6 +64,8 @@ export type ModelQuestion = {
     // درجة السؤال في الورقة، وبتتحسب من توزيع درجات القسم لما يكون مذكور
     marks?: number;
     section?: string;
+    // سؤال اختيار متعدد بإجابتين: فهارس الاختيارات الصح (mrq)
+    answers?: number[] | null;
 };
 
 export type ModelPaper = {

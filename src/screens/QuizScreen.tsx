@@ -2,7 +2,7 @@ import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
 import { useEffect, useRef, useState } from 'react';
-import { fmt, fmtBlocks, fmtMixed, mixedDir, ar } from '../lib/text';
+import { fmt, fmtBlocks, fmtMixed, mixedDir, ar, marksLabel } from '../lib/text';
 import type { QuizQ } from '../lib/quiz';
 import { copyText } from '../lib/routes';
 import { loadDraft, saveDraft } from '../lib/drafts';
@@ -56,6 +56,17 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     const unscored = q.answer < 0;
     // سؤال مقالي: مفيش اختيارات، وبيتصحح يدويًا، والإجابة النموذجية بتظهر لما الطالب يطلبها.
     const isOpen = q.options.length === 0;
+    // سؤال mrq: الطالب بيختار اختيارين من خمسة، والاختيار بيتخزن كبت-ماسك في نفس الحقل الرقمي.
+    const mrqAnswers = (q.answers && q.answers.length > 1) ? q.answers : null;
+    const isMrq = !!mrqAnswers && q.options.length > 1;
+    const mrqMask = typeof chosen === 'number' ? chosen : 0;
+    const mrqPick = (index: number) => {
+        const bit = 1 << index;
+        let next = mrqMask ^ bit;
+        const bits = [0, 1, 2, 3, 4, 5, 6, 7].filter((b) => (next & (1 << b)) !== 0);
+        if (bits.length > 2) return; // أقصى اختيارين
+        onAnswer(next);
+    };
     const [revealed, setRevealed] = useState(false);
     useEffect(() => { setRevealed(false); }, [pos]);
     // إجابة الطالب في السؤال المقالي: بتتحفظ على جهازه هو، ولو التخزين مش متاح بتفضل في الصفحة.
@@ -122,7 +133,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             <span className={q.paperKind === 'ours' ? 'ex-chip is-ours' : 'ex-chip is-gov'}>
                                 {q.paperKind === 'ours' ? 'نموذج دودة الكتب' : 'نموذج الوزارة'}
                             </span>
-                            {q.hasMarks && q.marks ? <span className="ex-chip is-ours">{ar(q.marks)} درجة</span> : null}
+                            {q.hasMarks && q.marks ? <span className="ex-chip is-ours">{marksLabel(q.marks)}</span> : null}
                             <span>الإجابة والشرح من دودة الكتب</span>
                         </p>
                         : null}
@@ -153,7 +164,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                     </section>
                     {isOpen
                         ? <div className="ex-open">
-                            <p className="ex-open-h">سؤال مقالي · بيتصحح يدويًا{q.marks ? ` · ${ar(q.marks)} درجات` : ''}</p>
+                            <p className="ex-open-h">سؤال مقالي · بيتصحح يدويًا{q.marks ? ` · ${marksLabel(q.marks)}` : ''}</p>
                             <textarea
                                 className="ex-write"
                                 value={draft}
@@ -177,8 +188,8 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         {q.options.map((option, index) => {
                             const classes = ['ex-opt'];
                             const isChosen = chosen === index;
-                            const isRight = showResult && !unscored && index === q.answer;
-                            const isWrong = showResult && !unscored && isChosen && index !== q.answer;
+                            const isRight = showResult && !unscored && (mrqAnswers ? mrqAnswers.indexOf(index) >= 0 : index === q.answer);
+                            const isWrong = showResult && !unscored && isChosen && (mrqAnswers ? mrqAnswers.indexOf(index) < 0 : index !== q.answer);
                             if (isChosen) classes.push('is-chosen');
                             if (isRight) classes.push('is-right');
                             if (isWrong) classes.push('is-wrong');
@@ -189,7 +200,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                                 className={classes.join(' ')}
                                 aria-pressed={isChosen}
                                 disabled={showResult}
-                                onClick={() => onAnswer(index)}
+                                onClick={() => (isMrq ? mrqPick(index) : onAnswer(index))}
                             >
                                 <span className="ex-opt-n">{ar(index + 1)}</span>
                                 <span className="ex-opt-t" dir={dirOf(option)}>{fmt(option)}</span>

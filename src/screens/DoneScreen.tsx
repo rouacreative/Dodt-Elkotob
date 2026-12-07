@@ -19,8 +19,28 @@ const STATUS_LABEL: Record<Status, string> = {
     none: 'مش محسوب',
 };
 
+// سؤال mrq: الاختيارين الصح بيتخزنوا كبت-ماسك، والمقارنة على الماسك كامل.
+function mrqMaskOf(q: QuizQ): number | null {
+    const list = (q as unknown as { answers?: number[] | null }).answers;
+    return list && list.length > 1 ? list.reduce((m, i) => m | (1 << i), 0) : null;
+}
+
+function mrqEarned(q: QuizQ, chosen: number | undefined): number {
+    const mask = mrqMaskOf(q);
+    if (mask === null) return 0;
+    const pick = chosen || 0;
+    let hits = 0;
+    for (let b = 0; b < 8; b += 1) if ((pick & (1 << b)) !== 0 && (mask & (1 << b)) !== 0) hits += 1;
+    const total = q.marks === undefined ? 1 : q.marks;
+    const list = (q as unknown as { answers?: number[] | null }).answers || [];
+    const per = total / (list.length || 1);
+    return Math.min(total, per * hits);
+}
+
 function statusOf(q: QuizQ, chosen: number | undefined): Status {
-    if (q.answer < 0) return 'none';
+    if (q.answer < 0 && mrqMaskOf(q) === null) return 'none';
+    const mask = mrqMaskOf(q);
+    if (mask !== null) return (chosen || 0) === mask ? 'right' : 'wrong';
     if (chosen === undefined) return 'empty';
     return chosen === q.answer ? 'right' : 'wrong';
 }
@@ -194,7 +214,10 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
 }) {
     const scoredList = queue.filter((q) => q.scored !== false);
     const right = scoredList.filter((q) => answers[q.id] === q.answer).length;
-    const earned = scoredList.filter((q) => answers[q.id] === q.answer).reduce((sum, q) => sum + (q.marks === undefined ? 1 : q.marks), 0);
+    const earned = scoredList.reduce((sum, q) => {
+        if (mrqMaskOf(q) !== null) return sum + mrqEarned(q, answers[q.id]);
+        return sum + (answers[q.id] === q.answer ? (q.marks === undefined ? 1 : q.marks) : 0);
+    }, 0);
     const total = paper ? paperMarks(paper) : scoredList.length;
     const paperClock = paper ? paperTime(paper) : undefined;
     const minutes = paperClock ? paperClock.minutes : 30;
