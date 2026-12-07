@@ -15,6 +15,7 @@ import { TeacherRegisterScreen } from './screens/TeacherRegisterScreen';
 import { AdminScreen } from './screens/AdminScreen';
 import { ExamRunScreen } from './screens/ExamRunScreen';
 import { ResultScreen } from './screens/ResultScreen';
+import { StatementScreen } from './screens/StatementScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
 import {
@@ -26,10 +27,11 @@ import {
     takePath,
     joinPath,
     resultPath,
+    statementPath,
 } from './lib/routes';
 import type { Route } from './lib/routes';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'register' | 'admin' | 'take' | 'join' | 'result';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -50,6 +52,8 @@ export function App() {
     const [takeExamId, setTakeExamId] = useState('');
     // كود جلسة الطالب اللي بيفتح بيه صفحة نتيجته.
     const [resultToken, setResultToken] = useState('');
+    // سلَج بيان الأوائل المفتوح دلوقتي.
+    const [statementSlug, setStatementSlug] = useState('');
     const [queue, setQueue] = useState<QuizQ[]>([]);
     const [answers, setAnswers] = useState<Record<string, number>>({});
     const [pos, setPos] = useState(0);
@@ -202,6 +206,11 @@ export function App() {
             go('result');
             return;
         }
+        if (route.kind === 'statement') {
+            setStatementSlug(route.slug);
+            go('statement');
+            return;
+        }
         if (route.kind === 'paper') {
             startPaper(route.paperId);
             return;
@@ -245,6 +254,7 @@ export function App() {
         if (screen === 'take') return takePath(takeExamId);
         if (screen === 'join') return joinPath();
         if (screen === 'result') return resultPath(resultToken);
+        if (screen === 'statement') return statementPath(statementSlug);
         if (screen === 'subject') return subjectPath(yearId, subjectId, subjectTab);
         if (mode === 'paper') return paperPath(paperId);
         if (lesson) return lessonPath(yearId, subjectId, lesson, mode === 'exam');
@@ -315,6 +325,10 @@ export function App() {
 
     if (screen === 'result') {
         return <ResultScreen token={resultToken} onHome={goHome} />;
+    }
+
+    if (screen === 'statement') {
+        return <StatementScreen slug={statementSlug} onHome={goHome} />;
     }
 
     if (screen === 'books') {

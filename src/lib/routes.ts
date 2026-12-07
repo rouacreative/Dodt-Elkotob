@@ -22,7 +22,8 @@ export type Route =
     | { kind: 'admin' }
     | { kind: 'take'; examId: string }
     | { kind: 'join' }
-    | { kind: 'result'; token: string };
+    | { kind: 'result'; token: string }
+    | { kind: 'statement'; slug: string };
 
 export const enc = (part: string) => encodeURIComponent(part);
 
@@ -101,6 +102,8 @@ export const adminPath = () => '/admin';
 export const takePath = (examId: string) => `/e/${enc(examId)}`;
 // الطالب بيدخل بكود الامتحان من غير لينكات.
 export const joinPath = () => '/join';
+// بيان الأوائل: لينك عام بيتفتح من غير حساب.
+export const statementPath = (slug: string) => `/h/${enc(slug)}`;
 // صفحة نتيجة الطالب بلينك منفصل، الكود اللي فيها هو كود جلسته.
 export const resultPath = (token: string) => `/r/${enc(token)}`;
 export const lessonPath = (yearId: string, subjectId: string, key: string, exam = false) =>
@@ -132,6 +135,7 @@ export function parsePath(pathname: string): Route {
         return { kind: 'take', examId: a };
     }
     if (head === 'join') return { kind: 'join' };
+    if (head === 'h' && a) return { kind: 'statement', slug: a };
     if (head === 'r' && a) return { kind: 'result', token: a };
     if (head === 'teacher' && a === 'register') {
         return { kind: 'register' };
@@ -215,6 +219,7 @@ export function routePath(route: Route): string {
         case 'subject': return subjectPath(route.yearId, route.subjectId, route.tab);
         case 'paper': return paperPath(route.paperId);
         case 'join': return joinPath();
+        case 'statement': return statementPath(route.slug);
         case 'result': return resultPath(route.token);
         case 'register': return registerPath();
         case 'admin': return adminPath();

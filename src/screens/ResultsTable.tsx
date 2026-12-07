@@ -33,10 +33,12 @@ const percentOf = (row: AttemptRow): number | null => {
     return max > 0 ? Math.round((score / max) * 100) : null;
 };
 
-export function ResultsTable({ rows, examTitle, onOpen }: {
+export function ResultsTable({ rows, examTitle, onOpen, onAnalyze }: {
     rows: AttemptRow[];
     examTitle: string;
     onOpen: (row: AttemptRow) => void;
+    // تحليل مستوى الطالب من إجاباته في المحاولة دي.
+    onAnalyze?: (row: AttemptRow) => void;
 }) {
     const [query, setQuery] = useState('');
     const [sort, setSort] = useState<SortKey>('submitted');
@@ -119,6 +121,7 @@ export function ResultsTable({ rows, examTitle, onOpen }: {
                             <th scope="col"><button type="button" onClick={() => flip('time')}>الوقت المستغرق{arrow('time')}</button></th>
                             <th scope="col"><button type="button" onClick={() => flip('submitted')}>وقت التسليم{arrow('submitted')}</button></th>
                             <th scope="col"><span className="staff-results-th">ورقة الإجابة</span></th>
+                            <th scope="col"><span className="staff-results-th">التحليل</span></th>
                         </tr>
                     </thead>
                     <tbody>
@@ -141,10 +144,15 @@ export function ResultsTable({ rows, examTitle, onOpen }: {
                                 <td>
                                     <button type="button" className="staff-chipbtn" onClick={() => onOpen(row)}>افتح الورقة</button>
                                 </td>
+                                <td>
+                                    {onAnalyze
+                                        ? <button type="button" className="staff-chipbtn" onClick={() => onAnalyze(row)}>تحليل الطالب</button>
+                                        : null}
+                                </td>
                             </tr>;
                         })}
                         {list.length === 0
-                            ? <tr><td colSpan={5} className="staff-results-empty">مفيش طالب بالاسم ده.</td></tr>
+                            ? <tr><td colSpan={6} className="staff-results-empty">مفيش طالب بالاسم ده.</td></tr>
                             : null}
                     </tbody>
                 </table>

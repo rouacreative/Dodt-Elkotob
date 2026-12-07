@@ -4,6 +4,7 @@
 import { useEffect, useState } from 'react';
 import { Alert, Card, CheckIcon, ExamPage, PageHead, Spinner, StateMark } from '../components/exam-ui';
 import { attemptApi, type AttemptResult } from '../exams/api';
+import { StudentAnalysis, rememberToken } from './StudentAnalysis';
 
 const ar = (value: number) => value.toLocaleString('ar-EG');
 
@@ -14,6 +15,8 @@ export function ResultScreen({ token, onHome }: { token: string; onHome: () => v
 
     useEffect(() => {
         let alive = true;
+        // بنحفظ كود الجلسة في المتصفح عشان التحليل التراكمي يجمّع محاولات الطالب.
+        rememberToken(token);
         attemptApi.result(token)
             .then((result) => { if (alive) setData(result); })
             .catch((err) => { if (alive) setError(err instanceof Error ? err.message : 'تعذّر فتح النتيجة'); });
@@ -73,6 +76,9 @@ export function ResultScreen({ token, onHome }: { token: string; onHome: () => v
                     <button type="button" className="staff-btn is-primary" onClick={onHome}>الرئيسية</button>
                 </div>
                 <p className="staff-foot-hint">احفظ اللينك ده: بيفتح نتيجتك في أي وقت من غير ما تحتاج حساب.</p>
+            </Card>
+            <Card title="تحليل مستواك">
+                <StudentAnalysis token={token} />
             </Card>
         </ExamPage>
     );

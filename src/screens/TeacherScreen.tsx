@@ -4,8 +4,9 @@
 
 import { useEffect, useState } from 'react';
 import { auth, type ExamUser } from '../exams/auth';
-import { examsApi, gradeApi, type AttemptRow, type DraftQuestion, type NewQuestion, type PaperItem, type TeacherExam } from '../exams/api';
+import { examsApi, gradeApi, statementApi, type AttemptRow, type DraftQuestion, type NewQuestion, type PaperItem, type TeacherExam } from '../exams/api';
 import { ResultsTable } from './ResultsTable';
+import { StudentAnalysis } from './StudentAnalysis';
 import { CONTACT_LINE, CONTACT_URL } from '../exams/contact';
 import '../styles/staff-chat.css';
 import { Alert, Card, CheckIcon, ClockIcon, Empty, ExamPage, Field, NoticeText, PageHead, PageLoading, Spinner, StateMark } from '../components/exam-ui';
@@ -40,6 +41,11 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
     // اسم الامتحان اللي النتائج بتاعته معروضة دلوقتي، وكود اتنسخ من شوية.
     const [attemptsTitle, setAttemptsTitle] = useState('');
     const [copiedCode, setCopiedCode] = useState('');
+    // إعدادات بيان الأوائل ولينكه بعد الإنشاء.
+    const [stmt, setStmt] = useState({ examId: '', scope: 'single' as 'single' | 'term', topN: '5', showScore: true, showPercent: true, showClass: true, school: '', signature: '' });
+    const [stmtLink, setStmtLink] = useState('');
+    // الطالب اللي بنعرض تحليل مستواه دلوقتي (بمحاولته).
+    const [analyzeFor, setAnalyzeFor] = useState<{ id: string; name: string } | null>(null);
     const [paperOf, setPaperOf] = useState<{ id: string; name: string } | null>(null);
     const [items, setItems] = useState<PaperItem[]>([]);
     const [draftMarks, setDraftMarks] = useState<Record<string, string>>({});
@@ -250,6 +256,38 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
             window.setTimeout(() => setCopiedCode(''), 2000);
         } catch {
             setCopiedCode('');
+        }
+    };
+
+    // بيان الأوائل: امتحان واحد أو تراكمي على كل امتحانات نفس المادة.
+    const createStatement = async () => {
+        setBusy(true);
+        setError('');
+        setStmtLink('');
+        try {
+            const exam = exams.filter((row) => row.id === stmt.examId)[0];
+            if (!exam) throw new Error('اختار امتحان الأول');
+            const examIds = stmt.scope === 'term'
+                ? exams.filter((row) => row.status !== 'draft' && row.subject === exam.subject).map((row) => row.id)
+                : [exam.id];
+            if (!examIds.length) throw new Error('مفيش امتحانات منشورة في المادة دي');
+            const topN = stmt.topN === 'all' ? null : Number(stmt.topN);
+            const data = await statementApi.create({
+                examIds,
+                scope: stmt.scope,
+                topN: Number.isFinite(topN as number) ? (topN as number) : null,
+                showScore: stmt.showScore,
+                showPercent: stmt.showPercent,
+                showClass: stmt.showClass,
+                school: stmt.school,
+                signature: stmt.signature,
+            });
+            setStmtLink(data.link);
+            setNotice('البيان اتعمل. اللينك تحت جاهز للطباعة أو للمشاركة.');
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر عمل البيان');
+        } finally {
+            setBusy(false);
         }
     };
 
@@ -513,6 +551,76 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                 )}
             </Card>
 
+            <Card id="statement" title="بيان أوائل" note="بيتفتح بلينك عام وبيتطبع أو يتحفظ PDF">
+                <p className="staff-foot-hint">الترتيب بالنسبة الأعلى، ولو النسبة زي بعض الأسرع في الحل بيسبق.</p>
+                <Field id="stmt-exam" label="الامتحان">
+                    <select
+                        id="stmt-exam"
+                        className="staff-input"
+                        value={stmt.examId}
+                        onChange={(event) => setStmt({ ...stmt, examId: event.target.value })}
+                    >
+                        <option value="">اختار امتحان</option>
+                        {exams.filter((exam) => exam.status !== 'draft').map((exam) => (
+                            <option key={exam.id} value={exam.id}>{exam.title}</option>
+                        ))}
+                    </select>
+                </Field>
+                <Field id="stmt-scope" label="المدى">
+                    <select
+                        id="stmt-scope"
+                        className="staff-input"
+                        value={stmt.scope}
+                        onChange={(event) => setStmt({ ...stmt, scope: event.target.value === 'term' ? 'term' : 'single' })}
+                    >
+                        <option value="single">الامتحان ده لوحده</option>
+                        <option value="term">تراكمي على كل امتحانات نفس المادة</option>
+                    </select>
+                </Field>
+                <Field id="stmt-top" label="عدد الأوائل">
+                    <select
+                        id="stmt-top"
+                        className="staff-input"
+                        value={stmt.topN}
+                        onChange={(event) => setStmt({ ...stmt, topN: event.target.value })}
+                    >
+                        <option value="3">أول ٣</option>
+                        <option value="5">أول ٥</option>
+                        <option value="10">أول ١٠</option>
+                        <option value="all">كل الطلبة</option>
+                    </select>
+                </Field>
+                <div className="staff-toggles">
+                    <label><input type="checkbox" checked={stmt.showScore} onChange={(event) => setStmt({ ...stmt, showScore: event.target.checked })} /> إظهار الدرجة</label>
+                    <label><input type="checkbox" checked={stmt.showPercent} onChange={(event) => setStmt({ ...stmt, showPercent: event.target.checked })} /> إظهار النسبة</label>
+                    <label><input type="checkbox" checked={stmt.showClass} onChange={(event) => setStmt({ ...stmt, showClass: event.target.checked })} /> إظهار الفصل</label>
+                </div>
+                <Field id="stmt-school" label="اسم المدرسة (اختياري)">
+                    <input
+                        id="stmt-school"
+                        className="staff-input"
+                        value={stmt.school}
+                        onChange={(event) => setStmt({ ...stmt, school: event.target.value })}
+                    />
+                </Field>
+                <Field id="stmt-sign" label="توقيع المدرس (اختياري)">
+                    <input
+                        id="stmt-sign"
+                        className="staff-input"
+                        value={stmt.signature}
+                        onChange={(event) => setStmt({ ...stmt, signature: event.target.value })}
+                    />
+                </Field>
+                <button type="button" className="staff-btn is-primary" onClick={createStatement} disabled={busy || !stmt.examId}>
+                    {busy ? <><Spinner />بنعمل البيان…</> : 'اعمل البيان'}
+                </button>
+                {stmtLink
+                    ? <p className="staff-foot-hint">
+                        لينك البيان: <a className="staff-link" href={stmtLink} target="_blank" rel="noreferrer">{stmtLink}</a>
+                    </p>
+                    : null}
+            </Card>
+
             <Card id="new-exam" title="امتحان جديد">
                 <Field id="exam-title" label="العنوان">
                     <input
@@ -568,7 +676,15 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                         rows={attempts}
                         examTitle={attemptsTitle}
                         onOpen={(row) => { void openAttempt(row); }}
+                        onAnalyze={(row) => setAnalyzeFor({ id: row.id, name: row.student_name })}
                     />
+                ) : null}
+                {analyzeFor ? (
+                    <div className="staff-grading">
+                        <p className="staff-grading-title">تحليل مستوى {analyzeFor.name}</p>
+                        <StudentAnalysis attemptId={analyzeFor.id} compact />
+                        <button type="button" className="staff-chipbtn" onClick={() => setAnalyzeFor(null)}>اقفل التحليل</button>
+                    </div>
                 ) : null}
                 {paperOf ? (
                     <div className="staff-grading">
@@ -673,6 +789,15 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                         مقالي
                     </button>
                 </div>
+                <Field id="q-topic" label="المحور / الدرس (اختياري)" hint="بيتحسب عليه تحليل مستوى الطالب: دقة كل درس وأضعف الدروس.">
+                    <input
+                        id="q-topic"
+                        className="staff-input"
+                        value={question.topic || ''}
+                        onChange={(e) => setQuestion({ ...question, topic: e.target.value })}
+                        placeholder="مثال: قانون نيوتن الثاني"
+                    />
+                </Field>
                 <Field id="q-text" label="نص السؤال">
                     <textarea
                         id="q-text"

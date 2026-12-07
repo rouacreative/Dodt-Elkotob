@@ -13,7 +13,7 @@ const makeCode = () => {
     return out;
 };
 
-type Question = { type?: string; text?: string; options?: string[]; answer?: number; marks?: number; modelAnswer?: string };
+type Question = { type?: string; text?: string; options?: string[]; answer?: number; marks?: number; modelAnswer?: string; topic?: string };
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
@@ -72,6 +72,8 @@ export default async function handler(req: Req, res: Res) {
             }
             const marks = Number(question.marks) > 0 ? Number(question.marks) : 1;
             const modelAnswer = question.modelAnswer ? String(question.modelAnswer).trim() : '';
+            // المحور/الدرس اللي السؤال بيتبع له، عليه بيتحسب تحليل مستوى الطالب.
+            const topic = question.topic ? String(question.topic).trim() : '';
 
             const out = await withTx(async (run) => {
                 const exams = await run<{ status: string }>(
@@ -86,9 +88,9 @@ export default async function handler(req: Req, res: Res) {
                 );
                 const n = Number(next[0]?.n || 1);
                 const inserted = await run<{ id: string }>(
-                    `insert into questions (exam_id, n, type, text, options, marks)
-                     values ($1, $2, $3::question_type, $4, $5::jsonb, $6) returning id`,
-                    [examId, n, type, text, JSON.stringify(type === 'open' ? [] : options), marks],
+                    `insert into questions (exam_id, n, type, text, options, marks, topic)
+                     values ($1, $2, $3::question_type, $4, $5::jsonb, $6, $7) returning id`,
+                    [examId, n, type, text, JSON.stringify(type === 'open' ? [] : options), marks, topic],
                 );
                 const questionId = inserted[0]?.id;
                 if (!questionId) return { error: 'السؤال ماتسجلش', code: 500 };
@@ -112,7 +114,7 @@ export default async function handler(req: Req, res: Res) {
                 );
                 if (!found[0]) return { error: 'الامتحان مش موجود', code: 404 };
                 const questions = await run(
-                    `select q.id, q.n, q.type, q.text, q.options, q.marks, k.answers, k.model_answer
+                    `select q.id, q.n, q.type, q.text, q.options, q.marks, q.topic, k.answers, k.model_answer
                      from questions q left join question_keys k on k.question_id = q.id
                      where q.exam_id = $1 order by q.n asc`,
                     [examId],

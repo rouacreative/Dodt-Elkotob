@@ -34,6 +34,8 @@ export type TeacherExam = {
 };
 
 export type NewQuestion = {
+    // المحور/الدرس اللي السؤال بيتبع له (اختياري) — عليه بيتحسب تحليل مستوى الطالب.
+    topic?: string;
     // نوع السؤال: اختيار من متعدد أو مقالي (المقالي بيتصحح يدويًا وبيحتاج إجابة نموذجية)
     type?: 'mcq' | 'open';
     text: string;
@@ -156,4 +158,40 @@ export const gradeApi = {
     suggest: (attemptId: string) => call<{ suggested: number }>('/api/grade', { action: 'suggest', attemptId }),
     grade: (attemptId: string, questionId: string, marks: number) =>
         call<{ score: number; maxScore: number; pending: number; status: string }>('/api/grade', { action: 'grade', attemptId, questionId, marks }),
+};
+
+// بيان الأوائل: المدرس بيحفظ إعداداته مرة واحدة، والبيان بيتفتح بلينك عام.
+export type StatementInput = {
+    examIds: string[];
+    scope: 'single' | 'term';
+    topN: number | null;
+    showScore: boolean;
+    showPercent: boolean;
+    showClass: boolean;
+    school: string;
+    logo?: string | null;
+    signature: string;
+    issuedOn?: string;
+};
+
+export const statementApi = {
+    create: (input: StatementInput) => call<{ ok: true; slug: string; link: string }>('/api/statement', { action: 'create', ...input }),
+    list: () => call<{ statements: { slug: string; scope: string; top_n: number | null; school: string; issued_on: string; attempts: number }[] }>('/api/statement', { action: 'list' }),
+};
+
+// تحليل مستوى الطالب من إجاباته.
+export type TopicStat = { topic: string; questions: number; earned: number; total: number; percent: number };
+export type Analysis = {
+    studentName: string;
+    attempts: number;
+    topics: TopicStat[];
+    overall: { earned: number; total: number; percent: number };
+    weakest: TopicStat[];
+    focus: { topic: string; percent: number; advice: string }[];
+};
+
+export const analysisApi = {
+    attempt: (input: { token?: string; attemptId?: string }) =>
+        call<Analysis>('/api/analysis', { action: 'attempt', ...input }),
+    multi: (tokens: string[]) => call<Analysis>('/api/analysis', { action: 'multi', tokens }),
 };
