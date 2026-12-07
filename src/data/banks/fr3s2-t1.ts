@@ -3000,6 +3000,374 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نفي savoir يكون ne + verbe + pas ثم المصدر: je ne sais pas nager (ص٤٣)."
+        },
+        {
+            "id": "fr3s2-t1-70",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 2 : Demander et donner une explication",
+            "topic": "Leçon 2 : Demander et donner une explication",
+            "level": "سهل",
+            "text": "Quel mot introduit l'explication dans la réponse à une question avec « pourquoi » ?",
+            "options": [
+                "parce que",
+                "pour que",
+                "bien que",
+                "alors que"
+            ],
+            "answer": 0,
+            "explain": "حوار الدرس: « Pourquoi tu ne manges pas ? — Parce que je n'ai pas très faim. » (ص٤٤)."
+        },
+        {
+            "id": "fr3s2-t1-71",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 2 : Demander et donner une explication",
+            "topic": "Leçon 2 : Demander et donner une explication",
+            "level": "متوسط",
+            "text": "Complète : « Pourquoi est-ce qu'il est fatigué ? — ...... il vient de courir. »",
+            "options": [
+                "Comme quoi",
+                "Parce qu'",
+                "Parce que",
+                "Pourquoi"
+            ],
+            "answer": 1,
+            "explain": "parce que تصبح parce qu' أمام حرف متحرك، كما في تمارين الدرس (ص٤٤)."
+        },
+        {
+            "id": "fr3s2-t1-72",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 2 : Demander et donner une explication",
+            "topic": "Leçon 2 : Demander et donner une explication",
+            "level": "سهل",
+            "text": "Complète avec ne... plus : « Il reste du jus d'orange ? — Non merci, je n'ai ...... soif. »",
+            "options": [
+                "rien",
+                "personne",
+                "plus",
+                "jamais"
+            ],
+            "answer": 2,
+            "explain": "انتهاء الحالة يُعبَّر عنه بـ ne... plus، مثل je n'ai plus soif (ص٤٥)."
+        },
+        {
+            "id": "fr3s2-t1-73",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 2 : Demander et donner une explication",
+            "topic": "Leçon 2 : Demander et donner une explication",
+            "level": "سهل",
+            "text": "Complète avec ne... rien : « Tu fais quelque chose ce week-end ? — Non, je ne fais ...... »",
+            "options": [
+                "personne",
+                "plus",
+                "jamais",
+                "rien"
+            ],
+            "answer": 3,
+            "explain": "quelque chose نقيضها rien، فيكون النفي ne... rien (ص٤٥)."
+        },
+        {
+            "id": "fr3s2-t1-74",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 2 : Demander et donner une explication",
+            "topic": "Leçon 2 : Demander et donner une explication",
+            "level": "متوسط",
+            "text": "Complète avec ne... personne : « Tes parents sont là ? — Non, il n'y a ...... »",
+            "options": [
+                "personne",
+                "rien",
+                "plus",
+                "jamais"
+            ],
+            "answer": 0,
+            "explain": "quelqu'un نقيضها personne، فنقول il n'y a personne (ص٤٥)."
+        },
+        {
+            "id": "fr3s2-t1-75",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 2 : Demander et donner une explication",
+            "topic": "Leçon 2 : Demander et donner une explication",
+            "level": "سهل",
+            "text": "Complète avec ne... jamais : « Tu regardes beaucoup la télé ? — Non, je ne la regarde ...... »",
+            "options": [
+                "personne",
+                "jamais",
+                "plus",
+                "rien"
+            ],
+            "answer": 1,
+            "explain": "souvent / beaucoup نقيضها jamais في النفي: je ne la regarde jamais (ص٤٥)."
+        },
+        {
+            "id": "fr3s2-t1-76",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 2 : Demander et donner une explication",
+            "topic": "Leçon 2 : Demander et donner une explication",
+            "level": "سهل",
+            "text": "Quel est le contraire de « toujours » dans une phrase négative ?",
+            "options": [
+                "rien",
+                "personne",
+                "jamais",
+                "plus"
+            ],
+            "answer": 2,
+            "explain": "الكتاب يحدد التقابلات: toujours ≠ jamais (ص٤٥)."
+        },
+        {
+            "id": "fr3s2-t1-77",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 2 : Demander et donner une explication",
+            "topic": "Leçon 2 : Demander et donner une explication",
+            "level": "متوسط",
+            "text": "Complète : « Tu as fait l'exercice pour demain ? — Non, je ne comprends ...... ! »",
+            "options": [
+                "personne",
+                "plus",
+                "jamais",
+                "rien"
+            ],
+            "answer": 3,
+            "explain": "من تمرين الكتاب: je ne comprends rien، أي لا أفهم شيئًا (ص٤٥)."
+        },
+        {
+            "id": "fr3s2-t1-78",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
+            "topic": "Leçon 3 : Raconter au passé (le passé composé)",
+            "level": "متوسط",
+            "text": "Quel auxiliaire emploie-t-on au passé composé avec aller, venir, arriver et les verbes pronominaux ?",
+            "options": [
+                "l'auxiliaire être",
+                "l'auxiliaire avoir",
+                "l'auxiliaire aller",
+                "sans auxiliaire"
+            ],
+            "answer": 0,
+            "explain": "قاعدة الدرس: aller / venir / arriver والأفعال الضميرية تأخذ être، مثل je suis arrivé وil est venu (ص٤٦)."
+        },
+        {
+            "id": "fr3s2-t1-79",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
+            "topic": "Leçon 3 : Raconter au passé (le passé composé)",
+            "level": "متوسط",
+            "text": "Comment s'accorde le participe passé avec l'auxiliaire avoir ?",
+            "options": [
+                "il prend toujours un e",
+                "il reste invariable",
+                "il s'accorde avec le sujet",
+                "il s'accorde avec le complément"
+            ],
+            "answer": 1,
+            "explain": "قاعدة الكتاب: مع avoir يبقى اسم المفعول ثابتًا: elle a parlé / il a mangé (ص٤٦)."
+        },
+        {
+            "id": "fr3s2-t1-80",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Dans quel bâtiment de la ferme vit la poule ?",
+            "options": [
+                "la bergerie",
+                "l'étable",
+                "le poulailler",
+                "l'écurie"
+            ],
+            "answer": 2,
+            "explain": "تمرين الدرس يربط la poule بـ le poulailler (ص٥٠)."
+        },
+        {
+            "id": "fr3s2-t1-81",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Où loge le cheval ?",
+            "options": [
+                "à la bergerie",
+                "à l'étable",
+                "au poulailler",
+                "à l'écurie"
+            ],
+            "answer": 3,
+            "explain": "الربط في الكتاب: le cheval ➞ l'écurie (ص٥٠)."
+        },
+        {
+            "id": "fr3s2-t1-82",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "متوسط",
+            "text": "Quel est le lieu de vie du mouton ?",
+            "options": [
+                "la bergerie",
+                "l'étable",
+                "l'écurie",
+                "le poulailler"
+            ],
+            "answer": 0,
+            "explain": "الربط في الكتاب: le mouton ➞ la bergerie (ص٥٠)."
+        },
+        {
+            "id": "fr3s2-t1-83",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Où vit la vache ?",
+            "options": [
+                "au poulailler",
+                "à l'étable",
+                "à l'écurie",
+                "à la bergerie"
+            ],
+            "answer": 1,
+            "explain": "الربط في الكتاب: la vache ➞ l'étable (ص٥٠)."
+        },
+        {
+            "id": "fr3s2-t1-84",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Complète : « À la ferme, il y a sept ...... » (un canard)",
+            "options": [
+                "canardes",
+                "canaux",
+                "canards",
+                "canars"
+            ],
+            "answer": 2,
+            "explain": "تمرين الدرس يطلب جمع أسماء الحيوانات: un canard ➞ des canards، جمع عادي بـ s (ص٥٠)."
+        },
+        {
+            "id": "fr3s2-t1-85",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Le bébé de la vache s'appelle ...",
+            "options": [
+                "le poulain",
+                "l'agneau",
+                "le chevreau",
+                "le veau"
+            ],
+            "answer": 3,
+            "explain": "من تمارين الدرس: la vache ➞ le taureau / le veau (ص٥١)."
+        },
+        {
+            "id": "fr3s2-t1-86",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "متوسط",
+            "text": "La femelle du canard s'appelle ...",
+            "options": [
+                "la cane",
+                "la canette",
+                "la poule",
+                "la lapine"
+            ],
+            "answer": 0,
+            "explain": "من تمارين الدرس: le canard ➞ la cane، والصغير هو le caneton (ص٥١)."
+        },
+        {
+            "id": "fr3s2-t1-87",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "صعب",
+            "text": "Le mâle de la chèvre porte le nom de ...",
+            "options": [
+                "coq",
+                "bouc",
+                "chevreau",
+                "taureau"
+            ],
+            "answer": 1,
+            "explain": "من تمارين الدرس: la chèvre ➞ le bouc، والصغير هو le chevreau (ص٥١)."
+        },
+        {
+            "id": "fr3s2-t1-88",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Comment nomme-t-on le petit qui sort de l'œuf de la poule ?",
+            "options": [
+                "le lapereau",
+                "l'agneau",
+                "le poussin",
+                "le caneton"
+            ],
+            "answer": 2,
+            "explain": "من تمارين الدرس: la poule ➞ le coq / le poussin (ص٥١)."
+        },
+        {
+            "id": "fr3s2-t1-89",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "سهل",
+            "text": "Mets au passé composé : « Elle (avoir) ...... cours d'anglais. »",
+            "options": [
+                "est eue",
+                "a avoir",
+                "a avait",
+                "a eu"
+            ],
+            "answer": 3,
+            "explain": "avoir يأخذ avoir، واسم مفعوله eu: elle a eu cours d'anglais (ص٤٩)."
+        },
+        {
+            "id": "fr3s2-t1-90",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "صعب",
+            "text": "Mets au passé composé : « André (arriver) ...... tard. »",
+            "options": [
+                "est arrivé",
+                "a arrivé",
+                "est arrivée",
+                "a arrivée"
+            ],
+            "answer": 0,
+            "explain": "arriver يأخذ être، والفاعل مفرد مذكر، فلا إضافة: André est arrivé (ص٤٩)."
+        },
+        {
+            "id": "fr3s2-t1-91",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "متوسط",
+            "text": "Mets au passé composé : « Il (venir) ...... chez moi. »",
+            "options": [
+                "a veni",
+                "est venu",
+                "a venu",
+                "est venué"
+            ],
+            "answer": 1,
+            "explain": "venir يأخذ être واسم المفعول venu: il est venu (ص٤٦)."
+        },
+        {
+            "id": "fr3s2-t1-92",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
+            "level": "متوسط",
+            "text": "Complète au passé composé : « Jeanne et Laure (goûter) ...... dans la cuisine. »",
+            "options": [
+                "ont goûtées",
+                "ont goûter",
+                "ont goûté",
+                "sont goûté"
+            ],
+            "answer": 2,
+            "explain": "goûter يأخذ avoir فيبقى اسم المفعول ثابتًا: elles ont goûté (ص٤٩)."
         }
     ]
 };
