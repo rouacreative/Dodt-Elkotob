@@ -3086,3 +3086,20 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 .analyze-focus ol { margin: 0; padding-inline-start: 18px; display: grid; gap: 4px; font-size: 13px; color: var(--ink); }
 .analyze-good { margin: 0; font-size: 13px; color: #2f6b3f; }
 @media (max-width: 640px) { .analyze-row { grid-template-columns: 1fr 60px 44px; } }
+
+/* نسخة المعلم من ورقة الوزارة: نص الاستماع والإجابات، ومش بتظهر في شاشات الطالب. */
+.ex-teacher-script { background: #fff8e8; border: 1px solid #f0d59a; border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; }
+.ex-teacher-script h2 { margin: 0 0 6px; font-size: 15px; color: #7a5a12; }
+.ex-teacher-flag { margin: 0 0 8px; font-size: 12px; color: #8a6a20; }
+.ex-teacher-body { white-space: pre-wrap; font-size: 14px; line-height: 1.9; color: var(--k-ink); }
+.ex-teacher-qs h2 { font-size: 15px; margin: 14px 0 8px; }
+.ex-teacher-q { background: #fff; border: 1px solid var(--k-line); border-radius: 14px; padding: 10px 12px; margin-bottom: 10px; }
+.ex-teacher-n { margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; font-size: 12px; color: #4c5c7d; }
+.ex-teacher-n em { font-style: normal; background: #eef2fb; border-radius: 8px; padding: 1px 7px; }
+.ex-teacher-text { margin: 0 0 8px; font-size: 14px; line-height: 1.8; }
+.ex-teacher-img { max-width: 100%; border-radius: 10px; margin-bottom: 8px; }
+.ex-teacher-passage { background: #f6f7fb; border-radius: 10px; padding: 8px 10px; font-size: 13px; line-height: 1.8; margin: 0 0 8px; }
+.ex-teacher-opts { margin: 0 0 8px; padding-inline-start: 18px; font-size: 13px; line-height: 1.9; }
+.ex-teacher-opts li.is-right { font-weight: 700; color: #1c7a45; }
+.ex-teacher-model, .ex-teacher-why { margin: 0 0 6px; font-size: 13px; line-height: 1.8; color: #3d4a63; }
+.ex-note-line { font-size: 14px; color: #4c5c7d; }

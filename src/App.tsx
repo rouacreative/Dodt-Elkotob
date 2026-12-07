@@ -18,8 +18,9 @@ import { ResultScreen } from './screens/ResultScreen';
 import { StatementScreen } from './screens/StatementScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
+import { PaperTeacherScreen } from './screens/PaperTeacherScreen';
 import {
-    examAllPath, homePath, keyFromSlug, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
+    examAllPath, homePath, keyFromSlug, legacyPath, lessonPath, paperPath, paperTeacherPath, parsePath, routePath, stageOfYear, stagePath,
     studyPath, subjectOf, subjectPath, yearPath, booksPath,
     teacherPath,
     registerPath,
@@ -32,7 +33,7 @@ import {
 import type { Route } from './lib/routes';
 import type { Bank } from './data/types';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'paperTeacher';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -52,6 +53,8 @@ export function App() {
     const [spanMin, setSpanMin] = useState(10);
     const [mode, setMode] = useState<Mode>('study');
     const [paperId, setPaperId] = useState('');
+    // ورقة مفتوحة في نسخة المعلم (نص الاستماع + الإجابات).
+    const [paperTeacherId, setPaperTeacherId] = useState('');
     const [takeExamId, setTakeExamId] = useState('');
     // كود جلسة الطالب اللي بيفتح بيه صفحة نتيجته.
     const [resultToken, setResultToken] = useState('');
@@ -236,6 +239,11 @@ export function App() {
             startPaper(route.paperId);
             return;
         }
+        if (route.kind === 'paperTeacher') {
+            setPaperTeacherId(route.paperId);
+            go('paperTeacher');
+            return;
+        }
         const st = stageOfYear(route.yearId);
         if (st) setStageId(st.id);
         setYearId(route.yearId);
@@ -288,6 +296,7 @@ export function App() {
         if (screen === 'join') return joinPath();
         if (screen === 'result') return resultPath(resultToken);
         if (screen === 'statement') return statementPath(statementSlug);
+        if (screen === 'paperTeacher') return paperTeacherPath(paperTeacherId);
         if (screen === 'subject') return subjectPath(yearId, subjectId, subjectTab);
         if (mode === 'paper') return paperPath(paperId);
         if (lesson) return lessonPath(yearId, subjectId, lesson, mode === 'exam');
@@ -401,6 +410,11 @@ export function App() {
             onTab={setSubjectTab}
             onBooks={() => go('books')}
         />;
+    }
+
+    if (screen === 'paperTeacher') {
+        const teacherPaper = PAPERS.filter((p) => p.id === paperTeacherId)[0];
+        return <PaperTeacherScreen paper={teacherPaper} onHome={goHome} />;
     }
 
     if (screen === 'done' && mode === 'paper') {

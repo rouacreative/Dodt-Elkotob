@@ -15,6 +15,7 @@ export type Route =
     | { kind: 'books'; yearId?: string }
     | { kind: 'subject'; yearId: string; subjectId: string; tab: Tab }
     | { kind: 'paper'; paperId: string }
+    | { kind: 'paperTeacher'; paperId: string }
     | { kind: 'study'; yearId: string; subjectId: string; lessonKey: string | null; slug?: string }
     | { kind: 'exam'; yearId: string; subjectId: string; lessonKey: string | null; slug?: string }
     | { kind: 'teacher' }
@@ -102,6 +103,8 @@ export const booksPath = (yearId?: string) => (yearId ? `/books/${enc(yearId)}` 
 export const subjectPath = (yearId: string, subjectId: string, tab: Tab = 'lessons') =>
     `/years/${enc(yearId)}/${enc(subjectId)}${tab === 'lessons' ? '' : `/${tab}`}`;
 export const paperPath = (paperId: string) => `/papers/${enc(paperId)}`;
+// نسخة المعلم من الورقة: نفس الورقة، بس بنص الاستماع والإجابات. محمية بحساب المدرس.
+export const paperTeacherPath = (paperId: string) => `/papers/${enc(paperId)}/teacher`;
 export const teacherPath = () => '/teacher';
 export const registerPath = () => '/teacher/register';
 export const adminPath = () => '/admin';
@@ -154,6 +157,9 @@ export function parsePath(pathname: string): Route {
     }
     if (head === 'teacher') {
         return { kind: 'teacher' };
+    }
+    if (head === 'papers' && a && b === 'teacher') {
+        return PAPERS.some((paper) => paper.id === a) ? { kind: 'paperTeacher', paperId: a } : { kind: 'home' };
     }
     if (head === 'papers' && a) {
         return PAPERS.some((paper) => paper.id === a) ? { kind: 'paper', paperId: a } : { kind: 'home' };
