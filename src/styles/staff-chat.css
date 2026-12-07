@@ -736,3 +736,99 @@
     font-size: 13px;
     color: #5b6b80;
 }
+
+/* ===== مجموعات المدرس ===== */
+.tsh-input {
+    flex: 1 1 220px;
+    min-width: 0;
+    border: 1px solid #d7dee8;
+    background: #fff;
+    color: #14263c;
+    border-radius: 10px;
+    padding: 9px 12px;
+    font: inherit;
+}
+
+.tsh-btn.is-danger {
+    border-color: #e6c3c3;
+    color: #a5323c;
+}
+
+.tsh-btn.is-quiet {
+    border-color: #e2e8f0;
+    color: #5b6b80;
+    font-weight: 600;
+}
+
+.tsh-groups {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.tsh-group {
+    border: 1px solid #e7ecf3;
+    border-radius: 14px;
+    background: #fff;
+    padding: 10px 14px;
+}
+
+.tsh-group-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.tsh-group-toggle {
+    flex: 1 1 auto;
+    display: grid;
+    gap: 2px;
+    text-align: start;
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    font: inherit;
+}
+
+.tsh-group-name {
+    font-weight: 700;
+    color: #14263c;
+}
+
+.tsh-group-meta {
+    font-size: 13px;
+    color: #5b6b80;
+}
+
+.tsh-group-body {
+    margin-top: 10px;
+    display: grid;
+    gap: 10px;
+}
+
+.tsh-group-body .tsh-student {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 4px 10px;
+}
+
+.tsh-group-body .tsh-student .tsh-btn {
+    grid-row: 1 / span 3;
+    grid-column: 2;
+    align-self: center;
+}
+
+/* أزرار الكود والمجموعات بحجمها الطبيعي، مش متمددة */
+.tsh-code-row > .tsh-btn,
+.tsh-group-head > .tsh-btn {
+    flex: 0 0 auto;
+    align-self: center;
+}
+
+.tsh-group-head {
+    align-items: flex-start;
+}

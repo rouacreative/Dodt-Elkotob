@@ -2,7 +2,7 @@
 // مفيش رقم ثابت هنا: كل اللي بيظهر جاي من props محسوبة من API المدرس، والأقسام اللي لسه ما اتبنتش بتفتح «قريب».
 import React from 'react';
 import { ar } from '../lib/text';
-import { studentAccountApi, type TeacherStudentRow } from '../exams/api';
+import { studentAccountApi, type StudentGroup, type TeacherStudentRow } from '../exams/api';
 import { copyText } from '../lib/routes';
 
 export type SectionId = 'overview' | 'exams' | 'bank' | 'booklets' | 'books' | 'students' | 'reports' | 'billing' | 'settings';
@@ -230,22 +230,42 @@ export function TeacherDashboard({
 function StudentsPanel() {
     const [code, setCode] = React.useState('');
     const [rows, setRows] = React.useState<TeacherStudentRow[] | null>(null);
+    const [groups, setGroups] = React.useState<StudentGroup[]>([]);
     const [error, setError] = React.useState('');
     const [copied, setCopied] = React.useState(false);
+    const [groupName, setGroupName] = React.useState('');
+    const [busy, setBusy] = React.useState('');
+    const [openGroup, setOpenGroup] = React.useState('');
+    const [memberPhone, setMemberPhone] = React.useState('');
 
-    React.useEffect(() => {
-        let alive = true;
+    const load = React.useCallback(() => {
         void studentAccountApi.list()
             .then((data) => {
-                if (!alive) return;
                 setCode(data.code);
                 setRows(data.students);
+                setGroups(data.groups || []);
+                // مجموعة واحدة بس: بنفتحها على طول عشان المدرس يشوف طلبته من غير كليك.
+                setOpenGroup((current) => current || (data.groups?.length === 1 ? data.groups[0].id : ''));
             })
             .catch((err: unknown) => {
-                if (alive) setError(err instanceof Error ? err.message : 'مقدرناش نجيب طلبتك');
+                setError(err instanceof Error ? err.message : 'مقدرناش نجيب طلبتك');
             });
-        return () => { alive = false; };
     }, []);
+
+    React.useEffect(() => { load(); }, [load]);
+
+    const run = async (key: string, task: () => Promise<unknown>) => {
+        setBusy(key);
+        setError('');
+        try {
+            await task();
+            load();
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'مقدرناش نكمّل العملية');
+        } finally {
+            setBusy('');
+        }
+    };
 
     const copy = async () => {
         const ok = await copyText(code);
@@ -272,6 +292,108 @@ function StudentsPanel() {
                         {copied ? 'اتنسخ ✓' : 'انسخ الكود'}
                     </button>
                 </div>
+            </section>
+
+            <section className="tsh-block">
+                <h2 className="tsh-block-title">مجموعاتي</h2>
+                <p className="tsh-soon-text">المجموعة بقت اسم وكود وطلبة. ضيف التلميذ برقم موبايله بعد ما يكون مربوط بيك.</p>
+                <div className="tsh-code-row">
+                    <input
+                        className="tsh-input"
+                        value={groupName}
+                        onChange={(event) => setGroupName(event.target.value)}
+                        placeholder="اسم المجموعة — مثال: مجموعة السبت"
+                        aria-label="اسم المجموعة"
+                    />
+                    <button
+                        type="button"
+                        className="tsh-btn"
+                        disabled={busy === 'create' || groupName.trim().length < 2}
+                        onClick={() => { void run('create', async () => { await studentAccountApi.createGroup(groupName.trim()); setGroupName(''); }); }}
+                    >
+                        {busy === 'create' ? 'لحظة…' : 'اعمل مجموعة'}
+                    </button>
+                </div>
+
+                {groups.length === 0 ? (
+                    <p className="tsh-soon-text">لسه مفيش مجموعات. اعمل أول واحدة من فوق.</p>
+                ) : (
+                    <ul className="tsh-groups">
+                        {groups.map((group) => {
+                            const isOpen = openGroup === group.id;
+                            return (
+                                <li key={group.id} className="tsh-group">
+                                    <div className="tsh-group-head">
+                                        <button
+                                            type="button"
+                                            className="tsh-group-toggle"
+                                            onClick={() => { setOpenGroup(isOpen ? '' : group.id); setMemberPhone(''); }}
+                                            aria-expanded={isOpen}
+                                        >
+                                            <span className="tsh-group-name">{group.name}</span>
+                                            <span className="tsh-group-meta">{ar(group.members)} تلميذ · كود <span dir="ltr">{group.code}</span></span>
+                                        </button>
+                                        <button
+                                            type="button"
+                                            className="tsh-btn is-danger"
+                                            disabled={busy === `del-${group.id}`}
+                                            onClick={() => { void run(`del-${group.id}`, () => studentAccountApi.deleteGroup(group.id)); }}
+                                        >
+                                            حذف
+                                        </button>
+                                    </div>
+
+                                    {isOpen ? (
+                                        <div className="tsh-group-body">
+                                            {group.students.length === 0 ? (
+                                                <p className="tsh-soon-text">مفيش تلاميذ في المجموعة دي.</p>
+                                            ) : (
+                                                <ul className="tsh-students">
+                                                    {group.students.map((student) => (
+                                                        <li key={student.id} className="tsh-student">
+                                                            <span className="tsh-student-name">{student.name || 'تلميذ'}</span>
+                                                            <span className="tsh-student-phone" dir="ltr">{student.phone}</span>
+                                                            <span className="tsh-student-meta">
+                                                                {ar(student.attempts)} محاولة
+                                                                {student.avg ? ` · متوسط ${ar(Number(student.avg))}%` : ''}
+                                                            </span>
+                                                            <button
+                                                                type="button"
+                                                                className="tsh-btn is-quiet"
+                                                                disabled={busy === `rm-${group.id}-${student.id}`}
+                                                                onClick={() => { void run(`rm-${group.id}-${student.id}`, () => studentAccountApi.removeMember(group.id, student.id)); }}
+                                                            >
+                                                                شيله
+                                                            </button>
+                                                        </li>
+                                                    ))}
+                                                </ul>
+                                            )}
+                                            <div className="tsh-code-row">
+                                                <input
+                                                    className="tsh-input"
+                                                    value={memberPhone}
+                                                    onChange={(event) => setMemberPhone(event.target.value)}
+                                                    placeholder="رقم موبايل التلميذ"
+                                                    dir="ltr"
+                                                    aria-label="رقم موبايل التلميذ"
+                                                />
+                                                <button
+                                                    type="button"
+                                                    className="tsh-btn"
+                                                    disabled={busy === `add-${group.id}` || memberPhone.trim().length < 8}
+                                                    onClick={() => { void run(`add-${group.id}`, async () => { await studentAccountApi.addMember(group.id, memberPhone.trim()); setMemberPhone(''); }); }}
+                                                >
+                                                    {busy === `add-${group.id}` ? 'لحظة…' : 'ضيف للتلميذ للمجموعة'}
+                                                </button>
+                                            </div>
+                                        </div>
+                                    ) : null}
+                                </li>
+                            );
+                        })}
+                    </ul>
+                )}
             </section>
 
             <section className="tsh-block">

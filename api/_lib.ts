@@ -211,6 +211,22 @@ export function ensureStudentSchema(): Promise<void> {
             await q('create unique index if not exists profiles_teacher_code_key on profiles (upper(teacher_code)) where teacher_code is not null');
             await q('create index if not exists profiles_teacher_idx on profiles (teacher_id) where teacher_id is not null');
             await q('create index if not exists attempts_student_started_idx on attempts (student_id, started_at desc) where student_id is not null');
+            // مجموعات المدرس: اسم وكود، والطلبة بينضافوا للمجموعة بالموبايل.
+            await q(`create table if not exists student_groups (
+                id uuid primary key default gen_random_uuid(),
+                teacher_id uuid not null references profiles(id) on delete cascade,
+                name text not null,
+                code text not null,
+                created_at timestamptz not null default now()
+            )`);
+            await q('create unique index if not exists student_groups_code_key on student_groups (upper(code))');
+            await q('create index if not exists student_groups_teacher_idx on student_groups (teacher_id)');
+            await q(`create table if not exists student_group_members (
+                group_id uuid not null references student_groups(id) on delete cascade,
+                student_id uuid not null references profiles(id) on delete cascade,
+                joined_at timestamptz not null default now(),
+                primary key (group_id, student_id)
+            )`);
         })().catch((error) => {
             // لو فشلت مرة، بنحاول تاني في الطلب الجاي بدل ما نقفل الميزة خالص.
             schemaReady = null;
@@ -366,4 +382,102 @@ export async function teacherStudents(teacherId: string) {
          order by max(coalesce(a.submitted_at, a.started_at)) desc nulls last, p.full_name asc`,
         [teacherId],
     );
+}
+
+
+// ===== مجموعات المدرس =====
+const GROUP_CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+function groupCode(len = 6) {
+    const bytes = randomBytes(len);
+    let out = '';
+    for (let i = 0; i < len; i += 1) out += GROUP_CODE_ALPHABET[bytes[i] % GROUP_CODE_ALPHABET.length];
+    return out;
+}
+
+export async function teacherGroups(teacherId: string) {
+    const groups = await q<{ id: string; name: string; code: string; created_at: string; members: number }>(
+        `select g.id, g.name, g.code, g.created_at,
+                (select count(*)::int from student_group_members m where m.group_id = g.id) as members
+         from student_groups g
+         where g.teacher_id = $1
+         order by g.created_at desc`,
+        [teacherId],
+    );
+    if (!groups.length) return [];
+    const members = await q<{
+        group_id: string; id: string; name: string; phone: string; attempts: number; avg: string | null; last_at: string | null;
+    }>(
+        `select m.group_id, p.id, coalesce(p.full_name, '') as name, coalesce(p.phone, '') as phone,
+                (select count(*)::int from attempts a where a.student_id = p.id) as attempts,
+                (select round(avg(case when a.max_score > 0 then a.score / a.max_score * 100 end))::text
+                   from attempts a where a.student_id = p.id) as avg,
+                (select max(coalesce(a.submitted_at, a.started_at)) from attempts a where a.student_id = p.id) as last_at
+         from student_group_members m join profiles p on p.id = m.student_id
+         where m.group_id = any($1::uuid[])
+         order by p.full_name asc`,
+        [groups.map((group) => group.id)],
+    );
+    return groups.map((group) => ({
+        ...group,
+        students: members.filter((row) => row.group_id === group.id).map(({ group_id, ...rest }) => rest),
+    }));
+}
+
+export async function createGroup(teacherId: string, name: string) {
+    const clean = name.trim();
+    if (clean.length < 2) return { error: 'اكتب اسم المجموعة', code: 400 as const };
+    for (let attempt = 0; attempt < 6; attempt += 1) {
+        const code = groupCode();
+        try {
+            const rows = await q<{ id: string; name: string; code: string; created_at: string }>(
+                'insert into student_groups (teacher_id, name, code) values ($1, $2, $3) returning id, name, code, created_at',
+                [teacherId, clean, code],
+            );
+            return { group: { ...rows[0], members: 0, students: [] as unknown[] } };
+        } catch {
+            // الكود اتصادم: بنجرّب واحد تاني.
+        }
+    }
+    return { error: 'مقدرناش نولّد كود للمجموعة', code: 500 as const };
+}
+
+export async function deleteGroup(teacherId: string, groupId: string) {
+    const rows = await q<{ id: string }>(
+        'delete from student_groups where id = $1 and teacher_id = $2 returning id',
+        [groupId, teacherId],
+    );
+    return Boolean(rows[0]);
+}
+
+// إضافة تلميذ بالرقم: لازم يكون حسابه موجود ومربوط بالمدرس ده.
+export async function addGroupMember(teacherId: string, groupId: string, phoneRaw: string) {
+    const phone = normPhone(phoneRaw);
+    if (!validPhone(phone)) return { error: 'اكتب رقم موبايل صح', code: 400 as const };
+    const group = await one<{ id: string }>(
+        'select id from student_groups where id = $1 and teacher_id = $2',
+        [groupId, teacherId],
+    );
+    if (!group) return { error: 'المجموعة مش موجودة', code: 404 as const };
+    const student = await one<{ id: string; full_name: string | null }>(
+        "select id, full_name from profiles where phone = $1 and role = 'student' limit 1",
+        [phone],
+    );
+    if (!student) return { error: 'مفيش تلميذ بالرقم ده — لازم يعمل حساب الأول', code: 404 as const };
+    const linked = await one<{ teacher_id: string | null }>('select teacher_id from profiles where id = $1', [student.id]);
+    if (linked?.teacher_id !== teacherId) return { error: 'التلميذ ده مش مربوط بيك — يدخل كودك الأول', code: 403 as const };
+    await q(
+        'insert into student_group_members (group_id, student_id) values ($1, $2) on conflict do nothing',
+        [groupId, student.id],
+    );
+    return { student: { id: student.id, name: student.full_name || '', phone } };
+}
+
+export async function removeGroupMember(teacherId: string, groupId: string, studentId: string) {
+    const group = await one<{ id: string }>(
+        'select id from student_groups where id = $1 and teacher_id = $2',
+        [groupId, teacherId],
+    );
+    if (!group) return false;
+    await q('delete from student_group_members where group_id = $1 and student_id = $2', [groupId, studentId]);
+    return true;
 }

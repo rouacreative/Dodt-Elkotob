@@ -45,6 +45,15 @@ window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
         }
         return json({
             code: 'K7M2QP',
+            groups: [
+                {
+                    id: 'g1', name: 'مجموعة السبت', code: 'G4T7YB', created_at: new Date().toISOString(), members: 2,
+                    students: [
+                        { id: '1', name: 'أحمد محمود', phone: '01012345678', attempts: 7, avg: '82', last_at: new Date().toISOString() },
+                        { id: '2', name: 'مريم سيد', phone: '01198765432', attempts: 4, avg: '74', last_at: new Date(Date.now() - 86400000).toISOString() },
+                    ],
+                },
+            ],
             students: [
                 { id: '1', name: 'أحمد محمود', phone: '01012345678', attempts: 7, submitted: 6, last_at: new Date().toISOString(), avg: '82' },
                 { id: '2', name: 'مريم سيد', phone: '01198765432', attempts: 4, submitted: 4, last_at: new Date(Date.now() - 86400000).toISOString(), avg: '74' },

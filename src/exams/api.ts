@@ -256,7 +256,31 @@ export const studentAttemptsApi = {
     mine: () => call<{ attempts: MyAttempt[] }>('/api/attempt', { action: 'mine' }),
 };
 
+export type GroupMember = {
+    id: string;
+    name: string;
+    phone: string;
+    attempts: number;
+    avg: string | null;
+    last_at: string | null;
+};
+
+export type StudentGroup = {
+    id: string;
+    name: string;
+    code: string;
+    created_at: string;
+    members: number;
+    students: GroupMember[];
+};
+
 export const studentAccountApi = {
     me: () => call<{ account: StudentAccount }>('/api/students', { action: 'me' }),
-    list: () => call<{ code: string; students: TeacherStudentRow[] }>('/api/students', { action: 'list' }),
+    list: () => call<{ code: string; students: TeacherStudentRow[]; groups: StudentGroup[] }>('/api/students', { action: 'list' }),
+    createGroup: (name: string) => call<{ group: StudentGroup }>('/api/students', { action: 'createGroup', name }),
+    deleteGroup: (groupId: string) => call<{ ok: boolean }>('/api/students', { action: 'deleteGroup', groupId }),
+    addMember: (groupId: string, phone: string) =>
+        call<{ student: { id: string; name: string; phone: string } }>('/api/students', { action: 'addMember', groupId, phone }),
+    removeMember: (groupId: string, studentId: string) =>
+        call<{ ok: boolean }>('/api/students', { action: 'removeMember', groupId, studentId }),
 };
