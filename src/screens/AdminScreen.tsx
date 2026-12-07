@@ -305,7 +305,7 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
                                                 <button type="button" className="staff-btn is-danger is-sm" onClick={() => decide(teacher, 'reject')} disabled={busy.startsWith(teacher.id)}>رفض</button>
                                             </>
                                         ) : null}
-                                        {teacher.approval_status === 'approved' ? (
+                                        {teacher.approval_status === 'approved' && !teacher.is_admin ? (
                                             <button type="button" className="staff-btn is-ghost is-sm" onClick={() => decide(teacher, 'suspend')} disabled={busy.startsWith(teacher.id)}>إيقاف</button>
                                         ) : null}
                                         {teacher.approval_status === 'suspended' || teacher.approval_status === 'rejected' ? (
@@ -317,15 +317,21 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
                                         <button type="button" className="staff-btn is-ghost is-sm" onClick={() => openTeacherExams(teacher)} disabled={busy.startsWith(teacher.id)}>
                                             {isOpen ? 'قفل الامتحانات' : 'امتحاناته'}
                                         </button>
-                                        {askDelete === teacher.id ? (
-                                            <span className="staff-confirm">
-                                                <button type="button" className="staff-btn is-danger is-sm" onClick={() => removeTeacher(teacher)}>متأكد؟ احذف</button>
-                                                <button type="button" className="staff-btn is-quiet is-sm" onClick={() => setAskDelete('')}>إلغاء</button>
-                                            </span>
-                                        ) : (
-                                            <button type="button" className="staff-btn is-quiet is-sm" onClick={() => setAskDelete(teacher.id)} disabled={busy.startsWith(teacher.id)}>حذف</button>
-                                        )}
+                                        {!teacher.is_admin ? (
+                                            askDelete === teacher.id ? (
+                                                <span className="staff-confirm">
+                                                    <button type="button" className="staff-btn is-danger is-sm" onClick={() => removeTeacher(teacher)}>متأكد؟ احذف</button>
+                                                    <button type="button" className="staff-btn is-quiet is-sm" onClick={() => setAskDelete('')}>إلغاء</button>
+                                                </span>
+                                            ) : (
+                                                <button type="button" className="staff-btn is-quiet is-sm" onClick={() => setAskDelete(teacher.id)} disabled={busy.startsWith(teacher.id)}>حذف</button>
+                                            )
+                                        ) : null}
                                     </div>
+
+                                    {teacher.is_admin ? (
+                                        <p className="staff-protect">حساب الإدارة محمي: مفيش إيقاف أو حذف من هنا.</p>
+                                    ) : null}
 
                                     {isOpen ? (
                                         <div className="staff-sub">

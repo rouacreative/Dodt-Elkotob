@@ -2729,6 +2729,16 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 
 .staff-confirm { display: inline-flex; gap: 6px; align-items: center; flex-wrap: wrap; }
 
+.staff-protect {
+    margin: 0;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: var(--line-soft);
+    color: #7a6234;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
 .staff-sub {
     display: grid;
     gap: 10px;
