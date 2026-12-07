@@ -2504,6 +2504,118 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Reading Tips في الدرس بتقول: Look for time words، لأنها بتساعدك تفهم الترتيب: at 7:00 – then – after school – in the evening. (ص٣٤)"
+        },
+        {
+            "id": "eng2nd2s-157",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "conjunctions",
+            "level": "سهل",
+            "text": "Complete: I like apples ……… bananas.",
+            "options": [
+                "and",
+                "but",
+                "because",
+                "so"
+            ],
+            "answer": 0,
+            "explain": "الـ and بتضيف معلومة على اللي قبلها، زي Tip 2: I like apples and bananas. (ص٣٩)"
+        },
+        {
+            "id": "eng2nd2s-158",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "conjunctions",
+            "level": "متوسط",
+            "text": "Complete: I finished my homework, ……… I watched TV.",
+            "options": [
+                "because",
+                "then",
+                "but",
+                "so"
+            ],
+            "answer": 1,
+            "explain": "الـ then بتبيّن الترتيب، يعني عملت الواجب بعدين اتفرجت على التلفزيون. (ص٣٩)"
+        },
+        {
+            "id": "eng2nd2s-159",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "adverbs of frequency",
+            "level": "متوسط",
+            "text": "Put the adverb in the correct place: He / is / late / (never)",
+            "options": [
+                "He never is late.",
+                "Never he is late.",
+                "He is never late.",
+                "He is late never."
+            ],
+            "answer": 2,
+            "explain": "ظرف التكرار بييجي بعد فعل be، فالصح He is never late، زي قاعدة Tip 1: She is never late. (ص٤٦)"
+        },
+        {
+            "id": "eng2nd2s-160",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "present simple",
+            "level": "متوسط",
+            "text": "Complete: Omar ……… football every day.",
+            "options": [
+                "play",
+                "playing",
+                "played",
+                "plays"
+            ],
+            "answer": 3,
+            "explain": "مع he في المضارع البسيط بنزيد s على الفعل: Omar plays football every day. (ص٣٨)"
+        },
+        {
+            "id": "eng2nd2s-161",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "present simple",
+            "level": "متوسط",
+            "text": "Complete: He ……… a computer at school.",
+            "options": [
+                "uses",
+                "use",
+                "using",
+                "used"
+            ],
+            "answer": 0,
+            "explain": "مع he بنستخدم uses، والفعل use بينتهي بـ e فبنضيف s بس. (ص٣٨)"
+        },
+        {
+            "id": "eng2nd2s-162",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "vocabulary",
+            "level": "متوسط",
+            "text": "In the lesson, what does log in mean?",
+            "options": [
+                "Download a video from the internet",
+                "Open your account with your password",
+                "Type messages on the computer",
+                "Share information with friends"
+            ],
+            "answer": 1,
+            "explain": "من تمرين Matching في الدرس: I log in = my account with my password، يعني بتفتح حسابك بالباسورد. (ص٣٧)"
+        },
+        {
+            "id": "eng2nd2s-163",
+            "unit": "Unit 3: Daily Routine & Technology Use",
+            "lesson": "Lesson 2: Technology in My Life (adverbs of frequency and conjunctions)",
+            "topic": "adverbs of frequency",
+            "level": "سهل",
+            "text": "Complete: Sara always uses the internet ……… .",
+            "options": [
+                "fast",
+                "slowly",
+                "safely",
+                "badly"
+            ],
+            "answer": 2,
+            "explain": "من تمرين الدرس: Sara always uses the internet safely، يعني بتستخدم النت بأمان. (ص٣٨)"
         }
     ]
 };
