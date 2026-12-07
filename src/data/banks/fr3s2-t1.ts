@@ -2744,6 +2744,262 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الكميات غير المحددة في الكتاب: un peu / beaucoup / plus / moins / autant (de / d')، أما الأعداد والوزن فكميات محددة (ص٢٨)."
+        },
+        {
+            "id": "fr3s2-t1-54",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "level": "سهل",
+            "text": "Quelle formule est polie pour acheter du saucisson chez le commerçant ?",
+            "options": [
+                "Je voudrais du saucisson, s'il vous plaît.",
+                "Je veux du saucisson.",
+                "Donne-moi du saucisson.",
+                "Tu vends du saucisson ?"
+            ],
+            "answer": 0,
+            "explain": "حوار الشراء في الكتاب: « Bonjour monsieur, je voudrais du saucisson, s'il vous plaît. » (ص٢٩)."
+        },
+        {
+            "id": "fr3s2-t1-55",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "level": "سهل",
+            "text": "Comment demande-t-on le prix d'un kilo de fraises ?",
+            "options": [
+                "C'est quand le kilo ?",
+                "C'est combien le kilo ?",
+                "C'est où le kilo ?",
+                "C'est qui le kilo ?"
+            ],
+            "answer": 1,
+            "explain": "للسؤال عن الثمن نستخدم C'est combien le kilo ? كما في حوار الكتاب (ص٢٩)."
+        },
+        {
+            "id": "fr3s2-t1-56",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "level": "متوسط",
+            "text": "Dans « Où est-ce que j'achète le lait ? », où se place « est-ce que » ?",
+            "options": [
+                "à la fin de la phrase",
+                "après le verbe",
+                "après le mot interrogatif",
+                "avant le mot interrogatif"
+            ],
+            "answer": 2,
+            "explain": "الكتاب يوضح أن est-ce que تأتي في بداية الجملة أو بعد أداة الاستفهام: Où est-ce que j'achète le lait ? (ص٢٩)."
+        },
+        {
+            "id": "fr3s2-t1-57",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "level": "متوسط",
+            "text": "Transforme avec est-ce que : « Tu vas où ? »",
+            "options": [
+                "Où tu vas est-ce que ?",
+                "Est-ce que où tu vas ?",
+                "Tu vas où est-ce que ?",
+                "Où est-ce que tu vas ?"
+            ],
+            "answer": 3,
+            "explain": "أداة الاستفهام où تبقى في البداية ثم est-ce que ثم الجملة بترتيبها العادي (ص٣١)."
+        },
+        {
+            "id": "fr3s2-t1-58",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "level": "صعب",
+            "text": "Transforme avec est-ce que : « Combien de chats tu as ? »",
+            "options": [
+                "Combien de chats est-ce que tu as ?",
+                "Combien de chats tu as est-ce que ?",
+                "Est-ce que combien de chats tu as ?",
+                "Combien est-ce que de chats tu as ?"
+            ],
+            "answer": 0,
+            "explain": "المجموعة combien de chats تبقى كاملة في البداية ثم est-ce que ثم الفاعل والفعل (ص٣١)."
+        },
+        {
+            "id": "fr3s2-t1-59",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "level": "سهل",
+            "text": "Complète : « Il n'y a ...... viennoiseries dans ce commerce. »",
+            "options": [
+                "pas du",
+                "pas de",
+                "pas des",
+                "pas de la"
+            ],
+            "answer": 1,
+            "explain": "في النفي يتحول des إلى de: il n'y a pas de viennoiseries (ص٣٠)."
+        },
+        {
+            "id": "fr3s2-t1-60",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "level": "متوسط",
+            "text": "Complète : « Je ne veux ...... eau, merci. »",
+            "options": [
+                "pas de l'",
+                "pas des",
+                "pas d'",
+                "pas de"
+            ],
+            "answer": 2,
+            "explain": "pas d' تُستخدم أمام حرف متحرك أو h muet: je ne veux pas d'eau (ص٣٠)."
+        },
+        {
+            "id": "fr3s2-t1-61",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
+            "level": "متوسط",
+            "text": "Complète : « Pendant les examens, il y a ...... étudiants à la bibliothèque. »",
+            "options": [
+                "beaucoup de",
+                "peu d'",
+                "moins d'",
+                "beaucoup d'"
+            ],
+            "answer": 3,
+            "explain": "من تمرين الكتاب: il y a beaucoup d'étudiants، وd' تُستخدم أمام حرف متحرك (ص٣١)."
+        },
+        {
+            "id": "fr3s2-t1-62",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 1 : Dire ce qu'on sait faire",
+            "topic": "Leçon 1 : Dire ce qu'on sait faire",
+            "level": "سهل",
+            "text": "Conjugue savoir : « Nous ...... monter à cheval. »",
+            "options": [
+                "savons",
+                "savez",
+                "savent",
+                "sait"
+            ],
+            "answer": 0,
+            "explain": "تصريف savoir في المضارع: je sais, tu sais, il sait, nous savons, vous savez, ils savent (ص٤٣)."
+        },
+        {
+            "id": "fr3s2-t1-63",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 1 : Dire ce qu'on sait faire",
+            "topic": "Leçon 1 : Dire ce qu'on sait faire",
+            "level": "سهل",
+            "text": "Conjugue savoir : « Ils ...... chanter à la fête de la ferme. »",
+            "options": [
+                "sait",
+                "savent",
+                "savons",
+                "savez"
+            ],
+            "answer": 1,
+            "explain": "مع ils نستخدم savent من تصريف savoir (ص٤٣)."
+        },
+        {
+            "id": "fr3s2-t1-64",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 1 : Dire ce qu'on sait faire",
+            "topic": "Leçon 1 : Dire ce qu'on sait faire",
+            "level": "متوسط",
+            "text": "Quelle forme verbale vient après « savoir » ?",
+            "options": [
+                "un nom seulement",
+                "un adjectif",
+                "un infinitif",
+                "un participe passé"
+            ],
+            "answer": 2,
+            "explain": "الكتاب يعرض التركيب savoir + infinitif، مثل je sais chanter وtu sais nager (ص٤٣)."
+        },
+        {
+            "id": "fr3s2-t1-65",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 1 : Dire ce qu'on sait faire",
+            "topic": "Leçon 1 : Dire ce qu'on sait faire",
+            "level": "سهل",
+            "text": "Complète : « Dans le pré, il y a trois ...... » (un cheval)",
+            "options": [
+                "chevals",
+                "chevaus",
+                "chevales",
+                "chevaux"
+            ],
+            "answer": 3,
+            "explain": "ملاحظة الكتاب: un cheval ➞ des chevaux، فالجمع ينتهي بـ aux (ص٤٢)."
+        },
+        {
+            "id": "fr3s2-t1-66",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 1 : Dire ce qu'on sait faire",
+            "topic": "Leçon 1 : Dire ce qu'on sait faire",
+            "level": "متوسط",
+            "text": "Quel mot du lexique de la ferme contient le son [ɲ] ?",
+            "options": [
+                "un agneau",
+                "un canard",
+                "une poule",
+                "un lapin"
+            ],
+            "answer": 0,
+            "explain": "قسم الأصوات في الدرس يعطي agneau وvigne وcampagne كأمثلة على الصوت [ɲ] (ص٤٣)."
+        },
+        {
+            "id": "fr3s2-t1-67",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 1 : Dire ce qu'on sait faire",
+            "topic": "Leçon 1 : Dire ce qu'on sait faire",
+            "level": "سهل",
+            "text": "Lequel de ces animaux est un animal de la ferme du livre ?",
+            "options": [
+                "une girafe",
+                "une chèvre",
+                "un lion",
+                "un tigre"
+            ],
+            "answer": 1,
+            "explain": "من lexique الدرس: un cheval, une vache, un mouton, un agneau, une chèvre, un lapin, un canard, une poule, un coq (ص٤٢)."
+        },
+        {
+            "id": "fr3s2-t1-68",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 1 : Dire ce qu'on sait faire",
+            "topic": "Leçon 1 : Dire ce qu'on sait faire",
+            "level": "متوسط",
+            "text": "Quelle phrase est correcte pour dire ce qu'on sait faire au piano ?",
+            "options": [
+                "Je sais jouer au piano du.",
+                "Je sais joue du piano.",
+                "Je sais jouer du piano.",
+                "Je sais je joue du piano."
+            ],
+            "answer": 2,
+            "explain": "بعد savoir يأتي المصدر مباشرة، ومع الآلات نستخدم jouer du: je sais jouer du piano (ص٤٣)."
+        },
+        {
+            "id": "fr3s2-t1-69",
+            "unit": "Unité 3 : Le Club des explorateurs",
+            "lesson": "Leçon 1 : Dire ce qu'on sait faire",
+            "topic": "Leçon 1 : Dire ce qu'on sait faire",
+            "level": "متوسط",
+            "text": "Réponds négativement : « Tu sais nager ? »",
+            "options": [
+                "Non, je ne sais nager pas.",
+                "Non, je ne nage pas savoir.",
+                "Non, je sais ne pas nager.",
+                "Non, je ne sais pas nager."
+            ],
+            "answer": 3,
+            "explain": "نفي savoir يكون ne + verbe + pas ثم المصدر: je ne sais pas nager (ص٤٣)."
         }
     ]
 };
