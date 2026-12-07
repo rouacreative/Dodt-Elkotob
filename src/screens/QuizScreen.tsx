@@ -66,7 +66,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     const mrqFull = typeof chosen === 'number' && [0,1,2,3,4,5,6,7].filter((b) => ((chosen >> b) & 1) === 1).length >= 2;
     const showResult = mode !== 'exam' && picked !== null && (!isMrq || mrqFull);
     // سؤال إجابته مش منشورة (مش محسوب في الدرجة): مفيش «صح» نعرضه.
-    const unscored = q.answer < 0;
+    const unscored = q.answer < 0 && !(q.answers && q.answers.length > 1);
     // سؤال مقالي: مفيش اختيارات، وبيتصحح يدويًا، والإجابة النموذجية بتظهر لما الطالب يطلبها.
     const isOpen = q.options.length === 0;
     const [revealed, setRevealed] = useState(false);

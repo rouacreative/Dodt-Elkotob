@@ -63,6 +63,7 @@ export function paperQuestions(paper: ModelPaper, images: Record<string, string>
         explain: q.why,
         passage: q.passage || (q.passageId ? passageById[q.passageId] : undefined) || undefined,
         passageId: q.passageId || undefined,
+        answers: q.answers || undefined,
         scored: q.scored,
         modelAnswer: q.modelAnswer || undefined,
         provisional: q.provisional || undefined,
