@@ -374,3 +374,26 @@ export type Reports = {
 export const reportsApi = {
     summary: () => call<Reports>('/api/reports', { action: 'summary' }),
 };
+
+// ===== الاشتراك والمدفوعات =====
+export type Subscription = { status: string; amount: number; started_at: string | null; renews_at: string | null };
+export type Invoice = {
+    id: string;
+    amount: number;
+    method: string;
+    reference: string;
+    note: string;
+    status: 'pending' | 'confirmed' | 'rejected';
+    created_at: string;
+    decided_at: string | null;
+};
+export type PendingInvoice = Invoice & { teacher_name: string; teacher_email: string };
+
+export const billingApi = {
+    status: () => call<{ subscription: Subscription; invoices: Invoice[]; price: number }>('/api/billing', { action: 'status' }),
+    submitPayment: (input: { reference: string; note?: string }) =>
+        call<{ invoice: Invoice }>('/api/billing', { action: 'submitPayment', ...input }),
+    pending: () => call<{ invoices: PendingInvoice[] }>('/api/billing', { action: 'pending' }),
+    decide: (id: string, confirmed: boolean) =>
+        call<{ invoice: { id: string; status: string } }>('/api/billing', { action: 'decide', id, confirmed }),
+};

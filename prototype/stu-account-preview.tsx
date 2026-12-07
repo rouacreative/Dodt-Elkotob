@@ -23,7 +23,7 @@ const demoUser = { id: 'stu-1', email: '', role: 'student', name: 'أحمد مح
 if (screen === 'admin') {
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-admin', user: { id: 'a-1', email: 'admin@dodt', role: 'teacher', name: 'الإدارة', status: 'approved', admin: true } }));
 }
-if (['account','teacher','student','booklets','print','books','bookprint','reports'].includes(screen)) {
+if (['account','teacher','student','booklets','print','books','bookprint','reports','billing','billingadmin'].includes(screen)) {
     window.localStorage.removeItem('dodt.exams.session');
     window.localStorage.setItem('dodt.exams.session', JSON.stringify({ token: 'demo-token', user: screen === 'teacher' ? { ...demoUser, role: 'teacher', name: 'أ. محمد عبد الرحمن' } : demoUser }));
 }
@@ -81,6 +81,24 @@ window.fetch = ((input: RequestInfo | URL, init?: RequestInit) => {
             ] });
         }
         return json({ ok: true });
+    }
+    if (url.includes('/api/billing')) {
+        if (body.action === 'pending') {
+            return json({
+                invoices: [
+                    { id: 'i9', amount: 149, method: 'instapay', reference: '8892341', note: 'تحويل من سلمى', status: 'pending', created_at: new Date().toISOString(), decided_at: null, teacher_name: 'أ. محمد عبد الرحمن', teacher_email: 'teacher@example.com' },
+                    { id: 'i10', amount: 149, method: 'instapay', reference: '7712990', note: '', status: 'pending', created_at: new Date(Date.now() - 3600000).toISOString(), decided_at: null, teacher_name: 'أ. هدى سامي', teacher_email: 'huda@example.com' },
+                ],
+            });
+        }
+        return json({
+            subscription: { status: 'active', amount: 149, started_at: new Date(Date.now() - 20 * 86400000).toISOString(), renews_at: new Date(Date.now() + 10 * 86400000).toISOString() },
+            invoices: [
+                { id: 'i1', amount: 149, method: 'instapay', reference: '5541200', note: 'تحويل فودافون كاش', status: 'confirmed', created_at: new Date(Date.now() - 20 * 86400000).toISOString(), decided_at: new Date(Date.now() - 20 * 86400000).toISOString() },
+                { id: 'i2', amount: 149, method: 'instapay', reference: '4100882', note: '', status: 'pending', created_at: new Date(Date.now() - 3600000).toISOString(), decided_at: null },
+            ],
+            price: 149,
+        });
     }
     if (url.includes('/api/reports')) {
         const days = [0,1,2,3,4,5,6].map((i) => {
@@ -193,6 +211,21 @@ if (screen === 'teacher') {
     );
 } else if (screen === 'bookprint') {
     root.render(<BookPrintScreen id="bk1" onHome={() => {}} />);
+} else if (screen === 'billing' || screen === 'billingadmin') {
+    root.render(
+        <TeacherDashboard
+            name={screen === 'billingadmin' ? 'إدارة دودة الكتب' : 'أ. محمد عبد الرحمن'}
+            email="teacher@example.com"
+            initial="م"
+            admin={screen === 'billingadmin'}
+            section="billing"
+            onSection={() => {}}
+            stats={{ exams: 9, published: 7, drafts: 2, attempts: 313, weekAttempts: 48, graded: 290, avg: 78, pending: 23 }}
+            recent={[]}
+            onSignOut={() => {}}
+            onHome={() => {}}
+        />,
+    );
 } else if (screen === 'reports') {
     root.render(
         <TeacherDashboard

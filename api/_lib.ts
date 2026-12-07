@@ -246,6 +246,26 @@ export function ensureStudentSchema(): Promise<void> {
                 created_at timestamptz not null default now()
             )`);
             await q('create index if not exists books_teacher_idx on books (teacher_id, created_at desc)');
+            // الاشتراك والمدفوعات: اشتراك المدرس + فواتير إنستاباي بتتأكد يدوي من الإدارة.
+            await q(`create table if not exists subscriptions (
+                teacher_id uuid primary key references profiles(id) on delete cascade,
+                status text not null default 'trial',
+                amount integer not null default 149,
+                started_at timestamptz not null default now(),
+                renews_at timestamptz
+            )`);
+            await q(`create table if not exists invoices (
+                id uuid primary key default gen_random_uuid(),
+                teacher_id uuid not null references profiles(id) on delete cascade,
+                amount integer not null default 149,
+                method text not null default 'instapay',
+                reference text not null default '',
+                note text not null default '',
+                status text not null default 'pending',
+                created_at timestamptz not null default now(),
+                decided_at timestamptz
+            )`);
+            await q('create index if not exists invoices_teacher_idx on invoices (teacher_id, created_at desc)');
             await q(`create table if not exists student_group_members (
                 group_id uuid not null references student_groups(id) on delete cascade,
                 student_id uuid not null references profiles(id) on delete cascade,

@@ -960,22 +960,40 @@
 .bk-options {
     list-style: none;
     padding: 0;
-    margin: 0;
+    margin: 6px 0 0;
     display: grid;
-    gap: 4px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 22px;
+    row-gap: 6px;
 }
 
 .bk-option {
     display: flex;
+    align-items: baseline;
     gap: 8px;
     font-size: 14px;
     color: #2b3a4a;
+    line-height: 1.7;
 }
 
 .bk-option-letter {
     font-weight: 700;
     color: #14263c;
-    min-width: 16px;
+    min-width: 20px;
+    height: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dbe4ee;
+    border-radius: 6px;
+    font-size: 12px;
+    flex: none;
+}
+
+/* الموبايل: لو الصف مش داخل، برضه ٢×٢ بس بمسافات أقل */
+@media (max-width: 520px) {
+    .bk-options { column-gap: 12px; row-gap: 5px; }
+    .bk-option { font-size: 13px; }
 }
 
 .bk-key {
