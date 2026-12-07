@@ -22,7 +22,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 2,
@@ -38,7 +38,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 3,
@@ -54,7 +54,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 4,
@@ -70,7 +70,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 5,
@@ -86,7 +86,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 6,
@@ -102,7 +102,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 7,
@@ -118,7 +118,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 8,
@@ -134,7 +134,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 9,
@@ -150,7 +150,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 10,
@@ -166,7 +166,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 11,
@@ -182,7 +182,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 12,
@@ -198,7 +198,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 13,
@@ -214,7 +214,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 14,
@@ -230,7 +230,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 15,
@@ -246,7 +246,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 16,
@@ -262,7 +262,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 17,
@@ -278,7 +278,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 18,
@@ -294,7 +294,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 19,
@@ -310,7 +310,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 20,
@@ -326,7 +326,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 21,
@@ -342,7 +342,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 22,
@@ -358,7 +358,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 23,
@@ -374,7 +374,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 24,
@@ -390,7 +390,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 25,
@@ -406,7 +406,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 26,
@@ -422,7 +422,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 27,
@@ -438,7 +438,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 28,
@@ -454,7 +454,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 29,
@@ -470,7 +470,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 30,
@@ -486,7 +486,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 31,
@@ -502,7 +502,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 32,
@@ -518,7 +518,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 1,
-            "section": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)"
+            "section": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\""
         },
         {
             "n": 33,
@@ -534,7 +534,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 34,
@@ -550,7 +550,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 35,
@@ -566,7 +566,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 36,
@@ -582,7 +582,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 37,
@@ -598,7 +598,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 38,
@@ -614,7 +614,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 39,
@@ -630,7 +630,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 40,
@@ -646,7 +646,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 41,
@@ -662,7 +662,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 42,
@@ -678,7 +678,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 43,
@@ -694,7 +694,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 44,
@@ -710,7 +710,7 @@ export const paper: ModelPaper = {
             "scored": true,
             "type": "mcq",
             "marks": 2,
-            "section": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)"
+            "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\""
         },
         {
             "n": 45,
@@ -722,7 +722,7 @@ export const paper: ModelPaper = {
             "type": "open",
             "modelAnswer": "التردد ن = ١٨٠٠ ÷ ٦٠ = ٣٠ هرتز، والسرعة الزاوية ω = ٢π ن = ٦٠π راديان/ث. مساحة الملف م = ٠٫٢٦ × ٠٫٢١ = ٠٫٠٥٤٦ متر². القوة الدافعة العظمى = ن ك م ω = ٢٠٠ × ٠٫٠٦ × ٠٫٠٥٤٦ × ٦٠π ≈ ١٢٣٫٥ فولت. وبعد انقضاء ثلثي الزمن الدوري تكون الزاوية ωز = ٢π × ⅔ = ٤π/٣، وجيبها = −٠٫٨٦٦، فالقيمة اللحظية ≈ −١٠٧ فولت، ومقدارها ≈ ١٠٧ فولت.",
             "marks": 2,
-            "section": "Third: essay questions — two marks each (سؤالان، ٤ درجات)"
+            "section": "ثالثاً: الأسئلة المقالية \"كل سؤال من درجتين\""
         },
         {
             "n": 46,
@@ -734,22 +734,22 @@ export const paper: ModelPaper = {
             "type": "open",
             "modelAnswer": "من معادلة أينشتاين: طاقة الحركة العظمى = طاقة الفوتون − دالة الشغل. في الحالة الأولى: ½mv² = ٥hνc − hνc = ٤hνc ⇒ hνc = ⅛mv². وفي الحالة الثانية: ½mv′² = ٥hνc − ٣hνc = ٢hνc = ٢ × ⅛mv² = ¼mv² ⇒ v′² = ½v² ⇒ v′ = v ÷ √٢ ≈ ٠٫٧٠٧v.",
             "marks": 2,
-            "section": "Third: essay questions — two marks each (سؤالان، ٤ درجات)"
+            "section": "ثالثاً: الأسئلة المقالية \"كل سؤال من درجتين\""
         }
     ],
     "sections": [
         {
-            "title": "First: objective questions (multiple choice) — one mark each (٣٢ سؤالاً، ٣٢ درجة)",
+            "title": "أولاً: الأسئلة الموضوعية (اختيار من متعدد) \"كل سؤال من درجة واحدة\"",
             "marks": 32
         },
         {
-            "title": "Secondly: objective questions (multiple choice) — two marks each (١٢ سؤالاً، ٢٤ درجة)",
+            "title": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) \"كل سؤال من درجتين\"",
             "marks": 24
         },
         {
-            "title": "Third: essay questions — two marks each (سؤالان، ٤ درجات)",
+            "title": "ثالثاً: الأسئلة المقالية \"كل سؤال من درجتين\"",
             "marks": 4
         }
     ],
-    "note": "لا توجد ورقة مواصفات منشورة للصف الثالث الثانوي؛ الهيكل مأخوذ من النموذج التدريبي الرسمي الأول للفيزياء (النسخة العربية ممسوحة، وقرأت هيكلها من النسخة الإنجليزية المطابقة Physics_EN_3_Secondary_1.pdf المنشورة على المستودع نفسه، والرابط في sourceUrl). ترويسة النموذج تعلن درجة كل سؤال: أولاً ٣٢ سؤال اختيار من متعدد بدرجة، ثانياً ١٢ سؤال اختيار من متعدد بدرجتين، ثالثاً سؤالان مقاليان بدرجتين، فالمجموع ٦٠ درجة، والدرجات من النموذج وليست مخترعة. النموذج لا يذكر زمناً فتُرك حقل الزمن فارغاً. أسئلة الورقة جديدة على مقرر الفصل الدراسي الأول (الكهربية والمكثفات، المغناطيسية والحث، التيار المتردد، الفيزياء الحديثة والظاهرة الكهروضوئية)، وكل قيمة عددية محسوبة ومراجعة. أرقام صفحات الكتاب المدرسي غير مذكورة لأن نسخة الكتاب المتاحة لي غير قابلة للقراءة الآلية."
+    "note": "لا توجد ورقة مواصفات منشورة للصف الثالث الثانوي؛ الهيكل مأخوذ من النموذج التدريبي الرسمي الأول للفيزياء Physics_AR_3_Secondary_1.pdf (٢٦ صفحة، الرابط في sourceUrl). ترويسة النموذج تعلن درجة كل سؤال: أولاً ٣٢ سؤال اختيار من متعدد بدرجة (٣٢)، ثانياً ١٢ سؤال اختيار من متعدد بدرجتين (٢٤)، ثالثاً سؤالان مقاليان بدرجتين (٤)، فالمجموع ٦٠ درجة و٤٦ سؤالاً، والدرجات من النموذج وليست مخترعة. النموذج لا يذكر زمناً فتُرك حقل الزمن فارغاً. عناوين الأقسام منقولة بالحرف من ترويسات النموذج العربي بعد قراءة صفحاته. أسئلة الورقة جديدة على مقرر الفصل الدراسي الأول (الكهربية والمكثفات، المغناطيسية والحث، التيار المتردد، الفيزياء الحديثة والظاهرة الكهروضوئية)، وكل قيمة عددية محسوبة ومراجعة. أرقام صفحات الكتاب المدرسي غير مذكورة لأن نسخة الكتاب المتاحة لي غير قابلة للقراءة الآلية."
 };
