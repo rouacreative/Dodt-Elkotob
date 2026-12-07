@@ -41,6 +41,25 @@ for (const update of updates) {
     q.page = value;
     pagePatched += 1;
 }
+// options-fix: بيغيّر الاختيارات ومؤشر الإجابة مع بعض (لما يكون المطلوب اختيار مش موجود أصلاً).
+let optionsPatched = 0;
+const optionsMiss = [];
+const optionsBad = [];
+for (const update of (Array.isArray(fix.updates) && fix.kind === 'options-fix' ? fix.updates : [])) {
+    const q = bank.questions.find((item) => String(item.id) === String(update.id));
+    if (!q) { optionsMiss.push(update.id); continue; }
+    const options = Array.isArray(update.options) ? update.options.map((option) => String(option)) : [];
+    const answer = Number(update.answer);
+    if (options.length < 2 || !Number.isInteger(answer) || answer < 0 || answer >= options.length) {
+        optionsBad.push(update.id);
+        continue;
+    }
+    const sameOptions = JSON.stringify(q.options || []) === JSON.stringify(options);
+    if (sameOptions && Number(q.answer) === answer) continue;
+    q.options = options;
+    q.answer = answer;
+    optionsPatched += 1;
+}
 // unit-fix: بيغيّر اسم الوحدة/الفصل بس لسؤال موجود.
 let unitPatched = 0;
 const unitMiss = [];
@@ -101,6 +120,8 @@ const head = src.slice(0, src.indexOf('export const bank'));
 fs.writeFileSync(p, head + 'export const bank: Bank = ' + JSON.stringify(bank,null,4) + ';\n');
 console.log('deleted', before-bank.questions.length, 'patched', patched, 'page-patched', pagePatched,
     'page-miss', pageMiss.length ? pageMiss.join(',') : '0',
+    'options-patched', optionsPatched, 'options-miss', optionsMiss.length ? optionsMiss.join(',') : '0',
+    'options-bad', optionsBad.length ? optionsBad.join(',') : '0',
     'unit-patched', unitPatched, 'unit-miss', unitMiss.length ? unitMiss.join(',') : '0',
     'answer-patched', answerPatched, 'answer-miss', answerMiss.length ? answerMiss.join(',') : '0',
     'answer-bad', answerBad.length ? answerBad.join(',') : '0',
