@@ -2440,6 +2440,310 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مع nous نحتفظ بحرف e في manger: nous mangeons (ص٢٥)."
+        },
+        {
+            "id": "fr3s2-t1-35",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "سهل",
+            "text": "Quel pronom remplace un aliment ou une boisson introduit par un article partitif ?",
+            "options": [
+                "en",
+                "y",
+                "le",
+                "lui"
+            ],
+            "answer": 0,
+            "explain": "الدرس يوضح أن أسماء الأطعمة المسبوقة بـ du / de la / de l' / des تُعوَّض بالضمير en، مثل du thé ➞ j'en bois (ص٢٧)."
+        },
+        {
+            "id": "fr3s2-t1-36",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "سهل",
+            "text": "Complète : « Tu bois du thé ? — Oui, j'...... bois le matin. »",
+            "options": [
+                "lui",
+                "en",
+                "y",
+                "le"
+            ],
+            "answer": 1,
+            "explain": "en يعوّض الاسم المسبوق بـ partitif (du thé) ويوضع قبل الفعل: j'en bois (ص٢٧)."
+        },
+        {
+            "id": "fr3s2-t1-37",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "متوسط",
+            "text": "Complète : « Il y a des fruits dans le gâteau ? — Oui, il y ...... a. »",
+            "options": [
+                "des",
+                "leur",
+                "en",
+                "les"
+            ],
+            "answer": 2,
+            "explain": "التعبير الثابت هو il y en a، حيث يعوّض en الاسم des fruits (ص٢٧)."
+        },
+        {
+            "id": "fr3s2-t1-38",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "متوسط",
+            "text": "Réponds négativement avec le pronom en : « Tu veux de la viande à midi ? »",
+            "options": [
+                "Non, je ne veux pas de la viande.",
+                "Non, je ne la veux pas.",
+                "Non, je n'en veux de la viande.",
+                "Non, je n'en veux pas."
+            ],
+            "answer": 3,
+            "explain": "في النفي: ne + en + verbe + pas، ويُحذف الـ partitif: je n'en veux pas (ص٢٧)."
+        },
+        {
+            "id": "fr3s2-t1-39",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "متوسط",
+            "text": "Que remplace le pronom « en » dans la phrase « J'en bois le matin » ?",
+            "options": [
+                "un aliment ou une boisson introduit par un article partitif",
+                "une personne",
+                "un lieu",
+                "une heure"
+            ],
+            "answer": 0,
+            "explain": "en يعوّض أسماء الأطعمة والمشروبات المسبوقة بـ du / de la / de l' / des، وليس الأشخاص أو الأماكن (ص٢٧)."
+        },
+        {
+            "id": "fr3s2-t1-40",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "سهل",
+            "text": "Dans quel rayon du supermarché trouve-t-on le lait et les yaourts ?",
+            "options": [
+                "le rayon des boissons",
+                "le rayon des produits laitiers",
+                "le rayon des fruits",
+                "le rayon de la viande"
+            ],
+            "answer": 1,
+            "explain": "مثال الكتاب: le lait se trouve au n˚7, le rayon des produits laitiers (ص٢٦)."
+        },
+        {
+            "id": "fr3s2-t1-41",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "سهل",
+            "text": "Complète : « Tes parents achètent des boissons gazeuses ? — Oui, ils ...... achètent. »",
+            "options": [
+                "y",
+                "leur",
+                "en",
+                "les"
+            ],
+            "answer": 2,
+            "explain": "en يعوّض des boissons gazeuses ويوضع قبل الفعل: ils en achètent (ص٢٧)."
+        },
+        {
+            "id": "fr3s2-t1-42",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "متوسط",
+            "text": "Complète la devinette du livre : « Les vaches ...... produisent tous les jours. »",
+            "options": [
+                "les",
+                "y",
+                "le",
+                "en"
+            ],
+            "answer": 3,
+            "explain": "حلّ لغز الكتاب هو du lait، والجملة تستخدم en لأن المقصود كمية من اللبن تُنتج يوميًا (ص٢٧)."
+        },
+        {
+            "id": "fr3s2-t1-43",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "سهل",
+            "text": "Quelle est la forme correcte de la réponse à « Tu as du jus de pomme ? » quand on n'en a pas ?",
+            "options": [
+                "Non, je n'en ai pas.",
+                "Non, je n'ai pas du jus.",
+                "Non, je ne l'ai pas.",
+                "Non, je n'ai pas en."
+            ],
+            "answer": 0,
+            "explain": "حوار الكتاب: « Tu as du jus de pomme ? — Non, je n'en ai pas. J'ai du jus d'orange. » (ص٢٧)."
+        },
+        {
+            "id": "fr3s2-t1-44",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "متوسط",
+            "text": "Complète : « Vous achetez du saucisson ? — Oui, on ...... achète 200 grammes. »",
+            "options": [
+                "y",
+                "en",
+                "le",
+                "de"
+            ],
+            "answer": 1,
+            "explain": "مع تحديد الكمية يبقى en قبل الفعل: on en achète 200 grammes (ص٢٨)."
+        },
+        {
+            "id": "fr3s2-t1-45",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
+            "level": "متوسط",
+            "text": "À la forme négative, quelle est la place du pronom en ?",
+            "options": [
+                "après « pas »",
+                "avant le sujet",
+                "entre « ne » et le verbe",
+                "après le verbe"
+            ],
+            "answer": 2,
+            "explain": "الصيغة المنفية: ne + en + verbe + pas، مثل je n'en bois pas (ص٢٧)."
+        },
+        {
+            "id": "fr3s2-t1-46",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 3 : Exprimer des quantités",
+            "topic": "Leçon 3 : Exprimer des quantités",
+            "level": "سهل",
+            "text": "Comment écrit-on le nombre 200 en lettres ?",
+            "options": [
+                "deux cent",
+                "deux centes",
+                "deuxs cents",
+                "deux cents"
+            ],
+            "answer": 3,
+            "explain": "قاعدة الكتاب: cent يأخذ s في الجمع (deux cents) لكنه يفقدها إذا تبعه عدد آخر (ص٢٨)."
+        },
+        {
+            "id": "fr3s2-t1-47",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 3 : Exprimer des quantités",
+            "topic": "Leçon 3 : Exprimer des quantités",
+            "level": "متوسط",
+            "text": "Comment écrit-on 204 en lettres ?",
+            "options": [
+                "deux cent quatre",
+                "deux cents quatre",
+                "deux cent quatres",
+                "deuxcents quatre"
+            ],
+            "answer": 0,
+            "explain": "cent لا يأخذ s عندما يتبعه عدد آخر: deux cent quatre (ص٢٨)."
+        },
+        {
+            "id": "fr3s2-t1-48",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 3 : Exprimer des quantités",
+            "topic": "Leçon 3 : Exprimer des quantités",
+            "level": "متوسط",
+            "text": "Quelle particularité a le mot « mille » ?",
+            "options": [
+                "il s'écrit toujours avec un trait d'union",
+                "il est invariable",
+                "il prend un s au pluriel",
+                "il devient milles avec un nombre"
+            ],
+            "answer": 1,
+            "explain": "ملاحظة الكتاب: mille لا يتغير: 3 000 ➞ trois mille (ص٢٨)."
+        },
+        {
+            "id": "fr3s2-t1-49",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 3 : Exprimer des quantités",
+            "topic": "Leçon 3 : Exprimer des quantités",
+            "level": "صعب",
+            "text": "Combien de grammes y a-t-il dans une livre ?",
+            "options": [
+                "1000 g",
+                "250 g",
+                "453 g",
+                "500 g"
+            ],
+            "answer": 2,
+            "explain": "الكتاب يذكر: une livre, c'est 453 g (ص٢٨)."
+        },
+        {
+            "id": "fr3s2-t1-50",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 3 : Exprimer des quantités",
+            "topic": "Leçon 3 : Exprimer des quantités",
+            "level": "سهل",
+            "text": "Combien de grammes représente un kilogramme ?",
+            "options": [
+                "100 g",
+                "500 g",
+                "10 g",
+                "1000 g"
+            ],
+            "answer": 3,
+            "explain": "جدول الوحدات في الكتاب: 1 kg = 1000 g، لأن kilo تعني ألف (ص٢٨)."
+        },
+        {
+            "id": "fr3s2-t1-51",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 3 : Exprimer des quantités",
+            "topic": "Leçon 3 : Exprimer des quantités",
+            "level": "متوسط",
+            "text": "Transforme avec le pronom en : « Il y a cinq oranges sur la table. »",
+            "options": [
+                "Il y en a cinq.",
+                "Il y a cinq en.",
+                "Il les y a cinq.",
+                "Il en y a cinq."
+            ],
+            "answer": 0,
+            "explain": "مع الكمية يبقى العدد بعد الفعل: il y en a cinq (ص٢٨)."
+        },
+        {
+            "id": "fr3s2-t1-52",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 3 : Exprimer des quantités",
+            "topic": "Leçon 3 : Exprimer des quantités",
+            "level": "صعب",
+            "text": "Transforme : « Mon père boit un peu de café le matin. »",
+            "options": [
+                "Mon père le boit peu le matin.",
+                "Mon père en boit peu le matin.",
+                "Mon père boit en peu le matin.",
+                "Mon père en peu boit le matin."
+            ],
+            "answer": 1,
+            "explain": "مثال الكتاب: un peu de café ➞ en boit peu، فالضمير en قبل الفعل وكمية قليلة بعده (ص٢٨)."
+        },
+        {
+            "id": "fr3s2-t1-53",
+            "unit": "Unité 2 : Le Club des gourmands",
+            "lesson": "Leçon 3 : Exprimer des quantités",
+            "topic": "Leçon 3 : Exprimer des quantités",
+            "level": "متوسط",
+            "text": "Quel groupe de mots exprime une quantité imprécise ?",
+            "options": [
+                "cent, mille",
+                "un kilo, 200 grammes",
+                "beaucoup, un peu, moins, autant",
+                "deux, trois, quatre"
+            ],
+            "answer": 2,
+            "explain": "الكميات غير المحددة في الكتاب: un peu / beaucoup / plus / moins / autant (de / d')، أما الأعداد والوزن فكميات محددة (ص٢٨)."
         }
     ]
 };
