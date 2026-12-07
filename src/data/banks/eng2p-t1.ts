@@ -9704,6 +9704,406 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المثال فيه if + past simple (had) + could، وده الـsecond conditional اللي بيستخدم للحالات الخيالية. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1060",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "According to Student A, if they brainstorm before the deadline, they might ...",
+            "options": [
+                "finish in time",
+                "miss the deadline",
+                "forget the idea",
+                "change the project"
+            ],
+            "answer": 0,
+            "explain": "الطالب A قال: If we brainstorm before the deadline, we might finish in time. (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1061",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Student B says that if the model works, they could ...",
+            "options": [
+                "hide it from others",
+                "show it at school",
+                "sell it in the market",
+                "give it to the teacher"
+            ],
+            "answer": 1,
+            "explain": "الطالب B قال: If your model works, we could show it at school. (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1062",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "What will help the students improve their invention?",
+            "options": [
+                "More money",
+                "Helpful feedback from people",
+                "A bigger model",
+                "A longer holiday"
+            ],
+            "answer": 2,
+            "explain": "الطالب A قال إن الناس لو ادّوهم ملاحظات مفيدة (helpful feedback) هيعرفوا يحسّنوا الاختراع. (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1063",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "What is \"the power of innovation\", according to Student A?",
+            "options": [
+                "Only big companies can invent",
+                "Small ideas can make a big difference",
+                "Ideas never work at school",
+                "Innovation needs a lot of money"
+            ],
+            "answer": 3,
+            "explain": "الطالب A ختم: الأفكار الصغيرة ممكن تعمل فرق كبير. (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1064",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the dialogue: \"I'm designing a ... water pump for farms in dry areas.\"",
+            "options": [
+                "water saving",
+                "solar-powered",
+                "deadline",
+                "feedback"
+            ],
+            "answer": 0,
+            "explain": "من تدريب المفردات: أسماء بتصمم مضخة مية موفّرة للمية (water saving) للمزارع في المناطق الجافة. (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1065",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the dialogue: \"If you ... a good design, it can really help poor communities.\"",
+            "options": [
+                "miss",
+                "come up with",
+                "make a difference",
+                "honor"
+            ],
+            "answer": 1,
+            "explain": "من تدريب المفردات: لو طلعت بتصميم كويس (come up with) هيقدر يساعد مجتمعات محتاجة. (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1066",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the dialogue: \"I want to ... by saving both water and energy.\"",
+            "options": [
+                "miss the deadline",
+                "make a difference",
+                "come up with",
+                "get feedback"
+            ],
+            "answer": 2,
+            "explain": "من تدريب المفردات: عايزة تعمل فرق (make a difference) بتوفير المية والطاقة. (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1067",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the dialogue: \"Did you test the ... system?\"",
+            "options": [
+                "water saving",
+                "solar-powered",
+                "feedback",
+                "deadline"
+            ],
+            "answer": 3,
+            "explain": "من تدريب المفردات: النظام اللي بيعمل بالطاقة الشمسية (solar-powered). (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1068",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the dialogue: \"I still need to get some ... from my science teacher before the final model.\"",
+            "options": [
+                "feedback",
+                "deadline",
+                "victory",
+                "enemy"
+            ],
+            "answer": 0,
+            "explain": "من تدريب المفردات: محتاجة تاخد ملاحظات (feedback) من مدرسة العلوم قبل الموديل النهائي. (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1069",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "Complete the dialogue: \"if you don't manage your time carefully, you may miss the ...\"",
+            "options": [
+                "version",
+                "deadline",
+                "feedback",
+                "pump"
+            ],
+            "answer": 1,
+            "explain": "من تدريب المفردات: لو مش نظّمت وقتك ممكن تفوّت الموعد النهائي (deadline). (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1070",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "What is Asmaa designing?",
+            "options": [
+                "A new kind of school bag",
+                "A water-saving water pump for farms in dry areas",
+                "A solar-powered car",
+                "A robot for the science fair"
+            ],
+            "answer": 2,
+            "explain": "أسماء قالت إنها بتصمم مضخة مية موفرة للمية للمزارع في المناطق الجافة. (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1071",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Role-Play and Target Vocabulary",
+            "topic": "Role-Play and Target Vocabulary",
+            "level": "متوسط",
+            "text": "What does Mr. Nasser warn Asmaa about?",
+            "options": [
+                "That her teacher will not help her",
+                "That she may miss the deadline if she does not manage her time",
+                "That the pump will cost too much",
+                "That the farm is too far"
+            ],
+            "answer": 3,
+            "explain": "الأب حذرها إنها لو ما نظّمتش وقتها ممكن تفوّت الموعد النهائي. (ص٩٥)"
+        },
+        {
+            "id": "eng2p-1072",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "Who was Ahmed Idris?",
+            "options": [
+                "A brave Nubian soldier in the Egyptian army",
+                "A famous Egyptian painter",
+                "A teacher of the Nubian language",
+                "A scientist who won the Nobel Prize"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إنه كان جندي نوبي شجاع في الجيش المصري. (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1073",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "What did Ahmed Idris suggest in 1973, before the October War?",
+            "options": [
+                "Writing a book about Nubia",
+                "Using the Nubian language as a secret code for the army",
+                "Building a new bridge over the Nile",
+                "Teaching Nubian to all soldiers"
+            ],
+            "answer": 1,
+            "explain": "في ١٩٧٣ اقترح استخدام اللغة النوبية كشيفرة سرية للجيش. (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1074",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "Why was his idea very smart?",
+            "options": [
+                "Because it used modern computers",
+                "Because the Nubian language was not written and was only known by Nubian people",
+                "Because it was easy to teach to everyone",
+                "Because it was written in English"
+            ],
+            "answer": 2,
+            "explain": "فكرته كانت ذكية لأن النوبية لغة مش مكتوبة ويعرفها النوبيون بس. (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1075",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "Why could the enemy not understand the army's messages?",
+            "options": [
+                "Because the messages were written in code numbers",
+                "Because the messages were in the Nubian language",
+                "Because the messages were sent at night",
+                "Because the enemy had no radios"
+            ],
+            "answer": 3,
+            "explain": "العدو ما كانش يفهم اللغة النوبية، فكانت الرسايل بتوصل آمنة وسرية. (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1076",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "Complete the biography: \"Ahmed Idris was a brave Nubian soldier in the Egyptian ...\"",
+            "options": [
+                "army",
+                "navy",
+                "school",
+                "museum"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الكتابة: كان جندي في الجيش المصري (army). (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1077",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "Complete the biography: \"His idea was very ... because the Nubian language was not written.\"",
+            "options": [
+                "victory",
+                "smart",
+                "secretly",
+                "honored"
+            ],
+            "answer": 1,
+            "explain": "من تدريب الكتابة: الفكرة كانت ذكية جدًا (very smart). (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1078",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "Complete the biography: \"The ... could not understand it.\"",
+            "options": [
+                "victory",
+                "enemy",
+                "army",
+                "feedback"
+            ],
+            "answer": 2,
+            "explain": "من تدريب الكتابة: العدو (the enemy) ما كانش يفهم اللغة. (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1079",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "Complete the biography: \"the Egyptian army sent messages safely and ...\"",
+            "options": [
+                "smart",
+                "secretly",
+                "honored",
+                "solar-powered"
+            ],
+            "answer": 3,
+            "explain": "من تدريب الكتابة: الجيش كان بيبعت الرسايل بأمان وسرية (secretly). (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1080",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "Complete the biography: \"In 2017, President Abdel Fattah El-Sisi officially ... Idris with the Order of the Sinai Star.\"",
+            "options": [
+                "honored",
+                "secretly",
+                "come up with",
+                "make a difference"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الكتابة: الرئيس كرّم (honored) إدريس بوسام نجمة سيناء. (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1081",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "Complete the biography: \"for his great role in the ...\"",
+            "options": [
+                "version",
+                "victory",
+                "deadline",
+                "feedback"
+            ],
+            "answer": 1,
+            "explain": "من تدريب الكتابة: كرّموه لدوره الكبير في الانتصار (victory). (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1082",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "When did President El-Sisi honour Ahmed Idris?",
+            "options": [
+                "In 1970",
+                "In 2017",
+                "In 1973",
+                "In 2007"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إن التكريم كان سنة ٢٠١٧. (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1083",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "What award did Ahmed Idris receive?",
+            "options": [
+                "The Nobel Prize",
+                "The Order of the Sinai Star",
+                "The Order of the Nile",
+                "A medal for art"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إنه أخد وسام نجمة سيناء. (ص٩٦)"
+        },
+        {
+            "id": "eng2p-1084",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Writing: A Biography",
+            "topic": "A Biography",
+            "level": "متوسط",
+            "text": "What is your writing task in this lesson?",
+            "options": [
+                "To write a biography of 90-100 words about your role model",
+                "To draw a picture of a soldier",
+                "To interview a teacher",
+                "To write a shopping list"
+            ],
+            "answer": 0,
+            "explain": "الـYour Task بيطلب سيرة ذاتية من ٩٠ لـ١٠٠ كلمة عن القدوة بتاعتك. (ص٩٦)"
         }
     ]
 };
