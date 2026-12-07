@@ -2376,6 +2376,278 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس يقدم سلم الأذواق: adorer أقوى من aimer، وdétester يعبر عن الكراهية (ص٢٨)."
+        },
+        {
+            "id": "fr2nd1s-941",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "topic": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "level": "سهل",
+            "text": "Quelle structure utilise-t-on pour décrire ce qui existe dans le lycée ?",
+            "options": [
+                "Il y a + nom",
+                "C'est + nom",
+                "Il est + nom",
+                "Voici + adjectif"
+            ],
+            "answer": 0,
+            "explain": "لوصف ما يوجد في المكان نستخدم il y a: il y a un gymnase، il y a des salles de classe (ص٤٢)."
+        },
+        {
+            "id": "fr2nd1s-942",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "topic": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "level": "سهل",
+            "text": "Complète : « Dans mon lycée, ...... trois terrains de sport. »",
+            "options": [
+                "ce sont",
+                "il y a",
+                "il est",
+                "c'est"
+            ],
+            "answer": 1,
+            "explain": "مع العدد والجمع نستخدم il y a: il y a trois terrains de sport (ص٤٢)."
+        },
+        {
+            "id": "fr2nd1s-943",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "topic": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "level": "سهل",
+            "text": "Où les élèves vont-ils pour emprunter des livres et travailler au lycée ?",
+            "options": [
+                "au gymnase",
+                "à la cour de récréation",
+                "au CDI",
+                "au self"
+            ],
+            "answer": 2,
+            "explain": "CDI اختصار Centre de documentation et d'information، وهو مكان الكتب والبحث في المدرسة (ص٤٢)."
+        },
+        {
+            "id": "fr2nd1s-944",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "topic": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "level": "سهل",
+            "text": "Où déjeune-t-on au lycée ?",
+            "options": [
+                "au CDI",
+                "au terrain de sport",
+                "à la salle de classe",
+                "au self service"
+            ],
+            "answer": 3,
+            "explain": "le self service (le self) هو مكان تناول الطعام في المدرسة (ص٤٢)."
+        },
+        {
+            "id": "fr2nd1s-945",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "topic": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "level": "متوسط",
+            "text": "Complète avec combien de / d' : « Combien ...... élèves il y a dans ta classe ? »",
+            "options": [
+                "d'",
+                "de",
+                "des",
+                "du"
+            ],
+            "answer": 0,
+            "explain": "قاعدة الدرس: de + voyelle ➞ d'، فمع élèves نستخدم combien d'élèves (ص٤٣)."
+        },
+        {
+            "id": "fr2nd1s-946",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "topic": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "level": "سهل",
+            "text": "Quel mot interrogatif utilise-t-on pour poser une question sur le nombre ?",
+            "options": [
+                "où",
+                "combien",
+                "quel",
+                "quelle"
+            ],
+            "answer": 1,
+            "explain": "الدرس يستخدم combien de / d' للسؤال عن العدد: combien d'élèves il y a dans ta classe ? (ص٤٣)."
+        },
+        {
+            "id": "fr2nd1s-947",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "topic": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "level": "متوسط",
+            "text": "Que signifie le sigle TNI dans la liste des objets de la classe ?",
+            "options": [
+                "table de travail individuel",
+                "tapis numérique interactif",
+                "tableau numérique interactif",
+                "tableau noir intérieur"
+            ],
+            "answer": 2,
+            "explain": "الدرس يذكر le TNI مع ملاحظة: tableau numérique interactif (ص٤٣)."
+        },
+        {
+            "id": "fr2nd1s-948",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "topic": "Leçon 1 : Décrire mon lycée et identifier les objets de la classe",
+            "level": "متوسط",
+            "text": "Comment dit-on qu'un gymnase n'existe pas dans le lycée ?",
+            "options": [
+                "Il n'y a pas un gymnase.",
+                "Il n'y a pas du gymnase.",
+                "Il y a ne pas gymnase.",
+                "Il n'y a pas de gymnase."
+            ],
+            "answer": 3,
+            "explain": "في النفي يتحول un/une/des إلى de: il n'y a pas de gymnase (ص٤٢)."
+        },
+        {
+            "id": "fr2nd1s-949",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            "topic": "Leçon 2 : Demander et dire l'heure, parler de son emploi du temps",
+            "level": "متوسط",
+            "text": "Complète : « ...... matières tu as le mardi ? »",
+            "options": [
+                "Quelles",
+                "Quels",
+                "Quel",
+                "Quelle"
+            ],
+            "answer": 0,
+            "explain": "matières اسم مؤنث جمع، فنستخدم quelles، كما في: quelles matières tu n'aimes pas ? (ص٤٤)."
+        },
+        {
+            "id": "fr2nd1s-950",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "topic": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "level": "سهل",
+            "text": "Complète avec un adjectif possessif : « C'est ...... trousse. » (je)",
+            "options": [
+                "ton",
+                "ma",
+                "mon",
+                "mes"
+            ],
+            "answer": 1,
+            "explain": "trousse اسم مؤنث مفرد، فنستخدم ma مع je: c'est ma trousse (ص٤٦)."
+        },
+        {
+            "id": "fr2nd1s-951",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "topic": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "level": "متوسط",
+            "text": "Complète : « ...... amie s'appelle Léa. » (je)",
+            "options": [
+                "Mes",
+                "Ton",
+                "Mon",
+                "Ma"
+            ],
+            "answer": 2,
+            "explain": "amie مؤنث يبدأ بحرف متحرك، فتصبح ma = mon: mon amie (ص٤٦)."
+        },
+        {
+            "id": "fr2nd1s-952",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "topic": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "level": "سهل",
+            "text": "« Il est à toi » signifie que l'objet est ...",
+            "options": [
+                "à moi",
+                "à lui",
+                "à elle",
+                "à la personne à qui on parle (ton / ta / tes)"
+            ],
+            "answer": 3,
+            "explain": "الدرس يوضح: il est à moi ➞ mon، il est à toi ➞ ton، il est à lui ➞ son (ص٤٦)."
+        },
+        {
+            "id": "fr2nd1s-953",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "topic": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "level": "متوسط",
+            "text": "Transforme : « La trousse est à Julie. »",
+            "options": [
+                "C'est sa trousse.",
+                "C'est son trousse.",
+                "C'est ses trousses.",
+                "C'est ta trousse."
+            ],
+            "answer": 0,
+            "explain": "المالك Julie (elle) والاسم trousse مؤنث مفرد، فنستخدم sa: c'est sa trousse (ص٤٦)."
+        },
+        {
+            "id": "fr2nd1s-954",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "topic": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "level": "متوسط",
+            "text": "Transforme : « La raquette est à toi. »",
+            "options": [
+                "C'est sa raquette.",
+                "C'est ta raquette.",
+                "C'est ton raquette.",
+                "C'est tes raquettes."
+            ],
+            "answer": 1,
+            "explain": "raquette مؤنث مفرد، فنستخدم ta مع toi: c'est ta raquette (ص٤٦)."
+        },
+        {
+            "id": "fr2nd1s-955",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "topic": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "level": "سهل",
+            "text": "Transforme : « C'est le chien d'Émilie. »",
+            "options": [
+                "C'est ses chiens.",
+                "C'est leur chien.",
+                "C'est son chien.",
+                "C'est sa chien."
+            ],
+            "answer": 2,
+            "explain": "المالك Émilie (elle) والاسم chien مذكر مفرد، فنستخدم son: c'est son chien (ص٤٦)."
+        },
+        {
+            "id": "fr2nd1s-956",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "topic": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "level": "سهل",
+            "text": "Transforme : « Le bracelet est à moi. »",
+            "options": [
+                "C'est ma bracelet.",
+                "C'est mes bracelets.",
+                "C'est ton bracelet.",
+                "C'est mon bracelet."
+            ],
+            "answer": 3,
+            "explain": "المالك أنا والاسم bracelet مذكر مفرد، فنستخدم mon: c'est mon bracelet (ص٤٦)."
+        },
+        {
+            "id": "fr2nd1s-957",
+            "unit": "Unité 3 : Le Club des lecteurs",
+            "lesson": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "topic": "Leçon 3 : Utiliser les adjectifs possessifs pour parler de ses affaires",
+            "level": "سهل",
+            "text": "Complète : « Ce sont ...... magazines préférés. » (je)",
+            "options": [
+                "mes",
+                "mon",
+                "ma",
+                "tes"
+            ],
+            "answer": 0,
+            "explain": "magazines جمع، فنستخدم mes مع je: ce sont mes magazines préférés (ص٤٦)."
         }
     ]
 };
