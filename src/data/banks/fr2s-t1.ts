@@ -16488,6 +16488,342 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "يقول: « je me suis mis à courir tous les matins. Très vite, c'est devenu moins fatigant. » (ص٥٠)"
+        },
+        {
+            "id": "fr2su1-1012",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Où va la famille de Véronique le dimanche quand il fait mauvais ?",
+            "options": [
+                "au musée ou dans un château",
+                "à la plage",
+                "chez les grands-parents",
+                "au cinéma"
+            ],
+            "answer": 0,
+            "explain": "تقول: « quand il fait mauvais, on va visiter un musée ou un château ». (ص١٢)"
+        },
+        {
+            "id": "fr2su1-1013",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "Combien d'enfants Véronique a-t-elle à la maison ?",
+            "options": [
+                "deux",
+                "quatre",
+                "cinq",
+                "trois"
+            ],
+            "answer": 3,
+            "explain": "يقول المحاور في بداية الحوار: « vous êtes médecin et vous avez trois enfants à la maison ». (ص١٢)"
+        },
+        {
+            "id": "fr2su1-1014",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "À quoi Véronique tient-elle absolument ?",
+            "options": [
+                "à ce que personne ne travaille le dimanche",
+                "à ce que la femme de ménage vienne tous les jours",
+                "à ce que les enfants rangent eux-mêmes leur chambre",
+                "à ce que son mari fasse la cuisine"
+            ],
+            "answer": 2,
+            "explain": "تقول: « les enfants doivent ranger eux-mêmes leur chambre. Ça, j'y tiens absolument ! » (ص١٢)"
+        },
+        {
+            "id": "fr2su1-1015",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Qui aide les enfants à faire leurs devoirs ?",
+            "options": [
+                "personne, ils travaillent seuls",
+                "son mari, qui rentre souvent de bonne heure",
+                "Véronique, le soir",
+                "la jeune femme de ménage"
+            ],
+            "answer": 1,
+            "explain": "« Mon mari est professeur alors il rentre souvent de bonne heure ; c'est lui qui les aide à faire leurs devoirs. » (ص١٢)"
+        },
+        {
+            "id": "fr2su1-1016",
+            "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
+            "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "Comment l'intervieweur conclut-il le dialogue ?",
+            "options": [
+                "il dit à Véronique qu'elle est très bien organisée",
+                "il lui conseille de changer de travail",
+                "il lui reproche de trop travailler",
+                "il lui demande de venir témoigner à la radio"
+            ],
+            "answer": 0,
+            "explain": "يقول في النهاية: « C'est bien ce que je pensais : vous êtes très bien organisée. » (ص١٢)"
+        },
+        {
+            "id": "fr2su4-1027",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            "topic": "الروابط",
+            "level": "متوسط",
+            "text": "Quelle expression introduit un argument évident, déjà connu des deux interlocuteurs ?",
+            "options": [
+                "parce que",
+                "à cause de",
+                "si bien que",
+                "puisque"
+            ],
+            "answer": 3,
+            "explain": "« puisque » و« comme » تُقدّمان حجة واضحة ومعروفة للمخاطب، أما « parce que » فتجيب عن سؤال « pourquoi ? ». (ص٥١)"
+        },
+        {
+            "id": "fr2su4-1028",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            "topic": "الروابط",
+            "level": "متوسط",
+            "text": "Complétez : « ___ tu es déjà au courant, je ne t'explique pas la situation. »",
+            "options": [
+                "Pour que",
+                "Bien que",
+                "Puisque",
+                "Parce que"
+            ],
+            "answer": 2,
+            "explain": "« puisque » تفيد سببًا معروفًا للمخاطب، ولهذا لا حاجة لشرح الوضع: « Puisque tu es déjà au courant… ». (ص٥١)"
+        },
+        {
+            "id": "fr2su4-1029",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            "topic": "الروابط",
+            "level": "صعب",
+            "text": "Où se place généralement la proposition introduite par « puisque » ?",
+            "options": [
+                "entre le sujet et le verbe",
+                "avant la proposition principale",
+                "après la proposition principale, toujours",
+                "à la fin de la phrase"
+            ],
+            "answer": 1,
+            "explain": "« Puisqu'il fait trop chaud, nous allons arrêter de travailler »: حجة « puisque » تُقدَّم عادةً على الجملة الرئيسية. (ص٨٥)"
+        },
+        {
+            "id": "fr2su4-1030",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            "topic": "الروابط",
+            "level": "متوسط",
+            "text": "Complétez : « ___ il pleuvait, nous sommes restés à la maison. »",
+            "options": [
+                "Comme",
+                "Parce que",
+                "Pour que",
+                "À condition que"
+            ],
+            "answer": 0,
+            "explain": "« comme » تفيد سببًا واضحًا وتوضع في بداية الجملة، مثل « Puisqu'il fait trop chaud… ». (ص٨٥)"
+        },
+        {
+            "id": "fr2su4-1031",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            "topic": "الروابط",
+            "level": "صعب",
+            "text": "Transformez avec « sous prétexte que » : « Il dit qu'il est malade. Il ne vient pas travailler. »",
+            "options": [
+                "Il ne vient pas travailler parce qu'il est malade.",
+                "Il est malade sous prétexte qu'il ne vient pas travailler.",
+                "Sous prétexte qu'il ne vient pas travailler, il est malade.",
+                "Il ne vient pas travailler sous prétexte qu'il est malade."
+            ],
+            "answer": 3,
+            "explain": "« sous prétexte que » تُقدّم حجة لا يتبناها المتكلم: « Il ne vient pas travailler sous prétexte qu'il est malade ». (ص٥٢)"
+        },
+        {
+            "id": "fr2su4-1032",
+            "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
+            "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
+            "topic": "الروابط",
+            "level": "متوسط",
+            "text": "Complétez : « Ce n'est pas ___ tu es plus âgé que tu as toujours raison. »",
+            "options": [
+                "puisque",
+                "grâce à",
+                "parce que",
+                "sous prétexte que"
+            ],
+            "answer": 2,
+            "explain": "التركيب « ce n'est pas parce que … que » يرفض الحجة: « Ce n'est pas parce que tu es plus âgé que tu as toujours raison ». (ص٥١)"
+        },
+        {
+            "id": "fr2su2-988",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "Dans le vocabulaire du document, « varié » veut dire :",
+            "options": [
+                "cher, coûteux",
+                "différent, divers",
+                "ancien, dépassé",
+                "rapide, pressé"
+            ],
+            "answer": 1,
+            "explain": "القاموس في الصفحة: « Varié : différent, divers ». (ص٢٧)"
+        },
+        {
+            "id": "fr2su2-989",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
+            "topic": "المفردات",
+            "level": "متوسط",
+            "text": "« lors de » signifie :",
+            "options": [
+                "pendant, durant, au cours de",
+                "avant, plus tôt que",
+                "grâce à, à cause de",
+                "malgré, en dépit de"
+            ],
+            "answer": 0,
+            "explain": "القاموس: « Lors de : pendant, durant, au cours de ». (ص٢٧)"
+        },
+        {
+            "id": "fr2su2-990",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "Un « établissement scolaire » est :",
+            "options": [
+                "un magasin d'informatique",
+                "un bureau de poste",
+                "une salle de sport",
+                "une école"
+            ],
+            "answer": 3,
+            "explain": "القاموس: « Établissement (scolaire) : ici, école ». (ص٢٧)"
+        },
+        {
+            "id": "fr2su2-991",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "Quel élément de l'ordinateur sert à taper le texte ?",
+            "options": [
+                "l'imprimante",
+                "le lecteur de cédéroms",
+                "le clavier",
+                "la souris"
+            ],
+            "answer": 2,
+            "explain": "الصفحة تعرض صور مكوّنات الحاسوب مع أسمائها: le clavier (لوحة المفاتيح)، la souris، l'imprimante، le lecteur de cédéroms. (ص٢٧)"
+        },
+        {
+            "id": "fr2su2-992",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
+            "topic": "المفردات",
+            "level": "سهل",
+            "text": "Quel appareil sert à déplacer le curseur sur l'écran ?",
+            "options": [
+                "la connexion",
+                "la souris",
+                "le clavier",
+                "l'imprimante"
+            ],
+            "answer": 1,
+            "explain": "« la souris » (الفأرة) هي التي تحرّك المؤشر على الشاشة، كما في صور مكوّنات الحاسوب في الصفحة. (ص٢٧)"
+        },
+        {
+            "id": "fr2su2-993",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
+            "topic": "النص",
+            "level": "سهل",
+            "text": "Quel âge a Louis, l'élève qui témoigne ?",
+            "options": [
+                "onze ans",
+                "seize ans",
+                "vingt-six ans",
+                "trente-cinq ans"
+            ],
+            "answer": 0,
+            "explain": "« Louis, 11 ans, élève » في بداية شهادته. (ص٢٢)"
+        },
+        {
+            "id": "fr2su2-994",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Pourquoi Louis compare-t-il son ordinateur à un petit frère ?",
+            "options": [
+                "parce que son frère est parti étudier",
+                "parce que l'ordinateur est petit",
+                "parce qu'il joue avec son frère sur l'ordinateur",
+                "parce qu'il n'a ni frère ni sœur"
+            ],
+            "answer": 3,
+            "explain": "يقول: « Moi, je n'ai pas de frère et pas de sœur. Alors, mon ordinateur, c'est comme un petit frère. » (ص٢٢)"
+        },
+        {
+            "id": "fr2su2-995",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Quelles informations Mme Joly enregistre-t-elle dans la mémoire de l'ordinateur ?",
+            "options": [
+                "le nom de l'emprunteur seulement",
+                "le nombre de pages et la couverture",
+                "le titre, l'auteur et le genre",
+                "le prix, l'éditeur et la date"
+            ],
+            "answer": 2,
+            "explain": "تقول: « Tout est dans la mémoire : le titre, l'auteur et le genre. » (ص٢٢)"
+        },
+        {
+            "id": "fr2su2-996",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Que préfère M. Lefort pour écrire ?",
+            "options": [
+                "une machine à écrire électrique",
+                "une belle feuille de papier blanc et un stylo",
+                "un ordinateur portable récent",
+                "un magnétophone"
+            ],
+            "answer": 1,
+            "explain": "يقول: « écrire c'est d'abord une belle feuille de papier blanc et un stylo, mais sûrement pas une machine ! » (ص٢٢)"
+        },
+        {
+            "id": "fr2su2-997",
+            "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
+            "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
+            "topic": "النص",
+            "level": "متوسط",
+            "text": "Selon Cécile, depuis quand les mathématiques sont-elles devenues un plaisir pour les enfants ?",
+            "options": [
+                "depuis que l'informatique est entrée à l'école",
+                "depuis qu'elle a changé de méthode",
+                "depuis l'ouverture d'une salle d'informatique",
+                "depuis la réforme des programmes"
+            ],
+            "answer": 0,
+            "explain": "تقول: « Depuis que l'informatique est entrée à l'école, les mathématiques sont devenues un plaisir pour les enfants. » (ص٢٢)"
         }
     ]
 };
