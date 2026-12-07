@@ -4616,6 +4616,438 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المقال الوصفي يستخدم التشبيهات والاستعارات والمبالغة لإثراء الوصف."
+        },
+        {
+            "id": "en2su1-937",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Egypt's location serves as a bridge among which three regions ?",
+            "options": [
+                "Africa, the Middle East and Europe",
+                "Africa, Asia and Australia",
+                "Europe, Asia and America",
+                "the Middle East, Asia and Europe"
+            ],
+            "answer": 0,
+            "explain": "الموقع المصري يصفه النص بأنه جسر بين القارة الأفريقية والشرق الأوسط وأوروبا. (ص٨)"
+        },
+        {
+            "id": "en2su1-938",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Egypt regularly attends which summits to promote economic cooperation and political stability in Africa ?",
+            "options": [
+                "NATO summits",
+                "OPEC summits",
+                "African Union summits",
+                "European Union summits"
+            ],
+            "answer": 2,
+            "explain": "النص يذكر أن مصر تشارك بانتظام في قمم الاتحاد الأفريقي لتعزيز التعاون الاقتصادي والاستقرار السياسي. (ص٨)"
+        },
+        {
+            "id": "en2su1-939",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Egypt offers ---------- to African students who want to study at Egyptian universities.",
+            "options": [
+                "free housing",
+                "scholarships",
+                "work permits",
+                "language courses"
+            ],
+            "answer": 1,
+            "explain": "مصر توسّع برامجها التعليمية وتقدم منحًا دراسية (scholarships) للطلاب الأفارقة. (ص٨)"
+        },
+        {
+            "id": "en2su1-940",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « manufactured » in the article means:",
+            "options": [
+                "grown on small farms by hand",
+                "imported from another country",
+                "sold at a low price",
+                "made or produced on a large scale using machinery"
+            ],
+            "answer": 3,
+            "explain": "manufactured تعني مُصنَّع، أي مُنتَج بكميات كبيرة بالآلات. (ص٩)"
+        },
+        {
+            "id": "en2su1-941",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « partnership » in the article means:",
+            "options": [
+                "a point of entry to a larger place",
+                "a tax paid on exported goods",
+                "a relationship in which two or more sides work together",
+                "a plan for building new roads"
+            ],
+            "answer": 2,
+            "explain": "partnership تعني شراكة، أي علاقة تعاون بين طرفين أو أكثر. (ص٩)"
+        },
+        {
+            "id": "en2su1-942",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « expanding » in the lesson means:",
+            "options": [
+                "making something bigger or spreading it to more places",
+                "keeping something small and limited",
+                "stopping something completely",
+                "changing something into money"
+            ],
+            "answer": 0,
+            "explain": "expanding تعني التوسع، أي جعل الشيء أكبر أو نشره في أماكن أكثر. (ص١٠)"
+        },
+        {
+            "id": "en2su1-943",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "We use the present continuous with « always » to talk about:",
+            "options": [
+                "an action finished in the past",
+                "a permanent fact that never changes",
+                "an action that will never happen",
+                "an action that people do again and again"
+            ],
+            "answer": 3,
+            "explain": "المضارع المستمر مع always يعبّر عن فعل يتكرر باستمرار، مثل: Rodayna is always doing the dishes. (ص١٢)"
+        },
+        {
+            "id": "en2su1-944",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct answer: English ---------- in many schools right now.",
+            "options": [
+                "are teaching",
+                "is being taught",
+                "is taught",
+                "teaches"
+            ],
+            "answer": 1,
+            "explain": "المبني للمجهول في المضارع المستمر: is being taught، لأن الفاعل مفرد والزمن الآن. (ص١٣)"
+        },
+        {
+            "id": "en2su1-945",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Choose the correct answer: They ---------- a new bridge across the Nile now.",
+            "options": [
+                "are building",
+                "is building",
+                "are built",
+                "build"
+            ],
+            "answer": 0,
+            "explain": "المضارع المستمر المبني للمعلوم: are building، لأن الفاعل جمع والفعل يحدث الآن. (ص١٣)"
+        },
+        {
+            "id": "en2su1-946",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct answer: The final match ---------- now.",
+            "options": [
+                "is playing",
+                "are played",
+                "is being played",
+                "plays"
+            ],
+            "answer": 2,
+            "explain": "المباراة تُلعَب الآن، أي مبنى للمجهول في المضارع المستمر: is being played. (ص١٣)"
+        },
+        {
+            "id": "en2su1-947",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct answer: The road ---------- at the moment.",
+            "options": [
+                "is paving",
+                "is being paved",
+                "paves",
+                "are paved"
+            ],
+            "answer": 1,
+            "explain": "الطريق يُرصَف الآن، فالمبني للمجهول في المضارع المستمر هو is being paved. (ص١٣)"
+        },
+        {
+            "id": "en2su1-948",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "متوسط",
+            "text": "Choose the correct answer: The boxes ---------- to the new store now.",
+            "options": [
+                "are carrying",
+                "have carried",
+                "is carried",
+                "are being carried"
+            ],
+            "answer": 3,
+            "explain": "الصناديق تُحمَل الآن، فالمبني للمجهول في المضارع المستمر للجمع: are being carried. (ص١٣)"
+        },
+        {
+            "id": "en2su1-949",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
+            "topic": "Grammar",
+            "level": "سهل",
+            "text": "Choose the correct answer: I ---------- to music while doing my homework.",
+            "options": [
+                "am listened",
+                "listens",
+                "am listening",
+                "is listening"
+            ],
+            "answer": 2,
+            "explain": "الفاعل I يأخذ am مع المضارع المستمر: am listening. (ص١٣)"
+        },
+        {
+            "id": "en2su1-950",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How many African nations take part in the annual African movies Festival in Cairo ?",
+            "options": [
+                "25",
+                "15",
+                "35",
+                "50"
+            ],
+            "answer": 0,
+            "explain": "مهرجان الأفلام الأفريقية السنوي بالقاهرة، الذي بدأ ٢٠١٨، يعرض أفلامًا من ٢٥ دولة أفريقية. (ص١٤)"
+        },
+        {
+            "id": "en2su1-951",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How many jobs have the solar panel factories created ?",
+            "options": [
+                "over 500",
+                "over 50,000",
+                "about 1,000",
+                "over 5,000"
+            ],
+            "answer": 3,
+            "explain": "المصانع التي أُقيمت بالاستثمار المصري في كينيا خلقت أكثر من ٥٠٠٠ فرصة عمل. (ص١٤)"
+        },
+        {
+            "id": "en2su1-952",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the passage, Egypt is deepening its partnerships across Africa through which sectors ?",
+            "options": [
+                "tourism, sports and defence",
+                "agriculture, infrastructure, health, energy and culture",
+                "education, banking and oil only",
+                "trade, mining and fishing"
+            ],
+            "answer": 1,
+            "explain": "النص يذكر أن مصر تعمّق شراكاتها عبر الزراعة والبنية التحتية والصحة والطاقة والثقافة. (ص١٤)"
+        },
+        {
+            "id": "en2su1-953",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « enhance » in the passage is closest in meaning to:",
+            "options": [
+                "improve",
+                "reduce",
+                "measure",
+                "replace"
+            ],
+            "answer": 0,
+            "explain": "enhance تعني يحسّن أو يزيد الجودة، ومن أقرب معانيها improve. (ص١٤)"
+        },
+        {
+            "id": "en2su1-954",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The word « yields » in « enhance crop yields » refers to:",
+            "options": [
+                "the price of the land",
+                "the number of farmers",
+                "the amount of crops produced",
+                "the type of irrigation"
+            ],
+            "answer": 2,
+            "explain": "crop yields تعني محصول الزراعة أو كمية الإنتاج من المحاصيل. (ص١٤)"
+        },
+        {
+            "id": "en2su1-955",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The word « annual » in « the annual African movies Festival » means:",
+            "options": [
+                "happening once every month",
+                "happening once every year",
+                "lasting for a year",
+                "happening without a plan"
+            ],
+            "answer": 1,
+            "explain": "annual تعني سنوي، أي يحدث مرة كل عام. (ص١٤)"
+        },
+        {
+            "id": "en2su1-956",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "صعب",
+            "text": "What can be inferred about Egypt's future influence in Africa based on the passage ?",
+            "options": [
+                "It will likely decrease because of economic challenges.",
+                "It will remain focused only on Sudan and Kenya.",
+                "It will shift entirely to film and culture promotion.",
+                "It may increase as Egypt continues investing in key sectors."
+            ],
+            "answer": 3,
+            "explain": "الاستنتاج من النص أن تأثير مصر قد يزيد مع استمرار استثمارها في قطاعات متعددة. (ص١٥)"
+        },
+        {
+            "id": "en2su1-957",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which sentence summarizes Egypt's overall role in Africa as described in the passage ?",
+            "options": [
+                "Egypt invests only in renewable energy.",
+                "Egypt offers military support to other African nations.",
+                "Egypt works across multiple sectors to strengthen ties and support development.",
+                "Egypt focuses mainly on cultural events to build partnerships."
+            ],
+            "answer": 2,
+            "explain": "الفقرة الختامية تلخص الدور المصري بأنه عمل في قطاعات متعددة لتعميق الشراكات ودعم التنمية. (ص١٥)"
+        },
+        {
+            "id": "en2su1-958",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "What is a « hook » in the introduction of an essay ?",
+            "options": [
+                "an interesting sentence that grabs the reader’s attention",
+                "the last sentence of the conclusion",
+                "a list of the sources you used",
+                "the longest sentence in the essay"
+            ],
+            "answer": 0,
+            "explain": "الـ hook هو الجملة المثيرة التي تجذب انتباه القارئ في مقدمة المقال. (ص١٦)"
+        },
+        {
+            "id": "en2su1-959",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "After the topic sentence in a body paragraph, what should the writer give ?",
+            "options": [
+                "a new thesis statement",
+                "a greeting to the reader",
+                "a list of unrelated topics",
+                "reasons and examples that explain the idea"
+            ],
+            "answer": 3,
+            "explain": "بعد الجملة الرئيسية (topic sentence) يأتي الشرح بأسباب وأمثلة تدعم الفكرة. (ص١٦)"
+        },
+        {
+            "id": "en2su1-960",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "According to the tip box, the introduction is like ---------- for the reader.",
+            "options": [
+                "a conclusion",
+                "a roadmap",
+                "a dictionary",
+                "a summary"
+            ],
+            "answer": 1,
+            "explain": "صندوق النصائح يصف المقدمة بأنها خريطة طريق (roadmap) للقارئ. (ص١٦)"
+        },
+        {
+            "id": "en2su1-961",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "صعب",
+            "text": "In the essay about dogs, which sentence should come first ?",
+            "options": [
+                "Dogs are great pets for many reasons.",
+                "In conclusion, dogs make wonderful pets.",
+                "My dog is not only my best friend but also a loyal protector of my home.",
+                "Another reason is that dogs can protect your home."
+            ],
+            "answer": 0,
+            "explain": "أول جملة في المقال هي جملة المقدمة العامة التي تحدد الموضوع: Dogs are great pets for many reasons. (ص١٧)"
+        },
+        {
+            "id": "en2su1-962",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "صعب",
+            "text": "In the essay about dogs, which sentence is the thesis statement ?",
+            "options": [
+                "Dogs are great pets for many reasons.",
+                "First, dogs are excellent companions.",
+                "My dog is not only my best friend but also a loyal protector of my home.",
+                "In conclusion, dogs make wonderful pets."
+            ],
+            "answer": 2,
+            "explain": "جملة الأطروحة تعلن الفكرة الرئيسية للمقال، وهي جملة الكاتب عن كلبه ووظيفته المزدوجة. (ص١٧)"
+        },
+        {
+            "id": "en2su1-963",
+            "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
+            "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In the essay about dogs, which sentence is the conclusion ?",
+            "options": [
+                "Dogs are great pets for many reasons.",
+                "In conclusion, dogs make wonderful pets because they offer companionship, protection, and are fun to be with.",
+                "Another reason is that dogs can protect your home.",
+                "First, dogs are excellent companions."
+            ],
+            "answer": 1,
+            "explain": "الخاتمة هي الجملة التي تبدأ بـ In conclusion وتعيد الفكرة الرئيسية بإيجاز. (ص١٧)"
         }
     ]
 };
