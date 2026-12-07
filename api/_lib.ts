@@ -125,6 +125,8 @@ const toUser = (row: ProfileRow): ExamUser => ({
 // الجلسة: بناخد التوكن من الهيدر، بنبصم عليه، وندور على البصمة في جدول sessions.
 export async function userFromToken(token: string | null): Promise<ExamUser | null> {
     if (!token) return null;
+    // الأعمدة الجديدة بتتظبط هنا كمان، عشان أي مسار داخل بحساب يشتغل من أول مرة.
+    await ensureStudentSchema();
     const row = await one<ProfileRow>(
         `select p.id, p.role, p.full_name, p.email, p.phone, p.teacher_id, p.approval_status, p.is_admin
          from sessions s join profiles p on p.id = s.profile_id
