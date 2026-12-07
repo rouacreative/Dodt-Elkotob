@@ -1960,6 +1960,1894 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٩ يعرض كلمات ويطلب دائرة الحرف الأول، وant تبدأ بـ Aa (ص٤١)."
+        },
+        {
+            "id": "en1-1023",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the dialog, who does Sara point to first?",
+            "options": [
+                "her father",
+                "her brother",
+                "her grandmother",
+                "her sister"
+            ],
+            "answer": 0,
+            "explain": "تقول سارة: This is my father (ص٤٣)."
+        },
+        {
+            "id": "en1-1024",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "topic": "x",
+            "level": "سهل",
+            "text": "What does Maya offer to show Sara at the end of the dialog?",
+            "options": [
+                "pictures of her whole family",
+                "her school bag",
+                "her new book",
+                "her pet cat"
+            ],
+            "answer": 0,
+            "explain": "تقول مايا: I will show you pictures of my whole family (ص٤٣)."
+        },
+        {
+            "id": "en1-1025",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 1 names your father's father?",
+            "options": [
+                "grandfather",
+                "grandmother",
+                "brother",
+                "father"
+            ],
+            "answer": 0,
+            "explain": "grandfather معناها الجد، وهي من مفردات الدرس (ص٤٤)."
+        },
+        {
+            "id": "en1-1026",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Your mother's mother is your ___.",
+            "options": [
+                "grandmother",
+                "grandfather",
+                "sister",
+                "mother"
+            ],
+            "answer": 0,
+            "explain": "grandmother معناها الجدة، وهي من مفردات الدرس (ص٤٤)."
+        },
+        {
+            "id": "en1-1027",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which question does the lesson teach you to ask about a person in a picture?",
+            "options": [
+                "Who's this?",
+                "What's this?",
+                "How many?",
+                "Where is it?"
+            ],
+            "answer": 0,
+            "explain": "ص٤٤ فيها السؤال Who's this? مع الإجابة This is my father."
+        },
+        {
+            "id": "en1-1028",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "In activity 4 on page 45 the first picture has two choices: sister or brother. Which word is the female one?",
+            "options": [
+                "sister",
+                "brother",
+                "father",
+                "grandfather"
+            ],
+            "answer": 0,
+            "explain": "sister معناها الأخت، وهي الكلمة المؤنثة في الاختيارين (ص٤٥)."
+        },
+        {
+            "id": "en1-1029",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 1: Who's in My Family?",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which family word is printed in the plural form in the vocabulary box of Lesson 1?",
+            "options": [
+                "sisters",
+                "mother",
+                "father",
+                "grandmother"
+            ],
+            "answer": 0,
+            "explain": "المفردات فيها brothers وsisters بالجمع (ص٤٤)."
+        },
+        {
+            "id": "en1-1030",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 2 begins with Nn and names the part between your head and your shoulders?",
+            "options": [
+                "neck",
+                "nose",
+                "nail",
+                "net"
+            ],
+            "answer": 0,
+            "explain": "neck معناها الرقبة، وهي من كلمات درس Nn (ص٤٧)."
+        },
+        {
+            "id": "en1-1031",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 2 begins with Nn and is used to catch fish?",
+            "options": [
+                "net",
+                "nail",
+                "neck",
+                "nurse"
+            ],
+            "answer": 0,
+            "explain": "net معناها الشبكة، وهي من كلمات درس Nn (ص٤٧)."
+        },
+        {
+            "id": "en1-1032",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 2 begins with Nn and names a person who works in a hospital?",
+            "options": [
+                "nurse",
+                "net",
+                "nose",
+                "nail"
+            ],
+            "answer": 0,
+            "explain": "nurse معناها الممرضة، وهي من كلمات درس Nn (ص٤٧)."
+        },
+        {
+            "id": "en1-1033",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 2 begins with Pp and names a black and white animal?",
+            "options": [
+                "panda",
+                "parrot",
+                "potato",
+                "pizza"
+            ],
+            "answer": 0,
+            "explain": "panda معناها الباندا، وهي من كلمات درس Pp (ص٤٩)."
+        },
+        {
+            "id": "en1-1034",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 2 begins with Pp and names a bird that can talk?",
+            "options": [
+                "parrot",
+                "panda",
+                "pencil",
+                "potato"
+            ],
+            "answer": 0,
+            "explain": "parrot معناها الببغاء، وهي من كلمات درس Pp (ص٤٩)."
+        },
+        {
+            "id": "en1-1035",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 2 begins with Pp and names a food you eat with cheese on top?",
+            "options": [
+                "pizza",
+                "potato",
+                "panda",
+                "pencil"
+            ],
+            "answer": 0,
+            "explain": "pizza معناها البيتزا، وهي من كلمات درس Pp (ص٤٩)."
+        },
+        {
+            "id": "en1-1036",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 2 begins with Pp and names something that grows in the ground?",
+            "options": [
+                "potato",
+                "pizza",
+                "parrot",
+                "panda"
+            ],
+            "answer": 0,
+            "explain": "potato معناها البطاطس، وهي من كلمات درس Pp (ص٤٩)."
+        },
+        {
+            "id": "en1-1037",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "In activity 6 on page 51 you circle the beginning letter of each picture. The picture of the nose begins with:",
+            "options": [
+                "Nn",
+                "Pp",
+                "Tt",
+                "Aa"
+            ],
+            "answer": 0,
+            "explain": "ص٥١ فيها صورة الأنف مع الحرف Nn، وnose من كلمات درس Nn."
+        },
+        {
+            "id": "en1-1038",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the dialog, how many suns does Aly see?",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "answer": 0,
+            "explain": "يقول علي: There is 1 sun (ص٥٢)."
+        },
+        {
+            "id": "en1-1039",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "topic": "x",
+            "level": "سهل",
+            "text": "At the end of the dialog, how many apples does Aly have?",
+            "options": [
+                "1",
+                "5",
+                "3",
+                "2"
+            ],
+            "answer": 0,
+            "explain": "يقول علي في النهاية: I have 1 apple now (ص٥٢)."
+        },
+        {
+            "id": "en1-1040",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "topic": "x",
+            "level": "سهل",
+            "text": "From page 53: How many books are there?",
+            "options": [
+                "4",
+                "3",
+                "5",
+                "1"
+            ],
+            "answer": 0,
+            "explain": "ص٥٣ فيها: There are 4 books."
+        },
+        {
+            "id": "en1-1041",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "topic": "x",
+            "level": "سهل",
+            "text": "On page 53 the lesson writes 'There is 1 ___' under a picture of a butterfly. Complete it.",
+            "options": [
+                "butterfly",
+                "book",
+                "bird",
+                "sun"
+            ],
+            "answer": 0,
+            "explain": "ص٥٣ فيها: There is 1 butterfly."
+        },
+        {
+            "id": "en1-1042",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Complete from page 53: I see ___ birds.",
+            "options": [
+                "5",
+                "3",
+                "4",
+                "2"
+            ],
+            "answer": 0,
+            "explain": "ص٥٣ فيها: I see 5 birds."
+        },
+        {
+            "id": "en1-1043",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 5 on page 55 asks you to count the stars and circle the number. How many stars are there?",
+            "options": [
+                "5",
+                "3",
+                "2",
+                "4"
+            ],
+            "answer": 0,
+            "explain": "ص٥٥ فيها صورة النجوم والاختيار بين ٣ و٥، والعدد خمسة."
+        },
+        {
+            "id": "en1-1044",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 3: Numbers From 1 to 5",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which numbers does Lesson 3 teach?",
+            "options": [
+                "from 1 to 5",
+                "from 6 to 10",
+                "from 1 to 10",
+                "from 2 to 6"
+            ],
+            "answer": 0,
+            "explain": "عنوان الدرس Numbers From 1 to 5، والدرس يعرض الأعداد ١ إلى ٥ (ص٥٢ و٥٣)."
+        },
+        {
+            "id": "en1-1045",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 4 begins with Hh and names the place where you live?",
+            "options": [
+                "house",
+                "horse",
+                "hat",
+                "hair"
+            ],
+            "answer": 0,
+            "explain": "house معناها المنزل، وهي من كلمات درس Hh (ص٥٦)."
+        },
+        {
+            "id": "en1-1046",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 4 begins with Hh and is worn on your head?",
+            "options": [
+                "hat",
+                "hair",
+                "house",
+                "hands"
+            ],
+            "answer": 0,
+            "explain": "hat معناها القبعة، وهي من كلمات درس Hh (ص٥٦)."
+        },
+        {
+            "id": "en1-1047",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Hh word from Lesson 4 ends with the letter r?",
+            "options": [
+                "hair",
+                "hat",
+                "hands",
+                "horse"
+            ],
+            "answer": 0,
+            "explain": "hair هي الكلمة الوحيدة من كلمات الدرس التي تنتهي بحرف r (ص٥٦)."
+        },
+        {
+            "id": "en1-1048",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 4 begins with Dd and names the thing you open to enter a room?",
+            "options": [
+                "door",
+                "doll",
+                "drum",
+                "dog"
+            ],
+            "answer": 0,
+            "explain": "door معناها الباب، وهي من كلمات درس Dd (ص٥٨)."
+        },
+        {
+            "id": "en1-1049",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 4 begins with Dd and names a toy?",
+            "options": [
+                "doll",
+                "door",
+                "drum",
+                "duck"
+            ],
+            "answer": 0,
+            "explain": "doll معناها العروسة، وهي من كلمات درس Dd (ص٥٨)."
+        },
+        {
+            "id": "en1-1050",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from Lesson 4 begins with Dd and makes a sound when you hit it?",
+            "options": [
+                "drum",
+                "door",
+                "doll",
+                "dog"
+            ],
+            "answer": 0,
+            "explain": "drum معناها الطبل، وهي من كلمات درس Dd (ص٥٨)."
+        },
+        {
+            "id": "en1-1051",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 9 on page 60 prints 'rum' with the first letter missing. Which letter completes it?",
+            "options": [
+                "d",
+                "b",
+                "h",
+                "p"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٩ يطلب تتبع الحرف الأول: rum ← drum (ص٦٠)."
+        },
+        {
+            "id": "en1-1052",
+            "unit": "Unit 3: I Love My Family",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "On page 59 the letter Dd is followed by an animal word to trace. Which animal is it?",
+            "options": [
+                "dog",
+                "duck",
+                "horse",
+                "doll"
+            ],
+            "answer": 0,
+            "explain": "ص٥٩ فيها الحرف Dd وتحته كلمة dog للتتبع."
+        },
+        {
+            "id": "en1-1053",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In Lesson 2 the Rr words are red, ring, rabbit, robot and rocket. Which one is a living animal?",
+            "options": [
+                "rabbit",
+                "robot",
+                "rocket",
+                "ring"
+            ],
+            "answer": 0,
+            "explain": "rabbit هي الحيوان الوحيد بين كلمات درس Rr (ص٧٠)."
+        },
+        {
+            "id": "en1-1054",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Rr word names a machine that can move and help people?",
+            "options": [
+                "robot",
+                "rocket",
+                "rabbit",
+                "red"
+            ],
+            "answer": 0,
+            "explain": "robot معناها الروبوت، وهي من كلمات درس Rr (ص٧٠)."
+        },
+        {
+            "id": "en1-1055",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Rr word names a thing that flies into space?",
+            "options": [
+                "rocket",
+                "robot",
+                "ring",
+                "red"
+            ],
+            "answer": 0,
+            "explain": "rocket معناها الصاروخ، وهي من كلمات درس Rr (ص٧٠)."
+        },
+        {
+            "id": "en1-1056",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Rr word is the colour of blood?",
+            "options": [
+                "red",
+                "ring",
+                "rabbit",
+                "robot"
+            ],
+            "answer": 0,
+            "explain": "red معناها الأحمر، وهي من كلمات درس Rr (ص٧٠)."
+        },
+        {
+            "id": "en1-1057",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Rr word is something you wear on your finger?",
+            "options": [
+                "ring",
+                "red",
+                "rocket",
+                "rabbit"
+            ],
+            "answer": 0,
+            "explain": "ring معناها الخاتم، وهي من كلمات درس Rr (ص٧٠)."
+        },
+        {
+            "id": "en1-1058",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ee word names a big grey animal with a long nose?",
+            "options": [
+                "elephant",
+                "egg",
+                "elbow",
+                "eggplant"
+            ],
+            "answer": 0,
+            "explain": "elephant معناها الفيل، وهي من كلمات درس Ee (ص٧٢)."
+        },
+        {
+            "id": "en1-1059",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ee word names food that comes from a chicken?",
+            "options": [
+                "egg",
+                "eggplant",
+                "elephant",
+                "elbow"
+            ],
+            "answer": 0,
+            "explain": "egg معناها البيضة، وهي من كلمات درس Ee (ص٧٢)."
+        },
+        {
+            "id": "en1-1060",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ee word names a purple vegetable?",
+            "options": [
+                "eggplant",
+                "egg",
+                "elbow",
+                "enter"
+            ],
+            "answer": 0,
+            "explain": "eggplant معناها الباذنجان، وهي من كلمات درس Ee (ص٧٢)."
+        },
+        {
+            "id": "en1-1061",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ee word names the part of your arm that bends?",
+            "options": [
+                "elbow",
+                "egg",
+                "elephant",
+                "eggplant"
+            ],
+            "answer": 0,
+            "explain": "elbow معناها الكوع، وهي من كلمات درس Ee (ص٧٢)."
+        },
+        {
+            "id": "en1-1062",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "'nter' is missing its first letter in activity 11 on page 74. The whole word is:",
+            "options": [
+                "enter",
+                "nter",
+                "anter",
+                "entr"
+            ],
+            "answer": 0,
+            "explain": "نشاط ١١ يطلب تتبع الحرف الأول: nter ← enter (ص٧٤)."
+        },
+        {
+            "id": "en1-1063",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the senses dialog, what does Omar say he can see?",
+            "options": [
+                "the teacher and the desk",
+                "a bird and a tree",
+                "the sun and the sky",
+                "a cat and a dog"
+            ],
+            "answer": 0,
+            "explain": "يقول عمر: I can see the teacher and the desk (ص٧٥)."
+        },
+        {
+            "id": "en1-1064",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "topic": "x",
+            "level": "سهل",
+            "text": "What does Aly use to smell the flower in the dialog?",
+            "options": [
+                "her nose",
+                "her ears",
+                "her hands",
+                "her tongue"
+            ],
+            "answer": 0,
+            "explain": "تقول علي: I can smell it with my nose (ص٧٥)."
+        },
+        {
+            "id": "en1-1065",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "topic": "x",
+            "level": "سهل",
+            "text": "What does Omar use to hear the teacher in the dialog?",
+            "options": [
+                "his ears",
+                "his eyes",
+                "his nose",
+                "his hands"
+            ],
+            "answer": 0,
+            "explain": "يقول عمر: I can hear the teacher with my ears (ص٧٥)."
+        },
+        {
+            "id": "en1-1066",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the dialog Aly touches something with her hands. What does she touch?",
+            "options": [
+                "the desk",
+                "the flower",
+                "the apple",
+                "the teacher"
+            ],
+            "answer": 0,
+            "explain": "تقول علي: I can touch the desk with my hands (ص٧٥)."
+        },
+        {
+            "id": "en1-1067",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the dialog Omar tastes an apple. Which part of his body does he use?",
+            "options": [
+                "his tongue",
+                "his nose",
+                "his ears",
+                "his hands"
+            ],
+            "answer": 0,
+            "explain": "يقول عمر: I can taste it with my tongue (ص٧٥)."
+        },
+        {
+            "id": "en1-1068",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Complete the sentence from page 76: I can see with my ___.",
+            "options": [
+                "eyes",
+                "ears",
+                "hands",
+                "nose"
+            ],
+            "answer": 0,
+            "explain": "ص٧٦ فيها: I can see with my eyes."
+        },
+        {
+            "id": "en1-1069",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "topic": "x",
+            "level": "سهل",
+            "text": "How many senses does Lesson 3 talk about?",
+            "options": [
+                "five",
+                "four",
+                "three",
+                "six"
+            ],
+            "answer": 0,
+            "explain": "يقول علي في الحوار: We use our five senses every day (ص٧٥)."
+        },
+        {
+            "id": "en1-1070",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which word from the lesson means 'يشم'؟",
+            "options": [
+                "smell",
+                "touch",
+                "taste",
+                "hear"
+            ],
+            "answer": 0,
+            "explain": "smell معناها يشم، وهي إحدى الحواس الخمس في الدرس (ص٧٦)."
+        },
+        {
+            "id": "en1-1071",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "In activity 3 on page 77 the choices are (touch - hear) for the ears. Which one is right?",
+            "options": [
+                "hear",
+                "touch",
+                "see",
+                "taste"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٣ ص٧٧: I can hear with my ears."
+        },
+        {
+            "id": "en1-1072",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 3: My 5 senses",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Complete from activity 4 on page 77: I can taste with my ___.",
+            "options": [
+                "tongue",
+                "ears",
+                "eyes",
+                "hands"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٤ ص٧٧: I can taste with my tongue."
+        },
+        {
+            "id": "en1-1073",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Cc word names a food you eat on your birthday?",
+            "options": [
+                "cake",
+                "carrot",
+                "cup",
+                "cat"
+            ],
+            "answer": 0,
+            "explain": "cake معناها الكعكة، وهي من كلمات درس Cc (ص٧٩)."
+        },
+        {
+            "id": "en1-1074",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Cc word names an animal that says 'meow'?",
+            "options": [
+                "cat",
+                "cake",
+                "car",
+                "cup"
+            ],
+            "answer": 0,
+            "explain": "cat معناها القطة، وهي من كلمات درس Cc (ص٧٩)."
+        },
+        {
+            "id": "en1-1075",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Cc word names a vegetable that is orange?",
+            "options": [
+                "carrot",
+                "cake",
+                "cat",
+                "cup"
+            ],
+            "answer": 0,
+            "explain": "carrot معناها الجزر، وهي من كلمات درس Cc (ص٧٩)."
+        },
+        {
+            "id": "en1-1076",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Cc word names a thing you drink from?",
+            "options": [
+                "cup",
+                "car",
+                "cat",
+                "cake"
+            ],
+            "answer": 0,
+            "explain": "cup معناها الكوب، وهي من كلمات درس Cc (ص٧٩)."
+        },
+        {
+            "id": "en1-1077",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Cc word names a vehicle with four wheels?",
+            "options": [
+                "car",
+                "cup",
+                "cake",
+                "carrot"
+            ],
+            "answer": 0,
+            "explain": "car معناها السيارة، وهي من كلمات درس Cc (ص٧٩)."
+        },
+        {
+            "id": "en1-1078",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Kk word names an animal from Australia that jumps?",
+            "options": [
+                "kangaroo",
+                "king",
+                "kite",
+                "key"
+            ],
+            "answer": 0,
+            "explain": "kangaroo معناها الكنغر، وهي من كلمات درس Kk (ص٨١)."
+        },
+        {
+            "id": "en1-1079",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Kk word names a man who rules a country?",
+            "options": [
+                "king",
+                "kangaroo",
+                "kitchen",
+                "kite"
+            ],
+            "answer": 0,
+            "explain": "king معناها الملك، وهي من كلمات درس Kk (ص٨١)."
+        },
+        {
+            "id": "en1-1080",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Kk word names the room where you cook?",
+            "options": [
+                "kitchen",
+                "king",
+                "kite",
+                "key"
+            ],
+            "answer": 0,
+            "explain": "kitchen معناها المطبخ، وهي من كلمات درس Kk (ص٨١)."
+        },
+        {
+            "id": "en1-1081",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Kk word names a toy that flies on a string?",
+            "options": [
+                "kite",
+                "key",
+                "king",
+                "kitchen"
+            ],
+            "answer": 0,
+            "explain": "kite معناها الطائرة الورقية، وهي من كلمات درس Kk (ص٨١)."
+        },
+        {
+            "id": "en1-1082",
+            "unit": "Unit 4: My Body and Senses",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Kk word names the thing you use to open a door?",
+            "options": [
+                "key",
+                "kite",
+                "king",
+                "kangaroo"
+            ],
+            "answer": 0,
+            "explain": "key معناها المفتاح، وهي من كلمات درس Kk (ص٨١)."
+        },
+        {
+            "id": "en1-1083",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 1: Welcome to the Farm",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the farm dialog, which two animals are called small?",
+            "options": [
+                "the duck and the chicken",
+                "the cow and the horse",
+                "the cow and the duck",
+                "the horse and the chicken"
+            ],
+            "answer": 0,
+            "explain": "زياد يقول: The duck is small وThe chicken is small (ص٨٥)."
+        },
+        {
+            "id": "en1-1084",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 1: Welcome to the Farm",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 6 on page 88 asks you to circle the pictures that show something big. Which one would you circle?",
+            "options": [
+                "the cow",
+                "the duck",
+                "the chicken",
+                "the egg"
+            ],
+            "answer": 0,
+            "explain": "البقرة والحصان هما الكبيران في الدرس، والبقرة من الصور الكبيرة (ص٨٦ و٨٨)."
+        },
+        {
+            "id": "en1-1085",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 1: Welcome to the Farm",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Page 86 repeats four sentences about the farm. How many of them use the word 'big'?",
+            "options": [
+                "2",
+                "1",
+                "3",
+                "4"
+            ],
+            "answer": 0,
+            "explain": "جملتان فيهما big: The cow is big وThe horse is big (ص٨٦)."
+        },
+        {
+            "id": "en1-1086",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Mm word names the animal that climbs trees?",
+            "options": [
+                "monkey",
+                "milk",
+                "moon",
+                "mango"
+            ],
+            "answer": 0,
+            "explain": "monkey معناها القرد، وهي من كلمات درس Mm (ص٨٩ و٩٣)."
+        },
+        {
+            "id": "en1-1087",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Mm word names the white drink that comes from cows?",
+            "options": [
+                "milk",
+                "moon",
+                "monkey",
+                "mango"
+            ],
+            "answer": 0,
+            "explain": "milk معناها اللبن، وهي من كلمات درس Mm (ص٩٠)."
+        },
+        {
+            "id": "en1-1088",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Mm word names the bright thing you see in the night sky?",
+            "options": [
+                "moon",
+                "milk",
+                "monkey",
+                "mango"
+            ],
+            "answer": 0,
+            "explain": "moon معناها القمر، وهي من كلمات درس Mm (ص٨٩)."
+        },
+        {
+            "id": "en1-1089",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Gg word names a farm animal with horns and a beard?",
+            "options": [
+                "goat",
+                "girl",
+                "grapes",
+                "guitar"
+            ],
+            "answer": 0,
+            "explain": "goat معناها الماعز، وهي من كلمات درس Gg (ص٩٢)."
+        },
+        {
+            "id": "en1-1090",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Gg word names a small fruit that grows in bunches?",
+            "options": [
+                "grapes",
+                "goat",
+                "girl",
+                "guitar"
+            ],
+            "answer": 0,
+            "explain": "grapes معناها العنب، وهي من كلمات درس Gg (ص٩٣)."
+        },
+        {
+            "id": "en1-1091",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Gg word names a young female person?",
+            "options": [
+                "girl",
+                "goat",
+                "grapes",
+                "guitar"
+            ],
+            "answer": 0,
+            "explain": "girl معناها البنت، وهي من كلمات درس Gg (ص٩١)."
+        },
+        {
+            "id": "en1-1092",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 10 on page 93 gives 'ango'. Which letter goes at the start to make a fruit?",
+            "options": [
+                "m",
+                "g",
+                "a",
+                "n"
+            ],
+            "answer": 0,
+            "explain": "نشاط ١٠ يطلب كتابة الحرف الناقص: ango ← mango (ص٩٣)."
+        },
+        {
+            "id": "en1-1093",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 10 on page 93 prints 'rapes'. Which letter is missing at the start?",
+            "options": [
+                "g",
+                "r",
+                "p",
+                "m"
+            ],
+            "answer": 0,
+            "explain": "نشاط ١٠: rapes ← grapes (ص٩٣)."
+        },
+        {
+            "id": "en1-1094",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which letter do 'moon', 'milk' and 'monkey' all begin with?",
+            "options": [
+                "Mm",
+                "Gg",
+                "Nn",
+                "Oo"
+            ],
+            "answer": 0,
+            "explain": "الكلمات الثلاث من درس الحرف Mm (ص٨٩)."
+        },
+        {
+            "id": "en1-1095",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which letter do 'goat', 'girl' and 'grapes' all begin with?",
+            "options": [
+                "Gg",
+                "Mm",
+                "Cc",
+                "Kk"
+            ],
+            "answer": 0,
+            "explain": "الكلمات الثلاث من درس الحرف Gg (ص٩١)."
+        },
+        {
+            "id": "en1-1096",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the dialog, how many horses can Tamer see?",
+            "options": [
+                "7",
+                "9",
+                "6",
+                "8"
+            ],
+            "answer": 0,
+            "explain": "يقول تامر: I can see 7 horses (ص٩٤)."
+        },
+        {
+            "id": "en1-1097",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the dialog, how many ducks are there?",
+            "options": [
+                "9",
+                "7",
+                "6",
+                "10"
+            ],
+            "answer": 0,
+            "explain": "يقول تامر بعد العد: There are 9 ducks (ص٩٤)."
+        },
+        {
+            "id": "en1-1098",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Complete from page 96: I can see ___ ducks.",
+            "options": [
+                "6",
+                "7",
+                "8",
+                "10"
+            ],
+            "answer": 0,
+            "explain": "ص٩٦ فيها: I can see 6 ducks."
+        },
+        {
+            "id": "en1-1099",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Page 96 counts ten stars. Which sentence says that?",
+            "options": [
+                "I can see 10 stars.",
+                "I can see 7 birds.",
+                "I can see 8 pens.",
+                "I can see 6 ducks."
+            ],
+            "answer": 0,
+            "explain": "ص٩٦ فيها: I can see 10 stars."
+        },
+        {
+            "id": "en1-1100",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "topic": "x",
+            "level": "سهل",
+            "text": "On page 96 the sentence 'I can see 7 ___' is about birds. Which word completes it?",
+            "options": [
+                "birds",
+                "ducks",
+                "stars",
+                "pens"
+            ],
+            "answer": 0,
+            "explain": "ص٩٦ فيها: I can see 7 birds."
+        },
+        {
+            "id": "en1-1101",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "topic": "x",
+            "level": "سهل",
+            "text": "On page 96 there are eight of one object. What are they?",
+            "options": [
+                "pens",
+                "birds",
+                "ducks",
+                "stars"
+            ],
+            "answer": 0,
+            "explain": "ص٩٦ فيها: I can see 8 pens."
+        },
+        {
+            "id": "en1-1102",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Lesson 3 of Unit 5 counts from which number to which?",
+            "options": [
+                "from 6 to 10",
+                "from 1 to 5",
+                "from 1 to 10",
+                "from 5 to 9"
+            ],
+            "answer": 0,
+            "explain": "عنوان الدرس Numbers From 6 to 10 (ص٩٤)."
+        },
+        {
+            "id": "en1-1103",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 3 on page 95 asks you to colour objects for each number. Which set of numbers is listed there?",
+            "options": [
+                "6, 7, 8, 9, 10",
+                "1, 2, 3, 4, 5",
+                "5, 6, 7, 8",
+                "7, 8, 9, 10, 11"
+            ],
+            "answer": 0,
+            "explain": "نشاط ٣ ص٩٥ يعرض الأعداد ٦ إلى ١٠."
+        },
+        {
+            "id": "en1-1104",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which number comes after 9?",
+            "options": [
+                "10",
+                "8",
+                "7",
+                "6"
+            ],
+            "answer": 0,
+            "explain": "الدرس يعد من ٦ إلى ١٠، وبعد ٩ يجي ١٠ (ص٩٥)."
+        },
+        {
+            "id": "en1-1105",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 3: Numbers From 6 to 10",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Lesson 3 lists the numbers 6, 7, 8, 9 and 10. How many numbers is that?",
+            "options": [
+                "5",
+                "4",
+                "6",
+                "10"
+            ],
+            "answer": 0,
+            "explain": "خمسة أعداد: ٦ و٧ و٨ و٩ و١٠ (ص٩٥)."
+        },
+        {
+            "id": "en1-1106",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Oo word names a sea animal with eight arms?",
+            "options": [
+                "octopus",
+                "ostrich",
+                "olive",
+                "on"
+            ],
+            "answer": 0,
+            "explain": "octopus معناها الأخطبوط، وهي من كلمات درس Oo (ص٩٨)."
+        },
+        {
+            "id": "en1-1107",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Oo word names a big bird that runs fast and cannot fly?",
+            "options": [
+                "ostrich",
+                "octopus",
+                "olive",
+                "on"
+            ],
+            "answer": 0,
+            "explain": "ostrich معناها النعامة، وهي من كلمات درس Oo (ص٩٨)."
+        },
+        {
+            "id": "en1-1108",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Oo word names a small green or black fruit?",
+            "options": [
+                "olive",
+                "on",
+                "octopus",
+                "ostrich"
+            ],
+            "answer": 0,
+            "explain": "olive معناها الزيتونة، وهي من كلمات درس Oo (ص٩٨)."
+        },
+        {
+            "id": "en1-1109",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Oo word is the opposite of 'under'?",
+            "options": [
+                "on",
+                "in",
+                "at",
+                "of"
+            ],
+            "answer": 0,
+            "explain": "on معناها فوق، وهي عكس under، ومن كلمات درس Oo (ص٩٨)."
+        },
+        {
+            "id": "en1-1110",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ff word names an animal that lives in water?",
+            "options": [
+                "fish",
+                "fork",
+                "fan",
+                "frog"
+            ],
+            "answer": 0,
+            "explain": "fish معناها السمكة، وهي من كلمات درس Ff (ص١٠١)."
+        },
+        {
+            "id": "en1-1111",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ff word names the thing you use to eat?",
+            "options": [
+                "fork",
+                "fish",
+                "fan",
+                "frog"
+            ],
+            "answer": 0,
+            "explain": "fork معناها الشوكة، وهي من كلمات درس Ff (ص١٠٢)."
+        },
+        {
+            "id": "en1-1112",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ff word names an animal that jumps and says 'croak'?",
+            "options": [
+                "frog",
+                "fish",
+                "fan",
+                "fork"
+            ],
+            "answer": 0,
+            "explain": "frog معناها الضفدع، وهي من كلمات درس Ff (ص١٠٢)."
+        },
+        {
+            "id": "en1-1113",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ff word names a thing that keeps you cool?",
+            "options": [
+                "fan",
+                "fork",
+                "fish",
+                "frog"
+            ],
+            "answer": 0,
+            "explain": "fan معناها المروحة، وهي من كلمات درس Ff (ص١٠٢)."
+        },
+        {
+            "id": "en1-1114",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 10 on page 102 asks you to trace the beginning letter of 'ostrich'. Which letter is it?",
+            "options": [
+                "o",
+                "f",
+                "a",
+                "u"
+            ],
+            "answer": 0,
+            "explain": "نشاط ١٠ ص١٠٢: ostrich تبدأ بحرف o."
+        },
+        {
+            "id": "en1-1115",
+            "unit": "Unit 5: On the Farm",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which letter do 'fish', 'fan' and 'frog' all begin with?",
+            "options": [
+                "Ff",
+                "Oo",
+                "Vv",
+                "Ss"
+            ],
+            "answer": 0,
+            "explain": "الكلمات الثلاث من درس الحرف Ff (ص١٠١)."
+        },
+        {
+            "id": "en1-1116",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 1: Welcome to the Jungle",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the jungle dialog, what does Leila say the animal is?",
+            "options": [
+                "a lion",
+                "a tiger",
+                "a monkey",
+                "a snake"
+            ],
+            "answer": 0,
+            "explain": "تقول ليلى: It's a lion! (ص١٠٤)."
+        },
+        {
+            "id": "en1-1117",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 1: Welcome to the Jungle",
+            "topic": "x",
+            "level": "سهل",
+            "text": "In the dialog Leila counts lions. What number does she give?",
+            "options": [
+                "2",
+                "4",
+                "1",
+                "3"
+            ],
+            "answer": 0,
+            "explain": "تقول ليلى: I can see 2 lions! (ص١٠٤)."
+        },
+        {
+            "id": "en1-1118",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 1: Welcome to the Jungle",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Where is the monkey in the jungle dialog?",
+            "options": [
+                "in the tree",
+                "on the ground",
+                "under the table",
+                "in the cage"
+            ],
+            "answer": 0,
+            "explain": "تقول ليلى: The monkey is in the tree! (ص١٠٤)."
+        },
+        {
+            "id": "en1-1119",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 1: Welcome to the Jungle",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 5 on page 107 asks you to circle the animals that have 4 legs. Which one would you circle?",
+            "options": [
+                "elephant",
+                "monkey",
+                "bird",
+                "snake"
+            ],
+            "answer": 0,
+            "explain": "الفيل له أربع أرجل، والقرد له اثنتان كما في الدرس (ص١٠٤ و١٠٧)."
+        },
+        {
+            "id": "en1-1120",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 3: My Pets",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Complete from page 114: The cat is ___ the chair.",
+            "options": [
+                "under",
+                "on",
+                "in",
+                "at"
+            ],
+            "answer": 0,
+            "explain": "ص١١٤ فيها: The cat is under the chair."
+        },
+        {
+            "id": "en1-1121",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Bb word names the yellow fruit that monkeys love?",
+            "options": [
+                "banana",
+                "ball",
+                "boy",
+                "bike"
+            ],
+            "answer": 0,
+            "explain": "banana معناها الموز، وهي من كلمات درس Bb (ص١٠٨)."
+        },
+        {
+            "id": "en1-1122",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Bb word names a round thing you play with?",
+            "options": [
+                "ball",
+                "banana",
+                "boy",
+                "bike"
+            ],
+            "answer": 0,
+            "explain": "ball معناها الكرة، وهي من كلمات درس Bb (ص١٠٨)."
+        },
+        {
+            "id": "en1-1123",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Bb word names a young male person?",
+            "options": [
+                "boy",
+                "ball",
+                "bike",
+                "banana"
+            ],
+            "answer": 0,
+            "explain": "boy معناها الولد، وهي من كلمات درس Bb (ص١٠٨)."
+        },
+        {
+            "id": "en1-1124",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Bb word names a thing with two wheels that you ride?",
+            "options": [
+                "bike",
+                "ball",
+                "boy",
+                "banana"
+            ],
+            "answer": 0,
+            "explain": "bike معناها الدراجة، وهي من كلمات درس Bb (ص١٠٨)."
+        },
+        {
+            "id": "en1-1125",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ll word names a fruit that is yellow and sour?",
+            "options": [
+                "lemon",
+                "lamp",
+                "leaf",
+                "lunch"
+            ],
+            "answer": 0,
+            "explain": "lemon معناها الليمون، وهي من كلمات درس Ll (ص١١٠)."
+        },
+        {
+            "id": "en1-1126",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ll word names the thing that gives light in a room?",
+            "options": [
+                "lamp",
+                "lemon",
+                "leaf",
+                "lion"
+            ],
+            "answer": 0,
+            "explain": "lamp معناها المصباح، وهي من كلمات درس Ll (ص١١٠)."
+        },
+        {
+            "id": "en1-1127",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ll word names the green part of a plant?",
+            "options": [
+                "leaf",
+                "lamp",
+                "lemon",
+                "lunch"
+            ],
+            "answer": 0,
+            "explain": "leaf معناها الورقة النباتية، وهي من كلمات درس Ll (ص١١٠)."
+        },
+        {
+            "id": "en1-1128",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Ll word names the meal you eat in the middle of the day?",
+            "options": [
+                "lunch",
+                "leaf",
+                "lemon",
+                "lamp"
+            ],
+            "answer": 0,
+            "explain": "lunch معناها الغداء، وهي من كلمات درس Ll (ص١١٠)."
+        },
+        {
+            "id": "en1-1129",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "Activity 10 on page 112 prints 'ike'. Which letter completes it?",
+            "options": [
+                "b",
+                "l",
+                "m",
+                "j"
+            ],
+            "answer": 0,
+            "explain": "نشاط ١٠ يطلب تتبع الحرف الأول: ike ← bike (ص١١٢)."
+        },
+        {
+            "id": "en1-1130",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 2: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which letter do 'lamp', 'lemon' and 'lion' all begin with?",
+            "options": [
+                "Ll",
+                "Bb",
+                "Uu",
+                "Jj"
+            ],
+            "answer": 0,
+            "explain": "الكلمات الثلاث من درس الحرف Ll (ص١١٠)."
+        },
+        {
+            "id": "en1-1131",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Uu word is the opposite of 'down'?",
+            "options": [
+                "up",
+                "under",
+                "unlock",
+                "umbrella"
+            ],
+            "answer": 0,
+            "explain": "up معناها أعلى، وهي عكس down، ومن كلمات درس Uu (ص١١٧)."
+        },
+        {
+            "id": "en1-1132",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Uu word names the thing you hold in the rain?",
+            "options": [
+                "umbrella",
+                "up",
+                "under",
+                "unlock"
+            ],
+            "answer": 0,
+            "explain": "umbrella معناها الشمسية، وهي من كلمات درس Uu (ص١١٧)."
+        },
+        {
+            "id": "en1-1133",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Uu word means 'to open with a key'?",
+            "options": [
+                "unlock",
+                "umbrella",
+                "under",
+                "up"
+            ],
+            "answer": 0,
+            "explain": "unlock معناها يفتح بالقفل، وهي من كلمات درس Uu (ص١١٧)."
+        },
+        {
+            "id": "en1-1134",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Uu word do you use when the cat is below the table?",
+            "options": [
+                "under",
+                "up",
+                "unlock",
+                "umbrella"
+            ],
+            "answer": 0,
+            "explain": "under معناها تحت، وهي من كلمات درس Uu (ص١١٧)."
+        },
+        {
+            "id": "en1-1135",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Jj word names a sweet food you put on bread?",
+            "options": [
+                "jam",
+                "jar",
+                "jacket",
+                "jeans"
+            ],
+            "answer": 0,
+            "explain": "jam معناها المربى، وهي من كلمات درس Jj (ص١١٩)."
+        },
+        {
+            "id": "en1-1136",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Jj word names a thing you wear when it is cold?",
+            "options": [
+                "jacket",
+                "jam",
+                "jar",
+                "jeans"
+            ],
+            "answer": 0,
+            "explain": "jacket معناها الجاكيت، وهي من كلمات درس Jj (ص١١٩)."
+        },
+        {
+            "id": "en1-1137",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Jj word is the name of an animal that lives in the sea and stings?",
+            "options": [
+                "jellyfish",
+                "jacket",
+                "jam",
+                "jar"
+            ],
+            "answer": 0,
+            "explain": "jellyfish معناها قنديل البحر، وهي من كلمات درس Jj (ص١١٩)."
+        },
+        {
+            "id": "en1-1138",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Jj word names a glass container for food?",
+            "options": [
+                "jar",
+                "jam",
+                "jacket",
+                "jeans"
+            ],
+            "answer": 0,
+            "explain": "jar معناها البرطمان، وهي من كلمات درس Jj (ص١١٩)."
+        },
+        {
+            "id": "en1-1139",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "سهل",
+            "text": "Which Jj word names trousers made of strong blue cloth?",
+            "options": [
+                "jeans",
+                "jacket",
+                "jar",
+                "jam"
+            ],
+            "answer": 0,
+            "explain": "jeans معناها البنطلون الجينز، وهي من كلمات درس Jj (ص١١٩)."
+        },
+        {
+            "id": "en1-1140",
+            "unit": "Unit 6: Animals Around Me",
+            "lesson": "Lesson 4: Phonics",
+            "topic": "x",
+            "level": "متوسط",
+            "text": "'nlock' appears in activity 10 on page 121 with a letter missing. The full word is:",
+            "options": [
+                "unlock",
+                "nlock",
+                "unlockk",
+                "unlok"
+            ],
+            "answer": 0,
+            "explain": "نشاط ١٠ يطلب كتابة الحرف الناقص: nlock ← unlock (ص١٢١)."
         }
     ]
 };

@@ -1,973 +1,1469 @@
 import type { Bank } from '../types';
 
 export const bank: Bank = {
-    id: "en5-t1",
-    stage: "المرحلة الابتدائية",
-    grade: "الصف الخامس الابتدائي",
-    subject: "اللغة الإنجليزية",
-    term: "الترم الأول",
-    unit: "Unit 1: Food, Nature, and Culture + Unit 2: My Healthy Body + Unit 3: When Nature Changes + Unit 4: My Community + Unit 5: Our World, Our Resources",
-    note: "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الخامس الابتدائي) — الترم الأول. الصفحات: ص٩–٣٣ و٧٩–٨٣ (PDF ٩–٣٣، ٧٩–٨٣؛ مقروءة من طبقة النص). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: الوحدات ٣ و٤ و٦: لم تُدرج في هذا الملف",
-    questions: [
+    "id": "en5-t1",
+    "stage": "المرحلة الابتدائية",
+    "grade": "الصف الخامس الابتدائي",
+    "subject": "اللغة الإنجليزية",
+    "term": "الترم الأول",
+    "unit": "Unit 1: Food, Nature, and Culture + Unit 2: My Healthy Body + Unit 3: When Nature Changes + Unit 4: My Community + Unit 5: Our World, Our Resources",
+    "note": "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الخامس الابتدائي) — الترم الأول. الصفحات: ص٩–٣٣ و٧٩–٨٣ (PDF ٩–٣٣، ٧٩–٨٣؛ مقروءة من طبقة النص). الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: الوحدات ٣ و٤ و٦: لم تُدرج في هذا الملف",
+    "questions": [
         {
-            id: "en5-901",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 1: Where Life Flows",
-            topic: "Reading",
-            level: "سهل",
-            text: "In the dialog, what do small fish in the Nile River eat?",
-            options: [
+            "id": "en5-901",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In the dialog, what do small fish in the Nile River eat?",
+            "options": [
                 "Birds",
                 "Water weeds",
                 "Crocodiles",
                 "Rocks"
             ],
-            answer: 1,
-            explain: "في الحوار تقول ليلى إن السمك الصغير يأكل النباتات في الماء وتُسمّى water weeds."
+            "answer": 1,
+            "explain": "في الحوار تقول ليلى إن السمك الصغير يأكل النباتات في الماء وتُسمّى water weeds."
         },
         {
-            id: "en5-902",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 1: Where Life Flows",
-            topic: "Reading",
-            level: "سهل",
-            text: "Who are called \"the kings of the Nile\" in the dialog?",
-            options: [
+            "id": "en5-902",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Who are called \"the kings of the Nile\" in the dialog?",
+            "options": [
                 "Crocodiles",
                 "Insects",
                 "Small fish",
                 "Birds"
             ],
-            answer: 0,
-            explain: "ليلى تقول عن التماسيح: they are the kings of the Nile."
+            "answer": 0,
+            "explain": "ليلى تقول عن التماسيح: they are the kings of the Nile."
         },
         {
-            id: "en5-903",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 1: Where Life Flows",
-            topic: "Reading",
-            level: "متوسط",
-            text: "Why must we protect the river, according to Laila?",
-            options: [
+            "id": "en5-903",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 1: Where Life Flows",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why must we protect the river, according to Laila?",
+            "options": [
                 "Because crocodiles are scary",
                 "Because the river is very small",
                 "Each animal plays an important role",
                 "Because there are no fish in it"
             ],
-            answer: 2,
-            explain: "ليلى تقول: Each animal plays an important role, that's why we must protect the river."
+            "answer": 2,
+            "explain": "ليلى تقول: Each animal plays an important role, that's why we must protect the river."
         },
         {
-            id: "en5-904",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 2: Food in the Hot Desert",
-            topic: "Reading",
-            level: "سهل",
-            text: "Which desert animals come out at night when it is cooler?",
-            options: [
+            "id": "en5-904",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "Which desert animals come out at night when it is cooler?",
+            "options": [
                 "Camels",
                 "Lizards",
                 "Owls",
                 "Snakes"
             ],
-            answer: 2,
-            explain: "النص يقول إن بعض الحيوانات مثل البوم owls تخرج ليلًا عندما يكون الجو أبرد."
+            "answer": 2,
+            "explain": "النص يقول إن بعض الحيوانات مثل البوم owls تخرج ليلًا عندما يكون الجو أبرد."
         },
         {
-            id: "en5-905",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 2: Food in the Hot Desert",
-            topic: "Reading",
-            level: "سهل",
-            text: "What do camels eat to stay strong?",
-            options: [
+            "id": "en5-905",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What do camels eat to stay strong?",
+            "options": [
                 "Rats",
                 "Fish",
                 "Insects",
                 "Plants"
             ],
-            answer: 3,
-            explain: "النص يذكر أن الجمال تأكل النباتات لتبقى قوية."
+            "answer": 3,
+            "explain": "النص يذكر أن الجمال تأكل النباتات لتبقى قوية."
         },
         {
-            id: "en5-906",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 2: Food in the Hot Desert",
-            topic: "Reading",
-            level: "سهل",
-            text: "What do insects give lizards?",
-            options: [
+            "id": "en5-906",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What do insects give lizards?",
+            "options": [
                 "A home",
                 "Shade",
                 "Water",
                 "Energy"
             ],
-            answer: 3,
-            explain: "النص يقول إن السحالي تأكل الحشرات التي تعطيها طاقة energy."
+            "answer": 3,
+            "explain": "النص يقول إن السحالي تأكل الحشرات التي تعطيها طاقة energy."
         },
         {
-            id: "en5-907",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 2: Food in the Hot Desert",
-            topic: "Grammar: adverbs of frequency",
-            level: "متوسط",
-            text: "Which sentence puts the adverb of frequency in the correct place?",
-            options: [
+            "id": "en5-907",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "topic": "Grammar: adverbs of frequency",
+            "level": "متوسط",
+            "text": "Which sentence puts the adverb of frequency in the correct place?",
+            "options": [
                 "Lizards sometimes are dangerous.",
                 "Sometimes are lizards dangerous.",
                 "Lizards are sometimes dangerous.",
                 "Lizards dangerous sometimes are."
             ],
-            answer: 2,
-            explain: "القاعدة: الظرف يأتي بعد الفعل to be (am, is, are) وقبل الفعل الرئيسي، كما في المثال Lizards are sometimes dangerous."
+            "answer": 2,
+            "explain": "القاعدة: الظرف يأتي بعد الفعل to be (am, is, are) وقبل الفعل الرئيسي، كما في المثال Lizards are sometimes dangerous."
         },
         {
-            id: "en5-908",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 2: Food in the Hot Desert",
-            topic: "Grammar: adverbs of frequency",
-            level: "سهل",
-            text: "Choose the adverb that means zero percent: Snakes ______ eat plants.",
-            options: [
+            "id": "en5-908",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 2: Food in the Hot Desert",
+            "topic": "Grammar: adverbs of frequency",
+            "level": "سهل",
+            "text": "Choose the adverb that means zero percent: Snakes ______ eat plants.",
+            "options": [
                 "always",
                 "often",
                 "never",
                 "usually"
             ],
-            answer: 2,
-            explain: "الظرف never معناه صفر في المئة، ولذلك تقول القاعدة: Snakes never eat plants."
+            "answer": 2,
+            "explain": "الظرف never معناه صفر في المئة، ولذلك تقول القاعدة: Snakes never eat plants."
         },
         {
-            id: "en5-909",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 3: Story Time",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "What is a \"crown\"?",
-            options: [
+            "id": "en5-909",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What is a \"crown\"?",
+            "options": [
                 "A dark shadow created by sunlight",
                 "A special hat worn by kings or queens",
                 "A part that grows out from a tree's trunk",
                 "Caring for oneself only"
             ],
-            answer: 1,
-            explain: "في تمرين المفردات crown معناها قبعة خاصة يلبسها الملوك والملكات."
+            "answer": 1,
+            "explain": "في تمرين المفردات crown معناها قبعة خاصة يلبسها الملوك والملكات."
         },
         {
-            id: "en5-910",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 3: Story Time",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "What is the \"trunk\" of a tree?",
-            options: [
+            "id": "en5-910",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What is the \"trunk\" of a tree?",
+            "options": [
                 "A shadow under a tree",
                 "A hat worn by queens",
                 "The main, thick part that supports the branches and leaves",
                 "A kind of fruit"
             ],
-            answer: 2,
-            explain: "الكتاب يعرّف trunk بأنه الجزء الرئيسي السميك من الشجرة الذي يحمل الأغصان والأوراق."
+            "answer": 2,
+            "explain": "الكتاب يعرّف trunk بأنه الجزء الرئيسي السميك من الشجرة الذي يحمل الأغصان والأوراق."
         },
         {
-            id: "en5-911",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 3: Story Time",
-            topic: "Vocabulary",
-            level: "سهل",
-            text: "What does \"selfish\" mean?",
-            options: [
+            "id": "en5-911",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "What does \"selfish\" mean?",
+            "options": [
                 "Showing interest and concern for something",
                 "A dark shadow",
                 "A part that grows out from a tree",
                 "Caring for oneself only"
             ],
-            answer: 3,
-            explain: "الكتاب يشرح selfish بأنها الاهتمام بالنفس فقط."
+            "answer": 3,
+            "explain": "الكتاب يشرح selfish بأنها الاهتمام بالنفس فقط."
         },
         {
-            id: "en5-912",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 3: Story Time",
-            topic: "Reading",
-            level: "متوسط",
-            text: "In \"The Giving Tree\", why did Tom realize he had been selfish?",
-            options: [
+            "id": "en5-912",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In \"The Giving Tree\", why did Tom realize he had been selfish?",
+            "options": [
                 "He never climbed the tree",
                 "He cut the tree down",
                 "He gave the tree too much water",
                 "He took more from the tree than he gave"
             ],
-            answer: 3,
-            explain: "القصة تقول إن توم أخذ من الشجرة أكثر مما أعطاها، فأدرك أنه كان أنانيًا."
+            "answer": 3,
+            "explain": "القصة تقول إن توم أخذ من الشجرة أكثر مما أعطاها، فأدرك أنه كان أنانيًا."
         },
         {
-            id: "en5-913",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 3: Story Time",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What is the moral of \"The Giving Tree\"?",
-            options: [
+            "id": "en5-913",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What is the moral of \"The Giving Tree\"?",
+            "options": [
                 "We should never plant trees.",
                 "We should ignore people who help us.",
                 "We should always travel far away.",
                 "We should appreciate those who care for us."
             ],
-            answer: 3,
-            explain: "العبرة في الكتاب: يجب أن نقدّر من يعتنون بنا."
+            "answer": 3,
+            "explain": "العبرة في الكتاب: يجب أن نقدّر من يعتنون بنا."
         },
         {
-            id: "en5-914",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 3: Story Time",
-            topic: "Pronunciation",
-            level: "متوسط",
-            text: "Which word begins with a consonant cluster?",
-            options: [
+            "id": "en5-914",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "Pronunciation",
+            "level": "متوسط",
+            "text": "Which word begins with a consonant cluster?",
+            "options": [
                 "egg",
                 "owl",
                 "tree",
                 "apple"
             ],
-            answer: 2,
-            explain: "الكلمة tree تبدأ بالمقطع tr وهو حرفان ساكنان متجاوران، وهو مثال ورد في الكتاب."
+            "answer": 2,
+            "explain": "الكلمة tree تبدأ بالمقطع tr وهو حرفان ساكنان متجاوران، وهو مثال ورد في الكتاب."
         },
         {
-            id: "en5-915",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 4: Writing",
-            topic: "Writing: recipe",
-            level: "سهل",
-            text: "In the koshari recipe, what do you need to do first?",
-            options: [
+            "id": "en5-915",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "topic": "Writing: recipe",
+            "level": "سهل",
+            "text": "In the koshari recipe, what do you need to do first?",
+            "options": [
                 "Fry the onions until crunchy",
                 "Cook rice in a pot with water",
                 "Pour the red sauce on top",
                 "Add the chickpeas to the bowl"
             ],
-            answer: 1,
-            explain: "النص يبدأ بكلمة First ثم يقول إنك تحتاج لطهي الأرز في قدر مع الماء."
+            "answer": 1,
+            "explain": "النص يبدأ بكلمة First ثم يقول إنك تحتاج لطهي الأرز في قدر مع الماء."
         },
         {
-            id: "en5-916",
-            unit: "Unit 1: Food, Nature, and Culture",
-            lesson: "Lesson 4: Writing",
-            topic: "Writing: recipe",
-            level: "متوسط",
-            text: "According to the text, what is Dakka sauce made with?",
-            options: [
+            "id": "en5-916",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 4: Writing",
+            "topic": "Writing: recipe",
+            "level": "متوسط",
+            "text": "According to the text, what is Dakka sauce made with?",
+            "options": [
                 "Onions and oil",
                 "Lentils and rice",
                 "Tomato and sugar",
                 "Garlic and vinegar"
             ],
-            answer: 3,
-            explain: "النص يقول إن دقة Dakka تُصنع من الثوم والخل."
+            "answer": 3,
+            "explain": "النص يقول إن دقة Dakka تُصنع من الثوم والخل."
         },
         {
-            id: "en5-917",
-            unit: "Unit 2: My Healthy Body",
-            lesson: "Lesson 2: My Habits: Then and Now",
-            topic: "Reading",
-            level: "سهل",
-            text: "What does Adam drink instead of soda now?",
-            options: [
+            "id": "en5-917",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does Adam drink instead of soda now?",
+            "options": [
                 "Juice",
                 "Milk",
                 "Tea",
                 "Water"
             ],
-            answer: 3,
-            explain: "آدم يقول: I drink water instead of soda."
+            "answer": 3,
+            "explain": "آدم يقول: I drink water instead of soda."
         },
         {
-            id: "en5-918",
-            unit: "Unit 2: My Healthy Body",
-            lesson: "Lesson 2: My Habits: Then and Now",
-            topic: "Reading",
-            level: "متوسط",
-            text: "How does Adam's family cook food now?",
-            options: [
+            "id": "en5-918",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How does Adam's family cook food now?",
+            "options": [
                 "They never cook",
                 "They grill or bake it instead of frying",
                 "They only eat fast food",
                 "They fry it every day"
             ],
-            answer: 1,
-            explain: "النص يقول إن الأسرة صارت تشوي أو تخبز الطعام بدلًا من القلي."
+            "answer": 1,
+            "explain": "النص يقول إن الأسرة صارت تشوي أو تخبز الطعام بدلًا من القلي."
         },
         {
-            id: "en5-919",
-            unit: "Unit 2: My Healthy Body",
-            lesson: "Lesson 2: My Habits: Then and Now",
-            topic: "Grammar: a/an/some/any",
-            level: "سهل",
-            text: "Choose the correct word: She eats ______ egg in the morning.",
-            options: [
+            "id": "en5-919",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "Grammar: a/an/some/any",
+            "level": "سهل",
+            "text": "Choose the correct word: She eats ______ egg in the morning.",
+            "options": [
                 "a",
                 "any",
                 "an",
                 "some"
             ],
-            answer: 2,
-            explain: "كلمة egg تبدأ بصوت متحرك، ولذلك نستخدم an قبل الاسم المفرد المعدود."
+            "answer": 2,
+            "explain": "كلمة egg تبدأ بصوت متحرك، ولذلك نستخدم an قبل الاسم المفرد المعدود."
         },
         {
-            id: "en5-920",
-            unit: "Unit 2: My Healthy Body",
-            lesson: "Lesson 2: My Habits: Then and Now",
-            topic: "Grammar: a/an/some/any",
-            level: "سهل",
-            text: "Choose the correct word: I have ______ watermelon.",
-            options: [
+            "id": "en5-920",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "Grammar: a/an/some/any",
+            "level": "سهل",
+            "text": "Choose the correct word: I have ______ watermelon.",
+            "options": [
                 "a",
                 "some",
                 "any",
                 "an"
             ],
-            answer: 0,
-            explain: "كلمة watermelon تبدأ بصوت ساكن، فنستخدم a، وهو تصحيح الخطأ الوارد في تمرين الكتاب."
+            "answer": 0,
+            "explain": "كلمة watermelon تبدأ بصوت ساكن، فنستخدم a، وهو تصحيح الخطأ الوارد في تمرين الكتاب."
         },
         {
-            id: "en5-921",
-            unit: "Unit 2: My Healthy Body",
-            lesson: "Lesson 2: My Habits: Then and Now",
-            topic: "Grammar: a/an/some/any",
-            level: "متوسط",
-            text: "Choose the correct word: There aren't ______ apples left.",
-            options: [
+            "id": "en5-921",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "Grammar: a/an/some/any",
+            "level": "متوسط",
+            "text": "Choose the correct word: There aren't ______ apples left.",
+            "options": [
                 "some",
                 "any",
                 "a",
                 "an"
             ],
-            answer: 1,
-            explain: "نستخدم any مع الجمع المعدود في الجمل المنفية والأسئلة."
+            "answer": 1,
+            "explain": "نستخدم any مع الجمع المعدود في الجمل المنفية والأسئلة."
         },
         {
-            id: "en5-922",
-            unit: "Unit 2: My Healthy Body",
-            lesson: "Lesson 2: My Habits: Then and Now",
-            topic: "Grammar: a/an/some/any",
-            level: "متوسط",
-            text: "Choose the correct word: I have ______ apples.",
-            options: [
+            "id": "en5-922",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "Grammar: a/an/some/any",
+            "level": "متوسط",
+            "text": "Choose the correct word: I have ______ apples.",
+            "options": [
                 "any",
                 "a",
                 "some",
                 "an"
             ],
-            answer: 2,
-            explain: "نستخدم some مع الجمع المعدود في الجمل المثبتة، كما في I have some apples."
+            "answer": 2,
+            "explain": "نستخدم some مع الجمع المعدود في الجمل المثبتة، كما في I have some apples."
         },
         {
-            id: "en5-923",
-            unit: "Unit 2: My Healthy Body",
-            lesson: "Lesson 3: Heart and Blood",
-            topic: "Reading",
-            level: "سهل",
-            text: "How big is the heart, according to the text?",
-            options: [
+            "id": "en5-923",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "How big is the heart, according to the text?",
+            "options": [
                 "As big as a football",
                 "About the size of your fist",
                 "As small as a coin",
                 "As big as your head"
             ],
-            answer: 1,
-            explain: "النص يقول إن القلب في حجم قبضة اليد تقريبًا."
+            "answer": 1,
+            "explain": "النص يقول إن القلب في حجم قبضة اليد تقريبًا."
         },
         {
-            id: "en5-924",
-            unit: "Unit 2: My Healthy Body",
-            lesson: "Lesson 3: Heart and Blood",
-            topic: "Reading",
-            level: "سهل",
-            text: "What does blood carry to every cell?",
-            options: [
+            "id": "en5-924",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What does blood carry to every cell?",
+            "options": [
                 "Waste only",
                 "Oxygen and nutrients",
                 "Sunlight",
                 "Muscles"
             ],
-            answer: 1,
-            explain: "النص يقول إن الدم يحمل الأكسجين والمواد الغذائية إلى كل خلية."
+            "answer": 1,
+            "explain": "النص يقول إن الدم يحمل الأكسجين والمواد الغذائية إلى كل خلية."
         },
         {
-            id: "en5-925",
-            unit: "Unit 2: My Healthy Body",
-            lesson: "Lesson 3: Heart and Blood",
-            topic: "Reading",
-            level: "متوسط",
-            text: "What are blood vessels like, according to the text?",
-            options: [
+            "id": "en5-925",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What are blood vessels like, according to the text?",
+            "options": [
                 "Big rocks",
                 "Thin books",
                 "Small tubes",
                 "Strong muscles"
             ],
-            answer: 2,
-            explain: "النص يشبّه الأوعية الدموية بأنابيب صغيرة."
+            "answer": 2,
+            "explain": "النص يشبّه الأوعية الدموية بأنابيب صغيرة."
         },
         {
-            id: "en5-926",
-            unit: "Unit 2: My Healthy Body",
-            lesson: "Lesson 3: Heart and Blood",
-            topic: "Pronunciation",
-            level: "متوسط",
-            text: "Which word has only one syllable?",
-            options: [
+            "id": "en5-926",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "Pronunciation",
+            "level": "متوسط",
+            "text": "Which word has only one syllable?",
+            "options": [
                 "jump",
                 "happy",
                 "jacket",
                 "eraser"
             ],
-            answer: 0,
-            explain: "المقطع جزء من الكلمة فيه صوت متحرك واحد، وكلمة jump فيها صوت متحرك واحد فقط."
+            "answer": 0,
+            "explain": "المقطع جزء من الكلمة فيه صوت متحرك واحد، وكلمة jump فيها صوت متحرك واحد فقط."
         },
         {
-            id: "en5-927",
-            unit: "Unit 5: Our World, Our Resources",
-            lesson: "Lesson 1: Treasures of Egypt",
-            topic: "Reading",
-            level: "سهل",
-            text: "What is the most important water resource in Egypt?",
-            options: [
+            "id": "en5-927",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "What is the most important water resource in Egypt?",
+            "options": [
                 "The wind",
                 "The desert sand",
                 "Oil",
                 "The Nile River"
             ],
-            answer: 3,
-            explain: "المعلم في الحوار يقول إن النيل هو أهم مورد مائي في مصر."
+            "answer": 3,
+            "explain": "المعلم في الحوار يقول إن النيل هو أهم مورد مائي في مصر."
         },
         {
-            id: "en5-928",
-            unit: "Unit 5: Our World, Our Resources",
-            lesson: "Lesson 1: Treasures of Egypt",
-            topic: "Reading",
-            level: "متوسط",
-            text: "According to Mr. Hani, oil and natural gas are used to make what?",
-            options: [
+            "id": "en5-928",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 1: Treasures of Egypt",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to Mr. Hani, oil and natural gas are used to make what?",
+            "options": [
                 "Bread and fruit",
                 "Jewelry and buildings",
                 "Cotton and wheat",
                 "Fuel and electricity"
             ],
-            answer: 3,
-            explain: "المعلم يقول إن النفط والغاز الطبيعي يُستخدمان في صنع الوقود والكهرباء."
+            "answer": 3,
+            "explain": "المعلم يقول إن النفط والغاز الطبيعي يُستخدمان في صنع الوقود والكهرباء."
         },
         {
-            id: "en5-929",
-            unit: "Unit 5: Our World, Our Resources",
-            lesson: "Lesson 2: Comparative Adjectives",
-            topic: "Grammar: comparatives",
-            level: "متوسط",
-            text: "Choose the correct sentence.",
-            options: [
+            "id": "en5-929",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "Grammar: comparatives",
+            "level": "متوسط",
+            "text": "Choose the correct sentence.",
+            "options": [
                 "Gold is cheaper than diamond.",
                 "Gold is cheaper that diamond.",
                 "Gold is more cheap than diamond.",
                 "Gold is cheapest than diamond."
             ],
-            answer: 0,
-            explain: "الصفة القصيرة نضيف لها er ثم than، كما في المثال Gold is cheaper than diamond."
+            "answer": 0,
+            "explain": "الصفة القصيرة نضيف لها er ثم than، كما في المثال Gold is cheaper than diamond."
         },
         {
-            id: "en5-930",
-            unit: "Unit 5: Our World, Our Resources",
-            lesson: "Lesson 2: Comparative Adjectives",
-            topic: "Grammar: comparatives",
-            level: "متوسط",
-            text: "Choose the correct form: Diamond is ______ gold.",
-            options: [
+            "id": "en5-930",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "Grammar: comparatives",
+            "level": "متوسط",
+            "text": "Choose the correct form: Diamond is ______ gold.",
+            "options": [
                 "valuabler than",
                 "more valuable than",
                 "most valuable than",
                 "more valuable that"
             ],
-            answer: 1,
-            explain: "الصفات الطويلة نستخدم معها more ثم الصفة ثم than."
+            "answer": 1,
+            "explain": "الصفات الطويلة نستخدم معها more ثم الصفة ثم than."
         },
         {
-            id: "en5-931",
-            unit: "Unit 5: Our World, Our Resources",
-            lesson: "Lesson 2: Comparative Adjectives",
-            topic: "Grammar: comparatives",
-            level: "صعب",
-            text: "What is the comparative form of \"good\"?",
-            options: [
+            "id": "en5-931",
+            "unit": "Unit 5: Our World, Our Resources",
+            "lesson": "Lesson 2: Comparative Adjectives",
+            "topic": "Grammar: comparatives",
+            "level": "صعب",
+            "text": "What is the comparative form of \"good\"?",
+            "options": [
                 "better than",
                 "more good than",
                 "best than",
                 "gooder than"
             ],
-            answer: 0,
-            explain: "good من الصفات الشاذة، وصيغة المقارنة منها better than."
+            "answer": 0,
+            "explain": "good من الصفات الشاذة، وصيغة المقارنة منها better than."
         },
         {
-            id: "en5-932",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
-            topic: "مفردات الطقس المتطرف",
-            level: "سهل",
-            text: "Which weather condition is a severe wind that carries sand and dust through the air and makes it hard to breathe?",
-            options: [
+            "id": "en5-932",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            "topic": "مفردات الطقس المتطرف",
+            "level": "سهل",
+            "text": "Which weather condition is a severe wind that carries sand and dust through the air and makes it hard to breathe?",
+            "options": [
                 "A sandstorm",
                 "A flood",
                 "A drought",
                 "A heat wave"
             ],
-            answer: 0,
-            explain: "الكتاب بيوصف العاصفة الرملية (sandstorm) إنها ريح شديدة بتشيل الرمل والتراب في الهوا وبتخلي التنفس صعب (ص٤٢)."
+            "answer": 0,
+            "explain": "الكتاب بيوصف العاصفة الرملية (sandstorm) إنها ريح شديدة بتشيل الرمل والتراب في الهوا وبتخلي التنفس صعب (ص٤٢)."
         },
         {
-            id: "en5-933",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
-            topic: "مفردات الطقس المتطرف",
-            level: "سهل",
-            text: "What happens during a drought?",
-            options: [
+            "id": "en5-933",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            "topic": "مفردات الطقس المتطرف",
+            "level": "سهل",
+            "text": "What happens during a drought?",
+            "options": [
                 "There is no rain for a long time",
                 "The temperature is dangerously high for days",
                 "Too much water covers the dry land",
                 "Strong winds carry sand and dust"
             ],
-            answer: 0,
-            explain: "الجفاف (drought) بيحصل لما مايكونش فيه مطر لفترة طويلة (ص٤٢)."
+            "answer": 0,
+            "explain": "الجفاف (drought) بيحصل لما مايكونش فيه مطر لفترة طويلة (ص٤٢)."
         },
         {
-            id: "en5-934",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
-            topic: "مفردات الطقس المتطرف",
-            level: "سهل",
-            text: "In a heat wave, ...",
-            options: [
+            "id": "en5-934",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            "topic": "مفردات الطقس المتطرف",
+            "level": "سهل",
+            "text": "In a heat wave, ...",
+            "options": [
                 "the temperature is dangerously high for days",
                 "the streets are covered with water",
                 "children are afraid of the lightning",
                 "there is no rain for a long time"
             ],
-            answer: 0,
-            explain: "الموجة الحارة (heat wave) معناها إن درجة الحرارة بتكون عالية بشكل خطير لعدة أيام (ص٤٢)."
+            "answer": 0,
+            "explain": "الموجة الحارة (heat wave) معناها إن درجة الحرارة بتكون عالية بشكل خطير لعدة أيام (ص٤٢)."
         },
         {
-            id: "en5-935",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
-            topic: "مفردات الطقس المتطرف",
-            level: "سهل",
-            text: "What does a wildfire do?",
-            options: [
+            "id": "en5-935",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            "topic": "مفردات الطقس المتطرف",
+            "level": "سهل",
+            "text": "What does a wildfire do?",
+            "options": [
                 "It burns through forests and homes",
                 "It carries sand and dust through the air",
                 "It covers dry land with water",
                 "It brings heavy rain"
             ],
-            answer: 0,
-            explain: "حريق الغابة (wildfire) بيحرق الغابات والبيوت (ص٤٢)."
+            "answer": 0,
+            "explain": "حريق الغابة (wildfire) بيحرق الغابات والبيوت (ص٤٢)."
         },
         {
-            id: "en5-936",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
-            topic: "مفردات الطقس المتطرف",
-            level: "سهل",
-            text: "A flood is when ...",
-            options: [
+            "id": "en5-936",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings! — ص٤٢",
+            "topic": "مفردات الطقس المتطرف",
+            "level": "سهل",
+            "text": "A flood is when ...",
+            "options": [
                 "there is too much water covering dry land",
                 "there is no rain for a long time",
                 "the temperature is dangerously high for days",
                 "strong winds carry sand and dust"
             ],
-            answer: 0,
-            explain: "الفيضان (flood) لما تكون فيه مياه أكتر من اللازم وبتغطي الأرض الجافة (ص٤٢)."
+            "answer": 0,
+            "explain": "الفيضان (flood) لما تكون فيه مياه أكتر من اللازم وبتغطي الأرض الجافة (ص٤٢)."
         },
         {
-            id: "en5-937",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 1: When Nature Strikes! — ص٤٣",
-            topic: "قراءة: الطقس المتطرف",
-            level: "سهل",
-            text: "In the dialog, what happened in Mazen and Dina's city last week?",
-            options: [
+            "id": "en5-937",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "topic": "قراءة: الطقس المتطرف",
+            "level": "سهل",
+            "text": "In the dialog, what happened in Mazen and Dina's city last week?",
+            "options": [
                 "There was a flood",
                 "There was a sandstorm",
                 "There was a heat wave",
                 "There was a drought"
             ],
-            answer: 0,
-            explain: "مازن بيسأل دينا إذا سمعت عن الفيضان اللي حصل في مدينتهم الأسبوع اللي فات (ص٤٣)."
+            "answer": 0,
+            "explain": "مازن بيسأل دينا إذا سمعت عن الفيضان اللي حصل في مدينتهم الأسبوع اللي فات (ص٤٣)."
         },
         {
-            id: "en5-938",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 1: When Nature Strikes! — ص٤٣",
-            topic: "قراءة: الطقس المتطرف",
-            level: "متوسط",
-            text: "How did the flood affect Mazen's uncle?",
-            options: [
+            "id": "en5-938",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "topic": "قراءة: الطقس المتطرف",
+            "level": "متوسط",
+            "text": "How did the flood affect Mazen's uncle?",
+            "options": [
                 "His house was damaged and he stayed with Mazen's family for a few days",
                 "He moved to another city",
                 "He lost his car in the sandstorm",
                 "He could not find water for his animals"
             ],
-            answer: 0,
-            explain: "بيت عم مازن اتضرر، والمياه غرقت الصالة فقعد عندهم كام يوم (ص٤٣)."
+            "answer": 0,
+            "explain": "بيت عم مازن اتضرر، والمياه غرقت الصالة فقعد عندهم كام يوم (ص٤٣)."
         },
         {
-            id: "en5-939",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 1: When Nature Strikes! — ص٤٣",
-            topic: "قراءة: الطقس المتطرف",
-            level: "متوسط",
-            text: "Why can't farmers grow crops in the drought Dina mentions?",
-            options: [
+            "id": "en5-939",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "topic": "قراءة: الطقس المتطرف",
+            "level": "متوسط",
+            "text": "Why can't farmers grow crops in the drought Dina mentions?",
+            "options": [
                 "Because there is no water",
                 "Because the winds are too strong",
                 "Because the land is covered with sand",
                 "Because the temperature is low"
             ],
-            answer: 0,
-            explain: "الجفاف في الصين من غير مطر لشهور، فالمزارعين مايقدروش يزرعوا لعدم وجود مياه (ص٤٣)."
+            "answer": 0,
+            "explain": "الجفاف في الصين من غير مطر لشهور، فالمزارعين مايقدروش يزرعوا لعدم وجود مياه (ص٤٣)."
         },
         {
-            id: "en5-940",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 1: When Nature Strikes! — ص٤٣",
-            topic: "قراءة: الطقس المتطرف",
-            level: "متوسط",
-            text: "Why does the wildfire in the U.S.A. spread quickly?",
-            options: [
+            "id": "en5-940",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "topic": "قراءة: الطقس المتطرف",
+            "level": "متوسط",
+            "text": "Why does the wildfire in the U.S.A. spread quickly?",
+            "options": [
                 "Because it is dry there and the winds are strong",
                 "Because there is too much rain",
                 "Because the trees are wet",
                 "Because people light fires in the streets"
             ],
-            answer: 0,
-            explain: "مازن بيقول إن الحريق بينتشر بسرعة عشان الجو جاف والرياح شديدة (ص٤٣)."
+            "answer": 0,
+            "explain": "مازن بيقول إن الحريق بينتشر بسرعة عشان الجو جاف والرياح شديدة (ص٤٣)."
         },
         {
-            id: "en5-941",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 1: When Nature Strikes! — ص٤٤",
-            topic: "مفردات: كلمات في السياق",
-            level: "سهل",
-            text: "Complete the sentence: \"I was ...... in my car during the flood. I could not move.\"",
-            options: [
+            "id": "en5-941",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "topic": "مفردات: كلمات في السياق",
+            "level": "سهل",
+            "text": "Complete the sentence: \"I was ...... in my car during the flood. I could not move.\"",
+            "options": [
                 "stuck",
                 "spread",
                 "damaged",
                 "planet"
             ],
-            answer: 0,
-            explain: "من تدريب ص٤٤: stuck معناها عالق، وهي الكلمة اللي بتوضح إنه ما قدرش يتحرك."
+            "answer": 0,
+            "explain": "من تدريب ص٤٤: stuck معناها عالق، وهي الكلمة اللي بتوضح إنه ما قدرش يتحرك."
         },
         {
-            id: "en5-942",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 2: The Two Frogs — ص٤٩",
-            topic: "قراءة: قصة",
-            level: "سهل",
-            text: "Where did the two frogs live?",
-            options: [
+            "id": "en5-942",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٤٩",
+            "topic": "قراءة: قصة",
+            "level": "سهل",
+            "text": "Where did the two frogs live?",
+            "options": [
                 "In a small pond near the edge of the village",
                 "In a deep well in the forest",
                 "In a river inside the city",
                 "In a lake behind the mountains"
             ],
-            answer: 0,
-            explain: "القصة بتبدأ إن الضفدعين عايشين مع بعض في بركة صغيرة عند طرف القرية (ص٤٩)."
+            "answer": 0,
+            "explain": "القصة بتبدأ إن الضفدعين عايشين مع بعض في بركة صغيرة عند طرف القرية (ص٤٩)."
         },
         {
-            id: "en5-943",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 2: The Two Frogs — ص٤٩",
-            topic: "قراءة: قصة",
-            level: "متوسط",
-            text: "Why did the two frogs decide to leave the pond?",
-            options: [
+            "id": "en5-943",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٤٩",
+            "topic": "قراءة: قصة",
+            "level": "متوسط",
+            "text": "Why did the two frogs decide to leave the pond?",
+            "options": [
                 "The weather became extremely hot and the pond started to dry up",
                 "The village children were catching them",
                 "A flood covered the pond",
                 "They wanted to live in a well"
             ],
-            answer: 0,
-            explain: "الصيف بقى حر جدًا والبركة بدأت تنشف، فما بقاش فيه مياه كفاية ليهم (ص٤٩)."
+            "answer": 0,
+            "explain": "الصيف بقى حر جدًا والبركة بدأت تنشف، فما بقاش فيه مياه كفاية ليهم (ص٤٩)."
         },
         {
-            id: "en5-944",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 2: The Two Frogs — ص٤٩",
-            topic: "قراءة: قصة",
-            level: "سهل",
-            text: "What did the two frogs find after leaping through fields and grass?",
-            options: [
+            "id": "en5-944",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٤٩",
+            "topic": "قراءة: قصة",
+            "level": "سهل",
+            "text": "What did the two frogs find after leaping through fields and grass?",
+            "options": [
                 "A deep well",
                 "A big river",
                 "A new pond in the village",
                 "A small lake"
             ],
-            answer: 0,
-            explain: "بعد ما قفزوا في الحقول والزرع لقوا بير عميقة (ص٤٩)."
+            "answer": 0,
+            "explain": "بعد ما قفزوا في الحقول والزرع لقوا بير عميقة (ص٤٩)."
         },
         {
-            id: "en5-945",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 2: The Two Frogs — ص٤٩",
-            topic: "قراءة: قصة",
-            level: "متوسط",
-            text: "Why did the second frog refuse to live in the well?",
-            options: [
+            "id": "en5-945",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٤٩",
+            "topic": "قراءة: قصة",
+            "level": "متوسط",
+            "text": "Why did the second frog refuse to live in the well?",
+            "options": [
                 "The water might dry up one day and they would get stuck at the bottom",
                 "The water in the well was too cold",
                 "The well was too far from the village",
                 "Other animals were living in the well"
             ],
-            answer: 0,
-            explain: "الضفدع التاني خاف إن المياه تنشف يوم من الأيام فيعلقوا في قاع البير وما يقدروش يطلعوا (ص٤٩)."
+            "answer": 0,
+            "explain": "الضفدع التاني خاف إن المياه تنشف يوم من الأيام فيعلقوا في قاع البير وما يقدروش يطلعوا (ص٤٩)."
         },
         {
-            id: "en5-946",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 2: The Two Frogs — ص٥٠",
-            topic: "قراءة: قصة",
-            level: "متوسط",
-            text: "True or False: \"The two frogs had a lot of fun catching fish.\"",
-            options: [
+            "id": "en5-946",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "topic": "قراءة: قصة",
+            "level": "متوسط",
+            "text": "True or False: \"The two frogs had a lot of fun catching fish.\"",
+            "options": [
                 "False — they had fun catching flies",
                 "True — they caught fish every day",
                 "False — they did not have any fun at all",
                 "True — they caught fish in the well"
             ],
-            answer: 0,
-            explain: "النص بيقول إنهم كانوا بيصطادوا ذباب (flies) مش سمك، فالعبارة غلط (ص٤٩–٥٠)."
+            "answer": 0,
+            "explain": "النص بيقول إنهم كانوا بيصطادوا ذباب (flies) مش سمك، فالعبارة غلط (ص٤٩–٥٠)."
         },
         {
-            id: "en5-947",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 2: The Two Frogs — ص٥٠",
-            topic: "قراءة: قصة",
-            level: "متوسط",
-            text: "What does the story of the two frogs teach us?",
-            options: [
+            "id": "en5-947",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "topic": "قراءة: قصة",
+            "level": "متوسط",
+            "text": "What does the story of the two frogs teach us?",
+            "options": [
                 "We should think before we make a decision",
                 "We should always look for a new home",
                 "Wells are better than ponds",
                 "Frogs cannot live in ponds"
             ],
-            answer: 0,
-            explain: "من أسئلة ص٥٠: القصة بتعلمنا نفكر قبل ما ناخد قرار."
+            "answer": 0,
+            "explain": "من أسئلة ص٥٠: القصة بتعلمنا نفكر قبل ما ناخد قرار."
         },
         {
-            id: "en5-948",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 3: Pronunciation — ص٥١",
-            topic: "الصوتيات: vowel digraph",
-            level: "سهل",
-            text: "What is a vowel digraph?",
-            options: [
+            "id": "en5-948",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation — ص٥١",
+            "topic": "الصوتيات: vowel digraph",
+            "level": "سهل",
+            "text": "What is a vowel digraph?",
+            "options": [
                 "Two vowels that appear together and make just one sound",
                 "Two consonants that make two sounds",
                 "A vowel at the end of a word",
                 "A word with three syllables"
             ],
-            answer: 0,
-            explain: "الكتاب بيقول إن الـ vowel digraph حرفين متحركين بييجوا مع بعض وبيعملوا صوت واحد بس (ص٥١)."
+            "answer": 0,
+            "explain": "الكتاب بيقول إن الـ vowel digraph حرفين متحركين بييجوا مع بعض وبيعملوا صوت واحد بس (ص٥١)."
         },
         {
-            id: "en5-949",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 3: Pronunciation — ص٥١",
-            topic: "الصوتيات: vowel digraph",
-            level: "متوسط",
-            text: "In the word \"flood\", what sound does \"oo\" make?",
-            options: [
+            "id": "en5-949",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation — ص٥١",
+            "topic": "الصوتيات: vowel digraph",
+            "level": "متوسط",
+            "text": "In the word \"flood\", what sound does \"oo\" make?",
+            "options": [
                 "A short \"u\" sound",
                 "A long \"e\" sound",
                 "A long \"o\" sound",
                 "A short \"a\" sound"
             ],
-            answer: 0,
-            explain: "الكتاب بيقول إن \"oo\" في flood بتطلع صوت \"u\" قصير (ص٥١)."
+            "answer": 0,
+            "explain": "الكتاب بيقول إن \"oo\" في flood بتطلع صوت \"u\" قصير (ص٥١)."
         },
         {
-            id: "en5-950",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 3: Pronunciation — ص٥١",
-            topic: "الصوتيات: vowel digraph",
-            level: "متوسط",
-            text: "Which of these words has a vowel digraph?",
-            options: [
+            "id": "en5-950",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation — ص٥١",
+            "topic": "الصوتيات: vowel digraph",
+            "level": "متوسط",
+            "text": "Which of these words has a vowel digraph?",
+            "options": [
                 "book",
                 "hot",
                 "frog",
                 "cup"
             ],
-            answer: 0,
-            explain: "book فيها \"oo\" (حرفين متحركين بيعملوا صوت واحد)، أما hot وfrog وcup فكل واحدة فيها حرف متحرك واحد (ص٥١)."
+            "answer": 0,
+            "explain": "book فيها \"oo\" (حرفين متحركين بيعملوا صوت واحد)، أما hot وfrog وcup فكل واحدة فيها حرف متحرك واحد (ص٥١)."
         },
         {
-            id: "en5-951",
-            unit: "Unit 3: When Nature Changes",
-            lesson: "Lesson 4: Writing — ص٥٢",
-            topic: "كتابة: القصة الخيالية",
-            level: "سهل",
-            text: "What is a fiction story?",
-            options: [
+            "id": "en5-951",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 4: Writing — ص٥٢",
+            "topic": "كتابة: القصة الخيالية",
+            "level": "سهل",
+            "text": "What is a fiction story?",
+            "options": [
                 "A made-up story created from the imagination, not based on real things",
                 "A story about real people and real events",
                 "A report about the weather",
                 "A story that must be true"
             ],
-            answer: 0,
-            explain: "الكتاب بيعرف الـ fiction story إنها قصة متألفة من الخيال ومش مبنية على حاجات حصلت فعلًا (ص٥٢)."
+            "answer": 0,
+            "explain": "الكتاب بيعرف الـ fiction story إنها قصة متألفة من الخيال ومش مبنية على حاجات حصلت فعلًا (ص٥٢)."
         },
         {
-            id: "en5-952",
-            unit: "Unit 4: My Community",
-            lesson: "Lesson 1: Places in Our Community — ص٦٢",
-            topic: "أماكن في المجتمع",
-            level: "سهل",
-            text: "Where can you go on rides?",
-            options: [
+            "id": "en5-952",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community — ص٦٢",
+            "topic": "أماكن في المجتمع",
+            "level": "سهل",
+            "text": "Where can you go on rides?",
+            "options": [
                 "A theme park",
                 "A bakery",
                 "A supermarket",
                 "A coffee shop"
             ],
-            answer: 0,
-            explain: "من تدريب ص٦٢: بنروح الملاهي (theme park) عشان نركب الألعاب (rides)."
+            "answer": 0,
+            "explain": "من تدريب ص٦٢: بنروح الملاهي (theme park) عشان نركب الألعاب (rides)."
         },
         {
-            id: "en5-953",
-            unit: "Unit 4: My Community",
-            lesson: "Lesson 1: Places in Our Community — ص٦٢",
-            topic: "أماكن في المجتمع",
-            level: "سهل",
-            text: "Complete: \"You can buy bread and cakes at the ......\"",
-            options: [
+            "id": "en5-953",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community — ص٦٢",
+            "topic": "أماكن في المجتمع",
+            "level": "سهل",
+            "text": "Complete: \"You can buy bread and cakes at the ......\"",
+            "options": [
                 "bakery",
                 "club",
                 "restaurant",
                 "supermarket"
             ],
-            answer: 0,
-            explain: "المخبز (bakery) بنشتري منه العيش والكيك (ص٦٢)."
+            "answer": 0,
+            "explain": "المخبز (bakery) بنشتري منه العيش والكيك (ص٦٢)."
         },
         {
-            id: "en5-954",
-            unit: "Unit 4: My Community",
-            lesson: "Lesson 1: Places in Our Community — ص٦٢",
-            topic: "أماكن في المجتمع",
-            level: "سهل",
-            text: "Complete: \"If you want to buy groceries, go to the ......\"",
-            options: [
+            "id": "en5-954",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Places in Our Community — ص٦٢",
+            "topic": "أماكن في المجتمع",
+            "level": "سهل",
+            "text": "Complete: \"If you want to buy groceries, go to the ......\"",
+            "options": [
                 "supermarket",
                 "club",
                 "coffee shop",
                 "theme park"
             ],
-            answer: 0,
-            explain: "السوبر ماركت بنشتري منه البقالة (groceries) (ص٦٢)."
+            "answer": 0,
+            "explain": "السوبر ماركت بنشتري منه البقالة (groceries) (ص٦٢)."
         },
         {
-            id: "en5-955",
-            unit: "Unit 4: My Community",
-            lesson: "Lesson 1: Let's Go Out! — ص٦٣",
-            topic: "قراءة: حوار",
-            level: "سهل",
-            text: "What does Adel like to do at the club?",
-            options: [
+            "id": "en5-955",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out! — ص٦٣",
+            "topic": "قراءة: حوار",
+            "level": "سهل",
+            "text": "What does Adel like to do at the club?",
+            "options": [
                 "Play sports, play video games and hang out with his friends",
                 "Read books and study",
                 "Buy bread and cakes",
                 "Drink coffee with his family"
             ],
-            answer: 0,
-            explain: "عادل بيقول إنه بيحب يروح النادي يلعب رياضة وألعاب فيديو ويقعد مع أصحابه (ص٦٣)."
+            "answer": 0,
+            "explain": "عادل بيقول إنه بيحب يروح النادي يلعب رياضة وألعاب فيديو ويقعد مع أصحابه (ص٦٣)."
         },
         {
-            id: "en5-956",
-            unit: "Unit 4: My Community",
-            lesson: "Lesson 1: Let's Go Out! — ص٦٣",
-            topic: "قراءة: حوار",
-            level: "سهل",
-            text: "What does Adel like to have at the coffee shop?",
-            options: [
+            "id": "en5-956",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out! — ص٦٣",
+            "topic": "قراءة: حوار",
+            "level": "سهل",
+            "text": "What does Adel like to have at the coffee shop?",
+            "options": [
                 "Coffee and cake",
                 "Bread and milk",
                 "Dinner with his family",
                 "Fruit and vegetables"
             ],
-            answer: 0,
-            explain: "عادل بيقول إنه بيحب القهوة والكيك في الكوفي شوب (ص٦٣)."
+            "answer": 0,
+            "explain": "عادل بيقول إنه بيحب القهوة والكيك في الكوفي شوب (ص٦٣)."
         },
         {
-            id: "en5-957",
-            unit: "Unit 4: My Community",
-            lesson: "Lesson 1: Let's Go Out! — ص٦٣",
-            topic: "قراءة: حوار",
-            level: "متوسط",
-            text: "When do Tamer and Adel plan to visit the bakery?",
-            options: [
+            "id": "en5-957",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 1: Let's Go Out! — ص٦٣",
+            "topic": "قراءة: حوار",
+            "level": "متوسط",
+            "text": "When do Tamer and Adel plan to visit the bakery?",
+            "options": [
                 "This afternoon",
                 "Tomorrow morning",
                 "Next weekend",
                 "At night"
             ],
-            answer: 0,
-            explain: "تامر بيقول \"Let's go this afternoon\" وعادل وافق على الفكرة (ص٦٣)."
+            "answer": 0,
+            "explain": "تامر بيقول \"Let's go this afternoon\" وعادل وافق على الفكرة (ص٦٣)."
         },
         {
-            id: "en5-958",
-            unit: "Unit 4: My Community",
-            lesson: "Lesson 3: Prepositions of Time — ص٦٧",
-            topic: "حروف الجر: الزمن",
-            level: "متوسط",
-            text: "We use \"on\" with ...",
-            options: [
+            "id": "en5-958",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time — ص٦٧",
+            "topic": "حروف الجر: الزمن",
+            "level": "متوسط",
+            "text": "We use \"on\" with ...",
+            "options": [
                 "days and dates",
                 "clock times and mealtimes",
                 "months and seasons",
                 "years"
             ],
-            answer: 0,
-            explain: "الكتاب بيقول إن on بتستخدم مع الأيام والتواريخ زي on Saturdays وon June 8th (ص٦٧)."
+            "answer": 0,
+            "explain": "الكتاب بيقول إن on بتستخدم مع الأيام والتواريخ زي on Saturdays وon June 8th (ص٦٧)."
         },
         {
-            id: "en5-959",
-            unit: "Unit 4: My Community",
-            lesson: "Lesson 3: Prepositions of Time — ص٦٧",
-            topic: "حروف الجر: الزمن",
-            level: "سهل",
-            text: "Complete: \"I was born ...... March.\"",
-            options: [
+            "id": "en5-959",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time — ص٦٧",
+            "topic": "حروف الجر: الزمن",
+            "level": "سهل",
+            "text": "Complete: \"I was born ...... March.\"",
+            "options": [
                 "in",
                 "on",
                 "at",
                 "by"
             ],
-            answer: 0,
-            explain: "مع الشهور بنستخدم in، زي in March (ص٦٧)."
+            "answer": 0,
+            "explain": "مع الشهور بنستخدم in، زي in March (ص٦٧)."
         },
         {
-            id: "en5-960",
-            unit: "Unit 4: My Community",
-            lesson: "Lesson 3: Prepositions of Time — ص٦٧",
-            topic: "حروف الجر: الزمن",
-            level: "سهل",
-            text: "Complete: \"The party is ...... Friday.\"",
-            options: [
+            "id": "en5-960",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time — ص٦٧",
+            "topic": "حروف الجر: الزمن",
+            "level": "سهل",
+            "text": "Complete: \"The party is ...... Friday.\"",
+            "options": [
                 "on",
                 "in",
                 "at",
                 "of"
             ],
-            answer: 0,
-            explain: "مع الأيام بنستخدم on، زي on Friday (ص٦٧)."
+            "answer": 0,
+            "explain": "مع الأيام بنستخدم on، زي on Friday (ص٦٧)."
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 4: Writing — ص٥٢",
+            "level": "سهل",
+            "text": "In the story, what did Lily see outside her window?",
+            "options": [
+                "clouds floating upside down",
+                "a rainbow over the house",
+                "snow covering the flowers",
+                "a big bird in the garden"
+            ],
+            "answer": 0,
+            "explain": "في القصة تطل ليلى من النافذة فترى سحابًا كبيرًا منفوشًا يطفو مقلوبًا (ص٥٢).",
+            "page": "",
+            "id": "en5-t1-961"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 4: Writing — ص٥٢",
+            "level": "سهل",
+            "text": "Why was Lily worried about her flowers?",
+            "options": [
+                "The flowers had no water",
+                "The clouds were upside down and the flowers would not get sunshine",
+                "The window was closed",
+                "The flowers were too small"
+            ],
+            "answer": 1,
+            "explain": "ليلى خافت إن السحاب المقلوب هيمنع الشمس عن الزهور، وده سبب قلقها في القصة (ص٥٢).",
+            "page": "",
+            "id": "en5-t1-962"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 4: Writing — ص٥٢",
+            "level": "متوسط",
+            "text": "What did Lily remember her grandma saying?",
+            "options": [
+                "Clouds always turn around at night",
+                "A gentle whisper could fix things",
+                "Flowers grow faster in the rain",
+                "Singing makes the sun come out"
+            ],
+            "answer": 1,
+            "explain": "ليلى افتكرت كلام جدتها إن الهمسة اللطيفة أحيانًا تصلح الأمور (ص٥٢).",
+            "page": "",
+            "id": "en5-t1-963"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 4: Writing — ص٥٢",
+            "level": "سهل",
+            "text": "What did Lily whisper to the clouds?",
+            "options": [
+                "Please, dear clouds, bring us some rain!",
+                "Please, dear clouds, go away!",
+                "Please, dear clouds, turn right side up!",
+                "Please, dear clouds, make the flowers grow!"
+            ],
+            "answer": 2,
+            "explain": "همست ليلى للسحاب: «من فضلكم يا سحاب اقلبوا للوضع الصحيح» (ص٥٢).",
+            "page": "",
+            "id": "en5-t1-964"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 4: Writing — ص٥٢",
+            "level": "متوسط",
+            "text": "What happened after Lily whispered to the clouds?",
+            "options": [
+                "They turned dark and it rained",
+                "They moved away from the house",
+                "They flipped over one by one and showed their bright, sunny sides",
+                "Nothing changed at all"
+            ],
+            "answer": 2,
+            "explain": "بعد الهمسة بدأ السحاب يقلب نفسه واحدًا واحدًا ويظهر جوانبه المشمسة (ص٥٢).",
+            "page": "",
+            "id": "en5-t1-965"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 4: Writing — ص٥٢",
+            "level": "متوسط",
+            "text": "In the plot diagram, which part introduces the characters and the setting?",
+            "options": [
+                "Middle",
+                "Climax",
+                "Ending",
+                "Beginning"
+            ],
+            "answer": 3,
+            "explain": "مخطط القصة بيقول إن البداية (Beginning) هي اللي بنتعرّف فيها على الشخصيات والمكان (ص٥٢).",
+            "page": "",
+            "id": "en5-t1-966"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 4: Writing — ص٥٢",
+            "level": "سهل",
+            "text": "Which part of the plot is described as the most exciting part?",
+            "options": [
+                "Beginning",
+                "Problem",
+                "Climax",
+                "Ending"
+            ],
+            "answer": 2,
+            "explain": "الذروة (Climax) هي الجزء الأكثر إثارة في مخطط القصة (ص٥٢).",
+            "page": "",
+            "id": "en5-t1-967"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 4: Writing — ص٥٢",
+            "level": "متوسط",
+            "text": "According to the plot diagram, what happens in the Middle?",
+            "options": [
+                "The characters and the setting are introduced",
+                "Something goes wrong and the character tries to fix it",
+                "The most exciting part happens",
+                "The problem is solved"
+            ],
+            "answer": 1,
+            "explain": "الوسط (Middle) فيه حاجتان: حدوث مشكلة ثم محاولة الشخصية حلها (ص٥٢).",
+            "page": "",
+            "id": "en5-t1-968"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 4: Writing — ص٥٢",
+            "level": "صعب",
+            "text": "What did Lily learn at the end of the story?",
+            "options": [
+                "Clouds should never be upside down",
+                "Big problems can be solved with kindness and a gentle whisper",
+                "Flowers need a lot of sunshine to grow",
+                "Whispering is better than talking loudly"
+            ],
+            "answer": 1,
+            "explain": "نهاية القصة بتقول إن المشاكل الكبيرة بتتحل بشوية لطف وهمسة هادية (ص٥٢).",
+            "page": "",
+            "id": "en5-t1-969"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "level": "سهل",
+            "text": "In the dialog, what happened to many cars during the flood?",
+            "options": [
+                "They got stuck in the water",
+                "They were covered with sand",
+                "They were moved to the mountains",
+                "They were burned in a fire"
+            ],
+            "answer": 0,
+            "explain": "الحوار بيقول إن الماء غطى الشوارع وعربيات كثيرة اتعلقت في الماء (ص٤٣).",
+            "page": "",
+            "id": "en5-t1-970"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "level": "متوسط",
+            "text": "Where did Dina say the drought was happening?",
+            "options": [
+                "In China",
+                "In Egypt",
+                "In the U.S.A.",
+                "In the village"
+            ],
+            "answer": 0,
+            "explain": "دينا قالت إن فيه جفاف في الصين من غير مطر لشهور (ص٤٣).",
+            "page": "",
+            "id": "en5-t1-971"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "level": "سهل",
+            "text": "For how long had there been no rain in the drought Dina mentioned?",
+            "options": [
+                "For months",
+                "For one week",
+                "For two days",
+                "For a year"
+            ],
+            "answer": 0,
+            "explain": "دينا ذكرت إن مفيش مطر في الصين من شهور (ص٤٣).",
+            "page": "",
+            "id": "en5-t1-972"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "level": "متوسط",
+            "text": "Which room of Mazen's uncle's house was flooded?",
+            "options": [
+                "The living room",
+                "The kitchen",
+                "The bedroom",
+                "The bathroom"
+            ],
+            "answer": 0,
+            "explain": "مزن قال إن الماء غرق غرفة المعيشة عند عمه (ص٤٣).",
+            "page": "",
+            "id": "en5-t1-973"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "level": "متوسط",
+            "text": "What happened to the animals because of the wildfire?",
+            "options": [
+                "They lost their homes",
+                "They moved to the river",
+                "They found new food",
+                "They slept in the mountains"
+            ],
+            "answer": 0,
+            "explain": "الحوار بيقول إن أشجارًا كثيرة احترقت والحيوانات فقدت بيوتها (ص٤٣).",
+            "page": "",
+            "id": "en5-t1-974"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٣",
+            "level": "صعب",
+            "text": "What did Dina suggest at the end of the dialog?",
+            "options": [
+                "To learn more about how to stay safe and help the planet",
+                "To move to another city",
+                "To watch the news every day",
+                "To build a new house for Mazen's uncle"
+            ],
+            "answer": 0,
+            "explain": "في آخر الحوار دينا اقترحت إنهم يتعلموا أكتر عن إزاي يفضلوا آمنين ويساعدوا الكوكب (ص٤٣).",
+            "page": "",
+            "id": "en5-t1-975"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "level": "سهل",
+            "text": "Complete: \"A lot of trees burned down in a ......\"",
+            "options": [
+                "wildfire",
+                "drought",
+                "heat wave",
+                "flood"
+            ],
+            "answer": 0,
+            "explain": "النار اللي بتحرق الأشجار اسمها wildfire (ص٤٤).",
+            "page": "",
+            "id": "en5-t1-976"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "level": "سهل",
+            "text": "Complete: \"During a ......, the weather is very hot.\"",
+            "options": [
+                "heat wave",
+                "flood",
+                "thunderstorm",
+                "drought"
+            ],
+            "answer": 0,
+            "explain": "فترة الجو الحار جدًا اسمها heat wave (ص٤٤).",
+            "page": "",
+            "id": "en5-t1-977"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "level": "متوسط",
+            "text": "Complete: \"A ...... can prevent farmers from growing food.\"",
+            "options": [
+                "drought",
+                "thunderstorm",
+                "wildfire",
+                "heat wave"
+            ],
+            "answer": 0,
+            "explain": "الجفاف (drought) بيمنع الفلاحين من زراعة الطعام (ص٤٤).",
+            "page": "",
+            "id": "en5-t1-978"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "level": "سهل",
+            "text": "Complete: \"I heard on the ...... that there was a bad storm in the village.\"",
+            "options": [
+                "news",
+                "planet",
+                "spread",
+                "stuck"
+            ],
+            "answer": 0,
+            "explain": "بنسمع الأخبار على الـ news (ص٤٤).",
+            "page": "",
+            "id": "en5-t1-979"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "level": "سهل",
+            "text": "Complete: \"The wildfire ...... quickly in the forest.\"",
+            "options": [
+                "spread",
+                "damaged",
+                "stuck",
+                "spent"
+            ],
+            "answer": 0,
+            "explain": "الفعل spread معناه انتشر، والنار انتشرت بسرعة (ص٤٤).",
+            "page": "",
+            "id": "en5-t1-980"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "level": "متوسط",
+            "text": "Complete: \"Medhat's house was ...... after the storm hit it.\"",
+            "options": [
+                "damaged",
+                "spread",
+                "stuck",
+                "clean"
+            ],
+            "answer": 0,
+            "explain": "damaged يعني اتضرر، وده اللي حصل لبيت مدحت (ص٤٤).",
+            "page": "",
+            "id": "en5-t1-981"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "level": "سهل",
+            "text": "Complete: \"To save our ......, we must keep it clean.\"",
+            "options": [
+                "planet",
+                "news",
+                "wildfire",
+                "drought"
+            ],
+            "answer": 0,
+            "explain": "الكوكب اللي عايشين عليه اسمه planet (ص٤٤).",
+            "page": "",
+            "id": "en5-t1-982"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: When Nature Strikes! — ص٤٤",
+            "level": "متوسط",
+            "text": "Which word means a storm with thunder and heavy rain?",
+            "options": [
+                "thunderstorm",
+                "drought",
+                "heat wave",
+                "wildfire"
+            ],
+            "answer": 0,
+            "explain": "العاصفة اللي فيها رعد ومطر غزير اسمها thunderstorm (ص٤٤).",
+            "page": "",
+            "id": "en5-t1-983"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "level": "متوسط",
+            "text": "True or False: \"There was enough water in the pond in the summer.\"",
+            "options": [
+                "False",
+                "True",
+                "True, but only at night",
+                "The story does not say"
+            ],
+            "answer": 0,
+            "explain": "الحقيقة إن البركة كانت بتنشف في الصيف، فمفيش ماء كفاية (ص٥٠).",
+            "page": "",
+            "id": "en5-t1-984"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "level": "سهل",
+            "text": "Complete the summary: \"So, they decided to look for a new ......\"",
+            "options": [
+                "home",
+                "well",
+                "pond",
+                "village"
+            ],
+            "answer": 0,
+            "explain": "الضفدعان قررا يدوروا على بيت جديد (home) (ص٥٠).",
+            "page": "",
+            "id": "en5-t1-985"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "level": "سهل",
+            "text": "Complete the summary: \"After a long time, they saw a ...... well.\"",
+            "options": [
+                "deep",
+                "small",
+                "dry",
+                "clean"
+            ],
+            "answer": 0,
+            "explain": "الملخص بيقول إنهم لقوا بئرًا عميقًا (deep well) (ص٥٠).",
+            "page": "",
+            "id": "en5-t1-986"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "level": "متوسط",
+            "text": "Complete the summary: \"One of the frogs said, 'This ...... looks like a great place for us to live!'\"",
+            "options": [
+                "well",
+                "pond",
+                "home",
+                "village"
+            ],
+            "answer": 0,
+            "explain": "الضفدع الأول شاف إن البئر (well) مكان كويس للعيشة (ص٥٠).",
+            "page": "",
+            "id": "en5-t1-987"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "level": "متوسط",
+            "text": "How did the two frogs feel about their pond?",
+            "options": [
+                "They loved it very much",
+                "They were afraid of it",
+                "They wanted to leave it at once",
+                "They thought it was too small"
+            ],
+            "answer": 0,
+            "explain": "القصة بتقول إن البركة كانت بيتهم وهم بيحبوها جدًا (ص٤٩–٥٠).",
+            "page": "",
+            "id": "en5-t1-988"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "level": "متوسط",
+            "text": "What did the two frogs do every day in the pond?",
+            "options": [
+                "They caught flies, swam in the cool water, and rested under the sun",
+                "They looked for a new well",
+                "They jumped out of the water all day",
+                "They slept at the bottom of the well"
+            ],
+            "answer": 0,
+            "explain": "كل يوم كانوا بيصطادوا الذباب ويعوموا في الماء ويستريحوا تحت الشمس (ص٤٩).",
+            "page": "",
+            "id": "en5-t1-989"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "level": "صعب",
+            "text": "What did the second frog think about the well?",
+            "options": [
+                "That it was not safe",
+                "That it was too small",
+                "That it was full of fish",
+                "That it was too far away"
+            ],
+            "answer": 0,
+            "explain": "الضفدع التاني شاف إن البئر مش آمن (ص٥٠).",
+            "page": "",
+            "id": "en5-t1-990"
+        },
+        {
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 2: The Two Frogs — ص٥٠",
+            "level": "متوسط",
+            "text": "What did the frogs do at the end of the story?",
+            "options": [
+                "They kept leaping and searching for a safe home",
+                "They lived in the well forever",
+                "They went back to the pond",
+                "They stayed at the bottom of the well"
+            ],
+            "answer": 0,
+            "explain": "في النهاية كملوا تنطيط ودوران على بيت آمن (ص٤٩–٥٠).",
+            "page": "",
+            "id": "en5-t1-991"
         }
     ]
 };

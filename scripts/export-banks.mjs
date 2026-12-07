@@ -99,10 +99,54 @@ for (const file of fs.readdirSync(srcDir).filter((name) => name.endsWith('.ts') 
 }
 
 index.sort((a, b) => a.bankId.localeCompare(b.bankId));
+// مانيفست خفيف + مانيفست لكل صف (الملف الكبير بيتقطع عند الوكلاء)
+const gradeSlug = (grade) => {
+    const stages = [['الابتدائي', 'prim'], ['الإعدادي', 'prep'], ['الثانوي', 'sec']];
+    const ordinals = [['الأول', 1], ['الثاني', 2], ['الثالث', 3], ['الرابع', 4], ['الخامس', 5], ['السادس', 6]];
+    let stage = null;
+    for (const [word, slug] of stages) if (grade.includes(word)) stage = slug;
+    let n = null;
+    for (const [word, num] of ordinals) if (grade.includes(word)) n = num;
+    if (!stage || !n) return 'other';
+    return stage + n;
+};
+const byGrade = new Map();
+for (const row of index) {
+    const slug = gradeSlug(row.grade);
+    if (!byGrade.has(slug)) byGrade.set(slug, []);
+    byGrade.get(slug).push(row);
+}
+fs.mkdirSync(path.join(outDir, 'manifest'), { recursive: true });
+for (const [slug, rows] of byGrade) {
+    rows.sort((a, b) => a.bankId.localeCompare(b.bankId));
+    fs.writeFileSync(
+        path.join(outDir, 'manifest', slug + '.json'),
+        JSON.stringify({ gradeSlug: slug, grade: rows[0].grade, banks: rows.length, questions: rows.reduce((s2, r) => s2 + r.total, 0), list: rows }, null, 1),
+        'utf8',
+    );
+}
+const light = index.map((row) => ({
+    bankId: row.bankId,
+    grade: row.grade,
+    subject: row.subject,
+    total: row.total,
+    lessons: row.lessons,
+    lessonsUnder10: row.lessonsUnder10,
+    maxQuestionId: row.maxQuestionId,
+    url: row.url,
+    manifestUrl: `/banks/manifest/${gradeSlug(row.grade)}.json`,
+}));
+const gradeRollup = [...byGrade.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([slug, rows]) => ({
+    gradeSlug: slug,
+    grade: rows[0].grade,
+    banks: rows.length,
+    questions: rows.reduce((s2, r) => s2 + r.total, 0),
+    url: `/banks/manifest/${slug}.json`,
+}));
 fs.writeFileSync(path.join(outDir, 'index.json'), JSON.stringify({ banks: index.length, questions: total, list: index.map(({ lessonList, ...rest }) => rest) }, null, 1), 'utf8');
 fs.writeFileSync(
     path.join(outDir, 'manifest.json'),
-    JSON.stringify({ banks: index.length, questions: total, generatedFor: 'دودة الكتب — الترم الأول ٢٠٢٦/٢٠٢٧', list: index }, null, 1),
+    JSON.stringify({ banks: index.length, questions: total, gradeRollup, generatedFor: 'دودة الكتب — الترم الأول ٢٠٢٦/٢٠٢٧', note: 'ده فهرس خفيف: أرقام بس من غير قائمة الدروس. تفاصيل دروس كل صف على /banks/manifest/<grade>.json', list: light }, null, 1),
     'utf8',
 );
 console.log(`اتصدّر ${index.length} بنك · ${total} سؤال إلى public/banks`);
