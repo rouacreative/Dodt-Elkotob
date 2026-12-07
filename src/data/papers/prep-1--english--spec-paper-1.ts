@@ -7,6 +7,24 @@ export const paper: ModelPaper = {
     "subject": "اللغة الإنجليزية",
     "year": "prep-1",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/English_prep_all.pdf",
+    "minutes": 120,
+    "sections": [
+        {
+            "title": "A. Listening",
+            "marks": 3
+        },
+        {
+            "title": "B. Reading",
+            "marks": 13
+        },
+        {
+            "title": "C. Writing",
+            "marks": 11
+        }
+    ],
+    "note": "Model paper, not issued by the ministry. The First Year Preparatory table prints: 30 marks, two hours. A. Listening 3: a listening text of 60-70 words with three sentences, each carrying one deletion (1 mark each). B. Reading 16: four multiple-choice vocabulary questions (4); an unseen text of 60-70 words with four deletions and a box of five words (4); an unseen text of 90-110 words with two multiple-choice questions at half a mark (1) and four open-ended questions at one mark (4); and the story questions (3). C. Writing 11: four rewriting items with the word in brackets (4); a dialogue of three exchanges with three deletions (3); a text of not less than 90 words (4, marked on relevance, vocabulary and spelling, punctuation, and grammar). 3+16+11 = 30 in the table. THIS PAPER CARRIES 27: the story section (question 5, 3 marks) is missing because no set story for this grade is available in the library, and the paper cannot invent one. Everything else is complete: 3 + 4 + 4 + 5 + 4 + 3 + 4 = 27, checked section by section; item count 25. SOURCES: the vocabulary and structure items come from the Term 1 student book «English 1» for the first preparatory year (units 1-3: Life in a Digital World, Learning to Learn, Role Models) and cite the unit and the skill and vocabulary lists printed on the book's self-reflection pages, because the copy in the library is a scan with no reliable printed page numbers in the extracted text. LISTENING: the table asks for a listening text of 60-70 words; the script (62 words) sits in the paper-level teacherScript field, which is not shown to the student so the teacher can read it aloud, since a paper file cannot carry audio. TEXTS: the two reading texts and the dialogue are unseen texts written for this paper (70 and 108 words); no book page is claimed for them. All model answers are mine.",
+    "teacherScript": "Hana is twelve years old and she lives in Aswan. Every morning she uses her tablet to check the weather and to read the news with her father. After school she does her homework on the computer, and then she calls her cousin in Cairo. She says that technology helps her to learn, but she never uses her phone after nine o'clock.",
+    "skipped": "The story section (question 5, 3 marks) is not included: the table asks for three open-ended questions on the set story, and no set story for the first preparatory year exists in the 2026/2027 library (the book list for this grade holds only English 1, English 2, Arabic and Japanese student books). The paper therefore carries 27 of the table's 30 marks.",
     "questions": [
         {
             "n": 1,
@@ -14,13 +32,11 @@ export const paper: ModelPaper = {
             "options": [],
             "answer": null,
             "why": "Listening text written for this paper (66 words) on the topic of Unit 1 «Life in a Digital World», as the table requires a listening text of 60-70 words with three sentences of one deletion each.",
-            "passage": "Hana is twelve years old and she lives in Aswan. Every morning she uses her tablet to check the weather and to read the news with her father. After school she does her homework on the computer, and then she calls her cousin in Cairo. She says that technology helps her to learn, but she never uses her phone after nine o'clock.",
-            "passageId": "prep1en1-listening",
             "scored": false,
             "type": "open",
+            "modelAnswer": "weather",
             "marks": 1,
-            "section": "A. Listening",
-            "modelAnswer": "weather"
+            "section": "A. Listening"
         },
         {
             "n": 2,
@@ -28,13 +44,11 @@ export const paper: ModelPaper = {
             "options": [],
             "answer": null,
             "why": "Listening text; second deletion sentence.",
-            "passage": "Hana is twelve years old and she lives in Aswan. Every morning she uses her tablet to check the weather and to read the news with her father. After school she does her homework on the computer, and then she calls her cousin in Cairo. She says that technology helps her to learn, but she never uses her phone after nine o'clock.",
-            "passageId": "prep1en1-listening",
             "scored": false,
             "type": "open",
+            "modelAnswer": "computer",
             "marks": 1,
-            "section": "A. Listening",
-            "modelAnswer": "computer"
+            "section": "A. Listening"
         },
         {
             "n": 3,
@@ -42,13 +56,11 @@ export const paper: ModelPaper = {
             "options": [],
             "answer": null,
             "why": "Listening text; third deletion sentence.",
-            "passage": "Hana is twelve years old and she lives in Aswan. Every morning she uses her tablet to check the weather and to read the news with her father. After school she does her homework on the computer, and then she calls her cousin in Cairo. She says that technology helps her to learn, but she never uses her phone after nine o'clock.",
-            "passageId": "prep1en1-listening",
             "scored": false,
             "type": "open",
+            "modelAnswer": "nine",
             "marks": 1,
-            "section": "A. Listening",
-            "modelAnswer": "nine"
+            "section": "A. Listening"
         },
         {
             "n": 4,
@@ -121,12 +133,12 @@ export const paper: ModelPaper = {
             "answer": null,
             "why": "Reading exercise 3: an unseen text of 60-70 words with four deletions and a box of five words; vocabulary of Units 1-2.",
             "passage": "My name is Youssef and I am in the first year of preparatory school. I have a small (1) ______ that I use for school. Every evening I (2) ______ my lessons on it, and I write my homework in a notebook. My favourite subject is science because I like to (3) ______ new things. On Friday I (4) ______ my friends at the club, and we play football together.",
-            "passageId": "prep1en1-box",
             "scored": false,
             "type": "open",
+            "modelAnswer": "tablet",
+            "passageId": "prep1en1-box",
             "marks": 1,
-            "section": "B. Reading",
-            "modelAnswer": "tablet"
+            "section": "B. Reading"
         },
         {
             "n": 9,
@@ -135,12 +147,12 @@ export const paper: ModelPaper = {
             "answer": null,
             "why": "Reading exercise 3, second deletion.",
             "passage": "My name is Youssef and I am in the first year of preparatory school. I have a small (1) ______ that I use for school. Every evening I (2) ______ my lessons on it, and I write my homework in a notebook. My favourite subject is science because I like to (3) ______ new things. On Friday I (4) ______ my friends at the club, and we play football together.",
-            "passageId": "prep1en1-box",
             "scored": false,
             "type": "open",
+            "modelAnswer": "study",
+            "passageId": "prep1en1-box",
             "marks": 1,
-            "section": "B. Reading",
-            "modelAnswer": "study"
+            "section": "B. Reading"
         },
         {
             "n": 10,
@@ -149,12 +161,12 @@ export const paper: ModelPaper = {
             "answer": null,
             "why": "Reading exercise 3, third deletion.",
             "passage": "My name is Youssef and I am in the first year of preparatory school. I have a small (1) ______ that I use for school. Every evening I (2) ______ my lessons on it, and I write my homework in a notebook. My favourite subject is science because I like to (3) ______ new things. On Friday I (4) ______ my friends at the club, and we play football together.",
-            "passageId": "prep1en1-box",
             "scored": false,
             "type": "open",
+            "modelAnswer": "discover",
+            "passageId": "prep1en1-box",
             "marks": 1,
-            "section": "B. Reading",
-            "modelAnswer": "discover"
+            "section": "B. Reading"
         },
         {
             "n": 11,
@@ -163,12 +175,12 @@ export const paper: ModelPaper = {
             "answer": null,
             "why": "Reading exercise 3, fourth deletion.",
             "passage": "My name is Youssef and I am in the first year of preparatory school. I have a small (1) ______ that I use for school. Every evening I (2) ______ my lessons on it, and I write my homework in a notebook. My favourite subject is science because I like to (3) ______ new things. On Friday I (4) ______ my friends at the club, and we play football together.",
-            "passageId": "prep1en1-box",
             "scored": false,
             "type": "open",
+            "modelAnswer": "meet",
+            "passageId": "prep1en1-box",
             "marks": 1,
-            "section": "B. Reading",
-            "modelAnswer": "meet"
+            "section": "B. Reading"
         },
         {
             "n": 12,
@@ -182,9 +194,9 @@ export const paper: ModelPaper = {
             "answer": 0,
             "why": "Reading exercise 4: an unseen text of 90-110 words (a short text about a role model), as the table requires. Reading skill: giving the main idea.",
             "passage": "Nour is thirteen and she lives in Alexandria. She loves reading, and her favourite books are about people who changed the world. Her role model is a doctor from her city who works in a small hospital and helps children for free. Last year Nour wrote a short biography of this doctor for a school project. Her teacher was very happy, and Nour read her text in front of the class. «I want to be like her,» Nour says. «I want to help people, and I want to study medicine.» Now Nour reads one book about medicine every month, and she writes new words in a small notebook.",
-            "passageId": "prep1en1-read2",
             "scored": true,
             "type": "mcq",
+            "passageId": "prep1en1-read2",
             "marks": 0.5,
             "section": "B. Reading"
         },
@@ -200,9 +212,9 @@ export const paper: ModelPaper = {
             "answer": 0,
             "why": "Reading exercise 4: an unseen text of 90-110 words (a short text about a role model), as the table requires. Reading skill: guessing the meaning of vocabulary in context.",
             "passage": "Nour is thirteen and she lives in Alexandria. She loves reading, and her favourite books are about people who changed the world. Her role model is a doctor from her city who works in a small hospital and helps children for free. Last year Nour wrote a short biography of this doctor for a school project. Her teacher was very happy, and Nour read her text in front of the class. «I want to be like her,» Nour says. «I want to help people, and I want to study medicine.» Now Nour reads one book about medicine every month, and she writes new words in a small notebook.",
-            "passageId": "prep1en1-read2",
             "scored": true,
             "type": "mcq",
+            "passageId": "prep1en1-read2",
             "marks": 0.5,
             "section": "B. Reading"
         },
@@ -213,12 +225,12 @@ export const paper: ModelPaper = {
             "answer": null,
             "why": "Reading exercise 4: an unseen text of 90-110 words (a short text about a role model), as the table requires. Reading skill: extracting specific information.",
             "passage": "Nour is thirteen and she lives in Alexandria. She loves reading, and her favourite books are about people who changed the world. Her role model is a doctor from her city who works in a small hospital and helps children for free. Last year Nour wrote a short biography of this doctor for a school project. Her teacher was very happy, and Nour read her text in front of the class. «I want to be like her,» Nour says. «I want to help people, and I want to study medicine.» Now Nour reads one book about medicine every month, and she writes new words in a small notebook.",
-            "passageId": "prep1en1-read2",
             "scored": false,
             "type": "open",
+            "modelAnswer": "In a small hospital in Alexandria.",
+            "passageId": "prep1en1-read2",
             "marks": 1,
-            "section": "B. Reading",
-            "modelAnswer": "In a small hospital in Alexandria."
+            "section": "B. Reading"
         },
         {
             "n": 15,
@@ -227,12 +239,12 @@ export const paper: ModelPaper = {
             "answer": null,
             "why": "Reading exercise 4: an unseen text of 90-110 words (a short text about a role model), as the table requires. Reading skill: extracting specific information.",
             "passage": "Nour is thirteen and she lives in Alexandria. She loves reading, and her favourite books are about people who changed the world. Her role model is a doctor from her city who works in a small hospital and helps children for free. Last year Nour wrote a short biography of this doctor for a school project. Her teacher was very happy, and Nour read her text in front of the class. «I want to be like her,» Nour says. «I want to help people, and I want to study medicine.» Now Nour reads one book about medicine every month, and she writes new words in a small notebook.",
-            "passageId": "prep1en1-read2",
             "scored": false,
             "type": "open",
+            "modelAnswer": "She wrote a short biography of the doctor.",
+            "passageId": "prep1en1-read2",
             "marks": 1,
-            "section": "B. Reading",
-            "modelAnswer": "She wrote a short biography of the doctor."
+            "section": "B. Reading"
         },
         {
             "n": 16,
@@ -241,12 +253,12 @@ export const paper: ModelPaper = {
             "answer": null,
             "why": "Reading exercise 4: an unseen text of 90-110 words (a short text about a role model), as the table requires. Reading skill: using evidence to make an inference.",
             "passage": "Nour is thirteen and she lives in Alexandria. She loves reading, and her favourite books are about people who changed the world. Her role model is a doctor from her city who works in a small hospital and helps children for free. Last year Nour wrote a short biography of this doctor for a school project. Her teacher was very happy, and Nour read her text in front of the class. «I want to be like her,» Nour says. «I want to help people, and I want to study medicine.» Now Nour reads one book about medicine every month, and she writes new words in a small notebook.",
-            "passageId": "prep1en1-read2",
             "scored": false,
             "type": "open",
+            "modelAnswer": "She is hard-working and she wants to help other people.",
+            "passageId": "prep1en1-read2",
             "marks": 1,
-            "section": "B. Reading",
-            "modelAnswer": "She is hard-working and she wants to help other people."
+            "section": "B. Reading"
         },
         {
             "n": 17,
@@ -256,9 +268,9 @@ export const paper: ModelPaper = {
             "why": "Reading exercise 4: an unseen text of 90-110 words (a short text about a role model), as the table requires. Reading skill: giving or supporting an opinion with reasons.",
             "scored": false,
             "type": "open",
+            "modelAnswer": "Because she wants to study medicine and become a doctor like her role model, so she prepares herself from now.",
             "marks": 1,
-            "section": "B. Reading",
-            "modelAnswer": "Because she wants to study medicine and become a doctor like her role model, so she prepares herself from now."
+            "section": "B. Reading"
         },
         {
             "n": 18,
@@ -268,9 +280,9 @@ export const paper: ModelPaper = {
             "why": "Writing exercise 6; Unit 3 language: expressing liking with «fond of» and «like».",
             "scored": false,
             "type": "open",
+            "modelAnswer": "Nour likes reading.",
             "marks": 1,
-            "section": "C. Writing",
-            "modelAnswer": "Nour likes reading."
+            "section": "C. Writing"
         },
         {
             "n": 19,
@@ -280,9 +292,9 @@ export const paper: ModelPaper = {
             "why": "Writing exercise 6; Unit 1 language: questions with «How often» and the present simple.",
             "scored": false,
             "type": "open",
+            "modelAnswer": "How often does Nour read a book?",
             "marks": 1,
-            "section": "C. Writing",
-            "modelAnswer": "How often does Nour read a book?"
+            "section": "C. Writing"
         },
         {
             "n": 20,
@@ -292,9 +304,9 @@ export const paper: ModelPaper = {
             "why": "Writing exercise 6; Unit 2 language: joining ideas with «because».",
             "scored": false,
             "type": "open",
+            "modelAnswer": "Nour reads books about medicine because she wants to be a doctor.",
             "marks": 1,
-            "section": "C. Writing",
-            "modelAnswer": "Nour reads books about medicine because she wants to be a doctor."
+            "section": "C. Writing"
         },
         {
             "n": 21,
@@ -304,9 +316,9 @@ export const paper: ModelPaper = {
             "why": "Writing exercise 6; Unit 2 language: joining ideas with «but».",
             "scored": false,
             "type": "open",
+            "modelAnswer": "Nour's text was long, but it was interesting.",
             "marks": 1,
-            "section": "C. Writing",
-            "modelAnswer": "Nour's text was long, but it was interesting."
+            "section": "C. Writing"
         },
         {
             "n": 22,
@@ -315,12 +327,12 @@ export const paper: ModelPaper = {
             "answer": null,
             "why": "Writing exercise 7: a dialogue of three exchanges with three deletions (two stimuli and one response); topic from everyday school life, Units 1-2.",
             "passage": "Situation: You meet a new classmate at school and you want to know about his learning habits. Complete the dialogue.\nKarim: Hello! My name is Karim. I am new in this class.\nYou: (1) ______\nKarim: I study in the library every afternoon.\nYou: (2) ______\nKarim: My favourite subject is English, because I like reading stories.\nYou: (3) ______\nKarim: Yes, I would like to study with you. Thank you!",
-            "passageId": "prep1en1-dialogue",
             "scored": false,
             "type": "open",
+            "modelAnswer": "Where do you study every afternoon?",
+            "passageId": "prep1en1-dialogue",
             "marks": 1,
-            "section": "C. Writing",
-            "modelAnswer": "Where do you study every afternoon?"
+            "section": "C. Writing"
         },
         {
             "n": 23,
@@ -329,12 +341,12 @@ export const paper: ModelPaper = {
             "answer": null,
             "why": "Writing exercise 7, second deletion.",
             "passage": "Situation: You meet a new classmate at school and you want to know about his learning habits. Complete the dialogue.\nKarim: Hello! My name is Karim. I am new in this class.\nYou: (1) ______\nKarim: I study in the library every afternoon.\nYou: (2) ______\nKarim: My favourite subject is English, because I like reading stories.\nYou: (3) ______\nKarim: Yes, I would like to study with you. Thank you!",
-            "passageId": "prep1en1-dialogue",
             "scored": false,
             "type": "open",
+            "modelAnswer": "What is your favourite subject?",
+            "passageId": "prep1en1-dialogue",
             "marks": 1,
-            "section": "C. Writing",
-            "modelAnswer": "What is your favourite subject?"
+            "section": "C. Writing"
         },
         {
             "n": 24,
@@ -343,12 +355,12 @@ export const paper: ModelPaper = {
             "answer": null,
             "why": "Writing exercise 7, third deletion.",
             "passage": "Situation: You meet a new classmate at school and you want to know about his learning habits. Complete the dialogue.\nKarim: Hello! My name is Karim. I am new in this class.\nYou: (1) ______\nKarim: I study in the library every afternoon.\nYou: (2) ______\nKarim: My favourite subject is English, because I like reading stories.\nYou: (3) ______\nKarim: Yes, I would like to study with you. Thank you!",
-            "passageId": "prep1en1-dialogue",
             "scored": false,
             "type": "open",
+            "modelAnswer": "Would you like to study together tomorrow?",
+            "passageId": "prep1en1-dialogue",
             "marks": 1,
-            "section": "C. Writing",
-            "modelAnswer": "Would you like to study together tomorrow?"
+            "section": "C. Writing"
         },
         {
             "n": 25,
@@ -358,25 +370,9 @@ export const paper: ModelPaper = {
             "why": "Writing exercise 8: a text of not less than 90 words on a topic related to what students have studied (Units 1-2: digital world, learning to learn), as the table requires (4 marks: relevance, vocabulary and spelling, punctuation, grammar).",
             "scored": false,
             "type": "open",
+            "modelAnswer": "I study every day after school, usually in my room, and sometimes in the school library with my friends. I start with the homework that I find difficult, because I am still fresh. Then I read my English lesson aloud and I write the new words in a small notebook. I also use a tablet to listen to short texts in English, and I repeat the words after the speaker. My sister helps me when I do not understand a grammar rule, and my father asks me questions about the lesson on Friday. I think that learning is easier when you study a little every day, and when somebody helps you.",
             "marks": 4,
-            "section": "C. Writing",
-            "modelAnswer": "I study every day after school, usually in my room, and sometimes in the school library with my friends. I start with the homework that I find difficult, because I am still fresh. Then I read my English lesson aloud and I write the new words in a small notebook. I also use a tablet to listen to short texts in English, and I repeat the words after the speaker. My sister helps me when I do not understand a grammar rule, and my father asks me questions about the lesson on Friday. I think that learning is easier when you study a little every day, and when somebody helps you."
+            "section": "C. Writing"
         }
-    ],
-    "note": "Model paper, not issued by the ministry. The First Year Preparatory table prints: 30 marks, two hours. A. Listening 3: a listening text of 60-70 words with three sentences, each carrying one deletion (1 mark each). B. Reading 16: four multiple-choice vocabulary questions (4); an unseen text of 60-70 words with four deletions and a box of five words (4); an unseen text of 90-110 words with two multiple-choice questions at half a mark (1) and four open-ended questions at one mark (4); and the story questions (3). C. Writing 11: four rewriting items with the word in brackets (4); a dialogue of three exchanges with three deletions (3); a text of not less than 90 words (4, marked on relevance, vocabulary and spelling, punctuation, and grammar). 3+16+11 = 30 in the table. THIS PAPER CARRIES 27: the story section (question 5, 3 marks) is missing because no set story for this grade is available in the library, and the paper cannot invent one. Everything else is complete: 3 + 4 + 4 + 5 + 4 + 3 + 4 = 27, checked section by section; item count 25. SOURCES: the vocabulary and structure items come from the Term 1 student book «English 1» for the first preparatory year (units 1-3: Life in a Digital World, Learning to Learn, Role Models) and cite the unit and the skill and vocabulary lists printed on the book's self-reflection pages, because the copy in the library is a scan with no reliable printed page numbers in the extracted text. LISTENING: the table asks for a listening text of 60-70 words; the script (62 words) is printed in the listening items' passage field so the teacher can read it aloud, since a paper file cannot carry audio. TEXTS: the two reading texts and the dialogue are unseen texts written for this paper (70 and 108 words); no book page is claimed for them. All model answers are mine.",
-    "sections": [
-        {
-            "title": "A. Listening",
-            "marks": 3
-        },
-        {
-            "title": "B. Reading",
-            "marks": 13
-        },
-        {
-            "title": "C. Writing",
-            "marks": 11
-        }
-    ],
-    "minutes": 120
+    ]
 };

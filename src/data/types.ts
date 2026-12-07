@@ -103,4 +103,6 @@ export type ModelPaper = {
     note?: string;
     // النص القرائي للورقة لما يكون في حقل منفصل عن الأسئلة
     document?: string | null;
+    // نص الاستماع اللي المعلم بيقراه: مايتعرضش للطالب في أي شاشة، وبيتعرض في نسخة المعلم بس
+    teacherScript?: string | null;
 };
