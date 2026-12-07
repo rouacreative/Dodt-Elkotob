@@ -2231,3 +2231,9 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 
 /* صورة سؤال من البنك: بعرض كامل ومش محدودة بارتفاع ورقة الوزارة */
 .ex-paper .bwq-fig-full { width: 100%; max-width: 100%; max-height: none; margin-inline: 0; }
+
+/* تصحيح المقالي */
+.tch-grading { display: grid; gap: 12px; margin-top: 10px; }
+.tch-answer { border: 1px solid #e8dfd0; border-radius: 12px; padding: 10px; display: grid; gap: 6px; }
+.tch-q { margin: 0; font-weight: 700; }
+.tch-hint { margin: 0; font-size: 12px; color: #6b7280; background: #f7f4ee; border-radius: 8px; padding: 6px 8px; }

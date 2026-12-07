@@ -54,3 +54,28 @@ export const adminApi = {
     approve: (teacherId: string) => call<{ teacher: PendingTeacher }>('/api/admin', { action: 'approve', teacherId }),
     reject: (teacherId: string) => call<{ teacher: PendingTeacher }>('/api/admin', { action: 'reject', teacherId }),
 };
+
+export type AttemptRow = { id: string; student_name: string; status: string; score: string | null; max_score: string | null; submitted_at: string | null; pending: number };
+
+export type PaperItem = {
+    question_id: string;
+    n: number;
+    type: 'mcq' | 'mrq' | 'open';
+    text: string;
+    marks: string;
+    model_answer: string | null;
+    chosen: number[] | null;
+    answer_text: string | null;
+    auto_marks: string | null;
+    awarded_marks: string | null;
+    ai_suggested: string | null;
+    ai_reason: string | null;
+};
+
+export const gradeApi = {
+    attempts: (examId: string) => call<{ exam: { id: string; title: string }; attempts: AttemptRow[] }>('/api/grade', { action: 'attempts', examId }),
+    paper: (attemptId: string) => call<{ attempt: Record<string, unknown>; items: PaperItem[] }>('/api/grade', { action: 'paper', attemptId }),
+    suggest: (attemptId: string) => call<{ suggested: number }>('/api/grade', { action: 'suggest', attemptId }),
+    grade: (attemptId: string, questionId: string, marks: number) =>
+        call<{ score: number; maxScore: number; pending: number; status: string }>('/api/grade', { action: 'grade', attemptId, questionId, marks }),
+};

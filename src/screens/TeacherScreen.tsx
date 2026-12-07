@@ -3,7 +3,7 @@
 
 import { useEffect, useState } from 'react';
 import { auth, type ExamUser } from '../exams/auth';
-import { examsApi, type NewQuestion, type TeacherExam } from '../exams/api';
+import { examsApi, gradeApi, type AttemptRow, type NewQuestion, type PaperItem, type TeacherExam } from '../exams/api';
 import { SiteHead } from '../components/SiteHead';
 import { CONTACT_LINE, CONTACT_URL } from '../exams/contact';
 
@@ -21,6 +21,10 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
     const [draft, setDraft] = useState({ title: '', subject: '', grade: '', minutes: '' });
     const [question, setQuestion] = useState<NewQuestion>(emptyQuestion());
     const [notice, setNotice] = useState('');
+    const [attempts, setAttempts] = useState<AttemptRow[]>([]);
+    const [paperOf, setPaperOf] = useState<{ id: string; name: string } | null>(null);
+    const [items, setItems] = useState<PaperItem[]>([]);
+    const [draftMarks, setDraftMarks] = useState<Record<string, string>>({});
 
     useEffect(() => {
         let alive = true;
@@ -110,6 +114,69 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
             await loadExams();
         } catch (err) {
             setError(err instanceof Error ? err.message : 'تعذّر النشر');
+        } finally {
+            setBusy(false);
+        }
+    };
+
+    const loadAttempts = async (examId: string) => {
+        setBusy(true);
+        setError('');
+        try {
+            const data = await gradeApi.attempts(examId);
+            setAttempts(data.attempts);
+            setPaperOf(null);
+            setItems([]);
+            if (!data.attempts.length) setNotice('مفيش محاولات مسلّمة على الامتحان ده لسه.');
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر تحميل المحاولات');
+        } finally {
+            setBusy(false);
+        }
+    };
+
+    const openAttempt = async (attempt: AttemptRow) => {
+        setBusy(true);
+        setError('');
+        try {
+            await gradeApi.suggest(attempt.id);
+            const data = await gradeApi.paper(attempt.id);
+            setItems(data.items);
+            setPaperOf({ id: attempt.id, name: attempt.student_name });
+            const drafts: Record<string, string> = {};
+            data.items.forEach((item) => {
+                if (item.type === 'open') {
+                    const value = item.awarded_marks ?? item.ai_suggested;
+                    drafts[item.question_id] = value === null || value === undefined ? '' : String(Number(value));
+                }
+            });
+            setDraftMarks(drafts);
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر تحميل المحاولة');
+        } finally {
+            setBusy(false);
+        }
+    };
+
+    const saveMark = async (questionId: string, max: number) => {
+        if (!paperOf) return;
+        const value = Number(draftMarks[questionId]);
+        if (!Number.isFinite(value) || value < 0 || value > max) {
+            setError('الدرجة لازم تكون بين صفر ودرجة السؤال');
+            return;
+        }
+        setBusy(true);
+        setError('');
+        try {
+            const out = await gradeApi.grade(paperOf.id, questionId, value);
+            setNotice(`الدرجة اتحفظت. مجموع المحاولة ${out.score} من ${out.maxScore}${out.pending ? ` · فاضل ${out.pending} سؤال` : ' · التصحيح خلص'}`);
+            const data = await gradeApi.paper(paperOf.id);
+            setItems(data.items);
+            setAttempts((prev) => prev.map((row) => (row.id === paperOf.id
+                ? { ...row, score: String(out.score), max_score: String(out.maxScore), status: out.status, pending: out.pending }
+                : row)));
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر حفظ الدرجة');
         } finally {
             setBusy(false);
         }
@@ -206,6 +273,59 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                     <label>المدة (دقيقة)<input value={draft.minutes} onChange={(e) => setDraft({ ...draft, minutes: e.target.value })} inputMode="numeric" /></label>
                 </div>
                 <button type="button" className="tch-primary" onClick={createExam} disabled={busy || !draft.title}>اعمل الامتحان</button>
+            </section>
+
+            <section className="tch-card">
+                <h2>تصحيح المقالي</h2>
+                <p className="tch-sub">اختار امتحان، وبعدها المحاولة. الاقتراح تقدير من الكلمات المشتركة مع الإجابة النموذجية، مش موديل ذكاء اصطناعي، والدرجة النهائية بموافقتك أو بتعديلك.</p>
+                <div className="tch-row">
+                    {exams.filter((exam) => exam.status !== 'draft').map((exam) => (
+                        <button key={exam.id} type="button" className="tch-link" onClick={() => loadAttempts(exam.id)} disabled={busy}>
+                            {exam.title}
+                        </button>
+                    ))}
+                </div>
+                {attempts.length ? (
+                    <ul className="tch-list">
+                        {attempts.map((attempt) => (
+                            <li key={attempt.id} className={paperOf && paperOf.id === attempt.id ? 'is-on' : ''}>
+                                <button type="button" className="tch-item" onClick={() => openAttempt(attempt)} disabled={busy}>
+                                    <b>{attempt.student_name}</b>
+                                    <span>
+                                        {attempt.score === null ? 'من غير درجة' : `${Number(attempt.score)} من ${Number(attempt.max_score)}`}
+                                        {attempt.pending ? ` · فاضل ${attempt.pending} مقالي` : ' · مكتمل'}
+                                    </span>
+                                </button>
+                            </li>
+                        ))}
+                    </ul>
+                ) : null}
+                {paperOf ? (
+                    <div className="tch-grading">
+                        <p className="tch-sub">محاولة {paperOf.name}</p>
+                        {items.filter((item) => item.type === 'open').length === 0 ? <p className="tch-sub">الامتحان ده ملهوش أسئلة مقالية.</p> : null}
+                        {items.filter((item) => item.type === 'open').map((item) => (
+                            <div key={item.question_id} className="tch-answer">
+                                <p className="tch-q"><b>س{item.n}.</b> {item.text}</p>
+                                <p className="tch-sub">إجابة الطالب: {item.answer_text || 'مفيش إجابة'}</p>
+                                {item.model_answer ? <p className="tch-sub">الإجابة النموذجية: {item.model_answer}</p> : null}
+                                {item.ai_reason ? <p className="tch-hint">{item.ai_reason}</p> : null}
+                                <div className="tch-row">
+                                    <label>الدرجة من {Number(item.marks)}
+                                        <input
+                                            value={draftMarks[item.question_id] ?? ''}
+                                            onChange={(e) => setDraftMarks({ ...draftMarks, [item.question_id]: e.target.value })}
+                                            inputMode="decimal"
+                                        />
+                                    </label>
+                                    <button type="button" className="tch-primary" onClick={() => saveMark(item.question_id, Number(item.marks))} disabled={busy}>
+                                        {item.awarded_marks === null ? 'اعتمد الدرجة' : 'عدّل الدرجة'}
+                                    </button>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                ) : null}
             </section>
 
             <section className="tch-card">
