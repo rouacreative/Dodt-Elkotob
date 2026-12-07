@@ -8808,6 +8808,822 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس يذكر Food delivery وEducation technology وSustainable fashion. (ص٢٢)"
+        },
+        {
+            "id": "en2sreview2-955",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Which Arabic term translates « soft skills » ?",
+            "options": [
+                "المهارات المكتسبة",
+                "المهارات الشخصية",
+                "المهارات التقنية",
+                "المهارات اللغوية"
+            ],
+            "answer": 1,
+            "explain": "soft skills = المهارات الشخصية، وهي الصفات التي تساعد على التعامل مع الآخرين. (ص٨٧)"
+        },
+        {
+            "id": "en2sreview2-956",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "The correct Arabic for « sensational headlines » is ...",
+            "options": [
+                "العناوين الرئيسية العادية",
+                "العناوين الكاذبة",
+                "العناوين الرئيسية المثيرة",
+                "العناوين المتحيزة"
+            ],
+            "answer": 2,
+            "explain": "sensational تعني مثيرة، وheadlines هي العناوين الرئيسية. (ص٨٧)"
+        },
+        {
+            "id": "en2sreview2-957",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Which Arabic phrase translates « biased reporting » ?",
+            "options": [
+                "التقارير الصادقة",
+                "التقارير المتحيزة",
+                "التقارير العادية",
+                "التقارير المثيرة"
+            ],
+            "answer": 1,
+            "explain": "biased تعني متحيز، وreporting هي التقارير. (ص٨٧)"
+        },
+        {
+            "id": "en2sreview2-958",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "In item 72, « undermining trust in truthful journalism » means ...",
+            "options": [
+                "strengthening people’s confidence in honest journalism",
+                "building new newspapers",
+                "hiding the news from people",
+                "weakening people’s confidence in honest journalism"
+            ],
+            "answer": 3,
+            "explain": "undermine تعني يُقوّض أو يُضعف، أي يهدم الثقة. (ص٨٧)"
+        },
+        {
+            "id": "en2sreview2-959",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "The verb « mislead » in « can mislead audiences » means ...",
+            "options": [
+                "give wrong information so people believe something untrue",
+                "inform people correctly",
+                "entertain people",
+                "interview people"
+            ],
+            "answer": 0,
+            "explain": "mislead تعني تُضلل، أي تعطي معلومة خاطئة فيصدقها الناس. (ص٨٧)"
+        },
+        {
+            "id": "en2sreview2-960",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "The correct Arabic for « widespread destruction » is ...",
+            "options": [
+                "دمار محدود النطاق",
+                "ترميم واسع النطاق",
+                "دمار واسع النطاق",
+                "أضرار بسيطة"
+            ],
+            "answer": 2,
+            "explain": "widespread تعني واسع النطاق، وdestruction هي الدمار. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-961",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "In item 73, « shaking the ground violently » is translated as ...",
+            "options": [
+                "هز الأرض برفق",
+                "هز الأرض بعنف",
+                "هز الأرض ببطء",
+                "هز المباني بعنف"
+            ],
+            "answer": 1,
+            "explain": "violently تعني بعنف، أما برفق فتترجم gently. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-962",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Which Arabic phrase translates « collapsing buildings » ?",
+            "options": [
+                "ترميم المباني",
+                "بناء المباني",
+                "تنظيف المباني",
+                "انهيار المباني"
+            ],
+            "answer": 3,
+            "explain": "collapse تعني ينهار، أما ترميم فتترجم restoring. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-963",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "In item 73, « triggering tsunamis » means ...",
+            "options": [
+                "stopping giant sea waves",
+                "measuring giant sea waves",
+                "causing giant sea waves to happen",
+                "predicting earthquakes"
+            ],
+            "answer": 2,
+            "explain": "trigger تعني تُسبب أو تُطلق، أي تسبب حدوث موجات تسونامي. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-964",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "The correct English word for « الأعاصير » in item 74 is ...",
+            "options": [
+                "hurricanes",
+                "earthquakes",
+                "floods",
+                "tsunamis"
+            ],
+            "answer": 0,
+            "explain": "الأعاصير = hurricanes، أما earthquakes فالزلازل. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-965",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
+            "topic": "Translation",
+            "level": "متوسط",
+            "text": "Which English phrase means « أضرار جسيمة في المناطق الساحلية » ?",
+            "options": [
+                "significant damage in desert areas",
+                "significant damage in coastal areas",
+                "slight damage in coastal areas",
+                "heavy rain in coastal areas"
+            ],
+            "answer": 1,
+            "explain": "ساحلية = coastal، وجسيمة = significant، وليست desert. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-966",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the passage, the word « disseminating » means ...",
+            "options": [
+                "hiding information",
+                "selling newspapers",
+                "spreading information widely",
+                "checking facts"
+            ],
+            "answer": 2,
+            "explain": "disseminate تعني نشر المعلومة على نطاق واسع. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-967",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The passage says that social media’s « highlight reel » of people’s lives leads viewers to ...",
+            "options": [
+                "a full and accurate record of life",
+                "feelings of inadequacy and low self-esteem",
+                "greater trust in the media",
+                "better sleep and productivity"
+            ],
+            "answer": 1,
+            "explain": "النص: leading to feelings of inadequacy and low self-esteem among viewers. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-968",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the passage, exposure to violent media content has been linked to ...",
+            "options": [
+                "better sleep",
+                "higher productivity",
+                "stronger trust in news",
+                "increased aggression and desensitization"
+            ],
+            "answer": 3,
+            "explain": "النص: has been linked to increased aggression and desensitization, particularly young people. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-969",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "False information can go viral because content can be published without ...",
+            "options": [
+                "proper fact-checking",
+                "a computer",
+                "a newspaper",
+                "permission from the government"
+            ],
+            "answer": 0,
+            "explain": "النص: without proper fact-checking, false information can go viral. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-970",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In « This erodes trust in traditional news sources », « erodes » means ...",
+            "options": [
+                "suddenly increases",
+                "completely protects",
+                "gradually weakens",
+                "carefully measures"
+            ],
+            "answer": 2,
+            "explain": "erode تعني يتآكل أو يضعف تدريجيًا. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-971",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The passage says the constant need for media consumption can lead to ...",
+            "options": [
+                "improved concentration",
+                "information overload and addiction",
+                "stronger family relationships",
+                "less use of devices"
+            ],
+            "answer": 1,
+            "explain": "النص: can also lead to information overload and addiction. (ص٨٨)"
+        },
+        {
+            "id": "en2sreview2-972",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the passage, media-driven trends in fashion and lifestyle can ...",
+            "options": [
+                "strengthen individuality",
+                "have no effect on people",
+                "reduce consumerism",
+                "stifle individuality and promote consumerism"
+            ],
+            "answer": 3,
+            "explain": "النص: can stifle individuality and promote a culture of consumerism. (ص٨٩)"
+        },
+        {
+            "id": "en2sreview2-973",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which sentence uses a neutral and polite tone suitable for a formal report ?",
+            "options": [
+                "The staff were angry and refused to work.",
+                "It was found that staff morale was low and needs attention.",
+                "Everyone was furious!",
+                "The manager went crazy."
+            ],
+            "answer": 1,
+            "explain": "التقرير الرسمي يحتاج نبرة محايدة ومهذبة، لا لغة انفعالية. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-974",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which of these is a weak hook that should NOT open an essay ?",
+            "options": [
+                "The room was silent, but the air buzzed with tension.",
+                "I don’t know what to say.",
+                "The city never sleeps, and neither did I that night.",
+                "Her hands trembled as the envelope opened."
+            ],
+            "answer": 1,
+            "explain": "من اختيارات الدرس، «I don’t know what to say» مقدمة ضعيفة لا تصلح كافتتاحية. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-975",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "The two writing tasks at the end of Review 2 ask for an opinion essay about « Social media does more harm than good » and a descriptive essay about ...",
+            "options": [
+                "A time you felt proud of yourself",
+                "My favourite food",
+                "How to write a report",
+                "A day at school"
+            ],
+            "answer": 0,
+            "explain": "المهمة الثانية في ص٩٠ عنوانها A time you felt proud of yourself. (ص٩٠)"
+        },
+        {
+            "id": "en2sreview2-976",
+            "unit": "مراجعة ٢: الوحدات ٤–٦",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٨٩–٩٠",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase would weaken a formal report ?",
+            "options": [
+                "It is recommended that the school buy new computers.",
+                "Maybe we can, like, try something?",
+                "The findings show a 20% drop in attendance.",
+                "This report was prepared by the student council."
+            ],
+            "answer": 1,
+            "explain": "التقرير الرسمي يتجنب اللغة العامية وغير الحاسمة مثل Maybe we can, like. (ص٩٠)"
+        },
+        {
+            "id": "en2su4-969",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means « a set of articles or equipment needed for a specific purpose » ?",
+            "options": [
+                "kit",
+                "supplies",
+                "documents",
+                "preparedness"
+            ],
+            "answer": 0,
+            "explain": "kit هي حزمة الأدوات المجهزة لغرض معين مثل emergency kit. (ص٥٢)"
+        },
+        {
+            "id": "en2su4-970",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means « official papers or records that provide information or proof » ?",
+            "options": [
+                "supplies",
+                "documents",
+                "kit",
+                "perishable"
+            ],
+            "answer": 1,
+            "explain": "documents هي الأوراق الرسمية التي تثبت المعلومات. (ص٥٢)"
+        },
+        {
+            "id": "en2su4-971",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "« things that are needed for a particular purpose and are provided or stored » describes the word ...",
+            "options": [
+                "documents",
+                "kit",
+                "supplies",
+                "waterproof"
+            ],
+            "answer": 2,
+            "explain": "supplies هي المستلزمات التي تُخزن وتُستخدم عند الحاجة. (ص٥٢)"
+        },
+        {
+            "id": "en2su4-972",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "« likely to decay or go bad quickly, usually referring to food » describes the word ...",
+            "options": [
+                "waterproof",
+                "supplies",
+                "documents",
+                "perishable"
+            ],
+            "answer": 3,
+            "explain": "perishable تعني سريع التلف، ويُستخدم مع الطعام. (ص٥٢)"
+        },
+        {
+            "id": "en2su4-973",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "« not allowing water to pass through it » describes the word ...",
+            "options": [
+                "waterproof",
+                "perishable",
+                "supplies",
+                "documents"
+            ],
+            "answer": 0,
+            "explain": "waterproof تعني مقاوم للماء، ومنها waterproof container. (ص٥٢)"
+        },
+        {
+            "id": "en2su4-974",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the lesson’s emergency kit, besides water and food, families should include ...",
+            "options": [
+                "games and toys",
+                "books and pens",
+                "flashlights, batteries and first aid supplies",
+                "cooking oil and spices"
+            ],
+            "answer": 2,
+            "explain": "الدرس يذكر flashlights وbatteries وfirst aid supplies داخل حزمة الطوارئ. (ص٥٢)"
+        },
+        {
+            "id": "en2su4-975",
+            "unit": "الوحدة الرابعة: Natural Disasters",
+            "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the speaking task, the 5-point emergency plan must use which vocabulary ?",
+            "options": [
+                "emergency kit, contact person, first aid, stored water, documents",
+                "title, hook, thesis, conclusion, findings",
+                "inventory, pitch, funding, rental, competition",
+                "creative, resilient, reliable, vital, ambitious"
+            ],
+            "answer": 0,
+            "explain": "مهمة التحدث في ص٥٣ تطلب استخدام: emergency kit, contact person, first aid, stored water, documents. (ص٥٣)"
+        },
+        {
+            "id": "en2su6-969",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the lesson’s True/False task, « Only artists and writers need to be creative » is ...",
+            "options": [
+                "false, because creativity is useful in many jobs",
+                "true, because only artists create things",
+                "true, because writers are artists",
+                "false, because creativity is not a skill"
+            ],
+            "answer": 0,
+            "explain": "الإبداع مطلوب في وظائف كثيرة وليس للفنانين والكتّاب فقط. (ص٧٦)"
+        },
+        {
+            "id": "en2su6-970",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "The statement « It’s not important to be organized at work » is wrong because being organized ...",
+            "options": [
+                "is not needed at all",
+                "is important in many jobs",
+                "is only for managers",
+                "slows down teamwork"
+            ],
+            "answer": 1,
+            "explain": "الدرس يعتبر التنظيم مهارة مهمة في العمل، لذلك العبارة خاطئة. (ص٧٦)"
+        },
+        {
+            "id": "en2su6-971",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "« Being ambitious is a bad quality in the workplace » is false because « ambitious » means ...",
+            "options": [
+                "avoiding responsibility",
+                "working alone",
+                "having a strong desire to succeed",
+                "recovering from failure"
+            ],
+            "answer": 2,
+            "explain": "ambitious تعني الطموح، أي الرغبة القوية في النجاح، وهي صفة إيجابية. (ص٧٦)"
+        },
+        {
+            "id": "en2su6-972",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "According to the lesson, teamwork is ...",
+            "options": [
+                "an important skill in many jobs",
+                "only needed in sport",
+                "not needed at work",
+                "the same as ambition"
+            ],
+            "answer": 0,
+            "explain": "عبارة الدرس: Teamwork is an important skill in many jobs. (ص٧٦)"
+        },
+        {
+            "id": "en2su6-973",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which quality helps an employee keep working after a serious setback ?",
+            "options": [
+                "ambition",
+                "reliability",
+                "resilience",
+                "creativity"
+            ],
+            "answer": 2,
+            "explain": "resilient تعني القادر على التعافي سريعًا من الصعاب، أي يتابع بعد الانتكاسة. (ص٧٦)"
+        },
+        {
+            "id": "en2su6-974",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "An employer wants a « cooperative » team member. This means the person ...",
+            "options": [
+                "prefers to work alone",
+                "shares work and helps colleagues",
+                "only follows orders",
+                "changes jobs often"
+            ],
+            "answer": 1,
+            "explain": "cooperative تعني المستعد للعمل مع الآخرين ومساعدتهم كفريق. (ص٧٦)"
+        },
+        {
+            "id": "en2su6-975",
+            "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
+            "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the matching task, which pair is correct ?",
+            "options": [
+                "creative = can be trusted to do something well",
+                "vital = willing to work with others",
+                "reliable = can be trusted to do something well or on time",
+                "cooperative = extremely important"
+            ],
+            "answer": 2,
+            "explain": "reliable = can be trusted to do something well or on time، وباقي الأزواج مخلوطة. (ص٧٦)"
+        },
+        {
+            "id": "en2sreview1-961",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which of the following is the most effective way to improve the readability of a long blog post ?",
+            "options": [
+                "Using complex technical terms",
+                "Breaking up content with subheadings, short paragraphs, and bullet points",
+                "Using one large block of text",
+                "Ignoring formatting and focusing only on the text"
+            ],
+            "answer": 1,
+            "explain": "تقسيم النص بعناوين فرعية وفقرات قصيرة ونقاط يسهّل القراءة. (ص٤٦)"
+        },
+        {
+            "id": "en2sreview1-962",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Why is it important to include relevant keywords in your blog post ?",
+            "options": [
+                "They are a way to hide spam from search engines.",
+                "They are a mandatory part of every blog template.",
+                "They help search engines understand the topic of your content, which can improve your ranking.",
+                "They make the post longer and more detailed."
+            ],
+            "answer": 2,
+            "explain": "الكلمات المفتاحية تساعد محركات البحث على فهم الموضوع فيتحسن ترتيب المقال. (ص٤٦)"
+        },
+        {
+            "id": "en2sreview1-963",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase is appropriate for stating the purpose of an email ?",
+            "options": [
+                "I don’t know why I’m writing",
+                "Maybe you’ll read this",
+                "Just wanted to say hi",
+                "I am writing to request a meeting."
+            ],
+            "answer": 3,
+            "explain": "عبارة I am writing to request… تحدد الغرض من الإيميل بوضوح. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-964",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "To politely ask for information, you should say ...",
+            "options": [
+                "Tell me now",
+                "I need it yesterday",
+                "Could you please send the report?",
+                "Give me the report"
+            ],
+            "answer": 2,
+            "explain": "الطلب المهذب يستخدم Could you please… بدل الأوامر المباشرة. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-965",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which closing is most appropriate for a formal business email ?",
+            "options": [
+                "Love, Sarah",
+                "Best regards, Ali Hassan",
+                "Bye!",
+                "See you!"
+            ],
+            "answer": 1,
+            "explain": "الخاتمة الرسمية هي Best regards مع الاسم الكامل. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-966",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase is commonly used to express belief or opinion in a blog ?",
+            "options": [
+                "I don’t care",
+                "Maybe someone will",
+                "It’s not important",
+                "I think / I believe"
+            ],
+            "answer": 3,
+            "explain": "التعبير عن الرأي في المدونة يكون بعبارات مثل I think وI believe. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-967",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "« Students will learn to solve problems using technology, not just memorize facts » shows a focus on improving ---------- skills.",
+            "options": [
+                "computing",
+                "critical thinking",
+                "sleeping",
+                "copying"
+            ],
+            "answer": 1,
+            "explain": "حل المشكلات بدل الحفظ يدل على مهارات التفكير النقدي critical thinking. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-968",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "A strong blog post about education reform should include ---------- such as communication and teamwork.",
+            "options": [
+                "soft skills",
+                "video games",
+                "holidays",
+                "punishments"
+            ],
+            "answer": 0,
+            "explain": "التواصل والعمل الجماعي من المهارات الشخصية soft skills. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-969",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "The word « ---------- » refers to building students’ abilities and knowledge for the future.",
+            "options": [
+                "tradition",
+                "silence",
+                "human capital",
+                "entertainment"
+            ],
+            "answer": 2,
+            "explain": "human capital تعني بناء قدرات الطلاب ومعرفتهم للمستقبل. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-970",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which of the following is NOT recommended when you write a blog post ?",
+            "options": [
+                "Using one large block of text",
+                "Using subheadings",
+                "Using bullet points",
+                "Using short paragraphs"
+            ],
+            "answer": 0,
+            "explain": "الدرس ينصح بتجنب كتلة نص واحدة كبيرة لأنها تصعّب القراءة. (ص٤٦)"
+        },
+        {
+            "id": "en2sreview1-971",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "The writing task in the lesson asks for a blog post of about ---------- words.",
+            "options": [
+                "50 - 70",
+                "300 - 350",
+                "500 - 600",
+                "150 - 180"
+            ],
+            "answer": 3,
+            "explain": "المهمة تطلب مدونة من ١٥٠ إلى ١٨٠ كلمة. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-972",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "The topic given for the blog post in the writing task is ...",
+            "options": [
+                "Social media does more harm than good",
+                "A time you felt proud of yourself",
+                "Enhancing brand reputation",
+                "Egypt Vision 2030"
+            ],
+            "answer": 2,
+            "explain": "عنوان المهمة: Enhancing brand reputation. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-973",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which phrase is NOT suitable for expressing an opinion in a blog post ?",
+            "options": [
+                "I think",
+                "I believe",
+                "In my opinion",
+                "I don’t care"
+            ],
+            "answer": 3,
+            "explain": "من اختيارات الدرس، «I don’t care» لا تعبّر عن رأي مناسب في مدونة. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-974",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "In the lesson, « critical thinking » means ...",
+            "options": [
+                "memorizing facts by heart",
+                "the ability to analyse information and solve problems logically",
+                "using technology only",
+                "working in teams"
+            ],
+            "answer": 1,
+            "explain": "critical thinking هي تحليل المعلومات وحل المشكلات بمنطق. (ص٤٧)"
+        },
+        {
+            "id": "en2sreview1-975",
+            "unit": "مراجعة ١: الوحدات ١–٣",
+            "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
+            "topic": "Writing",
+            "level": "متوسط",
+            "text": "Which of these is an example of « human capital » ?",
+            "options": [
+                "money kept in a bank",
+                "buildings and machines",
+                "students’ knowledge and abilities built for the future",
+                "natural resources like water"
+            ],
+            "answer": 2,
+            "explain": "human capital هي قدرات الناس ومعرفتهم، وليست مالًا أو مباني. (ص٤٧)"
         }
     ]
 };
