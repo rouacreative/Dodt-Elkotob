@@ -9352,6 +9352,358 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من تدريب المفردات: الأدوات اللي بيستخدموها هي الحساسات (sensors). (ص٩١)"
+        },
+        {
+            "id": "eng2p-1038",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "As the sun set, the children gathered to leave the island, agreeing that their ... grew stronger.",
+            "options": [
+                "friendship",
+                "boat",
+                "hunger",
+                "map"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة القصة: هم اتفقوا إن صداقتهم بقت أقوى بعد المغامرة. (ص٩٣)"
+        },
+        {
+            "id": "eng2p-1039",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Hany said that leadership is about caring for others and helping them ...",
+            "options": [
+                "hide",
+                "shine",
+                "disappear",
+                "cry"
+            ],
+            "answer": 1,
+            "explain": "هاني قال إن القيادة مش إنك تكون الأعلى صوتًا، لكن إنك تهتم بالناس وتساعدهم يلمعوا. (ص٩٣)"
+        },
+        {
+            "id": "eng2p-1040",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "What colour was the sky when the friends sailed home?",
+            "options": [
+                "gray",
+                "pink",
+                "dark",
+                "cloudy"
+            ],
+            "answer": 2,
+            "explain": "القصة بتقول إنهم رجعوا بالمركب تحت سما لونها وردي (pink). (ص٩٣)"
+        },
+        {
+            "id": "eng2p-1041",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "From that day, the four friends became known as \"The Island ...\"",
+            "options": [
+                "Teachers",
+                "Explorers",
+                "Chiefs",
+                "Builders"
+            ],
+            "answer": 3,
+            "explain": "من يومها الأربعة اتعرفوا باسم The Island Explorers. (ص٩٣)"
+        },
+        {
+            "id": "eng2p-1042",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "According to Hany, leadership is not about being the loudest; it is about ...",
+            "options": [
+                "caring for others and helping them shine",
+                "giving orders to everyone",
+                "sailing the fastest boat",
+                "drawing the best maps"
+            ],
+            "answer": 0,
+            "explain": "هاني حدد معنى القيادة الحقيقي: الاهتمام بالآخرين ومساعدتهم على النجاح. (ص٩٢)"
+        },
+        {
+            "id": "eng2p-1043",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "What did Malik add about creativity?",
+            "options": [
+                "It should be kept secret",
+                "It makes every adventure more fun",
+                "It is only useful for artists",
+                "It is not important for teamwork"
+            ],
+            "answer": 1,
+            "explain": "مالك ضاف إن الإبداع بيخلي كل مغامرة أمتع. (ص٩٢)"
+        },
+        {
+            "id": "eng2p-1044",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "How did the friends feel as they sailed back home?",
+            "options": [
+                "They were afraid of the sea",
+                "Their hearts were full of joy and appreciation",
+                "They were angry with each other",
+                "They were sorry they had gone"
+            ],
+            "answer": 2,
+            "explain": "القصة بتقول إن قلوبهم كانت مليانة فرح وتقدير للعالم ولبعض. (ص٩٢)"
+        },
+        {
+            "id": "eng2p-1045",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "What did the friends do back in the village?",
+            "options": [
+                "They sold the island map",
+                "They shared their story and inspired other children to explore, create and lead with kindness",
+                "They kept their adventure a secret",
+                "They went back to the island at once"
+            ],
+            "answer": 3,
+            "explain": "لما رجعوا القرية حكوا قصتهم وألهموا أطفال تانيين يستكشفوا ويبدعوا ويقودوا باللطف. (ص٩٢)"
+        },
+        {
+            "id": "eng2p-1046",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "What do the four friends always remind others to do?",
+            "options": [
+                "Appreciate freedom, show respect and let their creativity lead the way",
+                "Stay at home and read books",
+                "Never work in a team",
+                "Avoid adventures"
+            ],
+            "answer": 0,
+            "explain": "الأصدقاء الأربعة دايمًا بيفكّروا غيرهم إنهم يقدّروا الحرية ويحترموا ويخلّوا إبداعهم يقودهم. (ص٩٢)"
+        },
+        {
+            "id": "eng2p-1047",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "Chapter Three of the story is called ...",
+            "options": [
+                "Inspiring Success",
+                "Teamwork",
+                "Freedom and Friendship",
+                "Different, but connected"
+            ],
+            "answer": 1,
+            "explain": "عنوان الفصل التالت هو Teamwork. (ص٩٢)"
+        },
+        {
+            "id": "eng2p-1048",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Story Time: The Adventure of the Hidden Island",
+            "topic": "The Adventure of the Hidden Island",
+            "level": "متوسط",
+            "text": "What grew stronger during the friends' adventure?",
+            "options": [
+                "Their hunger",
+                "Their friendship",
+                "Their fear of the sea",
+                "Their boat"
+            ],
+            "answer": 2,
+            "explain": "القصة بتقول إن صداقتهم كبرت وبقت أقوى بعد الرحلة. (ص٩٢)"
+        },
+        {
+            "id": "eng2p-1049",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "What competition did the teacher tell the students about?",
+            "options": [
+                "A football competition",
+                "A student competition for young inventors",
+                "A writing competition for teachers",
+                "A singing competition"
+            ],
+            "answer": 3,
+            "explain": "زينة سألت عن مسابقة الطلبة للمخترعين الشباب اللي المدرسة قالت عليها. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1050",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "What did the teacher say the students should do together?",
+            "options": [
+                "Brainstorm",
+                "Buy new tools",
+                "Copy an old invention",
+                "Travel abroad"
+            ],
+            "answer": 0,
+            "explain": "لينا قالت إن المدرسة قالت إنهم لو عملوا عصف ذهني (brainstorm) مع بعض ممكن يطلعوا بفكرة عظيمة. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1051",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "What did a student create last year?",
+            "options": [
+                "A new kind of phone",
+                "A water-saving device",
+                "A solar-powered backpack",
+                "A robot that talks"
+            ],
+            "answer": 1,
+            "explain": "زينة قالت إن طالبة عملت جهاز لتوفير المية السنة اللي فاتت. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1052",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "What effect did that student's innovation have?",
+            "options": [
+                "It was sold in other countries",
+                "It made a big impact on her town",
+                "It won a football match",
+                "It changed the school timetable"
+            ],
+            "answer": 2,
+            "explain": "الاختراع عمل تأثير كبير على مدينتها. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1053",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "Lina imagines a design she would make with more time. It is ...",
+            "options": [
+                "A water-saving device",
+                "A solar-powered backpack",
+                "A talking robot",
+                "A new school bag"
+            ],
+            "answer": 3,
+            "explain": "لينا قالت إنها لو كان عندها وقت أكتر كانت هتصمم شنطة تعمل بالطاقة الشمسية. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1054",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "What would help the girls test how their idea works?",
+            "options": [
+                "Building a simple model",
+                "Writing a long report",
+                "Asking their parents to buy it",
+                "Watching a film"
+            ],
+            "answer": 0,
+            "explain": "زينة اقترحت إنهم لو بنوا موديل بسيط يقدروا يختبروا إزاي بيشتغل. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1055",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "What will help them know how to improve their innovation?",
+            "options": [
+                "A longer holiday",
+                "Honest feedback",
+                "More homework",
+                "A bigger classroom"
+            ],
+            "answer": 1,
+            "explain": "لينا قالت إنهم لو خدوا رأي صادق (honest feedback) هيعرفوا يحسّنوا الفكرة. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1056",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "According to Zeina, innovations do not have to be perfect at first; they just need to ...",
+            "options": [
+                "be expensive",
+                "solve a real problem",
+                "look beautiful",
+                "be famous"
+            ],
+            "answer": 2,
+            "explain": "زينة قالت إن الابتكار مش لازم يكون كامل من الأول، المهم إنه يحل مشكلة حقيقية. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1057",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "What might happen if they keep trying?",
+            "options": [
+                "They will certainly win a prize",
+                "They might make something useful for lots of people",
+                "They will stop learning",
+                "They will lose their idea"
+            ],
+            "answer": 3,
+            "explain": "لينا ختمت: لو فضلنا نحاول ممكن نعمل حاجة مفيدة لناس كتير. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1058",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "According to the Conversation Tip, \"if\" sentences help you ...",
+            "options": [
+                "explore creative thoughts without sounding too direct",
+                "change the subject politely",
+                "avoid answering questions",
+                "speak much faster"
+            ],
+            "answer": 0,
+            "explain": "نصيحة المحادثة: جمل if بتساعدك تعرض أفكارك الإبداعية من غير ما تبان مباشر أو قاطع. (ص٩٤)"
+        },
+        {
+            "id": "eng2p-1059",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Let's Talk: Young Innovators",
+            "topic": "Young Innovators",
+            "level": "متوسط",
+            "text": "The tip's example \"If we had more time, we could test more ideas\" uses ...",
+            "options": [
+                "the imperative",
+                "the second conditional",
+                "the first conditional",
+                "the past perfect"
+            ],
+            "answer": 1,
+            "explain": "المثال فيه if + past simple (had) + could، وده الـsecond conditional اللي بيستخدم للحالات الخيالية. (ص٩٤)"
         }
     ]
 };
