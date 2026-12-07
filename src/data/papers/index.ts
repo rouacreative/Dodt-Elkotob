@@ -108,6 +108,7 @@ import { paper as p103 } from './sec-3-history-spec-1';
 import { paper as p104 } from './sec-2-german-2-spec-1';
 import { paper as p105 } from './sec-3-statistics-spec-1';
 import { paper as p106 } from './sec-3-physics-spec-1';
+import { paper as p107 } from './sec-2-french-2-spec-1';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -217,6 +218,7 @@ const RAW: ModelPaper[] = [
     p104,
     p105,
     p106,
+    p107,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
