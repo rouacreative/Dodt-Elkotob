@@ -6,7 +6,7 @@ export const images: Record<string, string> = {
 export const paper: ModelPaper = {
     "id": "sec-2--geography--spec-paper-1",
     "title": "الجغرافيا — الصف الثاني الثانوي — ورقة على مواصفة الامتحان الرسمية",
-    "subject": "الجغرافيا",
+    "subject": "جغرافيا التنمية",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Geography_sec_2.pdf",
     "minutes": 120,
     "sections": [
