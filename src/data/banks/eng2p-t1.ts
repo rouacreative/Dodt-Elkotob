@@ -4408,6 +4408,470 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "People create a digital trail جملة مبنية للمعلوم (Active)، والدرج بيحولها لـ A digital trail is created by people. (ص٣٠)"
+        },
+        {
+            "id": "eng2p-729",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "Managing Your Online Data",
+            "level": "متوسط",
+            "text": "When you post pictures, write comments or like videos on social media, you leave behind ...",
+            "options": [
+                "clues about what you like, what you think and who you are",
+                "only your password",
+                "nothing that anyone can see",
+                "a copy of your school books"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن البوست والتعليقات واللايكات بتسيب وراها clues عن اللي بتحبه وتفكيرك وشخصيتك. (ص٣١)"
+        },
+        {
+            "id": "eng2p-730",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "Managing Your Online Data",
+            "level": "متوسط",
+            "text": "Active footprints happen when ...",
+            "options": [
+                "you delete your account",
+                "you choose to share something online",
+                "websites collect information without your knowing",
+                "you turn off your phone"
+            ],
+            "answer": 1,
+            "explain": "الـActive footprints بتحصل لما انت تختار تشارك حاجة أونلاين بنفسك. (ص٣١)"
+        },
+        {
+            "id": "eng2p-731",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "Managing Your Online Data",
+            "level": "متوسط",
+            "text": "Passive footprints happen ...",
+            "options": [
+                "when you write a comment",
+                "without your knowing, like when websites collect information about what you look for",
+                "only when you post a photo",
+                "when you like a video"
+            ],
+            "answer": 2,
+            "explain": "الـPassive footprints بتحصل من غير ما تعرف، زي لما المواقع تجمع معلومات عن اللي بتدور عليه. (ص٣١)"
+        },
+        {
+            "id": "eng2p-732",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "Managing Your Online Data",
+            "level": "متوسط",
+            "text": "Everything you do online helps build ...",
+            "options": [
+                "your school timetable",
+                "your online identity",
+                "your password",
+                "your phone battery"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن كل حاجة بتعملها أونلاين بتساعد تبني الـonline identity بتاعتك. (ص٣١)"
+        },
+        {
+            "id": "eng2p-733",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "Managing Your Online Data",
+            "level": "متوسط",
+            "text": "According to the text, who might look at your posts and get an idea of who you are?",
+            "options": [
+                "Friends, teachers or even future schools",
+                "Only strangers from other countries",
+                "Nobody at all",
+                "Only your parents"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إن صحابك ومدرسينك وحتى مدارس مستقبلية ممكن يبصوا على بوستاتك. (ص٣١)"
+        },
+        {
+            "id": "eng2p-734",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "Managing Your Online Data",
+            "level": "متوسط",
+            "text": "Why is it important to think before you share anything online?",
+            "options": [
+                "Because posts cannot be traced",
+                "Because social media is forever, so a post can stay online",
+                "Because posts disappear in one hour",
+                "Because only your friends can see them"
+            ],
+            "answer": 1,
+            "explain": "النص بيأكد إن السوشيال ميديا fun بس كمان forever، فلازم تفكر قبل ما تشارك. (ص٣١)"
+        },
+        {
+            "id": "eng2p-735",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "Managing Your Online Data",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, \"online identity\" means ...",
+            "options": [
+                "to gather items over time",
+                "the way a person presents themselves on the internet",
+                "a small piece of information that helps you solve a problem",
+                "for all time; always"
+            ],
+            "answer": 2,
+            "explain": "من تدريب المفردات: online identity هي الطريقة اللي الشخص بيقدّم بيها نفسه على الإنترنت. (ص٣٢)"
+        },
+        {
+            "id": "eng2p-736",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Reading: Managing Your Online Data",
+            "topic": "Managing Your Online Data",
+            "level": "متوسط",
+            "text": "In the vocabulary exercise, a \"clue\" is ...",
+            "options": [
+                "the way a person presents themselves online",
+                "a small piece of information that helps you solve a problem",
+                "to gather items over time",
+                "for all time"
+            ],
+            "answer": 3,
+            "explain": "من تدريب المفردات: clue = معلومة صغيرة تساعدك تحل مشكلة. (ص٣٢)"
+        },
+        {
+            "id": "eng2p-737",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "As the fair day came closer, Amal faced many problems, such as the robot didn't talk and the wires ...",
+            "options": [
+                "kept breaking",
+                "changed colours",
+                "kept warm",
+                "got shorter"
+            ],
+            "answer": 0,
+            "explain": "من أسئلة القصة: من مشاكل أمل إن الروبوت ما كانش بيتكلم والأسلاك كانت بتفضل تتقطع. (ص٣٣)"
+        },
+        {
+            "id": "eng2p-738",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "When Amal felt like giving up, she remembered her parents' words and decided to ...",
+            "options": [
+                "cry",
+                "persevere",
+                "go home",
+                "hide"
+            ],
+            "answer": 1,
+            "explain": "أمل افتكرت كلام والديها وقررت persevere، يعني تكمّل وما تستسلمش. (ص٣٣)"
+        },
+        {
+            "id": "eng2p-739",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Yara helped Amal by giving ideas, and she showed ... when Amal felt frustrated.",
+            "options": [
+                "surprise",
+                "empathy",
+                "anger",
+                "confusion"
+            ],
+            "answer": 2,
+            "explain": "يارا ساعدت أمل بالأفكار وأظهرت empathy لما أمل اتضايقت. (ص٣٤)"
+        },
+        {
+            "id": "eng2p-740",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Amal made sure she never copied others' work without ...",
+            "options": [
+                "thinking",
+                "permission",
+                "trying",
+                "asking a question"
+            ],
+            "answer": 3,
+            "explain": "أمل اتأكدت إنها ما تنسخش شغل حد من غير permission. (ص٣٤)"
+        },
+        {
+            "id": "eng2p-741",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "What did Yara tell Amal to encourage her?",
+            "options": [
+                "\"It's okay to make mistakes. You can do it.\"",
+                "\"You should stop and rest.\"",
+                "\"The robot will never work.\"",
+                "\"Ask your parents to fix it.\""
+            ],
+            "answer": 0,
+            "explain": "يارا قالت لأمل إن الغلط عادي وإنها تقدر تعملها. (ص٣٣)"
+        },
+        {
+            "id": "eng2p-742",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "How did Amal check her sources online?",
+            "options": [
+                "She stopped using the internet",
+                "She made sure she was learning from safe, trustworthy places",
+                "She copied the first website she found",
+                "She asked her friends to write the report"
+            ],
+            "answer": 1,
+            "explain": "القصة بتقول إنها كانت بتتأكد إنها بتتعلم من أماكن آمنة وموثوقة. (ص٣٣)"
+        },
+        {
+            "id": "eng2p-743",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "What did the robot do on the night before the fair?",
+            "options": [
+                "It started to fly",
+                "It blinked its eyes and said, \"Hello!\"",
+                "It broke into pieces",
+                "It refused to switch on"
+            ],
+            "answer": 2,
+            "explain": "في آخر جزء من الفصل، الروبوت رمش بعينيه وقال Hello. (ص٣٣)"
+        },
+        {
+            "id": "eng2p-744",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Some children laughed behind Amal's back. What did she do about it?",
+            "options": [
+                "She laughed back at them",
+                "She felt like giving up at first, then decided to persevere",
+                "She left the school fair",
+                "She gave the robot to them"
+            ],
+            "answer": 3,
+            "explain": "ضحك الأطفال ورا ضهرها خلّاها تحس إنها عايزة تستسلم، بس بعدين قررت تكمّل. (ص٣٣)"
+        },
+        {
+            "id": "eng2p-745",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "Choose the meaning of \"persevere\" as it is used in Chapter Two:",
+            "options": [
+                "to keep trying and not give up",
+                "to stop working for a while",
+                "to ask someone else to help",
+                "to change your idea completely"
+            ],
+            "answer": 0,
+            "explain": "persevere معناها إنك تفضل تحاول وما تستسلمش، وده عنوان الفصل التاني Never Stop Trying. (ص٣٣)"
+        },
+        {
+            "id": "eng2p-746",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Story Time: The Little Inventor",
+            "topic": "The Little Inventor",
+            "level": "متوسط",
+            "text": "The title of Chapter Two of the story is ...",
+            "options": [
+                "Yara's Idea",
+                "Never Stop Trying",
+                "The Robot Speaks",
+                "A Day at the Fair"
+            ],
+            "answer": 1,
+            "explain": "عنوان الفصل التاني من القصة هو Never Stop Trying. (ص٣٣)"
+        },
+        {
+            "id": "eng2p-747",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "In the conversation, Salma says that everything we do online leaves ...",
+            "options": [
+                "a message in the inbox",
+                "a mark that can be traced",
+                "a photo on the screen",
+                "a paper copy"
+            ],
+            "answer": 2,
+            "explain": "سلمى بتقول إن كل حاجة بنعملها أونلاين بتسيب mark ويمكن تتعقّب. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-748",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "Why does Hana try to stay secure online?",
+            "options": [
+                "She never uses the internet",
+                "She uses strong passwords and does not share her personal data",
+                "She changes her phone every year",
+                "She shares her password with her friends"
+            ],
+            "answer": 3,
+            "explain": "هنا بتقول إنها بتحاول تفضل secure، وبتستخدم باسوردات قوية وما بتشاركش بياناتها الشخصية. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-749",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "According to Salma, what does she check on a regular basis?",
+            "options": [
+                "Her privacy settings",
+                "Her school marks",
+                "Her phone battery",
+                "Her email inbox"
+            ],
+            "answer": 0,
+            "explain": "سلمى بتقول إنها بتراجع الـprivacy settings بانتظام. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-750",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "What can happen if your privacy settings are not set properly?",
+            "options": [
+                "Your password will become stronger",
+                "Your information can be seen and shared by others",
+                "Your phone will turn off",
+                "Your posts will be deleted"
+            ],
+            "answer": 1,
+            "explain": "سلمى: لو الإعدادات مش مظبوطة، معلوماتك ممكن تبان وتتشارك مع ناس تانية. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-751",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "Hana mentions that her cousin's account was hacked. Why did that happen?",
+            "options": [
+                "She shared her photos with her family",
+                "Her passwords were too simple",
+                "She never used social media",
+                "She forgot her username"
+            ],
+            "answer": 2,
+            "explain": "هنا بتقول إن حساب ابنة خالتها اتهكّ لأن الباسوردات بتاعتها كانت سهلة جدًا. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-752",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "What does Salma make sure her apps have?",
+            "options": [
+                "More followers",
+                "The latest updates",
+                "Larger screens",
+                "New names"
+            ],
+            "answer": 3,
+            "explain": "سلمى بتتأكد إن التطبيقات عندها أحدث التحديثات، لأن من غيرها الجهاز بيبقى في خطر. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-753",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "According to Hana, what can old software be used for?",
+            "options": [
+                "To steal your data",
+                "To clean your screen",
+                "To speed up your phone",
+                "To translate your posts"
+            ],
+            "answer": 0,
+            "explain": "هنا قرأت إن البرامج القديمة ممكن تُستخدم لسرقة بياناتك. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-754",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "Which piece of advice does Hana repeat in the conversation?",
+            "options": [
+                "Never post photos",
+                "Think before you post",
+                "Post as much as you can",
+                "Only post at night"
+            ],
+            "answer": 1,
+            "explain": "هنا دايمًا بتقول: فكّر قبل ما تنشر. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-755",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "Complete Hana's sentence: \"Once it's online, it stays online ...\"",
+            "options": [
+                "until you close the app",
+                "forever",
+                "for a day",
+                "for an hour"
+            ],
+            "answer": 2,
+            "explain": "هنا بتكمل: اللي بيوصل أونلاين بيفضل أونلاين للأبد. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-756",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "In the Conversation Tip, which expressions are used to give strong advice about online habits?",
+            "options": [
+                "\"I am happy to ...\" and \"I like ...\"",
+                "\"It's important to ...\" and \"We should ...\"",
+                "\"Maybe next time ...\" and \"Perhaps ...\"",
+                "\"I forgot to ...\" and \"I didn't ...\""
+            ],
+            "answer": 3,
+            "explain": "صندوق Conversation Tip بيقول إننا نستخدم \"It's important to ...\" و \"We should ...\" لتقديم نصيحة قوية. (ص٣٥)"
+        },
+        {
+            "id": "eng2p-757",
+            "unit": "Unit 2: My Digital Footprint",
+            "lesson": "Let's Talk: Staying Safe Online",
+            "topic": "Staying Safe Online",
+            "level": "متوسط",
+            "text": "In the Conversation Tip example, the opinion is expressed as ...",
+            "options": [
+                "\"I believe we should always check our privacy settings\"",
+                "\"I checked my privacy settings yesterday\"",
+                "\"Check your privacy settings now!\"",
+                "\"Privacy settings are not useful\""
+            ],
+            "answer": 0,
+            "explain": "المثال في نصيحة المحادثة: I believe we should always check our privacy settings. (ص٣٥)"
         }
     ]
 };
