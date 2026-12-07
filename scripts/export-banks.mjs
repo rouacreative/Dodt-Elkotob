@@ -56,16 +56,22 @@ for (const file of fs.readdirSync(srcDir).filter((name) => name.endsWith('.ts') 
         'utf8',
     );
     // المانيفست: أسماء الدروس وعدد الأسئلة في كل درس وأعلى id في البنك
+    // العدّاد باسم الدرس بس (مش وحدة+درس) عشان أرقام المانيفست تطابق اللي الوكلاء شايفينه
     const lessonMap = new Map();
     for (const q of bank.questions || []) {
-        const k = (q.unit || bank.unit || '') + '||' + (q.lesson || '');
-        if (!lessonMap.has(k)) lessonMap.set(k, { unit: q.unit || bank.unit || '', lesson: q.lesson || '', count: 0 });
-        lessonMap.get(k).count += 1;
+        const name = q.lesson || '';
+        if (!lessonMap.has(name)) lessonMap.set(name, { lesson: name, count: 0, units: [] });
+        const row = lessonMap.get(name);
+        row.count += 1;
+        const u = q.unit || bank.unit || '';
+        if (u && !row.units.includes(u)) row.units.push(u);
     }
     for (const row of bank.lessons || []) {
-        const k = row.unit + '||' + row.lesson;
-        if (!lessonMap.has(k)) lessonMap.set(k, { unit: row.unit, lesson: row.lesson, official: row.official || '', page: row.page || '', count: 0 });
-        else if (row.page) lessonMap.get(k).page = row.page;
+        const name = row.lesson;
+        if (!lessonMap.has(name)) lessonMap.set(name, { lesson: name, count: 0, units: [row.unit] });
+        const got = lessonMap.get(name);
+        if (row.page) got.page = row.page;
+        if (row.official) got.official = row.official;
     }
     const lessons = [...lessonMap.values()].sort((a, b) => a.count - b.count);
     let maxQuestionId = '';

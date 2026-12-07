@@ -6,6 +6,7 @@ import path from 'node:path';
 import os from 'node:os';
 import { fileURLToPath } from 'node:url';
 import * as esbuild from 'esbuild';
+import { spawnSync } from 'node:child_process';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const banksDir = path.join(root, 'src', 'data', 'banks');
@@ -67,6 +68,15 @@ const argv = process.argv.slice(2);
 // --fill N: مايتضافش سؤال لدرس وصل N أسئلة (سد النقص بس)
 const fillIdx = argv.indexOf('--fill');
 const fillCap = fillIdx >= 0 ? parseInt(argv[fillIdx + 1], 10) : null;
+const runExport = () => {
+    try {
+        const r = spawnSync(process.execPath, [path.join(root, 'scripts', 'export-banks.mjs')], { stdio: 'inherit' });
+        if (r.status !== 0) console.log('تحذير: تصدير البنوك فشل');
+    } catch (e) {
+        console.log('تحذير: تصدير البنوك فشل: ' + e.message);
+    }
+};
+
 const files = fillIdx >= 0 ? argv.filter((a, i) => i !== fillIdx && i !== fillIdx + 1) : argv;
 if (!files.length) {
     console.error('استخدام: node scripts/merge-bank.mjs <ملف-إضافات.json> [...]');
@@ -150,6 +160,7 @@ for (const f of files) {
 }
 
 for (const [id, bank] of cache) writeBank(bank);
+if (cache.size) runExport();
 
 for (const r of report) {
     if (r.error) {

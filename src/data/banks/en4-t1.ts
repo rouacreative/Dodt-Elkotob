@@ -4267,7 +4267,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-427",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Exploring Egypt with Ali",
             "topic": "Vocabulary",
             "level": "سهل",
@@ -4283,7 +4283,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-428",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Exploring Egypt with Ali",
             "topic": "Reading",
             "level": "سهل",
@@ -4299,7 +4299,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-429",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Exploring Egypt with Ali",
             "topic": "Reading",
             "level": "متوسط",
@@ -4315,7 +4315,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-430",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Exploring Egypt with Ali",
             "topic": "Vocabulary",
             "level": "متوسط",
@@ -4331,7 +4331,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-431",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Reading",
             "level": "سهل",
@@ -4347,7 +4347,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-432",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Reading",
             "level": "سهل",
@@ -4363,7 +4363,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-433",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Vocabulary",
             "level": "سهل",
@@ -4379,7 +4379,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-434",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Vocabulary",
             "level": "متوسط",
@@ -4395,7 +4395,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-435",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Reading",
             "level": "سهل",
@@ -4411,7 +4411,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-436",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Grammar",
             "level": "متوسط",
@@ -4427,7 +4427,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-437",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Writing: A Blog",
             "topic": "Reading",
             "level": "سهل",
@@ -4443,7 +4443,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-438",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Writing: A Blog",
             "topic": "Writing",
             "level": "متوسط",
@@ -4459,7 +4459,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-439",
-            "unit": "Egypt, My Homeland",
+            "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Writing: A Blog",
             "topic": "Writing",
             "level": "متوسط",
@@ -4475,7 +4475,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-440",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "When I Grow Up",
             "topic": "Reading",
             "level": "سهل",
@@ -4491,7 +4491,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-441",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "When I Grow Up",
             "topic": "Grammar",
             "level": "متوسط",
@@ -4507,7 +4507,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-442",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "When I Grow Up",
             "topic": "Vocabulary",
             "level": "سهل",
@@ -4523,7 +4523,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-443",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "When I Grow Up",
             "topic": "Reading",
             "level": "متوسط",
@@ -4539,7 +4539,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-444",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Language in Use: Superlative Adjectives",
             "topic": "Grammar",
             "level": "متوسط",
@@ -4555,7 +4555,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-445",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Language in Use: Superlative Adjectives",
             "topic": "Grammar",
             "level": "متوسط",
@@ -4571,7 +4571,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-446",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Language in Use: Superlative Adjectives",
             "topic": "Reading",
             "level": "سهل",
@@ -4587,7 +4587,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-447",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Language in Use: Superlative Adjectives",
             "topic": "Reading",
             "level": "سهل",
@@ -4603,7 +4603,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-448",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Language in Use: Superlative Adjectives",
             "topic": "Reading",
             "level": "متوسط",
@@ -4619,7 +4619,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-449",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Language in Use: Superlative Adjectives",
             "topic": "Reading",
             "level": "متوسط",
@@ -4635,7 +4635,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-450",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Story Time: The Last House",
             "topic": "Reading",
             "level": "سهل",
@@ -4651,7 +4651,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-451",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Story Time: The Last House",
             "topic": "Vocabulary",
             "level": "متوسط",
@@ -4667,7 +4667,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-452",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Story Time: The Last House",
             "topic": "Reading",
             "level": "متوسط",
@@ -4683,7 +4683,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-453",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Story Time: The Last House",
             "topic": "Reading",
             "level": "صعب",
@@ -4699,7 +4699,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-454",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
             "level": "سهل",
@@ -4715,7 +4715,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-455",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
             "level": "سهل",
@@ -4731,7 +4731,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-456",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
             "level": "متوسط",
@@ -4747,7 +4747,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-457",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
             "level": "متوسط",
@@ -4763,7 +4763,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-458",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
             "level": "متوسط",
@@ -4779,7 +4779,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-459",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
             "level": "سهل",
@@ -4795,7 +4795,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-460",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
             "level": "متوسط",
@@ -4811,7 +4811,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-461",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
             "level": "متوسط",
@@ -4827,7 +4827,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-462",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Writing: Non-Fiction",
             "topic": "Reading",
             "level": "سهل",
@@ -4843,7 +4843,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-463",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Writing: Non-Fiction",
             "topic": "Reading",
             "level": "متوسط",
@@ -4859,7 +4859,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-464",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Writing: Non-Fiction",
             "topic": "Reading",
             "level": "سهل",
@@ -4875,7 +4875,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-465",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Writing: Non-Fiction",
             "topic": "Writing",
             "level": "متوسط",
@@ -4891,7 +4891,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-466",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Writing: Non-Fiction",
             "topic": "Writing",
             "level": "متوسط",
@@ -4907,7 +4907,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-467",
-            "unit": "A Day at Work",
+            "unit": "Unit 5: A Day at Work",
             "lesson": "Writing: Non-Fiction",
             "topic": "Reading",
             "level": "متوسط",
@@ -4923,7 +4923,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-468",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Let's Talk About Our Senses",
             "topic": "Reading",
             "level": "سهل",
@@ -4939,7 +4939,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-469",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Let's Talk About Our Senses",
             "topic": "Reading",
             "level": "متوسط",
@@ -4955,7 +4955,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-470",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Let's Talk About Our Senses",
             "topic": "Vocabulary",
             "level": "سهل",
@@ -4971,7 +4971,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-471",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Let's Talk About Our Senses",
             "topic": "Reading",
             "level": "متوسط",
@@ -4987,7 +4987,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-472",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Let's Talk About Our Senses",
             "topic": "Reading",
             "level": "متوسط",
@@ -5003,7 +5003,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-473",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Healthy Habits",
             "topic": "Reading",
             "level": "سهل",
@@ -5019,7 +5019,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-474",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Healthy Habits",
             "topic": "Reading",
             "level": "متوسط",
@@ -5035,7 +5035,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-475",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Healthy Habits",
             "topic": "Reading",
             "level": "سهل",
@@ -5051,7 +5051,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-476",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Healthy Habits",
             "topic": "Reading",
             "level": "متوسط",
@@ -5067,7 +5067,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-477",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Healthy Habits",
             "topic": "Reading",
             "level": "متوسط",
@@ -5083,7 +5083,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-478",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Language in Use: Present Simple (Affirmative)",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5099,7 +5099,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-479",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Language in Use: Present Simple (Affirmative)",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5115,7 +5115,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-480",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Language in Use: Present Simple (Affirmative)",
             "topic": "Grammar",
             "level": "سهل",
@@ -5131,7 +5131,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-481",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Language in Use: Present Simple (Affirmative)",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5147,7 +5147,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-482",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Language in Use: Present Simple (Affirmative)",
             "topic": "Grammar",
             "level": "صعب",
@@ -5163,7 +5163,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-483",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Story Time: Goha's Great Meal",
             "topic": "Vocabulary",
             "level": "متوسط",
@@ -5179,7 +5179,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-484",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Story Time: Goha's Great Meal",
             "topic": "Reading",
             "level": "سهل",
@@ -5195,7 +5195,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-485",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Story Time: Goha's Great Meal",
             "topic": "Reading",
             "level": "متوسط",
@@ -5211,7 +5211,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-486",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Story Time: Goha's Great Meal",
             "topic": "Reading",
             "level": "متوسط",
@@ -5227,7 +5227,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-487",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Story Time: Goha's Great Meal",
             "topic": "Reading",
             "level": "متوسط",
@@ -5243,7 +5243,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-488",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Story Time: Goha's Great Meal",
             "topic": "Reading",
             "level": "صعب",
@@ -5259,7 +5259,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-489",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Writing",
             "level": "متوسط",
@@ -5275,7 +5275,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-490",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Reading",
             "level": "سهل",
@@ -5291,7 +5291,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-491",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Reading",
             "level": "متوسط",
@@ -5307,7 +5307,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-492",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Reading",
             "level": "متوسط",
@@ -5323,7 +5323,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-493",
-            "unit": "The Five Senses",
+            "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Reading",
             "level": "سهل",
@@ -5339,7 +5339,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-494",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Helping Hands",
             "topic": "Vocabulary",
             "level": "سهل",
@@ -5355,7 +5355,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-495",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Helping Hands",
             "topic": "Reading",
             "level": "سهل",
@@ -5371,7 +5371,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-496",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Helping Hands",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5387,7 +5387,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-497",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Helping Hands",
             "topic": "Reading",
             "level": "سهل",
@@ -5403,7 +5403,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-498",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Helping Hands",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5419,7 +5419,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-499",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Community Problems and Solutions",
             "topic": "Reading",
             "level": "سهل",
@@ -5435,7 +5435,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-500",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Community Problems and Solutions",
             "topic": "Reading",
             "level": "متوسط",
@@ -5451,7 +5451,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-501",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Community Problems and Solutions",
             "topic": "Reading",
             "level": "متوسط",
@@ -5467,7 +5467,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-502",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Community Problems and Solutions",
             "topic": "Reading",
             "level": "سهل",
@@ -5483,7 +5483,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-503",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Community Problems and Solutions",
             "topic": "Reading",
             "level": "متوسط",
@@ -5499,7 +5499,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-504",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Language in Use: Present Simple (Negative and Question)",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5515,7 +5515,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-505",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Language in Use: Present Simple (Negative and Question)",
             "topic": "Grammar",
             "level": "صعب",
@@ -5531,7 +5531,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-506",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Language in Use: Present Simple (Negative and Question)",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5547,7 +5547,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-507",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Language in Use: Present Simple (Negative and Question)",
             "topic": "Grammar",
             "level": "صعب",
@@ -5563,7 +5563,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-508",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Language in Use: Present Simple (Negative and Question)",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5579,7 +5579,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-509",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Egypt, My Culture",
             "topic": "Reading",
             "level": "متوسط",
@@ -5595,7 +5595,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-510",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Egypt, My Culture",
             "topic": "Reading",
             "level": "متوسط",
@@ -5611,7 +5611,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-511",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Egypt, My Culture",
             "topic": "Reading",
             "level": "متوسط",
@@ -5627,7 +5627,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-512",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Egypt, My Culture",
             "topic": "Reading",
             "level": "سهل",
@@ -5643,7 +5643,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-513",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Egypt, My Culture",
             "topic": "Reading",
             "level": "صعب",
@@ -5659,7 +5659,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-514",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "Vocabulary",
             "level": "متوسط",
@@ -5675,7 +5675,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-515",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "Vocabulary",
             "level": "سهل",
@@ -5691,7 +5691,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-516",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "Vocabulary",
             "level": "متوسط",
@@ -5707,7 +5707,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-517",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "Vocabulary",
             "level": "متوسط",
@@ -5723,7 +5723,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-518",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "Vocabulary",
             "level": "صعب",
@@ -5739,7 +5739,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-519",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Writing: A Diary Entry",
             "topic": "Writing",
             "level": "سهل",
@@ -5755,7 +5755,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-520",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Writing: A Diary Entry",
             "topic": "Reading",
             "level": "سهل",
@@ -5771,7 +5771,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-521",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Writing: A Diary Entry",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5787,7 +5787,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-522",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Writing: A Diary Entry",
             "topic": "Writing",
             "level": "متوسط",
@@ -5803,7 +5803,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-523",
-            "unit": "My Community",
+            "unit": "Unit 2: My Community",
             "lesson": "Writing: A Diary Entry",
             "topic": "Reading",
             "level": "متوسط",
@@ -5819,7 +5819,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-524",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Let's Meet the Animals",
             "topic": "Reading",
             "level": "سهل",
@@ -5835,7 +5835,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-525",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Let's Meet the Animals",
             "topic": "Reading",
             "level": "متوسط",
@@ -5851,7 +5851,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-526",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Let's Meet the Animals",
             "topic": "Reading",
             "level": "سهل",
@@ -5867,7 +5867,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-527",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Let's Meet the Animals",
             "topic": "Reading",
             "level": "متوسط",
@@ -5883,7 +5883,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-528",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Language in Use: Comparative Adjectives",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5899,7 +5899,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-529",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Language in Use: Comparative Adjectives",
             "topic": "Grammar",
             "level": "سهل",
@@ -5915,7 +5915,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-530",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Language in Use: Comparative Adjectives",
             "topic": "Grammar",
             "level": "متوسط",
@@ -5931,7 +5931,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-531",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Story Time: The Old Lion and the Fox",
             "topic": "Reading",
             "level": "سهل",
@@ -5947,7 +5947,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-532",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Story Time: The Old Lion and the Fox",
             "topic": "Reading",
             "level": "متوسط",
@@ -5963,7 +5963,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-533",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Story Time: The Old Lion and the Fox",
             "topic": "Vocabulary",
             "level": "متوسط",
@@ -5979,7 +5979,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-534",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Story Time: The Old Lion and the Fox",
             "topic": "Reading",
             "level": "سهل",
@@ -5995,7 +5995,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-535",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Story Time: The Old Lion and the Fox",
             "topic": "Reading",
             "level": "متوسط",
@@ -6011,7 +6011,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-536",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Writing: A Research Report",
             "topic": "Writing",
             "level": "متوسط",
@@ -6027,7 +6027,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-537",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Writing: A Research Report",
             "topic": "Reading",
             "level": "متوسط",
@@ -6043,7 +6043,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-538",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Writing: A Research Report",
             "topic": "Reading",
             "level": "سهل",
@@ -6059,7 +6059,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-539",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Writing: A Research Report",
             "topic": "Writing",
             "level": "متوسط",
@@ -6075,7 +6075,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-540",
-            "unit": "Animals in Our World",
+            "unit": "Unit 3: Animals in Our World",
             "lesson": "Writing: A Research Report",
             "topic": "Writing",
             "level": "متوسط",
