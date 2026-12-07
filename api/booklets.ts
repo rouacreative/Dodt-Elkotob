@@ -1,0 +1,104 @@
+// الملازم: المدرس بيعمل ملزمة من أسئلة درس أو بنك، وبتتخزن كنسخة كاملة من الأسئلة.
+// الطباعة PDF بتحصل في المتصفح (صفحة طباعة)، فمفيش أي مكتبة PDF على السيرفر.
+
+import { bearer, ensureStudentSchema, fail, q, readBody, userFromToken, type Req, type Res } from './_lib.js';
+
+type BookletQuestion = { text?: string; options?: unknown; answer?: unknown; explain?: unknown; page?: unknown };
+
+export default async function handler(req: Req, res: Res) {
+    if (req.method !== 'POST') return fail(res, 405, 'POST بس');
+    const body = await readBody(req);
+    const action = String(body.action || '');
+
+    try {
+        await ensureStudentSchema();
+        const user = await userFromToken(bearer(req));
+        if (!user) return fail(res, 401, 'الجلسة باطلة');
+        if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
+
+        if (action === 'list') {
+            const rows = await q<{
+                id: string; title: string; subject: string; grade: string; status: string;
+                created_at: string; count: number;
+            }>(
+                `select id, title, subject, grade, status, created_at,
+                        jsonb_array_length(questions) as count
+                 from booklets where teacher_id = $1
+                 order by created_at desc limit 100`,
+                [user.id],
+            );
+            return res.status(200).json({ booklets: rows });
+        }
+
+        if (action === 'create') {
+            const title = String(body.title || '').trim();
+            if (title.length < 2) return fail(res, 400, 'اكتب اسم الملزمة');
+            const raw = Array.isArray(body.questions) ? body.questions : [];
+            const questions = raw.slice(0, 300).map((item) => {
+                const question = (item || {}) as BookletQuestion;
+                return {
+                    text: String(question.text || '').trim(),
+                    options: Array.isArray(question.options) ? question.options.map((option) => String(option)) : [],
+                    answer: Number(question.answer) || 0,
+                    ...(question.explain ? { explain: String(question.explain) } : {}),
+                    ...(question.page ? { page: String(question.page) } : {}),
+                };
+            }).filter((question) => question.text && question.options.length >= 2);
+            if (!questions.length) return fail(res, 400, 'مفيش أسئلة في الملزمة');
+            const rows = await q<{ id: string; title: string; status: string; created_at: string }>(
+                `insert into booklets (teacher_id, title, subject, grade, lesson_key, questions)
+                 values ($1, $2, $3, $4, $5, $6::jsonb)
+                 returning id, title, status, created_at`,
+                [
+                    user.id,
+                    title,
+                    String(body.subject || '').trim(),
+                    String(body.grade || '').trim(),
+                    String(body.lessonKey || '').trim(),
+                    JSON.stringify(questions),
+                ],
+            );
+            return res.status(200).json({ booklet: { ...rows[0], count: questions.length } });
+        }
+
+        if (action === 'setStatus') {
+            const id = String(body.id || '');
+            const status = body.published === true ? 'published' : 'draft';
+            const rows = await q<{ id: string; status: string }>(
+                'update booklets set status = $3 where id = $1 and teacher_id = $2 returning id, status',
+                [id, user.id, status],
+            );
+            if (!rows[0]) return fail(res, 404, 'الملزمة مش موجودة');
+            return res.status(200).json({ booklet: rows[0] });
+        }
+
+        if (action === 'delete') {
+            const rows = await q<{ id: string }>(
+                'delete from booklets where id = $1 and teacher_id = $2 returning id',
+                [String(body.id || ''), user.id],
+            );
+            if (!rows[0]) return fail(res, 404, 'الملزمة مش موجودة');
+            return res.status(200).json({ ok: true });
+        }
+
+        // الملزمة كاملة للطباعة: عنوانها واسم المدرس وأسئلتها.
+        if (action === 'get') {
+            const row = await q<{
+                id: string; title: string; subject: string; grade: string; status: string;
+                created_at: string; questions: unknown; teacher_name: string | null;
+            }>(
+                `select b.id, b.title, b.subject, b.grade, b.status, b.created_at, b.questions,
+                        p.full_name as teacher_name
+                 from booklets b join profiles p on p.id = b.teacher_id
+                 where b.id = $1 and b.teacher_id = $2`,
+                [String(body.id || ''), user.id],
+            );
+            if (!row[0]) return fail(res, 404, 'الملزمة مش موجودة');
+            return res.status(200).json({ booklet: row[0] });
+        }
+
+        return fail(res, 400, 'إجراء غير معروف');
+    } catch (error) {
+        return fail(res, 500, error instanceof Error ? error.message : 'خطأ في السيرفر');
+    }
+}

@@ -284,3 +284,40 @@ export const studentAccountApi = {
     removeMember: (groupId: string, studentId: string) =>
         call<{ ok: boolean }>('/api/students', { action: 'removeMember', groupId, studentId }),
 };
+
+// ===== الملازم =====
+export type BookletRow = {
+    id: string;
+    title: string;
+    subject: string;
+    grade: string;
+    status: 'draft' | 'published';
+    created_at: string;
+    count: number;
+};
+
+export type BookletFull = {
+    id: string;
+    title: string;
+    subject: string;
+    grade: string;
+    status: string;
+    created_at: string;
+    teacher_name: string | null;
+    questions: { text: string; options: string[]; answer: number; explain?: string; page?: string }[];
+};
+
+export const bookletsApi = {
+    list: () => call<{ booklets: BookletRow[] }>('/api/booklets', { action: 'list' }),
+    create: (input: {
+        title: string;
+        subject?: string;
+        grade?: string;
+        lessonKey?: string;
+        questions: { text: string; options: string[]; answer: number; explain?: string; page?: string }[];
+    }) => call<{ booklet: BookletRow }>('/api/booklets', { action: 'create', ...input }),
+    setStatus: (id: string, published: boolean) =>
+        call<{ booklet: { id: string; status: string } }>('/api/booklets', { action: 'setStatus', id, published }),
+    remove: (id: string) => call<{ ok: boolean }>('/api/booklets', { action: 'delete', id }),
+    get: (id: string) => call<{ booklet: BookletFull }>('/api/booklets', { action: 'get', id }),
+};
