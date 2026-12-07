@@ -9048,6 +9048,310 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تدريب المفردات: version هي صورة معينة من حاجة مختلفة عن غيرها من نفس النوع. (ص٨٨)"
+        },
+        {
+            "id": "eng2p-1019",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "First and Second Conditionals",
+            "level": "متوسط",
+            "text": "The first conditional is formed as ...",
+            "options": [
+                "If + present simple, will + infinitive",
+                "If + past simple, would + infinitive",
+                "If + will, would + infinitive",
+                "If + present perfect, will + infinitive"
+            ],
+            "answer": 0,
+            "explain": "من صندوق Tip: First conditional = If + present simple, will + infinitive. (ص٩٠)"
+        },
+        {
+            "id": "eng2p-1020",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "First and Second Conditionals",
+            "level": "متوسط",
+            "text": "Which pattern belongs to the second conditional?",
+            "options": [
+                "If + past continuous, will + infinitive",
+                "If + past simple, would + infinitive",
+                "If + present simple, will + infinitive",
+                "If + would, will + infinitive"
+            ],
+            "answer": 1,
+            "explain": "من صندوق Tip: Second conditional = If + past simple, would + infinitive. (ص٩٠)"
+        },
+        {
+            "id": "eng2p-1021",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "First and Second Conditionals",
+            "level": "متوسط",
+            "text": "We use the first conditional to express ...",
+            "options": [
+                "events in the past",
+                "real or possible situations in the future",
+                "unreal or imaginary situations",
+                "habits in the present"
+            ],
+            "answer": 2,
+            "explain": "صندوق Tip بيقول إن الـfirst conditional للحالات الحقيقية أو الممكنة في المستقبل زي If it rains, we will stay home. (ص٩٠)"
+        },
+        {
+            "id": "eng2p-1022",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "First and Second Conditionals",
+            "level": "متوسط",
+            "text": "Imaginary or unreal situations in the present or future are expressed with ...",
+            "options": [
+                "the first conditional",
+                "the second conditional",
+                "the past continuous",
+                "the present perfect"
+            ],
+            "answer": 3,
+            "explain": "صندوق Tip بيقول إن الحالات الخيالية أو غير الحقيقية بتيجي في الـsecond conditional زي If I had wings, I would fly. (ص٩٠)"
+        },
+        {
+            "id": "eng2p-1023",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "First and Second Conditionals",
+            "level": "متوسط",
+            "text": "Find the mistake: \"If it will rain tomorrow, we will cancel the picnic.\"",
+            "options": [
+                "\"will rain\" should be \"rains\"",
+                "\"will cancel\" should be \"cancels\"",
+                "\"tomorrow\" should be \"yesterday\"",
+                "There is no mistake"
+            ],
+            "answer": 0,
+            "explain": "من تدريب الدرس: بعد if في الشرط الأول بنستخدم المضارع البسيط، فالصح If it rains tomorrow. (ص٩٠)"
+        },
+        {
+            "id": "eng2p-1024",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "First and Second Conditionals",
+            "level": "متوسط",
+            "text": "Find the mistake: \"If she study hard, she'll pass the exam.\"",
+            "options": [
+                "There is no mistake",
+                "\"study\" should be \"studies\"",
+                "\"pass\" should be \"passes\"",
+                "\"hard\" should be \"hardly\""
+            ],
+            "answer": 1,
+            "explain": "من تدريب الدرس: مع she بنضيف s للفعل في المضارع البسيط، فالصح If she studies hard. (ص٩٠)"
+        },
+        {
+            "id": "eng2p-1025",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "First and Second Conditionals",
+            "level": "متوسط",
+            "text": "Choose the correct ending: \"If you help me, ...\"",
+            "options": [
+                "I finished faster",
+                "I will finish faster",
+                "I would finish faster",
+                "I would have finished faster"
+            ],
+            "answer": 2,
+            "explain": "من تدريب الدرس: الحالة حقيقية وممكنة فبنستخدم الأول: will finish. (ص٩٠)"
+        },
+        {
+            "id": "eng2p-1026",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "First and Second Conditionals",
+            "level": "متوسط",
+            "text": "Complete: \"If I finish my homework, I ... (play) video games.\"",
+            "options": [
+                "would play",
+                "will play",
+                "played",
+                "would have played"
+            ],
+            "answer": 3,
+            "explain": "من تدريب الدرس: الشرط الأول: If + present simple, will + infinitive، فـ will play. (ص٩٠)"
+        },
+        {
+            "id": "eng2p-1027",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Language in Use: First and Second Conditionals",
+            "topic": "First and Second Conditionals",
+            "level": "متوسط",
+            "text": "In the second conditional, the verb after \"if\" is in ...",
+            "options": [
+                "the past simple",
+                "the present simple",
+                "the future",
+                "the present perfect"
+            ],
+            "answer": 0,
+            "explain": "من صندوق Tip: في التاني بنستخدم past simple بعد if زي If I had wings. (ص٩٠)"
+        },
+        {
+            "id": "eng2p-1028",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "A Man of Impact",
+            "level": "متوسط",
+            "text": "The passage is about ...",
+            "options": [
+                "Youssef, an artist",
+                "Hany Azer, a famous Egyptian engineer",
+                "Ahmed Zewail, a chemist",
+                "Mahmoud Mokhtar, a sculptor"
+            ],
+            "answer": 1,
+            "explain": "النص كله عن هاني عازر، المهندس المصري الشهير. (ص٩١)"
+        },
+        {
+            "id": "eng2p-1029",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "A Man of Impact",
+            "level": "متوسط",
+            "text": "Where was Hany Azer born?",
+            "options": [
+                "In Cairo, Egypt",
+                "In Tanta, Egypt",
+                "In Berlin, Germany",
+                "In Alexandria, Egypt"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إنه اتولد في طنطا في مصر وبعدين انتقل لألمانيا. (ص٩١)"
+        },
+        {
+            "id": "eng2p-1030",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "A Man of Impact",
+            "level": "متوسط",
+            "text": "What was Hany Azer's job at the Berlin Main Station?",
+            "options": [
+                "He was the ticket seller",
+                "He was the chief engineer",
+                "He was the station's driver",
+                "He was a biomedical engineer there"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إنه اشتغل chief engineer لمحطة برلين الرئيسية. (ص٩١)"
+        },
+        {
+            "id": "eng2p-1031",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "A Man of Impact",
+            "level": "متوسط",
+            "text": "The Berlin Main Station is one of ...",
+            "options": [
+                "the largest train stations in Europe",
+                "the oldest stations in Asia",
+                "the newest airports in Germany",
+                "the smallest stations in the world"
+            ],
+            "answer": 0,
+            "explain": "النص بيوصف محطة برلين الرئيسية بأنها واحدة من أكبر محطات القطر في أوروبا. (ص٩١)"
+        },
+        {
+            "id": "eng2p-1032",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "A Man of Impact",
+            "level": "متوسط",
+            "text": "What does Hany Azer's relative work as?",
+            "options": [
+                "A science teacher",
+                "A biomedical engineer",
+                "A civil engineer",
+                "A train driver"
+            ],
+            "answer": 1,
+            "explain": "النص بيقول إن قريبه بيشتغل biomedical engineer. (ص٩١)"
+        },
+        {
+            "id": "eng2p-1033",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "A Man of Impact",
+            "level": "متوسط",
+            "text": "Biomedical engineers help patients by using ...",
+            "options": [
+                "Old books and maps",
+                "Special tools like sensors",
+                "Big machines like trains",
+                "Paints and brushes"
+            ],
+            "answer": 2,
+            "explain": "النص بيقول إنهم بيستخدموا أدوات خاصة زي الحساسات (sensors) لمساعدة المرضى. (ص٩١)"
+        },
+        {
+            "id": "eng2p-1034",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "A Man of Impact",
+            "level": "متوسط",
+            "text": "Sensors can help people with problems such as ...",
+            "options": [
+                "reading old maps",
+                "poor hearing or movement difficulties",
+                "speaking many languages",
+                "buying train tickets"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن الحساسات بتساعد اللي عندهم ضعف في السمع أو صعوبة في الحركة. (ص٩١)"
+        },
+        {
+            "id": "eng2p-1035",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "A Man of Impact",
+            "level": "متوسط",
+            "text": "Hany Azer is a role model because he ...",
+            "options": [
+                "Because he supports science and young inventors",
+                "Because he built the pyramids",
+                "Because he won a Nobel Prize",
+                "Because he writes children's books"
+            ],
+            "answer": 0,
+            "explain": "النص بيقول إنه قدوة لأنه بيدعم العلم والمخترعين الشباب في مصر والعالم. (ص٩١)"
+        },
+        {
+            "id": "eng2p-1036",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "A Man of Impact",
+            "level": "متوسط",
+            "text": "Complete with a word from the box: \"Hany Azer is a famous Egyptian ...\"",
+            "options": [
+                "chief",
+                "engineer",
+                "sensor",
+                "inventor"
+            ],
+            "answer": 1,
+            "explain": "من تدريب المفردات: هاني عازر مهندس مصري مشهور (engineer). (ص٩١)"
+        },
+        {
+            "id": "eng2p-1037",
+            "unit": "Unit 6: Young Innovators",
+            "lesson": "Reading: A Man of Impact",
+            "topic": "A Man of Impact",
+            "level": "متوسط",
+            "text": "Complete with a word from the box: \"Biomedical engineers use tools like ... to help patients.\"",
+            "options": [
+                "inventors",
+                "sensors",
+                "engineers",
+                "chiefs"
+            ],
+            "answer": 2,
+            "explain": "من تدريب المفردات: الأدوات اللي بيستخدموها هي الحساسات (sensors). (ص٩١)"
         }
     ]
 };
