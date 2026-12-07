@@ -196,6 +196,37 @@ import { paper as p184 } from './primary-3--christian-education--spec-paper-1';
 import { paper as p185 } from './primary-2--math--spec-paper-1';
 import { paper as p186, images as i186 } from './primary-1--english--spec-paper-1';
 import { paper as p187 } from './primary-1--math--spec-paper-1';
+import { paper as p188 } from './prep-3--english--spec-paper-1';
+import { paper as p189 } from './prep-3--industry-skills--spec-paper-1';
+import { paper as p190 } from './prep-3--islamic-religion--spec-paper-1';
+import { paper as p191 } from './prep-3--math--spec-paper-1';
+import { paper as p192 } from './prep-3--science--spec-paper-1';
+import { paper as p193 } from './prep-3--social-studies--spec-paper-1';
+import { paper as p195 } from './sec-1--arabic--spec-paper-1';
+import { paper as p196 } from './sec-1--christian-education--spec-paper-1';
+import { paper as p197 } from './sec-1--history--spec-paper-1';
+import { paper as p198 } from './sec-1--islamic-education--spec-paper-1';
+import { paper as p199 } from './sec-1--philosophy-logic--spec-paper-1';
+import { paper as p200 } from './sec-1--programming-ai--spec-paper-1';
+import { paper as p201 } from './sec-1--pure-math--spec-paper-1';
+import { paper as p202 } from './sec-2--applied-math--spec-paper-1';
+import { paper as p203 } from './sec-2--arabic--spec-paper-1';
+import { paper as p204 } from './sec-2--physics--spec-paper-1';
+import { paper as p205 } from './sec-2--pure-math--spec-paper-1';
+import { paper as p206 } from './sec-3--applied-math--spec-paper-1';
+import { paper as p207 } from './sec-3--arabic--spec-paper-1';
+import { paper as p208 } from './sec-3--physics--spec-paper-1';
+import { paper as p209 } from './sec-3--pure-math--spec-paper-1';
+import { paper as p210 } from './prep-3--french-2--spec-paper-1';
+import { paper as p211 } from './sec-2--christian-education--spec-paper-1';
+import { paper as p212 } from './sec-2--citizenship--spec-paper-1';
+import { paper as p213 } from './sec-2--history--spec-paper-1';
+import { paper as p214 } from './sec-2--islamic-education--spec-paper-1';
+import { paper as p215 } from './sec-2--psychology--spec-paper-1';
+import { paper as p216 } from './sec-3--biology--spec-paper-1';
+import { paper as p217 } from './sec-3--chemistry--spec-paper-1';
+import { paper as p218 } from './sec-3--history--spec-paper-1';
+import { paper as p219 } from './sec-3--statistics--spec-paper-1';
 
 const RAW: ModelPaper[] = [
     p0,
@@ -383,6 +414,37 @@ const RAW: ModelPaper[] = [
     p185,
     p186,
     p187,
+    p188,
+    p189,
+    p190,
+    p191,
+    p192,
+    p193,
+    p195,
+    p196,
+    p197,
+    p198,
+    p199,
+    p200,
+    p201,
+    p202,
+    p203,
+    p204,
+    p205,
+    p206,
+    p207,
+    p208,
+    p209,
+    p210,
+    p211,
+    p212,
+    p213,
+    p214,
+    p215,
+    p216,
+    p217,
+    p218,
+    p219,
 ];
 
 export const MODEL_IMAGES: Record<string, string> = {
