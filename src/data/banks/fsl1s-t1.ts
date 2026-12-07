@@ -2648,6 +2648,246 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "magazines جمع، فنستخدم mes مع je: ce sont mes magazines préférés (ص٤٦)."
+        },
+        {
+            "id": "fr2nd1s-958",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 1 : Décrire des personnes",
+            "topic": "Leçon 1 : Décrire des personnes",
+            "level": "سهل",
+            "text": "Dans « ma mère est brune et grande », quelle est la classe des mots « brune » et « grande » ?",
+            "options": [
+                "des articles contractés",
+                "des adjectifs qualificatifs",
+                "des adverbes",
+                "des pronoms toniques"
+            ],
+            "answer": 1,
+            "explain": "الدرس يعنون L'adjectif qualificatif (le physique)، وbrune/grande تصفان المظهر (ص٥٦)."
+        },
+        {
+            "id": "fr2nd1s-959",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 1 : Décrire des personnes",
+            "topic": "Leçon 1 : Décrire des personnes",
+            "level": "سهل",
+            "text": "Mets l'adjectif au féminin : « le garçon est petit » ➞ « la fille est ... »",
+            "options": [
+                "petits",
+                "petites",
+                "petite",
+                "petit"
+            ],
+            "answer": 2,
+            "explain": "قاعدة المؤنث: نضيف -e للصفة: petit ➞ petite (ص٥٦)."
+        },
+        {
+            "id": "fr2nd1s-960",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 1 : Décrire des personnes",
+            "topic": "Leçon 1 : Décrire des personnes",
+            "level": "متوسط",
+            "text": "Accorde l'adjectif : « Elle a de (gros) lunettes. »",
+            "options": [
+                "gros",
+                "grosse",
+                "grossesse",
+                "grosses"
+            ],
+            "answer": 3,
+            "explain": "lunettes مؤنث جمع، وgros ➞ grosses (ص٥٦)."
+        },
+        {
+            "id": "fr2nd1s-961",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 1 : Décrire des personnes",
+            "topic": "Leçon 1 : Décrire des personnes",
+            "level": "متوسط",
+            "text": "Quel adjectif du tableau ne change pas au féminin ?",
+            "options": [
+                "mince",
+                "petit",
+                "grand",
+                "gros"
+            ],
+            "answer": 0,
+            "explain": "الجدول يبيّن أن mince يبقى mince في المذكر والمؤنث (ص٥٦)."
+        },
+        {
+            "id": "fr2nd1s-962",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 1 : Décrire des personnes",
+            "topic": "Leçon 1 : Décrire des personnes",
+            "level": "متوسط",
+            "text": "Quel adjectif de couleur reste identique au masculin et au féminin ?",
+            "options": [
+                "roux",
+                "châtain",
+                "brun",
+                "blond"
+            ],
+            "answer": 1,
+            "explain": "الجدول يوضح أن châtain لا يتغير: châtain / châtain (ص٥٦)."
+        },
+        {
+            "id": "fr2nd1s-963",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 1 : Décrire des personnes",
+            "topic": "Leçon 1 : Décrire des personnes",
+            "level": "سهل",
+            "text": "Accorde l'adjectif : « Ses filles sont (grand). »",
+            "options": [
+                "grande",
+                "grands",
+                "grandes",
+                "grand"
+            ],
+            "answer": 2,
+            "explain": "filles مؤنث جمع، فنضيف -e و -s: grandes (ص٥٦)."
+        },
+        {
+            "id": "fr2nd1s-964",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 2 : Présenter et identifier sa famille",
+            "topic": "Leçon 2 : Présenter et identifier sa famille",
+            "level": "سهل",
+            "text": "Comment appelle-t-on « le père de ma mère » ?",
+            "options": [
+                "mon oncle",
+                "mon cousin",
+                "mon beau-père",
+                "mon grand-père"
+            ],
+            "answer": 3,
+            "explain": "شجرة العائلة في الدرس: mon grand-père، le père de ma mère (ص٥٨)."
+        },
+        {
+            "id": "fr2nd1s-965",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 2 : Présenter et identifier sa famille",
+            "topic": "Leçon 2 : Présenter et identifier sa famille",
+            "level": "سهل",
+            "text": "Dans l'arbre généalogique du cours, qui sont « mes parents » ?",
+            "options": [
+                "le père et la mère",
+                "le frère et la sœur",
+                "l'oncle et la tante",
+                "le grand-père et la grand-mère"
+            ],
+            "answer": 0,
+            "explain": "الدرس يكتب mes parents فوق الأب والأم في شجرة العائلة (ص٥٨)."
+        },
+        {
+            "id": "fr2nd1s-966",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 2 : Présenter et identifier sa famille",
+            "topic": "Leçon 2 : Présenter et identifier sa famille",
+            "level": "سهل",
+            "text": "Comment appelle-t-on « le fils de mon oncle et de ma tante » ?",
+            "options": [
+                "mon grand-père",
+                "mon cousin",
+                "mon frère",
+                "mon neveu"
+            ],
+            "answer": 1,
+            "explain": "الدرس يكتب: mon cousin، le fils de mon oncle et de ma tante (ص٥٨)."
+        },
+        {
+            "id": "fr2nd1s-967",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 2 : Présenter et identifier sa famille",
+            "topic": "Leçon 2 : Présenter et identifier sa famille",
+            "level": "متوسط",
+            "text": "Quelle forme prennent un / une / des après « ne ... pas » ?",
+            "options": [
+                "le, la, les",
+                "un, une",
+                "de ou d'",
+                "des"
+            ],
+            "answer": 2,
+            "explain": "قاعدة الدرس Ne/N'... pas de/d': je n'ai pas de sœur، je n'ai pas d'oncle (ص٥٩)."
+        },
+        {
+            "id": "fr2nd1s-968",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 2 : Présenter et identifier sa famille",
+            "topic": "Leçon 2 : Présenter et identifier sa famille",
+            "level": "متوسط",
+            "text": "Réponds négativement : « Stéphane a un frère. »",
+            "options": [
+                "Non, Stéphane n'a pas un frère.",
+                "Non, Stéphane n'a pas des frères.",
+                "Non, Stéphane a ne pas de frère.",
+                "Non, Stéphane n'a pas de frère."
+            ],
+            "answer": 3,
+            "explain": "في النفي un يتحول إلى de: il n'a pas de frère (ص٥٩)."
+        },
+        {
+            "id": "fr2nd1s-969",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 2 : Présenter et identifier sa famille",
+            "topic": "Leçon 2 : Présenter et identifier sa famille",
+            "level": "سهل",
+            "text": "Complète : « Sa mère a des lunettes ? — Non, elle n'a pas ...... lunettes. »",
+            "options": [
+                "de",
+                "d'",
+                "des",
+                "les"
+            ],
+            "answer": 0,
+            "explain": "lunettes تبدأ بحرف ساكن، وdes تتحول إلى de في النفي (ص٥٩)."
+        },
+        {
+            "id": "fr2nd1s-970",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 3 : Parler de ses activités et de ses loisirs",
+            "topic": "Leçon 3 : Parler de ses activités et de ses loisirs",
+            "level": "متوسط",
+            "text": "Transforme avec « on » : « Nous parlons dans la cour. »",
+            "options": [
+                "On parlent dans la cour.",
+                "On parle dans la cour.",
+                "On parlons dans la cour.",
+                "Nous on parle dans la cour."
+            ],
+            "answer": 1,
+            "explain": "on = nous ويأخذ تصريف الغائب المفرد: on parle (ص٦٠)."
+        },
+        {
+            "id": "fr2nd1s-971",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 3 : Parler de ses activités et de ses loisirs",
+            "topic": "Leçon 3 : Parler de ses activités et de ses loisirs",
+            "level": "متوسط",
+            "text": "Complète avec l'article contracté : « Je vais ...... toilettes. »",
+            "options": [
+                "à les",
+                "à la",
+                "aux",
+                "au"
+            ],
+            "answer": 2,
+            "explain": "à + les ➞ aux: je vais aux toilettes (ص٦١)."
+        },
+        {
+            "id": "fr2nd1s-972",
+            "unit": "Unité 4 : Le Club des athlètes",
+            "lesson": "Leçon 3 : Parler de ses activités et de ses loisirs",
+            "topic": "Leçon 3 : Parler de ses activités et de ses loisirs",
+            "level": "متوسط",
+            "text": "Complète avec un pronom tonique : « ...... , il adore le foot. »",
+            "options": [
+                "Il",
+                "Le",
+                "Son",
+                "Lui"
+            ],
+            "answer": 3,
+            "explain": "الضمائر المنفصلة: lui, il regarde la télé، ومنها lui, il adore le foot (ص٦١)."
         }
     ]
 };
