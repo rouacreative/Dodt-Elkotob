@@ -962,38 +962,40 @@
     padding: 0;
     margin: 6px 0 0;
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 22px;
-    row-gap: 6px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 10px;
+    row-gap: 0;
 }
 
 .bk-option {
     display: flex;
     align-items: baseline;
-    gap: 8px;
-    font-size: 14px;
+    gap: 5px;
+    font-size: 12.5px;
     color: #2b3a4a;
     line-height: 1.7;
+    min-width: 0;
 }
 
 .bk-option-letter {
     font-weight: 700;
     color: #14263c;
-    min-width: 20px;
-    height: 20px;
+    min-width: 16px;
+    height: 16px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     border: 1px solid #dbe4ee;
-    border-radius: 6px;
-    font-size: 12px;
+    border-radius: 4px;
+    font-size: 10px;
     flex: none;
 }
 
 /* الموبايل: لو الصف مش داخل، برضه ٢×٢ بس بمسافات أقل */
 @media (max-width: 520px) {
-    .bk-options { column-gap: 12px; row-gap: 5px; }
-    .bk-option { font-size: 13px; }
+    .bk-options { column-gap: 6px; }
+    .bk-option { font-size: 11px; gap: 3px; }
+    .bk-option-letter { min-width: 14px; height: 14px; font-size: 9px; }
 }
 
 .bk-key {
@@ -1208,7 +1210,8 @@
     .bk-title, .bk-cover-title { font-size: 20pt !important; }
     .bk-sub, .bk-brand-sub { font-size: 12pt !important; }
     .bk-q-text { font-size: 14pt !important; line-height: 1.9 !important; }
-    .bk-option { font-size: 14pt !important; line-height: 1.8 !important; }
+    .bk-options { column-gap: 12px !important; }
+    .bk-option { font-size: 12pt !important; line-height: 1.7 !important; }
     .bk-option-letter { font-size: 11pt !important; min-width: 18px; height: 18px; }
     .bk-key-title { font-size: 14pt !important; }
     .bk-key-row, .bk-index-row { font-size: 13pt !important; }

@@ -4161,6 +4161,166 @@ export const bank: Bank = {
             "explain": "من صور الدرس، الـ paramedic هو اللي بيساعد المصابين وينقلهم في الإسعاف (ص٣٧).",
             "page": "",
             "id": "en6-t1-1164"
+        },
+        {
+            "id": "en6-t1-1165",
+            "unit": "Unit 6: Water Savers",
+            "lesson": "The Water Savers: Definitions",
+            "topic": "Definitions",
+            "level": "سهل",
+            "text": "Which word means: to make a quick sound with your fingers, as a sign of having an idea?",
+            "options": [
+                "overflow",
+                "puddles",
+                "snap",
+                "fix"
+            ],
+            "answer": 2,
+            "explain": "snap هي إنك تعمل صوت سريع بصوابعك، وده في القصة علامة إن حد جاتله فكرة (ص٨٧)."
+        },
+        {
+            "id": "en6-t1-1166",
+            "unit": "Unit 6: Water Savers",
+            "lesson": "The Water Savers: Definitions",
+            "topic": "Definitions",
+            "level": "سهل",
+            "text": "Which word means: to move to more people or places, like news or ideas?",
+            "options": [
+                "spread",
+                "overflow",
+                "drip",
+                "leak"
+            ],
+            "answer": 0,
+            "explain": "spread معناها تنتشر وتوصل لناس أو أماكن أكتر، زي الأخبار والأفكار (ص٨٧)."
+        },
+        {
+            "id": "en6-t1-1167",
+            "unit": "Unit 6: Water Savers",
+            "lesson": "The Water Savers: Definitions",
+            "topic": "Definitions",
+            "level": "متوسط",
+            "text": "Which word means: the path where people walk, next to the school garden?",
+            "options": [
+                "hallway",
+                "walkway",
+                "sink",
+                "hose"
+            ],
+            "answer": 1,
+            "explain": "walkway هي الممر اللي بيمشي فيه الناس، والمية في القصة عملت برك جنبه (ص٨٨)."
+        },
+        {
+            "id": "en6-t1-1168",
+            "unit": "Unit 6: Water Savers",
+            "lesson": "The Water Savers: Definitions",
+            "topic": "Definitions",
+            "level": "متوسط",
+            "text": "Which word means: treating someone unkindly to make them feel small?",
+            "options": [
+                "bullying",
+                "teamwork",
+                "careless",
+                "curious"
+            ],
+            "answer": 0,
+            "explain": "bullying هي التعامل القاسي مع حد عشان يتحس إنه أقل، وده اللي حصل مع نور وأصحابها (ص٨٩)."
+        },
+        {
+            "id": "en6-t1-1169",
+            "unit": "Unit 6: Water Savers",
+            "lesson": "The Water Savers: Definitions",
+            "topic": "Definitions",
+            "level": "متوسط",
+            "text": "Which word means: working together as one group to finish something?",
+            "options": [
+                "bullying",
+                "dripping",
+                "teamwork",
+                "overflow"
+            ],
+            "answer": 2,
+            "explain": "teamwork هي الشغل الجماعي، والقصة بتقول إن teamwork والأفعال الصغيرة بيعملوا فرق كبير (ص٩٢)."
+        },
+        {
+            "id": "en6-t1-1170",
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "Language in Use: Past Simple",
+            "topic": "Past Simple",
+            "level": "سهل",
+            "text": "Which sentence describes actions that happened one after another in the past?",
+            "options": [
+                "We entered the museum, took photos, and bought souvenirs.",
+                "We are entering the museum now.",
+                "We will enter the museum tomorrow.",
+                "We enter the museum every week."
+            ],
+            "answer": 0,
+            "explain": "الماضي البسيط بيوصف كمان أفعال حصلت ورا بعضها في الماضي: دخلنا المتحف، صوّرنا، واشترينا تذكارات (ص٧٥)."
+        },
+        {
+            "id": "en6-t1-1171",
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "Language in Use: Past Simple",
+            "topic": "Past Simple",
+            "level": "متوسط",
+            "text": "They ________ dinner an hour ago. (have)",
+            "options": [
+                "have",
+                "had",
+                "haves",
+                "having"
+            ],
+            "answer": 1,
+            "explain": "have فعل شاذ وماضيه had، والجملة فيها ago فالمطلوب ماضي بسيط (ص٧٥)."
+        },
+        {
+            "id": "en6-t1-1172",
+            "unit": "Unit 5: Made in Egypt",
+            "lesson": "Language in Use: Past Simple",
+            "topic": "Past Simple",
+            "level": "متوسط",
+            "text": "The students ________ at school yesterday. (not be)",
+            "options": [
+                "wasn't",
+                "was",
+                "didn't",
+                "weren't"
+            ],
+            "answer": 3,
+            "explain": "مع الفاعل الجمع the students بنستخدم were، ونفيها weren't مش wasn't (ص٧٥)."
+        },
+        {
+            "id": "en6-t1-1173",
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 2: Ras Mohamed National Park",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "People enjoy the quiet and beautiful ________ in Ras Mohamed National Park.",
+            "options": [
+                "puddles",
+                "landscapes",
+                "turbines",
+                "pipes"
+            ],
+            "answer": 1,
+            "explain": "ص١٢ بتقول إن الناس بتستمتع بالـ landscapes الهادية والجميلة في راس محمد، والكلمة دي معناها المناظر الطبيعية (ص١٢)."
+        },
+        {
+            "id": "en6-t1-1174",
+            "unit": "Unit 4: Resources Around Us",
+            "lesson": "Let's Use Energy Wisely",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "Which word means: caring for something so you do not make mistakes or cause harm?",
+            "options": [
+                "careful",
+                "careless",
+                "cheerful",
+                "curious"
+            ],
+            "answer": 0,
+            "explain": "ص٥٩ بتعرّف careful بأنك تهتم بالحاجة عشان متغلطش ومتسببش ضرر (ص٥٩)."
         }
     ]
 };

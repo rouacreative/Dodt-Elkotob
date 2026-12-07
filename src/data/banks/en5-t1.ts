@@ -5222,6 +5222,102 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "thunderstorm هي العاصفة الرعدية، أما sandstorm فعاصفة رملية والـ drought جفاف والـ heat wave موجة حر.",
             "page": "ص٤٢"
+        },
+        {
+            "id": "en5-t1-1146",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why did Mazen's uncle stay with Mazen's family for a few days?",
+            "options": [
+                "He was on holiday.",
+                "He moved to another city.",
+                "Water flooded his living room.",
+                "His car got stuck in traffic."
+            ],
+            "answer": 2,
+            "explain": "في الحوار مازن بيقول إن بيت عمه اتضرر من الفيضان، والمية دخلت الصالة فبات معاهم كام يوم (ص٤٣)."
+        },
+        {
+            "id": "en5-t1-1147",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "topic": "Reading",
+            "level": "سهل",
+            "text": "In which country was there no rain for months, so farmers could not grow crops?",
+            "options": [
+                "China",
+                "Egypt",
+                "France",
+                "Italy"
+            ],
+            "answer": 0,
+            "explain": "دينا بتقول إن في الصين مفيش مطر من شهور، فالمزارعين مش قادرين يزرعوا (ص٤٣)."
+        },
+        {
+            "id": "en5-t1-1148",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why did the wildfire spread quickly?",
+            "options": [
+                "Because it was raining heavily.",
+                "Because it was dry and the winds were strong.",
+                "Because people were burning rubbish.",
+                "Because the forest was near the sea."
+            ],
+            "answer": 1,
+            "explain": "مازن بيشرح إن الحريق انتشر بسرعة لأن الجو كان ناشف والرياح كانت قوية (ص٤٣)."
+        },
+        {
+            "id": "en5-t1-1149",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "topic": "Vocabulary",
+            "level": "متوسط",
+            "text": "In the dialogue, the cars in the flooded street got \"stuck\". What does stuck mean?",
+            "options": [
+                "able to move freely",
+                "full of water",
+                "unable to move",
+                "broken into small pieces"
+            ],
+            "answer": 2,
+            "explain": "العربيات في الشارع الغرقان بقت stuck، يعني مش قادرة تتحرك (ص٤٣)."
+        },
+        {
+            "id": "en5-t1-1150",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "topic": "Vocabulary",
+            "level": "سهل",
+            "text": "The lesson calls floods, droughts and wildfires examples of ________.",
+            "options": [
+                "daily routines",
+                "healthy habits",
+                "community places",
+                "extreme weather"
+            ],
+            "answer": 3,
+            "explain": "الدرس بيسمي الفيضان والجفاف والحرائق أمثلة على extreme weather، يعني طقس متطرف (ص٤٣)."
+        },
+        {
+            "id": "en5-t1-1151",
+            "unit": "Unit 1: Food, Nature, and Culture",
+            "lesson": "Lesson 3: Story Time",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In the story, Tom learned that taking care of something meant ________.",
+            "options": [
+                "giving back",
+                "taking more",
+                "climbing it",
+                "staying away"
+            ],
+            "answer": 0,
+            "explain": "آخر القصة بيقول إن توم اتعلم إن الاهتمام بالحاجة معناه إنك ترد الجميل (giving back) (ص١٤)."
         }
     ]
 };
