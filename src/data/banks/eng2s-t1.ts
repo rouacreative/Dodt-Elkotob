@@ -9624,6 +9624,966 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "human capital هي قدرات الناس ومعرفتهم، وليست مالًا أو مباني. (ص٤٧)"
+        },
+        {
+            "id": "en2snovel-901",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "In which year does the story of Phileas Fogg begin ?",
+            "options": [
+                "1862",
+                "1872",
+                "1882",
+                "1892"
+            ],
+            "answer": 1,
+            "explain": "أحداث الفصل تبدأ في سنة ١٨٧٢. (ص٢)"
+        },
+        {
+            "id": "en2snovel-902",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where was Phileas Fogg’s house ?",
+            "options": [
+                "Pall Mall",
+                "Baker Street",
+                "Savile Row",
+                "Dover Street"
+            ],
+            "answer": 2,
+            "explain": "منزله في Savile Row، شارع هادئ معروف بالخياطين والبيوت الفاخرة. (ص٢)"
+        },
+        {
+            "id": "en2snovel-903",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was the most noticeable thing about Mr. Fogg’s life ?",
+            "options": [
+                "his love of travel",
+                "his great wealth",
+                "his interest in politics",
+                "his perfect punctuality and order"
+            ],
+            "answer": 3,
+            "explain": "حياته كلها منظّمة بدقة، يخرج ويعود في نفس الدقيقة كل يوم. (ص٢)"
+        },
+        {
+            "id": "en2snovel-904",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where did Mr. Fogg spend hours every day ?",
+            "options": [
+                "the Bank of England",
+                "the Reform Club",
+                "the House of Commons",
+                "the Savile Row market"
+            ],
+            "answer": 1,
+            "explain": "كان يذهب كل يوم في نفس الساعة إلى Reform Club. (ص٢)"
+        },
+        {
+            "id": "en2snovel-905",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which game did Mr. Fogg play at the club ?",
+            "options": [
+                "whist",
+                "chess",
+                "billiards",
+                "football"
+            ],
+            "answer": 0,
+            "explain": "كان يلعب whist، وهي لعبة ورق تحتاج تركيزًا واستراتيجية. (ص٣)"
+        },
+        {
+            "id": "en2snovel-906",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What kind of men gathered at the Reform Club ?",
+            "options": [
+                "teachers and doctors",
+                "actors and singers",
+                "politicians, bankers, engineers and men of science",
+                "soldiers and sailors"
+            ],
+            "answer": 2,
+            "explain": "النادي كان يجمع السياسيين والبنوك والمهندسين ورجال العلم. (ص٣)"
+        },
+        {
+            "id": "en2snovel-907",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "On what date did Mr. Fogg’s servant leave him ?",
+            "options": [
+                "October 2nd, 1872",
+                "November 2nd, 1872",
+                "December 21st, 1872",
+                "October 2nd, 1873"
+            ],
+            "answer": 0,
+            "explain": "الخادم تركه صباح ٢ أكتوبر ١٨٧٢. (ص٣)"
+        },
+        {
+            "id": "en2snovel-908",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why did the servant leave Mr. Fogg ?",
+            "options": [
+                "he found a better job",
+                "he could not endure his master’s strict schedule and demands",
+                "he wanted to travel",
+                "he was dismissed for stealing"
+            ],
+            "answer": 1,
+            "explain": "الخادم لم يتحمل الجدول الصارم ومتطلبات السيد. (ص٣)"
+        },
+        {
+            "id": "en2snovel-909",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Mr. Fogg do after his servant left ?",
+            "options": [
+                "He travelled to Paris.",
+                "He sold the house.",
+                "He placed an advertisement for a new valet.",
+                "He gave up his habits."
+            ],
+            "answer": 2,
+            "explain": "بهدوء تام نشر إعلانًا عن وظيفة خادم شخصي جديد. (ص٣)"
+        },
+        {
+            "id": "en2snovel-910",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was Passepartout’s nationality ?",
+            "options": [
+                "Belgian",
+                "Italian",
+                "German",
+                "French"
+            ],
+            "answer": 3,
+            "explain": "باسبارتو فرنسي اسمه Jean. (ص٣)"
+        },
+        {
+            "id": "en2snovel-911",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How old was Passepartout ?",
+            "options": [
+                "about twenty",
+                "about thirty",
+                "about forty",
+                "about fifty"
+            ],
+            "answer": 1,
+            "explain": "كان عمره حوالي الثلاثين. (ص٣)"
+        },
+        {
+            "id": "en2snovel-912",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which professions had Passepartout tried before ?",
+            "options": [
+                "singer, acrobat, firefighter and circus performer",
+                "teacher, lawyer, doctor and engineer",
+                "sailor, soldier, farmer and baker",
+                "banker, journalist, painter and cook"
+            ],
+            "answer": 0,
+            "explain": "جرّب الغناء والأكروبات والإطفاء والعمل في السيرك. (ص٣)"
+        },
+        {
+            "id": "en2snovel-913",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why did Passepartout say he had left Paris ?",
+            "options": [
+                "he wanted to become rich",
+                "he was running from the police",
+                "he desired peace and regularity",
+                "he wanted to learn English"
+            ],
+            "answer": 2,
+            "explain": "قال إنه ترك باريس لأنه أراد السلام والانتظام. (ص٤)"
+        },
+        {
+            "id": "en2snovel-914",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Passepartout notice about his master’s house ?",
+            "options": [
+                "it was full of pictures and family portraits",
+                "it was richly decorated with gold",
+                "it had a large garden",
+                "it had no pictures or portraits, only clocks in every room"
+            ],
+            "answer": 3,
+            "explain": "لا صور ولا زينة ولا صور عائلية، فقط ساعات كبيرة تدق في كل غرفة. (ص٤)"
+        },
+        {
+            "id": "en2snovel-915",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the chapter’s idioms, « a man of habit » means ...",
+            "options": [
+                "someone who follows the same routine every day",
+                "someone who changes his habits often",
+                "someone who loves travelling",
+                "someone who works at night"
+            ],
+            "answer": 0,
+            "explain": "a man of habit هو من يتبع نفس الروتين كل يوم. (ص٥)"
+        },
+        {
+            "id": "en2snovel-916",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How much money was stolen from the Bank of England ?",
+            "options": [
+                "fifteen thousand pounds",
+                "twenty thousand pounds",
+                "fifty-five thousand pounds",
+                "eighty thousand pounds"
+            ],
+            "answer": 2,
+            "explain": "الخبر المنتشر أن البنك سُرق منه ٥٥ ألف جنيه. (ص٦)"
+        },
+        {
+            "id": "en2snovel-917",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What made modern travel faster, according to the club members ?",
+            "options": [
+                "new railways in India, the Suez Canal and faster steamships",
+                "the invention of the aeroplane",
+                "new roads across Europe",
+                "the telegraph"
+            ],
+            "answer": 0,
+            "explain": "ذكروا سكك حديد جديدة في الهند وقناة السويس وبواخر أسرع. (ص٦)"
+        },
+        {
+            "id": "en2snovel-918",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who suggested that the journey might take « eighty days or even less » ?",
+            "options": [
+                "Mr. Ralph",
+                "Andrew Stuart",
+                "Phileas Fogg",
+                "Passepartout"
+            ],
+            "answer": 1,
+            "explain": "أندرو ستيوارت هو من قال إنها ممكنة في ثمانين يومًا أو أقل. (ص٧)"
+        },
+        {
+            "id": "en2snovel-919",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was Mr. Fogg’s answer when Stuart said it was impossible ?",
+            "options": [
+                "He agreed with Stuart.",
+                "He said it can be done and he was prepared to prove it.",
+                "He refused to discuss it.",
+                "He asked Passepartout’s opinion."
+            ],
+            "answer": 1,
+            "explain": "فوج قال: «It can be done» وإنه مستعد أن يثبت ذلك. (ص٧)"
+        },
+        {
+            "id": "en2snovel-920",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Mr. Fogg show that the journey was possible ?",
+            "options": [
+                "He showed a map of the world.",
+                "He asked a friend who had travelled.",
+                "He read a newspaper article.",
+                "He produced a notebook with a precise timetable of every stage."
+            ],
+            "answer": 3,
+            "explain": "أخرج دفترًا فيه جدول زمني دقيق لكل مرحلة من الرحلة. (ص٧)"
+        },
+        {
+            "id": "en2snovel-921",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to Mr. Fogg’s timetable, London to Suez takes ...",
+            "options": [
+                "7 days",
+                "13 days",
+                "3 days",
+                "9 days"
+            ],
+            "answer": 0,
+            "explain": "London to Suez – 7 days. (ص٨)"
+        },
+        {
+            "id": "en2snovel-922",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the timetable, Suez to Bombay takes ...",
+            "options": [
+                "3 days",
+                "13 days",
+                "7 days",
+                "22 days"
+            ],
+            "answer": 1,
+            "explain": "Suez to Bombay – 13 days. (ص٨)"
+        },
+        {
+            "id": "en2snovel-923",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the timetable, Hong Kong to Yokohama takes ...",
+            "options": [
+                "9 days",
+                "13 days",
+                "6 days",
+                "22 days"
+            ],
+            "answer": 2,
+            "explain": "Hong Kong to Yokohama – 6 days. (ص٨)"
+        },
+        {
+            "id": "en2snovel-924",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the timetable, Yokohama to San Francisco takes ...",
+            "options": [
+                "6 days",
+                "7 days",
+                "9 days",
+                "22 days"
+            ],
+            "answer": 3,
+            "explain": "Yokohama to San Francisco – 22 days، وهي أطول مرحلة. (ص٨)"
+        },
+        {
+            "id": "en2snovel-925",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "According to the timetable, New York to London takes ...",
+            "options": [
+                "3 days",
+                "9 days",
+                "13 days",
+                "7 days"
+            ],
+            "answer": 1,
+            "explain": "New York to London – 9 days، وبها يكتمل مجموع الثمانين. (ص٨)"
+        },
+        {
+            "id": "en2snovel-926",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Stuart say Mr. Fogg had forgotten ?",
+            "options": [
+                "the cost of the journey",
+                "his servant",
+                "storms, delays and accidents",
+                "the date of return"
+            ],
+            "answer": 2,
+            "explain": "ستيوارت قال إنه يحسب دقائق الجدول وينسى العواصف والتأخير والحوادث. (ص٨)"
+        },
+        {
+            "id": "en2snovel-927",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How much was the bet between Mr. Fogg and the other men ?",
+            "options": [
+                "twenty thousand pounds",
+                "ten thousand pounds",
+                "fifty-five thousand pounds",
+                "one hundred pounds"
+            ],
+            "answer": 0,
+            "explain": "الرهان عشرون ألف جنيه من كل جانب. (ص٩)"
+        },
+        {
+            "id": "en2snovel-928",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "When and how would Mr. Fogg leave London ?",
+            "options": [
+                "October 2nd at 8:45 in the evening, by train to Dover",
+                "October 2nd at 8:45 in the morning, by ship",
+                "December 21st at 8:45, by train to Calais",
+                "October 2nd at noon, by carriage"
+            ],
+            "answer": 0,
+            "explain": "قال إنه سيأخذ قطار دوفر في نفس اليوم ٢ أكتوبر الساعة ٨:٤٥ مساءً. (ص٩)"
+        },
+        {
+            "id": "en2snovel-929",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "When must Mr. Fogg return to the Reform Club ?",
+            "options": [
+                "Sunday, December 21st, at noon",
+                "Saturday, December 21st, at the same hour",
+                "Saturday, November 21st, at 8:45",
+                "Friday, December 21st, at 9:45"
+            ],
+            "answer": 1,
+            "explain": "شرط الرهان: العودة السبت ٢١ ديسمبر في نفس الساعة. (ص٩)"
+        },
+        {
+            "id": "en2snovel-930",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which idiom from the chapter describes « a place where logic, knowledge and respect are highly valued » ?",
+            "options": [
+                "« Bet your life on it »",
+                "« A temple of reason and respectability »",
+                "« Crossing oceans faster than ever before »",
+                "« Caught the attention of Mr. Fogg »"
+            ],
+            "answer": 1,
+            "explain": "هذا هو معنى «A temple of reason and respectability» في idioms الفصل. (ص١٠)"
+        },
+        {
+            "id": "en2snovel-931",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Mr. Fogg tell Passepartout to pack ?",
+            "options": [
+                "a carpetbag with two shirts and three pairs of stockings, his woollen coat and the travelling rug",
+                "three suitcases of clothes",
+                "only a guidebook and a map",
+                "a box of food and water"
+            ],
+            "answer": 0,
+            "explain": "طلب حقيبة سفر فيها قميصان وثلاثة أزواج جوارب ومعطفه الصوفي وبطاطين السفر والنقود. (ص١١)"
+        },
+        {
+            "id": "en2snovel-932",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How much time did Mr. Fogg give Passepartout before leaving ?",
+            "options": [
+                "an hour",
+                "ten minutes",
+                "two hours",
+                "one day"
+            ],
+            "answer": 1,
+            "explain": "قال له: «we are leaving in ten minutes». (ص١١)"
+        },
+        {
+            "id": "en2snovel-933",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "At what time did they leave Savile Row ?",
+            "options": [
+                "8:45 in the morning",
+                "noon",
+                "8:45 in the evening",
+                "9:45 in the evening"
+            ],
+            "answer": 2,
+            "explain": "خرجا في تمام الساعة ٨:٤٥ مساءً. (ص١٢)"
+        },
+        {
+            "id": "en2snovel-934",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "From which station did they take the train ?",
+            "options": [
+                "Waterloo Station",
+                "Savile Row Station",
+                "Charing Cross Station",
+                "Dover Station"
+            ],
+            "answer": 2,
+            "explain": "القطار كان في محطة Charing Cross. (ص١٢)"
+        },
+        {
+            "id": "en2snovel-935",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Who was Detective Fix ?",
+            "options": [
+                "a French officer",
+                "an agent of Scotland Yard",
+                "a banker from the Reform Club",
+                "a ship’s captain"
+            ],
+            "answer": 1,
+            "explain": "فيكس عميل من Scotland Yard يحقق في سرقة البنك. (ص١٢)"
+        },
+        {
+            "id": "en2snovel-936",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Why did Fix suspect Mr. Fogg ?",
+            "options": [
+                "Fogg had confessed to the robbery",
+                "Passepartout told Fix about the money",
+                "the club members accused him",
+                "the suspect’s description matched Fogg and he left suddenly with banknotes"
+            ],
+            "answer": 3,
+            "explain": "وصف المشتبه به (رجل طويل أنيق هادئ) ينطبق على فوج، وسفره المفاجئ بالنقود زاد الشك. (ص١٢)"
+        },
+        {
+            "id": "en2snovel-937",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which ship did they board at Marseilles ?",
+            "options": [
+                "the Mongolia",
+                "the Britannia",
+                "the Great Eastern",
+                "the Scotia"
+            ],
+            "answer": 0,
+            "explain": "استقلّا الباخرة Mongolia المتجهة إلى مصر. (ص١٤)"
+        },
+        {
+            "id": "en2snovel-938",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Where did the Mongolia stop to take on coal ?",
+            "options": [
+                "Marseilles in France",
+                "Suez in Egypt",
+                "Brindisi in Italy",
+                "Calais in France"
+            ],
+            "answer": 2,
+            "explain": "توقفت السفينة في Brindisi بإيطاليا لأخذ الفحم. (ص١٥)"
+        },
+        {
+            "id": "en2snovel-939",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Fix send in his telegram from Brindisi ?",
+            "options": [
+                "a message to his family",
+                "a request for an arrest warrant to await Fogg in Suez",
+                "a report about the weather",
+                "a letter to the Reform Club"
+            ],
+            "answer": 1,
+            "explain": "طلب إرسال أمر القبض لينتظره في السويس. (ص١٦)"
+        },
+        {
+            "id": "en2snovel-940",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Mr. Fogg spend his days on the Mongolia ?",
+            "options": [
+                "He explored every port and went sightseeing.",
+                "He stayed in his cabin all day.",
+                "He kept his Savile Row routine: rose at eight, breakfast at nine, a short walk, whist and his guidebook.",
+                "He played cards all night with Fix."
+            ],
+            "answer": 2,
+            "explain": "عاش على السفينة كما في Savile Row: يستيقظ الثامنة ويفطر التاسعة ويمشي نصف ساعة ويلعب whist. (ص١٥)"
+        },
+        {
+            "id": "en2snovel-941",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Passepartout see leaping beside the ship ?",
+            "options": [
+                "whales",
+                "sharks",
+                "dolphins",
+                "seals"
+            ],
+            "answer": 2,
+            "explain": "ضحك كطفل عندما رأى الدلافين تقفز بجانب السفينة. (ص١٦)"
+        },
+        {
+            "id": "en2snovel-942",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Passepartout said he had travelled farther in one week than ...",
+            "options": [
+                "during his time in the circus",
+                "in his years in Paris",
+                "since he met Fix",
+                "in all his life before"
+            ],
+            "answer": 3,
+            "explain": "قال إنه سافر في أسبوع أكثر مما سافر في حياته كلها. (ص١٦)"
+        },
+        {
+            "id": "en2snovel-943",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What feeling did Passepartout begin to have for his master ?",
+            "options": [
+                "fear",
+                "anger",
+                "pity",
+                "respect"
+            ],
+            "answer": 3,
+            "explain": "بدأ يحترمه لأنه لا يتكلم بقسوة ولا يرفع صوته ويدفع دائمًا بعدل. (ص١٦)"
+        },
+        {
+            "id": "en2snovel-944",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The idiom « off to the ends of the earth » means ...",
+            "options": [
+                "returning home quickly",
+                "going very far away, to the most distant places",
+                "travelling by sea only",
+                "losing one’s way"
+            ],
+            "answer": 1,
+            "explain": "المعنى: الذهاب بعيدًا جدًا إلى أبعد الأماكن. (ص١٧)"
+        },
+        {
+            "id": "en2snovel-945",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which three men were « bound together by fate » on the train ?",
+            "options": [
+                "Fogg, Passepartout and Andrew Stuart",
+                "Fogg, Passepartout and Detective Fix",
+                "Fogg, Ralph and Stuart",
+                "Passepartout, Fix and the captain"
+            ],
+            "answer": 1,
+            "explain": "الثالثة في الفصل: فوج وباسبارتو والمحقق فيكس. (ص١٣)"
+        },
+        {
+            "id": "en2snovel-946",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How long had the Mongolia been at sea when it docked at Suez ?",
+            "options": [
+                "two days",
+                "a week",
+                "a month",
+                "three weeks"
+            ],
+            "answer": 1,
+            "explain": "وصلت السفينة بعد أسبوع في البحر. (ص١٨)"
+        },
+        {
+            "id": "en2snovel-947",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How did Mr. Fogg see Egypt ?",
+            "options": [
+                "a dream he had always imagined",
+                "the end of the journey",
+                "a place to buy goods",
+                "a point on a timetable"
+            ],
+            "answer": 3,
+            "explain": "بالنسبة لفوج كانت مصر مجرد نقطة في جدوله الزمني. (ص١٨)"
+        },
+        {
+            "id": "en2snovel-948",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "How long was left before the train for Cairo departed ?",
+            "options": [
+                "two hours",
+                "ten minutes",
+                "half a day",
+                "one hour"
+            ],
+            "answer": 0,
+            "explain": "قال إن القطار إلى القاهرة يتحرك بعد ساعتين. (ص١٨)"
+        },
+        {
+            "id": "en2snovel-949",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Fix do at Suez ?",
+            "options": [
+                "He bought a ticket to India.",
+                "He met Fogg and arrested him.",
+                "He returned to London.",
+                "He sent another urgent message to London asking for an arrest warrant."
+            ],
+            "answer": 3,
+            "explain": "أسرع إلى مكتب التلغراف وأرسل رسالة عاجلة أخرى لأمر القبض. (ص١٩)"
+        },
+        {
+            "id": "en2snovel-950",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What route did Passepartout describe to Fix ?",
+            "options": [
+                "France, Italy, the Mediterranean, then India, Hong Kong, America and back to London",
+                "London, America, India and back to France",
+                "Italy, Egypt and back to London",
+                "India, China and Japan only"
+            ],
+            "answer": 0,
+            "explain": "ذكر المسار كاملًا: فرنسا وإيطاليا والبحر المتوسط ثم الهند وهونج كونج وأمريكا والعودة للندن. (ص١٩)"
+        },
+        {
+            "id": "en2snovel-951",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Fix believe the challenge really was ?",
+            "options": [
+                "Fogg was a generous businessman",
+                "Fogg was a famous writer",
+                "the challenge was a cover and Fogg was escaping justice",
+                "the challenge was a game for children"
+            ],
+            "answer": 2,
+            "explain": "فكر أن الرهان غطاء فقط وأن فوج يهرب من العدالة. (ص١٩)"
+        },
+        {
+            "id": "en2snovel-952",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Passepartout see from the train window in the desert ?",
+            "options": [
+                "Bedouins on horseback and a caravan of camels",
+                "trains and factories",
+                "green fields and rivers",
+                "ships and ports"
+            ],
+            "answer": 0,
+            "explain": "شاهد بدوًا على الخيل وقافلة جمال محمّلة بالبضائع. (ص٢٠)"
+        },
+        {
+            "id": "en2snovel-953",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Mr. Fogg reply when Passepartout asked if he never felt amazed ?",
+            "options": [
+                "« I am amazed every day. »",
+                "« The world is wide, but amazement does not help us arrive on time. »",
+                "« We must stop and rest. »",
+                "« The desert is dangerous. »"
+            ],
+            "answer": 1,
+            "explain": "رده: العالم واسع، لكن الدهشة لا تساعدنا على الوصول في الوقت المحدد. (ص٢٠)"
+        },
+        {
+            "id": "en2snovel-954",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which city did the train reach by evening ?",
+            "options": [
+                "Alexandria",
+                "Suez",
+                "Cairo",
+                "Bombay"
+            ],
+            "answer": 2,
+            "explain": "وصل القطار إلى القاهرة مساءً. (ص٢٠)"
+        },
+        {
+            "id": "en2snovel-955",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Mr. Fogg do first after arriving in Cairo ?",
+            "options": [
+                "He visited the bazaar.",
+                "He slept at the hotel.",
+                "He went to the ticket office to confirm the next train to Suez.",
+                "He wrote a letter to London."
+            ],
+            "answer": 2,
+            "explain": "ذهب مباشرة إلى مكتب التذاكر لتأكيد القطار التالي إلى السويس. (ص٢١)"
+        },
+        {
+            "id": "en2snovel-956",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "From Suez, where would the ship take them ?",
+            "options": [
+                "toward London",
+                "toward Bombay in India",
+                "toward New York",
+                "toward Hong Kong"
+            ],
+            "answer": 1,
+            "explain": "السفينة من السويس تتجه إلى بومباي في الهند. (ص٢١)"
+        },
+        {
+            "id": "en2snovel-957",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What did Fix ask Passepartout the next morning ?",
+            "options": [
+                "where the ship was going",
+                "how old his master was",
+                "what he ate for breakfast",
+                "why his master was in such a hurry and risking so much money"
+            ],
+            "answer": 3,
+            "explain": "سأله بمودة زائفة عن سبب عجلة سيده ومخاطرته بالمال. (ص٢١)"
+        },
+        {
+            "id": "en2snovel-958",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "What was Passepartout’s answer about his master ?",
+            "options": [
+                "He is a man of honour who has made a challenge and will win it.",
+                "He is a thief running away.",
+                "He is a businessman looking for money.",
+                "He is a journalist writing a book."
+            ],
+            "answer": 0,
+            "explain": "قال إنه رجل شرف قبل التحدي وسيفوز به. (ص٢٢)"
+        },
+        {
+            "id": "en2snovel-959",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "The idiom « a man of precision, not of wonder » describes someone who ...",
+            "options": [
+                "loves surprises",
+                "travels slowly",
+                "values order and accuracy over curiosity",
+                "asks many questions"
+            ],
+            "answer": 2,
+            "explain": "المعنى: يقدّم النظام والدقة على الدهشة والفضول. (ص٢٣)"
+        },
+        {
+            "id": "en2snovel-960",
+            "unit": "الرواية: Around the World in Eighty Days",
+            "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
+            "topic": "Reading",
+            "level": "متوسط",
+            "text": "Which idiom means « happening at the planned time » ?",
+            "options": [
+                "« Waste no time »",
+                "« On schedule »",
+                "« A vision from a storybook »",
+                "« Keep a close watch »"
+            ],
+            "answer": 1,
+            "explain": "on schedule تعني في الموعد المخطط. (ص٢٣)"
         }
     ]
 };
