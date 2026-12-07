@@ -6,14 +6,15 @@
     "description": "دودة الكتب — موقع أسئلة اختيار من متعدد على مناهج وزارة التربية والتعليم",
     "scripts": {
         "dev": "vite",
-        "build": "node scripts/gen-bank-meta.mjs && node scripts/export-banks.mjs && tsc --noEmit && vite build",
+        "build": "node scripts/gen-bank-meta.mjs && node scripts/export-banks.mjs && node scripts/gen-seo.mjs && tsc --noEmit && vite build",
         "preview": "vite preview",
         "check:papers": "node scripts/check-papers.mjs",
         "export:banks": "node scripts/export-banks.mjs",
         "gen:meta": "node scripts/gen-bank-meta.mjs",
         "merge:bank": "node scripts/merge-bank.mjs",
         "bank:report": "node scripts/bank-report.mjs",
-        "backfill:topics": "node scripts/backfill-topics.mjs"
+        "backfill:topics": "node scripts/backfill-topics.mjs",
+        "gen:seo": "node scripts/gen-seo.mjs"
     },
     "dependencies": {
         "@vercel/analytics": "^2.0.1",
