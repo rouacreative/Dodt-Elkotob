@@ -3,8 +3,9 @@
 
 import { useEffect, useState } from 'react';
 import { auth, type ExamUser } from '../exams/auth';
-import { examsApi, type NewQuestion, type TeacherExam } from '../exams/api';
+import { examsApi, inviteApi, type NewQuestion, type TeacherExam } from '../exams/api';
 import { SiteHead } from '../components/SiteHead';
+import { absoluteUrl, copyText } from '../lib/routes';
 
 const emptyQuestion = (): NewQuestion => ({ text: '', options: ['', '', '', ''], answer: 0, marks: 1 });
 
@@ -20,6 +21,8 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
     const [draft, setDraft] = useState({ title: '', subject: '', grade: '', minutes: '' });
     const [question, setQuestion] = useState<NewQuestion>(emptyQuestion());
     const [notice, setNotice] = useState('');
+    const [inviteEmail, setInviteEmail] = useState('');
+    const [inviteLink, setInviteLink] = useState('');
 
     useEffect(() => {
         let alive = true;
@@ -112,6 +115,26 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
         } finally {
             setBusy(false);
         }
+    };
+
+    const createInvite = async () => {
+        setBusy(true);
+        setError('');
+        try {
+            const data = await inviteApi.create(inviteEmail.trim().toLowerCase());
+            setInviteEmail('');
+            setInviteLink(absoluteUrl(data.link));
+            setNotice('لينك الدعوة جاهز. ابعته للمدرس.');
+        } catch (err) {
+            setError(err instanceof Error ? err.message : 'تعذّر عمل الدعوة');
+        } finally {
+            setBusy(false);
+        }
+    };
+
+    const copyInvite = async () => {
+        const ok = await copyText(inviteLink);
+        setNotice(ok ? 'اللينك اتنسخ.' : 'انسخ اللينك من النص اللي تحت.');
     };
 
     if (checking) {
@@ -211,6 +234,19 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                 ))}
                 <label>الدرجة<input value={question.marks} onChange={(e) => setQuestion({ ...question, marks: Number(e.target.value) || 1 })} inputMode="numeric" /></label>
                 <button type="button" className="tch-primary" onClick={addQuestion} disabled={busy || !question.text}>ضيف السؤال</button>
+            </section>
+
+            <section className="tch-card">
+                <h2>دعوة مدرس</h2>
+                <p className="tch-sub">الحسابات بتتعمل بلينك دعوة بس، مفيش تسجيل مفتوح. اكتب إيميل المدرس وابعتله اللينك، وهو بيكتب اسمه وباسوره.</p>
+                <label>إيميل المدرس<input value={inviteEmail} onChange={(e) => setInviteEmail(e.target.value)} dir="ltr" autoComplete="email" /></label>
+                <button type="button" className="tch-primary" onClick={createInvite} disabled={busy || !inviteEmail}>اعمل لينك دعوة</button>
+                {inviteLink ? (
+                    <div className="tch-invite">
+                        <code dir="ltr">{inviteLink}</code>
+                        <button type="button" className="tch-link" onClick={copyInvite}>انسخ اللينك</button>
+                    </div>
+                ) : null}
             </section>
         </main>
     );

@@ -45,3 +45,11 @@ export const examsApi = {
     publish: (examId: string) => call<{ ok: true; link: string }>('/api/exams', { action: 'publish', examId }),
     remove: (examId: string) => call<{ ok: true }>('/api/exams', { action: 'remove', examId }),
 };
+
+export type Invitation = { id: string; email: string; token: string; link: string; used_at: string | null; expires_at: string; created_at: string };
+
+export const inviteApi = {
+    create: (email: string) => call<{ email: string; token: string; link: string; expiresAt: string }>('/api/invite', { action: 'create', email }),
+    list: () => call<{ invitations: Invitation[] }>('/api/invite', { action: 'list' }),
+    peek: (token: string) => call<{ email: string; inviter: string }>('/api/invite', { action: 'peek', token }),
+};

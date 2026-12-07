@@ -2221,3 +2221,7 @@ html { scroll-padding-top: calc(var(--head-h, 56px) + 8px); }
 .exr-score { font-size: 40px; font-weight: 800; margin: 12px 0; }
 .exr-sub { color: #5a6b7d; font-size: 14px; }
 .exr-err { color: #b3261e; font-size: 14px; }
+
+/* لينك الدعوة في لوحة المدرس */
+.tch-invite { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.tch-invite code { direction: ltr; unicode-bidi: isolate; word-break: break-all; font-size: 12px; background: #f4f1ea; padding: 8px; border-radius: 8px; }
