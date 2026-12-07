@@ -1,7 +1,7 @@
 // حسابات التلاميذ من ناحية الحساب: بيانات التلميذ نفسه، وكود المدرس وطلبته.
 // التلميذ بيدخل برقم موبايله، والمدرس بيعرض كوده فيكتبه التلميذ فيتربط بيه.
 
-import { bearer, ensureTeacherCode, fail, readBody, studentAccount, teacherStudents, userFromToken, type Req, type Res } from './_lib.js';
+import { bearer, ensureStudentSchema, ensureTeacherCode, fail, readBody, studentAccount, teacherStudents, userFromToken, type Req, type Res } from './_lib.js';
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
@@ -9,6 +9,7 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
+        await ensureStudentSchema();
         const user = await userFromToken(bearer(req));
         if (!user) return fail(res, 401, 'الجلسة باطلة');
 

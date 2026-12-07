@@ -196,6 +196,28 @@ export async function withTx<T>(fn: (run: <R = Record<string, unknown>>(text: st
 }
 
 // ===== حساب التلميذ =====
+// الأعمدة دي بتتظبط أول مرة الحساب بيتستخدم، عشان النشرة تشتغل من غير خطوة يدوية على القاعدة.
+// كل الأوامر idempotent، والوعد بيتنفّذ مرة واحدة لكل نسخة من الفانكشن.
+let schemaReady: Promise<void> | null = null;
+
+export function ensureStudentSchema(): Promise<void> {
+    if (!schemaReady) {
+        schemaReady = (async () => {
+            await q('alter table profiles add column if not exists phone text');
+            await q('create unique index if not exists profiles_phone_key on profiles (phone) where phone is not null');
+            await q('alter table profiles add column if not exists teacher_code text');
+            await q('create unique index if not exists profiles_teacher_code_key on profiles (upper(teacher_code)) where teacher_code is not null');
+            await q('create index if not exists profiles_teacher_idx on profiles (teacher_id) where teacher_id is not null');
+            await q('create index if not exists attempts_student_started_idx on attempts (student_id, started_at desc) where student_id is not null');
+        })().catch((error) => {
+            // لو فشلت مرة، بنحاول تاني في الطلب الجاي بدل ما نقفل الميزة خالص.
+            schemaReady = null;
+            throw error;
+        });
+    }
+    return schemaReady;
+}
+
 // التلميذ بيدخل برقم موبايله وكلمة سر. الرقم بيتخزّن بشكل واحد ثابت
 // (١١ رقم يبدأ بـ01) عشان «01012345678» و«+201012345678» يبقوا نفس الحساب.
 

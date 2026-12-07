@@ -2,7 +2,7 @@
 // الحساب والباسورد في قاعدة البيانات نفسها، والسيرفر بيكلمها مباشرة.
 
 import {
-    bearer, createSession, dropSession, fail, linkStudentToTeacher, loginStudent, loginWithPassword,
+    bearer, createSession, dropSession, ensureStudentSchema, fail, linkStudentToTeacher, loginStudent, loginWithPassword,
     normPhone, q, readBody, registerStudent, registerTeacher, unlinkStudentTeacher, userFromToken,
     validPhone, type Req, type Res,
 } from './_lib.js';
@@ -48,6 +48,11 @@ export default async function handler(req: Req, res: Res) {
         }
 
         // ===== التلميذ: دخول وتأسيس حساب بالموبايل =====
+        if (action === 'student_login' || action === 'student_register' || action === 'link_teacher'
+            || action === 'unlink_teacher' || action === 'claim_attempts') {
+            await ensureStudentSchema();
+        }
+
         if (action === 'student_login') {
             const phone = normPhone(String(body.phone || ''));
             const password = String(body.password || '');

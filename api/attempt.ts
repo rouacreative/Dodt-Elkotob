@@ -3,7 +3,7 @@
 // الوقت بيتحسب من السيرفر: التسليم بعد وقت الامتحان بيتسجّل late، والمدرس بيشوفه.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, fail, q, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { bearer, ensureStudentSchema, fail, q, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 type QuestionRow = { id: string; n: number; type: string; text: string; options: string[]; marks: string | number };
 type ExamRow = { id: string; title: string; minutes: number | null; status: string; hide_score: boolean };
@@ -25,6 +25,11 @@ export default async function handler(req: Req, res: Res) {
             if (!examId && !code) return fail(res, 400, 'اكتب كود الامتحان');
             if (name.length < 2) return fail(res, 400, 'اكتب اسمك الأول');
 
+            // الجلسة بتتقرأ قبل المعاملة: قراءة الحساب مش جزء من حفظ المحاولة.
+            const sessionUser = await userFromToken(bearer(req));
+            if (sessionUser && sessionUser.role === 'student') await ensureStudentSchema();
+            const studentId = sessionUser && sessionUser.role === 'student' ? sessionUser.id : null;
+
             const out = await withTx(async (run) => {
                 const exams = examId
                     ? await run<ExamRow>('select id, title, minutes, status, hide_score from exams where id = $1', [examId])
@@ -39,9 +44,7 @@ export default async function handler(req: Req, res: Res) {
                 );
                 if (!questions.length) return { error: 'الامتحان ملهوش أسئلة', code: 409 };
 
-                // لو التلميذ داخل بحساب، المحاولة بتتسجل على حسابه وبتفضل متاحة على أي جهاز.
-                const student = await userFromToken(bearer(req));
-                const studentId = student && student.role === 'student' ? student.id : null;
+                // المحاولة بتتسجل على حساب التلميذ لو داخل بحساب.
                 const attempts = await run<{ id: string; token: string; started_at: string }>(
                     'insert into attempts (exam_id, student_name, student_id, token) values ($1, $2, $3, $4) returning id, token, started_at',
                     [exam.id, name, studentId, newToken()],
@@ -182,6 +185,7 @@ export default async function handler(req: Req, res: Res) {
 
         // محاولات التلميذ المسجّل: بتتقرأ من الحساب مش من الجهاز.
         if (action === 'mine') {
+            await ensureStudentSchema();
             const user = await userFromToken(bearer(req));
             if (!user) return fail(res, 401, 'الجلسة باطلة');
             if (user.role !== 'student') return fail(res, 403, 'ده مش حساب تلميذ');
