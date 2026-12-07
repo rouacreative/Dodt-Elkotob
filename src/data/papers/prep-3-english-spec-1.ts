@@ -12,28 +12,49 @@ export const paper: ModelPaper = {
     "minutes": 120,
     "sections": [
         {
-            "title": "A. Reading",
-            "marks": 15
+            "title": "A. Reading — 1. Choose the correct answer (5 marks)",
+            "marks": 5
         },
         {
-            "title": "B. Writing",
-            "marks": 15
+            "title": "A. Reading — 2. Read the text and answer (6 marks)",
+            "marks": 6
+        },
+        {
+            "title": "A. Reading — 3. Story: The School Garden Project (4 marks)",
+            "marks": 4
+        },
+        {
+            "title": "B. Writing — 4. Rewrite the sentences (3 marks)",
+            "marks": 3
+        },
+        {
+            "title": "B. Writing — 5. Complete with the correct form (3 marks)",
+            "marks": 3
+        },
+        {
+            "title": "B. Writing — 6. Complete the dialogue (4 marks)",
+            "marks": 4
+        },
+        {
+            "title": "B. Writing — 7. Write a text of 110 words (5 marks)",
+            "marks": 5
         }
     ],
     "note": "ورقة استرشادية بُنيت على مواصفة اللغة الإنجليزية للصف الثالث الإعدادي، الفصل الدراسي الأول 2026/2027، الصفحتان ٨ و٩ من ملف المواصفة: الدرجة ٣٠، الزمن ساعتان. القسم A القراءة ١٥ درجة: ٥ أسئلة اختيار من متعدد في المفردات (٥ درجات)، ثم نص قرائي غير مقرر من ١٤٠ إلى ١٦٠ كلمة عليه سؤالان اختيار من متعدد وأربعة أسئلة مفتوحة (٦ درجات)، ثم قسم القصة سؤالان اختيار من متعدد وسؤالان مفتوحان (٤ درجات). القسم B الكتابة ١٥ درجة: إعادة كتابة ٣ جمل (٣ درجات)، إكمال ٣ جمل بالصيغة الصحيحة (٣ درجات)، إكمال حوار بأربعة فراغات (٤ درجات)، وكتابة نص من ١١٠ كلمات على الأقل (٥ درجات). مجموع الدرجات ٣٠ كما تطبع المواصفة. المفردات والقواعد كلها من كتاب الطالب (الوحدات ١–٦) بأرقام صفحاتها، ونص القراءة كتبناه من مفردات المقرر كما تشترط المواصفة ص٣ أن القطعة لا تُؤخذ من كتاب المقرر، وقسم القصة مبني على قصة المقرر The School Garden Project. الحوار في السؤال ٦ وموضوع الكتابة في السؤال ٧ مفتوحان ويُقيَّمان على معايير المواصفة نفسها.",
     "skipped": "لا شيء محذوف: المواصفة ليس فيها سؤال استماع في ورقة الصف الثالث (قسم الاستماع ٣ درجات مذكور في ورقة الصف الأول فقط، ص٤)، والورقة المطبوعة للصف الثالث تبدأ بالقراءة ص٨، فلم نضف سؤال استماع.",
+    "document": "Layla and her brother Karim share a room, but they do not always share the same ideas. Last month, a small misunderstanding turned into a big argument. Karim was sure that Layla had read his messages on his phone, and Layla was sure that he had taken her notebook. Both of them stopped talking and spent a whole week in silence. Their mother noticed the change and asked them to sit down and talk face-to-face. At first, neither of them was calm. Then Layla said, “Let us each say what happened, and let us listen.” Karim discovered that he had left his notebook in the kitchen, and Layla’s messages had never been opened. They both laughed. The misunderstanding was resolved in ten minutes, but the silence had lasted seven days. Since then, the family has had one rule: when something goes wrong, talk about it before it grows. Good communication, Layla says, is the strongest bond a family can have.",
     "kind": "ours",
     "questions": [
         {
             "n": 1,
             "text": "My brother and I have a strong …………; we tell each other everything.",
             "options": [
+                "bond",
                 "waste",
                 "sprint",
-                "bond",
                 "symbol"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "الوحدة الثانية (Communication with Family and Friends)، ص٣٠، صندوق Vocabulary: bond = a strong connection between people.",
             "scored": true,
             "type": "mcq",
@@ -46,11 +67,11 @@ export const paper: ModelPaper = {
             "text": "Sama was ………… about her mistake and told the teacher the truth.",
             "options": [
                 "distant",
-                "honest",
                 "popular",
+                "honest",
                 "curious"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "الوحدة الأولى (Personal Identity)، ص١١، والوحدة الثانية ص٣٠: honesty / honest من المفردات المستهدفة بمعنى الصدق مع النفس والآخرين.",
             "scored": true,
             "type": "mcq",
@@ -63,11 +84,11 @@ export const paper: ModelPaper = {
             "text": "The two friends managed to ………… their misunderstanding after a calm conversation.",
             "options": [
                 "reduce",
+                "resolve",
                 "spark",
-                "define",
-                "resolve"
+                "define"
             ],
-            "answer": 3,
+            "answer": 1,
             "why": "الوحدة الثانية، ص٣٠: resolve = to find a solution to a problem or conflict.",
             "scored": true,
             "type": "mcq",
@@ -79,12 +100,12 @@ export const paper: ModelPaper = {
             "n": 4,
             "text": "Design thinking begins when you ………… the problem clearly before you look for a solution.",
             "options": [
-                "define",
                 "develop",
                 "scroll",
-                "check"
+                "check",
+                "define"
             ],
-            "answer": 0,
+            "answer": 3,
             "why": "الوحدة الخامسة (Design Thinking)، ص٨٣، المفردات المستهدفة: define — challenges — solution — prototype.",
             "scored": true,
             "type": "mcq",
@@ -96,12 +117,12 @@ export const paper: ModelPaper = {
             "n": 5,
             "text": "Too much ………… can stop you from finishing your homework on time.",
             "options": [
+                "screen time",
                 "empathy",
                 "courage",
-                "screen time",
                 "prototype"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "الوحدة الرابعة (Screen Time)، ص٧٠، المفردات المستهدفة: screen time — waste — reduce — control.",
             "scored": true,
             "type": "mcq",
@@ -111,14 +132,14 @@ export const paper: ModelPaper = {
         },
         {
             "n": 6,
-            "text": "Read the following text, then answer the questions below.\n\nLayla and her brother Karim share a room, but they do not always share the same ideas. Last month, a small misunderstanding turned into a big argument. Karim was sure that Layla had read his messages on his phone, and Layla was sure that he had taken her notebook. Both of them stopped talking and spent a whole week in silence. Their mother noticed the change and asked them to sit down and talk face-to-face. At first, neither of them was calm. Then Layla said, “Let us each say what happened, and let us listen.” Karim discovered that he had left his notebook in the kitchen, and Layla’s messages had never been opened. They both laughed. The misunderstanding was resolved in ten minutes, but the silence had lasted seven days. Since then, the family has had one rule: when something goes wrong, talk about it before it grows. Good communication, Layla says, is the strongest bond a family can have.\n\nWhy did Layla and Karim stop talking to each other?",
+            "text": "Why did Layla and Karim stop talking to each other?",
             "options": [
                 "They had an argument about a phone game.",
-                "Each of them thought the other had taken or read something.",
                 "Their mother asked them to stay silent.",
+                "Each of them thought the other had taken or read something.",
                 "They were too busy with school work."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "الوحدة الثانية، ص٣٠–٣٤: نص خارجي مبني على مفردات الدرس وموضوعه (الخلاف وسوء الفهم)، والإجابة مستخرجة من الفقرة الأولى من النص.",
             "scored": true,
             "type": "mcq",
@@ -131,11 +152,11 @@ export const paper: ModelPaper = {
             "text": "What is the best way to solve a misunderstanding, according to the text?",
             "options": [
                 "To stop talking for a week.",
+                "To talk face-to-face and listen to each other.",
                 "To ask a parent to decide for you.",
-                "To forget the problem and move on.",
-                "To talk face-to-face and listen to each other."
+                "To forget the problem and move on."
             ],
-            "answer": 3,
+            "answer": 1,
             "why": "النص نفسه: «talk face-to-face … let us listen»، والوحدة الثانية ص٣١ (Listening: listening, being honest and staying calm help communication).",
             "scored": true,
             "type": "mcq",
@@ -199,12 +220,12 @@ export const paper: ModelPaper = {
             "n": 12,
             "text": "Where did Zeina get the idea of planting a garden?",
             "options": [
-                "While looking at the empty grey playground on her first day.",
                 "During a science lesson in the classroom.",
                 "At the school library while reading a book.",
-                "From a television programme about farms."
+                "From a television programme about farms.",
+                "While looking at the empty grey playground on her first day."
             ],
-            "answer": 0,
+            "answer": 3,
             "why": "قصة المقرر The School Garden Project، الفصل الأول (A New Challenge)، ص٢١: «On her first day, she looked around the school playground. It was large but empty and gray … She had an idea».",
             "scored": true,
             "type": "mcq",
@@ -216,12 +237,12 @@ export const paper: ModelPaper = {
             "n": 13,
             "text": "How did Nancy react when Zeina suggested planting a garden?",
             "options": [
+                "She was surprised and asked Zeina if she knew how to grow plants.",
                 "She laughed at Zeina and refused to help.",
                 "She said the garden would cost too much money.",
-                "She was surprised and asked Zeina if she knew how to grow plants.",
                 "She advised Zeina to speak to the head teacher first."
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "قصة المقرر، الفصل الأول، ص٢١: «Nancy looked surprised. “A garden? Do you know how to grow plants?”».",
             "scored": true,
             "type": "mcq",
@@ -335,7 +356,7 @@ export const paper: ModelPaper = {
         },
         {
             "n": 22,
-            "text": "Complete the following dialogue with FOUR (4) appropriate deletions. The first exchange is given in full.\n\nSituation: Sara is talking to her friend Ahmed at school. She looks worried.\n\nAhmed: Hi, Sara! You look worried. What’s the matter?\nSara: (1) ……………………………………\nAhmed: Oh no. Did you tell your teacher about it?\nSara: (2) ……………………………………\nAhmed: (3) ……………………………………\nSara: Yes, I’ll talk to her after the lesson. Thanks a lot.\nAhmed: (4) ……………………………………",
+            "text": "Complete the following dialogue with FOUR (4) appropriate deletions. The first exchange is given in full.\nSituation: Sara is talking to her friend Ahmed at school. She looks worried.\nAhmed: Hi, Sara! You look worried. What’s the matter?\nSara: (1) ……………………………………\nAhmed: Oh no. Did you tell your teacher about it?\nSara: (2) ……………………………………\nAhmed: (3) ……………………………………\nSara: Yes, I’ll talk to her after the lesson. Thanks a lot.\nAhmed: (4) ……………………………………",
             "answer": null,
             "why": "الوحدة الثانية، ص٣١–٣٤: لغة التواصل اليومي وطلب المساعدة وتقديم النصيحة (modal verbs: can, should, must).",
             "scored": false,

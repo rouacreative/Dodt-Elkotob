@@ -144,19 +144,22 @@ export function fmtBlocks(text: string): React.ReactNode {
     const parts = text.split(AR_SPLIT);
     const blocks: { text: string; ltr: boolean }[] = [];
     for (const part of parts) {
+        if (!part) continue;
+        const arabic = /^[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/.test(part);
         const t = part.trim();
-        if (!t) continue;
-        const arabic = /^[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/.test(t);
-        if (arabic) { blocks.push({ text: t, ltr: false }); continue; }
-        if (CJK.test(t) || t.length >= 40) { blocks.push({ text: t, ltr: true }); continue; }
+        if (!arabic && t && (CJK.test(t) || t.length >= 40)) {
+            blocks.push({ text: t, ltr: true });
+            continue;
+        }
         const last = blocks[blocks.length - 1];
-        if (last && !last.ltr) last.text += ' ' + t;
-        else blocks.push({ text: t, ltr: false });
+        if (last && !last.ltr) last.text += part;
+        else blocks.push({ text: part, ltr: false });
     }
-    if (blocks.length <= 1 && !blocks.some((b) => b.ltr)) return fmt(text);
+    const cleaned = blocks.map((b) => ({ ...b, text: b.text.trim() })).filter((b) => b.text);
+    if (!cleaned.some((b) => b.ltr)) return fmt(text);
     return (
         <>
-            {blocks.map((b, i) => b.ltr
+            {cleaned.map((b, i) => b.ltr
                 ? <span key={`fb${i}`} dir="ltr" className="bwq-ltrblock">{b.text}</span>
                 : <span key={`fb${i}`} className="bwq-arblock">{fmt(b.text)}</span>)}
         </>

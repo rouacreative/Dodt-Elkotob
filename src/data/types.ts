@@ -80,4 +80,6 @@ export type ModelPaper = {
     minutes?: number;
     sections?: { title: string; marks?: number }[];
     note?: string;
+    // النص القرائي للورقة لما يكون في حقل منفصل عن الأسئلة
+    document?: string | null;
 };

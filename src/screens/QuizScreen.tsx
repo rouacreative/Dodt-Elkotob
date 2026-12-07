@@ -30,7 +30,7 @@ function dirOf(text: string): 'rtl' | 'ltr' {
     return AR_LETTERS.test(text) ? 'rtl' : 'ltr';
 }
 
-export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, onNext, footTitle, deadline, onTimeUp, timeSource }: {
+export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, onNext, footTitle, deadline, onTimeUp, timeSource, documentText }: {
     queue: QuizQ[];
     mode: 'study' | 'exam' | 'paper';
     pos: number;
@@ -46,8 +46,11 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     onTimeUp?: () => void;
     // مصدر مدة الورقة: من الورقة نفسها، ولا تقدير من عدد الأسئلة
     timeSource?: 'paper' | 'estimate';
+    documentText?: string;
 }) {
     const q = queue[pos];
+    const docText = documentText;
+    void docText;
     const showResult = mode !== 'exam' && picked !== null;
     // سؤال إجابته مش منشورة (مش محسوب في الدرجة): مفيش «صح» نعرضه.
     const unscored = q.answer < 0;
@@ -140,6 +143,9 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                                 <ZoomFig src={q.image} />
                                 <p className="bwq-fig-hint">اضغط على الصورة تكبّرها</p>
                             </>
+                            : null}
+                        {docText && q.section && /Compréhension|Comprens|Text|Texterfassung|Leitura|قراءة|فهم/i.test(q.section)
+                            ? <div className="ex-doc"><p className="ex-doc-h">النص</p>{fmtBlocks(docText)}</div>
                             : null}
                         {q.text
                             ? <div className="ex-q">{fmtBlocks(q.text)}</div>

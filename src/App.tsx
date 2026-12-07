@@ -334,5 +334,6 @@ export function App() {
         deadline={deadline}
         onTimeUp={() => { setTimedOut(true); go('done'); }}
         timeSource={mode === 'paper' && currentPaper ? paperTime(currentPaper).source : undefined}
+        documentText={mode === 'paper' && currentPaper ? (currentPaper.document ?? undefined) : undefined}
     />;
 }

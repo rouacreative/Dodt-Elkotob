@@ -26,19 +26,20 @@ export const paper: ModelPaper = {
     ],
     "note": "ورقة استرشادية بُنيت على جدول مواصفات اللغة الفرنسية لغة أولى للصف الثالث الإعدادي (Pourquoi pas ! 3)، الفصل الدراسي الأول 2026/2027، الصفحة ٥ من ملف المواصفة: ٦٠ درجة، ساعتان، ٣ أسئلة كبرى. السؤال الأول: نص غير مقرر من ١١٠ إلى ١٢٠ كلمة + ٤ أسئلة مفتوحة (٤×٤=١٦: الفكرة العامة، معلومتان محددتان، إبداء رأي) + ٤ أسئلة اختيار من متعدد (٤×٢=٨: مرادفان ومتضادان) = ٢٤. السؤال الثاني: ٧ أسئلة قواعد (٧×٢=١٤) + ٥ أسئلة اختيار من متعدد في التصريف (٥×٢=١٠) = ٢٤. السؤال الثالث: تكوين جملتين بتعبيرين معطيين (٢×١٫٥=٣) + موقفان من ثلاثة (٢×١٫٥=٣) + موضوع من موضوعين (٦) = ١٢. مجموع الدرجات ٦٠ كما تطبع المواصفة. ملاحظة مهمة: كتاب الطالب Pourquoi pas ! 3 للصف الثالث الإعدادي غير منشور في قائمة كتب الإعدادي بمكتبة الوزارة الإلكترونية (١٦ كتاباً للصف الثالث، وليس فيها كتاب الفرنسية لغة أولى)، ولم نجده على خادم الوزارة بأي تسمية، لذلك لم تُذكر أرقام صفحات كتاب في هذه الورقة، والأسئلة والقواعد والتصريف مبنيّة على المواصفة نفسها وعلى برنامج الصف الثالث الإعدادي، والنص القرائي مكتوب من مفردات المستوى المقرر كما تشترط المواصفة (نص غير مقرر).",
     "skipped": "لا شيء محذوف من المواصفة: كل عناصرها موجودة (٢٤ + ٢٤ + ١٢ = ٦٠).",
+    "document": "Le sport et les jeunes\n\nAujourd'hui, beaucoup de jeunes passent leurs journées devant un écran. Ils jouent aux jeux vidéo et oublient de bouger. Pourtant, le sport est très important pour la santé. Dans mon quartier, une association encourage les jeunes à faire du sport trois fois par semaine. Elle propose du football, du basket et de la natation. Les entraîneurs sont gentils et patients. Au début, peu de jeunes venaient. Mais après quelques semaines, le stade est devenu plein. Karim, un jeune de quinze ans, dit : « Avant, j'étais sédentaire et je me fatiguais vite. Maintenant, je me sens fort et heureux. » Le sport apprend aussi aux jeunes à travailler en équipe et à respecter les autres. Alors, laissez vos téléphones et bougez !\n\n1) Quel est le thème principal de ce document ?",
     "kind": "ours",
     "questions": [
         {
             "n": 1,
-            "text": "Lis le document suivant, puis réponds aux questions.\n\nLe sport et les jeunes\n\nAujourd'hui, beaucoup de jeunes passent leurs journées devant un écran. Ils jouent aux jeux vidéo et oublient de bouger. Pourtant, le sport est très important pour la santé. Dans mon quartier, une association encourage les jeunes à faire du sport trois fois par semaine. Elle propose du football, du basket et de la natation. Les entraîneurs sont gentils et patients. Au début, peu de jeunes venaient. Mais après quelques semaines, le stade est devenu plein. Karim, un jeune de quinze ans, dit : « Avant, j'étais sédentaire et je me fatiguais vite. Maintenant, je me sens fort et heureux. » Le sport apprend aussi aux jeunes à travailler en équipe et à respecter les autres. Alors, laissez vos téléphones et bougez !\n\n1) Quel est le thème principal de ce document ?",
+            "text": "1) Quel est le thème principal de ce document ? Réponds en une phrase.",
             "answer": null,
             "why": "Le document (texte non vu, 110-120 mots) ; question sur l'idée principale, conformément à la spécification p.5.",
             "scored": false,
             "type": "open",
             "level": "Compréhension",
-            "modelAnswer": "Le document parle de l'importance du sport pour les jeunes et du rôle d'une association de quartier qui les encourage à faire du sport au lieu de rester devant les écrans.",
+            "modelAnswer": "Le document parle du sport et des jeunes : pourquoi beaucoup de jeunes ne font pas de sport et ce qu'une association de quartier propose pour les encourager.",
             "marks": 4,
-            "section": "1ère question : Compréhension (24 points)",
+            "section": "1ère question : Compréhension",
             "options": []
         },
         {
@@ -51,7 +52,7 @@ export const paper: ModelPaper = {
             "level": "Compréhension",
             "modelAnswer": "Parce qu'ils passent leurs journées devant un écran, jouent aux jeux vidéo et oublient de bouger.",
             "marks": 4,
-            "section": "1ère question : Compréhension (24 points)",
+            "section": "1ère question : Compréhension",
             "options": []
         },
         {
@@ -64,7 +65,7 @@ export const paper: ModelPaper = {
             "level": "Compréhension",
             "modelAnswer": "Elle encourage les jeunes à faire du sport trois fois par semaine et propose du football, du basket et de la natation, avec des entraîneurs gentils et patients.",
             "marks": 4,
-            "section": "1ère question : Compréhension (24 points)",
+            "section": "1ère question : Compréhension",
             "options": []
         },
         {
@@ -77,7 +78,7 @@ export const paper: ModelPaper = {
             "level": "Expression d'un point de vue",
             "modelAnswer": "Réponse personnelle attendue : le sport protège la santé, donne de l'énergie, apprend le travail en équipe et le respect des autres, et éloigne les jeunes des écrans. Toute réponse argumentée est acceptée.",
             "marks": 4,
-            "section": "1ère question : Compréhension (24 points)",
+            "section": "1ère question : Compréhension",
             "options": []
         },
         {
@@ -95,7 +96,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "level": "Application",
             "marks": 2,
-            "section": "1ère question : Compréhension (24 points)"
+            "section": "1ère question : Compréhension"
         },
         {
             "n": 6,
@@ -112,7 +113,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "level": "Application",
             "marks": 2,
-            "section": "1ère question : Compréhension (24 points)"
+            "section": "1ère question : Compréhension"
         },
         {
             "n": 7,
@@ -129,7 +130,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "level": "Application",
             "marks": 2,
-            "section": "1ère question : Compréhension (24 points)"
+            "section": "1ère question : Compréhension"
         },
         {
             "n": 8,
@@ -146,11 +147,11 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "level": "Application",
             "marks": 2,
-            "section": "1ère question : Compréhension (24 points)"
+            "section": "1ère question : Compréhension"
         },
         {
             "n": 9,
-            "text": "A) Fais ce qui est indiqué entre parenthèses.\n1) Mets au pluriel : « Le jeune sportif est content. »",
+            "text": "Fais ce qui est indiqué entre parenthèses.\n1) Mets au pluriel : « Le jeune sportif est content. »",
             "answer": null,
             "why": "Notions grammaticales du programme : le pluriel des noms et des adjectifs.",
             "scored": false,
@@ -158,7 +159,7 @@ export const paper: ModelPaper = {
             "level": "Application",
             "modelAnswer": "Les jeunes sportifs sont contents.",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)",
+            "section": "2ème question : Exercices de langue",
             "options": []
         },
         {
@@ -171,7 +172,7 @@ export const paper: ModelPaper = {
             "level": "Application",
             "modelAnswer": "Il ne fait pas de sport tous les jours.",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)",
+            "section": "2ème question : Exercices de langue",
             "options": []
         },
         {
@@ -184,7 +185,7 @@ export const paper: ModelPaper = {
             "level": "Application",
             "modelAnswer": "Je connais un garçon qui joue au football.",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)",
+            "section": "2ème question : Exercices de langue",
             "options": []
         },
         {
@@ -197,7 +198,7 @@ export const paper: ModelPaper = {
             "level": "Application",
             "modelAnswer": "J'aime ce club que mon ami a choisi.",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)",
+            "section": "2ème question : Exercices de langue",
             "options": []
         },
         {
@@ -210,7 +211,7 @@ export const paper: ModelPaper = {
             "level": "Application",
             "modelAnswer": "Ma sœur est active et sportive.",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)",
+            "section": "2ème question : Exercices de langue",
             "options": []
         },
         {
@@ -223,7 +224,7 @@ export const paper: ModelPaper = {
             "level": "Application",
             "modelAnswer": "Je les aime.",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)",
+            "section": "2ème question : Exercices de langue",
             "options": []
         },
         {
@@ -236,12 +237,12 @@ export const paper: ModelPaper = {
             "level": "Application",
             "modelAnswer": "Pratiques-tu le tennis ?",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)",
+            "section": "2ème question : Exercices de langue",
             "options": []
         },
         {
             "n": 16,
-            "text": "B) Choisis la bonne réponse : Hier, nous ………… au stade avec nos amis.",
+            "text": "Choisis la bonne réponse : Hier, nous ………… au stade avec nos amis.",
             "options": [
                 "avons allé",
                 "sommes allés",
@@ -254,7 +255,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "level": "Application",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)"
+            "section": "2ème question : Exercices de langue"
         },
         {
             "n": 17,
@@ -271,7 +272,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "level": "Application",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)"
+            "section": "2ème question : Exercices de langue"
         },
         {
             "n": 18,
@@ -288,7 +289,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "level": "Application",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)"
+            "section": "2ème question : Exercices de langue"
         },
         {
             "n": 19,
@@ -305,7 +306,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "level": "Application",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)"
+            "section": "2ème question : Exercices de langue"
         },
         {
             "n": 20,
@@ -322,11 +323,11 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "level": "Application",
             "marks": 2,
-            "section": "2ème question : Exercices de langue (24 points)"
+            "section": "2ème question : Exercices de langue"
         },
         {
             "n": 21,
-            "text": "A) Construis deux phrases à l'aide des deux expressions suivantes : « d'abord » et « grâce à ».",
+            "text": "Construis deux phrases à l'aide des deux expressions suivantes : « d'abord » et « grâce à ».",
             "answer": null,
             "why": "Expression : construire deux phrases avec deux expressions données (spécification p.5, 2 x 1,5 = 3 points).",
             "scored": false,
@@ -334,12 +335,12 @@ export const paper: ModelPaper = {
             "level": "Production",
             "modelAnswer": "Exemple attendu : « D'abord, je me lève tôt et je vais au stade. » / « Grâce à l'entraîneur, j'ai amélioré mon niveau. » Toute phrase correcte et complète est acceptée (1,5 point par phrase).",
             "marks": 3,
-            "section": "3ème question : Expression (12 points)",
+            "section": "3ème question : Expression",
             "options": []
         },
         {
             "n": 22,
-            "text": "B) Choisis deux situations parmi les trois et écris ce que tu dis :\n1) Tu invites ton ami à faire du sport avec toi samedi.\n2) Tu es chez le médecin et tu expliques que tu es fatigué.\n3) Tu demandes des informations sur un club de natation près de chez toi.",
+            "text": "Choisis deux situations parmi les trois et écris ce que tu dis :\n1) Tu invites ton ami à faire du sport avec toi samedi.\n2) Tu es chez le médecin et tu expliques que tu es fatigué.\n3) Tu demandes des informations sur un club de natation près de chez toi.",
             "answer": null,
             "why": "Expression : situations de la vie quotidienne (spécification p.5, 2 x 1,5 = 3 points).",
             "scored": false,
@@ -347,12 +348,12 @@ export const paper: ModelPaper = {
             "level": "Production",
             "modelAnswer": "Réponses ouvertes attendues : (1) « Salut ! Tu veux venir au stade avec moi samedi matin ? » (2) « Docteur, je suis très fatigué et j'ai mal à la tête. » (3) « Bonjour, je voudrais savoir les horaires et le prix de l'abonnement du club, s'il vous plaît. » (1,5 point par situation).",
             "marks": 3,
-            "section": "3ème question : Expression (12 points)",
+            "section": "3ème question : Expression",
             "options": []
         },
         {
             "n": 23,
-            "text": "C) Choisis un seul sujet et écris un texte de 8 à 10 lignes :\nSujet 1 : Écris un texte pour expliquer pourquoi le sport est important pour la santé des jeunes.\nSujet 2 : Raconte une journée où tu as fait une activité sportive avec tes amis.",
+            "text": "Choisis un seul sujet et écris un texte de 8 à 10 lignes :\nSujet 1 : Écris un texte pour expliquer pourquoi le sport est important pour la santé des jeunes.\nSujet 2 : Raconte une journée où tu as fait une activité sportive avec tes amis.",
             "answer": null,
             "why": "Expression écrite : deux sujets au choix, un seul traité (spécification p.5, 6 points).",
             "scored": false,
@@ -360,7 +361,7 @@ export const paper: ModelPaper = {
             "level": "Production",
             "modelAnswer": "Réponses ouvertes : sujet 1 attend un texte organisé (introduction, deux ou trois arguments : la santé, le moral, le travail en équipe, la discipline, puis conclusion). Sujet 2 attend un récit au passé composé et à l'imparfait, avec les indicateurs de temps (d'abord, ensuite, enfin) et des détails sur le lieu, les personnes et les sensations. Évaluation sur 6 : organisation et richesse des idées (2), correction grammaticale (2), vocabulaire et orthographe (1), ponctuation et lisibilité (1).",
             "marks": 6,
-            "section": "3ème question : Expression (12 points)",
+            "section": "3ème question : Expression",
             "options": []
         }
     ]
