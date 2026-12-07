@@ -4780,6 +4780,448 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "تامر هو اللي قال إنه بيروح السوبر ماركت مع أسرته، وأدل فضل يحكي عن النادي والكافيه.",
             "page": "ص٦٣"
+        },
+        {
+            "id": "en5-t1-1120",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "The heart",
+            "level": "سهل",
+            "text": "What is the heart's job according to the text?",
+            "options": [
+                "To make new blood vessels",
+                "To carry oxygen to the cells",
+                "To take away carbon dioxide",
+                "To pump blood to all parts of the body"
+            ],
+            "answer": 3,
+            "explain": "النص بيقول إن شغل القلب إنه يضخ الدم لكل أجزاء الجسم.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-t1-1121",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "The heart",
+            "level": "متوسط",
+            "text": "Blood takes away waste such as:",
+            "options": [
+                "water",
+                "oxygen",
+                "carbon dioxide",
+                "nutrients"
+            ],
+            "answer": 2,
+            "explain": "الدم بيوصل أكسجين وغذاء لكل خلية، وفي نفس الوقت بيشيل الفضلات زي ثاني أكسيد الكربون.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-t1-1122",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "The heart",
+            "level": "سهل",
+            "text": "The text describes the heart as:",
+            "options": [
+                "a small tube",
+                "a strong muscle",
+                "a bone in the chest",
+                "a kind of blood vessel"
+            ],
+            "answer": 1,
+            "explain": "النص وصف القلب بأنه عضلة قوية هي اللي بتحافظ على حياتنا.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-t1-1123",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "Keeping the heart healthy",
+            "level": "متوسط",
+            "text": "What can hurt your heart, according to the text?",
+            "options": [
+                "Drinking a lot of water",
+                "Eating good food",
+                "Sleeping well",
+                "Too much stress"
+            ],
+            "answer": 3,
+            "explain": "النص حذّر إن الضغط والتوتر الزيادة ممكن يأذي القلب.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-t1-1124",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "Keeping the heart healthy",
+            "level": "متوسط",
+            "text": "Which of these is a tip from the text for taking care of your heart?",
+            "options": [
+                "Eating good food, sleeping well, and drinking a lot of water",
+                "Eating a lot of sugar",
+                "Sleeping less at night",
+                "Avoiding all exercise"
+            ],
+            "answer": 0,
+            "explain": "النص نصح بأكل كويس ونوم كافي وشرب مياه كتير، وكمان الرياضة.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-t1-1125",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 3: Heart and Blood",
+            "topic": "Keeping the heart healthy",
+            "level": "صعب",
+            "text": "According to the text, exercise helps the heart by:",
+            "options": [
+                "pumping better and keeping you from getting sick",
+                "making it bigger than a fist",
+                "carrying oxygen to the cells",
+                "stopping it from beating fast"
+            ],
+            "answer": 0,
+            "explain": "الرياضة بتخلي القلب يضخ أحسن وبتقلل إنك تمرض.",
+            "page": "ص٣١"
+        },
+        {
+            "id": "en5-t1-1126",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "Prepositions of time",
+            "level": "سهل",
+            "text": "The preposition at is used with:",
+            "options": [
+                "days and dates",
+                "years only",
+                "clock times, mealtimes, and some time phrases",
+                "months and seasons"
+            ],
+            "answer": 2,
+            "explain": "at بنستخدمها مع الساعات والوجبات وبعض التعبيرات الزمنية زي at night.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-t1-1127",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "Prepositions of time",
+            "level": "سهل",
+            "text": "The preposition in is used with:",
+            "options": [
+                "parts of the day, months, seasons, and years",
+                "names of streets",
+                "clock times and mealtimes",
+                "days and dates"
+            ],
+            "answer": 0,
+            "explain": "in بنستخدمها مع أجزاء اليوم والشهور والفصول والسنين.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-t1-1128",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "Prepositions of time",
+            "level": "متوسط",
+            "text": "Complete: Let's meet ______ ٣ p.m.",
+            "options": [
+                "on",
+                "at",
+                "in",
+                "by"
+            ],
+            "answer": 1,
+            "explain": "٣ p.m. ميعاد بالساعة، فبنستخدم معاها at.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-t1-1129",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "Prepositions of time",
+            "level": "متوسط",
+            "text": "Complete: I like to relax ______ the evening.",
+            "options": [
+                "of",
+                "on",
+                "in",
+                "at"
+            ],
+            "answer": 2,
+            "explain": "the evening جزء من اليوم، فبنستخدم معاه in.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-t1-1130",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "Prepositions of time",
+            "level": "متوسط",
+            "text": "Complete: We always visit my grandmother ______ Fridays.",
+            "options": [
+                "at",
+                "in",
+                "by",
+                "on"
+            ],
+            "answer": 3,
+            "explain": "أيام الأسبوع بتاخد on، زي on Fridays.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-t1-1131",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "Prepositions of time",
+            "level": "صعب",
+            "text": "In the text about Fridays, the writer has breakfast with his family ______ the morning.",
+            "options": [
+                "on",
+                "by",
+                "in",
+                "at"
+            ],
+            "answer": 2,
+            "explain": "the morning جزء من اليوم وبياخد in، زي in the morning.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-t1-1132",
+            "unit": "Unit 4: My Community",
+            "lesson": "Lesson 3: Prepositions of Time",
+            "topic": "Prepositions of time",
+            "level": "متوسط",
+            "text": "We use at with lunchtime because lunchtime is:",
+            "options": [
+                "a mealtime",
+                "a season",
+                "a year",
+                "a date"
+            ],
+            "answer": 0,
+            "explain": "lunchtime وجبة، والوجبات بتاخد at زي at lunchtime.",
+            "page": "ص٦٧"
+        },
+        {
+            "id": "en5-t1-1133",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "Adam's habits",
+            "level": "سهل",
+            "text": "What did Adam do on weekends in the past?",
+            "options": [
+                "He woke up early and exercised",
+                "He played football every Saturday",
+                "He ate more fruits and vegetables",
+                "He woke up late and did not exercise much"
+            ],
+            "answer": 3,
+            "explain": "آدم بيحكي إنه زمان كان بيصحى متأخر في الويك إند وماكانش بيتحرك كتير، ودلوقتي بقى يصحى بدري ويتمرن.",
+            "page": "ص٢٨"
+        },
+        {
+            "id": "en5-t1-1134",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "Adam's habits",
+            "level": "سهل",
+            "text": "What is Adam's favorite snack now?",
+            "options": [
+                "Bread and cheese",
+                "Chips and burgers",
+                "Apples, bananas, and carrots",
+                "Sweets and soda"
+            ],
+            "answer": 2,
+            "explain": "آدم قال إن سناكسو المفضلة بقت تفاح وموز وجزر بدل الشيبسي والحلويات.",
+            "page": "ص٢٨"
+        },
+        {
+            "id": "en5-t1-1135",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "Adam's habits",
+            "level": "سهل",
+            "text": "What does Adam do every morning now?",
+            "options": [
+                "He watches TV all day",
+                "He wakes up early and exercises",
+                "He sleeps until noon",
+                "He eats chips and burgers"
+            ],
+            "answer": 1,
+            "explain": "من التغييرات الجديدة إنه بقى يصحى بدري ويتمرن كل صباح، وده بيخليه يحس إنه قوي ومبسوط.",
+            "page": "ص٢٨"
+        },
+        {
+            "id": "en5-t1-1136",
+            "unit": "Unit 2: My Healthy Body",
+            "lesson": "Lesson 2: My Habits: Then and Now",
+            "topic": "Adam's habits",
+            "level": "متوسط",
+            "text": "How did Adam's family cook their food in the past?",
+            "options": [
+                "They grilled it",
+                "They boiled it",
+                "They baked it",
+                "They fried it"
+            ],
+            "answer": 3,
+            "explain": "الأسرة كانت بتقلي الأكل زمان، ودلوقتي بقوا يشووا أو يخبزوا بدل القلي.",
+            "page": "ص٢٨"
+        },
+        {
+            "id": "en5-t1-1137",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "Vowel digraphs",
+            "level": "سهل",
+            "text": "In the word leap, the letters ea make:",
+            "options": [
+                "the long e sound",
+                "the short u sound",
+                "the long o sound",
+                "the short a sound"
+            ],
+            "answer": 0,
+            "explain": "الـ ea في leap بتطلع صوت e طويل، زي ما الدرس بيشرح.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-t1-1138",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "Vowel digraphs",
+            "level": "متوسط",
+            "text": "In the word boat, the letters oa make:",
+            "options": [
+                "the long o sound",
+                "the long e sound",
+                "the short i sound",
+                "the short u sound"
+            ],
+            "answer": 0,
+            "explain": "الـ oa في boat بتطلع صوت o طويل.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-t1-1139",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "Vowel digraphs",
+            "level": "صعب",
+            "text": "All of these words have a vowel digraph except:",
+            "options": [
+                "goat",
+                "read",
+                "frog",
+                "book"
+            ],
+            "answer": 2,
+            "explain": "frog فيها حرف علة واحد بس (o)، أما goat وbook وread فكل واحدة فيها حرفين علة جنب بعض بصوت واحد.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-t1-1140",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "Vowel digraphs",
+            "level": "متوسط",
+            "text": "Complete: The ______ sailed across the lake.",
+            "options": [
+                "boat",
+                "floods",
+                "meet",
+                "weak"
+            ],
+            "answer": 0,
+            "explain": "من الكلمات اللي في التمرين، boat هي اللي تنفع إنها تبحر في البحيرة.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-t1-1141",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "Vowel digraphs",
+            "level": "سهل",
+            "text": "Complete: It is nice to ______ my teacher at the break.",
+            "options": [
+                "weak",
+                "meet",
+                "boat",
+                "floods"
+            ],
+            "answer": 1,
+            "explain": "meet فيها digraph بصوت e طويل، وهي الفعل المناسب للمعنى هنا.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-t1-1142",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "Vowel digraphs",
+            "level": "صعب",
+            "text": "In the sentence We read two books last week, the vowel digraphs are:",
+            "options": [
+                "oo and oa",
+                "ea and ee",
+                "ea and oo",
+                "ee and oa"
+            ],
+            "answer": 2,
+            "explain": "read فيها ea وbooks فيها oo، وكل واحدة منهم بتطلع صوت واحد.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-t1-1143",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 3: Pronunciation",
+            "topic": "Vowel digraphs",
+            "level": "متوسط",
+            "text": "In the word green, the letters ee make:",
+            "options": [
+                "the long a sound",
+                "the short e sound",
+                "the short u sound",
+                "the long e sound"
+            ],
+            "answer": 3,
+            "explain": "ee في green بتطلع صوت e طويل، وده اللي بيخليها vowel digraph.",
+            "page": "ص٥١"
+        },
+        {
+            "id": "en5-t1-1144",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "topic": "Weather words",
+            "level": "سهل",
+            "text": "In a thunderstorm, according to the matching exercise:",
+            "options": [
+                "the temperature is dangerously high for days",
+                "children are afraid of the lightning",
+                "there is no rain for a long time",
+                "too much water covers the dry land"
+            ],
+            "answer": 1,
+            "explain": "تمرين التوصيل في الدرس بيربط العاصفة الرعدية بخوف الأطفال من البرق.",
+            "page": "ص٤٢"
+        },
+        {
+            "id": "en5-t1-1145",
+            "unit": "Unit 3: When Nature Changes",
+            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "topic": "Weather words",
+            "level": "متوسط",
+            "text": "Which word from the lesson names a storm with thunder and lightning?",
+            "options": [
+                "thunderstorm",
+                "sandstorm",
+                "heat wave",
+                "drought"
+            ],
+            "answer": 0,
+            "explain": "thunderstorm هي العاصفة الرعدية، أما sandstorm فعاصفة رملية والـ drought جفاف والـ heat wave موجة حر.",
+            "page": "ص٤٢"
         }
     ]
 };

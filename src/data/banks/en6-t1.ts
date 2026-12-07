@@ -3080,6 +3080,351 @@ export const bank: Bank = {
             "explain": "الماضي المثبت بيتكوّن من الفاعل + تصريف الفعل الثاني، يعني He cleaned، وبنستخدم did مع المصدر بس في النفي والسؤال (ص٧٥).",
             "page": "",
             "id": "en6-t1-1092"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "text": "You can ________ photos of the ancient sites with a camera.",
+            "options": [
+                "take",
+                "takes",
+                "taking",
+                "took"
+            ],
+            "answer": 0,
+            "explain": "بعد can يأتي الفعل في مصدره: take photos (ص٨).",
+            "page": "",
+            "id": "en6-t1-1093"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "text": "People buy souvenirs from ________.",
+            "options": [
+                "Khan El Khalili",
+                "Damietta",
+                "the school",
+                "the museum of coins"
+            ],
+            "answer": 0,
+            "explain": "من صندوق التمرين: We buy souvenirs from Khan El Khalili (ص٨).",
+            "page": "",
+            "id": "en6-t1-1094"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "text": "A person who makes furniture is called a ________.",
+            "options": [
+                "carpenter",
+                "sailor",
+                "tourist",
+                "musician"
+            ],
+            "answer": 0,
+            "explain": "من يجعل الأثاث نجار carpenter، والدرس يقول Carpenters make furniture in Damietta (ص٨).",
+            "page": "",
+            "id": "en6-t1-1095"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "text": "Which of these is one of the activities in Lesson 1?",
+            "options": [
+                "play music",
+                "drive a train",
+                "fly a plane",
+                "cook dinner"
+            ],
+            "answer": 0,
+            "explain": "من أنشطة الدرس: buy souvenirs وmake furniture وplay music وwalk to a small museum وvisit ancient sites وtake photos (ص٨).",
+            "page": "",
+            "id": "en6-t1-1096"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "text": "We ________ to a small museum to see old things.",
+            "options": [
+                "walk",
+                "walks",
+                "walking",
+                "walked"
+            ],
+            "answer": 0,
+            "explain": "مع الفاعل We نستخدم الفعل في مصدره: walk (ص٨).",
+            "page": "",
+            "id": "en6-t1-1097"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "text": "The word 'ancient' means ________.",
+            "options": [
+                "very old",
+                "very new",
+                "very fast",
+                "very small"
+            ],
+            "answer": 0,
+            "explain": "ancient تعني قديم جدًا، والدرس يتحدث عن visit ancient sites أي زيارة المواقع الأثرية القديمة (ص٨).",
+            "page": "",
+            "id": "en6-t1-1098"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 1: A day in Egypt",
+            "text": "Choose the correct sentence in the present simple.",
+            "options": [
+                "We buy souvenirs from Khan El Khalili.",
+                "We buys souvenirs from Khan El Khalili.",
+                "We buying souvenirs from Khan El Khalili.",
+                "We is buy souvenirs from Khan El Khalili."
+            ],
+            "answer": 0,
+            "explain": "مع الفاعل We يأتي الفعل بدون s: We buy souvenirs (ص٨).",
+            "page": "",
+            "id": "en6-t1-1099"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "Lesson 2: Ras Mohamed National Park",
+            "text": "The Red Sea in Ras Mohamed ________ many colorful fish.",
+            "options": [
+                "contains",
+                "contain",
+                "containing",
+                "is contain"
+            ],
+            "answer": 0,
+            "explain": "الفاعل مفرد (The Red Sea) فنستخدم contains مع المضارع البسيط (ص١٣).",
+            "page": "",
+            "id": "en6-t1-1100"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "What time does Fady's school day begin?",
+            "options": [
+                "At 7:30",
+                "At 6:30 a.m.",
+                "At 8:30",
+                "At 10:15"
+            ],
+            "answer": 0,
+            "explain": "في إيميل فادي: The school day begins at 7:30 (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1101"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "What does Fady have for a quick breakfast?",
+            "options": [
+                "Bread, cheese and fruit",
+                "Rice and chicken",
+                "Soup and salad",
+                "Only tea"
+            ],
+            "answer": 0,
+            "explain": "يقول فادي: a quick breakfast - usually bread, cheese, and fruit (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1102"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "Which subjects does Fady have after Arabic?",
+            "options": [
+                "Math, English and science",
+                "Art, music and sport",
+                "History and geography",
+                "Arabic and religion"
+            ],
+            "answer": 0,
+            "explain": "بعد اللغة العربية تأتي مواد math وEnglish وscience (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1103"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "What is Fady's favorite subject?",
+            "options": [
+                "P.E.",
+                "Math",
+                "Arabic",
+                "Computer"
+            ],
+            "answer": 0,
+            "explain": "يقول فادي: my favorite subject is P.E. (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1104"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "What time does Fady's school day end?",
+            "options": [
+                "At 1:30 p.m.",
+                "At 12:30 p.m.",
+                "At 2:30 p.m.",
+                "At 3:30 p.m."
+            ],
+            "answer": 0,
+            "explain": "في الإيميل: The school day ends at 1:30 p.m. (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1105"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "How does Fady feel at the end of the school day?",
+            "options": [
+                "A bit tired but happy",
+                "Angry and bored",
+                "Very worried",
+                "Cold and hungry"
+            ],
+            "answer": 0,
+            "explain": "يقول فادي: I usually feel a bit tired, but I am happy after a good day (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1106"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "What does Fady do after he goes home?",
+            "options": [
+                "He eats lunch, rests a little and does his homework",
+                "He goes back to school",
+                "He watches TV all night",
+                "He plays football at school"
+            ],
+            "answer": 0,
+            "explain": "بعد العودة للبيت: eat lunch, rest a little, and then do my homework (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1107"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "In the morning, students sing the national ________ .",
+            "options": [
+                "anthem",
+                "song",
+                "poem",
+                "line"
+            ],
+            "answer": 0,
+            "explain": "من التمرين ٣: students sing the national anthem أي النشيد الوطني (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1108"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "The informal word \"typical\" has the formal meaning ________ .",
+            "options": [
+                "normal",
+                "work hard",
+                "Hello",
+                "talk"
+            ],
+            "answer": 0,
+            "explain": "من تمرين المطابقة: typical = normal أي عادي/معتاد (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1109"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "The informal word \"chat\" has the formal meaning ________ .",
+            "options": [
+                "talk",
+                "normal",
+                "Hello",
+                "work hard"
+            ],
+            "answer": 0,
+            "explain": "من تمرين المطابقة: chat = talk أي يتحدث (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1110"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "The expression \"try my best\" means ________ .",
+            "options": [
+                "work hard",
+                "talk a lot",
+                "say hello",
+                "feel tired"
+            ],
+            "answer": 0,
+            "explain": "من تمرين المطابقة: try my best = work hard أي أبذل قصارى جهدي (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1111"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "An informal email about your routine should use ________ .",
+            "options": [
+                "the present simple tense",
+                "the past simple tense",
+                "only the future",
+                "no verbs"
+            ],
+            "answer": 0,
+            "explain": "نصيحة الدرس: استخدم المضارع البسيط للحديث عن روتينك أو يومك المعتاد (ص١٧).",
+            "page": "",
+            "id": "en6-t1-1112"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "What is the subject of Fady's email?",
+            "options": [
+                "Daily School Life in Egypt",
+                "My Summer Holiday",
+                "A Letter to My Teacher",
+                "Food in Egypt"
+            ],
+            "answer": 0,
+            "explain": "في الإيميل: Subject: Daily School Life in Egypt (ص١٦-١٧).",
+            "page": "",
+            "id": "en6-t1-1113"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "Whom does Fady write the email to?",
+            "options": [
+                "His friend Mark",
+                "His teacher",
+                "His father",
+                "His cousin Sam"
+            ],
+            "answer": 0,
+            "explain": "الإيميل مكتوب To: mark@gmail.com وهو صديقه Mark (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1114"
+        },
+        {
+            "unit": "Unit 1: Amazing places in Egypt",
+            "lesson": "A Day in My School",
+            "text": "How does Fady greet his friend at the start of the email?",
+            "options": [
+                "Hi Mark,",
+                "Dear Sir,",
+                "Good morning teacher,",
+                "Hello everyone,"
+            ],
+            "answer": 0,
+            "explain": "بداية الإيميل: Hi Mark, وهي تحية غير رسمية لصديق (ص١٦).",
+            "page": "",
+            "id": "en6-t1-1115"
         }
     ]
 };
