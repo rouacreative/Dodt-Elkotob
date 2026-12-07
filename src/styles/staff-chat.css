@@ -206,3 +206,48 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
+/* مسار الاشتراك في التحليل: رقم إنستاباي + خطوات التحويل. */
+.stu-pay {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #fffdf8;
+    border: 1px solid #e6dcc4;
+    border-radius: 14px;
+    padding: 12px 14px;
+}
+
+.stu-pay-label {
+    font-size: 13px;
+    font-weight: 800;
+    color: #1b2a4a;
+}
+
+.stu-pay-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.stu-pay-num {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #1b2a4a;
+    background: #fdf5e3;
+    border: 1px dashed #c9a227;
+    border-radius: 12px;
+    padding: 6px 14px;
+}
+
+.stu-steps {
+    margin: 0;
+    padding-inline-start: 18px;
+    display: grid;
+    gap: 6px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #3c4557;
+}

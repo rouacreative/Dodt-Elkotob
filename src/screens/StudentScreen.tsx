@@ -10,6 +10,9 @@ import { joinPath, resultPath, yearPath } from '../lib/routes';
 import '../styles/staff-chat.css';
 
 const STORE = 'dodt:attempts';
+// رقم إنستاباي اللي التلميذ بيحوّل عليه، وواتساب على نفس الرقم لصورة التحويل.
+const INSTAPAY = '01111011288';
+const WA_LINK = 'https://wa.me/201111011288';
 
 type Row = { token: string; data: AttemptResult };
 
@@ -43,6 +46,16 @@ export function StudentScreen({ onHome }: { onHome: () => void }) {
     const [tab, setTab] = useState<TabId>('exams');
     const [rows, setRows] = useState<Row[] | null>(null);
     const [note, setNote] = useState('');
+    const [copied, setCopied] = useState(false);
+
+    const copyNumber = () => {
+        const done = () => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); };
+        try {
+            void navigator.clipboard.writeText(INSTAPAY).then(done, () => setNote('مقدرتش أنسخ تلقائيًا — اكتب الرقم بإيدك: ' + INSTAPAY));
+        } catch {
+            setNote('مقدرتش أنسخ تلقائيًا — اكتب الرقم بإيدك: ' + INSTAPAY);
+        }
+    };
 
     useEffect(() => {
         let alive = true;
@@ -154,10 +167,10 @@ export function StudentScreen({ onHome }: { onHome: () => void }) {
             {tab === 'analysis' ? (
                 <Card title="تحليلي" note="مدفوع — ٤٩ ج/شهر">
                     <div className="stu-locked">
-                        <span className="stu-lock-badge">مقفول</span>
+                        <span className="stu-lock-badge">مقفول — بيتفتح بعد المراجعة</span>
                         <p className="stu-locked-text">
                             التحليل بيوريك نقاط ضعفك درس درس، و«ركّز على» بالخطوة اللي بعدها، وبيتابع تقدمك بين الامتحانات.
-                            عندك <strong>{ar(list.length)}</strong> محاولة محفوظة جاهزة للتحليل أول ما تشترك.
+                            عندك <strong>{ar(list.length)}</strong> محاولة محفوظة جاهزة للتحليل أول ما الاشتراك يتفتح.
                         </p>
                         <ul className="stu-features">
                             <li>دقة كل درس وأضعف ٣ دروس</li>
@@ -165,15 +178,23 @@ export function StudentScreen({ onHome }: { onHome: () => void }) {
                             <li>تتبع تقدمك بين المحاولات</li>
                             <li>تقرير أسبوعي لولي الأمر</li>
                         </ul>
-                        <div className="staff-actions">
-                            <button
-                                type="button"
-                                className="staff-btn is-primary"
-                                onClick={() => setNote('الاشتراك بيفتح قريبًا. الدفع إنستاباي، والتحليل بيتفعّل بعد المراجعة.')}
-                            >
-                                اشترك بـ ٤٩ ج/شهر
-                            </button>
-                            <span className="stu-hint">الامتحانات والنتايج مجانًا. التحليل هو المدفوع.</span>
+                        <div className="stu-pay">
+                            <span className="stu-pay-label">حوّل ٤٩ ج على إنستاباي على الرقم ده</span>
+                            <div className="stu-pay-row">
+                                <span className="stu-pay-num" dir="ltr">{INSTAPAY}</span>
+                                <button type="button" className="staff-btn is-quiet" onClick={copyNumber}>
+                                    {copied ? 'اتنسخ ✓' : 'انسخ الرقم'}
+                                </button>
+                            </div>
+                            <ol className="stu-steps">
+                                <li>حوّل ٤٩ ج على إنستاباي على الرقم <span dir="ltr">{INSTAPAY}</span>.</li>
+                                <li>ابعت صورة التحويل على واتساب أو تليجرام على نفس الرقم، ومعاها اسمك وصفك.</li>
+                                <li>بنراجع التحويل وبنفتح التحليل يدوي — مش تلقائي.</li>
+                            </ol>
+                            <div className="staff-actions">
+                                <a className="staff-btn is-primary" href={WA_LINK}>اشترك في التحليل</a>
+                                <span className="stu-hint">الامتحانات والنتايج مجانًا. التحليل هو المدفوع.</span>
+                            </div>
                         </div>
                     </div>
                 </Card>
