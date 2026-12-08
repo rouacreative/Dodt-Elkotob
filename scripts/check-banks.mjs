@@ -58,6 +58,7 @@ const CHECK_NAMES = {
 const WARNING_NAMES = {
     'marks-diff': 'اختيارين متطابقين بعد شيل التشكيل/التطويل بس',
     'id-extension': 'id فيه امتداد ملف جوه الاسم',
+    'page-format': 'قيمة page مش رقم صافي (بادئة «ص» أو فاضية أو صيغة تانية)',
 };
 
 const args = process.argv.slice(2);
@@ -187,6 +188,11 @@ function checkBank(bank) {
         const extension = id.match(FILE_EXTENSION);
         if (id && extension) {
             warnings.push({ code: 11, sub: 'id-extension', index: index + 1, id, where: label, msg: 'الـid فيه امتداد ملف جوه الاسم: «' + extension[0] + '»' });
+        }
+
+        // تحذير — قيمة page لازم تكون رقم صافي (٧ أو 7). الواجهة بتنضّف الباقي، فمش بيوقف البناء.
+        if (question?.page !== undefined && !/^[0-9\u0660-\u0669]+$/.test(String(question.page).trim())) {
+            warnings.push({ code: 11, sub: 'page-format', index: index + 1, id, where: label, msg: 'قيمة page مش رقم صافي: «' + String(question.page) + '»' });
         }
 
         // ٦ — نفس النص ونفس الاختيارات الأربعة بالحرف
