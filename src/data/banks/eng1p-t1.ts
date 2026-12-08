@@ -88,7 +88,7 @@ export const bank: Bank = {
                 "tomorrow"
             ],
             "answer": 0,
-            "explain": "always من ظروف التكرار التي تصف عادة يومية مع المضارع البسيط (ص١٦)."
+            "explain": "always من ظروف التكرار التي تصف عادة يومية مع المضارع البسيط (ص١٧)."
         },
         {
             "id": "engp1-1005",
@@ -104,7 +104,7 @@ export const bank: Bank = {
                 "did"
             ],
             "answer": 0,
-            "explain": "المضارع البسيط مع he نضيف s للفعل، فنقول does (ص١٦)."
+            "explain": "المضارع البسيط مع he نضيف s للفعل، فنقول does (ص١٧)."
         },
         {
             "id": "engp1-1006",
@@ -360,7 +360,7 @@ export const bank: Bank = {
                 "To open a school."
             ],
             "answer": 0,
-            "explain": "قالت إن أمنيتها أن يكون علاج السرطان رخيصًا مثل الأسبرين (ص٤٣)."
+            "explain": "قالت إن أمنيتها أن يكون علاج السرطان رخيصًا مثل الأسبرين (ص٤٢)."
         },
         {
             "id": "engp1-1022",
@@ -376,7 +376,7 @@ export const bank: Bank = {
                 "On a ship"
             ],
             "answer": 0,
-            "explain": "توفيت عام ١٩٥٢ في حادث سيارة، لكن علمها ما زال يُلهم الطلاب (ص٤٣)."
+            "explain": "توفيت عام ١٩٥٢ في حادث سيارة، لكن علمها ما زال يُلهم الطلاب (ص٤٢)."
         },
         {
             "id": "engp1-1023",
@@ -408,7 +408,7 @@ export const bank: Bank = {
                 "silent"
             ],
             "answer": 0,
-            "explain": "determined تعني أن يكون الشخص مصممًا ولا يستسلم بسهولة (ص٤٤)."
+            "explain": "determined تعني أن يكون الشخص مصممًا ولا يستسلم بسهولة (ص٤٣)."
         },
         {
             "id": "engp1-1025",
@@ -424,7 +424,7 @@ export const bank: Bank = {
                 "strong"
             ],
             "answer": 0,
-            "explain": "kind تعني ودودًا ويهتم بالآخرين (ص٤٤)."
+            "explain": "kind تعني ودودًا ويهتم بالآخرين (ص٤٣)."
         },
         {
             "id": "engp1-1026",
@@ -808,7 +808,7 @@ export const bank: Bank = {
                 "evaluate"
             ],
             "answer": 1,
-            "explain": "encourage تعني تشجيع شخص ودعمه ليفعل شيئًا (ص٩٠)."
+            "explain": "encourage تعني تشجيع شخص ودعمه ليفعل شيئًا (ص٨٩)."
         },
         {
             "id": "engp1-1050",
