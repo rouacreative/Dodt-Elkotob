@@ -11,6 +11,7 @@ export const bank: Bank = {
     "questions": [
         {
             "id": "fr2seval-901",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "الفهم",
@@ -27,6 +28,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-902",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "الفهم",
@@ -43,6 +45,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-903",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "الفهم",
@@ -59,6 +62,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-904",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "الفهم",
@@ -75,6 +79,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-905",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "الفهم",
@@ -91,6 +96,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-906",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "الفهم",
@@ -107,6 +113,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-907",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "الفهم",
@@ -123,6 +130,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-908",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "الفهم",
@@ -139,6 +147,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-909",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "الفهم",
@@ -155,6 +164,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-910",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "الفهم",
@@ -171,6 +181,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-911",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "الفهم",
@@ -187,6 +198,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-912",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "المفردات",
@@ -203,6 +215,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-913",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "المفردات",
@@ -219,6 +232,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-914",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "الفهم",
@@ -235,6 +249,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-915",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "الفهم",
@@ -251,6 +266,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-916",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "الفهم",
@@ -267,6 +283,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-917",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "الفهم",
@@ -283,6 +300,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-918",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "المفردات",
@@ -299,6 +317,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-919",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "المفردات",
@@ -315,6 +334,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-920",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "المفردات",
@@ -331,6 +351,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-921",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "المفردات",
@@ -347,6 +368,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-922",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات",
@@ -363,6 +385,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-923",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات",
@@ -379,6 +402,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-924",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات",
@@ -395,6 +419,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-925",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات",
@@ -411,6 +436,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-926",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات",
@@ -491,6 +517,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-931",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -507,6 +534,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-932",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -523,6 +551,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-933",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -539,6 +568,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-934",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -555,6 +585,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-935",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -779,6 +810,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-949",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "أدوات الربط",
@@ -795,6 +827,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-950",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "أدوات الربط",
@@ -811,6 +844,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-951",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "أدوات الربط",
@@ -827,6 +861,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-952",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "أدوات الربط",
@@ -843,6 +878,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-953",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "أدوات الربط",
@@ -859,6 +895,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-954",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "أدوات الربط",
@@ -875,6 +912,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-955",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -891,6 +929,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-956",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -907,6 +946,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-957",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -923,6 +963,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-958",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -939,6 +980,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-959",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -7683,6 +7725,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-969",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "أدوات الزمن",
@@ -7699,6 +7742,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-970",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "أدوات الزمن",
@@ -7795,6 +7839,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-976",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "أدوات الربط",
@@ -7811,6 +7856,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-977",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "أدوات الربط",
@@ -7827,6 +7873,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-978",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "فهم النص",
@@ -7843,6 +7890,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-979",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "مفردات النص",
@@ -7859,6 +7907,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-980",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "مفردات النص",
@@ -7875,6 +7924,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-981",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "مفردات القصة",
@@ -7891,6 +7941,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-982",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "مفردات القصة",
@@ -7907,6 +7958,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-983",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "مفردات القصة",
@@ -7923,6 +7975,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-984",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "مفردات القصة",
@@ -7939,6 +7992,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-985",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "مفردات",
@@ -7955,6 +8009,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-986",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "مفردات",
@@ -7971,6 +8026,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-987",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "مفردات",
@@ -10432,6 +10488,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-992",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "pour + durée prévue",
@@ -10512,6 +10569,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-997",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات: تعريف ← كلمة",
@@ -10528,6 +10586,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-998",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات: تعريف ← كلمة",
@@ -10544,6 +10603,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-999",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات: تعريف ← كلمة",
@@ -10560,6 +10620,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1000",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات: تعريف ← كلمة",
@@ -10576,6 +10637,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1001",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات: تعريف ← كلمة",
@@ -10592,6 +10654,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1002",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "المفردات: تعريف ← كلمة",
@@ -10608,6 +10671,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1003",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "تفسير التعبيرات",
@@ -10624,6 +10688,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1004",
+            "page": "١٢٢",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الرابع: القراءة المستمرة — « La Tulipe Noire » ومفرداتها (ص١٢٢–١٢٣)",
             "topic": "تفسير التعبيرات",
@@ -10640,6 +10705,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1005",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "فهم النص",
@@ -10656,6 +10722,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1006",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "فهم النص",
@@ -10672,6 +10739,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1007",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "فهم النص",
@@ -10688,6 +10756,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1008",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "فهم النص",
@@ -10704,6 +10773,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1009",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "المفردات",
@@ -10720,6 +10790,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1010",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "vrai ou faux",
@@ -10736,6 +10807,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1011",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "تحديد الوثيقة",
@@ -10752,6 +10824,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1012",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "تحديد الوثيقة",
@@ -10768,6 +10841,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1013",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "فهم النص",
@@ -10784,6 +10858,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1014",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "فهم النص",
@@ -10800,6 +10875,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1015",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "فهم النص",
@@ -10816,6 +10892,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1016",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "المفردات",
@@ -10832,6 +10909,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1017",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "المفردات",
@@ -10848,6 +10926,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1018",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "vrai ou faux",
@@ -10864,6 +10943,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1019",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "vrai ou faux",
@@ -10880,6 +10960,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1020",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "تفسير الجمل",
@@ -10896,6 +10977,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1021",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "تحديد الوثيقة",
@@ -10912,6 +10994,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1022",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "فهم النص",
@@ -10928,6 +11011,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1023",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "فهم النص",
@@ -10944,6 +11028,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1024",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "فهم النص",
@@ -10960,6 +11045,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1025",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "تفسير التعبيرات",
@@ -10976,6 +11062,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1026",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "تفسير التعبيرات",
@@ -10992,6 +11079,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1027",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "تفسير التعبيرات",
@@ -11008,6 +11096,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1028",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "تفسير التعبيرات",
@@ -11024,6 +11113,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1029",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "المفردات",
@@ -11040,6 +11130,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1030",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "المفردات",
@@ -11338,6 +11429,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1031",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "les chiffres du texte",
@@ -11354,6 +11446,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1032",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "les chiffres du texte",
@@ -11370,6 +11463,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1033",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "les chiffres du texte",
@@ -11386,6 +11480,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1034",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "les chiffres du texte",
@@ -11402,6 +11497,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1035",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "les six parties du plan",
@@ -11418,6 +11514,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1036",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "les six parties du plan",
@@ -11434,6 +11531,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1037",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "les notions présentes dans le texte",
@@ -11482,6 +11580,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1040",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "le sujet et le destinataire",
@@ -11498,6 +11597,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1041",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "le sujet et le destinataire",
@@ -11514,6 +11614,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1042",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "le coût de la formule",
@@ -11530,6 +11631,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1043",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "les expressions du texte",
@@ -11546,6 +11648,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1044",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "les expressions du texte",
@@ -11562,6 +11665,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1045",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "les expressions du texte",
@@ -11578,6 +11682,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1046",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "les expressions du texte",
@@ -11594,6 +11699,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1047",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "les expressions du texte",
@@ -11610,6 +11716,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1048",
+            "page": "١١٩",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثالث: فهم النص ٣ — « Étudier à l'étranger » (ص١١٩–١٢١)",
             "topic": "les expressions du texte",
@@ -11626,6 +11733,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1049",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "l'organisation du plan",
@@ -11642,6 +11750,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1050",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "l'organisation du plan",
@@ -11658,6 +11767,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1051",
+            "page": "١١٦",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثاني: فهم النص ٢ — « Faire reculer le cancer » (ص١١٦–١١٨)",
             "topic": "le budget du plan",
@@ -16127,6 +16237,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1056",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -16143,6 +16254,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1057",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -16159,6 +16271,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1058",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -16175,6 +16288,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1059",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -16191,6 +16305,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1060",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -16207,6 +16322,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1061",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -16223,6 +16339,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1062",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السادس: اللغة — التعبير عن الزمن (ص١٢٤)",
             "topic": "الزمن",
@@ -16921,6 +17038,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1078",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "الروابط",
@@ -16937,6 +17055,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1079",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "الروابط",
@@ -16953,6 +17072,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1080",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "الروابط",
@@ -16969,6 +17089,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1081",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "الروابط",
@@ -16985,6 +17106,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1082",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "الروابط",
@@ -17001,6 +17123,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1083",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "الروابط",
@@ -17017,6 +17140,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1084",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس العاشر: اللغة — أدوات الربط (ص١٢٥)",
             "topic": "الروابط",
@@ -17033,6 +17157,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1085",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -17049,6 +17174,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1086",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -17065,6 +17191,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1087",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -17081,6 +17208,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1088",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -17097,6 +17225,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1089",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -17113,6 +17242,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1090",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -17129,6 +17259,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1091",
+            "page": "١١٧",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الحادي عشر: المفردات والتعبيرات (ص١١٧–١٢٣)",
             "topic": "المفردات",
@@ -18986,6 +19117,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1092",
+            "page": "١١٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الأول: فهم النص ١ — « Les femmes de plus en plus diplômées » (ص١١٤–١١٥)",
             "topic": "فهم النص",
