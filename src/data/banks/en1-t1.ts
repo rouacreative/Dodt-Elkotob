@@ -5625,8 +5625,8 @@ export const bank: Bank = {
                 "4",
                 "5"
             ],
-            "answer": 2,
-            "explain": "النشاط ٩ ص٤١ يعرض أربع صور: apple وant وarrow وaxe، وكلها تبدأ بحرف Aa. (ص٤١)",
+            "answer": 0,
+            "explain": "النشاط ٩ ص٤١ فيه أربع صور: apple وtiger وaxe وink، والتي تبدأ بحرف Aa صورتان فقط: apple وaxe، فالإجابة ٢. (ص٤١)",
             "page": "41"
         },
         {
