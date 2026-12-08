@@ -10,14 +10,16 @@ export const images: Record<string, string> = {
     "en2p3b-fig-family": "/figs/en2p3b-fig-family.png",
     "en2p3b-fig-boy-walk": "/figs/en2p3b-fig-boy-walk.png"
 };
+
 export const paper: ModelPaper = {
     "id": "prep-3--english-2--spec-paper-2",
-    "title": "اللغة الإنجليزية (لغة ثانية - المسار المصري) - الصف الثالث الإعدادي - الفصل الدراسي الأول - ورقة ٢ على مواصفات الوزارة",
+    "title": "English (second foreign language) - Third Year Preparatory - Term 1 - model paper 2 on the ministry specification (Egyptian path)",
     "subject": "اللغة الإنجليزية",
     "year": "prep-3",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/Egyptian_path/English_2_prep_3.pdf",
     "minutes": 90,
     "kind": "ours",
+    "skipped": null,
     "sections": [
         {
             "title": "A. Language Functions - 1. Supply the missing parts in the dialogue",
@@ -49,12 +51,14 @@ export const paper: ModelPaper = {
         {
             "n": 1,
             "text": "Complete blank (1) in the dialogue with the suitable response.",
+            "image": null,
             "options": [],
             "answer": null,
             "why": "Dialogue written for this paper on the topic of people and jobs, using the language functions of the Term 1 book (Unit 3 «People»: jobs, 3rd person singular, book pp.48-69). ",
             "passage": "Nour: Good morning, Adam! Who is this man in the photo?\nAdam: (1) …………………………………………………………………\nNour: (2) ………………………………………………………………… ?\nAdam: He works in a big restaurant in Cairo.",
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "He is my uncle. He is a chef.",
             "passageId": "en2-p2-dlg",
             "marks": 2,
@@ -63,12 +67,14 @@ export const paper: ModelPaper = {
         {
             "n": 2,
             "text": "Complete blank (2) in the dialogue with the suitable question.",
+            "image": null,
             "options": [],
             "answer": null,
             "why": "Dialogue written for this paper on the topic of people and jobs, using the language functions of the Term 1 book (Unit 3 «People»: jobs, 3rd person singular, book pp.48-69). ",
             "passage": "Nour: Good morning, Adam! Who is this man in the photo?\nAdam: (1) …………………………………………………………………\nNour: (2) ………………………………………………………………… ?\nAdam: He works in a big restaurant in Cairo.",
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "Where does he work?",
             "passageId": "en2-p2-dlg",
             "marks": 2,
@@ -77,6 +83,7 @@ export const paper: ModelPaper = {
         {
             "n": 3,
             "text": "We buy fruit and vegetables from the ______.",
+            "image": null,
             "options": [
                 "library",
                 "park",
@@ -85,14 +92,19 @@ export const paper: ModelPaper = {
             ],
             "answer": 2,
             "why": "Unit 2 vocabulary: places in town, book p.25.",
+            "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
+            "passageId": null,
             "marks": 1,
             "section": "B. Vocabulary & Structures - 2. Choose the correct answer"
         },
         {
             "n": 4,
             "text": "A ______ works in a hospital and helps the doctor.",
+            "image": null,
             "options": [
                 "nurse",
                 "chef",
@@ -101,14 +113,19 @@ export const paper: ModelPaper = {
             ],
             "answer": 0,
             "why": "Unit 3 vocabulary: jobs, book p.48.",
+            "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
+            "passageId": null,
             "marks": 1,
             "section": "B. Vocabulary & Structures - 2. Choose the correct answer"
         },
         {
             "n": 5,
             "text": "My uncle always helps people. He is very ______.",
+            "image": null,
             "options": [
                 "tall",
                 "kind",
@@ -117,14 +134,19 @@ export const paper: ModelPaper = {
             ],
             "answer": 1,
             "why": "Unit 3 vocabulary: « kind », book p.48.",
+            "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
+            "passageId": null,
             "marks": 1,
             "section": "B. Vocabulary & Structures - 2. Choose the correct answer"
         },
         {
             "n": 6,
             "text": "We watch films at the ______.",
+            "image": null,
             "options": [
                 "market",
                 "cinema",
@@ -133,14 +155,19 @@ export const paper: ModelPaper = {
             ],
             "answer": 1,
             "why": "Unit 2 vocabulary: places in town (cinema), book p.25.",
+            "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
+            "passageId": null,
             "marks": 1,
             "section": "B. Vocabulary & Structures - 2. Choose the correct answer"
         },
         {
             "n": 7,
             "text": "There ______ four shops in my street.",
+            "image": null,
             "options": [
                 "is",
                 "are",
@@ -149,14 +176,19 @@ export const paper: ModelPaper = {
             ],
             "answer": 1,
             "why": "« There is / there are » with a plural noun, book p.28.",
+            "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
+            "passageId": null,
             "marks": 1,
             "section": "B. Vocabulary & Structures - 2. Choose the correct answer"
         },
         {
             "n": 8,
             "text": "The cinema is ______ to the school.",
+            "image": null,
             "options": [
                 "next",
                 "between",
@@ -165,14 +197,19 @@ export const paper: ModelPaper = {
             ],
             "answer": 0,
             "why": "« next to », book p.36.",
+            "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
+            "passageId": null,
             "marks": 1,
             "section": "B. Vocabulary & Structures - 2. Choose the correct answer"
         },
         {
             "n": 9,
             "text": "He ______ English every Monday.",
+            "image": null,
             "options": [
                 "study",
                 "studies",
@@ -181,14 +218,19 @@ export const paper: ModelPaper = {
             ],
             "answer": 1,
             "why": "Present simple, 3rd person singular, book p.51.",
+            "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
+            "passageId": null,
             "marks": 1,
             "section": "B. Vocabulary & Structures - 2. Choose the correct answer"
         },
         {
             "n": 10,
             "text": "______ is your favourite teacher? – Mr Khaled.",
+            "image": null,
             "options": [
                 "What",
                 "Where",
@@ -197,74 +239,99 @@ export const paper: ModelPaper = {
             ],
             "answer": 2,
             "why": "Question word « Who », book p.36 and p.50.",
+            "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
+            "passageId": null,
             "marks": 1,
             "section": "B. Vocabulary & Structures - 2. Choose the correct answer"
         },
         {
             "n": 11,
             "text": "My sister ______ (go) to the library every Saturday.",
+            "image": null,
             "options": [],
             "answer": null,
             "why": "Present simple, 3rd person singular, book p.6.",
+            "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "My sister goes to the library every Saturday.",
+            "passageId": null,
             "marks": 2,
             "section": "B. Vocabulary & Structures - 3. Complete with the correct form"
         },
         {
             "n": 12,
             "text": "There ______ (be) a small market near my house.",
+            "image": null,
             "options": [],
             "answer": null,
             "why": "« There is » with a singular noun, book p.28.",
+            "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "There is a small market near my house.",
+            "passageId": null,
             "marks": 2,
             "section": "B. Vocabulary & Structures - 3. Complete with the correct form"
         },
         {
             "n": 13,
             "text": "This is ______ (Omar) bag.",
+            "image": null,
             "options": [],
             "answer": null,
             "why": "Possessive ’s, book p.59.",
+            "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "This is Omar's bag.",
+            "passageId": null,
             "marks": 2,
             "section": "B. Vocabulary & Structures - 3. Complete with the correct form"
         },
         {
             "n": 14,
             "text": "They ______ (usual) go to the park on Friday.",
+            "image": null,
             "options": [],
             "answer": null,
             "why": "Adverbs of frequency, book p.13.",
+            "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "They usually go to the park on Friday.",
+            "passageId": null,
             "marks": 2,
             "section": "B. Vocabulary & Structures - 3. Complete with the correct form"
         },
         {
             "n": 15,
             "text": "The nurse ______ (help) the doctor every day.",
+            "image": null,
             "options": [],
             "answer": null,
             "why": "Present simple, 3rd person singular, book p.51.",
+            "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "The nurse helps the doctor every day.",
+            "passageId": null,
             "marks": 2,
             "section": "B. Vocabulary & Structures - 3. Complete with the correct form"
         },
         {
             "n": 16,
             "text": "Where does Youssef's father work?",
+            "image": null,
             "options": [
                 "In a hospital.",
                 "In a big school.",
@@ -276,6 +343,8 @@ export const paper: ModelPaper = {
             "passage": "My name is Youssef. My father is a teacher. He works in a big school near our house. He teaches English to young children. My mother is a nurse. She works in a hospital in the city. She helps sick people every day. My brother and I want to be doctors, so we study science and math very hard. We love our parents because they work hard for us.",
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
             "passageId": "en2-p2-read",
             "marks": 1,
             "section": "C. Reading - 4. Read the passage and answer the questions"
@@ -283,6 +352,7 @@ export const paper: ModelPaper = {
         {
             "n": 17,
             "text": "What is the text mainly about?",
+            "image": null,
             "options": [
                 "Youssef's family and their jobs.",
                 "A day at the hospital.",
@@ -294,6 +364,8 @@ export const paper: ModelPaper = {
             "passage": "My name is Youssef. My father is a teacher. He works in a big school near our house. He teaches English to young children. My mother is a nurse. She works in a hospital in the city. She helps sick people every day. My brother and I want to be doctors, so we study science and math very hard. We love our parents because they work hard for us.",
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
             "passageId": "en2-p2-read",
             "marks": 1,
             "section": "C. Reading - 4. Read the passage and answer the questions"
@@ -301,6 +373,7 @@ export const paper: ModelPaper = {
         {
             "n": 18,
             "text": "The word « they » in « We love our parents because they work hard for us » refers to ______.",
+            "image": null,
             "options": [
                 "Youssef and his brother",
                 "the doctors",
@@ -312,6 +385,8 @@ export const paper: ModelPaper = {
             "passage": "My name is Youssef. My father is a teacher. He works in a big school near our house. He teaches English to young children. My mother is a nurse. She works in a hospital in the city. She helps sick people every day. My brother and I want to be doctors, so we study science and math very hard. We love our parents because they work hard for us.",
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
             "passageId": "en2-p2-read",
             "marks": 1,
             "section": "C. Reading - 4. Read the passage and answer the questions"
@@ -319,6 +394,7 @@ export const paper: ModelPaper = {
         {
             "n": 19,
             "text": "The word « sick » in the text means ______.",
+            "image": null,
             "options": [
                 "ill",
                 "happy",
@@ -330,6 +406,8 @@ export const paper: ModelPaper = {
             "passage": "My name is Youssef. My father is a teacher. He works in a big school near our house. He teaches English to young children. My mother is a nurse. She works in a hospital in the city. She helps sick people every day. My brother and I want to be doctors, so we study science and math very hard. We love our parents because they work hard for us.",
             "scored": true,
             "type": "mcq",
+            "level": null,
+            "modelAnswer": null,
             "passageId": "en2-p2-read",
             "marks": 1,
             "section": "C. Reading - 4. Read the passage and answer the questions"
@@ -341,9 +419,12 @@ export const paper: ModelPaper = {
             "options": [],
             "answer": null,
             "why": "The picture shows a doctor with a stethoscope next to a child (Unit 3 vocabulary: doctor, book p.48).",
+            "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "The doctor helps people.",
+            "passageId": null,
             "marks": 3,
             "section": "D. Writing - 5. Write a sentence under each picture"
         },
@@ -354,9 +435,12 @@ export const paper: ModelPaper = {
             "options": [],
             "answer": null,
             "why": "The picture shows a teacher writing on a board in class (Unit 3 vocabulary: teacher, book p.50).",
+            "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "The teacher writes on the board.",
+            "passageId": null,
             "marks": 3,
             "section": "D. Writing - 5. Write a sentence under each picture"
         },
@@ -367,9 +451,12 @@ export const paper: ModelPaper = {
             "options": [],
             "answer": null,
             "why": "The picture shows three people at a table with plates (Unit 1-3 everyday vocabulary).",
+            "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "My family eats dinner together.",
+            "passageId": null,
             "marks": 3,
             "section": "D. Writing - 5. Write a sentence under each picture"
         },
@@ -380,21 +467,28 @@ export const paper: ModelPaper = {
             "options": [],
             "answer": null,
             "why": "The picture shows a boy walking towards a school building (Unit 1-2 vocabulary: school).",
+            "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "The boy walks to school every day.",
+            "passageId": null,
             "marks": 3,
             "section": "D. Writing - 5. Write a sentence under each picture"
         },
         {
             "n": 24,
             "text": "Copy the following sentence in your best handwriting: My father is a kind doctor.",
+            "image": null,
             "options": [],
             "answer": null,
             "why": "Handwriting item of the table: copy ONE sentence of about six words.",
+            "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "My father is a kind doctor.",
+            "passageId": null,
             "marks": 2,
             "section": "E. Handwriting - 6. Copy the sentence"
         }

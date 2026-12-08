@@ -620,6 +620,36 @@ const RAW: ModelPaper[] = [
     p466,
     p467,
     p468,
+    p469,
+    p470,
+    p471,
+    p472,
+    p473,
+    p474,
+    p475,
+    p476,
+    p477,
+    p478,
+    p479,
+    p480,
+    p481,
+    p482,
+    p483,
+    p484,
+    p485,
+    p486,
+    p487,
+    p488,
+    p489,
+    p490,
+    p491,
+    p492,
+    p493,
+    p494,
+    p495,
+    p496,
+    p497,
+    p498,
 ];
 
 import { paper as p257 } from './prep-3--arabic--spec-paper-2';
@@ -714,6 +744,36 @@ import { paper as p465 } from './sec-2--italian--spec-paper-2';
 import { paper as p466 } from './sec-2--italian--spec-paper-3';
 import { paper as p467 } from './sec-2--spanish-2--spec-paper-2';
 import { paper as p468 } from './sec-2--spanish-2--spec-paper-3';
+import { paper as p469 } from './sec-1--programming-ai--spec-paper-2';
+import { paper as p470 } from './prep-3--spanish-2--spec-paper-1';
+import { paper as p471 } from './prep-3--german-2--spec-paper-2';
+import { paper as p472 } from './prep-3--italian--spec-paper-2';
+import { paper as p473 } from './prep-3--spanish-2--spec-paper-2';
+import { paper as p474 } from './prep-2--ict--spec-paper-3';
+import { paper as p475 } from './prep-2--islamic-education--spec-paper-3';
+import { paper as p476 } from './prep-2--christian-education--spec-paper-3';
+import { paper as p477 } from './prep-1--german-2--spec-paper-1';
+import { paper as p478 } from './prep-1--italian--spec-paper-1';
+import { paper as p479 } from './prep-1--spanish-2--spec-paper-1';
+import { paper as p480 } from './prep-1--german-2--spec-paper-2';
+import { paper as p481 } from './prep-1--italian--spec-paper-2';
+import { paper as p482 } from './prep-1--spanish-2--spec-paper-2';
+import { paper as p483 } from './prep-2--science--spec-paper-3';
+import { paper as p484 } from './prep-2--social-studies--spec-paper-3';
+import { paper as p485 } from './prep-2--math--spec-paper-3';
+import { paper as p486 } from './prep-2--agricultural-skills--spec-paper-3';
+import { paper as p487 } from './prep-1--french-2--spec-paper-1';
+import { paper as p488 } from './prep-2--art-education--spec-paper-3';
+import { paper as p489 } from './prep-2--family-management--spec-paper-3';
+import { paper as p490 } from './prep-2--music--spec-paper-3';
+import { paper as p491 } from './prep-2--arabic--spec-paper-3';
+import { paper as p492 } from './prep-1--french-2--spec-paper-2';
+import { paper as p493 } from './prep-1--french-1--spec-paper-1';
+import { paper as p494 } from './prep-1--french-1--spec-paper-2';
+import { paper as p495 } from './prep-2--industry-skills--spec-paper-2';
+import { paper as p496 } from './prep-2--industry-skills--spec-paper-3';
+import { paper as p497 } from './prep-1--industry-skills--spec-paper-2';
+import { paper as p498 } from './prep-1--industry-skills--spec-paper-3';
 export const MODEL_IMAGES: Record<string, string> = {
     ...i0,
     ...i1,

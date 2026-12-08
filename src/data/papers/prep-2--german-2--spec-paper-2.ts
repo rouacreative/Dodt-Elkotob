@@ -3,7 +3,7 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     "id": "prep-2--german-2--spec-paper-2",
     "title": "اللغة الألمانية (لغة ثانية) - الصف الثاني الإعدادي - الفصل الدراسي الأول - ورقة ٢ على مواصفات الوزارة",
-    "subject": "اللغة الألمانية-لغة أجنبية ثانية",
+    "subject": "اللغة الألمانية (لغة ثانية)",
     "year": "prep-2",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Germany_prep_all.pdf",
     "minutes": 90,

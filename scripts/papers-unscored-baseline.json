@@ -27,16 +27,17 @@
   "puremath-sec3-m2": 4,
   "sec-2--christian-education--spec-paper-1": 8,
   "sec-2--citizenship--spec-paper-1": 4,
-  "sec-2--english-2--spec-paper-1": 16,
   "sec-2--english--spec-paper-1": 11,
+  "sec-2--english-2--spec-paper-1": 16,
   "sec-2--french-1--spec-paper-1": 5,
   "sec-2--french-2--spec-paper-1": 6,
   "sec-2--german-2--spec-paper-1": 6,
+  "sec-2--german-2--spec-paper-1-v2": 6,
   "sec-2--islamic-education--spec-paper-1": 8,
   "sec-2--italian--spec-paper-1": 6,
+  "sec-3--french-1--official-model-1": 1,
   "statistics-sec3-ar1": 6,
   "statistics-sec3-ar2": 4,
   "statistics-sec3-en2": 1,
-  "statistics-sec3-m2": 5,
-  "sec-2--german-2--spec-paper-1-v2": 6
+  "statistics-sec3-m2": 5
 }

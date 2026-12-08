@@ -353,7 +353,7 @@ export const paper: ModelPaper = {
             "type": "open",
             "marks": 1,
             "level": "تذكر",
-            "text": "من قائل الأبيات السابقة؟ وما المناسبة التي قيلت فيها كما ورد في كتابك؟",
+            "text": "من قائل قصيدة «تحية للشباب»؟",
             "options": [],
             "answer": null,
             "scored": false,

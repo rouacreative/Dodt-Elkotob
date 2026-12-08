@@ -8,15 +8,32 @@ export const images: Record<string, string> = {
 
 export const paper: ModelPaper = {
     "id": "primary-3--english--spec-paper-1",
-    "kind": "ours",
     "title": "English (First Foreign Language) - Third Year Primary - First Term - Model paper per the ministry specification",
     "subject": "اللغة الإنجليزية",
     "year": "primary-3",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/English_1_2_3_4_5_6.pdf",
+    "minutes": 90,
+    "kind": "ours",
+    "skipped": "Nothing skipped: every component the table prints is present, and the three pictures of exercise 4 are supplied as real PNG drawings in the images map.",
+    "note": "Model paper, not issued by the ministry. The Third Year Primary table prints: 30 marks, one hour and a half. A. Listening 6: four words with four missing letters for sounds the learners have studied, one mark and a half each. B. Reading 12: six multiple-choice questions with three options each, three on vocabulary and three on structures (3, half a mark each); a dialog of 20-30 words with two deletions and a box of three words (1, half a mark each); three pictures with a scrambled word under each, one mark each (3); an unseen text of 50-60 words with two multiple-choice questions (1) and two open-ended questions at two marks (4) = 5. C. Writing 12: two scrambled sentences of about six words each (1, half a mark each); two statements to punctuate, two missing marks each (4); a paragraph of three sentences of not less than 15 words using three guiding words (7: 2 relevance, 2 vocabulary, 1 grammar, 1 spelling, 1 punctuation). 6+12+12 = 30, checked section by section and against the printed total; item count 24. ONE CONTRADICTION IN THE TABLE, stated here: exercise 7 is headed four marks but says one mark each for two statements. Following the printed section total and the printed grand total, each statement carries two marks; otherwise the writing section would be 10 instead of the printed 12 and the paper 28 instead of 30. SOURCES: the sounds and the vocabulary come from the Term 1 student book for primary three. The copy in the library is an image scan, so the items cite the book's printed Scope and Sequence (pages 4-5) by unit instead of a lesson page: Unit 1 «Let's Learn Together!» (verb to be; greetings: good morning, I'm fine, see you later; digraph «wh» = /w/: what, whale, white), Unit 2 «My Family and I» (possessive pronouns; family and jobs vocabulary: grandmother, uncle, cousin, baker, pilot, farmer; digraph «ph» = /f/: phone, elephant, graph), Unit 3 «New Adventures» (prepositions of place; house, museum, supermarket, park, library, train station; digraph «ck» = /k/: duck, neck, truck). LISTENING: the table gives words with missing letters rather than a listening text; the words here are whale, phone, duck and elephant, and the teacher reads each word aloud. TEXTS: the dialog, the unscrambled words and the reading text are written for this paper (23 and 58 words); the table asks for an unseen text here, so no book page is claimed for it. PICTURES: exercise 4 of the table asks the learner to look at three pictures and unscramble the word under each. The three pictures are supplied as real PNG drawings in the paper's images map (prim3en-fig-cat, prim3en-fig-fish, prim3en-fig-book), and each of the three items carries its key in the image field. All model answers are mine.",
+    "sections": [
+        {
+            "title": "A. Listening",
+            "marks": 6
+        },
+        {
+            "title": "B. Reading",
+            "marks": 12
+        },
+        {
+            "title": "C. Writing",
+            "marks": 12
+        }
+    ],
     "questions": [
         {
             "n": 1,
-            "text": "Write the missing letter(s) to complete the word: ____ale (the sound /w/)",
+            "text": "Listen and write the missing letter(s): ____ale (the sound /w/)",
             "image": null,
             "options": [],
             "answer": null,
@@ -32,7 +49,7 @@ export const paper: ModelPaper = {
         },
         {
             "n": 2,
-            "text": "Write the missing letter(s) to complete the word: ____ne (the sound /f/)",
+            "text": "Listen and write the missing letter(s): ____ne (the sound /f/)",
             "image": null,
             "options": [],
             "answer": null,
@@ -48,7 +65,7 @@ export const paper: ModelPaper = {
         },
         {
             "n": 3,
-            "text": "Write the missing letter(s) to complete the word: du____ (the sound /k/)",
+            "text": "Listen and write the missing letter(s): du____ (the sound /k/)",
             "image": null,
             "options": [],
             "answer": null,
@@ -64,7 +81,7 @@ export const paper: ModelPaper = {
         },
         {
             "n": 4,
-            "text": "Write the missing letter(s) to complete the word: ele____ant (the sound /f/)",
+            "text": "Listen and write the missing letter(s): ele____ant (the sound /f/)",
             "image": null,
             "options": [],
             "answer": null,
@@ -200,18 +217,14 @@ export const paper: ModelPaper = {
         },
         {
             "n": 11,
-            "text": "Complete gap (1) with ONE word from the box: I get up in the ______.",
+            "text": "Complete gap (1) with ONE word from the box. (words in the box: morning / fine / goodbye)",
             "image": null,
-            "options": [
-                "morning",
-                "fine",
-                "goodbye"
-            ],
-            "answer": 0,
+            "options": [],
+            "answer": null,
             "why": "Reading exercise 3: a dialog of 20-30 words with two deletions and a box of three words; Unit 1 «Let's Learn Together!» greetings (good morning, I'm fine, see you later).",
             "passage": "A: Good (1) ______! How are you today?\nB: I'm (2) ______, thank you. And you?\nA: I'm fine too. See you later!",
-            "scored": true,
-            "type": "mcq",
+            "scored": false,
+            "type": "open",
             "level": null,
             "modelAnswer": "morning",
             "passageId": "prim3en-dialog",
@@ -220,18 +233,14 @@ export const paper: ModelPaper = {
         },
         {
             "n": 12,
-            "text": "Complete gap (2) with ONE word from the box: I am ______, thank you.",
+            "text": "Complete gap (2) with ONE word from the box. (words in the box: morning / fine / goodbye)",
             "image": null,
-            "options": [
-                "morning",
-                "fine",
-                "goodbye"
-            ],
-            "answer": 1,
+            "options": [],
+            "answer": null,
             "why": "Reading exercise 3, second deletion.",
-            "passage": null,
-            "scored": true,
-            "type": "mcq",
+            "passage": "A: Good (1) ______! How are you today?\nB: I'm (2) ______, thank you. And you?\nA: I'm fine too. See you later!",
+            "scored": false,
+            "type": "open",
             "level": null,
             "modelAnswer": "fine",
             "passageId": "prim3en-dialog",
@@ -317,7 +326,7 @@ export const paper: ModelPaper = {
             ],
             "answer": 0,
             "why": "Reading exercise 5: an unseen text of 50-60 words at the level of primary three, on topics of Units 1-3 (family, daily routine, the park). Skill: determining the meaning of words in context.",
-            "passage": null,
+            "passage": "Salma is seven years old. She lives in a small house near the park with her father, her mother and her brother. Every morning she gets up at seven o'clock, and she goes to school with her father. After school she plays with her cousin in the park. Salma likes her school because her teacher tells beautiful stories.",
             "scored": true,
             "type": "mcq",
             "level": null,
@@ -333,7 +342,7 @@ export const paper: ModelPaper = {
             "options": [],
             "answer": null,
             "why": "Reading exercise 5: an unseen text of 50-60 words at the level of primary three, on topics of Units 1-3 (family, daily routine, the park). Skill: understanding specific details (2 marks).",
-            "passage": null,
+            "passage": "Salma is seven years old. She lives in a small house near the park with her father, her mother and her brother. Every morning she gets up at seven o'clock, and she goes to school with her father. After school she plays with her cousin in the park. Salma likes her school because her teacher tells beautiful stories.",
             "scored": false,
             "type": "open",
             "level": null,
@@ -349,7 +358,7 @@ export const paper: ModelPaper = {
             "options": [],
             "answer": null,
             "why": "Reading exercise 5: an unseen text of 50-60 words at the level of primary three, on topics of Units 1-3 (family, daily routine, the park). Skill: understanding specific details (2 marks).",
-            "passage": null,
+            "passage": "Salma is seven years old. She lives in a small house near the park with her father, her mother and her brother. Every morning she gets up at seven o'clock, and she goes to school with her father. After school she plays with her cousin in the park. Salma likes her school because her teacher tells beautiful stories.",
             "scored": false,
             "type": "open",
             "level": null,
@@ -438,22 +447,5 @@ export const paper: ModelPaper = {
             "marks": 7,
             "section": "C. Writing"
         }
-    ],
-    "skipped": "Nothing skipped: every component the table prints is present, and the three pictures of exercise 4 are supplied as real PNG drawings in the images map.",
-    "minutes": 90,
-    "sections": [
-        {
-            "title": "A. Listening",
-            "marks": 6
-        },
-        {
-            "title": "B. Reading",
-            "marks": 12
-        },
-        {
-            "title": "C. Writing",
-            "marks": 12
-        }
-    ],
-    "note": "Model paper, not issued by the ministry. The Third Year Primary table prints: 30 marks, one hour and a half. A. Listening 6: four words with four missing letters for sounds the learners have studied, one mark and a half each. B. Reading 12: six multiple-choice questions with three options each, three on vocabulary and three on structures (3, half a mark each); a dialog of 20-30 words with two deletions and a box of three words (1, half a mark each); three pictures with a scrambled word under each, one mark each (3); an unseen text of 50-60 words with two multiple-choice questions (1) and two open-ended questions at two marks (4) = 5. C. Writing 12: two scrambled sentences of about six words each (1, half a mark each); two statements to punctuate, two missing marks each (4); a paragraph of three sentences of not less than 15 words using three guiding words (7: 2 relevance, 2 vocabulary, 1 grammar, 1 spelling, 1 punctuation). 6+12+12 = 30, checked section by section and against the printed total; item count 24. ONE CONTRADICTION IN THE TABLE, stated here: exercise 7 is headed four marks but says one mark each for two statements. Following the printed section total and the printed grand total, each statement carries two marks; otherwise the writing section would be 10 instead of the printed 12 and the paper 28 instead of 30. SOURCES: the sounds and the vocabulary come from the Term 1 student book for primary three. The copy in the library is an image scan, so the items cite the book's printed Scope and Sequence (pages 4-5) by unit instead of a lesson page: Unit 1 «Let's Learn Together!» (verb to be; greetings: good morning, I'm fine, see you later; digraph «wh» = /w/: what, whale, white), Unit 2 «My Family and I» (possessive pronouns; family and jobs vocabulary: grandmother, uncle, cousin, baker, pilot, farmer; digraph «ph» = /f/: phone, elephant, graph), Unit 3 «New Adventures» (prepositions of place; house, museum, supermarket, park, library, train station; digraph «ck» = /k/: duck, neck, truck). LISTENING: the table gives words with missing letters rather than a listening text; the words here are whale, phone, duck and elephant, and the teacher reads each word aloud. TEXTS: the dialog, the unscrambled words and the reading text are written for this paper (23 and 58 words); the table asks for an unseen text here, so no book page is claimed for it. PICTURES: exercise 4 of the table asks the learner to look at three pictures and unscramble the word under each. The three pictures are supplied as real PNG drawings in the paper's images map (prim3en-fig-cat, prim3en-fig-fish, prim3en-fig-book), and each of the three items carries its key in the image field. All model answers are mine."
+    ]
 };

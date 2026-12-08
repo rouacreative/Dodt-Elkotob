@@ -28,7 +28,7 @@ export const paper: ModelPaper = {
             "title": "Schriftlicher Ausdruck"
         }
     ],
-    "note": "ده **ملف الوزارة نفسه** (Musterprüfung (1)، ألماني لغة ثانية، ثالثة ثانوي) — منقول بالكامل: ٤٢ سؤالاً. **مافيش درجات ولا زمن مطبوعين** في الملف (لا ترويسة ولا عناوين درجات) → كل الدرجات و totalMarks و minutes = null. الأقسام زي ما هي مطبوعة: Texterfassung (نص ١: ١-٦)، Texterfassung (نص ٢: ٧-١٢)، Grammatik (١٣-٣٤)، Übersetzung (٣٥-٣٩)، Die Novelle «Die Welle» (٤٠-٤١)، Schriftlicher Ausdruck (٤٢). استخراج النص بيخرّب أرقام أسئلة الترجمة (بيطلع ٥٧ و٥٦ و٥٣ و٥٩ بدل ٣٥-٣٩) — راجعت الصفحات ٩-١١ بالصورة والترقيم الصح ٣٥-٣٩. الأسئلة ٣٥-٣٩ بدائلها عربي وألماني منقولة من صور الصفحات ٩-١١. الإجابات محسوبة عندنا؛ ١٠ و١٧ و٤١ معلّمة بأنها محتاجة تأكيد.",
+    "note": "ده **ملف الوزارة نفسه** (Musterprüfung (1)، ألماني لغة ثانية، ثالثة ثانوي) — منقول بالكامل: ٤٢ سؤالاً. **مافيش درجات ولا زمن مطبوعين** في الملف (لا ترويسة ولا عناوين درجات) → كل الدرجات و totalMarks و minutes = null. الأقسام زي ما هي مطبوعة: Texterfassung (نص ١: ١-٦)، Texterfassung (نص ٢: ٧-١٢)، Grammatik (١٣-٣٤)، Übersetzung (٣٥-٣٩)، Die Novelle «Die Welle» (٤٠-٤١)، Schriftlicher Ausdruck (٤٢). استخراج النص بيخرّب أرقام أسئلة الترجمة (بيطلع ٥٧ و٥٦ و٥٣ و٥٩ بدل ٣٥-٣٩) — راجعت الصفحات ٩-١١ بالصورة والترقيم الصح ٣٥-٣٩. الأسئلة ٣٥-٣٩ بدائلها عربي وألماني منقولة من صور الصفحات ٩-١١. الإجابات محسوبة عندنا؛ ١٠ و١٧ و٤١ معلّمة بأنها محتاجة تأكيد. تنبيه نقل: السؤال ٢٣ كان فيه خيار مكرر حرفيًا (neben den – auf dem مرتين) فتم حذف التكرار فقط وبقى ٣ خيارات كما في الأصل، ولم يُخترع خيار رابع.",
     "questions": [
         {
             "n": 1,
@@ -45,6 +45,7 @@ export const paper: ModelPaper = {
             "passage": "Nach Angaben des Statistischen Bundesamtes in Wiesbaden wird die Bevölkerungszahl in Deutschland in den nächsten fünfzig Jahren drastisch sinken. Die Statistiker rechnen damit, dass die Zahl der Deutschen bis zum Jahr 2050 von jetzt 82 Millionen auf nur noch 65 Millionen zurückgehen wird. Diese Entwicklung sei, so kommentieren die Statistiker, deswegen so dramatisch, weil sich gleichzeitig mit dem Rückgang der Einwohnerzahl die Altersstruktur Deutschlands sehr stark verändern wird: Fast die Hälfte der Bevölkerung wird dann im Rentenalter sein. Das Gesundheitssystem und die Altersversorgung werden aufgrund dieser Entwicklung vor großen Problemen stehen und möglicherweise nicht mehr bezahlbar sein.\nDiese ungünstige Bevölkerungsentwicklung in Deutschland hat nach Auskunft der Statistiker mehrere Aspekte. Zum einen werden die Deutschen immer älter: Das durchschnittliche Lebensalter für Frauen wird bis 2050 auf 84, das der Männer auf 78 Jahre steigen. Gleichzeitig werde zum anderen die Zahl der Geburten zurückgehen: Im Jahr 2050 werden voraussichtlich nur noch 1400 Kinder pro 1000 Frauen geboren. Die Zahl der Erwerbstätigen werde um fast 10 Millionen auf nur noch 30 Millionen sinken.\nDie Auswirkungen auf das politische und gesellschaftliche Leben in Deutschland im Jahr 2050 lassen sich indessen unschwer erahnen. Wenn nahezu fünfzig Prozent der Bevölkerung Senioren sind, werden sich Politik und Geschäftswelt auf diesen Personenkreis einstellen. Für junge Leute wird sich dann das Problem ergeben, dass sich Politiker mehr für die alten Wähler interessieren werden. Die Produktivität der Wirtschaft wird abnehmen, da Arbeitnehmer den größten Teil ihres Einkommens statt in den Konsum in die Kranken- und Rentenversicherungen stecken müssen. Diese Probleme könne man nur abmelden, so das Statistische Bundesamt, wenn ab sofort eine hohe Zahl von jungen Arbeitskräften aus dem Ausland zuwandere. Diese würden dann für eine ausgeglichenere Bevölkerungsentwicklung in Deutschland sorgen.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t1",
             "section": "Texterfassung (Text 1)"
@@ -64,6 +65,7 @@ export const paper: ModelPaper = {
             "passage": "Nach Angaben des Statistischen Bundesamtes in Wiesbaden wird die Bevölkerungszahl in Deutschland in den nächsten fünfzig Jahren drastisch sinken. Die Statistiker rechnen damit, dass die Zahl der Deutschen bis zum Jahr 2050 von jetzt 82 Millionen auf nur noch 65 Millionen zurückgehen wird. Diese Entwicklung sei, so kommentieren die Statistiker, deswegen so dramatisch, weil sich gleichzeitig mit dem Rückgang der Einwohnerzahl die Altersstruktur Deutschlands sehr stark verändern wird: Fast die Hälfte der Bevölkerung wird dann im Rentenalter sein. Das Gesundheitssystem und die Altersversorgung werden aufgrund dieser Entwicklung vor großen Problemen stehen und möglicherweise nicht mehr bezahlbar sein.\nDiese ungünstige Bevölkerungsentwicklung in Deutschland hat nach Auskunft der Statistiker mehrere Aspekte. Zum einen werden die Deutschen immer älter: Das durchschnittliche Lebensalter für Frauen wird bis 2050 auf 84, das der Männer auf 78 Jahre steigen. Gleichzeitig werde zum anderen die Zahl der Geburten zurückgehen: Im Jahr 2050 werden voraussichtlich nur noch 1400 Kinder pro 1000 Frauen geboren. Die Zahl der Erwerbstätigen werde um fast 10 Millionen auf nur noch 30 Millionen sinken.\nDie Auswirkungen auf das politische und gesellschaftliche Leben in Deutschland im Jahr 2050 lassen sich indessen unschwer erahnen. Wenn nahezu fünfzig Prozent der Bevölkerung Senioren sind, werden sich Politik und Geschäftswelt auf diesen Personenkreis einstellen. Für junge Leute wird sich dann das Problem ergeben, dass sich Politiker mehr für die alten Wähler interessieren werden. Die Produktivität der Wirtschaft wird abnehmen, da Arbeitnehmer den größten Teil ihres Einkommens statt in den Konsum in die Kranken- und Rentenversicherungen stecken müssen. Diese Probleme könne man nur abmelden, so das Statistische Bundesamt, wenn ab sofort eine hohe Zahl von jungen Arbeitskräften aus dem Ausland zuwandere. Diese würden dann für eine ausgeglichenere Bevölkerungsentwicklung in Deutschland sorgen.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t1",
             "section": "Texterfassung (Text 1)"
@@ -83,6 +85,7 @@ export const paper: ModelPaper = {
             "passage": "Nach Angaben des Statistischen Bundesamtes in Wiesbaden wird die Bevölkerungszahl in Deutschland in den nächsten fünfzig Jahren drastisch sinken. Die Statistiker rechnen damit, dass die Zahl der Deutschen bis zum Jahr 2050 von jetzt 82 Millionen auf nur noch 65 Millionen zurückgehen wird. Diese Entwicklung sei, so kommentieren die Statistiker, deswegen so dramatisch, weil sich gleichzeitig mit dem Rückgang der Einwohnerzahl die Altersstruktur Deutschlands sehr stark verändern wird: Fast die Hälfte der Bevölkerung wird dann im Rentenalter sein. Das Gesundheitssystem und die Altersversorgung werden aufgrund dieser Entwicklung vor großen Problemen stehen und möglicherweise nicht mehr bezahlbar sein.\nDiese ungünstige Bevölkerungsentwicklung in Deutschland hat nach Auskunft der Statistiker mehrere Aspekte. Zum einen werden die Deutschen immer älter: Das durchschnittliche Lebensalter für Frauen wird bis 2050 auf 84, das der Männer auf 78 Jahre steigen. Gleichzeitig werde zum anderen die Zahl der Geburten zurückgehen: Im Jahr 2050 werden voraussichtlich nur noch 1400 Kinder pro 1000 Frauen geboren. Die Zahl der Erwerbstätigen werde um fast 10 Millionen auf nur noch 30 Millionen sinken.\nDie Auswirkungen auf das politische und gesellschaftliche Leben in Deutschland im Jahr 2050 lassen sich indessen unschwer erahnen. Wenn nahezu fünfzig Prozent der Bevölkerung Senioren sind, werden sich Politik und Geschäftswelt auf diesen Personenkreis einstellen. Für junge Leute wird sich dann das Problem ergeben, dass sich Politiker mehr für die alten Wähler interessieren werden. Die Produktivität der Wirtschaft wird abnehmen, da Arbeitnehmer den größten Teil ihres Einkommens statt in den Konsum in die Kranken- und Rentenversicherungen stecken müssen. Diese Probleme könne man nur abmelden, so das Statistische Bundesamt, wenn ab sofort eine hohe Zahl von jungen Arbeitskräften aus dem Ausland zuwandere. Diese würden dann für eine ausgeglichenere Bevölkerungsentwicklung in Deutschland sorgen.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t1",
             "section": "Texterfassung (Text 1)"
@@ -102,6 +105,7 @@ export const paper: ModelPaper = {
             "passage": "Nach Angaben des Statistischen Bundesamtes in Wiesbaden wird die Bevölkerungszahl in Deutschland in den nächsten fünfzig Jahren drastisch sinken. Die Statistiker rechnen damit, dass die Zahl der Deutschen bis zum Jahr 2050 von jetzt 82 Millionen auf nur noch 65 Millionen zurückgehen wird. Diese Entwicklung sei, so kommentieren die Statistiker, deswegen so dramatisch, weil sich gleichzeitig mit dem Rückgang der Einwohnerzahl die Altersstruktur Deutschlands sehr stark verändern wird: Fast die Hälfte der Bevölkerung wird dann im Rentenalter sein. Das Gesundheitssystem und die Altersversorgung werden aufgrund dieser Entwicklung vor großen Problemen stehen und möglicherweise nicht mehr bezahlbar sein.\nDiese ungünstige Bevölkerungsentwicklung in Deutschland hat nach Auskunft der Statistiker mehrere Aspekte. Zum einen werden die Deutschen immer älter: Das durchschnittliche Lebensalter für Frauen wird bis 2050 auf 84, das der Männer auf 78 Jahre steigen. Gleichzeitig werde zum anderen die Zahl der Geburten zurückgehen: Im Jahr 2050 werden voraussichtlich nur noch 1400 Kinder pro 1000 Frauen geboren. Die Zahl der Erwerbstätigen werde um fast 10 Millionen auf nur noch 30 Millionen sinken.\nDie Auswirkungen auf das politische und gesellschaftliche Leben in Deutschland im Jahr 2050 lassen sich indessen unschwer erahnen. Wenn nahezu fünfzig Prozent der Bevölkerung Senioren sind, werden sich Politik und Geschäftswelt auf diesen Personenkreis einstellen. Für junge Leute wird sich dann das Problem ergeben, dass sich Politiker mehr für die alten Wähler interessieren werden. Die Produktivität der Wirtschaft wird abnehmen, da Arbeitnehmer den größten Teil ihres Einkommens statt in den Konsum in die Kranken- und Rentenversicherungen stecken müssen. Diese Probleme könne man nur abmelden, so das Statistische Bundesamt, wenn ab sofort eine hohe Zahl von jungen Arbeitskräften aus dem Ausland zuwandere. Diese würden dann für eine ausgeglichenere Bevölkerungsentwicklung in Deutschland sorgen.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t1",
             "section": "Texterfassung (Text 1)"
@@ -121,6 +125,7 @@ export const paper: ModelPaper = {
             "passage": "Nach Angaben des Statistischen Bundesamtes in Wiesbaden wird die Bevölkerungszahl in Deutschland in den nächsten fünfzig Jahren drastisch sinken. Die Statistiker rechnen damit, dass die Zahl der Deutschen bis zum Jahr 2050 von jetzt 82 Millionen auf nur noch 65 Millionen zurückgehen wird. Diese Entwicklung sei, so kommentieren die Statistiker, deswegen so dramatisch, weil sich gleichzeitig mit dem Rückgang der Einwohnerzahl die Altersstruktur Deutschlands sehr stark verändern wird: Fast die Hälfte der Bevölkerung wird dann im Rentenalter sein. Das Gesundheitssystem und die Altersversorgung werden aufgrund dieser Entwicklung vor großen Problemen stehen und möglicherweise nicht mehr bezahlbar sein.\nDiese ungünstige Bevölkerungsentwicklung in Deutschland hat nach Auskunft der Statistiker mehrere Aspekte. Zum einen werden die Deutschen immer älter: Das durchschnittliche Lebensalter für Frauen wird bis 2050 auf 84, das der Männer auf 78 Jahre steigen. Gleichzeitig werde zum anderen die Zahl der Geburten zurückgehen: Im Jahr 2050 werden voraussichtlich nur noch 1400 Kinder pro 1000 Frauen geboren. Die Zahl der Erwerbstätigen werde um fast 10 Millionen auf nur noch 30 Millionen sinken.\nDie Auswirkungen auf das politische und gesellschaftliche Leben in Deutschland im Jahr 2050 lassen sich indessen unschwer erahnen. Wenn nahezu fünfzig Prozent der Bevölkerung Senioren sind, werden sich Politik und Geschäftswelt auf diesen Personenkreis einstellen. Für junge Leute wird sich dann das Problem ergeben, dass sich Politiker mehr für die alten Wähler interessieren werden. Die Produktivität der Wirtschaft wird abnehmen, da Arbeitnehmer den größten Teil ihres Einkommens statt in den Konsum in die Kranken- und Rentenversicherungen stecken müssen. Diese Probleme könne man nur abmelden, so das Statistische Bundesamt, wenn ab sofort eine hohe Zahl von jungen Arbeitskräften aus dem Ausland zuwandere. Diese würden dann für eine ausgeglichenere Bevölkerungsentwicklung in Deutschland sorgen.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t1",
             "section": "Texterfassung (Text 1)"
@@ -140,6 +145,7 @@ export const paper: ModelPaper = {
             "passage": "Nach Angaben des Statistischen Bundesamtes in Wiesbaden wird die Bevölkerungszahl in Deutschland in den nächsten fünfzig Jahren drastisch sinken. Die Statistiker rechnen damit, dass die Zahl der Deutschen bis zum Jahr 2050 von jetzt 82 Millionen auf nur noch 65 Millionen zurückgehen wird. Diese Entwicklung sei, so kommentieren die Statistiker, deswegen so dramatisch, weil sich gleichzeitig mit dem Rückgang der Einwohnerzahl die Altersstruktur Deutschlands sehr stark verändern wird: Fast die Hälfte der Bevölkerung wird dann im Rentenalter sein. Das Gesundheitssystem und die Altersversorgung werden aufgrund dieser Entwicklung vor großen Problemen stehen und möglicherweise nicht mehr bezahlbar sein.\nDiese ungünstige Bevölkerungsentwicklung in Deutschland hat nach Auskunft der Statistiker mehrere Aspekte. Zum einen werden die Deutschen immer älter: Das durchschnittliche Lebensalter für Frauen wird bis 2050 auf 84, das der Männer auf 78 Jahre steigen. Gleichzeitig werde zum anderen die Zahl der Geburten zurückgehen: Im Jahr 2050 werden voraussichtlich nur noch 1400 Kinder pro 1000 Frauen geboren. Die Zahl der Erwerbstätigen werde um fast 10 Millionen auf nur noch 30 Millionen sinken.\nDie Auswirkungen auf das politische und gesellschaftliche Leben in Deutschland im Jahr 2050 lassen sich indessen unschwer erahnen. Wenn nahezu fünfzig Prozent der Bevölkerung Senioren sind, werden sich Politik und Geschäftswelt auf diesen Personenkreis einstellen. Für junge Leute wird sich dann das Problem ergeben, dass sich Politiker mehr für die alten Wähler interessieren werden. Die Produktivität der Wirtschaft wird abnehmen, da Arbeitnehmer den größten Teil ihres Einkommens statt in den Konsum in die Kranken- und Rentenversicherungen stecken müssen. Diese Probleme könne man nur abmelden, so das Statistische Bundesamt, wenn ab sofort eine hohe Zahl von jungen Arbeitskräften aus dem Ausland zuwandere. Diese würden dann für eine ausgeglichenere Bevölkerungsentwicklung in Deutschland sorgen.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t1",
             "section": "Texterfassung (Text 1)"
@@ -159,6 +165,7 @@ export const paper: ModelPaper = {
             "passage": "Übergewicht und die damit verbundenen Folgen wie Diabetes und Gelenkerkrankungen nehmen zu. Die Ursachen für diese Entwicklung sind mangelnde Bewegung und falsche, vor allem zu fette und zuckerhaltige Ernährung. Klare Informationen auf den Lebensmittelverpackungen können den Konsum gesundheitsschädlicher Produkte zumindest verringern.\nDas Verbraucherministerium hat sich der Sache angenommen und eine Art Leitlinie vorgestellt. Doch bei näherem Hinsehen zeigen sich gleich zwei kritische Punkte. Erstens: Die Leitlinie wäre unverbindlich, da kein Hersteller verpflichtet würde, sich an die Vorgaben des Ministeriums zu halten. Ob der Verbraucher informiert wird oder nicht, wäre also in das Belieben der einzelnen Unternehmen gestellt. Zweitens: Die vom Ministerium vorgeschlagene Nährwertkennzeichnung ist viel zu kompliziert. Es soll Angaben über den Gehalt an Kalorien, Fett, Zucker, gesättigten Fettsäuren und Salz geben, bezogen auf eine Portion oder 100 Gramm. Zudem soll, in Prozent ausgedrückt, ein Bezug zu der jeweils empfohlenen Tageszufuhr hergestellt werden. Bei so einer Kennzeichnung müsste man mit dem Taschenrechner zum Einkaufen gehen!\nStatt den Verbrauchern die Möglichkeit zu geben, rasch zu entscheiden, ob dieses oder jenes Produkt in den Einkaufswagen landet, werden sie mit einer Masse von Informationen überflutet. Ich befürchte, ein gegenteiliger Effekt tritt ein – die zu detaillierte Kennzeichnung wird gar nicht beachtet. Sinnvoller scheint es mir, es unseren Nachbarn in Großbritannien nachzumachen. Dort wird teilweise schon eine Art Ampelsystem verwendet. Durch die Farben Grün, Gelb und Rot wird angezeigt, ob ein Lebensmittel geringe, mittlere oder große Mengen an Fett, Salz, Zucker und so weiter enthält. Das System ist einfach, für jeden verständlich. Aber die Ampel wäre das erste Signal – aufschlussreich und für die meisten Käufer ausreichend.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t2",
             "section": "Texterfassung (Text 2)"
@@ -178,6 +185,7 @@ export const paper: ModelPaper = {
             "passage": "Übergewicht und die damit verbundenen Folgen wie Diabetes und Gelenkerkrankungen nehmen zu. Die Ursachen für diese Entwicklung sind mangelnde Bewegung und falsche, vor allem zu fette und zuckerhaltige Ernährung. Klare Informationen auf den Lebensmittelverpackungen können den Konsum gesundheitsschädlicher Produkte zumindest verringern.\nDas Verbraucherministerium hat sich der Sache angenommen und eine Art Leitlinie vorgestellt. Doch bei näherem Hinsehen zeigen sich gleich zwei kritische Punkte. Erstens: Die Leitlinie wäre unverbindlich, da kein Hersteller verpflichtet würde, sich an die Vorgaben des Ministeriums zu halten. Ob der Verbraucher informiert wird oder nicht, wäre also in das Belieben der einzelnen Unternehmen gestellt. Zweitens: Die vom Ministerium vorgeschlagene Nährwertkennzeichnung ist viel zu kompliziert. Es soll Angaben über den Gehalt an Kalorien, Fett, Zucker, gesättigten Fettsäuren und Salz geben, bezogen auf eine Portion oder 100 Gramm. Zudem soll, in Prozent ausgedrückt, ein Bezug zu der jeweils empfohlenen Tageszufuhr hergestellt werden. Bei so einer Kennzeichnung müsste man mit dem Taschenrechner zum Einkaufen gehen!\nStatt den Verbrauchern die Möglichkeit zu geben, rasch zu entscheiden, ob dieses oder jenes Produkt in den Einkaufswagen landet, werden sie mit einer Masse von Informationen überflutet. Ich befürchte, ein gegenteiliger Effekt tritt ein – die zu detaillierte Kennzeichnung wird gar nicht beachtet. Sinnvoller scheint es mir, es unseren Nachbarn in Großbritannien nachzumachen. Dort wird teilweise schon eine Art Ampelsystem verwendet. Durch die Farben Grün, Gelb und Rot wird angezeigt, ob ein Lebensmittel geringe, mittlere oder große Mengen an Fett, Salz, Zucker und so weiter enthält. Das System ist einfach, für jeden verständlich. Aber die Ampel wäre das erste Signal – aufschlussreich und für die meisten Käufer ausreichend.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t2",
             "section": "Texterfassung (Text 2)"
@@ -197,6 +205,7 @@ export const paper: ModelPaper = {
             "passage": "Übergewicht und die damit verbundenen Folgen wie Diabetes und Gelenkerkrankungen nehmen zu. Die Ursachen für diese Entwicklung sind mangelnde Bewegung und falsche, vor allem zu fette und zuckerhaltige Ernährung. Klare Informationen auf den Lebensmittelverpackungen können den Konsum gesundheitsschädlicher Produkte zumindest verringern.\nDas Verbraucherministerium hat sich der Sache angenommen und eine Art Leitlinie vorgestellt. Doch bei näherem Hinsehen zeigen sich gleich zwei kritische Punkte. Erstens: Die Leitlinie wäre unverbindlich, da kein Hersteller verpflichtet würde, sich an die Vorgaben des Ministeriums zu halten. Ob der Verbraucher informiert wird oder nicht, wäre also in das Belieben der einzelnen Unternehmen gestellt. Zweitens: Die vom Ministerium vorgeschlagene Nährwertkennzeichnung ist viel zu kompliziert. Es soll Angaben über den Gehalt an Kalorien, Fett, Zucker, gesättigten Fettsäuren und Salz geben, bezogen auf eine Portion oder 100 Gramm. Zudem soll, in Prozent ausgedrückt, ein Bezug zu der jeweils empfohlenen Tageszufuhr hergestellt werden. Bei so einer Kennzeichnung müsste man mit dem Taschenrechner zum Einkaufen gehen!\nStatt den Verbrauchern die Möglichkeit zu geben, rasch zu entscheiden, ob dieses oder jenes Produkt in den Einkaufswagen landet, werden sie mit einer Masse von Informationen überflutet. Ich befürchte, ein gegenteiliger Effekt tritt ein – die zu detaillierte Kennzeichnung wird gar nicht beachtet. Sinnvoller scheint es mir, es unseren Nachbarn in Großbritannien nachzumachen. Dort wird teilweise schon eine Art Ampelsystem verwendet. Durch die Farben Grün, Gelb und Rot wird angezeigt, ob ein Lebensmittel geringe, mittlere oder große Mengen an Fett, Salz, Zucker und so weiter enthält. Das System ist einfach, für jeden verständlich. Aber die Ampel wäre das erste Signal – aufschlussreich und für die meisten Käufer ausreichend.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t2",
             "section": "Texterfassung (Text 2)"
@@ -216,6 +225,7 @@ export const paper: ModelPaper = {
             "passage": "Übergewicht und die damit verbundenen Folgen wie Diabetes und Gelenkerkrankungen nehmen zu. Die Ursachen für diese Entwicklung sind mangelnde Bewegung und falsche, vor allem zu fette und zuckerhaltige Ernährung. Klare Informationen auf den Lebensmittelverpackungen können den Konsum gesundheitsschädlicher Produkte zumindest verringern.\nDas Verbraucherministerium hat sich der Sache angenommen und eine Art Leitlinie vorgestellt. Doch bei näherem Hinsehen zeigen sich gleich zwei kritische Punkte. Erstens: Die Leitlinie wäre unverbindlich, da kein Hersteller verpflichtet würde, sich an die Vorgaben des Ministeriums zu halten. Ob der Verbraucher informiert wird oder nicht, wäre also in das Belieben der einzelnen Unternehmen gestellt. Zweitens: Die vom Ministerium vorgeschlagene Nährwertkennzeichnung ist viel zu kompliziert. Es soll Angaben über den Gehalt an Kalorien, Fett, Zucker, gesättigten Fettsäuren und Salz geben, bezogen auf eine Portion oder 100 Gramm. Zudem soll, in Prozent ausgedrückt, ein Bezug zu der jeweils empfohlenen Tageszufuhr hergestellt werden. Bei so einer Kennzeichnung müsste man mit dem Taschenrechner zum Einkaufen gehen!\nStatt den Verbrauchern die Möglichkeit zu geben, rasch zu entscheiden, ob dieses oder jenes Produkt in den Einkaufswagen landet, werden sie mit einer Masse von Informationen überflutet. Ich befürchte, ein gegenteiliger Effekt tritt ein – die zu detaillierte Kennzeichnung wird gar nicht beachtet. Sinnvoller scheint es mir, es unseren Nachbarn in Großbritannien nachzumachen. Dort wird teilweise schon eine Art Ampelsystem verwendet. Durch die Farben Grün, Gelb und Rot wird angezeigt, ob ein Lebensmittel geringe, mittlere oder große Mengen an Fett, Salz, Zucker und so weiter enthält. Das System ist einfach, für jeden verständlich. Aber die Ampel wäre das erste Signal – aufschlussreich und für die meisten Käufer ausreichend.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t2",
             "section": "Texterfassung (Text 2)"
@@ -235,6 +245,7 @@ export const paper: ModelPaper = {
             "passage": "Übergewicht und die damit verbundenen Folgen wie Diabetes und Gelenkerkrankungen nehmen zu. Die Ursachen für diese Entwicklung sind mangelnde Bewegung und falsche, vor allem zu fette und zuckerhaltige Ernährung. Klare Informationen auf den Lebensmittelverpackungen können den Konsum gesundheitsschädlicher Produkte zumindest verringern.\nDas Verbraucherministerium hat sich der Sache angenommen und eine Art Leitlinie vorgestellt. Doch bei näherem Hinsehen zeigen sich gleich zwei kritische Punkte. Erstens: Die Leitlinie wäre unverbindlich, da kein Hersteller verpflichtet würde, sich an die Vorgaben des Ministeriums zu halten. Ob der Verbraucher informiert wird oder nicht, wäre also in das Belieben der einzelnen Unternehmen gestellt. Zweitens: Die vom Ministerium vorgeschlagene Nährwertkennzeichnung ist viel zu kompliziert. Es soll Angaben über den Gehalt an Kalorien, Fett, Zucker, gesättigten Fettsäuren und Salz geben, bezogen auf eine Portion oder 100 Gramm. Zudem soll, in Prozent ausgedrückt, ein Bezug zu der jeweils empfohlenen Tageszufuhr hergestellt werden. Bei so einer Kennzeichnung müsste man mit dem Taschenrechner zum Einkaufen gehen!\nStatt den Verbrauchern die Möglichkeit zu geben, rasch zu entscheiden, ob dieses oder jenes Produkt in den Einkaufswagen landet, werden sie mit einer Masse von Informationen überflutet. Ich befürchte, ein gegenteiliger Effekt tritt ein – die zu detaillierte Kennzeichnung wird gar nicht beachtet. Sinnvoller scheint es mir, es unseren Nachbarn in Großbritannien nachzumachen. Dort wird teilweise schon eine Art Ampelsystem verwendet. Durch die Farben Grün, Gelb und Rot wird angezeigt, ob ein Lebensmittel geringe, mittlere oder große Mengen an Fett, Salz, Zucker und so weiter enthält. Das System ist einfach, für jeden verständlich. Aber die Ampel wäre das erste Signal – aufschlussreich und für die meisten Käufer ausreichend.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t2",
             "section": "Texterfassung (Text 2)"
@@ -254,6 +265,7 @@ export const paper: ModelPaper = {
             "passage": "Übergewicht und die damit verbundenen Folgen wie Diabetes und Gelenkerkrankungen nehmen zu. Die Ursachen für diese Entwicklung sind mangelnde Bewegung und falsche, vor allem zu fette und zuckerhaltige Ernährung. Klare Informationen auf den Lebensmittelverpackungen können den Konsum gesundheitsschädlicher Produkte zumindest verringern.\nDas Verbraucherministerium hat sich der Sache angenommen und eine Art Leitlinie vorgestellt. Doch bei näherem Hinsehen zeigen sich gleich zwei kritische Punkte. Erstens: Die Leitlinie wäre unverbindlich, da kein Hersteller verpflichtet würde, sich an die Vorgaben des Ministeriums zu halten. Ob der Verbraucher informiert wird oder nicht, wäre also in das Belieben der einzelnen Unternehmen gestellt. Zweitens: Die vom Ministerium vorgeschlagene Nährwertkennzeichnung ist viel zu kompliziert. Es soll Angaben über den Gehalt an Kalorien, Fett, Zucker, gesättigten Fettsäuren und Salz geben, bezogen auf eine Portion oder 100 Gramm. Zudem soll, in Prozent ausgedrückt, ein Bezug zu der jeweils empfohlenen Tageszufuhr hergestellt werden. Bei so einer Kennzeichnung müsste man mit dem Taschenrechner zum Einkaufen gehen!\nStatt den Verbrauchern die Möglichkeit zu geben, rasch zu entscheiden, ob dieses oder jenes Produkt in den Einkaufswagen landet, werden sie mit einer Masse von Informationen überflutet. Ich befürchte, ein gegenteiliger Effekt tritt ein – die zu detaillierte Kennzeichnung wird gar nicht beachtet. Sinnvoller scheint es mir, es unseren Nachbarn in Großbritannien nachzumachen. Dort wird teilweise schon eine Art Ampelsystem verwendet. Durch die Farben Grün, Gelb und Rot wird angezeigt, ob ein Lebensmittel geringe, mittlere oder große Mengen an Fett, Salz, Zucker und so weiter enthält. Das System ist einfach, für jeden verständlich. Aber die Ampel wäre das erste Signal – aufschlussreich und für die meisten Käufer ausreichend.",
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": "sec3-de1-t2",
             "section": "Texterfassung (Text 2)"
@@ -273,6 +285,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -292,6 +305,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -311,6 +325,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -330,6 +345,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -349,6 +365,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -368,6 +385,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -387,6 +405,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -406,6 +425,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -425,6 +445,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -444,6 +465,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -455,14 +477,14 @@ export const paper: ModelPaper = {
             "options": [
                 "neben den – auf dem",
                 "auf dem – neben den",
-                "neben den – auf dem",
                 "auf den – neben dem"
             ],
-            "answer": 3,
+            "answer": 2,
             "why": "الإجابة محسوبة عندنا (ملف الوزارة ما بينشرش نموذج إجابة). « neben dem Schreibtisch » و« auf den CDs ». البديلان A وC مطبوعين متطابقين في الأصل.",
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -482,6 +504,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -501,6 +524,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -520,6 +544,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -539,6 +564,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -558,6 +584,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -577,6 +604,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -596,6 +624,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -615,6 +644,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -634,6 +664,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -653,6 +684,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -672,6 +704,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Grammatik"
@@ -691,6 +724,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Übersetzung"
@@ -710,6 +744,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Übersetzung"
@@ -729,6 +764,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Übersetzung"
@@ -748,6 +784,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Übersetzung"
@@ -767,6 +804,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": true,
             "type": "mcq",
+            "level": null,
             "modelAnswer": null,
             "passageId": null,
             "section": "Übersetzung"
@@ -781,6 +819,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "Ben Ross beginnt seinen Unterricht mit einem Experiment. Er schreibt die Regeln der Disziplin an die Tafel, lässt die Schüler sie wiederholen und gemeinsam im Gleichschritt antworten. Durch Wiederholung, Gemeinschaftsgefühl und Druck von der Gruppe entsteht die «Welle», und die Schüler gehorchen, ohne zu fragen.",
             "passageId": null,
             "section": "Die Novelle (die Welle)"
@@ -795,6 +834,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "Die Verteilung der Schülerzeitung löste einen Streit und Verwirrung aus: Die Schüler der «Welle» wollten nicht, dass die Zeitung kritisch über sie schreibt, und einige von ihnen bedrohten oder behinderten die Redaktion. So wurde zum ersten Mal klar, wie sehr die Bewegung die Schule schon kontrollierte.",
             "passageId": null,
             "section": "Die Novelle (die Welle)"
@@ -809,6 +849,7 @@ export const paper: ModelPaper = {
             "passage": null,
             "scored": false,
             "type": "open",
+            "level": null,
             "modelAnswer": "Heute ist die berufstätige Mutter für viele Familien normal: Sie verdient Geld und trägt genauso wie der Vater Verantwortung. Trotzdem bleibt die Hausarbeit oft bei ihr, weil die Rollenverteilung sich nur langsam ändert. Deshalb brauchen Familien klare Absprachen und Hilfe im Haushalt. Auch flexible Arbeitszeiten und Kitas helfen, Arbeit und Familie zu verbinden. Wichtig ist, dass beide Eltern die Aufgaben teilen, damit die Mutter nicht doppelt belastet wird.",
             "passageId": null,
             "section": "Schriftlicher Ausdruck"

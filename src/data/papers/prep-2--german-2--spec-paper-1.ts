@@ -3,7 +3,7 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     "id": "prep-2--german-2--spec-paper-1",
     "title": "Deutsch (2. Fremdsprache) - 2. Klasse Vorbereitungsschule - 1. Semester - Musterprüfung nach der ministeriellen Spezifikation",
-    "subject": "اللغة الألمانية-لغة أجنبية ثانية",
+    "subject": "اللغة الألمانية (لغة ثانية)",
     "year": "prep-2",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Germany_prep_all.pdf",
     "minutes": 90,

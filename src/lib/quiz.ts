@@ -95,6 +95,7 @@ export function markingLoaded(paper: ModelPaper): boolean {
 // إجمالي الورقة = مجموع درجات أسئلتها. درجات الأقسام في الترويسة هي درجة السؤال الواحد
 // (زي «ثانياً: أسئلة موضوعية — ٢ درجة»)، فمجموعها مش إجمالي الورقة.
 export function paperPrintedTotal(paper: ModelPaper): number {
+    if (typeof paper.totalMarks === 'number' && paper.totalMarks > 0) return paper.totalMarks;
     // مجموع درجات الورقة من درجات أسئلتها نفسها. أقسام الورقة بتحمل درجة السؤال الواحد
     // مش مجموع القسم، فجمعها بيدّي رقم غلط لما يكون القسم فيه أكتر من سؤال.
     const fromQuestions = paper.questions.reduce(
