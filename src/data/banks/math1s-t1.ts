@@ -3291,6 +3291,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2062",
+            image: "/figs/math1s-t1-p44-q2062-2063-triangle.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الثاني: تشابه المثلثات",
             topic: "تمارين ٢-٢",
@@ -3307,6 +3308,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2063",
+            image: "/figs/math1s-t1-p44-q2062-2063-triangle.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الثاني: تشابه المثلثات",
             topic: "تمارين ٢-٢",
@@ -3899,6 +3901,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2100",
+            image: "/figs/math1s-t1-p53-q2100-2103-chords.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الرابع: تطبيقات التشابه في الدائرة",
             topic: "تطبيقات",
@@ -3947,6 +3950,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2103",
+            image: "/figs/math1s-t1-p53-q2100-2103-chords.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الرابع: تطبيقات التشابه في الدائرة",
             topic: "تطبيقات",
