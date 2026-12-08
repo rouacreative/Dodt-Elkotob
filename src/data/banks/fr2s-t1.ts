@@ -453,6 +453,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-927",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "تطابق الأزمنة",
@@ -469,6 +470,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-928",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "تطابق الأزمنة",
@@ -485,6 +487,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-929",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "تطابق الأزمنة",
@@ -501,6 +504,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-930",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "تطابق الأزمنة",
@@ -602,6 +606,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-936",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "الأفعال",
@@ -618,6 +623,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-937",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "الأفعال",
@@ -634,6 +640,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-938",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "الأفعال",
@@ -650,6 +657,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-939",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "الأفعال",
@@ -666,6 +674,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-940",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "الأفعال",
@@ -682,6 +691,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-941",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "الأفعال",
@@ -698,6 +708,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-942",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "gérondif",
@@ -714,6 +725,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-943",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "gérondif",
@@ -730,6 +742,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-944",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "participe",
@@ -746,6 +759,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-945",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -762,6 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-946",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -778,6 +793,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-947",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -794,6 +810,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-948",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -1099,6 +1116,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-907",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "النفي",
@@ -1115,6 +1133,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-908",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "النفي",
@@ -1131,6 +1150,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-909",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "النفي",
@@ -1147,6 +1167,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-910",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "النفي",
@@ -2642,6 +2663,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-932",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "الشرطية",
@@ -2658,6 +2680,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-933",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "الشرطية",
@@ -2674,6 +2697,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-934",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "الشرطية",
@@ -3982,6 +4006,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-923",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "النصيحة",
@@ -3998,6 +4023,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-924",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "النصيحة",
@@ -4014,6 +4040,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-925",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "النصيحة",
@@ -4625,6 +4652,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-919",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "السبب",
@@ -4641,6 +4669,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-920",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "السبب",
@@ -4657,6 +4686,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-921",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "السبب",
@@ -4673,6 +4703,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-922",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "رفض الحجة",
@@ -4689,6 +4720,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-923",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "رفض الحجة",
@@ -4705,6 +4737,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-924",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "طلب الإذن",
@@ -4721,6 +4754,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-925",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "طلب الإذن",
@@ -4737,6 +4771,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-926",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "الشعور",
@@ -4753,6 +4788,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-927",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "الشعور",
@@ -4854,6 +4890,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-933",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "السبب",
@@ -4870,6 +4907,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-934",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "السبب",
@@ -4886,6 +4924,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-935",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "السبب",
@@ -4902,6 +4941,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-936",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "النتيجة",
@@ -4918,6 +4958,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-937",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "النتيجة",
@@ -4934,6 +4975,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-938",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "النتيجة",
@@ -5528,6 +5570,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-930",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "الغرض",
@@ -5544,6 +5587,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-931",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "الغرض",
@@ -5560,6 +5604,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-933",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "العبارة المشاركة",
@@ -5576,6 +5621,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-934",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif",
@@ -5592,6 +5638,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-935",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif",
@@ -5608,6 +5655,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-936",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif",
@@ -6406,6 +6454,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-971",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "النفي",
@@ -6422,6 +6471,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-972",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "النفي",
@@ -6846,6 +6896,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-942",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "التعبير عن السبب",
@@ -6862,6 +6913,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-943",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "التعبير عن السبب",
@@ -6878,6 +6930,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-944",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "التعبير عن السبب",
@@ -6894,6 +6947,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-945",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "التعبير عن السبب",
@@ -6910,6 +6964,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-946",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "طلب الإذن",
@@ -6926,6 +6981,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-947",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "التعبير عن الشعور",
@@ -7129,6 +7185,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-947",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "العبارة المشاركة",
@@ -7145,6 +7202,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-948",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif والشرط",
@@ -7161,6 +7219,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-949",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif والشرط",
@@ -7177,6 +7236,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-950",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif والشرط",
@@ -7431,6 +7491,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-946",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "النصيحة والالتزام المخفف",
@@ -7447,6 +7508,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-947",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "النصيحة والالتزام المخفف",
@@ -7463,6 +7525,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-948",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "النصيحة والالتزام المخفف",
@@ -7581,6 +7644,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-960",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "participe présent",
@@ -7597,6 +7661,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-961",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "participe présent",
@@ -7613,6 +7678,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-962",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "نقل الكلام إلى الماضي",
@@ -7629,6 +7695,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-963",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "نقل الكلام إلى الماضي",
@@ -7645,6 +7712,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-964",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "نقل الكلام إلى الماضي",
@@ -7661,6 +7729,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-965",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر المفعولية",
@@ -7677,6 +7746,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-966",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر المفعولية",
@@ -7693,6 +7763,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-967",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر المفعولية",
@@ -7709,6 +7780,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-968",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر المفعولية",
@@ -7759,6 +7831,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-971",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "صيغ الأفعال",
@@ -7775,6 +7848,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-972",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "صيغ الأفعال",
@@ -7791,6 +7865,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-973",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "صيغ الأفعال",
@@ -7807,6 +7882,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-974",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "participe présent",
@@ -7823,6 +7899,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-975",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "participe présent",
@@ -8213,6 +8290,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-952",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "السبب باسم",
@@ -8229,6 +8307,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-953",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "أفعال السبب",
@@ -8245,6 +8324,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-954",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "السبب بالفعل المساعد",
@@ -8261,6 +8341,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-955",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "السبب (٣)",
@@ -8277,6 +8358,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-956",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "السبب (٣)",
@@ -8735,6 +8817,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-950",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "تطابق الأزمنة — المستقبل إلى الشرطية",
@@ -8751,6 +8834,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-951",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "تطابق الأزمنة — المستقبل إلى الشرطية",
@@ -9362,6 +9446,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-954",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "afin de + infinitif",
@@ -9378,6 +9463,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-955",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "pour que + subjonctif",
@@ -9394,6 +9480,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-956",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "afin que + subjonctif",
@@ -9410,6 +9497,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-957",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "de manière que + subjonctif",
@@ -9426,6 +9514,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-958",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "de façon que + subjonctif",
@@ -9442,6 +9531,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-959",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "pour que + subjonctif",
@@ -9458,6 +9548,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-960",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "participe présent et proposition participiale",
@@ -9474,6 +9565,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-961",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "proposition participiale",
@@ -9490,6 +9582,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-962",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "proposition participiale au passé",
@@ -10424,6 +10517,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-988",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "discours rapporté au passé",
@@ -10440,6 +10534,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-989",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "discours rapporté au passé",
@@ -10456,6 +10551,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-990",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "discours rapporté au passé",
@@ -10472,6 +10568,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-991",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "subjonctif après un sentiment",
@@ -10505,6 +10602,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-993",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "subjonctif après le regret",
@@ -10521,6 +10619,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-994",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "conditionnel après « faire mieux de »",
@@ -10537,6 +10636,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-995",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "futur dans le passé",
@@ -10553,6 +10653,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-996",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "imparfait après un verbe déclaratif",
@@ -11283,6 +11384,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-972",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "puisque / comme",
@@ -11299,6 +11401,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-973",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "comme",
@@ -11315,6 +11418,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-974",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "à cause de + nom",
@@ -11331,6 +11435,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-975",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "grâce à + nom",
@@ -11347,6 +11452,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-976",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "parce que",
@@ -11363,6 +11469,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-977",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "si bien que",
@@ -11379,6 +11486,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-978",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "c'est pourquoi",
@@ -11548,6 +11656,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1038",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "indicatif ou subjonctif",
@@ -11564,6 +11673,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1039",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس السابع: اللغة — صيغ الأفعال والشرط والـ subjonctif (ص١٢٤)",
             "topic": "l'imparfait dans le récit",
@@ -12158,6 +12268,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-981",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "rejeter un argument",
@@ -12174,6 +12285,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-982",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "rejeter un argument",
@@ -12190,6 +12302,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-983",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "rejeter un argument",
@@ -12206,6 +12319,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-984",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "demander la permission",
@@ -12222,6 +12336,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-985",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "demander la permission",
@@ -12238,6 +12353,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-986",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "exprimer un sentiment",
@@ -12356,6 +12472,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-991",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "il faudrait que + subjonctif",
@@ -12372,6 +12489,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-992",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "il faudrait que + subjonctif",
@@ -12847,6 +12965,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-996",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "rejet de l'argument",
@@ -12863,6 +12982,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-997",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "demander la permission",
@@ -12879,6 +12999,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-998",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "sentiment et subjonctif",
@@ -12895,6 +13016,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-999",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "sentiment et subjonctif",
@@ -12911,6 +13033,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1000",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "sentiment et subjonctif",
@@ -12927,6 +13050,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1001",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "la conséquence : place et registre",
@@ -12943,6 +13067,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1002",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "la conséquence : place et registre",
@@ -12959,6 +13084,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1003",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "la conséquence : place et registre",
@@ -12975,6 +13101,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1004",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "repérer la conséquence",
@@ -12991,6 +13118,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1005",
+            "page": "٥٤",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثامن: السبب (٤) والنتيجة (ص٥٤–٥٦)",
             "topic": "repérer la conséquence",
@@ -13500,6 +13628,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1000",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "afin de / de façon à + infinitif",
@@ -13516,6 +13645,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1001",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "afin de / de façon à + infinitif",
@@ -13532,6 +13662,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1002",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "afin de / de façon à + infinitif",
@@ -13548,6 +13679,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1003",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "participe présent et proposition participiale",
@@ -13564,6 +13696,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1004",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "participe présent et proposition participiale",
@@ -13580,6 +13713,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1005",
+            "page": "٦٦",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السابع: الغرض (٢) — afin de وde façon à والعبارة المشاركة (ص٦٦)",
             "topic": "participe présent et proposition participiale",
@@ -13596,6 +13730,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1006",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif de condition",
@@ -13612,6 +13747,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1007",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif de condition",
@@ -13628,6 +13764,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1008",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif de condition",
@@ -13644,6 +13781,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1009",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif de condition",
@@ -13660,6 +13798,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1010",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "gérondif de condition",
@@ -13863,6 +14002,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-977",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "Concordance des temps",
@@ -13879,6 +14019,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-978",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "Concordance des temps",
@@ -13895,6 +14036,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-979",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "Concordance des temps",
@@ -13911,6 +14053,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-980",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "Concordance des temps",
@@ -13927,6 +14070,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-981",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "Concordance des temps",
@@ -13943,6 +14087,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-982",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "Conditionnel présent",
@@ -13959,6 +14104,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-983",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "Conditionnel présent",
@@ -13975,6 +14121,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-984",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "Concordance des temps",
@@ -13991,6 +14138,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-985",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "Concordance des temps",
@@ -14007,6 +14155,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-986",
+            "page": "١٣",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السادس: الشرطية الحاضرة (ص١٣)",
             "topic": "Concordance des temps",
@@ -14023,6 +14172,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1014",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "Expression de la cause",
@@ -14039,6 +14189,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1015",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "Expression de la cause",
@@ -14055,6 +14206,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1016",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "Expression de la cause",
@@ -14071,6 +14223,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1017",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "Expression de la cause",
@@ -14087,6 +14240,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1018",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "Expression de la cause",
@@ -14103,6 +14257,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1019",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "Expression de la cause",
@@ -14119,6 +14274,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1020",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "Expression de la cause",
@@ -14135,6 +14291,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1021",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "Expression de la cause",
@@ -14151,6 +14308,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1022",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "Expression de la cause",
@@ -14167,6 +14325,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1023",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الرابع: السبب (٢) — parce que وpuisque وcomme (ص٥١)",
             "topic": "Expression de la cause",
@@ -14183,6 +14342,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-996",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "Phrase négative",
@@ -14199,6 +14359,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-997",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "Phrase négative",
@@ -14215,6 +14376,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-998",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "Phrase négative",
@@ -14231,6 +14393,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-999",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "Phrase négative",
@@ -14247,6 +14410,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1000",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "Phrase négative",
@@ -14263,6 +14427,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1001",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "Phrase négative",
@@ -14279,6 +14444,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1002",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "Phrase négative",
@@ -14295,6 +14461,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1003",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "Phrase négative",
@@ -14311,6 +14478,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1004",
+            "page": "٨٥",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثاني: الجملة المنفية (ص٨٥)",
             "topic": "Phrase négative",
@@ -15449,6 +15617,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1009",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "القواعد",
@@ -15465,6 +15634,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1010",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "القواعد",
@@ -15481,6 +15651,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1011",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "القواعد",
@@ -15497,6 +15668,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1012",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "القواعد",
@@ -15513,6 +15685,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1013",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "القواعد",
@@ -15529,6 +15702,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1014",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "القواعد",
@@ -15545,6 +15719,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1015",
+            "page": "٣٧",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الخامس: devoir وil faut que والنصيحة والالتزام المخفف (ص٣٧)",
             "topic": "القواعد",
@@ -16173,6 +16348,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1052",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "تطابق الأزمنة",
@@ -16189,6 +16365,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1053",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "تطابق الأزمنة",
@@ -16205,6 +16382,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1054",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "تطابق الأزمنة",
@@ -16221,6 +16399,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1055",
+            "page": "١٢٣",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الخامس: اللغة — نقل الكلام إلى الماضي وتطابق الأزمنة (ص١٢٣)",
             "topic": "تطابق الأزمنة",
@@ -16560,6 +16739,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1063",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "القواعد",
@@ -16576,6 +16756,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1064",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "القواعد",
@@ -16592,6 +16773,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1065",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "القواعد",
@@ -16608,6 +16790,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1066",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "القواعد",
@@ -16624,6 +16807,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1067",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "القواعد",
@@ -16640,6 +16824,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1068",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "القواعد",
@@ -16656,6 +16841,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1069",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "القواعد",
@@ -16672,6 +16858,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1070",
+            "page": "١٢٤",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس الثامن: اللغة — gérondif وparticipe présent (ص١٢٤–١٢٥)",
             "topic": "القواعد",
@@ -16926,6 +17113,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1071",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -16942,6 +17130,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1072",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -16958,6 +17147,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1073",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -16974,6 +17164,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1074",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -16990,6 +17181,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1075",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -17006,6 +17198,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1076",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -17022,6 +17215,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2seval-1077",
+            "page": "١٢٥",
             "unit": "Évaluation — تقييم نهاية الترم الأول",
             "lesson": "الدرس التاسع: اللغة — الضمائر المفعولية (ص١٢٥)",
             "topic": "الضمائر",
@@ -17412,6 +17606,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1027",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "الروابط",
@@ -17428,6 +17623,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1028",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "الروابط",
@@ -17444,6 +17640,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1029",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "الروابط",
@@ -17460,6 +17657,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1030",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "الروابط",
@@ -17476,6 +17674,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1031",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "الروابط",
@@ -17492,6 +17691,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1032",
+            "page": "٥١",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الخامس: السبب (٣) — ce n'est pas parce que وsous prétexte que (ص٥١–٥٢)",
             "topic": "الروابط",
@@ -18902,6 +19102,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1045",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "القواعد",
@@ -18918,6 +19119,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1046",
+            "page": "٥٢",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السادس: طلب الإذن والتعبير عن الشعور مع subjonctif (ص٥٢)",
             "topic": "القواعد",
@@ -18934,6 +19136,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1041",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "الشرط",
@@ -18950,6 +19153,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1042",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "الشرط",
@@ -18966,6 +19170,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1043",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "الشرط",
@@ -18982,6 +19187,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1044",
+            "page": "٦٧",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثامن: gérondif للتعبير عن الشرط (ص٦٧)",
             "topic": "الشرط",
