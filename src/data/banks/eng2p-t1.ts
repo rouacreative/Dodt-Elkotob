@@ -2935,7 +2935,7 @@ export const bank: Bank = {
                 "watches short videos"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن Gen Alpha نادرًا ما يعدّي عليهم يوم من غير استخدام التكنولوجيا، بس بيتعلموا يوازنوا بين الأنشطة الأونلاين والعلاقات الحقيقية. (ص١٣)"
+            "explain": "النص بيقول إن Gen Alpha نادرًا ما يعدّي عليهم يوم من غير استخدام التكنولوجيا، بس بيتعلموا يوازنوا بين الأنشطة الأونلاين والعلاقات الحقيقية. (ص١٤)"
         },
         {
             "id": "eng2p-637",
@@ -2951,7 +2951,7 @@ export const bank: Bank = {
                 "study without technology"
             ],
             "answer": 2,
-            "explain": "النص بيقول إنهم دايمًا بيدوروا على طرق جديدة يعبروا بيها عن نفسهم ويعملوا هويتهم باستخدام الأدوات الرقمية. (ص١٣)"
+            "explain": "النص بيقول إنهم دايمًا بيدوروا على طرق جديدة يعبروا بيها عن نفسهم ويعملوا هويتهم باستخدام الأدوات الرقمية. (ص١٤)"
         },
         {
             "id": "eng2p-638",
@@ -2967,7 +2967,7 @@ export const bank: Bank = {
                 "a group of people born around the same time"
             ],
             "answer": 3,
-            "explain": "كلمة digital natives معناها ناس اتربت واتولدت وسط التكنولوجيا زي الكمبيوتر والإنترنت والموبايل. (ص١٤)"
+            "explain": "كلمة digital natives معناها ناس اتربت واتولدت وسط التكنولوجيا زي الكمبيوتر والإنترنت والموبايل. (ص١٥)"
         },
         {
             "id": "eng2p-639",
@@ -2983,7 +2983,7 @@ export const bank: Bank = {
                 "popular new developments in social behaviour"
             ],
             "answer": 0,
-            "explain": "كلمة screen time معناها مقدار الوقت اللي الواحد بيقضيه قدام الشاشة. (ص١٤)"
+            "explain": "كلمة screen time معناها مقدار الوقت اللي الواحد بيقضيه قدام الشاشة. (ص١٥)"
         },
         {
             "id": "eng2p-640",
@@ -3159,7 +3159,7 @@ export const bank: Bank = {
                 "a completed action"
             ],
             "answer": 3,
-            "explain": "الدرس بيقول إن المضارع المستمر بيستخدم للترتيبات المستقبلية اللي اتقررت واتأكدت، زي السفر بكرة الساعة ٩. (ص١٦)"
+            "explain": "الدرس بيقول إن المضارع المستمر بيستخدم للترتيبات المستقبلية اللي اتقررت واتأكدت، زي السفر بكرة الساعة ٩. (ص١٧)"
         },
         {
             "id": "eng2p-651",
@@ -3303,7 +3303,7 @@ export const bank: Bank = {
                 "trend"
             ],
             "answer": 0,
-            "explain": "كلمة connect معناها يوصل أو يربط بشخص أو شيء. (ص١٨)"
+            "explain": "كلمة connect معناها يوصل أو يربط بشخص أو شيء. (ص١٩)"
         },
         {
             "id": "eng2p-660",
@@ -3447,7 +3447,7 @@ export const bank: Bank = {
                 "special"
             ],
             "answer": 1,
-            "explain": "كلمة curious معناها إن الواحد عايز يعرف أو يتعلم حاجة. (ص٢٠)"
+            "explain": "كلمة curious معناها إن الواحد عايز يعرف أو يتعلم حاجة. (ص٢١)"
         },
         {
             "id": "eng2p-669",
@@ -3735,7 +3735,7 @@ export const bank: Bank = {
                 "Nonsense"
             ],
             "answer": 1,
-            "explain": "الطالب B استخدم That's true, but ... عشان يعترض بأدب. (ص٢٢)"
+            "explain": "الطالب B استخدم That's true, but ... عشان يعترض بأدب. (ص٢٣)"
         },
         {
             "id": "eng2p-687",
@@ -3767,7 +3767,7 @@ export const bank: Bank = {
                 "on social media"
             ],
             "answer": 0,
-            "explain": "الطالب B قال: I get it, but we should also enjoy life offline. (ص٢٢)"
+            "explain": "الطالب B قال: I get it, but we should also enjoy life offline. (ص٢٣)"
         },
         {
             "id": "eng2p-689",
@@ -3799,7 +3799,7 @@ export const bank: Bank = {
                 "teacher, doctor, engineer, farmer"
             ],
             "answer": 1,
-            "explain": "صندوق المفردات فيه: balance - connect - digital habits - generation - smartphone - trends وعبارات الاعتراض المؤدب. (ص٢٢)"
+            "explain": "صندوق المفردات فيه: balance - connect - digital habits - generation - smartphone - trends وعبارات الاعتراض المؤدب. (ص٢٣)"
         },
         {
             "id": "eng2p-691",
@@ -3895,7 +3895,7 @@ export const bank: Bank = {
                 "a short video on social media"
             ],
             "answer": 0,
-            "explain": "الدرس بيقول إن المدونة blog زي مجلة أونلاين أو موقع حد بيكتب فيه بانتظام عن موضوع. (ص٢٣)"
+            "explain": "الدرس بيقول إن المدونة blog زي مجلة أونلاين أو موقع حد بيكتب فيه بانتظام عن موضوع. (ص٢٤)"
         },
         {
             "id": "eng2p-697",
@@ -3911,7 +3911,7 @@ export const bank: Bank = {
                 "novelist"
             ],
             "answer": 1,
-            "explain": "اللي بيكتب مدونة اسمه blogger. (ص٢٣)"
+            "explain": "اللي بيكتب مدونة اسمه blogger. (ص٢٤)"
         },
         {
             "id": "eng2p-698",
@@ -3943,7 +3943,7 @@ export const bank: Bank = {
                 "bloggers"
             ],
             "answer": 1,
-            "explain": "نص المدونة بيقول إنهم true digital natives لأنهم اتربوا على التكنولوجيا من سن صغير. (ص٢٣)"
+            "explain": "نص المدونة بيقول إنهم true digital natives لأنهم اتربوا على التكنولوجيا من سن صغير. (ص٢٤)"
         },
         {
             "id": "eng2p-700",
@@ -4023,7 +4023,7 @@ export const bank: Bank = {
                 "travel"
             ],
             "answer": 0,
-            "explain": "الجملة: This makes them connect with others and learn new things. (ص٢٣)"
+            "explain": "الجملة: This makes them connect with others and learn new things. (ص٢٤)"
         },
         {
             "id": "eng2p-705",
@@ -4039,7 +4039,7 @@ export const bank: Bank = {
                 "in order"
             ],
             "answer": 1,
-            "explain": "المدونة بتكمل: have things in common with Generation Z، زي الاهتمام بالبيئة. (ص٢٣)"
+            "explain": "المدونة بتكمل: have things in common with Generation Z، زي الاهتمام بالبيئة. (ص٢٤)"
         },
         {
             "id": "eng2p-706",
@@ -4071,7 +4071,7 @@ export const bank: Bank = {
                 "eating sweets"
             ],
             "answer": 1,
-            "explain": "الجملة التانية في الدرس: Gen Alpha rarely spends a day without using technology. (ص٢٣)"
+            "explain": "الجملة التانية في الدرس: Gen Alpha rarely spends a day without using technology. (ص٢٤)"
         },
         {
             "id": "eng2p-708",
@@ -4231,7 +4231,7 @@ export const bank: Bank = {
                 "trace"
             ],
             "answer": 0,
-            "explain": "كلمة secure معناها آمن، يعني بعيد عن الخطر. (ص٢٨)"
+            "explain": "كلمة secure معناها آمن، يعني بعيد عن الخطر. (ص٢٩)"
         },
         {
             "id": "eng2p-718",
@@ -4247,7 +4247,7 @@ export const bank: Bank = {
                 "storing data on a computer"
             ],
             "answer": 1,
-            "explain": "كلمة privacy معناها إن حياتك بعيدة عن أنظار الناس. (ص٢٨)"
+            "explain": "كلمة privacy معناها إن حياتك بعيدة عن أنظار الناس. (ص٢٩)"
         },
         {
             "id": "eng2p-719",
@@ -4263,7 +4263,7 @@ export const bank: Bank = {
                 "the past continuous"
             ],
             "answer": 1,
-            "explain": "الجملة دي passive، لأن اللي بيعمل الفعل مش هو الفاعل، والفعل بصيغة is + past participle. (ص٣٠)"
+            "explain": "الجملة دي passive، لأن اللي بيعمل الفعل مش هو الفاعل، والفعل بصيغة is + past participle. (ص٣١)"
         },
         {
             "id": "eng2p-720",
@@ -4439,7 +4439,7 @@ export const bank: Bank = {
                 "you turn off your phone"
             ],
             "answer": 1,
-            "explain": "الـActive footprints بتحصل لما انت تختار تشارك حاجة أونلاين بنفسك. (ص٣١)"
+            "explain": "الـActive footprints بتحصل لما انت تختار تشارك حاجة أونلاين بنفسك. (ص٣٢)"
         },
         {
             "id": "eng2p-731",
@@ -4519,7 +4519,7 @@ export const bank: Bank = {
                 "for all time; always"
             ],
             "answer": 2,
-            "explain": "من تدريب المفردات: online identity هي الطريقة اللي الشخص بيقدّم بيها نفسه على الإنترنت. (ص٣٢)"
+            "explain": "من تدريب المفردات: online identity هي الطريقة اللي الشخص بيقدّم بيها نفسه على الإنترنت. (ص٣٣)"
         },
         {
             "id": "eng2p-736",
@@ -4567,7 +4567,7 @@ export const bank: Bank = {
                 "hide"
             ],
             "answer": 1,
-            "explain": "أمل افتكرت كلام والديها وقررت persevere، يعني تكمّل وما تستسلمش. (ص٣٣)"
+            "explain": "أمل افتكرت كلام والديها وقررت persevere، يعني تكمّل وما تستسلمش. (ص٣٥)"
         },
         {
             "id": "eng2p-739",
@@ -4583,7 +4583,7 @@ export const bank: Bank = {
                 "confusion"
             ],
             "answer": 1,
-            "explain": "يارا ساعدت أمل بالأفكار وأظهرت empathy لما أمل اتضايقت. (ص٣٤)"
+            "explain": "يارا ساعدت أمل بالأفكار وأظهرت empathy لما أمل اتضايقت. (ص٣٥)"
         },
         {
             "id": "eng2p-740",
@@ -4727,7 +4727,7 @@ export const bank: Bank = {
                 "She shares her password with her friends"
             ],
             "answer": 3,
-            "explain": "هنا بتقول إنها بتحاول تفضل secure، وبتستخدم باسوردات قوية وما بتشاركش بياناتها الشخصية. (ص٣٥)"
+            "explain": "هنا بتقول إنها بتحاول تفضل secure، وبتستخدم باسوردات قوية وما بتشاركش بياناتها الشخصية. (ص٣٦)"
         },
         {
             "id": "eng2p-749",
@@ -4951,7 +4951,7 @@ export const bank: Bank = {
                 "forever"
             ],
             "answer": 0,
-            "explain": "رودي رد على الأستاذ بأن الموضوع بيخوّف شوية: That sounds a bit scary. (ص٣٦)"
+            "explain": "رودي رد على الأستاذ بأن الموضوع بيخوّف شوية: That sounds a bit scary. (ص٣٧)"
         },
         {
             "id": "eng2p-763",
@@ -4967,7 +4967,7 @@ export const bank: Bank = {
                 "share"
             ],
             "answer": 1,
-            "explain": "رودي بيسأل إذا كان المقصود إن حد يحاول يعمل hack على حسابه. (ص٣٦)"
+            "explain": "رودي بيسأل إذا كان المقصود إن حد يحاول يعمل hack على حسابه. (ص٣٧)"
         },
         {
             "id": "eng2p-764",
@@ -4999,7 +4999,7 @@ export const bank: Bank = {
                 "footprint"
             ],
             "answer": 3,
-            "explain": "رودي بيقول إنه بيستخدم اسمه وسنة ميلاده كباسورد، والأستاذ رد إن ده سهل التخمين. (ص٣٦)"
+            "explain": "رودي بيقول إنه بيستخدم اسمه وسنة ميلاده كباسورد، والأستاذ رد إن ده سهل التخمين. (ص٣٧)"
         },
         {
             "id": "eng2p-766",
@@ -5015,7 +5015,7 @@ export const bank: Bank = {
                 "simple"
             ],
             "answer": 0,
-            "explain": "الأستاذ بيقول له يختار حاجة أصعب شوية عشان يخلي حسابه secure. (ص٣٦)"
+            "explain": "الأستاذ بيقول له يختار حاجة أصعب شوية عشان يخلي حسابه secure. (ص٣٧)"
         },
         {
             "id": "eng2p-767",
@@ -5047,7 +5047,7 @@ export const bank: Bank = {
                 "I collect"
             ],
             "answer": 1,
-            "explain": "رودي ختم الحوار بـ I believe we should think twice before posting or clicking anything online. (ص٣٦)"
+            "explain": "رودي ختم الحوار بـ I believe we should think twice before posting or clicking anything online. (ص٣٧)"
         },
         {
             "id": "eng2p-769",
@@ -5415,7 +5415,7 @@ export const bank: Bank = {
                 "challenge"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: obstacle = حاجة بتسد طريقك. (ص٤٢)"
+            "explain": "من تدريب المفردات: obstacle = حاجة بتسد طريقك. (ص٤٣)"
         },
         {
             "id": "eng2p-792",
@@ -5655,7 +5655,7 @@ export const bank: Bank = {
                 "faster but more polluted"
             ],
             "answer": 1,
-            "explain": "الهدف إن القاهرة تبقى أنضف وأسهل في التنقل، يعني travel easier and cleaner. (ص٤٥)"
+            "explain": "الهدف إن القاهرة تبقى أنضف وأسهل في التنقل، يعني travel easier and cleaner. (ص٤٦)"
         },
         {
             "id": "eng2p-807",
@@ -5687,7 +5687,7 @@ export const bank: Bank = {
                 "traffic jam"
             ],
             "answer": 0,
-            "explain": "من تدريب المفردات: flyover = طريق بيعدّي فوق طريق تاني على كوبري. (ص٤٦)"
+            "explain": "من تدريب المفردات: flyover = طريق بيعدّي فوق طريق تاني على كوبري. (ص٤٧)"
         },
         {
             "id": "eng2p-809",
@@ -5719,7 +5719,7 @@ export const bank: Bank = {
                 "A flyover"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: monorail = قطار بيمشي على قضيب واحد وغالبًا فوق الأرض. (ص٤٦)"
+            "explain": "من تدريب المفردات: monorail = قطار بيمشي على قضيب واحد وغالبًا فوق الأرض. (ص٤٧)"
         },
         {
             "id": "eng2p-811",
@@ -5767,7 +5767,7 @@ export const bank: Bank = {
                 "questioned"
             ],
             "answer": 1,
-            "explain": "الأطفال اللي كانوا بيضحكوا عليها بقوا admired مجهودها وإبداعها. (ص٤٨)"
+            "explain": "الأطفال اللي كانوا بيضحكوا عليها بقوا admired مجهودها وإبداعها. (ص٤٩)"
         },
         {
             "id": "eng2p-814",
@@ -5799,7 +5799,7 @@ export const bank: Bank = {
                 "fear"
             ],
             "answer": 1,
-            "explain": "أمل حسّت بالفخر لأنها عبّرت عن نفسها بصدق واستخدمت الأدوات الرقمية بمسؤولية وأظهرت empathy للناس. (ص٤٨)"
+            "explain": "أمل حسّت بالفخر لأنها عبّرت عن نفسها بصدق واستخدمت الأدوات الرقمية بمسؤولية وأظهرت empathy للناس. (ص٤٩)"
         },
         {
             "id": "eng2p-816",
@@ -5895,7 +5895,7 @@ export const bank: Bank = {
                 "admire"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: inspire = تكون قدوة للناس في عمل الخير. (ص٤٨)"
+            "explain": "من تدريب المفردات: inspire = تكون قدوة للناس في عمل الخير. (ص٤٩)"
         },
         {
             "id": "eng2p-822",
@@ -7479,7 +7479,7 @@ export const bank: Bank = {
                 "\"This visit really made me think.\""
             ],
             "answer": 1,
-            "explain": "تعبير السائح Wow! This painting is so amazing. I love its bright colors بيوضح إعجابه القوي باللوحة. (ص٦٧)"
+            "explain": "تعبير السائح Wow! This painting is so amazing. I love its bright colors بيوضح إعجابه القوي باللوحة. (ص٦٨)"
         },
         {
             "id": "eng2p-921",
@@ -7863,7 +7863,7 @@ export const bank: Bank = {
                 "give a command"
             ],
             "answer": 0,
-            "explain": "من صندوق القاعدة: المقارنة بين حاجتين بتيجي بـ adj+er+than أو more+adj+than. (ص٧٥)"
+            "explain": "من صندوق القاعدة: المقارنة بين حاجتين بتيجي بـ adj+er+than أو more+adj+than. (ص٧٦)"
         },
         {
             "id": "eng2p-945",
@@ -8215,7 +8215,7 @@ export const bank: Bank = {
                 "eat more"
             ],
             "answer": 3,
-            "explain": "سامي قال إنه حسّ إنه حر يكون نفسه وهو مع أصحابه. (ص٧٩)"
+            "explain": "سامي قال إنه حسّ إنه حر يكون نفسه وهو مع أصحابه. (ص٨٠)"
         },
         {
             "id": "eng2p-967",
@@ -8615,7 +8615,7 @@ export const bank: Bank = {
                 "carved"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: impressive، يعني رحلة من أكتر الرحلات اللي أثّرت فيهم. (ص٨١)"
+            "explain": "من تدريب المفردات: impressive، يعني رحلة من أكتر الرحلات اللي أثّرت فيهم. (ص٨٢)"
         },
         {
             "id": "eng2p-992",
@@ -8839,7 +8839,7 @@ export const bank: Bank = {
                 "Only 1"
             ],
             "answer": 1,
-            "explain": "تعليمات صندوق المفردات: حاول تستخدم ٦ كلمات على الأقل في البوست. (ص٨٢)"
+            "explain": "تعليمات صندوق المفردات: حاول تستخدم ٦ كلمات على الأقل في البوست. (ص٨٣)"
         },
         {
             "id": "eng2p-1006",
@@ -9031,7 +9031,7 @@ export const bank: Bank = {
                 "step"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: impact هو التأثير القوي لحاجة على حاجة تانية. (ص٨٨)"
+            "explain": "من تدريب المفردات: impact هو التأثير القوي لحاجة على حاجة تانية. (ص٨٩)"
         },
         {
             "id": "eng2p-1018",
@@ -9383,7 +9383,7 @@ export const bank: Bank = {
                 "cry"
             ],
             "answer": 1,
-            "explain": "هاني قال إن القيادة مش إنك تكون الأعلى صوتًا، لكن إنك تهتم بالناس وتساعدهم يلمعوا. (ص٩٣)"
+            "explain": "هاني قال إن القيادة مش إنك تكون الأعلى صوتًا، لكن إنك تهتم بالناس وتساعدهم يلمعوا. (ص٩٤)"
         },
         {
             "id": "eng2p-1040",
@@ -10007,7 +10007,7 @@ export const bank: Bank = {
                 "feedback"
             ],
             "answer": 1,
-            "explain": "من تدريب الكتابة: العدو (the enemy) ما كانش يفهم اللغة. (ص٩٦)"
+            "explain": "من تدريب الكتابة: العدو (the enemy) ما كانش يفهم اللغة. (ص٩٧)"
         },
         {
             "id": "eng2p-1079",
