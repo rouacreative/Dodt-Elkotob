@@ -2011,6 +2011,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-901",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "المفردات",
@@ -2027,6 +2028,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-902",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "المفردات",
@@ -2043,6 +2045,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-903",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "المفردات",
@@ -2059,6 +2062,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-904",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "المفردات",
@@ -2075,6 +2079,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-905",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "المفردات",
@@ -2091,6 +2096,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-906",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "المفردات",
@@ -2107,6 +2113,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-907",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "الفهم",
@@ -2123,6 +2130,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-908",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "الفهم",
@@ -2139,6 +2147,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-909",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "الفهم",
@@ -2155,6 +2164,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-910",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "الفهم",
@@ -2171,6 +2181,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-911",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "الاستنكار",
@@ -2187,6 +2198,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-912",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "الإحراج",
@@ -2203,6 +2215,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-913",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "الاستنكار",
@@ -2219,6 +2232,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-914",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "الإحراج",
@@ -2235,6 +2249,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-915",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "الأعمال المنزلية",
@@ -2251,6 +2266,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-916",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "الأعمال المنزلية",
@@ -2267,6 +2283,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-917",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "الأعمال المنزلية",
@@ -2283,6 +2300,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-918",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "الأعمال المنزلية",
@@ -2299,6 +2317,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-919",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "الأعمال المنزلية",
@@ -2315,6 +2334,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-920",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "المهنة",
@@ -2331,6 +2351,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-921",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "المهنة",
@@ -2347,6 +2368,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-922",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "المهنة",
@@ -2363,6 +2385,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-923",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "المهنة",
@@ -2379,6 +2402,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-924",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "المهنة",
@@ -2395,6 +2419,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-925",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "المهنة",
@@ -2411,6 +2436,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-926",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "المهنة",
@@ -2555,6 +2581,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-935",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "التعبير عن المدة",
@@ -2571,6 +2598,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-936",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "التعبير عن المدة",
@@ -2587,6 +2615,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-937",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "التعبير عن المدة",
@@ -2603,6 +2632,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-938",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "التعبير عن المدة",
@@ -2619,6 +2649,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-939",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "التعبير عن المدة",
@@ -2635,6 +2666,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-940",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "النص",
@@ -2651,6 +2683,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-941",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "النص",
@@ -2667,6 +2700,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-942",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "النص",
@@ -2683,6 +2717,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-943",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "النص",
@@ -2699,6 +2734,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-944",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "النص",
@@ -2715,6 +2751,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-945",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "المفردات",
@@ -7691,6 +7728,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-946",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "فهم الحوار",
@@ -7707,6 +7745,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-947",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "مفردات الحوار",
@@ -7723,6 +7762,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-948",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "مفردات الحوار",
@@ -7739,6 +7779,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-949",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "مفردات الحوار",
@@ -8395,6 +8436,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-952",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "ne pas arrêter de",
@@ -8411,6 +8453,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-953",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "ne pas arrêter de",
@@ -8507,6 +8550,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-954",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "تمييز السجل",
@@ -8523,6 +8567,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-955",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "تمييز السجل",
@@ -8539,6 +8584,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-956",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "تمييز السجل",
@@ -8555,6 +8601,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-957",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "تمييز السجل",
@@ -11195,6 +11242,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-958",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "l'organisation de la maison",
@@ -11211,6 +11259,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-959",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "l'organisation de la maison",
@@ -11227,6 +11276,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-960",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "l'organisation de la maison",
@@ -11291,6 +11341,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-964",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "marquer la durée avec un verbe",
@@ -11307,6 +11358,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-965",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "marquer la durée avec un verbe",
@@ -11323,6 +11375,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-966",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "les expressions de la durée",
@@ -11451,6 +11504,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-967",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "le dialogue et les personnages",
@@ -11467,6 +11521,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-968",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "le dialogue et les personnages",
@@ -11483,6 +11538,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-969",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "le dialogue et les personnages",
@@ -11499,6 +11555,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-970",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "le partage des tâches",
@@ -11515,6 +11572,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-971",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "le partage des tâches",
@@ -11531,6 +11589,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-972",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "le partage des tâches",
@@ -11899,6 +11958,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-973",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "classer réprobation et embarras",
@@ -11915,6 +11975,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-974",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "classer réprobation et embarras",
@@ -11931,6 +11992,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-975",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "classer réprobation et embarras",
@@ -11947,6 +12009,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-976",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "classer réprobation et embarras",
@@ -13931,6 +13994,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-987",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "Compréhension du texte",
@@ -13947,6 +14011,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-988",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "Compréhension du texte",
@@ -13963,6 +14028,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-989",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "Compréhension du texte",
@@ -13979,6 +14045,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-990",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "Compréhension du texte",
@@ -13995,6 +14062,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-991",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "Compréhension du texte",
@@ -14011,6 +14079,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-992",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "Compréhension du texte",
@@ -14027,6 +14096,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-993",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "Compréhension du texte",
@@ -14043,6 +14113,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-994",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "Lexique",
@@ -14059,6 +14130,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-995",
+            "page": "١٤",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثامن: نص « Le travail des femmes » (ص١٤)",
             "topic": "Compréhension du texte",
@@ -15675,6 +15747,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1003",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "الزمن",
@@ -15691,6 +15764,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1004",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "الزمن",
@@ -15707,6 +15781,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1005",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "الزمن",
@@ -15723,6 +15798,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1006",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "الزمن",
@@ -15739,6 +15815,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1007",
+            "page": "١٧",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس السابع: التعبير عن المدة (ص١٧)",
             "topic": "الزمن",
@@ -15995,6 +16072,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1008",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "النص",
@@ -16011,6 +16089,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1009",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "النص",
@@ -16027,6 +16106,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1010",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "النص",
@@ -16043,6 +16123,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1011",
+            "page": "١١",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثالث: الأعمال المنزلية (ص١١)",
             "topic": "النص",
@@ -16491,6 +16572,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1012",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "النص",
@@ -16507,6 +16589,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1013",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "النص",
@@ -16523,6 +16606,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1014",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "النص",
@@ -16539,6 +16623,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1015",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "النص",
@@ -16555,6 +16640,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1016",
+            "page": "١٢",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الرابع: الأسرة والمهنة (ص١٢)",
             "topic": "النص",
@@ -17611,6 +17697,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1017",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "المفردات",
@@ -17627,6 +17714,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1018",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "النص",
@@ -17643,6 +17731,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1019",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "النص",
@@ -17659,6 +17748,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1020",
+            "page": "٨",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الأول: الحوار « Femmes au foyer ? » والمفردات (ص٨–٩)",
             "topic": "المفردات",
@@ -17675,6 +17765,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1021",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "القواعد",
@@ -17691,6 +17782,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1022",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "القواعد",
@@ -17707,6 +17799,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1023",
+            "page": "١٠",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الثاني: التعبير عن الاستنكار والإحراج (ص١٠)",
             "topic": "القواعد",
