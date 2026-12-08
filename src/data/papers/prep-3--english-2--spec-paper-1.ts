@@ -14,7 +14,7 @@ export const images: Record<string, string> = {
 export const paper: ModelPaper = {
     "id": "prep-3--english-2--spec-paper-1",
     "title": "English (second foreign language) - Third Year Preparatory - Term 1 - model paper 1 on the ministry specification (Egyptian path)",
-    "subject": "اللغة الإنجليزية",
+    "subject": "اللغة الإنجليزية (لغة ثانية)",
     "year": "prep-3",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/Egyptian_path/English_2_prep_3.pdf",
     "minutes": 90,
