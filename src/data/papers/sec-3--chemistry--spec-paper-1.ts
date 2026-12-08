@@ -1,7 +1,7 @@
 import type { ModelPaper } from '../types';
 
 export const paper: ModelPaper = {
-    "id": "sec-3--chemistry--spec-paper-1",
+    "id": "sec-3--chemistry--spec-paper-1-v2",
     "kind": "ours",
     "title": "الكيمياء — الصف الثالث الثانوي — النموذج الأول على هيكل النموذج الاسترشادي الرسمي",
     "subject": "الكيمياء",

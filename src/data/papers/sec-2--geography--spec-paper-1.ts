@@ -1,7 +1,7 @@
 import type { ModelPaper } from '../types';
 
 export const paper: ModelPaper = {
-    "id": "sec-2--geography--spec-paper-1",
+    "id": "sec-2--geography--spec-paper-1-v2",
     "kind": "ours",
     "minutes": 120,
     "note": "مواصفة ٢٠٢٦/٢٠٢٧ — الفصل الدراسي الأول — الصف الثاني الثانوي (Geography_sec_2.pdf، ص٤). ٣٠ درجة · ١٢٠ دقيقة · ١٨ سؤالًا: ١٢ اختيار من متعدد (٩×١ + ٣×٢) و٦ مقالية (٣×٣ + ٣×٢). الوحدتان: مدخل إلى جغرافية التنمية ٩ · موارد البيئة ٢١. المستويات: فهم ١٢ · تطبيق ١٢ · عليا ٦.",

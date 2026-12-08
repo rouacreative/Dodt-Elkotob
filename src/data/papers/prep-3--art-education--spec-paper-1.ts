@@ -1,7 +1,7 @@
 import type { ModelPaper } from '../types';
 
 export const paper: ModelPaper = {
-    "id": "prep-3--art-education--spec-paper-1",
+    "id": "prep-3--art-education--spec-paper-1-v2",
     "kind": "ours",
     "title": "التربية الفنية — الصف الثالث الإعدادي — الفصل الدراسي الأول — ورقة ١",
     "subject": "التربية الفنية",

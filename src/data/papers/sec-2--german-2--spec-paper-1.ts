@@ -1,7 +1,7 @@
 import type { ModelPaper } from '../types';
 
 export const paper: ModelPaper = {
-    "id": "sec-2--german-2--spec-paper-1",
+    "id": "sec-2--german-2--spec-paper-1-v2",
     "title": "Deutsch (zweite Fremdsprache) - 2. Klasse Sekundarstufe - 1. Semester - Modellprüfung nach der ministeriellen Spezifikation",
     "subject": "اللغة الألمانية (لغة ثانية)",
     "year": "sec-2",

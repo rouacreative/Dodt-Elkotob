@@ -1,7 +1,7 @@
 import type { ModelPaper } from '../types';
 
 export const paper: ModelPaper = {
-    "id": "prep-3--arabic--spec-paper-1",
+    "id": "prep-3--arabic--spec-paper-1-v2",
     "kind": "ours",
     "title": "اللغة العربية — الصف الثالث الإعدادي — ورقة على جدول المواصفات الرسمي",
     "subject": "اللغة العربية",

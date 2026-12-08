@@ -1,7 +1,7 @@
 import type { ModelPaper } from '../types';
 
 export const paper: ModelPaper = {
-    "id": "prep-3--industry-skills--spec-paper-1",
+    "id": "prep-3--industry-skills--spec-paper-1-v2",
     "kind": "ours",
     "title": "مهارات الصناعة وريادة الأعمال — الصف الثالث الإعدادي — الفصل الدراسي الأول — ورقة ١",
     "subject": "مهارات الصناعة وريادة الأعمال",
