@@ -955,6 +955,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-901",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "الاستفهام",
@@ -971,6 +972,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-902",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "الاستفهام",
@@ -987,6 +989,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-903",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "الاستفهام",
@@ -1003,6 +1006,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-904",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "الاستفهام",
@@ -1019,6 +1023,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-905",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "الاستفهام",
@@ -1035,6 +1040,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-906",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "الاستفهام",
@@ -1387,6 +1393,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-928",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "الأزمنة",
@@ -1403,6 +1410,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-929",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "الأزمنة",
@@ -1419,6 +1427,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-930",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "الأزمنة",
@@ -1435,6 +1444,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-931",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "الأزمنة",
@@ -1451,6 +1461,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-932",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "الأزمنة",
@@ -1467,6 +1478,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-933",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "الأزمنة",
@@ -1483,6 +1495,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-934",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "الأزمنة",
@@ -1499,6 +1512,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-935",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "الأزمنة",
@@ -1515,6 +1529,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-936",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "التكميلية",
@@ -1531,6 +1546,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-937",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "التكميلية",
@@ -1547,6 +1563,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-938",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "الاستفهام غير المباشر",
@@ -1563,6 +1580,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-939",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "الاستفهام غير المباشر",
@@ -1579,6 +1597,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-940",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "الزمن",
@@ -1595,6 +1614,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-941",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "الزمن",
@@ -1611,6 +1631,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-942",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "الزمن",
@@ -1627,6 +1648,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-943",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "الزمن",
@@ -1643,6 +1665,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-944",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "السبب",
@@ -1659,6 +1682,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-945",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "السبب",
@@ -1675,6 +1699,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-946",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "النتيجة",
@@ -1691,6 +1716,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-947",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "الغرض",
@@ -1707,6 +1733,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-948",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "الشرط",
@@ -1723,6 +1750,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-949",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "الشرط",
@@ -1739,6 +1767,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-950",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "التنازل",
@@ -1755,6 +1784,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-951",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "gérondif",
@@ -1771,6 +1801,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-952",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "العبارة المشاركة",
@@ -1787,6 +1818,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-953",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1803,6 +1835,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-954",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1819,6 +1852,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-955",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1835,6 +1869,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-956",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1851,6 +1886,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-957",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1867,6 +1903,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-958",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1883,6 +1920,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-959",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1899,6 +1937,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-960",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1915,6 +1954,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-961",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1931,6 +1971,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-962",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1947,6 +1988,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-963",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1963,6 +2005,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-964",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1979,6 +2022,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-965",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -1995,6 +2039,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-966",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -5520,6 +5565,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-901",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "الفهم",
@@ -5536,6 +5582,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-902",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "الفهم",
@@ -5552,6 +5599,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-903",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "الفهم",
@@ -5568,6 +5616,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-904",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "الفهم",
@@ -5584,6 +5633,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-905",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "الفهم",
@@ -5600,6 +5650,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-906",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "الفهم",
@@ -5616,6 +5667,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-907",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "الفهم",
@@ -5632,6 +5684,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-908",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "المفردات",
@@ -5648,6 +5701,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-909",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "المفردات",
@@ -5664,6 +5718,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-910",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "المفردات",
@@ -5680,6 +5735,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-911",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "المفردات",
@@ -5696,6 +5752,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-912",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "الأسف",
@@ -5712,6 +5769,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-913",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "الضيق",
@@ -5728,6 +5786,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-914",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "الأسف",
@@ -5744,6 +5803,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-915",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "الإعلانات",
@@ -5760,6 +5820,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-916",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "الإعلانات",
@@ -5776,6 +5837,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-917",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "الإعلانات",
@@ -5792,6 +5854,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-918",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "الإعلانات",
@@ -5808,6 +5871,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-919",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "الإعلانات",
@@ -5824,6 +5888,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-920",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "الإعلانات",
@@ -5840,6 +5905,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-921",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "الإعلانات",
@@ -5856,6 +5922,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-922",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "الإعلانات",
@@ -5872,6 +5939,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-923",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "التنازل",
@@ -5888,6 +5956,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-924",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "التنازل",
@@ -5904,6 +5973,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-925",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "التنازل",
@@ -5920,6 +5990,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-926",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "التنازل",
@@ -5936,6 +6007,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-927",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "التنازل الشرطي",
@@ -5952,6 +6024,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-928",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "التنازل الشرطي",
@@ -5968,6 +6041,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-929",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "التنازل الشرطي",
@@ -5984,6 +6058,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-930",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "التنازل الشرطي",
@@ -6000,6 +6075,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-931",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "الشك",
@@ -6016,6 +6092,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-932",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "الشك",
@@ -6032,6 +6109,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-933",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "النص",
@@ -6048,6 +6126,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-934",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "النص",
@@ -6064,6 +6143,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-935",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "النص",
@@ -6080,6 +6160,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-936",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "النص",
@@ -6096,6 +6177,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-937",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "النص",
@@ -6112,6 +6194,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-938",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "النص",
@@ -6128,6 +6211,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-939",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "العبارة المشاركة",
@@ -6144,6 +6228,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-940",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "المراجعة",
@@ -6160,6 +6245,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-941",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "المراجعة",
@@ -6176,6 +6262,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-942",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "المراجعة",
@@ -6192,6 +6279,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-967",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "الاستفهام",
@@ -6208,6 +6296,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-968",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "الاستفهام",
@@ -6224,6 +6313,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-969",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "الاستفهام",
@@ -6240,6 +6330,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-970",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "الاستفهام",
@@ -6480,6 +6571,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-985",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "الأزمنة",
@@ -6496,6 +6588,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-986",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "الأزمنة",
@@ -6512,6 +6605,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-987",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "اتفاق اسم المفعول",
@@ -6528,6 +6622,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-988",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "الجمل التكميلية",
@@ -6544,6 +6639,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-989",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "صيغة الشرط",
@@ -6560,6 +6656,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-990",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "الاستفهام غير المباشر",
@@ -6576,6 +6673,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-991",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "التعبير عن الزمن",
@@ -6592,6 +6690,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-992",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "التعبير عن الزمن",
@@ -6608,6 +6707,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-993",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "التعبير عن الزمن",
@@ -7022,6 +7122,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-943",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "التعبير عن الأسف",
@@ -7038,6 +7139,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-944",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "التعبير عن الضيق",
@@ -7054,6 +7156,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-945",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "التمييز بين الأسف والضيق",
@@ -7070,6 +7173,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-946",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "التنازل الشرطي",
@@ -7086,6 +7190,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-947",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "التنازل الشرطي",
@@ -7102,6 +7207,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-948",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "التنازل الشرطي",
@@ -7118,6 +7224,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-949",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "التعبير عن الشك",
@@ -7134,6 +7241,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-950",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "التعبير عن الشك",
@@ -8321,6 +8429,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-951",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "العبارة المشاركة في الماضي",
@@ -8337,6 +8446,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-952",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "العبارة المشاركة في الماضي",
@@ -8353,6 +8463,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-953",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "العبارة المشاركة في الماضي",
@@ -8369,6 +8480,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-954",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "العبارة المشاركة في الماضي",
@@ -8385,6 +8497,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-955",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "التنازل بـ bien que",
@@ -8401,6 +8514,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-956",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "التنازل بـ même si",
@@ -8417,6 +8531,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-957",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "التنازل بـ pourtant",
@@ -8433,6 +8548,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-958",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "فهم وثيقة — Cinquante chanteurs contre le sida",
@@ -8449,6 +8565,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-959",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "فهم وثيقة — Cinquante chanteurs contre le sida",
@@ -8465,6 +8582,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-960",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "فهم وثيقة — Cinquante chanteurs contre le sida",
@@ -8481,6 +8599,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-961",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "فهم وثيقة — Cinquante chanteurs contre le sida",
@@ -8497,6 +8616,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-962",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "فهم وثيقة — Cinquante chanteurs contre le sida",
@@ -8513,6 +8633,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-963",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "التنازل الشرطي — à supposer que",
@@ -8865,6 +8986,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-964",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "bien que + subjonctif",
@@ -8881,6 +9003,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-965",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "bien que + subjonctif",
@@ -8897,6 +9020,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-966",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "bien que + subjonctif",
@@ -8913,6 +9037,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-967",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "فهم إعلان Langues Plus",
@@ -8929,6 +9054,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-968",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "فهم إعلان Langues Plus",
@@ -8945,6 +9071,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-969",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "فهم إعلان Langues Plus",
@@ -8961,6 +9088,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-970",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "ça m'étonnerait que + subjonctif",
@@ -8977,6 +9105,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-971",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "ça m'étonnerait que + subjonctif",
@@ -9596,6 +9725,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-972",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "classer regret et exaspération",
@@ -9612,6 +9742,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-973",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "classer regret et exaspération",
@@ -9628,6 +9759,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-974",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "classer regret et exaspération",
@@ -9644,6 +9776,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-975",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "classer regret et exaspération",
@@ -9660,6 +9793,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-976",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "classer regret et exaspération",
@@ -10016,6 +10150,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-977",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "bien que + subjonctif",
@@ -10032,6 +10167,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-978",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "bien que + subjonctif",
@@ -10048,6 +10184,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-979",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "malgré + nom",
@@ -10064,6 +10201,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-980",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "quand bien même + conditionnel",
@@ -10080,6 +10218,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-981",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "à supposer que + subjonctif",
@@ -10096,6 +10235,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-982",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "même si + indicatif",
@@ -10112,6 +10252,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-983",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "ça m'étonnerait que + subjonctif",
@@ -10128,6 +10269,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-984",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "ça m'étonnerait que + subjonctif",
@@ -10178,6 +10320,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-985",
+            "page": "٧٧",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثامن: العبارة المشاركة في الماضي ومراجعة Bilan ٢ (ص٧٦–٨١)",
             "topic": "proposition participiale au passé",
@@ -12155,6 +12298,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-986",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "la méthode par téléphone",
@@ -12171,6 +12315,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-987",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "la méthode par téléphone",
@@ -12187,6 +12332,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-988",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "la méthode par téléphone",
@@ -12203,6 +12349,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-989",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "le club de conversation",
@@ -12219,6 +12366,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-990",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "le club de conversation",
@@ -12371,6 +12519,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-991",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "ça m'étonnerait que + subjonctif",
@@ -12387,6 +12536,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-992",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "ça m'étonnerait que + subjonctif",
@@ -12403,6 +12553,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-993",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "ça m'étonnerait que + subjonctif",
@@ -14485,6 +14636,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1014",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "Phrase interrogative",
@@ -14501,6 +14653,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1015",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "Phrase interrogative",
@@ -14517,6 +14670,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1016",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "Phrase interrogative",
@@ -14533,6 +14687,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1017",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "Phrase interrogative",
@@ -14549,6 +14704,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1018",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الأول: أنواع الجملة — الاستفهام (ص٨٥)",
             "topic": "Phrase interrogative",
@@ -14565,6 +14721,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1019",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "Relations logiques",
@@ -14581,6 +14738,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1020",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "Relations logiques",
@@ -14597,6 +14755,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1021",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "Relations logiques",
@@ -14613,6 +14772,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1022",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "Relations logiques",
@@ -14629,6 +14789,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1023",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "Relations logiques",
@@ -14645,6 +14806,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1024",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس العاشر: العلاقات المنطقية — السبب والنتيجة والغرض والشرط والتنازل (ص٨٩–٩٠)",
             "topic": "Relations logiques",
@@ -14780,6 +14942,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1025",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "Expression du temps",
@@ -14796,6 +14959,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1026",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "Expression du temps",
@@ -14812,6 +14976,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1027",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "Expression du temps",
@@ -14828,6 +14993,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1028",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "Expression du temps",
@@ -14844,6 +15010,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1029",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "Expression du temps",
@@ -14860,6 +15027,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1030",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "Expression du temps",
@@ -14876,6 +15044,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1031",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "Expression du temps",
@@ -14892,6 +15061,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1032",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس التاسع: التعبير عن الزمن (ص٨٩)",
             "topic": "Expression du temps",
@@ -15697,6 +15867,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1053",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "القواعد",
@@ -15713,6 +15884,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1054",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "القواعد",
@@ -15729,6 +15901,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1055",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "القواعد",
@@ -15745,6 +15918,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1056",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "القواعد",
@@ -15761,6 +15935,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1057",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "القواعد",
@@ -15777,6 +15952,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1058",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "القواعد",
@@ -15793,6 +15969,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1059",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "القواعد",
@@ -15809,6 +15986,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1060",
+            "page": "٨٩",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثامن: الجمل التكميلية والاستفهام غير المباشر (ص٨٨–٨٩)",
             "topic": "القواعد",
@@ -17411,6 +17589,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1061",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "التصريف",
@@ -17427,6 +17606,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1062",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "التصريف",
@@ -17443,6 +17623,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1063",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "التصريف",
@@ -17459,6 +17640,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1064",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السابع: أزمنة الماضي والمستقبل والشرطية واتفاق اسم المفعول (ص٨٧–٨٨)",
             "topic": "التصريف",
@@ -17645,6 +17827,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-994",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "النص",
@@ -17661,6 +17844,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-995",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "النص",
@@ -17677,6 +17861,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-996",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "النص",
@@ -17693,6 +17878,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-997",
+            "page": "٦٩",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الأول: الحوار « Apprendre les langues étrangères » والمفردات (ص٦٩–٧٠)",
             "topic": "النص",
@@ -17709,6 +17895,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-998",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "القواعد",
@@ -17725,6 +17912,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-999",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "القواعد",
@@ -17741,6 +17929,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1000",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "القواعد",
@@ -17757,6 +17946,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1001",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "القواعد",
@@ -17773,6 +17963,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1002",
+            "page": "٧٦",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الرابع: التنازل (١) — bien que وmalgré وpourtant (ص٧٣)",
             "topic": "القواعد",
@@ -17789,6 +17980,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1003",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "القواعد",
@@ -17805,6 +17997,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1004",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "القواعد",
@@ -17821,6 +18014,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1005",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "القواعد",
@@ -17837,6 +18031,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1006",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "القواعد",
@@ -17853,6 +18048,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1007",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "القواعد",
@@ -17869,6 +18065,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1008",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "القواعد",
@@ -17885,6 +18082,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1009",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السادس: التعبير عن الشك (ص٧٤)",
             "topic": "القواعد",
@@ -17969,6 +18167,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1010",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "النص",
@@ -17985,6 +18184,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1011",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "النص",
@@ -18001,6 +18201,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1012",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "النص",
@@ -18017,6 +18218,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1013",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "النص",
@@ -18033,6 +18235,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1014",
+            "page": "٧٢",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثالث: إعلانات Langado وPolyglotte وLangues Plus (ص٧٢–٧٣)",
             "topic": "النص",
@@ -18049,6 +18252,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1015",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "النص",
@@ -18065,6 +18269,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1016",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "النص",
@@ -18081,6 +18286,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1017",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "النص",
@@ -18097,6 +18303,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1018",
+            "page": "٧٥",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس السابع: نص « Les langues autrement » (ص٧٥)",
             "topic": "النص",
@@ -18600,6 +18807,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1019",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "القواعد",
@@ -18616,6 +18824,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1020",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "القواعد",
@@ -18632,6 +18841,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1021",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "القواعد",
@@ -18648,6 +18858,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1022",
+            "page": "٧١",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الثاني: التعبير عن الأسف والضيق (ص٧١)",
             "topic": "القواعد",
@@ -18731,6 +18942,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1065",
+            "page": "٩٢",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الحادي عشر: تصريف الأفعال المنتظمة وغير المنتظمة (ص٩٢–٩٩)",
             "topic": "التصريف",
@@ -18747,6 +18959,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su6-1023",
+            "page": "٧٤",
             "unit": "Unité 6 : Langues et apprentissage — « Apprendre les langues étrangères »",
             "lesson": "الدرس الخامس: التنازل الشرطي — même si وà supposer que وquand bien même (ص٧٤ و ٧٧)",
             "topic": "القواعد",
