@@ -1302,7 +1302,13 @@ const BASE_STAGES: Stage[] = [
                         "id": "التربية-الفنية",
                         "name": "التربية الفنية",
                     "bankId": "art3p-t1",
-                        "resources": []
+                        "resources": [
+                            {
+                                "label": "دليل تقويم الطالب — التربية الفنية",
+                                "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/content/prep/semester1/Grade3/pdf/dlil_tqoum_art_3prep_t1.pdf",
+                                "kind": "book"
+                            }
+                        ]
                     },
                     {
                         "id": "مهارات-الصناعة-وريادة-الأعمال",
