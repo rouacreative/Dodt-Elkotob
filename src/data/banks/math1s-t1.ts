@@ -3845,6 +3845,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2096",
+            image: "/figs/math1s-t1-p56-q2096-cyclic.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الرابع: تطبيقات التشابه في الدائرة",
             topic: "مثال محلول",
