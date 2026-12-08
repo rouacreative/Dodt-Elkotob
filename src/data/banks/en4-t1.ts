@@ -433,7 +433,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-104",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Unit 3: Animals in Our World",
             "lesson": "Language in Use: Comparative Adjectives",
             "topic": "Comparative adjectives",
@@ -450,7 +450,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-105",
-            "page": "٤٣",
             "unit": "Unit 3: Animals in Our World",
             "lesson": "Language in Use: Comparative Adjectives",
             "topic": "Comparative adjectives",
@@ -1009,7 +1008,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-220",
-            "page": "١٥",
+            "page": "١٤",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Story Time: Goha's Great Meal",
             "topic": "Story",
@@ -1026,7 +1025,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-221",
-            "page": "١٩",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Writing",
@@ -1077,7 +1075,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-224",
-            "page": "٣١",
+            "page": "٣٠",
             "unit": "Unit 2: My Community",
             "lesson": "Egypt, My Culture",
             "topic": "Culture",
@@ -1484,7 +1482,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-248",
-            "page": "١٣",
+            "page": "٢٩",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Language in Use: Present Simple (Affirmative)",
             "topic": "Rule",
@@ -1501,7 +1499,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-249",
-            "page": "١٣",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Language in Use: Present Simple (Affirmative)",
             "topic": "Present simple",
@@ -1569,7 +1566,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-253",
-            "page": "١٤",
+            "page": "١٦",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Story Time: Goha's Great Meal",
             "topic": "Story",
@@ -1637,7 +1634,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-257",
-            "page": "١٩",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Text",
@@ -1739,7 +1735,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-263",
-            "page": "١٨",
+            "page": "١٩",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Sequence",
@@ -1790,7 +1786,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-266",
-            "page": "٢٥",
             "unit": "Unit 2: My Community",
             "lesson": "Helping Hands",
             "topic": "Dialogue",
@@ -1960,7 +1955,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-276",
-            "page": "٢٧",
             "unit": "Unit 2: My Community",
             "lesson": "Community Problems and Solutions",
             "topic": "Vocabulary",
@@ -2198,7 +2192,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-290",
-            "page": "٣٠",
+            "page": "٣١",
             "unit": "Unit 2: My Community",
             "lesson": "Egypt, My Culture",
             "topic": "Reading",
@@ -2928,7 +2922,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-333",
-            "page": "٥٠",
             "unit": "Unit 3: Animals in Our World",
             "lesson": "Writing: A Research Report",
             "topic": "Content",
@@ -3149,7 +3142,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-346",
-            "page": "٦٣",
+            "page": "٦٤",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Exploring Egypt with Ali",
             "topic": "Dialogue",
@@ -3200,7 +3193,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-349",
-            "page": "٦٧",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Meaning",
@@ -3217,7 +3209,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-350",
-            "page": "٦٧",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Meaning",
@@ -3419,7 +3410,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-362",
-            "page": "٨٠",
+            "page": "٨٢",
             "unit": "Unit 5: A Day at Work",
             "lesson": "When I Grow Up",
             "topic": "Vocabulary",
@@ -3436,7 +3427,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-363",
-            "page": "٨٢",
             "unit": "Unit 5: A Day at Work",
             "lesson": "When I Grow Up",
             "topic": "Dialogue",
@@ -3487,7 +3477,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-366",
-            "page": "٨٢",
+            "page": "٨١",
             "unit": "Unit 5: A Day at Work",
             "lesson": "When I Grow Up",
             "topic": "Dialogue",
@@ -4245,7 +4235,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-411",
-            "page": "١٠٠",
             "unit": "Unit 6: The Hundred Dresses",
             "lesson": "The Hundred Dresses",
             "topic": "Reading",
@@ -4279,7 +4268,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-413",
-            "page": "١٠٠",
+            "page": "٩٧",
             "unit": "Unit 6: The Hundred Dresses",
             "lesson": "The Hundred Dresses",
             "topic": "Reading",
@@ -4432,7 +4421,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-422",
-            "page": "١٠٥",
+            "page": "١٠٦",
             "unit": "Unit 6: The Hundred Dresses",
             "lesson": "The Hundred Dresses",
             "topic": "Story elements",
@@ -4517,7 +4506,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-427",
-            "page": "٦٢",
+            "page": "٦٤",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Exploring Egypt with Ali",
             "topic": "Vocabulary",
@@ -4618,7 +4607,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-433",
-            "page": "٦٥",
+            "page": "٦٦",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Vocabulary",
@@ -4771,7 +4760,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-442",
-            "page": "٨٢",
             "unit": "Unit 5: A Day at Work",
             "lesson": "When I Grow Up",
             "topic": "Vocabulary",
@@ -4856,7 +4844,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-447",
-            "page": "٨٣",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Language in Use: Superlative Adjectives",
             "topic": "Reading",
@@ -4873,7 +4860,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-448",
-            "page": "٨٣",
+            "page": "٨٤",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Language in Use: Superlative Adjectives",
             "topic": "Reading",
@@ -5171,7 +5158,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-466",
-            "page": "٩١",
+            "page": "٩٠",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Writing: Non-Fiction",
             "topic": "Writing",
@@ -5239,7 +5226,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-470",
-            "page": "٩",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Let's Talk About Our Senses",
             "topic": "Vocabulary",
@@ -5256,7 +5242,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-471",
-            "page": "٩",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Let's Talk About Our Senses",
             "topic": "Reading",
@@ -5578,7 +5563,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-490",
-            "page": "١٧",
+            "page": "١٨",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Reading",
@@ -5697,7 +5682,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-497",
-            "page": "٢٣",
+            "page": "٢٥",
             "unit": "Unit 2: My Community",
             "lesson": "Helping Hands",
             "topic": "Reading",
@@ -5731,7 +5716,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-499",
-            "page": "٢٨",
+            "page": "٢٧",
             "unit": "Unit 2: My Community",
             "lesson": "Community Problems and Solutions",
             "topic": "Reading",
@@ -5982,7 +5967,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-514",
-            "page": "٣٣",
             "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "Vocabulary",
@@ -6319,7 +6303,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-534",
-            "page": "٤٧",
+            "page": "٤٨",
             "unit": "Unit 3: Animals in Our World",
             "lesson": "Story Time: The Old Lion and the Fox",
             "topic": "Reading",
@@ -6370,7 +6354,6 @@ export const bank: Bank = {
         },
         {
             "id": "en4-537",
-            "page": "٥٠",
             "unit": "Unit 3: Animals in Our World",
             "lesson": "Writing: A Research Report",
             "topic": "Reading",
