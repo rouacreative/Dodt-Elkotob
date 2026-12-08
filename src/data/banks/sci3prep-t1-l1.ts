@@ -2323,7 +2323,8 @@ export const bank: Bank = {
         },
         {
             "id": "sp3-137",
-            "page": "٤٦",
+                        "image": "/figs/sci3prep-p47-q137-ohm-graph.png",
+"page": "٤٦",
             "unit": "الوحدة الثانية: الكهرباء والمغناطيسية",
             "lesson": "الدرس الثاني: الدوائر الكهربية",
             "topic": "الدوائر الكهربية",
@@ -4278,7 +4279,8 @@ export const bank: Bank = {
         },
         {
             "id": "sp3-252",
-            "page": "٥٤",
+                        "image": "/figs/sci3prep-p58-q252-magnetic-force-rod.png",
+"page": "٥٤",
             "unit": "الوحدة الثانية: الكهرباء والمغناطيسية",
             "lesson": "الدرس الثالث: القوى الكهربية والمغناطيسية",
             "topic": "القوى الكهربية والمغناطيسية",
@@ -8188,7 +8190,8 @@ export const bank: Bank = {
         },
         {
             "id": "sp3-482",
-            "page": "٧٥",
+                        "image": "/figs/sci3prep-p83-q482-rabbit-growth-curve.png",
+"page": "٧٥",
             "unit": "الوحدة الثالثة: الوراثة وتنوع الصفات",
             "lesson": "الدرس الثاني: الانتخاب الطبيعي والصناعي",
             "topic": "الانتخاب الطبيعي والصناعي",
@@ -9276,7 +9279,8 @@ export const bank: Bank = {
         },
         {
             "id": "sp3-546",
-            "page": "٨٥",
+                        "image": "/figs/sci3prep-p89-q546-amber-fossil.png",
+"page": "٨٥",
             "unit": "الوحدة الرابعة: تاريخ كوكب الأرض",
             "lesson": "الدرس الأول: السجل الحفري",
             "topic": "السجل الحفري",
@@ -12608,7 +12612,8 @@ export const bank: Bank = {
         },
         {
             "id": "sp3-742",
-            "page": "٩٥",
+                        "image": "/figs/sci3prep-p100-q742-strata-columns.png",
+"page": "٩٥",
             "unit": "الوحدة الرابعة: تاريخ كوكب الأرض",
             "lesson": "الدرس الثاني: الأزمنة الجيولوجية",
             "topic": "العمر المطلق للصخور",
@@ -12880,7 +12885,8 @@ export const bank: Bank = {
         },
         {
             "id": "sp3-758",
-            "page": "٩٥",
+                        "image": "/figs/sci3prep-p101-q758-zircon-crystal.png",
+"page": "٩٥",
             "unit": "الوحدة الرابعة: تاريخ كوكب الأرض",
             "lesson": "الدرس الثاني: الأزمنة الجيولوجية",
             "topic": "مقارنة العمر النسبي والمطلق",
