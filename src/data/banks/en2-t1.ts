@@ -27,6 +27,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-902",
+            "page": "٧",
             "unit": "Unit 1: Let's Get Started!",
             "lesson": "Unit 1: Let's Get Started!",
             "topic": "Greetings",
@@ -43,6 +44,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-903",
+            "page": "٧",
             "unit": "Unit 1: Let's Get Started!",
             "lesson": "Unit 1: Let's Get Started!",
             "topic": "Vocabulary",
@@ -59,6 +61,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-904",
+            "page": "٦",
             "unit": "Unit 1: Let's Get Started!",
             "lesson": "Unit 1: Let's Get Started!",
             "topic": "Greetings",
@@ -123,6 +126,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-908",
+            "page": "١٠",
             "unit": "Unit 1: Let's Get Started!",
             "lesson": "Unit 1: Let's Get Started!",
             "topic": "Sentences",
@@ -155,6 +159,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-910",
+            "page": "١٩",
             "unit": "Unit 2: Colors, Shapes, and Numbers",
             "lesson": "Unit 2: Colors, Shapes, and Numbers",
             "topic": "Colors and shapes",
@@ -267,6 +272,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-917",
+            "page": "٣٤",
             "unit": "Unit 3: Classroom Actions and Routines",
             "lesson": "Unit 3: Classroom Actions and Routines",
             "topic": "Sentences",
@@ -283,6 +289,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-918",
+            "page": "٣٤",
             "unit": "Unit 3: Classroom Actions and Routines",
             "lesson": "Unit 3: Classroom Actions and Routines",
             "topic": "Sentences",
@@ -379,6 +386,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-924",
+            "page": "٦٦",
             "unit": "Unit 5: My Home",
             "lesson": "Unit 5: My Home",
             "topic": "Prepositions",
@@ -395,6 +403,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-925",
+            "page": "٦٦",
             "unit": "Unit 5: My Home",
             "lesson": "Unit 5: My Home",
             "topic": "Prepositions",
@@ -411,6 +420,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-926",
+            "page": "٦٥",
             "unit": "Unit 5: My Home",
             "lesson": "Unit 5: My Home",
             "topic": "Prepositions",
@@ -443,6 +453,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-928",
+            "page": "٨٦",
             "unit": "Unit 6: Rooms at Home",
             "lesson": "Unit 6: Rooms at Home",
             "topic": "Rooms",
@@ -459,6 +470,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-929",
+            "page": "٨٦",
             "unit": "Unit 6: Rooms at Home",
             "lesson": "Unit 6: Rooms at Home",
             "topic": "Rooms",
@@ -475,6 +487,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-930",
+            "page": "٨٦",
             "unit": "Unit 6: Rooms at Home",
             "lesson": "Unit 6: Rooms at Home",
             "topic": "Rooms",
@@ -507,6 +520,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-1",
+            "page": "٤٥",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Sentences",
@@ -539,6 +553,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-3",
+            "page": "٤٥",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -555,6 +570,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-4",
+            "page": "٤٥",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -571,6 +587,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-5",
+            "page": "٤٥",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -587,6 +604,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-6",
+            "page": "٤٥",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -603,6 +621,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-7",
+            "page": "٤٥",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -619,6 +638,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-8",
+            "page": "٤٥",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -635,6 +655,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-9",
+            "page": "٤٤",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Review box",
@@ -859,6 +880,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-23",
+            "page": "٩٦",
             "unit": "Review: Units 4, 5, and 6",
             "lesson": "Review: Units 4, 5, and 6",
             "topic": "Rooms",
@@ -1019,6 +1041,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-933",
+            "page": "٧٤",
             "unit": "Unit 5: My Home",
             "lesson": "Unit 5: My Home",
             "topic": "Language in Use",
