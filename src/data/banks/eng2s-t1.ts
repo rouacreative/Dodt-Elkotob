@@ -3087,7 +3087,7 @@ export const bank: Bank = {
             "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
             "topic": "Listening",
             "level": "متوسط",
-            "text": "What is the main topic of the radio show في الدرس الثاني؟",
+            "text": "What is the main topic of the radio show in Lesson 2 (Emergency Awareness)?",
             "options": [
                 "the importance of non-local contacts only",
                 "preventing fires",

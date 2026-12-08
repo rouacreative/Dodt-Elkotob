@@ -7639,7 +7639,7 @@ export const bank: Bank = {
                 "With the date"
             ],
             "answer": 0,
-            "explain": "من Helpful Hints: ابدأ إيميلك بـ Hi [اسم صاحبك]. (ص٦٨)"
+            "explain": "من Helpful Hints: ابدأ إيميلك بـ Hi [اسم صاحبك]. (ص٦٩)"
         },
         {
             "id": "eng2p-931",
