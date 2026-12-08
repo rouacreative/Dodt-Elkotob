@@ -3757,6 +3757,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2091",
+            image: "/figs/math1s-t1-p55-tangent-theorem.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الرابع: تطبيقات التشابه في الدائرة",
             topic: "نتيجة ١",
@@ -3823,6 +3824,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2095",
+            image: "/figs/math1s-t1-p55-tangent-example.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الرابع: تطبيقات التشابه في الدائرة",
             topic: "مثال محلول",
