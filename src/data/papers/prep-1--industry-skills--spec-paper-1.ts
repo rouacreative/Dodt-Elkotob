@@ -3,7 +3,7 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     "id": "prep-1--industry-skills--spec-paper-1",
     "kind": "ours",
-    "title": "مهارات الصناعة وريادة الأعمال — الصف الأول الإعدادي — ورقة على جدول المواصفات الرسمي",
+    "title": "مهارات الصناعة وريادة الأعمال — الصف الأول الإعدادي — ورقة تدريبية على محتوى كتاب الطالب",
     "subject": "مهارات الصناعة وريادة الأعمال",
     "year": "prep-1",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Industry_skills_prep_all.pdf | الكتاب: https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory1/Term1/StudentBook/Industry_Preparatory1_Tr1.pdf",
