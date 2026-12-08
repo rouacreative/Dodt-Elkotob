@@ -2886,7 +2886,7 @@ export const bank: Bank = {
                 "Long written reports",
                 "Handmade toys only"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "النص بيقول إنهم بيحبوا يعملوا فيديوهات قصيرة يعرضوا بيها هواياتهم أو آراءهم. (ص١٣)"
         },
         {
@@ -2902,8 +2902,8 @@ export const bank: Bank = {
                 "their family gatherings",
                 "printed newspapers"
             ],
-            "answer": 3,
-            "explain": "النص بيقول إنهم بيكتشفوا تريندات جديدة بتنتشر بسرعة في مجتمعاتهم الرقمية. (ص١٣)"
+            "answer": 1,
+            "explain": "النص بيقول إنهم بيكتشفوا تريندات جديدة بتنتشر بسرعة في مجتمعاتهم الرقمية. (ص١٤)"
         },
         {
             "id": "eng2p-635",
@@ -3926,8 +3926,8 @@ export const bank: Bank = {
                 "only long paragraphs",
                 "only comments from readers"
             ],
-            "answer": 2,
-            "explain": "المدونات كتير بتحتوي على صور ولينكات وحتى فيديوهات. (ص٢٣)"
+            "answer": 1,
+            "explain": "المدونات كتير بتحتوي على صور ولينكات وحتى فيديوهات. (ص٢٤)"
         },
         {
             "id": "eng2p-699",
@@ -4134,7 +4134,7 @@ export const bank: Bank = {
                 "only your name",
                 "your birthday"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "النص بيقول إن الباسورد القوي فيه حروف وأرقام ورموز. (ص٢٧)"
         },
         {
@@ -4198,8 +4198,8 @@ export const bank: Bank = {
                 "Your favourite colour",
                 "The name of your school subject"
             ],
-            "answer": 2,
-            "explain": "النص بيقول ما تشاركش بيانات شخصية زي العنوان ورقم التليفون. (ص٢٧)"
+            "answer": 1,
+            "explain": "النص بيقول ما تشاركش بيانات شخصية زي العنوان ورقم التليفون. (ص٢٨)"
         },
         {
             "id": "eng2p-716",
@@ -4646,7 +4646,7 @@ export const bank: Bank = {
                 "It broke into pieces",
                 "It refused to switch on"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "في آخر جزء من الفصل، الروبوت رمش بعينيه وقال Hello. (ص٣٤)"
         },
         {
@@ -4790,7 +4790,7 @@ export const bank: Bank = {
                 "Larger screens",
                 "New names"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "سلمى بتتأكد إن التطبيقات عندها أحدث التحديثات، لأن من غيرها الجهاز بيبقى في خطر. (ص٣٥)"
         },
         {
@@ -5062,7 +5062,7 @@ export const bank: Bank = {
                 "how many passwords you have",
                 "how long you sleep"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "الأستاذ بيقول إن هويتك الأونلاين بتأثر في نظرة الناس ليك، وممكن تسيب أثر دائم. (ص٣٧)"
         },
         {
@@ -6102,8 +6102,8 @@ export const bank: Bank = {
                 "His friend's name",
                 "The way to school"
             ],
-            "answer": 2,
-            "explain": "الطالب A قال بصراحة إنه نسي يقول إيه. (ص٥٠)"
+            "answer": 1,
+            "explain": "الطالب A قال بصراحة إنه نسي يقول إيه. (ص٥١)"
         },
         {
             "id": "eng2p-835",
@@ -6470,8 +6470,8 @@ export const bank: Bank = {
                 "long, complicated sentences",
                 "the same word in every sentence"
             ],
-            "answer": 3,
-            "explain": "من النصائح الإضافية: التزم بفكرة رئيسية واحدة في كل فقرة. (ص٥١)"
+            "answer": 1,
+            "explain": "من النصائح الإضافية: التزم بفكرة رئيسية واحدة في كل فقرة. (ص٥٢)"
         },
         {
             "id": "eng2p-858",
@@ -7206,7 +7206,7 @@ export const bank: Bank = {
                 "Every piece costs a lot of money",
                 "Every piece is famous"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "المدرس ختم إن ده اللي بيخلي الفن مميز: كل عمل أصلي بطريقته. (ص٦٧)"
         },
         {
@@ -7398,7 +7398,7 @@ export const bank: Bank = {
                 "The ancient history section",
                 "The children's section"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "المرشد رحّب بالسائح في قسم الفن الحديث اللي مليان أعمال حديثة. (ص٦٨)"
         },
         {
@@ -8262,7 +8262,7 @@ export const bank: Bank = {
                 "A map of the sea",
                 "His food and water"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "سامي شارك اكتشافه لكهف مخفي. (ص٧٨)"
         },
         {
@@ -8326,8 +8326,8 @@ export const bank: Bank = {
                 "To Asia; she visited Japan",
                 "To America; she visited New York"
             ],
-            "answer": 2,
-            "explain": "نورا قالت إنها سافرت أوروبا وزارت إيطاليا الصيف اللي فات. (ص٨٠)"
+            "answer": 1,
+            "explain": "نورا قالت إنها سافرت أوروبا وزارت إيطاليا الصيف اللي فات. (ص٨١)"
         },
         {
             "id": "eng2p-974",
@@ -8454,8 +8454,8 @@ export const bank: Bank = {
                 "A waste of money",
                 "A way to buy souvenirs"
             ],
-            "answer": 2,
-            "explain": "ندى قالت إن السفر من أفضل الطرق للتعلم عن العالم. (ص٨٠)"
+            "answer": 1,
+            "explain": "ندى قالت إن السفر من أفضل الطرق للتعلم عن العالم. (ص٨١)"
         },
         {
             "id": "eng2p-982",
@@ -8550,8 +8550,8 @@ export const bank: Bank = {
                 "To be a school for children",
                 "To store souvenirs"
             ],
-            "answer": 3,
-            "explain": "الطالب B قال إنها اتبنت عشان تحمي القاهرة من الهجمات. (ص٨١)"
+            "answer": 1,
+            "explain": "الطالب B قال إنها اتبنت عشان تحمي القاهرة من الهجمات. (ص٨٢)"
         },
         {
             "id": "eng2p-988",
@@ -9286,7 +9286,7 @@ export const bank: Bank = {
                 "Big machines like trains",
                 "Paints and brushes"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "النص بيقول إنهم بيستخدموا أدوات خاصة زي الحساسات (sensors) لمساعدة المرضى. (ص٩٢)"
         },
         {
@@ -9302,7 +9302,7 @@ export const bank: Bank = {
                 "speaking many languages",
                 "buying train tickets"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "النص بيقول إن الحساسات بتساعد اللي عندهم ضعف في السمع أو صعوبة في الحركة. (ص٩٢)"
         },
         {
@@ -9606,7 +9606,7 @@ export const bank: Bank = {
                 "A talking robot",
                 "A new school bag"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "لينا قالت إنها لو كان عندها وقت أكتر كانت هتصمم شنطة تعمل بالطاقة الشمسية. (ص٩٦)"
         },
         {
@@ -9654,7 +9654,7 @@ export const bank: Bank = {
                 "look beautiful",
                 "be famous"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "زينة قالت إن الابتكار مش لازم يكون كامل من الأول، المهم إنه يحل مشكلة حقيقية. (ص٩٥)"
         },
         {
