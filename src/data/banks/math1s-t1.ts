@@ -3118,6 +3118,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2051",
+            "image": "/figs/math1s-t1-p41-q2051-intersecting-segments.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الثاني: تشابه المثلثات",
             topic: "مثال محلول",
