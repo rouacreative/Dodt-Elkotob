@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "What's your name?"
             ],
             "answer": 3,
-            "explain": "في الحوار تسأل هنا مايا: What's your name؟ فتجيب مايا: My name is Maya ص٨."
+            "explain": "في الحوار تسأل هنا مايا: What's your name؟ فتجيب مايا: My name is Maya ص٨.",
+            "page": "8"
         },
         {
             "id": "en1-902",
@@ -56,7 +57,8 @@ export const bank: Bank = {
                 "Pencil"
             ],
             "answer": 1,
-            "explain": "كلمة Goodbye نقولها عند الوداع، وفي الحوار تقولها مايا لهنا في النهاية ص٨."
+            "explain": "كلمة Goodbye نقولها عند الوداع، وفي الحوار تقولها مايا لهنا في النهاية ص٨.",
+            "page": "8"
         },
         {
             "id": "en1-904",
@@ -89,7 +91,8 @@ export const bank: Bank = {
                 "Mm"
             ],
             "answer": 1,
-            "explain": "كلمة tiger تبدأ بحرف t، وهي من كلمات الكتاب مع tomato وtable وtree ص١٢."
+            "explain": "كلمة tiger تبدأ بحرف t، وهي من كلمات الكتاب مع tomato وtable وtree ص١٢.",
+            "page": "12"
         },
         {
             "id": "en1-906",
@@ -105,7 +108,8 @@ export const bank: Bank = {
                 "ink"
             ],
             "answer": 0,
-            "explain": "كلمة table تبدأ بحرف t كما في تدريب تتبع الحرف الأول في الكتاب ص١٢."
+            "explain": "كلمة table تبدأ بحرف t كما في تدريب تتبع الحرف الأول في الكتاب ص١٢.",
+            "page": "12"
         },
         {
             "id": "en1-907",
@@ -121,7 +125,8 @@ export const bank: Bank = {
                 "teacher"
             ],
             "answer": 3,
-            "explain": "كلمة teacher معناها معلم، أما book وdesk وchair فهي أشياء داخل الفصل ص١٧."
+            "explain": "كلمة teacher معناها معلم، أما book وdesk وchair فهي أشياء داخل الفصل ص١٧.",
+            "page": "17"
         },
         {
             "id": "en1-908",
@@ -137,7 +142,8 @@ export const bank: Bank = {
                 "tiger"
             ],
             "answer": 1,
-            "explain": "كلمة insect تبدأ بحرف i كما في الكتاب مع ink وin وill ص٢١."
+            "explain": "كلمة insect تبدأ بحرف i كما في الكتاب مع ink وin وill ص٢١.",
+            "page": "21"
         },
         {
             "id": "en1-909",
@@ -153,7 +159,8 @@ export const bank: Bank = {
                 "red"
             ],
             "answer": 2,
-            "explain": "تقول مايا في الحوار: The grass is green. أي العشب أخضر ص٢٦."
+            "explain": "تقول مايا في الحوار: The grass is green. أي العشب أخضر ص٢٦.",
+            "page": "26"
         },
         {
             "id": "en1-910",
@@ -169,7 +176,8 @@ export const bank: Bank = {
                 "blue"
             ],
             "answer": 0,
-            "explain": "في الحوار: Yes, the flower is red. أي الزهرة حمراء ص٢٦."
+            "explain": "في الحوار: Yes, the flower is red. أي الزهرة حمراء ص٢٦.",
+            "page": "26"
         },
         {
             "id": "en1-911",
@@ -185,7 +193,8 @@ export const bank: Bank = {
                 "in the tree"
             ],
             "answer": 3,
-            "explain": "تقول هنا: And I see a little bird in the tree! أي العصفور الصغير على الشجرة ص٢٦."
+            "explain": "تقول هنا: And I see a little bird in the tree! أي العصفور الصغير على الشجرة ص٢٦.",
+            "page": "26"
         },
         {
             "id": "en1-912",
@@ -201,7 +210,8 @@ export const bank: Bank = {
                 "in the cage"
             ],
             "answer": 0,
-            "explain": "تقول مايا: The butterfly is flying near the tree! أي الفراشة تطير قرب الشجرة ص٢٦."
+            "explain": "تقول مايا: The butterfly is flying near the tree! أي الفراشة تطير قرب الشجرة ص٢٦.",
+            "page": "26"
         },
         {
             "id": "en1-913",
@@ -217,7 +227,8 @@ export const bank: Bank = {
                 "ink"
             ],
             "answer": 0,
-            "explain": "كلمة sun تبدأ بحرف s وهي من كلمات درس Ss في الكتاب مع snake وspoon وspider ص٣٠."
+            "explain": "كلمة sun تبدأ بحرف s وهي من كلمات درس Ss في الكتاب مع snake وspoon وspider ص٣٠.",
+            "page": "30"
         },
         {
             "id": "en1-914",
@@ -233,7 +244,8 @@ export const bank: Bank = {
                 "blue"
             ],
             "answer": 0,
-            "explain": "الكتاب يقول: The sun is yellow. أي الشمس صفراء ص٣٥."
+            "explain": "الكتاب يقول: The sun is yellow. أي الشمس صفراء ص٣٥.",
+            "page": "35"
         },
         {
             "id": "en1-915",
@@ -249,7 +261,8 @@ export const bank: Bank = {
                 "blue"
             ],
             "answer": 3,
-            "explain": "الكتاب يقول: The sky is blue. أي السماء زرقاء ص٣٤."
+            "explain": "الكتاب يقول: The sky is blue. أي السماء زرقاء ص٣٤.",
+            "page": "35"
         },
         {
             "id": "en1-916",
@@ -265,7 +278,8 @@ export const bank: Bank = {
                 "5"
             ],
             "answer": 0,
-            "explain": "الكتاب يقول: The triangle has ٣ sides. أي للمثلث ثلاثة أضلاع ص٣٦."
+            "explain": "الكتاب يقول: The triangle has ٣ sides. أي للمثلث ثلاثة أضلاع ص٣٦.",
+            "page": "35"
         },
         {
             "id": "en1-917",
@@ -281,7 +295,8 @@ export const bank: Bank = {
                 "5"
             ],
             "answer": 1,
-            "explain": "الكتاب يقول: The rectangle has ٤ sides. أي للمستطيل أربعة أضلاع ص٣٦."
+            "explain": "الكتاب يقول: The rectangle has ٤ sides. أي للمستطيل أربعة أضلاع ص٣٦.",
+            "page": "35"
         },
         {
             "id": "en1-918",
@@ -297,7 +312,8 @@ export const bank: Bank = {
                 "table"
             ],
             "answer": 1,
-            "explain": "كلمة arrow تبدأ بحرف a، وهي من كلمات الكتاب مع ant وaxe وapple ص٣٨."
+            "explain": "كلمة arrow تبدأ بحرف a، وهي من كلمات الكتاب مع ant وaxe وapple ص٣٨.",
+            "page": "38"
         },
         {
             "id": "en1-919",
@@ -313,7 +329,8 @@ export const bank: Bank = {
                 "grandfather"
             ],
             "answer": 0,
-            "explain": "في الحوار تقول سارة: They are my parents. أي الأب والأم هما الوالدان ص٤٣."
+            "explain": "في الحوار تقول سارة: They are my parents. أي الأب والأم هما الوالدان ص٤٣.",
+            "page": "44"
         },
         {
             "id": "en1-920",
@@ -329,7 +346,8 @@ export const bank: Bank = {
                 "2"
             ],
             "answer": 1,
-            "explain": "تقول سارة: I have ١ brother. أي لها أخ واحد ص٤٣."
+            "explain": "تقول سارة: I have ١ brother. أي لها أخ واحد ص٤٣.",
+            "page": "44"
         },
         {
             "id": "en1-921",
@@ -362,7 +380,8 @@ export const bank: Bank = {
                 "nose"
             ],
             "answer": 3,
-            "explain": "كلمة nose تبدأ بحرف n وهي من كلمات الكتاب مع nurse وnail وneck وnet ص٤٧."
+            "explain": "كلمة nose تبدأ بحرف n وهي من كلمات الكتاب مع nurse وnail وneck وnet ص٤٧.",
+            "page": "47"
         },
         {
             "id": "en1-923",
@@ -378,7 +397,8 @@ export const bank: Bank = {
                 "pizza"
             ],
             "answer": 3,
-            "explain": "كلمة pizza تبدأ بحرف p وهي من كلمات الكتاب مع panda وpencil وparrot وpotato ص٤٩."
+            "explain": "كلمة pizza تبدأ بحرف p وهي من كلمات الكتاب مع panda وpencil وparrot وpotato ص٤٩.",
+            "page": "47"
         },
         {
             "id": "en1-924",
@@ -394,7 +414,8 @@ export const bank: Bank = {
                 "1"
             ],
             "answer": 0,
-            "explain": "قال علي في الحوار: There are ٣ books. أي ثلاثة كتب ص٥٢."
+            "explain": "قال علي في الحوار: There are ٣ books. أي ثلاثة كتب ص٥٢.",
+            "page": "53"
         },
         {
             "id": "en1-925",
@@ -427,7 +448,8 @@ export const bank: Bank = {
                 "5"
             ],
             "answer": 3,
-            "explain": "قال عمر: I have ٥ apples. أي خمس تفاحات ص٥٢."
+            "explain": "قال عمر: I have ٥ apples. أي خمس تفاحات ص٥٢.",
+            "page": "53"
         },
         {
             "id": "en1-927",
@@ -443,7 +465,8 @@ export const bank: Bank = {
                 "nose"
             ],
             "answer": 0,
-            "explain": "كلمة horse تبدأ بحرف h وهي من كلمات الكتاب مع hair وhat وhands وhouse ص٥٦."
+            "explain": "كلمة horse تبدأ بحرف h وهي من كلمات الكتاب مع hair وhat وhands وhouse ص٥٦.",
+            "page": "56"
         },
         {
             "id": "en1-928",
@@ -459,7 +482,8 @@ export const bank: Bank = {
                 "horse"
             ],
             "answer": 2,
-            "explain": "كلمة duck تبدأ بحرف d وهي من كلمات الكتاب مع door وdoll وdog وdrum ص٥٨."
+            "explain": "كلمة duck تبدأ بحرف d وهي من كلمات الكتاب مع door وdoll وdog وdrum ص٥٨.",
+            "page": "56"
         },
         {
             "id": "en1-929",
@@ -475,7 +499,8 @@ export const bank: Bank = {
                 "The cat is under the chair."
             ],
             "answer": 3,
-            "explain": "الكتاب يقول: The cat is under the chair. أما الكلب فعلى الأريكة والعصفور في القفص ص١١٤."
+            "explain": "الكتاب يقول: The cat is under the chair. أما الكلب فعلى الأريكة والعصفور في القفص ص١١٤.",
+            "page": "114"
         },
         {
             "id": "en1-930",
@@ -508,7 +533,8 @@ export const bank: Bank = {
                 "farm"
             ],
             "answer": 0,
-            "explain": "كلمة tongue مطبوعة في مفردات الدرس (head, eye, ear, nose, mouth, tongue) ص٦٦، والباقي مش من الصفحة."
+            "explain": "كلمة tongue مطبوعة في مفردات الدرس (head, eye, ear, nose, mouth, tongue) ص٦٦، والباقي مش من الصفحة.",
+            "page": "66"
         },
         {
             "id": "en1-932",
@@ -524,7 +550,8 @@ export const bank: Bank = {
                 "head"
             ],
             "answer": 0,
-            "explain": "الصفحة فيها جملة (I have 2 eyes) ص٦٦."
+            "explain": "الصفحة فيها جملة (I have 2 eyes) ص٦٦.",
+            "page": "66"
         },
         {
             "id": "en1-934",
@@ -540,7 +567,8 @@ export const bank: Bank = {
                 "arms"
             ],
             "answer": 0,
-            "explain": "الصفحة فيها جملة (I have 1 mouth) ص٦٦."
+            "explain": "الصفحة فيها جملة (I have 1 mouth) ص٦٦.",
+            "page": "66"
         },
         {
             "id": "en1-935",
@@ -556,7 +584,8 @@ export const bank: Bank = {
                 "tongue"
             ],
             "answer": 0,
-            "explain": "arms وlegs وtoes مطبوعة بالجمع في الصفحة، أما head وnose وtongue فمفردة (ص٦٦)."
+            "explain": "arms وlegs وtoes مطبوعة بالجمع في الصفحة، أما head وnose وtongue فمفردة (ص٦٦).",
+            "page": "66"
         },
         {
             "id": "en1-936",
@@ -572,7 +601,8 @@ export const bank: Bank = {
                 "ear"
             ],
             "answer": 0,
-            "explain": "الصفحة مكتوب فيها (foot / feet) بالمفرد والجمع مع بعض (ص٦٦)."
+            "explain": "الصفحة مكتوب فيها (foot / feet) بالمفرد والجمع مع بعض (ص٦٦).",
+            "page": "66"
         },
         {
             "id": "en1-937",
@@ -588,7 +618,8 @@ export const bank: Bank = {
                 "feets"
             ],
             "answer": 0,
-            "explain": "الصفحة مكتوب فيها (foot / feet) ص٦٦."
+            "explain": "الصفحة مكتوب فيها (foot / feet) ص٦٦.",
+            "page": "66"
         },
         {
             "id": "en1-938",
@@ -604,7 +635,8 @@ export const bank: Bank = {
                 "toes"
             ],
             "answer": 0,
-            "explain": "الصفحة فيها head, eye, ear, nose, mouth, tongue, arms, hand, legs, foot/feet, toes — ومفيش chest (ص٦٦)."
+            "explain": "الصفحة فيها head, eye, ear, nose, mouth, tongue, arms, hand, legs, foot/feet, toes — ومفيش chest (ص٦٦).",
+            "page": "66"
         },
         {
             "id": "en1-939",
@@ -620,7 +652,8 @@ export const bank: Bank = {
                 "Welcome to the Jungle"
             ],
             "answer": 0,
-            "explain": "عنوان الدرس مطبوع (Lesson 1: Head to Toe) ص٦٦."
+            "explain": "عنوان الدرس مطبوع (Lesson 1: Head to Toe) ص٦٦.",
+            "page": "66"
         },
         {
             "id": "en1-940",
@@ -636,7 +669,8 @@ export const bank: Bank = {
                 "table"
             ],
             "answer": 0,
-            "explain": "tongue مطبوعة في مفردات الصفحة (ص٦٦)."
+            "explain": "tongue مطبوعة في مفردات الصفحة (ص٦٦).",
+            "page": "66"
         },
         {
             "id": "en1-941",
@@ -737,7 +771,8 @@ export const bank: Bank = {
                 "cow"
             ],
             "answer": 0,
-            "explain": "نور بتسأل (What about the chicken?) ص٨٥."
+            "explain": "نور بتسأل (What about the chicken?) ص٨٥.",
+            "page": "85"
         },
         {
             "id": "en1-947",
@@ -753,7 +788,8 @@ export const bank: Bank = {
                 "giraffe"
             ],
             "answer": 0,
-            "explain": "الحوار بيذكر cow وduck وhorse وchicken، والـlion والـmonkey والـgiraffe من درس الغابة (ص٨٥)."
+            "explain": "الحوار بيذكر cow وduck وhorse وchicken، والـlion والـmonkey والـgiraffe من درس الغابة (ص٨٥).",
+            "page": "85"
         },
         {
             "id": "en1-948",
@@ -820,7 +856,8 @@ export const bank: Bank = {
                 "money"
             ],
             "answer": 0,
-            "explain": "الصفحة مكتوب فيها (monkey) تحت صورة القرد (ص١٠٥)."
+            "explain": "الصفحة مكتوب فيها (monkey) تحت صورة القرد (ص١٠٥).",
+            "page": "104"
         },
         {
             "id": "en1-953",
@@ -836,7 +873,8 @@ export const bank: Bank = {
                 "eye, ear, nose, mouth"
             ],
             "answer": 0,
-            "explain": "درس Pets فيه cat وdog وturtle وbird (ص١١٤)."
+            "explain": "درس Pets فيه cat وdog وturtle وbird (ص١١٤).",
+            "page": "114"
         },
         {
             "id": "en1-954",
@@ -852,7 +890,8 @@ export const bank: Bank = {
                 "on the table"
             ],
             "answer": 0,
-            "explain": "الصفحة فيها (The dog is on the couch) ص١١٤."
+            "explain": "الصفحة فيها (The dog is on the couch) ص١١٤.",
+            "page": "114"
         },
         {
             "id": "en1-955",
@@ -868,7 +907,8 @@ export const bank: Bank = {
                 "on the box"
             ],
             "answer": 0,
-            "explain": "الصفحة فيها (The cat is under the chair) ص١١٤."
+            "explain": "الصفحة فيها (The cat is under the chair) ص١١٤.",
+            "page": "114"
         },
         {
             "id": "en1-956",
@@ -884,7 +924,8 @@ export const bank: Bank = {
                 "on the box"
             ],
             "answer": 0,
-            "explain": "الصفحة فيها (The bird is in the cage) ص١١٤."
+            "explain": "الصفحة فيها (The bird is in the cage) ص١١٤.",
+            "page": "114"
         },
         {
             "id": "en1-957",
@@ -900,7 +941,8 @@ export const bank: Bank = {
                 "at"
             ],
             "answer": 0,
-            "explain": "الصفحة بتحط (in) للكرة اللي جوه الصندوق (ص١١٤)."
+            "explain": "الصفحة بتحط (in) للكرة اللي جوه الصندوق (ص١١٤).",
+            "page": "114"
         },
         {
             "id": "en1-958",
@@ -916,7 +958,8 @@ export const bank: Bank = {
                 "of"
             ],
             "answer": 0,
-            "explain": "الصفحة بتحط (on) للكرة اللي فوق الصندوق (ص١١٤)."
+            "explain": "الصفحة بتحط (on) للكرة اللي فوق الصندوق (ص١١٤).",
+            "page": "114"
         },
         {
             "id": "en1-959",
@@ -932,7 +975,8 @@ export const bank: Bank = {
                 "with"
             ],
             "answer": 0,
-            "explain": "الصفحة بتحط (under) للكرة اللي تحت الصندوق (ص١١٤)."
+            "explain": "الصفحة بتحط (under) للكرة اللي تحت الصندوق (ص١١٤).",
+            "page": "114"
         },
         {
             "id": "en1-960",
@@ -948,7 +992,8 @@ export const bank: Bank = {
                 "giraffe"
             ],
             "answer": 0,
-            "explain": "turtle من حيوانات درس Pets (ص١١٤)."
+            "explain": "turtle من حيوانات درس Pets (ص١١٤).",
+            "page": "114"
         },
         {
             "id": "en1-961",
@@ -964,7 +1009,8 @@ export const bank: Bank = {
                 "Open your book."
             ],
             "answer": 0,
-            "explain": "أول كلمة في الحوار تقولها مايا: Hello! (ص٨)."
+            "explain": "أول كلمة في الحوار تقولها مايا: Hello! (ص٨).",
+            "page": "8"
         },
         {
             "id": "en1-962",
@@ -997,7 +1043,8 @@ export const bank: Bank = {
                 "I'm the teacher."
             ],
             "answer": 0,
-            "explain": "تقول هنا: I'm Hana! Nice to meet you, Maya! (ص٨)."
+            "explain": "تقول هنا: I'm Hana! Nice to meet you, Maya! (ص٨).",
+            "page": "8"
         },
         {
             "id": "en1-964",
@@ -1013,7 +1060,8 @@ export const bank: Bank = {
                 "Cat and dog"
             ],
             "answer": 0,
-            "explain": "مفردات الدرس: Hello, Goodbye, shake hands, play (ص٩)."
+            "explain": "مفردات الدرس: Hello, Goodbye, shake hands, play (ص٩).",
+            "page": "8"
         },
         {
             "id": "en1-965",
@@ -1029,7 +1077,8 @@ export const bank: Bank = {
                 "birds"
             ],
             "answer": 0,
-            "explain": "ص٩ فيها: We are friends now! (ص٩)."
+            "explain": "ص٩ فيها: We are friends now! (ص٩).",
+            "page": "8"
         },
         {
             "id": "en1-966",
@@ -1062,7 +1111,8 @@ export const bank: Bank = {
                 "sun"
             ],
             "answer": 0,
-            "explain": "tomato من كلمات درس Tt في الكتاب مع table وtiger وtree (ص١٢)."
+            "explain": "tomato من كلمات درس Tt في الكتاب مع table وtiger وtree (ص١٢).",
+            "page": "12"
         },
         {
             "id": "en1-968",
@@ -1078,7 +1128,8 @@ export const bank: Bank = {
                 "Aa"
             ],
             "answer": 0,
-            "explain": "tree تبدأ بحرف Tt كما في نشاط ١ ص١٢."
+            "explain": "tree تبدأ بحرف Tt كما في نشاط ١ ص١٢.",
+            "page": "12"
         },
         {
             "id": "en1-969",
@@ -1094,7 +1145,8 @@ export const bank: Bank = {
                 "tomato"
             ],
             "answer": 0,
-            "explain": "ink تبدأ بحرف Ii وهي من درس الحرف Ii، أما الباقي فيبدأ بـ Tt (ص١٢ و٢١)."
+            "explain": "ink تبدأ بحرف Ii وهي من درس الحرف Ii، أما الباقي فيبدأ بـ Tt (ص١٢ و٢١).",
+            "page": "12"
         },
         {
             "id": "en1-970",
@@ -1144,7 +1196,8 @@ export const bank: Bank = {
                 "F"
             ],
             "answer": 0,
-            "explain": "الشكل الكبير لحرف t هو T كما في نشاط ٢ ص١٢."
+            "explain": "الشكل الكبير لحرف t هو T كما في نشاط ٢ ص١٢.",
+            "page": "12"
         },
         {
             "id": "en1-973",
@@ -1160,7 +1213,8 @@ export const bank: Bank = {
                 "Ss"
             ],
             "answer": 0,
-            "explain": "الكلمتان في درس الحرف Tt وتبدآن بحرف t (ص١٢)."
+            "explain": "الكلمتان في درس الحرف Tt وتبدآن بحرف t (ص١٢).",
+            "page": "12"
         },
         {
             "id": "en1-974",
@@ -1193,7 +1247,8 @@ export const bank: Bank = {
                 "chair"
             ],
             "answer": 0,
-            "explain": "board معناها السبورة، وهي من مفردات الدرس (ص١٧)."
+            "explain": "board معناها السبورة، وهي من مفردات الدرس (ص١٧).",
+            "page": "17"
         },
         {
             "id": "en1-976",
@@ -1209,7 +1264,8 @@ export const bank: Bank = {
                 "goodbye"
             ],
             "answer": 0,
-            "explain": "sit down عكسها stand up، والاثنتان في نشاط ٢ ص١٨."
+            "explain": "sit down عكسها stand up، والاثنتان في نشاط ٢ ص١٨.",
+            "page": "17"
         },
         {
             "id": "en1-977",
@@ -1242,7 +1298,8 @@ export const bank: Bank = {
                 "pencil"
             ],
             "answer": 0,
-            "explain": "مفردات الدرس: book, teacher, bag, pencil, chair, desk, board (ص١٧)."
+            "explain": "مفردات الدرس: book, teacher, bag, pencil, chair, desk, board (ص١٧).",
+            "page": "17"
         },
         {
             "id": "en1-979",
@@ -1258,7 +1315,8 @@ export const bank: Bank = {
                 "desk and bag"
             ],
             "answer": 0,
-            "explain": "نشاط ١ ص١٧ يعرض book وpencil مع أدوات الفصل."
+            "explain": "نشاط ١ ص١٧ يعرض book وpencil مع أدوات الفصل.",
+            "page": "17"
         },
         {
             "id": "en1-980",
@@ -1274,7 +1332,8 @@ export const bank: Bank = {
                 "board"
             ],
             "answer": 0,
-            "explain": "desk معناها المقعد الدراسي، وهي من مفردات الدرس (ص١٧)."
+            "explain": "desk معناها المقعد الدراسي، وهي من مفردات الدرس (ص١٧).",
+            "page": "17"
         },
         {
             "id": "en1-981",
@@ -1290,7 +1349,8 @@ export const bank: Bank = {
                 "bell"
             ],
             "answer": 0,
-            "explain": "bag معناها الحقيبة، وتبدأ بحرف b (ص١٧)."
+            "explain": "bag معناها الحقيبة، وتبدأ بحرف b (ص١٧).",
+            "page": "17"
         },
         {
             "id": "en1-982",
@@ -1323,7 +1383,8 @@ export const bank: Bank = {
                 "turtle"
             ],
             "answer": 0,
-            "explain": "teacher معناها المعلم، وهي من مفردات الدرس (ص١٧)."
+            "explain": "teacher معناها المعلم، وهي من مفردات الدرس (ص١٧).",
+            "page": "17"
         },
         {
             "id": "en1-984",
@@ -1339,7 +1400,8 @@ export const bank: Bank = {
                 "insect"
             ],
             "answer": 0,
-            "explain": "كلمات الدرس: in, ill, insect, ink، وأقصرها in (ص٢١)."
+            "explain": "كلمات الدرس: in, ill, insect, ink، وأقصرها in (ص٢١).",
+            "page": "21"
         },
         {
             "id": "en1-985",
@@ -1355,7 +1417,8 @@ export const bank: Bank = {
                 "in"
             ],
             "answer": 0,
-            "explain": "ill مكتوبة بحرفين l في نشاط ١ ص٢١."
+            "explain": "ill مكتوبة بحرفين l في نشاط ١ ص٢١.",
+            "page": "21"
         },
         {
             "id": "en1-986",
@@ -1371,7 +1434,8 @@ export const bank: Bank = {
                 "ink"
             ],
             "answer": 0,
-            "explain": "tomato تبدأ بحرف Tt، أما ill وinsect وink فتبدأ بـ Ii (ص١٢ و٢١)."
+            "explain": "tomato تبدأ بحرف Tt، أما ill وinsect وink فتبدأ بـ Ii (ص١٢ و٢١).",
+            "page": "21"
         },
         {
             "id": "en1-987",
@@ -1387,7 +1451,8 @@ export const bank: Bank = {
                 "l i"
             ],
             "answer": 0,
-            "explain": "نشاط ٢ ص٢١ يطلب تتبع الحرف بشكليه: الكبير I والصغير i."
+            "explain": "نشاط ٢ ص٢١ يطلب تتبع الحرف بشكليه: الكبير I والصغير i.",
+            "page": "21"
         },
         {
             "id": "en1-988",
@@ -1454,7 +1519,8 @@ export const bank: Bank = {
                 "in"
             ],
             "answer": 0,
-            "explain": "ink معناها الحبر، وهي من كلمات درس Ii (ص٢١)."
+            "explain": "ink معناها الحبر، وهي من كلمات درس Ii (ص٢١).",
+            "page": "21"
         },
         {
             "id": "en1-992",
@@ -1470,7 +1536,8 @@ export const bank: Bank = {
                 "in"
             ],
             "answer": 0,
-            "explain": "insect فيها ستة حروف، وهي أطول كلمات درس Ii (ص٢١)."
+            "explain": "insect فيها ستة حروف، وهي أطول كلمات درس Ii (ص٢١).",
+            "page": "21"
         },
         {
             "id": "en1-993",
@@ -1486,7 +1553,8 @@ export const bank: Bank = {
                 "the sky"
             ],
             "answer": 0,
-            "explain": "تقول هنا: I can see a flower (ص٢٦)."
+            "explain": "تقول هنا: I can see a flower (ص٢٦).",
+            "page": "26"
         },
         {
             "id": "en1-994",
@@ -1502,7 +1570,8 @@ export const bank: Bank = {
                 "yellow"
             ],
             "answer": 0,
-            "explain": "تقول هنا: And look at the sky! It's blue (ص٢٦)."
+            "explain": "تقول هنا: And look at the sky! It's blue (ص٢٦).",
+            "page": "26"
         },
         {
             "id": "en1-995",
@@ -1518,7 +1587,8 @@ export const bank: Bank = {
                 "spoon, spider, snake"
             ],
             "answer": 0,
-            "explain": "مفردات الدرس: sky, butterfly, bird, tree, grass, flower (ص٢٧)."
+            "explain": "مفردات الدرس: sky, butterfly, bird, tree, grass, flower (ص٢٧).",
+            "page": "26"
         },
         {
             "id": "en1-996",
@@ -1534,7 +1604,8 @@ export const bank: Bank = {
                 "small"
             ],
             "answer": 0,
-            "explain": "ص٢٧ فيها: The butterfly is flying."
+            "explain": "ص٢٧ فيها: The butterfly is flying.",
+            "page": "26"
         },
         {
             "id": "en1-997",
@@ -1567,7 +1638,8 @@ export const bank: Bank = {
                 "bird"
             ],
             "answer": 0,
-            "explain": "مفردات الحديقة: sky, butterfly, bird, tree, grass, flower، والبقرة من درس المزرعة (ص٢٧)."
+            "explain": "مفردات الحديقة: sky, butterfly, bird, tree, grass, flower، والبقرة من درس المزرعة (ص٢٧).",
+            "page": "26"
         },
         {
             "id": "en1-999",
@@ -1583,7 +1655,8 @@ export const bank: Bank = {
                 "star"
             ],
             "answer": 0,
-            "explain": "كلمات الدرس: spider, sun, spoon, snake, star، والثعبان بلا أرجل (ص٣٠)."
+            "explain": "كلمات الدرس: spider, sun, spoon, snake, star، والثعبان بلا أرجل (ص٣٠).",
+            "page": "30"
         },
         {
             "id": "en1-1000",
@@ -1599,7 +1672,8 @@ export const bank: Bank = {
                 "snake"
             ],
             "answer": 0,
-            "explain": "spoon معناها الملعقة، وهي من كلمات درس Ss (ص٣٠)."
+            "explain": "spoon معناها الملعقة، وهي من كلمات درس Ss (ص٣٠).",
+            "page": "30"
         },
         {
             "id": "en1-1001",
@@ -1615,7 +1689,8 @@ export const bank: Bank = {
                 "spoon"
             ],
             "answer": 0,
-            "explain": "spider معناها العنكبوت، وهي من كلمات درس Ss (ص٣٠)."
+            "explain": "spider معناها العنكبوت، وهي من كلمات درس Ss (ص٣٠).",
+            "page": "30"
         },
         {
             "id": "en1-1002",
@@ -1631,7 +1706,8 @@ export const bank: Bank = {
                 "spider"
             ],
             "answer": 0,
-            "explain": "star معناها النجمة، وهي من كلمات درس Ss (ص٣٠)."
+            "explain": "star معناها النجمة، وهي من كلمات درس Ss (ص٣٠).",
+            "page": "30"
         },
         {
             "id": "en1-1003",
@@ -1647,7 +1723,8 @@ export const bank: Bank = {
                 "spoon"
             ],
             "answer": 0,
-            "explain": "tomato تبدأ بحرف Tt، أما الباقي فمن درس Ss (ص١٢ و٣٠)."
+            "explain": "tomato تبدأ بحرف Tt، أما الباقي فمن درس Ss (ص١٢ و٣٠).",
+            "page": "30"
         },
         {
             "id": "en1-1004",
@@ -1697,7 +1774,8 @@ export const bank: Bank = {
                 "c s"
             ],
             "answer": 0,
-            "explain": "نشاط ٢ ص٣٠ يطلب تتبع الحرف بشكليه: الكبير S والصغير s."
+            "explain": "نشاط ٢ ص٣٠ يطلب تتبع الحرف بشكليه: الكبير S والصغير s.",
+            "page": "30"
         },
         {
             "id": "en1-1007",
@@ -1713,7 +1791,8 @@ export const bank: Bank = {
                 "6"
             ],
             "answer": 0,
-            "explain": "نشاط ١ فيه خمس كلمات: spider, sun, spoon, snake, star (ص٣٠)."
+            "explain": "نشاط ١ فيه خمس كلمات: spider, sun, spoon, snake, star (ص٣٠).",
+            "page": "30"
         },
         {
             "id": "en1-1008",
@@ -1763,7 +1842,8 @@ export const bank: Bank = {
                 "green"
             ],
             "answer": 0,
-            "explain": "ص٣٦ فيها: The square is blue."
+            "explain": "ص٣٦ فيها: The square is blue.",
+            "page": "35"
         },
         {
             "id": "en1-1011",
@@ -1796,7 +1876,8 @@ export const bank: Bank = {
                 "insect"
             ],
             "answer": 0,
-            "explain": "أشكال الدرس: circle, square, triangle, rectangle (ص٣٦)."
+            "explain": "أشكال الدرس: circle, square, triangle, rectangle (ص٣٦).",
+            "page": "35"
         },
         {
             "id": "en1-1013",
@@ -1829,7 +1910,8 @@ export const bank: Bank = {
                 "arrow"
             ],
             "answer": 0,
-            "explain": "كلمات الدرس: ant, axe, arrow, apple، والتفاحة فاكهة (ص٣٨)."
+            "explain": "كلمات الدرس: ant, axe, arrow, apple، والتفاحة فاكهة (ص٣٨).",
+            "page": "38"
         },
         {
             "id": "en1-1015",
@@ -1845,7 +1927,8 @@ export const bank: Bank = {
                 "arrow"
             ],
             "answer": 0,
-            "explain": "ant معناها النملة، وهي من كلمات درس Aa (ص٣٨)."
+            "explain": "ant معناها النملة، وهي من كلمات درس Aa (ص٣٨).",
+            "page": "38"
         },
         {
             "id": "en1-1016",
@@ -1861,7 +1944,8 @@ export const bank: Bank = {
                 "arrow"
             ],
             "answer": 0,
-            "explain": "axe معناها الفأس، وهي من كلمات درس Aa (ص٣٨)."
+            "explain": "axe معناها الفأس، وهي من كلمات درس Aa (ص٣٨).",
+            "page": "38"
         },
         {
             "id": "en1-1017",
@@ -1877,7 +1961,8 @@ export const bank: Bank = {
                 "axe"
             ],
             "answer": 0,
-            "explain": "arrow معناها السهم، وهي من كلمات درس Aa (ص٣٨)."
+            "explain": "arrow معناها السهم، وهي من كلمات درس Aa (ص٣٨).",
+            "page": "38"
         },
         {
             "id": "en1-1018",
@@ -1893,7 +1978,8 @@ export const bank: Bank = {
                 "apple"
             ],
             "answer": 0,
-            "explain": "sun من درس Ss، أما ant وarrow وapple فمن درس Aa (ص٣٠ و٣٨)."
+            "explain": "sun من درس Ss، أما ant وarrow وapple فمن درس Aa (ص٣٠ و٣٨).",
+            "page": "38"
         },
         {
             "id": "en1-1019",
@@ -1926,7 +2012,8 @@ export const bank: Bank = {
                 "i"
             ],
             "answer": 0,
-            "explain": "نشاط ٢ ص٣٨ يعرض الحرف الكبير A والصغير a."
+            "explain": "نشاط ٢ ص٣٨ يعرض الحرف الكبير A والصغير a.",
+            "page": "38"
         },
         {
             "id": "en1-1021",
@@ -1976,7 +2063,8 @@ export const bank: Bank = {
                 "her sister"
             ],
             "answer": 0,
-            "explain": "تقول سارة: This is my father (ص٤٣)."
+            "explain": "تقول سارة: This is my father (ص٤٣).",
+            "page": "44"
         },
         {
             "id": "en1-1024",
@@ -2009,7 +2097,8 @@ export const bank: Bank = {
                 "father"
             ],
             "answer": 0,
-            "explain": "grandfather معناها الجد، وهي من مفردات الدرس (ص٤٤)."
+            "explain": "grandfather معناها الجد، وهي من مفردات الدرس (ص٤٤).",
+            "page": "44"
         },
         {
             "id": "en1-1026",
@@ -2025,7 +2114,8 @@ export const bank: Bank = {
                 "mother"
             ],
             "answer": 0,
-            "explain": "grandmother معناها الجدة، وهي من مفردات الدرس (ص٤٤)."
+            "explain": "grandmother معناها الجدة، وهي من مفردات الدرس (ص٤٤).",
+            "page": "44"
         },
         {
             "id": "en1-1027",
@@ -2041,7 +2131,8 @@ export const bank: Bank = {
                 "Where is it?"
             ],
             "answer": 0,
-            "explain": "ص٤٤ فيها السؤال Who's this? مع الإجابة This is my father."
+            "explain": "ص٤٤ فيها السؤال Who's this? مع الإجابة This is my father.",
+            "page": "44"
         },
         {
             "id": "en1-1028",
@@ -2074,7 +2165,8 @@ export const bank: Bank = {
                 "grandmother"
             ],
             "answer": 0,
-            "explain": "المفردات فيها brothers وsisters بالجمع (ص٤٤)."
+            "explain": "المفردات فيها brothers وsisters بالجمع (ص٤٤).",
+            "page": "44"
         },
         {
             "id": "en1-1030",
@@ -2090,7 +2182,8 @@ export const bank: Bank = {
                 "net"
             ],
             "answer": 0,
-            "explain": "neck معناها الرقبة، وهي من كلمات درس Nn (ص٤٧)."
+            "explain": "neck معناها الرقبة، وهي من كلمات درس Nn (ص٤٧).",
+            "page": "47"
         },
         {
             "id": "en1-1031",
@@ -2106,7 +2199,8 @@ export const bank: Bank = {
                 "nurse"
             ],
             "answer": 0,
-            "explain": "net معناها الشبكة، وهي من كلمات درس Nn (ص٤٧)."
+            "explain": "net معناها الشبكة، وهي من كلمات درس Nn (ص٤٧).",
+            "page": "47"
         },
         {
             "id": "en1-1032",
@@ -2122,7 +2216,8 @@ export const bank: Bank = {
                 "nail"
             ],
             "answer": 0,
-            "explain": "nurse معناها الممرضة، وهي من كلمات درس Nn (ص٤٧)."
+            "explain": "nurse معناها الممرضة، وهي من كلمات درس Nn (ص٤٧).",
+            "page": "47"
         },
         {
             "id": "en1-1033",
@@ -2138,7 +2233,8 @@ export const bank: Bank = {
                 "pizza"
             ],
             "answer": 0,
-            "explain": "panda معناها الباندا، وهي من كلمات درس Pp (ص٤٩)."
+            "explain": "panda معناها الباندا، وهي من كلمات درس Pp (ص٤٩).",
+            "page": "47"
         },
         {
             "id": "en1-1034",
@@ -2154,7 +2250,8 @@ export const bank: Bank = {
                 "potato"
             ],
             "answer": 0,
-            "explain": "parrot معناها الببغاء، وهي من كلمات درس Pp (ص٤٩)."
+            "explain": "parrot معناها الببغاء، وهي من كلمات درس Pp (ص٤٩).",
+            "page": "47"
         },
         {
             "id": "en1-1035",
@@ -2170,7 +2267,8 @@ export const bank: Bank = {
                 "pencil"
             ],
             "answer": 0,
-            "explain": "pizza معناها البيتزا، وهي من كلمات درس Pp (ص٤٩)."
+            "explain": "pizza معناها البيتزا، وهي من كلمات درس Pp (ص٤٩).",
+            "page": "47"
         },
         {
             "id": "en1-1036",
@@ -2186,7 +2284,8 @@ export const bank: Bank = {
                 "panda"
             ],
             "answer": 0,
-            "explain": "potato معناها البطاطس، وهي من كلمات درس Pp (ص٤٩)."
+            "explain": "potato معناها البطاطس، وهي من كلمات درس Pp (ص٤٩).",
+            "page": "47"
         },
         {
             "id": "en1-1037",
@@ -2219,7 +2318,8 @@ export const bank: Bank = {
                 "4"
             ],
             "answer": 0,
-            "explain": "يقول علي: There is 1 sun (ص٥٢)."
+            "explain": "يقول علي: There is 1 sun (ص٥٢).",
+            "page": "53"
         },
         {
             "id": "en1-1039",
@@ -2337,7 +2437,8 @@ export const bank: Bank = {
                 "hair"
             ],
             "answer": 0,
-            "explain": "house معناها المنزل، وهي من كلمات درس Hh (ص٥٦)."
+            "explain": "house معناها المنزل، وهي من كلمات درس Hh (ص٥٦).",
+            "page": "56"
         },
         {
             "id": "en1-1046",
@@ -2353,7 +2454,8 @@ export const bank: Bank = {
                 "hands"
             ],
             "answer": 0,
-            "explain": "hat معناها القبعة، وهي من كلمات درس Hh (ص٥٦)."
+            "explain": "hat معناها القبعة، وهي من كلمات درس Hh (ص٥٦).",
+            "page": "56"
         },
         {
             "id": "en1-1047",
@@ -2369,7 +2471,8 @@ export const bank: Bank = {
                 "horse"
             ],
             "answer": 0,
-            "explain": "hair هي الكلمة الوحيدة من كلمات الدرس التي تنتهي بحرف r (ص٥٦)."
+            "explain": "hair هي الكلمة الوحيدة من كلمات الدرس التي تنتهي بحرف r (ص٥٦).",
+            "page": "56"
         },
         {
             "id": "en1-1048",
@@ -2385,7 +2488,8 @@ export const bank: Bank = {
                 "dog"
             ],
             "answer": 0,
-            "explain": "door معناها الباب، وهي من كلمات درس Dd (ص٥٨)."
+            "explain": "door معناها الباب، وهي من كلمات درس Dd (ص٥٨).",
+            "page": "56"
         },
         {
             "id": "en1-1049",
@@ -2401,7 +2505,8 @@ export const bank: Bank = {
                 "duck"
             ],
             "answer": 0,
-            "explain": "doll معناها العروسة، وهي من كلمات درس Dd (ص٥٨)."
+            "explain": "doll معناها العروسة، وهي من كلمات درس Dd (ص٥٨).",
+            "page": "56"
         },
         {
             "id": "en1-1050",
@@ -2417,7 +2522,8 @@ export const bank: Bank = {
                 "dog"
             ],
             "answer": 0,
-            "explain": "drum معناها الطبل، وهي من كلمات درس Dd (ص٥٨)."
+            "explain": "drum معناها الطبل، وهي من كلمات درس Dd (ص٥٨).",
+            "page": "56"
         },
         {
             "id": "en1-1051",
@@ -2467,7 +2573,8 @@ export const bank: Bank = {
                 "ring"
             ],
             "answer": 0,
-            "explain": "rabbit هي الحيوان الوحيد بين كلمات درس Rr (ص٧٠)."
+            "explain": "rabbit هي الحيوان الوحيد بين كلمات درس Rr (ص٧٠).",
+            "page": "70"
         },
         {
             "id": "en1-1054",
@@ -2500,7 +2607,8 @@ export const bank: Bank = {
                 "red"
             ],
             "answer": 0,
-            "explain": "rocket معناها الصاروخ، وهي من كلمات درس Rr (ص٧٠)."
+            "explain": "rocket معناها الصاروخ، وهي من كلمات درس Rr (ص٧٠).",
+            "page": "70"
         },
         {
             "id": "en1-1056",
@@ -2516,7 +2624,8 @@ export const bank: Bank = {
                 "robot"
             ],
             "answer": 0,
-            "explain": "red معناها الأحمر، وهي من كلمات درس Rr (ص٧٠)."
+            "explain": "red معناها الأحمر، وهي من كلمات درس Rr (ص٧٠).",
+            "page": "70"
         },
         {
             "id": "en1-1057",
@@ -2532,7 +2641,8 @@ export const bank: Bank = {
                 "rabbit"
             ],
             "answer": 0,
-            "explain": "ring معناها الخاتم، وهي من كلمات درس Rr (ص٧٠)."
+            "explain": "ring معناها الخاتم، وهي من كلمات درس Rr (ص٧٠).",
+            "page": "70"
         },
         {
             "id": "en1-1058",
@@ -2548,7 +2658,8 @@ export const bank: Bank = {
                 "eggplant"
             ],
             "answer": 0,
-            "explain": "elephant معناها الفيل، وهي من كلمات درس Ee (ص٧٢)."
+            "explain": "elephant معناها الفيل، وهي من كلمات درس Ee (ص٧٢).",
+            "page": "70"
         },
         {
             "id": "en1-1059",
@@ -2564,7 +2675,8 @@ export const bank: Bank = {
                 "elbow"
             ],
             "answer": 0,
-            "explain": "egg معناها البيضة، وهي من كلمات درس Ee (ص٧٢)."
+            "explain": "egg معناها البيضة، وهي من كلمات درس Ee (ص٧٢).",
+            "page": "70"
         },
         {
             "id": "en1-1060",
@@ -2580,7 +2692,8 @@ export const bank: Bank = {
                 "enter"
             ],
             "answer": 0,
-            "explain": "eggplant معناها الباذنجان، وهي من كلمات درس Ee (ص٧٢)."
+            "explain": "eggplant معناها الباذنجان، وهي من كلمات درس Ee (ص٧٢).",
+            "page": "70"
         },
         {
             "id": "en1-1061",
@@ -2596,7 +2709,8 @@ export const bank: Bank = {
                 "eggplant"
             ],
             "answer": 0,
-            "explain": "elbow معناها الكوع، وهي من كلمات درس Ee (ص٧٢)."
+            "explain": "elbow معناها الكوع، وهي من كلمات درس Ee (ص٧٢).",
+            "page": "70"
         },
         {
             "id": "en1-1062",
@@ -2680,7 +2794,8 @@ export const bank: Bank = {
                 "the teacher"
             ],
             "answer": 0,
-            "explain": "تقول علي: I can touch the desk with my hands (ص٧٥)."
+            "explain": "تقول علي: I can touch the desk with my hands (ص٧٥).",
+            "page": "75"
         },
         {
             "id": "en1-1067",
@@ -2696,7 +2811,8 @@ export const bank: Bank = {
                 "his hands"
             ],
             "answer": 0,
-            "explain": "يقول عمر: I can taste it with my tongue (ص٧٥)."
+            "explain": "يقول عمر: I can taste it with my tongue (ص٧٥).",
+            "page": "75"
         },
         {
             "id": "en1-1068",
@@ -2712,7 +2828,8 @@ export const bank: Bank = {
                 "nose"
             ],
             "answer": 0,
-            "explain": "ص٧٦ فيها: I can see with my eyes."
+            "explain": "ص٧٦ فيها: I can see with my eyes.",
+            "page": "75"
         },
         {
             "id": "en1-1069",
@@ -2745,7 +2862,8 @@ export const bank: Bank = {
                 "hear"
             ],
             "answer": 0,
-            "explain": "smell معناها يشم، وهي إحدى الحواس الخمس في الدرس (ص٧٦)."
+            "explain": "smell معناها يشم، وهي إحدى الحواس الخمس في الدرس (ص٧٦).",
+            "page": "75"
         },
         {
             "id": "en1-1071",
@@ -2795,7 +2913,8 @@ export const bank: Bank = {
                 "cat"
             ],
             "answer": 0,
-            "explain": "cake معناها الكعكة، وهي من كلمات درس Cc (ص٧٩)."
+            "explain": "cake معناها الكعكة، وهي من كلمات درس Cc (ص٧٩).",
+            "page": "79"
         },
         {
             "id": "en1-1074",
@@ -2811,7 +2930,8 @@ export const bank: Bank = {
                 "cup"
             ],
             "answer": 0,
-            "explain": "cat معناها القطة، وهي من كلمات درس Cc (ص٧٩)."
+            "explain": "cat معناها القطة، وهي من كلمات درس Cc (ص٧٩).",
+            "page": "79"
         },
         {
             "id": "en1-1075",
@@ -2827,7 +2947,8 @@ export const bank: Bank = {
                 "cup"
             ],
             "answer": 0,
-            "explain": "carrot معناها الجزر، وهي من كلمات درس Cc (ص٧٩)."
+            "explain": "carrot معناها الجزر، وهي من كلمات درس Cc (ص٧٩).",
+            "page": "79"
         },
         {
             "id": "en1-1076",
@@ -2843,7 +2964,8 @@ export const bank: Bank = {
                 "cake"
             ],
             "answer": 0,
-            "explain": "cup معناها الكوب، وهي من كلمات درس Cc (ص٧٩)."
+            "explain": "cup معناها الكوب، وهي من كلمات درس Cc (ص٧٩).",
+            "page": "79"
         },
         {
             "id": "en1-1077",
@@ -2859,7 +2981,8 @@ export const bank: Bank = {
                 "carrot"
             ],
             "answer": 0,
-            "explain": "car معناها السيارة، وهي من كلمات درس Cc (ص٧٩)."
+            "explain": "car معناها السيارة، وهي من كلمات درس Cc (ص٧٩).",
+            "page": "79"
         },
         {
             "id": "en1-1078",
@@ -2875,7 +2998,8 @@ export const bank: Bank = {
                 "key"
             ],
             "answer": 0,
-            "explain": "kangaroo معناها الكنغر، وهي من كلمات درس Kk (ص٨١)."
+            "explain": "kangaroo معناها الكنغر، وهي من كلمات درس Kk (ص٨١).",
+            "page": "79"
         },
         {
             "id": "en1-1079",
@@ -2891,7 +3015,8 @@ export const bank: Bank = {
                 "kite"
             ],
             "answer": 0,
-            "explain": "king معناها الملك، وهي من كلمات درس Kk (ص٨١)."
+            "explain": "king معناها الملك، وهي من كلمات درس Kk (ص٨١).",
+            "page": "79"
         },
         {
             "id": "en1-1080",
@@ -2907,7 +3032,8 @@ export const bank: Bank = {
                 "key"
             ],
             "answer": 0,
-            "explain": "kitchen معناها المطبخ، وهي من كلمات درس Kk (ص٨١)."
+            "explain": "kitchen معناها المطبخ، وهي من كلمات درس Kk (ص٨١).",
+            "page": "79"
         },
         {
             "id": "en1-1081",
@@ -2923,7 +3049,8 @@ export const bank: Bank = {
                 "kitchen"
             ],
             "answer": 0,
-            "explain": "kite معناها الطائرة الورقية، وهي من كلمات درس Kk (ص٨١)."
+            "explain": "kite معناها الطائرة الورقية، وهي من كلمات درس Kk (ص٨١).",
+            "page": "79"
         },
         {
             "id": "en1-1082",
@@ -2939,7 +3066,8 @@ export const bank: Bank = {
                 "kangaroo"
             ],
             "answer": 0,
-            "explain": "key معناها المفتاح، وهي من كلمات درس Kk (ص٨١)."
+            "explain": "key معناها المفتاح، وهي من كلمات درس Kk (ص٨١).",
+            "page": "79"
         },
         {
             "id": "en1-1083",
@@ -3006,7 +3134,8 @@ export const bank: Bank = {
                 "mango"
             ],
             "answer": 0,
-            "explain": "monkey معناها القرد، وهي من كلمات درس Mm (ص٨٩ و٩٣)."
+            "explain": "monkey معناها القرد، وهي من كلمات درس Mm (ص٨٩ و٩٣).",
+            "page": "89"
         },
         {
             "id": "en1-1087",
@@ -3022,7 +3151,8 @@ export const bank: Bank = {
                 "mango"
             ],
             "answer": 0,
-            "explain": "milk معناها اللبن، وهي من كلمات درس Mm (ص٩٠)."
+            "explain": "milk معناها اللبن، وهي من كلمات درس Mm (ص٩٠).",
+            "page": "89"
         },
         {
             "id": "en1-1088",
@@ -3038,7 +3168,8 @@ export const bank: Bank = {
                 "mango"
             ],
             "answer": 0,
-            "explain": "moon معناها القمر، وهي من كلمات درس Mm (ص٨٩)."
+            "explain": "moon معناها القمر، وهي من كلمات درس Mm (ص٨٩).",
+            "page": "89"
         },
         {
             "id": "en1-1089",
@@ -3054,7 +3185,8 @@ export const bank: Bank = {
                 "guitar"
             ],
             "answer": 0,
-            "explain": "goat معناها الماعز، وهي من كلمات درس Gg (ص٩٢)."
+            "explain": "goat معناها الماعز، وهي من كلمات درس Gg (ص٩٢).",
+            "page": "89"
         },
         {
             "id": "en1-1090",
@@ -3087,7 +3219,8 @@ export const bank: Bank = {
                 "guitar"
             ],
             "answer": 0,
-            "explain": "girl معناها البنت، وهي من كلمات درس Gg (ص٩١)."
+            "explain": "girl معناها البنت، وهي من كلمات درس Gg (ص٩١).",
+            "page": "89"
         },
         {
             "id": "en1-1092",
@@ -3137,7 +3270,8 @@ export const bank: Bank = {
                 "Oo"
             ],
             "answer": 0,
-            "explain": "الكلمات الثلاث من درس الحرف Mm (ص٨٩)."
+            "explain": "الكلمات الثلاث من درس الحرف Mm (ص٨٩).",
+            "page": "89"
         },
         {
             "id": "en1-1095",
@@ -3153,7 +3287,8 @@ export const bank: Bank = {
                 "Kk"
             ],
             "answer": 0,
-            "explain": "الكلمات الثلاث من درس الحرف Gg (ص٩١)."
+            "explain": "الكلمات الثلاث من درس الحرف Gg (ص٩١).",
+            "page": "89"
         },
         {
             "id": "en1-1096",
@@ -3186,7 +3321,8 @@ export const bank: Bank = {
                 "10"
             ],
             "answer": 0,
-            "explain": "يقول تامر بعد العد: There are 9 ducks (ص٩٤)."
+            "explain": "يقول تامر بعد العد: There are 9 ducks (ص٩٤).",
+            "page": "95"
         },
         {
             "id": "en1-1098",
@@ -3270,7 +3406,8 @@ export const bank: Bank = {
                 "from 5 to 9"
             ],
             "answer": 0,
-            "explain": "عنوان الدرس Numbers From 6 to 10 (ص٩٤)."
+            "explain": "عنوان الدرس Numbers From 6 to 10 (ص٩٤).",
+            "page": "95"
         },
         {
             "id": "en1-1103",
@@ -3303,7 +3440,8 @@ export const bank: Bank = {
                 "6"
             ],
             "answer": 0,
-            "explain": "الدرس يعد من ٦ إلى ١٠، وبعد ٩ يجي ١٠ (ص٩٥)."
+            "explain": "الدرس يعد من ٦ إلى ١٠، وبعد ٩ يجي ١٠ (ص٩٥).",
+            "page": "95"
         },
         {
             "id": "en1-1105",
@@ -3319,7 +3457,8 @@ export const bank: Bank = {
                 "10"
             ],
             "answer": 0,
-            "explain": "خمسة أعداد: ٦ و٧ و٨ و٩ و١٠ (ص٩٥)."
+            "explain": "خمسة أعداد: ٦ و٧ و٨ و٩ و١٠ (ص٩٥).",
+            "page": "95"
         },
         {
             "id": "en1-1106",
@@ -3335,7 +3474,8 @@ export const bank: Bank = {
                 "on"
             ],
             "answer": 0,
-            "explain": "octopus معناها الأخطبوط، وهي من كلمات درس Oo (ص٩٨)."
+            "explain": "octopus معناها الأخطبوط، وهي من كلمات درس Oo (ص٩٨).",
+            "page": "98"
         },
         {
             "id": "en1-1107",
@@ -3351,7 +3491,8 @@ export const bank: Bank = {
                 "on"
             ],
             "answer": 0,
-            "explain": "ostrich معناها النعامة، وهي من كلمات درس Oo (ص٩٨)."
+            "explain": "ostrich معناها النعامة، وهي من كلمات درس Oo (ص٩٨).",
+            "page": "98"
         },
         {
             "id": "en1-1108",
@@ -3384,7 +3525,8 @@ export const bank: Bank = {
                 "of"
             ],
             "answer": 0,
-            "explain": "on معناها فوق، وهي عكس under، ومن كلمات درس Oo (ص٩٨)."
+            "explain": "on معناها فوق، وهي عكس under، ومن كلمات درس Oo (ص٩٨).",
+            "page": "98"
         },
         {
             "id": "en1-1110",
@@ -3400,7 +3542,8 @@ export const bank: Bank = {
                 "frog"
             ],
             "answer": 0,
-            "explain": "fish معناها السمكة، وهي من كلمات درس Ff (ص١٠١)."
+            "explain": "fish معناها السمكة، وهي من كلمات درس Ff (ص١٠١).",
+            "page": "98"
         },
         {
             "id": "en1-1111",
@@ -3416,7 +3559,8 @@ export const bank: Bank = {
                 "frog"
             ],
             "answer": 0,
-            "explain": "fork معناها الشوكة، وهي من كلمات درس Ff (ص١٠٢)."
+            "explain": "fork معناها الشوكة، وهي من كلمات درس Ff (ص١٠٢).",
+            "page": "98"
         },
         {
             "id": "en1-1112",
@@ -3432,7 +3576,8 @@ export const bank: Bank = {
                 "fork"
             ],
             "answer": 0,
-            "explain": "frog معناها الضفدع، وهي من كلمات درس Ff (ص١٠٢)."
+            "explain": "frog معناها الضفدع، وهي من كلمات درس Ff (ص١٠٢).",
+            "page": "98"
         },
         {
             "id": "en1-1113",
@@ -3448,7 +3593,8 @@ export const bank: Bank = {
                 "frog"
             ],
             "answer": 0,
-            "explain": "fan معناها المروحة، وهي من كلمات درس Ff (ص١٠٢)."
+            "explain": "fan معناها المروحة، وهي من كلمات درس Ff (ص١٠٢).",
+            "page": "98"
         },
         {
             "id": "en1-1114",
@@ -3481,7 +3627,8 @@ export const bank: Bank = {
                 "Ss"
             ],
             "answer": 0,
-            "explain": "الكلمات الثلاث من درس الحرف Ff (ص١٠١)."
+            "explain": "الكلمات الثلاث من درس الحرف Ff (ص١٠١).",
+            "page": "98"
         },
         {
             "id": "en1-1116",
@@ -3514,7 +3661,8 @@ export const bank: Bank = {
                 "3"
             ],
             "answer": 0,
-            "explain": "تقول ليلى: I can see 2 lions! (ص١٠٤)."
+            "explain": "تقول ليلى: I can see 2 lions! (ص١٠٤).",
+            "page": "104"
         },
         {
             "id": "en1-1118",
@@ -3581,7 +3729,8 @@ export const bank: Bank = {
                 "bike"
             ],
             "answer": 0,
-            "explain": "banana معناها الموز، وهي من كلمات درس Bb (ص١٠٨)."
+            "explain": "banana معناها الموز، وهي من كلمات درس Bb (ص١٠٨).",
+            "page": "108"
         },
         {
             "id": "en1-1122",
@@ -3614,7 +3763,8 @@ export const bank: Bank = {
                 "banana"
             ],
             "answer": 0,
-            "explain": "boy معناها الولد، وهي من كلمات درس Bb (ص١٠٨)."
+            "explain": "boy معناها الولد، وهي من كلمات درس Bb (ص١٠٨).",
+            "page": "108"
         },
         {
             "id": "en1-1124",
@@ -3630,7 +3780,8 @@ export const bank: Bank = {
                 "banana"
             ],
             "answer": 0,
-            "explain": "bike معناها الدراجة، وهي من كلمات درس Bb (ص١٠٨)."
+            "explain": "bike معناها الدراجة، وهي من كلمات درس Bb (ص١٠٨).",
+            "page": "108"
         },
         {
             "id": "en1-1125",
@@ -3646,7 +3797,8 @@ export const bank: Bank = {
                 "lunch"
             ],
             "answer": 0,
-            "explain": "lemon معناها الليمون، وهي من كلمات درس Ll (ص١١٠)."
+            "explain": "lemon معناها الليمون، وهي من كلمات درس Ll (ص١١٠).",
+            "page": "108"
         },
         {
             "id": "en1-1126",
@@ -3662,7 +3814,8 @@ export const bank: Bank = {
                 "lion"
             ],
             "answer": 0,
-            "explain": "lamp معناها المصباح، وهي من كلمات درس Ll (ص١١٠)."
+            "explain": "lamp معناها المصباح، وهي من كلمات درس Ll (ص١١٠).",
+            "page": "108"
         },
         {
             "id": "en1-1127",
@@ -3678,7 +3831,8 @@ export const bank: Bank = {
                 "lunch"
             ],
             "answer": 0,
-            "explain": "leaf معناها الورقة النباتية، وهي من كلمات درس Ll (ص١١٠)."
+            "explain": "leaf معناها الورقة النباتية، وهي من كلمات درس Ll (ص١١٠).",
+            "page": "108"
         },
         {
             "id": "en1-1128",
@@ -3694,7 +3848,8 @@ export const bank: Bank = {
                 "lamp"
             ],
             "answer": 0,
-            "explain": "lunch معناها الغداء، وهي من كلمات درس Ll (ص١١٠)."
+            "explain": "lunch معناها الغداء، وهي من كلمات درس Ll (ص١١٠).",
+            "page": "108"
         },
         {
             "id": "en1-1129",
@@ -3727,7 +3882,8 @@ export const bank: Bank = {
                 "Jj"
             ],
             "answer": 0,
-            "explain": "الكلمات الثلاث من درس الحرف Ll (ص١١٠)."
+            "explain": "الكلمات الثلاث من درس الحرف Ll (ص١١٠).",
+            "page": "108"
         },
         {
             "id": "en1-1131",
@@ -3743,7 +3899,8 @@ export const bank: Bank = {
                 "umbrella"
             ],
             "answer": 0,
-            "explain": "up معناها أعلى، وهي عكس down، ومن كلمات درس Uu (ص١١٧)."
+            "explain": "up معناها أعلى، وهي عكس down، ومن كلمات درس Uu (ص١١٧).",
+            "page": "117"
         },
         {
             "id": "en1-1132",
@@ -3759,7 +3916,8 @@ export const bank: Bank = {
                 "unlock"
             ],
             "answer": 0,
-            "explain": "umbrella معناها الشمسية، وهي من كلمات درس Uu (ص١١٧)."
+            "explain": "umbrella معناها الشمسية، وهي من كلمات درس Uu (ص١١٧).",
+            "page": "117"
         },
         {
             "id": "en1-1133",
@@ -3775,7 +3933,8 @@ export const bank: Bank = {
                 "up"
             ],
             "answer": 0,
-            "explain": "unlock معناها يفتح بالقفل، وهي من كلمات درس Uu (ص١١٧)."
+            "explain": "unlock معناها يفتح بالقفل، وهي من كلمات درس Uu (ص١١٧).",
+            "page": "117"
         },
         {
             "id": "en1-1134",
@@ -3791,7 +3950,8 @@ export const bank: Bank = {
                 "umbrella"
             ],
             "answer": 0,
-            "explain": "under معناها تحت، وهي من كلمات درس Uu (ص١١٧)."
+            "explain": "under معناها تحت، وهي من كلمات درس Uu (ص١١٧).",
+            "page": "117"
         },
         {
             "id": "en1-1135",
@@ -3807,7 +3967,8 @@ export const bank: Bank = {
                 "jeans"
             ],
             "answer": 0,
-            "explain": "jam معناها المربى، وهي من كلمات درس Jj (ص١١٩)."
+            "explain": "jam معناها المربى، وهي من كلمات درس Jj (ص١١٩).",
+            "page": "117"
         },
         {
             "id": "en1-1136",
@@ -3823,7 +3984,8 @@ export const bank: Bank = {
                 "jeans"
             ],
             "answer": 0,
-            "explain": "jacket معناها الجاكيت، وهي من كلمات درس Jj (ص١١٩)."
+            "explain": "jacket معناها الجاكيت، وهي من كلمات درس Jj (ص١١٩).",
+            "page": "117"
         },
         {
             "id": "en1-1137",
@@ -3839,7 +4001,8 @@ export const bank: Bank = {
                 "jar"
             ],
             "answer": 0,
-            "explain": "jellyfish معناها قنديل البحر، وهي من كلمات درس Jj (ص١١٩)."
+            "explain": "jellyfish معناها قنديل البحر، وهي من كلمات درس Jj (ص١١٩).",
+            "page": "117"
         },
         {
             "id": "en1-1138",
@@ -3855,7 +4018,8 @@ export const bank: Bank = {
                 "jeans"
             ],
             "answer": 0,
-            "explain": "jar معناها البرطمان، وهي من كلمات درس Jj (ص١١٩)."
+            "explain": "jar معناها البرطمان، وهي من كلمات درس Jj (ص١١٩).",
+            "page": "117"
         },
         {
             "id": "en1-1139",
@@ -3871,7 +4035,8 @@ export const bank: Bank = {
                 "jam"
             ],
             "answer": 0,
-            "explain": "jeans معناها البنطلون الجينز، وهي من كلمات درس Jj (ص١١٩)."
+            "explain": "jeans معناها البنطلون الجينز، وهي من كلمات درس Jj (ص١١٩).",
+            "page": "117"
         },
         {
             "id": "en1-1140",
@@ -4125,7 +4290,8 @@ export const bank: Bank = {
                 "taste"
             ],
             "answer": 0,
-            "explain": "I can see with my eyes (ص٧٦ و١٢٣)."
+            "explain": "I can see with my eyes (ص٧٦ و١٢٣).",
+            "page": "122"
         },
         {
             "id": "en1-1155",
@@ -4175,7 +4341,8 @@ export const bank: Bank = {
                 "wool"
             ],
             "answer": 0,
-            "explain": "الوحدة الخامسة: The chicken gives us eggs (ص٨٤ و١٢٣)."
+            "explain": "الوحدة الخامسة: The chicken gives us eggs (ص٨٤ و١٢٣).",
+            "page": "122"
         },
         {
             "id": "en1-1158",
