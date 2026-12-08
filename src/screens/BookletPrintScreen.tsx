@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { bookletsApi, type BookletFull } from '../exams/api';
 import { ar } from '../lib/text';
+import { printOrders } from '../lib/print-order.mjs';
 import '../styles/staff-chat.css';
 
 export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => void }) {
@@ -31,6 +32,9 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
     }
 
     const day = new Date(booklet.created_at).toLocaleDateString('ar-EG', { day: 'numeric', month: 'long', year: 'numeric' });
+    // ترتيب الاختيارات في المطبوع ثابت لكل سؤال (نفس الترتيب في كل طبعة)، ومفتاح الإجابة بيتحرك معاه.
+    const ordered = printOrders(booklet.questions.map((question) => ({ key: question.text, options: question.options, answer: question.answer })));
+    const questions = booklet.questions.map((question, index) => ({ ...question, ...ordered[index] }));
 
     return (
         <main className="bk-page">
@@ -53,7 +57,7 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
                 </header>
 
                 <ol className="bk-questions">
-                    {booklet.questions.map((question, index) => (
+                    {questions.map((question, index) => (
                         <li key={index} className="bk-question">
                             <p className="bk-q-text">{question.text}</p>
                             <ul className="bk-options">
@@ -71,7 +75,7 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
                 <section className="bk-key">
                     <h2 className="bk-key-title">مفتاح الإجابة</h2>
                     <ol className="bk-key-list">
-                        {booklet.questions.map((question, index) => (
+                        {questions.map((question, index) => (
                             <li key={index} className="bk-key-row">
                                 <span className="bk-key-n">{ar(index + 1)}</span>
                                 <span className="bk-key-a">{'أبجد'[question.answer] || question.answer + 1}</span>

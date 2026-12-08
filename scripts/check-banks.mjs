@@ -11,6 +11,7 @@
 // ٥. مفيش id مكرر جوه نفس البنك.
 // ٦. مفيش نص سؤال + نفس الاختيارات الأربعة بالحرف متكرر مرتين في نفس البنك.
 // ٧. لو البنك بيحط رقم صفحة الكتاب في الشرح، فكل الشروح لازم يكون فيها رقم صفحة.
+// ٨. ترتيب الاختيارات في المطبوع (نفس دالة الطباعة) ما يطلعش بأكتر من ٤٠٪ من الإجابات على خيار واحد.
 //
 // تحذيرات (بتتطبع وبتتعد، ومش بتوقف البناء):
 // ١١ / تشكيل-وتطويل: اختيارين متطابقين بعد شيل التشكيل والتطويل بس. في بنوك النحو والصرف ده
@@ -21,6 +22,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { printOrders, PRINT_CAP } from '../src/lib/print-order.mjs';
 
 let ts;
 try {
@@ -50,6 +52,7 @@ const CHECK_NAMES = {
     5: 'id مكرر',
     6: 'سؤال مكرر',
     7: 'رقم الصفحة',
+    8: 'توزيع الإجابة في المطبوع',
     11: 'تحذير',
 };
 const WARNING_NAMES = {
@@ -202,6 +205,31 @@ function checkBank(bank) {
             problems.push({ code: 7, index: index + 1, id, where: label, msg: 'البنك بيحط رقم صفحة الكتاب في الشرح، والشرح ده مفيهوش رقم صفحة' });
         }
     });
+
+    // ٨ — توزيع الإجابة في المطبوع: بنعيد نفس الترتيب اللي شاشات الطباعة بتعمله
+    const printed = printOrders(questions.map((question) => ({
+        key: sameText(question?.text),
+        options: Array.isArray(question?.options) ? question.options : [],
+        answer: question?.answer,
+    })));
+    if (printed.length >= 5) {
+        const tally = [0, 0, 0, 0];
+        let counted = 0;
+        printed.forEach((row) => {
+            if (Number.isInteger(row.answer) && row.answer >= 0 && row.answer < 4) {
+                tally[row.answer] += 1;
+                counted += 1;
+            }
+        });
+        const worst = Math.max(...tally);
+        if (counted >= 5 && worst / counted > PRINT_CAP) {
+            problems.push({
+                code: 8,
+                where: 'البنك',
+                msg: 'المطبوع بيطلع فيه ' + Math.round((worst / counted) * 100) + '٪ من الإجابات على خيار واحد (التوزيع: ' + tally.join(' / ') + ')',
+            });
+        }
+    }
 
     return { problems, warnings, total: questions.length, usesPagePattern };
 }

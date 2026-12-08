@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react';
 import { booksApi, type BookFull } from '../exams/api';
 import { ar } from '../lib/text';
+import { printOrders } from '../lib/print-order.mjs';
 import '../styles/staff-chat.css';
 
 const letters = 'أبجد';
@@ -32,6 +33,15 @@ export function BookPrintScreen({ id, onHome }: { id: string; onHome: () => void
     const day = new Date(book.created_at).toLocaleDateString('ar-EG', { day: 'numeric', month: 'long', year: 'numeric' });
     let counter = 0;
     const answers: { n: number; letter: string }[] = [];
+    // ترتيب الاختيارات في المطبوع ثابت لكل سؤال (نفس الترتيب في كل طبعة)، والتوزيع متوازن
+    // على الخيارات في الكتاب كله، ومؤشر الإجابة بيتحرك مع الترتيب الجديد.
+    const chapters = book.items.map((item) => ({ ...item, questions: item.questions.slice() }));
+    const rows = chapters.flatMap((chapter, chapterIndex) =>
+        chapter.questions.map((question, questionIndex) => ({ chapterIndex, questionIndex, question })));
+    const ordered = printOrders(rows.map((row) => ({ key: row.question.text, options: row.question.options, answer: row.question.answer })));
+    rows.forEach((row, index) => {
+        chapters[row.chapterIndex].questions[row.questionIndex] = { ...row.question, ...ordered[index] };
+    });
 
     return (
         <main className="bk-page">
@@ -60,7 +70,7 @@ export function BookPrintScreen({ id, onHome }: { id: string; onHome: () => void
                     </ol>
                 </section>
 
-                {book.items.map((item, chapterIndex) => (
+                {chapters.map((item, chapterIndex) => (
                     <section key={chapterIndex} className="bk-chapter">
                         <h2 className="bk-chapter-title">
                             <span className="bk-chapter-n">{ar(chapterIndex + 1)}</span>
