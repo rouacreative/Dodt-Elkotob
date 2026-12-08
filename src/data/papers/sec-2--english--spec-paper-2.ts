@@ -3,13 +3,13 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     "id": "sec-2--english--spec-paper-2",
     "title": "English (first foreign language) - Second Year Secondary - Term 1 - model paper 2 on the ministry specification",
-    "subject": "اللغة الإنجليزية-لغة أجنبية أولى",
+    "subject": "اللغة الإنجليزية",
     "year": "sec-2",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/English_1_sec_1_2.pdf",
     "minutes": 180,
     "kind": "ours",
     "skipped": null,
-    "note": "Model paper 2, not issued by the ministry, built on the same printed table as paper 1. Printed table: 30 marks, 3 hours (180 minutes). Sections as printed: A Vocabulary and Structure, B Reading 7, C Translation 4, D The Novel 3, E Writing 8. The table prints A as '(14 Marks)', but its own two items are 2 + 6 = 8, and 8+7+4+3+8 = 30, the printed total, so I used 8 and note the misprint here. Question count, 30: 2 (multiple response, half a mark per correct option) + 12 (half a mark each) + 7 + 2 translation + 3 novel + 3 rewrite + 1 writing task; marks 2+6+7+4+3+3+5 = 30. The table does not print the word booklet. The two multiple-response items have five options and two correct answers, which the site's single-answer field cannot hold, so their options sit in the question text and the correct pair is in the model answer. Paper 2 uses different material from paper 1: vocabulary and structure from Units 2, 4 and 6, the reading passage is the book's own text on p.80 about soft skills, 230 words, inside the printed 220-250 range (paper 1 used p.62), and the novel questions are on chapters 3, 4 and 6 (paper 1 used chapters 1 and 2). Every item carries its page in the student book, and the reading passage is the book's own text, not an invented one. Page numbers are the book's own pages.",
+    "note": "Model paper 2, not issued by the ministry, built on the same printed table as paper 1. Printed table: 30 marks, 3 hours (180 minutes). Sections as printed: A Vocabulary and Structure, B Reading 7, C Translation 4, D The Novel 3, E Writing 8. The table prints A as '(14 Marks)', but its own two items are 2 + 6 = 8, and 8+7+4+3+8 = 30, the printed total, so I used 8 and note the misprint here. Question count, 30: 2 (multiple response, half a mark per correct option) + 12 (half a mark each) + 7 + 2 translation + 3 novel + 3 rewrite + 1 writing task; marks 2+6+7+4+3+3+5 = 30. The table does not print the word booklet. The two multiple-response items have five options and two correct answers, which the site's single-answer field cannot hold, so their five options sit in the question text and in the options field, and the correct pair is in the model answer, because the site's single-answer field cannot hold two answers. Paper 2 uses different material from paper 1: vocabulary and structure from Units 2, 4 and 6, the reading passage is the book's own text on p.80 about soft skills, 230 words, inside the printed 220-250 range (paper 1 used p.62), and the novel questions are on chapters 3, 4 and 6 (paper 1 used chapters 1 and 2). Every item carries its page in the student book, and the reading passage is the book's own text, not an invented one. Page numbers are the book's own pages.",
     "sections": [
         {
             "title": "A. Vocabulary and Structure",
@@ -37,33 +37,53 @@ export const paper: ModelPaper = {
             "n": 1,
             "text": "Choose the TWO correct answers out of the FIVE options given. Choose the two words closest in meaning to \"commitment\": a) dedication  b) devotion  c) neglect  d) indifference  e) laziness",
             "image": null,
-            "options": [],
+            "options": [
+                "dedication",
+                "devotion",
+                "neglect",
+                "indifference",
+                "laziness"
+            ],
             "answer": null,
             "why": "Vocabulary 'commitment' = 'staying dedicated and working hard to achieve something, even when it is difficult', Unit 2 Lesson 1 word list, book p.21.",
             "passage": null,
-            "scored": false,
+            "scored": true,
             "type": "mrq",
             "level": null,
             "modelAnswer": "a and b (dedication, devotion).",
             "passageId": null,
             "marks": 1,
-            "section": "A. Vocabulary and Structure"
+            "section": "A. Vocabulary and Structure",
+            "answers": [
+                0,
+                1
+            ]
         },
         {
             "n": 2,
             "text": "Choose the TWO correct answers out of the FIVE options given. Choose the two words opposite in meaning to \"boost\": a) increase  b) reduce  c) weaken  d) raise  e) improve",
             "image": null,
-            "options": [],
+            "options": [
+                "increase",
+                "reduce",
+                "weaken",
+                "raise",
+                "improve"
+            ],
             "answer": null,
             "why": "Vocabulary 'boost', Unit 2 Lesson 4, book p.26 (villages need support to boost their industries); boost / reduce, weaken are the opposites.",
             "passage": null,
-            "scored": false,
+            "scored": true,
             "type": "mrq",
             "level": null,
             "modelAnswer": "b and c (reduce, weaken).",
             "passageId": null,
             "marks": 1,
-            "section": "A. Vocabulary and Structure"
+            "section": "A. Vocabulary and Structure",
+            "answers": [
+                1,
+                2
+            ]
         },
         {
             "n": 3,
