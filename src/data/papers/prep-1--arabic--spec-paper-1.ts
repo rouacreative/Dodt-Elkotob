@@ -6,7 +6,7 @@ export const paper: ModelPaper = {
     "title": "اللغة العربية — الصف الأول الإعدادي — ورقة على جدول المواصفات الرسمي",
     "subject": "اللغة العربية",
     "year": "prep-1",
-    "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Arabic_prep_all.pdf | الكتاب: https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Arabic_Prep1_T1.pdf",
+    "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Arabic_prep_all.pdf",
     "minutes": 150,
     "sections": [
         {
