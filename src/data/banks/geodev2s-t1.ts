@@ -8001,7 +8001,7 @@ export const bank: Bank = {
         },
         {
             id: "geodev2s-t1-u4-u4-u4-84",
-            image: "/figs/geodev2s-p100-u4-84-hdi-map.png",
+            image: "/figs/geodev2s-p100-u4-84-hdi-key.png",
             unit: "الوحدة الرابعة: جغرافية التنمية البشرية",
             lesson: "مؤشرات التنمية البشرية",
             topic: "مستويات التنمية البشرية",

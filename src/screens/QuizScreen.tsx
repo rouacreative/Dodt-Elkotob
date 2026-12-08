@@ -8,6 +8,13 @@ import { copyText } from '../lib/routes';
 import { loadDraft, saveDraft } from '../lib/drafts';
 
 // ساعة صغيرة في شريط الوقت، عشان الطالب يفرّق بين المؤقت والعداد.
+// رقم الصفحة بيتخزن بصيغ مختلفة («ص٨٣» أو «٣» أو 164)؛ بنظهر الأرقام بس، ولو مفيش رقم مبنظهرش حاجة.
+function pageLabel(page: unknown): string {
+    const digits = String(page ?? '').replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).replace(/[^\d–\-]/g, '').replace(/^[–\-]+|[–\-]+$/g, '');
+    if (!/\d/.test(digits)) return '';
+    return digits.replace(/-/g, '–').replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[Number(d)]);
+}
+
 function ClockIcon() {
     return <svg className="ex-clock-i" viewBox="0 0 24 24" aria-hidden="true">
         <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" strokeWidth="2" />
@@ -147,9 +154,9 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             <span>الإجابة والشرح من دودة الكتب</span>
                         </p>
                         : null}
-                    {mode !== 'paper' && q.page
+                    {mode !== 'paper' && pageLabel(q.page)
                         ? <p className="ex-src">
-                            <span className="ex-chip is-page">صفحة {ar(Number(q.page))} من كتاب الوزارة</span>
+                            <span className="ex-chip is-page">صفحة {pageLabel(q.page)} من كتاب الوزارة</span>
                         </p>
                         : null}
                     <section className="ex-paper">
