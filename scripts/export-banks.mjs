@@ -55,6 +55,7 @@ for (const file of fs.readdirSync(srcDir).filter((name) => name.endsWith('.ts') 
         explain: question.explain || '',
         page: question.page || '',
         type: question.type || 'mcq',
+        ...(question.image ? { image: question.image } : {}),
     }));
     total += questions.length;
     fs.writeFileSync(
