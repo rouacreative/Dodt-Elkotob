@@ -10676,6 +10676,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1567",
+            "image": "/figs/math2p-t1-p73-q1568-quadrilateral.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٢: نظرية فيثاغورس وعكسها",
             "topic": "تطبيقات",
@@ -12690,6 +12691,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1692",
+            "image": "/figs/math2p-t1-p94-q1691.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12819,6 +12821,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1700",
+            "image": "/figs/math2p-t1-p96-q1701-tower.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات حياتية",
