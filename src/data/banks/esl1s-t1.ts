@@ -1464,7 +1464,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "سارة ردّت على علي بـ «Nice to meet you, too» زي ما في الحوار. (ص٧)",
-            "page": "ص٧"
+            "page": "٧"
         },
         {
             "id": "eng2nd1s-802",
@@ -1481,7 +1481,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "علي سأل سارة «How old are you?» بعد ما عرف اسمها، يعني سألها عن سنها. (ص٧)",
-            "page": "ص٧"
+            "page": "٧"
         },
         {
             "id": "eng2nd1s-803",
@@ -1498,7 +1498,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ترتيب السؤال عن السن: أداة الاستفهام How ثم old ثم are ثم you. (ص٧)",
-            "page": "ص٧"
+            "page": "٧"
         },
         {
             "id": "eng2nd1s-804",
@@ -1515,7 +1515,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الصيغة الصحيحة للتحية عند أول لقاء هي «Nice to meet you!». (ص٧)",
-            "page": "ص٧"
+            "page": "٧"
         },
         {
             "id": "eng2nd1s-805",
@@ -1532,7 +1532,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في تمرين الكلمات: «Good morning, teacher!» لأننا بنحيّي المدرس في الصبح. (ص٨)",
-            "page": "ص٨"
+            "page": "٨"
         },
         {
             "id": "eng2nd1s-806",
@@ -1549,7 +1549,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "السؤال عن السن بيبقى «How old are you?». (ص٨)",
-            "page": "ص٨"
+            "page": "٨"
         },
         {
             "id": "eng2nd1s-807",
@@ -1566,7 +1566,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الملاحظة في الدرس بتقول إن التحية بتخليك حاسس بالودّ وبتساعدك تبدأ السنة بسعادة. (ص٧)",
-            "page": "ص٧"
+            "page": "٧"
         },
         {
             "id": "eng2nd1s-808",
@@ -1583,7 +1583,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "القاعدة في الدرس: are مع you وwe وthey، وam مع I، وis مع he/she/it. (ص١٠)",
-            "page": "ص١٠"
+            "page": "١٠"
         },
         {
             "id": "eng2nd1s-809",
@@ -1600,7 +1600,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كلمة it مفرد، فبنستخدم معاها is: «It is a book». (ص١٠)",
-            "page": "ص١٠"
+            "page": "١٠"
         },
         {
             "id": "eng2nd1s-810",
@@ -1617,7 +1617,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الإجابة القصيرة المنفية لسؤال بـ is بتكون «No, she isn’t» زي ما في جدول الدرس. (ص١٠)",
-            "page": "ص١٠"
+            "page": "١٠"
         },
         {
             "id": "eng2nd1s-811",
@@ -1634,7 +1634,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "السؤال بدأ بـ Are، فالإجابة القصيرة المثبتة بتكون «Yes, they are». (ص١٠)",
-            "page": "ص١٠"
+            "page": "١٠"
         },
         {
             "id": "eng2nd1s-812",
@@ -1651,7 +1651,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "في تمرين المطابقة: classmates = students in the same class. (ص٩)",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "eng2nd1s-813",
@@ -1668,7 +1668,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطابقة في الدرس: Goodbye! = a word you say when you leave a place. (ص٩)",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "eng2nd1s-814",
@@ -1685,7 +1685,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "مع I بنستخدم am، وفي السؤال بتتقدم على الفاعل: «Am I in the right classroom?». (ص١٠)",
-            "page": "ص١٠"
+            "page": "١٠"
         },
         {
             "id": "eng2nd1s-815",
@@ -1702,7 +1702,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "مونا بتقول في آخر النص «I love my blue bag!» يعني شنطتها لونها أزرق. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "eng2nd1s-816",
@@ -1719,7 +1719,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "المدرس بيقول: «Please sit down and open your book». (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "eng2nd1s-817",
@@ -1736,7 +1736,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من أصوات الدرس: pl في please وplay، بينما class بتبدأ بـ cl. (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "eng2nd1s-818",
@@ -1753,7 +1753,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الحرف b في book وbag وboy، أما pen وpage فبيبدأوا بصوت p. (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "eng2nd1s-819",
@@ -1770,7 +1770,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من صندوق الكلمات في التمرين: «I read my book every day». (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "eng2nd1s-820",
@@ -1787,7 +1787,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "اللي بيساعدنا نتعلّم هو المدرس، زي ما في تمرين إكمال الجمل. (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "eng2nd1s-821",
@@ -1804,7 +1804,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "التعبير المخصص للإجابة عن سؤال شنطة المدرسة هو «In my school bag, I have…». (ص١٣)",
-            "page": "ص١٣"
+            "page": "١٣"
         },
         {
             "id": "eng2nd1s-822",
@@ -1821,7 +1821,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "التعريف في الدرس بيقول إن الناس بتشارك اسمها وبلدها واللغات اللي بتتكلمها واللي بتحبه في ثقافتها. (ص١٤)",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "eng2nd1s-823",
@@ -1838,7 +1838,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "المطابقة: language = words people use to speak and communicate. (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "eng2nd1s-824",
@@ -1855,7 +1855,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "المطابقة: social media = websites or apps to talk and share with people. (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "eng2nd1s-825",
@@ -1872,7 +1872,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطابقة: countries = places where people live (like Egypt). (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "eng2nd1s-826",
@@ -1889,7 +1889,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "سارة بتختم البوست بـ «Tell me about your country!» يعني بتدعوهم يحكوا لها عن بلدهم. (ص١٤)",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "eng2nd1s-827",
@@ -1906,7 +1906,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نصيحة الكتابة بتقول استخدم نقطة (.) في آخر الجمل. (ص١٦)",
-            "page": "ص١٦"
+            "page": "١٦"
         },
         {
             "id": "eng2nd1s-828",
@@ -1923,7 +1923,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "النصيحة بتنص على كتابة حروف كبيرة في البداية زي I وMy. (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "eng2nd1s-829",
@@ -1940,7 +1940,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في تمرين إكمال بوست أليس: «I am a student». (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "eng2nd1s-830",
@@ -1957,7 +1957,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أليس بتقول إنها بتتكلم الفرنسية: «I speak French». (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "eng2nd1s-831",
@@ -1974,7 +1974,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "فريدة بتقول إنها في الصبح بتغسل سنانها وبتاكل فطارها. (ص١٩)",
-            "page": "ص١٩"
+            "page": "١٩"
         },
         {
             "id": "eng2nd1s-832",
@@ -1991,7 +1991,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من صندوق الكلمات: «I study my lessons in my room». (ص٢٠)",
-            "page": "ص٢٠"
+            "page": "٢٠"
         },
         {
             "id": "eng2nd1s-833",
@@ -2008,7 +2008,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "بنروح المدرسة في الصبح: «In the morning, I go to school». (ص٢٠)",
-            "page": "ص٢٠"
+            "page": "٢٠"
         },
         {
             "id": "eng2nd1s-834",
@@ -2025,7 +2025,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "بننام في الليل، فالكلمة المناسبة هي night. (ص٢٠)",
-            "page": "ص٢٠"
+            "page": "٢٠"
         },
         {
             "id": "eng2nd1s-835",
@@ -2042,7 +2042,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بنلعب كورة، فالفعل هو play: «I play football with my friends». (ص٢٠)",
-            "page": "ص٢٠"
+            "page": "٢٠"
         },
         {
             "id": "eng2nd1s-836",
@@ -2059,7 +2059,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بنشاهد التلفزيون بفعل watch: «I watch TV with my family». (ص٢٠)",
-            "page": "ص٢٠"
+            "page": "٢٠"
         },
         {
             "id": "eng2nd1s-837",
@@ -2076,7 +2076,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "فريدة بتختم النص بـ «I like my daily routine!» يعني هي مبسوطة بروتينها. (ص١٩)",
-            "page": "ص١٩"
+            "page": "١٩"
         },
         {
             "id": "eng2nd1s-838",
@@ -2093,7 +2093,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "المطابقة في الدرس: screen time = time you spend looking at a screen. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "eng2nd1s-839",
@@ -2110,7 +2110,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطابقة: chat = to talk with friends online. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "eng2nd1s-840",
@@ -2127,7 +2127,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المطابقة: search = to look for information. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "eng2nd1s-841",
@@ -2144,7 +2144,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "المطابقة: internet = a worldwide network that connects people and computers. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "eng2nd1s-842",
@@ -2161,7 +2161,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "مع she بنستخدم doesn’t وبعدها الفعل في صورته الأساسية: «She doesn’t like milk». (ص٢٣)",
-            "page": "ص٢٣"
+            "page": "٢٣"
         },
         {
             "id": "eng2nd1s-843",
@@ -2178,7 +2178,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مع they بنستخدم الفعل الأساسي من غير s: «They go to school every day». (ص٢٣)",
-            "page": "ص٢٣"
+            "page": "٢٣"
         },
         {
             "id": "eng2nd1s-844",
@@ -2195,7 +2195,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نصيحة الكتابة: جمل قصيرة بسيطة بترتيب فاعل + فعل + مفعول وفكرة واحدة في كل جملة. (ص٢٣)",
-            "page": "ص٢٣"
+            "page": "٢٣"
         },
         {
             "id": "eng2nd1s-845",
@@ -2212,7 +2212,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص بيقول إنه بيمشي ويعمل تمارين في النادي مع عيلته كل جمعة. (ص٢٤)",
-            "page": "ص٢٤"
+            "page": "٢٤"
         },
         {
             "id": "eng2nd1s-846",
@@ -2229,7 +2229,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "من الاختيارات في التمرين: العيلة بتركض في النادي، فالإجابة runs. (ص٢٥)",
-            "page": "ص٢٥"
+            "page": "٢٥"
         },
         {
             "id": "eng2nd1s-847",
@@ -2246,7 +2246,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص بيقول إنه بيحب يعمل أنشطة ممتعة مع صحابه. (ص٢٤)",
-            "page": "ص٢٤"
+            "page": "٢٤"
         },
         {
             "id": "eng2nd1s-848",
@@ -2263,7 +2263,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "التعريف في الدرس: CVCC كلمة من أربع حروف بترتيب ساكن + متحرك + ساكن + ساكن. (ص٢٥)",
-            "page": "ص٢٥"
+            "page": "٢٥"
         },
         {
             "id": "eng2nd1s-849",
@@ -2280,7 +2280,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "milk بتتكوّن m-i-l-k يعني ساكن + متحرك + ساكن + ساكن، وده مثال الدرس. (ص٢٥)",
-            "page": "ص٢٥"
+            "page": "٢٥"
         },
         {
             "id": "eng2nd1s-850",
@@ -2297,7 +2297,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "قاعدة الدرس: في بعض الأفعال زي relax وbegin وarrive النبر على المقطع التاني. (ص٢٥)",
-            "page": "ص٢٥"
+            "page": "٢٥"
         },
         {
             "id": "eng2nd1s-851",
@@ -2314,7 +2314,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من أمثلة الدرس: beGIN بنبر على المقطع التاني زي reLAX وarRIVE. (ص٢٥)",
-            "page": "ص٢٥"
+            "page": "٢٥"
         },
         {
             "id": "eng2nd1s-852",
@@ -2331,7 +2331,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من صندوق الكلمات: «I do exercises in the club». (ص٢٥)",
-            "page": "ص٢٥"
+            "page": "٢٥"
         },
         {
             "id": "eng2nd1s-853",
@@ -2348,7 +2348,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "حبيبة بتقول إنها بتشرب مية وبتعمل تمارين لمدة عشر دقايق كل صبح. (ص٢٦)",
-            "page": "ص٢٦"
+            "page": "٢٦"
         },
         {
             "id": "eng2nd1s-854",
@@ -2365,7 +2365,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "حبيبة بتصحى السابعة وبتقول إنها مش بتبص على تليفونها أول حاجة. (ص٢٦)",
-            "page": "ص٢٦"
+            "page": "٢٦"
         },
         {
             "id": "eng2nd1s-855",
@@ -2382,7 +2382,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطابقة: rule = something you must follow. (ص٢٧)",
-            "page": "ص٢٧"
+            "page": "٢٧"
         },
         {
             "id": "eng2nd1s-856",
@@ -2399,7 +2399,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المطابقة: check = to look at something to get information. (ص٢٧)",
-            "page": "ص٢٧"
+            "page": "٢٧"
         },
         {
             "id": "eng2nd1s-857",
@@ -2416,7 +2416,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "المطابقة: smartphone = a phone that can use apps and the internet. (ص٢٧)",
-            "page": "ص٢٧"
+            "page": "٢٧"
         },
         {
             "id": "eng2nd1s-858",
@@ -2433,7 +2433,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "مع she في المضارع البسيط بنضيف es للفعل: «She goes to school every day». (ص٢٨)",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "eng2nd1s-859",
@@ -2450,7 +2450,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مع I بنستخدم don’t وبعدها الفعل الأساسي: «I don’t use my phone at night». (ص٢٨)",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "eng2nd1s-860",
@@ -2467,7 +2467,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نصيحة كتابة البوست بتقول ابدأ بعنوان، وبعدها مقدمة قصيرة. (ص٢٧)",
-            "page": "ص٢٧"
+            "page": "٢٧"
         },
         {
             "id": "eng2nd1s-861",
@@ -2484,7 +2484,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "أحمد بيقول إنه في المعمل بيعمل تجارب. (ص٣٠)",
-            "page": "ص٣٠"
+            "page": "٣٠"
         },
         {
             "id": "eng2nd1s-862",
@@ -2501,7 +2501,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أحمد بيقول إنه بيقرأ كتب في المكتبة. (ص٣٠)",
-            "page": "ص٣٠"
+            "page": "٣٠"
         },
         {
             "id": "eng2nd1s-863",
@@ -2518,7 +2518,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "المطابقة: math = learning about numbers and calculations. (ص٣٢)",
-            "page": "ص٣٢"
+            "page": "٣٢"
         },
         {
             "id": "eng2nd1s-864",
@@ -2535,7 +2535,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "المطابقة: science = learning about nature. (ص٣٢)",
-            "page": "ص٣٢"
+            "page": "٣٢"
         },
         {
             "id": "eng2nd1s-865",
@@ -2552,7 +2552,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطابقة: computer lab = a room with computers for learning. (ص٣٢)",
-            "page": "ص٣٢"
+            "page": "٣٢"
         },
         {
             "id": "eng2nd1s-866",
@@ -2569,7 +2569,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المطابقة: experiment = a test to discover something. (ص٣٢)",
-            "page": "ص٣٢"
+            "page": "٣٢"
         },
         {
             "id": "eng2nd1s-867",
@@ -2586,7 +2586,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نصايح القراءة بتقول اقرأ بهدوء واستخدم صباعك إنه يتبع الكلمات. (ص٣١)",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "eng2nd1s-868",
@@ -2603,7 +2603,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "المطابقة: project = a piece of work you do to learn about something. (ص٣٣)",
-            "page": "ص٣٣"
+            "page": "٣٣"
         },
         {
             "id": "eng2nd1s-869",
@@ -2620,7 +2620,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطابقة: research = finding information. (ص٣٣)",
-            "page": "ص٣٣"
+            "page": "٣٣"
         },
         {
             "id": "eng2nd1s-870",
@@ -2637,7 +2637,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المطابقة: coding = writing computer instructions. (ص٣٣)",
-            "page": "ص٣٣"
+            "page": "٣٣"
         },
         {
             "id": "eng2nd1s-871",
@@ -2654,7 +2654,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "المطابقة: digital learning = learning with computers. (ص٣٣)",
-            "page": "ص٣٣"
+            "page": "٣٣"
         },
         {
             "id": "eng2nd1s-872",
@@ -2671,7 +2671,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "السؤال بدأ بـ Does، فالإجابة القصيرة بتكون «Yes, she does». (ص٣٤)",
-            "page": "ص٣٤"
+            "page": "٣٤"
         },
         {
             "id": "eng2nd1s-873",
@@ -2688,7 +2688,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "السؤال بدأ بـ Do، فالإجابة القصيرة «Yes, I do». (ص٣٤)",
-            "page": "ص٣٤"
+            "page": "٣٤"
         },
         {
             "id": "eng2nd1s-874",
@@ -2705,7 +2705,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بنستخدم Does مع he وshe وit، أما you فبتاخد Do. (ص٣٤)",
-            "page": "ص٣٤"
+            "page": "٣٤"
         },
         {
             "id": "eng2nd1s-875",
@@ -2722,7 +2722,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من أمثلة الدرس: st في stand وstay وstar. (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "eng2nd1s-876",
@@ -2739,7 +2739,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "tr في truck وtrip وtravel، زي ما في تمرين النطق. (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "eng2nd1s-877",
@@ -2756,7 +2756,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "dr في dress وdrop وdream، زي ما في تمرين النطق. (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "eng2nd1s-878",
@@ -2773,7 +2773,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "التعريف في الدرس: العناقيد الصوتية هي ساكنين مع بعض في بداية الكلمة. (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "eng2nd1s-879",
@@ -2790,7 +2790,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من تمرين النطق: «I drink water after class». (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "eng2nd1s-880",
@@ -2807,7 +2807,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "من نفس التمرين: «I draw in the classroom». (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "eng2nd1s-881",
@@ -2824,7 +2824,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "التعبير المقترح في الدرس للتأكيد على أهمية حاجة هو «It is important to…». (ص٣٨)",
-            "page": "ص٣٨"
+            "page": "٣٨"
         },
         {
             "id": "eng2nd1s-882",
@@ -2841,7 +2841,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من تمرين العناقيد: «I am a student and I study at school». (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "eng2nd1s-883",
@@ -2858,7 +2858,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "خانة الموضوع في الإيميل مكتوب فيها «My school day». (ص٣٩)",
-            "page": "ص٣٩"
+            "page": "٣٩"
         },
         {
             "id": "eng2nd1s-884",
@@ -2875,7 +2875,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الإيميل مبعوت لـ basim@egyschool.com، يعني باسم. (ص٣٩)",
-            "page": "ص٣٩"
+            "page": "٣٩"
         },
         {
             "id": "eng2nd1s-885",
@@ -2892,7 +2892,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطابقة: serve lunch = to give someone food. (ص٤٠)",
-            "page": "ص٤٠"
+            "page": "٤٠"
         },
         {
             "id": "eng2nd1s-886",
@@ -2909,7 +2909,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المطابقة: bow = to bend your body to show respect. (ص٤٠)",
-            "page": "ص٤٠"
+            "page": "٤٠"
         },
         {
             "id": "eng2nd1s-887",
@@ -2926,7 +2926,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "المطابقة: join = to be part of a group. (ص٤٠)",
-            "page": "ص٤٠"
+            "page": "٤٠"
         },
         {
             "id": "eng2nd1s-888",
@@ -2943,7 +2943,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "كين بيختم الإيميل بـ «Best wishes» وبعده اسمه. (ص٣٩)",
-            "page": "ص٣٩"
+            "page": "٣٩"
         },
         {
             "id": "eng2nd1s-889",
@@ -2960,7 +2960,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نصيحة كتابة الإيميل: اختم بتحية زي Best wishes أو See you واكتب اسمك في الآخر. (ص٤١)",
-            "page": "ص٤١"
+            "page": "٤١"
         },
         {
             "id": "eng2nd1s-890",
@@ -2977,7 +2977,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النصيحة بتقول اسأل عن الشخص بـ «How are you?» بعد التحية. (ص٤١)",
-            "page": "ص٤١"
+            "page": "٤١"
         }
     ]
 };

@@ -982,7 +982,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من تمرين المطابقة: community هي مجموعة ناس بتعيش أو بتشتغل مع بعض في نفس المكان (ص٣٧).",
-            "page": "",
             "id": "en6-t1-961"
         },
         {
@@ -998,7 +997,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "vehicles هي وسائل الانتقال زي العربيات والأتوبيسات والعجل (ص٣٧).",
-            "page": "",
             "id": "en6-t1-962"
         },
         {
@@ -1014,7 +1012,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "emergency هي موقف مفاجئ محتاج مساعدة سريعة (ص٣٧).",
-            "page": "",
             "id": "en6-t1-963"
         },
         {
@@ -1030,7 +1027,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "brave معناها إن الشخص مش خايف يعمل حاجات صعبة أو مخيفة (ص٣٧).",
-            "page": "",
             "id": "en6-t1-964"
         },
         {
@@ -1046,7 +1042,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من تمرين المطابقة: control معناها إنك تخلي حاجة تحصل أو توقف (ص٣٧).",
-            "page": "",
             "id": "en6-t1-965"
         },
         {
@@ -1062,7 +1057,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المعماري (architect) هو اللي بيصمم المباني (ص٣٧).",
-            "page": "",
             "id": "en6-t1-966"
         },
         {
@@ -1078,7 +1072,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الترزي (tailor) هو اللي بيعمل ويصلح الهدوم (ص٣٧).",
-            "page": "",
             "id": "en6-t1-967"
         },
         {
@@ -1094,7 +1087,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "موظف التوصيل (delivery person) هو اللي بيوصل الأكل والطرود (ص٣٧–٣٩).",
-            "page": "",
             "id": "en6-t1-968"
         },
         {
@@ -1110,7 +1102,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "عمال النظافة (street cleaners) هما اللي بيحافظوا على نظافة الشوارع وجمال المدينة (ص٣٩).",
-            "page": "",
             "id": "en6-t1-969"
         },
         {
@@ -1126,7 +1117,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "مهندسو الموارد المائية (water resources engineers) بيتأكدوا إن الناس بتوصلها مياه نظيفة (ص٣٩).",
-            "page": "",
             "id": "en6-t1-970"
         },
         {
@@ -1142,7 +1132,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الميكانيكي بيصلح العربيات والمركبات (vehicles) (ص٣٩).",
-            "page": "",
             "id": "en6-t1-971"
         },
         {
@@ -1158,7 +1147,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "شرطي المرور بيساعد الناس تعدي الشارع (ص٣٩).",
-            "page": "",
             "id": "en6-t1-972"
         },
         {
@@ -1174,7 +1162,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الترزي هو اللي صلح الفستان القديم (ص٣٩).",
-            "page": "",
             "id": "en6-t1-973"
         },
         {
@@ -1190,7 +1177,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المسعف (paramedic) بيساعد الناس في الحالات الطارئة (emergency) (ص٣٩).",
-            "page": "",
             "id": "en6-t1-974"
         },
         {
@@ -1206,7 +1192,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "عمال النظافة بيساعدوا المدينة تفضل جميلة (ص٣٩).",
-            "page": "",
             "id": "en6-t1-975"
         },
         {
@@ -1222,7 +1207,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس بيقول إن كل وظيفة مهمة (important) وليها قيمة (ص٣٩).",
-            "page": "",
             "id": "en6-t1-976"
         },
         {
@@ -1238,7 +1222,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "can بييجي بعد الفاعل وقبل الفعل في المصدر: I can play football outside (ص٤١).",
-            "page": "",
             "id": "en6-t1-977"
         },
         {
@@ -1254,7 +1237,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الترتيب الصحيح: She's able to speak very well (ص٤١).",
-            "page": "",
             "id": "en6-t1-978"
         },
         {
@@ -1270,7 +1252,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في السؤال بندي can في الأول وبعدها الفاعل: Can they clean the room today? (ص٤١).",
-            "page": "",
             "id": "en6-t1-979"
         },
         {
@@ -1286,7 +1267,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الترتيب: They are able to sing beautifully (ص٤١).",
-            "page": "",
             "id": "en6-t1-980"
         },
         {
@@ -1302,7 +1282,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النفي من can هو can't: She can't walk to school (ص٤١).",
-            "page": "",
             "id": "en6-t1-981"
         },
         {
@@ -1318,7 +1297,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصيغة الصحيحة: am able to + الفعل في المصدر (ص٤١).",
-            "page": "",
             "id": "en6-t1-982"
         },
         {
@@ -1334,7 +1312,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصيغة: is able to + فعل، فالكلمة الناقصة هي able (ص٤١).",
-            "page": "",
             "id": "en6-t1-983"
         },
         {
@@ -1350,7 +1327,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "peck معناها إن الطاير يضرب أو يلتقط حاجة بمنقاره (ص٤٢).",
-            "page": "",
             "id": "en6-t1-984"
         },
         {
@@ -1366,7 +1342,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "التيب بيقول إن الـ moral هي الدرس أو الرسالة اللي بنتعلمها من القصة (ص٤٢).",
-            "page": "",
             "id": "en6-t1-985"
         },
         {
@@ -1382,7 +1357,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تمرين ص٤٢ بيقول إن الصبار بينمو في الصحراء (ص٤٢).",
-            "page": "",
             "id": "en6-t1-986"
         },
         {
@@ -1398,7 +1372,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الشوك حاد (sharp) وعشان كده مش ممكن نلمسه (ص٤٢).",
-            "page": "",
             "id": "en6-t1-987"
         },
         {
@@ -1414,7 +1387,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "التعريف بيقول إن البتلات هي الأجزاء الناعمة الملونة اللي بتحيط بمركز الزهرة (ص٤٢).",
-            "page": "",
             "id": "en6-t1-988"
         },
         {
@@ -1430,7 +1402,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "peck بتحصل بمنقار الطاير (ص٤٢).",
-            "page": "",
             "id": "en6-t1-989"
         },
         {
@@ -1446,7 +1417,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "التيب بيقول إن القصة الأخلاقية بتعلمنا الفرق بين الصح والغلط وتساعدنا نفكر إزاي نتصرف (ص٤٢).",
-            "page": "",
             "id": "en6-t1-990"
         },
         {
@@ -1462,7 +1432,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة بتقول إن الوردة كانت فخورة بشكلها وافتكرت إنها أهم نبتة في الصحراء (ص٤٣).",
-            "page": "",
             "id": "en6-t1-991"
         },
         {
@@ -1478,7 +1447,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة بتوصف الصبار إنه قديم وخشن ومغطى بشوك طويل حاد ومفيهوش زهور (ص٤٣).",
-            "page": "",
             "id": "en6-t1-992"
         },
         {
@@ -1494,7 +1462,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الوردة كانت بتتريق على الصبار وتقوله إنه قبيح (ص٤٣).",
-            "page": "",
             "id": "en6-t1-993"
         },
         {
@@ -1510,7 +1477,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة بتقول إن الصبار عمره ما رد عليها بكلام وحش (ص٤٣).",
-            "page": "",
             "id": "en6-t1-994"
         },
         {
@@ -1526,7 +1492,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة بتقول إن صيف جه كان أحر من العادة والشمس قوية والصحراء بقت أنشف (ص٤٣).",
-            "page": "",
             "id": "en6-t1-995"
         },
         {
@@ -1542,7 +1507,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الوردة بدأت تفقد لونها وبتلاتها بقت ناشفة وضعيفة (ص٤٣).",
-            "page": "",
             "id": "en6-t1-996"
         },
         {
@@ -1558,7 +1522,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الطاير نقر الصبار وشرب مية من جواه ورجع refreshed (ص٤٣).",
-            "page": "",
             "id": "en6-t1-997"
         },
         {
@@ -1574,7 +1537,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الوردة اتحرجت لما عرفت إن الصبار اللي كانت بتتريق عليه هو اللي قوي وساعدها (ص٤٣).",
-            "page": "",
             "id": "en6-t1-998"
         },
         {
@@ -1590,7 +1552,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في النهاية الوردة اتعلمت إنها ما تحكمش على حد بشكله (ص٤٣).",
-            "page": "",
             "id": "en6-t1-999"
         },
         {
@@ -1606,7 +1567,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "precious يعني ثمين جدًا وحاجة لازم نحميها (ص٨٧).",
-            "page": "",
             "id": "en6-t1-1000"
         },
         {
@@ -1622,7 +1582,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "resources هي الأشياء الطبيعية اللي بنستخدمها زي المية والهوا والطاقة (ص٨٧).",
-            "page": "",
             "id": "en6-t1-1001"
         },
         {
@@ -1638,7 +1597,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "curious يعني عايز يعرف ويتعلم أكتر (ص٨٧).",
-            "page": "",
             "id": "en6-t1-1002"
         },
         {
@@ -1654,7 +1612,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "cheerful يعني مبسوط وإيجابي ومبتسم (ص٨٧).",
-            "page": "",
             "id": "en6-t1-1003"
         },
         {
@@ -1670,7 +1627,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "fix يعني يصلّح حاجة بايظة (ص٨٧).",
-            "page": "",
             "id": "en6-t1-1004"
         },
         {
@@ -1686,7 +1642,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "mini-challenges هي مسابقات صغيرة وممتعة عشان نشوف مين يقدر يعمل الحاجة أحسن (ص٨٧).",
-            "page": "",
             "id": "en6-t1-1005"
         },
         {
@@ -1702,7 +1657,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "أصحاب القصة التلاتة هما Noor و Ahmed و Farida (ص٨٨).",
-            "page": "",
             "id": "en6-t1-1006"
         },
         {
@@ -1718,7 +1672,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة بتقول إن حنفية في حمام المدرسة فضلت تنقّط حتى لما محدش بيستخدمها (ص٨٨).",
-            "page": "",
             "id": "en6-t1-1007"
         },
         {
@@ -1734,7 +1687,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المية كانت بتفيض من ماسورة مكسورة وتعمل برك صغيرة جنب الممشى (ص٨٨).",
-            "page": "",
             "id": "en6-t1-1008"
         },
         {
@@ -1750,7 +1702,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نور قالت إنهم بيضيعوا مية كتير جدًا (ص٨٨).",
-            "page": "",
             "id": "en6-t1-1009"
         },
         {
@@ -1766,7 +1717,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أحمد قال إنهم لازم يهتموا بمواردهم أكتر وميكونوش careless (ص٨٨).",
-            "page": "",
             "id": "en6-t1-1010"
         },
         {
@@ -1782,7 +1732,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "فريدة اقترحت إنهم يكونوا Water Savers ويوروا كل الناس إن الأفعال الصغيرة بتفرق (ص٨٨).",
-            "page": "",
             "id": "en6-t1-1011"
         },
         {
@@ -1798,7 +1747,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الأصحاب راحوا لمكتب المدرس وشرحوا خطتهم لمشروع يساعد المدرسة تستخدم المية بحكمة (ص٨٨).",
-            "page": "",
             "id": "en6-t1-1012"
         },
         {
@@ -1814,7 +1762,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المدرس ابتسمت وقالت إنها فكرة رائعة وشجعتهم يكملوا (ص٨٨).",
-            "page": "",
             "id": "en6-t1-1013"
         },
         {
@@ -1830,7 +1777,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "فريدة قالت إنهم هيوروا كل الناس إن الأفعال الصغيرة بتفرق (ص٨٨).",
-            "page": "",
             "id": "en6-t1-1014"
         },
         {
@@ -1846,7 +1792,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نور كتبت كل حاجة شافتها: حنفيات بتنقّط، طلبة بيسيبوا المية مفتوحة وهما بيغسلوا إيديهم، وخراطيم سايبينها شغالة في الجنينة (ص٨٩).",
-            "page": "",
             "id": "en6-t1-1015"
         },
         {
@@ -1862,7 +1807,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أحمد استخدم التابلت عشان يصوّر المشاكل ويعرضها بعدين في العروض بتاعتهم (ص٨٩).",
-            "page": "",
             "id": "en6-t1-1016"
         },
         {
@@ -1878,7 +1822,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "فريدة رسمت بوسترات مبهجة وملونة (ص٨٩).",
-            "page": "",
             "id": "en6-t1-1017"
         },
         {
@@ -1894,7 +1837,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بوستر من البوسترات كان مكتوب عليه \"Turn off the tap while brushing!\" (ص٨٩).",
-            "page": "",
             "id": "en6-t1-1018"
         },
         {
@@ -1910,7 +1852,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "السيد يوسف هو عامل النظافة في المدرسة (ص٨٩).",
-            "page": "",
             "id": "en6-t1-1019"
         },
         {
@@ -1926,7 +1867,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "يوسف شرح لهم إن نقطة صغيرة ممكن تضيع لترات مية كل يوم (ص٨٩).",
-            "page": "",
             "id": "en6-t1-1020"
         },
         {
@@ -1942,7 +1882,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "زميل قال لهم بكلام مش لطيف: ليه بتهتموا بالميّة كده، دي كام نقطة (ص٨٩).",
-            "page": "",
             "id": "en6-t1-1021"
         },
         {
@@ -1958,7 +1897,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نور ردت بثقة: عشان المية هي الحياة، كلنا محتاجينها وكلنا لازم نحميها (ص٨٩).",
-            "page": "",
             "id": "en6-t1-1022"
         },
         {
@@ -1974,7 +1912,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "أصحاب نور وقفوا جانبها وما سابوش التنمر يوقفهم عن اللي بيعملوه (ص٨٩).",
-            "page": "",
             "id": "en6-t1-1023"
         },
         {
@@ -1990,7 +1927,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "فادي كتب الإيميل لصاحبه مارك (ص١٦).",
-            "page": "",
             "id": "en6-t1-1024"
         },
         {
@@ -2006,7 +1942,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "عنوان الإيميل (Subject) هو Daily School Life in Egypt (ص١٦).",
-            "page": "",
             "id": "en6-t1-1025"
         },
         {
@@ -2022,7 +1957,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "فادي بيقول إن يوم المدرسة بيبدأ الساعة ٧:٣٠ (ص١٦).",
-            "page": "",
             "id": "en6-t1-1026"
         },
         {
@@ -2038,7 +1972,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "فطار فادي السريع عادةً عيش وجبنة وفاكهة (ص١٦).",
-            "page": "",
             "id": "en6-t1-1027"
         },
         {
@@ -2054,7 +1987,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "فادي بيقول إن مادته المفضلة هي التربية الرياضية P.E. (ص١٦).",
-            "page": "",
             "id": "en6-t1-1028"
         },
         {
@@ -2070,7 +2002,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "يوم المدرسة بيخلص الساعة ١:٣٠ الضهر، وده رد على سؤال التمرين (ص١٦).",
-            "page": "",
             "id": "en6-t1-1029"
         },
         {
@@ -2086,7 +2017,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "فادي بيروح البيت، يتغدى، يرتاح شوية، وبعدين يعمل الواجب (ص١٦).",
-            "page": "",
             "id": "en6-t1-1030"
         },
         {
@@ -2102,7 +2032,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بعد العربي عنده مواد زي الرياضيات والإنجليزي والعلوم (ص١٦–١٧).",
-            "page": "",
             "id": "en6-t1-1031"
         },
         {
@@ -2118,7 +2047,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "فادي بيقول إن بعض الموضوعات صعبة شوية (tricky) بس هو بيعمل اللي عليه (ص١٦).",
-            "page": "",
             "id": "en6-t1-1032"
         },
         {
@@ -2134,7 +2062,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "فادي بيحب يتعلم استخدام الكمبيوتر في الحصة (ص١٦).",
-            "page": "",
             "id": "en6-t1-1033"
         },
         {
@@ -2150,7 +2077,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "التمرين بيقول إن الطلبة بيغنوا النشيد الوطني، يعني national anthem (ص١٧).",
-            "page": "",
             "id": "en6-t1-1034"
         },
         {
@@ -2166,7 +2092,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "فادي بيحس إنه تعبان شوية بعد المدرسة بس مبسوط (ص١٧).",
-            "page": "",
             "id": "en6-t1-1035"
         },
         {
@@ -2182,7 +2107,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "typical معناها normal يعني عادي (ص١٧).",
-            "page": "",
             "id": "en6-t1-1036"
         },
         {
@@ -2198,7 +2122,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "chat معناها talk يعني يتكلم (ص١٧).",
-            "page": "",
             "id": "en6-t1-1037"
         },
         {
@@ -2214,7 +2137,6 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "try my best معناها work hard يعني يبذل مجهود (ص١٧).",
-            "page": "",
             "id": "en6-t1-1038"
         },
         {
@@ -2230,7 +2152,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "التيب بتقول استخدم الـ present simple عشان تتكلم عن الروتين أو يوم عادي (ص١٧).",
-            "page": "",
             "id": "en6-t1-1039"
         },
         {
@@ -2246,7 +2167,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "argue معناها إن حد يدّي أسباب مع أو ضد حاجة، يعني يتجادل (ص٧٦).",
-            "page": "",
             "id": "en6-t1-1040"
         },
         {
@@ -2262,7 +2182,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "strength معناها القوة، يعني being strong (ص٧٦).",
-            "page": "",
             "id": "en6-t1-1041"
         },
         {
@@ -2278,7 +2197,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "unite معناها يتحدوا ويجتمعوا مع بعض (ص٧٦).",
-            "page": "",
             "id": "en6-t1-1042"
         },
         {
@@ -2294,7 +2212,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الـ setting هو المكان والزمان اللي بتحصل فيهما القصة (ص٧٦).",
-            "page": "",
             "id": "en6-t1-1043"
         },
         {
@@ -2310,7 +2227,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الـ characters هما الأشخاص أو الحيوانات اللي في القصة (ص٧٦).",
-            "page": "",
             "id": "en6-t1-1044"
         },
         {
@@ -2326,7 +2242,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الـ moral هي الدرس اللي بنتعلمه من القصة (ص٧٦).",
-            "page": "",
             "id": "en6-t1-1045"
         },
         {
@@ -2342,7 +2257,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الجزء اللي فيه المشكلة أو الحدث الرئيسي هو الـ middle (ص٧٦).",
-            "page": "",
             "id": "en6-t1-1046"
         },
         {
@@ -2358,7 +2272,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "التيب بتقول جرّب تحس بإحساس الشخصية وإنت بتقرا (ص٧٦).",
-            "page": "",
             "id": "en6-t1-1047"
         },
         {
@@ -2374,7 +2287,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الأب كان قلقان (worried) على ولاده (ص٧٧).",
-            "page": "",
             "id": "en6-t1-1048"
         },
         {
@@ -2390,7 +2302,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "حزمة العصي كانت صعبة (hard) إنها تتكسر (ص٧٧).",
-            "page": "",
             "id": "en6-t1-1049"
         },
         {
@@ -2406,7 +2317,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الأب استخدم حزمة العصي عشان يعلّم ولاده إنهم لما يتحدوا يبقوا أقوى (ص٧٧).",
-            "page": "",
             "id": "en6-t1-1050"
         },
         {
@@ -2422,7 +2332,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الـ setting بتاع القصة: قرية صغيرة جنب النيل من زمان (ص٧٧).",
-            "page": "",
             "id": "en6-t1-1051"
         },
         {
@@ -2438,7 +2347,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الولاد كانوا دايمًا بيتخانقوا ومش بيشتغلوا مع بعض (ص٧٧).",
-            "page": "",
             "id": "en6-t1-1052"
         },
         {
@@ -2454,7 +2362,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "لما الأب إداهم عصي فردية كسروها بسهولة (ص٧٧).",
-            "page": "",
             "id": "en6-t1-1053"
         },
         {
@@ -2470,7 +2377,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في النهاية الولاد فهموا الدرس وبدأوا يشتغلوا مع بعض (ص٧٧).",
-            "page": "",
             "id": "en6-t1-1054"
         },
         {
@@ -2486,7 +2392,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "شخصيات القصة هم الراجل العجوز وولاده التلاتة (ص٧٧).",
-            "page": "",
             "id": "en6-t1-1055"
         },
         {
@@ -2502,7 +2407,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الفلاحين بيستخدموا الطمي اللي النيل بيجيبه عشان يزرعوا حاجات زي القمح والخضار (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1056"
         },
         {
@@ -2518,7 +2422,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن في سمك كبير زي النيل برش والتيلابيا بيعيش في النيل (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1057"
         },
         {
@@ -2534,7 +2437,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من الطيور اللي بتتشاهد جنب النيل الـ kingfishers والبلشون والبط (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1058"
         },
         {
@@ -2550,7 +2452,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المصريين القدماء بنوا معابد جنب النيل (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1059"
         },
         {
@@ -2566,7 +2467,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الناس كمان بيستخدموا النيل إنهم يسافروا بالقوارب (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1060"
         },
         {
@@ -2582,7 +2482,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "طيور كتير بتيجي على النيل عشان تشرب وتلاقي أكل (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1061"
         },
         {
@@ -2598,7 +2497,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النيل بيمر في الصحرا وبيجيب الحياة للبلد (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1062"
         },
         {
@@ -2614,7 +2512,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في درس A day in Egypt بنشتري الهدايا التذكارية (souvenirs) من خان الخليلي (ص٨).",
-            "page": "",
             "id": "en6-t1-1063"
         },
         {
@@ -2630,7 +2527,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النجارين بيعملوا الأثاث في دمياط (ص٨).",
-            "page": "",
             "id": "en6-t1-1064"
         },
         {
@@ -2646,7 +2542,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الـ souvenir هي حاجة بتشتريها عشان تفتكر بيها المكان اللي زرته، زي اللي بنشتريه من خان الخليلي (ص٨).",
-            "page": "",
             "id": "en6-t1-1065"
         },
         {
@@ -2662,7 +2557,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بناخد صور بالكاميرا، يعني take photos (ص٨).",
-            "page": "",
             "id": "en6-t1-1066"
         },
         {
@@ -2678,7 +2572,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "السياح بيجوا مصر عشان يزوروا الأماكن الأثرية (ص٨).",
-            "page": "",
             "id": "en6-t1-1067"
         },
         {
@@ -2694,7 +2587,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس بيعرض أنشطة يوم واحد في مصر: شراء الهدايا، صناعة الأثاث، العزف، زيارة الأماكن الأثرية، والتصوير (ص٨).",
-            "page": "",
             "id": "en6-t1-1068"
         },
         {
@@ -2710,7 +2602,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بنقول play music يعني يعزف موسيقى (ص٨).",
-            "page": "",
             "id": "en6-t1-1069"
         },
         {
@@ -2726,7 +2617,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الحديقة موطن لحيوانات كتير زي السلاحف البحرية والدلافين وأنواع كتير من الطيور (ص١١).",
-            "page": "",
             "id": "en6-t1-1070"
         },
         {
@@ -2742,7 +2632,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جنب الشاطئ في راس محمد في أشجار المانجروف (mangrove trees) (ص١١).",
-            "page": "",
             "id": "en6-t1-1071"
         },
         {
@@ -2758,7 +2647,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الناس بتروح راس محمد عشان تعوم وتعمل snorkel، يعني تعوم بقناع وأنبوبة وتشوف تحت المية (ص١١).",
-            "page": "",
             "id": "en6-t1-1072"
         },
         {
@@ -2774,7 +2662,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الزوار بيتعلموا عن الطبيعة والحياة البحرية وإزاي يحموا البيئة (ص١١).",
-            "page": "",
             "id": "en6-t1-1073"
         },
         {
@@ -2790,7 +2677,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إننا في مصر بنستخدم الكهرباء والغاز والطاقة الشمسية (ص٥٨).",
-            "page": "",
             "id": "en6-t1-1074"
         },
         {
@@ -2806,7 +2692,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بنطفي النور والمراوح لما مش محتاجينها عشان نوفر الطاقة (ص٥٩).",
-            "page": "",
             "id": "en6-t1-1075"
         },
         {
@@ -2822,7 +2707,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المشي أو ركوب العجلة بيوفر طاقة وكمان بيخلينا أصح (ص٥٨).",
-            "page": "",
             "id": "en6-t1-1076"
         },
         {
@@ -2838,7 +2722,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "climate معناها الطقس المعتاد في مكان على مدى فترة طويلة (ص٥٩).",
-            "page": "",
             "id": "en6-t1-1077"
         },
         {
@@ -2854,7 +2737,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "مصر عندها شمس كتير، فالألواح الشمسية بتوفر فلوس وتساعد الكوكب (ص٥٨).",
-            "page": "",
             "id": "en6-t1-1078"
         },
         {
@@ -2870,7 +2752,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "إهدار الطاقة بيسبب تغير المناخ اللي بيأثر على الحيوانات وبيوتها (ص٥٨).",
-            "page": "",
             "id": "en6-t1-1079"
         },
         {
@@ -2886,7 +2767,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من طرق توفير الكهرباء في البيت: نطفي النور والأجهزة لما مش بنستخدمها، نقفل باب التلاجة بسرعة، ونستخدم حلّة بالمقاس المناسب (ص٥٨).",
-            "page": "",
             "id": "en6-t1-1080"
         },
         {
@@ -2902,7 +2782,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الجملة الصحيحة بتبني المضارع المستمر من am/is/are + الفعل + ing، يعني She is reading a book now (ص٢٦).",
-            "page": "",
             "id": "en6-t1-1081"
         },
         {
@@ -2918,7 +2797,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كلمة now بتدل على حدث بيحصل دلوقتي، فبنستخدم المضارع المستمر: Maged is playing tennis (ص٢٦).",
-            "page": "",
             "id": "en6-t1-1082"
         },
         {
@@ -2934,7 +2812,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "السؤال في المضارع المستمر بيبدأ بـ am/is/are + الفاعل + الفعل + ing، ومع you بنستخدم Are، يعني Are you eating (ص٢٦).",
-            "page": "",
             "id": "en6-t1-1083"
         },
         {
@@ -2950,7 +2827,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النفي في المضارع المستمر بيتكوّن من am/is/are + not + الفعل + ing، يعني I am not wearing (ص٢٦).",
-            "page": "",
             "id": "en6-t1-1084"
         },
         {
@@ -2966,7 +2842,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "لتحويل الجملة لسؤال بنقدّم is على الفاعل: Is Malik watching a football match now? (ص٢٦).",
-            "page": "",
             "id": "en6-t1-1085"
         },
         {
@@ -2982,7 +2857,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مع الفاعل الجمع My friend and I بنستخدم are + الفعل + ing: are visiting (ص٢٦).",
-            "page": "",
             "id": "en6-t1-1086"
         },
         {
@@ -2998,7 +2872,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الماضي البسيط بنستخدمه كمان للعادات في الماضي: They played outside after school every day (ص٧٥).",
-            "page": "",
             "id": "en6-t1-1087"
         },
         {
@@ -3014,7 +2887,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الأفعال المنتظمة بنضيف لها ed أو d أو ied زي played و smiled و cried (ص٧٥).",
-            "page": "",
             "id": "en6-t1-1088"
         },
         {
@@ -3030,7 +2902,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفعل eat فعل شاذ وماضيه ate مش eated (ص٧٥).",
-            "page": "",
             "id": "en6-t1-1089"
         },
         {
@@ -3046,7 +2917,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مع الفاعل المفرد the teacher بنستخدم was، والنفي بتاعها wasn't (ص٧٥).",
-            "page": "",
             "id": "en6-t1-1090"
         },
         {
@@ -3062,7 +2932,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد did في السؤال بنستخدم المصدر بدون إضافات، يعني finish مش finished (ص٧٥).",
-            "page": "",
             "id": "en6-t1-1091"
         },
         {
@@ -3078,7 +2947,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الماضي المثبت بيتكوّن من الفاعل + تصريف الفعل الثاني، يعني He cleaned، وبنستخدم did مع المصدر بس في النفي والسؤال (ص٧٥).",
-            "page": "",
             "id": "en6-t1-1092"
         },
         {
@@ -3093,7 +2961,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد can يأتي الفعل في مصدره: take photos (ص٨).",
-            "page": "",
             "id": "en6-t1-1093"
         },
         {
@@ -3108,7 +2975,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من صندوق التمرين: We buy souvenirs from Khan El Khalili (ص٨).",
-            "page": "",
             "id": "en6-t1-1094"
         },
         {
@@ -3123,7 +2989,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من يجعل الأثاث نجار carpenter، والدرس يقول Carpenters make furniture in Damietta (ص٨).",
-            "page": "",
             "id": "en6-t1-1095"
         },
         {
@@ -3138,7 +3003,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من أنشطة الدرس: buy souvenirs وmake furniture وplay music وwalk to a small museum وvisit ancient sites وtake photos (ص٨).",
-            "page": "",
             "id": "en6-t1-1096"
         },
         {
@@ -3153,7 +3017,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مع الفاعل We نستخدم الفعل في مصدره: walk (ص٨).",
-            "page": "",
             "id": "en6-t1-1097"
         },
         {
@@ -3168,7 +3031,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ancient تعني قديم جدًا، والدرس يتحدث عن visit ancient sites أي زيارة المواقع الأثرية القديمة (ص٨).",
-            "page": "",
             "id": "en6-t1-1098"
         },
         {
@@ -3183,7 +3045,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مع الفاعل We يأتي الفعل بدون s: We buy souvenirs (ص٨).",
-            "page": "",
             "id": "en6-t1-1099"
         },
         {
@@ -3198,7 +3059,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفاعل مفرد (The Red Sea) فنستخدم contains مع المضارع البسيط (ص١٣).",
-            "page": "",
             "id": "en6-t1-1100"
         },
         {
@@ -3213,7 +3073,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في إيميل فادي: The school day begins at 7:30 (ص١٦).",
-            "page": "",
             "id": "en6-t1-1101"
         },
         {
@@ -3228,7 +3087,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "يقول فادي: a quick breakfast - usually bread, cheese, and fruit (ص١٦).",
-            "page": "",
             "id": "en6-t1-1102"
         },
         {
@@ -3243,7 +3101,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد اللغة العربية تأتي مواد math وEnglish وscience (ص١٦).",
-            "page": "",
             "id": "en6-t1-1103"
         },
         {
@@ -3258,7 +3115,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "يقول فادي: my favorite subject is P.E. (ص١٦).",
-            "page": "",
             "id": "en6-t1-1104"
         },
         {
@@ -3273,7 +3129,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في الإيميل: The school day ends at 1:30 p.m. (ص١٦).",
-            "page": "",
             "id": "en6-t1-1105"
         },
         {
@@ -3288,7 +3143,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "يقول فادي: I usually feel a bit tired, but I am happy after a good day (ص١٦).",
-            "page": "",
             "id": "en6-t1-1106"
         },
         {
@@ -3303,7 +3157,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد العودة للبيت: eat lunch, rest a little, and then do my homework (ص١٦).",
-            "page": "",
             "id": "en6-t1-1107"
         },
         {
@@ -3318,7 +3171,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من التمرين ٣: students sing the national anthem أي النشيد الوطني (ص١٧).",
-            "page": "",
             "id": "en6-t1-1108"
         },
         {
@@ -3333,7 +3185,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: typical = normal أي عادي/معتاد (ص١٧).",
-            "page": "",
             "id": "en6-t1-1109"
         },
         {
@@ -3348,7 +3199,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: chat = talk أي يتحدث (ص١٧).",
-            "page": "",
             "id": "en6-t1-1110"
         },
         {
@@ -3363,7 +3213,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: try my best = work hard أي أبذل قصارى جهدي (ص١٧).",
-            "page": "",
             "id": "en6-t1-1111"
         },
         {
@@ -3378,7 +3227,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نصيحة الدرس: استخدم المضارع البسيط للحديث عن روتينك أو يومك المعتاد (ص١٧).",
-            "page": "",
             "id": "en6-t1-1112"
         },
         {
@@ -3393,7 +3241,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في الإيميل: Subject: Daily School Life in Egypt (ص١٦-١٧).",
-            "page": "",
             "id": "en6-t1-1113"
         },
         {
@@ -3408,7 +3255,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الإيميل مكتوب To: mark@gmail.com وهو صديقه Mark (ص١٦).",
-            "page": "",
             "id": "en6-t1-1114"
         },
         {
@@ -3423,7 +3269,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بداية الإيميل: Hi Mark, وهي تحية غير رسمية لصديق (ص١٦).",
-            "page": "",
             "id": "en6-t1-1115"
         },
         {
@@ -3438,7 +3283,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النفي في المضارع المستمر: am/is/are + not + verb-ing، فالصواب am not wearing (ص٢٦).",
-            "page": "",
             "id": "en6-t1-1116"
         },
         {
@@ -3453,7 +3297,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفاعل جمع (My friend and I) فنستخدم are visiting (ص٢٦).",
-            "page": "",
             "id": "en6-t1-1117"
         },
         {
@@ -3468,7 +3311,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "السؤال في المضارع المستمر: am/is/are + الفاعل + verb-ing (ص٢٦).",
-            "page": "",
             "id": "en6-t1-1118"
         },
         {
@@ -3483,7 +3325,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نقدّم is على الفاعل ونترك الفعل بصيغة ing: Is she playing ...? (ص٢٦).",
-            "page": "",
             "id": "en6-t1-1119"
         },
         {
@@ -3498,7 +3339,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص: Big fish like Nile perch and tilapia swim in the water (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1120"
         },
         {
@@ -3513,7 +3353,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص يذكر kingfishers وherons وducks قرب النيل (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1121"
         },
         {
@@ -3528,7 +3367,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص: It goes through the desert and brings life to the country (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1122"
         },
         {
@@ -3543,7 +3381,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص: in the past the river flooded and brought good soil، واستخدمها الفلاحون لزراعة القمح والخضروات (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1123"
         },
         {
@@ -3558,7 +3395,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص: They built temples near the river (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1124"
         },
         {
@@ -3573,7 +3409,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص: many people still depend on the Nile for their jobs and food (ص٢٨).",
-            "page": "",
             "id": "en6-t1-1125"
         },
         {
@@ -3588,7 +3423,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الترتيب: الفاعل + can + الفعل في مصدره + بقية الجملة (ص٤١).",
-            "page": "",
             "id": "en6-t1-1126"
         },
         {
@@ -3603,7 +3437,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "be able to يأتي بعدها الفعل في مصدره: She is able to speak very well (ص٤١).",
-            "page": "",
             "id": "en6-t1-1127"
         },
         {
@@ -3618,7 +3451,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "السؤال بـ can: can + الفاعل + الفعل في مصدره (ص٤١).",
-            "page": "",
             "id": "en6-t1-1128"
         },
         {
@@ -3633,7 +3465,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "be able to + الفعل في مصدره، والجملة هنا خبرية: They are able to sing beautifully (ص٤١).",
-            "page": "",
             "id": "en6-t1-1129"
         },
         {
@@ -3648,7 +3479,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النفي بـ can هو can't أو cannot + الفعل في مصدره، فالصواب: She cannot walk to school (ص٤١).",
-            "page": "",
             "id": "en6-t1-1130"
         },
         {
@@ -3663,7 +3493,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الصيغة الكاملة: am/is/are + able to + الفعل في مصدره (ص٤١).",
-            "page": "",
             "id": "en6-t1-1131"
         },
         {
@@ -3678,7 +3507,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الرد Yes, they can يوضح أن السؤال بدأ بـ Can (ص٤١).",
-            "page": "",
             "id": "en6-t1-1132"
         },
         {
@@ -3693,7 +3521,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: community = مجموعة أشخاص يعيشون أو يعملون معًا في مكان واحد (ص٣٧).",
-            "page": "",
             "id": "en6-t1-1133"
         },
         {
@@ -3708,7 +3535,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: brave = غير خائف من فعل الأشياء الصعبة أو المخيفة (ص٣٧).",
-            "page": "",
             "id": "en6-t1-1134"
         },
         {
@@ -3723,7 +3549,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: vehicles = وسائل يستخدمها الناس للتنقل مثل السيارات والأتوبيسات والدراجات (ص٣٧).",
-            "page": "",
             "id": "en6-t1-1135"
         },
         {
@@ -3738,7 +3563,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: emergency = موقف مفاجئ يحتاج مساعدة سريعة (ص٣٧).",
-            "page": "",
             "id": "en6-t1-1136"
         },
         {
@@ -3753,7 +3577,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: control = تجعل الشيء يحدث أو يتوقف (ص٣٧).",
-            "page": "",
             "id": "en6-t1-1137"
         },
         {
@@ -3768,7 +3591,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: architect هو من يصمم المباني (ص٣٧).",
-            "page": "",
             "id": "en6-t1-1138"
         },
         {
@@ -3783,7 +3605,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: tailor هو من يصنع الملابس ويصلحها (ص٣٧).",
-            "page": "",
             "id": "en6-t1-1139"
         },
         {
@@ -3798,7 +3619,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: delivery person هو من يوصل الطلبات إلى البيوت (ص٣٧).",
-            "page": "",
             "id": "en6-t1-1140"
         },
         {
@@ -3813,7 +3633,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: الـ paramedic يساعد الناس في حالات الطوارئ وينقلهم للمستشفى (ص٣٧-٣٨).",
-            "page": "",
             "id": "en6-t1-1141"
         },
         {
@@ -3828,7 +3647,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: مهندس الموارد المائية يعمل على توفير المياه النظيفة (ص٣٨).",
-            "page": "",
             "id": "en6-t1-1142"
         },
         {
@@ -3843,7 +3661,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: الميكانيكي يصلح السيارات والمحركات (ص٣٧-٣٨).",
-            "page": "",
             "id": "en6-t1-1143"
         },
         {
@@ -3858,7 +3675,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: ضابط المرور ينظم حركة السير على الطريق (ص٣٧-٣٨).",
-            "page": "",
             "id": "en6-t1-1144"
         },
         {
@@ -3873,7 +3689,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مهن الدرس: paramedic وarchitect وwater resources engineer وmechanic وtailor وdelivery person وstreet cleaner وtraffic officer، وليس الممثل (ص٣٧-٣٨).",
-            "page": "",
             "id": "en6-t1-1145"
         },
         {
@@ -3888,7 +3703,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "العنوان في ص٣٨: talking about different jobs in their community.",
-            "page": "",
             "id": "en6-t1-1146"
         },
         {
@@ -3903,7 +3717,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "فكرة الدرس: كل هذه المهن تخدم الناس وتساعد المجتمع (ص٣٧-٣٨).",
-            "page": "",
             "id": "en6-t1-1147"
         },
         {
@@ -3918,7 +3731,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من صندوق الكلمات: peck = أن تضرب أو تلتقط شيئًا بالمنقار مثل الطائر (ص٤٢).",
-            "page": "",
             "id": "en6-t1-1148"
         },
         {
@@ -3933,7 +3745,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نصيحة الدرس: moral هي الدرس أو الرسالة التي نتعلمها من القصة (ص٤٢).",
-            "page": "",
             "id": "en6-t1-1149"
         },
         {
@@ -3948,7 +3759,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة تبدأ: in a dry desert far away، والكاكتوس ينمو في الصحراء (ص٤٢-٤٣).",
-            "page": "",
             "id": "en6-t1-1150"
         },
         {
@@ -3963,7 +3773,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الشوك حاد sharp، ولهذا لا يمكن لمسه (ص٤٢).",
-            "page": "",
             "id": "en6-t1-1151"
         },
         {
@@ -3978,7 +3787,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من نص القصة: Every creature in the desert admired her beauty (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1152"
         },
         {
@@ -3993,7 +3801,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة تقول: She was very proud of how she looked، ومنها عنوان الدرس The Proud Rose (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1153"
         },
         {
@@ -4008,7 +3815,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة: an old, rough cactus covered in long, sharp thorns without any flowers (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1154"
         },
         {
@@ -4023,7 +3829,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة: one year the summer was much hotter than usual and the desert grew even drier (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1155"
         },
         {
@@ -4038,7 +3843,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة: the beautiful rose started to lose her color، and her petals became dry and weak (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1156"
         },
         {
@@ -4053,7 +3857,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة: the rose saw a small bird fly down and gently peck at the cactus (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1157"
         },
         {
@@ -4068,7 +3871,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة: The bird drank some water from inside the cactus and flew away happy and refreshed (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1158"
         },
         {
@@ -4083,7 +3885,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة: The rose was surprised. She did not know the cactus had water inside (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1159"
         },
         {
@@ -4098,7 +3899,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة: I am sorry for the way I treated you، وقالت إنه قوي ومفيد (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1160"
         },
         {
@@ -4113,7 +3913,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة: The kind cactus smiled and shared his water with the rose (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1161"
         },
         {
@@ -4128,7 +3927,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة: Slowly, the rose came back to life (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1162"
         },
         {
@@ -4143,7 +3941,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نهاية القصة: from that day on, she never judged anyone by how they looked again (ص٤٣).",
-            "page": "",
             "id": "en6-t1-1163"
         },
         {
@@ -4159,7 +3956,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من صور الدرس، الـ paramedic هو اللي بيساعد المصابين وينقلهم في الإسعاف (ص٣٧).",
-            "page": "",
             "id": "en6-t1-1164"
         },
         {

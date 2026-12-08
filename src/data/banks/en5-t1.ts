@@ -982,7 +982,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في القصة تطل ليلى من النافذة فترى سحابًا كبيرًا منفوشًا يطفو مقلوبًا (ص٥٢).",
-            "page": "",
             "id": "en5-t1-961"
         },
         {
@@ -998,7 +997,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ليلى خافت إن السحاب المقلوب هيمنع الشمس عن الزهور، وده سبب قلقها في القصة (ص٥٢).",
-            "page": "",
             "id": "en5-t1-962"
         },
         {
@@ -1014,7 +1012,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ليلى افتكرت كلام جدتها إن الهمسة اللطيفة أحيانًا تصلح الأمور (ص٥٢).",
-            "page": "",
             "id": "en5-t1-963"
         },
         {
@@ -1030,7 +1027,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "همست ليلى للسحاب: «من فضلكم يا سحاب اقلبوا للوضع الصحيح» (ص٥٢).",
-            "page": "",
             "id": "en5-t1-964"
         },
         {
@@ -1046,7 +1042,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "بعد الهمسة بدأ السحاب يقلب نفسه واحدًا واحدًا ويظهر جوانبه المشمسة (ص٥٢).",
-            "page": "",
             "id": "en5-t1-965"
         },
         {
@@ -1062,7 +1057,6 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "مخطط القصة بيقول إن البداية (Beginning) هي اللي بنتعرّف فيها على الشخصيات والمكان (ص٥٢).",
-            "page": "",
             "id": "en5-t1-966"
         },
         {
@@ -1078,7 +1072,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الذروة (Climax) هي الجزء الأكثر إثارة في مخطط القصة (ص٥٢).",
-            "page": "",
             "id": "en5-t1-967"
         },
         {
@@ -1094,7 +1087,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الوسط (Middle) فيه حاجتان: حدوث مشكلة ثم محاولة الشخصية حلها (ص٥٢).",
-            "page": "",
             "id": "en5-t1-968"
         },
         {
@@ -1110,7 +1102,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نهاية القصة بتقول إن المشاكل الكبيرة بتتحل بشوية لطف وهمسة هادية (ص٥٢).",
-            "page": "",
             "id": "en5-t1-969"
         },
         {
@@ -1126,7 +1117,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الحوار بيقول إن الماء غطى الشوارع وعربيات كثيرة اتعلقت في الماء (ص٤٣).",
-            "page": "",
             "id": "en5-t1-970"
         },
         {
@@ -1142,7 +1132,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "دينا قالت إن فيه جفاف في الصين من غير مطر لشهور (ص٤٣).",
-            "page": "",
             "id": "en5-t1-971"
         },
         {
@@ -1158,7 +1147,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "دينا ذكرت إن مفيش مطر في الصين من شهور (ص٤٣).",
-            "page": "",
             "id": "en5-t1-972"
         },
         {
@@ -1174,7 +1162,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مزن قال إن الماء غرق غرفة المعيشة عند عمه (ص٤٣).",
-            "page": "",
             "id": "en5-t1-973"
         },
         {
@@ -1190,7 +1177,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الحوار بيقول إن أشجارًا كثيرة احترقت والحيوانات فقدت بيوتها (ص٤٣).",
-            "page": "",
             "id": "en5-t1-974"
         },
         {
@@ -1206,7 +1192,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في آخر الحوار دينا اقترحت إنهم يتعلموا أكتر عن إزاي يفضلوا آمنين ويساعدوا الكوكب (ص٤٣).",
-            "page": "",
             "id": "en5-t1-975"
         },
         {
@@ -1222,7 +1207,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النار اللي بتحرق الأشجار اسمها wildfire (ص٤٤).",
-            "page": "",
             "id": "en5-t1-976"
         },
         {
@@ -1238,7 +1222,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "فترة الجو الحار جدًا اسمها heat wave (ص٤٤).",
-            "page": "",
             "id": "en5-t1-977"
         },
         {
@@ -1254,7 +1237,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الجفاف (drought) بيمنع الفلاحين من زراعة الطعام (ص٤٤).",
-            "page": "",
             "id": "en5-t1-978"
         },
         {
@@ -1270,7 +1252,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بنسمع الأخبار على الـ news (ص٤٤).",
-            "page": "",
             "id": "en5-t1-979"
         },
         {
@@ -1286,7 +1267,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفعل spread معناه انتشر، والنار انتشرت بسرعة (ص٤٤).",
-            "page": "",
             "id": "en5-t1-980"
         },
         {
@@ -1302,7 +1282,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "damaged يعني اتضرر، وده اللي حصل لبيت مدحت (ص٤٤).",
-            "page": "",
             "id": "en5-t1-981"
         },
         {
@@ -1318,7 +1297,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكوكب اللي عايشين عليه اسمه planet (ص٤٤).",
-            "page": "",
             "id": "en5-t1-982"
         },
         {
@@ -1334,7 +1312,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "العاصفة اللي فيها رعد ومطر غزير اسمها thunderstorm (ص٤٤).",
-            "page": "",
             "id": "en5-t1-983"
         },
         {
@@ -1350,7 +1327,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الحقيقة إن البركة كانت بتنشف في الصيف، فمفيش ماء كفاية (ص٥٠).",
-            "page": "",
             "id": "en5-t1-984"
         },
         {
@@ -1366,7 +1342,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الضفدعان قررا يدوروا على بيت جديد (home) (ص٥٠).",
-            "page": "",
             "id": "en5-t1-985"
         },
         {
@@ -1382,7 +1357,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الملخص بيقول إنهم لقوا بئرًا عميقًا (deep well) (ص٥٠).",
-            "page": "",
             "id": "en5-t1-986"
         },
         {
@@ -1398,7 +1372,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الضفدع الأول شاف إن البئر (well) مكان كويس للعيشة (ص٥٠).",
-            "page": "",
             "id": "en5-t1-987"
         },
         {
@@ -1414,7 +1387,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة بتقول إن البركة كانت بيتهم وهم بيحبوها جدًا (ص٤٩–٥٠).",
-            "page": "",
             "id": "en5-t1-988"
         },
         {
@@ -1430,7 +1402,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كل يوم كانوا بيصطادوا الذباب ويعوموا في الماء ويستريحوا تحت الشمس (ص٤٩).",
-            "page": "",
             "id": "en5-t1-989"
         },
         {
@@ -1446,7 +1417,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الضفدع التاني شاف إن البئر مش آمن (ص٥٠).",
-            "page": "",
             "id": "en5-t1-990"
         },
         {
@@ -1462,7 +1432,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في النهاية كملوا تنطيط ودوران على بيت آمن (ص٤٩–٥٠).",
-            "page": "",
             "id": "en5-t1-991"
         },
         {
@@ -1478,7 +1447,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص بيقول إن النيل واحد من أطول أنهار العالم (ص٨).",
-            "page": "",
             "id": "en5-t1-992"
         },
         {
@@ -1494,7 +1462,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ليلى بتقول إن الطيور بتأكل سمك صغير وحشرات ونباتات قريبة من النهر (ص٩).",
-            "page": "",
             "id": "en5-t1-993"
         },
         {
@@ -1510,7 +1477,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ليلى شرحت إن السمك الكبير بيأكل سمك أصغر وحشرات وكائنات صغيرة في الماء (ص٩).",
-            "page": "",
             "id": "en5-t1-994"
         },
         {
@@ -1526,7 +1492,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تمرين الكتاب بيقول إن التماسيح قوية وخطيرة وبتصطاد حيوانات كبيرة في الماء أو قريبة منه (ص٨).",
-            "page": "",
             "id": "en5-t1-995"
         },
         {
@@ -1542,7 +1507,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "hunt معناها إن الحيوان يطارد غيره عشان يصطاده ويأكله، زي التماسيح (ص٨).",
-            "page": "",
             "id": "en5-t1-996"
         },
         {
@@ -1558,7 +1522,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "التمرين بيقول إن السمك الصغير بيأكل النباتات المائية water weeds (ص٨).",
-            "page": "",
             "id": "en5-t1-997"
         },
         {
@@ -1574,7 +1537,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "أحمد قال إنه عجيب إن كل الحيوانات بتلاقي أكل وتعيش، وكل واحد له دور مهم (ص٩).",
-            "page": "",
             "id": "en5-t1-998"
         },
         {
@@ -1590,7 +1552,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص بيقول إن الثعابين غالبًا بتأكل حيوانات صغيرة زي الفئران أو السحالي (ص١١).",
-            "page": "",
             "id": "en5-t1-999"
         },
         {
@@ -1606,7 +1567,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بعض الحيوانات بتختبئ تحت الصخور في النهار عشان تفضل باردة (ص١١).",
-            "page": "",
             "id": "en5-t1-1000"
         },
         {
@@ -1622,7 +1582,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص بيقول إن كل حيوان له دور مهم لأنهم بيساعدوا الطبيعة تفضل متوازنة (ص١١).",
-            "page": "",
             "id": "en5-t1-1001"
         },
         {
@@ -1638,7 +1597,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "سؤال الكتاب بيقول إن حيوانات الصحراء هي الجمال والثعابين والثعالب (ص١١).",
-            "page": "",
             "id": "en5-t1-1002"
         },
         {
@@ -1654,7 +1612,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "قاعدة الدرس: ظرف التكرار بييجي بعد فعل to be، زي Lizards are sometimes dangerous (ص١٢).",
-            "page": "",
             "id": "en5-t1-1003"
         },
         {
@@ -1670,7 +1627,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة بتقول إن توم كان بيعمل تيجان (crowns) من ورق الشجرة (ص١٤).",
-            "page": "",
             "id": "en5-t1-1004"
         },
         {
@@ -1686,7 +1642,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "لما رجع توم بعد سنين لقى الشجرة حزينة، ورقها مايل وأغصانها ضعيفة لأنه نادرًا ما سقاها (ص١٤).",
-            "page": "",
             "id": "en5-t1-1005"
         },
         {
@@ -1702,7 +1657,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الملخص بيقول إن توم عرف إنه كان أناني (selfish) (ص١٥).",
-            "page": "",
             "id": "en5-t1-1006"
         },
         {
@@ -1718,7 +1672,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "لما توم اهتم بالشجرة تاني رجعت بقت قوية (strong) (ص١٥).",
-            "page": "",
             "id": "en5-t1-1007"
         },
         {
@@ -1734,7 +1687,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "مكونات الكشري في النص: ٢ كوب أرز أبيض (ص١٧).",
-            "page": "",
             "id": "en5-t1-1008"
         },
         {
@@ -1750,7 +1702,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصلصة الحمراء بتتعمل من تحمير الثوم في الزيت ثم إضافة صلصة الطماطم والخل والتوابل (ص١٧).",
-            "page": "",
             "id": "en5-t1-1009"
         },
         {
@@ -1766,7 +1717,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن البصل بيتقطع شرائح رقيقة قبل تحميره (ص١٧).",
-            "page": "",
             "id": "en5-t1-1010"
         },
         {
@@ -1782,7 +1732,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص بيقول في النهاية: اسكب الصلصة الحمراء فوق الكل وحط البصل المقرمش على الوش (ص١٧).",
-            "page": "",
             "id": "en5-t1-1011"
         },
         {
@@ -1798,7 +1747,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس بيقول إن الـ main heading هو العنوان الكبير (ص٢١).",
-            "page": "",
             "id": "en5-t1-1012"
         },
         {
@@ -1814,7 +1762,6 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الـ call to action هو دعوة للقارئ إنه يعمل حاجة (ص٢١).",
-            "page": "",
             "id": "en5-t1-1013"
         },
         {
@@ -1830,7 +1777,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الـ image على الفلاير هي صورة أو رسم (ص٢١).",
-            "page": "",
             "id": "en5-t1-1014"
         },
         {
@@ -1846,7 +1792,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس بيقول إن المنيو بيجذب العملاء (ص٢١).",
-            "page": "",
             "id": "en5-t1-1015"
         },
         {
@@ -1862,7 +1807,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "آدم بيقول إنه في الماضي كان بيصحى متأخر في الويك إند ومكانش بيتحرك كتير (ص٢٨).",
-            "page": "",
             "id": "en5-t1-1016"
         },
         {
@@ -1878,7 +1822,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "آدم بيقول إن وجباته الخفيفة المفضلة التفاح والموز والجزر (ص٢٨).",
-            "page": "",
             "id": "en5-t1-1017"
         },
         {
@@ -1894,7 +1837,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "آدم بيقول إن أسرته بقت تشوي أو تخبز بدل ما كانت تقلي في الماضي (ص٢٨).",
-            "page": "",
             "id": "en5-t1-1018"
         },
         {
@@ -1910,7 +1852,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن الفواكه والخضروات بتدينا فيتامينات مهمة (ص٢٨–٢٩).",
-            "page": "",
             "id": "en5-t1-1019"
         },
         {
@@ -1926,7 +1867,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن شغل القلب إنه يضخ الدم لكل أجزاء الجسم (ص٣١).",
-            "page": "",
             "id": "en5-t1-1020"
         },
         {
@@ -1942,7 +1882,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدم بينقل الأكسجين والغذاء للخلايا وبيشيل الفضلات زي ثاني أكسيد الكربون (ص٣١).",
-            "page": "",
             "id": "en5-t1-1021"
         },
         {
@@ -1958,7 +1897,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن القلب عضلة قوية (ص٣١).",
-            "page": "",
             "id": "en5-t1-1022"
         },
         {
@@ -1974,7 +1912,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيحذر إن التوتر الزائد ممكن يأذي القلب (ص٣١).",
-            "page": "",
             "id": "en5-t1-1023"
         },
         {
@@ -1990,7 +1927,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص بيقول: اهتم بقلبك بأكل كويس ونوم كافي وشرب مياه كتير (ص٣١).",
-            "page": "",
             "id": "en5-t1-1024"
         },
         {
@@ -2006,7 +1942,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن الرياضة بتساعد القلب يضخ أحسن وتمنعك من المرض (ص٣١).",
-            "page": "",
             "id": "en5-t1-1025"
         },
         {
@@ -2022,7 +1957,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المثال بيقول إن في الصورة (١) موجة حر والراجل حاسس بحرارة شديدة (ص٤٤).",
-            "page": "",
             "id": "en5-t1-1026"
         },
         {
@@ -2038,7 +1972,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس بيقول إن ea في leap بتطلع صوت e الطويل (ص٥١).",
-            "page": "",
             "id": "en5-t1-1027"
         },
         {
@@ -2054,7 +1987,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس بيقول إن oa في boat بتطلع صوت o الطويل (ص٥١).",
-            "page": "",
             "id": "en5-t1-1028"
         },
         {
@@ -2070,7 +2002,6 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "read فيها حرفين متحركين ea بيعملوا صوت واحد، فهي vowel digraph (ص٥١).",
-            "page": "",
             "id": "en5-t1-1029"
         },
         {
@@ -2086,7 +2017,6 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "goat وfoot وhear فيهم حرفين متحركين، لكن hot فيها حرف متحرك واحد بس (ص٥١).",
-            "page": "",
             "id": "en5-t1-1030"
         },
         {
@@ -2102,7 +2032,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من الكلمات في الصندوق: القارب (boat) هو اللي بيبحر في البحيرة (ص٥١).",
-            "page": "",
             "id": "en5-t1-1031"
         },
         {
@@ -2118,7 +2047,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "meet يعني أقابل، وهي المناسبة للجملة (ص٥١).",
-            "page": "",
             "id": "en5-t1-1032"
         },
         {
@@ -2134,7 +2062,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفيضانات (floods) خلت النباتات ضعيفة (weak) (ص٥١).",
-            "page": "",
             "id": "en5-t1-1033"
         },
         {
@@ -2150,7 +2077,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطعم هو المكان اللي بنروحه نتعشى فيه (ص٦٢).",
-            "page": "",
             "id": "en5-t1-1034"
         },
         {
@@ -2166,7 +2092,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النادي (club) مكان ممتع للرياضة (ص٦٢).",
-            "page": "",
             "id": "en5-t1-1035"
         },
         {
@@ -2182,7 +2107,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الناس بترتاح وتشرب قهوة في الكوفي شوب (ص٦٢).",
-            "page": "",
             "id": "en5-t1-1036"
         },
         {
@@ -2198,7 +2122,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تمرين التصنيف بيحط المطعم والكوفي شوب تحت الأكل والشرب (ص٦٤).",
-            "page": "",
             "id": "en5-t1-1037"
         },
         {
@@ -2214,7 +2137,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "تمرين التصنيف بيحط مدينة الملاهي والنادي تحت أماكن اللعب (ص٦٤).",
-            "page": "",
             "id": "en5-t1-1038"
         },
         {
@@ -2230,7 +2152,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بنتمرن في النادي، وده اللي بيقولته الجملة (ص٦٤).",
-            "page": "",
             "id": "en5-t1-1039"
         },
         {
@@ -2246,7 +2167,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الويتر بيقدم الأكل في المطعم (ص٦٤).",
-            "page": "",
             "id": "en5-t1-1040"
         },
         {
@@ -2262,7 +2182,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تامر بيقول إنه بيروح السوبر ماركت مع أسرته يختاروا المشتريات (ص٦٣).",
-            "page": "",
             "id": "en5-t1-1041"
         },
         {
@@ -2278,7 +2197,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تامر بيقول إنهم غالبًا بيروحوا مطاعم للعشاء (ص٦٣).",
-            "page": "",
             "id": "en5-t1-1042"
         },
         {
@@ -2294,7 +2212,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تامر عايز يجيب عيش طازج من الفرن (ص٦٣).",
-            "page": "",
             "id": "en5-t1-1043"
         },
         {
@@ -2310,7 +2227,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تامر قال إن الفرن قريب من الحديقة (ص٦٣).",
-            "page": "",
             "id": "en5-t1-1044"
         },
         {
@@ -2326,7 +2242,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تامر بيقول إن أسرته بتحب تجرب أماكن مختلفة كل ويك إند (ص٦٣).",
-            "page": "",
             "id": "en5-t1-1045"
         },
         {
@@ -2342,7 +2257,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "عادل بيقول إنه بيحب الكوفي شوب لأنه مريح (ص٦٣).",
-            "page": "",
             "id": "en5-t1-1046"
         },
         {
@@ -2358,7 +2272,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "عادل بيقول إن عيش الفرن ده أحسن عيش (ص٦٣).",
-            "page": "",
             "id": "en5-t1-1047"
         },
         {
@@ -2374,7 +2287,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "قاعدة الدرس: at مع الساعات والوجبات وبعض التعبيرات الزمنية زي at night (ص٦٧).",
-            "page": "",
             "id": "en5-t1-1048"
         },
         {
@@ -2390,7 +2302,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "قاعدة الدرس: in مع أجزاء اليوم والشهور والفصول والسنين (ص٦٧).",
-            "page": "",
             "id": "en5-t1-1049"
         },
         {
@@ -2406,7 +2317,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "مع الساعة بنستخدم at، زي at 3 p.m. (ص٦٧).",
-            "page": "",
             "id": "en5-t1-1050"
         },
         {
@@ -2422,7 +2332,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "مع أجزاء اليوم بنستخدم in، زي in the evening (ص٦٧).",
-            "page": "",
             "id": "en5-t1-1051"
         },
         {
@@ -2438,7 +2347,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "in the morning هي التعبير الصحيح مع جزء اليوم (ص٦٧).",
-            "page": "",
             "id": "en5-t1-1052"
         },
         {
@@ -2454,7 +2362,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "مع الوقت المحدد بالساعة بنستخدم at (ص٦٧).",
-            "page": "",
             "id": "en5-t1-1053"
         },
         {
@@ -2470,7 +2377,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الشهر بياخد in (in July)، والتاريخ بياخد on (on August 14th) (ص٦٧).",
-            "page": "",
             "id": "en5-t1-1054"
         },
         {
@@ -2486,7 +2392,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة بتقول إن الضفدعين كانوا صاحبين أعزّاء (ص٤٩).",
-            "page": "",
             "id": "en5-t1-1055"
         },
         {
@@ -2502,7 +2407,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة بتقول إنهم كانوا بيصطادوا الذباب ويعوموا ويستريحوا تحت الشمس الدافية (ص٤٩).",
-            "page": "",
             "id": "en5-t1-1056"
         },
         {
@@ -2518,7 +2422,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في صيف واحد الجو بقى حر جدًا والبركة بدأت تنشف (ص٤٩).",
-            "page": "",
             "id": "en5-t1-1057"
         },
         {
@@ -2534,7 +2437,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الضفدع الأول قال إن مية البئر باردة وعميقة ويقدروا يعوموا طول اليوم (ص٤٩).",
-            "page": "",
             "id": "en5-t1-1058"
         },
         {
@@ -2550,7 +2452,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الضفدع الأول فكر في كلام صاحبه ووافق عليه (ص٤٩).",
-            "page": "",
             "id": "en5-t1-1059"
         },
         {
@@ -2566,7 +2467,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة بتقول إنهم كانوا بيتنططوا (leaped) في الحقول والعشب (ص٤٩).",
-            "page": "",
             "id": "en5-t1-1060"
         },
         {
@@ -2582,7 +2482,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس بيعرف الموارد الطبيعية إنها حاجات من الطبيعة بتساعدنا نعيش (ص٧٨–٧٩).",
-            "page": "",
             "id": "en5-t1-1061"
         },
         {
@@ -2598,7 +2497,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "fertile معناها أرض فيها تربة خصبة تصلح لزراعة الطعام (ص٧٨).",
-            "page": "",
             "id": "en5-t1-1062"
         },
         {
@@ -2614,7 +2512,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "منى قالت إن النيل بيوفر مياه للشرب والزراعة (ص٧٩).",
-            "page": "",
             "id": "en5-t1-1063"
         },
         {
@@ -2630,7 +2527,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "منى ذكرت القطن والقمح وأنواع كتير من الفواكه (ص٧٩).",
-            "page": "",
             "id": "en5-t1-1064"
         },
         {
@@ -2646,7 +2542,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الأستاذ قال إن صحاري مصر فيها ذهب وحديد ومعادن تانية (ص٧٩).",
-            "page": "",
             "id": "en5-t1-1065"
         },
         {
@@ -2662,7 +2557,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "منى قالت إن المعادن بتستخدم في المجوهرات والمباني وبمساعدة البلد على النمو (ص٧٩).",
-            "page": "",
             "id": "en5-t1-1066"
         },
         {
@@ -2678,7 +2572,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تعريف الدرس: المعادن هي بلورات وفلزات زي الذهب والنحاس (ص٧٨).",
-            "page": "",
             "id": "en5-t1-1067"
         },
         {
@@ -2694,7 +2587,6 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "تمرين الكتاب بيقول إن الموارد الطبيعية زي المعادن بتساعد بلدنا على النمو (ص٨٠).",
-            "page": "",
             "id": "en5-t1-1068"
         },
         {
@@ -2710,7 +2602,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "قاعدة الدرس: الصفات القصيرة بنضيف لها er وبعدها than (ص٨٣).",
-            "page": "",
             "id": "en5-t1-1069"
         },
         {
@@ -2726,7 +2617,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصفات اللي بتخلص بـ y بنحولها لـ i ونضيف er وبعدها than، زي happier than (ص٨٣).",
-            "page": "",
             "id": "en5-t1-1070"
         },
         {
@@ -2742,7 +2632,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصفات الطويلة بنستخدم قبلها more أو less وبعدها than (ص٨٣).",
-            "page": "",
             "id": "en5-t1-1071"
         },
         {
@@ -2758,7 +2647,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "bad من الصفات الشاذة، ومقارنتها worse than (ص٨٣).",
-            "page": "",
             "id": "en5-t1-1072"
         },
         {
@@ -2774,7 +2662,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "tall صفة قصيرة، فبنضيف er ونضيف than: taller than (ص٨٣).",
-            "page": "",
             "id": "en5-t1-1073"
         },
         {
@@ -2790,7 +2677,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "cold صفة قصيرة، فالمقارنة colder than، والجملة: Winter is colder than summer (ص٨٣).",
-            "page": "",
             "id": "en5-t1-1074"
         },
         {
@@ -2806,7 +2692,6 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "useful صفة طويلة، فبنستخدم more قبلها وthan بعدها (ص٨٣).",
-            "page": "",
             "id": "en5-t1-1075"
         },
         {
@@ -2824,7 +2709,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Laila says birds eat small fish, insects, and even plants that grow near the river.",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-962",
@@ -2841,7 +2726,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Big fish eat smaller fish, insects, and tiny creatures that live in the water.",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-963",
@@ -2858,7 +2743,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Crocodiles eat fish, birds, and sometimes larger animals that come near the water.",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-964",
@@ -2875,7 +2760,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Laila says no animal really hunts them, because they are the kings of the Nile.",
-            "page": "ص١٠"
+            "page": "١٠"
         },
         {
             "id": "en5-965",
@@ -2892,7 +2777,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The river matters for the animals that live in it and for people too, and that is why we must keep it clean and safe.",
-            "page": "ص١٠"
+            "page": "١٠"
         },
         {
             "id": "en5-966",
@@ -2909,7 +2794,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Water weeds are the plants that grow in the river, and small fish eat them.",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-967",
@@ -2926,7 +2811,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Birds are the ones that eat small fish, insects, and plants near the river.",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-968",
@@ -2943,7 +2828,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The desert is hot during the day, so some animals hide under rocks to stay cool.",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "en5-969",
@@ -2960,7 +2845,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Snakes often eat small animals such as rats or lizards.",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "en5-970",
@@ -2977,7 +2862,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Every desert animal has an important role, and together they help nature stay in balance.",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "en5-971",
@@ -2994,7 +2879,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Adverbs of frequency come before the main verb like eat or play, and after the verb to be like am, is, are.",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "en5-972",
@@ -3011,7 +2896,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "On the frequency line, often shows about seventy percent, between usually and sometimes.",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "en5-973",
@@ -3028,7 +2913,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "A branch is the part that grows out from the trunk of the tree, and the leaves grow on it.",
-            "page": "ص١٣"
+            "page": "١٣"
         },
         {
             "id": "en5-974",
@@ -3045,7 +2930,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "To care for something means to show interest and concern for it, like Tom did with the tree.",
-            "page": "ص١٣"
+            "page": "١٣"
         },
         {
             "id": "en5-975",
@@ -3062,7 +2947,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The shade is the dark shadow made when sunlight is blocked by the tree, and it is a cool place to rest.",
-            "page": "ص١٣"
+            "page": "١٣"
         },
         {
             "id": "en5-976",
@@ -3079,7 +2964,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The tree looked sad, its leaves were bent and its branches were weak, because Tom had taken more than he gave.",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "en5-977",
@@ -3096,7 +2981,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Adam says he now wakes up early and exercises every morning, and that makes him feel strong and happy.",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "en5-978",
@@ -3113,7 +2998,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Adam's favorite snacks are apples, bananas, and carrots, instead of the sweets he loved before.",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "en5-979",
@@ -3130,7 +3015,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The family now eats dinner early, and after dinner they go for a walk.",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "en5-980",
@@ -3147,7 +3032,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Fruits and vegetables are the food that gives us important vitamins.",
-            "page": "ص٢٩"
+            "page": "٢٩"
         },
         {
             "id": "en5-981",
@@ -3164,7 +3049,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The heart works like a pump that sends blood to every part of the body.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-982",
@@ -3181,7 +3066,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Blood carries oxygen and nutrients to the cells, and it takes away waste like carbon dioxide.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-983",
@@ -3198,7 +3083,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The text warns that too much stress can hurt the heart, so it is important to keep it healthy.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-984",
@@ -3215,7 +3100,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "You take care of your heart by eating good food, sleeping well, and drinking a lot of water.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-985",
@@ -3232,7 +3117,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Exercise makes the heart pump better and keeps you from getting sick.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-986",
@@ -3249,7 +3134,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The heart is a strong muscle, and it keeps us alive.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-987",
@@ -3266,7 +3151,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "In leap, the letters ea come together and make just one sound, the long e sound.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-988",
@@ -3283,7 +3168,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "In boat, the two vowels oa make one sound only, the long o sound.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-989",
@@ -3300,7 +3185,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Read has ea and feet has ee, so both words have vowel digraphs, while cup, hot, frog, and thumb have none.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-990",
@@ -3317,7 +3202,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Read has ea, books has oo, and week has ee, and each pair makes one vowel sound.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-991",
@@ -3334,7 +3219,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Boat is the word that completes the sentence, and its oa is a vowel digraph.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-992",
@@ -3351,7 +3236,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Meet fits the sentence, and its ee is a vowel digraph that makes the long e sound.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-993",
@@ -3368,7 +3253,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Floods completes the sentence, and its oo makes the short u sound.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-994",
@@ -3385,7 +3270,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "In a thunderstorm there is lightning, and children are often afraid of it.",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "en5-995",
@@ -3402,7 +3287,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "A thunderstorm is the storm that brings thunder and lightning with it.",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "en5-996",
@@ -3419,7 +3304,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "A drought happens when there is no rain for a long time, so the land becomes dry.",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "en5-997",
@@ -3436,7 +3321,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "A restaurant is the place where people go to eat dinner and other meals.",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "en5-998",
@@ -3453,7 +3338,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "People relax and drink coffee at the coffee shop.",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "en5-999",
@@ -3470,7 +3355,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The club is a fun place where people play sports.",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "en5-1000",
@@ -3487,7 +3372,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "In the sorting exercise, the theme park and the club are places for play.",
-            "page": "ص٦٤"
+            "page": "٦٤"
         },
         {
             "id": "en5-1001",
@@ -3504,7 +3389,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The restaurant and the coffee shop are the places for food and drink in the sorting exercise.",
-            "page": "ص٦٤"
+            "page": "٦٤"
         },
         {
             "id": "en5-1002",
@@ -3521,7 +3406,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "A theme park is a place for play, while the restaurant, coffee shop, and bakery are places for food and drink.",
-            "page": "ص٦٤"
+            "page": "٦٤"
         },
         {
             "id": "en5-1003",
@@ -3538,7 +3423,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "A supermarket is the place where families buy groceries and food for the home.",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "en5-1004",
@@ -3555,7 +3440,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Tamer says he usually goes to the supermarket with his family to pick out groceries together.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-1005",
@@ -3572,7 +3457,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Tamer's family often goes to restaurants for dinner, and they like to try different places every weekend.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-1006",
@@ -3589,7 +3474,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Tamer invites Adel to the bakery near the park to get some fresh bread.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-1007",
@@ -3606,7 +3491,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Adel likes the coffee shop for coffee and cake, because it is so relaxing for him.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-1008",
@@ -3623,7 +3508,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Tamer says they often go to restaurants for dinner.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-1009",
@@ -3640,7 +3525,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The family likes to try different places every weekend, as Tamer says in the dialog.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-1010",
@@ -3657,7 +3542,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "A waiter brings meals to the table, so the sentence is about a restaurant.",
-            "page": "ص٦٤"
+            "page": "٦٤"
         },
         {
             "id": "en5-1011",
@@ -3674,7 +3559,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "We use at with clock times, mealtimes, and some time phrases, like at lunchtime and at night.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-1012",
@@ -3691,7 +3576,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "We use in with parts of the day, months, seasons, and years, like in summer and in the afternoons.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-1013",
@@ -3708,7 +3593,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "We use at with clock times, so we say at three p.m.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-1014",
@@ -3725,7 +3610,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The evening is a part of the day, so we use in with it.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-1015",
@@ -3742,7 +3627,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "We use in with seasons, so the sentence reads in summer.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-1016",
@@ -3759,7 +3644,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Night is one of the time phrases that takes at, as in at night the village is calm and quiet.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-1017",
@@ -3776,7 +3661,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "We use on with days and dates, like on Saturday and on June eighth.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-1018",
@@ -3793,7 +3678,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Ali says natural resources are the things we find in nature, like water and trees.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-1019",
@@ -3810,7 +3695,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Mona says the Nile provides water for drinking and farming.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-1020",
@@ -3827,7 +3712,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Mona says Egypt grows cotton, wheat, and many kinds of fruit.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-1021",
@@ -3844,7 +3729,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The land along the Nile is fertile, which is why crops can grow there.",
-            "page": "ص٨٠"
+            "page": "٨٠"
         },
         {
             "id": "en5-1022",
@@ -3861,7 +3746,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Mr. Hani says natural resources help us in our daily lives.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-1023",
@@ -3878,7 +3763,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Ali says his uncle works for an oil company.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-1024",
@@ -3895,7 +3780,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Ali says Egypt has oil and natural gas among its natural resources.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-1025",
@@ -3912,7 +3797,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Oil and natural gas are fossil fuels, and fossil fuel is one of the words listed with sunlight, minerals, and soil in the lesson box.",
-            "page": "ص٨٠"
+            "page": "٨٠"
         },
         {
             "id": "en5-1026",
@@ -3929,7 +3814,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "We use comparative adjectives when we compare two people, things, or animals.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-1027",
@@ -3946,7 +3831,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Short adjectives take er plus than, as in gold is cheaper than diamond.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-1028",
@@ -3963,7 +3848,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Adjectives ending in y change the y to i and take er plus than, as in happier than.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-1029",
@@ -3980,7 +3865,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "With most long adjectives we put more or less before the adjective and than after it.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-1030",
@@ -3997,7 +3882,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Bad has an irregular comparative form, worse than, just as good becomes better than.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-1031",
@@ -4014,7 +3899,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Happy ends in y, so the y changes to i and we add er, giving happier than.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-1032",
@@ -4031,7 +3916,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Cheap is a short adjective, so its comparative is cheaper than, and copper costs less than gold.",
-            "page": "ص٨١"
+            "page": "٨١"
         },
         {
             "id": "en5-t1-1076",
@@ -4048,7 +3933,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ليلى بتقول إن الطيور بتاكل سمك صغير وحشرات وكمان نباتات قريبة من النهر.",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-t1-1077",
@@ -4065,7 +3950,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "السمك الكبير ياكل سمك أصغر وحشرات وكائنات صغيرة جدًا في الماء.",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-t1-1078",
@@ -4082,7 +3967,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أحمد سأل لو فيه حيوانات بتصطاد التماسيح، وليلى ردت إن مفيش حد بيصطادها فعليًا، عشان كده هي «ملوك النيل».",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-t1-1079",
@@ -4099,7 +3984,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ليلى شرحت إن السمك الصغير ياكل نباتات في الماء، والنباتات دي اسمها water weeds.",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-t1-1080",
@@ -4116,7 +4001,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كلمة hunt معناها يصطاد أو يطارد حيوان عشان يمسكه، وهي من كلمات الدرس الجديدة.",
-            "page": "ص١٠"
+            "page": "١٠"
         },
         {
             "id": "en5-t1-1081",
@@ -4133,7 +4018,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "أحمد بدأ الحوار وهو منبهر بألوان السمك الصغير في النيل، فقال إنها colorful.",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-t1-1082",
@@ -4150,7 +4035,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "التماسيح بتاكل سمك وطيور وأحيانًا حيوانات أكبر بتيجي قريب من الماء.",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "en5-t1-1083",
@@ -4167,7 +4052,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الوصفة بتبدأ بسلق الأرز في حلة وتحضير المكرونة الصغيرة، وبعدين سلق العدس في الماء.",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "en5-t1-1084",
@@ -4184,7 +4069,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "البصل بيتقطع شرائح رفيعة ويتقلى في الزيت لحد ما يبقى بني ومقرمش، وده اللي بيعمل البصل المقرمش.",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "en5-t1-1085",
@@ -4201,7 +4086,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "بعد ما الأرز والمكرونة والعدس يتحطوا في الطبق، بتضيف الحمص فوقهم.",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "en5-t1-1086",
@@ -4218,7 +4103,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "قائمة المكونات الأساسية فيها أرز أبيض وعدس بني ومكرونة صغيرة وحمص مسلوق.",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "en5-t1-1087",
@@ -4235,7 +4120,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "آخر خطوة في الوصفة هي سكب الصلصة الحمراء فوق الطبق ووضع البصل المقرمش على الوش.",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "en5-t1-1088",
@@ -4252,7 +4137,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن فيه صلصتين تانيين ممكن تضيفهم: صلصة طماطم حارة وصلصة دقة.",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "en5-t1-1089",
@@ -4269,7 +4154,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "آخر سطر في النص بيوصف الكشري بأنه أكل مصري تقليدي.",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "en5-t1-1090",
@@ -4286,7 +4171,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "قائمة المراجعة بتسأل لو الكاتب حط عنوان واضح واستخدم كلمات الترتيب زي first وnext وfinally.",
-            "page": "ص١٩"
+            "page": "١٩"
         },
         {
             "id": "en5-t1-1091",
@@ -4303,7 +4188,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "علي عرّف الموارد الطبيعية بأنها الحاجات اللي بنلاقيها في الطبيعة زي الماء والشجر.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-t1-1092",
@@ -4320,7 +4205,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "منى ذكرت إن مصر بتزرع القطن والقمح وأنواع كتير من الفاكهة.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-t1-1093",
@@ -4337,7 +4222,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "علي قرأ إن صحراء مصر فيها ذهب وحديد ومعادن تانية.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-t1-1094",
@@ -4354,7 +4239,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الأرض الخصبة fertile على طول النيل وفي الدلتا هي اللي بتساعدنا نزرع الأكل.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-t1-1095",
@@ -4371,7 +4256,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "منى قالت إن المعادن بتستخدم في عمل الحلي والمباني وفي إن البلد تكبر.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-t1-1096",
@@ -4388,7 +4273,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "كلمة soil معناها التربة، وهي الكلمة اللي بتتكمل بيها الفراغ في تمرين Look and write.",
-            "page": "ص٨٠"
+            "page": "٨٠"
         },
         {
             "id": "en5-t1-1097",
@@ -4405,7 +4290,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الوقود الأحفوري مورد طبيعي بنجيبه من الطبيعة زي البترول والغاز.",
-            "page": "ص٨٠"
+            "page": "٨٠"
         },
         {
             "id": "en5-t1-1098",
@@ -4422,7 +4307,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "منى قالت إن النيل بيوفر مياه للشرب والزراعة، وده اللي بيخليه أهم مورد مائي في مصر.",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "en5-t1-1099",
@@ -4439,7 +4324,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس بيبدأ بتعريف واضح: صيغة المقارنة بنستخدمها لما نقارن بين اتنين أشخاص أو حاجتين أو حيوانين.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-t1-1100",
@@ -4456,7 +4341,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الصفة القصيرة بنزود عليها –er وبعدها بنحط than، زي cheaper than.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-t1-1101",
@@ -4473,7 +4358,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "bad من الصفات الشاذة، فمقارنتها worse than مش badder than.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-t1-1102",
@@ -4490,7 +4375,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "little صفة شاذة كمان، ومقارنتها less than مش littler than.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-t1-1103",
@@ -4507,7 +4392,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصفة اللي بتخلص بـ y بنحولها لـ i ونزود –er، فتبقى happier than.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-t1-1104",
@@ -4524,7 +4409,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الصفة الطويلة بنحط قبلها more أو less وبعدها than، زي more valuable than.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-t1-1105",
@@ -4541,7 +4426,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "cold صفة قصيرة، فبنزود –er ونحط than بعدها فتبقى colder than.",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "en5-t1-1106",
@@ -4558,7 +4443,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "النادي هو المكان اللي بنمارس فيه الرياضة ونتقابل مع الأصحاب.",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "en5-t1-1107",
@@ -4575,7 +4460,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الكافيه هو المكان اللي الناس بترتاح فيه وتشرب قهوة، زي ما في تمرين Read and complete.",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "en5-t1-1108",
@@ -4592,7 +4477,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المطعم هو المكان المخصص لأكل العشاء، وده اللي بيقوله تمرين الكلمات في الدرس.",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "en5-t1-1109",
@@ -4609,7 +4494,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "في تمرين الفرز، الملاهي والنادي اتحطوا تحت Places for Play، أما المطعم والكافيه فتحت Places for Food and Drink.",
-            "page": "ص٦٤"
+            "page": "٦٤"
         },
         {
             "id": "en5-t1-1110",
@@ -4626,7 +4511,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النادي والملاهي أماكن لعب، عشان كده بيتحطوا في خانة Places for Play.",
-            "page": "ص٦٤"
+            "page": "٦٤"
         },
         {
             "id": "en5-t1-1111",
@@ -4643,7 +4528,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "تامر بيقول إنه بيروح السوبر ماركت مع أسرته وبيختاروا البقالة سوا.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-t1-1112",
@@ -4660,7 +4545,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تامر عايز عيش طازة من الفرن اللي جانب الحديقة، وأدل بيقول إن عيشهم أحسن حاجة.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-t1-1113",
@@ -4677,7 +4562,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تامر قال إنهم بيختاروا البقالة سوا وبيتبسطوا، وده معنى picking out groceries.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-t1-1114",
@@ -4694,7 +4579,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أسرة تامر بتحب تجرب مطاعم مختلفة كل ويك إند.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-t1-1115",
@@ -4711,7 +4596,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "أدل قال إنه بيشتري كام رغيف عيش كل مرة يكون قريب من الفرن.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-t1-1116",
@@ -4728,7 +4613,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أدل بيقول إن عيشهم أحسن عيش، وده اللي بيخليه يشتري منه دايمًا.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-t1-1117",
@@ -4745,7 +4630,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تامر اقترح إنهم يروحوا الفرن بعد الظهر، وأدل وافق على الفكرة.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-t1-1118",
@@ -4762,7 +4647,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "أدل قال إنه بيحب يروح النادي يلعب رياضة وفيديو جيمز ويقعد مع أصحابه، وده معنى hang out.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-t1-1119",
@@ -4779,7 +4664,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "تامر هو اللي قال إنه بيروح السوبر ماركت مع أسرته، وأدل فضل يحكي عن النادي والكافيه.",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "en5-t1-1120",
@@ -4796,7 +4681,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "النص بيقول إن شغل القلب إنه يضخ الدم لكل أجزاء الجسم.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-t1-1121",
@@ -4813,7 +4698,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدم بيوصل أكسجين وغذاء لكل خلية، وفي نفس الوقت بيشيل الفضلات زي ثاني أكسيد الكربون.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-t1-1122",
@@ -4830,7 +4715,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص وصف القلب بأنه عضلة قوية هي اللي بتحافظ على حياتنا.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-t1-1123",
@@ -4847,7 +4732,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "النص حذّر إن الضغط والتوتر الزيادة ممكن يأذي القلب.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-t1-1124",
@@ -4864,7 +4749,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص نصح بأكل كويس ونوم كافي وشرب مياه كتير، وكمان الرياضة.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-t1-1125",
@@ -4881,7 +4766,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الرياضة بتخلي القلب يضخ أحسن وبتقلل إنك تمرض.",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "en5-t1-1126",
@@ -4898,7 +4783,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "at بنستخدمها مع الساعات والوجبات وبعض التعبيرات الزمنية زي at night.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-t1-1127",
@@ -4915,7 +4800,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "in بنستخدمها مع أجزاء اليوم والشهور والفصول والسنين.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-t1-1128",
@@ -4932,7 +4817,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٣ p.m. ميعاد بالساعة، فبنستخدم معاها at.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-t1-1129",
@@ -4949,7 +4834,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "the evening جزء من اليوم، فبنستخدم معاه in.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-t1-1130",
@@ -4966,7 +4851,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "أيام الأسبوع بتاخد on، زي on Fridays.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-t1-1131",
@@ -4983,7 +4868,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "the morning جزء من اليوم وبياخد in، زي in the morning.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-t1-1132",
@@ -5000,7 +4885,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "lunchtime وجبة، والوجبات بتاخد at زي at lunchtime.",
-            "page": "ص٦٧"
+            "page": "٦٧"
         },
         {
             "id": "en5-t1-1133",
@@ -5017,7 +4902,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "آدم بيحكي إنه زمان كان بيصحى متأخر في الويك إند وماكانش بيتحرك كتير، ودلوقتي بقى يصحى بدري ويتمرن.",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "en5-t1-1134",
@@ -5034,7 +4919,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "آدم قال إن سناكسو المفضلة بقت تفاح وموز وجزر بدل الشيبسي والحلويات.",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "en5-t1-1135",
@@ -5051,7 +4936,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من التغييرات الجديدة إنه بقى يصحى بدري ويتمرن كل صباح، وده بيخليه يحس إنه قوي ومبسوط.",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "en5-t1-1136",
@@ -5068,7 +4953,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الأسرة كانت بتقلي الأكل زمان، ودلوقتي بقوا يشووا أو يخبزوا بدل القلي.",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "en5-t1-1137",
@@ -5085,7 +4970,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الـ ea في leap بتطلع صوت e طويل، زي ما الدرس بيشرح.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-t1-1138",
@@ -5102,7 +4987,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الـ oa في boat بتطلع صوت o طويل.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-t1-1139",
@@ -5119,7 +5004,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "frog فيها حرف علة واحد بس (o)، أما goat وbook وread فكل واحدة فيها حرفين علة جنب بعض بصوت واحد.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-t1-1140",
@@ -5136,7 +5021,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من الكلمات اللي في التمرين، boat هي اللي تنفع إنها تبحر في البحيرة.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-t1-1141",
@@ -5153,7 +5038,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "meet فيها digraph بصوت e طويل، وهي الفعل المناسب للمعنى هنا.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-t1-1142",
@@ -5170,7 +5055,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "read فيها ea وbooks فيها oo، وكل واحدة منهم بتطلع صوت واحد.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-t1-1143",
@@ -5187,7 +5072,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ee في green بتطلع صوت e طويل، وده اللي بيخليها vowel digraph.",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "en5-t1-1144",
@@ -5204,7 +5089,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تمرين التوصيل في الدرس بيربط العاصفة الرعدية بخوف الأطفال من البرق.",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "en5-t1-1145",
@@ -5221,7 +5106,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "thunderstorm هي العاصفة الرعدية، أما sandstorm فعاصفة رملية والـ drought جفاف والـ heat wave موجة حر.",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "en5-t1-1146",

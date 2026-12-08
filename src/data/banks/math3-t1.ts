@@ -6664,7 +6664,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣ × ٦ = ١٨ و٣ × ٥ = ١٥، والفرق بينهما ٣، أي أن الزيادة تساوي العدد المضروب نفسه. (ص٩)",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "math3-126",
@@ -6681,7 +6681,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٨ × ٨ = ٦٤ و٨ × ٧ = ٥٦، والفرق ٨، فالنقص بمقدار العدد المضروب ٨. (ص٩)",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "math3-127",
@@ -6698,7 +6698,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٩ × ٦ = ٥٤، وللحصول على ٩ × ٥ = ٤٥ نطرح ٩. (ص٩)",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "math3-128",
@@ -6715,7 +6715,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الضرب عملية إبدالية، فترتيب العددين لا يغير الناتج: ٤ × ٩ = ٩ × ٤. (ص٩)",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "math3-129",
@@ -6732,7 +6732,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٧ = ٤ + ٣، فنجزئ ٧ × ٩ إلى ٤ × ٩ + ٣ × ٩. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-130",
@@ -6749,7 +6749,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٨ = ٢ + ٦، فنجزئ ٨ × ٧ إلى ٢ × ٧ + ٦ × ٧. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-131",
@@ -6766,7 +6766,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٨ = ٣ + ٥، فنجزئ ٦ × ٨ إلى ٦ × ٣ + ٦ × ٥. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-132",
@@ -6783,7 +6783,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٤ × ٨ = ٣٢ و٥ × ٨ = ٤٠، ومجموعهما ٧٢، وهو ناتج ٩ × ٨. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-133",
@@ -6800,7 +6800,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٧ = ٢ + ٥، فنجزئ ٧ × ٧ إلى ٧ × ٢ + ٧ × ٥. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-134",
@@ -6817,7 +6817,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٩ = ٤ + ٥، فنجزئ ٦ × ٩ إلى ٦ × ٤ + ٦ × ٥. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-135",
@@ -6834,7 +6834,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٨ = ٢ + ٦، فنجزئ ٨ × ٨ إلى ٨ × ٢ + ٨ × ٦. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-136",
@@ -6851,7 +6851,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٤ × ٥ = ٢٠ و٥ × ٥ = ٢٥، ومجموعهما ٤٥، وهو ناتج ٩ × ٥. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-137",
@@ -6868,7 +6868,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "عند ضرب أي عدد في ١٠ نضع صفرًا على يمينه، فيكون ٦ × ١٠ = ٦٠. (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "math3-138",
@@ -6885,7 +6885,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أي عدد مضروب في ٠ ناتجه ٠. (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "math3-139",
@@ -6902,7 +6902,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "أي عدد مضروب في ٠ يساوي ٠، ومنه ١٥ × ٠ = ٠. (ص١٣)",
-            "page": "ص١٣"
+            "page": "١٣"
         },
         {
             "id": "math3-140",
@@ -6919,7 +6919,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الجملة الرياضية: ١٠ × ٤ = ٤٠، أي ٤٠ قلمًا. (ص١٣)",
-            "page": "ص١٣"
+            "page": "١٣"
         },
         {
             "id": "math3-141",
@@ -6936,7 +6936,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣ × ١٠ = ٣٠، وترتيب العددين لا يغير الناتج. (ص١٣)",
-            "page": "ص١٣"
+            "page": "١٣"
         },
         {
             "id": "math3-142",
@@ -6953,7 +6953,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أي عدد مضروب في صفر يكون ناتجه صفرًا، فـ ١٢ × ٠ = ٠. (ص١٣)",
-            "page": "ص١٣"
+            "page": "١٣"
         },
         {
             "id": "math3-143",
@@ -6970,7 +6970,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "في صف عدد الكرات تحت عمود الـ ٣ نقاط مكتوب ٠، أي لا توجد كرات في هذه المنطقة. (ص١٤)",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "math3-144",
@@ -6987,7 +6987,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "النقاط = عدد النقاط × عدد الكرات = ١ × ٣ = ٣ نقاط. (ص١٤)",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "math3-145",
@@ -7004,7 +7004,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نحسب كل منطقة: ٣ × ٠ = ٠، و٢ × ١ = ٢، و١ × ٣ = ٣، و٠ × ٦ = ٠، والمجموع ٥ نقاط. (ص١٤)",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "math3-146",
@@ -7021,7 +7021,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النقاط = ١ × ٥ = ٥ نقاط. (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "math3-147",
@@ -7038,7 +7038,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نحسب كل منطقة: ١٠ × ٢ = ٢٠، و٥ × ٠ = ٠، و٣ × ٧ = ٢١، و٠ × ١ = ٠، والمجموع ٤١ نقطة. (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "math3-148",
@@ -7055,7 +7055,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "النقاط = ٣ × ٤ = ١٢ نقطة. (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "math3-149",
@@ -7072,7 +7072,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نبحث عن العدد الذي إذا ضربناه في ٦ كان الناتج ٤٢، وهو ٧ لأن ٦ × ٧ = ٤٢. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-150",
@@ -7089,7 +7089,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٩ × ٥ = ٤٥، فالعدد المجهول هو ٩. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-151",
@@ -7106,7 +7106,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٩ × ٧ = ٦٣، فالعدد المجهول هو ٧. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-152",
@@ -7123,7 +7123,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٤ × ٩ = ٣٦، فالعدد المجهول هو ٩. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-153",
@@ -7140,7 +7140,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٧ × ٨ = ٥٦، فالعدد المجهول هو ٨. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-154",
@@ -7157,7 +7157,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٨ × ٩ = ٧٢، فالعدد المجهول هو ٩. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-155",
@@ -7174,7 +7174,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٦ × ٧ = ٤٢ و٦ × ٦ = ٣٦، والفرق ٦، أي الزيادة تساوي العدد المضروب ٦. (ص٩)",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "math3-156",
@@ -7191,7 +7191,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٩ × ٥ = ٤٥، وللحصول على ٩ × ٤ = ٣٦ نطرح ٩. (ص٩)",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "math3-157",
@@ -7208,7 +7208,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥ = ٢ + ٣، فنجزئ ٥ × ٨ إلى ٢ × ٨ + ٣ × ٨. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-158",
@@ -7225,7 +7225,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أي عدد مضروب في ٠ ناتجه ٠. (ص١٣)",
-            "page": "ص١٣"
+            "page": "١٣"
         },
         {
             "id": "math3-159",
@@ -7242,7 +7242,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٣ × ٩ = ٢٧، فالعدد المجهول هو ٩. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-160",
@@ -7259,7 +7259,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "عند ضرب عدد في ١٠ نضع صفرًا على يمينه، فيكون ٧ × ١٠ = ٧٠. (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "math3-236",
@@ -7276,7 +7276,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نضيف ٤٠ دقيقة إلى ٢:٣٠، فتصبح ٣:١٠. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "math3-237",
@@ -7293,7 +7293,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نطرح ٥٠ دقيقة من ٧:٠٥، فتصبح ٦:١٥. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "math3-238",
@@ -7310,7 +7310,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نطرح ٢٥ دقيقة من وقت الوصول ٤:١٠، فيكون وقت الخروج ٣:٤٥. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "math3-239",
@@ -7327,7 +7327,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدقيقة ٦٠ ثانية، فالدقيقتان ٦٠ + ٦٠ = ١٢٠ ثانية. (ص٢٥)",
-            "page": "ص٢٥"
+            "page": "٢٥"
         },
         {
             "id": "math3-240",
@@ -7344,7 +7344,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نطرح ٢٥ دقيقة من ٥:١٠، فتصبح ٤:٤٥. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "math3-241",
@@ -7361,7 +7361,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نضيف ٥٠ دقيقة إلى ٨:٤٠، فتصبح ٩:٣٠. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "math3-242",
@@ -7378,7 +7378,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من ٦:١٥ إلى ٧:٠٠ مقدارها ٤٥ دقيقة. (ص٢٣)",
-            "page": "ص٢٣"
+            "page": "٢٣"
         },
         {
             "id": "math3-243",
@@ -7395,7 +7395,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "من ١٠:٢٠ إلى ١١:٠٠ أربعون دقيقة، ثم ٤٠ دقيقة أخرى، فالمجموع ٨٠ دقيقة أي ساعة و٢٠ دقيقة. (ص٢٣)",
-            "page": "ص٢٣"
+            "page": "٢٣"
         },
         {
             "id": "math3-244",
@@ -7412,7 +7412,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٩٥ دقيقة = ٦٠ دقيقة + ٣٥ دقيقة، أي ساعة و٣٥ دقيقة. (ص٢٣)",
-            "page": "ص٢٣"
+            "page": "٢٣"
         },
         {
             "id": "math3-245",
@@ -7429,7 +7429,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الساعة ٦٠ دقيقة، فـ ٦٠ + ٥٠ = ١١٠ دقيقة. (ص٢٤)",
-            "page": "ص٢٤"
+            "page": "٢٤"
         },
         {
             "id": "math3-246",
@@ -7446,7 +7446,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نجمع زمن الركض فقط: ٢٠ + ٢٥ = ٤٥ دقيقة. (ص٢٢)",
-            "page": "ص٢٢"
+            "page": "٢٢"
         },
         {
             "id": "math3-247",
@@ -7463,7 +7463,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "المدة المنقضية من ٩:٠٠ إلى ٩:٤٥ هي ٤٥ دقيقة. (ص٢٢)",
-            "page": "ص٢٢"
+            "page": "٢٢"
         },
         {
             "id": "math3-337",
@@ -7480,7 +7480,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الجملة الرياضية: ١٥ ÷ ٥ = ٣، أي ٣ برتقالات لكل شخص. (ص٣٥)",
-            "page": "ص٣٥"
+            "page": "٣٥"
         },
         {
             "id": "math3-338",
@@ -7497,7 +7497,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الجملة الرياضية: ١٦ ÷ ٤ = ٤، أي ٤ أقلام لكل شخص. (ص٣٥)",
-            "page": "ص٣٥"
+            "page": "٣٥"
         },
         {
             "id": "math3-339",
@@ -7514,7 +7514,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الجملة الرياضية: ٢٤ ÷ ٦ = ٤، أي ٤ أكياس. (ص٣٥)",
-            "page": "ص٣٥"
+            "page": "٣٥"
         },
         {
             "id": "math3-340",
@@ -7531,7 +7531,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الجملة الرياضية: ٦٤ ÷ ٨ = ٨، فطول كل قطعة ٨ سم. (ص٣٥)",
-            "page": "ص٣٥"
+            "page": "٣٥"
         },
         {
             "id": "math3-341",
@@ -7548,7 +7548,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نقارن بالقسمة: ٢٠ ÷ ٤ = ٥، أي ٥ مرات. (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "math3-342",
@@ -7565,7 +7565,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نقارن بالقسمة: ٤٥ ÷ ٩ = ٥، أي ٥ مرات. (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "math3-343",
@@ -7582,7 +7582,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤٩ ÷ ٧ = ٧ لأن ٧ × ٧ = ٤٩. (ص٣٣)",
-            "page": "ص٣٣"
+            "page": "٣٣"
         },
         {
             "id": "math3-344",
@@ -7599,7 +7599,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٦٣ ÷ ٩ = ٧ لأن ٩ × ٧ = ٦٣. (ص٣٣)",
-            "page": "ص٣٣"
+            "page": "٣٣"
         },
         {
             "id": "math3-345",
@@ -7616,7 +7616,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الجملة الرياضية: ٢٠ ÷ ٥ = ٤، أي ٤ أقلام. (ص٣٥)",
-            "page": "ص٣٥"
+            "page": "٣٥"
         },
         {
             "id": "math3-346",
@@ -7633,7 +7633,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الجملة الرياضية: ٤٢ ÷ ٦ = ٧، أي ٧ أكياس. (ص٣٥)",
-            "page": "ص٣٥"
+            "page": "٣٥"
         },
         {
             "id": "math3-347",
@@ -7650,7 +7650,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نقارن بالقسمة: ٤٠ ÷ ٨ = ٥، أي ٥ مرات. (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "math3-431",
@@ -7667,7 +7667,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نجمع بالطريقة الرأسية: ٥٠٩ + ٨٣١ = ١٣٤٠. (ص٤٥)",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "math3-432",
@@ -7684,7 +7684,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نجمع بالطريقة الرأسية: ٢٩٤ + ٥٤٥ = ٨٣٩. (ص٤٥)",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "math3-433",
@@ -7701,7 +7701,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نرص العددين حسب القيمة المكانية ثم نجمع: ٨٤٨ + ٧٤ = ٩٢٢. (ص٤٥)",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "math3-434",
@@ -7718,7 +7718,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نجمع بالطريقة الرأسية: ٣٤٥ + ٧٥ = ٤٢٠. (ص٤٥)",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "math3-435",
@@ -7735,7 +7735,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نطرح بالطريقة الرأسية: ٧٣٨ − ٢١٨ = ٥٢٠. (ص٤٧)",
-            "page": "ص٤٧"
+            "page": "٤٧"
         },
         {
             "id": "math3-436",
@@ -7752,7 +7752,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نستلف من المنزلة التالية عند الحاجة: ٩٣٧ − ٧٨٤ = ١٥٣. (ص٤٧)",
-            "page": "ص٤٧"
+            "page": "٤٧"
         },
         {
             "id": "math3-437",
@@ -7769,7 +7769,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نرص العددين حسب القيمة المكانية ثم نطرح: ٨٨١ − ٧٥ = ٨٠٦. (ص٤٧)",
-            "page": "ص٤٧"
+            "page": "٤٧"
         },
         {
             "id": "math3-438",
@@ -7786,7 +7786,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نطرح بالطريقة الرأسية مع الاستلاف: ٣٢٤٨ − ١٦٧٥ = ١٥٧٣. (ص٤٧)",
-            "page": "ص٤٧"
+            "page": "٤٧"
         },
         {
             "id": "math3-439",
@@ -7803,7 +7803,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المنزلة الوسطى صفر، فنستلف من المنزلة التي بعدها: ٩٠٣ − ٦٨٤ = ٢١٩. (ص٤٩)",
-            "page": "ص٤٩"
+            "page": "٤٩"
         },
         {
             "id": "math3-440",
@@ -7820,7 +7820,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نطرح بالطريقة الرأسية مع الاستلاف من منزلة الألوف: ١٠٣٢ − ٦٧٣ = ٣٥٩. (ص٤٩)",
-            "page": "ص٤٩"
+            "page": "٤٩"
         },
         {
             "id": "math3-441",
@@ -7837,7 +7837,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "عندما تكون المنازل أصفارًا نستلف من المنزلة الأولى: ١٠٠١ − ٣٥٩ = ٦٤٢. (ص٤٩)",
-            "page": "ص٤٩"
+            "page": "٤٩"
         },
         {
             "id": "math3-442",
@@ -7854,7 +7854,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الباقي = ٨٠٠ − ٦٥٠ = ١٥٠ جنيهًا، وهو المطلوب عند السؤال عن «الباقي». (ص٥٠)",
-            "page": "ص٥٠"
+            "page": "٥٠"
         },
         {
             "id": "math3-443",
@@ -7871,7 +7871,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "السؤال عن «المجموع» فنستخدم الجمع: ٣٦٤ + ٢٧٩ = ٦٤٣. (ص٥٠)",
-            "page": "ص٥٠"
+            "page": "٥٠"
         },
         {
             "id": "math3-444",
@@ -7888,7 +7888,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الباقي = ٣٥٠ − ١٨٦ = ١٦٤ صفحة. (ص٥١)",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "math3-445",
@@ -7905,7 +7905,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الباقي = ٤٢٨ − ١٥٩ = ٢٦٩ تلميذًا. (ص٥١)",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "math3-446",
@@ -7922,7 +7922,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نجمع بالطريقة الرأسية: ٤٣٨ + ٢٧٦ = ٧١٤. (ص٥٢)",
-            "page": "ص٥٢"
+            "page": "٥٢"
         },
         {
             "id": "math3-447",
@@ -7939,7 +7939,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نجمع مع الحمل إلى المنزلة التالية: ٧٢٥ + ١٨٩ = ٩١٤. (ص٥٢)",
-            "page": "ص٥٢"
+            "page": "٥٢"
         },
         {
             "id": "math3-448",
@@ -7956,7 +7956,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نطرح مع الاستلاف: ٦١٨ − ٢٥٩ = ٣٥٩. (ص٥٣)",
-            "page": "ص٥٣"
+            "page": "٥٣"
         },
         {
             "id": "math3-449",
@@ -7973,7 +7973,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "المنزلة الوسطى صفر، فنستلف من منزلة المئات: ٨٠٥ − ٩ = ٧٩٦. (ص٥٣)",
-            "page": "ص٥٣"
+            "page": "٥٣"
         },
         {
             "id": "math3-450",
@@ -7990,7 +7990,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نستلف من منزلة الألوف: ١٠٠٠ − ٦٤٢ = ٣٥٨. (ص٥٣)",
-            "page": "ص٥٣"
+            "page": "٥٣"
         },
         {
             "id": "math3-536",
@@ -8007,7 +8007,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكيلومتر ١٠٠٠ م، فـ ٣ × ١٠٠٠ = ٣٠٠٠، و٣٠٠٠ + ٢٥٠ = ٣٢٥٠ م. (ص٥٤)",
-            "page": "ص٥٤"
+            "page": "٥٤"
         },
         {
             "id": "math3-537",
@@ -8024,7 +8024,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٦٤٠٠ ÷ ١٠٠٠ = ٦ والباقي ٤٠٠، أي ٦ كم و٤٠٠ م. (ص٥٤)",
-            "page": "ص٥٤"
+            "page": "٥٤"
         },
         {
             "id": "math3-538",
@@ -8041,7 +8041,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "المسافة الكلية = ٤٥٠ + ٣٨٠ = ٨٣٠ م. (ص٥٦)",
-            "page": "ص٥٦"
+            "page": "٥٦"
         },
         {
             "id": "math3-539",
@@ -8058,7 +8058,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الفرق = ٩٥٠ − ٧٨٠ = ١٧٠ م. (ص٥٦)",
-            "page": "ص٥٦"
+            "page": "٥٦"
         },
         {
             "id": "math3u6-19",
@@ -8075,7 +8075,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نجمع صفوف الجدول: ١٢ + ٨ + ١٥ = ٣٥ كتابًا. (ص٦٠)",
-            "page": "ص٦٠"
+            "page": "٦٠"
         },
         {
             "id": "math3u6-20",
@@ -8092,7 +8092,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أقصر عمود هو الحصان بعدد ٣ تلاميذ. (ص٦٤)",
-            "page": "ص٦٤"
+            "page": "٦٤"
         },
         {
             "id": "math3u7-47",
@@ -8109,7 +8109,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نجمع العشرات أولًا: ٤٦ + ٣٠ = ٧٦، ثم ٧٦ + ٢ = ٧٨. (ص٧٤)",
-            "page": "ص٧٤"
+            "page": "٧٤"
         },
         {
             "id": "math3u7-48",
@@ -8126,7 +8126,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نطرح العشرات أولًا: ٧٤ − ٢٠ = ٥٤، ثم ٥٤ − ٨ = ٤٦. (ص٧٤)",
-            "page": "ص٧٤"
+            "page": "٧٤"
         },
         {
             "id": "math3u7-49",
@@ -8143,7 +8143,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نطرح العشرات أولًا: ١٠٠ − ٤٠ = ٦٠، ثم ٦٠ − ٦ = ٥٤. (ص٧٦)",
-            "page": "ص٧٦"
+            "page": "٧٦"
         },
         {
             "id": "math3u7-50",
@@ -8160,7 +8160,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نجمع العشرات أولًا: ٥٨ + ٢٠ = ٧٨، ثم ٧٨ + ٥ = ٨٣. (ص٧٤)",
-            "page": "ص٧٤"
+            "page": "٧٤"
         },
         {
             "id": "math3u7-51",
@@ -8177,7 +8177,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نطرح العشرات أولًا: ٩٢ − ٣٠ = ٦٢، ثم ٦٢ − ٧ = ٥٥. (ص٧٦)",
-            "page": "ص٧٦"
+            "page": "٧٦"
         },
         {
             "id": "math3u7-52",
@@ -8194,7 +8194,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نجمع العشرات أولًا: ٦٣ + ٢٠ = ٨٣، ثم ٨٣ + ٩ = ٩٢. (ص٧٤)",
-            "page": "ص٧٤"
+            "page": "٧٤"
         },
         {
             "id": "math3u9-72",
@@ -8211,7 +8211,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "العدد ٤٦٢٧٥٠: خانة عشرات الألوف فيها الرقم ٦. (ص٩٨)",
-            "page": "ص٩٨"
+            "page": "٩٨"
         },
         {
             "id": "math3u8-48",
@@ -8228,7 +8228,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٤٥ ÷ ٦ = ٧ والباقي ٣، فيحصل كل شخص على ٧ قطع. (ص٨٢)",
-            "page": "ص٨٢"
+            "page": "٨٢"
         },
         {
             "id": "math3u8-49",
@@ -8245,7 +8245,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٥٠ ÷ ٨ = ٦ والباقي ٢، فيمكنك إعطاء ٦ أشخاص. (ص٨٢)",
-            "page": "ص٨٢"
+            "page": "٨٢"
         },
         {
             "id": "math3u8-50",
@@ -8262,7 +8262,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٣٩ ÷ ٤ = ٩ والباقي ٣، فيحصل كل شخص على ٩ ورقات. (ص٨٢)",
-            "page": "ص٨٢"
+            "page": "٨٢"
         },
         {
             "id": "math3u8-51",
@@ -8279,7 +8279,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٣٨ ÷ ٥ = ٧ والباقي ٣، والباقي يحتاج طبقًا آخر، فنحتاج ٨ أطباق. (ص٨٤)",
-            "page": "ص٨٤"
+            "page": "٨٤"
         },
         {
             "id": "math3u8-52",
@@ -8296,7 +8296,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٤٧ ÷ ٦ = ٧ والباقي ٥، فعدد الصناديق الممتلئة ٧ صناديق. (ص٨٤)",
-            "page": "ص٨٤"
+            "page": "٨٤"
         },
         {
             "id": "math3u8-53",
@@ -8313,7 +8313,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٤٧ ÷ ٦ = ٧ والباقي ٥، فتتبقى ٥ كرات. (ص٨٤)",
-            "page": "ص٨٤"
+            "page": "٨٤"
         },
         {
             "id": "math3u8-54",
@@ -8330,7 +8330,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٥٥ ÷ ٨ = ٦ والباقي ٧، والباقي يحتاج ملفًا آخر، فنحتاج ٧ ملفات. (ص٨٤)",
-            "page": "ص٨٤"
+            "page": "٨٤"
         },
         {
             "id": "math3u8-55",
@@ -8347,7 +8347,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٣٤ ÷ ٤ = ٨ والباقي ٢، فعدد الأكياس الممتلئة ٨ أكياس. (ص٨٤)",
-            "page": "ص٨٤"
+            "page": "٨٤"
         },
         {
             "id": "math3u8-56",
@@ -8364,7 +8364,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣٤ ÷ ٤ = ٨ والباقي ٢، فتتبقى قطعتان. (ص٨٤)",
-            "page": "ص٨٤"
+            "page": "٨٤"
         },
         {
             "id": "math3u8-57",
@@ -8381,7 +8381,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٥٧ ÷ ٨ = ٧ والباقي ١، والطفل الباقي يحتاج مقعدًا، فنحتاج ٨ مقاعد. (ص٨٦)",
-            "page": "ص٨٦"
+            "page": "٨٦"
         },
         {
             "id": "math3u8-58",
@@ -8398,7 +8398,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٢٩ ÷ ٤ = ٧ والباقي ١، والكتاب الباقي يحتاج صندوقًا، فنحتاج ٨ صناديق. (ص٨٦)",
-            "page": "ص٨٦"
+            "page": "٨٦"
         },
         {
             "id": "math3u8-59",
@@ -8415,7 +8415,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "التحقق: ٥ × ٧ + ١ = ٣٦، والباقي ١ أصغر من ٥، فالإجابة صحيحة. (ص٨٥)",
-            "page": "ص٨٥"
+            "page": "٨٥"
         },
         {
             "id": "math3u8-60",
@@ -8432,7 +8432,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦ × ٧ = ٤٢، و٤٢ + ٥ = ٤٧، وهو المقسوم نفسه، فالإجابة صحيحة. (ص٨٥)",
-            "page": "ص٨٥"
+            "page": "٨٥"
         },
         {
             "id": "math3u8-61",
@@ -8449,7 +8449,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الباقي يجب أن يكون أصغر من المقسوم عليه دائمًا، وهنا الباقي ٤ يساوي المقسوم عليه ٤. (ص٨٥)",
-            "page": "ص٨٥"
+            "page": "٨٥"
         },
         {
             "id": "math3u8-62",
@@ -8466,7 +8466,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤٤ ÷ ٧ = ٦ والباقي ٢ لأن ٧ × ٦ = ٤٢. (ص٨٧)",
-            "page": "ص٨٧"
+            "page": "٨٧"
         },
         {
             "id": "math3u8-63",
@@ -8483,7 +8483,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٥٦ ÷ ٩ = ٦ والباقي ٢ لأن ٩ × ٦ = ٥٤. (ص٨٧)",
-            "page": "ص٨٧"
+            "page": "٨٧"
         },
         {
             "id": "math3u8-64",
@@ -8500,7 +8500,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "التحقق: ٤ × ٦ + ٣ = ٢٧، والباقي ٣ أصغر من ٤، فالإجابة صحيحة. (ص٨٧)",
-            "page": "ص٨٧"
+            "page": "٨٧"
         },
         {
             "id": "math3u8-65",
@@ -8517,7 +8517,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٥٩ ÷ ٧ = ٨ والباقي ٣، فيحصل كل شخص على ٨ ورقات وتتبقى ٣. (ص٨٧)",
-            "page": "ص٨٧"
+            "page": "٨٧"
         },
         {
             "id": "math3u8-66",
@@ -8534,7 +8534,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٢٥ ÷ ٣ = ٨ والباقي ١ لأن ٣ × ٨ = ٢٤. (ص٨٨)",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "math3u8-67",
@@ -8551,7 +8551,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٤٦ ÷ ٨ = ٥ والباقي ٦ لأن ٨ × ٥ = ٤٠. (ص٨٨)",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "math3u8-68",
@@ -8568,7 +8568,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٧١ ÷ ٩ = ٧ والباقي ٨ لأن ٩ × ٧ = ٦٣. (ص٨٨)",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "math3u8-69",
@@ -8585,7 +8585,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٥ × ٧ = ٣٥، و٣٥ + ٢ = ٣٧، وهو المقسوم، فالإجابة صحيحة. (ص٨٨)",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "math3u8-70",
@@ -8602,7 +8602,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٦٥ ÷ ٩ = ٧ والباقي ٢، والطفلان الباقيان يحتاجان عربة، فنحتاج ٨ عربات. (ص٨٨)",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "math3u9-73",
@@ -8619,7 +8619,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٤٥٦٠٠ أصغر من ٤٦٥٠٠ لأن رقم الألوف ٥ أقل من ٦. (ص٩٦)",
-            "page": "ص٩٦"
+            "page": "٩٦"
         },
         {
             "id": "math3u9-74",
@@ -8636,7 +8636,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "العددان متساويان في كل المنازل، فنضع علامة يساوي. (ص٩٦)",
-            "page": "ص٩٦"
+            "page": "٩٦"
         },
         {
             "id": "math3u9-75",
@@ -8653,7 +8653,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٣٠٠٠٠٠ أكبر لأن عدد منازله أكبر؛ فهو يصل إلى مئات الألوف. (ص٩٦)",
-            "page": "ص٩٦"
+            "page": "٩٦"
         },
         {
             "id": "math3u9-76",
@@ -8670,7 +8670,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "١٨٠٠٠ عدد من خمس منازل، و١٠٨٠٠٠ من ست منازل، فالأول أصغر. (ص٩٦)",
-            "page": "ص٩٦"
+            "page": "٩٦"
         },
         {
             "id": "math3u9-77",
@@ -8687,7 +8687,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نقارن عدد المنازل أولًا: ٤٥٠٠٠ (خمس منازل) ثم ٤٠٥٠٠٠ ثم ٤٥٠٠٠٠. (ص٩٦)",
-            "page": "ص٩٦"
+            "page": "٩٦"
         },
         {
             "id": "math3-540",
@@ -8704,7 +8704,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦ × ٩ أكبر من ٦ × ٨ بمقدار ٦، لأن ٦ × ٨ = ٤٨ و٦ × ٩ = ٥٤. (ص٨)",
-            "page": "ص٨"
+            "page": "٨"
         },
         {
             "id": "math3-541",
@@ -8721,7 +8721,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٩ × ٧ أقل من ٩ × ٨ بمقدار ٩، لأن ٩ × ٨ = ٧٢ و٩ × ٧ = ٦٣. (ص٨)",
-            "page": "ص٨"
+            "page": "٨"
         },
         {
             "id": "math3-542",
@@ -8738,7 +8738,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الضرب تبديلي، فيمكن تبديل العددين: ٤ × ٨ = ٨ × ٤. (ص٨)",
-            "page": "ص٨"
+            "page": "٨"
         },
         {
             "id": "math3-543",
@@ -8755,7 +8755,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٣ × ٤ = ١٢ و٣ × ٣ = ٩، والفرق بينهما ٣. (ص٨)",
-            "page": "ص٨"
+            "page": "٨"
         },
         {
             "id": "math3-544",
@@ -8772,7 +8772,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٧ × ٢ = ١٤ و٧ × ١ = ٧، فالعدد الناقص ٧. (ص٩)",
-            "page": "ص٩"
+            "page": "٩"
         },
         {
             "id": "math3-545",
@@ -8789,7 +8789,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٧ = ٤ + ٣، لذلك ٧ × ٩ = ٤ × ٩ + ٣ × ٩. (ص١٠)",
-            "page": "ص١٠"
+            "page": "١٠"
         },
         {
             "id": "math3-546",
@@ -8806,7 +8806,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٨ = ٤ + ٤، لذلك ٨ × ٥ = ٤ × ٥ + ٤ × ٥. (ص١٠)",
-            "page": "ص١٠"
+            "page": "١٠"
         },
         {
             "id": "math3-547",
@@ -8823,7 +8823,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٦ = ٤ + ٢، لذلك ٦ × ٦ = ٦ × ٤ + ٦ × ٢. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-548",
@@ -8840,7 +8840,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ = ٥ + ٣، لذلك ٨ × ٨ = ٨ × ٥ + ٨ × ٣. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-549",
@@ -8857,7 +8857,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٧ = ٣ + ٤، لذلك ٧ × ٧ = ٧ × ٣ + ٧ × ٤. (ص١١)",
-            "page": "ص١١"
+            "page": "١١"
         },
         {
             "id": "math3-550",
@@ -8874,7 +8874,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "أي عدد مضروب في ١٠ ناتجه العدد نفسه وبجانبه صفر: ١٠ × ٧ = ٧٠. (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "math3-551",
@@ -8891,7 +8891,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "يمكن تبديل العددين: ٥ × ١٠ = ١٠ × ٥ = ٥٠. (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "math3-552",
@@ -8908,7 +8908,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "أي عدد مضروب في ٠ ناتجه ٠، لذلك ٠ × ٣ = ٠. (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "math3-553",
@@ -8925,7 +8925,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الجملة الرياضية: ١٠ × ٨ = ٨٠، فالمجموع ٨٠ حلوى. (ص١٢)",
-            "page": "ص١٢"
+            "page": "١٢"
         },
         {
             "id": "math3-554",
@@ -8942,7 +8942,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الجملة الرياضية: ١٠ × ٤ = ٤٠، أي ٤٠ قلمًا. (ص١٣)",
-            "page": "ص١٣"
+            "page": "١٣"
         },
         {
             "id": "math3-555",
@@ -8959,7 +8959,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "النقاط = القيمة × العدد، أي ١ × ٣ = ٣ نقاط. (ص١٤)",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "math3-556",
@@ -8976,7 +8976,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٠ × ٦ = ٠، فأي عدد كرات في فئة الصفر نقاطها ٠. (ص١٤)",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "math3-557",
@@ -8993,7 +8993,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "١٠ × ٣ = ٣٠ نقطة. (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "math3-558",
@@ -9010,7 +9010,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٣ × ٤ = ١٢ نقطة. (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "math3-559",
@@ -9027,7 +9027,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٣٠ + ٥ + ١٢ + ٠ = ٤٧ نقطة. (ص١٥)",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "math3-560",
@@ -9044,7 +9044,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من جدول ضرب ٨: ٨ × ٥ = ٤٠. (ص١٦)",
-            "page": "ص١٦"
+            "page": "١٦"
         },
         {
             "id": "math3-561",
@@ -9061,7 +9061,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من جدول ضرب ٤: ٤ × ٤ = ١٦. (ص١٦)",
-            "page": "ص١٦"
+            "page": "١٦"
         },
         {
             "id": "math3-562",
@@ -9078,7 +9078,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من جدول ضرب ٦: ٦ × ٦ = ٣٦. (ص١٧)",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "math3-563",
@@ -9095,7 +9095,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "من جدول ضرب ٩: ٩ × ٥ = ٤٥. (ص١٧)",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "math3-564",
@@ -9112,7 +9112,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من جدول ضرب ٨: ٨ × ٦ = ٤٨. (ص١٧)",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "math3-565",
@@ -9129,7 +9129,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٩ × ١٠ = ٩٠، لأن ضرب أي عدد في ١٠ يضيف صفرًا. (ص١٨)",
-            "page": "ص١٨"
+            "page": "١٨"
         },
         {
             "id": "math3-566",
@@ -9146,7 +9146,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "أي عدد مضروب في ٠ ناتجه ٠. (ص١٨)",
-            "page": "ص١٨"
+            "page": "١٨"
         },
         {
             "id": "math3-567",
@@ -9163,7 +9163,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٧ × ٦ أكبر من ٧ × ٥ بمقدار ٧. (ص١٨)",
-            "page": "ص١٨"
+            "page": "١٨"
         },
         {
             "id": "math3-568",
@@ -9180,7 +9180,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣ × ٧ أقل من ٣ × ٨ بمقدار ٣. (ص١٩)",
-            "page": "ص١٩"
+            "page": "١٩"
         },
         {
             "id": "math3-569",
@@ -9197,7 +9197,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "١٠ × ٤ = ٤٠، فالعدد الناقص ٤. (ص١٩)",
-            "page": "ص١٩"
+            "page": "١٩"
         },
         {
             "id": "math3-570",
@@ -9214,7 +9214,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣:١٠ + ٥٥ دقيقة = ٤:٠٥. (ص٢٠)",
-            "page": "ص٢٠"
+            "page": "٢٠"
         },
         {
             "id": "math3-571",
@@ -9231,7 +9231,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٨:١٥ − ٤٥ دقيقة = ٧:٣٠. (ص٢٠)",
-            "page": "ص٢٠"
+            "page": "٢٠"
         },
         {
             "id": "math3-572",
@@ -9248,7 +9248,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٩:٢٠ − ٣٠ دقيقة = ٨:٥٠، فخرجت الساعة ٨:٥٠. (ص٢٠)",
-            "page": "ص٢٠"
+            "page": "٢٠"
         },
         {
             "id": "math3-573",
@@ -9265,7 +9265,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "١:٤٠ + ٣٠ دقيقة = ٢:١٠. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "math3-574",
@@ -9282,7 +9282,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٩:٢٥ + ٤٥ دقيقة = ١٠:١٠. (ص٢١)",
-            "page": "ص٢١"
+            "page": "٢١"
         },
         {
             "id": "math3-575",
@@ -9299,7 +9299,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "١ ساعة = ٦٠ دقيقة. (ص٢٢)",
-            "page": "ص٢٢"
+            "page": "٢٢"
         },
         {
             "id": "math3-576",
@@ -9316,7 +9316,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٦٠ + ٢٠ = ٨٠ دقيقة. (ص٢٤)",
-            "page": "ص٢٤"
+            "page": "٢٤"
         },
         {
             "id": "math3-577",
@@ -9333,7 +9333,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٥٠ + ٣٥ = ٨٥ دقيقة، و٨٥ = ٦٠ + ٢٥، أي ساعة و٢٥ دقيقة. (ص٢٥)",
-            "page": "ص٢٥"
+            "page": "٢٥"
         },
         {
             "id": "math3-578",
@@ -9350,7 +9350,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١ دقيقة = ٦٠ ثانية. (ص٢٦)",
-            "page": "ص٢٦"
+            "page": "٢٦"
         },
         {
             "id": "math3-579",
@@ -9367,7 +9367,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٦٠ + ٥ = ٦٥ ثانية. (ص٢٧)",
-            "page": "ص٢٧"
+            "page": "٢٧"
         },
         {
             "id": "math3-580",
@@ -9384,7 +9384,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٩٠ = ٦٠ + ٣٠، أي دقيقة و٣٠ ثانية. (ص٢٨)",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "math3-581",
@@ -9401,7 +9401,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "١٠٥ = ٦٠ + ٤٥، أي دقيقة و٤٥ ثانية. (ص٢٩)",
-            "page": "ص٢٩"
+            "page": "٢٩"
         },
         {
             "id": "math3-582",
@@ -9418,7 +9418,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الجري ٥٠ مترًا زمنه قصير جدًا، فنقيسه بالثواني. (ص٢٦)",
-            "page": "ص٢٦"
+            "page": "٢٦"
         },
         {
             "id": "math3-583",
@@ -9435,7 +9435,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٤:٠٥ − ٢٠ دقيقة = ٣:٤٥. (ص٣٠)",
-            "page": "ص٣٠"
+            "page": "٣٠"
         },
         {
             "id": "math3-584",
@@ -9452,7 +9452,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤:٢٥ + ٤٥ دقيقة = ٥:١٠. (ص٣٠)",
-            "page": "ص٣٠"
+            "page": "٣٠"
         },
         {
             "id": "math3-585",
@@ -9469,7 +9469,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٦٠ + ٣٥ = ٩٥ دقيقة. (ص٣١)",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "math3-586",
@@ -9486,7 +9486,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨٥ = ٦٠ + ٢٥، أي ساعة و٢٥ دقيقة. (ص٣١)",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "math3-587",
@@ -9503,7 +9503,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "١١٥ = ٦٠ + ٥٥، أي ساعة و٥٥ دقيقة. (ص٣١)",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "math3-588",
@@ -9520,7 +9520,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥ × ٣ = ١٥، لذلك ١٥ ÷ ٥ = ٣. (ص٣٢)",
-            "page": "ص٣٢"
+            "page": "٣٢"
         },
         {
             "id": "math3-589",
@@ -9537,7 +9537,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٤ × ٩ = ٣٦، لذلك ٣٦ ÷ ٤ = ٩. (ص٣٢)",
-            "page": "ص٣٢"
+            "page": "٣٢"
         },
         {
             "id": "math3-590",
@@ -9554,7 +9554,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٩ × ٦ = ٥٤، لذلك ٥٤ ÷ ٩ = ٦. (ص٣٢)",
-            "page": "ص٣٢"
+            "page": "٣٢"
         },
         {
             "id": "math3-591",
@@ -9571,7 +9571,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٧ × ٧ = ٤٩، لذلك ٤٩ ÷ ٧ = ٧. (ص٣٣)",
-            "page": "ص٣٣"
+            "page": "٣٣"
         },
         {
             "id": "math3-592",
@@ -9588,7 +9588,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الجملة الرياضية: ١٢ ÷ ٣ = ٤، أي ٤ فراولات لكل طفل. (ص٣٥)",
-            "page": "ص٣٥"
+            "page": "٣٥"
         },
         {
             "id": "math3-593",
@@ -9605,7 +9605,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٢٤ ÷ ٤ = ٦، فالعدد الكلي ÷ نصيب الشخص = عدد الأشخاص. (ص٣٥)",
-            "page": "ص٣٥"
+            "page": "٣٥"
         },
         {
             "id": "math3-594",
@@ -9622,7 +9622,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤٥ ÷ ٥ = ٩، فطول كل قطعة ٩ سم. (ص٣٥)",
-            "page": "ص٣٥"
+            "page": "٣٥"
         },
         {
             "id": "math3-595",
@@ -9639,7 +9639,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٧٢ ÷ ٩ = ٨، أي ٨ باقات. (ص٣٥)",
-            "page": "ص٣٥"
+            "page": "٣٥"
         },
         {
             "id": "math3-596",
@@ -9656,7 +9656,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "العدد الكلي ÷ نصيب الشخص = عدد الأشخاص، أي ٨ ÷ ٢ = ٤. (ص٣٧)",
-            "page": "ص٣٧"
+            "page": "٣٧"
         },
         {
             "id": "math3-597",
@@ -9673,7 +9673,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "١٥ ÷ ٣ = ٥، فالشريط الأول ٥ أمثال الثاني. (ص٤٠)",
-            "page": "ص٤٠"
+            "page": "٤٠"
         },
         {
             "id": "math3-598",
@@ -9690,7 +9690,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٢٤ ÷ ٦ = ٤، أي ٤ مرات. (ص٤٠)",
-            "page": "ص٤٠"
+            "page": "٤٠"
         },
         {
             "id": "math3-599",
@@ -9707,7 +9707,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٦٤ ÷ ٨ = ٨، أي ٨ مرات. (ص٤١)",
-            "page": "ص٤١"
+            "page": "٤١"
         },
         {
             "id": "math3-600",
@@ -9724,7 +9724,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣٠ ÷ ٥ = ٦، أي ٦ مرات. (ص٤١)",
-            "page": "ص٤١"
+            "page": "٤١"
         },
         {
             "id": "math3-601",
@@ -9741,7 +9741,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٣٦ ÷ ٩ = ٤، فالأبيض ٤ أمثال الأحمر. (ص٤١)",
-            "page": "ص٤١"
+            "page": "٤١"
         },
         {
             "id": "math3-602",
@@ -9758,7 +9758,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤ × ٥ = ٢٠، لذلك ٢٠ ÷ ٤ = ٥. (ص٤٢)",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "math3-603",
@@ -9775,7 +9775,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٢ × ٩ = ١٨، لذلك ١٨ ÷ ٢ = ٩. (ص٤٢)",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "math3-604",
@@ -9792,7 +9792,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٩ × ٨ = ٧٢، لذلك ٧٢ ÷ ٩ = ٨. (ص٤٣)",
-            "page": "ص٤٣"
+            "page": "٤٣"
         },
         {
             "id": "math3-605",
@@ -9809,7 +9809,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٢١ ÷ ٣ = ٧، أي ٧ أقلام لكل طفل. (ص٤٣)",
-            "page": "ص٤٣"
+            "page": "٤٣"
         },
         {
             "id": "math3-606",
@@ -9826,7 +9826,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤٨ ÷ ٨ = ٦، أي ٦ أكياس. (ص٤٣)",
-            "page": "ص٤٣"
+            "page": "٤٣"
         },
         {
             "id": "math3-607",
@@ -9843,7 +9843,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥ + ٣ = ٨، و٧ + ٨ = ١٥ فنكتب ٥ ونحمل ١، و٣ + ٢ + ١ = ٦، فالناتج ٦٥٨. (ص٤٤)",
-            "page": "ص٤٤"
+            "page": "٤٤"
         },
         {
             "id": "math3-608",
@@ -9860,7 +9860,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٢ + ٦ = ٨، و٣ + ١ = ٤، و١ + ٤ = ٥، فالناتج ٥٤٨. (ص٤٥)",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "math3-609",
@@ -9877,7 +9877,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤ + ٥ = ٩، و٩ + ٤ = ١٣ فنكتب ٣ ونحمل ١، و٢ + ٥ + ١ = ٨، فالناتج ٨٣٩. (ص٤٥)",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "math3-610",
@@ -9894,7 +9894,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٨ + ٤ = ١٢ فنكتب ٢ ونحمل ١، و٤ + ٧ + ١ = ١٢ فنكتب ٢ ونحمل ١، و٨ + ١ = ٩، فالناتج ٩٢٢. (ص٤٥)",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "math3-611",
@@ -9911,7 +9911,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥ + ٣ = ٨، و٨ + ٧ = ١٥ فنكتب ٥ ونحمل ١، و٦ + ٩ + ١ = ١٦ فنكتب ٦ ونحمل ١، و٣ + ٤ + ١ = ٨، فالناتج ٨٬٦٥٨. (ص٤٥)",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "math3-612",
@@ -9928,7 +9928,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٤ − ٢ = ٢، ولا يمكن ١ − ٨ فنستعير: ١١ − ٨ = ٣، و٤ − ١ = ٣، فالناتج ٣٣٢. (ص٤٦)",
-            "page": "ص٤٦"
+            "page": "٤٦"
         },
         {
             "id": "math3-613",
@@ -9945,7 +9945,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤ − ١ = ٣، و٧ − ٣ = ٤، و٨ − ٥ = ٣، فالناتج ٣٤٣. (ص٤٧)",
-            "page": "ص٤٧"
+            "page": "٤٧"
         },
         {
             "id": "math3-614",
@@ -9962,7 +9962,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٧ − ٤ = ٣، و١٣ − ٨ = ٥ بعد الاستعارة، و٨ − ٧ = ١، فالناتج ١٥٣. (ص٤٧)",
-            "page": "ص٤٧"
+            "page": "٤٧"
         },
         {
             "id": "math3-615",
@@ -9979,7 +9979,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١ − ٥ لا يمكن، فنستعير: ١١ − ٥ = ٦، و٧ − ٧ = ٠، و٨ تبقى ٨، فالناتج ٨٠٦. (ص٤٧)",
-            "page": "ص٤٧"
+            "page": "٤٧"
         },
         {
             "id": "math3-616",
@@ -9996,7 +9996,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٥ − ٨ لا يمكن فنستعير: ١٥ − ٨ = ٧، و٥ − ٤ = ١، و٦ − ٨ لا يمكن فنستعير: ١٦ − ٨ = ٨، و٤ − ٣ = ١، فالناتج ١٬٨١٧. (ص٤٧)",
-            "page": "ص٤٧"
+            "page": "٤٧"
         },
         {
             "id": "math3-617",
@@ -10013,7 +10013,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٣ − ٦ لا يمكن فنستعير من العشرات، والعشرات صفر فنستعير من المئات: ١٣ − ٦ = ٧، فالناتج ٦٩٧. (ص٤٨)",
-            "page": "ص٤٨"
+            "page": "٤٨"
         },
         {
             "id": "math3-618",
@@ -10030,7 +10030,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "لا يمكن الطرح من الصفر، فنستعير من المئات: ١٢ − ٥ = ٧، و٩ − ٧ = ٢، و٣ − ٢ = ١، فالناتج ١٢٧. (ص٤٨)",
-            "page": "ص٤٨"
+            "page": "٤٨"
         },
         {
             "id": "math3-619",
@@ -10047,7 +10047,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١٬٠٠٠ − ٤٦٤ = ٥٣٦، لأن ٤٦٤ + ٥٣٦ = ١٬٠٠٠. (ص٤٨)",
-            "page": "ص٤٨"
+            "page": "٤٨"
         },
         {
             "id": "math3-620",
@@ -10064,7 +10064,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "١٬٠٣٢ − ٦٧٣ = ٣٥٩، لأن ٦٧٣ + ٣٥٩ = ١٬٠٣٢. (ص٤٩)",
-            "page": "ص٤٩"
+            "page": "٤٩"
         },
         {
             "id": "math3-621",
@@ -10081,7 +10081,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٧٬٠٠١ − ٦٢٤ = ٦٬٣٧٧، لأن ٦٢٤ + ٦٬٣٧٧ = ٧٬٠٠١. (ص٤٩)",
-            "page": "ص٤٩"
+            "page": "٤٩"
         },
         {
             "id": "math3-622",
@@ -10098,7 +10098,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الجملة الرياضية: ٢٤٦ + ٤٨٥ = ٧٣١، فالتكلفة ٧٣١ جنيهًا. (ص٥٠)",
-            "page": "ص٥٠"
+            "page": "٥٠"
         },
         {
             "id": "math3-623",
@@ -10115,7 +10115,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الجملة الرياضية: ٢٤٣ − ١٨٧ = ٥٦، فالبقر يزيد ٥٦. (ص٥٠)",
-            "page": "ص٥٠"
+            "page": "٥٠"
         },
         {
             "id": "math3-624",
@@ -10132,7 +10132,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الجملة الرياضية: ١٬٠٠٠ − ٥٢٠ = ٤٨٠، فبقي ٤٨٠ جنيهًا. (ص٥٠)",
-            "page": "ص٥٠"
+            "page": "٥٠"
         },
         {
             "id": "math3-625",
@@ -10149,7 +10149,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "كلمة «زاد» تعني الجمع: ٤٧٥ + ١٢٥ = ٦٠٠ كتاب. (ص٥١)",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "math3-626",
@@ -10166,7 +10166,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الجملة الرياضية: ٨٢٥ − ٤١٥ = ٤١٠، فالكرة أغلى بـ٤١٠ جنيهات. (ص٥١)",
-            "page": "ص٥١"
+            "page": "٥١"
         },
         {
             "id": "math3-627",
@@ -10183,7 +10183,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ + ٦ = ١٤ فنكتب ٤ ونحمل ١، و٣ + ٧ + ١ = ١١ فنكتب ١ ونحمل ١، و٤ + ٢ + ١ = ٧، فالناتج ٧١٤. (ص٥٢)",
-            "page": "ص٥٢"
+            "page": "٥٢"
         },
         {
             "id": "math3-628",
@@ -10200,7 +10200,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٨٬٢٤٥ − ٣٬٦٧٨ = ٤٬٥٦٧، لأن ٣٬٦٧٨ + ٤٬٥٦٧ = ٨٬٢٤٥. (ص٥٢)",
-            "page": "ص٥٢"
+            "page": "٥٢"
         },
         {
             "id": "math3-629",
@@ -10217,7 +10217,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٦٠٢ − ١٤٧ = ٤٥٥، لأن ١٤٧ + ٤٥٥ = ٦٠٢. (ص٥٢)",
-            "page": "ص٥٢"
+            "page": "٥٢"
         },
         {
             "id": "math3-630",
@@ -10234,7 +10234,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٥٬٠٠٠ − ٨١٩ = ٤٬١٨١، لأن ٨١٩ + ٤٬١٨١ = ٥٬٠٠٠. (ص٥٢)",
-            "page": "ص٥٢"
+            "page": "٥٢"
         },
         {
             "id": "math3-631",
@@ -10251,7 +10251,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٧٬٠٠٠ − ٥٤٢ = ٦٬٤٥٨، لأن ٥٤٢ + ٦٬٤٥٨ = ٧٬٠٠٠. (ص٥٣)",
-            "page": "ص٥٣"
+            "page": "٥٣"
         },
         {
             "id": "math3-632",
@@ -10268,7 +10268,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١ كم = ١٠٠٠ م، والكيلومتر وحدة لقياس المسافات الطويلة. (ص٥٤)",
-            "page": "ص٥٤"
+            "page": "٥٤"
         },
         {
             "id": "math3-633",
@@ -10285,7 +10285,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كل كيلومتر ١٠٠٠ متر، فـ٢ كم = ٢ × ١٠٠٠ = ٢٠٠٠ م. (ص٥٥)",
-            "page": "ص٥٥"
+            "page": "٥٥"
         },
         {
             "id": "math3-634",
@@ -10302,7 +10302,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "١ كم = ١٠٠٠ م، و١٠٠٠ + ٣٧ = ١٠٣٧ م. (ص٥٥)",
-            "page": "ص٥٥"
+            "page": "٥٥"
         },
         {
             "id": "math3-635",
@@ -10319,7 +10319,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٣٬٧٦٠ = ٣٠٠٠ + ٧٦٠، أي ٣ كم و٧٦٠ م. (ص٥٥)",
-            "page": "ص٥٥"
+            "page": "٥٥"
         },
         {
             "id": "math3-636",
@@ -10336,7 +10336,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المسافات الطويلة مثل المسافة بين مدينتين تُقاس بالكيلومتر. (ص٥٦)",
-            "page": "ص٥٦"
+            "page": "٥٦"
         },
         {
             "id": "math3-637",
@@ -10353,7 +10353,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٧٠٠ + ٩٧٠ = ١٦٧٠ م، و١٦٧٠ = ١٠٠٠ + ٦٧٠، أي ١ كم و٦٧٠ م. (ص٥٧)",
-            "page": "ص٥٧"
+            "page": "٥٧"
         },
         {
             "id": "math3-638",
@@ -10370,7 +10370,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤ × ١٠٠٠ = ٤٠٠٠ م. (ص٦٠)",
-            "page": "ص٦٠"
+            "page": "٦٠"
         },
         {
             "id": "math3-639",
@@ -10387,7 +10387,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٤٬٩٥٠ = ٤٠٠٠ + ٩٥٠، أي ٤ كم و٩٥٠ م. (ص٦٠)",
-            "page": "ص٦٠"
+            "page": "٦٠"
         },
         {
             "id": "math3-640",
@@ -10404,7 +10404,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "عرض الفصل يقاس بالمتر، فهو أكبر من السنتيمتر وأصغر من الكيلومتر. (ص٦٠)",
-            "page": "ص٦٠"
+            "page": "٦٠"
         },
         {
             "id": "math3-641",
@@ -10421,7 +10421,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٧٣٠ + ٤٧٠ = ١٢٠٠ م، أي ١ كم و٢٠٠ م. (ص٦٠)",
-            "page": "ص٦٠"
+            "page": "٦٠"
         },
         {
             "id": "math3-642",
@@ -10438,7 +10438,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "١٢٠٠ − ٩٦٠ = ٢٤٠، فالفرق ٢٤٠ م. (ص٦٠)",
-            "page": "ص٦٠"
+            "page": "٦٠"
         },
         {
             "id": "math3-643",
@@ -10455,7 +10455,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نستخدم علامات العدّ في مجموعات من خمسة لتسهيل العدّ. (ص٦٢)",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "math3-644",
@@ -10472,7 +10472,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "١١ + ٦ + ١٣ + ٥ = ٣٥ تلميذًا. (ص٦٢)",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "math3-645",
@@ -10489,7 +10489,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "التربية الرياضية ١٣ تلميذًا، وهي أكبر عدد في الجدول. (ص٦٢)",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "math3-646",
@@ -10506,7 +10506,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "علامات العدّ والجداول تنظّم البيانات وتسهّل عدّها. (ص٦٢)",
-            "page": "ص٦٢"
+            "page": "٦٢"
         },
         {
             "id": "math3-647",
@@ -10523,7 +10523,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "علامات عدّ سيارة الركاب هي الأطول في جدول الاستطلاع. (ص٦٣)",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "math3-648",
@@ -10540,7 +10540,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الرسم الذي يمثّل الكميات بأعمدة يسمى الأعمدة البيانية. (ص٦٤)",
-            "page": "ص٦٤"
+            "page": "٦٤"
         },
         {
             "id": "math3-649",
@@ -10557,7 +10557,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "١٦ + ١٠ + ٤ + ٨ = ٣٨ تلميذًا. (ص٦٦)",
-            "page": "ص٦٦"
+            "page": "٦٦"
         },
         {
             "id": "math3-650",
@@ -10574,7 +10574,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "١٢ − ٤ = ٨، فالكتب المصورة تزيد ٨ كتب. (ص٦٤)",
-            "page": "ص٦٤"
+            "page": "٦٤"
         },
         {
             "id": "math3-651",
@@ -10591,7 +10591,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "أول خطوة هي كتابة عنوان الرسم، ثم وحدة القياس وقيمة كل علامة. (ص٦٦)",
-            "page": "ص٦٦"
+            "page": "٦٦"
         },
         {
             "id": "math3-652",
@@ -10608,7 +10608,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٩ + ٧ + ٣ + ٦ = ٢٥ تلميذًا. (ص٦٦)",
-            "page": "ص٦٦"
+            "page": "٦٦"
         },
         {
             "id": "math3-653",
@@ -10625,7 +10625,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "أضف العشرات أولًا: ٣٠ + ٢٠ = ٥٠، ثم ٥٠ + ٤ = ٥٤. (ص٧٦)",
-            "page": "ص٧٦"
+            "page": "٧٦"
         },
         {
             "id": "math3-654",
@@ -10642,7 +10642,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٣٠ + ٢٠ = ٥٠، ثم ٥٠ + ٩ = ٥٩. (ص٧٧)",
-            "page": "ص٧٧"
+            "page": "٧٧"
         },
         {
             "id": "math3-655",
@@ -10659,7 +10659,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤٠ + ٢٠ = ٦٠، و٣ + ٦ = ٩، فالناتج ٦٩. (ص٧٧)",
-            "page": "ص٧٧"
+            "page": "٧٧"
         },
         {
             "id": "math3-656",
@@ -10676,7 +10676,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "اطرح العشرات: ٦٣ − ٤٠ = ٢٣. (ص٧٩)",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "math3-657",
@@ -10693,7 +10693,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨٥ − ٣٠ = ٥٥، ثم ٥٥ − ٧ = ٤٨. (ص٧٩)",
-            "page": "ص٧٩"
+            "page": "٧٩"
         },
         {
             "id": "math3-658",
@@ -10710,7 +10710,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٣٠ + ١٠ = ٤٠، ثم ٤٠ + ٤ = ٤٤. (ص٨٠)",
-            "page": "ص٨٠"
+            "page": "٨٠"
         },
         {
             "id": "math3-659",
@@ -10727,7 +10727,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤٠ + ٦٠ = ١٠٠، و٣ + ٨ = ١١، فالناتج ١١١. (ص٨٠)",
-            "page": "ص٨٠"
+            "page": "٨٠"
         },
         {
             "id": "math3-660",
@@ -10744,7 +10744,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٥٢ − ١٠ = ٤٢، ثم ٤٢ − ٨ = ٣٤. (ص٨٠)",
-            "page": "ص٨٠"
+            "page": "٨٠"
         },
         {
             "id": "math3-661",
@@ -10761,7 +10761,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١٠٠ − ٤٠ = ٦٠، ثم ٦٠ − ٢ = ٥٨. (ص٨٠)",
-            "page": "ص٨٠"
+            "page": "٨٠"
         },
         {
             "id": "math3-662",
@@ -10778,7 +10778,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٨٨ − ٦٠ = ٢٨، ثم ٢٨ − ٥ = ٢٣. (ص٨٠)",
-            "page": "ص٨٠"
+            "page": "٨٠"
         },
         {
             "id": "math3-663",
@@ -10795,7 +10795,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥ × ٣ = ١٥، و١٧ − ١٥ = ٢، فالناتج ٣ والباقي ٢. (ص٨٢)",
-            "page": "ص٨٢"
+            "page": "٨٢"
         },
         {
             "id": "math3-664",
@@ -10812,7 +10812,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٤ × ٣ = ١٢، و١٤ − ١٢ = ٢، فالباقي ٢. (ص٨٢)",
-            "page": "ص٨٢"
+            "page": "٨٢"
         },
         {
             "id": "math3-665",
@@ -10829,7 +10829,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٣ × ٢ = ٦، و٧ − ٦ = ١، فالناتج ٢ والباقي ١. (ص٨٣)",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "math3-666",
@@ -10846,7 +10846,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٨ × ٧ = ٥٦، و٦٠ − ٥٦ = ٤، فالناتج ٧ والباقي ٤. (ص٨٣)",
-            "page": "ص٨٣"
+            "page": "٨٣"
         },
         {
             "id": "math3-667",
@@ -10863,7 +10863,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الباقي يجب أن يكون دائمًا أصغر من المقسوم عليه. (ص٨٢)",
-            "page": "ص٨٢"
+            "page": "٨٢"
         },
         {
             "id": "math3-668",
@@ -10880,7 +10880,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٣ × ٩ = ٢٧، و٢٨ − ٢٧ = ١، فالإجابة ٩ والباقي ١. (ص٨٤)",
-            "page": "ص٨٤"
+            "page": "٨٤"
         },
         {
             "id": "math3-669",
@@ -10897,7 +10897,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نتحقق بالعملية: الناتج × المقسوم عليه + الباقي = المقسوم. (ص٨٤)",
-            "page": "ص٨٤"
+            "page": "٨٤"
         },
         {
             "id": "math3-670",
@@ -10914,7 +10914,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٣ × ٤ + ٢ = ١٤ وليس ١٥، والصحيحة ٣ والباقي ٣. (ص٨٥)",
-            "page": "ص٨٥"
+            "page": "٨٥"
         },
         {
             "id": "math3-671",
@@ -10931,7 +10931,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣ × ٧ + ١ = ٢٢ وليس ٢٥، والصحيحة ٣ والباقي ٤. (ص٨٥)",
-            "page": "ص٨٥"
+            "page": "٨٥"
         },
         {
             "id": "math3-672",
@@ -10948,7 +10948,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الباقي ٧ أكبر من المقسوم عليه ٦، والصحيحة ٨ والباقي ١. (ص٨٤)",
-            "page": "ص٨٤"
+            "page": "٨٤"
         },
         {
             "id": "math3-673",
@@ -10965,7 +10965,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٣٧ ÷ ٥ = ٧ والباقي ٢، فلكل شخص ٧ قطع ويتبقى ٢. (ص٨٦)",
-            "page": "ص٨٦"
+            "page": "٨٦"
         },
         {
             "id": "math3-674",
@@ -10982,7 +10982,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٢٧ ÷ ٤ = ٦ والباقي ٣، أي ٦ أشخاص ويتبقى ٣. (ص٨٦)",
-            "page": "ص٨٦"
+            "page": "٨٦"
         },
         {
             "id": "math3-675",
@@ -10999,7 +10999,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٢٥ ÷ ٧ = ٣ والباقي ٤. (ص٨٧)",
-            "page": "ص٨٧"
+            "page": "٨٧"
         },
         {
             "id": "math3-676",
@@ -11016,7 +11016,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٢٨ ÷ ٣ = ٩ والباقي ١. (ص٨٧)",
-            "page": "ص٨٧"
+            "page": "٨٧"
         },
         {
             "id": "math3-677",
@@ -11033,7 +11033,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٤٤ ÷ ٨ = ٥ والباقي ٤. (ص٨٧)",
-            "page": "ص٨٧"
+            "page": "٨٧"
         },
         {
             "id": "math3-678",
@@ -11050,7 +11050,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٢٢ ÷ ٦ = ٣ والباقي ٤، والباقي يحتاج طبقًا آخر، فتحتاج ٤ أطباق. (ص٨٨)",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "math3-679",
@@ -11067,7 +11067,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣٢ ÷ ٦ = ٥ والباقي ٢، فعدد الصناديق الكاملة ٥. (ص٨٨)",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "math3-680",
@@ -11084,7 +11084,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٤٣ ÷ ٥ = ٨ والباقي ٣، والباقي يحتاج مقعدًا، فالمجموع ٩ مقاعد. (ص٨٩)",
-            "page": "ص٨٩"
+            "page": "٨٩"
         },
         {
             "id": "math3-681",
@@ -11101,7 +11101,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٥٠ ÷ ٨ = ٦ والباقي ٢، فتحتاج ٧ أيام لإنهاء الكتاب. (ص٨٩)",
-            "page": "ص٨٩"
+            "page": "٨٩"
         },
         {
             "id": "math3-682",
@@ -11118,7 +11118,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٣٨ ÷ ٤ = ٩ والباقي ٢، فعدد السيارات الكاملة ٩. (ص٨٩)",
-            "page": "ص٨٩"
+            "page": "٨٩"
         },
         {
             "id": "math3-683",
@@ -11135,7 +11135,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٤٤ ÷ ٧ = ٦ والباقي ٢، فتحتاج ٧ مرات لنقل كل الكتب. (ص٨٩)",
-            "page": "ص٨٩"
+            "page": "٨٩"
         },
         {
             "id": "math3-684",
@@ -11152,7 +11152,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٥٠ ÷ ٦ = ٨ والباقي ٢، والباقي يحتاج عربة، فالمجموع ٩ عربات. (ص٨٩)",
-            "page": "ص٨٩"
+            "page": "٨٩"
         },
         {
             "id": "math3-685",
@@ -11169,7 +11169,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "١٩ ÷ ٢ = ٩ والباقي ١، فتسعة صناديق تمتلئ تمامًا وتبقى كرة واحدة. (ص٨٩)",
-            "page": "ص٨٩"
+            "page": "٨٩"
         },
         {
             "id": "math3-686",
@@ -11186,7 +11186,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٣٤ ÷ ٤ = ٨ والباقي ٢، والباقي يحتاج صندوقًا، فالمجموع ٩ صناديق. (ص٨٩)",
-            "page": "ص٨٩"
+            "page": "٨٩"
         },
         {
             "id": "math3-687",
@@ -11203,7 +11203,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣٨ ÷ ٧ = ٥ والباقي ٣، فالمساحة تكفي ٦ صناديق و٣ سم تبقى. (ص٨٩)",
-            "page": "ص٨٩"
+            "page": "٨٩"
         },
         {
             "id": "math3-688",
@@ -11220,7 +11220,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٤ × ١ = ٤، و٦ − ٤ = ٢، فالناتج ١ والباقي ٢. (ص٩٠)",
-            "page": "ص٩٠"
+            "page": "٩٠"
         },
         {
             "id": "math3-689",
@@ -11237,7 +11237,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٥ × ٢ = ١٠، و١١ − ١٠ = ١، فالناتج ٢ والباقي ١. (ص٩٠)",
-            "page": "ص٩٠"
+            "page": "٩٠"
         },
         {
             "id": "math3-690",
@@ -11254,7 +11254,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٦ × ٣ = ١٨، و٢٣ − ١٨ = ٥، فالناتج ٣ والباقي ٥. (ص٩٠)",
-            "page": "ص٩٠"
+            "page": "٩٠"
         },
         {
             "id": "math3-691",
@@ -11271,7 +11271,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥ × ٧ = ٣٥، و٣٨ − ٣٥ = ٣، فالناتج ٧ والباقي ٣. (ص٩٠)",
-            "page": "ص٩٠"
+            "page": "٩٠"
         },
         {
             "id": "math3-692",
@@ -11288,7 +11288,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٩ × ٥ = ٤٥، و٥٢ − ٤٥ = ٧، فالناتج ٥ والباقي ٧. (ص٩٠)",
-            "page": "ص٩٠"
+            "page": "٩٠"
         },
         {
             "id": "math3-693",
@@ -11305,7 +11305,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٢ × ٦ = ١٢، و١٣ − ١٢ = ١، فالناتج ٦ والباقي ١. (ص٩١)",
-            "page": "ص٩١"
+            "page": "٩١"
         },
         {
             "id": "math3-694",
@@ -11322,7 +11322,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٨ × ٣ = ٢٤، و٣١ − ٢٤ = ٧، فالناتج ٣ والباقي ٧. (ص٩١)",
-            "page": "ص٩١"
+            "page": "٩١"
         },
         {
             "id": "math3-695",
@@ -11339,7 +11339,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦ × ٩ = ٥٤، و٥٥ − ٥٤ = ١، فالناتج ٩ والباقي ١. (ص٩١)",
-            "page": "ص٩١"
+            "page": "٩١"
         },
         {
             "id": "math3-696",
@@ -11356,7 +11356,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٨ × ٧ = ٥٦، و٦٢ − ٥٦ = ٦، فالناتج ٧ والباقي ٦. (ص٩١)",
-            "page": "ص٩١"
+            "page": "٩١"
         },
         {
             "id": "math3-697",
@@ -11373,7 +11373,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٥٦ ÷ ٦ = ٩ والباقي ٢، فلكل شخص ٩ ورقات ويتبقى ٢. (ص٩١)",
-            "page": "ص٩١"
+            "page": "٩١"
         },
         {
             "id": "math3u9-78",
@@ -11390,7 +11390,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المسافة بين ٨٠٠٠٠ و٩٠٠٠٠ تساوي ١٠٠٠٠، وهي مقسمة إلى ١٠ أقسام، فكل قسم ١٠٠٠. (ص٩٦)",
-            "page": "ص٩٦"
+            "page": "٩٦"
         },
         {
             "id": "math3u9-79",
@@ -11407,7 +11407,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٥ + ٨ = ١٣، ثم نضيف أربعة أصفار، فالناتج ١٣٠٠٠٠. (ص٩٦)",
-            "page": "ص٩٦"
+            "page": "٩٦"
         },
         {
             "id": "math3u9-80",
@@ -11424,7 +11424,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "١٧ − ٩ = ٨، ثم نضيف أربعة أصفار، فالناتج ٨٠٠٠٠. (ص٩٧)",
-            "page": "ص٩٧"
+            "page": "٩٧"
         },
         {
             "id": "math3u9-81",
@@ -11441,7 +11441,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "العددان لهما نفس الأرقام في كل الخانات، فهما متساويان ونستخدم بينهما علامة يساوي. (ص١٠٠)",
-            "page": "ص١٠٠"
+            "page": "١٠٠"
         },
         {
             "id": "math3u9-82",
@@ -11458,7 +11458,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "العددان لهما خمسة أرقام، فنقارن من اليسار: ٤ أكبر من ٣ في خانة عشرات الألوف، فالعدد ٤٠٠٠٠ هو الأكبر. (ص١٠٠)",
-            "page": "ص١٠٠"
+            "page": "١٠٠"
         },
         {
             "id": "math3u9-83",
@@ -11475,7 +11475,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الأرقام متساوية حتى خانة المئات، و٤ أصغر من ٥، فالعدد الأول أصغر من الثاني. (ص١٠٠)",
-            "page": "ص١٠٠"
+            "page": "١٠٠"
         },
         {
             "id": "math3u9-84",
@@ -11492,7 +11492,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "٧٠٠٠٠ − ٢٠٠٠٠ = ٥٠٠٠٠، فالطرفان متساويان. (ص١٠١)",
-            "page": "ص١٠١"
+            "page": "١٠١"
         },
         {
             "id": "math3u9-85",
@@ -11509,7 +11509,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٣٠٠٠٠ + ٧٠٠٠٠ = ١٠٠٠٠٠، وهو أكبر من ٩٠٠٠٠. (ص١٠١)",
-            "page": "ص١٠١"
+            "page": "١٠١"
         },
         {
             "id": "math3u9-86",
@@ -11526,7 +11526,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "العدد ٧١٠٠٩: خانة عشرات الألوف فيها ١، وخانة مئات الألوف فيها ٧. (ص١٠٤)",
-            "page": "ص١٠٤"
+            "page": "١٠٤"
         },
         {
             "id": "math3u9-87",
@@ -11543,7 +11543,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٧٣٠٠٠ = ٧٣ × ١٠٠٠، أي ٧٣ مجموعة من الألف. (ص١٠٤)",
-            "page": "ص١٠٤"
+            "page": "١٠٤"
         },
         {
             "id": "math3u9-88",
@@ -11560,7 +11560,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "١٦ + ٥ = ٢١، ثم نضيف ثلاثة أصفار، فالناتج ٢١٠٠٠. (ص١٠٥)",
-            "page": "ص١٠٥"
+            "page": "١٠٥"
         },
         {
             "id": "math3u9-89",
@@ -11577,7 +11577,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "٤٧ − ٨ = ٣٩، ثم نضيف ثلاثة أصفار، فالناتج ٣٩٠٠٠. (ص١٠٥)",
-            "page": "ص١٠٥"
+            "page": "١٠٥"
         },
         {
             "id": "math3u9-90",
@@ -11594,7 +11594,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "عند الضرب في ١٠٠ نضيف صفرين إلى نهاية العدد، فالناتج ٤٩٢٠٠. (ص١٠٥)",
-            "page": "ص١٠٥"
+            "page": "١٠٥"
         },
         {
             "id": "math3u10-91",
@@ -11611,7 +11611,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥ × ٧ = ٣٥، ثم نضيف صفرين في نهاية الناتج، فيصبح ٣٥٠٠. (ص١٠٦)",
-            "page": "ص١٠٦"
+            "page": "١٠٦"
         },
         {
             "id": "math3u10-92",
@@ -11628,7 +11628,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "٤٣ × ٥ = ٢١٥، فمجموع الأشخاص ٢١٥ شخصًا. (ص١١٤)",
-            "page": "ص١١٤"
+            "page": "١١٤"
         },
         {
             "id": "math3u10-93",
@@ -11645,7 +11645,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "١٣٩ × ٥ = ٦٩٥، فجرى اللاعب ٦٩٥ مترًا. (ص١١٥)",
-            "page": "ص١١٥"
+            "page": "١١٥"
         },
         {
             "id": "math3u10-94",
@@ -11662,7 +11662,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "عدد الساندويتشات ٢ × ٢ = ٤، والتكلفة ١٠٥ × ٤ = ٤٢٠ جنيهًا. (ص١١٥)",
-            "page": "ص١١٥"
+            "page": "١١٥"
         }
     ]
 };

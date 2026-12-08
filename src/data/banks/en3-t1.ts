@@ -6297,7 +6297,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كلمة shy تعني الخجول. أما proud فتعني الفخور، وhelpful المتعاون، وpolite المؤدب. (p. 69)",
-            "page": "p. 69"
+            "page": "69"
         },
         {
             "id": "en3-706",
@@ -6314,7 +6314,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كلمة bored تعني الضجر أو الملل من عدم وجود ما نفعله. (p. 69)",
-            "page": "p. 69"
+            "page": "69"
         },
         {
             "id": "en3-707",
@@ -6331,7 +6331,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ورد في القصة أن الولدين شعرا بالسعادة والفخر proud بعد إنقاذ القطة. (p. 70)",
-            "page": "p. 70"
+            "page": "70"
         },
         {
             "id": "en3-708",
@@ -6348,7 +6348,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "من يساعد الآخرين ويحمل لهم كتبهم يكون helpful أي متعاونا. (p. 66)",
-            "page": "p. 66"
+            "page": "66"
         },
         {
             "id": "en3-709",
@@ -6365,7 +6365,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "السؤال How do you feel? هو الذي نسأل به عن الشعور. (p. 69)",
-            "page": "p. 69"
+            "page": "69"
         },
         {
             "id": "en3-710",
@@ -6382,7 +6382,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ورد في القصة أن سارة شعرت بالحزن والخوف sad and scared بعد أن سقطت. (p. 74)",
-            "page": "p. 74"
+            "page": "74"
         },
         {
             "id": "en3-711",
@@ -6399,7 +6399,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "في نهاية القصة قالت سارة Thank you وابتسمت، وكانت متعبة لكنها تشعر بتحسن tired but better. (p. 74)",
-            "page": "p. 74"
+            "page": "74"
         },
         {
             "id": "en3-712",
@@ -6416,7 +6416,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "كلمة tired تعني المتعب الذي يحتاج إلى الراحة. (p. 74)",
-            "page": "p. 74"
+            "page": "74"
         },
         {
             "id": "en3-713",
@@ -6433,7 +6433,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من يقول please وthank you يكون polite أي مؤدبا. (p. 66)",
-            "page": "p. 66"
+            "page": "66"
         },
         {
             "id": "en3-714",
@@ -6450,7 +6450,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الفعل went هو الماضي من go، فالجملة في الزمن الماضي البسيط. (p. 71)",
-            "page": "p. 71"
+            "page": "71"
         },
         {
             "id": "en3-715",
@@ -6467,7 +6467,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الفعل eat فعل شاذ، وماضيه ate وليس eated. (p. 71)",
-            "page": "p. 71"
+            "page": "71"
         },
         {
             "id": "en3-716",
@@ -6484,7 +6484,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ماضي الفعل see هو saw. (p. 71)",
-            "page": "p. 71"
+            "page": "71"
         },
         {
             "id": "en3-717",
@@ -6501,7 +6501,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفاعل جمع (Adam and Omar)، وماضي الفعل to be مع الجمع هو were. (p. 71)",
-            "page": "p. 71"
+            "page": "71"
         },
         {
             "id": "en3-718",
@@ -6518,7 +6518,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ماضي الفعل draw هو drew. (p. 74)",
-            "page": "p. 74"
+            "page": "74"
         },
         {
             "id": "en3-719",
@@ -6535,7 +6535,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الفعل المنتظم يأخذ ed في الماضي مثل helped، أما fell وwent وdrew فأفعال شاذة. (p. 74)",
-            "page": "p. 74"
+            "page": "74"
         },
         {
             "id": "en3-720",
@@ -6552,7 +6552,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ماضي الفعل do هو did. (p. 71)",
-            "page": "p. 71"
+            "page": "71"
         },
         {
             "id": "en3-721",
@@ -6569,7 +6569,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ماضي الفعل come هو came. (p. 71)",
-            "page": "p. 71"
+            "page": "71"
         },
         {
             "id": "en3-722",
@@ -6586,7 +6586,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ورد في الدرس أن then تخبرنا بما يحدث بعد ذلك. (p. 75)",
-            "page": "p. 75"
+            "page": "75"
         },
         {
             "id": "en3-723",
@@ -6603,7 +6603,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ورد في الدرس أن and تستخدم لإضافة معلومة أو للربط بين الأفكار. (p. 75)",
-            "page": "p. 75"
+            "page": "75"
         },
         {
             "id": "en3-724",
@@ -6620,7 +6620,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ورد في الدرس أن but تستخدم لإظهار الاختلاف بين فكرتين. (p. 75)",
-            "page": "p. 75"
+            "page": "75"
         },
         {
             "id": "en3-725",
@@ -6637,7 +6637,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Because في بداية الجملة أداة ربط توضح السبب. (p. 70)",
-            "page": "p. 70"
+            "page": "70"
         },
         {
             "id": "en3-726",
@@ -6654,7 +6654,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "وردت الجملة في القصة بـ while لأن العملين حدثا في الوقت نفسه. (p. 70)",
-            "page": "p. 70"
+            "page": "70"
         },
         {
             "id": "en3-727",
@@ -6671,7 +6671,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "وردت الجملة في القصة بـ Since أي لأنهم عملوا كفريق. (p. 70)",
-            "page": "p. 70"
+            "page": "70"
         },
         {
             "id": "en3-728",
@@ -6688,7 +6688,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "أدوات الربط التي ترتب أحداث القصة هي First, Then, After that, Finally. (p. 70)",
-            "page": "p. 70"
+            "page": "70"
         },
         {
             "id": "en3-729",
@@ -6705,7 +6705,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الجملة تعارض بين إصابة سارة ومساعدة صديقتها لها، فناسبها but. (p. 75)",
-            "page": "p. 75"
+            "page": "75"
         },
         {
             "id": "en3-730",
@@ -6722,7 +6722,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نضع النقطة period في نهاية الجملة الخبرية التي تخبرنا بشيء. (p. 54)",
-            "page": "p. 54"
+            "page": "54"
         },
         {
             "id": "en3-731",
@@ -6739,7 +6739,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الجملة الخبرية تبدأ بحرف كبير وتنتهي بنقطة، وهذا ما ورد في المثال. (p. 54)",
-            "page": "p. 54"
+            "page": "54"
         },
         {
             "id": "en3-732",
@@ -6756,7 +6756,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "علامة الاستفهام توضع في نهاية الجملة التي تسأل عن شيء. (p. 54)",
-            "page": "p. 54"
+            "page": "54"
         },
         {
             "id": "en3-733",
@@ -6773,7 +6773,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الجملة cairo tower is very tall تبدأ بحرف صغير، والصحيح أن تبدأ بحرف كبير Cairo. (p. 54)",
-            "page": "p. 54"
+            "page": "54"
         },
         {
             "id": "en3-734",
@@ -6790,7 +6790,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ورد في الدرس أن ck تأتي عادة في نهاية الكلمة لتعطي صوت /k/. (p. 53)",
-            "page": "p. 53"
+            "page": "53"
         },
         {
             "id": "en3-735",
@@ -6807,7 +6807,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كلمات الأمثلة في الدرس خمس: duck, sock, back, neck, truck. (p. 53)",
-            "page": "p. 53"
+            "page": "53"
         },
         {
             "id": "en3-736",
@@ -6824,7 +6824,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "sock وneck كلتاهما فيهما ck، أما بقية الكلمات فلا. (p. 53)",
-            "page": "p. 53"
+            "page": "53"
         },
         {
             "id": "en3-737",
@@ -6841,7 +6841,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "المعالم الثلاثة في الدرس هي Cairo Tower وAlexandria Library وPyramids of Giza. (p. 50)",
-            "page": "p. 50"
+            "page": "50"
         },
         {
             "id": "en3-738",
@@ -6858,7 +6858,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المتحف من الأماكن التي درسناها، لكنه ليس من المعالم الثلاثة في درس Egypt's Landmarks. (p. 50)",
-            "page": "p. 50"
+            "page": "50"
         },
         {
             "id": "en3-739",
@@ -6875,7 +6875,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بعد الأهرامات سافرت ليلى إلى الإسكندرية Alexandria. (p. 51)",
-            "page": "p. 51"
+            "page": "51"
         },
         {
             "id": "en3-740",
@@ -6892,7 +6892,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ترتيب الرحلة في القصة: Cairo Tower ثم Pyramids of Giza ثم Alexandria. (p. 51)",
-            "page": "p. 51"
+            "page": "51"
         },
         {
             "id": "en3-741",
@@ -6909,7 +6909,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "كلمة grass فيها حرف s مكرر. (p. 49)",
-            "page": "p. 49"
+            "page": "49"
         },
         {
             "id": "en3-742",
@@ -6926,7 +6926,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدايجراف wh يتكون من حرفين هما w وh يعطيان صوتا واحدا. (p. 12)",
-            "page": "p. 12"
+            "page": "12"
         },
         {
             "id": "en3-743",
@@ -6943,7 +6943,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كلمة wheel تعني العجلة التي تدور. (p. 12)",
-            "page": "p. 12"
+            "page": "12"
         },
         {
             "id": "en3-744",
@@ -6960,7 +6960,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "when وwhy تبدأ كلتاهما بالدايجراف wh. (p. 12)",
-            "page": "p. 12"
+            "page": "12"
         },
         {
             "id": "en3-745",
@@ -6977,7 +6977,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "في النشاط يمثل طالب الفعل، ويقول الطالب الآخر قاعدة الفصل المناسبة. (p. 10)",
-            "page": "p. 10"
+            "page": "10"
         },
         {
             "id": "en3-746",
@@ -6994,7 +6994,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "العبارات في الدرس سبع: Raise your hand / Listen carefully / Sit down / Be kind / Keep your classroom clean / Don't shout / May I go to the bathroom? (p. 10)",
-            "page": "p. 10"
+            "page": "10"
         },
         {
             "id": "en3-747",
@@ -7011,7 +7011,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كلمة Sometimes تعني أنك تتبع القاعدة في بعض الأوقات فقط، أما Always فتعني دائما. (p. 11)",
-            "page": "p. 11"
+            "page": "11"
         },
         {
             "id": "en3-748",
@@ -7028,7 +7028,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "قالت نور في نهاية النص إن عائلتها تساعدها على النمو They help me grow. (p. 37)",
-            "page": "p. 37"
+            "page": "37"
         },
         {
             "id": "en3-749",
@@ -7045,7 +7045,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ورد في الدرس أن الأب يأخذ الابن إلى المدرسة My father takes me to school. (p. 36)",
-            "page": "p. 36"
+            "page": "36"
         },
         {
             "id": "en3-750",
@@ -7062,7 +7062,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ورد في الدرس أن الجدة تقرأ القصة My grandmother reads me a story. (p. 36)",
-            "page": "p. 36"
+            "page": "36"
         },
         {
             "id": "en3-751",
@@ -7079,7 +7079,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ورد في الدرس أن الأخ يساعد في عمل الواجب My brother helps me do my homework. (p. 36)",
-            "page": "p. 36"
+            "page": "36"
         },
         {
             "id": "en3-752",
@@ -7096,7 +7096,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "حرف x في box يُنطق /ks/، أما exam وexample وexist ففيها الصوت /gz/. (p. 35)",
-            "page": "p. 35"
+            "page": "35"
         },
         {
             "id": "en3-753",
@@ -7113,7 +7113,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كلمات القائمة خمس: exam, exit, example, examine, exist. (p. 35)",
-            "page": "p. 35"
+            "page": "35"
         },
         {
             "id": "en3-754",
@@ -7130,7 +7130,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "كلمة example تعني مثالا، وهي من كلمات الدرس. (p. 35)",
-            "page": "p. 35"
+            "page": "35"
         },
         {
             "id": "en3-755",
@@ -7147,7 +7147,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "أول نشاط في الدرس يطلب منك أن تناقش مع معلمك عيدك أو مناسبتك المفضلة. (p. 32)",
-            "page": "p. 32"
+            "page": "32"
         },
         {
             "id": "en3-756",
@@ -7164,7 +7164,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المناسبات الأربع في الدرس هي Mother's Day وSham El-Nessim وEid Al-Fitr و6th of October. (p. 34)",
-            "page": "p. 34"
+            "page": "34"
         },
         {
             "id": "en3-757",
@@ -7181,7 +7181,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كلمة graph فيها الدايجراف ph الذي يُنطق /f/. (p. 38)",
-            "page": "p. 38"
+            "page": "38"
         },
         {
             "id": "en3-758",
@@ -7198,7 +7198,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "كلمات القائمة خمس: phone, photo, elephant, graph, alphabet. (p. 38)",
-            "page": "p. 38"
+            "page": "38"
         },
         {
             "id": "en3-759",
@@ -7215,7 +7215,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "In the greetings lesson, the reply to 'How are you?' is 'I am fine, thank you.' (p. 6)",
-            "page": "p. 6"
+            "page": "6"
         },
         {
             "id": "en3-760",
@@ -7232,7 +7232,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "We say 'Nice to meet you.' when we meet someone new. (p. 6)",
-            "page": "p. 6"
+            "page": "6"
         },
         {
             "id": "en3-761",
@@ -7249,7 +7249,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "'See you later!' is the phrase we use when we say goodbye. (p. 6)",
-            "page": "p. 6"
+            "page": "6"
         },
         {
             "id": "en3-762",
@@ -7266,7 +7266,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Sara says: 'I am 8 years old! I am in Primary 3.' (p. 7)",
-            "page": "p. 7"
+            "page": "7"
         },
         {
             "id": "en3-763",
@@ -7283,7 +7283,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Lina asks: 'How old are you?' and Sara answers with her age. (p. 7)",
-            "page": "p. 7"
+            "page": "7"
         },
         {
             "id": "en3-764",
@@ -7300,7 +7300,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "When the teacher talks, you should listen carefully. (p. 11)",
-            "page": "p. 11"
+            "page": "11"
         },
         {
             "id": "en3-765",
@@ -7317,7 +7317,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "If you want to answer, you raise your hand. (p. 11)",
-            "page": "p. 11"
+            "page": "11"
         },
         {
             "id": "en3-766",
@@ -7334,7 +7334,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "'May I go to the bathroom?' is one of the classroom phrases in the lesson. (p. 10)",
-            "page": "p. 10"
+            "page": "10"
         },
         {
             "id": "en3-767",
@@ -7351,7 +7351,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Keeping the classroom clean means you do not make it dirty or throw things on the floor. (p. 10)",
-            "page": "p. 10"
+            "page": "10"
         },
         {
             "id": "en3-768",
@@ -7368,7 +7368,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The classroom phrases are: raise your hand, listen carefully, sit down, be kind, keep your classroom clean and don't shout. (p. 10)",
-            "page": "p. 10"
+            "page": "10"
         },
         {
             "id": "en3-769",
@@ -7385,7 +7385,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The words 'what, when, where, whale, wheel, white' all begin with the digraph 'wh'. (p. 12)",
-            "page": "p. 12"
+            "page": "12"
         },
         {
             "id": "en3-770",
@@ -7402,7 +7402,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The correct spelling is 'white', with the digraph 'wh'. (p. 12)",
-            "page": "p. 12"
+            "page": "12"
         },
         {
             "id": "en3-771",
@@ -7419,7 +7419,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "We ask 'Where do you live?' about a place. (p. 12)",
-            "page": "p. 12"
+            "page": "12"
         },
         {
             "id": "en3-772",
@@ -7436,7 +7436,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "A whale is a very big animal that lives in the ocean. (p. 12)",
-            "page": "p. 12"
+            "page": "12"
         },
         {
             "id": "en3-773",
@@ -7453,7 +7453,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "A digraph is two letters that make one sound, so 'wh' has two letters. (p. 12)",
-            "page": "p. 12"
+            "page": "12"
         },
         {
             "id": "en3-774",
@@ -7470,7 +7470,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The lesson separates describing looks (tall, short, curly hair, brown eyes) from describing personality (funny, shy, friendly, helpful, polite). (p. 13)",
-            "page": "p. 13"
+            "page": "13"
         },
         {
             "id": "en3-775",
@@ -7487,7 +7487,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "In the matching activity, the picture of a raised hand goes with the rule 'Raise your hand.' (p. 10)",
-            "page": "p. 10"
+            "page": "10"
         },
         {
             "id": "en3-776",
@@ -7504,7 +7504,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "'Don't shout.' is one of the classroom rules that keeps the room quiet. (p. 10)",
-            "page": "p. 10"
+            "page": "10"
         },
         {
             "id": "en3-777",
@@ -7521,7 +7521,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The chart lists: I raise my hand to speak, I listen carefully when the teacher speaks, I am kind to my classmates, I keep my classroom clean, I don't shout in class. (p. 11)",
-            "page": "p. 11"
+            "page": "11"
         },
         {
             "id": "en3-778",
@@ -7538,7 +7538,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Students check one of three words for each rule: Not yet, Sometimes or Always. (p. 11)",
-            "page": "p. 11"
+            "page": "11"
         },
         {
             "id": "en3-779",
@@ -7555,7 +7555,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "When class starts, we sit down. (p. 11)",
-            "page": "p. 11"
+            "page": "11"
         },
         {
             "id": "en3-780",
@@ -7572,7 +7572,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The family words in the lesson include grandmother, grandfather, aunt, uncle, cousin, sister and brother. (p. 29)",
-            "page": "p. 29"
+            "page": "29"
         },
         {
             "id": "en3-781",
@@ -7589,7 +7589,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Your aunt's or uncle's daughter is your cousin. (p. 29)",
-            "page": "p. 29"
+            "page": "29"
         },
         {
             "id": "en3-782",
@@ -7606,7 +7606,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "We use my, her and his before a noun: 'Her cat is friendly.' (p. 30)",
-            "page": "p. 30"
+            "page": "30"
         },
         {
             "id": "en3-783",
@@ -7623,7 +7623,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The child in the lesson says: 'My favorite celebration is 6th of October. It reminds us how brave the Egyptian soldiers are.' (p. 33)",
-            "page": "p. 33"
+            "page": "33"
         },
         {
             "id": "en3-784",
@@ -7640,7 +7640,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The lesson says: 'I love Sham El-Nessim as we go to the garden all day, play, and eat salted fish.' (p. 33)",
-            "page": "p. 33"
+            "page": "33"
         },
         {
             "id": "en3-785",
@@ -7657,7 +7657,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The celebrations in the lesson are Sham El-Nessim, Mother's Day, Eid Al-Fitr and the 6th of October. (p. 34)",
-            "page": "p. 34"
+            "page": "34"
         },
         {
             "id": "en3-786",
@@ -7674,7 +7674,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The lesson text says: 'My favorite celebration is 6th of October.' (p. 33)",
-            "page": "p. 33"
+            "page": "33"
         },
         {
             "id": "en3-787",
@@ -7691,7 +7691,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The lesson lists Eid Al-Fitr with the other celebrations families celebrate. (p. 34)",
-            "page": "p. 34"
+            "page": "34"
         },
         {
             "id": "en3-788",
@@ -7708,7 +7708,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "In words like exam, exit, example, examine and exist the letter x says /gz/. (p. 35)",
-            "page": "p. 35"
+            "page": "35"
         },
         {
             "id": "en3-789",
@@ -7725,7 +7725,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The lesson sentence is: 'I see the exit sign.' (p. 35)",
-            "page": "p. 35"
+            "page": "35"
         },
         {
             "id": "en3-790",
@@ -7742,7 +7742,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The riddle describes an exit: it starts with E, has an X, and it is where you leave. (p. 35)",
-            "page": "p. 35"
+            "page": "35"
         },
         {
             "id": "en3-791",
@@ -7759,7 +7759,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The lesson teaches that x says /gz/ in example, exam, exit, examine and exist. (p. 35)",
-            "page": "p. 35"
+            "page": "35"
         },
         {
             "id": "en3-792",
@@ -7776,7 +7776,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The word in the lesson is 'examine'. (p. 35)",
-            "page": "p. 35"
+            "page": "35"
         },
         {
             "id": "en3-793",
@@ -7793,7 +7793,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "In elephant the letters ph make the /f/ sound. (p. 38)",
-            "page": "p. 38"
+            "page": "38"
         },
         {
             "id": "en3-794",
@@ -7810,7 +7810,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "In graph the digraph ph makes the /f/ sound. (p. 38)",
-            "page": "p. 38"
+            "page": "38"
         },
         {
             "id": "en3-795",
@@ -7827,7 +7827,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "A phone helps you call a friend who is far away. (p. 38)",
-            "page": "p. 38"
+            "page": "38"
         },
         {
             "id": "en3-796",
@@ -7844,7 +7844,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The elephant is the animal with a long trunk. (p. 38)",
-            "page": "p. 38"
+            "page": "38"
         },
         {
             "id": "en3-797",
@@ -7861,7 +7861,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "A photo saves a memory forever. (p. 38)",
-            "page": "p. 38"
+            "page": "38"
         },
         {
             "id": "en3-798",
@@ -7878,7 +7878,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Nour says: 'My father and mother take me to school.' (p. 37)",
-            "page": "p. 37"
+            "page": "37"
         },
         {
             "id": "en3-799",
@@ -7895,7 +7895,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Nour says: 'My brother plays with me.' (p. 37)",
-            "page": "p. 37"
+            "page": "37"
         },
         {
             "id": "en3-800",
@@ -7912,7 +7912,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The picture shows: 'My grandmother reads me a story.' (p. 36)",
-            "page": "p. 36"
+            "page": "36"
         },
         {
             "id": "en3-801",
@@ -7929,7 +7929,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The picture shows: 'My mother cooks us food every day.' (p. 36)",
-            "page": "p. 36"
+            "page": "36"
         },
         {
             "id": "en3-802",
@@ -7946,7 +7946,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Nour ends the text with: 'I love my family. They help me grow.' (p. 37)",
-            "page": "p. 37"
+            "page": "37"
         },
         {
             "id": "en3-803",
@@ -7963,7 +7963,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The lesson says: 'My aunt works as a doctor. She helps patients.' (p. 40)",
-            "page": "p. 40"
+            "page": "40"
         },
         {
             "id": "en3-804",
@@ -7980,7 +7980,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The lesson says: 'My uncle bakes delicious bread. He is a baker.' (p. 40)",
-            "page": "p. 40"
+            "page": "40"
         },
         {
             "id": "en3-805",
@@ -7997,7 +7997,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The lesson says: 'My father is a teacher. He works at a school.' (p. 40)",
-            "page": "p. 40"
+            "page": "40"
         },
         {
             "id": "en3-806",
@@ -8014,7 +8014,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The lesson says: 'My mother is a pilot. She travels around the world.' (p. 40)",
-            "page": "p. 40"
+            "page": "40"
         },
         {
             "id": "en3-807",
@@ -8031,7 +8031,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The lesson says the aunt works as a doctor and she helps patients. (p. 40)",
-            "page": "p. 40"
+            "page": "40"
         },
         {
             "id": "en3-808",
@@ -8048,7 +8048,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The lesson names three landmarks: Cairo Tower, Alexandria Library and the Pyramids of Giza. (p. 50)",
-            "page": "p. 50"
+            "page": "50"
         },
         {
             "id": "en3-809",
@@ -8065,7 +8065,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The practice sentence in the lesson is: 'I read books at the Alexandria Library.' (p. 50)",
-            "page": "p. 50"
+            "page": "50"
         },
         {
             "id": "en3-810",
@@ -8082,7 +8082,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The Pyramids of Giza are one of the landmarks in the lesson. (p. 50)",
-            "page": "p. 50"
+            "page": "50"
         },
         {
             "id": "en3-811",
@@ -8099,7 +8099,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "A sentence starts with a capital letter and ends with a period. (p. 50)",
-            "page": "p. 50"
+            "page": "50"
         },
         {
             "id": "en3-812",
@@ -8116,7 +8116,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The Pyramids of Giza are named in the lesson with the Cairo Tower and the Alexandria Library. (p. 50)",
-            "page": "p. 50"
+            "page": "50"
         },
         {
             "id": "en3-813",
@@ -8133,7 +8133,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The text starts: 'Laila visited the Cairo Tower with her family.' (p. 51)",
-            "page": "p. 52"
+            "page": "52"
         },
         {
             "id": "en3-814",
@@ -8150,7 +8150,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Laila visited the Cairo Tower with her family. (p. 51)",
-            "page": "p. 52"
+            "page": "52"
         },
         {
             "id": "en3-815",
@@ -8167,7 +8167,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The text says: 'Laila loved the camels!' (p. 51)",
-            "page": "p. 52"
+            "page": "52"
         },
         {
             "id": "en3-816",
@@ -8184,7 +8184,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The text says: 'At the Alexandria Library, she read fun books.' (p. 51)",
-            "page": "p. 52"
+            "page": "52"
         },
         {
             "id": "en3-817",
@@ -8201,7 +8201,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The text ends: 'It was the best holiday she ever had!' (p. 51)",
-            "page": "p. 51"
+            "page": "51"
         },
         {
             "id": "en3-818",
@@ -8218,7 +8218,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The story begins: his toy car rolled under the couch. (p. 56)",
-            "page": "p. 56"
+            "page": "56"
         },
         {
             "id": "en3-819",
@@ -8235,7 +8235,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "He looked for it behind the curtain and in front of the TV. (p. 56)",
-            "page": "p. 56"
+            "page": "56"
         },
         {
             "id": "en3-820",
@@ -8252,7 +8252,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "His sister came to help him. (p. 56)",
-            "page": "p. 56"
+            "page": "56"
         },
         {
             "id": "en3-821",
@@ -8269,7 +8269,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "She used a stick to pull it out from under the couch. (p. 56)",
-            "page": "p. 56"
+            "page": "56"
         },
         {
             "id": "en3-822",
@@ -8286,7 +8286,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Prepositions of place tell you where something is: on, under, behind, between, in front of and in. (p. 55)",
-            "page": "p. 55"
+            "page": "55"
         },
         {
             "id": "en3-823",
@@ -8303,7 +8303,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "In grass the letter s is doubled at the end: ss. (p. 49)",
-            "page": "p. 49"
+            "page": "49"
         },
         {
             "id": "en3-824",
@@ -8320,7 +8320,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Buzz ends with a double z: zz. (p. 49)",
-            "page": "p. 49"
+            "page": "49"
         },
         {
             "id": "en3-825",
@@ -8337,7 +8337,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Words like bell, pull and tell end with ll. (p. 49)",
-            "page": "p. 49"
+            "page": "49"
         },
         {
             "id": "en3-826",
@@ -8354,7 +8354,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "If a short word has a short vowel sound and ends with f, l, s or z, we often write two of those letters. (p. 49)",
-            "page": "p. 49"
+            "page": "49"
         },
         {
             "id": "en3-827",
@@ -8371,7 +8371,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Miss ends with a double s. (p. 49)",
-            "page": "p. 49"
+            "page": "49"
         },
         {
             "id": "en3-828",
@@ -8388,7 +8388,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Examples in the lesson are duck, sock, back, neck and truck. (p. 53)",
-            "page": "p. 53"
+            "page": "53"
         },
         {
             "id": "en3-829",
@@ -8405,7 +8405,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The lesson says ck is a spelling for the /k/ sound, especially at the end of words. (p. 53)",
-            "page": "p. 53"
+            "page": "53"
         },
         {
             "id": "en3-830",
@@ -8422,7 +8422,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "A sock is one of the ck words in the lesson. (p. 53)",
-            "page": "p. 53"
+            "page": "53"
         },
         {
             "id": "en3-831",
@@ -8439,7 +8439,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The letters ck together make one /k/ sound. (p. 53)",
-            "page": "p. 53"
+            "page": "53"
         },
         {
             "id": "en3-832",
@@ -8456,7 +8456,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The word in the lesson is truck. (p. 53)",
-            "page": "p. 53"
+            "page": "53"
         },
         {
             "id": "en3-833",
@@ -8473,7 +8473,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "We use question marks at the end of questions. (p. 54)",
-            "page": "p. 54"
+            "page": "54"
         },
         {
             "id": "en3-834",
@@ -8490,7 +8490,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "We use periods at the end of sentences. (p. 54)",
-            "page": "p. 54"
+            "page": "54"
         },
         {
             "id": "en3-835",
@@ -8507,7 +8507,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "We use capital letters at the beginning of the sentence. (p. 54)",
-            "page": "p. 54"
+            "page": "54"
         },
         {
             "id": "en3-836",
@@ -8524,7 +8524,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "A question starts with a capital letter and ends with a question mark. (p. 54)",
-            "page": "p. 54"
+            "page": "54"
         },
         {
             "id": "en3-837",
@@ -8541,7 +8541,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The sentence must start with a capital letter and end with a period. (p. 54)",
-            "page": "p. 54"
+            "page": "54"
         },
         {
             "id": "en3-838",
@@ -8558,7 +8558,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "In the lesson you choose 'happy' when you laugh and smile. (p. 66)",
-            "page": "p. 66"
+            "page": "66"
         },
         {
             "id": "en3-839",
@@ -8575,7 +8575,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The lesson gives 'worried' for the situation when you cannot find your bag. (p. 66)",
-            "page": "p. 66"
+            "page": "66"
         },
         {
             "id": "en3-840",
@@ -8592,7 +8592,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The lesson gives 'sad' for the situation when your ice cream falls. (p. 66)",
-            "page": "p. 66"
+            "page": "66"
         },
         {
             "id": "en3-841",
@@ -8609,7 +8609,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The lesson uses 'polite' for someone who says please and thank you. (p. 66)",
-            "page": "p. 66"
+            "page": "66"
         },
         {
             "id": "en3-842",
@@ -8626,7 +8626,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The lesson asks: 'How do you feel?' and answers 'I feel so happy!' (p. 69)",
-            "page": "p. 69"
+            "page": "69"
         },
         {
             "id": "en3-843",
@@ -8643,7 +8643,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "For most verbs we add -ed to make the past tense: walk becomes walked. (p. 60)",
-            "page": "p. 60"
+            "page": "60"
         },
         {
             "id": "en3-844",
@@ -8660,7 +8660,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "For verbs ending in e we add only -d: live becomes lived. (p. 60)",
-            "page": "p. 60"
+            "page": "60"
         },
         {
             "id": "en3-845",
@@ -8677,7 +8677,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Irregular verbs do not take -ed: go becomes went. (p. 71)",
-            "page": "p. 71"
+            "page": "71"
         },
         {
             "id": "en3-846",
@@ -8694,7 +8694,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Irregular verbs do not take -ed: eat becomes ate. (p. 71)",
-            "page": "p. 71"
+            "page": "71"
         },
         {
             "id": "en3-847",
@@ -8711,7 +8711,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The past tense of 'are' is 'were': They were playing in the park. (p. 71)",
-            "page": "p. 71"
+            "page": "71"
         },
         {
             "id": "en3-848",
@@ -8728,7 +8728,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The story says: 'Because the hole was small, Adam held the fence.' (p. 70)",
-            "page": "p. 70"
+            "page": "70"
         },
         {
             "id": "en3-849",
@@ -8745,7 +8745,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The story says: 'Finally, the cat jumped free and licked their hands.' (p. 70)",
-            "page": "p. 70"
+            "page": "70"
         },
         {
             "id": "en3-850",
@@ -8762,7 +8762,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The lesson lists the linking words First, Then, After that and Finally for the order of events. (p. 70)",
-            "page": "p. 70"
+            "page": "70"
         },
         {
             "id": "en3-851",
@@ -8779,7 +8779,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The story in the lesson is called 'Adam and Omar in the Garden'. (p. 70)",
-            "page": "p. 70"
+            "page": "70"
         },
         {
             "id": "en3-852",
@@ -8796,7 +8796,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The lesson says linking words make the story clear and easy to follow. (p. 70)",
-            "page": "p. 70"
+            "page": "70"
         },
         {
             "id": "en3-853",
@@ -8813,7 +8813,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The coach said: 'Work as a team!' (p. 91)",
-            "page": "p. 91"
+            "page": "91"
         },
         {
             "id": "en3-854",
@@ -8830,7 +8830,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Omar passed to Karim, and Karim scored. (p. 91)",
-            "page": "p. 91"
+            "page": "91"
         },
         {
             "id": "en3-855",
@@ -8847,7 +8847,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Omar passed to Karim, and Karim scored. (p. 91)",
-            "page": "p. 91"
+            "page": "91"
         },
         {
             "id": "en3-856",
@@ -8864,7 +8864,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The story says: 'They didn't win alone, they won together.' (p. 91)",
-            "page": "p. 91"
+            "page": "91"
         },
         {
             "id": "en3-857",
@@ -8881,7 +8881,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Giraffe has the soft g sound; game, goat and garden have the hard g sound. (p. 93)",
-            "page": "p. 93"
+            "page": "93"
         },
         {
             "id": "en3-858",
@@ -8898,7 +8898,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The lesson says g usually makes a soft sound when it is followed by e, i or y. (p. 93)",
-            "page": "p. 93"
+            "page": "93"
         },
         {
             "id": "en3-859",
@@ -8915,7 +8915,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "In page the g is soft; gate, big and gum have the hard g sound. (p. 93)",
-            "page": "p. 93"
+            "page": "93"
         },
         {
             "id": "en3-860",
@@ -8932,7 +8932,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Egypt is spelled with g, and here the g is soft. (p. 93)",
-            "page": "p. 93"
+            "page": "93"
         },
         {
             "id": "en3-861",
@@ -8949,7 +8949,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The story starts: 'Omar, Youssef, and Ziad went to the park.' (p. 87)",
-            "page": "p. 87"
+            "page": "87"
         },
         {
             "id": "en3-862",
@@ -8966,7 +8966,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Youssef and Ziad helped Omar make a good bridge from the piece of wood. (p. 87)",
-            "page": "p. 87"
+            "page": "87"
         },
         {
             "id": "en3-863",
@@ -8983,7 +8983,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Game has the hard g sound; giraffe, page and Egypt have the soft g sound. (p. 87)",
-            "page": "p. 87"
+            "page": "87"
         },
         {
             "id": "en3-864",
@@ -9000,7 +9000,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The lesson says g has a hard sound when followed by a, o or u, or at the end of a word. (p. 87)",
-            "page": "p. 87"
+            "page": "87"
         },
         {
             "id": "en3-865",
@@ -9017,7 +9017,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Gum begins with the hard g sound. (p. 87)",
-            "page": "p. 87"
+            "page": "87"
         },
         {
             "id": "en3-866",
@@ -9034,7 +9034,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Dog ends with the hard g sound. (p. 87)",
-            "page": "p. 87"
+            "page": "87"
         },
         {
             "id": "en3-867",
@@ -9051,7 +9051,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The story starts: 'Salma and Youssef had a project at school.' (p. 88)",
-            "page": "p. 88"
+            "page": "88"
         },
         {
             "id": "en3-868",
@@ -9068,7 +9068,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The story says: 'At first, they couldn't agree on what to do.' (p. 88)",
-            "page": "p. 88"
+            "page": "88"
         },
         {
             "id": "en3-869",
@@ -9085,7 +9085,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The story says: 'Salma wrote, and Youssef drew.' (p. 88)",
-            "page": "p. 88"
+            "page": "88"
         },
         {
             "id": "en3-870",
@@ -9102,7 +9102,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Their teacher was happy and said: 'Good job!' (p. 88)",
-            "page": "p. 88"
+            "page": "88"
         },
         {
             "id": "en3-871",
@@ -9119,7 +9119,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Their mother asks them to do some chores. (p. 85)",
-            "page": "p. 86"
+            "page": "86"
         },
         {
             "id": "en3-872",
@@ -9136,7 +9136,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The story says: 'First, they tidy up the living room.' (p. 85)",
-            "page": "p. 86"
+            "page": "86"
         },
         {
             "id": "en3-873",
@@ -9153,7 +9153,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Mona and Karim work together and share the chores. (p. 85)",
-            "page": "p. 85"
+            "page": "85"
         },
         {
             "id": "en3-874",
@@ -9170,7 +9170,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Their mother smiles and says: 'Good job, team!' (p. 85)",
-            "page": "p. 85"
+            "page": "85"
         },
         {
             "id": "en3-875",
@@ -9187,7 +9187,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "A goal is something you want to achieve, like Karim's goal to be a doctor. (p. 100)",
-            "page": "p. 100"
+            "page": "100"
         },
         {
             "id": "en3-876",
@@ -9204,7 +9204,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "'Try' means to make an effort to do something. (p. 100)",
-            "page": "p. 100"
+            "page": "100"
         },
         {
             "id": "en3-877",
@@ -9221,7 +9221,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Nour tries hard because her goal is to be a great swimmer. (p. 100)",
-            "page": "p. 100"
+            "page": "100"
         },
         {
             "id": "en3-878",
@@ -9238,7 +9238,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Samer trains every day to get better at football. (p. 102)",
-            "page": "p. 102"
+            "page": "102"
         },
         {
             "id": "en3-879",
@@ -9255,7 +9255,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The present continuous is 'verb to be + verb+ing': Samer is scoring. (p. 103)",
-            "page": "p. 103"
+            "page": "103"
         },
         {
             "id": "en3-880",
@@ -9272,7 +9272,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The present continuous describes actions happening now or around now. (p. 103)",
-            "page": "p. 103"
+            "page": "103"
         },
         {
             "id": "en3-881",
@@ -9289,7 +9289,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "With 'the boys' we use 'are': The boys are celebrating. (p. 103)",
-            "page": "p. 103"
+            "page": "103"
         },
         {
             "id": "en3-882",
@@ -9306,7 +9306,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "He is trying: verb to be + verb+ing. (p. 103)",
-            "page": "p. 103"
+            "page": "103"
         },
         {
             "id": "en3-883",
@@ -9323,7 +9323,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Tamer studied hard every day for his math exam. (p. 108)",
-            "page": "p. 108"
+            "page": "108"
         },
         {
             "id": "en3-884",
@@ -9340,7 +9340,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "On the exam day, Tamer felt nervous. (p. 108)",
-            "page": "p. 108"
+            "page": "108"
         },
         {
             "id": "en3-885",
@@ -9357,7 +9357,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The teacher told him that he got full marks. (p. 108)",
-            "page": "p. 108"
+            "page": "108"
         },
         {
             "id": "en3-886",
@@ -9374,7 +9374,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Tamer celebrated with his family at home. (p. 108)",
-            "page": "p. 108"
+            "page": "108"
         },
         {
             "id": "en3-887",
@@ -9391,7 +9391,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "They clapped and said: 'Well done!' (p. 108)",
-            "page": "p. 108"
+            "page": "108"
         },
         {
             "id": "en3-888",
@@ -9408,7 +9408,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Yara practices every day at the school field. (p. 110)",
-            "page": "p. 110"
+            "page": "110"
         },
         {
             "id": "en3-889",
@@ -9425,7 +9425,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "One day, her friend needed help getting ready for a race. (p. 110)",
-            "page": "p. 110"
+            "page": "110"
         },
         {
             "id": "en3-890",
@@ -9442,7 +9442,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Yara showed her friend how to run and practice. (p. 110)",
-            "page": "p. 110"
+            "page": "110"
         },
         {
             "id": "en3-891",
@@ -9459,7 +9459,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Her friend ran well and smiled, and Yara felt happy. (p. 110)",
-            "page": "p. 110"
+            "page": "110"
         },
         {
             "id": "en3-892",
@@ -9476,7 +9476,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "They both celebrated their success with big cheers. (p. 110)",
-            "page": "p. 110"
+            "page": "110"
         },
         {
             "id": "en3-893",
@@ -9493,7 +9493,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "The story starts in spring, when Laila is playing outside. (p. 104)",
-            "page": "p. 104"
+            "page": "104"
         },
         {
             "id": "en3-894",
@@ -9510,7 +9510,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Laila is spraying water, and it makes a big splash. (p. 104)",
-            "page": "p. 104"
+            "page": "104"
         },
         {
             "id": "en3-895",
@@ -9527,7 +9527,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The car bumps into a rock but does not split; it just bounces back. (p. 104)",
-            "page": "p. 104"
+            "page": "104"
         },
         {
             "id": "en3-896",
@@ -9544,7 +9544,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "She runs in the garden with her toy car. (p. 104)",
-            "page": "p. 104"
+            "page": "104"
         },
         {
             "id": "en3-897",
@@ -9561,7 +9561,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "She sits down and watches a funny cartoon on the screen. (p. 104)",
-            "page": "p. 104"
+            "page": "104"
         },
         {
             "id": "en3-898",
@@ -9578,7 +9578,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "A sentence starts with a capital letter and ends with a full stop. (p. 105)",
-            "page": "p. 105"
+            "page": "105"
         },
         {
             "id": "en3-899",
@@ -9595,7 +9595,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "It starts with a capital T and ends with a full stop. (p. 105)",
-            "page": "p. 105"
+            "page": "105"
         },
         {
             "id": "en3-900",
@@ -9612,7 +9612,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "The name Yara takes a capital letter, and the sentence ends with a full stop. (p. 111)",
-            "page": "p. 111"
+            "page": "111"
         },
         {
             "id": "en3-901",
@@ -9629,7 +9629,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Every sentence begins with a capital letter. (p. 105)",
-            "page": "p. 105"
+            "page": "105"
         },
         {
             "id": "en3-902",
@@ -9646,7 +9646,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "It is a question, so it ends with a question mark: Where is Laila playing? (p. 104)",
-            "page": "p. 104"
+            "page": "104"
         },
         {
             "id": "en3-903",
@@ -9663,7 +9663,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Mona is learning how to ride her red bike. (p. 106)",
-            "page": "p. 106"
+            "page": "106"
         },
         {
             "id": "en3-904",
@@ -9680,7 +9680,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "She is practicing every day in the garden after school. (p. 106)",
-            "page": "p. 106"
+            "page": "106"
         },
         {
             "id": "en3-905",
@@ -9697,7 +9697,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "First, she is holding the bike and walking with it. (p. 106)",
-            "page": "p. 106"
+            "page": "106"
         },
         {
             "id": "en3-906",
@@ -9714,7 +9714,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Mona is showing that practice brings success. (p. 106)",
-            "page": "p. 106"
+            "page": "106"
         },
         {
             "id": "en3-907",
@@ -9731,7 +9731,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "'spring' begins with spr-. (p. 105)",
-            "page": "p. 105"
+            "page": "105"
         },
         {
             "id": "en3-908",
@@ -9748,7 +9748,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "spl + ash = splash. (p. 105)",
-            "page": "p. 105"
+            "page": "105"
         },
         {
             "id": "en3-909",
@@ -9765,7 +9765,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "'street' starts with s-t-r, three consonants together. (p. 105)",
-            "page": "p. 105"
+            "page": "105"
         }
     ]
 };

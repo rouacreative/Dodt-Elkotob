@@ -12,17 +12,17 @@ export const bank: Bank = {
         {
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 3: Digital Devices",
-            "page": "ص١٨"
+            "page": "١٨"
         },
         {
             "unit": "Unit 5: Future Dreams",
             "lesson": "Lesson 3: My plan for a future career",
-            "page": "ص٧٨"
+            "page": "٧٨"
         },
         {
             "unit": "Unit 6: Global Citizens",
             "lesson": "Lesson 3: Ocean Circle",
-            "page": "ص٩٢"
+            "page": "٩٢"
         }
     ],
     "questions": [
@@ -1961,7 +1961,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "يدور نص طارق حول يومه مع الأجهزة الرقمية من الصباح حتى وقت النوم (ص١٤).",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "engp1-1122",
@@ -1978,7 +1978,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ذكر طارق أن ابن عمه القادم من الإسكندرية يرسل له صورًا مضحكة أحيانًا (ص١٤).",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "engp1-1123",
@@ -1995,7 +1995,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "التطبيق المفضّل عند طارق يعرض معلومات ممتعة عن الحيوانات والفضاء (ص١٤).",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "engp1-1124",
@@ -2012,7 +2012,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "يقول طارق إن والديه يذكّرانه دائمًا بأخذ فترات راحة من الشاشة (ص١٤).",
-            "page": "ص١٤"
+            "page": "١٤"
         },
         {
             "id": "engp1-1125",
@@ -2029,7 +2029,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "remind فعل بمعنى يذكّر ويدل على حدث، أما screen وwebsite فأسماء، وamazing صفة (ص١٥).",
-            "page": "ص١٥"
+            "page": "١٥"
         },
         {
             "id": "engp1-1126",
@@ -2046,7 +2046,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ورد في تدريب المفردات أن digital تعني استخدام تقنية الحاسب أو الأجهزة الإلكترونية (ص١٦).",
-            "page": "ص١٦"
+            "page": "١٦"
         },
         {
             "id": "engp1-1127",
@@ -2063,7 +2063,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "rarely تعني نادرًا وتعبّر عن نسبة ١٠٪ في جدول ظروف التكرار (ص١٧).",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "engp1-1128",
@@ -2080,7 +2080,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تنص القاعدة على أن ظروف التكرار مع المضارع البسيط تخبرنا عن مدى تكرار حدوث الشيء (ص١٧).",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "engp1-1129",
@@ -2097,7 +2097,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ظرف التكرار يأتي قبل الفعل الأساسي وبعد فعل be، مثل: He often plays و He is always late (ص١٧).",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "engp1-1130",
@@ -2114,7 +2114,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في المضارع البسيط نسأل عن المفرد الغائب بـ Does ثم المصدر، كما في أمثلة القاعدة (ص١٧).",
-            "page": "ص١٧"
+            "page": "١٧"
         },
         {
             "id": "engp1-1131",
@@ -2131,7 +2131,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "يحدد الكويز أن اللون الأصفر يدل على المتعلّم البصري، والأحمر على السمعي، والأخضر على الحركي (ص٢٨).",
-            "page": "ص٢٨"
+            "page": "٢٨"
         },
         {
             "id": "engp1-1132",
@@ -2148,7 +2148,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في تدريب المفردات أن auditory تعني متعلقًا بالسمع، وهي صفة المتعلّم الذي يفهم بالأذن (ص٢٩).",
-            "page": "ص٢٩"
+            "page": "٢٩"
         },
         {
             "id": "engp1-1133",
@@ -2165,7 +2165,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "kinesthetic تعني متعلقًا بالأنشطة العملية والحركة الجسدية، ومنها المتعلّم الحركي (ص٢٩).",
-            "page": "ص٢٩"
+            "page": "٢٩"
         },
         {
             "id": "engp1-1134",
@@ -2182,7 +2182,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "organize تعني ترتيب الأشياء أو تنظيمها بطريقة منظمة ومرتبة (ص٢٩).",
-            "page": "ص٢٩"
+            "page": "٢٩"
         },
         {
             "id": "engp1-1135",
@@ -2199,7 +2199,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ذكر النص أن المتعلمين البصريين يستخدمون الخرائط والجداول لتنظيم المعلومات (ص٢٩).",
-            "page": "ص٢٩"
+            "page": "٢٩"
         },
         {
             "id": "engp1-1136",
@@ -2216,7 +2216,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في تدريب المفردات أن successful تعني الوصول إلى ما أردت تحقيقه (ص٣٠).",
-            "page": "ص٣٠"
+            "page": "٣٠"
         },
         {
             "id": "engp1-1137",
@@ -2233,7 +2233,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تنص القاعدة على أن المضارع المستمر يُكوَّن من فعل be مع الفعل الأساسي مضافًا إليه ing (ص٣١).",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "engp1-1138",
@@ -2250,7 +2250,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نضيف are ونحوّل الفعل إلى doing للدلالة على الحدوث الآن (ص٣١).",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "engp1-1139",
@@ -2267,7 +2267,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد can يأتي الفعل في المصدر بدون to وبدون إضافة s، فالصواب can swim (ص٣١).",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "engp1-1140",
@@ -2284,7 +2284,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تنص القاعدة على أن can يأتي بعدها الفعل في المصدر بدون to للتعبير عن القدرة (ص٣١).",
-            "page": "ص٣١"
+            "page": "٣١"
         },
         {
             "id": "engp1-1141",
@@ -2301,7 +2301,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ذكر النص أنها عزمت على دراسة الفيزياء ثم حصلت على الدكتوراه في الإشعاع الذري (ص٤٢).",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "engp1-1142",
@@ -2318,7 +2318,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "يختم النص بأن قصتها تعلّمنا الشجاعة والاهتمام والعزيمة في خدمة مجتمعنا (ص٤٢).",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "engp1-1143",
@@ -2335,7 +2335,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "يربط النص بين إنجازها العلمي وروحها المؤثرة وبين كونها رمزًا للأمل للفتيات المصريات (ص٤٢).",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "engp1-1144",
@@ -2352,7 +2352,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ذكر النص أنها كانت طيبة وتريد دائمًا مساعدة مجتمعها (ص٤٢).",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "engp1-1145",
@@ -2369,7 +2369,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "أشار النص إلى أن عملها ما زال يُلهم العلماء حول العالم حتى بعد وفاتها (ص٤٢).",
-            "page": "ص٤٢"
+            "page": "٤٢"
         },
         {
             "id": "engp1-1146",
@@ -2386,7 +2386,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تنص القاعدة على أن الأفعال الشاذة لا تُكوَّن بإضافة ed، بل لها صيغ خاصة مثل bought وwas (ص٤٥).",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "engp1-1147",
@@ -2403,7 +2403,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "مع we وyou وthey نستخدم were في الماضي، بينما I وhe وshe وit تأخذ was (ص٤٥).",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "engp1-1148",
@@ -2420,7 +2420,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "وجود yesterday يدل على الماضي، فالفعل المنتظم help يأخذ ed ليصبح helped (ص٤٥).",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "engp1-1149",
@@ -2437,7 +2437,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في النفي بالماضي نستخدم didn't ويأتي الفعل بعده في المصدر، وليس don't (ص٤٥).",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "engp1-1150",
@@ -2454,7 +2454,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في السؤال الماضي نستخدم did ثم الفعل في المصدر بدلًا من does (ص٤٥).",
-            "page": "ص٤٥"
+            "page": "٤٥"
         },
         {
             "id": "engp1-1151",
@@ -2471,7 +2471,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في تدريب المفردات أن careless تعني عدم الاهتمام بما تفعل، وهي عكس responsible (ص٦١).",
-            "page": "ص٦١"
+            "page": "٦١"
         },
         {
             "id": "engp1-1152",
@@ -2488,7 +2488,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "negative تعني سلبيًا أو ضارًّا، وهي عكس positive في قائمة المفردات (ص٦١).",
-            "page": "ص٦١"
+            "page": "٦١"
         },
         {
             "id": "engp1-1153",
@@ -2505,7 +2505,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "فكّر يوسف في أن حضورهم قد يجعل الحفلة أكبر من اللازم ويسبب عدم ارتياح للآخرين (ص٦٠).",
-            "page": "ص٦٠"
+            "page": "٦٠"
         },
         {
             "id": "engp1-1154",
@@ -2522,7 +2522,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ذكر النص أن أحد الطالبين وعد بأن يتحسّن بعد أن تفهّم القرار (ص٦٠).",
-            "page": "ص٦٠"
+            "page": "٦٠"
         },
         {
             "id": "engp1-1155",
@@ -2539,7 +2539,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "يدور النص حول قرار يوسف الصعب وتفكيره في إيجابياته وسلبياته قبل أن يقرر (ص٦٠-٦١).",
-            "page": "ص٦١"
+            "page": "٦١"
         },
         {
             "id": "engp1-1156",
@@ -2556,7 +2556,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في الشرط الأول يأتي بعد will الفعل في المصدر، فنقول will win أو 'll win (ص٦٣).",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "engp1-1157",
@@ -2573,7 +2573,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جملة الشرط الأول تُصاغ بالمضارع البسيط، ومع he نستخدم doesn't ثم المصدر (ص٦٣).",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "engp1-1158",
@@ -2590,7 +2590,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "بعد should يأتي الفعل في المصدر، فالصواب should I do (ص٦٣).",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "engp1-1159",
@@ -2607,7 +2607,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النصيحة بالنفي تُصاغ بـ shouldn't ثم الفعل في المصدر (ص٦٣).",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "engp1-1160",
@@ -2624,7 +2624,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد will يأتي الفعل في المصدر be، وليس being، في جواب الشرط الأول (ص٦٣).",
-            "page": "ص٦٣"
+            "page": "٦٣"
         },
         {
             "id": "engp1-1161",
@@ -2641,7 +2641,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الإعلان يدعو القارئ للانضمام إلى ورشة Future Career Path والاتصال به فورًا (ص٧٤-٧٥).",
-            "page": "ص٧٥"
+            "page": "٧٥"
         },
         {
             "id": "engp1-1162",
@@ -2658,7 +2658,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ذكر الإعلان أنهم يساعدونك على اكتشاف طموحك وتنمية كل مهارة تحتاجها للنجاح (ص٧٤).",
-            "page": "ص٧٤"
+            "page": "٧٤"
         },
         {
             "id": "engp1-1163",
@@ -2675,7 +2675,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "plan هنا فعل بمعنى يخطط، وهو المناسب للحديث عن الخطوات القادمة (ص٧٥).",
-            "page": "ص٧٥"
+            "page": "٧٥"
         },
         {
             "id": "engp1-1164",
@@ -2692,7 +2692,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "dream تعني حلمًا أو أمنية، وهي المناسبة للحديث عن السفر إلى الخارج يومًا ما (ص٧٥).",
-            "page": "ص٧٥"
+            "page": "٧٥"
         },
         {
             "id": "engp1-1165",
@@ -2709,7 +2709,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تقول الفقرة الأخيرة إن مهنتك الحلم ستتحقق إذا بدأت التخطيط من اليوم (ص٧٤).",
-            "page": "ص٧٤"
+            "page": "٧٤"
         },
         {
             "id": "engp1-1166",
@@ -2726,7 +2726,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تذكر القاعدة ثلاثة استخدامات: الخطط المستقبلية والنوايا المستقبلية والتوقع بدليل مثل Look at the clouds (ص٧٧).",
-            "page": "ص٧٧"
+            "page": "٧٧"
         },
         {
             "id": "engp1-1167",
@@ -2743,7 +2743,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مع I نستخدم am ثم going to ثم الفعل في المصدر (ص٧٧).",
-            "page": "ص٧٧"
+            "page": "٧٧"
         },
         {
             "id": "engp1-1168",
@@ -2760,7 +2760,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Hana مفرد غائب، فنستخدم is going to ثم المصدر travel (ص٧٧).",
-            "page": "ص٧٧"
+            "page": "٧٧"
         },
         {
             "id": "engp1-1169",
@@ -2777,7 +2777,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "لا بد من فعل be قبل النفي: are not going to، لأن الفاعل They (ص٧٧).",
-            "page": "ص٧٧"
+            "page": "٧٧"
         },
         {
             "id": "engp1-1170",
@@ -2794,7 +2794,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نحوّل المضارع المستمر إلى going to ثم المصدر visit للدلالة على خطة مستقبلية (ص٧٧).",
-            "page": "ص٧٧"
+            "page": "٧٧"
         },
         {
             "id": "engp1-1171",
@@ -2811,7 +2811,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ذكر الدليل المدرسي أن اتباع كل قاعدة وقانون هدفه الحفاظ على أمان الجميع وسعادتهم (ص٨٨).",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "engp1-1172",
@@ -2828,7 +2828,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ينص النص على أنه يجب ألا نكون غير لطفاء أو غير عادلين مع الآخرين (ص٨٨).",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "engp1-1173",
@@ -2845,7 +2845,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تذكر الفقرة الأخيرة زراعة الأشجار والمشاركة مع الآخرين والحفاظ على نظافة المجتمع وأمانه (ص٨٨).",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "engp1-1174",
@@ -2862,7 +2862,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تختم المدرسة النص بأن الطالب ليس مجرد تلميذ بل قائد صغير يستطيع تغيير العالم (ص٨٨).",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "engp1-1175",
@@ -2879,7 +2879,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ذكر النص أن علينا تشجيع الطلاب على التطوع لمساعدة المحتاجين وحماية الحيوانات والطبيعة (ص٨٨).",
-            "page": "ص٨٨"
+            "page": "٨٨"
         },
         {
             "id": "engp1-1176",
@@ -2896,7 +2896,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "اللطف مع الآخرين أمر ضروري، فنستخدم must للتعبير عن الضرورة (ص٩١).",
-            "page": "ص٩١"
+            "page": "٩١"
         },
         {
             "id": "engp1-1177",
@@ -2913,7 +2913,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "إهدار الماء والكهرباء أمر غير مسموح به، فنستخدم mustn't (ص٩١).",
-            "page": "ص٩١"
+            "page": "٩١"
         },
         {
             "id": "engp1-1178",
@@ -2930,7 +2930,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "at the moment تدل على الحدوث الآن، فنستخدم المضارع المستمر is reading (ص٩١).",
-            "page": "ص٩١"
+            "page": "٩١"
         },
         {
             "id": "engp1-1179",
@@ -2947,7 +2947,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الخطة المستقبلية تُصاغ بـ be going to ثم المصدر، وهنا الفاعل They فنستخدم are going to travel (ص٩١).",
-            "page": "ص٩١"
+            "page": "٩١"
         },
         {
             "id": "engp1-1180",
@@ -2964,7 +2964,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "yesterday تدل على الماضي، والنفي يكون بـ didn't ثم المصدر go (ص٩١).",
-            "page": "ص٩١"
+            "page": "٩١"
         }
     ]
 };
