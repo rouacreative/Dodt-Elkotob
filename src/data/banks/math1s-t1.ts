@@ -3389,6 +3389,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2068",
+            image: "/figs/math1s-t1-p47-similar-areas.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الثالث: العلاقة بين مساحتي سطحي مضلعين متشابهين",
             topic: "مثال محلول",
