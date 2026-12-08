@@ -9617,6 +9617,7 @@ export const bank: Bank = {
         },
         {
             id: "geodev2s-t1-u4-u4-u4-185",
+            image: "/figs/geodev2s-p117-u4-185-arab-cooperation-goals.png",
             unit: "الوحدة الرابعة: جغرافية التنمية البشرية",
             lesson: "مستقبل التنمية في وطننا العربي",
             topic: "أهداف التعاون العربي",
