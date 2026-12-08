@@ -53,7 +53,11 @@ export const paper: ModelPaper = {
             "modelAnswer": "a and b (beforehand, ahead of time).",
             "passageId": null,
             "marks": 1,
-            "section": "A. Vocabulary and Structure"
+            "section": "A. Vocabulary and Structure",
+            "answers": [
+                0,
+                1
+            ]
         },
         {
             "n": 2,
@@ -75,7 +79,11 @@ export const paper: ModelPaper = {
             "modelAnswer": "a and b (free, released).",
             "passageId": null,
             "marks": 1,
-            "section": "A. Vocabulary and Structure"
+            "section": "A. Vocabulary and Structure",
+            "answers": [
+                0,
+                1
+            ]
         },
         {
             "n": 3,
