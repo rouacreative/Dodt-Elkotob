@@ -12384,6 +12384,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1672",
+            "image": "/figs/math2p-t1-p92-q1672-q1673-symmetry.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "محور التماثل",
@@ -12400,6 +12401,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1673",
+            "image": "/figs/math2p-t1-p92-q1672-q1673-symmetry.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "محور التماثل",
@@ -12790,6 +12792,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1697",
+            "image": "/figs/math2p-t1-p95-q1697-thirty.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تقييم الدرس",
@@ -12806,6 +12809,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1698",
+            "image": "/figs/math2p-t1-p96-q1698-q1699-thirty.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تقييم الدرس",
@@ -12822,6 +12826,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1699",
+            "image": "/figs/math2p-t1-p96-q1698-q1699-thirty.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تقييم الدرس",
@@ -13808,6 +13813,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1760",
+            "image": "/figs/math2p-t1-p103-q1760-exterior.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٦: الزوايا الداخلة والخارجة للمضلعات",
             "topic": "تقييم الوحدة",
