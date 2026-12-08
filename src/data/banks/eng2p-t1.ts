@@ -3095,7 +3095,7 @@ export const bank: Bank = {
                 "has written"
             ],
             "answer": 1,
-            "explain": "مع now بنستخدم المضارع المستمر: He is writing his posts in English now. (ص١٦)"
+            "explain": "مع now بنستخدم المضارع المستمر: He is writing his posts in English now. (ص١٧)"
         },
         {
             "id": "eng2p-647",
@@ -3543,7 +3543,7 @@ export const bank: Bank = {
                 "teaching in a school"
             ],
             "answer": 2,
-            "explain": "سجى بتستخدم الموبايل في الواجب والبحث والدردشة ومشاهدة الميمز والفيديوهات القصيرة. (ص٢١)"
+            "explain": "سجى بتستخدم الموبايل في الواجب والبحث والدردشة ومشاهدة الميمز والفيديوهات القصيرة. (ص٢٢)"
         },
         {
             "id": "eng2p-675",
@@ -4647,7 +4647,7 @@ export const bank: Bank = {
                 "It refused to switch on"
             ],
             "answer": 2,
-            "explain": "في آخر جزء من الفصل، الروبوت رمش بعينيه وقال Hello. (ص٣٣)"
+            "explain": "في آخر جزء من الفصل، الروبوت رمش بعينيه وقال Hello. (ص٣٤)"
         },
         {
             "id": "eng2p-744",
@@ -4775,7 +4775,7 @@ export const bank: Bank = {
                 "She forgot her username"
             ],
             "answer": 2,
-            "explain": "هنا بتقول إن حساب ابنة خالتها اتهكّ لأن الباسوردات بتاعتها كانت سهلة جدًا. (ص٣٥)"
+            "explain": "هنا بتقول إن حساب ابنة خالتها اتهكّ لأن الباسوردات بتاعتها كانت سهلة جدًا. (ص٣٦)"
         },
         {
             "id": "eng2p-752",
@@ -4839,7 +4839,7 @@ export const bank: Bank = {
                 "for an hour"
             ],
             "answer": 2,
-            "explain": "هنا بتكمل: اللي بيوصل أونلاين بيفضل أونلاين للأبد. (ص٣٥)"
+            "explain": "هنا بتكمل: اللي بيوصل أونلاين بيفضل أونلاين للأبد. (ص٣٦)"
         },
         {
             "id": "eng2p-756",
@@ -5127,7 +5127,7 @@ export const bank: Bank = {
                 "has + past participle"
             ],
             "answer": 3,
-            "explain": "الجملة مبنية للمجهول في المضارع البسيط: is + p.p. (done). (ص٣٧)"
+            "explain": "الجملة مبنية للمجهول في المضارع البسيط: is + p.p. (done). (ص٣٨)"
         },
         {
             "id": "eng2p-774",
@@ -5559,7 +5559,7 @@ export const bank: Bank = {
                 "beginning"
             ],
             "answer": 0,
-            "explain": "من تدريب الدرس: While I was walking to school, it began to rain، والفعل اللي قطع الحدث في الماضي بيجي past simple. (ص٤٤)"
+            "explain": "من تدريب الدرس: While I was walking to school, it began to rain، والفعل اللي قطع الحدث في الماضي بيجي past simple. (ص٤٥)"
         },
         {
             "id": "eng2p-801",
@@ -5575,7 +5575,7 @@ export const bank: Bank = {
                 "cooks"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: She was cooking dinner when the phone rang، الحدث المستمر في الماضي بيبقى past continuous. (ص٤٤)"
+            "explain": "من تدريب الدرس: She was cooking dinner when the phone rang، الحدث المستمر في الماضي بيبقى past continuous. (ص٤٥)"
         },
         {
             "id": "eng2p-802",
@@ -5591,7 +5591,7 @@ export const bank: Bank = {
                 "having"
             ],
             "answer": 2,
-            "explain": "من تدريب الدرس: He was driving to work when he had a flat tire. (ص٤٤)"
+            "explain": "من تدريب الدرس: He was driving to work when he had a flat tire. (ص٤٥)"
         },
         {
             "id": "eng2p-803",
@@ -6391,7 +6391,7 @@ export const bank: Bank = {
                 "\"My school day\""
             ],
             "answer": 2,
-            "explain": "الـYour Task بيطلب فقرة من ٩٠ لـ١٠٠ كلمة عن تحدي واجهته وتغلبت عليه. (ص٥١)"
+            "explain": "الـYour Task بيطلب فقرة من ٩٠ لـ١٠٠ كلمة عن تحدي واجهته وتغلبت عليه. (ص٥٢)"
         },
         {
             "id": "eng2p-853",
@@ -6599,7 +6599,7 @@ export const bank: Bank = {
                 "materials"
             ],
             "answer": 2,
-            "explain": "من تدريب المفردات: sculpture = حاجة معمولة من تشكيل مواد زي الحجر والخشب. (ص٥٩)"
+            "explain": "من تدريب المفردات: sculpture = حاجة معمولة من تشكيل مواد زي الحجر والخشب. (ص٦٠)"
         },
         {
             "id": "eng2p-866",
@@ -6711,7 +6711,7 @@ export const bank: Bank = {
                 "but"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: Omar didn't study, so he failed the test، النتيجة ظهرت بـ so. (ص٦١)"
+            "explain": "من تدريب الدرس: Omar didn't study, so he failed the test، النتيجة ظهرت بـ so. (ص٦٢)"
         },
         {
             "id": "eng2p-873",
@@ -6807,7 +6807,7 @@ export const bank: Bank = {
                 "1189"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن محمود مختار اتولد سنة ١٨٩١. (ص٦٢)"
+            "explain": "النص بيقول إن محمود مختار اتولد سنة ١٨٩١. (ص٦٣)"
         },
         {
             "id": "eng2p-879",
@@ -8807,7 +8807,7 @@ export const bank: Bank = {
                 "an imperative"
             ],
             "answer": 1,
-            "explain": "من صندوق Target Language: بنقارن بين مدينتين، فدي صيغة مقارنة (comparative). (ص٨٢)"
+            "explain": "من صندوق Target Language: بنقارن بين مدينتين، فدي صيغة مقارنة (comparative). (ص٨٣)"
         },
         {
             "id": "eng2p-1004",
@@ -8823,7 +8823,7 @@ export const bank: Bank = {
                 "a question"
             ],
             "answer": 0,
-            "explain": "من صندوق Target Language: the most intelligent بتفضّل مونا على كل البنات، فدي صيغة تفضيل. (ص٨٢)"
+            "explain": "من صندوق Target Language: the most intelligent بتفضّل مونا على كل البنات، فدي صيغة تفضيل. (ص٨٣)"
         },
         {
             "id": "eng2p-1005",
@@ -9655,7 +9655,7 @@ export const bank: Bank = {
                 "be famous"
             ],
             "answer": 2,
-            "explain": "زينة قالت إن الابتكار مش لازم يكون كامل من الأول، المهم إنه يحل مشكلة حقيقية. (ص٩٤)"
+            "explain": "زينة قالت إن الابتكار مش لازم يكون كامل من الأول، المهم إنه يحل مشكلة حقيقية. (ص٩٥)"
         },
         {
             "id": "eng2p-1057",
