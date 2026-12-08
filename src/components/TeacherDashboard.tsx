@@ -2,7 +2,7 @@
 // مفيش رقم ثابت هنا: كل اللي بيظهر جاي من props محسوبة من API المدرس، والأقسام اللي لسه ما اتبنتش بتفتح «قريب».
 import React from 'react';
 import { ar } from '../lib/text';
-import { studentAccountApi, type StudentGroup, type TeacherStudentRow } from '../exams/api';
+import { studentAccountApi, bookletsApi, booksApi, billingApi, type StudentGroup, type TeacherStudentRow, type Subscription } from '../exams/api';
 import { copyText } from '../lib/routes';
 import { BookletsPanel } from './BookletsPanel';
 import { BooksPanel } from './BooksPanel';
@@ -63,6 +63,24 @@ export function TeacherDashboard({
 }) {
     const [drawer, setDrawer] = React.useState(false);
     const go = (id: SectionId) => { onSection(id); setDrawer(false); };
+    // أرقام حقيقية من الـAPI: عدد الملازم والكتب وخطة المدرس الفعلية. لو الطلب فشل بنعرض شرطة بدل رقم وهمي.
+    const [counts, setCounts] = React.useState<{ booklets: number; booklPub: number; books: number; bookPub: number } | null>(null);
+    const [sub, setSub] = React.useState<Subscription | null>(null);
+    React.useEffect(() => {
+        let live = true;
+        void Promise.all([bookletsApi.list(), booksApi.list()])
+            .then(([a, b]) => {
+                if (!live) return;
+                setCounts({
+                    booklets: a.booklets.length, booklPub: a.booklets.filter((x) => x.status === 'published').length,
+                    books: b.books.length, bookPub: b.books.filter((x) => x.status === 'published').length,
+                });
+            })
+            .catch(() => { if (live) setCounts(null); });
+        void billingApi.status().then((r) => { if (live) setSub(r.subscription); }).catch(() => { if (live) setSub(null); });
+        return () => { live = false; };
+    }, []);
+    const paid = !!sub && sub.status === 'active' && (!sub.renews_at || new Date(sub.renews_at).getTime() > Date.now());
 
     const nav = (
         <nav className="tsh-nav" aria-label="أقسام لوحة المدرس">
@@ -118,7 +136,7 @@ export function TeacherDashboard({
                             {ar(stats.weekAttempts)} محاولة جديدة من الطلبة آخر ٧ أيام
                         </span>
                     </div>
-                    <span className="tsh-plan-chip">{stats.published > 0 ? 'الدخلة المجانية' : 'الدخلة المجانية'}</span>
+                    <span className="tsh-plan-chip">{paid ? 'اشتراك فعّال' : 'الدخلة المجانية'}</span>
                     <span className="tsh-avatar tsh-avatar-top" aria-hidden="true">{initial}</span>
                 </header>
 
@@ -142,8 +160,8 @@ export function TeacherDashboard({
                             </div>
                             <div className="tsh-kpi">
                                 <span className="tsh-kpi-label">ملازم وكتب</span>
-                                <span className="tsh-kpi-value">٠</span>
-                                <span className="tsh-kpi-hint">القسم قريب</span>
+                                <span className="tsh-kpi-value">{counts ? ar(counts.booklets + counts.books) : '—'}</span>
+                                <span className="tsh-kpi-hint">{counts ? `${ar(counts.booklets)} ملزمة · ${ar(counts.books)} كتاب` : 'مش قادر أحمّل الأرقام'}</span>
                             </div>
                         </div>
 
