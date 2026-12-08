@@ -1121,6 +1121,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-911",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "المجهول",
@@ -1137,6 +1138,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-912",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "المجهول",
@@ -1153,6 +1155,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-913",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -1169,6 +1172,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-914",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -1185,6 +1189,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-915",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -1201,6 +1206,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-916",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -1217,6 +1223,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-917",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -1233,6 +1240,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-918",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -1249,6 +1257,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-919",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "الكمية",
@@ -1265,6 +1274,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-920",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "الكمية",
@@ -1281,6 +1291,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-921",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "الكمية",
@@ -1297,6 +1308,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-922",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "الكمية",
@@ -1313,6 +1325,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-923",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -1329,6 +1342,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-924",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -1345,6 +1359,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-925",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -1361,6 +1376,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-926",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -1377,6 +1393,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-927",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -6379,6 +6396,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-973",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "المبني للمجهول",
@@ -6395,6 +6413,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-974",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "المبني للمجهول",
@@ -6411,6 +6430,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-975",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر المفعولية",
@@ -6427,6 +6447,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-976",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر المفعولية",
@@ -6443,6 +6464,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-977",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر المفعولية",
@@ -6459,6 +6481,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-978",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "التعبير عن الكمية",
@@ -6475,6 +6498,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-979",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "التعبير عن الكمية",
@@ -6491,6 +6515,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-980",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "التعبير عن الكمية",
@@ -6507,6 +6532,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-981",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "التعبير عن الكمية",
@@ -6523,6 +6549,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-982",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر الموصولة",
@@ -6539,6 +6566,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-983",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر الإشارية",
@@ -6555,6 +6583,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-984",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -8835,6 +8864,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-994",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "أداة المبني للمجهول",
@@ -8851,6 +8881,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-995",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "حذف الفاعل في المبني للمجهول",
@@ -14186,6 +14217,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1005",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "Voix passive",
@@ -14202,6 +14234,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1006",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "Voix passive",
@@ -14218,6 +14251,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1007",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "Voix passive",
@@ -14234,6 +14268,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1008",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "Voix passive",
@@ -14250,6 +14285,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1009",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "Voix passive",
@@ -14266,6 +14302,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1010",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "Voix passive",
@@ -14282,6 +14319,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1011",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "Voix passive",
@@ -14298,6 +14336,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1012",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "Voix passive",
@@ -14314,6 +14353,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1013",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الثالث: المبني للمجهول (ص٨٦)",
             "topic": "Voix passive",
@@ -15547,6 +15587,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1033",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -15563,6 +15604,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1034",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -15579,6 +15621,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1035",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -15595,6 +15638,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1036",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -15611,6 +15655,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1037",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -15627,6 +15672,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1038",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الرابع: الضمائر المفعولية ومكانها (ص٨٦)",
             "topic": "الضمائر",
@@ -15643,6 +15689,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1039",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "المفردات",
@@ -15659,6 +15706,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1040",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "المفردات",
@@ -15675,6 +15723,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1041",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "المفردات",
@@ -15691,6 +15740,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1042",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "المفردات",
@@ -15707,6 +15757,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1043",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "المفردات",
@@ -15723,6 +15774,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1044",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "المفردات",
@@ -15739,6 +15791,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1045",
+            "page": "٨٦",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس الخامس: التعبير عن الكمية (ص٨٦)",
             "topic": "المفردات",
@@ -15755,6 +15808,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1046",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -15771,6 +15825,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1047",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -15787,6 +15842,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1048",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -15803,6 +15859,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1049",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -15819,6 +15876,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1050",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -15835,6 +15893,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1051",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
@@ -15851,6 +15910,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2sgram-1052",
+            "page": "٨٧",
             "unit": "Précis grammatical et conjugaison — ملخص قواعد الترم الأول",
             "lesson": "الدرس السادس: الضمائر الملكية والإشارية والموصولة (ص٨٧)",
             "topic": "الضمائر",
