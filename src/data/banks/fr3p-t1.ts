@@ -608,7 +608,7 @@ export const bank: Bank = {
                 "Vingt-cinq minutes.",
                 "Quarante-cinq minutes."
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "La recette indique de laisser cuire le plat quinze minutes (page ٧٦)."
         },
         {
@@ -650,7 +650,7 @@ export const bank: Bank = {
                 "Douze degrés.",
                 "Vingt degrés."
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "Le bulletin indique une température moyenne de cinq degrés dans l’est (page ٨٧)."
         },
         {

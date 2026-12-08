@@ -3158,7 +3158,7 @@ export const bank: Bank = {
                 "a habit in the past",
                 "a completed action"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "الدرس بيقول إن المضارع المستمر بيستخدم للترتيبات المستقبلية اللي اتقررت واتأكدت، زي السفر بكرة الساعة ٩. (ص١٧)"
         },
         {
@@ -3286,7 +3286,7 @@ export const bank: Bank = {
                 "to be part of something",
                 "to join or link"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "كلمة far apart معناها إنهم في أماكن بعيدة عن بعض. (ص١٩)"
         },
         {
@@ -3414,8 +3414,8 @@ export const bank: Bank = {
                 "a paper kite",
                 "a small garden"
             ],
-            "answer": 3,
-            "explain": "المدرسة أعلنت عن معرض إبداعي، وعمال قررت تبني روبوت بيتكلم. (ص١٩)"
+            "answer": 1,
+            "explain": "المدرسة أعلنت عن معرض إبداعي، وعمال قررت تبني روبوت بيتكلم. (ص٢٠)"
         },
         {
             "id": "eng2p-667",
@@ -4278,8 +4278,8 @@ export const bank: Bank = {
                 "subject + verb + object",
                 "subject + am / is / are + verb + ing"
             ],
-            "answer": 3,
-            "explain": "قاعدة الـPresent Simple Passive: object + am/is/are + p.p. (ص٣٠)"
+            "answer": 1,
+            "explain": "قاعدة الـPresent Simple Passive: object + am/is/are + p.p. (ص٣١)"
         },
         {
             "id": "eng2p-721",
@@ -4518,8 +4518,8 @@ export const bank: Bank = {
                 "a small piece of information that helps you solve a problem",
                 "for all time; always"
             ],
-            "answer": 2,
-            "explain": "من تدريب المفردات: online identity هي الطريقة اللي الشخص بيقدّم بيها نفسه على الإنترنت. (ص٣٣)"
+            "answer": 1,
+            "explain": "من تدريب المفردات: online identity هي الطريقة اللي الشخص بيقدّم بيها نفسه على الإنترنت. (ص٣٢)"
         },
         {
             "id": "eng2p-736",
@@ -4662,7 +4662,7 @@ export const bank: Bank = {
                 "She left the school fair",
                 "She gave the robot to them"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "ضحك الأطفال ورا ضهرها خلّاها تحس إنها عايزة تستسلم، بس بعدين قررت تكمّل. (ص٣٤)"
         },
         {
@@ -5350,8 +5350,8 @@ export const bank: Bank = {
                 "Copy the answers from a friend",
                 "Change to another subject"
             ],
-            "answer": 3,
-            "explain": "المدرسة نصحت صفا تمشي خطوة بخطوة وتركز على قاعدة واحدة وما تخافش تطلب مساعدة. (ص٤١)"
+            "answer": 1,
+            "explain": "المدرسة نصحت صفا تمشي خطوة بخطوة وتركز على قاعدة واحدة وما تخافش تطلب مساعدة. (ص٤٢)"
         },
         {
             "id": "eng2p-788",
@@ -5462,7 +5462,7 @@ export const bank: Bank = {
                 "an action that finished long ago",
                 "a plan for the future"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "قاعدة الدرس: الـPast Continuous لفعل كان شغّال في لحظة معينة في الماضي. (ص٤٥)"
         },
         {
@@ -5910,8 +5910,8 @@ export const bank: Bank = {
                 "He won a football match",
                 "He travelled with his family"
             ],
-            "answer": 2,
-            "explain": "هاني قال إنه قدّم كلمة قصيرة لفصله عن مواجهة المشاكل وإنه مبسوط إنه عملها. (ص٤٩)"
+            "answer": 1,
+            "explain": "هاني قال إنه قدّم كلمة قصيرة لفصله عن مواجهة المشاكل وإنه مبسوط إنه عملها. (ص٥٠)"
         },
         {
             "id": "eng2p-823",
@@ -6326,8 +6326,8 @@ export const bank: Bank = {
                 "Exactly one",
                 "None"
             ],
-            "answer": 2,
-            "explain": "نصيحة الكتابة بتقول ضيف ٢ إلى ٤ جمل داعمة بمعلومات وتفاصيل وأمثلة. (ص٥١)"
+            "answer": 1,
+            "explain": "نصيحة الكتابة بتقول ضيف ٢ إلى ٤ جمل داعمة بمعلومات وتفاصيل وأمثلة. (ص٥٢)"
         },
         {
             "id": "eng2p-849",
@@ -6390,7 +6390,7 @@ export const bank: Bank = {
                 "\"My favourite hobby\"",
                 "\"My school day\""
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الـYour Task بيطلب فقرة من ٩٠ لـ١٠٠ كلمة عن تحدي واجهته وتغلبت عليه. (ص٥٢)"
         },
         {
@@ -7030,8 +7030,8 @@ export const bank: Bank = {
                 "The oldest friend gives all the orders",
                 "They must not talk while sailing"
             ],
-            "answer": 2,
-            "explain": "اتفقوا على قاعدة: مفيش حد رئيس، بنشتغل مع بعض ونسمع أفكار كل واحد. (ص٦٤)"
+            "answer": 1,
+            "explain": "اتفقوا على قاعدة: مفيش حد رئيس، بنشتغل مع بعض ونسمع أفكار كل واحد. (ص٦٥)"
         },
         {
             "id": "eng2p-893",
@@ -7222,7 +7222,7 @@ export const bank: Bank = {
                 "Because it was made of gold",
                 "Because the teacher made it"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "الطالب قال إن التمثال شكله مميز لأنه ما شافش حاجة زي كده قبل كده. (ص٦٧)"
         },
         {
@@ -7606,8 +7606,8 @@ export const bank: Bank = {
                 "her paintings of the Nile",
                 "her books about art"
             ],
-            "answer": 2,
-            "explain": "الإيميل بيقول إنها معروفة بأدوارها القوية في المسرح والأفلام. (ص٦٨)"
+            "answer": 1,
+            "explain": "الإيميل بيقول إنها معروفة بأدوارها القوية في المسرح والأفلام. (ص٦٩)"
         },
         {
             "id": "eng2p-929",
@@ -8342,8 +8342,8 @@ export const bank: Bank = {
                 "The Eiffel Tower",
                 "The Pyramids"
             ],
-            "answer": 3,
-            "explain": "نورا قالت إنها زارت الكولوسيوم، وهو أكتر معلم أثر فيها. (ص٨٠)"
+            "answer": 1,
+            "explain": "نورا قالت إنها زارت الكولوسيوم، وهو أكتر معلم أثر فيها. (ص٨١)"
         },
         {
             "id": "eng2p-975",
@@ -8406,8 +8406,8 @@ export const bank: Bank = {
                 "the same as",
                 "older than"
             ],
-            "answer": 3,
-            "explain": "ندى قالت إنها شايفة بيج بن أكتر إثارة للإعجاب من الكولوسيوم. (ص٨٠)"
+            "answer": 1,
+            "explain": "ندى قالت إنها شايفة بيج بن أكتر إثارة للإعجاب من الكولوسيوم. (ص٨١)"
         },
         {
             "id": "eng2p-979",
@@ -9222,7 +9222,7 @@ export const bank: Bank = {
                 "In Berlin, Germany",
                 "In Alexandria, Egypt"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "النص بيقول إنه اتولد في طنطا في مصر وبعدين انتقل لألمانيا. (ص٩٢)"
         },
         {
@@ -9766,7 +9766,7 @@ export const bank: Bank = {
                 "Ideas never work at school",
                 "Innovation needs a lot of money"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "الطالب A ختم: الأفكار الصغيرة ممكن تعمل فرق كبير. (ص٩٦)"
         },
         {
