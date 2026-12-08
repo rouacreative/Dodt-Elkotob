@@ -12073,6 +12073,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1654",
+            "image": "/figs/math2p-t1-p90-q1654-isosceles.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
