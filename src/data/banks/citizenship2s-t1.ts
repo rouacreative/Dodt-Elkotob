@@ -11,6 +11,7 @@ export const bank: Bank = {
     "questions": [
         {
             "id": "citizenship2s-t1-u1-u1-u1-1",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "تعريف الدولة",
@@ -27,6 +28,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-2",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "عناصر الدولة",
@@ -43,6 +45,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-3",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "الإقليم",
@@ -59,6 +62,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-4",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "السلطة",
@@ -75,6 +79,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-5",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "الشعب",
@@ -91,6 +96,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-6",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "الشعب",
@@ -107,6 +113,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-7",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "الإقليم",
@@ -123,6 +130,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-8",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "دولة المواطنة",
@@ -139,6 +147,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-9",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "المساواة",
@@ -155,6 +164,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-10",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "خدمات الدولة المدنية",
@@ -171,6 +181,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-11",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "الانتماء الوطني",
@@ -187,6 +198,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-12",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "الدولة والحكومة",
@@ -203,6 +215,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-13",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "الدولة والحكومة",
@@ -219,6 +232,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-14",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "مقومات الدولة المدنية",
@@ -235,6 +249,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-15",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "قوة الدولة",
@@ -251,6 +266,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-16",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة والدولة المدنية",
             "topic": "تاريخ الدولة المدنية",
@@ -267,6 +283,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-17",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة والدولة المدنية",
             "topic": "الدولة المدنية",
@@ -283,6 +300,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-18",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة والدولة المدنية",
             "topic": "الوطنية والمواطنة",
@@ -299,6 +317,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-19",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة والدولة المدنية",
             "topic": "المواطنة",
@@ -315,6 +334,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-20",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة والدولة المدنية",
             "topic": "المواطنة",
@@ -331,6 +351,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-21",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "مكونات المواطنة",
@@ -347,6 +368,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-22",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "أخلاقيات المواطنة",
@@ -363,6 +385,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-23",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "الانتماء",
@@ -379,6 +402,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-24",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "الحقوق",
@@ -395,6 +419,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-25",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "الواجبات",
@@ -411,6 +436,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-26",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "المشاركة المجتمعية",
@@ -427,6 +453,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-27",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "شروط تحقيق المواطنة",
             "topic": "شروط المواطنة",
@@ -443,6 +470,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-28",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "شروط تحقيق المواطنة",
             "topic": "شروط المواطنة",
@@ -459,6 +487,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-29",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "شروط تحقيق المواطنة",
             "topic": "شروط المواطنة",
@@ -475,6 +504,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-30",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "شروط تحقيق المواطنة",
             "topic": "شروط المواطنة",
@@ -491,6 +521,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-31",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "شروط تحقيق المواطنة",
             "topic": "شروط المواطنة",
@@ -507,6 +538,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-32",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "شروط تحقيق المواطنة",
             "topic": "شروط المواطنة",
@@ -523,6 +555,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-33",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "شروط تحقيق المواطنة",
             "topic": "شروط المواطنة",
@@ -539,6 +572,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-34",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -555,6 +589,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-35",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -571,6 +606,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-36",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -587,6 +623,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-37",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -603,6 +640,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-38",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -619,6 +657,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-39",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "قطبا المواطنة",
@@ -635,6 +674,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-40",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات المواطن",
@@ -651,6 +691,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-41",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات المواطن",
@@ -667,6 +708,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-42",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات المواطن",
@@ -683,6 +725,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-43",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات المواطن",
@@ -699,6 +742,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-44",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "حقوق المواطن",
@@ -715,6 +759,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-45",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "حقوق المواطن",
@@ -731,6 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-46",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "حقوق المواطن",
@@ -747,6 +793,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-47",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "حقوق المواطن",
@@ -763,6 +810,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-48",
+            "page": "١٣",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أهمية تدعيم المواطنة في المجتمع",
             "topic": "دور المواطنة",
@@ -779,6 +827,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-49",
+            "page": "١٣",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أهمية تدعيم المواطنة في المجتمع",
             "topic": "دور المواطنة",
@@ -795,6 +844,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-50",
+            "page": "١٣",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أهمية تدعيم المواطنة في المجتمع",
             "topic": "دور المواطنة",
@@ -811,6 +861,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-51",
+            "page": "١٣",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أهمية تدعيم المواطنة في المجتمع",
             "topic": "دور المواطنة",
@@ -827,6 +878,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-52",
+            "page": "١٣",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أهمية تدعيم المواطنة في المجتمع",
             "topic": "دور المواطنة",
@@ -843,6 +895,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-53",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "مؤسسات تنمية المواطنة",
@@ -859,6 +912,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-54",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "الأسرة",
@@ -875,6 +929,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-55",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "المدرسة",
@@ -891,6 +946,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-56",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "دور العبادة",
@@ -907,6 +963,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-57",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "وسائل الإعلام",
@@ -923,6 +980,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-58",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "المجتمع المدني",
@@ -939,6 +997,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-59",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "نماذج رائدة",
@@ -955,6 +1014,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-60",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "نماذج رائدة",
@@ -971,6 +1031,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-61",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "مفهوم المواطنة الرقمية",
@@ -987,6 +1048,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-62",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "خصائص المواطنة الرقمية",
@@ -1003,6 +1065,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-63",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "خصائص المواطنة الرقمية",
@@ -1019,6 +1082,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-64",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "خصائص المواطنة الرقمية",
@@ -1035,6 +1099,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-65",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "صفات المواطن الرقمي",
@@ -1051,6 +1116,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-66",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "مهارات المواطن الرقمي",
@@ -1067,6 +1133,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-67",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "مهارات المواطن الرقمي",
@@ -1083,6 +1150,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-68",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "أبعاد المواطنة الرقمية",
@@ -1099,6 +1167,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-69",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "أبعاد المواطنة الرقمية",
@@ -1115,6 +1184,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-70",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "أبعاد المواطنة الرقمية",
@@ -1131,6 +1201,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-71",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "أبعاد المواطنة الرقمية",
@@ -1147,6 +1218,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-72",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "دور الدولة في التحول الرقمي",
@@ -1163,6 +1235,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-73",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "دور الدولة في التحول الرقمي",
@@ -1179,6 +1252,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-1",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "تعريف حقوق الإنسان",
@@ -1195,6 +1269,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-2",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "خصائص الحقوق",
@@ -1211,6 +1286,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-3",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "أصالة الحقوق",
@@ -1227,6 +1303,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-4",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "الالتزام الدولي",
@@ -1243,6 +1320,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-5",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "كفاح البشرية",
@@ -1259,6 +1337,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-6",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "دور مصر",
@@ -1275,6 +1354,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-7",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "مصادر حقوق الإنسان",
@@ -1291,6 +1371,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-8",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "الحضارة المصرية القديمة",
@@ -1307,6 +1388,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-9",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "الحضارة المصرية القديمة",
@@ -1323,6 +1405,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-10",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "قوانين حمورابي",
@@ -1339,6 +1422,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-11",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "الحضارة الصينية",
@@ -1355,6 +1439,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-12",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "الأديان السماوية",
@@ -1371,6 +1456,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-13",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "الرؤية الإسلامية",
@@ -1387,6 +1473,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-14",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "اليهودية",
@@ -1403,6 +1490,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-15",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "الفكر والفلسفة",
@@ -1419,6 +1507,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-16",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "الفكر والفلسفة",
@@ -1435,6 +1524,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-17",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "الفكر والفلسفة",
@@ -1451,6 +1541,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-18",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "خصائص حقوق الإنسان",
@@ -1467,6 +1558,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-19",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "عالمية الحقوق",
@@ -1483,6 +1575,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-20",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "عالمية الحقوق",
@@ -1499,6 +1592,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-21",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "إلزامية الحقوق",
@@ -1515,6 +1609,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-22",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "تكامل الحقوق",
@@ -1531,6 +1626,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-23",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "تطور الحقوق",
@@ -1547,6 +1643,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-24",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "تصنيف الحقوق",
@@ -1563,6 +1660,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-25",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الجيل الأول",
@@ -1579,6 +1677,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-26",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الحق في الحياة",
@@ -1595,6 +1694,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-27",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الحياة الخاصة",
@@ -1611,6 +1711,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-28",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "حرية الرأي والتعبير",
@@ -1627,6 +1728,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-29",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "التجمع السلمي",
@@ -1643,6 +1745,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-30",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "التجمع السلمي",
@@ -1659,6 +1762,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-31",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "المشاركة في الشئون العامة",
@@ -1675,6 +1779,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-32",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الحق في العمل",
@@ -1691,6 +1796,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-33",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الحق في التعليم",
@@ -1707,6 +1813,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-34",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الحق في الرعاية الصحية",
@@ -1723,6 +1830,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-35",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "حماية الأسرة",
@@ -1739,6 +1847,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-36",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "حماية الأسرة",
@@ -1755,6 +1864,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-37",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الجيل الثالث",
@@ -1771,6 +1881,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-38",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الحق في السلام",
@@ -1787,6 +1898,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-39",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الحق في السلام",
@@ -1803,6 +1915,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-40",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الحق في بيئة نظيفة",
@@ -1819,6 +1932,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-41",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الحق في التنمية",
@@ -1835,6 +1949,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-42",
+            "page": "٣٤",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "تصنيف حقوق الإنسان",
             "topic": "الحق في تداول المعلومات",
@@ -1851,6 +1966,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-43",
+            "page": "٣٨",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المواثيق الدولية والعالمية",
             "topic": "أقدم المواثيق",
@@ -1867,6 +1983,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-44",
+            "page": "٣٨",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المواثيق الدولية والعالمية",
             "topic": "إعلان فيرجينيا",
@@ -1883,6 +2000,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-45",
+            "page": "٣٨",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المواثيق الدولية والعالمية",
             "topic": "ميثاق الأمم المتحدة",
@@ -1899,6 +2017,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-46",
+            "page": "٣٨",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المواثيق الدولية والعالمية",
             "topic": "الإعلان العالمي",
@@ -1915,6 +2034,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-47",
+            "page": "٣٨",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المواثيق الدولية والعالمية",
             "topic": "العهدان الدوليان",
@@ -1931,6 +2051,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-48",
+            "page": "٣٨",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المواثيق الدولية والعالمية",
             "topic": "مسؤولية الحماية",
@@ -1947,6 +2068,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-49",
+            "page": "٣٨",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المواثيق الدولية والعالمية",
             "topic": "الاختصاص الداخلي",
@@ -1963,6 +2085,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-50",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "مكانة القضية في مصر",
@@ -1979,6 +2102,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-51",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "شوط مصر",
@@ -1995,6 +2119,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-52",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "اتفاقيات الطفل",
@@ -2011,6 +2136,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-53",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "الفصل العنصري",
@@ -2027,6 +2153,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-54",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "الحقوق السياسية للمرأة",
@@ -2043,6 +2170,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-55",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "اتفاقية السخرة",
@@ -2059,6 +2187,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-56",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "المواثيق الإقليمية",
@@ -2075,6 +2204,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-57",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "المواثيق الإقليمية",
@@ -2091,6 +2221,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-58",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "إنشاء المجلس",
@@ -2107,6 +2238,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-59",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "طبيعة المجلس",
@@ -2123,6 +2255,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-60",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "هدف المجلس",
@@ -2139,6 +2272,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-61",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "أهداف المجلس",
@@ -2155,6 +2289,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-62",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "اختصاصات المجلس",
@@ -2171,6 +2306,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-63",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "اختصاصات المجلس",
@@ -2187,6 +2323,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-64",
+            "page": "٤٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المنظمات غير الحكومية لحقوق الإنسان",
             "topic": "المنظمات غير الحكومية",
@@ -2203,6 +2340,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-65",
+            "page": "٤٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المنظمات غير الحكومية لحقوق الإنسان",
             "topic": "ضمانات العمل الأهلي",
@@ -2219,6 +2357,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-66",
+            "page": "٤٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المنظمات غير الحكومية لحقوق الإنسان",
             "topic": "قضية الدرس",
@@ -2235,6 +2374,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-1",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "مكانة المرأة قديمًا",
@@ -2251,6 +2391,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-2",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "حقوق المرأة قديمًا",
@@ -2267,6 +2408,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-3",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "دليل المكانة",
@@ -2283,6 +2425,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-4",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "المؤرخون عن المرأة",
@@ -2299,6 +2442,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-5",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "المؤرخون عن المرأة",
@@ -2315,6 +2459,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-6",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "المؤرخون عن المرأة",
@@ -2331,6 +2476,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-7",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "التشريعات القديمة",
@@ -2347,6 +2493,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-8",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "حقوق المرأة المتزوجة",
@@ -2363,6 +2510,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-9",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "مناصب المرأة قديمًا",
@@ -2379,6 +2527,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-10",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "ملكات مصر",
@@ -2395,6 +2544,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-11",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "ملكات مصر",
@@ -2411,6 +2561,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-12",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "حكمة بتاح حتب",
@@ -2427,6 +2578,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-13",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "المرأة في العصور الوسطى",
@@ -2443,6 +2595,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-14",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "المرأة في العصور الوسطى",
@@ -2459,6 +2612,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-15",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "دور المرأة في العصور الوسطى",
@@ -2475,6 +2629,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-16",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "المرأة في العصر الحديث",
@@ -2491,6 +2646,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-17",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "المفكرون وقضية المرأة",
@@ -2507,6 +2663,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-18",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "الحق الأول",
@@ -2523,6 +2680,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-19",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "قاسم أمين",
@@ -2539,6 +2697,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-20",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "الحزب الوطني",
@@ -2555,6 +2714,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-21",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "انشراح شوقي",
@@ -2571,6 +2731,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-22",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "ثورة ١٩١٩م",
@@ -2587,6 +2748,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-23",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "ثورة ١٩١٩م",
@@ -2603,6 +2765,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-24",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "الاتحاد النسائي",
@@ -2619,6 +2782,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-25",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "مجلة الإجبسيان",
@@ -2635,6 +2799,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-26",
+            "page": "٤٢",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "مكانة المرأة المصرية عبر التاريخ",
             "topic": "دخول البرلمان",
@@ -2651,6 +2816,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-27",
+            "page": "٤٦",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "دور المجتمع في النهوض بالمرأة",
             "topic": "رقي المجتمع",
@@ -2667,6 +2833,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-28",
+            "page": "٤٦",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "دور المجتمع في النهوض بالمرأة",
             "topic": "محو الأمية",
@@ -2683,6 +2850,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-29",
+            "page": "٤٦",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "دور المجتمع في النهوض بالمرأة",
             "topic": "التشريعات",
@@ -2699,6 +2867,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-30",
+            "page": "٤٦",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "دور المجتمع في النهوض بالمرأة",
             "topic": "منظمات المجتمع المدني",
@@ -2715,6 +2884,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-31",
+            "page": "٤٦",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "دور المجتمع في النهوض بالمرأة",
             "topic": "المناهج الدراسية",
@@ -2731,6 +2901,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-32",
+            "page": "٤٦",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "دور المجتمع في النهوض بالمرأة",
             "topic": "الحزب النسائي",
@@ -2747,6 +2918,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-33",
+            "page": "٤٦",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "دور المجتمع في النهوض بالمرأة",
             "topic": "سعد زغلول والتعليم",
@@ -2763,6 +2935,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-34",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "لجنة وضع المرأة",
@@ -2779,6 +2952,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-35",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "لجنة وضع المرأة",
@@ -2795,6 +2969,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-36",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "اتفاقية الحقوق السياسية",
@@ -2811,6 +2986,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-37",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "اتفاقية القضاء على التمييز",
@@ -2827,6 +3003,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-38",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "تعريف التمييز",
@@ -2843,6 +3020,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-39",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "المادة ٧",
@@ -2859,6 +3037,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-40",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "حقوق بموجب الاتفاقية",
@@ -2875,6 +3054,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-41",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "مبادئ الاتفاقيات",
@@ -2891,6 +3071,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-42",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "يوم المرأة العالمي",
@@ -2907,6 +3088,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-43",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "يوم المرأة المصرية",
@@ -2923,6 +3105,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-44",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "الخبز والورود",
@@ -2939,6 +3122,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-45",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "إنشاء المجلس",
@@ -2955,6 +3139,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-46",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "تبعية المجلس",
@@ -2971,6 +3156,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-47",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "تشكيل المجلس",
@@ -2987,6 +3173,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-48",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "أهداف المجلس",
@@ -3003,6 +3190,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-49",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اختصاصات المجلس",
@@ -3019,6 +3207,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-50",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اختصاصات المجلس",
@@ -3035,6 +3224,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-51",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اختصاصات المجلس",
@@ -3051,6 +3241,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-52",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اختصاصات المجلس",
@@ -3067,6 +3258,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-53",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "هدى شعراوي",
@@ -3083,6 +3275,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-54",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "هدى شعراوي",
@@ -3099,6 +3292,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-55",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "هدى شعراوي",
@@ -3115,6 +3309,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-56",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "نبوية موسى",
@@ -3131,6 +3326,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-57",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "نبوية موسى",
@@ -3147,6 +3343,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-58",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "نبوية موسى",
@@ -3163,6 +3360,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-59",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "ملك حفني ناصف",
@@ -3179,6 +3377,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-60",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "ملك حفني ناصف",
@@ -3195,6 +3394,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-61",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "ملك حفني ناصف",
@@ -3211,6 +3411,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-62",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "درية شفيق",
@@ -3227,6 +3428,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-63",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "درية شفيق",
@@ -3243,6 +3445,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-64",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "درية شفيق",
@@ -3259,6 +3462,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-65",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "حكمت أبو زيد",
@@ -3275,6 +3479,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-66",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "حكمت أبو زيد",
@@ -3291,6 +3496,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-1",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "تعريف التطوع",
@@ -3307,6 +3513,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-2",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "هدف التطوع",
@@ -3323,6 +3530,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-3",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "عمق التطوع",
@@ -3339,6 +3547,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-4",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "متطلبات التطوع",
@@ -3355,6 +3564,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-5",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "أهمية نشر ثقافة التطوع",
@@ -3371,6 +3581,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-6",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "ركيزة بناء المجتمع",
@@ -3387,6 +3598,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-7",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "آثار التطوع",
@@ -3403,6 +3615,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-8",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "آثار التطوع",
@@ -3419,6 +3632,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-9",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "اليوم العالمي للتطوع",
@@ -3435,6 +3649,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-10",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "اليوم العالمي للتطوع",
@@ -3451,6 +3666,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-11",
+            "page": "٥٥",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "الشباب والعمل التطوعي",
             "topic": "مكانة الشباب",
@@ -3467,6 +3683,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-12",
+            "page": "٥٥",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "الشباب والعمل التطوعي",
             "topic": "الشباب والتطوع",
@@ -3483,6 +3700,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-13",
+            "page": "٥٥",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "الشباب والعمل التطوعي",
             "topic": "الشباب والتطوع",
@@ -3499,6 +3717,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-14",
+            "page": "٥٥",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "الشباب والعمل التطوعي",
             "topic": "محو الأمية",
@@ -3515,6 +3734,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-15",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "صفات المتطوع",
@@ -3531,6 +3751,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-16",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "صفات المتطوع",
@@ -3547,6 +3768,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-17",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "صفات المتطوع",
@@ -3563,6 +3785,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-18",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "صفات المتطوع",
@@ -3579,6 +3802,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-19",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "صفات المتطوع",
@@ -3595,6 +3819,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-20",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "صفات المتطوع",
@@ -3611,6 +3836,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-21",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "قيم المؤسسة",
@@ -3627,6 +3853,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-22",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أشكال العمل التطوعي",
             "topic": "شكلا التطوع",
@@ -3643,6 +3870,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-23",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أشكال العمل التطوعي",
             "topic": "التطوع الفردي",
@@ -3659,6 +3887,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-24",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أشكال العمل التطوعي",
             "topic": "التطوع الفردي",
@@ -3675,6 +3904,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-25",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أشكال العمل التطوعي",
             "topic": "التطوع المؤسسي",
@@ -3691,6 +3921,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-26",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مجالات العمل التطوعي",
             "topic": "مجالات التطوع",
@@ -3707,6 +3938,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-27",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مجالات العمل التطوعي",
             "topic": "مجالات التطوع",
@@ -3723,6 +3955,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-28",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مجالات العمل التطوعي",
             "topic": "مجالات التطوع",
@@ -3739,6 +3972,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-29",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مجالات العمل التطوعي",
             "topic": "مجالات التطوع",
@@ -3755,6 +3989,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-30",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مجالات العمل التطوعي",
             "topic": "مجالات التطوع",
@@ -3771,6 +4006,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-31",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "قصور التطوع الفردي",
@@ -3787,6 +4023,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-32",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "المبادئ الحاكمة",
@@ -3803,6 +4040,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-33",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "المبادئ الحاكمة",
@@ -3819,6 +4057,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-34",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "المبادئ الحاكمة",
@@ -3835,6 +4074,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-35",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "المبادئ الحاكمة",
@@ -3851,6 +4091,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-36",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع للفرد",
@@ -3867,6 +4108,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-37",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع للفرد",
@@ -3883,6 +4125,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-38",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع للمجتمع",
@@ -3899,6 +4142,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-39",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع للمجتمع",
@@ -3915,6 +4159,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-40",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "تعريف المجتمع المدني",
@@ -3931,6 +4176,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-41",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "تعريف المجتمع المدني",
@@ -3947,6 +4193,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-42",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "هدف المجتمع المدني",
@@ -3963,6 +4210,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-43",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "الحملة العالمية للتعليم",
@@ -3979,6 +4227,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-44",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "المجتمع المدني عنصر رئيس",
@@ -3995,6 +4244,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-45",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "العناصر الأربعة",
@@ -4011,6 +4261,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-46",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "القطاع الخاص",
@@ -4027,6 +4278,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-47",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "الأسرة",
@@ -4043,6 +4295,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-48",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "القطاع الحكومي",
@@ -4059,6 +4312,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-49",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "المجتمع المدني",
@@ -4075,6 +4329,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-50",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "علاقة المجتمع المدني بالحكومة",
@@ -4091,6 +4346,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-51",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "شروط المجتمع المدني",
@@ -4107,6 +4363,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-52",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "شروط المجتمع المدني",
@@ -4123,6 +4380,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-53",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "شروط المجتمع المدني",
@@ -4139,6 +4397,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-54",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "عدم السعي للسلطة",
@@ -4155,6 +4414,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-55",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "الديمقراطية الداخلية",
@@ -4171,6 +4431,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-56",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "قيم وضوابط حاكمة",
@@ -4187,6 +4448,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-57",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "مفهوم المنظمات",
@@ -4203,6 +4465,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-58",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "الجمعيات الأهلية",
@@ -4219,6 +4482,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-59",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "الجمعيات الأهلية",
@@ -4235,6 +4499,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-60",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "النقابات العمالية",
@@ -4251,6 +4516,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-61",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "الاتحادات الطلابية",
@@ -4267,6 +4533,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-62",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "الاتحادات الطلابية",
@@ -4283,6 +4550,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-63",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "النقابات المهنية",
@@ -4299,6 +4567,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-64",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "النقابات المهنية",
@@ -4315,6 +4584,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-65",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "الحركات الاجتماعية",
@@ -4331,6 +4601,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-66",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "الحركات الاجتماعية",
@@ -4347,6 +4618,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-67",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "وظائف المجتمع المدني",
@@ -4363,6 +4635,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-68",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "وظائف المجتمع المدني",
@@ -4379,6 +4652,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-69",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "وظائف المجتمع المدني",
@@ -4395,6 +4669,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-70",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "وظائف المجتمع المدني",
@@ -4411,6 +4686,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-71",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "دور المجتمع المدني",
@@ -4427,6 +4703,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-72",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "التنمية الشاملة",
@@ -4443,6 +4720,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-73",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "مجالات عمل المنظمات",
@@ -4459,6 +4737,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-74",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "دور منظمات المجتمع المدني",
@@ -4475,6 +4754,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-75",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "دور منظمات المجتمع المدني",
@@ -4491,6 +4771,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-76",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "دور منظمات المجتمع المدني",
@@ -4507,6 +4788,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-77",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "دور منظمات المجتمع المدني",
@@ -4523,6 +4805,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-78",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "قضية الدرس",
@@ -4539,6 +4822,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-79",
+            "page": "٥٥",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "الشباب والعمل التطوعي",
             "topic": "طاقة الأمة",
@@ -4555,6 +4839,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-80",
+            "page": "٥٥",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "الشباب والعمل التطوعي",
             "topic": "قيادة الشباب للتطوع",
@@ -4571,6 +4856,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-81",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أشكال العمل التطوعي",
             "topic": "التطوع المؤسسي",
@@ -4587,6 +4873,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-82",
+            "page": "٥٧",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أشكال العمل التطوعي",
             "topic": "التمييز بين الشكلين",
@@ -4603,6 +4890,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-83",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "فائدة للفرد",
@@ -4619,6 +4907,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-84",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "فائدة للمجتمع",
@@ -4635,6 +4924,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-85",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "قنوات العمل التطوعي",
@@ -4651,6 +4941,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-86",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "التحول المؤسسي",
@@ -4667,6 +4958,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-87",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "التنشئة والمشاركة",
@@ -4683,6 +4975,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-88",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "الخدمات",
@@ -4699,6 +4992,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-89",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "حقوق الإنسان",
@@ -4715,6 +5009,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-74",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -4731,6 +5026,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-75",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -4747,6 +5043,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-76",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -4763,6 +5060,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-77",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -4779,6 +5077,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-78",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -4795,6 +5094,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-79",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -4811,6 +5111,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-80",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -4827,6 +5128,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-81",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -4843,6 +5145,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-82",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -4859,6 +5162,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-83",
+            "page": "١١",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "أبعاد المواطنة",
             "topic": "أبعاد المواطنة",
@@ -4875,6 +5179,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-84",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "مكونات المواطنة",
@@ -4891,6 +5196,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-85",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "مكونات المواطنة",
@@ -4907,6 +5213,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-86",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "مكونات المواطنة",
@@ -4923,6 +5230,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-87",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "مكونات المواطنة",
@@ -4939,6 +5247,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-88",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "مكونات المواطنة",
@@ -4955,6 +5264,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-89",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "مكونات المواطنة",
@@ -4971,6 +5281,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-90",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "مكونات المواطنة",
@@ -4987,6 +5298,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-91",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "مكونات المواطنة",
@@ -5003,6 +5315,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-92",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مكونات المواطنة",
             "topic": "مكونات المواطنة",
@@ -5019,6 +5332,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-93",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات وحقوق المواطن",
@@ -5035,6 +5349,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-94",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات وحقوق المواطن",
@@ -5051,6 +5366,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-95",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات وحقوق المواطن",
@@ -5067,6 +5383,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-96",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات وحقوق المواطن",
@@ -5083,6 +5400,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-97",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات وحقوق المواطن",
@@ -5099,6 +5417,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-98",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات وحقوق المواطن",
@@ -5115,6 +5434,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-99",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات وحقوق المواطن",
@@ -5131,6 +5451,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-100",
+            "page": "١٢",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "واجبات وحقوق المواطن",
             "topic": "واجبات وحقوق المواطن",
@@ -5147,6 +5468,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-101",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة والدولة المدنية",
             "topic": "الدولة المدنية",
@@ -5163,6 +5485,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-102",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة والدولة المدنية",
             "topic": "الدولة المدنية",
@@ -5179,6 +5502,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-103",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة والدولة المدنية",
             "topic": "الدولة المدنية",
@@ -5195,6 +5519,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-104",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة والدولة المدنية",
             "topic": "الدولة المدنية",
@@ -5211,6 +5536,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-105",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة والدولة المدنية",
             "topic": "الدولة المدنية",
@@ -5227,6 +5553,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-90",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع",
@@ -5243,6 +5570,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-91",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع",
@@ -5259,6 +5587,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-92",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع",
@@ -5275,6 +5604,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-93",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع",
@@ -5291,6 +5621,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-94",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع",
@@ -5307,6 +5638,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-95",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع",
@@ -5323,6 +5655,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-96",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع",
@@ -5339,6 +5672,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-97",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع",
@@ -5355,6 +5689,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-98",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "أهمية العمل التطوعي",
             "topic": "أهمية التطوع",
@@ -5371,6 +5706,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-99",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "التطوع المؤسسي",
@@ -5387,6 +5723,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-100",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "التطوع المؤسسي",
@@ -5403,6 +5740,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-101",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "التطوع المؤسسي",
@@ -5419,6 +5757,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-102",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "التطوع المؤسسي",
@@ -5435,6 +5774,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-103",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "مكونات المجتمع المدني",
@@ -5451,6 +5791,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-104",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "مكونات المجتمع المدني",
@@ -5467,6 +5808,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-105",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "مكونات المجتمع المدني",
@@ -5483,6 +5825,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-106",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "مكونات المجتمع المدني",
@@ -5499,6 +5842,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-107",
+            "page": "٦١",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مكونات المجتمع المدني",
             "topic": "مكونات المجتمع المدني",
@@ -5515,6 +5859,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-108",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "المجتمع المدني",
@@ -5531,6 +5876,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-109",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "المجتمع المدني",
@@ -5547,6 +5893,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-110",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "المجتمع المدني",
@@ -5563,6 +5910,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-111",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "المجتمع المدني",
@@ -5579,6 +5927,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-112",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "شروط المجتمع المدني",
@@ -5595,6 +5944,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-113",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "شروط المجتمع المدني",
@@ -5611,6 +5961,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-114",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "شروط المجتمع المدني",
@@ -5627,6 +5978,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-115",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "وظائف المجتمع المدني",
@@ -5643,6 +5995,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-116",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "وظائف المجتمع المدني",
@@ -5659,6 +6012,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-117",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "وظائف المجتمع المدني",
@@ -5675,6 +6029,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-118",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "صفات المتطوع",
@@ -5691,6 +6046,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-119",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "صفات المتطوع",
@@ -5707,6 +6063,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-120",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "صفات المتطوع",
@@ -5723,6 +6080,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-67",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "عالمية الحقوق",
@@ -5739,6 +6097,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-68",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "عالمية الحقوق",
@@ -5755,6 +6114,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-69",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "عالمية الحقوق",
@@ -5771,6 +6131,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-70",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "إلزامية الحقوق",
@@ -5787,6 +6148,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-71",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "إلزامية الحقوق",
@@ -5803,6 +6165,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-72",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "تكامل الحقوق",
@@ -5819,6 +6182,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-73",
+            "page": "٣٣",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "خصائص حقوق الإنسان",
             "topic": "تكامل الحقوق",
@@ -5835,6 +6199,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-74",
+            "page": "٣٨",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المواثيق الدولية والعالمية",
             "topic": "المواثيق الدولية",
@@ -5851,6 +6216,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-75",
+            "page": "٣٨",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المواثيق الدولية والعالمية",
             "topic": "المواثيق الدولية",
@@ -5867,6 +6233,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-76",
+            "page": "٣٨",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المواثيق الدولية والعالمية",
             "topic": "المواثيق الدولية",
@@ -5883,6 +6250,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-77",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "أهداف المجلس",
@@ -5899,6 +6267,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-78",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "أهداف المجلس",
@@ -5915,6 +6284,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-79",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "اختصاصات المجلس",
@@ -5931,6 +6301,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-80",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "اختصاصات المجلس",
@@ -5947,6 +6318,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-81",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "اختصاصات المجلس",
@@ -5963,6 +6335,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-82",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "اختصاصات المجلس",
@@ -5979,6 +6352,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-83",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المجلس القومي لحقوق الإنسان",
             "topic": "اختصاصات المجلس",
@@ -5995,6 +6369,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-84",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "المواثيق المصرية",
@@ -6011,6 +6386,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-85",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "المواثيق المصرية",
@@ -6027,6 +6403,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-86",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "المواثيق المصرية",
@@ -6043,6 +6420,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-87",
+            "page": "٣٩",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "حقوق الإنسان في المجتمع المصري",
             "topic": "المواثيق المصرية",
@@ -6059,6 +6437,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-88",
+            "page": "٤٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المنظمات غير الحكومية لحقوق الإنسان",
             "topic": "منظمات حقوق الإنسان",
@@ -6075,6 +6454,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-89",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "الرؤية الإسلامية",
@@ -6091,6 +6471,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-90",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "الرؤية الإسلامية",
@@ -6107,6 +6488,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-91",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "الفلاسفة",
@@ -6123,6 +6505,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-92",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "الفلاسفة",
@@ -6139,6 +6522,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-93",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "الفكر والفلسفة",
@@ -6155,6 +6539,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-67",
+            "page": "٤٦",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "دور المجتمع في النهوض بالمرأة",
             "topic": "دور المجتمع",
@@ -6171,6 +6556,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-68",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "اتفاقية التمييز",
@@ -6187,6 +6573,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-69",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "اتفاقية التمييز",
@@ -6203,6 +6590,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-70",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "اتفاقية التمييز",
@@ -6219,6 +6607,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-71",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "اتفاقية التمييز",
@@ -6235,6 +6624,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-72",
+            "page": "٤٧",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المرأة في الاتفاقيات والمواثيق الدولية",
             "topic": "مبادئ الاتفاقيات",
@@ -6251,6 +6641,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-73",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اختصاصات المجلس",
@@ -6267,6 +6658,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-74",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اختصاصات المجلس",
@@ -6283,6 +6675,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-75",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اختصاصات المجلس",
@@ -6299,6 +6692,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-76",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اختصاصات المجلس",
@@ -6315,6 +6709,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-77",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اختصاصات المجلس",
@@ -6331,6 +6726,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-78",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اختصاصات المجلس",
@@ -6347,6 +6743,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-79",
+            "page": "٥٠",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "نماذج نسائية رائدة",
             "topic": "نماذج نسائية",
@@ -6363,6 +6760,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-121",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "مفهوم التطوع",
@@ -6379,6 +6777,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-122",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "مفهوم التطوع",
@@ -6395,6 +6794,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-123",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "مفهوم التطوع",
@@ -6411,6 +6811,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-124",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "مفهوم التطوع",
@@ -6427,6 +6828,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-125",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "مفهوم التطوع",
@@ -6443,6 +6845,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-126",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "بناء المجتمع",
@@ -6459,6 +6862,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-127",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "بناء المجتمع",
@@ -6475,6 +6879,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-128",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "بناء المجتمع",
@@ -6491,6 +6896,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-106",
+            "page": "١٠",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "شروط تحقيق المواطنة",
             "topic": "شروط المواطنة",
@@ -6507,6 +6913,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-107",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "المدرسة",
@@ -6523,6 +6930,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-108",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "المدرسة",
@@ -6539,6 +6947,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-109",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "الإعلام",
@@ -6555,6 +6964,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-110",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "الإعلام",
@@ -6571,6 +6981,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-111",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "نماذج رائدة",
@@ -6587,6 +6998,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-112",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "خصائص المواطنة الرقمية",
@@ -6603,6 +7015,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-113",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "خصائص المواطنة الرقمية",
@@ -6619,6 +7032,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-114",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "خصائص المواطنة الرقمية",
@@ -6635,6 +7049,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-115",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "خصائص المواطنة الرقمية",
@@ -6651,6 +7066,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-116",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "أهمية المواطنة الرقمية",
@@ -6667,6 +7083,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-117",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "أهمية المواطنة الرقمية",
@@ -6683,6 +7100,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-129",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "الفعل الإرادي الحر",
@@ -6699,6 +7117,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-130",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "التنظيم",
@@ -6715,6 +7134,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-131",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "الاستقلالية",
@@ -6731,6 +7151,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-132",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "عدم السعي للسلطة",
@@ -6747,6 +7168,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-133",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "الديمقراطية الداخلية",
@@ -6763,6 +7185,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-134",
+            "page": "٦٠",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "شروط المجتمع المدني",
             "topic": "قيم وضوابط حاكمة",
@@ -6779,6 +7202,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-135",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "عدد المبادئ",
@@ -6795,6 +7219,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-136",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "القواعد العامة",
@@ -6811,6 +7236,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-137",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "الاستمرارية",
@@ -6827,6 +7253,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-138",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "الرقابة والمساءلة",
@@ -6843,6 +7270,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-139",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "حدود التطوع الفردي",
@@ -6859,6 +7287,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-140",
+            "page": "٥٨",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "المبادئ الحاكمة للتطوع المؤسسي",
             "topic": "التحول للتطوع المؤسسي",
@@ -6875,6 +7304,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-141",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "التنشئة الاجتماعية",
@@ -6891,6 +7321,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-142",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "الرقابة الشعبية",
@@ -6907,6 +7338,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-143",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "إدارة الصراعات",
@@ -6923,6 +7355,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-144",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "الدفاع عن حقوق الإنسان",
@@ -6939,6 +7372,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-145",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "المشاركة في التنمية",
@@ -6955,6 +7389,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-146",
+            "page": "٦٢",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "وظائف منظمات المجتمع المدني",
             "topic": "زيادة المشاركة",
@@ -6971,6 +7406,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-147",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "القطاع الثالث",
@@ -6987,6 +7423,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-148",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "شرط التنمية الشاملة",
@@ -7003,6 +7440,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-149",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "صياغة الخطط",
@@ -7019,6 +7457,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-150",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "بناء القدرات",
@@ -7035,6 +7474,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-151",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "عنصر ضغط",
@@ -7051,6 +7491,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-152",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "المتابعة والرقابة",
@@ -7067,6 +7508,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-153",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "مساعدة المحتاجين",
@@ -7083,6 +7525,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-154",
+            "page": "٦٣",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "دور المجتمع المدني في تحقيق التنمية",
             "topic": "المشاركة الشعبية",
@@ -7099,6 +7542,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-155",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "تنظيم جهود المتطوعين",
@@ -7115,6 +7559,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-156",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "التعاون والتضامن",
@@ -7131,6 +7576,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-157",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "الانتماءات الأولية",
@@ -7147,6 +7593,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-158",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "الهدف من التضامن",
@@ -7163,6 +7610,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-159",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "تعريف المجتمع المدني",
             "topic": "الحملة العالمية للتعليم",
@@ -7179,6 +7627,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-160",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "فهم مشكلات المجتمع",
@@ -7195,6 +7644,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-161",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "إدارة الوقت",
@@ -7211,6 +7661,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-162",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "الصبر والجلد",
@@ -7227,6 +7678,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-163",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "المهارات الذاتية",
@@ -7243,6 +7695,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-164",
+            "page": "٥٦",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "صفات المتطوع الفعال",
             "topic": "العمل الديمقراطي والإيثار",
@@ -7259,6 +7712,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-118",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "الأسرة",
@@ -7275,6 +7729,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-119",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "ما تقدمه الأسرة",
@@ -7291,6 +7746,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-120",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "الطفولة المبكرة",
@@ -7307,6 +7763,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-121",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "المدرسة",
@@ -7323,6 +7780,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-122",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "القيم الوطنية",
@@ -7339,6 +7797,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-123",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "دور العبادة",
@@ -7355,6 +7814,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-124",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "قيم التماسك",
@@ -7371,6 +7831,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-125",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "وسائل الإعلام",
@@ -7387,6 +7848,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-126",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "المجتمع المدني",
@@ -7403,6 +7865,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-127",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "جامعة القاهرة",
@@ -7419,6 +7882,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-128",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "الأميرة فاطمة إسماعيل",
@@ -7435,6 +7899,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-94",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "التعريف",
@@ -7451,6 +7916,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-95",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "مصدر الحقوق",
@@ -7467,6 +7933,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-96",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "الحماية القانونية",
@@ -7483,6 +7950,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-97",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "مفهوم حقوق الإنسان",
             "topic": "مبدأ المساواة",
@@ -7499,6 +7967,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-98",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "عدد المصادر",
@@ -7515,6 +7984,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-99",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "المصادر الأربعة",
@@ -7531,6 +8001,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-100",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "الحضارة المصرية القديمة",
@@ -7547,6 +8018,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-101",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "أول ثورة اجتماعية",
@@ -7563,6 +8035,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u2-u2-u2-102",
+            "page": "٣٠",
             "unit": "الفصل الثاني: حقوق الإنسان",
             "lesson": "المصادر الرئيسة لحقوق الإنسان",
             "topic": "الأمنحات الأول",
@@ -7579,6 +8052,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-165",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "طبيعة التطوع",
@@ -7595,6 +8069,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-166",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "هدف التطوع",
@@ -7611,6 +8086,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-167",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "ارتباط تاريخي",
@@ -7627,6 +8103,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-168",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "اختلاف التطوع",
@@ -7643,6 +8120,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-169",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "المسئولية الاجتماعية",
@@ -7659,6 +8137,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-170",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "مفهوم العمل التطوعي",
             "topic": "دون مقابل",
@@ -7675,6 +8154,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-171",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "ركيزة البناء",
@@ -7691,6 +8171,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-172",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "أشكال التطوع",
@@ -7707,6 +8188,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-173",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "من يعود عليه النفع",
@@ -7723,6 +8205,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-174",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "دعم عمليات التنمية",
@@ -7739,6 +8222,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-175",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "إدراك المشكلات",
@@ -7755,6 +8239,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-176",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "أفكار جديدة",
@@ -7771,6 +8256,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-177",
+            "page": "٥٤",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العمل التطوعي وبناء المجتمع",
             "topic": "ثقافة السلام",
@@ -7787,6 +8273,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-178",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "الأسرة",
@@ -7803,6 +8290,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-179",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "القطاع الحكومي",
@@ -7819,6 +8307,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-180",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "القطاع الخاص",
@@ -7835,6 +8324,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-181",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "المجتمع المدني",
@@ -7851,6 +8341,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-182",
+            "page": "٥٩",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "العلاقة بين المجتمع المدني ومؤسسات الدولة",
             "topic": "التكامل",
@@ -7867,6 +8358,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-129",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "عدد الأبعاد",
@@ -7883,6 +8375,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-130",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "المحاور الثلاثة",
@@ -7899,6 +8392,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-131",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "الأمن الرقمي",
@@ -7915,6 +8409,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-132",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "خلاصة المفهوم",
@@ -7931,6 +8426,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-133",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "اللاقة الرقمية",
@@ -7947,6 +8443,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-134",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "الثقافة الرقمية",
@@ -7963,6 +8460,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-135",
+            "page": "١٧",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "المواطنة الرقمية",
             "topic": "التجارة الرقمية",
@@ -7979,6 +8477,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-136",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "برامج التوعية",
@@ -7995,6 +8494,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-137",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "بيئة داعمة",
@@ -8011,6 +8511,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-138",
+            "page": "١٤",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مؤسسات تنمية المواطنة",
             "topic": "مناقشة القضايا",
@@ -8027,6 +8528,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-139",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "المواطنة",
@@ -8043,6 +8545,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-140",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "المواطنة",
@@ -8059,6 +8562,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-141",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "الديمقراطية",
@@ -8075,6 +8579,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-142",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "الديمقراطية",
@@ -8091,6 +8596,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-143",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "الديمقراطية",
@@ -8107,6 +8613,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-144",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "الديمقراطية",
@@ -8123,6 +8630,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-145",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "مقومات الدولة المدنية",
             "topic": "مقومات الدولة المدنية",
@@ -8139,6 +8647,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-146",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "نشأة الدولة",
@@ -8155,6 +8664,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-147",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "نشأة الدولة",
@@ -8171,6 +8681,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-148",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "تعريف الدولة",
@@ -8187,6 +8698,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u1-u1-u1-149",
+            "page": "٦",
             "unit": "الفصل الأول: المواطنة (واجبات وحقوق)",
             "lesson": "عناصر الدولة",
             "topic": "السلطة",
@@ -8203,6 +8715,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-183",
+            "page": "٥٥",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "الشباب والعمل التطوعي",
             "topic": "مكانة الشباب",
@@ -8219,6 +8732,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-184",
+            "page": "٥٥",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "الشباب والعمل التطوعي",
             "topic": "استثمار طاقات الشباب",
@@ -8235,6 +8749,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-185",
+            "page": "٥٥",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "الشباب والعمل التطوعي",
             "topic": "اليوم العالمي للتطوع",
@@ -8251,6 +8766,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u4-u4-u4-186",
+            "page": "٥٥",
             "unit": "الفصل الرابع: العمل التطوعي ومنظمات المجتمع المدني",
             "lesson": "الشباب والعمل التطوعي",
             "topic": "مقولة اليونسكو",
@@ -8267,6 +8783,7 @@ export const bank: Bank = {
         },
         {
             "id": "citizenship2s-t1-u3-u3-u3-80",
+            "page": "٤٩",
             "unit": "الفصل الثالث: المرأة المصرية (رحلة عمل وكفاح)",
             "lesson": "المجلس القومي للمرأة",
             "topic": "اقتراح السياسة العامة",
