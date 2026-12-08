@@ -338,7 +338,9 @@ export function App() {
     const seoPath = currentPath();
     const bankMetaRow = banks.filter((row) => row.id === bankId)[0];
     const bankTotal = bankMetaRow ? bankMetaRow.total : 0;
-    const allQuestions = banks.reduce((sum, row) => sum + row.total, 0);
+    // بنوك التوقعات مش منهج رسمي، فمش داخلة في عدّاد أسئلة المنهج.
+    const officialBanks = banks.filter((row) => row.kind !== 'predictions');
+    const allQuestions = officialBanks.reduce((sum, row) => sum + row.total, 0);
     const lessonName = lesson ? (lesson.split('||')[1] || lesson) : '';
     const paperRow = paperId ? PAPERS.filter((row) => row.id === paperId)[0] : undefined;
     const seoTitle = (main: string) => `${main} | دودة الكتب`;
@@ -437,7 +439,7 @@ export function App() {
             default:
                 return {
                     title: 'دودة الكتب — أسئلة اختيار من متعدد على مناهج وزارة التربية والتعليم',
-                    description: `أكثر من ${allQuestions} سؤال اختيار من متعدد على مناهج وزارة التربية والتعليم في ${banks.length} بنك أسئلة، مرتبة بالمرحلة والصف والمادة والدرس. دراسة بإجابة وشرح فوري، أو امتحان بدرجة في الآخر.`,
+                    description: `أكثر من ${allQuestions} سؤال اختيار من متعدد على مناهج وزارة التربية والتعليم في ${officialBanks.length} بنك أسئلة، مرتبة بالمرحلة والصف والمادة والدرس. دراسة بإجابة وشرح فوري، أو امتحان بدرجة في الآخر.`,
                     path: '/',
                     jsonLd: [organizationLd(), websiteLd()],
                 };

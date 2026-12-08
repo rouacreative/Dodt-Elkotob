@@ -45,6 +45,8 @@ for (const file of files) {
     total += questions.length;
     metas.push({
         id: bank.id,
+        ...(bank.kind ? { kind: bank.kind } : {}),
+        ...(bank.label ? { label: bank.label } : {}),
         stage: bank.stage || '',
         grade: bank.grade,
         subject: bank.subject,

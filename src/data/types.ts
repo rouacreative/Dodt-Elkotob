@@ -1,5 +1,27 @@
 // أنواع بيانات المحتوى: بنوك الأسئلة على المنهج، ونماذج الوزارة الرسمية.
 
+// مصدر سؤال التوقعات: الفيديو والتوقيت اللي اتقال فيه السؤال والإجابة.
+export type QuestionSource = {
+    type: string;
+    url: string;
+    title?: string;
+    channel?: string;
+    videoDuration?: string;
+    timestamp?: string;
+    timestampSeconds?: number;
+    answerTimestamp?: string;
+    answerTimestampSeconds?: number;
+    examScope?: string;
+};
+
+export type BankVideo = {
+    url: string;
+    title?: string;
+    channel?: string;
+    duration?: string;
+    scope?: string;
+};
+
 export type Question = {
     id: string;
     unit?: string;
@@ -16,10 +38,18 @@ export type Question = {
     // صورة السؤال (خريطة أو رسم مقصوص من صفحة الكتاب). المسار بيتحط في مجلد
     // public/figs، والعارض بيوريها فوق الاختيارات وبتتكبر بالضغط عليها.
     image?: string;
+    // سؤال من بنك توقعات: عليه وسم «توقعات» ومصدره فيديو مش كتاب وزاري
+    tag?: string;
+    source?: QuestionSource;
 };
 
 export type Bank = {
     id: string;
+    // 'predictions' = بنك توقعات من فيديوهات، مش بنك منهج رسمي
+    kind?: 'predictions';
+    label?: string;
+    sourceBank?: string;
+    videos?: BankVideo[];
     stage: string;
     grade: string;
     subject: string;
@@ -36,6 +66,8 @@ export type Bank = {
 // بيانات البنك من غير الأسئلة: بتتحمّل مع الموقع، والأسئلة بتتحمّل كسول وقت فتح الدرس
 export type BankMeta = {
     id: string;
+    kind?: string;
+    label?: string;
     stage: string;
     grade: string;
     subject: string;
