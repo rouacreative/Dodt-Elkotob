@@ -3789,6 +3789,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2093",
+            image: "/figs/math1s-t1-p56-chords-intersect.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الرابع: تطبيقات التشابه في الدائرة",
             topic: "مثال محلول",
@@ -3805,6 +3806,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2094",
+            image: "/figs/math1s-t1-p56-chords-intersect.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الرابع: تطبيقات التشابه في الدائرة",
             topic: "مثال محلول",
