@@ -522,22 +522,6 @@ export const bank: Bank = {
             "explain": "الصفحة فيها جملة (I have 2 eyes) ص٦٦."
         },
         {
-            "id": "en1-933",
-            "unit": "Unit 4: My Body and Senses",
-            "lesson": "Lesson 1: Head to Toe",
-            "topic": "Numbers and body",
-            "level": "سهل",
-            "text": "Complete: I have 2 ___. (ص٦٦)",
-            "options": [
-                "ears",
-                "mouth",
-                "tongue",
-                "nose"
-            ],
-            "answer": 0,
-            "explain": "الصفحة فيها جملة (I have 2 ears) ص٦٦."
-        },
-        {
             "id": "en1-934",
             "unit": "Unit 4: My Body and Senses",
             "lesson": "Lesson 1: Head to Toe",
@@ -808,22 +792,6 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المفردات ستة: lion, tiger, monkey, elephant, giraffe, snake (ص١٠٥)."
-        },
-        {
-            "id": "en1-951",
-            "unit": "Unit 6: Animals Around Me",
-            "lesson": "Lesson 1: Welcome to the Jungle",
-            "topic": "Jungle vocabulary",
-            "level": "سهل",
-            "text": "Which of these is one of the jungle vocabulary words? (ص١٠٥)",
-            "options": [
-                "giraffe",
-                "cat",
-                "dog",
-                "bird"
-            ],
-            "answer": 0,
-            "explain": "giraffe من مفردات الغابة، أما cat وdog وbird فمن درس Pets (ص١٠٥)."
         },
         {
             "id": "en1-952",

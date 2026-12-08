@@ -589,7 +589,7 @@ export const paper: ModelPaper = {
         },
         {
             n: 45,
-            type: "essay",
+            type: "open",
             provisional: true,
             marks: 2,
             image: "chem1q45",
@@ -603,7 +603,7 @@ export const paper: ModelPaper = {
         },
         {
             n: 46,
-            type: "essay",
+            type: "open",
             provisional: true,
             marks: 2,
             image: "chem1q46",

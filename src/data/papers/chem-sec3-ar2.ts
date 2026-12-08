@@ -483,7 +483,7 @@ export const paper: ModelPaper = {
         },
         {
             n: 45,
-            type: "essay",
+            type: "open",
             marks: 2,
             image: "chem2q45",
             section: "ثالثًا: الأسئلة المقالية — كل سؤال من درجتين",
@@ -496,7 +496,7 @@ export const paper: ModelPaper = {
         },
         {
             n: 46,
-            type: "essay",
+            type: "open",
             provisional: true,
             marks: 2,
             image: "chem2q46",
