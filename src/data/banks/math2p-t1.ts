@@ -9771,6 +9771,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1511",
+            "image": "/figs/math2p-t1-p66-q1511-1513-congruence.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-١: التطابق",
             "topic": "تطبيقات",
@@ -9787,6 +9788,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1512",
+            "image": "/figs/math2p-t1-p66-q1511-1513-congruence.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-١: التطابق",
             "topic": "تطبيقات",
@@ -9803,6 +9805,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1513",
+            "image": "/figs/math2p-t1-p66-q1511-1513-congruence.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-١: التطابق",
             "topic": "تطبيقات",
@@ -10123,6 +10126,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1533",
+            "image": "/figs/math2p-t1-p71-q1533-1535-pythagoras.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٢: نظرية فيثاغورس وعكسها",
             "topic": "تطبيق النظرية",
@@ -10139,6 +10143,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1534",
+            "image": "/figs/math2p-t1-p71-q1533-1535-pythagoras.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٢: نظرية فيثاغورس وعكسها",
             "topic": "تطبيق النظرية",
@@ -10155,6 +10160,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1535",
+            "image": "/figs/math2p-t1-p71-q1533-1535-pythagoras.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٢: نظرية فيثاغورس وعكسها",
             "topic": "تطبيق النظرية",
@@ -10171,6 +10177,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1536",
+            "image": "/figs/math2p-t1-p72-q1536-1538-pythagoras.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٢: نظرية فيثاغورس وعكسها",
             "topic": "تطبيق النظرية",
@@ -10187,6 +10194,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1537",
+            "image": "/figs/math2p-t1-p72-q1536-1538-pythagoras.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٢: نظرية فيثاغورس وعكسها",
             "topic": "تطبيق النظرية",
@@ -10203,6 +10211,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1538",
+            "image": "/figs/math2p-t1-p72-q1536-1538-pythagoras.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٢: نظرية فيثاغورس وعكسها",
             "topic": "تطبيق النظرية",
@@ -10683,6 +10692,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1568",
+            "image": "/figs/math2p-t1-p73-q1568-quadrilateral.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٢: نظرية فيثاغورس وعكسها",
             "topic": "تطبيقات",
@@ -11067,6 +11077,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1592",
+            "image": "/figs/math2p-t1-p80-q1592-1593-midsegment.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٣: تطبيقات التوازى",
             "topic": "القطعة المتوسطة",
@@ -11083,6 +11094,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1593",
+            "image": "/figs/math2p-t1-p80-q1592-1593-midsegment.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٣: تطبيقات التوازى",
             "topic": "القطعة المتوسطة",
@@ -11643,6 +11655,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1628",
+            "image": "/figs/math2p-t1-p86-q1628-median.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٤: متوسطات المثلث",
             "topic": "المثلث القائم",
@@ -12107,6 +12120,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1657",
+            "image": "/figs/math2p-t1-p90-q1657-1658-isosceles.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12123,6 +12137,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1658",
+            "image": "/figs/math2p-t1-p90-q1657-1658-isosceles.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12235,6 +12250,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1665",
+            "image": "/figs/math2p-t1-p91-q1665-1668-equilateral.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12251,6 +12267,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1666",
+            "image": "/figs/math2p-t1-p91-q1665-1668-equilateral.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12267,6 +12284,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1667",
+            "image": "/figs/math2p-t1-p91-q1665-1668-equilateral.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12283,6 +12301,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1668",
+            "image": "/figs/math2p-t1-p91-q1665-1668-equilateral.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12523,6 +12542,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1683",
+            "image": "/figs/math2p-t1-p93-q1683-1685.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12539,6 +12559,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1684",
+            "image": "/figs/math2p-t1-p93-q1683-1685.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12555,6 +12576,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1685",
+            "image": "/figs/math2p-t1-p93-q1683-1685.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12651,6 +12673,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1691",
+            "image": "/figs/math2p-t1-p94-q1691.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات",
@@ -12699,6 +12722,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1694",
+            "image": "/figs/math2p-t1-p94-q1694-rst.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تقييم الدرس",
@@ -12811,6 +12835,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1701",
+            "image": "/figs/math2p-t1-p96-q1701-tower.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٥: المثلث المتساوى الساقين",
             "topic": "تطبيقات حياتية",
@@ -13115,6 +13140,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1720",
+            "image": "/figs/math2p-t1-p99-q1720-1721-exterior.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٦: الزوايا الداخلة والخارجة للمضلعات",
             "topic": "تطبيقات",
@@ -13131,6 +13157,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1721",
+            "image": "/figs/math2p-t1-p99-q1720-1721-exterior.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٦: الزوايا الداخلة والخارجة للمضلعات",
             "topic": "تطبيقات",
@@ -13147,6 +13174,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1722",
+            "image": "/figs/math2p-t1-p99-q1722.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٦: الزوايا الداخلة والخارجة للمضلعات",
             "topic": "تطبيقات",
