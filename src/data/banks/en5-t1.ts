@@ -5226,7 +5226,7 @@ export const bank: Bank = {
         {
             "id": "en5-t1-1146",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Why did Mazen's uncle stay with Mazen's family for a few days?",
@@ -5242,7 +5242,7 @@ export const bank: Bank = {
         {
             "id": "en5-t1-1147",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "Reading",
             "level": "سهل",
             "text": "In which country was there no rain for months, so farmers could not grow crops?",
@@ -5258,7 +5258,7 @@ export const bank: Bank = {
         {
             "id": "en5-t1-1148",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "Reading",
             "level": "متوسط",
             "text": "Why did the wildfire spread quickly?",
@@ -5274,7 +5274,7 @@ export const bank: Bank = {
         {
             "id": "en5-t1-1149",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "In the dialogue, the cars in the flooded street got \"stuck\". What does stuck mean?",
@@ -5290,7 +5290,7 @@ export const bank: Bank = {
         {
             "id": "en5-t1-1150",
             "unit": "Unit 3: When Nature Changes",
-            "lesson": "Lesson 1: Weather Wonders and Warnings!",
+            "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The lesson calls floods, droughts and wildfires examples of ________.",
