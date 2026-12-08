@@ -2459,6 +2459,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2010",
+            image: "/figs/math1s-t1-p33-similar-polygons.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الأول: تشابه المضلعات",
             topic: "مثال محلول",
@@ -2475,6 +2476,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2011",
+            image: "/figs/math1s-t1-p33-similar-polygons.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الأول: تشابه المضلعات",
             topic: "مثال محلول",
@@ -2491,6 +2493,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2012",
+            image: "/figs/math1s-t1-p33-similar-polygons.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الأول: تشابه المضلعات",
             topic: "مثال محلول",
