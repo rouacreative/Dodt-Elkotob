@@ -115,15 +115,22 @@ function AnswerLine({ kind, label, text }: { kind: 'right' | 'wrong' | 'none'; l
 
 function ReviewItem({ q, chosen, n, sec }: { q: QuizQ; chosen: number | undefined; n: number; sec?: string }) {
     const status = statusOf(q, chosen);
-    const chosenText = chosen === undefined ? '' : q.options[chosen];
-    const rightText = q.answer >= 0 ? q.options[q.answer] : '';
+    const mask = mrqMaskOf(q);
+    // mrq: الاختيارين محفوظين كبت-ماسك في نفس الحقل، فبنفك الماسك ونعرض الاختيارات المختارة.
+    const mrqPicked = mask === null ? [] : (((q as unknown as { answers?: number[] | null }).answers) || [])
+        .filter((i) => ((chosen || 0) & (1 << i)) !== 0)
+        .map((i) => q.options[i]);
+    const chosenText = chosen === undefined ? ''
+        : mask !== null ? mrqPicked.join(' و ')
+            : q.options[chosen];
+    const rightText = q.answer >= 0 ? q.options[q.answer] : (mask !== null ? String(q.modelAnswer || '') : '');
     // إجابة الطالب في السؤال المقالي محفوظة على جهازه، وبتتعرض جنب الإجابة النموذجية.
-    const draft = q.modelAnswer ? loadDraft(q.id) : '';
+    const draft = q.modelAnswer && mask === null ? loadDraft(q.id) : '';
     return <article className={`ex-ritem is-${status}`}>
         <header className="ex-ritem-h">
             <span className="ex-ritem-n">{ar(n)}</span>
             {sec ? <span className="ex-ritem-sec">{sec}</span> : null}
-            <span className={`ex-pill is-${status}`}>{q.modelAnswer ? 'مقالي' : STATUS_LABEL[status]}</span>
+            <span className={`ex-pill is-${status}`}>{q.modelAnswer && mask === null ? 'مقالي' : STATUS_LABEL[status]}</span>
         </header>
         {q.image ? <ZoomFig src={q.image} small /> : null}
         {q.text ? <div className="ex-ritem-q">{fmtBlocks(q.text)}</div> : null}

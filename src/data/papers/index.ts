@@ -265,6 +265,39 @@ import { paper as p255 } from './sec-3--statistics--spec-paper-2';
 import { paper as p256 } from './sec-3--history--spec-paper-1';
 import { paper as p221, images as i221 } from './primary-1--arabic--spec-paper-1';
 
+import { paper as p374 } from './prep-1--agricultural-skills--spec-paper-2';
+import { paper as p375 } from './prep-1--agricultural-skills--spec-paper-3';
+import { paper as p376 } from './prep-1--arabic--spec-paper-2';
+import { paper as p377 } from './prep-1--arabic--spec-paper-3';
+import { paper as p378 } from './prep-1--art-education--spec-paper-2';
+import { paper as p379 } from './prep-1--art-education--spec-paper-3';
+import { paper as p380 } from './prep-1--christian-education--spec-paper-2';
+import { paper as p381 } from './prep-1--christian-education--spec-paper-3';
+import { paper as p382 } from './prep-1--english--spec-paper-2';
+import { paper as p383 } from './prep-1--english--spec-paper-3';
+import { paper as p384 } from './prep-1--family-management--spec-paper-2';
+import { paper as p385 } from './prep-1--family-management--spec-paper-3';
+import { paper as p386 } from './prep-1--ict--spec-paper-2';
+import { paper as p387 } from './prep-1--ict--spec-paper-3';
+import { paper as p388 } from './prep-1--islamic-education--spec-paper-2';
+import { paper as p389 } from './prep-1--islamic-education--spec-paper-3';
+import { paper as p390 } from './prep-1--music--spec-paper-2';
+import { paper as p391 } from './prep-1--music--spec-paper-3';
+import { paper as p392 } from './prep-1--pure-math--spec-paper-2';
+import { paper as p393 } from './prep-1--pure-math--spec-paper-3';
+import { paper as p394 } from './prep-1--science--spec-paper-2';
+import { paper as p395 } from './prep-1--science--spec-paper-3';
+import { paper as p396 } from './prep-1--social-studies--spec-paper-2';
+import { paper as p397 } from './prep-1--social-studies--spec-paper-3';
+import { paper as p398 } from './prep-3--arabic--spec-paper-1';
+import { paper as p399 } from './prep-3--art-education--spec-paper-1';
+import { paper as p400 } from './sec-2--english--spec-paper-2';
+import { paper as p401 } from './sec-2--english-2--spec-paper-2';
+import { paper as p402 } from './sec-2--french-1--spec-paper-2';
+import { paper as p403 } from './sec-2--french-2--spec-paper-2';
+import { paper as p404 } from './sec-2--german-2--spec-paper-1';
+import { paper as p405 } from './sec-2--german-2--spec-paper-2';
+
 const RAW: ModelPaper[] = [
     p0,
     p1,
@@ -548,6 +581,38 @@ const RAW: ModelPaper[] = [
     p371,
     p372,
     p373,
+    p374,
+    p375,
+    p376,
+    p377,
+    p378,
+    p379,
+    p380,
+    p381,
+    p382,
+    p383,
+    p384,
+    p385,
+    p386,
+    p387,
+    p388,
+    p389,
+    p390,
+    p391,
+    p392,
+    p393,
+    p394,
+    p395,
+    p396,
+    p397,
+    p398,
+    p399,
+    p400,
+    p401,
+    p402,
+    p403,
+    p404,
+    p405,
 ];
 
 import { paper as p257 } from './prep-3--arabic--spec-paper-2';
@@ -607,6 +672,7 @@ export const MODEL_IMAGES: Record<string, string> = {
     ...i221,
     ...i300,
     ...i301,
+
 };
 
 // الزمن وتوزيع الدرجات من ترويسة كل ورقة، بتتضاف على الورقة وقت التحميل.
