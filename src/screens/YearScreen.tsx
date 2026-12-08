@@ -33,7 +33,10 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
             paperSubjects.push({ name: paper.subject, count: 1, ministry: paper.kind === 'ours' ? 0 : 1, ours: paper.kind === 'ours' ? 1 : 0 });
         }
     });
-    const yearQuestions = year.subjects.reduce((sum, item) => sum + bankCount(item.bankId), 0);
+    // بنوك التوقعات مش منهج رسمي: ليها قسم لوحدها ومش داخلة في عدّاد أسئلة الصف.
+    const officialSubjects = year.subjects.filter((item) => !item.predictions);
+    const predictionSubjects = year.subjects.filter((item) => item.predictions);
+    const yearQuestions = officialSubjects.reduce((sum, item) => sum + bankCount(item.bankId), 0);
     // مواد بتتدرس فعلًا في المدارس بس مش من مواد المنهج الأساسية: بتظهر في قسم لوحده «مواد أخرى».
     const otherNames: string[] = [];
     const pushOther = (name: string) => {
@@ -88,7 +91,7 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
         <section className="bwq-sec">
             <h2 className="bwq-sec-t">اختار المادة</h2>
             <div className="bwq-grid">
-                {year.subjects.map((item) => {
+                {officialSubjects.map((item) => {
                     const books = item.resources.filter((r) => r.kind === 'book').length;
                     const models = item.resources.filter((r) => r.kind === 'models').length;
                     const papers = yearPapers.filter((paper) => paper.subject === item.name).length;
@@ -118,6 +121,40 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
                 })}
             </div>
         </section>
+
+        {predictionSubjects.length > 0
+            ? <section className="bwq-sec">
+                <div className="bwq-sec-head">
+                    <h2 className="bwq-sec-t">توقعات الامتحان</h2>
+                    <span className="bwq-sec-n">{ar(predictionSubjects.length)} بنك</span>
+                </div>
+                <p className="bwq-sec-note">أسئلة متوقعة من فيديوهات مراجعة على يوتيوب. مش أسئلة وزارية ومش جزء من المنهج، ومحسوبة لوحدها.</p>
+                <div className="bwq-grid">
+                    {predictionSubjects.map((item) => {
+                        const meta = banks.filter((row) => row.id === item.bankId)[0];
+                        return <button
+                            key={item.id}
+                            type="button"
+                            className="bwq-card is-pred"
+                            onClick={() => onSubject(item.id)}
+                        >
+                            <span className="bwq-card-body">
+                                <span className="bwq-card-title">
+                                    <span className="bwq-chipx is-pred">توقعات</span>
+                                    {item.name}
+                                </span>
+                                <span className="bwq-card-meta">
+                                    <span className="bwq-chipx is-solid">{ar(bankCount(item.bankId))} سؤال متوقع</span>
+                                    {meta && meta.channel ? <span className="bwq-chipx is-soft">من فيديو {meta.channel}</span> : null}
+                                </span>
+                                <span className="bwq-pred-note">مش أسئلة وزارية{meta && meta.channel ? ' — من فيديو ' + meta.channel : ''}</span>
+                            </span>
+                            <span className="bwq-chev"><ChevronEnd /></span>
+                        </button>;
+                    })}
+                </div>
+            </section>
+            : null}
 
         {otherSubjects.length > 0
             ? <section className="bwq-sec">

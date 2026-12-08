@@ -3199,3 +3199,19 @@ button.bwq-login {
 }
 
 .bwq-menu a:hover { background: #f2f4f8; }
+
+
+/* بنوك التوقعات: لون مختلف عن بنوك المنهج عشان الطالب يفرّق من أول نظرة */
+.bwq-chipx.is-pred{background:#efe7ff;color:#5b3fa8;border-color:#cdb9f2}
+.bwq-card.is-pred{border-color:#cdb9f2;background:linear-gradient(180deg,#fbf8ff,#ffffff)}
+.bwq-card.is-pred .bwq-card-title{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bwq-pred-note{display:block;margin-top:6px;font-size:12.5px;color:#6b5a8a;line-height:1.7}
+.ex-fb-src{margin:8px 0 0;font-size:13px;color:#5b4a7a;line-height:1.8}
+.ex-fb-src a{color:#5b3fa8;text-decoration:underline}
+.ex-pred-banner{border:1px solid #cdb9f2;background:#f8f4ff;border-radius:14px;padding:14px 16px;margin:0 0 14px}
+.ex-pred-banner-h{display:flex;align-items:center;gap:8px;font-weight:700;color:#4a2f8a;margin:0 0 6px}
+.ex-pred-banner-note{margin:0 0 10px;font-size:13px;color:#5b4a7a;line-height:1.8}
+.ex-pred-videos{display:grid;gap:10px}
+.ex-pred-video{display:block;border:1px solid #e3d8f7;background:#fff;border-radius:12px;padding:10px 12px;text-decoration:none;color:inherit}
+.ex-pred-video-t{display:block;font-weight:700;font-size:14px;color:#3a2a63;line-height:1.6}
+.ex-pred-video-m{display:block;margin-top:4px;font-size:12.5px;color:#6b5a8a}

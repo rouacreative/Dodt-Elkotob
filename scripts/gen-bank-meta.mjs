@@ -47,6 +47,7 @@ for (const file of files) {
         id: bank.id,
         ...(bank.kind ? { kind: bank.kind } : {}),
         ...(bank.label ? { label: bank.label } : {}),
+        ...(bank.kind === 'predictions' && bank.videos && bank.videos[0] && bank.videos[0].channel ? { channel: bank.videos[0].channel } : {}),
         stage: bank.stage || '',
         grade: bank.grade,
         subject: bank.subject,

@@ -1,13 +1,14 @@
 // قائمة المراحل والصفوف والمواد من كتب الوزارة الرسمية 2026-2027
 // المصدر: المكتبة الإلكترونية بوزارة التربية والتعليم
+import { banks as bankMeta } from './banks/meta';
 
 export type ResourceKind = "book" | "models" | "assessments";
 export type Resource = { label: string; url: string; kind: ResourceKind };
-export type Subject = { id: string; name: string; edition?: string; resources: Resource[]; bankId?: string };
+export type Subject = { id: string; name: string; edition?: string; resources: Resource[]; bankId?: string; predictions?: boolean };
 export type Year = { id: string; name: string; short: string; subjects: Subject[]; extraSubjects?: string[]; officialLinks?: Resource[] };
 export type Stage = { id: string; name: string; years: Year[] };
 
-export const STAGES: Stage[] = [
+const BASE_STAGES: Stage[] = [
     {
         "id": "primary",
         "name": "المرحلة الابتدائية",
@@ -2440,3 +2441,23 @@ export const STAGES: Stage[] = [
         ]
     }
 ];
+
+// بنوك التوقعات بتظهر كمواد مستقلة جوه نفس الصف، معلّمة predictions، عشان تفتح
+// بمسارات الموقع العادية من غير ما تتخلط بمواد المنهج في العدّادات ولا في القوائم.
+const predictionSubjects = (year: Year): Subject[] => (bankMeta || [])
+    .filter((row) => row.kind === 'predictions' && row.grade === year.name)
+    .map((row) => ({
+        id: 'توقعات-' + row.id,
+        name: 'توقعات ' + row.subject,
+        predictions: true,
+        bankId: row.id,
+        resources: [],
+    }));
+
+export const STAGES: Stage[] = BASE_STAGES.map((stage) => ({
+    ...stage,
+    years: stage.years.map((year) => {
+        const extra = predictionSubjects(year);
+        return extra.length ? { ...year, subjects: [...year.subjects, ...extra] } : year;
+    }),
+}));

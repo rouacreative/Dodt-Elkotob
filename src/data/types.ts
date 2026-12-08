@@ -68,6 +68,7 @@ export type BankMeta = {
     id: string;
     kind?: string;
     label?: string;
+    channel?: string;
     stage: string;
     grade: string;
     subject: string;

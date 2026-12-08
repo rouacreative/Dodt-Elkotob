@@ -102,11 +102,38 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
         <header className="bwq-pagehead">
             <h1 className="bwq-h1">{subject ? subject.name : ''}</h1>
             <div className="bwq-headmeta">
-                {bank ? <span className="bwq-chipx is-solid">{ar(bank.questions.length)} سؤال على المنهج</span> : null}
+                {bank && bank.kind === 'predictions' ? <span className="bwq-chipx is-pred">توقعات</span> : null}
+                {bank ? <span className="bwq-chipx is-solid">{ar(bank.questions.length)} سؤال{bank.kind === 'predictions' ? ' متوقع' : ' على المنهج'}</span> : null}
                 {hasExams ? <span className="bwq-chipx is-gold">{ar(readyPapers.length)} نموذج امتحان</span> : null}
                 {hasBooks ? <span className="bwq-chipx">{ar(books.length + models.length)} ملف من الوزارة</span> : null}
             </div>
         </header>
+
+        {bank && bank.kind === 'predictions'
+            ? <div className="ex-pred-banner">
+                <p className="ex-pred-banner-h"><span className="bwq-chipx is-pred">توقعات</span>أسئلة متوقعة، مش أسئلة وزارية</p>
+                <p className="ex-pred-banner-note">
+                    دي أسئلة اتقالت في فيديوهات مراجعة على يوتيوب، وصياغتها من كلام المعلم نفسه. مش جزء من كتاب الوزارة ومش امتحان رسمي،
+                    والاختيارات الغلط حواليها اتضافت عشان تبقى سؤال اختيار من متعدد.
+                </p>
+                {(bank.videos || []).length > 0
+                    ? <div className="ex-pred-videos">
+                        {(bank.videos || []).map((video) => <a
+                            key={video.url + (video.scope || '')}
+                            className="ex-pred-video"
+                            href={video.url}
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            <span className="ex-pred-video-t">{video.title || video.url}</span>
+                            <span className="ex-pred-video-m">
+                                {video.channel || 'يوتيوب'}{video.duration ? ' · ' + video.duration : ''}{video.scope ? ' · ' + video.scope : ''}
+                            </span>
+                        </a>)}
+                    </div>
+                    : null}
+            </div>
+            : null}
 
         <div className="bwq-tabsbar">
             <nav className="bwq-tabs" aria-label="أقسام المادة">
@@ -174,7 +201,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                     </section>
                     : null}
 
-                {bank
+                {bank && bank.kind !== 'predictions'
                     ? <section className="bwq-sec">
                         <div className="bwq-sec-head">
                             <h2 className="bwq-sec-t">امتحان شامل على الترم</h2>

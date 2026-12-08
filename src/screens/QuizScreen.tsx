@@ -37,6 +37,13 @@ function dirOf(text: string): 'rtl' | 'ltr' {
     return AR_LETTERS.test(text) ? 'rtl' : 'ltr';
 }
 
+// رابط الفيديو على نفس توقيت السؤال عشان الطالب يسمع الكلام بنفسه.
+function sourceLink(source: { url: string; timestampSeconds?: number }) {
+    const t = typeof source.timestampSeconds === 'number' ? source.timestampSeconds : 0;
+    if (!t) return source.url;
+    return source.url + (source.url.indexOf('?') >= 0 ? '&' : '?') + 't=' + t + 's';
+}
+
 export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, onNext, footTitle, deadline, onTimeUp, timeSource, documentText, draftScope }: {
     queue: QuizQ[];
     mode: 'study' | 'exam' | 'paper';
@@ -237,6 +244,11 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                                         : <>غلط · الصح: <span className="ex-fb-ok" dir={dirOf(q.options[q.answer] || '')}>{q.options[q.answer]}</span></>}
                             </p>
                             {q.explain ? (mode === 'paper' ? <p className="ex-fb-e" dir={mixedDir(q.explain)}>{fmtMixed(q.explain)}</p> : <p className="ex-fb-e">{fmt(q.explain)}</p>) : null}
+                            {q.source ? <p className="ex-fb-src">
+                                سؤال متوقع من فيديو <a href={sourceLink(q.source)} target="_blank" rel="noreferrer">{q.source.channel || 'يوتيوب'}</a>
+                                {q.source.timestamp ? ' — الدقيقة ' + q.source.timestamp : ''}
+                                {q.source.answerTimestamp ? ' · الإجابة عند ' + q.source.answerTimestamp : ''}
+                            </p> : null}
                             {mode === 'paper' ? <p className="ex-fb-by">إجابة دودة الكتب{q.scored === false ? ' · السؤال ده مش محسوب في الدرجة' : ''}</p> : null}
                         </div>
                         : null}
