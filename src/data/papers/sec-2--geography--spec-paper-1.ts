@@ -3,25 +3,11 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     "id": "sec-2--geography--spec-paper-1",
     "kind": "ours",
-    "title": "جغرافيا التنمية — الصف الثاني الثانوي — ورقة على جدول المواصفات الرسمي",
-    "subject": "جغرافيا التنمية",
-    "year": "sec-2",
-    "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Geography_sec_2.pdf | الكتاب: https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Geography_Sec2_Tr1.pdf",
     "minutes": 120,
-    "sections": [
-        {
-            "title": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
-            "marks": 15
-        },
-        {
-            "title": "أسئلة مقالية (٦ أسئلة — ١٥ درجة)",
-            "marks": 15
-        }
-    ],
-    "note": "الدرجة الكلية ٣٠ درجة والزمن ساعتان كما في مواصفة الوزارة لمادة الجغرافيا للصف الثاني الثانوي (Geography_sec_2.pdf، ص٢-٣). المواصفة تحدد ١٨ سؤالًا: ١٢ سؤال اختيار من متعدد (٩ أسئلة بدرجة + ٣ أسئلة بدرجتين = ١٥ درجة) و٦ أسئلة مقالية (٣ أسئلة بثلاث درجات + ٣ أسئلة بدرجتين = ١٥ درجة)، أي ٥٠% موضوعي و٥٠% مقالي. توزيع المستويات كما في الجدول: فهم ١٢ · تطبيق ١٢ · مستويات عليا ٦. وتوزيع المحتوى: الوحدة الأولى (مدخل إلى جغرافية التنمية) ٩ درجات = ٣٠%، والوحدة الثانية (جغرافية التنمية وموارد البيئة) ٢١ درجة = ٧٠%، وهو ما التُزم به في اختيار الأسئلة. الأسئلة الموضوعية من بنك المادة geodev2s-t1 على كتاب الطالب، والأسئلة المقالية مكتوبة على نصوص الدرس نفسه وإجاباتها النموذجية محالة إلى صفحات الكتاب.",
+    "note": "مواصفة ٢٠٢٦/٢٠٢٧ — الفصل الدراسي الأول — الصف الثاني الثانوي (Geography_sec_2.pdf، ص٤). ٣٠ درجة · ١٢٠ دقيقة · ١٨ سؤالًا: ١٢ اختيار من متعدد (٩×١ + ٣×٢) و٦ مقالية (٣×٣ + ٣×٢). الوحدتان: مدخل إلى جغرافية التنمية ٩ · موارد البيئة ٢١. المستويات: فهم ١٢ · تطبيق ١٢ · عليا ٦.",
     "questions": [
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الأولى: مدخل إلى جغرافية التنمية",
             "type": "mcq",
             "marks": 1,
             "level": "فهم",
@@ -38,10 +24,10 @@ export const paper: ModelPaper = {
             "n": 1
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الأولى: مدخل إلى جغرافية التنمية",
             "type": "mcq",
             "marks": 1,
-            "level": "فهم",
+            "level": "تطبيق",
             "text": "ما مبادئ التنمية التي لخصها شكل الدرس؟",
             "options": [
                 "الشمولية والتكامل والاستدامة",
@@ -55,7 +41,7 @@ export const paper: ModelPaper = {
             "n": 2
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الأولى: مدخل إلى جغرافية التنمية",
             "type": "mcq",
             "marks": 1,
             "level": "تطبيق",
@@ -72,7 +58,7 @@ export const paper: ModelPaper = {
             "n": 3
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الأولى: مدخل إلى جغرافية التنمية",
             "type": "mcq",
             "marks": 1,
             "level": "تطبيق",
@@ -89,7 +75,7 @@ export const paper: ModelPaper = {
             "n": 4
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "mcq",
             "marks": 1,
             "level": "فهم",
@@ -106,7 +92,7 @@ export const paper: ModelPaper = {
             "n": 5
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "mcq",
             "marks": 1,
             "level": "تطبيق",
@@ -123,7 +109,7 @@ export const paper: ModelPaper = {
             "n": 6
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "mcq",
             "marks": 1,
             "level": "تطبيق",
@@ -140,7 +126,7 @@ export const paper: ModelPaper = {
             "n": 7
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "mcq",
             "marks": 1,
             "level": "تطبيق",
@@ -157,10 +143,10 @@ export const paper: ModelPaper = {
             "n": 8
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "mcq",
             "marks": 1,
-            "level": "مستويات عليا",
+            "level": "فهم",
             "text": "ما نسبة المياه العذبة من إجمالي المياه في العالم كما ورد في إثرائيات الدرس؟",
             "options": [
                 "١,٧٪",
@@ -174,7 +160,7 @@ export const paper: ModelPaper = {
             "n": 9
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "mcq",
             "marks": 2,
             "level": "فهم",
@@ -191,7 +177,7 @@ export const paper: ModelPaper = {
             "n": 10
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "mcq",
             "marks": 2,
             "level": "تطبيق",
@@ -208,10 +194,10 @@ export const paper: ModelPaper = {
             "n": 11
         },
         {
-            "section": "اختيار من متعدد (١٢ سؤالًا — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "mcq",
             "marks": 2,
-            "level": "مستويات عليا",
+            "level": "تطبيق",
             "text": "لماذا يهتم العلماء والاقتصاديون بتقدير كمية الاحتياطي من المعدن؟",
             "options": [
                 "لتحديد لون المعدن وصلابته",
@@ -225,10 +211,10 @@ export const paper: ModelPaper = {
             "n": 12
         },
         {
-            "section": "أسئلة مقالية (٦ أسئلة — ١٥ درجة)",
+            "section": "الوحدة الأولى: مدخل إلى جغرافية التنمية",
             "type": "open",
             "marks": 3,
-            "level": "تطبيق",
+            "level": "مستويات عليا",
             "text": "اشرح كيف تساعد تقنيات الاستشعار من بُعد في البحث عن الموارد المائية، ولماذا سارعت بعض الدول العربية إلى استخدامها.",
             "options": [],
             "answer": null,
@@ -238,7 +224,7 @@ export const paper: ModelPaper = {
             "n": 13
         },
         {
-            "section": "أسئلة مقالية (٦ أسئلة — ١٥ درجة)",
+            "section": "الوحدة الأولى: مدخل إلى جغرافية التنمية",
             "type": "open",
             "marks": 2,
             "level": "فهم",
@@ -251,7 +237,7 @@ export const paper: ModelPaper = {
             "n": 14
         },
         {
-            "section": "أسئلة مقالية (٦ أسئلة — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "open",
             "marks": 3,
             "level": "فهم",
@@ -264,7 +250,7 @@ export const paper: ModelPaper = {
             "n": 15
         },
         {
-            "section": "أسئلة مقالية (٦ أسئلة — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "open",
             "marks": 3,
             "level": "مستويات عليا",
@@ -277,7 +263,7 @@ export const paper: ModelPaper = {
             "n": 16
         },
         {
-            "section": "أسئلة مقالية (٦ أسئلة — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "open",
             "marks": 2,
             "level": "فهم",
@@ -290,7 +276,7 @@ export const paper: ModelPaper = {
             "n": 17
         },
         {
-            "section": "أسئلة مقالية (٦ أسئلة — ١٥ درجة)",
+            "section": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
             "type": "open",
             "marks": 2,
             "level": "تطبيق",
@@ -302,5 +288,19 @@ export const paper: ModelPaper = {
             "why": "سؤال مقالي من الوحدة الثانية: جغرافية التنمية وموارد البيئة — درس الموارد المعدنية ومصادر الطاقة وأساليب إدارتها (ص٣٥) — مستوى تطبيق.",
             "n": 18
         }
-    ]
+    ],
+    "sections": [
+        {
+            "title": "الوحدة الأولى: مدخل إلى جغرافية التنمية",
+            "marks": 9
+        },
+        {
+            "title": "الوحدة الثانية: جغرافية التنمية: موارد البيئة",
+            "marks": 21
+        }
+    ],
+    "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Geography_sec_2.pdf | الكتاب: https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Geography_Sec2_Tr1.pdf",
+    "subject": "جغرافيا التنمية",
+    "title": "جغرافيا التنمية — الصف الثاني الثانوي — ورقة على جدول المواصفات الرسمي",
+    "year": "sec-2"
 };
