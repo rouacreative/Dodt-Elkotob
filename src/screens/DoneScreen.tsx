@@ -213,7 +213,12 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
     timedOut?: boolean;
 }) {
     const scoredList = queue.filter((q) => q.scored !== false);
-    const right = scoredList.filter((q) => answers[q.id] === q.answer).length;
+    // بند mrq بيتحسب «صح» لما الطالب يختار الاختيارين الصح بالظبط (الماسك كامل).
+    const right = scoredList.filter((q) => {
+        const mask = mrqMaskOf(q);
+        if (mask !== null) return (answers[q.id] || 0) === mask;
+        return answers[q.id] === q.answer;
+    }).length;
     const earned = scoredList.reduce((sum, q) => {
         if (mrqMaskOf(q) !== null) return sum + mrqEarned(q, answers[q.id]);
         return sum + (answers[q.id] === q.answer ? (q.marks === undefined ? 1 : q.marks) : 0);
