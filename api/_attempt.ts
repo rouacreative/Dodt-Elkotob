@@ -140,6 +140,8 @@ export default async function handler(req: Req, res: Res) {
                 );
 
                 return {
+                    attempt: { id: attempt.id, examId: attempt.exam_id, status: 'submitted', late },
+                    exam: { id: attempt.exam_id },
                     score,
                     maxScore,
                     hasOpen: questions.some((question) => question.type === 'open'),
