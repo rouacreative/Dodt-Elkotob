@@ -2855,7 +2855,7 @@ export const bank: Bank = {
                 "2000 to 2005"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن Gen Alpha اتولدوا من حوالي 2010 لحد نص العشرينيات. (ص١٣)"
+            "explain": "النص بيقول إن Gen Alpha اتولدوا من حوالي 2010 لحد نص العشرينيات. (ص١٤)"
         },
         {
             "id": "eng2p-632",
@@ -2919,7 +2919,7 @@ export const bank: Bank = {
                 "Teach their children to read before using technology"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن الأهل بيحاولوا يحددوا وقت الشاشة وفي نفس الوقت يشجعوا المهارات الرقمية المفيدة. (ص١٣)"
+            "explain": "النص بيقول إن الأهل بيحاولوا يحددوا وقت الشاشة وفي نفس الوقت يشجعوا المهارات الرقمية المفيدة. (ص١٤)"
         },
         {
             "id": "eng2p-636",
@@ -2999,7 +2999,7 @@ export const bank: Bank = {
                 "screen time"
             ],
             "answer": 1,
-            "explain": "كلمة trends معناها تطورات جديدة شائعة، بانت في المحتوى الرقمي أو السلوك الاجتماعي. (ص١٤)"
+            "explain": "كلمة trends معناها تطورات جديدة شائعة، بانت في المحتوى الرقمي أو السلوك الاجتماعي. (ص٨)"
         },
         {
             "id": "eng2p-641",
@@ -3015,7 +3015,7 @@ export const bank: Bank = {
                 "popular new developments in digital content"
             ],
             "answer": 2,
-            "explain": "كلمة balance معناها إن حاجات مختلفة تكون متساوية أو بنسبة مناسبة، زي الموازنة بين الأونلاين والحياة الحقيقية. (ص١٤)"
+            "explain": "كلمة balance معناها إن حاجات مختلفة تكون متساوية أو بنسبة مناسبة، زي الموازنة بين الأونلاين والحياة الحقيقية. (ص٨)"
         },
         {
             "id": "eng2p-642",
@@ -3031,7 +3031,7 @@ export const bank: Bank = {
                 "The students are studying now."
             ],
             "answer": 1,
-            "explain": "الدرس بيقول إن المضارع المستمر بيستخدم للترتيبات المستقبلية المؤكدة، زي: The ship is sailing on Monday next week. (ص١٦)"
+            "explain": "الدرس بيقول إن المضارع المستمر بيستخدم للترتيبات المستقبلية المؤكدة، زي: The ship is sailing on Monday next week. (ص١٧)"
         },
         {
             "id": "eng2p-643",
@@ -3047,7 +3047,7 @@ export const bank: Bank = {
                 "will + verb + ing"
             ],
             "answer": 0,
-            "explain": "القاعدة اللي في الدرس: Subject + am/is/are + verb + ing. (ص١٦)"
+            "explain": "القاعدة اللي في الدرس: Subject + am/is/are + verb + ing. (ص١٧)"
         },
         {
             "id": "eng2p-644",
@@ -3079,7 +3079,7 @@ export const bank: Bank = {
                 "Ali not visiting his cousins at this moment"
             ],
             "answer": 1,
-            "explain": "مع at this moment بنستخدم المضارع المستمر، فالصح: Ali isn't visiting his cousins at this moment. (ص١٦)"
+            "explain": "مع at this moment بنستخدم المضارع المستمر، فالصح: Ali isn't visiting his cousins at this moment. (ص١٧)"
         },
         {
             "id": "eng2p-646",
@@ -3127,7 +3127,7 @@ export const bank: Bank = {
                 "did"
             ],
             "answer": 1,
-            "explain": "مع Now بنستخدم المضارع المستمر: they are doing a new project. (ص١٦)"
+            "explain": "مع Now بنستخدم المضارع المستمر: they are doing a new project. (ص٩)"
         },
         {
             "id": "eng2p-649",
@@ -3143,7 +3143,7 @@ export const bank: Bank = {
                 "He played online games next week"
             ],
             "answer": 1,
-            "explain": "الترتيب المستقبلي بيتقال بالمضارع المستمر، فالصح: He is playing online games next week. (ص١٦)"
+            "explain": "الترتيب المستقبلي بيتقال بالمضارع المستمر، فالصح: He is playing online games next week. (ص١٧)"
         },
         {
             "id": "eng2p-650",
@@ -3175,7 +3175,7 @@ export const bank: Bank = {
                 "Rahma will eat apples at the moment"
             ],
             "answer": 0,
-            "explain": "مع at the moment لازم مضارع مستمر، فالصح: Rahma is eating apples at the moment. (ص١٦)"
+            "explain": "مع at the moment لازم مضارع مستمر، فالصح: Rahma is eating apples at the moment. (ص١٧)"
         },
         {
             "id": "eng2p-652",
@@ -3191,7 +3191,7 @@ export const bank: Bank = {
                 "1980 and 1990"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن Gen Z هم الناس اللي اتولدوا بين 1997 و 2012. (ص١٧)"
+            "explain": "النص بيقول إن Gen Z هم الناس اللي اتولدوا بين 1997 و 2012. (ص١٨)"
         },
         {
             "id": "eng2p-653",
@@ -3207,7 +3207,7 @@ export const bank: Bank = {
                 "only in 2020"
             ],
             "answer": 2,
-            "explain": "النص بيقول إن Gen Alpha هم الأطفال اللي اتولدوا من 2010 لحد دلوقتي. (ص١٧)"
+            "explain": "النص بيقول إن Gen Alpha هم الأطفال اللي اتولدوا من 2010 لحد دلوقتي. (ص١٨)"
         },
         {
             "id": "eng2p-654",
@@ -3223,7 +3223,7 @@ export const bank: Bank = {
                 "Nothing digital"
             ],
             "answer": 3,
-            "explain": "النص بيقول إن الجيلين بيستخدموا الموبايلات والتابلت والكمبيوتر كل يوم. (ص١٧)"
+            "explain": "النص بيقول إن الجيلين بيستخدموا الموبايلات والتابلت والكمبيوتر كل يوم. (ص١٩)"
         },
         {
             "id": "eng2p-655",
@@ -3239,7 +3239,7 @@ export const bank: Bank = {
                 "Playing board games"
             ],
             "answer": 0,
-            "explain": "السؤال في الكتاب عن الفكرة العامة، والإجابة إن النص بيتكلم عن التريندات الرقمية اللي بتربط الجيلين. (ص١٧)"
+            "explain": "السؤال في الكتاب عن الفكرة العامة، والإجابة إن النص بيتكلم عن التريندات الرقمية اللي بتربط الجيلين. (ص١٨)"
         },
         {
             "id": "eng2p-656",
@@ -3255,7 +3255,7 @@ export const bank: Bank = {
                 "money and shopping only"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن الاتنين يهتموا بالبيئة واللطف والتعامل بعدل مع الناس. (ص١٧)"
+            "explain": "النص بيقول إن الاتنين يهتموا بالبيئة واللطف والتعامل بعدل مع الناس. (ص١٨)"
         },
         {
             "id": "eng2p-657",
@@ -3271,7 +3271,7 @@ export const bank: Bank = {
                 "to join two things together"
             ],
             "answer": 2,
-            "explain": "كلمة in common معناها إن عندهم أفكار واهتمامات متشابهة. (ص١٨)"
+            "explain": "كلمة in common معناها إن عندهم أفكار واهتمامات متشابهة. (ص١٩)"
         },
         {
             "id": "eng2p-658",
@@ -3287,7 +3287,7 @@ export const bank: Bank = {
                 "to join or link"
             ],
             "answer": 3,
-            "explain": "كلمة far apart معناها إنهم في أماكن بعيدة عن بعض. (ص١٨)"
+            "explain": "كلمة far apart معناها إنهم في أماكن بعيدة عن بعض. (ص١٩)"
         },
         {
             "id": "eng2p-659",
@@ -3319,7 +3319,7 @@ export const bank: Bank = {
                 "stop using social media"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن التكنولوجيا بتساعدهم يفهموا بعض ويشتغلوا مع بعض عشان يخلوا العالم أحسن. (ص١٧)"
+            "explain": "النص بيقول إن التكنولوجيا بتساعدهم يفهموا بعض ويشتغلوا مع بعض عشان يخلوا العالم أحسن. (ص١٨)"
         },
         {
             "id": "eng2p-661",
@@ -3367,7 +3367,7 @@ export const bank: Bank = {
                 "hide her ideas from everyone"
             ],
             "answer": 0,
-            "explain": "أهل عمال قالولها: هويتك هي اللي بتخليكي مميزة، وعمرك ما تخافي تعبري عن نفسك. (ص١٩)"
+            "explain": "أهل عمال قالولها: هويتك هي اللي بتخليكي مميزة، وعمرك ما تخافي تعبري عن نفسك. (ص٢٠)"
         },
         {
             "id": "eng2p-664",
@@ -3383,7 +3383,7 @@ export const bank: Bank = {
                 "punished"
             ],
             "answer": 1,
-            "explain": "صاحبتها يارا شجعتها وقالتلها: Just be yourself, Amal. We believe in you. (ص١٩)"
+            "explain": "صاحبتها يارا شجعتها وقالتلها: Just be yourself, Amal. We believe in you. (ص٢٠)"
         },
         {
             "id": "eng2p-665",
@@ -3431,7 +3431,7 @@ export const bank: Bank = {
                 "They praised everything she made"
             ],
             "answer": 0,
-            "explain": "الأطفال كانوا بيضايقوها ويقولوا لها غريبة، لأنها كانت بتحب تبني حاجات وأوضتها مليانة ألعاب قديمة وأسلاك. (ص١٩)"
+            "explain": "الأطفال كانوا بيضايقوها ويقولوا لها غريبة، لأنها كانت بتحب تبني حاجات وأوضتها مليانة ألعاب قديمة وأسلاك. (ص٢٠)"
         },
         {
             "id": "eng2p-668",
@@ -3479,7 +3479,7 @@ export const bank: Bank = {
                 "curious"
             ],
             "answer": 1,
-            "explain": "كلمة permission معناها إن حد مسموح له يعمل حاجة. (ص٢٠)"
+            "explain": "كلمة permission معناها إن حد مسموح له يعمل حاجة. (ص١١٠)"
         },
         {
             "id": "eng2p-671",
@@ -3495,7 +3495,7 @@ export const bank: Bank = {
                 "stopped using the internet completely"
             ],
             "answer": 0,
-            "explain": "القصة بتقول إنها كانت بتستخدم الإنترنت بأمان، وتطلب الإذن قبل التنزيل، وعمرها ما تشارك معلوماتها الشخصية. (ص١٩)"
+            "explain": "القصة بتقول إنها كانت بتستخدم الإنترنت بأمان، وتطلب الإذن قبل التنزيل، وعمرها ما تشارك معلوماتها الشخصية. (ص٢٠)"
         },
         {
             "id": "eng2p-672",
@@ -3511,7 +3511,7 @@ export const bank: Bank = {
                 "Nader, a football player"
             ],
             "answer": 0,
-            "explain": "الحوار بين مذيع و سجى، طالبة عندها 14 سنة، بيتكلموا عن عاداتها الرقمية. (ص٢١)"
+            "explain": "الحوار بين مذيع و سجى، طالبة عندها 14 سنة، بيتكلموا عن عاداتها الرقمية. (ص٢٢)"
         },
         {
             "id": "eng2p-673",
@@ -3527,7 +3527,7 @@ export const bank: Bank = {
                 "About 12 hours"
             ],
             "answer": 1,
-            "explain": "سجى قالت إنها بتقعد حوالي 5 لـ6 ساعات قدام الشاشة، وده شامل الواجب. (ص٢١)"
+            "explain": "سجى قالت إنها بتقعد حوالي 5 لـ6 ساعات قدام الشاشة، وده شامل الواجب. (ص٢٢)"
         },
         {
             "id": "eng2p-674",
@@ -3575,7 +3575,7 @@ export const bank: Bank = {
                 "She only uses her phone at night"
             ],
             "answer": 0,
-            "explain": "سجى بتقول إنها بتحط الموبايل بعيد وقت الأكل، وبتحدد وقت الشاشة قبل النوم. (ص٢١)"
+            "explain": "سجى بتقول إنها بتحط الموبايل بعيد وقت الأكل، وبتحدد وقت الشاشة قبل النوم. (ص٢٢)"
         },
         {
             "id": "eng2p-677",
@@ -3639,7 +3639,7 @@ export const bank: Bank = {
                 "offline students"
             ],
             "answer": 0,
-            "explain": "المذيع وصف جيلها بأنه digital natives، يعني اللي اتربوا وسط التكنولوجيا. (ص٢١)"
+            "explain": "المذيع وصف جيلها بأنه digital natives، يعني اللي اتربوا وسط التكنولوجيا. (ص٢٢)"
         },
         {
             "id": "eng2p-681",
@@ -3655,7 +3655,7 @@ export const bank: Bank = {
                 "avoiding eye contact"
             ],
             "answer": 1,
-            "explain": "الـReal Talk Tip بيقول استخدم اعتراض مؤدب عشان تعبر عن رأيك. (ص٢٢)"
+            "explain": "الـReal Talk Tip بيقول استخدم اعتراض مؤدب عشان تعبر عن رأيك. (ص٢٣)"
         },
         {
             "id": "eng2p-682",
@@ -3671,7 +3671,7 @@ export const bank: Bank = {
                 "Stop talking, please"
             ],
             "answer": 1,
-            "explain": "من العبارات اللي بيوصي بيها الدرس: That's true, but in my opinion... و I understand, but I prefer... (ص٢٢)"
+            "explain": "من العبارات اللي بيوصي بيها الدرس: That's true, but in my opinion... و I understand, but I prefer... (ص٢٣)"
         },
         {
             "id": "eng2p-683",
@@ -3687,7 +3687,7 @@ export const bank: Bank = {
                 "sleeping hours"
             ],
             "answer": 3,
-            "explain": "سجى حسبت الـ5 لـ6 ساعات شاملة الواجب. (ص٢١)"
+            "explain": "سجى حسبت الـ5 لـ6 ساعات شاملة الواجب. (ص٢٢)"
         },
         {
             "id": "eng2p-684",
@@ -3703,7 +3703,7 @@ export const bank: Bank = {
                 "That screens are useless for learning"
             ],
             "answer": 0,
-            "explain": "الطالب A بيقول إن وقت الشاشة بتاعهم كويس لأنهم digital natives وبيتعلموا ويتكلموا ويتسلوا بيه. (ص٢٢)"
+            "explain": "الطالب A بيقول إن وقت الشاشة بتاعهم كويس لأنهم digital natives وبيتعلموا ويتكلموا ويتسلوا بيه. (ص١٠)"
         },
         {
             "id": "eng2p-685",
@@ -3719,7 +3719,7 @@ export const bank: Bank = {
                 "Students should use phones all day"
             ],
             "answer": 1,
-            "explain": "الطالب B بيقول: That's true, but too much time on smartphones can be unhealthy. I think we need more balance. (ص٢٢)"
+            "explain": "الطالب B بيقول: That's true, but too much time on smartphones can be unhealthy. I think we need more balance. (ص٢٣)"
         },
         {
             "id": "eng2p-686",
@@ -3751,7 +3751,7 @@ export const bank: Bank = {
                 "Watching the news only"
             ],
             "answer": 3,
-            "explain": "الطالب A بيقول إنه بيحب يتصفح السوشيال ميديا ويبعت إيموجي وميمز مضحكة. (ص٢٢)"
+            "explain": "الطالب A بيقول إنه بيحب يتصفح السوشيال ميديا ويبعت إيموجي وميمز مضحكة. (ص١٠)"
         },
         {
             "id": "eng2p-688",
@@ -3847,7 +3847,7 @@ export const bank: Bank = {
                 "connect"
             ],
             "answer": 1,
-            "explain": "generation يعني مجموعة ناس اتولدوا في نفس الفترة الزمنية. (ص٢٢)"
+            "explain": "generation يعني مجموعة ناس اتولدوا في نفس الفترة الزمنية. (ص٨)"
         },
         {
             "id": "eng2p-694",
@@ -3863,7 +3863,7 @@ export const bank: Bank = {
                 "It's how we travel abroad"
             ],
             "answer": 1,
-            "explain": "الطالب A قال: We're digital natives! It's how we learn, chat, and have fun. (ص٢٢)"
+            "explain": "الطالب A قال: We're digital natives! It's how we learn, chat, and have fun. (ص٢٣)"
         },
         {
             "id": "eng2p-695",
@@ -3879,7 +3879,7 @@ export const bank: Bank = {
                 "memorise it without speaking"
             ],
             "answer": 3,
-            "explain": "تعليمات الـRole-Play: اقرأ الحوار بوضوح واحترام، بعدين بدّل الأدوار واعمل حوارك باستخدام الكلمات الغامقة. (ص٢٢)"
+            "explain": "تعليمات الـRole-Play: اقرأ الحوار بوضوح واحترام، بعدين بدّل الأدوار واعمل حوارك باستخدام الكلمات الغامقة. (ص١٠)"
         },
         {
             "id": "eng2p-696",
@@ -3959,7 +3959,7 @@ export const bank: Bank = {
                 "emojis"
             ],
             "answer": 0,
-            "explain": "الجملة في المدونة: They follow the latest trends like watching short videos. (ص٢٣)"
+            "explain": "الجملة في المدونة: They follow the latest trends like watching short videos. (ص٢٤)"
         },
         {
             "id": "eng2p-701",
@@ -3991,7 +3991,7 @@ export const bank: Bank = {
                 "cards"
             ],
             "answer": 1,
-            "explain": "المدونة بتقول إنهم بيلعبوا online games. (ص٢٣)"
+            "explain": "المدونة بتقول إنهم بيلعبوا online games. (ص١٠٣)"
         },
         {
             "id": "eng2p-703",
@@ -4055,7 +4055,7 @@ export const bank: Bank = {
                 "read and write"
             ],
             "answer": 1,
-            "explain": "من جمل الدرس: Today's young generation is changing the way we live and communicate. (ص٢٣)"
+            "explain": "من جمل الدرس: Today's young generation is changing the way we live and communicate. (ص٢٤)"
         },
         {
             "id": "eng2p-707",
@@ -4087,7 +4087,7 @@ export const bank: Bank = {
                 "\"A Trip to the Museum\""
             ],
             "answer": 0,
-            "explain": "من صفحة التقييم الذاتي: I can write a blog about \"A Day in the Life of a Gen Alpha Teen\". (ص٢٥)"
+            "explain": "من صفحة التقييم الذاتي: I can write a blog about \\\"A Day in the Life of a Gen Alpha Teen\\\". (ص٢٤)"
         },
         {
             "id": "eng2p-709",
@@ -4103,7 +4103,7 @@ export const bank: Bank = {
                 "a message on paper"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن كل حاجة بتعملها أونلاين بتسيب أثر، زي بصمة أو footprint. (ص٢٧)"
+            "explain": "النص بيقول إن كل حاجة بتعملها أونلاين بتسيب أثر، زي بصمة أو footprint. (ص٢٨)"
         },
         {
             "id": "eng2p-710",
@@ -4119,7 +4119,7 @@ export const bank: Bank = {
                 "Because it disappears in a minute"
             ],
             "answer": 1,
-            "explain": "النص بيحذر إن اللي بتpostه ممكن يكون صعب تحذفه بعدين، فخلي بالك من الـdigital footprint. (ص٢٧)"
+            "explain": "النص بيحذر إن اللي بتpostه ممكن يكون صعب تحذفه بعدين، فخلي بالك من الـdigital footprint. (ص٢٨)"
         },
         {
             "id": "eng2p-711",
@@ -4167,7 +4167,7 @@ export const bank: Bank = {
                 "Use the same one for years"
             ],
             "answer": 0,
-            "explain": "النص بينصح بتغيير الباسورد من وقت للتاني وعدم مشاركته مع أي حد. (ص٢٧)"
+            "explain": "النص بينصح بتغيير الباسورد من وقت للتاني وعدم مشاركته مع أي حد. (ص٢٨)"
         },
         {
             "id": "eng2p-714",
@@ -4183,7 +4183,7 @@ export const bank: Bank = {
                 "Your password will change itself"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن المواقع والتطبيقات عندها إعدادات تتحكم مين يشوف معلوماتك، ولو مراجعتهاش ممكن ناس ما تعرفهاش تشوف بياناتك. (ص٢٧)"
+            "explain": "النص بيقول إن المواقع والتطبيقات عندها إعدادات تتحكم مين يشوف معلوماتك، ولو مراجعتهاش ممكن ناس ما تعرفهاش تشوف بياناتك. (ص٢٨)"
         },
         {
             "id": "eng2p-715",
@@ -4215,7 +4215,7 @@ export const bank: Bank = {
                 "the state of being free from public attention"
             ],
             "answer": 3,
-            "explain": "digital footprint معناها مسار أو تاريخ أنشطتك على الإنترنت. (ص٢٨)"
+            "explain": "digital footprint معناها مسار أو تاريخ أنشطتك على الإنترنت. (ص٢٩)"
         },
         {
             "id": "eng2p-717",
@@ -4311,7 +4311,7 @@ export const bank: Bank = {
                 "Photos are sharing online"
             ],
             "answer": 1,
-            "explain": "المثال في الدرس: People share photos online → Photos are shared online. (ص٣٠)"
+            "explain": "المثال في الدرس: People share photos online → Photos are shared online. (ص٣١)"
         },
         {
             "id": "eng2p-723",
@@ -4327,7 +4327,7 @@ export const bank: Bank = {
                 "Your passwords should keeping safe"
             ],
             "answer": 1,
-            "explain": "في المودال باسيف بنستخدم modal + be + p.p.: Your passwords should be kept safe. (ص٣٠)"
+            "explain": "في المودال باسيف بنستخدم modal + be + p.p.: Your passwords should be kept safe. (ص١٠٤)"
         },
         {
             "id": "eng2p-724",
@@ -4343,7 +4343,7 @@ export const bank: Bank = {
                 "Videos were uploaded by social media"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: People upload videos on social media → Videos are uploaded on social media. (ص٣٠)"
+            "explain": "من تدريب الدرس: People upload videos on social media → Videos are uploaded on social media. (ص٣١)"
         },
         {
             "id": "eng2p-725",
@@ -4359,7 +4359,7 @@ export const bank: Bank = {
                 "Your privacy should protecting on the internet"
             ],
             "answer": 0,
-            "explain": "من تدريب الدرس: Your privacy should be protected on the internet. (ص٣٠)"
+            "explain": "من تدريب الدرس: Your privacy should be protected on the internet. (ص٢٨)"
         },
         {
             "id": "eng2p-726",
@@ -4375,7 +4375,7 @@ export const bank: Bank = {
                 "The rules of behavior is explained by teachers"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: The rules of behavior are explained by teachers in the classroom. (ص٣٠)"
+            "explain": "من تدريب الدرس: The rules of behavior are explained by teachers in the classroom. (ص٣١)"
         },
         {
             "id": "eng2p-727",
@@ -4407,7 +4407,7 @@ export const bank: Bank = {
                 "Photos are shared online."
             ],
             "answer": 1,
-            "explain": "People create a digital trail جملة مبنية للمعلوم (Active)، والدرج بيحولها لـ A digital trail is created by people. (ص٣٠)"
+            "explain": "People create a digital trail جملة مبنية للمعلوم (Active)، والدرج بيحولها لـ A digital trail is created by people. (ص٣١)"
         },
         {
             "id": "eng2p-729",
@@ -4423,7 +4423,7 @@ export const bank: Bank = {
                 "a copy of your school books"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن البوست والتعليقات واللايكات بتسيب وراها clues عن اللي بتحبه وتفكيرك وشخصيتك. (ص٣١)"
+            "explain": "النص بيقول إن البوست والتعليقات واللايكات بتسيب وراها clues عن اللي بتحبه وتفكيرك وشخصيتك. (ص٣٢)"
         },
         {
             "id": "eng2p-730",
@@ -4455,7 +4455,7 @@ export const bank: Bank = {
                 "when you like a video"
             ],
             "answer": 2,
-            "explain": "الـPassive footprints بتحصل من غير ما تعرف، زي لما المواقع تجمع معلومات عن اللي بتدور عليه. (ص٣١)"
+            "explain": "الـPassive footprints بتحصل من غير ما تعرف، زي لما المواقع تجمع معلومات عن اللي بتدور عليه. (ص٣٢)"
         },
         {
             "id": "eng2p-732",
@@ -4471,7 +4471,7 @@ export const bank: Bank = {
                 "your phone battery"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن كل حاجة بتعملها أونلاين بتساعد تبني الـonline identity بتاعتك. (ص٣١)"
+            "explain": "النص بيقول إن كل حاجة بتعملها أونلاين بتساعد تبني الـonline identity بتاعتك. (ص٣٢)"
         },
         {
             "id": "eng2p-733",
@@ -4487,7 +4487,7 @@ export const bank: Bank = {
                 "Only your parents"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن صحابك ومدرسينك وحتى مدارس مستقبلية ممكن يبصوا على بوستاتك. (ص٣١)"
+            "explain": "النص بيقول إن صحابك ومدرسينك وحتى مدارس مستقبلية ممكن يبصوا على بوستاتك. (ص٣٢)"
         },
         {
             "id": "eng2p-734",
@@ -4503,7 +4503,7 @@ export const bank: Bank = {
                 "Because only your friends can see them"
             ],
             "answer": 1,
-            "explain": "النص بيأكد إن السوشيال ميديا fun بس كمان forever، فلازم تفكر قبل ما تشارك. (ص٣١)"
+            "explain": "النص بيأكد إن السوشيال ميديا fun بس كمان forever، فلازم تفكر قبل ما تشارك. (ص٣٢)"
         },
         {
             "id": "eng2p-735",
@@ -4551,7 +4551,7 @@ export const bank: Bank = {
                 "got shorter"
             ],
             "answer": 0,
-            "explain": "من أسئلة القصة: من مشاكل أمل إن الروبوت ما كانش بيتكلم والأسلاك كانت بتفضل تتقطع. (ص٣٣)"
+            "explain": "من أسئلة القصة: من مشاكل أمل إن الروبوت ما كانش بيتكلم والأسلاك كانت بتفضل تتقطع. (ص٣٥)"
         },
         {
             "id": "eng2p-738",
@@ -4599,7 +4599,7 @@ export const bank: Bank = {
                 "asking a question"
             ],
             "answer": 1,
-            "explain": "أمل اتأكدت إنها ما تنسخش شغل حد من غير permission. (ص٣٤)"
+            "explain": "أمل اتأكدت إنها ما تنسخش شغل حد من غير permission. (ص٣٥)"
         },
         {
             "id": "eng2p-741",
@@ -4615,7 +4615,7 @@ export const bank: Bank = {
                 "\"Ask your parents to fix it.\""
             ],
             "answer": 0,
-            "explain": "يارا قالت لأمل إن الغلط عادي وإنها تقدر تعملها. (ص٣٣)"
+            "explain": "يارا قالت لأمل إن الغلط عادي وإنها تقدر تعملها. (ص٣٥)"
         },
         {
             "id": "eng2p-742",
@@ -4631,7 +4631,7 @@ export const bank: Bank = {
                 "She asked her friends to write the report"
             ],
             "answer": 1,
-            "explain": "القصة بتقول إنها كانت بتتأكد إنها بتتعلم من أماكن آمنة وموثوقة. (ص٣٣)"
+            "explain": "القصة بتقول إنها كانت بتتأكد إنها بتتعلم من أماكن آمنة وموثوقة. (ص٣٤)"
         },
         {
             "id": "eng2p-743",
@@ -4663,7 +4663,7 @@ export const bank: Bank = {
                 "She gave the robot to them"
             ],
             "answer": 3,
-            "explain": "ضحك الأطفال ورا ضهرها خلّاها تحس إنها عايزة تستسلم، بس بعدين قررت تكمّل. (ص٣٣)"
+            "explain": "ضحك الأطفال ورا ضهرها خلّاها تحس إنها عايزة تستسلم، بس بعدين قررت تكمّل. (ص٣٤)"
         },
         {
             "id": "eng2p-745",
@@ -4695,7 +4695,7 @@ export const bank: Bank = {
                 "A Day at the Fair"
             ],
             "answer": 1,
-            "explain": "عنوان الفصل التاني من القصة هو Never Stop Trying. (ص٣٣)"
+            "explain": "عنوان الفصل التاني من القصة هو Never Stop Trying. (ص٣٤)"
         },
         {
             "id": "eng2p-747",
@@ -4711,7 +4711,7 @@ export const bank: Bank = {
                 "a paper copy"
             ],
             "answer": 1,
-            "explain": "سلمى بتقول إن كل حاجة بنعملها أونلاين بتسيب mark ويمكن تتعقّب. (ص٣٥)"
+            "explain": "سلمى بتقول إن كل حاجة بنعملها أونلاين بتسيب mark ويمكن تتعقّب. (ص٣٦)"
         },
         {
             "id": "eng2p-748",
@@ -4743,7 +4743,7 @@ export const bank: Bank = {
                 "Her email inbox"
             ],
             "answer": 0,
-            "explain": "سلمى بتقول إنها بتراجع الـprivacy settings بانتظام. (ص٣٥)"
+            "explain": "سلمى بتقول إنها بتراجع الـprivacy settings بانتظام. (ص٣٦)"
         },
         {
             "id": "eng2p-750",
@@ -4759,7 +4759,7 @@ export const bank: Bank = {
                 "Your posts will be deleted"
             ],
             "answer": 1,
-            "explain": "سلمى: لو الإعدادات مش مظبوطة، معلوماتك ممكن تبان وتتشارك مع ناس تانية. (ص٣٥)"
+            "explain": "سلمى: لو الإعدادات مش مظبوطة، معلوماتك ممكن تبان وتتشارك مع ناس تانية. (ص٣٦)"
         },
         {
             "id": "eng2p-751",
@@ -4807,7 +4807,7 @@ export const bank: Bank = {
                 "To translate your posts"
             ],
             "answer": 0,
-            "explain": "هنا قرأت إن البرامج القديمة ممكن تُستخدم لسرقة بياناتك. (ص٣٥)"
+            "explain": "هنا قرأت إن البرامج القديمة ممكن تُستخدم لسرقة بياناتك. (ص٣٦)"
         },
         {
             "id": "eng2p-754",
@@ -4823,7 +4823,7 @@ export const bank: Bank = {
                 "Only post at night"
             ],
             "answer": 1,
-            "explain": "هنا دايمًا بتقول: فكّر قبل ما تنشر. (ص٣٥)"
+            "explain": "هنا دايمًا بتقول: فكّر قبل ما تنشر. (ص٣٦)"
         },
         {
             "id": "eng2p-755",
@@ -4855,7 +4855,7 @@ export const bank: Bank = {
                 "\"I forgot to ...\" and \"I didn't ...\""
             ],
             "answer": 1,
-            "explain": "صندوق Conversation Tip بيقول إننا نستخدم \"It's important to ...\" و \"We should ...\" لتقديم نصيحة قوية. (ص٣٥)"
+            "explain": "صندوق Conversation Tip بيقول إننا نستخدم \\\"It's important to ...\\\" و \\\"We should ...\\\" لتقديم نصيحة قوية. (ص٣٦)"
         },
         {
             "id": "eng2p-757",
@@ -4871,7 +4871,7 @@ export const bank: Bank = {
                 "\"Privacy settings are not useful\""
             ],
             "answer": 0,
-            "explain": "المثال في نصيحة المحادثة: I believe we should always check our privacy settings. (ص٣٥)"
+            "explain": "المثال في نصيحة المحادثة: I believe we should always check our privacy settings. (ص٣٦)"
         },
         {
             "id": "eng2p-758",
@@ -4903,7 +4903,7 @@ export const bank: Bank = {
                 "Only children need to take care"
             ],
             "answer": 1,
-            "explain": "الطالب B بيوافق إننا نستمتع، بس بيضيف إن لازم كلنا ناخد بالنا لأن بياناتنا ممكن تتعقّب وتُستخدم. (ص٣٦)"
+            "explain": "الطالب B بيوافق إننا نستمتع، بس بيضيف إن لازم كلنا ناخد بالنا لأن بياناتنا ممكن تتعقّب وتُستخدم. (ص١٠٩)"
         },
         {
             "id": "eng2p-760",
@@ -4919,7 +4919,7 @@ export const bank: Bank = {
                 "Share them with a friend"
             ],
             "answer": 2,
-            "explain": "الطالب B بينصحه إنه يخلي الباسوردات قوية ويراجع الـprivacy settings على طول. (ص٣٦)"
+            "explain": "الطالب B بينصحه إنه يخلي الباسوردات قوية ويراجع الـprivacy settings على طول. (ص٦٧)"
         },
         {
             "id": "eng2p-761",
@@ -5095,7 +5095,7 @@ export const bank: Bank = {
                 "To send an email to a friend"
             ],
             "answer": 1,
-            "explain": "الـYour Task بيطلب إنك تكتب من ٥ لـ٧ نصائح لحماية الخصوصية أونلاين. (ص٣٧)"
+            "explain": "الـYour Task بيطلب إنك تكتب من ٥ لـ٧ نصائح لحماية الخصوصية أونلاين. (ص٣٨)"
         },
         {
             "id": "eng2p-772",
@@ -5111,7 +5111,7 @@ export const bank: Bank = {
                 "the comparative"
             ],
             "answer": 1,
-            "explain": "من صندوق Target Language: Passwords should be changed often، ودي صيغة modal passive. (ص٣٧)"
+            "explain": "من صندوق Target Language: Passwords should be changed often، ودي صيغة modal passive. (ص٣١)"
         },
         {
             "id": "eng2p-773",
@@ -5143,7 +5143,7 @@ export const bank: Bank = {
                 "To write our passwords down"
             ],
             "answer": 0,
-            "explain": "الجملة بتنصح بتغيير الباسوردات بشكل متكرر للحماية. (ص٣٧)"
+            "explain": "الجملة بتنصح بتغيير الباسوردات بشكل متكرر للحماية. (ص٣١)"
         },
         {
             "id": "eng2p-775",
@@ -5159,7 +5159,7 @@ export const bank: Bank = {
                 "write without a plan"
             ],
             "answer": 1,
-            "explain": "أول نصيحة في Writing Tips هي إنك تعرف هدفك من الكتابة. (ص٣٧)"
+            "explain": "أول نصيحة في Writing Tips هي إنك تعرف هدفك من الكتابة. (ص٣٨)"
         },
         {
             "id": "eng2p-776",
@@ -5191,7 +5191,7 @@ export const bank: Bank = {
                 "full of new words"
             ],
             "answer": 3,
-            "explain": "من النصائح: خلي نصائحك بسيطة وواضحة. (ص٣٧)"
+            "explain": "من النصائح: خلي نصائحك بسيطة وواضحة. (ص٣٨)"
         },
         {
             "id": "eng2p-778",
@@ -5207,7 +5207,7 @@ export const bank: Bank = {
                 "Skip the planning step"
             ],
             "answer": 0,
-            "explain": "النصيحة الرابعة في الدرس: اضرب أمثلة. (ص٣٧)"
+            "explain": "النصيحة الرابعة في الدرس: اضرب أمثلة. (ص٥٢)"
         },
         {
             "id": "eng2p-779",
@@ -5239,7 +5239,7 @@ export const bank: Bank = {
                 "\"Tell everyone your password\""
             ],
             "answer": 2,
-            "explain": "الجدول بيحط مثال: الاسم الكامل والعنوان والمدرسة ما لازمش تتشارك أونلاين. (ص٣٧)"
+            "explain": "الجدول بيحط مثال: الاسم الكامل والعنوان والمدرسة ما لازمش تتشارك أونلاين. (ص٢٨)"
         },
         {
             "id": "eng2p-781",
@@ -5271,7 +5271,7 @@ export const bank: Bank = {
                 "Before and After"
             ],
             "answer": 0,
-            "explain": "الجدول في درس الكتابة فيه عمودين: Dangers و Tips to stay safe. (ص٣٧)"
+            "explain": "الجدول في درس الكتابة فيه عمودين: Dangers و Tips to stay safe. (ص٣٨)"
         },
         {
             "id": "eng2p-783",
@@ -5287,7 +5287,7 @@ export const bank: Bank = {
                 "copy the list from a website"
             ],
             "answer": 1,
-            "explain": "الجزء التاني من الـYour Task: تقدّم نصيحة للفصل وتحدد أفضل نصيحة. (ص٣٧)"
+            "explain": "الجزء التاني من الـYour Task: تقدّم نصيحة للفصل وتحدد أفضل نصيحة. (ص٣٨)"
         },
         {
             "id": "eng2p-784",
@@ -5303,7 +5303,7 @@ export const bank: Bank = {
                 "She had no English book"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن دروس القواعد بقت صعبة جدًا عليها السنة دي. (ص٤١)"
+            "explain": "النص بيقول إن دروس القواعد بقت صعبة جدًا عليها السنة دي. (ص٤٢)"
         },
         {
             "id": "eng2p-785",
@@ -5319,7 +5319,7 @@ export const bank: Bank = {
                 "Writing emails"
             ],
             "answer": 1,
-            "explain": "النص بيقول إنها كانت بتتعب خصوصًا مع الـpassive voice. (ص٤١)"
+            "explain": "النص بيقول إنها كانت بتتعب خصوصًا مع الـpassive voice. (ص٤٢)"
         },
         {
             "id": "eng2p-786",
@@ -5335,7 +5335,7 @@ export const bank: Bank = {
                 "Bored"
             ],
             "answer": 1,
-            "explain": "بعد ما رسبت في كويز حسّت إنها discouraged (اتحطمت). (ص٤١)"
+            "explain": "بعد ما رسبت في كويز حسّت إنها discouraged (اتحطمت). (ص٤٢)"
         },
         {
             "id": "eng2p-787",
@@ -5367,7 +5367,7 @@ export const bank: Bank = {
                 "She asked her parents to do the work"
             ],
             "answer": 0,
-            "explain": "صفا اتفرجت على فيديوهات واتدربت مع صاحبتها وعملت بوسترات للقواعد في أوضتها. (ص٤١)"
+            "explain": "صفا اتفرجت على فيديوهات واتدربت مع صاحبتها وعملت بوسترات للقواعد في أوضتها. (ص٤٢)"
         },
         {
             "id": "eng2p-789",
@@ -5383,7 +5383,7 @@ export const bank: Bank = {
                 "Sorry for her friend"
             ],
             "answer": 1,
-            "explain": "النص بيقول إنها نجحت في الكويز اللي بعده وحسّت بالفخر. (ص٤١)"
+            "explain": "النص بيقول إنها نجحت في الكويز اللي بعده وحسّت بالفخر. (ص٤٢)"
         },
         {
             "id": "eng2p-790",
@@ -5399,7 +5399,7 @@ export const bank: Bank = {
                 "determination"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: courage = إنك تكون شجاع في مواجهة الصعاب. (ص٤٢)"
+            "explain": "من تدريب المفردات: courage = إنك تكون شجاع في مواجهة الصعاب. (ص٤٣)"
         },
         {
             "id": "eng2p-791",
@@ -5447,7 +5447,7 @@ export const bank: Bank = {
                 "will happen later"
             ],
             "answer": 1,
-            "explain": "قاعدة الدرس: الـPast Simple للأحداث اللي بدأت وخلصت في الماضي. (ص٤٤)"
+            "explain": "قاعدة الدرس: الـPast Simple للأحداث اللي بدأت وخلصت في الماضي. (ص٤٥)"
         },
         {
             "id": "eng2p-794",
@@ -5463,7 +5463,7 @@ export const bank: Bank = {
                 "a plan for the future"
             ],
             "answer": 2,
-            "explain": "قاعدة الدرس: الـPast Continuous لفعل كان شغّال في لحظة معينة في الماضي. (ص٤٤)"
+            "explain": "قاعدة الدرس: الـPast Continuous لفعل كان شغّال في لحظة معينة في الماضي. (ص٤٥)"
         },
         {
             "id": "eng2p-795",
@@ -5479,7 +5479,7 @@ export const bank: Bank = {
                 "walked / saw"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: While I was walking to school, I saw my friend. (ص٤٤)"
+            "explain": "من تدريب الدرس: While I was walking to school, I saw my friend. (ص٤٥)"
         },
         {
             "id": "eng2p-796",
@@ -5495,7 +5495,7 @@ export const bank: Bank = {
                 "ate / rang"
             ],
             "answer": 0,
-            "explain": "من تدريب الدرس: We were eating dinner when the phone rang. (ص٤٤)"
+            "explain": "من تدريب الدرس: We were eating dinner when the phone rang. (ص٤٥)"
         },
         {
             "id": "eng2p-797",
@@ -5511,7 +5511,7 @@ export const bank: Bank = {
                 "arrived / did"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: My brother arrived while I was doing my homework. (ص٤٤)"
+            "explain": "من تدريب الدرس: My brother arrived while I was doing my homework. (ص٤٥)"
         },
         {
             "id": "eng2p-798",
@@ -5527,7 +5527,7 @@ export const bank: Bank = {
                 "rained / left"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: It was raining when we left the house. (ص٤٤)"
+            "explain": "من تدريب الدرس: It was raining when we left the house. (ص٤٥)"
         },
         {
             "id": "eng2p-799",
@@ -5543,7 +5543,7 @@ export const bank: Bank = {
                 "was breaking / was riding"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: I broke my arm while I was riding my bike، الحدث اللي قطع الحدث المستمر بيبقى past simple. (ص٤٤)"
+            "explain": "من تدريب الدرس: I broke my arm while I was riding my bike، الحدث اللي قطع الحدث المستمر بيبقى past simple. (ص٥٦)"
         },
         {
             "id": "eng2p-800",
@@ -5607,7 +5607,7 @@ export const bank: Bank = {
                 "Empty streets"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن الزحمة بتسبب pollution وتخلي الهوا ملوّث. (ص٤٥)"
+            "explain": "النص بيقول إن الزحمة بتسبب pollution وتخلي الهوا ملوّث. (ص٤٦)"
         },
         {
             "id": "eng2p-804",
@@ -5623,7 +5623,7 @@ export const bank: Bank = {
                 "Freedom Bridge"
             ],
             "answer": 0,
-            "explain": "النص بيذكر Tahya Misr Bridge و6th of October Bridge كحلول للزحمة. (ص٤٥)"
+            "explain": "النص بيذكر Tahya Misr Bridge و6th of October Bridge كحلول للزحمة. (ص٤٦)"
         },
         {
             "id": "eng2p-805",
@@ -5639,7 +5639,7 @@ export const bank: Bank = {
                 "More taxis"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن مصر بتبني electric train وmonorail عشان تدّي الناس طرق تنقّل أكتر. (ص٤٥)"
+            "explain": "النص بيقول إن مصر بتبني electric train وmonorail عشان تدّي الناس طرق تنقّل أكتر. (ص٤٦)"
         },
         {
             "id": "eng2p-806",
@@ -5671,7 +5671,7 @@ export const bank: Bank = {
                 "They make the air cleaner"
             ],
             "answer": 3,
-            "explain": "النص بيقول إن الزحمة بتخلي الناس تحس بالتوتر والتعب من الانتظار. (ص٤٥)"
+            "explain": "النص بيقول إن الزحمة بتخلي الناس تحس بالتوتر والتعب من الانتظار. (ص٤٦)"
         },
         {
             "id": "eng2p-808",
@@ -5703,7 +5703,7 @@ export const bank: Bank = {
                 "monorail"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: tunnel = نفق تحت الأرض أو في الجبل. (ص٤٦)"
+            "explain": "من تدريب المفردات: tunnel = نفق تحت الأرض أو في الجبل. (ص٤٧)"
         },
         {
             "id": "eng2p-810",
@@ -5735,7 +5735,7 @@ export const bank: Bank = {
                 "monorail"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: got stuck in a traffic jam، يعني اتزنقنا في الزحمة. (ص٤٦)"
+            "explain": "من تدريب المفردات: got stuck in a traffic jam، يعني اتزنقنا في الزحمة. (ص٤٧)"
         },
         {
             "id": "eng2p-812",
@@ -5815,7 +5815,7 @@ export const bank: Bank = {
                 "\"Goodbye, everyone!\""
             ],
             "answer": 0,
-            "explain": "الروبوت قال: Be yourself. Never give up! (ص٤٧)"
+            "explain": "الروبوت قال: Be yourself. Never give up! (ص٤٨)"
         },
         {
             "id": "eng2p-817",
@@ -5831,7 +5831,7 @@ export const bank: Bank = {
                 "the children who laughed at her"
             ],
             "answer": 1,
-            "explain": "القصة بتقول إنها ما افتخرتش بجائزة، لكن لأنها عبّرت عن نفسها بصدق واستخدمت أدواتها الرقمية بمسؤولية. (ص٤٧)"
+            "explain": "القصة بتقول إنها ما افتخرتش بجائزة، لكن لأنها عبّرت عن نفسها بصدق واستخدمت أدواتها الرقمية بمسؤولية. (ص٤٨)"
         },
         {
             "id": "eng2p-818",
@@ -5847,7 +5847,7 @@ export const bank: Bank = {
                 "her prize"
             ],
             "answer": 2,
-            "explain": "المدرسة قالت إن أمل اشتغلت بجد من غير ما تستسلم وفضلت أمينة على نفسها. (ص٤٧)"
+            "explain": "المدرسة قالت إن أمل اشتغلت بجد من غير ما تستسلم وفضلت أمينة على نفسها. (ص٤٨)"
         },
         {
             "id": "eng2p-819",
@@ -5879,7 +5879,7 @@ export const bank: Bank = {
                 "display"
             ],
             "answer": 0,
-            "explain": "من تدريب المفردات: creativity = إنك تجيب أفكار جديدة وأصلية. (ص٤٨)"
+            "explain": "من تدريب المفردات: creativity = إنك تجيب أفكار جديدة وأصلية. (ص٤٩)"
         },
         {
             "id": "eng2p-821",
@@ -5943,7 +5943,7 @@ export const bank: Bank = {
                 "Because he forgot his name"
             ],
             "answer": 0,
-            "explain": "هاني حسّ إنه اتحطم لأنه غلط وهو بيتكلم. (ص٤٩)"
+            "explain": "هاني حسّ إنه اتحطم لأنه غلط وهو بيتكلم. (ص٥٠)"
         },
         {
             "id": "eng2p-825",
@@ -5959,7 +5959,7 @@ export const bank: Bank = {
                 "He asked Samy to finish the speech"
             ],
             "answer": 1,
-            "explain": "هاني قال لنفسه يفضل هادي وكان متأكد إنه يقدر يعملها. (ص٤٩)"
+            "explain": "هاني قال لنفسه يفضل هادي وكان متأكد إنه يقدر يعملها. (ص٥٠)"
         },
         {
             "id": "eng2p-826",
@@ -5975,7 +5975,7 @@ export const bank: Bank = {
                 "He said he did not hear the question"
             ],
             "answer": 2,
-            "explain": "هاني قال بصراحة إنه مش متأكد من الإجابة وإنه هيعمل بحث أكتر. (ص٤٩)"
+            "explain": "هاني قال بصراحة إنه مش متأكد من الإجابة وإنه هيعمل بحث أكتر. (ص٥٠)"
         },
         {
             "id": "eng2p-827",
@@ -6007,7 +6007,7 @@ export const bank: Bank = {
                 "hide from it"
             ],
             "answer": 0,
-            "explain": "هاني ختم: بالصدق والإصرار تقدر تعدّي المشكلة (get through it). (ص٤٩)"
+            "explain": "هاني ختم: بالصدق والإصرار تقدر تعدّي المشكلة (get through it). (ص٥٠)"
         },
         {
             "id": "eng2p-829",
@@ -6023,7 +6023,7 @@ export const bank: Bank = {
                 "sleep"
             ],
             "answer": 1,
-            "explain": "سامي وافق: مواجهة التحديات بتساعدنا نكبر ونتطور. (ص٤٩)"
+            "explain": "سامي وافق: مواجهة التحديات بتساعدنا نكبر ونتطور. (ص٥٠)"
         },
         {
             "id": "eng2p-830",
@@ -6039,7 +6039,7 @@ export const bank: Bank = {
                 "change the subject"
             ],
             "answer": 2,
-            "explain": "نصيحة المحادثة: استخدم because و so و although عشان توضّح أفكارك بوضوح. (ص٤٩)"
+            "explain": "نصيحة المحادثة: استخدم because و so و although عشان توضّح أفكارك بوضوح. (ص٧٠)"
         },
         {
             "id": "eng2p-831",
@@ -6071,7 +6071,7 @@ export const bank: Bank = {
                 "Because Hany won a competition"
             ],
             "answer": 0,
-            "explain": "سامي لاحظ إن هاني مبسوط، وهاني فسّر ده إنه كان مبسوط إنه قدّم الكلمة رغم إنها كانت تحدي كبير. (ص٤٩)"
+            "explain": "سامي لاحظ إن هاني مبسوط، وهاني فسّر ده إنه كان مبسوط إنه قدّم الكلمة رغم إنها كانت تحدي كبير. (ص٥٠)"
         },
         {
             "id": "eng2p-833",
@@ -6087,7 +6087,7 @@ export const bank: Bank = {
                 "in the school library"
             ],
             "answer": 1,
-            "explain": "الطالب A بيقول إنه واجه تحدي كبير الأسبوع اللي فات في حفلة آخر السنة. (ص٥٠)"
+            "explain": "الطالب A بيقول إنه واجه تحدي كبير الأسبوع اللي فات في حفلة آخر السنة. (ص٥١)"
         },
         {
             "id": "eng2p-834",
@@ -6119,7 +6119,7 @@ export const bank: Bank = {
                 "stop speaking for ever"
             ],
             "answer": 3,
-            "explain": "الطالب A كان مصمم يكمّل رغم إنه نسي. (ص٥٠)"
+            "explain": "الطالب A كان مصمم يكمّل رغم إنه نسي. (ص٢٢)"
         },
         {
             "id": "eng2p-836",
@@ -6135,7 +6135,7 @@ export const bank: Bank = {
                 "speak very fast"
             ],
             "answer": 0,
-            "explain": "الطالب B قال إنه محتاج شجاعة إنك تفضل هادي بالشكل ده. (ص٥٠)"
+            "explain": "الطالب B قال إنه محتاج شجاعة إنك تفضل هادي بالشكل ده. (ص٥١)"
         },
         {
             "id": "eng2p-837",
@@ -6151,7 +6151,7 @@ export const bank: Bank = {
                 "the party was cancelled"
             ],
             "answer": 1,
-            "explain": "الطالب A قال إنه ما كانش متوقع ده يحصل لأنه كان عارف دوره كويس جدًا. (ص٥٠)"
+            "explain": "الطالب A قال إنه ما كانش متوقع ده يحصل لأنه كان عارف دوره كويس جدًا. (ص٥١)"
         },
         {
             "id": "eng2p-838",
@@ -6167,7 +6167,7 @@ export const bank: Bank = {
                 "he lost his notes"
             ],
             "answer": 2,
-            "explain": "بالإصرار قدر يخلص دوره رغم إن فيه عقبات كتير. (ص٥٠)"
+            "explain": "بالإصرار قدر يخلص دوره رغم إن فيه عقبات كتير. (ص٥١)"
         },
         {
             "id": "eng2p-839",
@@ -6183,7 +6183,7 @@ export const bank: Bank = {
                 "\"However ...\" and \"Therefore ...\""
             ],
             "answer": 1,
-            "explain": "نصيحة Real Talk بتقول استخدم تعبيرات زي To be honest و I didn't expect that, but عشان قصتك تبان حقيقية. (ص٥٠)"
+            "explain": "نصيحة Real Talk بتقول استخدم تعبيرات زي To be honest و I didn't expect that, but عشان قصتك تبان حقيقية. (ص٥١)"
         },
         {
             "id": "eng2p-840",
@@ -6199,7 +6199,7 @@ export const bank: Bank = {
                 "I don't expect that"
             ],
             "answer": 0,
-            "explain": "فاتن بدأت بـ To be honest، يعني بصراحة يا بابا. (ص٥٠)"
+            "explain": "فاتن بدأت بـ To be honest، يعني بصراحة يا بابا. (ص٥١)"
         },
         {
             "id": "eng2p-841",
@@ -6215,7 +6215,7 @@ export const bank: Bank = {
                 "I agree"
             ],
             "answer": 1,
-            "explain": "الأب رد بـ Really? يعني بجد؟ وبعدها نصحها تاخد نفس عميق وتهدى. (ص٥٠)"
+            "explain": "الأب رد بـ Really? يعني بجد؟ وبعدها نصحها تاخد نفس عميق وتهدى. (ص٥١)"
         },
         {
             "id": "eng2p-842",
@@ -6231,7 +6231,7 @@ export const bank: Bank = {
                 "I agree"
             ],
             "answer": 1,
-            "explain": "الأب قال I don't expect that، وبعدها أكد إن المهم إنها ما تخافش. (ص٥٠)"
+            "explain": "الأب قال I don't expect that، وبعدها أكد إن المهم إنها ما تخافش. (ص٥١)"
         },
         {
             "id": "eng2p-843",
@@ -6247,7 +6247,7 @@ export const bank: Bank = {
                 "I don't expect that"
             ],
             "answer": 1,
-            "explain": "فاتن وافقت بكلمة I agree إن الموضوع مش سهل. (ص٥٠)"
+            "explain": "فاتن وافقت بكلمة I agree إن الموضوع مش سهل. (ص٥١)"
         },
         {
             "id": "eng2p-844",
@@ -6263,7 +6263,7 @@ export const bank: Bank = {
                 "She forgot her homework"
             ],
             "answer": 0,
-            "explain": "فاتن قالت إنها مضطرة تقف قدام الفصل كله بكرة وإنها متوترة جدًا. (ص٥٠)"
+            "explain": "فاتن قالت إنها مضطرة تقف قدام الفصل كله بكرة وإنها متوترة جدًا. (ص٥١)"
         },
         {
             "id": "eng2p-845",
@@ -6279,7 +6279,7 @@ export const bank: Bank = {
                 "study all night"
             ],
             "answer": 1,
-            "explain": "نصيحة الأب: تاخد نفس عميق وتحاول تهدى، والمهم إنها ما تخافش. (ص٥٠)"
+            "explain": "نصيحة الأب: تاخد نفس عميق وتحاول تهدى، والمهم إنها ما تخافش. (ص٥١)"
         },
         {
             "id": "eng2p-846",
@@ -6295,7 +6295,7 @@ export const bank: Bank = {
                 "\"Each challenge also teaches us something useful about ourselves.\""
             ],
             "answer": 0,
-            "explain": "الجملة الأولى هي الـtopic sentence لأنها بتقول للقارئ الموضوع العام للفقرة. (ص٥١)"
+            "explain": "الجملة الأولى هي الـtopic sentence لأنها بتقول للقارئ الموضوع العام للفقرة. (ص٥٢)"
         },
         {
             "id": "eng2p-847",
@@ -6311,7 +6311,7 @@ export const bank: Bank = {
                 "\"When we deal with problems, we learn new skills.\""
             ],
             "answer": 1,
-            "explain": "الجملة الأخيرة بتلخص الفكرة، فهي الـconcluding sentence. (ص٥١)"
+            "explain": "الجملة الأخيرة بتلخص الفكرة، فهي الـconcluding sentence. (ص٥٢)"
         },
         {
             "id": "eng2p-848",
@@ -6359,7 +6359,7 @@ export const bank: Bank = {
                 "To ask the reader a question"
             ],
             "answer": 0,
-            "explain": "الـconcluding sentence بتلخص الفكرة أو بتعبّر عن رأي الكاتب أو إحساسه. (ص٥١)"
+            "explain": "الـconcluding sentence بتلخص الفكرة أو بتعبّر عن رأي الكاتب أو إحساسه. (ص٥٢)"
         },
         {
             "id": "eng2p-851",
@@ -6375,7 +6375,7 @@ export const bank: Bank = {
                 "firstly and lastly only"
             ],
             "answer": 1,
-            "explain": "نصيحة الكتابة بتقترح روابط زي because و for example و then و also. (ص٥١)"
+            "explain": "نصيحة الكتابة بتقترح روابط زي because و for example و then و also. (ص٥٢)"
         },
         {
             "id": "eng2p-852",
@@ -6423,7 +6423,7 @@ export const bank: Bank = {
                 "the future"
             ],
             "answer": 0,
-            "explain": "من صندوق Target Language: Samir bought a bicycle yesterday، وده past simple. (ص٥١)"
+            "explain": "من صندوق Target Language: Samir bought a bicycle yesterday، وده past simple. (ص٥٢)"
         },
         {
             "id": "eng2p-855",
@@ -6439,7 +6439,7 @@ export const bank: Bank = {
                 "the present simple"
             ],
             "answer": 1,
-            "explain": "Basma was watching TV at 6 yesterday بتوصف حدث كان مستمر في وقت معين في الماضي، يعني past continuous. (ص٥١)"
+            "explain": "Basma was watching TV at 6 yesterday بتوصف حدث كان مستمر في وقت معين في الماضي، يعني past continuous. (ص٤٥)"
         },
         {
             "id": "eng2p-856",
@@ -6455,7 +6455,7 @@ export const bank: Bank = {
                 "the lights"
             ],
             "answer": 1,
-            "explain": "الحدث المستمر هو were playing، أما went out فهو الحدث اللي قطعه في الماضي البسيط. (ص٥١)"
+            "explain": "الحدث المستمر هو were playing، أما went out فهو الحدث اللي قطعه في الماضي البسيط. (ص٥٢)"
         },
         {
             "id": "eng2p-857",
@@ -6487,7 +6487,7 @@ export const bank: Bank = {
                 "translate it into Arabic"
             ],
             "answer": 0,
-            "explain": "من النصائح الإضافية: اقرأ اللي كتبته تاني عشان تتأكد إنه مفهوم. (ص٥١)"
+            "explain": "من النصائح الإضافية: اقرأ اللي كتبته تاني عشان تتأكد إنه مفهوم. (ص٥٢)"
         },
         {
             "id": "eng2p-859",
@@ -6503,7 +6503,7 @@ export const bank: Bank = {
                 "decorate a classroom"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن العمل الفني أي حاجة الفنان بيعملها عشان يعبّر عن أفكاره ومشاعره. (ص٥٨)"
+            "explain": "النص بيقول إن العمل الفني أي حاجة الفنان بيعملها عشان يعبّر عن أفكاره ومشاعره. (ص٥٩)"
         },
         {
             "id": "eng2p-860",
@@ -6519,7 +6519,7 @@ export const bank: Bank = {
                 "To follow artistic traditions and styles"
             ],
             "answer": 1,
-            "explain": "من أسئلة النص: الهدف الأساسي للعمل الفني إنه يعبّر عن أفكار ومشاعر صاحبه. (ص٥٨)"
+            "explain": "من أسئلة النص: الهدف الأساسي للعمل الفني إنه يعبّر عن أفكار ومشاعر صاحبه. (ص٥٩)"
         },
         {
             "id": "eng2p-861",
@@ -6535,7 +6535,7 @@ export const bank: Bank = {
                 "A historical fact or date"
             ],
             "answer": 2,
-            "explain": "النص بيقول إن كل عمل فني فيه رسالة خاصة، زي قصة مخفية أو إحساس قوي. (ص٥٨)"
+            "explain": "النص بيقول إن كل عمل فني فيه رسالة خاصة، زي قصة مخفية أو إحساس قوي. (ص٥٩)"
         },
         {
             "id": "eng2p-862",
@@ -6551,7 +6551,7 @@ export const bank: Bank = {
                 "follow old artistic traditions only"
             ],
             "answer": 3,
-            "explain": "النص بيقول إن الإبداع بيساعدنا نحل مشاكل ونفكر بطرق جديدة ونعبّر عن نفسنا، وده بيخليه مهارة حياتية مهمة. (ص٥٨)"
+            "explain": "النص بيقول إن الإبداع بيساعدنا نحل مشاكل ونفكر بطرق جديدة ونعبّر عن نفسنا، وده بيخليه مهارة حياتية مهمة. (ص٥٩)"
         },
         {
             "id": "eng2p-863",
@@ -6567,7 +6567,7 @@ export const bank: Bank = {
                 "The artist's phone number"
             ],
             "answer": 0,
-            "explain": "النص بيقول إنك لو بصّيت قريب هتكتشف اللي الفنان عايز يقوله. (ص٥٨)"
+            "explain": "النص بيقول إنك لو بصّيت قريب هتكتشف اللي الفنان عايز يقوله. (ص٥٩)"
         },
         {
             "id": "eng2p-864",
@@ -6583,7 +6583,7 @@ export const bank: Bank = {
                 "the first copy of its kind"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: artwork = عمل إبداعي/قطعة فنية. (ص٥٩)"
+            "explain": "من تدريب المفردات: artwork = عمل إبداعي/قطعة فنية. (ص٦٠)"
         },
         {
             "id": "eng2p-865",
@@ -6615,7 +6615,7 @@ export const bank: Bank = {
                 "amazing"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: valuable = ليه قيمة كبيرة/غالي. (ص٥٩)"
+            "explain": "من تدريب المفردات: valuable = ليه قيمة كبيرة/غالي. (ص٦٠)"
         },
         {
             "id": "eng2p-867",
@@ -6631,7 +6631,7 @@ export const bank: Bank = {
                 "amazing"
             ],
             "answer": 0,
-            "explain": "من تدريب المفردات: بنروح الـgallery (صالة العرض) عشان نشوف اللوحات الجديدة. (ص٥٩)"
+            "explain": "من تدريب المفردات: بنروح الـgallery (صالة العرض) عشان نشوف اللوحات الجديدة. (ص٦٠)"
         },
         {
             "id": "eng2p-868",
@@ -6663,7 +6663,7 @@ export const bank: Bank = {
                 "an example"
             ],
             "answer": 2,
-            "explain": "صندوق Tip بيقول إن so بتوضح النتيجة: اجتهدت فالنتيجة إن مهاراتي اتحسنت. (ص٦١)"
+            "explain": "صندوق Tip بيقول إن so بتوضح النتيجة: اجتهدت فالنتيجة إن مهاراتي اتحسنت. (ص٦٢)"
         },
         {
             "id": "eng2p-870",
@@ -6679,7 +6679,7 @@ export const bank: Bank = {
                 "because and but"
             ],
             "answer": 1,
-            "explain": "من صندوق Tip: التناقض (Contrast) بيتبني بـ although / but. (ص٦١)"
+            "explain": "من صندوق Tip: التناقض (Contrast) بيتبني بـ although / but. (ص٦٢)"
         },
         {
             "id": "eng2p-871",
@@ -6695,7 +6695,7 @@ export const bank: Bank = {
                 "or"
             ],
             "answer": 0,
-            "explain": "من تدريب الدرس: She got high marks although the exam was difficult، الامتحان كان صعب ورغم كده جابت درجات عالية. (ص٦١)"
+            "explain": "من تدريب الدرس: She got high marks although the exam was difficult، الامتحان كان صعب ورغم كده جابت درجات عالية. (ص٦٢)"
         },
         {
             "id": "eng2p-872",
@@ -6727,7 +6727,7 @@ export const bank: Bank = {
                 "They were nervous but although quiet"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: They were nervous, but they behaved quietly. (ص٦١)"
+            "explain": "من تدريب الدرس: They were nervous, but they behaved quietly. (ص٦٢)"
         },
         {
             "id": "eng2p-874",
@@ -6743,7 +6743,7 @@ export const bank: Bank = {
                 "I was hungry, so I making a sandwich"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: I was hungry, so I made a sandwich. (ص٦١)"
+            "explain": "من تدريب الدرس: I was hungry, so I made a sandwich. (ص٦٢)"
         },
         {
             "id": "eng2p-875",
@@ -6759,7 +6759,7 @@ export const bank: Bank = {
                 "Basem although felt sick, he went to school"
             ],
             "answer": 0,
-            "explain": "من تدريب الدرس: Although Basem felt sick, he went to school. (ص٦١)"
+            "explain": "من تدريب الدرس: Although Basem felt sick, he went to school. (ص٦٢)"
         },
         {
             "id": "eng2p-876",
@@ -6775,7 +6775,7 @@ export const bank: Bank = {
                 "Because Rodayna stayed home, she was unwell"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: Rodayna stayed home because she was unwell. (ص٦١)"
+            "explain": "من تدريب الدرس: Rodayna stayed home because she was unwell. (ص٦٢)"
         },
         {
             "id": "eng2p-877",
@@ -6791,7 +6791,7 @@ export const bank: Bank = {
                 "an example of not giving up"
             ],
             "answer": 2,
-            "explain": "because بتيجي قبل السبب، وهنا السبب إنه كان واثق في نفسه. (ص٦١)"
+            "explain": "because بتيجي قبل السبب، وهنا السبب إنه كان واثق في نفسه. (ص٦٢)"
         },
         {
             "id": "eng2p-878",
@@ -6823,7 +6823,7 @@ export const bank: Bank = {
                 "African and Asian art"
             ],
             "answer": 1,
-            "explain": "النص بيقول إنه خلط الفن المصري القديم بالأساليب الأوروبية الحديثة. (ص٦٣)"
+            "explain": "النص بيقول إنه خلط الفن المصري القديم بالأساليب الأوروبية الحديثة. (ص٦٤)"
         },
         {
             "id": "eng2p-880",
@@ -6871,7 +6871,7 @@ export const bank: Bank = {
                 "the Cairo Opera House"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن أشهر أعماله تمثال نهضة مصر. (ص٦٢)"
+            "explain": "النص بيقول إن أشهر أعماله تمثال نهضة مصر. (ص٦٣)"
         },
         {
             "id": "eng2p-883",
@@ -6887,7 +6887,7 @@ export const bank: Bank = {
                 "a group of children playing"
             ],
             "answer": 1,
-            "explain": "التمثال بيوضح ست وأبو الهول، وده رمز لتاريخ مصر والزراعة. (ص٦٢)"
+            "explain": "التمثال بيوضح ست وأبو الهول، وده رمز لتاريخ مصر والزراعة. (ص٦٣)"
         },
         {
             "id": "eng2p-884",
@@ -6919,7 +6919,7 @@ export const bank: Bank = {
                 "promote"
             ],
             "answer": 3,
-            "explain": "من تدريب المفردات: الـsculptor (النحات) هو اللي بيستخدم الطين لعمل التمثال. (ص٦٣)"
+            "explain": "من تدريب المفردات: الـsculptor (النحات) هو اللي بيستخدم الطين لعمل التمثال. (ص٦٤)"
         },
         {
             "id": "eng2p-886",
@@ -6935,7 +6935,7 @@ export const bank: Bank = {
                 "national"
             ],
             "answer": 0,
-            "explain": "من تدريب المفردات: المعرض اتعمل عشان promote، يعني يشجع الإبداع والعمل الجماعي. (ص٦٣)"
+            "explain": "من تدريب المفردات: المعرض اتعمل عشان promote، يعني يشجع الإبداع والعمل الجماعي. (ص٦٤)"
         },
         {
             "id": "eng2p-887",
@@ -6951,7 +6951,7 @@ export const bank: Bank = {
                 "A box of gold coins"
             ],
             "answer": 1,
-            "explain": "القصة بتبدأ إنهم لقوا خريطة قديمة فيها جزيرة مخفية عبر البحر. (ص٦٤)"
+            "explain": "القصة بتبدأ إنهم لقوا خريطة قديمة فيها جزيرة مخفية عبر البحر. (ص٦٥)"
         },
         {
             "id": "eng2p-888",
@@ -6967,7 +6967,7 @@ export const bank: Bank = {
                 "Malik, Salma, Hana and Fatma"
             ],
             "answer": 2,
-            "explain": "أسماء الأصدقاء في الفصل الأول: هاني وفارس ومالك وسامي. (ص٦٤)"
+            "explain": "أسماء الأصدقاء في الفصل الأول: هاني وفارس ومالك وسامي. (ص٥٧)"
         },
         {
             "id": "eng2p-889",
@@ -6999,7 +6999,7 @@ export const bank: Bank = {
                 "We should take a lot of money"
             ],
             "answer": 0,
-            "explain": "فارس قال إنهم أحرار يستكشفوا، بس لازم يحترموا الطبيعة وبعض. (ص٦٤)"
+            "explain": "فارس قال إنهم أحرار يستكشفوا، بس لازم يحترموا الطبيعة وبعض. (ص٦٥)"
         },
         {
             "id": "eng2p-891",
@@ -7015,7 +7015,7 @@ export const bank: Bank = {
                 "Clothes and a football"
             ],
             "answer": 1,
-            "explain": "جهزوا الأكل والمية والبوصلة ودفاتر عشان يرسموا اللي بيكتشفوه. (ص٦٤)"
+            "explain": "جهزوا الأكل والمية والبوصلة ودفاتر عشان يرسموا اللي بيكتشفوه. (ص٦٥)"
         },
         {
             "id": "eng2p-892",
@@ -7063,7 +7063,7 @@ export const bank: Bank = {
                 "Hany"
             ],
             "answer": 0,
-            "explain": "مالك هو اللي كان بيحب الرسم وبدأ يرسم المناظر. (ص٦٤)"
+            "explain": "مالك هو اللي كان بيحب الرسم وبدأ يرسم المناظر. (ص٦٥)"
         },
         {
             "id": "eng2p-895",
@@ -7079,7 +7079,7 @@ export const bank: Bank = {
                 "draw the map"
             ],
             "answer": 1,
-            "explain": "سامي الخجول حسّ إنه حر يشارك أفكاره لأول مرة. (ص٦٤)"
+            "explain": "سامي الخجول حسّ إنه حر يشارك أفكاره لأول مرة. (ص٦٥)"
         },
         {
             "id": "eng2p-896",
@@ -7111,7 +7111,7 @@ export const bank: Bank = {
                 "Through the science museum"
             ],
             "answer": 0,
-            "explain": "الطالب بيقول إنه لسه ماشي في قسم الفن الحديث في المتحف. (ص٦٦)"
+            "explain": "الطالب بيقول إنه لسه ماشي في قسم الفن الحديث في المتحف. (ص٦٧)"
         },
         {
             "id": "eng2p-898",
@@ -7127,7 +7127,7 @@ export const bank: Bank = {
                 "A photograph"
             ],
             "answer": 1,
-            "explain": "الطالب شاف sculpture معمول من الورق والمعدن. (ص٦٦)"
+            "explain": "الطالب شاف sculpture معمول من الورق والمعدن. (ص٦٧)"
         },
         {
             "id": "eng2p-899",
@@ -7143,7 +7143,7 @@ export const bank: Bank = {
                 "teach children to draw"
             ],
             "answer": 2,
-            "explain": "مدرس الفن بيقول إن الفنانين بيستخدموا خيالهم عشان يعبّروا عن أفكارهم ومشاعرهم بطرق جديدة. (ص٦٦)"
+            "explain": "مدرس الفن بيقول إن الفنانين بيستخدموا خيالهم عشان يعبّروا عن أفكارهم ومشاعرهم بطرق جديدة. (ص٥٩)"
         },
         {
             "id": "eng2p-900",
@@ -7159,7 +7159,7 @@ export const bank: Bank = {
                 "Because art is not important"
             ],
             "answer": 3,
-            "explain": "المدرس بيشرح إن التقدير (recognition) ساعات بييجي متأخر لأن الناس بتحتاج وقت عشان تتواصل مع أسلوب الفنان. (ص٦٦)"
+            "explain": "المدرس بيشرح إن التقدير (recognition) ساعات بييجي متأخر لأن الناس بتحتاج وقت عشان تتواصل مع أسلوب الفنان. (ص١٠٦)"
         },
         {
             "id": "eng2p-901",
@@ -7175,7 +7175,7 @@ export const bank: Bank = {
                 "Simple art is not real art"
             ],
             "answer": 0,
-            "explain": "الطالب قال إن حتى الفن البسيط ممكن يكون فيه رسالة قوية. (ص٦٦)"
+            "explain": "الطالب قال إن حتى الفن البسيط ممكن يكون فيه رسالة قوية. (ص٦٧)"
         },
         {
             "id": "eng2p-902",
@@ -7191,7 +7191,7 @@ export const bank: Bank = {
                 "is very old"
             ],
             "answer": 1,
-            "explain": "المدرس قال إن كل عمل أصلي بطريقته حتى لو مش كامل (not perfect). (ص٦٦)"
+            "explain": "المدرس قال إن كل عمل أصلي بطريقته حتى لو مش كامل (not perfect). (ص٦٧)"
         },
         {
             "id": "eng2p-903",
@@ -7207,7 +7207,7 @@ export const bank: Bank = {
                 "Every piece is famous"
             ],
             "answer": 2,
-            "explain": "المدرس ختم إن ده اللي بيخلي الفن مميز: كل عمل أصلي بطريقته. (ص٦٦)"
+            "explain": "المدرس ختم إن ده اللي بيخلي الفن مميز: كل عمل أصلي بطريقته. (ص٦٧)"
         },
         {
             "id": "eng2p-904",
@@ -7223,7 +7223,7 @@ export const bank: Bank = {
                 "Because the teacher made it"
             ],
             "answer": 3,
-            "explain": "الطالب قال إن التمثال شكله مميز لأنه ما شافش حاجة زي كده قبل كده. (ص٦٦)"
+            "explain": "الطالب قال إن التمثال شكله مميز لأنه ما شافش حاجة زي كده قبل كده. (ص٦٧)"
         },
         {
             "id": "eng2p-905",
@@ -7239,7 +7239,7 @@ export const bank: Bank = {
                 "sport"
             ],
             "answer": 0,
-            "explain": "المدرس وصف التمثال بأنه مثال عظيم على الإبداع (creativity). (ص٦٦)"
+            "explain": "المدرس وصف التمثال بأنه مثال عظيم على الإبداع (creativity). (ص٦٧)"
         },
         {
             "id": "eng2p-906",
@@ -7255,7 +7255,7 @@ export const bank: Bank = {
                 "Changing the subject often"
             ],
             "answer": 1,
-            "explain": "نصيحة المحادثة: شارك رأيك واسأل الطرف التاني عن رأيه عشان المحادثة تبقى أمتع. (ص٦٦)"
+            "explain": "نصيحة المحادثة: شارك رأيك واسأل الطرف التاني عن رأيه عشان المحادثة تبقى أمتع. (ص٦٧)"
         },
         {
             "id": "eng2p-907",
@@ -7271,7 +7271,7 @@ export const bank: Bank = {
                 "changing the topic of art"
             ],
             "answer": 2,
-            "explain": "المثال بيوضح إنك تقول رأيك وبعدين تسأل الطرف التاني، وده بيساعدك تتعلم وجهات نظر مختلفة. (ص٦٦)"
+            "explain": "المثال بيوضح إنك تقول رأيك وبعدين تسأل الطرف التاني، وده بيساعدك تتعلم وجهات نظر مختلفة. (ص٦٧)"
         },
         {
             "id": "eng2p-908",
@@ -7287,7 +7287,7 @@ export const bank: Bank = {
                 "modern"
             ],
             "answer": 3,
-            "explain": "المدرس وافق الطالب: حتى الفن البسيط ممكن يكون فيه رسالة قوية. (ص٦٦)"
+            "explain": "المدرس وافق الطالب: حتى الفن البسيط ممكن يكون فيه رسالة قوية. (ص٦٧)"
         },
         {
             "id": "eng2p-909",
@@ -7303,7 +7303,7 @@ export const bank: Bank = {
                 "original"
             ],
             "answer": 0,
-            "explain": "السائح بيقول إن اللوحة amazing (مذهلة) وبتبهره ألوانها. (ص٦٧)"
+            "explain": "السائح بيقول إن اللوحة amazing (مذهلة) وبتبهره ألوانها. (ص٦٨)"
         },
         {
             "id": "eng2p-910",
@@ -7319,7 +7319,7 @@ export const bank: Bank = {
                 "recognition"
             ],
             "answer": 1,
-            "explain": "المرشد بيقول إن الفنان استخدم materials (خامات) مختلفة زي القماش والمعدن. (ص٦٧)"
+            "explain": "المرشد بيقول إن الفنان استخدم materials (خامات) مختلفة زي القماش والمعدن. (ص٦٨)"
         },
         {
             "id": "eng2p-911",
@@ -7335,7 +7335,7 @@ export const bank: Bank = {
                 "amazing"
             ],
             "answer": 1,
-            "explain": "من صندوق المفردات: fabric يعني القماش، وهو واحد من الخامات اللي استخدمها الفنان. (ص٦٧)"
+            "explain": "من صندوق المفردات: fabric يعني القماش، وهو واحد من الخامات اللي استخدمها الفنان. (ص٦٨)"
         },
         {
             "id": "eng2p-912",
@@ -7367,7 +7367,7 @@ export const bank: Bank = {
                 "metal"
             ],
             "answer": 0,
-            "explain": "المرشد بيقول إن الفنان استخدم خيال وإبداع (creativity) كتير. (ص٦٧)"
+            "explain": "المرشد بيقول إن الفنان استخدم خيال وإبداع (creativity) كتير. (ص٦٨)"
         },
         {
             "id": "eng2p-914",
@@ -7383,7 +7383,7 @@ export const bank: Bank = {
                 "wants / materials"
             ],
             "answer": 1,
-            "explain": "السائح قال إن الفنان لسه مش مشهور بس يستاهل تقدير أكتر: he deserves more recognition. (ص٦٧)"
+            "explain": "السائح قال إن الفنان لسه مش مشهور بس يستاهل تقدير أكتر: he deserves more recognition. (ص٦٨)"
         },
         {
             "id": "eng2p-915",
@@ -7399,7 +7399,7 @@ export const bank: Bank = {
                 "The children's section"
             ],
             "answer": 2,
-            "explain": "المرشد رحّب بالسائح في قسم الفن الحديث اللي مليان أعمال حديثة. (ص٦٧)"
+            "explain": "المرشد رحّب بالسائح في قسم الفن الحديث اللي مليان أعمال حديثة. (ص٦٨)"
         },
         {
             "id": "eng2p-916",
@@ -7415,7 +7415,7 @@ export const bank: Bank = {
                 "as something expensive"
             ],
             "answer": 3,
-            "explain": "السائح قال إن الزيارة خلّته يفكر في الفن بطريقة جديدة. (ص٦٧)"
+            "explain": "السائح قال إن الزيارة خلّته يفكر في الفن بطريقة جديدة. (ص٧٦)"
         },
         {
             "id": "eng2p-917",
@@ -7431,7 +7431,7 @@ export const bank: Bank = {
                 "a painter and a sculptor"
             ],
             "answer": 0,
-            "explain": "تعليمات الـRole-Play: خد الأدوار بالتبادل بين مدرس الفن والطالب. (ص٦٧)"
+            "explain": "تعليمات الـRole-Play: خد الأدوار بالتبادل بين مدرس الفن والطالب. (ص٦٨)"
         },
         {
             "id": "eng2p-918",
@@ -7447,7 +7447,7 @@ export const bank: Bank = {
                 "compass"
             ],
             "answer": 1,
-            "explain": "جدول المفردات فيه deserves و fabric و creativity و materials و original و recognition و amazing. (ص٦٧)"
+            "explain": "جدول المفردات فيه deserves و fabric و creativity و materials و original و recognition و amazing. (ص٦٨)"
         },
         {
             "id": "eng2p-919",
@@ -7495,7 +7495,7 @@ export const bank: Bank = {
                 "the museum's money"
             ],
             "answer": 0,
-            "explain": "العمل وصف بأنه original لأنه مبني على خيال وإبداع، مش نسخ لأعمال تانية. (ص٦٧)"
+            "explain": "العمل وصف بأنه original لأنه مبني على خيال وإبداع، مش نسخ لأعمال تانية. (ص٦٨)"
         },
         {
             "id": "eng2p-922",
@@ -7511,7 +7511,7 @@ export const bank: Bank = {
                 "How to Draw a Portrait"
             ],
             "answer": 0,
-            "explain": "الـSubject في الإيميل مكتوب: Does Art Only Mean Painting? (ص٦٨)"
+            "explain": "الـSubject في الإيميل مكتوب: Does Art Only Mean Painting? (ص٦٩)"
         },
         {
             "id": "eng2p-923",
@@ -7527,7 +7527,7 @@ export const bank: Bank = {
                 "Amina"
             ],
             "answer": 1,
-            "explain": "الإيميل مكتوب To: Eyad وبيبدأ بـ Hi Eyad. (ص٦٨)"
+            "explain": "الإيميل مكتوب To: Eyad وبيبدأ بـ Hi Eyad. (ص٦٩)"
         },
         {
             "id": "eng2p-924",
@@ -7543,7 +7543,7 @@ export const bank: Bank = {
                 "A symbol"
             ],
             "answer": 1,
-            "explain": "من تدريب الإيميل: An artist ممكن يكون رسام أو موسيقي أو كاتب أو حتى ممثل. (ص٦٨)"
+            "explain": "من تدريب الإيميل: An artist ممكن يكون رسام أو موسيقي أو كاتب أو حتى ممثل. (ص٦٩)"
         },
         {
             "id": "eng2p-925",
@@ -7559,7 +7559,7 @@ export const bank: Bank = {
                 "imagination"
             ],
             "answer": 1,
-            "explain": "من تدريب الإيميل: amazing movies، يعني أفلام مذهلة. (ص٦٨)"
+            "explain": "من تدريب الإيميل: amazing movies، يعني أفلام مذهلة. (ص٦٩)"
         },
         {
             "id": "eng2p-926",
@@ -7575,7 +7575,7 @@ export const bank: Bank = {
                 "star"
             ],
             "answer": 0,
-            "explain": "من تدريب الإيميل: أمينة رزق ممثلة مصرية مشهورة، فالكلمة actress. (ص٦٨)"
+            "explain": "من تدريب الإيميل: أمينة رزق ممثلة مصرية مشهورة، فالكلمة actress. (ص٦٩)"
         },
         {
             "id": "eng2p-927",
@@ -7591,7 +7591,7 @@ export const bank: Bank = {
                 "The writer of the article"
             ],
             "answer": 1,
-            "explain": "الإيميل بيقول إن عمر الشريف ممثل مصري معروف في كل العالم ومثل في أفلام كتير. (ص٦٨)"
+            "explain": "الإيميل بيقول إن عمر الشريف ممثل مصري معروف في كل العالم ومثل في أفلام كتير. (ص٦٩)"
         },
         {
             "id": "eng2p-928",
@@ -7623,7 +7623,7 @@ export const bank: Bank = {
                 "acting"
             ],
             "answer": 3,
-            "explain": "أيمن بيقول في الإيميل إن الفن أكتر بكتير من مجرد الرسم. (ص٦٨)"
+            "explain": "أيمن بيقول في الإيميل إن الفن أكتر بكتير من مجرد الرسم. (ص٦٩)"
         },
         {
             "id": "eng2p-930",
@@ -7655,7 +7655,7 @@ export const bank: Bank = {
                 "Where you live"
             ],
             "answer": 1,
-            "explain": "من Helpful Hints: قول ليه بتبعت الإيميل (سبب الكتابة). (ص٦٨)"
+            "explain": "من Helpful Hints: قول ليه بتبعت الإيميل (سبب الكتابة). (ص٦٩)"
         },
         {
             "id": "eng2p-932",
@@ -7671,7 +7671,7 @@ export const bank: Bank = {
                 "\"The end of my email\""
             ],
             "answer": 1,
-            "explain": "من Helpful Hints: اختم بجملة زي Write back soon! أو Talk to you later! (ص٦٨)"
+            "explain": "من Helpful Hints: اختم بجملة زي Write back soon! أو Talk to you later! (ص٦٩)"
         },
         {
             "id": "eng2p-933",
@@ -7703,7 +7703,7 @@ export const bank: Bank = {
                 "your best friend"
             ],
             "answer": 0,
-            "explain": "الـYour Task بيطلب إيميل من ٩٠ لـ١٠٠ كلمة عن نوع الفن اللي بتحبه أكتر. (ص٦٨)"
+            "explain": "الـYour Task بيطلب إيميل من ٩٠ لـ١٠٠ كلمة عن نوع الفن اللي بتحبه أكتر. (ص٦٩)"
         },
         {
             "id": "eng2p-935",
@@ -7735,7 +7735,7 @@ export const bank: Bank = {
                 "Africa and America"
             ],
             "answer": 1,
-            "explain": "النص بيقول إنها سافرت في قارتين مختلفتين: آسيا (اليابان) وأفريقيا (المغرب). (ص٧٢)"
+            "explain": "النص بيقول إنها سافرت في قارتين مختلفتين: آسيا (اليابان) وأفريقيا (المغرب). (ص٧٣)"
         },
         {
             "id": "eng2p-937",
@@ -7783,7 +7783,7 @@ export const bank: Bank = {
                 "A cooking class"
             ],
             "answer": 0,
-            "explain": "النص بيقول إنها حضرت tea ceremony، وهي تقليد بيوضح الهدوء واللطف. (ص٧٢)"
+            "explain": "النص بيقول إنها حضرت tea ceremony، وهي تقليد بيوضح الهدوء واللطف. (ص٧٣)"
         },
         {
             "id": "eng2p-940",
@@ -7831,7 +7831,7 @@ export const bank: Bank = {
                 "It is near Marrakech"
             ],
             "answer": 3,
-            "explain": "روكايا وصفت جبل فوجي بأنه هادي وقوي وأكتر إثارة للإعجاب من أي جبل زارته. (ص٧٢)"
+            "explain": "روكايا وصفت جبل فوجي بأنه هادي وقوي وأكتر إثارة للإعجاب من أي جبل زارته. (ص٧٣)"
         },
         {
             "id": "eng2p-943",
@@ -7847,7 +7847,7 @@ export const bank: Bank = {
                 "The Tokyo Tower"
             ],
             "answer": 0,
-            "explain": "في المغرب زارت جامع الكتبية، وهو مبنى طويل وجميل في وسط المدينة. (ص٧٢)"
+            "explain": "في المغرب زارت جامع الكتبية، وهو مبنى طويل وجميل في وسط المدينة. (ص٧٣)"
         },
         {
             "id": "eng2p-944",
@@ -7879,7 +7879,7 @@ export const bank: Bank = {
                 "the same as another thing"
             ],
             "answer": 1,
-            "explain": "من صندوق القاعدة: التفضيل (superlative) بيوضح إن حاجة الأفضل أو الأقل بين ثلاثة أو أكتر. (ص٧٥)"
+            "explain": "من صندوق القاعدة: التفضيل (superlative) بيوضح إن حاجة الأفضل أو الأقل بين ثلاثة أو أكتر. (ص٧٦)"
         },
         {
             "id": "eng2p-946",
@@ -7895,7 +7895,7 @@ export const bank: Bank = {
                 "smallest"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: بنقارن بين مدينتين فبنستخدم المقارنة: smaller than. (ص٧٥)"
+            "explain": "من تدريب الدرس: بنقارن بين مدينتين فبنستخدم المقارنة: smaller than. (ص٧٦)"
         },
         {
             "id": "eng2p-947",
@@ -7911,7 +7911,7 @@ export const bank: Bank = {
                 "expensivest"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: expensive صفة طويلة، والتفضيل بيجي the most expensive. (ص٧٥)"
+            "explain": "من تدريب الدرس: expensive صفة طويلة، والتفضيل بيجي the most expensive. (ص٧٦)"
         },
         {
             "id": "eng2p-948",
@@ -7927,7 +7927,7 @@ export const bank: Bank = {
                 "more big"
             ],
             "answer": 0,
-            "explain": "من تدريب الدرس: Cairo is the biggest city in Egypt، تفضيل بين مدن كتير. (ص٧٥)"
+            "explain": "من تدريب الدرس: Cairo is the biggest city in Egypt، تفضيل بين مدن كتير. (ص٧٦)"
         },
         {
             "id": "eng2p-949",
@@ -7959,7 +7959,7 @@ export const bank: Bank = {
                 "most interesting"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: interesting صفة طويلة، فالمقارنة بـ more interesting than. (ص٧٥)"
+            "explain": "من تدريب الدرس: interesting صفة طويلة، فالمقارنة بـ more interesting than. (ص٧٦)"
         },
         {
             "id": "eng2p-951",
@@ -7991,7 +7991,7 @@ export const bank: Bank = {
                 "most comfortable"
             ],
             "answer": 0,
-            "explain": "من تدريب الدرس: comfortable صفة طويلة، فالمقارنة بـ more comfortable than. (ص٧٥)"
+            "explain": "من تدريب الدرس: comfortable صفة طويلة، فالمقارنة بـ more comfortable than. (ص٧٦)"
         },
         {
             "id": "eng2p-953",
@@ -8007,7 +8007,7 @@ export const bank: Bank = {
                 "black stone"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن البترا مدينة قديمة محفورة في الصخور الحمراء. (ص٧٦)"
+            "explain": "النص بيقول إن البترا مدينة قديمة محفورة في الصخور الحمراء. (ص٧٧)"
         },
         {
             "id": "eng2p-954",
@@ -8039,7 +8039,7 @@ export const bank: Bank = {
                 "The Koutoubia Mosque"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن أشهر مبنى في البترا هو الخزنة (the Treasury). (ص٧٦)"
+            "explain": "النص بيقول إن أشهر مبنى في البترا هو الخزنة (the Treasury). (ص٧٧)"
         },
         {
             "id": "eng2p-956",
@@ -8055,7 +8055,7 @@ export const bank: Bank = {
                 "the Inca cities in Peru"
             ],
             "answer": 3,
-            "explain": "النص بيقول إن البترا واحدة من عجائب الدنيا السبع الجديدة. (ص٧٦)"
+            "explain": "النص بيقول إن البترا واحدة من عجائب الدنيا السبع الجديدة. (ص٧٧)"
         },
         {
             "id": "eng2p-957",
@@ -8071,7 +8071,7 @@ export const bank: Bank = {
                 "the north of Morocco"
             ],
             "answer": 0,
-            "explain": "ماتشو بيتشو مدينة إنكا قديمة عالية في جبال الأنديز في بيرو. (ص٧٦)"
+            "explain": "ماتشو بيتشو مدينة إنكا قديمة عالية في جبال الأنديز في بيرو. (ص٧٧)"
         },
         {
             "id": "eng2p-958",
@@ -8087,7 +8087,7 @@ export const bank: Bank = {
                 "By boat on the Nile"
             ],
             "answer": 1,
-            "explain": "النص بيقول إنك تقدر توصلها بالقطار أو بالمشي على درب الإنكا الشهير. (ص٧٦)"
+            "explain": "النص بيقول إنك تقدر توصلها بالقطار أو بالمشي على درب الإنكا الشهير. (ص٧٧)"
         },
         {
             "id": "eng2p-959",
@@ -8119,7 +8119,7 @@ export const bank: Bank = {
                 "The Koutoubia pool"
             ],
             "answer": 3,
-            "explain": "من ريكيافيك تقدر تزور البلاجون الأزرق، وهو حوض مياه جوفية دافي. (ص٧٦)"
+            "explain": "من ريكيافيك تقدر تزور البلاجون الأزرق، وهو حوض مياه جوفية دافي. (ص٧٧)"
         },
         {
             "id": "eng2p-961",
@@ -8135,7 +8135,7 @@ export const bank: Bank = {
                 "its Inca ruins"
             ],
             "answer": 0,
-            "explain": "شفشاون مشهورة بشوارعها وبيوتها الزرقاء، والمشي فيها زي ما تكون جوه لوحة. (ص٧٦)"
+            "explain": "شفشاون مشهورة بشوارعها وبيوتها الزرقاء، والمشي فيها زي ما تكون جوه لوحة. (ص٧٧)"
         },
         {
             "id": "eng2p-962",
@@ -8151,7 +8151,7 @@ export const bank: Bank = {
                 "money and luck"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن اللون الأزرق كانوا بيعتقدوا إنه بيجيب السلام والسعادة. (ص٧٦)"
+            "explain": "النص بيقول إن اللون الأزرق كانوا بيعتقدوا إنه بيجيب السلام والسعادة. (ص٧٧)"
         },
         {
             "id": "eng2p-963",
@@ -8183,7 +8183,7 @@ export const bank: Bank = {
                 "fast"
             ],
             "answer": 1,
-            "explain": "هاني اقترح إنهم يتقسموا مجموعات بس يفضلوا قريبين وآمنين. (ص٧٩)"
+            "explain": "هاني اقترح إنهم يتقسموا مجموعات بس يفضلوا قريبين وآمنين. (ص٨٠)"
         },
         {
             "id": "eng2p-965",
@@ -8231,7 +8231,7 @@ export const bank: Bank = {
                 "A big city and a market"
             ],
             "answer": 0,
-            "explain": "القصة بتقول إنهم اكتشفوا أصداف جميلة وأحجار لامعة وشلال كمان. (ص٧٨)"
+            "explain": "القصة بتقول إنهم اكتشفوا أصداف جميلة وأحجار لامعة وشلال كمان. (ص٧٩)"
         },
         {
             "id": "eng2p-968",
@@ -8247,7 +8247,7 @@ export const bank: Bank = {
                 "Malik"
             ],
             "answer": 1,
-            "explain": "فارس هو اللي قاد مجموعته بحرص واتأكد إن محدش يتأذى. (ص٧٨)"
+            "explain": "فارس هو اللي قاد مجموعته بحرص واتأكد إن محدش يتأذى. (ص٧٩)"
         },
         {
             "id": "eng2p-969",
@@ -8279,7 +8279,7 @@ export const bank: Bank = {
                 "They slept in the caves"
             ],
             "answer": 3,
-            "explain": "لما تعبوا قعدوا جنب المية وشاركوا حكايات. (ص٧٨)"
+            "explain": "لما تعبوا قعدوا جنب المية وشاركوا حكايات. (ص٧٩)"
         },
         {
             "id": "eng2p-971",
@@ -8295,7 +8295,7 @@ export const bank: Bank = {
                 "having no rules at all"
             ],
             "answer": 0,
-            "explain": "القصة بتخلص إن الحرية مش إنك تعمل اللي يعجبك، لكن إنك تحترم الآخر وتسمع له وتشتغل معاه. (ص٧٨)"
+            "explain": "القصة بتخلص إن الحرية مش إنك تعمل اللي يعجبك، لكن إنك تحترم الآخر وتسمع له وتشتغل معاه. (ص٧٩)"
         },
         {
             "id": "eng2p-972",
@@ -8359,7 +8359,7 @@ export const bank: Bank = {
                 "the busiest markets"
             ],
             "answer": 0,
-            "explain": "نورا وصفت الكولوسيوم بأنه من أقدم المعالم اللي شافتها في حياتها. (ص٨٠)"
+            "explain": "نورا وصفت الكولوسيوم بأنه من أقدم المعالم اللي شافتها في حياتها. (ص٨١)"
         },
         {
             "id": "eng2p-976",
@@ -8375,7 +8375,7 @@ export const bank: Bank = {
                 "To buy an Italian necklace"
             ],
             "answer": 1,
-            "explain": "ندى قالت إنها دايمًا كانت عايزة تشوف الكولوسيوم وسمعت إن الاحتفالات التاريخية هناك مذهلة. (ص٨٠)"
+            "explain": "ندى قالت إنها دايمًا كانت عايزة تشوف الكولوسيوم وسمعت إن الاحتفالات التاريخية هناك مذهلة. (ص٨١)"
         },
         {
             "id": "eng2p-977",
@@ -8423,7 +8423,7 @@ export const bank: Bank = {
                 "A map"
             ],
             "answer": 0,
-            "explain": "ندى اشترت عقد (necklace) كتذكار من لندن. (ص٨٠)"
+            "explain": "ندى اشترت عقد (necklace) كتذكار من لندن. (ص٨١)"
         },
         {
             "id": "eng2p-980",
@@ -8439,7 +8439,7 @@ export const bank: Bank = {
                 "the oldest thing she owns"
             ],
             "answer": 1,
-            "explain": "ندى قالت إن العقد أجمل تذكار حصلت عليه. (ص٨٠)"
+            "explain": "ندى قالت إن العقد أجمل تذكار حصلت عليه. (ص٨١)"
         },
         {
             "id": "eng2p-981",
@@ -8471,7 +8471,7 @@ export const bank: Bank = {
                 "Long lists of numbers"
             ],
             "answer": 3,
-            "explain": "نصيحة المحادثة: استخدم المقارنة والتفضيل عشان وصف الأماكن والتجارب يبقى أمتع. (ص٨٠)"
+            "explain": "نصيحة المحادثة: استخدم المقارنة والتفضيل عشان وصف الأماكن والتجارب يبقى أمتع. (ص٧٢)"
         },
         {
             "id": "eng2p-983",
@@ -8487,7 +8487,7 @@ export const bank: Bank = {
                 "Since last week"
             ],
             "answer": 0,
-            "explain": "ندى بدأت الكلام: I haven't seen you since we were in Prep 1. (ص٨٠)"
+            "explain": "ندى بدأت الكلام: I haven't seen you since we were in Prep 1. (ص٨١)"
         },
         {
             "id": "eng2p-984",
@@ -8503,7 +8503,7 @@ export const bank: Bank = {
                 "The Temple of Horus"
             ],
             "answer": 0,
-            "explain": "الطالب B قال إنه شاف القلعة في القاهرة، وهي من أكتر المباني اللي أثرت فيه. (ص٨١)"
+            "explain": "الطالب B قال إنه شاف القلعة في القاهرة، وهي من أكتر المباني اللي أثرت فيه. (ص٨٢)"
         },
         {
             "id": "eng2p-985",
@@ -8519,7 +8519,7 @@ export const bank: Bank = {
                 "Omar Sharif"
             ],
             "answer": 1,
-            "explain": "الطالب A سأل: Is that the one built by Salah El Din? والطالب B أكد. (ص٨١)"
+            "explain": "الطالب A سأل: Is that the one built by Salah El Din? والطالب B أكد. (ص٨٢)"
         },
         {
             "id": "eng2p-986",
@@ -8567,7 +8567,7 @@ export const bank: Bank = {
                 "No, because the Citadel was closed"
             ],
             "answer": 0,
-            "explain": "الطالب B قال: Not when I was there, لكنه اتعلم كتير عن تاريخها. (ص٨١)"
+            "explain": "الطالب B قال: Not when I was there, لكنه اتعلم كتير عن تاريخها. (ص٨٢)"
         },
         {
             "id": "eng2p-989",
@@ -8583,7 +8583,7 @@ export const bank: Bank = {
                 "The future"
             ],
             "answer": 1,
-            "explain": "نصيحة Real Talk: الـpresent perfect للخبرات زي I've seen the Citadel. (ص٨١)"
+            "explain": "نصيحة Real Talk: الـpresent perfect للخبرات زي I've seen the Citadel. (ص٨٢)"
         },
         {
             "id": "eng2p-990",
@@ -8599,7 +8599,7 @@ export const bank: Bank = {
                 "The comparative"
             ],
             "answer": 1,
-            "explain": "نصيحة Real Talk: الـpast simple للتفاصيل والتواريخ زي It was built in 1176. (ص٨١)"
+            "explain": "نصيحة Real Talk: الـpast simple للتفاصيل والتواريخ زي It was built in 1176. (ص٨٢)"
         },
         {
             "id": "eng2p-991",
@@ -8631,7 +8631,7 @@ export const bank: Bank = {
                 "impressive"
             ],
             "answer": 0,
-            "explain": "من تدريب المفردات: carved statues، يعني تماثيل محفورة ومنقوشة. (ص٨١)"
+            "explain": "من تدريب المفردات: carved statues، يعني تماثيل محفورة ومنقوشة. (ص٨٢)"
         },
         {
             "id": "eng2p-993",
@@ -8647,7 +8647,7 @@ export const bank: Bank = {
                 "ceremony"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: التمثال الصغير ده تذكار (souvenir) من الزيارة. (ص٨١)"
+            "explain": "من تدريب المفردات: التمثال الصغير ده تذكار (souvenir) من الزيارة. (ص٨٢)"
         },
         {
             "id": "eng2p-994",
@@ -8663,7 +8663,7 @@ export const bank: Bank = {
                 "impressive"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: local artist، يعني فنان من نفس المكان. (ص٨١)"
+            "explain": "من تدريب المفردات: local artist، يعني فنان من نفس المكان. (ص٨٢)"
         },
         {
             "id": "eng2p-995",
@@ -8679,7 +8679,7 @@ export const bank: Bank = {
                 "culture"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: جو المعبد كان هادي، فكان عندها إحساس بالسلام (peace). (ص٨١)"
+            "explain": "من تدريب المفردات: جو المعبد كان هادي، فكان عندها إحساس بالسلام (peace). (ص٨٢)"
         },
         {
             "id": "eng2p-996",
@@ -8695,7 +8695,7 @@ export const bank: Bank = {
                 "peace"
             ],
             "answer": 0,
-            "explain": "من تدريب المفردات: أفضل ذكرى (memory) هيفضلوا يفتكروها للأبد. (ص٨١)"
+            "explain": "من تدريب المفردات: أفضل ذكرى (memory) هيفضلوا يفتكروها للأبد. (ص٨٢)"
         },
         {
             "id": "eng2p-997",
@@ -8711,7 +8711,7 @@ export const bank: Bank = {
                 "curious"
             ],
             "answer": 1,
-            "explain": "من تدريب الكتابة: الرحلة كانت منظمة كويس (well organized) عن طريق وكالة سفر محلية. (ص٨٢)"
+            "explain": "من تدريب الكتابة: الرحلة كانت منظمة كويس (well organized) عن طريق وكالة سفر محلية. (ص٨٣)"
         },
         {
             "id": "eng2p-998",
@@ -8727,7 +8727,7 @@ export const bank: Bank = {
                 "treasures"
             ],
             "answer": 1,
-            "explain": "من تدريب الكتابة: ثقافة البلد (culture) هي التاريخ الغني والحياة النابضة. (ص٨٢)"
+            "explain": "من تدريب الكتابة: ثقافة البلد (culture) هي التاريخ الغني والحياة النابضة. (ص٨٣)"
         },
         {
             "id": "eng2p-999",
@@ -8743,7 +8743,7 @@ export const bank: Bank = {
                 "treasure"
             ],
             "answer": 1,
-            "explain": "من تدريب الكتابة: حفل جواز (marriage ceremony). (ص٨٢)"
+            "explain": "من تدريب الكتابة: حفل جواز (marriage ceremony). (ص٨٣)"
         },
         {
             "id": "eng2p-1000",
