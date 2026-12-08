@@ -1,7 +1,7 @@
 // تصحيح الأسئلة المقالية: المدرس يشوف المحاولات، يشوف اقتراح الدرجة،
 // يوافق أو يعدّل، والدرجة النهائية بتتحسب من جديد.
 
-import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { bearer, fail, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
 import { suggestMarks } from './_grade.js';
 
 type Row = Record<string, unknown>;
@@ -164,6 +164,6 @@ export default async function handler(req: Req, res: Res) {
 
         return fail(res, 400, 'إجراء غير معروف');
     } catch (error) {
-        return fail(res, 500, error instanceof Error ? error.message : 'خطأ في السيرفر');
+        return serverError(res, error);
     }
 }

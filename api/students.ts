@@ -3,7 +3,7 @@
 
 import {
     addGroupMember, bearer, createGroup, deleteGroup, ensureStudentSchema, ensureTeacherCode, fail,
-    readBody, removeGroupMember, studentAccount, teacherGroups, teacherStudents, userFromToken,
+    readBody, removeGroupMember, serverError, studentAccount, teacherGroups, teacherStudents, userFromToken,
     type Req, type Res,
 } from './_lib.js';
 
@@ -27,6 +27,8 @@ export default async function handler(req: Req, res: Res) {
         // كود الربط بتاع المدرس + طلبته اللي اتربطوا بيه + مجموعاته.
         if (action === 'list') {
             if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
+        // حساب موقوف أو مرفوض مايشوفش بيانات طلبته ولا تقاريره.
+        if (user.status !== 'approved') return fail(res, 403, 'حسابك مش معتمد — كلّم الإدارة');
             const code = await ensureTeacherCode(user.id);
             const students = await teacherStudents(user.id);
             const groups = await teacherGroups(user.id);
@@ -36,6 +38,8 @@ export default async function handler(req: Req, res: Res) {
         // ===== المجموعات =====
         if (action === 'createGroup') {
             if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
+        // حساب موقوف أو مرفوض مايشوفش بيانات طلبته ولا تقاريره.
+        if (user.status !== 'approved') return fail(res, 403, 'حسابك مش معتمد — كلّم الإدارة');
             const out = await createGroup(user.id, String(body.name || ''));
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
             return res.status(200).json({ group: out.group });
@@ -43,6 +47,8 @@ export default async function handler(req: Req, res: Res) {
 
         if (action === 'deleteGroup') {
             if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
+        // حساب موقوف أو مرفوض مايشوفش بيانات طلبته ولا تقاريره.
+        if (user.status !== 'approved') return fail(res, 403, 'حسابك مش معتمد — كلّم الإدارة');
             const ok = await deleteGroup(user.id, String(body.groupId || ''));
             if (!ok) return fail(res, 404, 'المجموعة مش موجودة');
             return res.status(200).json({ ok: true });
@@ -50,6 +56,8 @@ export default async function handler(req: Req, res: Res) {
 
         if (action === 'addMember') {
             if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
+        // حساب موقوف أو مرفوض مايشوفش بيانات طلبته ولا تقاريره.
+        if (user.status !== 'approved') return fail(res, 403, 'حسابك مش معتمد — كلّم الإدارة');
             const out = await addGroupMember(user.id, String(body.groupId || ''), String(body.phone || ''));
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
             return res.status(200).json({ student: out.student });
@@ -57,6 +65,8 @@ export default async function handler(req: Req, res: Res) {
 
         if (action === 'removeMember') {
             if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
+        // حساب موقوف أو مرفوض مايشوفش بيانات طلبته ولا تقاريره.
+        if (user.status !== 'approved') return fail(res, 403, 'حسابك مش معتمد — كلّم الإدارة');
             const ok = await removeGroupMember(user.id, String(body.groupId || ''), String(body.studentId || ''));
             if (!ok) return fail(res, 404, 'المجموعة مش موجودة');
             return res.status(200).json({ ok: true });
@@ -64,11 +74,13 @@ export default async function handler(req: Req, res: Res) {
 
         if (action === 'code') {
             if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
+        // حساب موقوف أو مرفوض مايشوفش بيانات طلبته ولا تقاريره.
+        if (user.status !== 'approved') return fail(res, 403, 'حسابك مش معتمد — كلّم الإدارة');
             return res.status(200).json({ code: await ensureTeacherCode(user.id) });
         }
 
         return fail(res, 400, 'إجراء غير معروف');
     } catch (error) {
-        return fail(res, 500, error instanceof Error ? error.message : 'خطأ في السيرفر');
+        return serverError(res, error);
     }
 }

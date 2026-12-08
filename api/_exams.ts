@@ -2,7 +2,7 @@
 // كل إجراء بيتأكد إن المستخدم مدرس وإن الامتحان بتاعه هو.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { bearer, fail, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 // كود دخول قصير: حروف وأرقام من غير اللي بيتلخبط في الكتابة (0/O، 1/I).
 const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -179,6 +179,6 @@ export default async function handler(req: Req, res: Res) {
 
         return fail(res, 400, 'إجراء غير معروف');
     } catch (error) {
-        return fail(res, 500, error instanceof Error ? error.message : 'خطأ في السيرفر');
+        return serverError(res, error);
     }
 }

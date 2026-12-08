@@ -1,7 +1,7 @@
 // تحليل مستوى الطالب من إجاباته: دقة كل درس/محور، أضعف ٣ دروس، و«ركّز على».
 // الطالب بيتعرف بكود جلسته (توكن محفوظ في متصفحه)، والمدرس بيفتح نفس التحليل بمحاولة في امتحانه.
 
-import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { bearer, fail, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 type AnswerRow = {
     question_id: string;
@@ -79,6 +79,12 @@ export default async function handler(req: Req, res: Res) {
 
             const out = await withTx(async (run) => {
                 if (token) {
+                    // امتحان الدرجة فيه مخفية: التحليل ميرجعش أرقام تكشف الدرجة.
+                    const meta = await run<{ hide_score: boolean }>(
+                        'select e.hide_score from attempts a join exams e on e.id = a.exam_id where a.token = $1',
+                        [token],
+                    );
+                    if (meta[0]?.hide_score) return { error: 'الدرجة على الامتحان ده مخفية', code: 403 };
                     const rows = await answersForToken(run, token);
                     if (!rows.length) return { error: 'مفيش إجابات على المحاولة دي', code: 404 };
                     return { studentName: rows[0].student_name, attempts: 1, ...summarize(bucketize(rows)) };
@@ -130,6 +136,6 @@ export default async function handler(req: Req, res: Res) {
 
         return fail(res, 400, 'إجراء غير معروف');
     } catch (error) {
-        return fail(res, 500, error instanceof Error ? error.message : 'خطأ في السيرفر');
+        return serverError(res, error);
     }
 }

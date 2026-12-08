@@ -177,6 +177,61 @@ export function fail(res: Res, code: number, error: string) {
     res.status(code).json({ error });
 }
 
+// ===== تحصين =====
+// الخطأ بيتسجل على السيرفر، والعميل بياخد رسالة عامة. رسالة القاعدة الخام
+// بتكشف أسماء الأنواع والقيود، فمش بتخرج للبرا خالص.
+export function serverError(res: Res, error: unknown) {
+    console.error('[api]', error instanceof Error ? error.stack || error.message : error);
+    return fail(res, 500, 'حصل خطأ في السيرفر، جرّب تاني');
+}
+
+// IP العميل زي ما فيرسل بيبعته.
+export function clientIp(req: Req): string {
+    const raw = req.headers['x-forwarded-for'];
+    const value = Array.isArray(raw) ? raw[0] : raw;
+    return String(value || '').split(',')[0].trim() || 'unknown';
+}
+
+// عدّاد محاولات فاشلة في القاعدة (جدول rate_limits).
+// لو الجدول لسه مش موجود أو حصل خطأ، بنرجع صفر عشان الدخول مايقفش، والخطأ بيتسجل.
+export async function recentFailures(bucket: string, windowSeconds: number): Promise<number> {
+    try {
+        const rows = await q<{ count: number }>(
+            `select count from rate_limits
+             where key = $1 and window_start > now() - ($2 || ' seconds')::interval`,
+            [bucket, String(windowSeconds)],
+        );
+        return Number(rows[0]?.count || 0);
+    } catch (error) {
+        console.error('[rate-limit]', error instanceof Error ? error.message : error);
+        return 0;
+    }
+}
+
+export async function recordFailure(bucket: string, windowSeconds: number): Promise<void> {
+    try {
+        await q(
+            `insert into rate_limits (key, count, window_start) values ($1, 1, now())
+             on conflict (key) do update set
+                 count = case when rate_limits.window_start < now() - ($2 || ' seconds')::interval
+                              then 1 else rate_limits.count + 1 end,
+                 window_start = case when rate_limits.window_start < now() - ($2 || ' seconds')::interval
+                                     then now() else rate_limits.window_start end`,
+            [bucket, String(windowSeconds)],
+        );
+    } catch (error) {
+        console.error('[rate-limit]', error instanceof Error ? error.message : error);
+    }
+}
+
+export async function clearFailures(bucket: string): Promise<void> {
+    try {
+        await q('delete from rate_limits where key = $1', [bucket]);
+    } catch (error) {
+        console.error('[rate-limit]', error instanceof Error ? error.message : error);
+    }
+}
+
 // معاملة واحدة: يا كل الخطوات تنجح يا مفيش حاجة بتتسجل.
 export async function withTx<T>(fn: (run: <R = Record<string, unknown>>(text: string, params?: unknown[]) => Promise<R[]>) => Promise<T>): Promise<T> {
     const client = await db().connect();
@@ -276,6 +331,20 @@ export function ensureStudentSchema(): Promise<void> {
                 decided_at timestamptz
             )`);
             await q('create index if not exists invoices_teacher_idx on invoices (teacher_id, created_at desc)');
+            // عدّاد محاولات الدخول والتخمين (rate limiting).
+            await q(`create table if not exists rate_limits (
+                key text primary key,
+                count integer not null default 0,
+                window_start timestamptz not null default now()
+            )`);
+            // الجداول اللي بتتعمل هنا مش في الميجريشنز، فلازم RLS يتقفل عليها هنا كمان:
+            // من غير كده أي مفتاح anon يتسرب = قراءة/كتابة مباشرة على الفواتير والإعدادات.
+            for (const table of ['student_groups', 'booklets', 'books', 'app_settings', 'subscriptions',
+                'invoices', 'student_group_members', 'rate_limits']) {
+                await q(`alter table ${table} enable row level security`);
+            }
+            // تنظيف العدادات القديمة (أقدم من يومين) — بيتنفذ مرة واحدة لكل نسخة من الفانكشن.
+            await q("delete from rate_limits where window_start < now() - interval '2 days'");
             await q(`create table if not exists student_group_members (
                 group_id uuid not null references student_groups(id) on delete cascade,
                 student_id uuid not null references profiles(id) on delete cascade,

@@ -3,7 +3,10 @@
 // الوقت بيتحسب من السيرفر: التسليم بعد وقت الامتحان بيتسجّل late، والمدرس بيشوفه.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, ensureStudentSchema, fail, q, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import {
+    bearer, clientIp, ensureStudentSchema, fail, q, readBody, recordFailure, recentFailures, serverError,
+    userFromToken, withTx, type Req, type Res,
+} from './_lib.js';
 
 type QuestionRow = { id: string; n: number; type: string; text: string; options: string[]; marks: string | number };
 type ExamRow = { id: string; title: string; minutes: number | null; status: string; hide_score: boolean };
@@ -24,6 +27,15 @@ export default async function handler(req: Req, res: Res) {
             const name = String(body.name || '').trim();
             if (!examId && !code) return fail(res, 400, 'اكتب كود الامتحان');
             if (name.length < 2) return fail(res, 400, 'اكتب اسمك الأول');
+
+            // الكود ٦ حروف: بنحدد عدد المحاولات الغلط لكل IP عشان التخمين يبقى مكلف.
+            const codeKey = `exam-code:${clientIp(req)}`;
+            if (code) {
+                await ensureStudentSchema();
+                if (await recentFailures(codeKey, 10 * 60) >= 20) {
+                    return fail(res, 429, 'محاولات كتير على كود الامتحان، استنى شوية');
+                }
+            }
 
             // الجلسة بتتقرأ قبل المعاملة: قراءة الحساب مش جزء من حفظ المحاولة.
             const sessionUser = await userFromToken(bearer(req));
@@ -73,7 +85,10 @@ export default async function handler(req: Req, res: Res) {
                 };
             });
 
-            if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
+            if ('error' in out) {
+                if (code && Number(out.code) === 404) await recordFailure(codeKey, 10 * 60);
+                return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
+            }
             return res.status(200).json(out);
         }
 
@@ -212,14 +227,14 @@ export default async function handler(req: Req, res: Res) {
                     startedAt: row.started_at,
                     late: row.late === true,
                     hideScore: row.hide_score === true,
-                    score: row.score,
-                    maxScore: row.max_score,
+                    // المدرس اللي قافل عرض الدرجة: الرقم ميرجعش في أي مسار للطالب.
+                    ...(row.hide_score === true ? {} : { score: row.score, maxScore: row.max_score }),
                 })),
             });
         }
 
         return fail(res, 400, 'إجراء غير معروف');
     } catch (error) {
-        return fail(res, 500, error instanceof Error ? error.message : 'خطأ في السيرفر');
+        return serverError(res, error);
     }
 }

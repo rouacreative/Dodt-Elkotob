@@ -1,15 +1,45 @@
 {
   "rewrites": [
-    { "source": "/api/statement", "destination": "/api/billing?__r=statement" },
-    { "source": "/api/settings", "destination": "/api/billing?__r=settings" },
-    { "source": "/api/reports", "destination": "/api/admin?__r=reports" },
-    { "source": "/api/books", "destination": "/api/content?__r=books" },
-    { "source": "/api/booklets", "destination": "/api/content?__r=booklets" },
-    { "source": "/api/exams", "destination": "/api/exam?__r=exams" },
-    { "source": "/api/attempt", "destination": "/api/exam?__r=attempt" },
-    { "source": "/api/analysis", "destination": "/api/exam?__r=analysis" },
-    { "source": "/api/generate", "destination": "/api/exam?__r=generate" },
-    { "source": "/api/grade", "destination": "/api/exam?__r=grade" },
+    {
+      "source": "/api/statement",
+      "destination": "/api/billing?__r=statement"
+    },
+    {
+      "source": "/api/settings",
+      "destination": "/api/billing?__r=settings"
+    },
+    {
+      "source": "/api/reports",
+      "destination": "/api/admin?__r=reports"
+    },
+    {
+      "source": "/api/books",
+      "destination": "/api/content?__r=books"
+    },
+    {
+      "source": "/api/booklets",
+      "destination": "/api/content?__r=booklets"
+    },
+    {
+      "source": "/api/exams",
+      "destination": "/api/exam?__r=exams"
+    },
+    {
+      "source": "/api/attempt",
+      "destination": "/api/exam?__r=attempt"
+    },
+    {
+      "source": "/api/analysis",
+      "destination": "/api/exam?__r=analysis"
+    },
+    {
+      "source": "/api/generate",
+      "destination": "/api/exam?__r=generate"
+    },
+    {
+      "source": "/api/grade",
+      "destination": "/api/exam?__r=grade"
+    },
     {
       "source": "/api/bank/(.*)",
       "destination": "/banks/$1"
@@ -17,6 +47,50 @@
     {
       "source": "/(.*)",
       "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Content-Security-Policy-Report-Only",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
     }
   ]
 }

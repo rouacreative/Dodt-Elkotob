@@ -2,7 +2,7 @@
 // رقم إنستاباي بتاع المنصة بيتعدّل من هنا كمان (حساب الإدارة بس).
 
 import { randomBytes } from 'node:crypto';
-import { bearer, ensureStudentSchema, ensureTeacherCode, fail, hashPassword, one, q, readBody, userFromToken, verifyPassword, type Req, type Res } from './_lib.js';
+import { bearer, ensureStudentSchema, ensureTeacherCode, fail, hashPassword, one, q, readBody, serverError, tokenHash, userFromToken, verifyPassword, type Req, type Res } from './_lib.js';
 
 const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const newCode = (len = 6) => {
@@ -34,7 +34,8 @@ export default async function handler(req: Req, res: Res) {
             return res.status(200).json({
                 profile: rows[0] || { name: '', email: '', phone: '', whatsapp: '' },
                 code,
-                instapayNumber: instapay?.value || '',
+                // الرقم مايتعرضش قبل ما الإدارة تأكده (زي مسار الاشتراك بالظبط).
+                instapayNumber: confirmed?.value === '1' ? (instapay?.value || '') : '',
                 instapayPending: confirmed?.value !== '1',
                 isAdmin: Boolean(user.admin),
             });
@@ -74,6 +75,11 @@ export default async function handler(req: Req, res: Res) {
             const row = await one<{ password_hash: string | null }>('select password_hash from profiles where id = $1', [user.id]);
             if (!verifyPassword(current, row?.password_hash || null)) return fail(res, 400, 'كلمة السر الحالية غلط');
             await q('update profiles set password_hash = $2 where id = $1', [user.id, hashPassword(next)]);
+            // تغيير الباسورد بيقفل كل الجلسات التانية (لو حد كان داخل بحسابك على جهاز تاني).
+            const activeToken = bearer(req);
+            await q('delete from sessions where profile_id = $1 and token_hash <> $2', [
+                user.id, tokenHash(activeToken || ''),
+            ]);
             return res.status(200).json({ ok: true });
         }
 
@@ -92,6 +98,6 @@ export default async function handler(req: Req, res: Res) {
 
         return fail(res, 400, 'طلب غير معروف');
     } catch (err) {
-        return fail(res, 500, err instanceof Error ? err.message : 'خطأ في السيرفر');
+        return serverError(res, err);
     }
 }

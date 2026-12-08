@@ -2,10 +2,16 @@
 // الحساب والباسورد في قاعدة البيانات نفسها، والسيرفر بيكلمها مباشرة.
 
 import {
-    bearer, createSession, dropSession, ensureStudentSchema, fail, linkStudentToTeacher, loginStudent, loginWithPassword,
-    normPhone, q, readBody, registerStudent, registerTeacher, unlinkStudentTeacher, userFromToken,
-    validPhone, type Req, type Res,
+    bearer, clearFailures, clientIp, createSession, dropSession, ensureStudentSchema, fail, linkStudentToTeacher,
+    loginStudent, loginWithPassword, normPhone, q, readBody, recordFailure, recentFailures, registerStudent,
+    registerTeacher, serverError, unlinkStudentTeacher, userFromToken, validPhone, type Req, type Res,
 } from './_lib.js';
+
+// حدود المحاولات: ١٠ محاولات فاشلة على نفس الحساب في ١٥ دقيقة،
+// و٣٠ محاولة فاشلة من نفس الـIP. بعدها 429 بدل ما نكمل تخمين.
+const LOGIN_WINDOW = 15 * 60;
+const LOGIN_PER_ACCOUNT = 10;
+const LOGIN_PER_IP = 30;
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
@@ -13,12 +19,29 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
+        // جدول عدّاد المحاولات وجداول التلميذ بتتظبط هنا كمان،
+        // عشان حد الدخول يشتغل من أول طلب حتى على نشر جديد.
+        await ensureStudentSchema();
+
         if (action === 'login') {
             const email = String(body.email || '').trim().toLowerCase();
             const password = String(body.password || '');
             if (!email || !password) return fail(res, 400, 'الإيميل والباسورد مطلوبين');
+            const ipKey = `login-ip:${clientIp(req)}`;
+            const accountKey = `login:${email}`;
+            if (await recentFailures(ipKey, LOGIN_WINDOW) >= LOGIN_PER_IP) {
+                return fail(res, 429, 'محاولات كتير من الشبكة دي، استنى ربع ساعة وجرّب تاني');
+            }
+            if (await recentFailures(accountKey, LOGIN_WINDOW) >= LOGIN_PER_ACCOUNT) {
+                return fail(res, 429, 'محاولات كتير على الحساب ده، استنى ربع ساعة وجرّب تاني');
+            }
             const user = await loginWithPassword(email, password);
-            if (!user) return fail(res, 401, 'بيانات الدخول غلط');
+            if (!user) {
+                await recordFailure(ipKey, LOGIN_WINDOW);
+                await recordFailure(accountKey, LOGIN_WINDOW);
+                return fail(res, 401, 'بيانات الدخول غلط');
+            }
+            await clearFailures(accountKey);
             const token = await createSession(user.id);
             return res.status(200).json({ token, user });
         }
@@ -58,8 +81,21 @@ export default async function handler(req: Req, res: Res) {
             const password = String(body.password || '');
             if (!validPhone(phone)) return fail(res, 400, 'اكتب رقم موبايل صح');
             if (!password) return fail(res, 400, 'اكتب كلمة السر');
+            const ipKey = `login-ip:${clientIp(req)}`;
+            const accountKey = `login-student:${phone}`;
+            if (await recentFailures(ipKey, LOGIN_WINDOW) >= LOGIN_PER_IP) {
+                return fail(res, 429, 'محاولات كتير من الشبكة دي، استنى ربع ساعة وجرّب تاني');
+            }
+            if (await recentFailures(accountKey, LOGIN_WINDOW) >= LOGIN_PER_ACCOUNT) {
+                return fail(res, 429, 'محاولات كتير على الحساب ده، استنى ربع ساعة وجرّب تاني');
+            }
             const user = await loginStudent(phone, password);
-            if (!user) return fail(res, 401, 'الرقم أو كلمة السر غلط');
+            if (!user) {
+                await recordFailure(ipKey, LOGIN_WINDOW);
+                await recordFailure(accountKey, LOGIN_WINDOW);
+                return fail(res, 401, 'الرقم أو كلمة السر غلط');
+            }
+            await clearFailures(accountKey);
             if (user.status === 'rejected') return fail(res, 403, 'الحساب ده موقوف — كلّم الإدارة');
             const token = await createSession(user.id);
             return res.status(200).json({ token, user });
@@ -73,7 +109,12 @@ export default async function handler(req: Req, res: Res) {
             if (name.length < 2) return fail(res, 400, 'اكتب اسمك');
             if (!validPhone(phone)) return fail(res, 400, 'اكتب رقم موبايل مصري صح (١١ رقم)');
             if (password.length < 6) return fail(res, 400, 'كلمة السر ٦ حروف أو أكتر');
+            const ipKey = `register-ip:${clientIp(req)}`;
+            if (await recentFailures(ipKey, 60 * 60) >= 5) {
+                return fail(res, 429, 'حسابات كتير من الشبكة دي — جرّب بعد شوية');
+            }
             const out = await registerStudent({ phone, name, password, code: code || undefined });
+            if ('error' in out) await recordFailure(ipKey, 60 * 60);
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
             const token = await createSession(out.user!.id);
             return res.status(200).json({ token, user: out.user });
@@ -83,7 +124,12 @@ export default async function handler(req: Req, res: Res) {
             const user = await userFromToken(bearer(req));
             if (!user) return fail(res, 401, 'الجلسة باطلة');
             if (user.role !== 'student') return fail(res, 403, 'ده مش حساب تلميذ');
+            const userKey = `link-teacher:${user.id}`;
+            if (await recentFailures(userKey, 10 * 60) >= 10) {
+                return fail(res, 429, 'محاولات كتير على كود المدرس، استنى شوية');
+            }
             const out = await linkStudentToTeacher(user.id, String(body.code || ''));
+            if ('error' in out) await recordFailure(userKey, 10 * 60);
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
             return res.status(200).json({ teacher: out.teacher });
         }
@@ -117,6 +163,6 @@ export default async function handler(req: Req, res: Res) {
 
         return fail(res, 400, 'إجراء غير معروف');
     } catch (error) {
-        return fail(res, 500, error instanceof Error ? error.message : 'خطأ في السيرفر');
+        return serverError(res, error);
     }
 }

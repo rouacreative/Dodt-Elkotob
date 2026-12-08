@@ -2,7 +2,7 @@
 // الترتيب: النسبة الأعلى الأول، وبعدها الأسرع في الحل.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { bearer, fail, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 type AttemptRow = {
     student_name: string;
@@ -137,7 +137,8 @@ export default async function handler(req: Req, res: Res) {
                     [examIds, user.id],
                 );
                 if (owned.length !== examIds.length) return { error: 'في امتحان مش بتاعك', code: 403 };
-                const slug = randomBytes(4).toString('hex');
+                // سلَج أطول: البيان عام وفيه أسماء ودرجات، فـ٣٢ بت مش كفاية.
+                const slug = randomBytes(10).toString('hex');
                 const rows = await run<{ slug: string }>(
                     `insert into statements
                         (teacher_id, slug, exam_ids, scope, top_n, show_score, show_percent, show_class, school, logo, signature, issued_on)
@@ -151,7 +152,10 @@ export default async function handler(req: Req, res: Res) {
                         body.showPercent !== false,
                         body.showClass !== false,
                         String(body.school || '').trim(),
-                        body.logo ? String(body.logo) : null,
+                        // اللوجو: لينك http(s) أو مسار على الموقع بس.
+                        body.logo && /^(https?:\/\/|\/)[^\s"'<>]+$/i.test(String(body.logo).trim())
+                            ? String(body.logo).trim()
+                            : null,
                         String(body.signature || '').trim(),
                         body.issuedOn ? String(body.issuedOn) : null,
                     ],
@@ -176,6 +180,6 @@ export default async function handler(req: Req, res: Res) {
 
         return fail(res, 400, 'إجراء غير معروف');
     } catch (error) {
-        return fail(res, 500, error instanceof Error ? error.message : 'خطأ في السيرفر');
+        return serverError(res, error);
     }
 }

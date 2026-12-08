@@ -3,7 +3,7 @@
 // الحساب الإداري بس اللي بيوصل هنا؛ أي حساب تاني بياخد 403.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, ensureStudentSchema, fail, hashPassword, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { bearer, ensureStudentSchema, fail, hashPassword, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 // باسورد مؤقت مقروء: حروف وأرقام من غير ما يتلخبط (بدون 0/O و1/l/I).
 function tempPassword(length = 12) {
@@ -193,6 +193,6 @@ export default async function handler(req: Req, res: Res) {
 
         return fail(res, 400, 'إجراء غير معروف');
     } catch (error) {
-        return fail(res, 500, error instanceof Error ? error.message : 'خطأ في السيرفر');
+        return serverError(res, error);
     }
 }

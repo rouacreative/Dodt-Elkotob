@@ -1,7 +1,7 @@
 // المسار اللي بيستخدم الطبقة المعزولة للمولّد. مخفي ورا علم (EXAM_GEN_ENABLED)
 // لحد ما محتواه يتراجع، ومابينشرش حاجة لوحده: بيرجّع مسودة للمدرس يراجعها.
 
-import { bearer, fail, readBody, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { bearer, fail, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
 import { ExamGenError, examGenConfigured, examGenEnabled, generateExam, normalizeQuestions, type DraftQuestion } from './_examgen.js';
 
 export default async function handler(req: Req, res: Res) {
@@ -71,6 +71,6 @@ export default async function handler(req: Req, res: Res) {
             const code = error.code === 'missing_fields' || error.code === 'bad_types' ? 400 : 502;
             return fail(res, code, error.message);
         }
-        return fail(res, 500, error instanceof Error ? error.message : 'خطأ في السيرفر');
+        return serverError(res, error);
     }
 }
