@@ -13483,6 +13483,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1740",
+            "image": "/figs/math2p-t1-p101-q1740-exterior-angles.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٦: الزوايا الداخلة والخارجة للمضلعات",
             "topic": "تقييم الدرس",
@@ -13627,6 +13628,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1749",
+            "image": "/figs/math2p-t1-p101-q1749-interior-angles.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٦: الزوايا الداخلة والخارجة للمضلعات",
             "topic": "تطبيق المفاهيم",
@@ -13659,6 +13661,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1751",
+            "image": "/figs/math2p-t1-p102-q1751-exterior-2a.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٦: الزوايا الداخلة والخارجة للمضلعات",
             "topic": "تطبيق المفاهيم",
@@ -13675,6 +13678,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1752",
+            "image": "/figs/math2p-t1-p102-q1752-interior-x.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٦: الزوايا الداخلة والخارجة للمضلعات",
             "topic": "تطبيق المفاهيم",
@@ -13755,6 +13759,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1757",
+            "image": "/figs/math2p-t1-p102-q1757-abc.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٦: الزوايا الداخلة والخارجة للمضلعات",
             "topic": "تطبيقات",
