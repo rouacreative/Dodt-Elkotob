@@ -8854,8 +8854,8 @@ export const bank: Bank = {
                 "a long letter to a museum",
                 "a shopping list"
             ],
-            "answer": 2,
-            "explain": "عنوان الدرس وهدفه إنك تكتب بوست على السوشيال ميديا عن رحلتك. (ص٨٢)"
+            "answer": 1,
+            "explain": "عنوان الدرس وهدفه إنك تكتب بوست على السوشيال ميديا عن رحلتك. (ص٨٣)"
         },
         {
             "id": "eng2p-1007",
@@ -8871,7 +8871,7 @@ export const bank: Bank = {
                 "tagine"
             ],
             "answer": 1,
-            "explain": "صندوق المفردات فيه culture و landmark و souvenirs و traditional و impressive و treasures وغيرها. (ص٨٢)"
+            "explain": "صندوق المفردات فيه culture و landmark و souvenirs و traditional و impressive و treasures وغيرها. (ص٨٣)"
         },
         {
             "id": "eng2p-1008",
@@ -8887,7 +8887,7 @@ export const bank: Bank = {
                 "Two years ago"
             ],
             "answer": 0,
-            "explain": "البوست مكتوب فوق: 10 minutes ago. (ص٨٢)"
+            "explain": "البوست مكتوب فوق: 10 minutes ago. (ص٨٣)"
         },
         {
             "id": "eng2p-1009",
@@ -8950,7 +8950,7 @@ export const bank: Bank = {
                 "start looking for a new problem",
                 "make a plan for the first time"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "آخر خطوة في النص هي إنك تعرض الاختراع على الناس أو تحاول تبيعه. (ص٨٨)"
         },
         {
@@ -8966,7 +8966,7 @@ export const bank: Bank = {
                 "how much it costs to build",
                 "who the inventor is"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "النص بيأكد إن المهم مش حجم الاختراع، لكن أثره في الناس وحلّه للمشكلة. (ص٨٨)"
         },
         {
@@ -9462,8 +9462,8 @@ export const bank: Bank = {
                 "They were angry with each other",
                 "They were sorry they had gone"
             ],
-            "answer": 2,
-            "explain": "القصة بتقول إن قلوبهم كانت مليانة فرح وتقدير للعالم ولبعض. (ص٩٢)"
+            "answer": 1,
+            "explain": "القصة بتقول إن قلوبهم كانت مليانة فرح وتقدير للعالم ولبعض. (ص٩٣)"
         },
         {
             "id": "eng2p-1045",
@@ -9478,8 +9478,8 @@ export const bank: Bank = {
                 "They kept their adventure a secret",
                 "They went back to the island at once"
             ],
-            "answer": 3,
-            "explain": "لما رجعوا القرية حكوا قصتهم وألهموا أطفال تانيين يستكشفوا ويبدعوا ويقودوا باللطف. (ص٩٢)"
+            "answer": 1,
+            "explain": "لما رجعوا القرية حكوا قصتهم وألهموا أطفال تانيين يستكشفوا ويبدعوا ويقودوا باللطف. (ص٩٣)"
         },
         {
             "id": "eng2p-1046",
@@ -9526,8 +9526,8 @@ export const bank: Bank = {
                 "Their fear of the sea",
                 "Their boat"
             ],
-            "answer": 2,
-            "explain": "القصة بتقول إن صداقتهم كبرت وبقت أقوى بعد الرحلة. (ص٩٢)"
+            "answer": 1,
+            "explain": "القصة بتقول إن صداقتهم كبرت وبقت أقوى بعد الرحلة. (ص٩٣)"
         },
         {
             "id": "eng2p-1049",
@@ -9559,7 +9559,7 @@ export const bank: Bank = {
                 "Travel abroad"
             ],
             "answer": 0,
-            "explain": "لينا قالت إن المدرسة قالت إنهم لو عملوا عصف ذهني (brainstorm) مع بعض ممكن يطلعوا بفكرة عظيمة. (ص٩٤)"
+            "explain": "لينا قالت إن المدرسة قالت إنهم لو عملوا عصف ذهني (brainstorm) مع بعض ممكن يطلعوا بفكرة عظيمة. (ص٩٥)"
         },
         {
             "id": "eng2p-1051",
@@ -9590,8 +9590,8 @@ export const bank: Bank = {
                 "It won a football match",
                 "It changed the school timetable"
             ],
-            "answer": 2,
-            "explain": "الاختراع عمل تأثير كبير على مدينتها. (ص٩٤)"
+            "answer": 1,
+            "explain": "الاختراع عمل تأثير كبير على مدينتها. (ص٩٥)"
         },
         {
             "id": "eng2p-1053",
@@ -9670,8 +9670,8 @@ export const bank: Bank = {
                 "They will stop learning",
                 "They will lose their idea"
             ],
-            "answer": 3,
-            "explain": "لينا ختمت: لو فضلنا نحاول ممكن نعمل حاجة مفيدة لناس كتير. (ص٩٤)"
+            "answer": 1,
+            "explain": "لينا ختمت: لو فضلنا نحاول ممكن نعمل حاجة مفيدة لناس كتير. (ص٩٥)"
         },
         {
             "id": "eng2p-1058",
@@ -9894,8 +9894,8 @@ export const bank: Bank = {
                 "That the pump will cost too much",
                 "That the farm is too far"
             ],
-            "answer": 3,
-            "explain": "الأب حذرها إنها لو ما نظّمتش وقتها ممكن تفوّت الموعد النهائي. (ص٩٥)"
+            "answer": 1,
+            "explain": "الأب حذرها إنها لو ما نظّمتش وقتها ممكن تفوّت الموعد النهائي. (ص٩٦)"
         },
         {
             "id": "eng2p-1072",
@@ -10086,8 +10086,8 @@ export const bank: Bank = {
                 "The Order of the Nile",
                 "A medal for art"
             ],
-            "answer": 3,
-            "explain": "النص بيقول إنه أخد وسام نجمة سيناء. (ص٩٦)"
+            "answer": 1,
+            "explain": "النص بيقول إنه أخد وسام نجمة سيناء. (ص٩٧)"
         },
         {
             "id": "eng2p-1084",
