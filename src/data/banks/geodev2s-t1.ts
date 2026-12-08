@@ -5035,6 +5035,7 @@ export const bank: Bank = {
         },
         {
             id: "geodev2s-t1-u3-u3-u3-73",
+            image: "/figs/geodev2s-p61-q73-pastures-map.png",
             unit: "الوحدة الثالثة: جغرافية التنمية الاقتصادية",
             lesson: "التنمية الزراعية والحيوانية",
             topic: "المراعي",
@@ -5531,6 +5532,7 @@ export const bank: Bank = {
         },
         {
             id: "geodev2s-t1-u3-u3-u3-104",
+            image: "/figs/geodev2s-p71-q104-industry-classification.png",
             unit: "الوحدة الثالثة: جغرافية التنمية الاقتصادية",
             lesson: "التنمية الصناعية",
             topic: "أسس تصنيف الصناعة",
@@ -6219,6 +6221,7 @@ export const bank: Bank = {
         },
         {
             id: "geodev2s-t1-u3-u3-u3-147",
+            image: "/figs/geodev2s-p80-q147-tourists-chart.png",
             unit: "الوحدة الثالثة: جغرافية التنمية الاقتصادية",
             lesson: "التنمية السياحية",
             topic: "توزيع السائحين",
