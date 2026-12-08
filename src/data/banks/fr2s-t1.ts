@@ -2453,6 +2453,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-927",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -2469,6 +2470,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-928",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -2485,6 +2487,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-929",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -2501,6 +2504,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-930",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -2517,6 +2521,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-931",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -2768,6 +2773,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-901",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "الفهم",
@@ -2784,6 +2790,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-902",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "الفهم",
@@ -2800,6 +2807,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-903",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "الفهم",
@@ -2816,6 +2824,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-904",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "الفهم",
@@ -2832,6 +2841,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-905",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "الفهم",
@@ -2848,6 +2858,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-906",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "الفهم",
@@ -2864,6 +2875,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-907",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "المفردات",
@@ -2880,6 +2892,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-908",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "المفردات",
@@ -2896,6 +2909,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-909",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "نفاد الصبر",
@@ -2912,6 +2926,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-910",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "التنازل",
@@ -2928,6 +2943,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-911",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "نفاد الصبر",
@@ -2944,6 +2960,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-912",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "الشهادات",
@@ -2960,6 +2977,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-913",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "الشهادات",
@@ -2976,6 +2994,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-914",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "الشهادات",
@@ -2992,6 +3011,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-915",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "الشهادات",
@@ -3008,6 +3028,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-916",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "الشهادات",
@@ -3024,6 +3045,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-917",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط",
@@ -3040,6 +3062,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-918",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط",
@@ -3056,6 +3079,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-919",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط",
@@ -3072,6 +3096,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-920",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط",
@@ -3088,6 +3113,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-921",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "المصدر",
@@ -3104,6 +3130,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-922",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "المصدر",
@@ -3120,6 +3147,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-923",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "المصدر",
@@ -3136,6 +3164,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-924",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "المصدر",
@@ -3152,6 +3181,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-925",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "الضمائر",
@@ -3168,6 +3198,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-926",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "الضمائر",
@@ -3184,6 +3215,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-927",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "الضمائر",
@@ -3200,6 +3232,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-928",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "النصوص",
@@ -3216,6 +3249,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-929",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "النصوص",
@@ -3232,6 +3266,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-930",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "النصوص",
@@ -3248,6 +3283,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-931",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "النصوص",
@@ -3264,6 +3300,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-932",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "النصوص",
@@ -3280,6 +3317,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-933",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "النصوص",
@@ -3296,6 +3334,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-934",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "النصوص",
@@ -3312,6 +3351,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-935",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "المفردات",
@@ -3328,6 +3368,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-936",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "المفردات",
@@ -3344,6 +3385,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-937",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "المفردات",
@@ -3360,6 +3402,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-938",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "الشرط",
@@ -3376,6 +3419,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-939",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "الشرط",
@@ -3392,6 +3436,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-940",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "الشرط",
@@ -3408,6 +3453,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-941",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "الشرط",
@@ -3424,6 +3470,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-942",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "الافتراض",
@@ -3440,6 +3487,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-943",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "الافتراض",
@@ -3456,6 +3504,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-901",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "الفهم",
@@ -3472,6 +3521,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-902",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "الفهم",
@@ -3488,6 +3538,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-903",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "الفهم",
@@ -3504,6 +3555,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-904",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "الفهم",
@@ -3520,6 +3572,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-905",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "الفهم",
@@ -3536,6 +3589,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-906",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "المفردات",
@@ -3552,6 +3606,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-907",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "المفردات",
@@ -3568,6 +3623,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-908",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "المفردات",
@@ -3584,6 +3640,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-909",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "المفردات",
@@ -3600,6 +3657,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-910",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "التأييد",
@@ -3616,6 +3674,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-911",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "التوبيخ",
@@ -3632,6 +3691,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-912",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "التوبيخ",
@@ -3648,6 +3708,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-913",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -3664,6 +3725,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-914",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -3680,6 +3742,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-915",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -3696,6 +3759,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-916",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -3712,6 +3776,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-917",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -3728,6 +3793,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-918",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -3744,6 +3810,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-919",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط الماضي",
@@ -3760,6 +3827,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-920",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط الماضي",
@@ -3776,6 +3844,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-921",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط الماضي",
@@ -3792,6 +3861,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-922",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط الماضي",
@@ -3856,6 +3926,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-926",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -3872,6 +3943,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-927",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -3888,6 +3960,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-928",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -3904,6 +3977,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-929",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -3920,6 +3994,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-930",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -3936,6 +4011,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-931",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "المفردات",
@@ -3952,6 +4028,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-932",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "المفردات",
@@ -3968,6 +4045,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-933",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "الالتزام",
@@ -3984,6 +4062,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-934",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "الالتزام",
@@ -4000,6 +4079,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-935",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "المنع",
@@ -4016,6 +4096,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-936",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "الالتزام",
@@ -4032,6 +4113,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-937",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "المراجعة",
@@ -4048,6 +4130,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-938",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "المراجعة",
@@ -4064,6 +4147,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-939",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "المراجعة",
@@ -4080,6 +4164,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-940",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "المراجعة",
@@ -4096,6 +4181,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-941",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "المراجعة",
@@ -4112,6 +4198,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-942",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "المراجعة",
@@ -4128,6 +4215,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-901",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "الفهم",
@@ -4144,6 +4232,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-902",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "الفهم",
@@ -4160,6 +4249,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-903",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "الفهم",
@@ -4176,6 +4266,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-904",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "الفهم",
@@ -4192,6 +4283,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-905",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "الفهم",
@@ -4208,6 +4300,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-906",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "الفهم",
@@ -4224,6 +4317,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-907",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "المفردات",
@@ -4240,6 +4334,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-908",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "المفردات",
@@ -4256,6 +4351,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-909",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "المفردات",
@@ -4272,6 +4368,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-910",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "الغضب",
@@ -4288,6 +4385,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-911",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "اللامبالاة",
@@ -4304,6 +4402,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-912",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "اللامبالاة",
@@ -4320,6 +4419,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-913",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "راديو",
@@ -4336,6 +4436,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-914",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "راديو",
@@ -4352,6 +4453,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-915",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "راديو",
@@ -4368,6 +4470,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-916",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "راديو",
@@ -4384,6 +4487,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-917",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "راديو",
@@ -4400,6 +4504,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-918",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "راديو",
@@ -4560,6 +4665,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-928",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "النص",
@@ -4576,6 +4682,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-929",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "النص",
@@ -4592,6 +4699,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-930",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "النص",
@@ -4608,6 +4716,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-931",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "النص",
@@ -4624,6 +4733,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-932",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "المفردات",
@@ -4736,6 +4846,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-901",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "الفهم",
@@ -4752,6 +4863,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-902",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "الفهم",
@@ -4768,6 +4880,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-903",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "الفهم",
@@ -4784,6 +4897,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-904",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "الفهم",
@@ -4800,6 +4914,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-905",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "الفهم",
@@ -4816,6 +4931,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-906",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "الفهم",
@@ -4832,6 +4948,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-907",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "المفردات",
@@ -4848,6 +4965,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-908",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "المفردات",
@@ -4864,6 +4982,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-909",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "المفردات",
@@ -4880,6 +4999,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-910",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "المفردات",
@@ -4896,6 +5016,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-911",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "التهديد",
@@ -4912,6 +5033,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-912",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "عدم الفهم",
@@ -4928,6 +5050,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-913",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "التهديد",
@@ -4944,6 +5067,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-914",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "الحوارات",
@@ -4960,6 +5084,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-915",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "الحوارات",
@@ -4976,6 +5101,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-916",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "الحوارات",
@@ -4992,6 +5118,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-917",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "الحوارات",
@@ -5008,6 +5135,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-918",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "الحوارات",
@@ -5024,6 +5152,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-919",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "الغرض",
@@ -5040,6 +5169,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-920",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "الغرض",
@@ -5056,6 +5186,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-921",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "الغرض",
@@ -5072,6 +5203,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-922",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "اسم الفاعل",
@@ -5088,6 +5220,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-923",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "اسم الفاعل",
@@ -5104,6 +5237,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-924",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "اسم الفاعل",
@@ -5120,6 +5254,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-971",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "je croyais que + imparfait",
@@ -5136,6 +5271,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-972",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "je croyais que + imparfait",
@@ -5152,6 +5288,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-973",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "je croyais que + imparfait",
@@ -5168,6 +5305,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-974",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "je croyais que + imparfait",
@@ -5184,6 +5322,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-975",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "je croyais que + imparfait",
@@ -5200,6 +5339,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-925",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "النص",
@@ -5216,6 +5356,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-926",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "النص",
@@ -5232,6 +5373,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-927",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "النص",
@@ -5248,6 +5390,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-928",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "النص",
@@ -5264,6 +5407,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-929",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "النص",
@@ -6480,6 +6624,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-939",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "الغضب واللامبالاة",
@@ -6496,6 +6641,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-940",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "الغضب واللامبالاة",
@@ -6512,6 +6658,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-941",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "الغضب واللامبالاة",
@@ -6624,6 +6771,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-948",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "فهم الحوار",
@@ -6640,6 +6788,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-937",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "التهديد",
@@ -6656,6 +6805,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-938",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "عدم الفهم",
@@ -6672,6 +6822,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-939",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "عدم الفهم",
@@ -6688,6 +6839,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-940",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "فهم الحوارات",
@@ -6704,6 +6856,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-941",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "فهم الحوارات",
@@ -6720,6 +6873,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-942",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "فهم الحوارات",
@@ -6736,6 +6890,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-943",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "التعبير عن الغرض",
@@ -6752,6 +6907,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-944",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "صيغة المصدر مع en",
@@ -6768,6 +6924,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-945",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "فهم النص",
@@ -6784,6 +6941,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-946",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "فهم النص",
@@ -6992,6 +7150,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-944",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "نفاد الصبر",
@@ -7008,6 +7167,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-945",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "التنازل",
@@ -7024,6 +7184,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-946",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "نفاد الصبر",
@@ -7040,6 +7201,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-943",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "التأييد",
@@ -7056,6 +7218,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-944",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "التوبيخ",
@@ -7072,6 +7235,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-945",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "التوبيخ",
@@ -7136,6 +7300,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-949",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "الالتزام والمنع",
@@ -7152,6 +7317,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-950",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "الالتزام والمنع",
@@ -7168,6 +7334,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-951",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "الالتزام والمنع",
@@ -7184,6 +7351,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-952",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "الالتزام والمنع",
@@ -7200,6 +7368,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-953",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط الماضي",
@@ -7216,6 +7385,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-954",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط الماضي",
@@ -7680,6 +7850,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-947",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "مفردات الحوار",
@@ -7696,6 +7867,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-948",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "مفردات الحوار",
@@ -7712,6 +7884,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-949",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "فهم الحوار",
@@ -7796,6 +7969,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-949",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "فهم النص",
@@ -7812,6 +7986,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-950",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "فهم النص",
@@ -7828,6 +8003,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-951",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "فهم النص",
@@ -7924,6 +8100,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-955",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "فهم الشهادة",
@@ -7940,6 +8117,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-956",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "تطابق الأزمنة",
@@ -7956,6 +8134,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-957",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "الشرط غير المتحقق في الحاضر",
@@ -7972,6 +8151,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-958",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "الشرط غير المتحقق في الماضي",
@@ -7988,6 +8168,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-959",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "مكان الضمائر",
@@ -8004,6 +8185,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-960",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "مكان الضمائر",
@@ -8020,6 +8202,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-961",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "مكان الضمائر",
@@ -8036,6 +8219,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-962",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "subjonctif",
@@ -8052,6 +8236,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-963",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "subjonctif",
@@ -8068,6 +8253,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-964",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "subjonctif",
@@ -8084,6 +8270,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-965",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "نقل الكلام إلى الماضي",
@@ -8100,6 +8287,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-966",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "فهم نص — Le Caire sans voitures",
@@ -8116,6 +8304,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-967",
+            "page": "٤٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثامن: مراجعة الوحدة — Bilan ١ (ص٤٢–٤٦)",
             "topic": "فهم نص — Le Caire sans voitures",
@@ -8372,6 +8561,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-950",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "ترتيب الضمائر",
@@ -8388,6 +8578,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-951",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "ترتيب الضمائر والمطابقة",
@@ -8404,6 +8595,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-952",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "ترتيب الضمائر",
@@ -8420,6 +8612,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-953",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "ترتيب الضمائر والمطابقة",
@@ -8470,6 +8663,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-954",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "بنية الشرط",
@@ -8486,6 +8680,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-955",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط غير المتحقق",
@@ -8502,6 +8697,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-956",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط غير المتحقق",
@@ -8618,6 +8814,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-951",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "en + participe présent",
@@ -8634,6 +8831,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-952",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "en + participe présent",
@@ -8650,6 +8848,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-953",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "en + participe présent",
@@ -8794,6 +8993,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-957",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "laisser/faire + infinitif",
@@ -8810,6 +9010,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-958",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "فهم النموذج",
@@ -8826,6 +9027,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-968",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "فهم الشهادة",
@@ -8842,6 +9044,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-959",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "à condition que + subjonctif",
@@ -8858,6 +9061,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-960",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "à condition que + subjonctif",
@@ -8874,6 +9078,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-961",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "à condition que + subjonctif",
@@ -8890,6 +9095,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-962",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "l'hypothèse avec devoir",
@@ -8906,6 +9112,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-963",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "l'hypothèse avec devoir",
@@ -8922,6 +9129,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-964",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "l'hypothèse avec devoir",
@@ -9082,6 +9290,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-965",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "place des pronoms compléments",
@@ -9098,6 +9307,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-966",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "place des pronoms compléments",
@@ -9114,6 +9324,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-967",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "place des pronoms compléments",
@@ -9130,6 +9341,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-969",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "classer soutien et reproche",
@@ -9146,6 +9358,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-970",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "classer soutien et reproche",
@@ -9162,6 +9375,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-971",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "classer soutien et reproche",
@@ -9178,6 +9392,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-972",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "classer soutien et reproche",
@@ -9194,6 +9409,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-957",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "classer colère et indifférence",
@@ -9210,6 +9426,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-958",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "classer colère et indifférence",
@@ -9226,6 +9443,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-959",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "classer colère et indifférence",
@@ -9242,6 +9460,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-960",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "classer colère et indifférence",
@@ -9258,6 +9477,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-961",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "classer colère et indifférence",
@@ -9274,6 +9494,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-963",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "classer menace et incompréhension",
@@ -9290,6 +9511,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-964",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "classer menace et incompréhension",
@@ -9306,6 +9528,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-965",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "classer menace et incompréhension",
@@ -9322,6 +9545,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-966",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "classer menace et incompréhension",
@@ -9338,6 +9562,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-967",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "classer menace et incompréhension",
@@ -9354,6 +9579,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-968",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "classer menace et incompréhension",
@@ -9450,6 +9676,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-962",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "فهم الحوار",
@@ -9466,6 +9693,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-963",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "فهم الحوار",
@@ -9482,6 +9710,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-964",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "réagir négativement",
@@ -9498,6 +9727,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-965",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "manières de proposer",
@@ -9514,6 +9744,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-966",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "manières de demander",
@@ -9530,6 +9761,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-967",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "faire un reproche",
@@ -9546,6 +9778,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-968",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "réagir négativement",
@@ -9562,6 +9795,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-969",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "calmer quelqu'un",
@@ -9578,6 +9812,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-970",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "المفردات",
@@ -9594,6 +9829,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-971",
+            "page": "٤٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الأول: الحوار « Espace non-fumeurs » والمفردات وأساليب الاقتراح (ص٤٧–٤٨)",
             "topic": "المفردات",
@@ -9610,6 +9846,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-973",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "فهم الحوار",
@@ -9626,6 +9863,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-974",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "فهم الحوار",
@@ -9642,6 +9880,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-975",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "فهم الحوار",
@@ -9658,6 +9897,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-976",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "فهم الحوار",
@@ -9674,6 +9914,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-977",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "فهم الحوار",
@@ -9690,6 +9931,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-978",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "فهم الحوار",
@@ -9706,6 +9948,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-979",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "المفردات",
@@ -9722,6 +9965,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-980",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "المفردات",
@@ -9738,6 +9982,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-981",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "المفردات",
@@ -9754,6 +9999,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-982",
+            "page": "٣٢",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الأول: الحوار « Lutte antipollution » والمفردات (ص٣٢–٣٣)",
             "topic": "المفردات",
@@ -9898,6 +10144,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-969",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "فهم نص",
@@ -9914,6 +10161,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-970",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "فهم نص",
@@ -10634,6 +10882,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-983",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "l'obligation au règlement",
@@ -10650,6 +10899,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-984",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "l'obligation au règlement",
@@ -10666,6 +10916,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-985",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "l'obligation au règlement",
@@ -10682,6 +10933,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-986",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "les formes de l'obligation",
@@ -10698,6 +10950,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-987",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "il est défendu de + infinitif",
@@ -10714,6 +10967,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-988",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "condition passée",
@@ -10730,6 +10984,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-989",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "condition passée",
@@ -10746,6 +11001,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-990",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "condition passée",
@@ -10874,6 +11130,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-979",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "les synonymes: l'intrus",
@@ -10890,6 +11147,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-980",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "les synonymes: l'intrus",
@@ -11293,6 +11551,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-961",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "concordance présent / imparfait",
@@ -11309,6 +11568,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-962",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "concordance présent / futur",
@@ -11325,6 +11585,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-963",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "concordance présent / imparfait",
@@ -11392,6 +11653,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-968",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "les avis des témoins",
@@ -11408,6 +11670,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-969",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "les avis des témoins",
@@ -11424,6 +11687,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-970",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "l'usage de l'ordinateur",
@@ -11440,6 +11704,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-971",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "les avis des témoins",
@@ -11456,6 +11721,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-972",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "l'usage de l'ordinateur",
@@ -11472,6 +11738,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-973",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "condition non réalisée",
@@ -11488,6 +11755,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-974",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "condition non réalisée",
@@ -11702,6 +11970,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-975",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "place du sujet de l'infinitif",
@@ -11718,6 +11987,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-976",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "place du pronom",
@@ -11734,6 +12004,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-987",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "la nature de l'émission",
@@ -11750,6 +12021,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-988",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "les coordonnées de l'émission",
@@ -11766,6 +12038,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-989",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "la décision d'arrêter",
@@ -11782,6 +12055,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-990",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "le résultat chez l'ami",
@@ -11830,6 +12104,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-976",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "la grille du sondage",
@@ -11846,6 +12121,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-977",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "la grille du sondage",
@@ -11862,6 +12138,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-978",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "la grille du sondage",
@@ -12026,6 +12303,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-977",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "classer impatience et concession",
@@ -12042,6 +12320,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-978",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "classer impatience et concession",
@@ -12058,6 +12337,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-979",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "classer impatience et concession",
@@ -12074,6 +12354,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-980",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "classer impatience et concession",
@@ -12138,6 +12419,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-993",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "classer soutien et reproche",
@@ -12154,6 +12436,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-994",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "classer soutien et reproche",
@@ -12170,6 +12453,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-995",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "classer soutien et reproche",
@@ -12186,6 +12470,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-991",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "classer colère et indifférence",
@@ -12202,6 +12487,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-992",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "classer colère et indifférence",
@@ -12218,6 +12504,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-993",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "classer colère et indifférence",
@@ -12234,6 +12521,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-994",
+            "page": "٤٩",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثاني: التعبير عن الغضب واللامبالاة (ص٤٩)",
             "topic": "classer colère et indifférence",
@@ -12250,6 +12538,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-995",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "compréhension du dialogue",
@@ -12426,6 +12715,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-979",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "compréhension du dialogue",
@@ -12442,6 +12732,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-980",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "compréhension du dialogue",
@@ -12458,6 +12749,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-981",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "compréhension du dialogue",
@@ -12474,6 +12766,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-982",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "synonymes du dialogue",
@@ -12490,6 +12783,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-983",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "synonymes du dialogue",
@@ -12506,6 +12800,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-984",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "synonymes du dialogue",
@@ -12522,6 +12817,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-985",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "synonymes du dialogue",
@@ -12538,6 +12834,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-986",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "synonymes du dialogue",
@@ -12554,6 +12851,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-987",
+            "page": "٥٨",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الأول: الحوار « Les bonnes affaires ! » والمفردات (ص٥٨–٥٩)",
             "topic": "synonymes du dialogue",
@@ -12570,6 +12868,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1006",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "compréhension de la lettre",
@@ -12586,6 +12885,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1007",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "compréhension de la lettre",
@@ -12602,6 +12902,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1008",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "compréhension de la lettre",
@@ -12618,6 +12919,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1009",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "compréhension de la lettre",
@@ -12634,6 +12936,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1010",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "compréhension de la lettre",
@@ -12650,6 +12953,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1011",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "compréhension de la lettre",
@@ -12666,6 +12970,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1012",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "compréhension de la lettre",
@@ -12682,6 +12987,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1013",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "compréhension de la lettre",
@@ -12698,6 +13004,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-988",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "classer menace et incompréhension",
@@ -12714,6 +13021,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-989",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "classer menace et incompréhension",
@@ -12730,6 +13038,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-990",
+            "page": "٦٠",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثاني: التعبير عن التهديد وعدم الفهم (ص٦٠)",
             "topic": "classer menace et incompréhension",
@@ -12746,6 +13055,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-991",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "compréhension du premier dialogue",
@@ -12762,6 +13072,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-992",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "compréhension du premier dialogue",
@@ -12778,6 +13089,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-993",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "compréhension du premier dialogue",
@@ -12794,6 +13106,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-994",
+            "page": "٦١",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الثالث: حوارات « Où achetez-vous vos vêtements ? » (ص٦١)",
             "topic": "compréhension du premier dialogue",
@@ -12810,6 +13123,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-995",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "en + participe présent",
@@ -12826,6 +13140,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-996",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "exprimer l'étonnement",
@@ -12842,6 +13157,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-997",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "compréhension des deux lettres",
@@ -12858,6 +13174,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-998",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "compréhension des deux lettres",
@@ -12874,6 +13191,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-999",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "compréhension des deux lettres",
@@ -13066,6 +13384,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1011",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13082,6 +13401,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1012",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13098,6 +13418,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1013",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13114,6 +13435,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1014",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13130,6 +13452,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1015",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13146,6 +13469,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1016",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13162,6 +13486,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1017",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13178,6 +13503,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1018",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13194,6 +13520,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1019",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13210,6 +13537,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1020",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13226,6 +13554,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1021",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الرابع: الغرض (١) — pour que وpour (ص٦٢)",
             "topic": "Expression du but",
@@ -13850,6 +14179,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1022",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "Exprimer l'étonnement",
@@ -13866,6 +14196,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1023",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "Exprimer l'étonnement",
@@ -13882,6 +14213,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1024",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "Exprimer l'étonnement",
@@ -13898,6 +14230,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1025",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "Exprimer l'étonnement",
@@ -13914,6 +14247,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1026",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "Exprimer l'étonnement",
@@ -13930,6 +14264,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1027",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "Exprimer l'étonnement",
@@ -13946,6 +14281,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1028",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "Exprimer l'étonnement",
@@ -13962,6 +14298,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1029",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "Exprimer l'étonnement",
@@ -13978,6 +14315,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1030",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "التعبير عن المفاجأة (ص٦٢)",
             "topic": "Exprimer l'étonnement",
@@ -14323,6 +14661,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1031",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "En + participe présent",
@@ -14339,6 +14678,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1032",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "En + participe présent",
@@ -14355,6 +14695,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1033",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "En + participe présent",
@@ -14371,6 +14712,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1034",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "En + participe présent",
@@ -14387,6 +14729,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1035",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "En + participe présent",
@@ -14403,6 +14746,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1036",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "En + participe présent",
@@ -14419,6 +14763,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1037",
+            "page": "٦٢",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس الخامس: en + اسم الفاعل (ص٦٢)",
             "topic": "En + participe présent",
@@ -14563,6 +14908,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-996",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -14579,6 +14925,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-997",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -14595,6 +14942,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-998",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -14611,6 +14959,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-999",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -14627,6 +14976,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1000",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -14643,6 +14993,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1001",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -14659,6 +15010,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1002",
+            "page": "٣٥",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثالث: شهادات عن رخصة القيادة والسيارة (ص٣٥)",
             "topic": "الشهادات",
@@ -14675,6 +15027,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1003",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط",
@@ -14691,6 +15044,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1004",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط",
@@ -14707,6 +15061,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1005",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط",
@@ -14723,6 +15078,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1006",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط",
@@ -14739,6 +15095,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1007",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط",
@@ -14755,6 +15112,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1008",
+            "page": "٣٦",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الرابع: الشرط (٣) — si مع الماضي التام والشرطية الماضية (ص٣٦–٣٧ و ٤٠)",
             "topic": "الشرط",
@@ -14883,6 +15241,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1016",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -14899,6 +15258,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1017",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -14915,6 +15275,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1018",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -14931,6 +15292,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1019",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -14947,6 +15309,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1020",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -14963,6 +15326,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1021",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "النص",
@@ -14979,6 +15343,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1022",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "المفردات",
@@ -14995,6 +15360,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1023",
+            "page": "٣٨",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السادس: نص « Ne touchez pas à nos îles ! » ومفرداته (ص٣٨–٣٩)",
             "topic": "المفردات",
@@ -15635,6 +16001,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-996",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -15651,6 +16018,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-997",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -15667,6 +16035,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-998",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -15683,6 +16052,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-999",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -15699,6 +16069,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1000",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -15715,6 +16086,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1001",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -15731,6 +16103,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su1-1002",
+            "page": "١٥",
             "unit": "Unité 1 : Famille et condition féminine — « Femmes au foyer ? »",
             "lesson": "الدرس الخامس: تطابق الأزمنة (ص١٢–١٣ و ١٥–١٦)",
             "topic": "تطابق الأزمنة",
@@ -15960,6 +16333,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-981",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "القواعد",
@@ -15976,6 +16350,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-982",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "القواعد",
@@ -15992,6 +16367,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-983",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "القواعد",
@@ -16008,6 +16384,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-984",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "القواعد",
@@ -16024,6 +16401,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-985",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "القواعد",
@@ -16040,6 +16418,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-986",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "القواعد",
@@ -16056,6 +16435,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-987",
+            "page": "٢٤",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الخامس: صيغة المصدر مع faire وlaisser (ص٢٤)",
             "topic": "القواعد",
@@ -16140,6 +16520,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1038",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "النص",
@@ -16156,6 +16537,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1039",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "النص",
@@ -16172,6 +16554,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su5-1040",
+            "page": "٦٥",
             "unit": "Unité 5 : Consommation — « Les bonnes affaires ! »",
             "lesson": "الدرس السادس: نص « Promotions fantômes » (ص٦٣)",
             "topic": "النص",
@@ -16524,6 +16907,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1024",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "النص",
@@ -16540,6 +16924,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1025",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "النص",
@@ -16556,6 +16941,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1026",
+            "page": "٥٠",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس الثالث: حوار « Radio-Santé » عن الإقلاع عن التدخين (ص٥٠)",
             "topic": "النص",
@@ -16753,6 +17139,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-988",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "المفردات",
@@ -16769,6 +17156,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-989",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "المفردات",
@@ -16785,6 +17173,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-990",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "المفردات",
@@ -16801,6 +17190,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-991",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "المفردات",
@@ -16817,6 +17207,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-992",
+            "page": "٢٦",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السابع: نصوص « Technologie » ومفرداتها (ص٢٦–٢٧)",
             "topic": "المفردات",
@@ -16833,6 +17224,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-993",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "النص",
@@ -16849,6 +17241,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-994",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "النص",
@@ -16865,6 +17258,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-995",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "النص",
@@ -16881,6 +17275,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-996",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "النص",
@@ -16897,6 +17292,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-997",
+            "page": "٢٢",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثالث: شهادات عن المعلوماتية (ص٢٢–٢٣)",
             "topic": "النص",
@@ -16913,6 +17309,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-998",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط",
@@ -16929,6 +17326,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-999",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط",
@@ -16945,6 +17343,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1000",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط",
@@ -16961,6 +17360,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1001",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط",
@@ -16977,6 +17377,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1002",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط",
@@ -16993,6 +17394,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1003",
+            "page": "٢٨",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الرابع: الشرط (١) — si والمستقبل والشرطية (ص٢٣)",
             "topic": "الشرط",
@@ -17073,6 +17475,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1033",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "النص",
@@ -17089,6 +17492,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1034",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "النص",
@@ -17105,6 +17509,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1035",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "النص",
@@ -17121,6 +17526,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1036",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "النص",
@@ -17137,6 +17543,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1037",
+            "page": "٥٣",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الدرس السابع: نص « Arrêter de fumer ? » ومفردات الصحة (ص٥٣–٥٤)",
             "topic": "النص",
@@ -17153,6 +17560,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1004",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "القواعد",
@@ -17169,6 +17577,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1005",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "القواعد",
@@ -17185,6 +17594,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1006",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "القواعد",
@@ -17201,6 +17611,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1007",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "القواعد",
@@ -17217,6 +17628,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1008",
+            "page": "٢١",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثاني: التعبير عن نفاد الصبر والتنازل (ص٢١)",
             "topic": "القواعد",
@@ -17489,6 +17901,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1009",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "النص",
@@ -17505,6 +17918,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1010",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "النص",
@@ -17521,6 +17935,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1011",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "النص",
@@ -17537,6 +17952,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1012",
+            "page": "١٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الأول: الحوار « Un ordinateur à la maison » والمفردات (ص١٩–٢٠)",
             "topic": "النص",
@@ -17816,6 +18232,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1013",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "الضمائر",
@@ -17832,6 +18249,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1014",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "الضمائر",
@@ -17848,6 +18266,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1015",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "الضمائر",
@@ -17864,6 +18283,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1016",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "الضمائر",
@@ -17880,6 +18300,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1017",
+            "page": "٢٥",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس السادس: مكان الضمائر المفعولية (ص٢٥)",
             "topic": "الضمائر",
@@ -17896,6 +18317,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1024",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "القواعد",
@@ -17912,6 +18334,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1025",
+            "page": "٣٤",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس الثاني: التعبير عن التأييد والتوبيخ (ص٣٤)",
             "topic": "القواعد",
@@ -17928,6 +18351,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1038",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "النص",
@@ -17944,6 +18368,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1039",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "النص",
@@ -17960,6 +18385,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1040",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "المفردات",
@@ -17976,6 +18402,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1041",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "القواعد",
@@ -17992,6 +18419,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1042",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "النص",
@@ -18008,6 +18436,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1043",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "القواعد",
@@ -18024,6 +18453,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su4-1044",
+            "page": "٥٧",
             "unit": "Unité 4 : Santé — « Espace non-fumeurs »",
             "lesson": "الرسالة: « Conseils pour arrêter de fumer » (ص٥٧)",
             "topic": "النص",
@@ -18040,6 +18470,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1026",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "القواعد",
@@ -18056,6 +18487,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su3-1027",
+            "page": "٤٠",
             "unit": "Unité 3 : Environnement et pollution — « Lutte antipollution »",
             "lesson": "الدرس السابع: الالتزام والمنع (ص٤٠–٤١)",
             "topic": "النص",
@@ -18232,6 +18664,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1018",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "الشرط",
@@ -18248,6 +18681,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1019",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "الشرط",
@@ -18264,6 +18698,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr2su2-1020",
+            "page": "٢٩",
             "unit": "Unité 2 : Ordinateur et technologie — « Un ordinateur à la maison »",
             "lesson": "الدرس الثامن: الشرط (٢) — à condition que وau cas où والافتراض (ص٢٨–٣٠)",
             "topic": "الشرط",
