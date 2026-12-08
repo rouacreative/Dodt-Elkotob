@@ -2971,6 +2971,7 @@ export const bank: Bank = {
         },
         {
             "id": "sci4-264",
+            "image": "/figs/sci4-t1-p59-shadow-activity.png",
             "unit": "الفصل الرابع: خصائص الضوء",
             "lesson": "٣-٤ الظلال والشمس (١)",
             "topic": "اتجاه الظل",
@@ -4107,6 +4108,7 @@ export const bank: Bank = {
         },
         {
             "id": "sci4-335",
+            "image": "/figs/sci4-t1-p98-pyramid-mural.png",
             "unit": "الفصل الثامن: التربة والماء والحياة في مصر",
             "lesson": "٢-٨ نقل التماثيل الحجرية الضخمة",
             "topic": "الرسم التوضيحي",
@@ -4139,6 +4141,7 @@ export const bank: Bank = {
         },
         {
             "id": "sci4-337",
+            "image": "/figs/sci4-t1-p98-pyramid-mural.png",
             "unit": "الفصل الثامن: التربة والماء والحياة في مصر",
             "lesson": "٢-٨ نقل التماثيل الحجرية الضخمة",
             "topic": "طريقة السحب",
