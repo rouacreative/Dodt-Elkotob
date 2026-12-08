@@ -1699,11 +1699,6 @@ const BASE_STAGES: Stage[] = [
                                 "label": "اللغة العربية-القصة",
                                 "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry2/Term1/StudentBook/Arabic_language_Story_Sec2_Tr1.pdf",
                                 "kind": "book"
-                            },
-                            {
-                                "label": "اللغة العربية-القواعد الأساسية للنحو والصرف",
-                                "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry1/Term1/StudentBook/naho_general_TR1_1sec.pdf",
-                                "kind": "book"
                             }
                         ]
                     },
