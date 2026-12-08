@@ -15,14 +15,14 @@ export const paper: ModelPaper = {
         },
         {
             "title": "B. Reading",
-            "marks": 13
+            "marks": 16
         },
         {
             "title": "C. Writing",
             "marks": 11
         }
     ],
-    "note": "Model paper, not issued by the ministry. The First Year Preparatory table prints: 30 marks, two hours. A. Listening 3: a listening text of 60-70 words with three sentences, each carrying one deletion (1 mark each). B. Reading 16: four multiple-choice vocabulary questions (4); an unseen text of 60-70 words with four deletions and a box of five words (4); an unseen text of 90-110 words with two multiple-choice questions at half a mark (1) and four open-ended questions at one mark (4); and the story questions (3). C. Writing 11: four rewriting items with the word in brackets (4); a dialogue of three exchanges with three deletions (3); a text of not less than 90 words (4, marked on relevance, vocabulary and spelling, punctuation, and grammar). 3+16+11 = 30 in the table. THIS PAPER CARRIES 27: the story section (question 5, 3 marks) is missing because no set story for this grade is available in the library, and the paper cannot invent one. Everything else is complete: 3 + 4 + 4 + 5 + 4 + 3 + 4 = 27, checked section by section; item count 25. SOURCES: the vocabulary and structure items come from the Term 1 student book «English 1» for the first preparatory year (units 1-3: Life in a Digital World, Learning to Learn, Role Models) and cite the unit and the skill and vocabulary lists printed on the book's self-reflection pages, because the copy in the library is a scan with no reliable printed page numbers in the extracted text. LISTENING: the table asks for a listening text of 60-70 words; the script (62 words) sits in the paper-level teacherScript field, which is not shown to the student so the teacher can read it aloud, since a paper file cannot carry audio. TEXTS: the two reading texts and the dialogue are unseen texts written for this paper (70 and 108 words); no book page is claimed for them. All model answers are mine.",
+    "note": "Model paper, not issued by the ministry. The First Year Preparatory table prints: 30 marks, two hours. A. Listening 3: a listening text of 60-70 words with three sentences, each carrying one deletion (1 mark each). B. Reading 16: four multiple-choice vocabulary questions (4); an unseen text of 60-70 words with four deletions and a box of five words (4); an unseen text of 90-110 words with two multiple-choice questions at half a mark (1) and four open-ended questions at one mark (4); and the story questions (3). C. Writing 11: four rewriting items with the word in brackets (4); a dialogue of three exchanges with three deletions (3); a text of not less than 90 words (4, marked on relevance, vocabulary and spelling, punctuation, and grammar). 3+16+11 = 30 in the table. THIS PAPER CARRIES 27: the story section (question 5, 3 marks) is missing because no set story for this grade is available in the library, and the paper cannot invent one. Everything else is complete: 3 + 4 + 4 + 5 + 4 + 3 + 4 = 27, checked section by section; item count 25. SOURCES: the vocabulary and structure items come from the Term 1 student book «English 1» for the first preparatory year (units 1-3: Life in a Digital World, Learning to Learn, Role Models) and cite the unit and the skill and vocabulary lists printed on the book's self-reflection pages, because the copy in the library is a scan with no reliable printed page numbers in the extracted text. LISTENING: the table asks for a listening text of 60-70 words; the script (62 words) sits in the paper-level teacherScript field, which is not shown to the student so the teacher can read it aloud, since a paper file cannot carry audio. TEXTS: the two reading texts and the dialogue are unseen texts written for this paper (70 and 108 words); no book page is claimed for them. All model answers are mine. التصحيح: قسم القراءة كان ١٣ درجة والمواصفة بتقول ١٦ — سؤال القصة (٣ أسئلة مفتوحة × ١ درجة) كان ناقصًا فاتضاف، فصار المجموع ٣٠ درجة كما في المواصفة (ص٤: Marks: 30, Time: 2 hours). أسئلة القصة مهارية لأن المواصفة لا تسمّي القصة المقررة.",
     "teacherScript": "Hana is twelve years old and she lives in Aswan. Every morning she uses her tablet to check the weather and to read the news with her father. After school she does her homework on the computer, and then she calls her cousin in Cairo. She says that technology helps her to learn, but she never uses her phone after nine o'clock.",
     "skipped": "The story section (question 5, 3 marks) is not included: the table asks for three open-ended questions on the set story, and no set story for the first preparatory year exists in the 2026/2027 library (the book list for this grade holds only English 1, English 2, Arabic and Japanese student books). The paper therefore carries 27 of the table's 30 marks.",
     "questions": [
@@ -274,6 +274,42 @@ export const paper: ModelPaper = {
         },
         {
             "n": 18,
+            "text": "STORY: Who is the main character in the story you studied this term, and what problem does he or she face?",
+            "options": [],
+            "answer": null,
+            "why": "",
+            "scored": false,
+            "type": "open",
+            "marks": 1,
+            "section": "B. Reading",
+            "modelAnswer": "A full-mark answer names the main character of the set story and states the central problem or conflict that character faces, in one or two correct sentences. Accept any accurate answer drawn from the story actually taught."
+        },
+        {
+            "n": 19,
+            "text": "STORY: Which event in the story do you think is the most important? Give one reason from the story.",
+            "options": [],
+            "answer": null,
+            "why": "",
+            "scored": false,
+            "type": "open",
+            "marks": 1,
+            "section": "B. Reading",
+            "modelAnswer": "A full-mark answer names a specific event from the set story and gives a reason taken from the story itself (for example, it changes the hero's situation or decides the ending). Accept any event that is really in the story, with a supported reason."
+        },
+        {
+            "n": 20,
+            "text": "STORY: What lesson does the story teach the reader? Explain your answer in one or two sentences.",
+            "options": [],
+            "answer": null,
+            "why": "",
+            "scored": false,
+            "type": "open",
+            "marks": 1,
+            "section": "B. Reading",
+            "modelAnswer": "A full-mark answer states a value or lesson the story conveys (courage, honesty, friendship, patience, the result of greed ...) and links it to what happens in the story. This question tests critical thinking: the lesson must be justified, not only named."
+        },
+        {
+            "n": 21,
             "text": "Rewrite the sentence using the word in brackets to give the same meaning: «Nour is fond of reading.» (likes)",
             "options": [],
             "answer": null,
@@ -285,7 +321,7 @@ export const paper: ModelPaper = {
             "section": "C. Writing"
         },
         {
-            "n": 19,
+            "n": 22,
             "text": "Rewrite the sentence using the word in brackets to give the same meaning: «Nour reads a book every month.» (How often)",
             "options": [],
             "answer": null,
@@ -297,7 +333,7 @@ export const paper: ModelPaper = {
             "section": "C. Writing"
         },
         {
-            "n": 20,
+            "n": 23,
             "text": "Rewrite the sentence using the word in brackets to give the same meaning: «Nour reads books about medicine. She wants to be a doctor.» (because)",
             "options": [],
             "answer": null,
@@ -309,7 +345,7 @@ export const paper: ModelPaper = {
             "section": "C. Writing"
         },
         {
-            "n": 21,
+            "n": 24,
             "text": "Rewrite the sentence using the word in brackets to give the same meaning: «Nour's text was long. It was interesting.» (but)",
             "options": [],
             "answer": null,
@@ -321,7 +357,7 @@ export const paper: ModelPaper = {
             "section": "C. Writing"
         },
         {
-            "n": 22,
+            "n": 25,
             "text": "Complete exchange (1) in the dialogue with the suitable question.",
             "options": [],
             "answer": null,
@@ -335,7 +371,7 @@ export const paper: ModelPaper = {
             "section": "C. Writing"
         },
         {
-            "n": 23,
+            "n": 26,
             "text": "Complete exchange (2) in the dialogue with the suitable question.",
             "options": [],
             "answer": null,
@@ -349,7 +385,7 @@ export const paper: ModelPaper = {
             "section": "C. Writing"
         },
         {
-            "n": 24,
+            "n": 27,
             "text": "Complete exchange (3) in the dialogue with the suitable response.",
             "options": [],
             "answer": null,
@@ -363,7 +399,7 @@ export const paper: ModelPaper = {
             "section": "C. Writing"
         },
         {
-            "n": 25,
+            "n": 28,
             "text": "Write a text of not less than NINETY (90) words about «My learning habits». Write about when and where you study, what you do to learn new words, and the person who helps you.",
             "options": [],
             "answer": null,

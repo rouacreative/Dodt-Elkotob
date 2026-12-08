@@ -11751,6 +11751,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1633",
+            "image": "/figs/math2p-t1-p87-q1633-median-triangle.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٤: متوسطات المثلث",
             "topic": "تقييم الدرس",
@@ -11799,19 +11800,20 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1636",
+            "image": "/figs/math2p-t1-p88-q1636-medians.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٤: متوسطات المثلث",
             "topic": "تقييم الدرس",
             "level": "صعب",
-            "text": "في الشكل: CF و AD متوسطان في المثلث ABC، و AF = x + ١، و FD = x، و DC = ٢x − ٥، فإن FB =",
+            "text": "في الشكل: CF و AD متوسطان في المثلث ABC، و AF = (x − ١) سم، و BD = (٢x − ٥) سم، و DC = x سم، فإن FB =",
             "options": [
                 "٥ سم",
                 "٤ سم",
                 "٧ سم",
                 "٦ سم"
             ],
-            "answer": 3,
-            "explain": "FD = DC لأن D منتصف BC ومنها x = ٥."
+            "answer": 1,
+            "explain": "BD = DC لأن D منتصف BC، ومنها ٢x − ٥ = x أي x = ٥. و AF = x − ١ = ٤ سم، وبما أن F منتصف AB فإن FB = AF = ٤ سم."
         },
         {
             "id": "math2p-1637",
