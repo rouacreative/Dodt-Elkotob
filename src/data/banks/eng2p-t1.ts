@@ -8759,7 +8759,7 @@ export const bank: Bank = {
                 "populations"
             ],
             "answer": 0,
-            "explain": "من تدريب الكتابة: بيشتري تذكارات (souvenirs) وحرف تقليدية ياخدها معاه. (ص٨٢)"
+            "explain": "من تدريب الكتابة: بيشتري تذكارات (souvenirs) وحرف تقليدية ياخدها معاه. (ص٨٣)"
         },
         {
             "id": "eng2p-1001",
@@ -8775,7 +8775,7 @@ export const bank: Bank = {
                 "souvenirs"
             ],
             "answer": 1,
-            "explain": "من تدريب الكتابة: كنوز مصر المخفية (hidden treasures). (ص٨٢)"
+            "explain": "من تدريب الكتابة: كنوز مصر المخفية (hidden treasures). (ص٨٣)"
         },
         {
             "id": "eng2p-1002",
@@ -8791,7 +8791,7 @@ export const bank: Bank = {
                 "The Temple of Horus"
             ],
             "answer": 1,
-            "explain": "البوست بيقول: The first landmark I visited was the Giza Pyramids. (ص٨٢)"
+            "explain": "البوست بيقول: The first landmark I visited was the Giza Pyramids. (ص٨٣)"
         },
         {
             "id": "eng2p-1003",
@@ -8903,7 +8903,7 @@ export const bank: Bank = {
                 "At the airport"
             ],
             "answer": 1,
-            "explain": "البوست بيقول إنه اشترى التذكارات من سوق خان الخليلي. (ص٨٢)"
+            "explain": "البوست بيقول إنه اشترى التذكارات من سوق خان الخليلي. (ص٨٣)"
         },
         {
             "id": "eng2p-1010",
@@ -8919,7 +8919,7 @@ export const bank: Bank = {
                 "show it to other people"
             ],
             "answer": 0,
-            "explain": "النص بيقول إن أول خطوة إنك تلاقي مشكلة، وبعدها تفكر في طرق لحلها. (ص٨٧)"
+            "explain": "النص بيقول إن أول خطوة إنك تلاقي مشكلة، وبعدها تفكر في طرق لحلها. (ص٨٨)"
         },
         {
             "id": "eng2p-1011",
@@ -9015,7 +9015,7 @@ export const bank: Bank = {
                 "version"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: complex يعني حاجة ليها أجزاء كتير وصعب فهمها. (ص٨٨)"
+            "explain": "من تدريب المفردات: complex يعني حاجة ليها أجزاء كتير وصعب فهمها. (ص٨٩)"
         },
         {
             "id": "eng2p-1017",
@@ -9047,7 +9047,7 @@ export const bank: Bank = {
                 "impact"
             ],
             "answer": 0,
-            "explain": "من تدريب المفردات: version هي صورة معينة من حاجة مختلفة عن غيرها من نفس النوع. (ص٨٨)"
+            "explain": "من تدريب المفردات: version هي صورة معينة من حاجة مختلفة عن غيرها من نفس النوع. (ص٨٩)"
         },
         {
             "id": "eng2p-1019",
@@ -9063,7 +9063,7 @@ export const bank: Bank = {
                 "If + present perfect, will + infinitive"
             ],
             "answer": 0,
-            "explain": "من صندوق Tip: First conditional = If + present simple, will + infinitive. (ص٩٠)"
+            "explain": "من صندوق Tip: First conditional = If + present simple, will + infinitive. (ص٩١)"
         },
         {
             "id": "eng2p-1020",
@@ -9079,7 +9079,7 @@ export const bank: Bank = {
                 "If + would, will + infinitive"
             ],
             "answer": 1,
-            "explain": "من صندوق Tip: Second conditional = If + past simple, would + infinitive. (ص٩٠)"
+            "explain": "من صندوق Tip: Second conditional = If + past simple, would + infinitive. (ص٩١)"
         },
         {
             "id": "eng2p-1021",
@@ -9095,7 +9095,7 @@ export const bank: Bank = {
                 "habits in the present"
             ],
             "answer": 2,
-            "explain": "صندوق Tip بيقول إن الـfirst conditional للحالات الحقيقية أو الممكنة في المستقبل زي If it rains, we will stay home. (ص٩٠)"
+            "explain": "صندوق Tip بيقول إن الـfirst conditional للحالات الحقيقية أو الممكنة في المستقبل زي If it rains, we will stay home. (ص٩١)"
         },
         {
             "id": "eng2p-1022",
@@ -9111,7 +9111,7 @@ export const bank: Bank = {
                 "the present perfect"
             ],
             "answer": 1,
-            "explain": "صندوق Tip بيقول إن الحالات الخيالية أو غير الحقيقية بتيجي في الـsecond conditional زي If I had wings, I would fly. (ص٩٠)"
+            "explain": "صندوق Tip بيقول إن الحالات الخيالية أو غير الحقيقية بتيجي في الـsecond conditional زي If I had wings, I would fly. (ص٩١)"
         },
         {
             "id": "eng2p-1023",
@@ -9127,7 +9127,7 @@ export const bank: Bank = {
                 "There is no mistake"
             ],
             "answer": 0,
-            "explain": "من تدريب الدرس: بعد if في الشرط الأول بنستخدم المضارع البسيط، فالصح If it rains tomorrow. (ص٩٠)"
+            "explain": "من تدريب الدرس: بعد if في الشرط الأول بنستخدم المضارع البسيط، فالصح If it rains tomorrow. (ص٩١)"
         },
         {
             "id": "eng2p-1024",
@@ -9143,7 +9143,7 @@ export const bank: Bank = {
                 "\"hard\" should be \"hardly\""
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: مع she بنضيف s للفعل في المضارع البسيط، فالصح If she studies hard. (ص٩٠)"
+            "explain": "من تدريب الدرس: مع she بنضيف s للفعل في المضارع البسيط، فالصح If she studies hard. (ص٩١)"
         },
         {
             "id": "eng2p-1025",
@@ -9159,7 +9159,7 @@ export const bank: Bank = {
                 "I would have finished faster"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: الحالة حقيقية وممكنة فبنستخدم الأول: will finish. (ص٩٠)"
+            "explain": "من تدريب الدرس: الحالة حقيقية وممكنة فبنستخدم الأول: will finish. (ص٩١)"
         },
         {
             "id": "eng2p-1026",
@@ -9175,7 +9175,7 @@ export const bank: Bank = {
                 "would have played"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: الشرط الأول: If + present simple, will + infinitive، فـ will play. (ص٩٠)"
+            "explain": "من تدريب الدرس: الشرط الأول: If + present simple, will + infinitive، فـ will play. (ص٩١)"
         },
         {
             "id": "eng2p-1027",
@@ -9191,7 +9191,7 @@ export const bank: Bank = {
                 "the present perfect"
             ],
             "answer": 0,
-            "explain": "من صندوق Tip: في التاني بنستخدم past simple بعد if زي If I had wings. (ص٩٠)"
+            "explain": "من صندوق Tip: في التاني بنستخدم past simple بعد if زي If I had wings. (ص٩١)"
         },
         {
             "id": "eng2p-1028",
@@ -9207,7 +9207,7 @@ export const bank: Bank = {
                 "Mahmoud Mokhtar, a sculptor"
             ],
             "answer": 1,
-            "explain": "النص كله عن هاني عازر، المهندس المصري الشهير. (ص٩١)"
+            "explain": "النص كله عن هاني عازر، المهندس المصري الشهير. (ص٩٢)"
         },
         {
             "id": "eng2p-1029",
@@ -9223,7 +9223,7 @@ export const bank: Bank = {
                 "In Alexandria, Egypt"
             ],
             "answer": 2,
-            "explain": "النص بيقول إنه اتولد في طنطا في مصر وبعدين انتقل لألمانيا. (ص٩١)"
+            "explain": "النص بيقول إنه اتولد في طنطا في مصر وبعدين انتقل لألمانيا. (ص٩٢)"
         },
         {
             "id": "eng2p-1030",
@@ -9239,7 +9239,7 @@ export const bank: Bank = {
                 "He was a biomedical engineer there"
             ],
             "answer": 1,
-            "explain": "النص بيقول إنه اشتغل chief engineer لمحطة برلين الرئيسية. (ص٩١)"
+            "explain": "النص بيقول إنه اشتغل chief engineer لمحطة برلين الرئيسية. (ص٩٢)"
         },
         {
             "id": "eng2p-1031",
@@ -9255,7 +9255,7 @@ export const bank: Bank = {
                 "the smallest stations in the world"
             ],
             "answer": 0,
-            "explain": "النص بيوصف محطة برلين الرئيسية بأنها واحدة من أكبر محطات القطر في أوروبا. (ص٩١)"
+            "explain": "النص بيوصف محطة برلين الرئيسية بأنها واحدة من أكبر محطات القطر في أوروبا. (ص٩٢)"
         },
         {
             "id": "eng2p-1032",
@@ -9271,7 +9271,7 @@ export const bank: Bank = {
                 "A train driver"
             ],
             "answer": 1,
-            "explain": "النص بيقول إن قريبه بيشتغل biomedical engineer. (ص٩١)"
+            "explain": "النص بيقول إن قريبه بيشتغل biomedical engineer. (ص٩٢)"
         },
         {
             "id": "eng2p-1033",
@@ -9287,7 +9287,7 @@ export const bank: Bank = {
                 "Paints and brushes"
             ],
             "answer": 2,
-            "explain": "النص بيقول إنهم بيستخدموا أدوات خاصة زي الحساسات (sensors) لمساعدة المرضى. (ص٩١)"
+            "explain": "النص بيقول إنهم بيستخدموا أدوات خاصة زي الحساسات (sensors) لمساعدة المرضى. (ص٩٢)"
         },
         {
             "id": "eng2p-1034",
@@ -9303,7 +9303,7 @@ export const bank: Bank = {
                 "buying train tickets"
             ],
             "answer": 3,
-            "explain": "النص بيقول إن الحساسات بتساعد اللي عندهم ضعف في السمع أو صعوبة في الحركة. (ص٩١)"
+            "explain": "النص بيقول إن الحساسات بتساعد اللي عندهم ضعف في السمع أو صعوبة في الحركة. (ص٩٢)"
         },
         {
             "id": "eng2p-1035",
@@ -9319,7 +9319,7 @@ export const bank: Bank = {
                 "Because he writes children's books"
             ],
             "answer": 0,
-            "explain": "النص بيقول إنه قدوة لأنه بيدعم العلم والمخترعين الشباب في مصر والعالم. (ص٩١)"
+            "explain": "النص بيقول إنه قدوة لأنه بيدعم العلم والمخترعين الشباب في مصر والعالم. (ص٩٢)"
         },
         {
             "id": "eng2p-1036",
@@ -9335,7 +9335,7 @@ export const bank: Bank = {
                 "inventor"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: هاني عازر مهندس مصري مشهور (engineer). (ص٩١)"
+            "explain": "من تدريب المفردات: هاني عازر مهندس مصري مشهور (engineer). (ص٩٢)"
         },
         {
             "id": "eng2p-1037",
@@ -9351,7 +9351,7 @@ export const bank: Bank = {
                 "chiefs"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: الأدوات اللي بيستخدموها هي الحساسات (sensors). (ص٩١)"
+            "explain": "من تدريب المفردات: الأدوات اللي بيستخدموها هي الحساسات (sensors). (ص٩٢)"
         },
         {
             "id": "eng2p-1038",
@@ -9367,7 +9367,7 @@ export const bank: Bank = {
                 "map"
             ],
             "answer": 0,
-            "explain": "من أسئلة القصة: هم اتفقوا إن صداقتهم بقت أقوى بعد المغامرة. (ص٩٣)"
+            "explain": "من أسئلة القصة: هم اتفقوا إن صداقتهم بقت أقوى بعد المغامرة. (ص٩٤)"
         },
         {
             "id": "eng2p-1039",
@@ -9431,7 +9431,7 @@ export const bank: Bank = {
                 "drawing the best maps"
             ],
             "answer": 0,
-            "explain": "هاني حدد معنى القيادة الحقيقي: الاهتمام بالآخرين ومساعدتهم على النجاح. (ص٩٢)"
+            "explain": "هاني حدد معنى القيادة الحقيقي: الاهتمام بالآخرين ومساعدتهم على النجاح. (ص٩٣)"
         },
         {
             "id": "eng2p-1043",
@@ -9447,7 +9447,7 @@ export const bank: Bank = {
                 "It is not important for teamwork"
             ],
             "answer": 1,
-            "explain": "مالك ضاف إن الإبداع بيخلي كل مغامرة أمتع. (ص٩٢)"
+            "explain": "مالك ضاف إن الإبداع بيخلي كل مغامرة أمتع. (ص٩٣)"
         },
         {
             "id": "eng2p-1044",
@@ -9495,7 +9495,7 @@ export const bank: Bank = {
                 "Avoid adventures"
             ],
             "answer": 0,
-            "explain": "الأصدقاء الأربعة دايمًا بيفكّروا غيرهم إنهم يقدّروا الحرية ويحترموا ويخلّوا إبداعهم يقودهم. (ص٩٢)"
+            "explain": "الأصدقاء الأربعة دايمًا بيفكّروا غيرهم إنهم يقدّروا الحرية ويحترموا ويخلّوا إبداعهم يقودهم. (ص٩٣)"
         },
         {
             "id": "eng2p-1047",
@@ -9511,7 +9511,7 @@ export const bank: Bank = {
                 "Different, but connected"
             ],
             "answer": 1,
-            "explain": "عنوان الفصل التالت هو Teamwork. (ص٩٢)"
+            "explain": "عنوان الفصل التالت هو Teamwork. (ص٩٣)"
         },
         {
             "id": "eng2p-1048",
@@ -9543,7 +9543,7 @@ export const bank: Bank = {
                 "A singing competition"
             ],
             "answer": 3,
-            "explain": "زينة سألت عن مسابقة الطلبة للمخترعين الشباب اللي المدرسة قالت عليها. (ص٩٤)"
+            "explain": "زينة سألت عن مسابقة الطلبة للمخترعين الشباب اللي المدرسة قالت عليها. (ص١٠٦)"
         },
         {
             "id": "eng2p-1050",
@@ -9575,7 +9575,7 @@ export const bank: Bank = {
                 "A robot that talks"
             ],
             "answer": 1,
-            "explain": "زينة قالت إن طالبة عملت جهاز لتوفير المية السنة اللي فاتت. (ص٩٤)"
+            "explain": "زينة قالت إن طالبة عملت جهاز لتوفير المية السنة اللي فاتت. (ص٩٥)"
         },
         {
             "id": "eng2p-1052",
@@ -9607,7 +9607,7 @@ export const bank: Bank = {
                 "A new school bag"
             ],
             "answer": 3,
-            "explain": "لينا قالت إنها لو كان عندها وقت أكتر كانت هتصمم شنطة تعمل بالطاقة الشمسية. (ص٩٤)"
+            "explain": "لينا قالت إنها لو كان عندها وقت أكتر كانت هتصمم شنطة تعمل بالطاقة الشمسية. (ص٩٦)"
         },
         {
             "id": "eng2p-1054",
@@ -9623,7 +9623,7 @@ export const bank: Bank = {
                 "Watching a film"
             ],
             "answer": 0,
-            "explain": "زينة اقترحت إنهم لو بنوا موديل بسيط يقدروا يختبروا إزاي بيشتغل. (ص٩٤)"
+            "explain": "زينة اقترحت إنهم لو بنوا موديل بسيط يقدروا يختبروا إزاي بيشتغل. (ص٨٨)"
         },
         {
             "id": "eng2p-1055",
@@ -9639,7 +9639,7 @@ export const bank: Bank = {
                 "A bigger classroom"
             ],
             "answer": 1,
-            "explain": "لينا قالت إنهم لو خدوا رأي صادق (honest feedback) هيعرفوا يحسّنوا الفكرة. (ص٩٤)"
+            "explain": "لينا قالت إنهم لو خدوا رأي صادق (honest feedback) هيعرفوا يحسّنوا الفكرة. (ص٩٥)"
         },
         {
             "id": "eng2p-1056",
@@ -9687,7 +9687,7 @@ export const bank: Bank = {
                 "speak much faster"
             ],
             "answer": 0,
-            "explain": "نصيحة المحادثة: جمل if بتساعدك تعرض أفكارك الإبداعية من غير ما تبان مباشر أو قاطع. (ص٩٤)"
+            "explain": "نصيحة المحادثة: جمل if بتساعدك تعرض أفكارك الإبداعية من غير ما تبان مباشر أو قاطع. (ص٩٥)"
         },
         {
             "id": "eng2p-1059",
@@ -9703,7 +9703,7 @@ export const bank: Bank = {
                 "the past perfect"
             ],
             "answer": 1,
-            "explain": "المثال فيه if + past simple (had) + could، وده الـsecond conditional اللي بيستخدم للحالات الخيالية. (ص٩٤)"
+            "explain": "المثال فيه if + past simple (had) + could، وده الـsecond conditional اللي بيستخدم للحالات الخيالية. (ص٩١)"
         },
         {
             "id": "eng2p-1060",
@@ -9719,7 +9719,7 @@ export const bank: Bank = {
                 "change the project"
             ],
             "answer": 0,
-            "explain": "الطالب A قال: If we brainstorm before the deadline, we might finish in time. (ص٩٥)"
+            "explain": "الطالب A قال: If we brainstorm before the deadline, we might finish in time. (ص٩٦)"
         },
         {
             "id": "eng2p-1061",
@@ -9735,7 +9735,7 @@ export const bank: Bank = {
                 "give it to the teacher"
             ],
             "answer": 1,
-            "explain": "الطالب B قال: If your model works, we could show it at school. (ص٩٥)"
+            "explain": "الطالب B قال: If your model works, we could show it at school. (ص٩٦)"
         },
         {
             "id": "eng2p-1062",
@@ -9751,7 +9751,7 @@ export const bank: Bank = {
                 "A longer holiday"
             ],
             "answer": 1,
-            "explain": "الطالب A قال إن الناس لو ادّوهم ملاحظات مفيدة (helpful feedback) هيعرفوا يحسّنوا الاختراع. (ص٩٥)"
+            "explain": "الطالب A قال إن الناس لو ادّوهم ملاحظات مفيدة (helpful feedback) هيعرفوا يحسّنوا الاختراع. (ص٩٦)"
         },
         {
             "id": "eng2p-1063",
@@ -9767,7 +9767,7 @@ export const bank: Bank = {
                 "Innovation needs a lot of money"
             ],
             "answer": 3,
-            "explain": "الطالب A ختم: الأفكار الصغيرة ممكن تعمل فرق كبير. (ص٩٥)"
+            "explain": "الطالب A ختم: الأفكار الصغيرة ممكن تعمل فرق كبير. (ص٩٦)"
         },
         {
             "id": "eng2p-1064",
@@ -9783,7 +9783,7 @@ export const bank: Bank = {
                 "feedback"
             ],
             "answer": 0,
-            "explain": "من تدريب المفردات: أسماء بتصمم مضخة مية موفّرة للمية (water saving) للمزارع في المناطق الجافة. (ص٩٥)"
+            "explain": "من تدريب المفردات: أسماء بتصمم مضخة مية موفّرة للمية (water saving) للمزارع في المناطق الجافة. (ص٩٦)"
         },
         {
             "id": "eng2p-1065",
@@ -9799,7 +9799,7 @@ export const bank: Bank = {
                 "honor"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: لو طلعت بتصميم كويس (come up with) هيقدر يساعد مجتمعات محتاجة. (ص٩٥)"
+            "explain": "من تدريب المفردات: لو طلعت بتصميم كويس (come up with) هيقدر يساعد مجتمعات محتاجة. (ص٩٦)"
         },
         {
             "id": "eng2p-1066",
@@ -9815,7 +9815,7 @@ export const bank: Bank = {
                 "get feedback"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: عايزة تعمل فرق (make a difference) بتوفير المية والطاقة. (ص٩٥)"
+            "explain": "من تدريب المفردات: عايزة تعمل فرق (make a difference) بتوفير المية والطاقة. (ص٩٦)"
         },
         {
             "id": "eng2p-1067",
@@ -9831,7 +9831,7 @@ export const bank: Bank = {
                 "deadline"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: النظام اللي بيعمل بالطاقة الشمسية (solar-powered). (ص٩٥)"
+            "explain": "من تدريب المفردات: النظام اللي بيعمل بالطاقة الشمسية (solar-powered). (ص٩٦)"
         },
         {
             "id": "eng2p-1068",
@@ -9847,7 +9847,7 @@ export const bank: Bank = {
                 "enemy"
             ],
             "answer": 0,
-            "explain": "من تدريب المفردات: محتاجة تاخد ملاحظات (feedback) من مدرسة العلوم قبل الموديل النهائي. (ص٩٥)"
+            "explain": "من تدريب المفردات: محتاجة تاخد ملاحظات (feedback) من مدرسة العلوم قبل الموديل النهائي. (ص٩٦)"
         },
         {
             "id": "eng2p-1069",
@@ -9863,7 +9863,7 @@ export const bank: Bank = {
                 "pump"
             ],
             "answer": 1,
-            "explain": "من تدريب المفردات: لو مش نظّمت وقتك ممكن تفوّت الموعد النهائي (deadline). (ص٩٥)"
+            "explain": "من تدريب المفردات: لو مش نظّمت وقتك ممكن تفوّت الموعد النهائي (deadline). (ص٩٦)"
         },
         {
             "id": "eng2p-1070",
@@ -9879,7 +9879,7 @@ export const bank: Bank = {
                 "A robot for the science fair"
             ],
             "answer": 2,
-            "explain": "أسماء قالت إنها بتصمم مضخة مية موفرة للمية للمزارع في المناطق الجافة. (ص٩٥)"
+            "explain": "أسماء قالت إنها بتصمم مضخة مية موفرة للمية للمزارع في المناطق الجافة. (ص٩٦)"
         },
         {
             "id": "eng2p-1071",
@@ -9911,7 +9911,7 @@ export const bank: Bank = {
                 "A scientist who won the Nobel Prize"
             ],
             "answer": 0,
-            "explain": "النص بيقول إنه كان جندي نوبي شجاع في الجيش المصري. (ص٩٦)"
+            "explain": "النص بيقول إنه كان جندي نوبي شجاع في الجيش المصري. (ص٩٧)"
         },
         {
             "id": "eng2p-1073",
@@ -9927,7 +9927,7 @@ export const bank: Bank = {
                 "Teaching Nubian to all soldiers"
             ],
             "answer": 1,
-            "explain": "في ١٩٧٣ اقترح استخدام اللغة النوبية كشيفرة سرية للجيش. (ص٩٦)"
+            "explain": "في ١٩٧٣ اقترح استخدام اللغة النوبية كشيفرة سرية للجيش. (ص٩٧)"
         },
         {
             "id": "eng2p-1074",
@@ -9943,7 +9943,7 @@ export const bank: Bank = {
                 "Because it was written in English"
             ],
             "answer": 2,
-            "explain": "فكرته كانت ذكية لأن النوبية لغة مش مكتوبة ويعرفها النوبيون بس. (ص٩٦)"
+            "explain": "فكرته كانت ذكية لأن النوبية لغة مش مكتوبة ويعرفها النوبيون بس. (ص١٠٤)"
         },
         {
             "id": "eng2p-1075",
@@ -9959,7 +9959,7 @@ export const bank: Bank = {
                 "Because the enemy had no radios"
             ],
             "answer": 3,
-            "explain": "العدو ما كانش يفهم اللغة النوبية، فكانت الرسايل بتوصل آمنة وسرية. (ص٩٦)"
+            "explain": "العدو ما كانش يفهم اللغة النوبية، فكانت الرسايل بتوصل آمنة وسرية. (ص٩٧)"
         },
         {
             "id": "eng2p-1076",
@@ -9975,7 +9975,7 @@ export const bank: Bank = {
                 "museum"
             ],
             "answer": 0,
-            "explain": "من تدريب الكتابة: كان جندي في الجيش المصري (army). (ص٩٦)"
+            "explain": "من تدريب الكتابة: كان جندي في الجيش المصري (army). (ص٩٧)"
         },
         {
             "id": "eng2p-1077",
@@ -9991,7 +9991,7 @@ export const bank: Bank = {
                 "honored"
             ],
             "answer": 1,
-            "explain": "من تدريب الكتابة: الفكرة كانت ذكية جدًا (very smart). (ص٩٦)"
+            "explain": "من تدريب الكتابة: الفكرة كانت ذكية جدًا (very smart). (ص٩٧)"
         },
         {
             "id": "eng2p-1078",
@@ -10023,7 +10023,7 @@ export const bank: Bank = {
                 "solar-powered"
             ],
             "answer": 1,
-            "explain": "من تدريب الكتابة: الجيش كان بيبعت الرسايل بأمان وسرية (secretly). (ص٩٦)"
+            "explain": "من تدريب الكتابة: الجيش كان بيبعت الرسايل بأمان وسرية (secretly). (ص٩٧)"
         },
         {
             "id": "eng2p-1080",
@@ -10039,7 +10039,7 @@ export const bank: Bank = {
                 "make a difference"
             ],
             "answer": 0,
-            "explain": "من تدريب الكتابة: الرئيس كرّم (honored) إدريس بوسام نجمة سيناء. (ص٩٦)"
+            "explain": "من تدريب الكتابة: الرئيس كرّم (honored) إدريس بوسام نجمة سيناء. (ص٩٧)"
         },
         {
             "id": "eng2p-1081",
@@ -10055,7 +10055,7 @@ export const bank: Bank = {
                 "feedback"
             ],
             "answer": 1,
-            "explain": "من تدريب الكتابة: كرّموه لدوره الكبير في الانتصار (victory). (ص٩٦)"
+            "explain": "من تدريب الكتابة: كرّموه لدوره الكبير في الانتصار (victory). (ص٩٧)"
         },
         {
             "id": "eng2p-1082",
@@ -10071,7 +10071,7 @@ export const bank: Bank = {
                 "In 2007"
             ],
             "answer": 2,
-            "explain": "النص بيقول إن التكريم كان سنة ٢٠١٧. (ص٩٦)"
+            "explain": "النص بيقول إن التكريم كان سنة ٢٠١٧. (ص٩٧)"
         },
         {
             "id": "eng2p-1083",
@@ -10103,7 +10103,7 @@ export const bank: Bank = {
                 "To write a shopping list"
             ],
             "answer": 0,
-            "explain": "الـYour Task بيطلب سيرة ذاتية من ٩٠ لـ١٠٠ كلمة عن القدوة بتاعتك. (ص٩٦)"
+            "explain": "الـYour Task بيطلب سيرة ذاتية من ٩٠ لـ١٠٠ كلمة عن القدوة بتاعتك. (ص٩٧)"
         }
     ]
 };
