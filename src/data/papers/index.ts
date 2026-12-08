@@ -519,8 +519,44 @@ const RAW: ModelPaper[] = [
     p223,
     p222,
     p221,
+    p257,
+    p258,
+    p259,
+    p260,
+    p261,
+    p262,
+    p263,
+    p264,
+    p265,
+    p300,
+    p301,
+    p302,
+    p303,
+    p304,
+    p305,
+    p306,
+    p307,
+    p320,
 ];
 
+import { paper as p257 } from './prep-3--arabic--spec-paper-2';
+import { paper as p258 } from './prep-3--christian-religion--spec-paper-2';
+import { paper as p259 } from './prep-3--english--spec-paper-2';
+import { paper as p260 } from './prep-3--french-1--spec-paper-2';
+import { paper as p261 } from './prep-3--french-2--spec-paper-2';
+import { paper as p262 } from './prep-3--islamic-religion--spec-paper-2';
+import { paper as p263 } from './prep-3--math--spec-paper-2';
+import { paper as p264 } from './prep-3--science--spec-paper-2';
+import { paper as p265 } from './prep-3--social-studies--spec-paper-2';
+import { paper as p300, images as i300 } from './prep-3--english-2--spec-paper-1';
+import { paper as p301, images as i301 } from './prep-3--english-2--spec-paper-2';
+import { paper as p302 } from './prep-2--english--spec-paper-2';
+import { paper as p303 } from './prep-2--french-1--spec-paper-2';
+import { paper as p304 } from './prep-2--french-2--spec-paper-2';
+import { paper as p305 } from './prep-2--german-2--spec-paper-2';
+import { paper as p306 } from './prep-2--italian--spec-paper-2';
+import { paper as p307 } from './prep-2--spanish-2--spec-paper-2';
+import { paper as p320 } from './prep-3--industry-skills--spec-paper-2';
 export const MODEL_IMAGES: Record<string, string> = {
     ...i0,
     ...i1,
@@ -547,6 +583,8 @@ export const MODEL_IMAGES: Record<string, string> = {
     ...i176,
     ...i186,
     ...i221,
+    ...i300,
+    ...i301,
 };
 
 // الزمن وتوزيع الدرجات من ترويسة كل ورقة، بتتضاف على الورقة وقت التحميل.
