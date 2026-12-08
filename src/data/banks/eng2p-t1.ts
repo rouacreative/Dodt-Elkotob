@@ -4934,7 +4934,7 @@ export const bank: Bank = {
                 "privacy",
                 "trace"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "رودي بيقول إن اللي بيبان عنه أونلاين هو الـaccount بتاعه على السوشيال ميديا واللي بينشره. (ص٣٦)"
         },
         {
@@ -6230,7 +6230,7 @@ export const bank: Bank = {
                 "To be honest",
                 "I agree"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الأب قال I don't expect that، وبعدها أكد إن المهم إنها ما تخافش. (ص٥٠)"
         },
         {
