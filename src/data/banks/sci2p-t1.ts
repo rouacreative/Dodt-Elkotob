@@ -5278,6 +5278,7 @@ export const bank: Bank = {
         },
         {
             id: "sci2p-1230",
+            image: "/figs/sci2p-p63-q1230-protein.png",
             unit: "الوحدة الثانية: المادة والتفاعلات الكيميائية",
             lesson: "الدرس الثالث: كيمياء التغذية",
             topic: "تقييم الدرس",
@@ -6030,6 +6031,7 @@ export const bank: Bank = {
         },
         {
             id: "sci2p-1277",
+            image: "/figs/sci2p-p72-q1277-temp-graph.png",
             unit: "الوحدة الثالثة: تدفق الطاقة في عمليتي البناء الضوئي والتنفس الخلوي",
             lesson: "الدرس الأول: عملية البناء الضوئي",
             topic: "العوامل المؤثرة",
@@ -6046,6 +6048,7 @@ export const bank: Bank = {
         },
         {
             id: "sci2p-1278",
+            image: "/figs/sci2p-p72-q1278-co2-graph.png",
             unit: "الوحدة الثالثة: تدفق الطاقة في عمليتي البناء الضوئي والتنفس الخلوي",
             lesson: "الدرس الأول: عملية البناء الضوئي",
             topic: "العوامل المؤثرة",
@@ -6062,6 +6065,7 @@ export const bank: Bank = {
         },
         {
             id: "sci2p-1279",
+            image: "/figs/sci2p-p72-q1279-light-graph.png",
             unit: "الوحدة الثالثة: تدفق الطاقة في عمليتي البناء الضوئي والتنفس الخلوي",
             lesson: "الدرس الأول: عملية البناء الضوئي",
             topic: "العوامل المؤثرة",
@@ -8718,6 +8722,7 @@ export const bank: Bank = {
         },
         {
             id: "sci2p-1445",
+            image: "/figs/sci2p-p97-q1445-minerals.png",
             unit: "الوحدة الرابعة: العمليات الجيولوجية",
             lesson: "الدرس الثاني: تكوين المعادن والتربة",
             topic: "تقييم الدرس",
