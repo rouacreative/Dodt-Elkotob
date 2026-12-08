@@ -4129,6 +4129,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-3009",
+            image: "/figs/math1s-t1-p68-talis-theorem.png",
             unit: "الوحدة الثالثة: نظريات التناسب في المثلث",
             lesson: "الدرس الأول: المستقيمات المتوازية والأجزاء المتناسبة",
             topic: "نظرية ٢ (تاليس)",
