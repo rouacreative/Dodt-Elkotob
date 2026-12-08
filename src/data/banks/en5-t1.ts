@@ -11,6 +11,7 @@ export const bank: Bank = {
     "questions": [
         {
             "id": "en5-901",
+            "page": "١٠",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 1: Where Life Flows",
             "topic": "Reading",
@@ -27,6 +28,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-902",
+            "page": "٩",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 1: Where Life Flows",
             "topic": "Reading",
@@ -59,6 +61,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-904",
+            "page": "١١",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 2: Food in the Hot Desert",
             "topic": "Reading",
@@ -171,6 +174,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-911",
+            "page": "١٣",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 3: Story Time",
             "topic": "Vocabulary",
@@ -187,6 +191,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-912",
+            "page": "١٤",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 3: Story Time",
             "topic": "Reading",
@@ -203,6 +208,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-913",
+            "page": "١٥",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 3: Story Time",
             "topic": "Reading",
@@ -235,6 +241,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-915",
+            "page": "١٧",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 4: Writing",
             "topic": "Writing: recipe",
@@ -251,6 +258,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-916",
+            "page": "١٧",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 4: Writing",
             "topic": "Writing: recipe",
@@ -283,6 +291,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-918",
+            "page": "٢٨",
             "unit": "Unit 2: My Healthy Body",
             "lesson": "Lesson 2: My Habits: Then and Now",
             "topic": "Reading",
@@ -299,6 +308,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-919",
+            "page": "٣٠",
             "unit": "Unit 2: My Healthy Body",
             "lesson": "Lesson 2: My Habits: Then and Now",
             "topic": "Grammar: a/an/some/any",
@@ -363,6 +373,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-923",
+            "page": "٣١",
             "unit": "Unit 2: My Healthy Body",
             "lesson": "Lesson 3: Heart and Blood",
             "topic": "Reading",
@@ -379,6 +390,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-924",
+            "page": "٣١",
             "unit": "Unit 2: My Healthy Body",
             "lesson": "Lesson 3: Heart and Blood",
             "topic": "Reading",
@@ -427,6 +439,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-927",
+            "page": "٧٩",
             "unit": "Unit 5: Our World, Our Resources",
             "lesson": "Lesson 1: Treasures of Egypt",
             "topic": "Reading",
@@ -443,6 +456,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-928",
+            "page": "٧٩",
             "unit": "Unit 5: Our World, Our Resources",
             "lesson": "Lesson 1: Treasures of Egypt",
             "topic": "Reading",
@@ -507,6 +521,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-932",
+            "page": "٤٢",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: Weather Wonders and Warnings!",
             "topic": "مفردات الطقس المتطرف",
@@ -539,6 +554,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-934",
+            "page": "٤٢",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: Weather Wonders and Warnings!",
             "topic": "مفردات الطقس المتطرف",
@@ -555,6 +571,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-935",
+            "page": "٤٢",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: Weather Wonders and Warnings!",
             "topic": "مفردات الطقس المتطرف",
@@ -587,6 +604,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-937",
+            "page": "٤٣",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "قراءة: الطقس المتطرف",
@@ -603,6 +621,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-938",
+            "page": "٤٣",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "قراءة: الطقس المتطرف",
@@ -619,6 +638,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-939",
+            "page": "٤٣",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "قراءة: الطقس المتطرف",
@@ -635,6 +655,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-940",
+            "page": "٤٣",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "قراءة: الطقس المتطرف",
@@ -651,6 +672,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-941",
+            "page": "٤٤",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "مفردات: كلمات في السياق",
@@ -667,6 +689,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-942",
+            "page": "٥٠",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
@@ -683,6 +706,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-943",
+            "page": "٤٩",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
@@ -699,6 +723,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-944",
+            "page": "٤٩",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
@@ -715,6 +740,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-945",
+            "page": "٤٩",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
@@ -731,6 +757,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-946",
+            "page": "٥٠",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
@@ -747,6 +774,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-947",
+            "page": "٥٠",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
@@ -843,6 +871,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-953",
+            "page": "٦٢",
             "unit": "Unit 4: My Community",
             "lesson": "Lesson 1: Places in Our Community",
             "topic": "أماكن في المجتمع",
@@ -859,6 +888,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-954",
+            "page": "٦٢",
             "unit": "Unit 4: My Community",
             "lesson": "Lesson 1: Places in Our Community",
             "topic": "أماكن في المجتمع",
@@ -875,6 +905,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-955",
+            "page": "٦٣",
             "unit": "Unit 4: My Community",
             "lesson": "Lesson 1: Let's Go Out!",
             "topic": "قراءة: حوار",
@@ -891,6 +922,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-956",
+            "page": "٦٣",
             "unit": "Unit 4: My Community",
             "lesson": "Lesson 1: Let's Go Out!",
             "topic": "قراءة: حوار",
@@ -907,6 +939,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-957",
+            "page": "٦٣",
             "unit": "Unit 4: My Community",
             "lesson": "Lesson 1: Let's Go Out!",
             "topic": "قراءة: حوار",
@@ -923,6 +956,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-958",
+            "page": "٦٧",
             "unit": "Unit 4: My Community",
             "lesson": "Lesson 3: Prepositions of Time",
             "topic": "حروف الجر: الزمن",
@@ -939,6 +973,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-959",
+            "page": "٦٧",
             "unit": "Unit 4: My Community",
             "lesson": "Lesson 3: Prepositions of Time",
             "topic": "حروف الجر: الزمن",
@@ -955,6 +990,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-960",
+            "page": "٦٧",
             "unit": "Unit 4: My Community",
             "lesson": "Lesson 3: Prepositions of Time",
             "topic": "حروف الجر: الزمن",
@@ -1177,7 +1213,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الحوار بيقول إن أشجارًا كثيرة احترقت والحيوانات فقدت بيوتها (ص٤٣).",
-            "id": "en5-t1-974"
+            "id": "en5-t1-974",
+            "page": "٤٣"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1192,7 +1229,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في آخر الحوار دينا اقترحت إنهم يتعلموا أكتر عن إزاي يفضلوا آمنين ويساعدوا الكوكب (ص٤٣).",
-            "id": "en5-t1-975"
+            "id": "en5-t1-975",
+            "page": "١٠٢"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1207,7 +1245,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النار اللي بتحرق الأشجار اسمها wildfire (ص٤٤).",
-            "id": "en5-t1-976"
+            "id": "en5-t1-976",
+            "page": "٤٤"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1222,7 +1261,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "فترة الجو الحار جدًا اسمها heat wave (ص٤٤).",
-            "id": "en5-t1-977"
+            "id": "en5-t1-977",
+            "page": "٤٤"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1237,7 +1277,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الجفاف (drought) بيمنع الفلاحين من زراعة الطعام (ص٤٤).",
-            "id": "en5-t1-978"
+            "id": "en5-t1-978",
+            "page": "٤٤"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1252,7 +1293,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بنسمع الأخبار على الـ news (ص٤٤).",
-            "id": "en5-t1-979"
+            "id": "en5-t1-979",
+            "page": "٤٤"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1267,7 +1309,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفعل spread معناه انتشر، والنار انتشرت بسرعة (ص٤٤).",
-            "id": "en5-t1-980"
+            "id": "en5-t1-980",
+            "page": "٤٤"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1282,7 +1325,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "damaged يعني اتضرر، وده اللي حصل لبيت مدحت (ص٤٤).",
-            "id": "en5-t1-981"
+            "id": "en5-t1-981",
+            "page": "٤٤"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1297,7 +1341,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكوكب اللي عايشين عليه اسمه planet (ص٤٤).",
-            "id": "en5-t1-982"
+            "id": "en5-t1-982",
+            "page": "٤٤"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1327,7 +1372,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الحقيقة إن البركة كانت بتنشف في الصيف، فمفيش ماء كفاية (ص٥٠).",
-            "id": "en5-t1-984"
+            "id": "en5-t1-984",
+            "page": "٥٠"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1342,7 +1388,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الضفدعان قررا يدوروا على بيت جديد (home) (ص٥٠).",
-            "id": "en5-t1-985"
+            "id": "en5-t1-985",
+            "page": "٥٠"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1357,7 +1404,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الملخص بيقول إنهم لقوا بئرًا عميقًا (deep well) (ص٥٠).",
-            "id": "en5-t1-986"
+            "id": "en5-t1-986",
+            "page": "٤٩"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1372,7 +1420,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الضفدع الأول شاف إن البئر (well) مكان كويس للعيشة (ص٥٠).",
-            "id": "en5-t1-987"
+            "id": "en5-t1-987",
+            "page": "٤٩"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1387,7 +1436,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة بتقول إن البركة كانت بيتهم وهم بيحبوها جدًا (ص٤٩–٥٠).",
-            "id": "en5-t1-988"
+            "id": "en5-t1-988",
+            "page": "٥٠"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1402,7 +1452,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كل يوم كانوا بيصطادوا الذباب ويعوموا في الماء ويستريحوا تحت الشمس (ص٤٩).",
-            "id": "en5-t1-989"
+            "id": "en5-t1-989",
+            "page": "٥٠"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1432,7 +1483,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في النهاية كملوا تنطيط ودوران على بيت آمن (ص٤٩–٥٠).",
-            "id": "en5-t1-991"
+            "id": "en5-t1-991",
+            "page": "٥٥"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1447,7 +1499,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص بيقول إن النيل واحد من أطول أنهار العالم (ص٨).",
-            "id": "en5-t1-992"
+            "id": "en5-t1-992",
+            "page": "٨"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1462,7 +1515,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ليلى بتقول إن الطيور بتأكل سمك صغير وحشرات ونباتات قريبة من النهر (ص٩).",
-            "id": "en5-t1-993"
+            "id": "en5-t1-993",
+            "page": "٩"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1522,7 +1576,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "التمرين بيقول إن السمك الصغير بيأكل النباتات المائية water weeds (ص٨).",
-            "id": "en5-t1-997"
+            "id": "en5-t1-997",
+            "page": "٨"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1537,7 +1592,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "أحمد قال إنه عجيب إن كل الحيوانات بتلاقي أكل وتعيش، وكل واحد له دور مهم (ص٩).",
-            "id": "en5-t1-998"
+            "id": "en5-t1-998",
+            "page": "٩"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1567,7 +1623,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بعض الحيوانات بتختبئ تحت الصخور في النهار عشان تفضل باردة (ص١١).",
-            "id": "en5-t1-1000"
+            "id": "en5-t1-1000",
+            "page": "١١"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1582,7 +1639,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص بيقول إن كل حيوان له دور مهم لأنهم بيساعدوا الطبيعة تفضل متوازنة (ص١١).",
-            "id": "en5-t1-1001"
+            "id": "en5-t1-1001",
+            "page": "١١"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1597,7 +1655,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "سؤال الكتاب بيقول إن حيوانات الصحراء هي الجمال والثعابين والثعالب (ص١١).",
-            "id": "en5-t1-1002"
+            "id": "en5-t1-1002",
+            "page": "١١"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1612,7 +1671,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "قاعدة الدرس: ظرف التكرار بييجي بعد فعل to be، زي Lizards are sometimes dangerous (ص١٢).",
-            "id": "en5-t1-1003"
+            "id": "en5-t1-1003",
+            "page": "١٢"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1642,7 +1702,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "لما رجع توم بعد سنين لقى الشجرة حزينة، ورقها مايل وأغصانها ضعيفة لأنه نادرًا ما سقاها (ص١٤).",
-            "id": "en5-t1-1005"
+            "id": "en5-t1-1005",
+            "page": "١٥"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1657,7 +1718,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الملخص بيقول إن توم عرف إنه كان أناني (selfish) (ص١٥).",
-            "id": "en5-t1-1006"
+            "id": "en5-t1-1006",
+            "page": "١٥"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1702,7 +1764,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصلصة الحمراء بتتعمل من تحمير الثوم في الزيت ثم إضافة صلصة الطماطم والخل والتوابل (ص١٧).",
-            "id": "en5-t1-1009"
+            "id": "en5-t1-1009",
+            "page": "١٧"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1717,7 +1780,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن البصل بيتقطع شرائح رقيقة قبل تحميره (ص١٧).",
-            "id": "en5-t1-1010"
+            "id": "en5-t1-1010",
+            "page": "١٧"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1747,7 +1811,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس بيقول إن الـ main heading هو العنوان الكبير (ص٢١).",
-            "id": "en5-t1-1012"
+            "id": "en5-t1-1012",
+            "page": "٢١"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1762,7 +1827,8 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الـ call to action هو دعوة للقارئ إنه يعمل حاجة (ص٢١).",
-            "id": "en5-t1-1013"
+            "id": "en5-t1-1013",
+            "page": "٢١"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1777,7 +1843,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الـ image على الفلاير هي صورة أو رسم (ص٢١).",
-            "id": "en5-t1-1014"
+            "id": "en5-t1-1014",
+            "page": "٢١"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1807,7 +1874,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "آدم بيقول إنه في الماضي كان بيصحى متأخر في الويك إند ومكانش بيتحرك كتير (ص٢٨).",
-            "id": "en5-t1-1016"
+            "id": "en5-t1-1016",
+            "page": "٢٨"
         },
         {
             "unit": "Unit 2: My Healthy Body",
@@ -1822,7 +1890,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "آدم بيقول إن وجباته الخفيفة المفضلة التفاح والموز والجزر (ص٢٨).",
-            "id": "en5-t1-1017"
+            "id": "en5-t1-1017",
+            "page": "٢٩"
         },
         {
             "unit": "Unit 2: My Healthy Body",
@@ -1837,7 +1906,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "آدم بيقول إن أسرته بقت تشوي أو تخبز بدل ما كانت تقلي في الماضي (ص٢٨).",
-            "id": "en5-t1-1018"
+            "id": "en5-t1-1018",
+            "page": "٢٩"
         },
         {
             "unit": "Unit 2: My Healthy Body",
@@ -1852,7 +1922,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن الفواكه والخضروات بتدينا فيتامينات مهمة (ص٢٨–٢٩).",
-            "id": "en5-t1-1019"
+            "id": "en5-t1-1019",
+            "page": "٢٩"
         },
         {
             "unit": "Unit 2: My Healthy Body",
@@ -1897,7 +1968,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن القلب عضلة قوية (ص٣١).",
-            "id": "en5-t1-1022"
+            "id": "en5-t1-1022",
+            "page": "٣١"
         },
         {
             "unit": "Unit 2: My Healthy Body",
@@ -1912,7 +1984,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيحذر إن التوتر الزائد ممكن يأذي القلب (ص٣١).",
-            "id": "en5-t1-1023"
+            "id": "en5-t1-1023",
+            "page": "٣١"
         },
         {
             "unit": "Unit 2: My Healthy Body",
@@ -1927,7 +2000,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص بيقول: اهتم بقلبك بأكل كويس ونوم كافي وشرب مياه كتير (ص٣١).",
-            "id": "en5-t1-1024"
+            "id": "en5-t1-1024",
+            "page": "٣١"
         },
         {
             "unit": "Unit 2: My Healthy Body",
@@ -1942,7 +2016,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن الرياضة بتساعد القلب يضخ أحسن وتمنعك من المرض (ص٣١).",
-            "id": "en5-t1-1025"
+            "id": "en5-t1-1025",
+            "page": "٣١"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -2032,7 +2107,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من الكلمات في الصندوق: القارب (boat) هو اللي بيبحر في البحيرة (ص٥١).",
-            "id": "en5-t1-1031"
+            "id": "en5-t1-1031",
+            "page": "٥١"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -2047,7 +2123,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "meet يعني أقابل، وهي المناسبة للجملة (ص٥١).",
-            "id": "en5-t1-1032"
+            "id": "en5-t1-1032",
+            "page": "٥١"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -2062,7 +2139,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفيضانات (floods) خلت النباتات ضعيفة (weak) (ص٥١).",
-            "id": "en5-t1-1033"
+            "id": "en5-t1-1033",
+            "page": "٥١"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2077,7 +2155,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطعم هو المكان اللي بنروحه نتعشى فيه (ص٦٢).",
-            "id": "en5-t1-1034"
+            "id": "en5-t1-1034",
+            "page": "٦٢"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2092,7 +2171,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النادي (club) مكان ممتع للرياضة (ص٦٢).",
-            "id": "en5-t1-1035"
+            "id": "en5-t1-1035",
+            "page": "٦٢"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2107,7 +2187,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الناس بترتاح وتشرب قهوة في الكوفي شوب (ص٦٢).",
-            "id": "en5-t1-1036"
+            "id": "en5-t1-1036",
+            "page": "٦٢"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2122,7 +2203,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تمرين التصنيف بيحط المطعم والكوفي شوب تحت الأكل والشرب (ص٦٤).",
-            "id": "en5-t1-1037"
+            "id": "en5-t1-1037",
+            "page": "٦٤"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2152,7 +2234,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بنتمرن في النادي، وده اللي بيقولته الجملة (ص٦٤).",
-            "id": "en5-t1-1039"
+            "id": "en5-t1-1039",
+            "page": "٦٤"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2167,7 +2250,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الويتر بيقدم الأكل في المطعم (ص٦٤).",
-            "id": "en5-t1-1040"
+            "id": "en5-t1-1040",
+            "page": "٦٤"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2182,7 +2266,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تامر بيقول إنه بيروح السوبر ماركت مع أسرته يختاروا المشتريات (ص٦٣).",
-            "id": "en5-t1-1041"
+            "id": "en5-t1-1041",
+            "page": "٦٣"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2227,7 +2312,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "تامر قال إن الفرن قريب من الحديقة (ص٦٣).",
-            "id": "en5-t1-1044"
+            "id": "en5-t1-1044",
+            "page": "٦٣"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2257,7 +2343,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "عادل بيقول إنه بيحب الكوفي شوب لأنه مريح (ص٦٣).",
-            "id": "en5-t1-1046"
+            "id": "en5-t1-1046",
+            "page": "٦٣"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2287,7 +2374,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "قاعدة الدرس: at مع الساعات والوجبات وبعض التعبيرات الزمنية زي at night (ص٦٧).",
-            "id": "en5-t1-1048"
+            "id": "en5-t1-1048",
+            "page": "٦٧"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2302,7 +2390,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "قاعدة الدرس: in مع أجزاء اليوم والشهور والفصول والسنين (ص٦٧).",
-            "id": "en5-t1-1049"
+            "id": "en5-t1-1049",
+            "page": "٦٧"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2317,7 +2406,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "مع الساعة بنستخدم at، زي at 3 p.m. (ص٦٧).",
-            "id": "en5-t1-1050"
+            "id": "en5-t1-1050",
+            "page": "٦٧"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2332,7 +2422,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "مع أجزاء اليوم بنستخدم in، زي in the evening (ص٦٧).",
-            "id": "en5-t1-1051"
+            "id": "en5-t1-1051",
+            "page": "٦٧"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2347,7 +2438,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "in the morning هي التعبير الصحيح مع جزء اليوم (ص٦٧).",
-            "id": "en5-t1-1052"
+            "id": "en5-t1-1052",
+            "page": "٦٧"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2362,7 +2454,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "مع الوقت المحدد بالساعة بنستخدم at (ص٦٧).",
-            "id": "en5-t1-1053"
+            "id": "en5-t1-1053",
+            "page": "٦٧"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2377,7 +2470,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الشهر بياخد in (in July)، والتاريخ بياخد on (on August 14th) (ص٦٧).",
-            "id": "en5-t1-1054"
+            "id": "en5-t1-1054",
+            "page": "٦٧"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -2407,7 +2501,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة بتقول إنهم كانوا بيصطادوا الذباب ويعوموا ويستريحوا تحت الشمس الدافية (ص٤٩).",
-            "id": "en5-t1-1056"
+            "id": "en5-t1-1056",
+            "page": "٤٩"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -2422,7 +2517,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في صيف واحد الجو بقى حر جدًا والبركة بدأت تنشف (ص٤٩).",
-            "id": "en5-t1-1057"
+            "id": "en5-t1-1057",
+            "page": "٤٩"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -2467,7 +2563,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة بتقول إنهم كانوا بيتنططوا (leaped) في الحقول والعشب (ص٤٩).",
-            "id": "en5-t1-1060"
+            "id": "en5-t1-1060",
+            "page": "٥٠"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2482,7 +2579,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس بيعرف الموارد الطبيعية إنها حاجات من الطبيعة بتساعدنا نعيش (ص٧٨–٧٩).",
-            "id": "en5-t1-1061"
+            "id": "en5-t1-1061",
+            "page": "٧٩"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2512,7 +2610,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "منى قالت إن النيل بيوفر مياه للشرب والزراعة (ص٧٩).",
-            "id": "en5-t1-1063"
+            "id": "en5-t1-1063",
+            "page": "٧٩"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2527,7 +2626,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "منى ذكرت القطن والقمح وأنواع كتير من الفواكه (ص٧٩).",
-            "id": "en5-t1-1064"
+            "id": "en5-t1-1064",
+            "page": "٧٩"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2542,7 +2642,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الأستاذ قال إن صحاري مصر فيها ذهب وحديد ومعادن تانية (ص٧٩).",
-            "id": "en5-t1-1065"
+            "id": "en5-t1-1065",
+            "page": "٧٩"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2587,7 +2688,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "تمرين الكتاب بيقول إن الموارد الطبيعية زي المعادن بتساعد بلدنا على النمو (ص٨٠).",
-            "id": "en5-t1-1068"
+            "id": "en5-t1-1068",
+            "page": "٨٠"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2602,7 +2704,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "قاعدة الدرس: الصفات القصيرة بنضيف لها er وبعدها than (ص٨٣).",
-            "id": "en5-t1-1069"
+            "id": "en5-t1-1069",
+            "page": "٨٣"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2617,7 +2720,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصفات اللي بتخلص بـ y بنحولها لـ i ونضيف er وبعدها than، زي happier than (ص٨٣).",
-            "id": "en5-t1-1070"
+            "id": "en5-t1-1070",
+            "page": "٨٣"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2632,7 +2736,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصفات الطويلة بنستخدم قبلها more أو less وبعدها than (ص٨٣).",
-            "id": "en5-t1-1071"
+            "id": "en5-t1-1071",
+            "page": "٨٣"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2662,7 +2767,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "tall صفة قصيرة، فبنضيف er ونضيف than: taller than (ص٨٣).",
-            "id": "en5-t1-1073"
+            "id": "en5-t1-1073",
+            "page": "٨٣"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -5110,6 +5216,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-t1-1146",
+            "page": "٤٣",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "Reading",
@@ -5142,6 +5249,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-t1-1148",
+            "page": "٤٣",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "Reading",
@@ -5190,6 +5298,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-t1-1151",
+            "page": "١٤",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 3: Story Time",
             "topic": "Reading",
