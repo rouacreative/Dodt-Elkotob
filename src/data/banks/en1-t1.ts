@@ -4198,8 +4198,7 @@ export const bank: Bank = {
                 "Three times"
             ],
             "answer": 1,
-            "explain": "في الحوار تقول هنا Hello! مرة واحدة، ثم تسأل: What's your name? (ص٨)",
-            "page": "8"
+            "explain": "في الحوار تقول هنا Hello! مرة واحدة، ثم تسأل: What's your name? (ص٨)"
         },
         {
             "id": "en1-1165",
@@ -4246,8 +4245,7 @@ export const bank: Bank = {
                 "stand up"
             ],
             "answer": 2,
-            "explain": "التعليمة المقابلة لـ stand up هي sit down، أي اجلسوا. (ص١٨)",
-            "page": "18"
+            "explain": "التعليمة المقابلة لـ stand up هي sit down، أي اجلسوا. (ص١٨)"
         },
         {
             "id": "en1-1168",
@@ -4278,8 +4276,7 @@ export const bank: Bank = {
                 "desk"
             ],
             "answer": 0,
-            "explain": "من مفردات ص١٧ كلمة bag، وهي الحقيبة التي يحمل فيها التلميذ كتبه. (ص١٧)",
-            "page": "17"
+            "explain": "من مفردات ص١٧ كلمة bag، وهي الحقيبة التي يحمل فيها التلميذ كتبه. (ص١٧)"
         },
         {
             "id": "en1-1170",
@@ -4374,8 +4371,7 @@ export const bank: Bank = {
                 "classroom"
             ],
             "answer": 2,
-            "explain": "عنوان الدرس In the Garden، والحديقة هي المكان الذي ينمو فيه العشب والزهور. (ص٢٧)",
-            "page": "27"
+            "explain": "عنوان الدرس In the Garden، والحديقة هي المكان الذي ينمو فيه العشب والزهور. (ص٢٧)"
         },
         {
             "id": "en1-1176",
@@ -4390,8 +4386,7 @@ export const bank: Bank = {
                 "blue"
             ],
             "answer": 1,
-            "explain": "ألوان الدرس ص٣٤ أربعة: green, blue, yellow, red، والأسود ليس منها. (ص٣٤)",
-            "page": "34"
+            "explain": "ألوان الدرس ص٣٤ أربعة: green, blue, yellow, red، والأسود ليس منها. (ص٣٤)"
         },
         {
             "id": "en1-1177",
@@ -4423,7 +4418,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ص٣٦ فيها: What color is the square? والجواب: The square is blue. (ص٣٦)",
-            "page": "36"
+            "page": "37"
         },
         {
             "id": "en1-1179",
@@ -4518,8 +4513,7 @@ export const bank: Bank = {
                 "brothers"
             ],
             "answer": 1,
-            "explain": "صندوق المفردات ص٤٤ فيه parents، وهي كلمة تجمع الأب والأم. (ص٤٤)",
-            "page": "44"
+            "explain": "صندوق المفردات ص٤٤ فيه parents، وهي كلمة تجمع الأب والأم. (ص٤٤)"
         },
         {
             "id": "en1-1185",
@@ -4630,8 +4624,7 @@ export const bank: Bank = {
                 "tongue"
             ],
             "answer": 0,
-            "explain": "مفردات ص٦٦ فيها ear، وهي الأذن التي نسمع بها. (ص٦٦)",
-            "page": "66"
+            "explain": "مفردات ص٦٦ فيها ear، وهي الأذن التي نسمع بها. (ص٦٦)"
         },
         {
             "id": "en1-1192",
@@ -4646,8 +4639,7 @@ export const bank: Bank = {
                 "toes"
             ],
             "answer": 3,
-            "explain": "نشاط ١ ص٦٧ فيه: I have 5 toes، أي أصابع القدم الخمسة. (ص٦٧)",
-            "page": "67"
+            "explain": "نشاط ١ ص٦٧ فيه: I have 5 toes، أي أصابع القدم الخمسة. (ص٦٧)"
         },
         {
             "id": "en1-1193",
@@ -4662,8 +4654,7 @@ export const bank: Bank = {
                 "1"
             ],
             "answer": 2,
-            "explain": "نشاط ٢ ص٦٧ يختار العدد المناسب: I have 2 arms، أي ذراعان. (ص٦٧)",
-            "page": "67"
+            "explain": "نشاط ٢ ص٦٧ يختار العدد المناسب: I have 2 arms، أي ذراعان. (ص٦٧)"
         },
         {
             "id": "en1-1194",
@@ -4678,8 +4669,7 @@ export const bank: Bank = {
                 "ear"
             ],
             "answer": 1,
-            "explain": "نشاط ٣ ص٦٨ يطابق eyes وears وtongue وhand، واللسان هو عضو التذوق. (ص٦٨)",
-            "page": "68"
+            "explain": "نشاط ٣ ص٦٨ يطابق eyes وears وtongue وhand، واللسان هو عضو التذوق. (ص٦٨)"
         },
         {
             "id": "en1-1195",
@@ -4758,8 +4748,7 @@ export const bank: Bank = {
                 "hear"
             ],
             "answer": 0,
-            "explain": "نشاط ٣ ص٧٧: I can see with my eyes، أي نرى بعيوننا. (ص٧٧)",
-            "page": "77"
+            "explain": "نشاط ٣ ص٧٧: I can see with my eyes، أي نرى بعيوننا. (ص٧٧)"
         },
         {
             "id": "en1-1200",
@@ -4774,8 +4763,7 @@ export const bank: Bank = {
                 "five"
             ],
             "answer": 3,
-            "explain": "عنوان الدرس My 5 senses وفيه: see, hear, smell, taste, touch، أي خمس حواس. (ص٧٦)",
-            "page": "76"
+            "explain": "عنوان الدرس My 5 senses وفيه: see, hear, smell, taste, touch، أي خمس حواس. (ص٧٦)"
         },
         {
             "id": "en1-1201",
@@ -4822,8 +4810,7 @@ export const bank: Bank = {
                 "monkey"
             ],
             "answer": 0,
-            "explain": "نشاط ٣ ص٨٧ يطلب تأشير حيوانات المزرعة، والبقرة cow من حيوانات المزرعة، أما الأسد والنمر والقرد فمن الغابة. (ص٨٧)",
-            "page": "87"
+            "explain": "نشاط ٣ ص٨٧ يطلب تأشير حيوانات المزرعة، والبقرة cow من حيوانات المزرعة، أما الأسد والنمر والقرد فمن الغابة. (ص٨٧)"
         },
         {
             "id": "en1-1204",
@@ -4855,7 +4842,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "حيوانات الحوار أربعة: cow, duck, horse, chicken. (ص٨٥)",
-            "page": "85"
+            "page": "94"
         },
         {
             "id": "en1-1206",
@@ -4870,8 +4857,7 @@ export const bank: Bank = {
                 "Noor"
             ],
             "answer": 1,
-            "explain": "يقول تامر: I can see 7 horses، أي سبعة أحصنة. (ص٩٤)",
-            "page": "94"
+            "explain": "يقول تامر: I can see 7 horses، أي سبعة أحصنة. (ص٩٤)"
         },
         {
             "id": "en1-1207",
@@ -4918,8 +4904,7 @@ export const bank: Bank = {
                 "ducks"
             ],
             "answer": 2,
-            "explain": "نشاط ٤ ص٩٦ فيه: I can see 7 birds، أي سبعة عصافير. (ص٩٦)",
-            "page": "96"
+            "explain": "نشاط ٤ ص٩٦ فيه: I can see 7 birds، أي سبعة عصافير. (ص٩٦)"
         },
         {
             "id": "en1-1210",
@@ -4950,8 +4935,7 @@ export const bank: Bank = {
                 "an elephant"
             ],
             "answer": 0,
-            "explain": "يبدأ الحوار بـ: Look! What's this? وتجيب ليلى: It's a lion، فأول حيوان هو الأسد. (ص١٠٤)",
-            "page": "104"
+            "explain": "يبدأ الحوار بـ: Look! What's this? وتجيب ليلى: It's a lion، فأول حيوان هو الأسد. (ص١٠٤)"
         },
         {
             "id": "en1-1212",
@@ -4983,7 +4967,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "يقول عمر: I see an elephant and a giraffe too، أي فيلًا وزرافة. (ص١٠٤)",
-            "page": "104"
+            "page": "85"
         },
         {
             "id": "en1-1214",
@@ -5014,8 +4998,7 @@ export const bank: Bank = {
                 "4"
             ],
             "answer": 0,
-            "explain": "مفردات ص١٠٥ ستة: lion, tiger, monkey, elephant, giraffe, snake. (ص١٠٥)",
-            "page": "105"
+            "explain": "مفردات ص١٠٥ ستة: lion, tiger, monkey, elephant, giraffe, snake. (ص١٠٥)"
         },
         {
             "id": "en1-1216",
@@ -5078,8 +5061,7 @@ export const bank: Bank = {
                 "where"
             ],
             "answer": 0,
-            "explain": "مفردات ص١١٤ فيها in وon وunder، والكلمة التي تدل على الداخل هي in. (ص١١٤)",
-            "page": "114"
+            "explain": "مفردات ص١١٤ فيها in وon وunder، والكلمة التي تدل على الداخل هي in. (ص١١٤)"
         },
         {
             "id": "en1-1220",
@@ -5094,8 +5076,7 @@ export const bank: Bank = {
                 "pets"
             ],
             "answer": 3,
-            "explain": "نشاط ٦ ص١١٦: Circle the pictures that belong to the pet category، أي الحيوانات الأليفة. (ص١١٦)",
-            "page": "116"
+            "explain": "نشاط ٦ ص١١٦: Circle the pictures that belong to the pet category، أي الحيوانات الأليفة. (ص١١٦)"
         },
         {
             "id": "en1-1221",
@@ -5110,8 +5091,7 @@ export const bank: Bank = {
                 "خطأ"
             ],
             "answer": 2,
-            "explain": "العشب أخضر فعلًا كما في الدرس The grass is green، فالجملة صحيحة وتأخذ علامة الصح (ص٣٤ و٦٢). (ص٦٢)",
-            "page": "62"
+            "explain": "العشب أخضر فعلًا كما في الدرس The grass is green، فالجملة صحيحة وتأخذ علامة الصح (ص٣٤ و٦٢). (ص٦٢)"
         },
         {
             "id": "en1-1222",
@@ -5126,8 +5106,7 @@ export const bank: Bank = {
                 "Pp"
             ],
             "answer": 1,
-            "explain": "insect تبدأ بحرف Ii من درس الحروف ص٢١، وهي من صور نشاط ٦ ص٦٣. (ص٦٣)",
-            "page": "63"
+            "explain": "insect تبدأ بحرف Ii من درس الحروف ص٢١، وهي من صور نشاط ٦ ص٦٣. (ص٦٣)"
         },
         {
             "id": "en1-1223",
@@ -5142,8 +5121,7 @@ export const bank: Bank = {
                 "book"
             ],
             "answer": 0,
-            "explain": "نشاط ١ ص٦١ فيه كلمات: pencil, play, hello, book, shake hands, desk، والتحية هي hello. (ص٦١)",
-            "page": "61"
+            "explain": "نشاط ١ ص٦١ فيه كلمات: pencil, play, hello, book, shake hands, desk، والتحية هي hello. (ص٦١)"
         },
         {
             "id": "en1-1224",
@@ -5174,8 +5152,7 @@ export const bank: Bank = {
                 "tree"
             ],
             "answer": 2,
-            "explain": "الحديقة فيها tree وflower وbutterfly، أما desk فمن أدوات الفصل (ص١٧ و٦٤). (ص٦٤)",
-            "page": "64"
+            "explain": "الحديقة فيها tree وflower وbutterfly، أما desk فمن أدوات الفصل (ص١٧ و٦٤). (ص٦٤)"
         },
         {
             "id": "en1-1226",
@@ -5190,8 +5167,7 @@ export const bank: Bank = {
                 "blue"
             ],
             "answer": 1,
-            "explain": "نشاط ٤ ص١٢٣: أحمر لحيوانات الغابة وأخضر للحيوانات الأليفة. (ص١٢٣)",
-            "page": "123"
+            "explain": "نشاط ٤ ص١٢٣: أحمر لحيوانات الغابة وأخضر للحيوانات الأليفة. (ص١٢٣)"
         },
         {
             "id": "en1-1227",
@@ -5206,8 +5182,7 @@ export const bank: Bank = {
                 "9, 10, 1, 2"
             ],
             "answer": 0,
-            "explain": "نشاط ٦ ص١٢٤ فيه الأعداد: 8, 6, 10, 7. (ص١٢٤)",
-            "page": "124"
+            "explain": "نشاط ٦ ص١٢٤ فيه الأعداد: 8, 6, 10, 7. (ص١٢٤)"
         },
         {
             "id": "en1-1228",
@@ -5222,8 +5197,7 @@ export const bank: Bank = {
                 "Aa, Cc, Kk, Gg, Rr, Mm"
             ],
             "answer": 3,
-            "explain": "نشاط ٨ ص١٢٥ يعرض الحروف: Aa, Cc, Kk, Gg, Rr, Mm. (ص١٢٥)",
-            "page": "125"
+            "explain": "نشاط ٨ ص١٢٥ يعرض الحروف: Aa, Cc, Kk, Gg, Rr, Mm. (ص١٢٥)"
         },
         {
             "id": "en1-1229",
@@ -5238,8 +5212,7 @@ export const bank: Bank = {
                 "oat"
             ],
             "answer": 2,
-            "explain": "نشاط ٩ ص١٢٥ يعطي نهايات كلمات، والحرفان gg يكملان كلمة egg. (ص١٢٥)",
-            "page": "125"
+            "explain": "نشاط ٩ ص١٢٥ يعطي نهايات كلمات، والحرفان gg يكملان كلمة egg. (ص١٢٥)"
         },
         {
             "id": "en1-1230",
@@ -5255,7 +5228,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ball تبدأ بحرف Bb من درس الحروف ص١٠٨، ونشاط ٢ ص١٢٢ يطلب كتابة الحرف الأول للصورة. (ص١٢٢)",
-            "page": "122"
+            "page": "125"
         },
         {
             "id": "en1-1231",
@@ -5271,8 +5244,7 @@ export const bank: Bank = {
                 "r"
             ],
             "answer": 3,
-            "explain": "كلمة tiger تبدأ بحرف t وتنتهي بحرف r، وهي من كلمات النشاط ٨ ص١٥. (ص١٥)",
-            "page": "15"
+            "explain": "كلمة tiger تبدأ بحرف t وتنتهي بحرف r، وهي من كلمات النشاط ٨ ص١٥. (ص١٥)"
         },
         {
             "id": "en1-1232",
@@ -5288,8 +5260,7 @@ export const bank: Bank = {
                 "3"
             ],
             "answer": 1,
-            "explain": "كلمة table مكونة من خمسة حروف: t-a-b-l-e، وهي من كلمات النشاط ٨ ص١٥. (ص١٥)",
-            "page": "15"
+            "explain": "كلمة table مكونة من خمسة حروف: t-a-b-l-e، وهي من كلمات النشاط ٨ ص١٥. (ص١٥)"
         },
         {
             "id": "en1-1233",
@@ -5305,8 +5276,7 @@ export const bank: Bank = {
                 "I"
             ],
             "answer": 2,
-            "explain": "الصورة الكبيرة للحرف الصغير t هي T، وقد تدرّبت عليها في النشاط ٨ ص١٥. (ص١٥)",
-            "page": "15"
+            "explain": "الصورة الكبيرة للحرف الصغير t هي T، وقد تدرّبت عليها في النشاط ٨ ص١٥. (ص١٥)"
         },
         {
             "id": "en1-1234",
@@ -5356,8 +5326,7 @@ export const bank: Bank = {
                 "ink"
             ],
             "answer": 3,
-            "explain": "ink تنتهي بحرف k، أما in فتنتهي بحرف n وill بحرف l وinsect بحرف t. (ص٢١)",
-            "page": "21"
+            "explain": "ink تنتهي بحرف k، أما in فتنتهي بحرف n وill بحرف l وinsect بحرف t. (ص٢١)"
         },
         {
             "id": "en1-1237",
@@ -5373,8 +5342,7 @@ export const bank: Bank = {
                 "4"
             ],
             "answer": 2,
-            "explain": "insect مكونة من ستة حروف i-n-s-e-c-t، وهي من كلمات النشاط ١ ص٢١. (ص٢١)",
-            "page": "21"
+            "explain": "insect مكونة من ستة حروف i-n-s-e-c-t، وهي من كلمات النشاط ١ ص٢١. (ص٢١)"
         },
         {
             "id": "en1-1238",
@@ -5390,8 +5358,7 @@ export const bank: Bank = {
                 "E"
             ],
             "answer": 1,
-            "explain": "الصورة الكبيرة للحرف الصغير i هي I، وتكتب Ii معاً كما في النشاط ٢ ص٢١. (ص٢١)",
-            "page": "21"
+            "explain": "الصورة الكبيرة للحرف الصغير i هي I، وتكتب Ii معاً كما في النشاط ٢ ص٢١. (ص٢١)"
         },
         {
             "id": "en1-1239",
@@ -5408,7 +5375,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كل كلمات الدرس تبدأ بحرف Ii: in وill وink وinsect، ومنها ink وill. (ص٢١)",
-            "page": "21"
+            "page": "74"
         },
         {
             "id": "en1-1240",
@@ -5424,8 +5391,7 @@ export const bank: Bank = {
                 "tree"
             ],
             "answer": 2,
-            "explain": "insect تبدأ بحرف i وهو حرف متحرك (vowel)، أما table وsun وtree فتبدأ بحروف ساكنة. (ص٢١)",
-            "page": "21"
+            "explain": "insect تبدأ بحرف i وهو حرف متحرك (vowel)، أما table وsun وtree فتبدأ بحروف ساكنة. (ص٢١)"
         },
         {
             "id": "en1-1241",
@@ -5441,8 +5407,7 @@ export const bank: Bank = {
                 "star"
             ],
             "answer": 3,
-            "explain": "star تنتهي بحرف r، أما sun وspoon فتنتهيان بحرف n وsnake تنتهي بحرف e. (ص٣١)",
-            "page": "31"
+            "explain": "star تنتهي بحرف r، أما sun وspoon فتنتهيان بحرف n وsnake تنتهي بحرف e. (ص٣١)"
         },
         {
             "id": "en1-1242",
@@ -5458,8 +5423,7 @@ export const bank: Bank = {
                 "7"
             ],
             "answer": 2,
-            "explain": "spoon مكونة من خمسة حروف s-p-o-o-n، وهي من كلمات النشاط ١٠ ص٣٣. (ص٣٣)",
-            "page": "33"
+            "explain": "spoon مكونة من خمسة حروف s-p-o-o-n، وهي من كلمات النشاط ١٠ ص٣٣. (ص٣٣)"
         },
         {
             "id": "en1-1243",
@@ -5476,7 +5440,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النشاط ٧ ص٣٢ يطلب تلوين الصور التي تبدأ بحرف Ss، وصورة الشمس sun تبدأ بهذا الحرف. (ص٣٢)",
-            "page": "32"
+            "page": "33"
         },
         {
             "id": "en1-1244",
@@ -5493,7 +5457,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "spider وsnake تبدأان بحرف Ss، أما apple فبحرف Aa وtiger بحرف Tt وink بحرف Ii. (ص٣١)",
-            "page": "31"
+            "page": "33"
         },
         {
             "id": "en1-1245",
@@ -5509,8 +5473,7 @@ export const bank: Bank = {
                 "snake"
             ],
             "answer": 2,
-            "explain": "apple تبدأ بحرف a وهو حرف متحرك، أما spoon وstar وsnake فتبدأ بحرف s الساكن. (ص٣٨)",
-            "page": "38"
+            "explain": "apple تبدأ بحرف a وهو حرف متحرك، أما spoon وstar وsnake فتبدأ بحرف s الساكن. (ص٣٨)"
         },
         {
             "id": "en1-1246",
@@ -5526,8 +5489,7 @@ export const bank: Bank = {
                 "w"
             ],
             "answer": 3,
-            "explain": "arrow تبدأ بحرف a وتنتهي بحرف w، وهي من كلمات النشاط ١ ص٣٨. (ص٣٨)",
-            "page": "38"
+            "explain": "arrow تبدأ بحرف a وتنتهي بحرف w، وهي من كلمات النشاط ١ ص٣٨. (ص٣٨)"
         },
         {
             "id": "en1-1247",
@@ -5543,8 +5505,7 @@ export const bank: Bank = {
                 "3"
             ],
             "answer": 1,
-            "explain": "apple مكونة من خمسة حروف a-p-p-l-e، وقد تدرّبت عليها في النشاط ٧ ص٤١. (ص٤١)",
-            "page": "41"
+            "explain": "apple مكونة من خمسة حروف a-p-p-l-e، وقد تدرّبت عليها في النشاط ٧ ص٤١. (ص٤١)"
         },
         {
             "id": "en1-1248",
@@ -5560,8 +5521,7 @@ export const bank: Bank = {
                 "U"
             ],
             "answer": 0,
-            "explain": "الصورة الكبيرة للحرف الصغير a هي A، وتكتب Aa معاً كما في النشاط ٢ ص٣٨. (ص٣٨)",
-            "page": "38"
+            "explain": "الصورة الكبيرة للحرف الصغير a هي A، وتكتب Aa معاً كما في النشاط ٢ ص٣٨. (ص٣٨)"
         },
         {
             "id": "en1-1249",
@@ -5578,7 +5538,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "axe وarrow تبدأان بحرف Aa، أما sun فبحرف Ss وtiger بحرف Tt وink بحرف Ii. (ص٣٨)",
-            "page": "38"
+            "page": "41"
         },
         {
             "id": "en1-1250",
@@ -5595,7 +5555,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النشاط ٩ ص٤١ فيه أربع صور: apple وtiger وaxe وink، والتي تبدأ بحرف Aa صورتان فقط: apple وaxe، فالإجابة ٢. (ص٤١)",
-            "page": "41"
+            "page": "74"
         },
         {
             "id": "en1-1251",
@@ -5628,8 +5588,7 @@ export const bank: Bank = {
                 "a"
             ],
             "answer": 3,
-            "explain": "panda تبدأ بحرف p وتنتهي بحرف a، وهي من كلمات النشاط ١ ص٤٩. (ص٤٩)",
-            "page": "49"
+            "explain": "panda تبدأ بحرف p وتنتهي بحرف a، وهي من كلمات النشاط ١ ص٤٩. (ص٤٩)"
         },
         {
             "id": "en1-1253",
@@ -5645,8 +5604,7 @@ export const bank: Bank = {
                 "7"
             ],
             "answer": 2,
-            "explain": "nurse مكونة من خمسة حروف n-u-r-s-e، وهي من كلمات النشاط ١ ص٤٧. (ص٤٧)",
-            "page": "47"
+            "explain": "nurse مكونة من خمسة حروف n-u-r-s-e، وهي من كلمات النشاط ١ ص٤٧. (ص٤٧)"
         },
         {
             "id": "en1-1254",
@@ -5663,7 +5621,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "parrot وpencil تبدأان بحرف Pp، أما nose وnet وnail فتبدأ بحرف Nn. (ص٤٩)",
-            "page": "49"
+            "page": "74"
         },
         {
             "id": "en1-1255",
@@ -5679,8 +5637,7 @@ export const bank: Bank = {
                 "H"
             ],
             "answer": 2,
-            "explain": "الصورة الكبيرة للحرف الصغير n هي N، وتكتب Nn معاً كما في النشاط ٢ ص٤٧. (ص٤٧)",
-            "page": "47"
+            "explain": "الصورة الكبيرة للحرف الصغير n هي N، وتكتب Nn معاً كما في النشاط ٢ ص٤٧. (ص٤٧)"
         },
         {
             "id": "en1-1256",
@@ -5696,8 +5653,7 @@ export const bank: Bank = {
                 "door"
             ],
             "answer": 3,
-            "explain": "hat وhands وhorse تبدأ بحرف Hh، أما door فتبدأ بحرف Dd كما في النشاط ١ ص٥٦. (ص٥٦)",
-            "page": "56"
+            "explain": "hat وhands وhorse تبدأ بحرف Hh، أما door فتبدأ بحرف Dd كما في النشاط ١ ص٥٦. (ص٥٦)"
         },
         {
             "id": "en1-1257",
@@ -5713,8 +5669,7 @@ export const bank: Bank = {
                 "r"
             ],
             "answer": 3,
-            "explain": "door تبدأ بحرف d وتنتهي بحرف r، وهي من كلمات النشاط ٥ ص٥٨. (ص٥٨)",
-            "page": "58"
+            "explain": "door تبدأ بحرف d وتنتهي بحرف r، وهي من كلمات النشاط ٥ ص٥٨. (ص٥٨)"
         },
         {
             "id": "en1-1258",
@@ -5730,8 +5685,7 @@ export const bank: Bank = {
                 "3"
             ],
             "answer": 0,
-            "explain": "horse مكونة من خمسة حروف h-o-r-s-e، وهي من كلمات النشاط ١ ص٥٦. (ص٥٦)",
-            "page": "56"
+            "explain": "horse مكونة من خمسة حروف h-o-r-s-e، وهي من كلمات النشاط ١ ص٥٦. (ص٥٦)"
         },
         {
             "id": "en1-1259",
@@ -5748,7 +5702,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "drum وdog تبدأان بحرف Dd، أما hat وhouse وhair فتبدأ بحرف Hh. (ص٥٨)",
-            "page": "58"
+            "page": "60"
         },
         {
             "id": "en1-1260",
@@ -5764,8 +5718,7 @@ export const bank: Bank = {
                 "D"
             ],
             "answer": 0,
-            "explain": "الصورة الكبيرة للحرف الصغير h هي H، وتكتب Hh معاً كما في النشاط ٢ ص٥٦. (ص٥٦)",
-            "page": "56"
+            "explain": "الصورة الكبيرة للحرف الصغير h هي H، وتكتب Hh معاً كما في النشاط ٢ ص٥٦. (ص٥٦)"
         },
         {
             "id": "en1-1261",
@@ -5798,8 +5751,7 @@ export const bank: Bank = {
                 "rocket"
             ],
             "answer": 0,
-            "explain": "ring تنتهي بحرف g، أما rabbit فتنتهي بحرف t وrobot وrocket فتنتهيان بحرف t. (ص٧٤)",
-            "page": "74"
+            "explain": "ring تنتهي بحرف g، أما rabbit فتنتهي بحرف t وrobot وrocket فتنتهيان بحرف t. (ص٧٤)"
         },
         {
             "id": "en1-1263",
@@ -5815,8 +5767,7 @@ export const bank: Bank = {
                 "t"
             ],
             "answer": 3,
-            "explain": "elephant تبدأ بحرف e وتنتهي بحرف t، وهي من صور النشاط ص٧٤. (ص٧٤)",
-            "page": "74"
+            "explain": "elephant تبدأ بحرف e وتنتهي بحرف t، وهي من صور النشاط ص٧٤. (ص٧٤)"
         },
         {
             "id": "en1-1264",
@@ -5832,8 +5783,7 @@ export const bank: Bank = {
                 "4"
             ],
             "answer": 1,
-            "explain": "rabbit مكونة من ستة حروف r-a-b-b-i-t، وقد تتبعتها في النشاط ص٧٤. (ص٧٤)",
-            "page": "74"
+            "explain": "rabbit مكونة من ستة حروف r-a-b-b-i-t، وقد تتبعتها في النشاط ص٧٤. (ص٧٤)"
         },
         {
             "id": "en1-1265",
@@ -5849,8 +5799,7 @@ export const bank: Bank = {
                 "elbow"
             ],
             "answer": 2,
-            "explain": "egg وenter وelbow تبدأ بحرف Ee، أما robot فتبدأ بحرف Rr. (ص٧٤)",
-            "page": "74"
+            "explain": "egg وenter وelbow تبدأ بحرف Ee، أما robot فتبدأ بحرف Rr. (ص٧٤)"
         },
         {
             "id": "en1-1266",
@@ -5866,8 +5815,7 @@ export const bank: Bank = {
                 "cake"
             ],
             "answer": 1,
-            "explain": "car تنتهي بحرف r، أما cat فتنتهي بحرف t وcup بحرف p وcake بحرف e. (ص٧٩)",
-            "page": "79"
+            "explain": "car تنتهي بحرف r، أما cat فتنتهي بحرف t وcup بحرف p وcake بحرف e. (ص٧٩)"
         },
         {
             "id": "en1-1267",
@@ -5883,8 +5831,7 @@ export const bank: Bank = {
                 "g"
             ],
             "answer": 3,
-            "explain": "king تبدأ بحرف k وتنتهي بحرف g، وهي من كلمات درس الحرف Kk. (ص٨٠)",
-            "page": "80"
+            "explain": "king تبدأ بحرف k وتنتهي بحرف g، وهي من كلمات درس الحرف Kk. (ص٨٠)"
         },
         {
             "id": "en1-1268",
@@ -5900,8 +5847,7 @@ export const bank: Bank = {
                 "6"
             ],
             "answer": 2,
-            "explain": "kangaroo مكونة من ثمانية حروف: k-a-n-g-a-r-o-o. (ص٨٠)",
-            "page": "80"
+            "explain": "kangaroo مكونة من ثمانية حروف: k-a-n-g-a-r-o-o. (ص٨٠)"
         },
         {
             "id": "en1-1269",
@@ -5918,7 +5864,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "cat وcup تبدأان بحرف Cc، أما king وkite وkey فتبدأ بحرف Kk. (ص٧٩)",
-            "page": "79"
+            "page": "74"
         },
         {
             "id": "en1-1270",
@@ -5934,8 +5880,7 @@ export const bank: Bank = {
                 "S"
             ],
             "answer": 1,
-            "explain": "الصورة الكبيرة للحرف الصغير c هي C، وتكتب Cc معاً كما في نشاط التتبع ص٧٩. (ص٧٩)",
-            "page": "79"
+            "explain": "الصورة الكبيرة للحرف الصغير c هي C، وتكتب Cc معاً كما في نشاط التتبع ص٧٩. (ص٧٩)"
         },
         {
             "id": "en1-1271",
@@ -5951,8 +5896,7 @@ export const bank: Bank = {
                 "grapes"
             ],
             "answer": 3,
-            "explain": "grapes تنتهي بحرف s، أما goat فتنتهي بحرف t وgirl بحرف l وguitar بحرف r. (ص٩١)",
-            "page": "91"
+            "explain": "grapes تنتهي بحرف s، أما goat فتنتهي بحرف t وgirl بحرف l وguitar بحرف r. (ص٩١)"
         },
         {
             "id": "en1-1272",
@@ -5968,8 +5912,7 @@ export const bank: Bank = {
                 "o"
             ],
             "answer": 2,
-            "explain": "milk تبدأ بحرف m وتنتهي بحرف k، وهي من كلمات درس الحرف Mm. (ص٩٠)",
-            "page": "90"
+            "explain": "milk تبدأ بحرف m وتنتهي بحرف k، وهي من كلمات درس الحرف Mm. (ص٩٠)"
         },
         {
             "id": "en1-1273",
@@ -5985,8 +5928,7 @@ export const bank: Bank = {
                 "4"
             ],
             "answer": 2,
-            "explain": "guitar مكونة من ستة حروف g-u-i-t-a-r، وهي من كلمات النشاط ١ ص٩١. (ص٩١)",
-            "page": "91"
+            "explain": "guitar مكونة من ستة حروف g-u-i-t-a-r، وهي من كلمات النشاط ١ ص٩١. (ص٩١)"
         },
         {
             "id": "en1-1274",
@@ -6003,7 +5945,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "mango وmilk تبدأان بحرف Mm، أما goat وgirl وguitar فتبدأ بحرف Gg. (ص٩٠)",
-            "page": "90"
+            "page": "93"
         },
         {
             "id": "en1-1275",
@@ -6019,8 +5961,7 @@ export const bank: Bank = {
                 "fish"
             ],
             "answer": 0,
-            "explain": "goat تبدأ بحرف g مثل grapes، أما moon فبحرف Mm وlemon بحرف Ll وfish بحرف Ff. (ص٩١)",
-            "page": "91"
+            "explain": "goat تبدأ بحرف g مثل grapes، أما moon فبحرف Mm وlemon بحرف Ll وfish بحرف Ff. (ص٩١)"
         },
         {
             "id": "en1-1276",
@@ -6036,8 +5977,7 @@ export const bank: Bank = {
                 "olive"
             ],
             "answer": 1,
-            "explain": "octopus تنتهي بحرف s، أما on فتنتهي بحرف n وostrich بحرف h وolive بحرف e. (ص٩٩)",
-            "page": "99"
+            "explain": "octopus تنتهي بحرف s، أما on فتنتهي بحرف n وostrich بحرف h وolive بحرف e. (ص٩٩)"
         },
         {
             "id": "en1-1277",
@@ -6053,8 +5993,7 @@ export const bank: Bank = {
                 "o"
             ],
             "answer": 2,
-            "explain": "fork تبدأ بحرف f وتنتهي بحرف k، وهي من كلمات درس الحرف Ff. (ص١٠٠)",
-            "page": "100"
+            "explain": "fork تبدأ بحرف f وتنتهي بحرف k، وهي من كلمات درس الحرف Ff. (ص١٠٠)"
         },
         {
             "id": "en1-1278",
@@ -6070,8 +6009,7 @@ export const bank: Bank = {
                 "7"
             ],
             "answer": 3,
-            "explain": "ostrich مكونة من سبعة حروف: o-s-t-r-i-c-h. (ص٩٩)",
-            "page": "99"
+            "explain": "ostrich مكونة من سبعة حروف: o-s-t-r-i-c-h. (ص٩٩)"
         },
         {
             "id": "en1-1279",
@@ -6088,7 +6026,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "fish وfork تبدأان بحرف Ff، أما olive وon وostrich فتبدأ بحرف Oo. (ص١٠٠)",
-            "page": "100"
+            "page": "102"
         },
         {
             "id": "en1-1280",
@@ -6104,8 +6042,7 @@ export const bank: Bank = {
                 "girl"
             ],
             "answer": 1,
-            "explain": "frog تبدأ بحرف f مثل fan، أما olive فبحرف Oo وmoon بحرف Mm وgirl بحرف Gg. (ص١٠٠)",
-            "page": "100"
+            "explain": "frog تبدأ بحرف f مثل fan، أما olive فبحرف Oo وmoon بحرف Mm وgirl بحرف Gg. (ص١٠٠)"
         },
         {
             "id": "en1-1281",
@@ -6121,8 +6058,7 @@ export const bank: Bank = {
                 "bike"
             ],
             "answer": 0,
-            "explain": "ball تنتهي بحرف l، أما banana فتنتهي بحرف a وboy بحرف y وbike بحرف e. (ص١٠٩)",
-            "page": "109"
+            "explain": "ball تنتهي بحرف l، أما banana فتنتهي بحرف a وboy بحرف y وbike بحرف e. (ص١٠٩)"
         },
         {
             "id": "en1-1282",
@@ -6138,8 +6074,7 @@ export const bank: Bank = {
                 "t"
             ],
             "answer": 1,
-            "explain": "leaf تبدأ بحرف l وتنتهي بحرف f، وهي من كلمات النشاط ١ ص١١٠. (ص١١٠)",
-            "page": "110"
+            "explain": "leaf تبدأ بحرف l وتنتهي بحرف f، وهي من كلمات النشاط ١ ص١١٠. (ص١١٠)"
         },
         {
             "id": "en1-1283",
@@ -6155,8 +6090,7 @@ export const bank: Bank = {
                 "6"
             ],
             "answer": 3,
-            "explain": "banana مكونة من ستة حروف b-a-n-a-n-a. (ص١٠٩)",
-            "page": "109"
+            "explain": "banana مكونة من ستة حروف b-a-n-a-n-a. (ص١٠٩)"
         },
         {
             "id": "en1-1284",
@@ -6173,7 +6107,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "lamp وleaf تبدأان بحرف Ll، أما ball وbike وboy فتبدأ بحرف Bb. (ص١١٠)",
-            "page": "110"
+            "page": "74"
         },
         {
             "id": "en1-1285",
@@ -6189,8 +6123,7 @@ export const bank: Bank = {
                 "fish"
             ],
             "answer": 0,
-            "explain": "boy تبدأ بحرف b مثل ball، أما lemon وlamp فتبدآن بحرف Ll وfish بحرف Ff. (ص١٠٩)",
-            "page": "109"
+            "explain": "boy تبدأ بحرف b مثل ball، أما lemon وlamp فتبدآن بحرف Ll وfish بحرف Ff. (ص١٠٩)"
         },
         {
             "id": "en1-1286",
@@ -6206,8 +6139,7 @@ export const bank: Bank = {
                 "unlock"
             ],
             "answer": 1,
-            "explain": "under تنتهي بحرف r، أما up فتنتهي بحرف p وumbrella بحرف a وunlock بحرف k. (ص١١٨)",
-            "page": "118"
+            "explain": "under تنتهي بحرف r، أما up فتنتهي بحرف p وumbrella بحرف a وunlock بحرف k. (ص١١٨)"
         },
         {
             "id": "en1-1287",
@@ -6223,8 +6155,7 @@ export const bank: Bank = {
                 "t"
             ],
             "answer": 3,
-            "explain": "jacket تبدأ بحرف j وتنتهي بحرف t، وهي من كلمات درس الحرف Jj. (ص١١٩)",
-            "page": "119"
+            "explain": "jacket تبدأ بحرف j وتنتهي بحرف t، وهي من كلمات درس الحرف Jj. (ص١١٩)"
         },
         {
             "id": "en1-1288",
@@ -6240,8 +6171,7 @@ export const bank: Bank = {
                 "6"
             ],
             "answer": 2,
-            "explain": "umbrella مكونة من ثمانية حروف: u-m-b-r-e-l-l-a. (ص١١٨)",
-            "page": "118"
+            "explain": "umbrella مكونة من ثمانية حروف: u-m-b-r-e-l-l-a. (ص١١٨)"
         },
         {
             "id": "en1-1289",
@@ -6258,7 +6188,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "jar وjacket تبدأان بحرف Jj، أما up وunder وumbrella فتبدأ بحرف Uu. (ص١١٩)",
-            "page": "119"
+            "page": "121"
         },
         {
             "id": "en1-1290",
@@ -6274,8 +6204,7 @@ export const bank: Bank = {
                 "ball"
             ],
             "answer": 0,
-            "explain": "jar تبدأ بحرف j مثل jam، أما up فبحرف Uu وmoon بحرف Mm وball بحرف Bb. (ص١١٩)",
-            "page": "119"
+            "explain": "jar تبدأ بحرف j مثل jam، أما up فبحرف Uu وmoon بحرف Mm وball بحرف Bb. (ص١١٩)"
         }
     ]
 };
