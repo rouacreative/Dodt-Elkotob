@@ -4503,6 +4503,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-3032",
+            image: "/figs/math1s-t1-p76-bisectors-parallel.png",
             unit: "الوحدة الثالثة: نظريات التناسب في المثلث",
             lesson: "الدرس الثاني: منصف الزاوية والأجزاء المتناسبة",
             topic: "مثال محلول",
@@ -4599,6 +4600,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-3038",
+            image: "/figs/math1s-t1-p78-angle-bisector.png",
             unit: "الوحدة الثالثة: نظريات التناسب في المثلث",
             lesson: "الدرس الثاني: منصف الزاوية والأجزاء المتناسبة",
             topic: "تمارين ٣-٢",
