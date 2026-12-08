@@ -9611,6 +9611,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1501",
+            "image": "/figs/math2p-t1-p63-q1501-1503-congruence.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-١: التطابق",
             "topic": "تطبيقات",
@@ -9627,6 +9628,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1502",
+            "image": "/figs/math2p-t1-p63-q1501-1503-congruence.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-١: التطابق",
             "topic": "تطبيقات",
@@ -9643,6 +9645,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1503",
+            "image": "/figs/math2p-t1-p63-q1501-1503-congruence.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-١: التطابق",
             "topic": "تطبيقات",
@@ -9723,6 +9726,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1508",
+            "image": "/figs/math2p-t1-p65-q1508-vertical-angles.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-١: التطابق",
             "topic": "تطبيقات",
@@ -9822,6 +9826,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1514",
+            "image": "/figs/math2p-t1-p68-q1514-diagonal.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-١: التطابق",
             "topic": "تقييم الدرس",
@@ -10710,6 +10715,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1569",
+            "image": "/figs/math2p-t1-p73-q1568-quadrilateral.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٢: نظرية فيثاغورس وعكسها",
             "topic": "تطبيقات",
@@ -10870,6 +10876,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1579",
+            "image": "/figs/math2p-t1-p78-q1579-1580-parallel-transversals.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٣: تطبيقات التوازى",
             "topic": "نظرية القاطع",
@@ -10886,6 +10893,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1580",
+            "image": "/figs/math2p-t1-p78-q1579-1580-parallel-transversals.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٣: تطبيقات التوازى",
             "topic": "نظرية القاطع",
@@ -10902,6 +10910,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1581",
+            "image": "/figs/math2p-t1-p79-q1581-1582-transversal-values.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٣: تطبيقات التوازى",
             "topic": "نظرية القاطع",
@@ -10918,6 +10927,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1582",
+            "image": "/figs/math2p-t1-p79-q1581-1582-transversal-values.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٣: تطبيقات التوازى",
             "topic": "نظرية القاطع",
@@ -10934,6 +10944,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1583",
+            "image": "/figs/math2p-t1-p79-q1583-transversal-two.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٣: تطبيقات التوازى",
             "topic": "نظرية القاطع",
@@ -11144,6 +11155,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1596",
+            "image": "/figs/math2p-t1-p81-q1596-midsegment.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٣: تطبيقات التوازى",
             "topic": "تقييم الدرس",
@@ -11160,11 +11172,12 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1597",
+            "image": "/figs/math2p-t1-p81-q1597-midsegment.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٣: تطبيقات التوازى",
             "topic": "تقييم الدرس",
             "level": "متوسط",
-            "text": "في الشكل: D منتصف AB و E منتصف AC و BC = ٨ سم فإن ED =",
+            "text": "في الشكل: E منتصف AB و D منتصف AC و BC = ٨ سم فإن ED =",
             "options": [
                 "٤ سم",
                 "١٦ سم",
@@ -11176,11 +11189,12 @@ export const bank: Bank = {
         },
         {
             "id": "math2p-1598",
+            "image": "/figs/math2p-t1-p81-q1598-midsegment.png",
             "unit": "الوحدة الثالثة: الهندسة",
             "lesson": "الدرس ٣-٣: تطبيقات التوازى",
             "topic": "تقييم الدرس",
             "level": "متوسط",
-            "text": "في الشكل: ED قطعة متوسطة طولها ٤.٥ سم فإن طول AB =",
+            "text": "في الشكل: ED قطعة متوسطة طولها ٤.٥ سم فإن طول AC =",
             "options": [
                 "٤.٥ سم",
                 "٩ سم",
@@ -11188,7 +11202,7 @@ export const bank: Bank = {
                 "٢.٢٥ سم"
             ],
             "answer": 1,
-            "explain": "من تقييم الدرس."
+            "explain": "القطعة المتوسطة نصف الضلع الثالث، فـ AC = ٢ × ٤.٥ = ٩ سم."
         },
         {
             "id": "math2p-1599",
