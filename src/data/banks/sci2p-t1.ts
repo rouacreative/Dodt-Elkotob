@@ -747,6 +747,7 @@ export const bank: Bank = {
         },
         {
             id: "sci2p-947",
+            image: "/figs/sci2p-p9-q947-vessel.png",
             unit: "الوحدة الأولى: المادة والطاقة",
             lesson: "الدرس الأول: حالات المادة",
             topic: "تقييم الدرس",
@@ -779,6 +780,7 @@ export const bank: Bank = {
         },
         {
             id: "sci2p-949",
+            image: "/figs/sci2p-p9-q949-950-particles.png",
             unit: "الوحدة الأولى: المادة والطاقة",
             lesson: "الدرس الأول: حالات المادة",
             topic: "تقييم الدرس",
@@ -795,6 +797,7 @@ export const bank: Bank = {
         },
         {
             id: "sci2p-950",
+            image: "/figs/sci2p-p9-q949-950-particles.png",
             unit: "الوحدة الأولى: المادة والطاقة",
             lesson: "الدرس الأول: حالات المادة",
             topic: "تقييم الدرس",
