@@ -2,423 +2,371 @@ import type { ModelPaper } from '../types';
 
 export const paper: ModelPaper = {
     "id": "prep-3--english--spec-paper-2",
-    "title": "اللغة الإنجليزية (لغة أولى) - الصف الثالث الإعدادي - الفصل الدراسي الأول - ورقة ٢ على مواصفات الوزارة",
+    "kind": "ours",
+    "title": "اللغة الإنجليزية — الصف الثالث الإعدادي — الفصل الدراسي الأول — ورقة ٢",
     "subject": "اللغة الإنجليزية",
     "year": "prep-3",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/English_prep_all.pdf",
     "minutes": 120,
-    "kind": "ours",
     "sections": [
         {
-            "title": "A. Reading - 1. Vocabulary (choose the correct answer)",
+            "title": "A. Reading — Vocabulary",
             "marks": 5
         },
         {
-            "title": "A. Reading - 2. Read the text, then answer the questions",
+            "title": "A. Reading — Unseen Text",
             "marks": 6
         },
         {
-            "title": "A. Reading - Story",
+            "title": "A. Reading — Story",
             "marks": 4
         },
         {
-            "title": "B. Writing - 4. Rewrite the sentences",
+            "title": "B. Writing — Rewriting",
             "marks": 3
         },
         {
-            "title": "B. Writing - 5. Complete with the correct form",
+            "title": "B. Writing — Word Forms",
             "marks": 3
         },
         {
-            "title": "B. Writing - 6. Complete the dialogue",
+            "title": "B. Writing — Dialogue",
             "marks": 4
         },
         {
-            "title": "B. Writing - 7. Write a text",
+            "title": "B. Writing — Production",
             "marks": 5
         }
     ],
-    "note": "Model paper 2, not issued by the ministry. Printed table: 30 marks, 2 hours, A. Reading 15 (Q1 5, Q2 6, Story 4), B. Writing 15 (Q4 3, Q5 3, Q6 4, Q7 5); question count 26 from the table: 5 + (2 MCQ + 4 open) + (2 MCQ + 2 open) + 3 + 3 + 4 + 1. The table does not print the word booklet. This paper is built on Unit 4 « Screen Time » of the Term 1 student book https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/English_language_prep3_t1.pdf (printed page numbers; PDF page = printed + 1): vocabulary and the reading text from pp.60-61, modals and connectors from p.63, the past-simple text from p.64, and the story « The School Garden Project », Chapter Four, from pp.65-66. Different pages from paper 1 (which used pp.10-13, 17-21, 29, 89), so the two papers do not overlap. Exceptions written for this paper: the four model answers to the open reading questions, the dialogue in Q6 and its four model answers, and the model blog post in Q7.",
+    "note": "ورقة استرشادية بُنيت على مواصفة اللغة الإنجليزية للصف الثالث الإعدادي - الفصل الدراسي الأول 2026/2027 (الصفحتان ٨ و٩ من ملف المواصفة): الدرجة ٣٠، الزمن ساعتان. A. Reading ١٥ درجة: خمسة أسئلة اختيار من متعدد في المفردات (٥) · نص غير مقرر من ١٤٠ إلى ١٦٠ كلمة عليه سؤالان اختيار من متعدد وأربعة أسئلة مفتوحة (٦) · القصة: سؤالان اختيار من متعدد وسؤالان مفتوحان أحدهما مهارة تفكير ناقد (٤). B. Writing ١٥ درجة: إعادة صياغة ثلاثة جمل بالكلمة المعطاة (٣) · إكمال ثلاث جمل بالصيغة الصحيحة (٣) · إكمال حوار بأربع جزئيات محذوفة (٤) · كتابة نص لا يقل عن ١١٠ كلمات (٥ درجات: ملاءمة الأفكار، المفردات، القواعد، الإملاء، الترقيم). نص القراءة غير المقرر مرفق في teacherScript (١٥٠ كلمة تقريبًا). وقسم القصة (٤ درجات) أسئلته عامة على القصة المقررة التي درسها الطالب بلا تسمية قصة بعينها، لأن كتاب الطالب الرسمي للصف الثالث (١١٤ صفحة، الوحدات ١-٦) لا يذكر قصة مقررة بعنوانها في صفحة المحتويات ولا في الوحدة السادسة. والمواصفة تطلب سؤالَي اختيار من متعدد وسؤالين مفتوحين في القصة، وقد جُعلت الأربعة مفتوحة لأن أسئلة الاختيار لا يمكن ضبطها بلا نص قصة محدد. مواصفة اللغة الإنجليزية لا تحدد نسبًا للمستويات المعرفية، فالمستوى المثبت لكل سؤال هو تصنيف أمين لمهارته.",
+    "teacherScript": "Unseen text (for Reading — Unseen Text):\nLast year, two students in the third preparatory grade, Hani and Mariam, noticed that many of their classmates were afraid of speaking in class. They decided to start a small club with the help of their English teacher. Twenty students joined the club in its first month. The club meets every Tuesday after school in a classroom the teacher kindly offered. In every meeting, one student explains a lesson he has already understood, and the others ask questions. Hani says, “When you teach something, you understand it better yourself.” At first, some students joined only to improve their marks, but later they stayed because they made new friends. By the end of the term, the teacher noticed that the students who joined the club were more confident and spoke more freely in class. The club also taught them how to organise their time and how to listen to each other.\n",
     "questions": [
         {
-            "n": 1,
-            "text": "The word \"physical\" means:",
-            "options": [
-                "related to the body",
-                "related to the mind",
-                "related to money",
-                "related to school"
-            ],
-            "answer": 0,
-            "why": "Vocabulary definitions, Unit 4 Lesson 1, book p.61 (exercise 4). Bold word in the text, p.60.",
-            "scored": true,
+            "section": "A. Reading — Vocabulary",
             "type": "mcq",
             "marks": 1,
-            "section": "A. Reading - 1. Vocabulary (choose the correct answer)"
-        },
-        {
-            "n": 2,
-            "text": "The word \"entertainment\" means:",
+            "level": "فهم",
+            "text": "Our teacher always ………… us to ask questions when we do not understand.",
             "options": [
-                "work done at school",
-                "fun activities like games or watching TV",
-                "time spent sleeping",
-                "a kind of homework"
-            ],
-            "answer": 1,
-            "why": "Vocabulary definitions, Unit 4 Lesson 1, book p.61 (exercise 4). ",
-            "scored": true,
-            "type": "mcq",
-            "marks": 1,
-            "section": "A. Reading - 1. Vocabulary (choose the correct answer)"
-        },
-        {
-            "n": 3,
-            "text": "\"Experts\" are:",
-            "options": [
-                "people who repair phones",
-                "students in grade 9",
-                "a person who knows a lot about something",
-                "kinds of screens"
+                "forbids",
+                "refuses",
+                "encourages",
+                "prevents"
             ],
             "answer": 2,
-            "why": "Vocabulary definitions, Unit 4 Lesson 1, book p.61 (exercise 4). ",
             "scored": true,
-            "type": "mcq",
-            "marks": 1,
-            "section": "A. Reading - 1. Vocabulary (choose the correct answer)"
+            "why": "encourage = يشجّع، وهي المناسبة للمعنى الإيجابي في الجملة.",
+            "n": 1
         },
         {
-            "n": 4,
-            "text": "To \"balance\" something means:",
+            "section": "A. Reading — Vocabulary",
+            "type": "mcq",
+            "marks": 1,
+            "level": "فهم",
+            "text": "Sara was ………… of her little brother when he broke her book, but she forgave him.",
             "options": [
-                "to keep things equal or in the right amount",
-                "to increase it quickly",
-                "to stop using it",
-                "to forget about it"
+                "annoyed",
+                "delighted",
+                "proud",
+                "grateful"
             ],
             "answer": 0,
-            "why": "Vocabulary definitions, Unit 4 Lesson 1, book p.61 (exercise 4). ",
             "scored": true,
-            "type": "mcq",
-            "marks": 1,
-            "section": "A. Reading - 1. Vocabulary (choose the correct answer)"
+            "why": "annoyed = منزعج، وهي المناسبة لسياق الإساءة ثم المسامحة.",
+            "n": 2
         },
         {
-            "n": 5,
-            "text": "\"Side effects\" are:",
+            "section": "A. Reading — Vocabulary",
+            "type": "mcq",
+            "marks": 1,
+            "level": "فهم",
+            "text": "The opposite of «expensive» is …………",
             "options": [
-                "extra benefits",
-                "unwanted results",
-                "useful skills",
-                "screen sizes"
+                "huge",
+                "modern",
+                "heavy",
+                "cheap"
+            ],
+            "answer": 3,
+            "scored": true,
+            "why": "عكس expensive هو cheap.",
+            "n": 3
+        },
+        {
+            "section": "A. Reading — Vocabulary",
+            "type": "mcq",
+            "marks": 1,
+            "level": "تطبيق",
+            "text": "The prefix «re-» in the word «rebuild» means …………",
+            "options": [
+                "before",
+                "again",
+                "not",
+                "too much"
             ],
             "answer": 1,
-            "why": "Bold words in the text, book p.60: « to avoid these side effects ».",
             "scored": true,
-            "type": "mcq",
-            "marks": 1,
-            "section": "A. Reading - 1. Vocabulary (choose the correct answer)"
+            "why": "البادئة re- تعني «مرة أخرى».",
+            "n": 4
         },
         {
-            "n": 6,
+            "section": "A. Reading — Vocabulary",
+            "type": "mcq",
+            "marks": 1,
+            "level": "تطبيق",
+            "text": "Choose the correct collocation: We should ………… a decision before the end of the meeting.",
+            "options": [
+                "do",
+                "take",
+                "give",
+                "make"
+            ],
+            "answer": 3,
+            "scored": true,
+            "why": "التركيب الصحيح هو make a decision.",
+            "n": 5
+        },
+        {
+            "section": "A. Reading — Unseen Text",
+            "type": "mcq",
+            "marks": 1,
+            "level": "فهم",
             "text": "What is the main idea of the text?",
             "options": [
-                "All screen time is bad for students.",
-                "Students should never use laptops for homework.",
-                "Screen time only affects the eyes.",
-                "Screen time can be useful, but too much of it is harmful."
-            ],
-            "answer": 3,
-            "why": "Text 'Screen Time', Unit 4 Lesson 1, book p.60; question printed on p.61. Main idea, book p.61.",
-            "passage": "Screen time means the total time a person spends looking at screens. These screens can include phones, computers, tablets, or TVs. Today, almost everyone uses screens for many activities. Students use laptops for homework, teenagers scroll through social media, and families watch movies on the weekend.\nBut not all screen time is the same. Some of it is useful, like doing schoolwork or learning a new skill online. Other screen time, such as watching videos or playing games for hours, may not be helpful. Experts say young people should not spend more than two hours a day on entertainment screen time. It's important to balance screen use with physical activity, face-to-face time with friends, and rest. Spending too much time on screens can also affect your health physically and mentally. It causes tired eyes, headaches, and trouble sleeping.\nMoreover, it can also make it harder to focus and may make you stressed. So, to avoid these side effects, you should take short breaks during meals, before bedtime, and while doing your homework. You should also do other activities away from screens.",
-            "scored": true,
-            "type": "mcq",
-            "passageId": "u4-screen-time",
-            "marks": 1,
-            "section": "A. Reading - 2. Read the text, then answer the questions"
-        },
-        {
-            "n": 7,
-            "text": "According to the text, how much entertainment screen time a day should young people not exceed?",
-            "options": [
-                "one hour",
-                "three hours",
-                "six hours",
-                "two hours"
-            ],
-            "answer": 3,
-            "why": "Text 'Screen Time', Unit 4 Lesson 1, book p.60; question printed on p.61. ",
-            "passage": "Screen time means the total time a person spends looking at screens. These screens can include phones, computers, tablets, or TVs. Today, almost everyone uses screens for many activities. Students use laptops for homework, teenagers scroll through social media, and families watch movies on the weekend.\nBut not all screen time is the same. Some of it is useful, like doing schoolwork or learning a new skill online. Other screen time, such as watching videos or playing games for hours, may not be helpful. Experts say young people should not spend more than two hours a day on entertainment screen time. It's important to balance screen use with physical activity, face-to-face time with friends, and rest. Spending too much time on screens can also affect your health physically and mentally. It causes tired eyes, headaches, and trouble sleeping.\nMoreover, it can also make it harder to focus and may make you stressed. So, to avoid these side effects, you should take short breaks during meals, before bedtime, and while doing your homework. You should also do other activities away from screens.",
-            "scored": true,
-            "type": "mcq",
-            "passageId": "u4-screen-time",
-            "marks": 1,
-            "section": "A. Reading - 2. Read the text, then answer the questions"
-        },
-        {
-            "n": 8,
-            "text": "Why is it important to limit screen time?",
-            "options": [],
-            "answer": null,
-            "why": "Text 'Screen Time', Unit 4 Lesson 1, book p.60; question printed on p.61. Printed question, book p.61.",
-            "passage": "Screen time means the total time a person spends looking at screens. These screens can include phones, computers, tablets, or TVs. Today, almost everyone uses screens for many activities. Students use laptops for homework, teenagers scroll through social media, and families watch movies on the weekend.\nBut not all screen time is the same. Some of it is useful, like doing schoolwork or learning a new skill online. Other screen time, such as watching videos or playing games for hours, may not be helpful. Experts say young people should not spend more than two hours a day on entertainment screen time. It's important to balance screen use with physical activity, face-to-face time with friends, and rest. Spending too much time on screens can also affect your health physically and mentally. It causes tired eyes, headaches, and trouble sleeping.\nMoreover, it can also make it harder to focus and may make you stressed. So, to avoid these side effects, you should take short breaks during meals, before bedtime, and while doing your homework. You should also do other activities away from screens.",
-            "scored": false,
-            "type": "open",
-            "modelAnswer": "Because too much screen time affects health physically and mentally: it causes tired eyes, headaches, trouble sleeping, and it makes it harder to focus and may make you stressed.",
-            "passageId": "u4-screen-time",
-            "marks": 1,
-            "section": "A. Reading - 2. Read the text, then answer the questions"
-        },
-        {
-            "n": 9,
-            "text": "What physical problems can too much screen time cause?",
-            "options": [],
-            "answer": null,
-            "why": "Text 'Screen Time', Unit 4 Lesson 1, book p.60; question printed on p.61. « It causes tired eyes, headaches, and trouble sleeping. » (p.60)",
-            "passage": "Screen time means the total time a person spends looking at screens. These screens can include phones, computers, tablets, or TVs. Today, almost everyone uses screens for many activities. Students use laptops for homework, teenagers scroll through social media, and families watch movies on the weekend.\nBut not all screen time is the same. Some of it is useful, like doing schoolwork or learning a new skill online. Other screen time, such as watching videos or playing games for hours, may not be helpful. Experts say young people should not spend more than two hours a day on entertainment screen time. It's important to balance screen use with physical activity, face-to-face time with friends, and rest. Spending too much time on screens can also affect your health physically and mentally. It causes tired eyes, headaches, and trouble sleeping.\nMoreover, it can also make it harder to focus and may make you stressed. So, to avoid these side effects, you should take short breaks during meals, before bedtime, and while doing your homework. You should also do other activities away from screens.",
-            "scored": false,
-            "type": "open",
-            "modelAnswer": "It can cause tired eyes, headaches, and trouble sleeping.",
-            "passageId": "u4-screen-time",
-            "marks": 1,
-            "section": "A. Reading - 2. Read the text, then answer the questions"
-        },
-        {
-            "n": 10,
-            "text": "What should you do to avoid the side effects of screens?",
-            "options": [],
-            "answer": null,
-            "why": "Text 'Screen Time', Unit 4 Lesson 1, book p.60; question printed on p.61. « you should take short breaks during meals, before bedtime, and while doing your homework » (p.60)",
-            "passage": "Screen time means the total time a person spends looking at screens. These screens can include phones, computers, tablets, or TVs. Today, almost everyone uses screens for many activities. Students use laptops for homework, teenagers scroll through social media, and families watch movies on the weekend.\nBut not all screen time is the same. Some of it is useful, like doing schoolwork or learning a new skill online. Other screen time, such as watching videos or playing games for hours, may not be helpful. Experts say young people should not spend more than two hours a day on entertainment screen time. It's important to balance screen use with physical activity, face-to-face time with friends, and rest. Spending too much time on screens can also affect your health physically and mentally. It causes tired eyes, headaches, and trouble sleeping.\nMoreover, it can also make it harder to focus and may make you stressed. So, to avoid these side effects, you should take short breaks during meals, before bedtime, and while doing your homework. You should also do other activities away from screens.",
-            "scored": false,
-            "type": "open",
-            "modelAnswer": "You should take short breaks during meals, before bedtime, and while doing your homework, and do other activities away from screens.",
-            "passageId": "u4-screen-time",
-            "marks": 1,
-            "section": "A. Reading - 2. Read the text, then answer the questions"
-        },
-        {
-            "n": 11,
-            "text": "Critical thinking: Can you imagine a day without screens? What would you do instead?",
-            "options": [],
-            "answer": null,
-            "why": "Text 'Screen Time', Unit 4 Lesson 1, book p.60; question printed on p.61. Printed question, book p.61.",
-            "passage": "Screen time means the total time a person spends looking at screens. These screens can include phones, computers, tablets, or TVs. Today, almost everyone uses screens for many activities. Students use laptops for homework, teenagers scroll through social media, and families watch movies on the weekend.\nBut not all screen time is the same. Some of it is useful, like doing schoolwork or learning a new skill online. Other screen time, such as watching videos or playing games for hours, may not be helpful. Experts say young people should not spend more than two hours a day on entertainment screen time. It's important to balance screen use with physical activity, face-to-face time with friends, and rest. Spending too much time on screens can also affect your health physically and mentally. It causes tired eyes, headaches, and trouble sleeping.\nMoreover, it can also make it harder to focus and may make you stressed. So, to avoid these side effects, you should take short breaks during meals, before bedtime, and while doing your homework. You should also do other activities away from screens.",
-            "scored": false,
-            "type": "open",
-            "modelAnswer": "Free answer. Example: Yes, I can. I would read a book, play football with my friends, and help my mother at home instead of using my phone.",
-            "passageId": "u4-screen-time",
-            "marks": 1,
-            "section": "A. Reading - 2. Read the text, then answer the questions"
-        },
-        {
-            "n": 12,
-            "text": "The students used ______ methods, only natural fertilizers.",
-            "options": [
-                "chemical",
-                "harmful",
-                "eco-friendly",
-                "hard"
-            ],
-            "answer": 2,
-            "why": "Story 'The School Garden Project', Chapter Four 'Growing Success', book p.65; tasks printed on p.66. Printed question, book p.66.",
-            "passage": "After three months of hard work, the garden finally looked amazing. Students started eating lunch outside, surrounded by fresh tomatoes, lettuce, and colorful flowers. The cafeteria began using some of the garden vegetables, which made everyone feel proud.\nZeina learned something new about being a leader. It didn't mean she always had the answers. It meant being responsible for both the successes and the mistakes. When some plants didn't grow well, Zeina didn't blame anyone. Instead, she worked with the team to find solutions.\nThe students also learned about global responsibility. They used eco-friendly methods: no harmful chemicals, only natural fertilizers. This also helped the soil and reduced trash.\nStudents from other classes started visiting the garden. Some asked how they could help. Others just wanted to enjoy the beautiful garden.\nThe garden had changed the school - and it had changed the students. They were no longer just classmates. They were a team with a shared purpose.",
-            "scored": true,
-            "type": "mcq",
-            "passageId": "story-ch4",
-            "marks": 1,
-            "section": "A. Reading - Story"
-        },
-        {
-            "n": 13,
-            "text": "Zeina learned something new about being a ______.",
-            "options": [
-                "gardener",
-                "visitor",
-                "leader",
-                "student"
-            ],
-            "answer": 2,
-            "why": "Story 'The School Garden Project', Chapter Four 'Growing Success', book p.65; tasks printed on p.66. Printed question, book p.66.",
-            "passage": "After three months of hard work, the garden finally looked amazing. Students started eating lunch outside, surrounded by fresh tomatoes, lettuce, and colorful flowers. The cafeteria began using some of the garden vegetables, which made everyone feel proud.\nZeina learned something new about being a leader. It didn't mean she always had the answers. It meant being responsible for both the successes and the mistakes. When some plants didn't grow well, Zeina didn't blame anyone. Instead, she worked with the team to find solutions.\nThe students also learned about global responsibility. They used eco-friendly methods: no harmful chemicals, only natural fertilizers. This also helped the soil and reduced trash.\nStudents from other classes started visiting the garden. Some asked how they could help. Others just wanted to enjoy the beautiful garden.\nThe garden had changed the school - and it had changed the students. They were no longer just classmates. They were a team with a shared purpose.",
-            "scored": true,
-            "type": "mcq",
-            "passageId": "story-ch4",
-            "marks": 1,
-            "section": "A. Reading - Story"
-        },
-        {
-            "n": 14,
-            "text": "What positive changes happened in the garden after three months?",
-            "options": [],
-            "answer": null,
-            "why": "Story 'The School Garden Project', Chapter Four 'Growing Success', book p.65; tasks printed on p.66. Printed question, book p.66.",
-            "passage": "After three months of hard work, the garden finally looked amazing. Students started eating lunch outside, surrounded by fresh tomatoes, lettuce, and colorful flowers. The cafeteria began using some of the garden vegetables, which made everyone feel proud.\nZeina learned something new about being a leader. It didn't mean she always had the answers. It meant being responsible for both the successes and the mistakes. When some plants didn't grow well, Zeina didn't blame anyone. Instead, she worked with the team to find solutions.\nThe students also learned about global responsibility. They used eco-friendly methods: no harmful chemicals, only natural fertilizers. This also helped the soil and reduced trash.\nStudents from other classes started visiting the garden. Some asked how they could help. Others just wanted to enjoy the beautiful garden.\nThe garden had changed the school - and it had changed the students. They were no longer just classmates. They were a team with a shared purpose.",
-            "scored": false,
-            "type": "open",
-            "modelAnswer": "Students started eating lunch outside among fresh tomatoes, lettuce and colourful flowers, and the cafeteria began using some of the garden vegetables, which made everyone feel proud.",
-            "passageId": "story-ch4",
-            "marks": 1,
-            "section": "A. Reading - Story"
-        },
-        {
-            "n": 15,
-            "text": "Why do you think Zeina didn't blame anyone when the plants didn't grow well?",
-            "options": [],
-            "answer": null,
-            "why": "Story 'The School Garden Project', Chapter Four 'Growing Success', book p.65; tasks printed on p.66. Critical thinking question, book p.66.",
-            "passage": "After three months of hard work, the garden finally looked amazing. Students started eating lunch outside, surrounded by fresh tomatoes, lettuce, and colorful flowers. The cafeteria began using some of the garden vegetables, which made everyone feel proud.\nZeina learned something new about being a leader. It didn't mean she always had the answers. It meant being responsible for both the successes and the mistakes. When some plants didn't grow well, Zeina didn't blame anyone. Instead, she worked with the team to find solutions.\nThe students also learned about global responsibility. They used eco-friendly methods: no harmful chemicals, only natural fertilizers. This also helped the soil and reduced trash.\nStudents from other classes started visiting the garden. Some asked how they could help. Others just wanted to enjoy the beautiful garden.\nThe garden had changed the school - and it had changed the students. They were no longer just classmates. They were a team with a shared purpose.",
-            "scored": false,
-            "type": "open",
-            "modelAnswer": "Because she had learned that a leader is responsible for both the successes and the mistakes. Instead of blaming people, she worked with the team to find solutions.",
-            "passageId": "story-ch4",
-            "marks": 1,
-            "section": "A. Reading - Story"
-        },
-        {
-            "n": 16,
-            "text": "Rewrite using the word in brackets: It is necessary for you to follow the safety rules. (must)",
-            "options": [
-                "You must follow the safety rules.",
-                "You mustn't follow the safety rules.",
-                "You should follow the safety rules.",
-                "You can follow the safety rules."
-            ],
-            "answer": 0,
-            "why": "Language in Use, Tip (1) Using Modals, book p.63: « We use 'must' for obligation » → You must follow safety rules.",
-            "scored": true,
-            "type": "mcq",
-            "marks": 1,
-            "section": "B. Writing - 4. Rewrite the sentences"
-        },
-        {
-            "n": 17,
-            "text": "Rewrite using the word in brackets: You are not allowed to lie about your identity online. (mustn't)",
-            "options": [
-                "You must lie about your identity online.",
-                "You mustn't lie about your identity online.",
-                "You should lie about your identity online.",
-                "You don't lie about your identity online."
+                "The history of computers in schools",
+                "A school club that helps students learn by teaching others",
+                "How to win a football match",
+                "A trip to the museum"
             ],
             "answer": 1,
-            "why": "Language in Use, Tip (1), book p.63: « We use 'mustn't' for prohibition » → You mustn't lie about your identity online.",
             "scored": true,
-            "type": "mcq",
-            "marks": 1,
-            "section": "B. Writing - 4. Rewrite the sentences"
+            "why": "الفكرة العامة: نادي دراسي يساعد الطلاب على التعلم بتعليم الآخرين.",
+            "n": 6
         },
         {
-            "n": 18,
-            "text": "Join the two sentences using the word in brackets: He is rich. He isn't happy. (Although)",
+            "section": "A. Reading — Unseen Text",
+            "type": "mcq",
+            "marks": 1,
+            "level": "فهم",
+            "text": "According to the text, why did some students join the club at first?",
             "options": [
-                "Although he isn't happy, he is rich.",
-                "He is rich although he isn't happy.",
-                "Although he is rich, but he isn't happy.",
-                "Although he is rich, he isn't happy."
+                "They wanted free books",
+                "They were asked by their parents",
+                "They wanted to travel",
+                "They wanted to improve their own marks"
             ],
             "answer": 3,
-            "why": "Language in Use, Tip (2) Connectors, book p.63: « Although he is rich, he isn't happy. »",
             "scored": true,
-            "type": "mcq",
-            "marks": 1,
-            "section": "B. Writing - 4. Rewrite the sentences"
+            "why": "النص يذكر أنهم انضموا أول الأمر لتحسين درجاتهم.",
+            "n": 7
         },
         {
-            "n": 19,
-            "text": "Complete with the correct form of the verb in brackets: She ______ (not / spend) more than two hours on entertainment screen time every day.",
+            "section": "A. Reading — Unseen Text",
+            "type": "open",
+            "marks": 1,
+            "level": "فهم",
+            "text": "How many students joined the club in its first month, and who started it?",
             "options": [],
             "answer": null,
-            "why": "Present simple for habits, Unit 4 language outcome, book p.60.",
             "scored": false,
-            "type": "open",
-            "modelAnswer": "She doesn't spend more than two hours on entertainment screen time every day.",
-            "marks": 1,
-            "section": "B. Writing - 5. Complete with the correct form"
+            "why": "انضم عشرون طالبًا في الشهر الأول، وقد بدأه طالبان من الصف الثالث هما هاني ومريم مع معلم اللغة الإنجليزية.",
+            "modelAnswer": "انضم عشرون طالبًا في الشهر الأول، وقد بدأه طالبان من الصف الثالث هما هاني ومريم مع معلم اللغة الإنجليزية.",
+            "n": 8
         },
         {
-            "n": 20,
-            "text": "Complete with the correct form of the verb in brackets: Tomorrow I ______ (take) short breaks during meals.",
+            "section": "A. Reading — Unseen Text",
+            "type": "open",
+            "marks": 1,
+            "level": "فهم",
+            "text": "What does the word «confident» at the end of the text mean?",
             "options": [],
             "answer": null,
-            "why": "Future form for a plan, Unit 4 language outcome, book p.60.",
             "scored": false,
-            "type": "open",
-            "modelAnswer": "Tomorrow I will take short breaks during meals.",
-            "marks": 1,
-            "section": "B. Writing - 5. Complete with the correct form"
+            "why": "تعني «واثق» أي أن الطلاب صاروا يشعرون بالثقة في أنفسهم وقدرتهم على الشرح والكلام أمام زملائهم.",
+            "modelAnswer": "تعني «واثق» أي أن الطلاب صاروا يشعرون بالثقة في أنفسهم وقدرتهم على الشرح والكلام أمام زملائهم.",
+            "n": 9
         },
         {
-            "n": 21,
-            "text": "Complete with the correct form of the verb in brackets: Last weekend, he ______ (check) his screen time report and was shocked.",
+            "section": "A. Reading — Unseen Text",
+            "type": "open",
+            "marks": 1,
+            "level": "عليا",
+            "text": "What can we infer about the teacher from the way she acted in the text? Use evidence from the text.",
             "options": [],
             "answer": null,
-            "why": "Past simple, text « Balancing Screen Time », book p.64.",
             "scored": false,
-            "type": "open",
-            "modelAnswer": "Last weekend, he checked his screen time report and was shocked.",
-            "marks": 1,
-            "section": "B. Writing - 5. Complete with the correct form"
+            "why": "نستنتج أنها معلمة داعمة تشجع المبادرات: فقد وافقت على الفكرة ووفرت الفصل بعد المدرسة وساعدت الطلاب في تنظيم الوقت، فكانت سببًا في نجاح النادي.",
+            "modelAnswer": "نستنتج أنها معلمة داعمة تشجع المبادرات: فقد وافقت على الفكرة ووفرت الفصل بعد المدرسة وساعدت الطلاب في تنظيم الوقت، فكانت سببًا في نجاح النادي.",
+            "n": 10
         },
         {
-            "n": 22,
-            "text": "Complete blank (1) in the dialogue.",
+            "section": "A. Reading — Unseen Text",
+            "type": "open",
+            "marks": 1,
+            "level": "عليا",
+            "text": "Do you think such a club is useful for your school? Give reasons.",
             "options": [],
             "answer": null,
-            "why": "Dialogue written for this paper on the speaking topic « Managing screen time », book p.61.",
             "scored": false,
-            "type": "open",
-            "modelAnswer": "I spend about five hours every day.",
-            "marks": 1,
-            "section": "B. Writing - 6. Complete the dialogue"
+            "why": "إجابة مفتوحة: نعم، لأنه يساعد الطلاب الضعاف على الفهم بلغة زملائهم، ويقوّي فهم الطلاب المتفوقين حين يشرحون، ويبني الثقة والتعاون، ويوفر وقتًا للمعلم لمساعدة الحالات التي تحتاج جهدًا أكبر.",
+            "modelAnswer": "إجابة مفتوحة: نعم، لأنه يساعد الطلاب الضعاف على الفهم بلغة زملائهم، ويقوّي فهم الطلاب المتفوقين حين يشرحون، ويبني الثقة والتعاون، ويوفر وقتًا للمعلم لمساعدة الحالات التي تحتاج جهدًا أكبر.",
+            "n": 11
         },
         {
-            "n": 23,
-            "text": "Complete blank (2) in the dialogue.",
+            "section": "B. Writing — Rewriting",
+            "type": "open",
+            "marks": 1,
+            "level": "تطبيق",
+            "text": "Rewrite the sentence using the word in brackets: The teacher explained the lesson twice. The students still did not understand. (Although)",
             "options": [],
             "answer": null,
-            "why": "Dialogue written for this paper on the speaking topic « Managing screen time », book p.61.",
             "scored": false,
-            "type": "open",
-            "modelAnswer": "No, I don't. Too much screen time is bad for my eyes and my study.",
-            "marks": 1,
-            "section": "B. Writing - 6. Complete the dialogue"
+            "why": "Although the teacher explained the lesson twice, the students still did not understand.",
+            "modelAnswer": "Although the teacher explained the lesson twice, the students still did not understand.",
+            "n": 12
         },
         {
-            "n": 24,
-            "text": "Complete blank (3) in the dialogue.",
+            "section": "B. Writing — Rewriting",
+            "type": "open",
+            "marks": 1,
+            "level": "تطبيق",
+            "text": "Rewrite the sentence using the word in brackets: Omar is very busy. He always helps his mother. (In spite of)",
             "options": [],
             "answer": null,
-            "why": "Dialogue written for this paper on the speaking topic « Managing screen time », book p.61.",
             "scored": false,
-            "type": "open",
-            "modelAnswer": "I will turn off social media notifications and use my phone for one hour only after school.",
-            "marks": 1,
-            "section": "B. Writing - 6. Complete the dialogue"
+            "why": "In spite of being very busy, Omar always helps his mother.",
+            "modelAnswer": "In spite of being very busy, Omar always helps his mother.",
+            "n": 13
         },
         {
-            "n": 25,
-            "text": "Complete blank (4) in the dialogue.",
+            "section": "B. Writing — Rewriting",
+            "type": "open",
+            "marks": 1,
+            "level": "تطبيق",
+            "text": "Rewrite the sentence using the word in brackets: “I will finish my project tomorrow,” said Hoda. (told)",
             "options": [],
             "answer": null,
-            "why": "Dialogue written for this paper on the speaking topic « Managing screen time », book p.61.",
             "scored": false,
-            "type": "open",
-            "modelAnswer": "Thank you! I will try my best.",
-            "marks": 1,
-            "section": "B. Writing - 6. Complete the dialogue"
+            "why": "Hoda told me (that) she would finish her project the next day.",
+            "modelAnswer": "Hoda told me (that) she would finish her project the next day.",
+            "n": 14
         },
         {
-            "n": 26,
-            "text": "Write a blog post about your screen time habits and goals. Write not less than 110 words.",
+            "section": "B. Writing — Word Forms",
+            "type": "open",
+            "marks": 1,
+            "level": "تطبيق",
+            "text": "Complete with the correct form of the word in brackets: The students waited ………… in the library while the teacher prepared the club room. (quiet)",
             "options": [],
             "answer": null,
-            "why": "Writing task of Unit 4, book p.60 (learning outcome: write a blog post about your screen time habits and goals).",
             "scored": false,
+            "why": "quiet (الصفة quiet تصف المكان دون تغيير).",
+            "modelAnswer": "quietly (الحال من quiet هو quietly لأنه يصف الفعل waited).",
+            "n": 15
+        },
+        {
+            "section": "B. Writing — Word Forms",
             "type": "open",
-            "modelAnswer": "Free writing. Model: Last week I checked my screen time report and I was shocked: I spend almost six hours a day on my phone. Most of this time goes to short videos and games, and only one hour is useful for my homework. I know that experts say young people should not spend more than two hours a day on entertainment screen time, so I have made a plan. First, I will turn off notifications after school and keep my phone away while I study. Second, I will take short breaks during meals and before bedtime, and I will read a book instead of watching videos at night. Third, I will spend more time outside with my friends and play football twice a week. I hope this plan helps me sleep better and feel less stressed. It will not be easy, but little by little I believe I can be in control of my time.",
+            "marks": 1,
+            "level": "تطبيق",
+            "text": "Complete with the correct form of the word in brackets: Hard work and ………… are the keys to success. (patient)",
+            "options": [],
+            "answer": null,
+            "scored": false,
+            "why": "patience (الاسم من patient هو patience).",
+            "modelAnswer": "patience (الاسم من patient هو patience).",
+            "n": 16
+        },
+        {
+            "section": "B. Writing — Word Forms",
+            "type": "open",
+            "marks": 1,
+            "level": "تطبيق",
+            "text": "Complete with the correct form of the word in brackets: The new playground was ………… designed by the students themselves. (care)",
+            "options": [],
+            "answer": null,
+            "scored": false,
+            "why": "carefully (الحال من care هو carefully).",
+            "modelAnswer": "carefully (الحال من care هو carefully).",
+            "n": 17
+        },
+        {
+            "section": "B. Writing — Dialogue",
+            "type": "open",
+            "marks": 4,
+            "level": "تطبيق",
+            "text": "Complete the following dialogue with FOUR (4) appropriate responses. The first exchange is given.\nSituation: Two friends are talking about joining a school club.\nAli: Hi Mona! Are you going to join any club this term?\nMona: (1) …………………………………………\nAli: Which club are you thinking of?\nMona: (2) …………………………………………\nAli: That sounds useful. What will you do there?\nMona: (3) …………………………………………\nAli: Can I join with you?\nMona: (4) …………………………………………",
+            "options": [],
+            "answer": null,
+            "scored": false,
+            "why": "نماذج مقبولة: (١) Yes, I am. I want to do something useful after school. (٢) I am thinking of the English club. (٣) We will read stories and practise speaking together. (٤) Of course! We can go together and register tomorrow.",
+            "modelAnswer": "نماذج مقبولة: (١) Yes, I am. I want to do something useful after school. (٢) I am thinking of the English club. (٣) We will read stories and practise speaking together. (٤) Of course! We can go together and register tomorrow.",
+            "n": 18
+        },
+        {
+            "section": "B. Writing — Production",
+            "type": "open",
             "marks": 5,
-            "section": "B. Writing - 7. Write a text"
+            "level": "عليا",
+            "text": "Write a text of NOT LESS THAN ONE HUNDRED AND TEN (110) words about: «A club I would like to start in my school».",
+            "options": [],
+            "answer": null,
+            "scored": false,
+            "why": "يُقيَّم على خمسة عناصر بدرجة لكل عنصر: ملاءمة الأفكار للموضوع · المفردات المناسبة · سلامة القواعد · الإملاء · الترقيم. ويُشترط ألا يقل النص عن ١١٠ كلمات، وتُقبل ثلاث أخطاء فقط ويُحسب الخطأ المتكرر مرة واحدة.",
+            "modelAnswer": "يُقيَّم على خمسة عناصر بدرجة لكل عنصر: ملاءمة الأفكار للموضوع · المفردات المناسبة · سلامة القواعد · الإملاء · الترقيم. ويُشترط ألا يقل النص عن ١١٠ كلمات، وتُقبل ثلاث أخطاء فقط ويُحسب الخطأ المتكرر مرة واحدة.",
+            "n": 19
+        },
+        {
+            "section": "A. Reading — Story",
+            "type": "open",
+            "marks": 1,
+            "level": "فهم",
+            "text": "What is the title of the story you studied this term, and who is its main character?",
+            "options": [],
+            "answer": null,
+            "scored": false,
+            "why": "سؤال مباشر على القصة المقررة التي درسها الطالب، بلا تسمية قصة من عندنا.",
+            "modelAnswer": "إجابة مفتوحة: يذكر الطالب عنوان القصة المقررة كما درسها واسم شخصيتها الرئيسية.",
+            "n": 20
+        },
+        {
+            "section": "A. Reading — Story",
+            "type": "open",
+            "marks": 1,
+            "level": "فهم",
+            "text": "What was the main problem in the story, and how did the main character deal with it?",
+            "options": [],
+            "answer": null,
+            "scored": false,
+            "why": "سؤال استخراج معلومة من القصة المقررة.",
+            "modelAnswer": "إجابة مفتوحة: يحدد الطالب المشكلة الأساسية في القصة ويصف كيف واجهها بطلها.",
+            "n": 21
+        },
+        {
+            "section": "A. Reading — Story",
+            "type": "open",
+            "marks": 1,
+            "level": "فهم",
+            "text": "What lesson or message does the story convey?",
+            "options": [],
+            "answer": null,
+            "scored": false,
+            "why": "سؤال تحديد الدرس/القيمة في القصة.",
+            "modelAnswer": "إجابة مفتوحة: يذكر الطالب الدرس أو الرسالة التي تُعلّمها القصة مع تعليل موجز.",
+            "n": 22
+        },
+        {
+            "section": "A. Reading — Story",
+            "type": "open",
+            "marks": 1,
+            "level": "عليا",
+            "text": "Do you think the main character made the right decision? Support your answer with evidence from the story.",
+            "options": [],
+            "answer": null,
+            "scored": false,
+            "why": "سؤال تفكير ناقد كما تشترط المواصفة (أحد سؤالَي القصة يختبر التفكير الناقد).",
+            "modelAnswer": "إجابة مفتوحة: يبدي الطالب رأيه في قرار الشخصية ويدعمه بدليل من أحداث القصة.",
+            "n": 23
         }
     ]
 };
