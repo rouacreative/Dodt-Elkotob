@@ -6918,7 +6918,7 @@ export const bank: Bank = {
                 "participate",
                 "promote"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من تدريب المفردات: الـsculptor (النحات) هو اللي بيستخدم الطين لعمل التمثال. (ص٦٤)"
         },
         {
