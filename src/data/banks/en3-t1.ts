@@ -23,7 +23,8 @@ export const bank: Bank = {
                 "Goodbye!"
             ],
             "answer": 0,
-            "explain": "الكتاب يعرض عبارات التحية، و«Good morning!» هي التحية الصحيحة في الصباح. أما «Good night!» فتُقال عند النوم."
+            "explain": "الكتاب يعرض عبارات التحية، و«Good morning!» هي التحية الصحيحة في الصباح. أما «Good night!» فتُقال عند النوم.",
+            "page": "6"
         },
         {
             "id": "en3-102",
@@ -39,7 +40,8 @@ export const bank: Bank = {
                 "goodbye"
             ],
             "answer": 0,
-            "explain": "الرد الموجود في الكتاب هو «I am fine, thank you». فالشكر يأتي بعد «I am fine»."
+            "explain": "الرد الموجود في الكتاب هو «I am fine, thank you». فالشكر يأتي بعد «I am fine».",
+            "page": "6"
         },
         {
             "id": "en3-103",
@@ -55,7 +57,8 @@ export const bank: Bank = {
                 "Nice to meet you."
             ],
             "answer": 0,
-            "explain": "«Raise your hand» من عبارات الفصل التي يعرضها الدرس. أما الباقي فمن عبارات التعريف بالنفس والتحية."
+            "explain": "«Raise your hand» من عبارات الفصل التي يعرضها الدرس. أما الباقي فمن عبارات التعريف بالنفس والتحية.",
+            "page": "10"
         },
         {
             "id": "en3-104",
@@ -71,7 +74,8 @@ export const bank: Bank = {
                 "close your book"
             ],
             "answer": 0,
-            "explain": "الكتاب يذكر «Raise your hand» عند الرغبة في الإجابة. والصراخ ممنوع كما في عبارة «Don't shout»."
+            "explain": "الكتاب يذكر «Raise your hand» عند الرغبة في الإجابة. والصراخ ممنوع كما في عبارة «Don't shout».",
+            "page": "10"
         },
         {
             "id": "en3-105",
@@ -87,7 +91,8 @@ export const bank: Bank = {
                 "book"
             ],
             "answer": 0,
-            "explain": "حرفا wh في «white» يُنطقان صوتًا واحدًا /w/ كما في what وwhale. أما house فتبدأ بحرف h وحده."
+            "explain": "حرفا wh في «white» يُنطقان صوتًا واحدًا /w/ كما في what وwhale. أما house فتبدأ بحرف h وحده.",
+            "page": "12"
         },
         {
             "id": "en3-106",
@@ -103,7 +108,8 @@ export const bank: Bank = {
                 "is very tall"
             ],
             "answer": 0,
-            "explain": "الوصف في الكتاب: «She is helpful when someone needs help». فمساعدة الآخرين هي معنى helpful."
+            "explain": "الوصف في الكتاب: «She is helpful when someone needs help». فمساعدة الآخرين هي معنى helpful.",
+            "page": "13"
         },
         {
             "id": "en3-107",
@@ -119,7 +125,8 @@ export const bank: Bank = {
                 "tall"
             ],
             "answer": 0,
-            "explain": "كلمات الأدب مثل please وthank you تدل على الشخص المهذب polite. أما shy فهو الخجول."
+            "explain": "كلمات الأدب مثل please وthank you تدل على الشخص المهذب polite. أما shy فهو الخجول.",
+            "page": "13"
         },
         {
             "id": "en3-108",
@@ -135,7 +142,8 @@ export const bank: Bank = {
                 "cousin"
             ],
             "answer": 0,
-            "explain": "أم الأم هي الجدة grandmother. والعمة أو الخالة هي aunt."
+            "explain": "أم الأم هي الجدة grandmother. والعمة أو الخالة هي aunt.",
+            "page": "28"
         },
         {
             "id": "en3-109",
@@ -151,7 +159,8 @@ export const bank: Bank = {
                 "brother"
             ],
             "answer": 0,
-            "explain": "أخو الأب هو العم uncle. وابن العم أو الخال هو cousin."
+            "explain": "أخو الأب هو العم uncle. وابن العم أو الخال هو cousin.",
+            "page": "28"
         },
         {
             "id": "en3-110",
@@ -167,7 +176,8 @@ export const bank: Bank = {
                 "Sixth of October"
             ],
             "answer": 0,
-            "explain": "عيد الأم Mother's Day هو المناسبة التي نكرم فيها الأمهات. وباقي الاختيارات مناسبات أخرى وردت في الدرس."
+            "explain": "عيد الأم Mother's Day هو المناسبة التي نكرم فيها الأمهات. وباقي الاختيارات مناسبات أخرى وردت في الدرس.",
+            "page": "32"
         },
         {
             "id": "en3-111",
@@ -183,7 +193,8 @@ export const bank: Bank = {
                 "the supermarket"
             ],
             "answer": 0,
-            "explain": "النص يبدأ بقوله إن يوسف ذهب أولًا إلى المكتبة ليقرأ كتابًا. ثم ذهب بعد ذلك إلى السوبر ماركت."
+            "explain": "النص يبدأ بقوله إن يوسف ذهب أولًا إلى المكتبة ليقرأ كتابًا. ثم ذهب بعد ذلك إلى السوبر ماركت.",
+            "page": "47"
         },
         {
             "id": "en3-112",
@@ -199,7 +210,8 @@ export const bank: Bank = {
                 "his sister"
             ],
             "answer": 0,
-            "explain": "النص يقول إنه ذهب هو وأمه للتسوق في السوبر ماركت. فرفيقة الرحلة هي أمه."
+            "explain": "النص يقول إنه ذهب هو وأمه للتسوق في السوبر ماركت. فرفيقة الرحلة هي أمه.",
+            "page": "47"
         },
         {
             "id": "en3-113",
@@ -215,7 +227,8 @@ export const bank: Bank = {
                 "the library"
             ],
             "answer": 0,
-            "explain": "بعد الغداء زار المتحف، ثم لعب في الحديقة بعد الظهر. فترتيب الأحداث مهم هنا."
+            "explain": "بعد الغداء زار المتحف، ثم لعب في الحديقة بعد الظهر. فترتيب الأحداث مهم هنا.",
+            "page": "47"
         },
         {
             "id": "en3-114",
@@ -231,7 +244,8 @@ export const bank: Bank = {
                 "the park"
             ],
             "answer": 0,
-            "explain": "نشتري الطعام من السوبر ماركت supermarket. والمكتبة للقراءة والحديقة للعب."
+            "explain": "نشتري الطعام من السوبر ماركت supermarket. والمكتبة للقراءة والحديقة للعب.",
+            "page": "47"
         },
         {
             "id": "en3-115",
@@ -247,7 +261,8 @@ export const bank: Bank = {
                 "the Nile"
             ],
             "answer": 0,
-            "explain": "مكتبة الإسكندرية من معالم الإسكندرية كما في الدرس. أما برج القاهرة والأهرامات فمعالم في القاهرة والجيزة."
+            "explain": "مكتبة الإسكندرية من معالم الإسكندرية كما في الدرس. أما برج القاهرة والأهرامات فمعالم في القاهرة والجيزة.",
+            "page": "50"
         },
         {
             "id": "en3-116",
@@ -263,7 +278,8 @@ export const bank: Bank = {
                 "the zoo"
             ],
             "answer": 0,
-            "explain": "بدأت ليلى رحلتها بزيارة برج القاهرة مع أسرتها. ثم ذهبت إلى الأهرامات وبعدها الإسكندرية."
+            "explain": "بدأت ليلى رحلتها بزيارة برج القاهرة مع أسرتها. ثم ذهبت إلى الأهرامات وبعدها الإسكندرية.",
+            "page": "51"
         },
         {
             "id": "en3-117",
@@ -279,7 +295,8 @@ export const bank: Bank = {
                 "boats"
             ],
             "answer": 0,
-            "explain": "النص يقول إنها أحبت الجمال camels عند الأهرامات. وهي الحيوانات التي ذكرها النص صراحة."
+            "explain": "النص يقول إنها أحبت الجمال camels عند الأهرامات. وهي الحيوانات التي ذكرها النص صراحة.",
+            "page": "51"
         },
         {
             "id": "en3-118",
@@ -295,7 +312,8 @@ export const bank: Bank = {
                 "in front of"
             ],
             "answer": 0,
-            "explain": "النص يقول إن السيارة تدحرجت تحت الكنبة under the couch. ولذلك لم يرها سامي في البداية."
+            "explain": "النص يقول إن السيارة تدحرجت تحت الكنبة under the couch. ولذلك لم يرها سامي في البداية.",
+            "page": "56"
         },
         {
             "id": "en3-119",
@@ -311,7 +329,8 @@ export const bank: Bank = {
                 "tree"
             ],
             "answer": 0,
-            "explain": "كلمة buzz تنتهي بحرفين مضعفين zz. والكلمات الأخرى تنتهي بحرف واحد."
+            "explain": "كلمة buzz تنتهي بحرفين مضعفين zz. والكلمات الأخرى تنتهي بحرف واحد.",
+            "page": "49"
         },
         {
             "id": "en3-120",
@@ -327,7 +346,8 @@ export const bank: Bank = {
                 "by boat"
             ],
             "answer": 0,
-            "explain": "النص يذكر أن تلاميذ الصف الثالث ذهبوا إلى حديقة الحيوان بالأتوبيس by bus."
+            "explain": "النص يذكر أن تلاميذ الصف الثالث ذهبوا إلى حديقة الحيوان بالأتوبيس by bus.",
+            "page": "58"
         },
         {
             "id": "en3-121",
@@ -343,7 +363,8 @@ export const bank: Bank = {
                 "bread and eggs"
             ],
             "answer": 0,
-            "explain": "النص يذكر أنهم أكلوا السندوتشات والبطاطس sandwiches and chips في الغداء."
+            "explain": "النص يذكر أنهم أكلوا السندوتشات والبطاطس sandwiches and chips في الغداء.",
+            "page": "58"
         },
         {
             "id": "en3-122",
@@ -359,7 +380,8 @@ export const bank: Bank = {
                 "excited"
             ],
             "answer": 0,
-            "explain": "كلمة scared تعني الخائف. أما happy وproud فتدلان على السعادة والفخر."
+            "explain": "كلمة scared تعني الخائف. أما happy وproud فتدلان على السعادة والفخر.",
+            "page": "69"
         },
         {
             "id": "en3-123",
@@ -375,7 +397,8 @@ export const bank: Bank = {
                 "plays"
             ],
             "answer": 0,
-            "explain": "الفعل الماضي المنتظم ينتهي بـ ed، مثل played. أما play وplays فمضارع، وplaying اسم فعل."
+            "explain": "الفعل الماضي المنتظم ينتهي بـ ed، مثل played. أما play وplays فمضارع، وplaying اسم فعل.",
+            "page": "60"
         },
         {
             "id": "en3-124",
@@ -391,7 +414,8 @@ export const bank: Bank = {
                 "is playing"
             ],
             "answer": 0,
-            "explain": "كلمة Yesterday تدل على الماضي، فيأتي الفعل في صيغة الماضي played. أما plays وis playing فمضارع."
+            "explain": "كلمة Yesterday تدل على الماضي، فيأتي الفعل في صيغة الماضي played. أما plays وis playing فمضارع.",
+            "page": "61"
         },
         {
             "id": "en3-125",
@@ -407,7 +431,8 @@ export const bank: Bank = {
                 "basketball"
             ],
             "answer": 0,
-            "explain": "النص يقول إن سامر يتدرب كل يوم ليصبح أفضل في كرة القدم football. فهو يحلم بإحراز هدف."
+            "explain": "النص يقول إن سامر يتدرب كل يوم ليصبح أفضل في كرة القدم football. فهو يحلم بإحراز هدف.",
+            "page": "102"
         },
         {
             "id": "en3-126",
@@ -423,7 +448,8 @@ export const bank: Bank = {
                 "Samer score a goal."
             ],
             "answer": 0,
-            "explain": "المضارع المستمر يُكوَّن من am/is/are مع الفعل وing، مثل «Samer is scoring a goal». وهو ما يعرضه الدرس."
+            "explain": "المضارع المستمر يُكوَّن من am/is/are مع الفعل وing، مثل «Samer is scoring a goal». وهو ما يعرضه الدرس.",
+            "page": "103"
         },
         {
             "id": "en3-127",
@@ -439,7 +465,8 @@ export const bank: Bank = {
                 "football match"
             ],
             "answer": 0,
-            "explain": "النص يقول إن تامر ذاكر كل يوم لامتحان الرياضيات math exam. ثم حصل على الدرجة النهائية."
+            "explain": "النص يقول إن تامر ذاكر كل يوم لامتحان الرياضيات math exam. ثم حصل على الدرجة النهائية.",
+            "page": "108"
         },
         {
             "id": "en3-128",
@@ -455,7 +482,8 @@ export const bank: Bank = {
                 "his team"
             ],
             "answer": 0,
-            "explain": "النص يذكر أنه احتفل مع أسرته في المنزل. فالأهل هم من شاركوه الفرحة."
+            "explain": "النص يذكر أنه احتفل مع أسرته في المنزل. فالأهل هم من شاركوه الفرحة.",
+            "page": "108"
         },
         {
             "id": "en3-129",
@@ -471,7 +499,8 @@ export const bank: Bank = {
                 "how to draw"
             ],
             "answer": 0,
-            "explain": "النص يقول إن يارا علمت صديقتها كيف تجري وتتدرب. ثم جريا معًا كل يوم حتى يوم السباق."
+            "explain": "النص يقول إن يارا علمت صديقتها كيف تجري وتتدرب. ثم جريا معًا كل يوم حتى يوم السباق.",
+            "page": "110"
         },
         {
             "id": "en3-201",
@@ -487,7 +516,8 @@ export const bank: Bank = {
                 "Stop the game!"
             ],
             "answer": 0,
-            "explain": "المدرب نصحهم بالعمل كفريق «Work as a team». وبعدها بدأوا يتبادلون الكرة ويساعدون بعضهم."
+            "explain": "المدرب نصحهم بالعمل كفريق «Work as a team». وبعدها بدأوا يتبادلون الكرة ويساعدون بعضهم.",
+            "page": "91"
         },
         {
             "id": "en3-202",
@@ -503,7 +533,8 @@ export const bank: Bank = {
                 "Salma"
             ],
             "answer": 0,
-            "explain": "النص يقول إن عمر مرر الكرة إلى كريم وكريم هو من أحرز الهدف. فالفوز كان نتيجة التعاون."
+            "explain": "النص يقول إن عمر مرر الكرة إلى كريم وكريم هو من أحرز الهدف. فالفوز كان نتيجة التعاون.",
+            "page": "91"
         },
         {
             "id": "en3-203",
@@ -519,7 +550,8 @@ export const bank: Bank = {
                 "plant"
             ],
             "answer": 0,
-            "explain": "كلمة cheer تعني الهتاف تشجيعًا للفريق. وقد وردت في الدرس مع صور الفوز والهتاف."
+            "explain": "كلمة cheer تعني الهتاف تشجيعًا للفريق. وقد وردت في الدرس مع صور الفوز والهتاف.",
+            "page": "84"
         },
         {
             "id": "en3-204",
@@ -535,7 +567,8 @@ export const bank: Bank = {
                 "share"
             ],
             "answer": 0,
-            "explain": "donate تعني التبرع بما تحتاجه. وقد وردت في الدرس: «Ahmed donates clothes»."
+            "explain": "donate تعني التبرع بما تحتاجه. وقد وردت في الدرس: «Ahmed donates clothes».",
+            "page": "84"
         },
         {
             "id": "en3-205",
@@ -551,7 +584,8 @@ export const bank: Bank = {
                 "the library"
             ],
             "answer": 0,
-            "explain": "النص يذكر أنهما بدآ بتنظيف الشارع «First, they clean the street». ثم جاء بعد ذلك زرع الأشجار."
+            "explain": "النص يذكر أنهما بدآ بتنظيف الشارع «First, they clean the street». ثم جاء بعد ذلك زرع الأشجار.",
+            "page": "96"
         },
         {
             "id": "en3-206",
@@ -567,7 +601,8 @@ export const bank: Bank = {
                 "vegetables"
             ],
             "answer": 0,
-            "explain": "النص يقول إنهما زرعا أشجارًا بالقرب من المدرسة «they plant trees near the school»."
+            "explain": "النص يقول إنهما زرعا أشجارًا بالقرب من المدرسة «they plant trees near the school».",
+            "page": "96"
         },
         {
             "id": "en3-207",
@@ -583,7 +618,8 @@ export const bank: Bank = {
                 "balls and bikes"
             ],
             "answer": 0,
-            "explain": "النص يذكر أنهما تبرعا بالملابس والألعاب للأطفال «they donate clothes and toys to children»."
+            "explain": "النص يذكر أنهما تبرعا بالملابس والألعاب للأطفال «they donate clothes and toys to children».",
+            "page": "96"
         },
         {
             "id": "en3-208",
@@ -599,7 +635,8 @@ export const bank: Bank = {
                 "garden"
             ],
             "answer": 0,
-            "explain": "حرف g يُنطق ناعمًا /dʒ/ إذا جاء بعده e أو i أو y، كما في giraffe. أما game وgoat وgarden ففيها g قوية."
+            "explain": "حرف g يُنطق ناعمًا /dʒ/ إذا جاء بعده e أو i أو y، كما في giraffe. أما game وgoat وgarden ففيها g قوية.",
+            "page": "93"
         },
         {
             "id": "en3-301",
@@ -615,7 +652,8 @@ export const bank: Bank = {
                 "Close your book"
             ],
             "answer": 0,
-            "explain": "من قواعد الفصل المطبوعة ص١٠: Listen carefully، يعني استمع بتركيز لما المدرس يتكلم."
+            "explain": "من قواعد الفصل المطبوعة ص١٠: Listen carefully، يعني استمع بتركيز لما المدرس يتكلم.",
+            "page": "10"
         },
         {
             "id": "en3-302",
@@ -631,7 +669,8 @@ export const bank: Bank = {
                 "leave the class"
             ],
             "answer": 0,
-            "explain": "ص١٠: Raise your hand — ارفع إيدك لو عايز تجاوب."
+            "explain": "ص١٠: Raise your hand — ارفع إيدك لو عايز تجاوب.",
+            "page": "10"
         },
         {
             "id": "en3-303",
@@ -647,7 +686,8 @@ export const bank: Bank = {
                 "Play football"
             ],
             "answer": 0,
-            "explain": "من القواعد المطبوعة ص١٠: Don't shout — ماتصرخش في الفصل."
+            "explain": "من القواعد المطبوعة ص١٠: Don't shout — ماتصرخش في الفصل.",
+            "page": "10"
         },
         {
             "id": "en3-304",
@@ -663,7 +703,8 @@ export const bank: Bank = {
                 "Be quiet."
             ],
             "answer": 0,
-            "explain": "العبارة المطبوعة ص١٠ هي May I go to the bathroom?"
+            "explain": "العبارة المطبوعة ص١٠ هي May I go to the bathroom?",
+            "page": "10"
         },
         {
             "id": "en3-305",
@@ -679,7 +720,8 @@ export const bank: Bank = {
                 "bake a cake"
             ],
             "answer": 0,
-            "explain": "ص١٩ فيها أفعال الروتين اليومي: wake up, brush my teeth, get dressed, make my bed."
+            "explain": "ص١٩ فيها أفعال الروتين اليومي: wake up, brush my teeth, get dressed, make my bed.",
+            "page": "19"
         },
         {
             "id": "en3-306",
@@ -695,7 +737,8 @@ export const bank: Bank = {
                 "I have dinner"
             ],
             "answer": 0,
-            "explain": "ترتيب ص١٩–٢٠ يبدأ بـ wake up ثم brush my teeth ثم get dressed ثم make my bed."
+            "explain": "ترتيب ص١٩–٢٠ يبدأ بـ wake up ثم brush my teeth ثم get dressed ثم make my bed.",
+            "page": "19"
         },
         {
             "id": "en3-307",
@@ -711,7 +754,8 @@ export const bank: Bank = {
                 "have breakfast"
             ],
             "answer": 0,
-            "explain": "الجملة المطبوعة ص٢٠: I wake up at 7 a.m."
+            "explain": "الجملة المطبوعة ص٢٠: I wake up at 7 a.m.",
+            "page": "20"
         },
         {
             "id": "en3-308",
@@ -727,7 +771,8 @@ export const bank: Bank = {
                 "next"
             ],
             "answer": 0,
-            "explain": "ص٣٥: exam وexit وexample وexamine وexist فيهم x بصوت /gz/."
+            "explain": "ص٣٥: exam وexit وexample وexamine وexist فيهم x بصوت /gz/.",
+            "page": "35"
         },
         {
             "id": "en3-309",
@@ -743,7 +788,8 @@ export const bank: Bank = {
                 "pen"
             ],
             "answer": 0,
-            "explain": "من كلمات الدرس ص٣٥: exam, exit, example, examine, exist — كلها بصوت /gz/."
+            "explain": "من كلمات الدرس ص٣٥: exam, exit, example, examine, exist — كلها بصوت /gz/.",
+            "page": "35"
         },
         {
             "id": "en3-310",
@@ -759,7 +805,8 @@ export const bank: Bank = {
                 "ball"
             ],
             "answer": 0,
-            "explain": "ص٣٨: phone, photo, elephant, graph, alphabet — كلها فيها ph بصوت /f/."
+            "explain": "ص٣٨: phone, photo, elephant, graph, alphabet — كلها فيها ph بصوت /f/.",
+            "page": "38"
         },
         {
             "id": "en3-311",
@@ -775,7 +822,8 @@ export const bank: Bank = {
                 "wh"
             ],
             "answer": 0,
-            "explain": "ص٣٨: elephant بتتكتب بـ ph."
+            "explain": "ص٣٨: elephant بتتكتب بـ ph.",
+            "page": "38"
         },
         {
             "id": "en3-312",
@@ -791,7 +839,8 @@ export const bank: Bank = {
                 "We add ph"
             ],
             "answer": 0,
-            "explain": "القاعدة المطبوعة ص٤٩: بنكتب الحرف مرتين (double consonants) زي off وbell وgrass."
+            "explain": "القاعدة المطبوعة ص٤٩: بنكتب الحرف مرتين (double consonants) زي off وbell وgrass.",
+            "page": "49"
         },
         {
             "id": "en3-313",
@@ -807,7 +856,8 @@ export const bank: Bank = {
                 "pen"
             ],
             "answer": 0,
-            "explain": "ص٤٩: grass فيها ss، ومعاها buzz وwell وless."
+            "explain": "ص٤٩: grass فيها ss، ومعاها buzz وwell وless.",
+            "page": "49"
         },
         {
             "id": "en3-314",
@@ -823,7 +873,8 @@ export const bank: Bank = {
                 "/s/"
             ],
             "answer": 0,
-            "explain": "ص٥٣: ck بتطلع صوت /k/ واحد زي duck وsock."
+            "explain": "ص٥٣: ck بتطلع صوت /k/ واحد زي duck وsock.",
+            "page": "53"
         },
         {
             "id": "en3-315",
@@ -839,7 +890,8 @@ export const bank: Bank = {
                 "man"
             ],
             "answer": 0,
-            "explain": "ص٥٣: duck وsock وback وneck فيهم ck."
+            "explain": "ص٥٣: duck وsock وback وneck فيهم ck.",
+            "page": "53"
         },
         {
             "id": "en3-316",
@@ -855,7 +907,8 @@ export const bank: Bank = {
                 "fence"
             ],
             "answer": 0,
-            "explain": "ص٧٠: أدوات الربط في القصة هي First, Then, After that, Finally."
+            "explain": "ص٧٠: أدوات الربط في القصة هي First, Then, After that, Finally.",
+            "page": "70"
         },
         {
             "id": "en3-317",
@@ -871,7 +924,8 @@ export const bank: Bank = {
                 "They change the ending"
             ],
             "answer": 0,
-            "explain": "الجملة المطبوعة ص٧٠ إن أدوات الربط بتخلي القصة واضحة وسهلة المتابعة."
+            "explain": "الجملة المطبوعة ص٧٠ إن أدوات الربط بتخلي القصة واضحة وسهلة المتابعة.",
+            "page": "70"
         },
         {
             "id": "en3-318",
@@ -887,7 +941,8 @@ export const bank: Bank = {
                 "A red bike"
             ],
             "answer": 0,
-            "explain": "ص٨٧: عمر لقى قطعة خشب، ويوسف وزياد ساعدوه يعملوا منها كوبري."
+            "explain": "ص٨٧: عمر لقى قطعة خشب، ويوسف وزياد ساعدوه يعملوا منها كوبري.",
+            "page": "87"
         },
         {
             "id": "en3-319",
@@ -903,7 +958,8 @@ export const bank: Bank = {
                 "cage"
             ],
             "answer": 0,
-            "explain": "ص٨٧: g بتطلع صوت قوي لما تيجي قبل a أو o أو u أو في آخر الكلمة زي game وdog."
+            "explain": "ص٨٧: g بتطلع صوت قوي لما تيجي قبل a أو o أو u أو في آخر الكلمة زي game وdog.",
+            "page": "87"
         },
         {
             "id": "en3-320",
@@ -919,7 +975,8 @@ export const bank: Bank = {
                 "They forgot their books"
             ],
             "answer": 0,
-            "explain": "ص٨٨: في الأول مااتفقوش يعملوا إيه، وبعدين شاركوا الأفكار وقسموا الشغل."
+            "explain": "ص٨٨: في الأول مااتفقوش يعملوا إيه، وبعدين شاركوا الأفكار وقسموا الشغل.",
+            "page": "88"
         },
         {
             "id": "en3-321",
@@ -935,7 +992,8 @@ export const bank: Bank = {
                 "she is spraying water everywhere."
             ],
             "answer": 0,
-            "explain": "ص١٠٥: لازم حرف كبير في أول الجملة ونقطة في آخرها."
+            "explain": "ص١٠٥: لازم حرف كبير في أول الجملة ونقطة في آخرها.",
+            "page": "105"
         },
         {
             "id": "en3-322",
@@ -951,7 +1009,8 @@ export const bank: Bank = {
                 "Write a story"
             ],
             "answer": 0,
-            "explain": "ص١٠٦: منى بتتعلم تركب عجلتها الحمرا وبتتمرن كل يوم بعد المدرسة."
+            "explain": "ص١٠٦: منى بتتعلم تركب عجلتها الحمرا وبتتمرن كل يوم بعد المدرسة.",
+            "page": "106"
         },
         {
             "id": "en3-323",
@@ -967,7 +1026,8 @@ export const bank: Bank = {
                 "A garden"
             ],
             "answer": 0,
-            "explain": "آخر جملة في ص١٠٦: practice brings success."
+            "explain": "آخر جملة في ص١٠٦: practice brings success.",
+            "page": "106"
         },
         {
             "id": "en3-324",
@@ -983,7 +1043,8 @@ export const bank: Bank = {
                 "Good night!"
             ],
             "answer": 1,
-            "explain": "من ص٩: الرد المناسب على «How are you?» هو «I'm fine, thank you»."
+            "explain": "من ص٩: الرد المناسب على «How are you?» هو «I'm fine, thank you».",
+            "page": "9"
         },
         {
             "id": "en3-325",
@@ -999,7 +1060,8 @@ export const bank: Bank = {
                 "See you later!"
             ],
             "answer": 0,
-            "explain": "من ص٩: تحية الصباح يُرد عليها بالعبارة نفسها «Good morning!»."
+            "explain": "من ص٩: تحية الصباح يُرد عليها بالعبارة نفسها «Good morning!».",
+            "page": "9"
         },
         {
             "id": "en3-326",
@@ -1015,7 +1077,8 @@ export const bank: Bank = {
                 "Nice to meet you, too."
             ],
             "answer": 3,
-            "explain": "من ص٩: الرد على «Nice to meet you» هو «Nice to meet you, too»."
+            "explain": "من ص٩: الرد على «Nice to meet you» هو «Nice to meet you, too».",
+            "page": "9"
         },
         {
             "id": "en3-327",
@@ -1031,7 +1094,8 @@ export const bank: Bank = {
                 "Nice to meet you, too."
             ],
             "answer": 2,
-            "explain": "من ص٩: عبارة «See you later!» تُقابلها «Goodbye!» عند الوداع."
+            "explain": "من ص٩: عبارة «See you later!» تُقابلها «Goodbye!» عند الوداع.",
+            "page": "9"
         },
         {
             "id": "en3-328",
@@ -1047,7 +1111,8 @@ export const bank: Bank = {
                 "meetings"
             ],
             "answer": 1,
-            "explain": "من ص٨: نسأل عن العمر بـ«How old are you?» ونجيب «I am eight years old»."
+            "explain": "من ص٨: نسأل عن العمر بـ«How old are you?» ونجيب «I am eight years old».",
+            "page": "8"
         },
         {
             "id": "en3-329",
@@ -1063,7 +1128,8 @@ export const bank: Bank = {
                 "wake"
             ],
             "answer": 0,
-            "explain": "من ص٨: الفعل meet يعني أن تتعرف على شخص لأول مرة."
+            "explain": "من ص٨: الفعل meet يعني أن تتعرف على شخص لأول مرة.",
+            "page": "8"
         },
         {
             "id": "en3-330",
@@ -1079,7 +1145,8 @@ export const bank: Bank = {
                 "Hello"
             ],
             "answer": 3,
-            "explain": "من ص٨: نبدأ التعريف بالنفس بعبارة «Hello, my name is …»."
+            "explain": "من ص٨: نبدأ التعريف بالنفس بعبارة «Hello, my name is …».",
+            "page": "8"
         },
         {
             "id": "en3-331",
@@ -1095,7 +1162,8 @@ export const bank: Bank = {
                 "I am 8 years old."
             ],
             "answer": 2,
-            "explain": "من ص٩: نقول «See you later!» لصديق سوف نراه قريبًا."
+            "explain": "من ص٩: نقول «See you later!» لصديق سوف نراه قريبًا.",
+            "page": "9"
         },
         {
             "id": "en3-332",
@@ -1111,7 +1179,8 @@ export const bank: Bank = {
                 "Sit down."
             ],
             "answer": 1,
-            "explain": "من ص١٠: عبارة «Keep your classroom clean» تعني حافظ على نظافة فصلك."
+            "explain": "من ص١٠: عبارة «Keep your classroom clean» تعني حافظ على نظافة فصلك.",
+            "page": "10"
         },
         {
             "id": "en3-333",
@@ -1127,7 +1196,8 @@ export const bank: Bank = {
                 "Be kind."
             ],
             "answer": 0,
-            "explain": "من ص١٠: «Sit down» تعني اجلس في مكانك."
+            "explain": "من ص١٠: «Sit down» تعني اجلس في مكانك.",
+            "page": "10"
         },
         {
             "id": "en3-334",
@@ -1143,7 +1213,8 @@ export const bank: Bank = {
                 "Raise"
             ],
             "answer": 3,
-            "explain": "من ص١٠: نقول «Raise your hand» قبل أن نتحدث في الفصل."
+            "explain": "من ص١٠: نقول «Raise your hand» قبل أن نتحدث في الفصل.",
+            "page": "10"
         },
         {
             "id": "en3-335",
@@ -1159,7 +1230,8 @@ export const bank: Bank = {
                 "May I go to the bathroom?"
             ],
             "answer": 2,
-            "explain": "من ص١٠: «Listen carefully» تعني أنصت باهتمام."
+            "explain": "من ص١٠: «Listen carefully» تعني أنصت باهتمام.",
+            "page": "10"
         },
         {
             "id": "en3-336",
@@ -1175,7 +1247,8 @@ export const bank: Bank = {
                 "To open your book"
             ],
             "answer": 1,
-            "explain": "من ص١٠: «Be kind» تعني أن تكون لطيفًا مع زملائك."
+            "explain": "من ص١٠: «Be kind» تعني أن تكون لطيفًا مع زملائك.",
+            "page": "10"
         },
         {
             "id": "en3-337",
@@ -1191,7 +1264,8 @@ export const bank: Bank = {
                 "When you say goodbye to the teacher"
             ],
             "answer": 0,
-            "explain": "من ص١٠: «May I go to the bathroom?» نستخدمها لطلب الإذن بالخروج."
+            "explain": "من ص١٠: «May I go to the bathroom?» نستخدمها لطلب الإذن بالخروج.",
+            "page": "10"
         },
         {
             "id": "en3-338",
@@ -1207,7 +1281,8 @@ export const bank: Bank = {
                 "open your book"
             ],
             "answer": 3,
-            "explain": "من ص١١: تقول المعلمة «Open your book on page five» لفتح الكتاب."
+            "explain": "من ص١١: تقول المعلمة «Open your book on page five» لفتح الكتاب.",
+            "page": "11"
         },
         {
             "id": "en3-339",
@@ -1223,7 +1298,8 @@ export const bank: Bank = {
                 "eat"
             ],
             "answer": 2,
-            "explain": "من ص١١: عند بداية الحصة نجلس في أماكننا «We sit down»."
+            "explain": "من ص١١: عند بداية الحصة نجلس في أماكننا «We sit down».",
+            "page": "11"
         },
         {
             "id": "en3-340",
@@ -1239,7 +1315,8 @@ export const bank: Bank = {
                 "Be kind."
             ],
             "answer": 1,
-            "explain": "من ص١١: الصياح في الفصل ليس من قواعد الفصل."
+            "explain": "من ص١١: الصياح في الفصل ليس من قواعد الفصل.",
+            "page": "11"
         },
         {
             "id": "en3-341",
@@ -1255,7 +1332,8 @@ export const bank: Bank = {
                 "You shout at your friend."
             ],
             "answer": 0,
-            "explain": "من ص١١: من قواعد «Be kind» مساعدة الزميل."
+            "explain": "من ص١١: من قواعد «Be kind» مساعدة الزميل.",
+            "page": "11"
         },
         {
             "id": "en3-342",
@@ -1271,7 +1349,8 @@ export const bank: Bank = {
                 "Always"
             ],
             "answer": 3,
-            "explain": "من ص١١: في جدول التقييم الذاتي تعني كلمة Always أنك تتبع القاعدة دائمًا."
+            "explain": "من ص١١: في جدول التقييم الذاتي تعني كلمة Always أنك تتبع القاعدة دائمًا.",
+            "page": "11"
         },
         {
             "id": "en3-343",
@@ -1287,7 +1366,8 @@ export const bank: Bank = {
                 "Wheel"
             ],
             "answer": 2,
-            "explain": "من ص١٢: نسأل عن المكان بـ«Where do you live?»."
+            "explain": "من ص١٢: نسأل عن المكان بـ«Where do you live?».",
+            "page": "12"
         },
         {
             "id": "en3-344",
@@ -1303,7 +1383,8 @@ export const bank: Bank = {
                 "when"
             ],
             "answer": 1,
-            "explain": "من ص١٢: كلمة whale تعني الحوت، وهو حيوان بحري كبير."
+            "explain": "من ص١٢: كلمة whale تعني الحوت، وهو حيوان بحري كبير.",
+            "page": "12"
         },
         {
             "id": "en3-345",
@@ -1319,7 +1400,8 @@ export const bank: Bank = {
                 "where"
             ],
             "answer": 0,
-            "explain": "من ص١٢: نقول «My shirt is white» أي قميصي أبيض."
+            "explain": "من ص١٢: نقول «My shirt is white» أي قميصي أبيض.",
+            "page": "12"
         },
         {
             "id": "en3-346",
@@ -1335,7 +1417,8 @@ export const bank: Bank = {
                 "What"
             ],
             "answer": 3,
-            "explain": "من ص١٢: نسأل عن الأشياء بـ«What is your name?»."
+            "explain": "من ص١٢: نسأل عن الأشياء بـ«What is your name?».",
+            "page": "12"
         },
         {
             "id": "en3-347",
@@ -1351,7 +1434,8 @@ export const bank: Bank = {
                 "What"
             ],
             "answer": 2,
-            "explain": "من ص١٢: نسأل عن السبب بـ«Why are you late?»."
+            "explain": "من ص١٢: نسأل عن السبب بـ«Why are you late?».",
+            "page": "12"
         },
         {
             "id": "en3-348",
@@ -1367,7 +1451,8 @@ export const bank: Bank = {
                 "where"
             ],
             "answer": 1,
-            "explain": "من ص١٢: ترتيب الحروف e l h w e يعطي كلمة wheel أي عجلة."
+            "explain": "من ص١٢: ترتيب الحروف e l h w e يعطي كلمة wheel أي عجلة.",
+            "page": "12"
         },
         {
             "id": "en3-349",
@@ -1383,7 +1468,8 @@ export const bank: Bank = {
                 "short"
             ],
             "answer": 0,
-            "explain": "من ص١٣: الوصفي friendly يعني ودودًا يسلّم على الجميع."
+            "explain": "من ص١٣: الوصفي friendly يعني ودودًا يسلّم على الجميع.",
+            "page": "13"
         },
         {
             "id": "en3-350",
@@ -1399,7 +1485,8 @@ export const bank: Bank = {
                 "helpful"
             ],
             "answer": 3,
-            "explain": "من ص١٣: helpful تعني شخصًا يساعد غيره عند الحاجة."
+            "explain": "من ص١٣: helpful تعني شخصًا يساعد غيره عند الحاجة.",
+            "page": "13"
         },
         {
             "id": "en3-351",
@@ -1415,7 +1502,8 @@ export const bank: Bank = {
                 "tall"
             ],
             "answer": 2,
-            "explain": "من ص١٤: المهرج يضحكنا فهو funny."
+            "explain": "من ص١٤: المهرج يضحكنا فهو funny.",
+            "page": "14"
         },
         {
             "id": "en3-352",
@@ -1431,7 +1519,8 @@ export const bank: Bank = {
                 "funny"
             ],
             "answer": 1,
-            "explain": "من ص١٤: من لا يحب الكلام الكثير shy أي خجول."
+            "explain": "من ص١٤: من لا يحب الكلام الكثير shy أي خجول.",
+            "page": "14"
         },
         {
             "id": "en3-353",
@@ -1447,7 +1536,8 @@ export const bank: Bank = {
                 "curly"
             ],
             "answer": 0,
-            "explain": "من ص١٤: الأخت التي تشارك ألعابها kind أي طيبة."
+            "explain": "من ص١٤: الأخت التي تشارك ألعابها kind أي طيبة.",
+            "page": "14"
         },
         {
             "id": "en3-354",
@@ -1463,7 +1553,8 @@ export const bank: Bank = {
                 "curly hair"
             ],
             "answer": 3,
-            "explain": "من ص١٥: ليلى لديها شعر مجعد curly hair وعينان بنيتان."
+            "explain": "من ص١٥: ليلى لديها شعر مجعد curly hair وعينان بنيتان.",
+            "page": "15"
         },
         {
             "id": "en3-355",
@@ -1479,7 +1570,8 @@ export const bank: Bank = {
                 "yellow"
             ],
             "answer": 2,
-            "explain": "من ص١٧: في النص مكتوب «Mona has long black hair» أي شعر أسود طويل."
+            "explain": "من ص١٧: في النص مكتوب «Mona has long black hair» أي شعر أسود طويل.",
+            "page": "17"
         },
         {
             "id": "en3-356",
@@ -1495,7 +1587,8 @@ export const bank: Bank = {
                 "Because she is quiet"
             ],
             "answer": 1,
-            "explain": "من ص١٧: يحب الجميع اللعب مع منى لأنها ودودة وطيبة ومضحكة."
+            "explain": "من ص١٧: يحب الجميع اللعب مع منى لأنها ودودة وطيبة ومضحكة.",
+            "page": "17"
         },
         {
             "id": "en3-357",
@@ -1511,7 +1604,8 @@ export const bank: Bank = {
                 "play with"
             ],
             "answer": 0,
-            "explain": "من ص١٨: من الخير أن تساعد أصدقاءك عند الحاجة help."
+            "explain": "من ص١٨: من الخير أن تساعد أصدقاءك عند الحاجة help.",
+            "page": "18"
         },
         {
             "id": "en3-358",
@@ -1527,7 +1621,8 @@ export const bank: Bank = {
                 "is"
             ],
             "answer": 3,
-            "explain": "من ص١٦: مع الضمير He نستخدم is من فعل الكينونة."
+            "explain": "من ص١٦: مع الضمير He نستخدم is من فعل الكينونة.",
+            "page": "16"
         },
         {
             "id": "en3-359",
@@ -1543,7 +1638,8 @@ export const bank: Bank = {
                 "be"
             ],
             "answer": 2,
-            "explain": "من ص١٦: مع الضمير I نستخدم am."
+            "explain": "من ص١٦: مع الضمير I نستخدم am.",
+            "page": "16"
         },
         {
             "id": "en3-360",
@@ -1559,7 +1655,8 @@ export const bank: Bank = {
                 "I Egyptian am."
             ],
             "answer": 1,
-            "explain": "من ص١٨: الترتيب الصحيح هو «I am Egyptian» أي أنا مصري."
+            "explain": "من ص١٨: الترتيب الصحيح هو «I am Egyptian» أي أنا مصري.",
+            "page": "18"
         },
         {
             "id": "en3-361",
@@ -1575,7 +1672,8 @@ export const bank: Bank = {
                 "6:30 a.m."
             ],
             "answer": 0,
-            "explain": "من ص٢٢: يقول أمير «I wake up at six a.m.» أي يستيقظ في السادسة صباحًا."
+            "explain": "من ص٢٢: يقول أمير «I wake up at six a.m.» أي يستيقظ في السادسة صباحًا.",
+            "page": "22"
         },
         {
             "id": "en3-362",
@@ -1591,7 +1689,8 @@ export const bank: Bank = {
                 "He goes to school."
             ],
             "answer": 3,
-            "explain": "من ص٢٢: بعد الإفطار يذهب أمير إلى المدرسة."
+            "explain": "من ص٢٢: بعد الإفطار يذهب أمير إلى المدرسة.",
+            "page": "22"
         },
         {
             "id": "en3-363",
@@ -1607,7 +1706,8 @@ export const bank: Bank = {
                 "the zoo"
             ],
             "answer": 2,
-            "explain": "من ص٢٢: بعد المدرسة يعود أمير إلى البيت."
+            "explain": "من ص٢٢: بعد المدرسة يعود أمير إلى البيت.",
+            "page": "22"
         },
         {
             "id": "en3-364",
@@ -1623,7 +1723,8 @@ export const bank: Bank = {
                 "He brushes his hair."
             ],
             "answer": 1,
-            "explain": "من ص٢٢: بعد المدرسة يؤدي أمير واجبه المنزلي."
+            "explain": "من ص٢٢: بعد المدرسة يؤدي أمير واجبه المنزلي.",
+            "page": "22"
         },
         {
             "id": "en3-365",
@@ -1639,7 +1740,8 @@ export const bank: Bank = {
                 "brushed"
             ],
             "answer": 0,
-            "explain": "من ص٢٠: نقول «I brush my teeth» أي أنظف أسناني."
+            "explain": "من ص٢٠: نقول «I brush my teeth» أي أنظف أسناني.",
+            "page": "20"
         },
         {
             "id": "en3-366",
@@ -1655,7 +1757,8 @@ export const bank: Bank = {
                 "bed"
             ],
             "answer": 3,
-            "explain": "من ص٢٤: نقول «I make my bed» أي أرتب سريري."
+            "explain": "من ص٢٤: نقول «I make my bed» أي أرتب سريري.",
+            "page": "24"
         },
         {
             "id": "en3-367",
@@ -1671,7 +1774,8 @@ export const bank: Bank = {
                 "playing"
             ],
             "answer": 2,
-            "explain": "من ص٢٣: مع He نضيف s للفعل فيصبح plays."
+            "explain": "من ص٢٣: مع He نضيف s للفعل فيصبح plays.",
+            "page": "23"
         },
         {
             "id": "en3-368",
@@ -1687,7 +1791,8 @@ export const bank: Bank = {
                 "went"
             ],
             "answer": 1,
-            "explain": "من ص٢٣: مع They يبقى الفعل go بدون إضافة."
+            "explain": "من ص٢٣: مع They يبقى الفعل go بدون إضافة.",
+            "page": "23"
         },
         {
             "id": "en3-369",
@@ -1703,7 +1808,8 @@ export const bank: Bank = {
                 "waked"
             ],
             "answer": 0,
-            "explain": "من ص٢٣: مع She نضيف s للفعل wake فيصبح wakes."
+            "explain": "من ص٢٣: مع She نضيف s للفعل wake فيصبح wakes.",
+            "page": "23"
         },
         {
             "id": "en3-370",
@@ -1719,7 +1825,8 @@ export const bank: Bank = {
                 "brushes"
             ],
             "answer": 3,
-            "explain": "من ص٢٥: مع مريم نضيف es بعد sh فيصبح brushes."
+            "explain": "من ص٢٥: مع مريم نضيف es بعد sh فيصبح brushes.",
+            "page": "25"
         },
         {
             "id": "en3-371",
@@ -1735,7 +1842,8 @@ export const bank: Bank = {
                 "studying"
             ],
             "answer": 2,
-            "explain": "من ص٢٤: مع We يبقى الفعل study كما هو."
+            "explain": "من ص٢٤: مع We يبقى الفعل study كما هو.",
+            "page": "24"
         },
         {
             "id": "en3-372",
@@ -1751,7 +1859,8 @@ export const bank: Bank = {
                 "straight white"
             ],
             "answer": 1,
-            "explain": "من ص٢٥: تقول سارة «I have long brown hair» أي شعر بني طويل."
+            "explain": "من ص٢٥: تقول سارة «I have long brown hair» أي شعر بني طويل.",
+            "page": "25"
         },
         {
             "id": "en3-373",
@@ -1767,7 +1876,8 @@ export const bank: Bank = {
                 "We do not change the verb"
             ],
             "answer": 0,
-            "explain": "من ص٢٣: نضيف s إلى الفعل مع he وshe وit في المضارع البسيط."
+            "explain": "من ص٢٣: نضيف s إلى الفعل مع he وshe وit في المضارع البسيط.",
+            "page": "23"
         },
         {
             "id": "en3-374",
@@ -1783,7 +1893,8 @@ export const bank: Bank = {
                 "cousin"
             ],
             "answer": 1,
-            "explain": "من ص٢٨: أفراد الأسرة في الدرس هم father و mother و brother و sister و grandfather و grandmother و uncle و aunt و cousin، وأب الأب هو الجد grandfather."
+            "explain": "من ص٢٨: أفراد الأسرة في الدرس هم father و mother و brother و sister و grandfather و grandmother و uncle و aunt و cousin، وأب الأب هو الجد grandfather.",
+            "page": "28"
         },
         {
             "id": "en3-375",
@@ -1799,7 +1910,8 @@ export const bank: Bank = {
                 "grandmother"
             ],
             "answer": 0,
-            "explain": "من ص٢٨: أخت الأم هي الخالة aunt، وهي من أفراد الأسرة التي عرضها الدرس."
+            "explain": "من ص٢٨: أخت الأم هي الخالة aunt، وهي من أفراد الأسرة التي عرضها الدرس.",
+            "page": "28"
         },
         {
             "id": "en3-376",
@@ -1815,7 +1927,8 @@ export const bank: Bank = {
                 "cousin"
             ],
             "answer": 3,
-            "explain": "من ص٢٨: ابن العم أو ابن الخال هو cousin، وهو من أفراد الأسرة في الدرس."
+            "explain": "من ص٢٨: ابن العم أو ابن الخال هو cousin، وهو من أفراد الأسرة في الدرس.",
+            "page": "28"
         },
         {
             "id": "en3-377",
@@ -1831,7 +1944,8 @@ export const bank: Bank = {
                 "mother"
             ],
             "answer": 2,
-            "explain": "من ص٢٨: بنت الأب والأم هي الأخت sister."
+            "explain": "من ص٢٨: بنت الأب والأم هي الأخت sister.",
+            "page": "28"
         },
         {
             "id": "en3-378",
@@ -1847,7 +1961,8 @@ export const bank: Bank = {
                 "Their"
             ],
             "answer": 1,
-            "explain": "من ص٣٠: نستخدم Her مع البنت، فنقول Her kite عن طائرة أميرة."
+            "explain": "من ص٣٠: نستخدم Her مع البنت، فنقول Her kite عن طائرة أميرة.",
+            "page": "30"
         },
         {
             "id": "en3-379",
@@ -1863,7 +1978,8 @@ export const bank: Bank = {
                 "Your"
             ],
             "answer": 0,
-            "explain": "من ص٣٠: المتكلم يستخدم My، فنقول My balloon عن بالوني."
+            "explain": "من ص٣٠: المتكلم يستخدم My، فنقول My balloon عن بالوني.",
+            "page": "30"
         },
         {
             "id": "en3-380",
@@ -1879,7 +1995,8 @@ export const bank: Bank = {
                 "His"
             ],
             "answer": 3,
-            "explain": "من ص٣٠: نستخدم His مع الولد، فنقول His bag عن حقيبة نادر."
+            "explain": "من ص٣٠: نستخدم His مع الولد، فنقول His bag عن حقيبة نادر.",
+            "page": "30"
         },
         {
             "id": "en3-381",
@@ -1895,7 +2012,8 @@ export const bank: Bank = {
                 "Their"
             ],
             "answer": 2,
-            "explain": "من ص٣٠: Sara بنت، لذلك نستخدم Her مع الصور التي ترسمها."
+            "explain": "من ص٣٠: Sara بنت، لذلك نستخدم Her مع الصور التي ترسمها.",
+            "page": "30"
         },
         {
             "id": "en3-382",
@@ -1911,7 +2029,8 @@ export const bank: Bank = {
                 "Ahmed his name is."
             ],
             "answer": 1,
-            "explain": "من ص٣١: ترتيب الجملة صحيح هكذا His name is Ahmed، وأي ترتيب آخر خطأ."
+            "explain": "من ص٣١: ترتيب الجملة صحيح هكذا His name is Ahmed، وأي ترتيب آخر خطأ.",
+            "page": "31"
         },
         {
             "id": "en3-383",
@@ -1927,7 +2046,8 @@ export const bank: Bank = {
                 "My mother am a teacher."
             ],
             "answer": 0,
-            "explain": "من ص٣٠: مع mother نستخدم is، ولا بد من a قبل الوظيفة، فالجملة الصحيحة My mother is a teacher."
+            "explain": "من ص٣٠: مع mother نستخدم is، ولا بد من a قبل الوظيفة، فالجملة الصحيحة My mother is a teacher.",
+            "page": "30"
         },
         {
             "id": "en3-384",
@@ -1943,7 +2063,8 @@ export const bank: Bank = {
                 "6th of October"
             ],
             "answer": 3,
-            "explain": "من ص٣٣: صاحب النص يقول إن احتفاله المفضل هو ٦ أكتوبر لأنه يذكّرنا بشجاعة الجنود المصريين."
+            "explain": "من ص٣٣: صاحب النص يقول إن احتفاله المفضل هو ٦ أكتوبر لأنه يذكّرنا بشجاعة الجنود المصريين.",
+            "page": "33"
         },
         {
             "id": "en3-385",
@@ -1959,7 +2080,8 @@ export const bank: Bank = {
                 "Cake and sweets"
             ],
             "answer": 2,
-            "explain": "من ص٣٣: في شم النسيم تذهب الأسرة إلى الحديقة وتأكل السمك المملح salted fish."
+            "explain": "من ص٣٣: في شم النسيم تذهب الأسرة إلى الحديقة وتأكل السمك المملح salted fish.",
+            "page": "33"
         },
         {
             "id": "en3-386",
@@ -1975,7 +2097,8 @@ export const bank: Bank = {
                 "They buy new clothes for the new year."
             ],
             "answer": 1,
-            "explain": "من ص٣٣: النص يقول إن الأسرة تذهب إلى الحديقة طوال اليوم وتلعب وتأكل السمك المملح."
+            "explain": "من ص٣٣: النص يقول إن الأسرة تذهب إلى الحديقة طوال اليوم وتلعب وتأكل السمك المملح.",
+            "page": "33"
         },
         {
             "id": "en3-387",
@@ -1991,7 +2114,8 @@ export const bank: Bank = {
                 "6th of October"
             ],
             "answer": 0,
-            "explain": "من ص٣٢: عيد الأم Mother's Day هو يوم تقديم البطاقات والهدايا للأمهات."
+            "explain": "من ص٣٢: عيد الأم Mother's Day هو يوم تقديم البطاقات والهدايا للأمهات.",
+            "page": "32"
         },
         {
             "id": "en3-388",
@@ -2007,7 +2131,8 @@ export const bank: Bank = {
                 "Eid Al-Fitr"
             ],
             "answer": 3,
-            "explain": "من ص٣٢: صورة عيد الفطر في الدرس تُظهر الأسرة تنظر إلى الهلال أمام المسجد."
+            "explain": "من ص٣٢: صورة عيد الفطر في الدرس تُظهر الأسرة تنظر إلى الهلال أمام المسجد.",
+            "page": "32"
         },
         {
             "id": "en3-389",
@@ -2023,7 +2148,8 @@ export const bank: Bank = {
                 "Five"
             ],
             "answer": 2,
-            "explain": "الدرس يعرض أربعة احتفالات موزعة على ص٣٢–٣٤: عيد الأم وعيد ٦ أكتوبر (ص٣٢)، وشم النسيم وعيد الفطر (ص٣٣)، وتُجمع الأربعة في نشاط ص٣٤."
+            "explain": "الدرس يعرض أربعة احتفالات موزعة على ص٣٢–٣٤: عيد الأم وعيد ٦ أكتوبر (ص٣٢)، وشم النسيم وعيد الفطر (ص٣٣)، وتُجمع الأربعة في نشاط ص٣٤.",
+            "page": "32"
         },
         {
             "id": "en3-390",
@@ -2039,7 +2165,8 @@ export const bank: Bank = {
                 "Because school closes for a long time."
             ],
             "answer": 1,
-            "explain": "من ص٣٣: السبب المذكور في النص هو أن ٦ أكتوبر يذكّرنا بشجاعة الجنود المصريين."
+            "explain": "من ص٣٣: السبب المذكور في النص هو أن ٦ أكتوبر يذكّرنا بشجاعة الجنود المصريين.",
+            "page": "33"
         },
         {
             "id": "en3-391",
@@ -2055,7 +2182,8 @@ export const bank: Bank = {
                 "c"
             ],
             "answer": 0,
-            "explain": "من ص٣٥: كلمة exam تُكتب بحرف x الذي يُنطق /gz/."
+            "explain": "من ص٣٥: كلمة exam تُكتب بحرف x الذي يُنطق /gz/.",
+            "page": "35"
         },
         {
             "id": "en3-392",
@@ -2071,7 +2199,8 @@ export const bank: Bank = {
                 "exit"
             ],
             "answer": 3,
-            "explain": "من ص٣٥: كلمة exit تعني باب الخروج، وهي من كلمات الدرس."
+            "explain": "من ص٣٥: كلمة exit تعني باب الخروج، وهي من كلمات الدرس.",
+            "page": "35"
         },
         {
             "id": "en3-393",
@@ -2087,7 +2216,8 @@ export const bank: Bank = {
                 "exist"
             ],
             "answer": 2,
-            "explain": "من ص٣٥: حل الفزورة هو exit، أي مخرج الغرفة، ويبدأ بحرف E وفيه حرف X."
+            "explain": "من ص٣٥: حل الفزورة هو exit، أي مخرج الغرفة، ويبدأ بحرف E وفيه حرف X.",
+            "page": "35"
         },
         {
             "id": "en3-394",
@@ -2103,7 +2233,8 @@ export const bank: Bank = {
                 "example"
             ],
             "answer": 1,
-            "explain": "من ص٣٥: إعادة ترتيب الحروف x e a m تعطي كلمة exam."
+            "explain": "من ص٣٥: إعادة ترتيب الحروف x e a m تعطي كلمة exam.",
+            "page": "35"
         },
         {
             "id": "en3-395",
@@ -2119,7 +2250,8 @@ export const bank: Bank = {
                 "/z/"
             ],
             "answer": 0,
-            "explain": "من ص٣٥: عنوان الدرس Phonics Focus Letter x = /gz/، فحرف x في هذه الكلمات يُنطق /gz/."
+            "explain": "من ص٣٥: عنوان الدرس Phonics Focus Letter x = /gz/، فحرف x في هذه الكلمات يُنطق /gz/.",
+            "page": "35"
         },
         {
             "id": "en3-396",
@@ -2135,7 +2267,8 @@ export const bank: Bank = {
                 "Her father and mother"
             ],
             "answer": 3,
-            "explain": "من ص٣٧: نور تقول إن أباها وأمها يأخذانها إلى المدرسة."
+            "explain": "من ص٣٧: نور تقول إن أباها وأمها يأخذانها إلى المدرسة.",
+            "page": "37"
         },
         {
             "id": "en3-397",
@@ -2151,7 +2284,8 @@ export const bank: Bank = {
                 "Her teacher"
             ],
             "answer": 2,
-            "explain": "من ص٣٧: نور تقول My brother plays with me، أي أن أخاها يلعب معها."
+            "explain": "من ص٣٧: نور تقول My brother plays with me، أي أن أخاها يلعب معها.",
+            "page": "37"
         },
         {
             "id": "en3-398",
@@ -2167,7 +2301,8 @@ export const bank: Bank = {
                 "My grandmother"
             ],
             "answer": 1,
-            "explain": "من ص٣٦: العبارة في الدرس هي My brother helps me do my homework."
+            "explain": "من ص٣٦: العبارة في الدرس هي My brother helps me do my homework.",
+            "page": "36"
         },
         {
             "id": "en3-399",
@@ -2183,7 +2318,8 @@ export const bank: Bank = {
                 "My aunt"
             ],
             "answer": 0,
-            "explain": "من ص٣٦: العبارة في الدرس هي My grandmother reads me a story."
+            "explain": "من ص٣٦: العبارة في الدرس هي My grandmother reads me a story.",
+            "page": "36"
         },
         {
             "id": "en3-400",
@@ -2199,7 +2335,8 @@ export const bank: Bank = {
                 "They cook her lunch."
             ],
             "answer": 3,
-            "explain": "من ص٣٧: نور تقول إن أباها وأمها يأخذانها إلى المدرسة ويطبخان لها الغداء."
+            "explain": "من ص٣٧: نور تقول إن أباها وأمها يأخذانها إلى المدرسة ويطبخان لها الغداء.",
+            "page": "37"
         },
         {
             "id": "en3-401",
@@ -2215,7 +2352,8 @@ export const bank: Bank = {
                 "My grandmother"
             ],
             "answer": 2,
-            "explain": "من ص٣٦: العبارة في الدرس هي My mother cooks us food every day."
+            "explain": "من ص٣٦: العبارة في الدرس هي My mother cooks us food every day.",
+            "page": "36"
         },
         {
             "id": "en3-402",
@@ -2231,7 +2369,8 @@ export const bank: Bank = {
                 "A pilot"
             ],
             "answer": 1,
-            "explain": "من ص٤٠: الدرس يقول عن الخالة My aunt works as a doctor. She helps patients."
+            "explain": "من ص٤٠: الدرس يقول عن الخالة My aunt works as a doctor. She helps patients.",
+            "page": "40"
         },
         {
             "id": "en3-403",
@@ -2247,7 +2386,8 @@ export const bank: Bank = {
                 "At an airport"
             ],
             "answer": 0,
-            "explain": "من ص٤٠: الأب في الدرس مدرّس، والنص يقول He works at a school."
+            "explain": "من ص٤٠: الأب في الدرس مدرّس، والنص يقول He works at a school.",
+            "page": "40"
         },
         {
             "id": "en3-404",
@@ -2263,7 +2403,8 @@ export const bank: Bank = {
                 "He bakes delicious bread."
             ],
             "answer": 3,
-            "explain": "من ص٤٠: العم في الدرس خبّاز، والنص يقول He bakes delicious bread."
+            "explain": "من ص٤٠: العم في الدرس خبّاز، والنص يقول He bakes delicious bread.",
+            "page": "40"
         },
         {
             "id": "en3-405",
@@ -2279,7 +2420,8 @@ export const bank: Bank = {
                 "She is a teacher at a school."
             ],
             "answer": 2,
-            "explain": "من ص٤٠: النص يقول عن الأم My mother is a pilot. She travels around the world."
+            "explain": "من ص٤٠: النص يقول عن الأم My mother is a pilot. She travels around the world.",
+            "page": "40"
         },
         {
             "id": "en3-406",
@@ -2295,7 +2437,8 @@ export const bank: Bank = {
                 "A farmer"
             ],
             "answer": 1,
-            "explain": "من ص٤٠: العم في الدرس خبّاز، لأن النص يقول He is a baker."
+            "explain": "من ص٤٠: العم في الدرس خبّاز، لأن النص يقول He is a baker.",
+            "page": "40"
         },
         {
             "id": "en3-407",
@@ -2311,7 +2454,8 @@ export const bank: Bank = {
                 "A doctor"
             ],
             "answer": 0,
-            "explain": "من ص٣٩: كلمات الوظائف في الدرس هي farmer و doctor و teacher و baker و pilot، ومن يعمل في المزرعة هو farmer."
+            "explain": "من ص٣٩: كلمات الوظائف في الدرس هي farmer و doctor و teacher و baker و pilot، ومن يعمل في المزرعة هو farmer.",
+            "page": "39"
         },
         {
             "id": "en3-408",
@@ -2327,7 +2471,8 @@ export const bank: Bank = {
                 "doctor"
             ],
             "answer": 3,
-            "explain": "من ص٤٠: من تساعد المرضى هي الطبيبة doctor."
+            "explain": "من ص٤٠: من تساعد المرضى هي الطبيبة doctor.",
+            "page": "40"
         },
         {
             "id": "en3-409",
@@ -2343,7 +2488,8 @@ export const bank: Bank = {
                 "pilot"
             ],
             "answer": 2,
-            "explain": "من ص٤٠: من يعمل في المدرسة هو المدرّس teacher."
+            "explain": "من ص٤٠: من يعمل في المدرسة هو المدرّس teacher.",
+            "page": "40"
         },
         {
             "id": "en3-410",
@@ -2359,7 +2505,8 @@ export const bank: Bank = {
                 "Doctor is my a cousin."
             ],
             "answer": 1,
-            "explain": "من ص٤٢: الترتيب الصحيح يبدأ بالمبتدأ My cousin ثم is ثم a doctor."
+            "explain": "من ص٤٢: الترتيب الصحيح يبدأ بالمبتدأ My cousin ثم is ثم a doctor.",
+            "page": "42"
         },
         {
             "id": "en3-411",
@@ -2375,7 +2522,8 @@ export const bank: Bank = {
                 "Farmer is his a grandfather."
             ],
             "answer": 0,
-            "explain": "من ص٤٢: الترتيب الصحيح هو His grandfather is a farmer."
+            "explain": "من ص٤٢: الترتيب الصحيح هو His grandfather is a farmer.",
+            "page": "42"
         },
         {
             "id": "en3-412",
@@ -2391,7 +2539,8 @@ export const bank: Bank = {
                 "ph"
             ],
             "answer": 3,
-            "explain": "من ص٣٨: كلمة phone تُكتب بالحرفين ph اللذين يُنطقان /f/."
+            "explain": "من ص٣٨: كلمة phone تُكتب بالحرفين ph اللذين يُنطقان /f/.",
+            "page": "38"
         },
         {
             "id": "en3-413",
@@ -2407,7 +2556,8 @@ export const bank: Bank = {
                 "An elephant"
             ],
             "answer": 2,
-            "explain": "من ص٣٨: حل الفزورة هو photo، أي الصورة التي تُحفظ كذكرى."
+            "explain": "من ص٣٨: حل الفزورة هو photo، أي الصورة التي تُحفظ كذكرى.",
+            "page": "38"
         },
         {
             "id": "en3-414",
@@ -2423,7 +2573,8 @@ export const bank: Bank = {
                 "An alphabet"
             ],
             "answer": 1,
-            "explain": "من ص٣٨: حل الفزورة هو phone، أي الهاتف الذي يساعدك على الاتصال بصديقك."
+            "explain": "من ص٣٨: حل الفزورة هو phone، أي الهاتف الذي يساعدك على الاتصال بصديقك.",
+            "page": "38"
         },
         {
             "id": "en3-415",
@@ -2439,7 +2590,8 @@ export const bank: Bank = {
                 "alphabet"
             ],
             "answer": 0,
-            "explain": "من ص٣٨: إعادة ترتيب الحروف h g a p r تعطي كلمة graph."
+            "explain": "من ص٣٨: إعادة ترتيب الحروف h g a p r تعطي كلمة graph.",
+            "page": "38"
         },
         {
             "id": "en3-416",
@@ -2455,7 +2607,8 @@ export const bank: Bank = {
                 "alphabet"
             ],
             "answer": 3,
-            "explain": "من ص٣٨: كلمة alphabet تعني حروف الهجاء كلها من A إلى Z."
+            "explain": "من ص٣٨: كلمة alphabet تعني حروف الهجاء كلها من A إلى Z.",
+            "page": "38"
         },
         {
             "id": "en3-417",
@@ -2471,7 +2624,8 @@ export const bank: Bank = {
                 "b"
             ],
             "answer": 2,
-            "explain": "من ص٣٨: عنوان الدرس Phonics Focus Digraph ph = /f/، أي أن ph يُنطق مثل حرف f."
+            "explain": "من ص٣٨: عنوان الدرس Phonics Focus Digraph ph = /f/، أي أن ph يُنطق مثل حرف f.",
+            "page": "38"
         },
         {
             "id": "en3-418",
@@ -2487,7 +2641,8 @@ export const bank: Bank = {
                 "At the museum"
             ],
             "answer": 1,
-            "explain": "من ص٤٦: نص السؤال «Where do you buy food?» وإجابته supermarket، أي السوبر ماركت."
+            "explain": "من ص٤٦: نص السؤال «Where do you buy food?» وإجابته supermarket، أي السوبر ماركت.",
+            "page": "46"
         },
         {
             "id": "en3-419",
@@ -2503,7 +2658,8 @@ export const bank: Bank = {
                 "At the house"
             ],
             "answer": 0,
-            "explain": "من ص٤٦: المكتبة library هي المكان الذي تقرأ فيه الكتب."
+            "explain": "من ص٤٦: المكتبة library هي المكان الذي تقرأ فيه الكتب.",
+            "page": "46"
         },
         {
             "id": "en3-420",
@@ -2519,7 +2675,8 @@ export const bank: Bank = {
                 "At the park"
             ],
             "answer": 3,
-            "explain": "من ص٤٦: الحديقة park هي المكان الذي تلعب فيه مع أصدقائك."
+            "explain": "من ص٤٦: الحديقة park هي المكان الذي تلعب فيه مع أصدقائك.",
+            "page": "46"
         },
         {
             "id": "en3-421",
@@ -2535,7 +2692,8 @@ export const bank: Bank = {
                 "In a train station"
             ],
             "answer": 2,
-            "explain": "من ص٤٦: تسأل «Where do you live?» وتكون الإجابة house، أي المنزل الذي تسكن فيه."
+            "explain": "من ص٤٦: تسأل «Where do you live?» وتكون الإجابة house، أي المنزل الذي تسكن فيه.",
+            "page": "46"
         },
         {
             "id": "en3-422",
@@ -2551,7 +2709,8 @@ export const bank: Bank = {
                 "The supermarket"
             ],
             "answer": 1,
-            "explain": "من ص٤٥: الدرس يضيف train station، وهو المكان الذي تستقل منه القطار."
+            "explain": "من ص٤٥: الدرس يضيف train station، وهو المكان الذي تستقل منه القطار.",
+            "page": "45"
         },
         {
             "id": "en3-423",
@@ -2567,7 +2726,8 @@ export const bank: Bank = {
                 "The house"
             ],
             "answer": 0,
-            "explain": "من ص٤٥: المتحف museum هو المكان الذي تشاهد فيه الأشياء القديمة والخاصة."
+            "explain": "من ص٤٥: المتحف museum هو المكان الذي تشاهد فيه الأشياء القديمة والخاصة.",
+            "page": "45"
         },
         {
             "id": "en3-424",
@@ -2583,7 +2743,8 @@ export const bank: Bank = {
                 "To the library"
             ],
             "answer": 3,
-            "explain": "من ص٤٧: بدأ يوسف يومه بالمكتبة library، ثم ذهب بعدها إلى السوبر ماركت."
+            "explain": "من ص٤٧: بدأ يوسف يومه بالمكتبة library، ثم ذهب بعدها إلى السوبر ماركت.",
+            "page": "47"
         },
         {
             "id": "en3-425",
@@ -2599,7 +2760,8 @@ export const bank: Bank = {
                 "His teacher"
             ],
             "answer": 2,
-            "explain": "من ص٤٧: ذهب يوسف إلى السوبر ماركت مع والدته mom."
+            "explain": "من ص٤٧: ذهب يوسف إلى السوبر ماركت مع والدته mom.",
+            "page": "47"
         },
         {
             "id": "en3-426",
@@ -2615,7 +2777,8 @@ export const bank: Bank = {
                 "A big library"
             ],
             "answer": 1,
-            "explain": "من ص٤٧: مرّ يوسف بمحطة القطار ورأى قطارًا كبيرًا a big train."
+            "explain": "من ص٤٧: مرّ يوسف بمحطة القطار ورأى قطارًا كبيرًا a big train.",
+            "page": "47"
         },
         {
             "id": "en3-427",
@@ -2631,7 +2794,8 @@ export const bank: Bank = {
                 "To the park"
             ],
             "answer": 0,
-            "explain": "من ص٤٧: بعد الغداء ذهب يوسف إلى المتحف museum."
+            "explain": "من ص٤٧: بعد الغداء ذهب يوسف إلى المتحف museum.",
+            "page": "47"
         },
         {
             "id": "en3-428",
@@ -2647,7 +2811,8 @@ export const bank: Bank = {
                 "To the park"
             ],
             "answer": 3,
-            "explain": "من ص٤٧: في فترة بعد الظهر ذهب يوسف إلى الحديقة park."
+            "explain": "من ص٤٧: في فترة بعد الظهر ذهب يوسف إلى الحديقة park.",
+            "page": "47"
         },
         {
             "id": "en3-429",
@@ -2663,7 +2828,8 @@ export const bank: Bank = {
                 "Short"
             ],
             "answer": 2,
-            "explain": "من ص٤٨: أسئلة الفهم في نهاية الدرس تقول إن يوم يوسف كان يومًا مزدحمًا busy."
+            "explain": "من ص٤٨: أسئلة الفهم في نهاية الدرس تقول إن يوم يوسف كان يومًا مزدحمًا busy.",
+            "page": "48"
         },
         {
             "id": "en3-430",
@@ -2679,7 +2845,8 @@ export const bank: Bank = {
                 "The museum"
             ],
             "answer": 1,
-            "explain": "من ص٥٠: عرّف الدرس المعالم الثلاثة، ومنها برج القاهرة Cairo Tower وهو برج طويل جدًا في القاهرة."
+            "explain": "من ص٥٠: عرّف الدرس المعالم الثلاثة، ومنها برج القاهرة Cairo Tower وهو برج طويل جدًا في القاهرة.",
+            "page": "50"
         },
         {
             "id": "en3-431",
@@ -2695,7 +2862,8 @@ export const bank: Bank = {
                 "the park"
             ],
             "answer": 0,
-            "explain": "من ص٥٠: مكتبة الإسكندرية Alexandria Library هي المكان الذي تقرأ فيه الكتب."
+            "explain": "من ص٥٠: مكتبة الإسكندرية Alexandria Library هي المكان الذي تقرأ فيه الكتب.",
+            "page": "50"
         },
         {
             "id": "en3-432",
@@ -2711,7 +2879,8 @@ export const bank: Bank = {
                 "Pyramids"
             ],
             "answer": 3,
-            "explain": "من ص٥٠: أهرامات الجيزة The Pyramids of Giza معلم قديم وشهير في مصر."
+            "explain": "من ص٥٠: أهرامات الجيزة The Pyramids of Giza معلم قديم وشهير في مصر.",
+            "page": "50"
         },
         {
             "id": "en3-433",
@@ -2727,7 +2896,8 @@ export const bank: Bank = {
                 "every day"
             ],
             "answer": 2,
-            "explain": "من ص٥٠: تمرين ترتيب الجملة «We visited the Pyramids of Giza.» يستخدم الماضي مع yesterday."
+            "explain": "من ص٥٠: تمرين ترتيب الجملة «We visited the Pyramids of Giza.» يستخدم الماضي مع yesterday.",
+            "page": "50"
         },
         {
             "id": "en3-434",
@@ -2743,7 +2913,8 @@ export const bank: Bank = {
                 "I at read books the Alexandria Library."
             ],
             "answer": 1,
-            "explain": "من ص٥٠: تمرين إعادة ترتيب الكلمات يعطي الجملة الصحيحة I read books at the Alexandria Library."
+            "explain": "من ص٥٠: تمرين إعادة ترتيب الكلمات يعطي الجملة الصحيحة I read books at the Alexandria Library.",
+            "page": "50"
         },
         {
             "id": "en3-435",
@@ -2759,7 +2930,8 @@ export const bank: Bank = {
                 "They the Cairo Tower visited yesterday the."
             ],
             "answer": 0,
-            "explain": "من ص٥٠: الجملة الصحيحة في تمرين الترتيب هي They visited the Cairo Tower yesterday."
+            "explain": "من ص٥٠: الجملة الصحيحة في تمرين الترتيب هي They visited the Cairo Tower yesterday.",
+            "page": "50"
         },
         {
             "id": "en3-436",
@@ -2775,7 +2947,8 @@ export const bank: Bank = {
                 "The Cairo Tower, the Alexandria Library and the Pyramids of Giza"
             ],
             "answer": 3,
-            "explain": "من ص٥٠: عنوان الدرس Egypt's Landmarks ويعرض ثلاثة معالم هي برج القاهرة ومكتبة الإسكندرية وأهرامات الجيزة."
+            "explain": "من ص٥٠: عنوان الدرس Egypt's Landmarks ويعرض ثلاثة معالم هي برج القاهرة ومكتبة الإسكندرية وأهرامات الجيزة.",
+            "page": "50"
         },
         {
             "id": "en3-437",
@@ -2791,7 +2964,8 @@ export const bank: Bank = {
                 "Her cousin only"
             ],
             "answer": 2,
-            "explain": "من ص٥١: سافرت ليلى مع عائلتها family في رحلة العطلة."
+            "explain": "من ص٥١: سافرت ليلى مع عائلتها family في رحلة العطلة.",
+            "page": "51"
         },
         {
             "id": "en3-438",
@@ -2807,7 +2981,8 @@ export const bank: Bank = {
                 "She bought food"
             ],
             "answer": 1,
-            "explain": "من ص٥١: في برج القاهرة أخذت ليلى صورًا took pictures."
+            "explain": "من ص٥١: في برج القاهرة أخذت ليلى صورًا took pictures.",
+            "page": "51"
         },
         {
             "id": "en3-439",
@@ -2823,7 +2998,8 @@ export const bank: Bank = {
                 "The whole zoo"
             ],
             "answer": 0,
-            "explain": "من ص٥١: من برج القاهرة رأت ليلى المدينة كلها the whole city."
+            "explain": "من ص٥١: من برج القاهرة رأت ليلى المدينة كلها the whole city.",
+            "page": "51"
         },
         {
             "id": "en3-440",
@@ -2839,7 +3015,8 @@ export const bank: Bank = {
                 "The camels"
             ],
             "answer": 3,
-            "explain": "من ص٥١: عند أهرامات الجيزة أحبت ليلى الجمال camels."
+            "explain": "من ص٥١: عند أهرامات الجيزة أحبت ليلى الجمال camels.",
+            "page": "51"
         },
         {
             "id": "en3-441",
@@ -2855,7 +3032,8 @@ export const bank: Bank = {
                 "At her school"
             ],
             "answer": 2,
-            "explain": "من ص٥١: في الإسكندرية قرأت ليلى كتبًا ممتعة في مكتبة الإسكندرية."
+            "explain": "من ص٥١: في الإسكندرية قرأت ليلى كتبًا ممتعة في مكتبة الإسكندرية.",
+            "page": "51"
         },
         {
             "id": "en3-442",
@@ -2871,7 +3049,8 @@ export const bank: Bank = {
                 "A sad holiday"
             ],
             "answer": 1,
-            "explain": "من ص٥١: قالت ليلى إنها كانت أفضل عطلة على الإطلاق the best holiday ever."
+            "explain": "من ص٥١: قالت ليلى إنها كانت أفضل عطلة على الإطلاق the best holiday ever.",
+            "page": "51"
         },
         {
             "id": "en3-443",
@@ -2887,7 +3066,8 @@ export const bank: Bank = {
                 "desk"
             ],
             "answer": 0,
-            "explain": "من ص٤٩: قاعدة الدرس أن الكلمة القصيرة التي تنتهي بحرف f أو l أو s أو z تُضاعف، ومن أمثلة ss كلمة grass."
+            "explain": "من ص٤٩: قاعدة الدرس أن الكلمة القصيرة التي تنتهي بحرف f أو l أو s أو z تُضاعف، ومن أمثلة ss كلمة grass.",
+            "page": "49"
         },
         {
             "id": "en3-444",
@@ -2903,7 +3083,8 @@ export const bank: Bank = {
                 "bell"
             ],
             "answer": 3,
-            "explain": "من ص٤٩: تمرين الحروف الناقصة يعطي bell بمضاعفة حرف l."
+            "explain": "من ص٤٩: تمرين الحروف الناقصة يعطي bell بمضاعفة حرف l.",
+            "page": "49"
         },
         {
             "id": "en3-445",
@@ -2919,7 +3100,8 @@ export const bank: Bank = {
                 "buzs"
             ],
             "answer": 2,
-            "explain": "من ص٤٩: تمرين الحروف الناقصة يعطي buzz بمضاعفة حرف z."
+            "explain": "من ص٤٩: تمرين الحروف الناقصة يعطي buzz بمضاعفة حرف z.",
+            "page": "49"
         },
         {
             "id": "en3-446",
@@ -2935,7 +3117,8 @@ export const bank: Bank = {
                 "mizz"
             ],
             "answer": 1,
-            "explain": "من ص٤٩: تمرين الحروف الناقصة يعطي miss بمضاعفة حرف s."
+            "explain": "من ص٤٩: تمرين الحروف الناقصة يعطي miss بمضاعفة حرف s.",
+            "page": "49"
         },
         {
             "id": "en3-447",
@@ -2951,7 +3134,8 @@ export const bank: Bank = {
                 "cuff"
             ],
             "answer": 0,
-            "explain": "من ص٤٩: تمرين التصنيف يضع buzz و fuzz في مجموعة zz."
+            "explain": "من ص٤٩: تمرين التصنيف يضع buzz و fuzz في مجموعة zz.",
+            "page": "49"
         },
         {
             "id": "en3-448",
@@ -2967,7 +3151,8 @@ export const bank: Bank = {
                 "tell"
             ],
             "answer": 3,
-            "explain": "من ص٤٩: تمرين التصنيف يضع tell و well في مجموعة ll."
+            "explain": "من ص٤٩: تمرين التصنيف يضع tell و well في مجموعة ll.",
+            "page": "49"
         },
         {
             "id": "en3-449",
@@ -2983,7 +3168,8 @@ export const bank: Bank = {
                 "c"
             ],
             "answer": 2,
-            "explain": "من ص٥٣: عنوان الدرس Digraph ck = /k/ Sound، فالحرفان ck يُنطقان /k/ في نهاية الكلمة."
+            "explain": "من ص٥٣: عنوان الدرس Digraph ck = /k/ Sound، فالحرفان ck يُنطقان /k/ في نهاية الكلمة.",
+            "page": "53"
         },
         {
             "id": "en3-450",
@@ -2999,7 +3185,8 @@ export const bank: Bank = {
                 "neck"
             ],
             "answer": 1,
-            "explain": "من ص٥٣: إعادة ترتيب الحروف u c k d تعطي كلمة duck."
+            "explain": "من ص٥٣: إعادة ترتيب الحروف u c k d تعطي كلمة duck.",
+            "page": "53"
         },
         {
             "id": "en3-451",
@@ -3015,7 +3202,8 @@ export const bank: Bank = {
                 "back"
             ],
             "answer": 0,
-            "explain": "من ص٥٣: إعادة ترتيب الحروف k o s c تعطي كلمة sock."
+            "explain": "من ص٥٣: إعادة ترتيب الحروف k o s c تعطي كلمة sock.",
+            "page": "53"
         },
         {
             "id": "en3-452",
@@ -3031,7 +3219,8 @@ export const bank: Bank = {
                 "truck"
             ],
             "answer": 3,
-            "explain": "من ص٥٣: إعادة ترتيب الحروف t k c u r تعطي كلمة truck."
+            "explain": "من ص٥٣: إعادة ترتيب الحروف t k c u r تعطي كلمة truck.",
+            "page": "53"
         },
         {
             "id": "en3-453",
@@ -3047,7 +3236,8 @@ export const bank: Bank = {
                 "back"
             ],
             "answer": 2,
-            "explain": "من ص٥٣: كلمات الدرس هي duck و sock و back و neck و truck، وكلمة cat تنتهي بحرف t وليس ck."
+            "explain": "من ص٥٣: كلمات الدرس هي duck و sock و back و neck و truck، وكلمة cat تنتهي بحرف t وليس ck.",
+            "page": "53"
         },
         {
             "id": "en3-454",
@@ -3063,7 +3253,8 @@ export const bank: Bank = {
                 "double"
             ],
             "answer": 1,
-            "explain": "من ص٥٤: قاعدة الدرس أن الجملة تبدأ دائمًا بحرف كبير capital letter."
+            "explain": "من ص٥٤: قاعدة الدرس أن الجملة تبدأ دائمًا بحرف كبير capital letter.",
+            "page": "54"
         },
         {
             "id": "en3-455",
@@ -3079,7 +3270,8 @@ export const bank: Bank = {
                 "A capital letter"
             ],
             "answer": 0,
-            "explain": "من ص٥٤: علامة الاستفهام question mark تُوضع في نهاية السؤال."
+            "explain": "من ص٥٤: علامة الاستفهام question mark تُوضع في نهاية السؤال.",
+            "page": "54"
         },
         {
             "id": "en3-456",
@@ -3095,7 +3287,8 @@ export const bank: Bank = {
                 "Do you like going to the amusement park?"
             ],
             "answer": 3,
-            "explain": "من ص٥٤: تمرين إضافة علامة الترقيم يبين أن «Do you like going to the amusement park?» سؤال ينتهي بعلامة استفهام."
+            "explain": "من ص٥٤: تمرين إضافة علامة الترقيم يبين أن «Do you like going to the amusement park?» سؤال ينتهي بعلامة استفهام.",
+            "page": "54"
         },
         {
             "id": "en3-457",
@@ -3111,7 +3304,8 @@ export const bank: Bank = {
                 "I saw the Pyramids with my family,"
             ],
             "answer": 2,
-            "explain": "من ص٥٤: الجملة الخبرية تبدأ بحرف كبير وتنتهي بنقطة، كما في «I saw the Pyramids with my family.»"
+            "explain": "من ص٥٤: الجملة الخبرية تبدأ بحرف كبير وتنتهي بنقطة، كما في «I saw the Pyramids with my family.»",
+            "page": "54"
         },
         {
             "id": "en3-458",
@@ -3127,7 +3321,8 @@ export const bank: Bank = {
                 "Is the shopping mall open today,"
             ],
             "answer": 1,
-            "explain": "من ص٥٤: تمرين إعادة كتابة الجمل يبين أن السؤال يبدأ بحرف كبير وينتهي بعلامة استفهام."
+            "explain": "من ص٥٤: تمرين إعادة كتابة الجمل يبين أن السؤال يبدأ بحرف كبير وينتهي بعلامة استفهام.",
+            "page": "54"
         },
         {
             "id": "en3-459",
@@ -3143,7 +3338,8 @@ export const bank: Bank = {
                 "Cairo Tower is very tall"
             ],
             "answer": 0,
-            "explain": "من ص٥٤: جملة «Where is the nearest hospital» سؤال، لذلك تنتهي بعلامة استفهام."
+            "explain": "من ص٥٤: جملة «Where is the nearest hospital» سؤال، لذلك تنتهي بعلامة استفهام.",
+            "page": "54"
         },
         {
             "id": "en3-460",
@@ -3159,7 +3355,8 @@ export const bank: Bank = {
                 "Prepositions of place"
             ],
             "answer": 3,
-            "explain": "من ص٥٥: درس Map It Out يعرّف حروف الجر Prepositions of Place بأنها كلمات تخبرك أين يوجد الشيء."
+            "explain": "من ص٥٥: درس Map It Out يعرّف حروف الجر Prepositions of Place بأنها كلمات تخبرك أين يوجد الشيء.",
+            "page": "55"
         },
         {
             "id": "en3-461",
@@ -3175,7 +3372,8 @@ export const bank: Bank = {
                 "between"
             ],
             "answer": 2,
-            "explain": "من ص٥٦: نص القصة يقول إن السيارة تدحرجت تحت الأريكة rolled under the couch."
+            "explain": "من ص٥٦: نص القصة يقول إن السيارة تدحرجت تحت الأريكة rolled under the couch.",
+            "page": "56"
         },
         {
             "id": "en3-462",
@@ -3191,7 +3389,8 @@ export const bank: Bank = {
                 "on"
             ],
             "answer": 1,
-            "explain": "من ص٥٦: بحث سامي عن السيارة خلف الستارة behind the curtain."
+            "explain": "من ص٥٦: بحث سامي عن السيارة خلف الستارة behind the curtain.",
+            "page": "56"
         },
         {
             "id": "en3-463",
@@ -3207,7 +3406,8 @@ export const bank: Bank = {
                 "in"
             ],
             "answer": 0,
-            "explain": "من ص٥٦: بحث سامي أمام التلفاز in front of the TV."
+            "explain": "من ص٥٦: بحث سامي أمام التلفاز in front of the TV.",
+            "page": "56"
         },
         {
             "id": "en3-464",
@@ -3223,7 +3423,8 @@ export const bank: Bank = {
                 "between"
             ],
             "answer": 3,
-            "explain": "من ص٥٦: بحث سامي بين الكرسيين between the two chairs."
+            "explain": "من ص٥٦: بحث سامي بين الكرسيين between the two chairs.",
+            "page": "56"
         },
         {
             "id": "en3-465",
@@ -3239,7 +3440,8 @@ export const bank: Bank = {
                 "Because it was new"
             ],
             "answer": 2,
-            "explain": "من ص٥٦: وجد سامي السيارة لكنها كانت عالقة stuck، ولهذا لم يستطع إخراجها."
+            "explain": "من ص٥٦: وجد سامي السيارة لكنها كانت عالقة stuck، ولهذا لم يستطع إخراجها.",
+            "page": "56"
         },
         {
             "id": "en3-466",
@@ -3255,7 +3457,8 @@ export const bank: Bank = {
                 "His friend"
             ],
             "answer": 1,
-            "explain": "من ص٥٦: أخت سامي his sister جاءت لمساعدته."
+            "explain": "من ص٥٦: أخت سامي his sister جاءت لمساعدته.",
+            "page": "56"
         },
         {
             "id": "en3-467",
@@ -3271,7 +3474,8 @@ export const bank: Bank = {
                 "A chair"
             ],
             "answer": 0,
-            "explain": "من ص٥٦: استخدمت أخته عصا stick لتخرج السيارة من تحت الأريكة."
+            "explain": "من ص٥٦: استخدمت أخته عصا stick لتخرج السيارة من تحت الأريكة.",
+            "page": "56"
         },
         {
             "id": "en3-468",
@@ -3287,7 +3491,8 @@ export const bank: Bank = {
                 "On the table"
             ],
             "answer": 3,
-            "explain": "من ص٥٦: في نهاية القصة وضع سامي السيارة على الطاولة on the table."
+            "explain": "من ص٥٦: في نهاية القصة وضع سامي السيارة على الطاولة on the table.",
+            "page": "56"
         },
         {
             "id": "en3-469",
@@ -3303,7 +3508,8 @@ export const bank: Bank = {
                 "To the library"
             ],
             "answer": 2,
-            "explain": "من ص٥٨: ذهب تلاميذ الصف الثالث في رحلة إلى حديقة الحيوان the zoo."
+            "explain": "من ص٥٨: ذهب تلاميذ الصف الثالث في رحلة إلى حديقة الحيوان the zoo.",
+            "page": "58"
         },
         {
             "id": "en3-470",
@@ -3319,7 +3525,8 @@ export const bank: Bank = {
                 "By plane"
             ],
             "answer": 1,
-            "explain": "من ص٥٨: نص الرحلة يقول إنهم ذهبوا بالحافلة by bus."
+            "explain": "من ص٥٨: نص الرحلة يقول إنهم ذهبوا بالحافلة by bus.",
+            "page": "58"
         },
         {
             "id": "en3-471",
@@ -3335,7 +3542,8 @@ export const bank: Bank = {
                 "Camels and horses"
             ],
             "answer": 0,
-            "explain": "من ص٥٨: رأوا في حديقة الحيوان lions و monkeys و elephants."
+            "explain": "من ص٥٨: رأوا في حديقة الحيوان lions و monkeys و elephants.",
+            "page": "58"
         },
         {
             "id": "en3-472",
@@ -3351,7 +3559,8 @@ export const bank: Bank = {
                 "20 pounds"
             ],
             "answer": 3,
-            "explain": "من ص٥٨: كان سعر التذكرة ٢٠ pounds كما ورد في النص."
+            "explain": "من ص٥٨: كان سعر التذكرة ٢٠ pounds كما ورد في النص.",
+            "page": "58"
         },
         {
             "id": "en3-473",
@@ -3367,7 +3576,8 @@ export const bank: Bank = {
                 "Salad and fruit"
             ],
             "answer": 2,
-            "explain": "من ص٥٨: في الغداء أكلوا السندوتشات والبطاطس sandwiches and chips."
+            "explain": "من ص٥٨: في الغداء أكلوا السندوتشات والبطاطس sandwiches and chips.",
+            "page": "58"
         },
         {
             "id": "en3-474",
@@ -3383,7 +3593,8 @@ export const bank: Bank = {
                 "Water only"
             ],
             "answer": 1,
-            "explain": "من ص٥٨: شربوا العصير والماء juice and water."
+            "explain": "من ص٥٨: شربوا العصير والماء juice and water.",
+            "page": "58"
         },
         {
             "id": "en3-475",
@@ -3399,7 +3610,8 @@ export const bank: Bank = {
                 "Yesterday"
             ],
             "answer": 0,
-            "explain": "من ص٥٨: بدأت القصة بـ Last Monday، أي يوم الاثنين الماضي."
+            "explain": "من ص٥٨: بدأت القصة بـ Last Monday، أي يوم الاثنين الماضي.",
+            "page": "58"
         },
         {
             "id": "en3-476",
@@ -3415,7 +3627,8 @@ export const bank: Bank = {
                 "happened"
             ],
             "answer": 3,
-            "explain": "من ص٦٠: قاعدة الدرس تقول إننا نستخدم الماضي البسيط للحديث عن شيء حدث happened."
+            "explain": "من ص٦٠: قاعدة الدرس تقول إننا نستخدم الماضي البسيط للحديث عن شيء حدث happened.",
+            "page": "60"
         },
         {
             "id": "en3-477",
@@ -3431,7 +3644,8 @@ export const bank: Bank = {
                 "-es"
             ],
             "answer": 2,
-            "explain": "من ص٦٠: القاعدة أن معظم الأفعال نضيف لها ed لنكوّن الماضي البسيط."
+            "explain": "من ص٦٠: القاعدة أن معظم الأفعال نضيف لها ed لنكوّن الماضي البسيط.",
+            "page": "60"
         },
         {
             "id": "en3-478",
@@ -3447,7 +3661,8 @@ export const bank: Bank = {
                 "lives"
             ],
             "answer": 1,
-            "explain": "من ص٦٠: الفعل الذي ينتهي بحرف e نضيف له d فقط، فتصبح live هي lived."
+            "explain": "من ص٦٠: الفعل الذي ينتهي بحرف e نضيف له d فقط، فتصبح live هي lived.",
+            "page": "60"
         },
         {
             "id": "en3-479",
@@ -3463,7 +3678,8 @@ export const bank: Bank = {
                 "cleans"
             ],
             "answer": 0,
-            "explain": "من ص٦١: تمرين اختيار الفعل الصحيح يعطي cleaned في الماضي البسيط."
+            "explain": "من ص٦١: تمرين اختيار الفعل الصحيح يعطي cleaned في الماضي البسيط.",
+            "page": "61"
         },
         {
             "id": "en3-480",
@@ -3479,7 +3695,8 @@ export const bank: Bank = {
                 "walked"
             ],
             "answer": 3,
-            "explain": "من ص٦١: مع yesterday نستخدم الماضي البسيط، فالجملة الصحيحة هي I walked to school yesterday."
+            "explain": "من ص٦١: مع yesterday نستخدم الماضي البسيط، فالجملة الصحيحة هي I walked to school yesterday.",
+            "page": "61"
         },
         {
             "id": "en3-481",
@@ -3495,7 +3712,8 @@ export const bank: Bank = {
                 "baking"
             ],
             "answer": 2,
-            "explain": "من ص٦١: تمرين الدرس يختار baked، لأن الفعل bake ينتهي بحرف e فنضيف d."
+            "explain": "من ص٦١: تمرين الدرس يختار baked، لأن الفعل bake ينتهي بحرف e فنضيف d.",
+            "page": "61"
         },
         {
             "id": "en3-482",
@@ -3511,7 +3729,8 @@ export const bank: Bank = {
                 "live"
             ],
             "answer": 1,
-            "explain": "من ص٦١: عبارة two years ago تدل على الماضي، فالصواب lived."
+            "explain": "من ص٦١: عبارة two years ago تدل على الماضي، فالصواب lived.",
+            "page": "61"
         },
         {
             "id": "en3-555",
@@ -3527,7 +3746,8 @@ export const bank: Bank = {
                 "plant"
             ],
             "answer": 1,
-            "explain": "من ص٨٣: كلمة clean تعني ينظّف، وهي من كلمات درس Teamwork & Chores."
+            "explain": "من ص٨٣: كلمة clean تعني ينظّف، وهي من كلمات درس Teamwork & Chores.",
+            "page": "83"
         },
         {
             "id": "en3-556",
@@ -3543,7 +3763,8 @@ export const bank: Bank = {
                 "paint the bed"
             ],
             "answer": 0,
-            "explain": "من ص٨٣ و ص٨٤: tidy up تعني ترتيب، والجملة في التمرين «You should tidy up your bed.» أي يجب ترتيب السرير."
+            "explain": "من ص٨٣ و ص٨٤: tidy up تعني ترتيب، والجملة في التمرين «You should tidy up your bed.» أي يجب ترتيب السرير.",
+            "page": "83"
         },
         {
             "id": "en3-557",
@@ -3559,7 +3780,8 @@ export const bank: Bank = {
                 "donate"
             ],
             "answer": 3,
-            "explain": "من ص٨٤: صورة رقم ٨ معها كلمة donate، أي التبرّع بالأشياء لمساعدة الآخرين."
+            "explain": "من ص٨٤: صورة رقم ٨ معها كلمة donate، أي التبرّع بالأشياء لمساعدة الآخرين.",
+            "page": "84"
         },
         {
             "id": "en3-558",
@@ -3575,7 +3797,8 @@ export const bank: Bank = {
                 "cleans"
             ],
             "answer": 2,
-            "explain": "من ص٨٤: تمرين Read and number the sentences فيه جملة «Lina hugs her friend because she cares.»"
+            "explain": "من ص٨٤: تمرين Read and number the sentences فيه جملة «Lina hugs her friend because she cares.»",
+            "page": "84"
         },
         {
             "id": "en3-559",
@@ -3591,7 +3814,8 @@ export const bank: Bank = {
                 "tidies"
             ],
             "answer": 1,
-            "explain": "من ص٨٤: صورة رقم ٥ معها كلمة win، والجملة في التمرين «The boys win the football match.»"
+            "explain": "من ص٨٤: صورة رقم ٥ معها كلمة win، والجملة في التمرين «The boys win the football match.»",
+            "page": "84"
         },
         {
             "id": "en3-560",
@@ -3607,7 +3831,8 @@ export const bank: Bank = {
                 "plant"
             ],
             "answer": 0,
-            "explain": "من ص٨٤: صورة رقم ٦ معها كلمة cheer، أي الهتاف والتشجيع للفريق."
+            "explain": "من ص٨٤: صورة رقم ٦ معها كلمة cheer، أي الهتاف والتشجيع للفريق.",
+            "page": "84"
         },
         {
             "id": "en3-561",
@@ -3623,7 +3848,8 @@ export const bank: Bank = {
                 "Mona and Karim"
             ],
             "answer": 3,
-            "explain": "من ص٨٥: بداية القصة تقول Mona and Karim are at home."
+            "explain": "من ص٨٥: بداية القصة تقول Mona and Karim are at home.",
+            "page": "85"
         },
         {
             "id": "en3-562",
@@ -3639,7 +3865,8 @@ export const bank: Bank = {
                 "The garden"
             ],
             "answer": 2,
-            "explain": "من ص٨٥: القصة تقول First, they tidy up the living room."
+            "explain": "من ص٨٥: القصة تقول First, they tidy up the living room.",
+            "page": "85"
         },
         {
             "id": "en3-563",
@@ -3655,7 +3882,8 @@ export const bank: Bank = {
                 "The garden and the street"
             ],
             "answer": 1,
-            "explain": "من ص٨٥: بعد ترتيب غرفة المعيشة «Then, they clean the table and the floor.»"
+            "explain": "من ص٨٥: بعد ترتيب غرفة المعيشة «Then, they clean the table and the floor.»",
+            "page": "85"
         },
         {
             "id": "en3-564",
@@ -3671,7 +3899,8 @@ export const bank: Bank = {
                 "«Go to bed!»"
             ],
             "answer": 0,
-            "explain": "من ص٨٥ و ص٨٦: الأم ابتسمت وقالت «Good job, team!» في نهاية القصة."
+            "explain": "من ص٨٥ و ص٨٦: الأم ابتسمت وقالت «Good job, team!» في نهاية القصة.",
+            "page": "85"
         },
         {
             "id": "en3-565",
@@ -3687,7 +3916,8 @@ export const bank: Bank = {
                 "Because they helped their mother"
             ],
             "answer": 3,
-            "explain": "من ص٨٥: القصة تقول إنهما عملا معًا وتشاركا الأعمال وكانا سعيدين بالمساعدة «They are happy to help.»"
+            "explain": "من ص٨٥: القصة تقول إنهما عملا معًا وتشاركا الأعمال وكانا سعيدين بالمساعدة «They are happy to help.»",
+            "page": "85"
         },
         {
             "id": "en3-566",
@@ -3703,7 +3933,8 @@ export const bank: Bank = {
                 "To the market"
             ],
             "answer": 2,
-            "explain": "من ص٨٧: بداية النص تقول Omar, Youssef, and Ziad went to the park."
+            "explain": "من ص٨٧: بداية النص تقول Omar, Youssef, and Ziad went to the park.",
+            "page": "87"
         },
         {
             "id": "en3-567",
@@ -3719,7 +3950,8 @@ export const bank: Bank = {
                 "A river"
             ],
             "answer": 1,
-            "explain": "من ص٨٧: النص يقول They saw a big puddle. It was too big to jump over."
+            "explain": "من ص٨٧: النص يقول They saw a big puddle. It was too big to jump over.",
+            "page": "87"
         },
         {
             "id": "en3-568",
@@ -3735,7 +3967,8 @@ export const bank: Bank = {
                 "The dog"
             ],
             "answer": 0,
-            "explain": "من ص٨٧: النص يقول Omar found a piece of wood."
+            "explain": "من ص٨٧: النص يقول Omar found a piece of wood.",
+            "page": "87"
         },
         {
             "id": "en3-569",
@@ -3751,7 +3984,8 @@ export const bank: Bank = {
                 "A bridge"
             ],
             "answer": 3,
-            "explain": "من ص٨٧: صنع الأولاد جسرًا جيدًا «make a good bridge» ليعبروا فوق البركة."
+            "explain": "من ص٨٧: صنع الأولاد جسرًا جيدًا «make a good bridge» ليعبروا فوق البركة.",
+            "page": "87"
         },
         {
             "id": "en3-570",
@@ -3767,7 +4001,8 @@ export const bank: Bank = {
                 "Nobody helped him"
             ],
             "answer": 2,
-            "explain": "من ص٨٧: النص يقول Youssef and Ziad helped him make a good bridge."
+            "explain": "من ص٨٧: النص يقول Youssef and Ziad helped him make a good bridge.",
+            "page": "87"
         },
         {
             "id": "en3-571",
@@ -3783,7 +4018,8 @@ export const bank: Bank = {
                 "It crossed the bridge"
             ],
             "answer": 1,
-            "explain": "من ص٨٧: النص يقول A dog came by and wagged its tail، وكان الأولاد سعداء."
+            "explain": "من ص٨٧: النص يقول A dog came by and wagged its tail، وكان الأولاد سعداء.",
+            "page": "87"
         },
         {
             "id": "en3-572",
@@ -3799,7 +4035,8 @@ export const bank: Bank = {
                 "tell the time"
             ],
             "answer": 0,
-            "explain": "من ص٨٩: صندوق Language in Use يقول إن أفعال الحركة أفعال تدل على ما يفعله الشخص."
+            "explain": "من ص٨٩: صندوق Language in Use يقول إن أفعال الحركة أفعال تدل على ما يفعله الشخص.",
+            "page": "89"
         },
         {
             "id": "en3-573",
@@ -3815,7 +4052,8 @@ export const bank: Bank = {
                 "plan"
             ],
             "answer": 3,
-            "explain": "من ص٨٩: كلمة plan من أفعال الحركة في الصندوق: «They plan their project first.»"
+            "explain": "من ص٨٩: كلمة plan من أفعال الحركة في الصندوق: «They plan their project first.»",
+            "page": "89"
         },
         {
             "id": "en3-574",
@@ -3831,7 +4069,8 @@ export const bank: Bank = {
                 "plan"
             ],
             "answer": 2,
-            "explain": "من ص٨٩: تمرين Choose the correct verb يعطي answer في جملة The students answer the questions together."
+            "explain": "من ص٨٩: تمرين Choose the correct verb يعطي answer في جملة The students answer the questions together.",
+            "page": "89"
         },
         {
             "id": "en3-575",
@@ -3847,7 +4086,8 @@ export const bank: Bank = {
                 "agree"
             ],
             "answer": 1,
-            "explain": "من ص٨٩: تمرين الدرس يعطي fix في جملة They fix the broken chair in class."
+            "explain": "من ص٨٩: تمرين الدرس يعطي fix في جملة They fix the broken chair in class.",
+            "page": "89"
         },
         {
             "id": "en3-576",
@@ -3863,7 +4103,8 @@ export const bank: Bank = {
                 "capital letter"
             ],
             "answer": 0,
-            "explain": "من ص٩٠: صندوق Tip يقول نستخدم علامة الاستفهام question mark في نهاية السؤال."
+            "explain": "من ص٩٠: صندوق Tip يقول نستخدم علامة الاستفهام question mark في نهاية السؤال.",
+            "page": "90"
         },
         {
             "id": "en3-577",
@@ -3879,7 +4120,8 @@ export const bank: Bank = {
                 "Then, First and Finally"
             ],
             "answer": 3,
-            "explain": "من ص٩٠: صندوق Tip يقول نضع فاصلة comma بعد Then و First و Finally."
+            "explain": "من ص٩٠: صندوق Tip يقول نضع فاصلة comma بعد Then و First و Finally.",
+            "page": "90"
         },
         {
             "id": "en3-578",
@@ -3895,7 +4137,8 @@ export const bank: Bank = {
                 "only e"
             ],
             "answer": 2,
-            "explain": "من ص٨٧: القاعدة تقول إن g تُنطق قوية إذا جاء بعدها a أو o أو u أو جاءت في نهاية الكلمة."
+            "explain": "من ص٨٧: القاعدة تقول إن g تُنطق قوية إذا جاء بعدها a أو o أو u أو جاءت في نهاية الكلمة.",
+            "page": "87"
         },
         {
             "id": "en3-579",
@@ -3911,7 +4154,8 @@ export const bank: Bank = {
                 "Egypt"
             ],
             "answer": 1,
-            "explain": "من ص٨٧: مثال الدرس على النطق القوي هو game، أما giraffe و page و Egypt ففيها النطق اللين."
+            "explain": "من ص٨٧: مثال الدرس على النطق القوي هو game، أما giraffe و page و Egypt ففيها النطق اللين.",
+            "page": "87"
         },
         {
             "id": "en3-580",
@@ -3927,7 +4171,8 @@ export const bank: Bank = {
                 "After the letter u"
             ],
             "answer": 0,
-            "explain": "من ص٨٧: القاعدة تقول إن g تكون قوية أيضًا في نهاية الكلمة، ومن الأمثلة dog."
+            "explain": "من ص٨٧: القاعدة تقول إن g تكون قوية أيضًا في نهاية الكلمة، ومن الأمثلة dog.",
+            "page": "87"
         },
         {
             "id": "en3-581",
@@ -3943,7 +4188,8 @@ export const bank: Bank = {
                 "g"
             ],
             "answer": 3,
-            "explain": "من ص٨٧: تمرين Listen and fill in the missing letter يعطي gum بحرف g."
+            "explain": "من ص٨٧: تمرين Listen and fill in the missing letter يعطي gum بحرف g.",
+            "page": "87"
         },
         {
             "id": "en3-582",
@@ -3959,7 +4205,8 @@ export const bank: Bank = {
                 "d"
             ],
             "answer": 2,
-            "explain": "من ص٨٧: تمرين الحروف الناقصة يعطي dog بحرف g في نهاية الكلمة."
+            "explain": "من ص٨٧: تمرين الحروف الناقصة يعطي dog بحرف g في نهاية الكلمة.",
+            "page": "87"
         },
         {
             "id": "en3-583",
@@ -3975,7 +4222,8 @@ export const bank: Bank = {
                 "b"
             ],
             "answer": 1,
-            "explain": "من ص٨٧: تمرين الحروف الناقصة يعطي good بحرف g."
+            "explain": "من ص٨٧: تمرين الحروف الناقصة يعطي good بحرف g.",
+            "page": "87"
         },
         {
             "id": "en3-584",
@@ -3991,7 +4239,8 @@ export const bank: Bank = {
                 "c"
             ],
             "answer": 0,
-            "explain": "من ص٨٧: تمرين الحروف الناقصة يعطي green بحرف g، وهي كلمة وردت أيضًا في نص ص٨٧."
+            "explain": "من ص٨٧: تمرين الحروف الناقصة يعطي green بحرف g، وهي كلمة وردت أيضًا في نص ص٨٧.",
+            "page": "87"
         },
         {
             "id": "en3-585",
@@ -4007,7 +4256,8 @@ export const bank: Bank = {
                 "gum"
             ],
             "answer": 3,
-            "explain": "من ص٨٧: إعادة ترتيب الحروف m g u تعطي كلمة gum."
+            "explain": "من ص٨٧: إعادة ترتيب الحروف m g u تعطي كلمة gum.",
+            "page": "87"
         },
         {
             "id": "en3-586",
@@ -4023,7 +4273,8 @@ export const bank: Bank = {
                 "grene"
             ],
             "answer": 2,
-            "explain": "من ص٨٧: إعادة ترتيب الحروف g n e e r تعطي كلمة green."
+            "explain": "من ص٨٧: إعادة ترتيب الحروف g n e e r تعطي كلمة green.",
+            "page": "87"
         },
         {
             "id": "en3-587",
@@ -4039,7 +4290,8 @@ export const bank: Bank = {
                 "dodge"
             ],
             "answer": 1,
-            "explain": "من ص٨٧: إعادة ترتيب الحروف g d o تعطي كلمة dog."
+            "explain": "من ص٨٧: إعادة ترتيب الحروف g d o تعطي كلمة dog.",
+            "page": "87"
         },
         {
             "id": "en3-588",
@@ -4055,7 +4307,8 @@ export const bank: Bank = {
                 "A football match"
             ],
             "answer": 0,
-            "explain": "من ص٨٨: بداية القصة تقول Salma and Youssef had a project at school."
+            "explain": "من ص٨٨: بداية القصة تقول Salma and Youssef had a project at school.",
+            "page": "88"
         },
         {
             "id": "en3-589",
@@ -4071,7 +4324,8 @@ export const bank: Bank = {
                 "They could not agree on what to do"
             ],
             "answer": 3,
-            "explain": "من ص٨٨: النص يقول At first, they couldn't agree on what to do."
+            "explain": "من ص٨٨: النص يقول At first, they couldn't agree on what to do.",
+            "page": "88"
         },
         {
             "id": "en3-590",
@@ -4087,7 +4341,8 @@ export const bank: Bank = {
                 "They worked alone"
             ],
             "answer": 2,
-            "explain": "من ص٨٨: بعد الخلاف «Then, they started to share ideas.» وهكذا حلّا المشكلة."
+            "explain": "من ص٨٨: بعد الخلاف «Then, they started to share ideas.» وهكذا حلّا المشكلة.",
+            "page": "88"
         },
         {
             "id": "en3-591",
@@ -4103,7 +4358,8 @@ export const bank: Bank = {
                 "She read a story"
             ],
             "answer": 1,
-            "explain": "من ص٨٨: النص يقول Salma wrote, and Youssef drew."
+            "explain": "من ص٨٨: النص يقول Salma wrote, and Youssef drew.",
+            "page": "88"
         },
         {
             "id": "en3-592",
@@ -4119,7 +4375,8 @@ export const bank: Bank = {
                 "He cleaned the class"
             ],
             "answer": 0,
-            "explain": "من ص٨٨: النص يقول Salma wrote, and Youssef drew، فرسم يوسف."
+            "explain": "من ص٨٨: النص يقول Salma wrote, and Youssef drew، فرسم يوسف.",
+            "page": "88"
         },
         {
             "id": "en3-593",
@@ -4135,7 +4392,8 @@ export const bank: Bank = {
                 "He helped her"
             ],
             "answer": 3,
-            "explain": "من ص٨٨: النص يقول When Salma felt tired, Youssef helped her."
+            "explain": "من ص٨٨: النص يقول When Salma felt tired, Youssef helped her.",
+            "page": "88"
         },
         {
             "id": "en3-594",
@@ -4151,7 +4409,8 @@ export const bank: Bank = {
                 "«Be quiet!»"
             ],
             "answer": 2,
-            "explain": "من ص٨٨: في نهاية القصة كان المعلم سعيدًا وقال «Good job!»."
+            "explain": "من ص٨٨: في نهاية القصة كان المعلم سعيدًا وقال «Good job!».",
+            "page": "88"
         },
         {
             "id": "en3-595",
@@ -4167,7 +4426,8 @@ export const bank: Bank = {
                 "They copied from a book"
             ],
             "answer": 1,
-            "explain": "من ص٨٨: النص يقول They showed care and worked well together."
+            "explain": "من ص٨٨: النص يقول They showed care and worked well together.",
+            "page": "88"
         },
         {
             "id": "en3-596",
@@ -4183,7 +4443,8 @@ export const bank: Bank = {
                 "draw"
             ],
             "answer": 0,
-            "explain": "من ص٨٨: كلمة agree تعني يتفق، وقد وردت في جملة they couldn't agree on what to do."
+            "explain": "من ص٨٨: كلمة agree تعني يتفق، وقد وردت في جملة they couldn't agree on what to do.",
+            "page": "88"
         },
         {
             "id": "en3-597",
@@ -4199,7 +4460,8 @@ export const bank: Bank = {
                 "Finally, they finished the project."
             ],
             "answer": 3,
-            "explain": "من ص٨٨: جملة النهاية هي Finally, they finished the project، وفيها أداة الربط Finally."
+            "explain": "من ص٨٨: جملة النهاية هي Finally, they finished the project، وفيها أداة الربط Finally.",
+            "page": "88"
         },
         {
             "id": "en3-598",
@@ -4215,7 +4477,8 @@ export const bank: Bank = {
                 "At the club"
             ],
             "answer": 2,
-            "explain": "من ص٩١: بداية القصة تقول Omar and his friends played football at school."
+            "explain": "من ص٩١: بداية القصة تقول Omar and his friends played football at school.",
+            "page": "91"
         },
         {
             "id": "en3-599",
@@ -4231,7 +4494,8 @@ export const bank: Bank = {
                 "«Pass to Omar only!»"
             ],
             "answer": 1,
-            "explain": "من ص٩١: المدرب قال «Work as a team!» أي اعملوا كفريق واحد."
+            "explain": "من ص٩١: المدرب قال «Work as a team!» أي اعملوا كفريق واحد.",
+            "page": "91"
         },
         {
             "id": "en3-600",
@@ -4247,7 +4511,8 @@ export const bank: Bank = {
                 "A player from the other team"
             ],
             "answer": 0,
-            "explain": "من ص٩١: النص يقول Omar passed to Karim, and Karim scored، فكريم هو من سجل."
+            "explain": "من ص٩١: النص يقول Omar passed to Karim, and Karim scored، فكريم هو من سجل.",
+            "page": "91"
         },
         {
             "id": "en3-601",
@@ -4263,7 +4528,8 @@ export const bank: Bank = {
                 "Omar"
             ],
             "answer": 3,
-            "explain": "من ص٩١: النص يقول Omar passed to Karim، فعمر هو من مرّر الكرة."
+            "explain": "من ص٩١: النص يقول Omar passed to Karim، فعمر هو من مرّر الكرة.",
+            "page": "91"
         },
         {
             "id": "en3-602",
@@ -4279,7 +4545,8 @@ export const bank: Bank = {
                 "They sat down"
             ],
             "answer": 2,
-            "explain": "من ص٩١: بعد الهدف «Everyone cheered.» أي هتف الجميع."
+            "explain": "من ص٩١: بعد الهدف «Everyone cheered.» أي هتف الجميع.",
+            "page": "91"
         },
         {
             "id": "en3-603",
@@ -4295,7 +4562,8 @@ export const bank: Bank = {
                 "Because the coach scored"
             ],
             "answer": 1,
-            "explain": "من ص٩١: النص يقول They didn't win alone, they won together، فالسبب هو العمل معًا."
+            "explain": "من ص٩١: النص يقول They didn't win alone, they won together، فالسبب هو العمل معًا.",
+            "page": "91"
         },
         {
             "id": "en3-604",
@@ -4311,7 +4579,8 @@ export const bank: Bank = {
                 "easy and quiet"
             ],
             "answer": 0,
-            "explain": "من ص٩١: آخر جملة في القصة «Teamwork made the game fun and fair.»"
+            "explain": "من ص٩١: آخر جملة في القصة «Teamwork made the game fun and fair.»",
+            "page": "91"
         },
         {
             "id": "en3-605",
@@ -4327,7 +4596,8 @@ export const bank: Bank = {
                 "To score"
             ],
             "answer": 3,
-            "explain": "من ص٩١: النص يقول At first, they all wanted to score، أي أراد الجميع التسجيل."
+            "explain": "من ص٩١: النص يقول At first, they all wanted to score، أي أراد الجميع التسجيل.",
+            "page": "91"
         },
         {
             "id": "en3-606",
@@ -4343,7 +4613,8 @@ export const bank: Bank = {
                 "only o"
             ],
             "answer": 2,
-            "explain": "من ص٩٣: القاعدة تقول إن g تُنطق لينة عادة إذا جاء بعدها e أو i أو y."
+            "explain": "من ص٩٣: القاعدة تقول إن g تُنطق لينة عادة إذا جاء بعدها e أو i أو y.",
+            "page": "93"
         },
         {
             "id": "en3-607",
@@ -4359,7 +4630,8 @@ export const bank: Bank = {
                 "garden"
             ],
             "answer": 1,
-            "explain": "من ص٩٣: giraffe من أمثلة النطق اللين في الدرس، أما game و goat و garden ففيها نطق قوي."
+            "explain": "من ص٩٣: giraffe من أمثلة النطق اللين في الدرس، أما game و goat و garden ففيها نطق قوي.",
+            "page": "93"
         },
         {
             "id": "en3-608",
@@ -4375,7 +4647,8 @@ export const bank: Bank = {
                 "Egypt"
             ],
             "answer": 0,
-            "explain": "من ص٩٣: تمرين اختيار الكلمة اللينة يضع goat خارج الإجابة لأن g فيها قوية، أما page و giraffe و Egypt ففيها نطق لين."
+            "explain": "من ص٩٣: تمرين اختيار الكلمة اللينة يضع goat خارج الإجابة لأن g فيها قوية، أما page و giraffe و Egypt ففيها نطق لين.",
+            "page": "93"
         },
         {
             "id": "en3-609",
@@ -4391,7 +4664,8 @@ export const bank: Bank = {
                 "g"
             ],
             "answer": 3,
-            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي giraffe بحرف g."
+            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي giraffe بحرف g.",
+            "page": "93"
         },
         {
             "id": "en3-610",
@@ -4407,7 +4681,8 @@ export const bank: Bank = {
                 "c"
             ],
             "answer": 2,
-            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي Egypt بحرف g."
+            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي Egypt بحرف g.",
+            "page": "93"
         },
         {
             "id": "en3-611",
@@ -4423,7 +4698,8 @@ export const bank: Bank = {
                 "z"
             ],
             "answer": 1,
-            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي page بحرف g."
+            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي page بحرف g.",
+            "page": "93"
         },
         {
             "id": "en3-612",
@@ -4439,7 +4715,8 @@ export const bank: Bank = {
                 "z"
             ],
             "answer": 0,
-            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي huge بحرف g."
+            "explain": "من ص٩٣: تمرين الحروف الناقصة يعطي huge بحرف g.",
+            "page": "93"
         },
         {
             "id": "en3-613",
@@ -4455,7 +4732,8 @@ export const bank: Bank = {
                 "giraffe"
             ],
             "answer": 3,
-            "explain": "من ص٩٣: إعادة ترتيب الحروف تعطي كلمة giraffe، وهي من أمثلة النطق اللين."
+            "explain": "من ص٩٣: إعادة ترتيب الحروف تعطي كلمة giraffe، وهي من أمثلة النطق اللين.",
+            "page": "93"
         },
         {
             "id": "en3-614",
@@ -4471,7 +4749,8 @@ export const bank: Bank = {
                 "Eyptg"
             ],
             "answer": 2,
-            "explain": "من ص٩٣: إعادة ترتيب الحروف t p y e g تعطي كلمة Egypt."
+            "explain": "من ص٩٣: إعادة ترتيب الحروف t p y e g تعطي كلمة Egypt.",
+            "page": "93"
         },
         {
             "id": "en3-615",
@@ -4487,7 +4766,8 @@ export const bank: Bank = {
                 "hug"
             ],
             "answer": 1,
-            "explain": "من ص٩٣: إعادة ترتيب الحروف g e u h تعطي كلمة huge."
+            "explain": "من ص٩٣: إعادة ترتيب الحروف g e u h تعطي كلمة huge.",
+            "page": "93"
         },
         {
             "id": "en3-616",
@@ -4503,7 +4783,8 @@ export const bank: Bank = {
                 "to make new things"
             ],
             "answer": 0,
-            "explain": "من ص٩٦: صندوق Vocabulary يعرّف donate بأنه إعطاء الأشياء لمساعدة الناس."
+            "explain": "من ص٩٦: صندوق Vocabulary يعرّف donate بأنه إعطاء الأشياء لمساعدة الناس.",
+            "page": "96"
         },
         {
             "id": "en3-617",
@@ -4519,7 +4800,8 @@ export const bank: Bank = {
                 "to put a flower or tree in the ground"
             ],
             "answer": 3,
-            "explain": "من ص٩٦: صندوق Vocabulary يعرّف plant بأنه وضع زهرة أو شجرة في الأرض."
+            "explain": "من ص٩٦: صندوق Vocabulary يعرّف plant بأنه وضع زهرة أو شجرة في الأرض.",
+            "page": "96"
         },
         {
             "id": "en3-618",
@@ -4535,7 +4817,8 @@ export const bank: Bank = {
                 "Food"
             ],
             "answer": 2,
-            "explain": "من ص٩٤: الجملة تحت الصورة تقول Ahmed and Mariam donate clothes to people."
+            "explain": "من ص٩٤: الجملة تحت الصورة تقول Ahmed and Mariam donate clothes to people.",
+            "page": "94"
         },
         {
             "id": "en3-619",
@@ -4551,7 +4834,8 @@ export const bank: Bank = {
                 "Vegetables"
             ],
             "answer": 1,
-            "explain": "من ص٩٤: الجملة تحت الصورة تقول Laila plants a tree near her house."
+            "explain": "من ص٩٤: الجملة تحت الصورة تقول Laila plants a tree near her house.",
+            "page": "94"
         },
         {
             "id": "en3-620",
@@ -4567,7 +4851,8 @@ export const bank: Bank = {
                 "The library"
             ],
             "answer": 0,
-            "explain": "من ص٩٥: عمر يقول I am helping clean the park، فهو ينظف الحديقة العامة."
+            "explain": "من ص٩٥: عمر يقول I am helping clean the park، فهو ينظف الحديقة العامة.",
+            "page": "95"
         },
         {
             "id": "en3-621",
@@ -4583,7 +4868,8 @@ export const bank: Bank = {
                 "Flowers"
             ],
             "answer": 3,
-            "explain": "من ص٩٥: سارة تقول We can plant flowers، أي يمكنهما زراعة زهور."
+            "explain": "من ص٩٥: سارة تقول We can plant flowers، أي يمكنهما زراعة زهور.",
+            "page": "95"
         },
         {
             "id": "en3-622",
@@ -4599,7 +4885,8 @@ export const bank: Bank = {
                 "Flowers"
             ],
             "answer": 2,
-            "explain": "من ص٩٥: عمر يقول And we can donate books to the school library."
+            "explain": "من ص٩٥: عمر يقول And we can donate books to the school library.",
+            "page": "95"
         },
         {
             "id": "en3-623",
@@ -4615,7 +4902,8 @@ export const bank: Bank = {
                 "Omar and Ziad"
             ],
             "answer": 1,
-            "explain": "من ص٩٦: بداية القصة تقول Hady and Salma want to help their neighborhood."
+            "explain": "من ص٩٦: بداية القصة تقول Hady and Salma want to help their neighborhood.",
+            "page": "96"
         },
         {
             "id": "en3-624",
@@ -4631,7 +4919,8 @@ export const bank: Bank = {
                 "The classroom"
             ],
             "answer": 0,
-            "explain": "من ص٩٦: القصة تقول First, they clean the street."
+            "explain": "من ص٩٦: القصة تقول First, they clean the street.",
+            "page": "96"
         },
         {
             "id": "en3-625",
@@ -4647,7 +4936,8 @@ export const bank: Bank = {
                 "Near the school"
             ],
             "answer": 3,
-            "explain": "من ص٩٦: القصة تقول Then, they plant trees near the school."
+            "explain": "من ص٩٦: القصة تقول Then, they plant trees near the school.",
+            "page": "96"
         },
         {
             "id": "en3-626",
@@ -4663,7 +4953,8 @@ export const bank: Bank = {
                 "Trees and flowers"
             ],
             "answer": 2,
-            "explain": "من ص٩٦: القصة تقول After that, they donate clothes and toys to children."
+            "explain": "من ص٩٦: القصة تقول After that, they donate clothes and toys to children.",
+            "page": "96"
         },
         {
             "id": "en3-627",
@@ -4679,7 +4970,8 @@ export const bank: Bank = {
                 "«Come here!»"
             ],
             "answer": 1,
-            "explain": "من ص٩٦: المعلم قال «Well done!» أي أحسنتم، وكان الأولاد فخورين بمساعدتهم."
+            "explain": "من ص٩٦: المعلم قال «Well done!» أي أحسنتم، وكان الأولاد فخورين بمساعدتهم.",
+            "page": "96"
         },
         {
             "id": "en3-628",
@@ -4695,7 +4987,8 @@ export const bank: Bank = {
                 "A way to get something done"
             ],
             "answer": 1,
-            "explain": "من ص١١٤: تمرين المطابقة يعطي معنى goal بأنه شيء تريد تحقيقه Something you want to achieve."
+            "explain": "من ص١١٤: تمرين المطابقة يعطي معنى goal بأنه شيء تريد تحقيقه Something you want to achieve.",
+            "page": "114"
         },
         {
             "id": "en3-629",
@@ -4711,7 +5004,8 @@ export const bank: Bank = {
                 "plan"
             ],
             "answer": 0,
-            "explain": "من ص١٠٠: صورة رقم ١ معها كلمة goal، والولد يرتدي معطف الطبيب لأنه يحلم بأن يصبح طبيبًا."
+            "explain": "من ص١٠٠: صورة رقم ١ معها كلمة goal، والولد يرتدي معطف الطبيب لأنه يحلم بأن يصبح طبيبًا.",
+            "page": "100"
         },
         {
             "id": "en3-630",
@@ -4727,7 +5021,8 @@ export const bank: Bank = {
                 "try"
             ],
             "answer": 3,
-            "explain": "من ص١٠٠ و ص١٠١: كلمة try تعني يحاول، وفي التمرين «Nour tries hard to be a great swimmer.»"
+            "explain": "من ص١٠٠ و ص١٠١: كلمة try تعني يحاول، وفي التمرين «Nour tries hard to be a great swimmer.»",
+            "page": "100"
         },
         {
             "id": "en3-631",
@@ -4743,7 +5038,8 @@ export const bank: Bank = {
                 "celebrate"
             ],
             "answer": 2,
-            "explain": "من ص١٠٠: صورة رقم ٣ معها كلمة step، أي خطوة، والولد يصعد الكتب خطوة خطوة."
+            "explain": "من ص١٠٠: صورة رقم ٣ معها كلمة step، أي خطوة، والولد يصعد الكتب خطوة خطوة.",
+            "page": "100"
         },
         {
             "id": "en3-632",
@@ -4759,7 +5055,8 @@ export const bank: Bank = {
                 "practice"
             ],
             "answer": 1,
-            "explain": "من ص١٠١: صورة رقم ٨ معها كلمة reach، أي يصل إلى هدفه."
+            "explain": "من ص١٠١: صورة رقم ٨ معها كلمة reach، أي يصل إلى هدفه.",
+            "page": "101"
         },
         {
             "id": "en3-633",
@@ -4775,7 +5072,8 @@ export const bank: Bank = {
                 "reaches"
             ],
             "answer": 0,
-            "explain": "من ص١٠١: تمرين Read and number فيه جملة «Samer practices football.»"
+            "explain": "من ص١٠١: تمرين Read and number فيه جملة «Samer practices football.»",
+            "page": "101"
         },
         {
             "id": "en3-634",
@@ -4791,7 +5089,8 @@ export const bank: Bank = {
                 "celebrates"
             ],
             "answer": 3,
-            "explain": "من ص١٠١: التمرين فيه جملة «Mariam celebrates passing the exam.» أي تحتفل بالنجاح."
+            "explain": "من ص١٠١: التمرين فيه جملة «Mariam celebrates passing the exam.» أي تحتفل بالنجاح.",
+            "page": "101"
         },
         {
             "id": "en3-635",
@@ -4807,7 +5106,8 @@ export const bank: Bank = {
                 "Drawing"
             ],
             "answer": 2,
-            "explain": "من ص١٠٢: بداية القصة تقول Samer is trying to get better at football."
+            "explain": "من ص١٠٢: بداية القصة تقول Samer is trying to get better at football.",
+            "page": "102"
         },
         {
             "id": "en3-636",
@@ -4823,7 +5123,8 @@ export const bank: Bank = {
                 "Only on match days"
             ],
             "answer": 1,
-            "explain": "من ص١٠٢: القصة تقول He is training every day."
+            "explain": "من ص١٠٢: القصة تقول He is training every day.",
+            "page": "102"
         },
         {
             "id": "en3-637",
@@ -4839,7 +5140,8 @@ export const bank: Bank = {
                 "Angry"
             ],
             "answer": 0,
-            "explain": "من ص١٠٢: نهاية القصة تقول He is scoring a goal and is feeling very proud."
+            "explain": "من ص١٠٢: نهاية القصة تقول He is scoring a goal and is feeling very proud.",
+            "page": "102"
         },
         {
             "id": "en3-638",
@@ -4855,7 +5157,8 @@ export const bank: Bank = {
                 "actions happening now or around now"
             ],
             "answer": 3,
-            "explain": "من ص١٠٣: صندوق Language in Use يقول إن الزمن المضارع المستمر يُستخدم للأفعال التي تحدث الآن أو في هذه الفترة."
+            "explain": "من ص١٠٣: صندوق Language in Use يقول إن الزمن المضارع المستمر يُستخدم للأفعال التي تحدث الآن أو في هذه الفترة.",
+            "page": "103"
         },
         {
             "id": "en3-639",
@@ -4871,7 +5174,8 @@ export const bank: Bank = {
                 "Samer will score a goal."
             ],
             "answer": 2,
-            "explain": "من ص١٠٣: المثال في الدرس «Samer is scoring a goal.» وهو مبني من فعل to be مع الفعل و ing."
+            "explain": "من ص١٠٣: المثال في الدرس «Samer is scoring a goal.» وهو مبني من فعل to be مع الفعل و ing.",
+            "page": "103"
         },
         {
             "id": "en3-640",
@@ -4887,7 +5191,8 @@ export const bank: Bank = {
                 "the base verb only"
             ],
             "answer": 1,
-            "explain": "من ص١٠٣: جدول الدرس يعرض عمودين: Verb to Be و verb + ing."
+            "explain": "من ص١٠٣: جدول الدرس يعرض عمودين: Verb to Be و verb + ing.",
+            "page": "103"
         },
         {
             "id": "en3-641",
@@ -4903,7 +5208,8 @@ export const bank: Bank = {
                 "be"
             ],
             "answer": 0,
-            "explain": "من ص١٠٣: جدول الدرس يربط are بالفعل celebrating، لأن الفاعل جمع."
+            "explain": "من ص١٠٣: جدول الدرس يربط are بالفعل celebrating، لأن الفاعل جمع.",
+            "page": "103"
         },
         {
             "id": "en3-642",
@@ -4919,7 +5225,8 @@ export const bank: Bank = {
                 "am"
             ],
             "answer": 3,
-            "explain": "من ص١٠٣: المثال في الدرس «I am trying to be a better student.» و am تأتي مع I."
+            "explain": "من ص١٠٣: المثال في الدرس «I am trying to be a better student.» و am تأتي مع I.",
+            "page": "103"
         },
         {
             "id": "en3-643",
@@ -4935,7 +5242,8 @@ export const bank: Bank = {
                 "be"
             ],
             "answer": 2,
-            "explain": "من ص١٠٣: المثال في الدرس «He is making a plan to practice every day.» و is تأتي مع He."
+            "explain": "من ص١٠٣: المثال في الدرس «He is making a plan to practice every day.» و is تأتي مع He.",
+            "page": "103"
         },
         {
             "id": "en3-644",
@@ -4951,7 +5259,8 @@ export const bank: Bank = {
                 "build"
             ],
             "answer": 1,
-            "explain": "من ص١١٦: تمرين المراجعة يختار are building لأنه مضارع مستمر مع فاعل جمع."
+            "explain": "من ص١١٦: تمرين المراجعة يختار are building لأنه مضارع مستمر مع فاعل جمع.",
+            "page": "116"
         },
         {
             "id": "en3-645",
@@ -4967,7 +5276,8 @@ export const bank: Bank = {
                 "touch"
             ],
             "answer": 0,
-            "explain": "من ص١١٦: تمرين المراجعة يختار is touching لأنه مضارع مستمر مع فاعل مفرد."
+            "explain": "من ص١١٦: تمرين المراجعة يختار is touching لأنه مضارع مستمر مع فاعل مفرد.",
+            "page": "116"
         },
         {
             "id": "en3-646",
@@ -4983,7 +5293,8 @@ export const bank: Bank = {
                 "is playing"
             ],
             "answer": 3,
-            "explain": "من ص١١٦: كلمة now تدل على المضارع المستمر، فالإجابة is playing."
+            "explain": "من ص١١٦: كلمة now تدل على المضارع المستمر، فالإجابة is playing.",
+            "page": "116"
         },
         {
             "id": "en3-647",
@@ -4999,7 +5310,8 @@ export const bank: Bank = {
                 "eat"
             ],
             "answer": 2,
-            "explain": "من ص١١٧: تمرين المراجعة يختار is eating لأن الجملة تبدأ بـ Now، أي الآن."
+            "explain": "من ص١١٧: تمرين المراجعة يختار is eating لأن الجملة تبدأ بـ Now، أي الآن.",
+            "page": "117"
         },
         {
             "id": "en3-648",
@@ -5015,7 +5327,8 @@ export const bank: Bank = {
                 "Autumn"
             ],
             "answer": 1,
-            "explain": "من ص١٠٤: بداية القصة تقول It is spring، أي فصل الربيع."
+            "explain": "من ص١٠٤: بداية القصة تقول It is spring، أي فصل الربيع.",
+            "page": "104"
         },
         {
             "id": "en3-649",
@@ -5031,7 +5344,8 @@ export const bank: Bank = {
                 "In the street"
             ],
             "answer": 0,
-            "explain": "من ص١٠٤: القصة تقول Laila is playing outside، ثم She runs in the garden."
+            "explain": "من ص١٠٤: القصة تقول Laila is playing outside، ثم She runs in the garden.",
+            "page": "104"
         },
         {
             "id": "en3-650",
@@ -5047,7 +5361,8 @@ export const bank: Bank = {
                 "Water"
             ],
             "answer": 3,
-            "explain": "من ص١٠٤: القصة تقول She is spraying water and laughing."
+            "explain": "من ص١٠٤: القصة تقول She is spraying water and laughing.",
+            "page": "104"
         },
         {
             "id": "en3-651",
@@ -5063,7 +5378,8 @@ export const bank: Bank = {
                 "A loud noise"
             ],
             "answer": 2,
-            "explain": "من ص١٠٤: القصة تقول she is spraying water and laughing as it makes a big splash."
+            "explain": "من ص١٠٤: القصة تقول she is spraying water and laughing as it makes a big splash.",
+            "page": "104"
         },
         {
             "id": "en3-652",
@@ -5079,7 +5395,8 @@ export const bank: Bank = {
                 "A kite"
             ],
             "answer": 1,
-            "explain": "من ص١٠٤: القصة تقول She runs in the garden, playing with her toy car."
+            "explain": "من ص١٠٤: القصة تقول She runs in the garden, playing with her toy car.",
+            "page": "104"
         },
         {
             "id": "en3-653",
@@ -5095,7 +5412,8 @@ export const bank: Bank = {
                 "It goes under the rock"
             ],
             "answer": 0,
-            "explain": "من ص١٠٤: القصة تقول the car spins fast and bumps into a rock, but it doesn't split, just bounces back."
+            "explain": "من ص١٠٤: القصة تقول the car spins fast and bumps into a rock, but it doesn't split, just bounces back.",
+            "page": "104"
         },
         {
             "id": "en3-654",
@@ -5111,7 +5429,8 @@ export const bank: Bank = {
                 "A funny cartoon"
             ],
             "answer": 3,
-            "explain": "من ص١٠٤: نهاية القصة تقول watches a funny cartoon on the screen."
+            "explain": "من ص١٠٤: نهاية القصة تقول watches a funny cartoon on the screen.",
+            "page": "104"
         },
         {
             "id": "en3-655",
@@ -5127,7 +5446,8 @@ export const bank: Bank = {
                 "spray"
             ],
             "answer": 2,
-            "explain": "من ص١٠٤: القصة تقول the car doesn't split، أي لا ينكسر أو ينشق."
+            "explain": "من ص١٠٤: القصة تقول the car doesn't split، أي لا ينكسر أو ينشق.",
+            "page": "104"
         },
         {
             "id": "en3-656",
@@ -5143,7 +5463,8 @@ export const bank: Bank = {
                 "splashes"
             ],
             "answer": 1,
-            "explain": "من ص١٠٤: القصة تقول The car spins fast، أي تدور بسرعة."
+            "explain": "من ص١٠٤: القصة تقول The car spins fast، أي تدور بسرعة.",
+            "page": "104"
         },
         {
             "id": "en3-657",
@@ -5159,7 +5480,8 @@ export const bank: Bank = {
                 "The car spins fast and bumps into a rock."
             ],
             "answer": 0,
-            "explain": "من ص١٠٤: آخر جملة في القصة هي Laila smiles, sits down, and watches a funny cartoon on the screen."
+            "explain": "من ص١٠٤: آخر جملة في القصة هي Laila smiles, sits down, and watches a funny cartoon on the screen.",
+            "page": "104"
         },
         {
             "id": "en3-658",
@@ -5175,7 +5497,8 @@ export const bank: Bank = {
                 "A question mark (?)"
             ],
             "answer": 3,
-            "explain": "من ص١٠٤: الجملة سؤال لأنها تبدأ بـ Where، فتُختم بعلامة استفهام."
+            "explain": "من ص١٠٤: الجملة سؤال لأنها تبدأ بـ Where، فتُختم بعلامة استفهام.",
+            "page": "104"
         },
         {
             "id": "en3-659",
@@ -5191,7 +5514,8 @@ export const bank: Bank = {
                 "An exclamation mark"
             ],
             "answer": 2,
-            "explain": "من ص١٠٤: الجملة خبرية تخبر عن شيء، فتُختم بنقطة."
+            "explain": "من ص١٠٤: الجملة خبرية تخبر عن شيء، فتُختم بنقطة.",
+            "page": "104"
         },
         {
             "id": "en3-660",
@@ -5207,7 +5531,8 @@ export const bank: Bank = {
                 "She is Spraying water everywhere."
             ],
             "answer": 1,
-            "explain": "من ص١٠٥: التمرين يطلب حرفًا كبيرًا في أول الجملة ونقطة في آخرها، والكلمة تُكتب everywhere."
+            "explain": "من ص١٠٥: التمرين يطلب حرفًا كبيرًا في أول الجملة ونقطة في آخرها، والكلمة تُكتب everywhere.",
+            "page": "105"
         },
         {
             "id": "en3-661",
@@ -5223,7 +5548,8 @@ export const bank: Bank = {
                 "The Car spins fast."
             ],
             "answer": 0,
-            "explain": "من ص١٠٥: نبدأ الجملة بحرف كبير وننهيها بنقطة، ولا نكبّر الحروف في وسط الجملة."
+            "explain": "من ص١٠٥: نبدأ الجملة بحرف كبير وننهيها بنقطة، ولا نكبّر الحروف في وسط الجملة.",
+            "page": "105"
         },
         {
             "id": "en3-662",
@@ -5239,7 +5565,8 @@ export const bank: Bank = {
                 "Yara is a fast runner."
             ],
             "answer": 3,
-            "explain": "من ص١١١: التمرين يطلب إعادة كتابة الجملة بحروف كبيرة وعلامات صحيحة، فتصبح Yara is a fast runner."
+            "explain": "من ص١١١: التمرين يطلب إعادة كتابة الجملة بحروف كبيرة وعلامات صحيحة، فتصبح Yara is a fast runner.",
+            "page": "111"
         },
         {
             "id": "en3-663",
@@ -5255,7 +5582,8 @@ export const bank: Bank = {
                 "What did basel do every day?"
             ],
             "answer": 2,
-            "explain": "من ص١١٧: الجملة سؤال يبدأ بـ What، فنكبّر أول حرف ونضع علامة استفهام في النهاية."
+            "explain": "من ص١١٧: الجملة سؤال يبدأ بـ What، فنكبّر أول حرف ونضع علامة استفهام في النهاية.",
+            "page": "117"
         },
         {
             "id": "en3-664",
@@ -5271,7 +5599,8 @@ export const bank: Bank = {
                 "Kareem Studied for his exam."
             ],
             "answer": 1,
-            "explain": "من ص١١٧: تمرين Fix the sentences يطلب حرفًا كبيرًا في البداية ونقطة في النهاية."
+            "explain": "من ص١١٧: تمرين Fix the sentences يطلب حرفًا كبيرًا في البداية ونقطة في النهاية.",
+            "page": "117"
         },
         {
             "id": "en3-665",
@@ -5287,7 +5616,8 @@ export const bank: Bank = {
                 "question mark"
             ],
             "answer": 0,
-            "explain": "من ص١١٧: تمرين التصحيح يعتمد على أن الجملة تبدأ بحرف كبير وتنتهي بنقطة أو علامة استفهام."
+            "explain": "من ص١١٧: تمرين التصحيح يعتمد على أن الجملة تبدأ بحرف كبير وتنتهي بنقطة أو علامة استفهام.",
+            "page": "117"
         },
         {
             "id": "en3-666",
@@ -5303,7 +5633,8 @@ export const bank: Bank = {
                 "He felt proud after the speech."
             ],
             "answer": 3,
-            "explain": "من ص١١٧: الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة، وهي جملة خبرية."
+            "explain": "من ص١١٧: الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة، وهي جملة خبرية.",
+            "page": "117"
         },
         {
             "id": "en3-667",
@@ -5319,7 +5650,8 @@ export const bank: Bank = {
                 "one"
             ],
             "answer": 2,
-            "explain": "من ص١٠٥: عنوان الدرس Three-Consonant Clusters، أي مجموعات من ثلاثة حروف ساكنة في بداية الكلمة."
+            "explain": "من ص١٠٥: عنوان الدرس Three-Consonant Clusters، أي مجموعات من ثلاثة حروف ساكنة في بداية الكلمة.",
+            "page": "105"
         },
         {
             "id": "en3-668",
@@ -5335,7 +5667,8 @@ export const bank: Bank = {
                 "sr"
             ],
             "answer": 1,
-            "explain": "من ص١٠٥: الأمثلة في الدرس هي spr و spl و str و scr، وكلها ثلاثة حروف."
+            "explain": "من ص١٠٥: الأمثلة في الدرس هي spr و spl و str و scr، وكلها ثلاثة حروف.",
+            "page": "105"
         },
         {
             "id": "en3-669",
@@ -5351,7 +5684,8 @@ export const bank: Bank = {
                 "screen"
             ],
             "answer": 0,
-            "explain": "من ص١٠٥: كلمة splash تبدأ بـ spl، وقد وردت أيضًا في قصة ص١٠٤."
+            "explain": "من ص١٠٥: كلمة splash تبدأ بـ spl، وقد وردت أيضًا في قصة ص١٠٤.",
+            "page": "105"
         },
         {
             "id": "en3-670",
@@ -5367,7 +5701,8 @@ export const bank: Bank = {
                 "street"
             ],
             "answer": 3,
-            "explain": "من ص١٠٥: كلمة street تبدأ بـ str، وهي من كلمات الدرس."
+            "explain": "من ص١٠٥: كلمة street تبدأ بـ str، وهي من كلمات الدرس.",
+            "page": "105"
         },
         {
             "id": "en3-671",
@@ -5383,7 +5718,8 @@ export const bank: Bank = {
                 "spray"
             ],
             "answer": 2,
-            "explain": "من ص١٠٥: كلمة screen تبدأ بـ scr، وقد وردت في قصة ص١٠٤ أيضًا."
+            "explain": "من ص١٠٥: كلمة screen تبدأ بـ scr، وقد وردت في قصة ص١٠٤ أيضًا.",
+            "page": "105"
         },
         {
             "id": "en3-672",
@@ -5399,7 +5735,8 @@ export const bank: Bank = {
                 "scr"
             ],
             "answer": 1,
-            "explain": "من ص١٠٥: التمرين يعطي spring بالمجموعة spr."
+            "explain": "من ص١٠٥: التمرين يعطي spring بالمجموعة spr.",
+            "page": "105"
         },
         {
             "id": "en3-673",
@@ -5415,7 +5752,8 @@ export const bank: Bank = {
                 "scr"
             ],
             "answer": 0,
-            "explain": "من ص١٠٥: التمرين يعطي splash بالمجموعة spl."
+            "explain": "من ص١٠٥: التمرين يعطي splash بالمجموعة spl.",
+            "page": "105"
         },
         {
             "id": "en3-674",
@@ -5431,7 +5769,8 @@ export const bank: Bank = {
                 "str"
             ],
             "answer": 3,
-            "explain": "من ص١٠٥: التمرين يعطي street بالمجموعة str."
+            "explain": "من ص١٠٥: التمرين يعطي street بالمجموعة str.",
+            "page": "105"
         },
         {
             "id": "en3-675",
@@ -5447,7 +5786,8 @@ export const bank: Bank = {
                 "str"
             ],
             "answer": 2,
-            "explain": "من ص١٠٥: التمرين يعطي screen بالمجموعة scr."
+            "explain": "من ص١٠٥: التمرين يعطي screen بالمجموعة scr.",
+            "page": "105"
         },
         {
             "id": "en3-676",
@@ -5463,7 +5803,8 @@ export const bank: Bank = {
                 "spingr"
             ],
             "answer": 1,
-            "explain": "من ص١٠٥: إعادة ترتيب الحروف g s n i r p تعطي كلمة spring."
+            "explain": "من ص١٠٥: إعادة ترتيب الحروف g s n i r p تعطي كلمة spring.",
+            "page": "105"
         },
         {
             "id": "en3-677",
@@ -5479,7 +5820,8 @@ export const bank: Bank = {
                 "sphals"
             ],
             "answer": 0,
-            "explain": "من ص١٠٥: إعادة ترتيب الحروف h s a l p s تعطي كلمة splash."
+            "explain": "من ص١٠٥: إعادة ترتيب الحروف h s a l p s تعطي كلمة splash.",
+            "page": "105"
         },
         {
             "id": "en3-678",
@@ -5495,7 +5837,8 @@ export const bank: Bank = {
                 "screen"
             ],
             "answer": 3,
-            "explain": "من ص١٠٥: إعادة ترتيب الحروف e r s c e n تعطي كلمة screen."
+            "explain": "من ص١٠٥: إعادة ترتيب الحروف e r s c e n تعطي كلمة screen.",
+            "page": "105"
         },
         {
             "id": "en3-679",
@@ -5511,7 +5854,8 @@ export const bank: Bank = {
                 "Play football"
             ],
             "answer": 2,
-            "explain": "من ص١٠٦: بداية القصة تقول Mona is learning how to ride her red bike."
+            "explain": "من ص١٠٦: بداية القصة تقول Mona is learning how to ride her red bike.",
+            "page": "106"
         },
         {
             "id": "en3-680",
@@ -5527,7 +5871,8 @@ export const bank: Bank = {
                 "Once a month"
             ],
             "answer": 1,
-            "explain": "من ص١٠٦: القصة تقول She is practicing every day in the garden after school."
+            "explain": "من ص١٠٦: القصة تقول She is practicing every day in the garden after school.",
+            "page": "106"
         },
         {
             "id": "en3-681",
@@ -5543,7 +5888,8 @@ export const bank: Bank = {
                 "In the school playground"
             ],
             "answer": 0,
-            "explain": "من ص١٠٦: القصة تقول إنها تتدرب في الحديقة in the garden."
+            "explain": "من ص١٠٦: القصة تقول إنها تتدرب في الحديقة in the garden.",
+            "page": "106"
         },
         {
             "id": "en3-682",
@@ -5559,7 +5905,8 @@ export const bank: Bank = {
                 "She holds the bike and walks with it"
             ],
             "answer": 3,
-            "explain": "من ص١٠٦: القصة تقول First, she is holding the bike and walking with it."
+            "explain": "من ص١٠٦: القصة تقول First, she is holding the bike and walking with it.",
+            "page": "106"
         },
         {
             "id": "en3-683",
@@ -5575,7 +5922,8 @@ export const bank: Bank = {
                 "She cleans the bike"
             ],
             "answer": 2,
-            "explain": "من ص١٠٦: بعد الخطوة الأولى «Then, she is pushing her feet on the pedals.»"
+            "explain": "من ص١٠٦: بعد الخطوة الأولى «Then, she is pushing her feet on the pedals.»",
+            "page": "106"
         },
         {
             "id": "en3-684",
@@ -5591,7 +5939,8 @@ export const bank: Bank = {
                 "Sitting in the garden"
             ],
             "answer": 1,
-            "explain": "من ص١٠٦: القصة تقول Now, she is riding around the garden path."
+            "explain": "من ص١٠٦: القصة تقول Now, she is riding around the garden path.",
+            "page": "106"
         },
         {
             "id": "en3-685",
@@ -5607,7 +5956,8 @@ export const bank: Bank = {
                 "Angry"
             ],
             "answer": 0,
-            "explain": "من ص١٠٦: القصة تقول She is feeling proud، أي تشعر بالفخر."
+            "explain": "من ص١٠٦: القصة تقول She is feeling proud، أي تشعر بالفخر.",
+            "page": "106"
         },
         {
             "id": "en3-686",
@@ -5623,7 +5973,8 @@ export const bank: Bank = {
                 "Practice brings success"
             ],
             "answer": 3,
-            "explain": "من ص١٠٦: آخر جملة في القصة «Mona is showing that practice brings success.»"
+            "explain": "من ص١٠٦: آخر جملة في القصة «Mona is showing that practice brings success.»",
+            "page": "106"
         },
         {
             "id": "en3-687",
@@ -5639,7 +5990,8 @@ export const bank: Bank = {
                 "ride"
             ],
             "answer": 2,
-            "explain": "من ص١٠٦: القصة تستخدم المضارع المستمر مثل is riding و is practicing و is holding."
+            "explain": "من ص١٠٦: القصة تستخدم المضارع المستمر مثل is riding و is practicing و is holding.",
+            "page": "106"
         },
         {
             "id": "en3-688",
@@ -5655,7 +6007,8 @@ export const bank: Bank = {
                 "A drawing exam"
             ],
             "answer": 1,
-            "explain": "من ص١٠٨: القصة تقول Tamer studied hard every day for his math exam."
+            "explain": "من ص١٠٨: القصة تقول Tamer studied hard every day for his math exam.",
+            "page": "108"
         },
         {
             "id": "en3-689",
@@ -5671,7 +6024,8 @@ export const bank: Bank = {
                 "He did not study"
             ],
             "answer": 0,
-            "explain": "من ص١٠٨: القصة تقول Tamer studied hard every day."
+            "explain": "من ص١٠٨: القصة تقول Tamer studied hard every day.",
+            "page": "108"
         },
         {
             "id": "en3-690",
@@ -5687,7 +6041,8 @@ export const bank: Bank = {
                 "Nervous"
             ],
             "answer": 3,
-            "explain": "من ص١٠٨: القصة تقول On the exam day, he felt nervous."
+            "explain": "من ص١٠٨: القصة تقول On the exam day, he felt nervous.",
+            "page": "108"
         },
         {
             "id": "en3-691",
@@ -5703,7 +6058,8 @@ export const bank: Bank = {
                 "He went to sleep"
             ],
             "answer": 2,
-            "explain": "من ص١٠٨: القصة تقول Then, he answered all the questions."
+            "explain": "من ص١٠٨: القصة تقول Then, he answered all the questions.",
+            "page": "108"
         },
         {
             "id": "en3-692",
@@ -5719,7 +6075,8 @@ export const bank: Bank = {
                 "That he must study more"
             ],
             "answer": 1,
-            "explain": "من ص١٠٨: القصة تقول Later, the teacher told him that he got full marks."
+            "explain": "من ص١٠٨: القصة تقول Later, the teacher told him that he got full marks.",
+            "page": "108"
         },
         {
             "id": "en3-693",
@@ -5735,7 +6092,8 @@ export const bank: Bank = {
                 "Angry and bored"
             ],
             "answer": 0,
-            "explain": "من ص١٠٨: القصة تقول Tamer felt very proud and happy."
+            "explain": "من ص١٠٨: القصة تقول Tamer felt very proud and happy.",
+            "page": "108"
         },
         {
             "id": "en3-694",
@@ -5751,7 +6109,8 @@ export const bank: Bank = {
                 "His family"
             ],
             "answer": 3,
-            "explain": "من ص١٠٨ و ص١٠٩: القصة تقول He celebrated with his family at home، وتمرين ص١٠٩ يسأل عن ذلك."
+            "explain": "من ص١٠٨ و ص١٠٩: القصة تقول He celebrated with his family at home، وتمرين ص١٠٩ يسأل عن ذلك.",
+            "page": "108"
         },
         {
             "id": "en3-695",
@@ -5767,7 +6126,8 @@ export const bank: Bank = {
                 "They called the teacher"
             ],
             "answer": 2,
-            "explain": "من ص١٠٨: القصة تقول They clapped, smiled, and said «Well done!»"
+            "explain": "من ص١٠٨: القصة تقول They clapped, smiled, and said «Well done!»",
+            "page": "108"
         },
         {
             "id": "en3-696",
@@ -5783,7 +6143,8 @@ export const bank: Bank = {
                 "Singing"
             ],
             "answer": 1,
-            "explain": "من ص١١٠: بداية القصة تقول Yara is a fast runner، أي عدّاءة سريعة."
+            "explain": "من ص١١٠: بداية القصة تقول Yara is a fast runner، أي عدّاءة سريعة.",
+            "page": "110"
         },
         {
             "id": "en3-697",
@@ -5799,7 +6160,8 @@ export const bank: Bank = {
                 "At the sports club"
             ],
             "answer": 0,
-            "explain": "من ص١١٠: القصة تقول She practices every day at the school field."
+            "explain": "من ص١١٠: القصة تقول She practices every day at the school field.",
+            "page": "110"
         },
         {
             "id": "en3-698",
@@ -5815,7 +6177,8 @@ export const bank: Bank = {
                 "Getting ready for a race"
             ],
             "answer": 3,
-            "explain": "من ص١١٠: القصة تقول her friend needed help getting ready for a race."
+            "explain": "من ص١١٠: القصة تقول her friend needed help getting ready for a race.",
+            "page": "110"
         },
         {
             "id": "en3-699",
@@ -5831,7 +6194,8 @@ export const bank: Bank = {
                 "How to cook"
             ],
             "answer": 2,
-            "explain": "من ص١١٠: القصة تقول Yara showed her how to run and practice."
+            "explain": "من ص١١٠: القصة تقول Yara showed her how to run and practice.",
+            "page": "110"
         },
         {
             "id": "en3-700",
@@ -5847,7 +6211,8 @@ export const bank: Bank = {
                 "Twice a month"
             ],
             "answer": 1,
-            "explain": "من ص١١٠: القصة تقول They ran together every day."
+            "explain": "من ص١١٠: القصة تقول They ran together every day.",
+            "page": "110"
         },
         {
             "id": "en3-701",
@@ -5863,7 +6228,8 @@ export const bank: Bank = {
                 "The race was cancelled"
             ],
             "answer": 0,
-            "explain": "من ص١١٠: القصة تقول On race day, her friend ran well and smiled."
+            "explain": "من ص١١٠: القصة تقول On race day, her friend ran well and smiled.",
+            "page": "110"
         },
         {
             "id": "en3-702",
@@ -5879,7 +6245,8 @@ export const bank: Bank = {
                 "Happy"
             ],
             "answer": 3,
-            "explain": "من ص١١٠: القصة تقول Yara felt happy."
+            "explain": "من ص١١٠: القصة تقول Yara felt happy.",
+            "page": "110"
         },
         {
             "id": "en3-703",
@@ -5895,7 +6262,8 @@ export const bank: Bank = {
                 "With a new bike"
             ],
             "answer": 2,
-            "explain": "من ص١١٠: القصة تقول They both celebrated their success with big cheers."
+            "explain": "من ص١١٠: القصة تقول They both celebrated their success with big cheers.",
+            "page": "110"
         },
         {
             "id": "en3-704",
@@ -5911,7 +6279,8 @@ export const bank: Bank = {
                 "goal"
             ],
             "answer": 1,
-            "explain": "من ص١١٠: كلمة race تعني سباقًا، وقد وردت في getting ready for a race."
+            "explain": "من ص١١٠: كلمة race تعني سباقًا، وقد وردت في getting ready for a race.",
+            "page": "110"
         },
         {
             "id": "en3-705",
