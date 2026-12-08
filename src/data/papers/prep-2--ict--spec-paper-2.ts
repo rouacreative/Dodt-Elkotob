@@ -4,7 +4,7 @@ export const paper: ModelPaper = {
     "id": "prep-2--ict--spec-paper-2",
     "kind": "ours",
     "title": "الكمبيوتر وتكنولوجيا المعلومات والاتصالات — الصف الثاني الإعدادي — ورقة على جدول المواصفات الرسمي (نموذج ٢)",
-    "subject": "الكمبيوتر وتكنولوجيا المعلومات والاتصالات",
+    "subject": "تكنولوجيا المعلومات والاتصالات",
     "year": "prep-2",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Ict_prep_all.pdf",
     "minutes": 60,
