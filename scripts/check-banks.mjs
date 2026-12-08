@@ -55,6 +55,7 @@ const CHECK_NAMES = {
     7: 'رقم الصفحة',
     8: 'توزيع الإجابة في المطبوع',
     9: 'قيمة page مش رقم صافي',
+    10: 'id مشترك بين بنكين',
     11: 'تحذير',
 };
 const WARNING_NAMES = {
@@ -253,6 +254,8 @@ if (onlyBank && targets.length === 0) {
 }
 
 const banks = [];
+const bankTotals = new Map();
+const idOwner = new Map();
 const byCode = {};
 const warningsByCode = {};
 const warningsBySub = {};
@@ -278,6 +281,13 @@ for (const file of targets) {
         continue;
     }
     const result = checkBank(loaded);
+    bankTotals.set(bankId, result.total);
+    for (const question of loaded.questions) {
+        const key = clean(question.id);
+        if (!key) continue;
+        if (!idOwner.has(key)) idOwner.set(key, []);
+        idOwner.get(key).push(bankId);
+    }
     totalQuestions += result.total;
     totalProblems += result.problems.length;
     totalWarnings += result.warnings.length;
@@ -290,6 +300,24 @@ for (const file of targets) {
     }
     if (result.problems.length > 0 || result.warnings.length > 0) {
         banks.push({ bankId, ...result });
+    }
+}
+
+// ١٠) نفس الـid في أكتر من بنك: الصور والتقدم والملفات بتتمسك بالـid، فالتكرار بيلخبطهم.
+for (const [sharedId, owners] of [...idOwner].filter(([, list]) => list.length > 1)) {
+    for (const ownerBank of owners) {
+        let entry = banks.find((bank) => bank.bankId === ownerBank);
+        if (!entry) {
+            entry = { bankId: ownerBank, total: bankTotals.get(ownerBank) || 0, usesPagePattern: false, problems: [], warnings: [] };
+            banks.push(entry);
+        }
+        entry.problems.push({
+            code: 10,
+            where: sharedId,
+            msg: 'الـid ده موجود كمان في: ' + owners.filter((name) => name !== ownerBank).join('، '),
+        });
+        totalProblems += 1;
+        byCode[10] = (byCode[10] || 0) + 1;
     }
 }
 
