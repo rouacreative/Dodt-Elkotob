@@ -603,6 +603,7 @@ export const bank: Bank = {
         },
         {
             id: "geodev2s-t1-u1-u1-u1-38",
+            image: "/figs/geodev2s-p9-u1-38-tech-roles.png",
             unit: "الوحدة الأولى: مدخل إلى جغرافية التنمية",
             lesson: "التقنيات الحديثة ودورها في جغرافية التنمية",
             topic: "دور التقنيات",
@@ -3083,6 +3084,7 @@ export const bank: Bank = {
         },
         {
             id: "geodev2s-t1-u2-u2-u2-123",
+            image: "/figs/geodev2s-p38-u2-123-phosphate-table.png",
             unit: "الوحدة الثانية: جغرافية التنمية وموارد البيئة",
             lesson: "الموارد المعدنية ومصادر الطاقة وأساليب إدارتها",
             topic: "توزيع المعادن",
@@ -4091,6 +4093,7 @@ export const bank: Bank = {
         },
         {
             id: "geodev2s-t1-u3-u3-u3-14",
+            image: "/figs/geodev2s-p50-u3-14-economic-factors.png",
             unit: "الوحدة الثالثة: جغرافية التنمية الاقتصادية",
             lesson: "ماهية التنمية الاقتصادية",
             topic: "مقومات التنمية الاقتصادية",
