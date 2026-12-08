@@ -3,7 +3,7 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     "id": "sec-2--french-2--spec-paper-2",
     "title": "Français (deuxième langue) - 2ème année secondaire - 1er semestre - modèle 2 sur le tableau de spécification du ministère",
-    "subject": "اللغة الفرنسية-لغة أجنبية ثانية",
+    "subject": "اللغة الفرنسية (لغة ثانية)",
     "year": "sec-2",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/French_2_sec_1_2.pdf",
     "minutes": 90,

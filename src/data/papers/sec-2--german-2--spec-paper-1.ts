@@ -3,7 +3,7 @@ import type { ModelPaper } from '../types';
 export const paper: ModelPaper = {
     "id": "sec-2--german-2--spec-paper-1",
     "title": "Deutsch (zweite Fremdsprache) - 2. Klasse Sekundarstufe - 1. Semester - Modellprüfung nach der ministeriellen Spezifikation",
-    "subject": "اللغة الألمانية-لغة أجنبية ثانية",
+    "subject": "اللغة الألمانية (لغة ثانية)",
     "year": "sec-2",
     "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Germany_2_sec_1_2.pdf",
     "minutes": 90,
