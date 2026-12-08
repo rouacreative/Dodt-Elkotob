@@ -138,7 +138,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
         <div className="bwq-tabsbar">
             <nav className="bwq-tabs" aria-label="أقسام المادة">
                 {bank ? tabButton('lessons', 'الدروس', bank.questions.length) : null}
-                {tabButton('exams', 'نماذج الامتحانات', hasExams ? readyPapers.length : undefined)}
+                {bank && bank.kind === 'predictions' ? null : tabButton('exams', 'نماذج الامتحانات', hasExams ? readyPapers.length : undefined)}
                 {hasBooks ? tabButton('books', 'الكتب') : null}
             </nav>
         </div>
