@@ -3166,6 +3166,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2054",
+            image: "/figs/math1s-t1-p42-q2054-triangle.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الثاني: تشابه المثلثات",
             topic: "مثال محلول",
@@ -3441,6 +3442,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-2071",
+            image: "/figs/math1s-t1-p48-map.png",
             unit: "الوحدة الثانية: التشابه",
             lesson: "الدرس الثالث: العلاقة بين مساحتي سطحي مضلعين متشابهين",
             topic: "مثال محلول",
@@ -4219,6 +4221,7 @@ export const bank: Bank = {
         },
         {
             id: "math1s-3014",
+            image: "/figs/math1s-t1-p66-q3014-quadrilateral.png",
             unit: "الوحدة الثالثة: نظريات التناسب في المثلث",
             lesson: "الدرس الأول: المستقيمات المتوازية والأجزاء المتناسبة",
             topic: "مثال محلول",
