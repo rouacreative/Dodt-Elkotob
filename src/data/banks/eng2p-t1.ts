@@ -3542,7 +3542,7 @@ export const bank: Bank = {
                 "cooking and cleaning",
                 "teaching in a school"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "سجى بتستخدم الموبايل في الواجب والبحث والدردشة ومشاهدة الميمز والفيديوهات القصيرة. (ص٢٢)"
         },
         {
@@ -5063,7 +5063,7 @@ export const bank: Bank = {
                 "how long you sleep"
             ],
             "answer": 3,
-            "explain": "الأستاذ بيقول إن هويتك الأونلاين بتأثر في نظرة الناس ليك، وممكن تسيب أثر دائم. (ص٣٦)"
+            "explain": "الأستاذ بيقول إن هويتك الأونلاين بتأثر في نظرة الناس ليك، وممكن تسيب أثر دائم. (ص٣٧)"
         },
         {
             "id": "eng2p-770",
@@ -6855,7 +6855,7 @@ export const bank: Bank = {
                 "In 1952"
             ],
             "answer": 3,
-            "explain": "النص بيقول إنه مات سنة ١٩٣٤. (ص٦٢)"
+            "explain": "النص بيقول إنه مات سنة ١٩٣٤. (ص٦٣)"
         },
         {
             "id": "eng2p-882",
@@ -7687,7 +7687,7 @@ export const bank: Bank = {
                 "an addition of the same idea"
             ],
             "answer": 3,
-            "explain": "من صندوق Target Language: but بتربط فكرتين متضادتين، فالعلاقة تناقض. (ص٦٨)"
+            "explain": "من صندوق Target Language: but بتربط فكرتين متضادتين، فالعلاقة تناقض. (ص٦٩)"
         },
         {
             "id": "eng2p-934",
@@ -7767,7 +7767,7 @@ export const bank: Bank = {
                 "unfriendly"
             ],
             "answer": 3,
-            "explain": "من أسئلة النص: الناس في طوكيو مؤدبين ويحترمون الآخرين. (ص٧٣)"
+            "explain": "من أسئلة النص: الناس في طوكيو مؤدبين ويحترمون الآخرين. (ص٧٤)"
         },
         {
             "id": "eng2p-939",
@@ -7975,7 +7975,7 @@ export const bank: Bank = {
                 "more hot"
             ],
             "answer": 1,
-            "explain": "من تدريب الدرس: hot صفة قصيرة، فالتفضيل بـ the hottest. (ص٧٥)"
+            "explain": "من تدريب الدرس: hot صفة قصيرة، فالتفضيل بـ the hottest. (ص٧٦)"
         },
         {
             "id": "eng2p-952",
@@ -8103,7 +8103,7 @@ export const bank: Bank = {
                 "busiest"
             ],
             "answer": 2,
-            "explain": "النص بيقول إن ريكيافيك عاصمة أيسلندا وهي أقصى عاصمة في الشمال. (ص٧٦)"
+            "explain": "النص بيقول إن ريكيافيك عاصمة أيسلندا وهي أقصى عاصمة في الشمال. (ص٧٧)"
         },
         {
             "id": "eng2p-960",
@@ -8199,7 +8199,7 @@ export const bank: Bank = {
                 "read"
             ],
             "answer": 2,
-            "explain": "مالك استخدم إبداعه في رسم خرائط للجزيرة. (ص٧٩)"
+            "explain": "مالك استخدم إبداعه في رسم خرائط للجزيرة. (ص٨٠)"
         },
         {
             "id": "eng2p-966",
