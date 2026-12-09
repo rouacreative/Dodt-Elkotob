@@ -666,6 +666,23 @@ const RAW: ModelPaper[] = [
     p512,
     p513,
     p514,
+    p515,
+    p516,
+    p517,
+    p518,
+    p519,
+    p520,
+    p521,
+    p522,
+    p523,
+    p524,
+    p525,
+    p526,
+    p527,
+    p528,
+    p529,
+    p530,
+    p531,
 ];
 
 import { paper as p257 } from './prep-3--arabic--spec-paper-2';
@@ -806,6 +823,23 @@ import { paper as p511 } from './sec-2--arabic--spec-paper-3';
 import { paper as p512 } from './sec-2--christian-education--spec-paper-3';
 import { paper as p513 } from './sec-2--islamic-education--spec-paper-3';
 import { paper as p514 } from './sec-2--citizenship--spec-paper-2';
+import { paper as p515, images as i515 } from './primary-1--arabic--spec-paper-2';
+import { paper as p516, images as i516 } from './primary-2--arabic--spec-paper-2';
+import { paper as p517, images as i517 } from './primary-3--arabic--spec-paper-2';
+import { paper as p518, images as i518 } from './primary-4--arabic--spec-paper-2';
+import { paper as p519, images as i519 } from './primary-5--arabic--spec-paper-2';
+import { paper as p520, images as i520 } from './primary-6--arabic--spec-paper-2';
+import { paper as p521 } from './sec-2--geography--spec-paper-3';
+import { paper as p522 } from './sec-2--history--spec-paper-3';
+import { paper as p523 } from './sec-2--psychology--spec-paper-3';
+import { paper as p524, images as i524 } from './primary-3--english--spec-paper-2';
+import { paper as p525, images as i525 } from './primary-4--english--spec-paper-2';
+import { paper as p526, images as i526 } from './primary-5--english--spec-paper-2';
+import { paper as p527, images as i527 } from './primary-6--english--spec-paper-2';
+import { paper as p528 } from './sec-3--pure-math--spec-paper-3';
+import { paper as p529 } from './sec-3--applied-math--spec-paper-3';
+import { paper as p530, images as i530 } from './primary-1--english--spec-paper-2';
+import { paper as p531, images as i531 } from './primary-2--english--spec-paper-2';
 export const MODEL_IMAGES: Record<string, string> = {
     ...i0,
     ...i1,
@@ -834,6 +868,18 @@ export const MODEL_IMAGES: Record<string, string> = {
     ...i221,
     ...i300,
     ...i301,
+    ...i515,
+    ...i516,
+    ...i517,
+    ...i518,
+    ...i519,
+    ...i520,
+    ...i524,
+    ...i525,
+    ...i526,
+    ...i527,
+    ...i530,
+    ...i531,
 
 };
 
