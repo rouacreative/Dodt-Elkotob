@@ -139,6 +139,33 @@ const questions: Question[] = [
     }
 },
     {
+    "id": "arabic2p-t1-pred-6",
+    "unit": "الوحدة الثانية: بيتي مسؤوليتي",
+    "lesson": "الدرس الرابع: ريفنا المصري",
+    "text": "جمع كلمة «أصيل» ...",
+    "options": [
+        "الآصال",
+        "الأصائل",
+        "الأصالة",
+        "الأصول"
+    ],
+    "answer": 0,
+    "explain": "المعلم: الأصال. (7:38–7:46).",
+    "tag": "توقعات",
+    "source": {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=7pkCcW3CS00",
+        "title": "حل امتحان الوزارة شهر نوفمبر المتوقع عربي تانية إعدادي 2027 | مراجعة لن يخرج عنها الامتحان",
+        "channel": "مرجناوي في اللغة العربية ــ Morgnawy in Arabic",
+        "videoDuration": "27:50",
+        "timestamp": "7:38",
+        "timestampSeconds": 458,
+        "answerTimestamp": "7:46",
+        "answerTimestampSeconds": 466,
+        "examScope": "الترم الأول 2026/2027 — الصف الثاني الإعدادي — اللغة العربية — امتحان متوقع لشهر نوفمبر (قراءة ونصوص الوحدة الثانية)"
+    }
+},
+    {
     "id": "arabic2p-t1-pred-7",
     "unit": "الوحدة الثانية: بيتي مسؤوليتي",
     "lesson": "الدرس الرابع: ريفنا المصري",
