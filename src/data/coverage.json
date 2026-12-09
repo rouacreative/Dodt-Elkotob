@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T10:01:07.859Z",
+  "generatedAt": "2026-12-09T10:03:24.785Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 52569,
-    "predictionBanks": 22,
+    "predictionBanks": 26,
     "trainingBanks": 15,
     "trainingQuestions": 11194
   },
@@ -158,6 +158,65 @@
         }
       ],
       "missingCount": 8
+    },
+    {
+      "grade": "الصف الأول الثانوي",
+      "banks": 15,
+      "withPredictions": 5,
+      "questions": 4716,
+      "missing": [
+        {
+          "subject": "اللغة العربية",
+          "bankId": "ar1s-t1",
+          "questions": 319
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "christ1s-t1",
+          "questions": 150
+        },
+        {
+          "subject": "اللغة الألمانية (لغة ثانية)",
+          "bankId": "de1s-t1",
+          "questions": 73
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "eng1s-t1",
+          "questions": 360
+        },
+        {
+          "subject": "اللغة الإسبانية (لغة ثانية)",
+          "bankId": "es1s-t1",
+          "questions": 90
+        },
+        {
+          "subject": "اللغة الإنجليزية (لغة ثانية)",
+          "bankId": "esl1s-t1",
+          "questions": 180
+        },
+        {
+          "subject": "اللغة الفرنسية",
+          "bankId": "fr1s-t1",
+          "questions": 300
+        },
+        {
+          "subject": "اللغة الفرنسية (لغة ثانية)",
+          "bankId": "fsl1s-t1",
+          "questions": 180
+        },
+        {
+          "subject": "اللغة الإيطالية (لغة ثانية)",
+          "bankId": "it1s-t1",
+          "questions": 90
+        },
+        {
+          "subject": "الرياضيات",
+          "bankId": "math1s-t1",
+          "questions": 482
+        }
+      ],
+      "missingCount": 10
     },
     {
       "grade": "الصف الثالث الثانوي",
@@ -498,85 +557,6 @@
         }
       ],
       "missingCount": 13
-    },
-    {
-      "grade": "الصف الأول الثانوي",
-      "banks": 15,
-      "withPredictions": 1,
-      "questions": 4716,
-      "missing": [
-        {
-          "subject": "اللغة العربية",
-          "bankId": "ar1s-t1",
-          "questions": 319
-        },
-        {
-          "subject": "التربية الدينية المسيحية",
-          "bankId": "christ1s-t1",
-          "questions": 150
-        },
-        {
-          "subject": "اللغة الألمانية (لغة ثانية)",
-          "bankId": "de1s-t1",
-          "questions": 73
-        },
-        {
-          "subject": "اللغة الإنجليزية",
-          "bankId": "eng1s-t1",
-          "questions": 360
-        },
-        {
-          "subject": "اللغة الإسبانية (لغة ثانية)",
-          "bankId": "es1s-t1",
-          "questions": 90
-        },
-        {
-          "subject": "اللغة الإنجليزية (لغة ثانية)",
-          "bankId": "esl1s-t1",
-          "questions": 180
-        },
-        {
-          "subject": "اللغة الفرنسية",
-          "bankId": "fr1s-t1",
-          "questions": 300
-        },
-        {
-          "subject": "اللغة الفرنسية (لغة ثانية)",
-          "bankId": "fsl1s-t1",
-          "questions": 180
-        },
-        {
-          "subject": "التاريخ",
-          "bankId": "history1s-t1",
-          "questions": 694
-        },
-        {
-          "subject": "البرمجة والذكاء الاصطناعي",
-          "bankId": "ict1s-t1",
-          "questions": 935
-        },
-        {
-          "subject": "التربية الدينية الإسلامية",
-          "bankId": "isl1s-t1",
-          "questions": 135
-        },
-        {
-          "subject": "اللغة الإيطالية (لغة ثانية)",
-          "bankId": "it1s-t1",
-          "questions": 90
-        },
-        {
-          "subject": "الرياضيات",
-          "bankId": "math1s-t1",
-          "questions": 482
-        },
-        {
-          "subject": "العلوم المتكاملة",
-          "bankId": "sci1s-t1",
-          "questions": 601
-        }
-      ],
-      "missingCount": 14
     },
     {
       "grade": "الصف الأول الإعدادي",
