@@ -22,6 +22,8 @@ import { ResultScreen } from './screens/ResultScreen';
 import { StatementScreen } from './screens/StatementScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
+import { Celebration } from './components/ProgressUI';
+import { finishLesson, recordAnswer, type SessionAward } from './lib/progress';
 import {
     examAllPath, homePath, keyFromSlug, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
     studyPath, subjectOf, subjectPath, yearPath, booksPath,
@@ -73,6 +75,10 @@ export function App() {
     const [answers, setAnswers] = useState<Record<string, number>>({});
     const [pos, setPos] = useState(0);
     const [picked, setPicked] = useState<number | null>(null);
+    // نتيجة آخر جلسة درس: النقاط والستريك والشارات اللي بتظهر في لحظة الاحتفال.
+    const [award, setAward] = useState<SessionAward | null>(null);
+    // كل سؤال بيتحسب مرة واحدة في الجلسة، حتى لو الطالب رجع له تاني.
+    const recorded = useRef<Set<string>>(new Set());
 
     const stage = STAGES.filter((s) => s.id === stageId)[0] || STAGES[0];
     const year = stage.years.filter((y) => y.id === yearId)[0] || stage.years[0];
@@ -152,6 +158,8 @@ export function App() {
         setAnswers({});
         setPos(0);
         setPicked(null);
+        recorded.current = new Set();
+        setAward(null);
         go('quiz');
     };
 
@@ -165,6 +173,8 @@ export function App() {
         setPicked(null);
         setDeadline(mode === 'study' ? undefined : Date.now() + spanMin * 60 * 1000);
         setTimedOut(false);
+        recorded.current = new Set();
+        setAward(null);
         go('quiz');
     };
 
@@ -590,15 +600,18 @@ export function App() {
     }
 
     if (screen === 'done') {
-        return <DoneScreen
-            queue={queue}
-            answers={answers}
-            examKey={mode === 'exam' ? `${bankId}|${lesson ?? 'all'}` : undefined}
-            timedOut={timedOut}
-            onHome={goHome}
-            onBack={() => go('subject')}
-            onRetry={retrySameSet}
-        />;
+        return <>
+            <DoneScreen
+                queue={queue}
+                answers={answers}
+                examKey={mode === 'exam' ? `${bankId}|${lesson ?? 'all'}` : undefined}
+                timedOut={timedOut}
+                onHome={goHome}
+                onBack={() => go('subject')}
+                onRetry={retrySameSet}
+            />
+            {award ? <Celebration award={award} onClose={() => setAward(null)} /> : null}
+        </>;
     }
 
     const q = queue[pos];
@@ -619,8 +632,37 @@ export function App() {
         return value === undefined ? null : value;
     };
 
+    // بيسجل إجابة السؤال الحالي في طبقة التقدّم مرة واحدة، وبيرجّع لو السؤال محسوب.
+    const recordCurrent = () => {
+        const item = queue[pos];
+        if (!item || mode === 'paper') return;
+        const chosenIndex = answers[item.id];
+        if (chosenIndex === undefined || recorded.current.has(item.id)) return;
+        recorded.current.add(item.id);
+        const list = (item as unknown as { answers?: number[] }).answers;
+        const mrq = Array.isArray(list) && list.length > 1;
+        const right = mrq ? chosenIndex === (list || []).reduce((m, i) => m | (1 << i), 0) : chosenIndex === item.answer;
+        recordAnswer({ bankId, lessonKey: lesson || '__all__', level: (item as unknown as { level?: string }).level, correct: right });
+    };
+
+    // نهاية الجلسة: بنثبت الإتقان ونطلع لحظة الاحتفال لو الجلسة لدرس.
+    const finishSession = () => {
+        recordCurrent();
+        if (mode === 'paper') return;
+        const rows = queue.filter((item) => answers[item.id] !== undefined && recorded.current.has(item.id));
+        if (!rows.length) return;
+        const correct = rows.filter((item) => {
+            const list = (item as unknown as { answers?: number[] }).answers;
+            const mrq = Array.isArray(list) && list.length > 1;
+            const chosenIndex = answers[item.id];
+            return mrq ? chosenIndex === (list || []).reduce((m, i) => m | (1 << i), 0) : chosenIndex === item.answer;
+        }).length;
+        setAward(finishLesson({ bankId, lessonKey: lesson || '__all__', answered: rows.length, correct }));
+    };
+
     const next = () => {
         if (pos + 1 >= queue.length) {
+            finishSession();
             go('done');
             return;
         }
@@ -648,7 +690,7 @@ export function App() {
         onPrev={prev}
         onNext={next}
         deadline={deadline}
-        onTimeUp={() => { setTimedOut(true); go('done'); }}
+        onTimeUp={() => { finishSession(); setTimedOut(true); go('done'); }}
         draftScope={mode === 'paper' ? paperId : bankId}
         timeSource={mode === 'paper' && currentPaper ? paperTime(currentPaper).source : undefined}
         documentText={mode === 'paper' && currentPaper ? (currentPaper.document ?? undefined) : undefined}

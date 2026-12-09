@@ -11,6 +11,7 @@ import { subjectSections } from '../data/subjectSections';
 import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
 import { absoluteUrl, copyText, lessonPath } from '../lib/routes';
+import { LessonMeter, SubjectProgressCard } from '../components/ProgressUI';
 
 export type SubjectTab = 'lessons' | 'exams' | 'books';
 
@@ -158,6 +159,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                         : null}
                     {bank
                         ? <>
+                            <SubjectProgressCard bankId={bank.id} lessonKeys={groupLessons(bank).flatMap((group) => group.lessons.map((lesson) => lesson.key))} />
                             <div className="bwq-actions">
                                 <button type="button" className="bwq-big bwq-big-main" onClick={() => onStudy(null)}>ذاكر كل الدروس</button>
                                 <button type="button" className="bwq-big bwq-big-alt" onClick={() => onExam(null)}>امتحان {ar(EXAM_SIZE)} أسئلة من كل الدروس</button>
@@ -176,6 +178,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                         <div className="bwq-lessons">
                             {group.lessons.map((item) => <div className={`bwq-lesson${item.count ? '' : ' is-empty'}`} key={item.key}>
                                 <div className="bwq-lesson-name">{item.official || item.lesson}</div>
+                                {item.count ? <LessonMeter bankId={bank.id} lessonKey={item.key} /> : null}
                                 <div className="bwq-lesson-row">
                                     {item.count
                                         ? <>
