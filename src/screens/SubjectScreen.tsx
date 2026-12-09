@@ -88,13 +88,15 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
         const map = new Map<string, { unit: string; lesson: string; count: number }>();
         training.forEach((set) => set.questions.forEach((q) => {
             const key = `${q.unit || ''}||${q.lesson}`;
-            const row = map.get(key) || { unit: set.unit, lesson: q.lesson, count: 0 };
+            const row = map.get(key) || { unit: q.unit || set.unit, lesson: q.lesson, count: 0 };
             row.count += 1;
             map.set(key, row);
         }));
         return Array.from(map.entries()).map((entry) => ({ key: entry[0], unit: entry[1].unit, lesson: entry[1].lesson, count: entry[1].count }));
     })();
     const trainingUnits = Array.from(new Set(trainingLessons.map((item) => item.unit)));
+    // اسم الوحدة المطبوع في الكتاب لو البنك معرّفه في جدول units — المفتاح بيفضل زي ما هو.
+    const unitOfficial = new Map((bank && bank.units ? bank.units : []).map((row) => [row.unit, row.official]));
     const tabButton = (id: SubjectTab, label: string, count?: number) => <button
         type="button"
         className={tab === id ? 'bwq-tab is-on' : 'bwq-tab'}
@@ -252,7 +254,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                 <p className="bwq-sec-note">{ar(trainingTotal)} سؤال تدريب مولّدين من كتاب الطالب، في الوحدتين الأولى والتانية. دول زيادة على {ar(bank ? bank.questions.length : 0)} سؤال المنهج، ومش داخلين في عدّادهم.</p>
                 {trainingUnits.map((unit) => <div className="bwq-sec" key={`tr-${unit}`}>
                     <div className="bwq-sec-head">
-                        <h2 className="bwq-sec-t">{unit}</h2>
+                        <h2 className="bwq-sec-t">{unitOfficial.get(unit) || unit}</h2>
                         <span className="bwq-sec-n">{arLessons(trainingLessons.filter((item) => item.unit === unit).length)}</span>
                     </div>
                     <div className="bwq-lessons">
