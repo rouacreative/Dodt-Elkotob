@@ -3268,3 +3268,27 @@ button.bwq-login {
 .pg-celebrate-badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
 .pg-badge { background: rgba(255, 194, 31, .16); border: 1px solid rgba(255, 194, 31, .45); color: var(--gold); border-radius: 999px; padding: 3px 9px; font-size: 11.5px; }
 .pg-celebrate-x { margin-inline-start: auto; background: none; border: 0; color: #b9c6e2; font-size: 20px; line-height: 1; cursor: pointer; }
+
+/* أسئلة التدريب: صح/خطأ · أكمل · مطابقة · ترتيب */
+.ex-opts.is-training { display: block; }
+.tr-tf { display: flex; gap: 12px; justify-content: center; margin: 18px 0; }
+.tr-tf-btn { min-width: 160px; padding: 14px 24px; border-radius: 14px; border: 1.5px solid #d8dbe6; background: #fff; font: inherit; font-size: 18px; font-weight: 700; color: #1d2440; cursor: pointer; }
+.tr-tf-btn:hover { border-color: #1d2440; }
+.tr-tf-btn.is-chosen { border-color: #1d2440; background: #eef1fb; }
+.tr-tf-btn.is-right { border-color: #1f9d55; background: #e8f7ee; color: #14663a; }
+.tr-fill { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin: 18px 0; }
+.tr-fill-in { flex: 1 1 320px; max-width: 520px; padding: 14px 16px; border-radius: 14px; border: 1.5px solid #d8dbe6; font: inherit; font-size: 17px; }
+.tr-submit { padding: 14px 22px; border-radius: 14px; border: 0; background: #1d2440; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.tr-submit:disabled { opacity: .45; cursor: default; }
+.tr-match { display: grid; gap: 10px; margin: 16px 0; }
+.tr-match-row { display: flex; gap: 12px; align-items: center; justify-content: space-between; background: #fff; border: 1.5px solid #e6e8f0; border-radius: 14px; padding: 10px 14px; }
+.tr-match-l { font-size: 16px; color: #1d2440; }
+.tr-match-s { min-width: 200px; padding: 10px 12px; border-radius: 12px; border: 1.5px solid #d8dbe6; font: inherit; background: #fff; }
+.tr-hint { color: #6b7280; font-size: 14px; text-align: center; }
+.tr-order { display: grid; gap: 10px; margin: 16px 0; }
+.tr-order-row { display: flex; align-items: center; gap: 12px; background: #fff; border: 1.5px solid #e6e8f0; border-radius: 14px; padding: 10px 14px; }
+.tr-order-n { width: 28px; height: 28px; border-radius: 50%; background: #eef1fb; color: #1d2440; display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+.tr-order-t { flex: 1; }
+.tr-order-mv { display: flex; gap: 6px; }
+.tr-arrow { width: 34px; height: 34px; border-radius: 10px; border: 1.5px solid #d8dbe6; background: #fff; font-size: 16px; cursor: pointer; }
+.tr-arrow:disabled { opacity: .35; cursor: default; }
