@@ -13,12 +13,13 @@ import { SETS as sets8 } from './history3s-t1';
 import { SETS as sets9 } from './isl3s-t1';
 import { SETS as sets10 } from './nat3s-t1';
 import { SETS as sets11 } from './phy2s-t1';
-import { SETS as sets12 } from './psy3s-t1';
-import { SETS as sets13 } from './st3s-t1';
+import { SETS as sets12 } from './psy2s-t1';
+import { SETS as sets13 } from './psy3s-t1';
+import { SETS as sets14 } from './st3s-t1';
 
 export type TrainingSet = { bankId: string; unit: string; questions: Question[] };
 
-export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13];
+export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14];
 
 export function trainingFor(bankId: string): TrainingSet[] {
     return TRAINING_SETS.filter((set) => set.bankId === bankId);
