@@ -48,6 +48,33 @@ function quotesOf(q) {
     return [...new Set(out.filter(Boolean))];
 }
 
+// مطابقة تقريبية: OCR بيبدّل حرف أو اتنين في الكلمة، فالكلمة اللي مسافتها التحريرية
+// ≤١ (للكلمات القصيرة) أو ≤٢ (للطويلة) عن كلمة في الصفحة بتتحسب موجودة، ومابتتحسبش مرشح.
+const pageWords = new Map();
+function wordsOf(text) {
+    if (!pageWords.has(text)) pageWords.set(text, [...new Set(text.split(' '))]);
+    return pageWords.get(text);
+}
+function dist(a, b) {
+    const m = a.length, n = b.length;
+    if (Math.abs(m - n) > 2) return 9;
+    let prev = Array.from({ length: n + 1 }, (_, j) => j);
+    for (let i = 1; i <= m; i++) {
+        const cur = [i];
+        for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        prev = cur;
+    }
+    return prev[n];
+}
+function fuzzyIn(w, text) {
+    const limit = w.length <= 4 ? 1 : 2;
+    for (const v of wordsOf(text)) {
+        if (Math.abs(v.length - w.length) > limit) continue;
+        if (dist(w, v) <= limit) return true;
+    }
+    return false;
+}
+
 const bank = load(path.join(root, 'src/data/banks', BANK_ID + '.ts')).bank;
 const pages = new Map();
 function pageText(p) {
@@ -83,7 +110,7 @@ for (const q of bank.questions) {
         if (!nq) continue;
         if (text.includes(nq)) continue;
         const words = nq.split(' ').filter((w) => w.length >= 3);
-        const missing = words.filter((w) => !text.includes(w));
+        const missing = words.filter((w) => !text.includes(w) && !fuzzyIn(w, text));
         if (!missing.length) continue; // الكلمات موجودة بس مش ورا بعض (ترتيب سطور OCR)
         row.candidates += 1;
         candQ += 1;
