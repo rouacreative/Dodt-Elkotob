@@ -665,17 +665,19 @@ export function App() {
     // مفتاح التقدّم: جلسات التدريب بتتخزن تحت مفتاح لوحدها، فإتقان درس المنهج مبيتأثرش بيها.
     const progressKey = () => (trainingMode ? `training:${lesson || '__all__'}` : (lesson || '__all__'));
 
-    // بيسجل إجابة السؤال الحالي في طبقة التقدّم مرة واحدة، وبيرجّع لو السؤال محسوب.
+    // بيسجل كل إجابة اتجاوبت ولسه متسجلتش في طبقة التقدّم — مرة واحدة لكل سؤال.
+    // (النسخة القديمة كانت بتسجل السؤال الحالي بس، فالنقاط كانت بتتحسب لسؤال واحد.)
     const recordCurrent = () => {
-        const item = queue[pos];
-        if (!item || mode === 'paper') return;
-        const chosenIndex = answers[item.id];
-        if (chosenIndex === undefined || recorded.current.has(item.id)) return;
-        recorded.current.add(item.id);
-        const list = (item as unknown as { answers?: number[] }).answers;
-        const mrq = Array.isArray(list) && list.length > 1;
-        const right = mrq ? chosenIndex === (list || []).reduce((m, i) => m | (1 << i), 0) : chosenIndex === item.answer;
-        recordAnswer({ bankId, lessonKey: progressKey(), level: (item as unknown as { level?: string }).level, correct: right });
+        if (mode === 'paper') return;
+        queue.forEach((item) => {
+            const chosenIndex = answers[item.id];
+            if (chosenIndex === undefined || recorded.current.has(item.id)) return;
+            recorded.current.add(item.id);
+            const list = (item as unknown as { answers?: number[] }).answers;
+            const mrq = Array.isArray(list) && list.length > 1;
+            const right = mrq ? chosenIndex === (list || []).reduce((m, i) => m | (1 << i), 0) : chosenIndex === item.answer;
+            recordAnswer({ bankId, lessonKey: progressKey(), level: (item as unknown as { level?: string }).level, correct: right });
+        });
     };
 
     // نهاية الجلسة: بنثبت الإتقان ونطلع لحظة الاحتفال لو الجلسة لدرس.
@@ -694,6 +696,7 @@ export function App() {
     };
 
     const next = () => {
+        recordCurrent();
         if (pos + 1 >= queue.length) {
             finishSession();
             go('done');
@@ -705,6 +708,7 @@ export function App() {
 
     const prev = () => {
         if (pos === 0) return;
+        recordCurrent();
         setPos(pos - 1);
         setPicked(pickedAt(pos - 1));
     };
