@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T09:04:28.857Z",
+  "generatedAt": "2026-12-09T09:11:33.599Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 50972,
-    "predictionBanks": 19,
+    "predictionBanks": 21,
     "trainingBanks": 12,
     "trainingQuestions": 10593
   },
@@ -660,7 +660,7 @@
     {
       "grade": "الصف الثاني الثانوي",
       "banks": 20,
-      "withPredictions": 2,
+      "withPredictions": 4,
       "questions": 7216,
       "missing": [
         {
@@ -672,11 +672,6 @@
           "subject": "اللغة العربية",
           "bankId": "ar2s-t1",
           "questions": 135
-        },
-        {
-          "subject": "الكيمياء",
-          "bankId": "chem2s-t1",
-          "questions": 291
         },
         {
           "subject": "التربية الدينية المسيحية",
@@ -719,11 +714,6 @@
           "questions": 180
         },
         {
-          "subject": "جغرافيا التنمية",
-          "bankId": "geodev2s-t1",
-          "questions": 617
-        },
-        {
           "subject": "الرياضيات العامة",
           "bankId": "gm2s-t1",
           "questions": 255
@@ -754,7 +744,7 @@
           "questions": 503
         }
       ],
-      "missingCount": 18
+      "missingCount": 16
     }
   ],
   "training": [
