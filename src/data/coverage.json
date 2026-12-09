@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:45:50.946Z",
+  "generatedAt": "2026-12-09T09:49:18.170Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 51449,
     "predictionBanks": 21,
     "trainingBanks": 14,
-    "trainingQuestions": 11120
+    "trainingQuestions": 11163
   },
   "grades": [
     {
@@ -750,14 +750,10 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 2296,
+      "questions": 2339,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 62,
+      "lessonsWithTraining": 66,
       "missingLessons": [
-        "كان وأخواتها",
-        "إنّ وأخواتها وعملها",
-        "مواضع كسر همزة إنّ وفتحها",
-        "لا النافية للجنس",
         "التقديم والتأخير وربط الإعراب بالمعنى",
         "المنصوبات وتركيب الاستفهام",
         "كلا وكلتا",
