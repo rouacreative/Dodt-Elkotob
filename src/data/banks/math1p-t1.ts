@@ -9336,6 +9336,7 @@ export const bank: Bank = {
         },
         {
             id: "math1p-1449",
+            "image": "/figs/math1p-t1-p95-q1449-rectangle-diagonals.png",
             "page": "٩٠",
             unit: "الوحدة الرابعة: الهندسة والقياس",
             lesson: "الدرس ٤-٤: الأشكال الرباعية",
@@ -9625,6 +9626,7 @@ export const bank: Bank = {
         },
         {
             id: "math1p-1466",
+            "image": "/figs/math1p-t1-p97-q1466-bisectors-quadrilateral.png",
             "page": "٩٠",
             unit: "الوحدة الرابعة: الهندسة والقياس",
             lesson: "الدرس ٤-٤: الأشكال الرباعية",
