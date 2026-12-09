@@ -164,6 +164,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-10",
+            "page": "١٨",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Sequence words",
@@ -316,6 +317,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-19",
+            "page": "٣٣",
             "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "prefixes",
@@ -332,6 +334,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-20",
+            "page": "٣٣",
             "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "prefixes",
@@ -450,6 +453,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-105",
+            "page": "٤٥",
             "unit": "Unit 3: Animals in Our World",
             "lesson": "Language in Use: Comparative Adjectives",
             "topic": "Comparative adjectives",
@@ -585,6 +589,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-113",
+            "page": "٦٧",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Prepositions of place",
@@ -839,6 +844,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-210",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "long vowels",
@@ -1025,6 +1031,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-221",
+            "page": "١٨",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Writing",
@@ -1092,6 +1099,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-225",
+            "page": "٣٣",
             "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "Vocabulary",
@@ -1499,6 +1507,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-249",
+            "page": "١٣",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Language in Use: Present Simple (Affirmative)",
             "topic": "Present simple",
@@ -1634,6 +1643,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-257",
+            "page": "١٨",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Writing: Sequence Words",
             "topic": "Text",
@@ -1786,6 +1796,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-266",
+            "page": "٢٥",
             "unit": "Unit 2: My Community",
             "lesson": "Helping Hands",
             "topic": "Dialogue",
@@ -1955,6 +1966,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-276",
+            "page": "٢٧",
             "unit": "Unit 2: My Community",
             "lesson": "Community Problems and Solutions",
             "topic": "Vocabulary",
@@ -2753,6 +2765,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-323",
+            "page": "٤٥",
             "unit": "Unit 3: Animals in Our World",
             "lesson": "Language in Use: Comparative Adjectives",
             "topic": "Reading",
@@ -2922,6 +2935,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-333",
+            "page": "٥٠",
             "unit": "Unit 3: Animals in Our World",
             "lesson": "Writing: A Research Report",
             "topic": "Content",
@@ -3193,6 +3207,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-349",
+            "page": "٦٧",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Meaning",
@@ -3209,6 +3224,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-350",
+            "page": "٦٧",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Meaning",
@@ -3242,6 +3258,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-352",
+            "page": "٦٧",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Use",
@@ -3258,6 +3275,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-353",
+            "page": "٦٧",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Language in Use: Prepositions of Place",
             "topic": "Word class",
@@ -3427,6 +3445,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-363",
+            "page": "٨١",
             "unit": "Unit 5: A Day at Work",
             "lesson": "When I Grow Up",
             "topic": "Dialogue",
@@ -3732,6 +3751,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-381",
+            "page": "٨٦",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Story Time: The Last House",
             "topic": "Reading",
@@ -3816,6 +3836,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-386",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Sound",
@@ -3832,6 +3853,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-387",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Use",
@@ -3848,6 +3870,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-388",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Use",
@@ -3864,6 +3887,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-389",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Use",
@@ -3880,6 +3904,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-390",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Sound",
@@ -3896,6 +3921,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-391",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Sound",
@@ -4235,6 +4261,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-411",
+            "page": "٩٨",
             "unit": "Unit 6: The Hundred Dresses",
             "lesson": "The Hundred Dresses",
             "topic": "Reading",
@@ -4557,6 +4584,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-430",
+            "page": "٦٣",
             "unit": "Unit 4: Egypt, My Homeland",
             "lesson": "Exploring Egypt with Ali",
             "topic": "Vocabulary",
@@ -4760,6 +4788,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-442",
+            "page": "٨١",
             "unit": "Unit 5: A Day at Work",
             "lesson": "When I Grow Up",
             "topic": "Vocabulary",
@@ -4844,6 +4873,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-447",
+            "page": "٨٥",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Language in Use: Superlative Adjectives",
             "topic": "Reading",
@@ -4962,6 +4992,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-454",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
@@ -4978,6 +5009,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-455",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
@@ -4994,6 +5026,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-456",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
@@ -5010,6 +5043,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-457",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
@@ -5026,6 +5060,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-458",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
@@ -5042,6 +5077,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-459",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
@@ -5058,6 +5094,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-460",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
@@ -5074,6 +5111,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-461",
+            "page": "٨٩",
             "unit": "Unit 5: A Day at Work",
             "lesson": "Pronunciation: Long Vowels with Silent e",
             "topic": "Grammar",
@@ -5226,6 +5264,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-470",
+            "page": "٩",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Let's Talk About Our Senses",
             "topic": "Vocabulary",
@@ -5242,6 +5281,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-471",
+            "page": "٩",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Let's Talk About Our Senses",
             "topic": "Reading",
@@ -5377,6 +5417,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-479",
+            "page": "١٣",
             "unit": "Unit 1: The Five Senses",
             "lesson": "Language in Use: Present Simple (Affirmative)",
             "topic": "Grammar",
@@ -5767,6 +5808,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-502",
+            "page": "٢٧",
             "unit": "Unit 2: My Community",
             "lesson": "Community Problems and Solutions",
             "topic": "Reading",
@@ -5783,6 +5825,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-503",
+            "page": "٢٧",
             "unit": "Unit 2: My Community",
             "lesson": "Community Problems and Solutions",
             "topic": "Reading",
@@ -5833,6 +5876,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-506",
+            "page": "٢٩",
             "unit": "Unit 2: My Community",
             "lesson": "Language in Use: Present Simple (Negative and Question)",
             "topic": "Grammar",
@@ -5849,6 +5893,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-507",
+            "page": "٢٩",
             "unit": "Unit 2: My Community",
             "lesson": "Language in Use: Present Simple (Negative and Question)",
             "topic": "Grammar",
@@ -5967,6 +6012,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-514",
+            "page": "٣٣",
             "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "Vocabulary",
@@ -6017,6 +6063,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-517",
+            "page": "٣٣",
             "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "Vocabulary",
@@ -6033,6 +6080,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-518",
+            "page": "٣٣",
             "unit": "Unit 2: My Community",
             "lesson": "Prefixes: dis-, il-, ir-",
             "topic": "Vocabulary",
@@ -6185,6 +6233,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-527",
+            "page": "٤٠",
             "unit": "Unit 3: Animals in Our World",
             "lesson": "Let's Meet the Animals",
             "topic": "Reading",
@@ -6354,6 +6403,7 @@ export const bank: Bank = {
         },
         {
             "id": "en4-537",
+            "page": "٥٠",
             "unit": "Unit 3: Animals in Our World",
             "lesson": "Writing: A Research Report",
             "topic": "Reading",
