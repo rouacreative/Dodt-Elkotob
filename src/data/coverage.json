@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:11:33.599Z",
+  "generatedAt": "2026-12-09T09:14:45.552Z",
   "totals": {
     "curriculumBanks": 147,
-    "curriculumQuestions": 50972,
+    "curriculumQuestions": 51273,
     "predictionBanks": 21,
-    "trainingBanks": 12,
-    "trainingQuestions": 10593
+    "trainingBanks": 13,
+    "trainingQuestions": 10776
   },
   "grades": [
     {
@@ -163,7 +163,7 @@
       "grade": "الصف الثالث الثانوي",
       "banks": 21,
       "withPredictions": 10,
-      "questions": 12809,
+      "questions": 13110,
       "missing": [
         {
           "subject": "التربية الدينية المسيحية",
@@ -213,7 +213,7 @@
         {
           "subject": "التربية الوطنية",
           "bankId": "nat3s-t1",
-          "questions": 474
+          "questions": 775
         },
         {
           "subject": "علم النفس والاجتماع",
@@ -851,6 +851,13 @@
       "questions": 921,
       "lessonsInBank": 18,
       "lessonsWithTraining": 18,
+      "missingLessons": []
+    },
+    {
+      "bankId": "nat3s-t1",
+      "questions": 183,
+      "lessonsInBank": 32,
+      "lessonsWithTraining": 32,
       "missingLessons": []
     },
     {
