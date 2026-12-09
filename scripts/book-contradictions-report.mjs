@@ -65,6 +65,23 @@ const VERDICTS = {
 const ARABIC_DIGITS = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]);
 const STATUS_LABEL = { clean: 'اتقرأ — سليم', fixed: 'اتقرأ — تعارض اتصحح', open: 'اتقرأ — تعارض مفتوح', unread: 'لسه ما اتقراش' };
 
+// نتيجة الفحص الميكانيكي (scripts/mechanical-quote-check.mjs) — بتفصل «عدّى الفحص
+// الرخيص بس» عن «اتقرأ بالعين»، ومينفعش درس يبان سليم بالفحص الرخيص لوحده.
+const MECH_PATH = path.join(root, 'docs/mechanical-check.json');
+const MECH = fs.existsSync(MECH_PATH) ? JSON.parse(fs.readFileSync(MECH_PATH, 'utf8')) : null;
+
+function mechRow(bankId, key) {
+    if (!MECH || MECH.bankId !== bankId) return null;
+    return MECH.lessons[key] || null;
+}
+
+function mechLabel(row) {
+    if (!row) return STATUS_LABEL.unread;
+    if (row.pagesMissing.length) return 'فحص ميكانيكي جزئي (' + ARABIC_DIGITS(row.checked) + ' من ' + ARABIC_DIGITS(row.questions) + '، صفحة من غير OCR) — لسه ما اتقراش بالعين';
+    if (row.candidates) return 'فحص ميكانيكي: ' + ARABIC_DIGITS(row.candidates) + ' مرشح للمراجعة — لسه ما اتقراش بالعين';
+    return 'عدّى الفحص الميكانيكي بس (' + ARABIC_DIGITS(row.checked) + ' سؤال) — لسه ما اتقراش بالعين';
+}
+
 function lessonsOf(bankId) {
     const bank = load(path.join(root, 'src/data/banks', bankId + '.ts')).bank;
     const trainingPath = path.join(root, 'src/data/training', bankId + '.ts');
@@ -98,6 +115,7 @@ out.push('1. الفحص الميكانيكي (اسم علم، عنوان بين 
 out.push('2. الحكم بيتكتب بعد قراءة الصفحة نفسها، وبيتسجل في `docs/answer-key-audit.md` لو اتصحح حاجة.');
 out.push('3. الكتاب اللي البنك اتبنى منه هو المرجع. أي نسخة متحمّلة من الوزارة دليل مبدئي بس؛ لو اختلفت مع نسخة الريبو، ده تسجيل لوحده بيتقال لصاحب المشروع، مش تصحيح.');
 out.push('4. لكل تعارض: هل بنك التدريب الجديد فيه النسخة الصح أصلاً؟ لو آه، فالموقع كان بيقول للطالب حاجتين مختلفين في نفس الدرس.');
+out.push('5. حالات الدروس ثلاث درجات: «اتقرأ بالعين» (وفيها الحكم)، و«عدّى الفحص الميكانيكي بس» (الفحص الرخيص، مش حكم)، و«لسه ما اتقراش». درس مالوش حكم ومالوش فحص ميكانيكي بيتكتب «لسه ما اتقراش»، ومفيش درس بيتقال عليه سليم بالفحص الرخيص لوحده.');
 out.push('');
 
 for (const bankId of Object.keys(VERDICTS)) {
@@ -108,8 +126,17 @@ for (const bankId of Object.keys(VERDICTS)) {
     const readOld = read.reduce((a, [, r]) => a + r.old, 0);
     out.push('## ' + bankId);
     out.push('');
+    const mechLessons = MECH && MECH.bankId === bankId ? Object.values(MECH.lessons) : [];
+    const mechFull = mechLessons.filter((r) => !r.pagesMissing.length);
+    const mechClean = mechFull.filter((r) => !r.candidates);
     out.push('دروس في البنك: ' + ARABIC_DIGITS(lessons.size) + ' · أسئلة المنهج القديمة: ' + ARABIC_DIGITS(oldTotal)
-        + ' · اتقرأ: ' + ARABIC_DIGITS(read.length) + ' درس (' + ARABIC_DIGITS(readOld) + ' سؤال قديم)');
+        + ' · اتقرأ بالعين: ' + ARABIC_DIGITS(read.length) + ' درس (' + ARABIC_DIGITS(readOld) + ' سؤال قديم)');
+    if (MECH && MECH.bankId === bankId) {
+        out.push('');
+        out.push('الفحص الميكانيكي (كلمات منصوصة بس، مفيش أرقام): اتفحص ' + ARABIC_DIGITS(MECH.totals.checked) + ' من ' + ARABIC_DIGITS(MECH.totals.questions)
+            + ' سؤال · ' + ARABIC_DIGITS(mechFull.length) + ' درس اتفحص كامل · ' + ARABIC_DIGITS(mechClean.length) + ' منهم من غير أي مرشح · '
+            + ARABIC_DIGITS(MECH.totals.candidates) + ' مرشح للمراجعة. الحالة دي **مش** قراءة بالعين.');
+    }
     out.push('');
     const items = read.flatMap(([key, r]) => (verdicts[key].items || []).map((it) => ({ ...it, lesson: r.lesson, page: r.page })));
     if (items.length) {
@@ -130,10 +157,22 @@ for (const bankId of Object.keys(VERDICTS)) {
     for (const [key, r] of rows) {
         if (!r.old && !r.training) continue;
         const v = verdicts[key];
-        const status = v ? STATUS_LABEL[v.status] + (v.note ? ' — ' + v.note : '') : STATUS_LABEL.unread;
+        const status = v ? STATUS_LABEL[v.status] + (v.note ? ' — ' + v.note : '') : mechLabel(mechRow(bankId, key));
         out.push('| ' + r.lesson + ' | ' + (r.page === undefined ? '—' : ARABIC_DIGITS(r.page)) + ' | ' + ARABIC_DIGITS(r.old) + ' | ' + ARABIC_DIGITS(r.training) + ' | ' + status + ' |');
     }
     out.push('');
+    if (MECH && MECH.bankId === bankId && MECH.candidates.length) {
+        out.push('### مرشحين الفحص الميكانيكي (ترياج — مش حكم)');
+        out.push('');
+        out.push('كلمة أو اسم بين «» في نص السؤال أو في الإجابة الصح مش موجود في صفحة السؤال. أغلب المرشحين بيطلع غلط OCR، والباقي بيتقرأ بالعين قبل أي حكم.');
+        out.push('');
+        out.push('| السؤال | الدرس | الصفحة | المنصوص في السؤال | ناقص من الصفحة |');
+        out.push('|---|---|---|---|---|');
+        for (const c of MECH.candidates) {
+            out.push('| ' + c.id + ' | ' + c.lesson + ' | ' + ARABIC_DIGITS(c.page) + ' | «' + c.quote + '» | ' + c.missing.join('، ') + ' |');
+        }
+        out.push('');
+    }
 }
 
 const file = path.join(root, 'docs/book-contradictions.md');
