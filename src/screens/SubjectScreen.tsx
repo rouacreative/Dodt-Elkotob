@@ -97,6 +97,11 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
     const trainingUnits = Array.from(new Set(trainingLessons.map((item) => item.unit)));
     // اسم الوحدة المطبوع في الكتاب لو البنك معرّفه في جدول units — المفتاح بيفضل زي ما هو.
     const unitOfficial = new Map((bank && bank.units ? bank.units : []).map((row) => [row.unit, row.official]));
+    // عدد وحدات التدريب بنحسبه من البنك نفسه، مش مكتوب في النص.
+    const trainingUnitsPhrase = trainingUnits.length === 1 ? "وحدة واحدة"
+        : trainingUnits.length === 2 ? "وحدتين"
+            : trainingUnits.length <= 10 ? `${ar(trainingUnits.length)} وحدات`
+                : `${ar(trainingUnits.length)} وحدة`;
     const tabButton = (id: SubjectTab, label: string, count?: number) => <button
         type="button"
         className={tab === id ? 'bwq-tab is-on' : 'bwq-tab'}
@@ -251,7 +256,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                     <h2 className="bwq-sec-t">تدريب</h2>
                     <span className="bwq-sec-n">{ar(trainingTotal)} سؤال</span>
                 </div>
-                <p className="bwq-sec-note">{ar(trainingTotal)} سؤال تدريب مولّدين من كتاب الطالب، في الوحدتين الأولى والتانية. دول زيادة على {ar(bank ? bank.questions.length : 0)} سؤال المنهج، ومش داخلين في عدّادهم.</p>
+                <p className="bwq-sec-note">{ar(trainingTotal)} سؤال تدريب مولّدين من كتاب الطالب، في {trainingUnitsPhrase}. دول زيادة على {ar(bank ? bank.questions.length : 0)} سؤال المنهج، ومش داخلين في عدّادهم.</p>
                 {trainingUnits.map((unit) => <div className="bwq-sec" key={`tr-${unit}`}>
                     <div className="bwq-sec-head">
                         <h2 className="bwq-sec-t">{unitOfficial.get(unit) || unit}</h2>
