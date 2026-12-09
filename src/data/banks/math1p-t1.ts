@@ -7919,6 +7919,7 @@ export const bank: Bank = {
         },
         {
             id: "math1p-1366",
+            "image": "/figs/math1p-t1-p79-q1366-transversal-120.png",
             "page": "٧٧",
             unit: "الوحدة الرابعة: الهندسة والقياس",
             lesson: "الدرس ٤-٢: التوازي",
@@ -7987,6 +7988,7 @@ export const bank: Bank = {
         },
         {
             id: "math1p-1370",
+            "image": "/figs/math1p-t1-p80-q1370-garden-parallel.png",
             "page": "٧٧",
             unit: "الوحدة الرابعة: الهندسة والقياس",
             lesson: "الدرس ٤-٢: التوازي",
@@ -8174,6 +8176,7 @@ export const bank: Bank = {
         },
         {
             id: "math1p-1381",
+            "image": "/figs/math1p-t1-p82-q1381-straight-angle.png",
             "page": "٧٧",
             unit: "الوحدة الرابعة: الهندسة والقياس",
             lesson: "الدرس ٤-٢: التوازي",
@@ -9160,6 +9163,7 @@ export const bank: Bank = {
         },
         {
             id: "math1p-1439",
+            "image": "/figs/math1p-t1-p91-q1439-q1440-quadrilateral-cef.png",
             "page": "٩٠",
             unit: "الوحدة الرابعة: الهندسة والقياس",
             lesson: "الدرس ٤-٤: الأشكال الرباعية",
@@ -9177,6 +9181,7 @@ export const bank: Bank = {
         },
         {
             id: "math1p-1440",
+            "image": "/figs/math1p-t1-p91-q1439-q1440-quadrilateral-cef.png",
             "page": "٩٠",
             unit: "الوحدة الرابعة: الهندسة والقياس",
             lesson: "الدرس ٤-٤: الأشكال الرباعية",
@@ -9262,6 +9267,7 @@ export const bank: Bank = {
         },
         {
             id: "math1p-1445",
+            "image": "/figs/math1p-t1-p92-q1445-parallelogram-proof.png",
             "page": "٩٠",
             unit: "الوحدة الرابعة: الهندسة والقياس",
             lesson: "الدرس ٤-٤: الأشكال الرباعية",
