@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:01:11.088Z",
+  "generatedAt": "2026-12-09T09:03:11.362Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 50972,
     "predictionBanks": 19,
     "trainingBanks": 12,
-    "trainingQuestions": 10454
+    "trainingQuestions": 10529
   },
   "grades": [
     {
@@ -760,13 +760,10 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 1889,
+      "questions": 1964,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 43,
+      "lessonsWithTraining": 46,
       "missingLessons": [
-        "تعريف الرواية ومحاكاة الواقع",
-        "القصة القصيرة وبناؤها الفني",
-        "نشأة الفن في الأدب العربي ورواده",
         "مضمون القصة والوحدة الوطنية",
         "مشاهد إمبابة والمدفع والكنيسة",
         "المفارقة بين الماضي والحاضر",
